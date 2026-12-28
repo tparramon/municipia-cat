@@ -1,0 +1,55 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a88117"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "43162"
+titol: "Convenis 2018"
+url: "https://seu-e.cat/documents/1090555/19378085/2018.pdf/23c3d59d-a2e6-467e-b118-113e8592369d"
+data: "2018"
+pdf: "https://seu-e.cat/documents/1090555/19378085/2018.pdf/23c3d59d-a2e6-467e-b118-113e8592369d"
+pagines: 1
+paraules: 225
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+||CONVENIS DE COL.LABORACIÓ 2018|
+|---|---|
+|**EXPEDIENT**|**CONVENI**|
+|5904/2017|CORNER DIPUTACIÓ|
+|5905/2017|ESTACIÓ NÀUTICA|
+|130/2018|CLUB NÀUTIC|
+|136/2018|CLUB ESPORTIU|
+|267/2018|CENTRE EXCURSIONISTA SERRES DEL MESTRAL|
+|353/2018|RESTURACIÓ O HOTELERIA VALL DE LLORS|
+|352/2018|AMICS FIRA D'ABRIL|
+|436/2018|VANDEKAMES|
+|437/2018|CENTRE EXCURSIONISTA SERRES DEL MESTRAL/ULTRA LLASTRES|
+|4954/2017|INS BERENGUER D'ENTENÇA|
+|471/2018|CARITAS|
+|403/2018|VOLUNTARIS PROTECCIÓ CIVIL|
+|152/2018|FUTBOL SALA VANDELLÒS|
+|824/2018|EUTICHESBOOK 2018|
+|472/2018|ASSOCIACIÓ COMERÇOS|
+|923/2018|CCERV - FESTES|
+|859/2018|ASSOCIACIÓ DE JOVES DE VANDELLÒS|
+|971/2018|ASSOCIACIÓ D'EMPRESARIS DE VANDELLÒS I L'HOSPITALET DE L'INFANT|
+|1659/2018|CONVENI PROGRAMA BONA BROSSA CC BAIX CAMP|
+|5690/2017|CONVENI ARRANJAMENT CAMINS MUNICIPALS CC BAIX CAMP|
+|471/2018|ADDENA CÀRTIAS DIOCESANA DE TORTOSA|
+|1924/2018|CONVENI AMB L'ADF|
+|805/2018|CONVENI AMB EL SEM - CONNEXIÓ DELS DEA|
+|2296/2018|CONVENI CONFEDERACIÓ D'EMPRESARIS,COMERÇI SERVEIS|
+|2151/2018|CESSIÓ BIOTOP|
+|2442/2018|Conveni TKL'2|
+|3183/2018|Comaigua - Fes val deguitarra internacional|
+|3190/2018|Consell Comarcal - Conveni menjador escolar 2018/2019|
+|3385/2018|Federació Catalana de Vela|
+|3385/2018|Club Nàu c Hospitalet-Vandellòs|
+|3733/2018|CONVENI CONSELL COMARCAL ESPORTIU BAIX CAMP - CURSOS SOC|
+|3401/2018|Associació Paisatges Vius|
+|4780/2018|Conveni Alpiq|
+|5359/2019|Conveni col.laboració "Ambaixadors" amb la Fundació la Muntanyeta|
+

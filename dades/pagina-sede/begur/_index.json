@@ -776,37 +776,23 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 180,
+  "total": 240,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 180,
-  "documents_text": 179,
+  "documents": 240,
+  "documents_text": 227,
   "sense_text": 0,
-  "errors": 0,
-  "paraules": 1133896,
+  "errors": 11,
+  "paraules": 1867066,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2350
+  "pagines_pdf": 4061
  },
  "documents": [
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d62656",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "PROTOCOL PER A LA PREVENCIÓ I L’ABORDATGE DE QUALSEVOL TIPUS D’ASSETJAMENT EN L’ÀMBIT LABORAL .",
-   "url": "https://begur.eadministracio.cat/preview-document/e2c77ac9-ac30-4859-b4a4-b887768e437a",
-   "pagines": 15,
-   "paraules": 7209,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d62656.md"
-  },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--329089",
    "classe": "document",
@@ -850,18 +836,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--288a7c.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4d9627",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d62656",
    "classe": "document",
    "tipus": "pagina-sede",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "17013",
-   "titol": "DECRETS D&#039;ALCALDIA 2023-0476 i 2023-0477, EN MATÈRIA DE NOMENAMENT DE TINENTS D&#039;ALCALDE, MEMBRES DE LA JGL, ORGANITZACIÓ DEL GOVERN I ADMINISTRACIÓ MUNICIPAL, REGIDORS DELEGATS I DELEGACIÓ D&#039;ATRIBUCIONS DE L&#039;ALCALDESSA A LA JGL",
-   "url": "https://begur.eadministracio.cat/preview-document/435c1ea7-261d-42e0-ada4-2fd4ac6799f7",
-   "pagines": 11,
-   "paraules": 4908,
+   "titol": "PROTOCOL PER A LA PREVENCIÓ I L’ABORDATGE DE QUALSEVOL TIPUS D’ASSETJAMENT EN L’ÀMBIT LABORAL .",
+   "url": "https://begur.eadministracio.cat/preview-document/e2c77ac9-ac30-4859-b4a4-b887768e437a",
+   "pagines": 15,
+   "paraules": 7209,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4d9627.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d62656.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--354691",
@@ -876,6 +862,34 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--354691.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4d9627",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "DECRETS D&#039;ALCALDIA 2023-0476 i 2023-0477, EN MATÈRIA DE NOMENAMENT DE TINENTS D&#039;ALCALDE, MEMBRES DE LA JGL, ORGANITZACIÓ DEL GOVERN I ADMINISTRACIÓ MUNICIPAL, REGIDORS DELEGATS I DELEGACIÓ D&#039;ATRIBUCIONS DE L&#039;ALCALDESSA A LA JGL",
+   "url": "https://begur.eadministracio.cat/preview-document/435c1ea7-261d-42e0-ada4-2fd4ac6799f7",
+   "pagines": 11,
+   "paraules": 4908,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4d9627.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--708d48",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "NOMENAMENT DE REPRESENTANTS DE LA CORPORACIÓ EN ÒRGANS COL•LEGIATS",
+   "url": "https://begur.eadministracio.cat/preview-document/a0624534-bd70-4fa5-9f54-f99340147124",
+   "pagines": 2,
+   "paraules": 487,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--708d48.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b2ab18",
@@ -906,20 +920,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1c4e82.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--708d48",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "NOMENAMENT DE REPRESENTANTS DE LA CORPORACIÓ EN ÒRGANS COL•LEGIATS",
-   "url": "https://begur.eadministracio.cat/preview-document/a0624534-bd70-4fa5-9f54-f99340147124",
-   "pagines": 2,
-   "paraules": 487,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--708d48.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--06d7f9",
    "classe": "document",
    "tipus": "pagina-sede",
@@ -932,20 +932,6 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--06d7f9.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--89a313",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "EXISTÈNCIA DE LA JUNTA DE GOVERN LOCAL I RÈGIM DE SESSIONS",
-   "url": "https://begur.eadministracio.cat/preview-document/e2e3a23b-2383-452a-bf20-b732d6338c03",
-   "pagines": 2,
-   "paraules": 546,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--89a313.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0a1590",
@@ -962,6 +948,20 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0a1590.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--89a313",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "EXISTÈNCIA DE LA JUNTA DE GOVERN LOCAL I RÈGIM DE SESSIONS",
+   "url": "https://begur.eadministracio.cat/preview-document/e2e3a23b-2383-452a-bf20-b732d6338c03",
+   "pagines": 2,
+   "paraules": 546,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--89a313.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4026c2",
    "classe": "document",
    "tipus": "pagina-sede",
@@ -974,20 +974,6 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4026c2.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9fa04d",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "MODIFICACIÓ DEL RÈGIM RETRIBUTIU DE CÀRREC ELECTE",
-   "url": "https://begur.eadministracio.cat/preview-document/9ee0750c-5a17-4d96-b8a7-f31fb2a6e89b",
-   "pagines": 4,
-   "paraules": 1711,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9fa04d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--823080",
@@ -1018,6 +1004,20 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d3015a.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9fa04d",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "MODIFICACIÓ DEL RÈGIM RETRIBUTIU DE CÀRREC ELECTE",
+   "url": "https://begur.eadministracio.cat/preview-document/9ee0750c-5a17-4d96-b8a7-f31fb2a6e89b",
+   "pagines": 4,
+   "paraules": 1711,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9fa04d.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b58e82",
    "classe": "document",
    "tipus": "pagina-sede",
@@ -1044,6 +1044,20 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--68a1cd.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--219412",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "ACTA núm. 13 FCEB 18-07-2023",
+   "url": "https://begur.eadministracio.cat/preview-document/51680d23-bc27-46b6-b256-937a92dd735d",
+   "pagines": 4,
+   "paraules": 1138,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--219412.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b09dbb",
@@ -1074,18 +1088,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5ba2cb.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--219412",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a39d18",
    "classe": "document",
    "tipus": "pagina-sede",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "17013",
-   "titol": "ACTA núm. 13 FCEB 18-07-2023",
-   "url": "https://begur.eadministracio.cat/preview-document/51680d23-bc27-46b6-b256-937a92dd735d",
-   "pagines": 4,
-   "paraules": 1138,
+   "titol": "ACTA núm. 16 FCEB 30-07-2024",
+   "url": "https://begur.eadministracio.cat/preview-document/b4845859-ff4a-4e33-80c0-3f4864311c79",
+   "pagines": 2,
+   "paraules": 543,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--219412.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a39d18.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e574ff",
@@ -1116,18 +1130,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6c6039.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a39d18",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c28a80",
    "classe": "document",
    "tipus": "pagina-sede",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "17013",
-   "titol": "ACTA núm. 16 FCEB 30-07-2024",
-   "url": "https://begur.eadministracio.cat/preview-document/b4845859-ff4a-4e33-80c0-3f4864311c79",
-   "pagines": 2,
-   "paraules": 543,
+   "titol": "ACTA núm. 20 FCEB 28-04-2026",
+   "url": "https://begur.eadministracio.cat/preview-document/ca678410-7868-4383-b515-6acaae289ca1",
+   "pagines": 4,
+   "paraules": 1024,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a39d18.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c28a80.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4f3ac3",
@@ -1158,18 +1172,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--163998.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c28a80",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--449208",
    "classe": "document",
    "tipus": "pagina-sede",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17013",
-   "titol": "ACTA núm. 20 FCEB 28-04-2026",
-   "url": "https://begur.eadministracio.cat/preview-document/ca678410-7868-4383-b515-6acaae289ca1",
-   "pagines": 4,
-   "paraules": 1024,
+   "titol": "BASES DEL PREMI FOTOGRÀFIC JOSEP CARRERAS",
+   "url": "https://begur.eadministracio.cat/preview-document/2c9f6b63-4038-44f0-b23c-697be91131da",
+   "pagines": 1,
+   "paraules": 478,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c28a80.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--449208.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--efd6b8",
@@ -1200,32 +1214,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bbf119.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--449208",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--482b5a",
    "classe": "document",
    "tipus": "pagina-sede",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17013",
-   "titol": "BASES DEL PREMI FOTOGRÀFIC JOSEP CARRERAS",
-   "url": "https://begur.eadministracio.cat/preview-document/2c9f6b63-4038-44f0-b23c-697be91131da",
-   "pagines": 1,
-   "paraules": 478,
+   "titol": "INSTRUCCIÓ DE FUNCIONAMENT DEL SISTEMA INTERN D&#039;INFORMACIÓ DE L&#039;AJUNTAMENT DE BEGUR",
+   "url": "https://begur.eadministracio.cat/preview-document/79245eef-f50a-49af-8c11-1a29d1313d26",
+   "pagines": 11,
+   "paraules": 5015,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--449208.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b5ffe",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17013",
-   "titol": "REGISTRE D&#039;ACTIVITATS DE TRACTAMENT EN MATÈRIA DE PROTECCIÓ DE DADES DE CARÀCTER PERSONAL",
-   "url": "https://begur.eadministracio.cat/preview-document/27d1f35f-cb16-4b50-9ed6-c436aed87f30",
-   "pagines": 14,
-   "paraules": 4035,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b5ffe.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--482b5a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1ef2b5",
@@ -1242,18 +1242,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1ef2b5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--482b5a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b5ffe",
    "classe": "document",
    "tipus": "pagina-sede",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17013",
-   "titol": "INSTRUCCIÓ DE FUNCIONAMENT DEL SISTEMA INTERN D&#039;INFORMACIÓ DE L&#039;AJUNTAMENT DE BEGUR",
-   "url": "https://begur.eadministracio.cat/preview-document/79245eef-f50a-49af-8c11-1a29d1313d26",
-   "pagines": 11,
-   "paraules": 5015,
+   "titol": "REGISTRE D&#039;ACTIVITATS DE TRACTAMENT EN MATÈRIA DE PROTECCIÓ DE DADES DE CARÀCTER PERSONAL",
+   "url": "https://begur.eadministracio.cat/preview-document/27d1f35f-cb16-4b50-9ed6-c436aed87f30",
+   "pagines": 14,
+   "paraules": 4035,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--482b5a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0b5ffe.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1d07cc",
@@ -1602,6 +1602,20 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--9f68ae.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5e4376",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "17013",
+   "titol": "Concessió de subvenció directa a l’Associació AFATRAM. (EXP. 730/2022).",
+   "url": "https://begur.eadministracio.cat/preview-document/9a1bd5a4-308a-4f88-9f59-3e25e54933a1",
+   "pagines": 1,
+   "paraules": 374,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5e4376.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--ae4f00",
    "classe": "document",
    "tipus": "pagina-sede",
@@ -1630,18 +1644,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--142031.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5e4376",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c28a6d",
    "classe": "document",
-   "tipus": "pagina-sede",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
    "ine": "17013",
-   "titol": "Concessió de subvenció directa a l’Associació AFATRAM. (EXP. 730/2022).",
-   "url": "https://begur.eadministracio.cat/preview-document/9a1bd5a4-308a-4f88-9f59-3e25e54933a1",
+   "titol": "Concessió de subvenció directa a l&#039;Associació Tirita Clown (Exp. 1197/2022)./",
+   "url": "https://begur.eadministracio.cat/preview-document/e807afac-bac6-4958-ba84-68c0f86e4279",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/c5e9c7c3-b66a-4285-a724-c364827155ec/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 376,
    "pagines": 1,
-   "paraules": 374,
    "extraccio": "text-natiu",
+   "sha256": "80f2e656943825d49e9e86f3bbf5e32c8b2927b5bb4eebcf61704c3d51d7cf76",
+   "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5e4376.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c28a6d.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a4527e",
@@ -1682,23 +1701,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--ccd909.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c28a6d",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d9d916",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
    "ine": "17013",
-   "titol": "Concessió de subvenció directa a l&#039;Associació Tirita Clown (Exp. 1197/2022)./",
-   "url": "https://begur.eadministracio.cat/preview-document/e807afac-bac6-4958-ba84-68c0f86e4279",
+   "titol": "ANUNCI Concessió directa de subvenció a la Fundació Vilagran Maristany (EXP. 1432/2022)",
+   "url": "https://begur.eadministracio.cat/preview-document/07f3eb03-5350-4f55-ae8b-ee6598d9e0e2",
    "data": null,
    "dins_de": "https://begur.eadministracio.cat/transparency/c5e9c7c3-b66a-4285-a724-c364827155ec/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 376,
+   "paraules": 349,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "80f2e656943825d49e9e86f3bbf5e32c8b2927b5bb4eebcf61704c3d51d7cf76",
+   "sha256": "fb4938dd146616e201bd59437e0afdcdc01023f826b4c8d434ffc3bf8baf0f1c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c28a6d.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d9d916.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a0e284",
@@ -1739,23 +1758,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e1b145.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d9d916",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--ec59fc",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
    "ine": "17013",
-   "titol": "ANUNCI Concessió directa de subvenció a la Fundació Vilagran Maristany (EXP. 1432/2022)",
-   "url": "https://begur.eadministracio.cat/preview-document/07f3eb03-5350-4f55-ae8b-ee6598d9e0e2",
+   "titol": "ANUNCI Concessió directa de subvenció a l’Associació Scooter Club Begur (EXP. 2753/2022)",
+   "url": "https://begur.eadministracio.cat/preview-document/d17002f4-b36f-4cfd-a3c8-11f35ccc5d6b",
    "data": null,
    "dins_de": "https://begur.eadministracio.cat/transparency/c5e9c7c3-b66a-4285-a724-c364827155ec/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 349,
+   "paraules": 362,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "fb4938dd146616e201bd59437e0afdcdc01023f826b4c8d434ffc3bf8baf0f1c",
+   "sha256": "7a4bc70c7d43927be0b1f815682d0d2b8270a8448797b95850f042ef11bc9e25",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d9d916.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--ec59fc.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--960aa9",
@@ -1794,25 +1813,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2a06d2.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--ec59fc",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "17013",
-   "titol": "ANUNCI Concessió directa de subvenció a l’Associació Scooter Club Begur (EXP. 2753/2022)",
-   "url": "https://begur.eadministracio.cat/preview-document/d17002f4-b36f-4cfd-a3c8-11f35ccc5d6b",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/c5e9c7c3-b66a-4285-a724-c364827155ec/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 362,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7a4bc70c7d43927be0b1f815682d0d2b8270a8448797b95850f042ef11bc9e25",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--ec59fc.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--7fb25f",
@@ -1929,25 +1929,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--cc37c9.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d5dcf0",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "17013",
-   "titol": "CERTIFICAT PUNT 32 DE LA JGL 21-03-2023 -- Concessió de subvenció directa a l&#039;ASSOCIACIÓ FESTIVAL INTERNACIONAL DE CINEMA DE BEGUR COSTA BRAVA. Abonament de bestreta (Exp. 9/2023).",
-   "url": "https://begur.eadministracio.cat/preview-document/3ca1b9f6-e209-4ec5-ac03-699d695c13d3",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/0e3cf1da-8f4a-40c5-a9be-9ea9fde0631c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 567,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "76eb385f31bffb4ea7f6c1e7808a9987ac7497c25e6855642e921238546f753c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d5dcf0.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ea1dfe",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -1965,6 +1946,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ea1dfe.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d5dcf0",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "17013",
+   "titol": "CERTIFICAT PUNT 32 DE LA JGL 21-03-2023 -- Concessió de subvenció directa a l&#039;ASSOCIACIÓ FESTIVAL INTERNACIONAL DE CINEMA DE BEGUR COSTA BRAVA. Abonament de bestreta (Exp. 9/2023).",
+   "url": "https://begur.eadministracio.cat/preview-document/3ca1b9f6-e209-4ec5-ac03-699d695c13d3",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/0e3cf1da-8f4a-40c5-a9be-9ea9fde0631c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 567,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "76eb385f31bffb4ea7f6c1e7808a9987ac7497c25e6855642e921238546f753c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d5dcf0.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--00145b",
@@ -1986,6 +1986,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--00145b.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--7074ae",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "17013",
+   "titol": "CERTIFICAT PUNT 21 DE LA JGL 03-10-2023 -- Concessió directa de subvenció a l&#039;ASSOCIACIÓ SCOOTER CLUB BEGUR (Exp. 9/2023).",
+   "url": "https://begur.eadministracio.cat/preview-document/d9e60e51-0643-463b-997f-b849d12c08f5",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/0e3cf1da-8f4a-40c5-a9be-9ea9fde0631c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 481,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "42421ef66cd2556df79b8e8082c3337b57a191ae491d467c8ea3a6b827b9a167",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--7074ae.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--9ef4ae",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -2004,25 +2023,6 @@
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--9ef4ae.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--7074ae",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "17013",
-   "titol": "CERTIFICAT PUNT 21 DE LA JGL 03-10-2023 -- Concessió directa de subvenció a l&#039;ASSOCIACIÓ SCOOTER CLUB BEGUR (Exp. 9/2023).",
-   "url": "https://begur.eadministracio.cat/preview-document/d9e60e51-0643-463b-997f-b849d12c08f5",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/0e3cf1da-8f4a-40c5-a9be-9ea9fde0631c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 481,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "42421ef66cd2556df79b8e8082c3337b57a191ae491d467c8ea3a6b827b9a167",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--7074ae.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e2566f",
@@ -2215,25 +2215,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--7a035f.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a82ab4",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "17013",
-   "titol": "JGL 08-10-2024 - Certificat d&#039;acord. PUNT 16 - Concessió de subvenció directa a l’Associació Festival Internacional de Cinema de Begur Costa Brava. Abonament de bestreta (Exp. 3213/2023).",
-   "url": "https://begur.eadministracio.cat/preview-document/cff9464a-764e-4e32-96ec-705b66a748ef",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/332c6a82-572d-4dd0-a278-504296f3df9f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1812,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "866db3f98aacad5776ce30f025a0f7751904e514eb674a0ef487bbb5f66af577",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a82ab4.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--257e41",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -2251,6 +2232,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--257e41.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a82ab4",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "17013",
+   "titol": "JGL 08-10-2024 - Certificat d&#039;acord. PUNT 16 - Concessió de subvenció directa a l’Associació Festival Internacional de Cinema de Begur Costa Brava. Abonament de bestreta (Exp. 3213/2023).",
+   "url": "https://begur.eadministracio.cat/preview-document/cff9464a-764e-4e32-96ec-705b66a748ef",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/332c6a82-572d-4dd0-a278-504296f3df9f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1812,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "866db3f98aacad5776ce30f025a0f7751904e514eb674a0ef487bbb5f66af577",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a82ab4.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e24344",
@@ -2291,25 +2291,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--340e86.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--63daba",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "17013",
-   "titol": "CERTIFICAT PUNT 23 DE LA JGL20250304 - Atorgament de Bestreta - Associació de Comerç i Turisme",
-   "url": "https://begur.eadministracio.cat/preview-document/e6e6dfc1-b54e-406d-84f6-9c92188b09bb",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/9889b3d4-11a7-4950-9b02-1cbfb589d563/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 666,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "c936bfd6fe828069603bc215bfbfe67a117e05291e612ce6e0710f22234e0483",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--63daba.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a01f60",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -2348,23 +2329,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--16bc2b.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e5f723",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--63daba",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
    "ine": "17013",
-   "titol": "JGL 08-07-2025 - Certificat d&#039;acord PUNT 16.- Aprovació de la justificació de la subvenció atorgada al Club Esportiu Futbol Sala Begur (Exp. 4064/2024).",
-   "url": "https://begur.eadministracio.cat/preview-document/767a9943-dfaa-4217-b86f-c4e1d79b2bd5",
+   "titol": "CERTIFICAT PUNT 23 DE LA JGL20250304 - Atorgament de Bestreta - Associació de Comerç i Turisme",
+   "url": "https://begur.eadministracio.cat/preview-document/e6e6dfc1-b54e-406d-84f6-9c92188b09bb",
    "data": null,
    "dins_de": "https://begur.eadministracio.cat/transparency/9889b3d4-11a7-4950-9b02-1cbfb589d563/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 711,
-   "pagines": 3,
+   "paraules": 666,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "d0ec3f74aeeef67615866bcf099b96d01e19bd11e0929eef1203c3a36f3cd3ff",
+   "sha256": "c936bfd6fe828069603bc215bfbfe67a117e05291e612ce6e0710f22234e0483",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e5f723.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--63daba.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--99d1ff",
@@ -2405,24 +2386,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--63d00d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f91fa1",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e5f723",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
    "ine": "17013",
-   "titol": "CONVENI de col·laboració entre l&#039;Administració de la Generalitat, mitjançant el Departament d&#039;Ensenyament i l&#039;Ajuntament de Begur per a sufragar les despeses de conservació, neteja i vigilància de l&#039;Escola Els Àngels de Palamós (EXP. 5/2018)",
-   "url": "https://begur.eadministracio.cat/preview-document/915db2ca-5fe0-4381-bb4d-48c7277630fb",
+   "titol": "JGL 08-07-2025 - Certificat d&#039;acord PUNT 16.- Aprovació de la justificació de la subvenció atorgada al Club Esportiu Futbol Sala Begur (Exp. 4064/2024).",
+   "url": "https://begur.eadministracio.cat/preview-document/767a9943-dfaa-4217-b86f-c4e1d79b2bd5",
    "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/052fb9b7-ccc0-46ad-bd45-af3f8f0c0350/",
+   "dins_de": "https://begur.eadministracio.cat/transparency/9889b3d4-11a7-4950-9b02-1cbfb589d563/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1436,
-   "pagines": 6,
-   "extraccio": "mixt",
-   "sha256": "7a4f56eea127c3c86658413d42e240ef426e146a2c7cbb923f71149b05329eec",
+   "paraules": 711,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d0ec3f74aeeef67615866bcf099b96d01e19bd11e0929eef1203c3a36f3cd3ff",
    "format": "pdf",
-   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f91fa1.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e5f723.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--59e485",
@@ -2444,6 +2424,46 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--59e485.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a0c77",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17013",
+   "titol": "CONVENI de col·laboració entre l&#039;Ajuntament de Begur, l&#039;Ajuntament de Figueres, l&#039;Ajuntament de Palafrugell i la Fundació Josep Pallach (EXP. 766/2018)",
+   "url": "https://begur.eadministracio.cat/preview-document/86b83b43-3b6a-4b64-97d5-3c09bd9c134c",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/052fb9b7-ccc0-46ad-bd45-af3f8f0c0350/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2227,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "94641e8806026687516db0f06d6ce4a302343fd6e662892f26923ff23b9d4b24",
+   "format": "pdf",
+   "avisos": "5 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a0c77.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f91fa1",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17013",
+   "titol": "CONVENI de col·laboració entre l&#039;Administració de la Generalitat, mitjançant el Departament d&#039;Ensenyament i l&#039;Ajuntament de Begur per a sufragar les despeses de conservació, neteja i vigilància de l&#039;Escola Els Àngels de Palamós (EXP. 5/2018)",
+   "url": "https://begur.eadministracio.cat/preview-document/915db2ca-5fe0-4381-bb4d-48c7277630fb",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/052fb9b7-ccc0-46ad-bd45-af3f8f0c0350/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1436,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "7a4f56eea127c3c86658413d42e240ef426e146a2c7cbb923f71149b05329eec",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f91fa1.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3a230d",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -2463,24 +2483,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3a230d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a0c77",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--022bca",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "17013",
-   "titol": "CONVENI de col·laboració entre l&#039;Ajuntament de Begur, l&#039;Ajuntament de Figueres, l&#039;Ajuntament de Palafrugell i la Fundació Josep Pallach (EXP. 766/2018)",
-   "url": "https://begur.eadministracio.cat/preview-document/86b83b43-3b6a-4b64-97d5-3c09bd9c134c",
+   "titol": "CONVENI entre l&#039;Ajuntament de Begur i Caritas Diocesana de Girona per el manteniment del centre de distribució d&#039;aliments (EXP. 1780/2018)",
+   "url": "https://begur.eadministracio.cat/preview-document/c3636458-69fb-43c6-816f-f13c133bd88e",
    "data": null,
    "dins_de": "https://begur.eadministracio.cat/transparency/052fb9b7-ccc0-46ad-bd45-af3f8f0c0350/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2227,
-   "pagines": 8,
-   "extraccio": "mixt",
-   "sha256": "94641e8806026687516db0f06d6ce4a302343fd6e662892f26923ff23b9d4b24",
+   "paraules": 1409,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "6fbf80a1444acb662d4676de88ac49c270848a47be8784534d3823489288987e",
    "format": "pdf",
-   "avisos": "5 de 8 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a0c77.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--022bca.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--70a1a4",
@@ -2522,24 +2542,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--615eee.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--022bca",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ce8ad3",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "17013",
-   "titol": "CONVENI entre l&#039;Ajuntament de Begur i Caritas Diocesana de Girona per el manteniment del centre de distribució d&#039;aliments (EXP. 1780/2018)",
-   "url": "https://begur.eadministracio.cat/preview-document/c3636458-69fb-43c6-816f-f13c133bd88e",
+   "titol": "CONVENI de col•laboració entre l’Ajuntament de Begur i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya per a la gestió i compartició d’infraestructures de telecomunicacions.",
+   "url": "https://begur.eadministracio.cat/preview-document/ee6fc7d7-8079-4059-ac79-fcca8b5b0d56",
    "data": null,
    "dins_de": "https://begur.eadministracio.cat/transparency/052fb9b7-ccc0-46ad-bd45-af3f8f0c0350/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1409,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "6fbf80a1444acb662d4676de88ac49c270848a47be8784534d3823489288987e",
+   "paraules": 3353,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "d3efa23ed7aa2b3c0df13b2f3958aeb25bb658165c42c88ff1c534165972374b",
    "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--022bca.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ce8ad3.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b68cae",
@@ -2581,23 +2600,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5deffd.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ce8ad3",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e2af38",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "17013",
-   "titol": "CONVENI de col•laboració entre l’Ajuntament de Begur i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya per a la gestió i compartició d’infraestructures de telecomunicacions.",
-   "url": "https://begur.eadministracio.cat/preview-document/ee6fc7d7-8079-4059-ac79-fcca8b5b0d56",
+   "titol": "CONVENI de col•laboració entre l’Ajuntament de Begur, Càritas Diocesana de Girona i Càritas Parroquial de Palafrugell per al manteniment del Centre de distribució d’aliments (CDA) de Palafrugell (EXP. 1188/2019)",
+   "url": "https://begur.eadministracio.cat/preview-document/17fbdec4-66f4-46f0-9ff8-d6a0ef8095d9",
    "data": null,
    "dins_de": "https://begur.eadministracio.cat/transparency/052fb9b7-ccc0-46ad-bd45-af3f8f0c0350/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 3353,
-   "pagines": 10,
+   "paraules": 1481,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "d3efa23ed7aa2b3c0df13b2f3958aeb25bb658165c42c88ff1c534165972374b",
+   "sha256": "124b0e221aff7dd13934e834632a1a517b103c1afbc39e5816b011e3b49f0cf5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ce8ad3.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e2af38.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--99634e",
@@ -2636,25 +2655,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--26b4a9.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e2af38",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "17013",
-   "titol": "CONVENI de col•laboració entre l’Ajuntament de Begur, Càritas Diocesana de Girona i Càritas Parroquial de Palafrugell per al manteniment del Centre de distribució d’aliments (CDA) de Palafrugell (EXP. 1188/2019)",
-   "url": "https://begur.eadministracio.cat/preview-document/17fbdec4-66f4-46f0-9ff8-d6a0ef8095d9",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/052fb9b7-ccc0-46ad-bd45-af3f8f0c0350/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1481,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "124b0e221aff7dd13934e834632a1a517b103c1afbc39e5816b011e3b49f0cf5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e2af38.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7283c7",
@@ -2774,25 +2774,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ff3daa.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--127a24",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "17013",
-   "titol": "CONVENI adhesió al marc de Col•laboració entre el Departament de Governació i Administracions Públiques, per a l’impuls i el desenvolupament de la interoperabilitat dels sistemes d’informació (EXP. 468/2020)",
-   "url": "https://begur.eadministracio.cat/preview-document/45fce286-8016-4930-bfba-533e67dd773b",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/052fb9b7-ccc0-46ad-bd45-af3f8f0c0350/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3037,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "9dfb5b001ac37271d41008a5a8d9462be42403f6310e624a3f85fd4cd01dbe37",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--127a24.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--355b4e",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -2810,6 +2791,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--355b4e.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--127a24",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17013",
+   "titol": "CONVENI adhesió al marc de Col•laboració entre el Departament de Governació i Administracions Públiques, per a l’impuls i el desenvolupament de la interoperabilitat dels sistemes d’informació (EXP. 468/2020)",
+   "url": "https://begur.eadministracio.cat/preview-document/45fce286-8016-4930-bfba-533e67dd773b",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/052fb9b7-ccc0-46ad-bd45-af3f8f0c0350/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3037,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "9dfb5b001ac37271d41008a5a8d9462be42403f6310e624a3f85fd4cd01dbe37",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--127a24.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d49f30",
@@ -2832,26 +2832,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d49f30.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb98af",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "17013",
-   "titol": "ACORD 4 del PLE 22-12-2020 i PLA MILLORA URBANA P-10 LA COMA (Aprovació definitiva).",
-   "url": "https://begur.eadministracio.cat/preview-document/28b2f7f3-8973-4909-974c-a9272b35ff56",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/cda254d3-7109-48ec-8d62-2c2be536ee36/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 23160,
-   "pagines": 74,
-   "extraccio": "mixt",
-   "sha256": "0d60073bbdd7537dd765ef180e0447a2c57e1dcd7c06392f93720bee7bd1e556",
-   "format": "pdf",
-   "avisos": "13 de 74 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb98af.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6cc8d3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -2870,6 +2850,26 @@
    "avisos": "18 de 102 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6cc8d3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb98af",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17013",
+   "titol": "ACORD 4 del PLE 22-12-2020 i PLA MILLORA URBANA P-10 LA COMA (Aprovació definitiva).",
+   "url": "https://begur.eadministracio.cat/preview-document/28b2f7f3-8973-4909-974c-a9272b35ff56",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/cda254d3-7109-48ec-8d62-2c2be536ee36/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 23160,
+   "pagines": 74,
+   "extraccio": "mixt",
+   "sha256": "0d60073bbdd7537dd765ef180e0447a2c57e1dcd7c06392f93720bee7bd1e556",
+   "format": "pdf",
+   "avisos": "13 de 74 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bb98af.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--138d21",
@@ -2931,25 +2931,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fa2a32.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e76739",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "DECRET 2019-0255 [DECRET DELEGACIONS en la JGL les atribucions.]",
-   "url": "https://begur.eadministracio.cat/preview-document/e2084c0f-3ff7-40d3-a395-32d257e59544",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/495cff4a-942e-4d26-9c56-4215d1f7957c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2612,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "8bb328b0ae1d9f3bbdc9b3e484f0554a243caf1a34f470d631af1a02ada2e776",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e76739.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bfe8b1",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -2988,6 +2969,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b5adfd.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e76739",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "DECRET 2019-0255 [DECRET DELEGACIONS en la JGL les atribucions.]",
+   "url": "https://begur.eadministracio.cat/preview-document/e2084c0f-3ff7-40d3-a395-32d257e59544",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/495cff4a-942e-4d26-9c56-4215d1f7957c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2612,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "8bb328b0ae1d9f3bbdc9b3e484f0554a243caf1a34f470d631af1a02ada2e776",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e76739.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cadccf",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3005,25 +3005,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--cadccf.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--91f232",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "CONSTITUCIÓ DE GRUPS POLÍTICS I FIXACIÓ D&#039;ASSIGNACIÓ ECONÒMICA",
-   "url": "https://begur.eadministracio.cat/preview-document/9ea68ddc-7adc-4ccf-a425-4f537a86f5a8",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/495cff4a-942e-4d26-9c56-4215d1f7957c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 915,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "b1832bf80db6a3d20efbb4d310c96ce6eb54b0349b1e2053ab72d0e20b334f9c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--91f232.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9fbe47",
@@ -3045,6 +3026,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9fbe47.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--91f232",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "CONSTITUCIÓ DE GRUPS POLÍTICS I FIXACIÓ D&#039;ASSIGNACIÓ ECONÒMICA",
+   "url": "https://begur.eadministracio.cat/preview-document/9ea68ddc-7adc-4ccf-a425-4f537a86f5a8",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/495cff4a-942e-4d26-9c56-4215d1f7957c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 915,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b1832bf80db6a3d20efbb4d310c96ce6eb54b0349b1e2053ab72d0e20b334f9c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--91f232.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--420e00",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3062,25 +3062,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--420e00.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--36a4c6",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "DONAR COMPTE DE LA CONSTITUCIÓ DE GRUPS POLÍTICS DE LA CORPORACIÓ I FIXACIÓ D&#039;ASSIGNACIÓ ECONÒMICA",
-   "url": "https://begur.eadministracio.cat/preview-document/502f3ef2-5747-400b-8407-5d751628ab98",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/0fc7b67c-af92-45b9-b103-2e2a33c83e06/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 986,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "85f7286c91cb390ca38afbee2016e334c1d83af8e070321dcb6280589a7cb6b8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--36a4c6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--01d930",
@@ -3102,6 +3083,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--01d930.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--36a4c6",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "DONAR COMPTE DE LA CONSTITUCIÓ DE GRUPS POLÍTICS DE LA CORPORACIÓ I FIXACIÓ D&#039;ASSIGNACIÓ ECONÒMICA",
+   "url": "https://begur.eadministracio.cat/preview-document/502f3ef2-5747-400b-8407-5d751628ab98",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/0fc7b67c-af92-45b9-b103-2e2a33c83e06/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 986,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "85f7286c91cb390ca38afbee2016e334c1d83af8e070321dcb6280589a7cb6b8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--36a4c6.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3d26f2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3119,25 +3119,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3d26f2.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--058f8c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17013",
-   "titol": "MODIFICACIÓ CARTIPÀS MUNICIPAL - DECRET Número: 2022-0285.",
-   "url": "https://begur.eadministracio.cat/preview-document/40850ae1-af56-4f37-9b29-35e816a53eae",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/c4cfc489-e509-4922-8874-9dad8bd56ec5/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1306,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "929d6818c146eb014d65b3cb7ab38aa446f56e018f4a0b88236606b24dc2120c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--058f8c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0583a5",
@@ -3159,6 +3140,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0583a5.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--058f8c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "MODIFICACIÓ CARTIPÀS MUNICIPAL - DECRET Número: 2022-0285.",
+   "url": "https://begur.eadministracio.cat/preview-document/40850ae1-af56-4f37-9b29-35e816a53eae",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/c4cfc489-e509-4922-8874-9dad8bd56ec5/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1306,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "929d6818c146eb014d65b3cb7ab38aa446f56e018f4a0b88236606b24dc2120c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--058f8c.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--261c13",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3176,25 +3176,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--261c13.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f4657",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "DECLARACIÓ D&#039;INCOMPATIBILITAT D&#039;ALCALDIA - 2023-2027",
-   "url": "https://begur.eadministracio.cat/preview-document/aa6828dd-3596-4cc5-ab6f-3dbf48c29efb",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/8a07a040-c6b0-4c7b-aaaf-3a2ddefbce77/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 440,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6095cefd3e00a5df0990b45bb37526e16f85b153225d142a15b53c295dbf6125",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f4657.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b5fe78",
@@ -3216,6 +3197,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b5fe78.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f4657",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "DECLARACIÓ D&#039;INCOMPATIBILITAT D&#039;ALCALDIA - 2023-2027",
+   "url": "https://begur.eadministracio.cat/preview-document/aa6828dd-3596-4cc5-ab6f-3dbf48c29efb",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/8a07a040-c6b0-4c7b-aaaf-3a2ddefbce77/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 440,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6095cefd3e00a5df0990b45bb37526e16f85b153225d142a15b53c295dbf6125",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3f4657.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--285b51",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3233,25 +3233,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--285b51.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--848401",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "RELACIÓ DE LLOCS DE TREBALL DE L&#039;AJUNTAMENT DE BEGUR",
-   "url": "https://begur.eadministracio.cat/preview-document/2144880d-aca1-4ecd-8cbc-505e3362acdf",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/e19d3d39-f1b1-43e7-af0b-995e686dc151/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5390,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "d6228a6ecc568f52e80d19f77fd7109456902d01716a2455dd0b9cb8ccac6108",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--848401.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--536b4c",
@@ -3273,6 +3254,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--536b4c.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--848401",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "RELACIÓ DE LLOCS DE TREBALL DE L&#039;AJUNTAMENT DE BEGUR",
+   "url": "https://begur.eadministracio.cat/preview-document/2144880d-aca1-4ecd-8cbc-505e3362acdf",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/e19d3d39-f1b1-43e7-af0b-995e686dc151/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5390,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "d6228a6ecc568f52e80d19f77fd7109456902d01716a2455dd0b9cb8ccac6108",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--848401.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9e1127",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -3290,25 +3290,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9e1127.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--79da01",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "17013",
-   "titol": "PLE 30-04-2024. PUNT 5. Certificat d&#039;acord - Aprovació de la modificació del conveni laboral de condicions econòmiques-laborals de l&#039;Ajuntament de Begur pel que fa als assumptes personals (Exp. 1536/2024).",
-   "url": "https://begur.eadministracio.cat/preview-document/0e91a8de-e7ef-4cc8-9069-cda27c1cadca",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/a8b41a4c-ec1d-4ccc-98e9-496e2cad8bc9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1582,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f55167839ef80e7da580ffa8d98ff62ef269f39aa0d6ff46b7f81a0947565898",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--79da01.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3f421c",
@@ -3330,6 +3311,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3f421c.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--79da01",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17013",
+   "titol": "PLE 30-04-2024. PUNT 5. Certificat d&#039;acord - Aprovació de la modificació del conveni laboral de condicions econòmiques-laborals de l&#039;Ajuntament de Begur pel que fa als assumptes personals (Exp. 1536/2024).",
+   "url": "https://begur.eadministracio.cat/preview-document/0e91a8de-e7ef-4cc8-9069-cda27c1cadca",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/a8b41a4c-ec1d-4ccc-98e9-496e2cad8bc9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1582,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f55167839ef80e7da580ffa8d98ff62ef269f39aa0d6ff46b7f81a0947565898",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--79da01.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--91323f",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -3347,25 +3347,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--91323f.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--678c3f",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "17013",
-   "titol": "ANUNCI Aprovació de la modificació del conveni laboral de condicions econòmiques-laborals de l&#039;Ajuntament de Begur pel que fa als assumptes personals (Exp. 1536/2024).",
-   "url": "https://begur.eadministracio.cat/preview-document/732b1e5d-ce1c-4d7e-ae66-81ad89d6c605",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/a8b41a4c-ec1d-4ccc-98e9-496e2cad8bc9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1123,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "0cab5f14d49309e4d00a0f4aee17b700321cac131d1f38fec234684116094271",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--678c3f.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6368e5",
@@ -3387,6 +3368,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6368e5.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--678c3f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17013",
+   "titol": "ANUNCI Aprovació de la modificació del conveni laboral de condicions econòmiques-laborals de l&#039;Ajuntament de Begur pel que fa als assumptes personals (Exp. 1536/2024).",
+   "url": "https://begur.eadministracio.cat/preview-document/732b1e5d-ce1c-4d7e-ae66-81ad89d6c605",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/a8b41a4c-ec1d-4ccc-98e9-496e2cad8bc9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1123,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0cab5f14d49309e4d00a0f4aee17b700321cac131d1f38fec234684116094271",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--678c3f.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9b11bb",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -3404,25 +3404,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9b11bb.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1aa327",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "17013",
-   "titol": "PLE 27-10-2026 - Certificat d&#039;acord 3.- Aprovació del sistema de Jornada Flexible de l&#039;Ajuntament de Begur (Exp. 2645/2026).",
-   "url": "https://begur.eadministracio.cat/preview-document/84f4344a-e6a8-4419-98d7-916f7ea043d4",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/a8b41a4c-ec1d-4ccc-98e9-496e2cad8bc9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1097,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "572e075adee8ba6fbebe7ae77f619498a0ed541ddc1c818accc95c43682e0a48",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1aa327.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--488c3a",
@@ -3444,6 +3425,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--488c3a.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1aa327",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "17013",
+   "titol": "PLE 27-10-2026 - Certificat d&#039;acord 3.- Aprovació del sistema de Jornada Flexible de l&#039;Ajuntament de Begur (Exp. 2645/2026).",
+   "url": "https://begur.eadministracio.cat/preview-document/84f4344a-e6a8-4419-98d7-916f7ea043d4",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/a8b41a4c-ec1d-4ccc-98e9-496e2cad8bc9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1097,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "572e075adee8ba6fbebe7ae77f619498a0ed541ddc1c818accc95c43682e0a48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1aa327.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--20399e",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -3461,25 +3461,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--20399e.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--10a284",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "OFERTA D&#039;OCUPACIÓ PÚBLICA PER A L&#039;ANY 2022",
-   "url": "https://begur.eadministracio.cat/preview-document/bcc5b9d5-80cb-40c8-94ca-65b18f347920",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/74fac5d8-d861-4da8-8d0b-1a89ac02056e/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3484,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "5908efec366b141ba41bf99766145b9fe5846bbbeefa51eeb0b1045598efd8a9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--10a284.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3e062b",
@@ -3501,6 +3482,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3e062b.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--10a284",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "OFERTA D&#039;OCUPACIÓ PÚBLICA PER A L&#039;ANY 2022",
+   "url": "https://begur.eadministracio.cat/preview-document/bcc5b9d5-80cb-40c8-94ca-65b18f347920",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/74fac5d8-d861-4da8-8d0b-1a89ac02056e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3484,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "5908efec366b141ba41bf99766145b9fe5846bbbeefa51eeb0b1045598efd8a9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--10a284.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5a56be",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3518,25 +3518,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5a56be.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8a0c88",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "OFERTA D&#039;OCUPACIÓ PÚBLICA PER A L&#039;ANY 2025",
-   "url": "https://begur.eadministracio.cat/preview-document/8a15db1d-406e-4e02-84d5-cc22a83f9334",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/74fac5d8-d861-4da8-8d0b-1a89ac02056e/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2453,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "a2dbc8160d937f9b76ca4f1be8d06da7e31a74dd88fca622b6205f98e49cbc9c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8a0c88.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ffcba2",
@@ -3558,23 +3539,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ffcba2.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--594d6f",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8a0c88",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "17013",
-   "titol": "ANUNCI - Aprovació de l&#039;Oferta d&#039;ocupació pública per a l&#039;any 2026 (Exp. 4111/2025).",
-   "url": "https://begur.eadministracio.cat/preview-document/7a6e72c3-9e3b-4a99-89e7-e549844f6669",
+   "titol": "OFERTA D&#039;OCUPACIÓ PÚBLICA PER A L&#039;ANY 2025",
+   "url": "https://begur.eadministracio.cat/preview-document/8a15db1d-406e-4e02-84d5-cc22a83f9334",
    "data": null,
    "dins_de": "https://begur.eadministracio.cat/transparency/74fac5d8-d861-4da8-8d0b-1a89ac02056e/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2612,
-   "pagines": 4,
+   "paraules": 2453,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "e642634eb96e5f5f84be505f920fc35c2ff281d33659f69e5a3a2f37385f8a79",
+   "sha256": "a2dbc8160d937f9b76ca4f1be8d06da7e31a74dd88fca622b6205f98e49cbc9c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--594d6f.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8a0c88.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bd5faf",
@@ -3615,23 +3596,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0b7b8.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c21495",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--594d6f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "17013",
-   "titol": "Autorització de compatibilitat per una segona activitat pública. (EXP. 2577/2022). - Eduard Batlle Basart",
-   "url": "https://begur.eadministracio.cat/preview-document/7d98dbc0-1a75-45c3-b7e8-a8a2473b1214",
+   "titol": "ANUNCI - Aprovació de l&#039;Oferta d&#039;ocupació pública per a l&#039;any 2026 (Exp. 4111/2025).",
+   "url": "https://begur.eadministracio.cat/preview-document/7a6e72c3-9e3b-4a99-89e7-e549844f6669",
    "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/e83a6310-5cf3-4700-b737-227eba5e8fbf/",
+   "dins_de": "https://begur.eadministracio.cat/transparency/74fac5d8-d861-4da8-8d0b-1a89ac02056e/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 474,
-   "pagines": 2,
+   "paraules": 2612,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "3fbb5b29d7ece9570e75c232691ba1c6d5aa9a92f3a460f77360ff478dba9248",
+   "sha256": "e642634eb96e5f5f84be505f920fc35c2ff281d33659f69e5a3a2f37385f8a79",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c21495.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--594d6f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--d0320d",
@@ -3672,25 +3653,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--36b1be.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7d2d3a",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "CERTIFICAT PUNT 36 DE LA JGL 20240416 36.- Reconeixement de Compatibilitat (EXP. 1341/2024)",
-   "url": "https://begur.eadministracio.cat/preview-document/8aef1e49-4316-473f-b2c9-6925071303d0",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/e83a6310-5cf3-4700-b737-227eba5e8fbf/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1148,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "8278db36265a1e7f03e0984f2067647494b5d45839445b70255dfe9a410ec222",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7d2d3a.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--272c90",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3708,6 +3670,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7d2d3a)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c21495",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "Autorització de compatibilitat per una segona activitat pública. (EXP. 2577/2022). - Eduard Batlle Basart",
+   "url": "https://begur.eadministracio.cat/preview-document/7d98dbc0-1a75-45c3-b7e8-a8a2473b1214",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/e83a6310-5cf3-4700-b737-227eba5e8fbf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 474,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3fbb5b29d7ece9570e75c232691ba1c6d5aa9a92f3a460f77360ff478dba9248",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c21495.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--543547",
@@ -3729,6 +3710,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--543547.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7d2d3a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "CERTIFICAT PUNT 36 DE LA JGL 20240416 36.- Reconeixement de Compatibilitat (EXP. 1341/2024)",
+   "url": "https://begur.eadministracio.cat/preview-document/8aef1e49-4316-473f-b2c9-6925071303d0",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/e83a6310-5cf3-4700-b737-227eba5e8fbf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1148,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8278db36265a1e7f03e0984f2067647494b5d45839445b70255dfe9a410ec222",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7d2d3a.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--813b66",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3746,25 +3746,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--813b66.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--da561d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "JGL 15-07-2025 - Certificat d&#039;acord PUNT 18.- Autorització de compatibilitat per una segona activitat privada (Exp. 2437/2025).",
-   "url": "https://begur.eadministracio.cat/preview-document/e38fe296-8e85-4765-98cd-045f50b24484",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/e83a6310-5cf3-4700-b737-227eba5e8fbf/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 597,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "aba9aaa3ba43c8981416d8d00dbe2197b0d781ce9e8259e16aa40c9f9e07d950",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--da561d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9da4ce",
@@ -3786,6 +3767,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9da4ce.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--da561d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "JGL 15-07-2025 - Certificat d&#039;acord PUNT 18.- Autorització de compatibilitat per una segona activitat privada (Exp. 2437/2025).",
+   "url": "https://begur.eadministracio.cat/preview-document/e38fe296-8e85-4765-98cd-045f50b24484",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/e83a6310-5cf3-4700-b737-227eba5e8fbf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 597,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "aba9aaa3ba43c8981416d8d00dbe2197b0d781ce9e8259e16aa40c9f9e07d950",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--da561d.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--570492",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3803,25 +3803,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--570492.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98f005",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17013",
-   "titol": "Anunci - Aprovació del Reglament regulador del funcionament de la mesa general de negociació de l&#039;Ajuntament de Begur (Exp. 2646/2026).",
-   "url": "https://begur.eadministracio.cat/preview-document/ef975ce7-1155-4271-88df-e67de651819a",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/b06b2e7c-8f1b-4bdd-aa81-8812327ed713/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2627,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "223c0dc6052dae8f05289443f60690e198d8e4f77f7d2729cd1874e4f1f442e5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98f005.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--464b7d",
@@ -3843,6 +3824,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--464b7d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98f005",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "Anunci - Aprovació del Reglament regulador del funcionament de la mesa general de negociació de l&#039;Ajuntament de Begur (Exp. 2646/2026).",
+   "url": "https://begur.eadministracio.cat/preview-document/ef975ce7-1155-4271-88df-e67de651819a",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/b06b2e7c-8f1b-4bdd-aa81-8812327ed713/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2627,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "223c0dc6052dae8f05289443f60690e198d8e4f77f7d2729cd1874e4f1f442e5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--98f005.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--50e085",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3862,25 +3862,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--50e085.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--316cc8",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "17013",
-   "titol": "CONSELL MUNICIPAL ESCLANYA 2025-0001 [CME 20250714]",
-   "url": "https://begur.eadministracio.cat/preview-document/7b1e93e0-ed63-4b7f-b3e9-50da4b47d165",
-   "data": null,
-   "dins_de": "https://begur.eadministracio.cat/transparency/aacdcca2-b492-4882-a399-a52de6e12393/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4490,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "8e67a8df1c806cb49c5c6b9da6f8054deb8abea5bfdb1ae3080198aed16a85ca",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--316cc8.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--58c9d8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -3898,6 +3879,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--58c9d8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--316cc8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "17013",
+   "titol": "CONSELL MUNICIPAL ESCLANYA 2025-0001 [CME 20250714]",
+   "url": "https://begur.eadministracio.cat/preview-document/7b1e93e0-ed63-4b7f-b3e9-50da4b47d165",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/aacdcca2-b492-4882-a399-a52de6e12393/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4490,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "8e67a8df1c806cb49c5c6b9da6f8054deb8abea5bfdb1ae3080198aed16a85ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--316cc8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d9711",
@@ -3967,7 +3967,8 @@
       "6"
      ],
      "TX-RESIDUS": [
-      "14"
+      "14",
+      "15"
      ],
      "TX-CLAVEGUERAM": [
       "13"
@@ -4090,7 +4091,8 @@
       "6"
      ],
      "TX-RESIDUS": [
-      "14"
+      "14",
+      "15"
      ],
      "TX-CLAVEGUERAM": [
       "13",
@@ -4146,10 +4148,1892 @@
     "exercici": 2020,
     "detall": "ORDENANCES FISCALS ANY 2020"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13daa3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17013",
+   "titol": "ORDENANCES FISCALS ANY 2021",
+   "url": "https://begur.eadministracio.cat/preview-document/254e4fc7-a045-4c8a-ad67-3f614e094ca7",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/2b60fb73-ae83-4805-8a6a-0e049f5dce6e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 56157,
+   "pagines": 114,
+   "extraccio": "text-natiu",
+   "sha256": "e424d2a5cbb420d00336a38758414e7280814fcdbe4820540cb4caf6b9c5c6e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--13daa3.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14",
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13",
+      "31"
+     ],
+     "TX-AIGUA": [
+      "26",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "22"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "24"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ],
+     "TX-RASES": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "25"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORDENANCES FISCALS ANY 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b93d48",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17013",
+   "titol": "ORDENANCES FISCALS ANY 2022.",
+   "url": "https://begur.eadministracio.cat/preview-document/941a150d-194b-40e4-b8f1-6e47e4a23df2",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/2b60fb73-ae83-4805-8a6a-0e049f5dce6e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 58740,
+   "pagines": 134,
+   "extraccio": "text-natiu",
+   "sha256": "b31848eb66e3e2bf04790271a9b6a7d860aab8299d69cded726489b4e4545b5b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b93d48.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14",
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13",
+      "31"
+     ],
+     "TX-AIGUA": [
+      "26",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "22"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "24"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ],
+     "TX-RASES": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "25"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "ORDENANCES FISCALS ANY 2022."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b5eb7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17013",
+   "titol": "ORDENANCES FISCALS ANY 2023",
+   "url": "https://begur.eadministracio.cat/preview-document/fcd5b95d-e366-478c-895c-69731a3ade4a",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/2b60fb73-ae83-4805-8a6a-0e049f5dce6e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 59584,
+   "pagines": 146,
+   "extraccio": "text-natiu",
+   "sha256": "e9d50f0aec302fee8fd3634af3542866f08d12fc1db3bbc162e52ee54258b4af",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b5eb7.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-AUTOTAXI",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14",
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13",
+      "31"
+     ],
+     "TX-AIGUA": [
+      "26",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "22"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "24"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ],
+     "TX-RASES": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "25"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ],
+     "TX-ESPECTACLES": [
+      "27"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "ORDENANCES FISCALS ANY 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca498c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17013",
+   "titol": "ORDENANCES FISCALS ANY 2024",
+   "url": "https://begur.eadministracio.cat/preview-document/d48637ac-150c-4afe-ad21-e4585346ade5",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/2b60fb73-ae83-4805-8a6a-0e049f5dce6e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 61675,
+   "pagines": 151,
+   "extraccio": "text-natiu",
+   "sha256": "41db8df8512db311b7b65808797b52d9a0713cb13e132b2314c9519af7588787",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca498c.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-AUTOTAXI",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3",
+      "25"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14",
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13",
+      "31"
+     ],
+     "TX-AIGUA": [
+      "26",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "22"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "24"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ],
+     "TX-RASES": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "25"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ],
+     "TX-ESPECTACLES": [
+      "27"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "ORDENANCES FISCALS ANY 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ca1bc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17013",
+   "titol": "ORDENANCES FISCALS ANY 2025",
+   "url": "https://begur.eadministracio.cat/preview-document/90ee589e-118d-4add-836d-e52c455ad54d",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/2b60fb73-ae83-4805-8a6a-0e049f5dce6e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 61629,
+   "pagines": 151,
+   "extraccio": "text-natiu",
+   "sha256": "f39237a4b4b544f326cee98c78ee0a71a30529086a14e296d3191ccf84ab9152",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ca1bc.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-AUTOTAXI",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3",
+      "25"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14",
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13",
+      "31"
+     ],
+     "TX-AIGUA": [
+      "26",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "22"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "24"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ],
+     "TX-RASES": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "25"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ],
+     "TX-ESPECTACLES": [
+      "27"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "ORDENANCES FISCALS ANY 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8da89a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17013",
+   "titol": "ORDENANCES FISCALS ANY 2026",
+   "url": "https://begur.eadministracio.cat/preview-document/3e9d9436-0e79-4874-8f8f-a6d03149f534",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/2b60fb73-ae83-4805-8a6a-0e049f5dce6e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 63909,
+   "pagines": 158,
+   "extraccio": "text-natiu",
+   "sha256": "636a56f0813188bbcc98c09fa7b18ca9293c22cce3f2f8d3b0900c4384e64ec1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8da89a.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-AUTOTAXI",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3",
+      "25"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14",
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13",
+      "31"
+     ],
+     "TX-AIGUA": [
+      "26",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "22"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "24"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ],
+     "TX-RASES": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "25"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ],
+     "TX-ESPECTACLES": [
+      "27"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "ORDENANCES FISCALS ANY 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--699b25",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17013",
+   "titol": "PLE 22-12-2026 - Certificat d&#039;acord 3.- Aprovació provisional de la modificació de l’Ordenança fiscal núm. 14, reguladora de les taxes per a la prestació del servei de gestió de residus municipals (Exp. 3293/2026).",
+   "url": "https://begur.eadministracio.cat/preview-document/8bb1ef45-1e7c-4a75-ae49-1efb22f450c3",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/2b60fb73-ae83-4805-8a6a-0e049f5dce6e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1999,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "22b8fd0d7ee0de8cad41146125052bbb71f59fe3ba59ba16dabf628818c73e09",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--699b25.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0df78",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17013",
+   "titol": "ORDENANCES FISCALS ANY 2027",
+   "url": "https://begur.eadministracio.cat/preview-document/9dd3ac3c-9a65-4c1d-a923-339f84a4ad8c",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/2b60fb73-ae83-4805-8a6a-0e049f5dce6e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 63952,
+   "pagines": 158,
+   "extraccio": "text-natiu",
+   "sha256": "f2d208ced3510197d9c6c35957f4b27bc8eca02791300068d44b53f09903c8bd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0df78.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-AUTOTAXI",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3",
+      "25"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14",
+      "15"
+     ],
+     "TX-CLAVEGUERAM": [
+      "13",
+      "31"
+     ],
+     "TX-AIGUA": [
+      "26",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "10"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "22"
+     ],
+     "TX-OVP-MATERIALS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "24"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "18"
+     ],
+     "TX-RASES": [
+      "19"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "25"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ],
+     "TX-ESPECTACLES": [
+      "27"
+     ]
+    },
+    "exercici": 2027,
+    "detall": "ORDENANCES FISCALS ANY 2027"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ca7a9d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA MUNICIPAL PEL CONTROL DEL MOSQUIT TIGRE",
+   "url": "https://begur.eadministracio.cat/preview-document/f33872b6-1667-4020-a044-d6647845212d",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3117,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b6d766cabb48c09a80acb739c1794a35b277352f61ced3aae6f01b8471c507f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ca7a9d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7fe43a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA SOBRE INSTAL·LACIONS DE RADIO COMUNICACIÓ",
+   "url": "https://begur.eadministracio.cat/preview-document/5faca1e9-611d-421e-a309-2ea7b2d6cc81",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12552,
+   "pagines": 27,
+   "extraccio": "mixt",
+   "sha256": "47980db88884e6dc32f7b8dcbd78db0542f8973dd85e986294912f2468db173a",
+   "format": "pdf",
+   "avisos": "10 de 27 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7fe43a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--61238e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA REGULADORA OCUPACIÓ COMERCIAL VIA PÚBLICA",
+   "url": "https://begur.eadministracio.cat/preview-document/5245ddd5-3f4b-4585-ad58-aef280f2a75c",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4017,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "4bbd9686dfc3516ccb2ed267e870f9007551d2b301347321a6abe3d743ddfdd1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--61238e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f732f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA MUNICIPAL DE TINENÇA D&#039;ANIMALS",
+   "url": "https://begur.eadministracio.cat/preview-document/9f5111b0-35e7-4147-aa0f-e786dae12c60",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2961,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "429d35ec3d9c4e3c087889faa054526fc5db42d0f16e1850e99dc90690442a45",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f732f7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37c0e1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA REGULADORA DE LA CARTA DE COLORS TERROSOS O TERRA",
+   "url": "https://begur.eadministracio.cat/preview-document/5af30a27-a41a-40d0-a447-bb4feffe8ba5",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1598,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "21405b631224f53840afd021dfd95c38d2913451213a09c8a1846eee932911a1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37c0e1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eae010",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT DEL SERVEI DE PROVEÏMENT D&#039;AIGUA POTABLE",
+   "url": "https://begur.eadministracio.cat/preview-document/b516e57b-e952-4ab0-b559-e7d397d39a49",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 21607,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "43e1bc00b44e80d6829f2b118b0ceb073cc4d4ebf0c7bd6a1d548e81b878a466",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eae010.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4a5841",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT DE LA DEIXALLERIA MUNICIPAL",
+   "url": "https://begur.eadministracio.cat/preview-document/37c494cf-5ad4-44b0-a1cc-927a7e177e98",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7205,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "b47e3dffc5d1b5fc375e049d8c4c6ffad9ddbe0374ebe4e4eba0ec005fb16736",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4a5841.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eb2cd0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT REGULADOR DEL SERVEI PÚBLIC EN AUTOMÒBILS LLEUGERS",
+   "url": "https://begur.eadministracio.cat/preview-document/48fa30ad-82f5-4e21-8d4a-466505968e51",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3378,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "74c93eaedd117dd10d1daa88e45bd1508b294f4bd7142e3c2f9b8547a3a2859d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eb2cd0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b48be1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT DEL SERVEI DE CLAVEGUERAM",
+   "url": "https://begur.eadministracio.cat/preview-document/54377881-6239-4ff6-9768-ab8917b186bf",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9789,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "abce606f620c910a8f861c651a9e2bd0d95cf3d1cb4dea5b34f33a3652fb12b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b48be1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0c0166",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT ÚS DEL CATALÀ",
+   "url": "https://begur.eadministracio.cat/preview-document/ef6ca881-65c6-4ed6-a904-837c21705555",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2557,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "2ce687002e6445da8ddbf61e35f10eef39330abce283729ba42dea2fcbe5610e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0c0166.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--964c69",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT D&#039;HONORS I DISTINCIONS",
+   "url": "https://begur.eadministracio.cat/preview-document/87b9fa28-940a-4c6f-907b-1ac6175aedd7",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 670,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "601e88fd6054caca75a0265fa6f7942638aa59092156d3237e3fc042101ebcf1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--964c69.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--49a1ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT D&#039;ACCÉS ALS MITJANS PÚBLICS DE COMUNICACIÓ",
+   "url": "https://begur.eadministracio.cat/preview-document/c04559a0-c936-4f59-9106-43a181e40a0e",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1255,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0cb1cb8a7249911cfa08762e0464b836c6d8d13d3ff61f265a80753bd3cca26e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--49a1ce.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--27442a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT SERVEI AIGUA POTABLE MUNICIPI BEGUR",
+   "url": "https://begur.eadministracio.cat/preview-document/c04c9705-ded7-4e8d-b29a-9826f55dc6e5",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 362,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c6a50b45437d390056354993f222a45650176bddf35a6614a8a02c66dc431ce4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--27442a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--92550e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA MUNICIPAL DE RECOLLIDA DE RESIDUS DEL MUNICIPI DE BEGUR",
+   "url": "https://begur.eadministracio.cat/preview-document/d66d33d1-9e0a-4027-ae61-db67708dafd5",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 9619,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "867d1132019853aa6729f7fbb8c248a9bffb468ac9882ddf7e5b58c6986f2ffe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--92550e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a92acd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA REGULADORA DEL PROCEDIMENT DE COMUNICACIÓ PRÈVIA DE DETERMINADES OBRES MENORS",
+   "url": "https://begur.eadministracio.cat/preview-document/e3a1e104-2477-40a7-be58-14fe65a29719",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2896,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "5c1837f2ff02b3441bd072b5d46163a3fbb7a192c8c0d37f9c2b583078ee5964",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a92acd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f43b38",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT D&#039;ÚS DE L&#039;ESPAI MAS D&#039;EN PINC",
+   "url": "https://begur.eadministracio.cat/preview-document/3bb2409f-2cc5-4594-81ee-d2f6a5cde8e1",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6719,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "e9edbdb2d9d1ec55b7c1668261ffc03f201960aeb920a668c79cd169d5b5931b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f43b38.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5c84c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA REGULADORA DE L&#039;OCUPACIÓ COMERCIAL DE LA VIA PÚBLICA",
+   "url": "https://begur.eadministracio.cat/preview-document/a71923d3-0249-4e73-9f12-20e9c9c85e99",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 913,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e9f2db0f0923aaabf7b2ec9fd34985107cfa5794e3b0e858a8c442694b926b4e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5c84c4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d9bec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "REGLAMENT DE RÈGIM D’ÚS DELS HORTS DE TITULARITAT MUNICIPAL I PER L’ATORGAMENT DE LLICÈNCIES D’ÚS PRIVATIU DEL DOMINI PÚBLIC",
+   "url": "https://begur.eadministracio.cat/preview-document/610e9207-a53a-4bd4-bb21-ab009ed24c92",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8242,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "717708118df330aabae45fdbabda4318c2974f1abc515325867f79d5e0bfedcd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d9bec.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45d60d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA REGULADORA DE L&#039;OCUPACIÓ DE LA VIA PÚBLICA AMB TAULES, CADIRES, MARQUESINES.",
+   "url": "https://begur.eadministracio.cat/preview-document/9ad7e831-9f55-4b3e-a8d3-b09d463743de",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3726,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "497f032d1f8e9b7f75d5a6cc258704080dada7f96e5238c7e0d82860eec0cd34",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45d60d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--09c73a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "ORDENANÇA MUNICIPAL DE TRAMITACIÓ DELS EXPEDIENTS URBANÍSTICS I D’ACTIVITATS (OMTEUA)",
+   "url": "https://begur.eadministracio.cat/preview-document/5190c0a0-7578-4de5-a472-9eb51f058182",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/d6f1bc19-59d3-4385-8c30-4692a148d506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 86491,
+   "pagines": 183,
+   "extraccio": "mixt",
+   "sha256": "41c73aae447a366c40c5c2ce54ed3a791f9fbda49d23efe0e8b67a594cd17e9a",
+   "format": "pdf",
+   "avisos": "3 de 183 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--09c73a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--237464",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "Certificat d&#039;acord. PUNT 8. Aprovació de la modificació del Pla de mesures antifrau (Exp. 2844/2020).",
+   "url": "https://begur.eadministracio.cat/preview-document/2eb50827-b690-4ff3-8d81-dea0b3927a7d",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/0f50a1fe-2be6-4510-ae8f-636a426f03de/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 596,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7c12cb28c2d42bbf18e92d8b122e1a3ecd36d072e75cfc23a706c302def4b53c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--237464.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--233a8e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "PLA DE MESURES ANTIFRAU",
+   "url": "https://begur.eadministracio.cat/preview-document/9a4d6819-b820-4ee7-97f8-44b3ed05b532",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/0f50a1fe-2be6-4510-ae8f-636a426f03de/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 36107,
+   "pagines": 107,
+   "extraccio": "mixt",
+   "sha256": "5b12f41462bc75456c12c4e2b724f3c1e163de8a3fee1d99a40b76a2ab590a7d",
+   "format": "pdf",
+   "avisos": "7 de 107 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--233a8e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2fea58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "NORMATIVA AL·LÈRGIA (PEC Ses Falugues)",
+   "url": "https://begur.eadministracio.cat/preview-document/421e39b7-e5c8-428c-b099-4edbd980f12c",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/f7b0e117-2d65-4ab2-bdae-d93a21f27832/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2414,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "f10a855ae88184c27f2565fba27cb61c668c53483a006d5cd93a4042770bd901",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2fea58.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b97713",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "CERTIFICAT PUNT 16 DE LA JGL20240521 16.- Aprovació del protocol d’atenció als infants amb intoleràncies i/o al·lèrgies alimentàries i/o al làtex (EXP. 2585/2023)",
+   "url": "https://begur.eadministracio.cat/preview-document/36833d87-0fbc-4b66-a10f-1d4ae20aae47",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/f7b0e117-2d65-4ab2-bdae-d93a21f27832/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 343,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4e8eed241e9cc5532618b5e994165c3e1cb65d8bb5f234ad7af8aa6ead2e2613",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b97713.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8294ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "PORTAL TRASNPARÈNCIA - Aprovació del protocol d’atenció als infants amb intoleràncies i/o al·lèrgies alimentàries i/o al làtex (EXP. 2585/2023)",
+   "url": "https://begur.eadministracio.cat/preview-document/06dd0288-066f-4619-a9c1-94e40785ab12",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/f7b0e117-2d65-4ab2-bdae-d93a21f27832/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 215,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "496da76245c989583f523e893ec8634f913e803ff6d39d3145f7c4397697012f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8294ba.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--012b72",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "NORMES DE FUNCIONAMENT DEL PARC DE L&#039;ARBREDA",
+   "url": "https://begur.eadministracio.cat/preview-document/c9d0db8d-4303-4011-8af5-ac92fa04d2aa",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/0cd04e35-d7c9-45da-ac24-bcaded4970d4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 450,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "39dc6503c3c19ec91195b202974943bfd2989c7ee4ca3d1be163b6edad40350d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--012b72.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--813c9a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "PCAP CONCES.DEMANIAL ARBREDA-FUTBOL",
+   "url": "https://begur.eadministracio.cat/preview-document/526efc0e-527b-4356-9315-4182b2bd5a97",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/0cd04e35-d7c9-45da-ac24-bcaded4970d4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 11816,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "7971dc4c2c95d09ce1e8f7b5c57b0e4a6861fe8ea4b4d7d11519a2da187554ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--813c9a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04ac29",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "Aprovació de la Instrucció sobre la tramitació de contractes i despeses menors (Exp. 3493_2024)",
+   "url": "https://begur.eadministracio.cat/preview-document/00e18abe-dd26-4497-99b1-d279b70c73b3",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/6179d841-4a77-406e-8d93-37233f54c67a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 11308,
+   "pagines": 36,
+   "extraccio": "text-natiu",
+   "sha256": "1fdec0c7fa6a58a976a2be041b03c7712010034e376abded0e2f8f1ffacef0f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--04ac29.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a1ef4d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "Aprovació de la Instrucció sobre la tramitació de l’omissió a la funció interventora (Exp. 4249/2024).",
+   "url": "https://begur.eadministracio.cat/preview-document/f1788529-6705-4673-817c-7d87eb9610cf",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/6179d841-4a77-406e-8d93-37233f54c67a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2884,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "182ce279532deff08450bc5c8e2b03a52e7a264828eabd7e8f89aa9a04052f04",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a1ef4d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fcdc6f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17013",
+   "titol": "JGL 10-06-2025 - Certificat d&#039;acord PUNT 7.- Aprovació de la primera modificació de la Instrucció sobre la tramitació de contractes i despeses menors (Exp. 3493/2024).",
+   "url": "https://begur.eadministracio.cat/preview-document/4c095340-bec9-4669-97b2-7778d152b9de",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/6179d841-4a77-406e-8d93-37233f54c67a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 11904,
+   "pagines": 32,
+   "extraccio": "mixt",
+   "sha256": "18fa2dfd887e03c7aaae1d5e15b1db9ea8898801b714a23e4299197339cd76fa",
+   "format": "pdf",
+   "avisos": "1 de 32 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fcdc6f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--4dc7d0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17013",
+   "titol": "Pressupost 2024-2025 amb comparatius",
+   "url": "https://begur.eadministracio.cat/preview-document/0c45ce1e-4f0f-4132-b60f-b456d699fa82",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/54306dd6-798f-41de-ba44-6a9645718c32/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4140,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "dc0224e2796978d27dec59e7201e8ad27070cc25e00630604656402106d4e93c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4dc7d0.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--7e9019",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17013",
+   "titol": "Avanç liquidació del pressupost d&#039;ingressos 2024",
+   "url": "https://begur.eadministracio.cat/preview-document/c945af71-670e-4003-a55e-fe0a35f877f6",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/54306dd6-798f-41de-ba44-6a9645718c32/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2417,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "026ab4b9be75aee772db283b419ee843102e20ca038258c1cda4d56cc480e228",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7e9019.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--13c3d0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17013",
+   "titol": "Bases d&#039;execució 2025",
+   "url": "https://begur.eadministracio.cat/preview-document/c3eff79f-2809-4e5d-bdea-f5f18a34c8b0",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/54306dd6-798f-41de-ba44-6a9645718c32/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 17256,
+   "pagines": 32,
+   "extraccio": "text-natiu",
+   "sha256": "a30c109dde0247dad21bc031444150e385f296e3ef86115e4d7ded867e048b36",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--13c3d0.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1c8bfa",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17013",
+   "titol": "Avanç liquidació del pressupost de despeses 2024",
+   "url": "https://begur.eadministracio.cat/preview-document/e0bbb7d6-f276-4a5a-bc8b-ff89548981d0",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/54306dd6-798f-41de-ba44-6a9645718c32/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5158,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "5cbbd441c23bac45ba04aacbc07cd9b6a213aff2dbeb00bb57ddcdffe126680e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1c8bfa.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--47b138",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17013",
+   "titol": "Avanç liquidació pressupost 25-10-24",
+   "url": "https://begur.eadministracio.cat/preview-document/b94577f1-f31c-40aa-ba23-7fd87f36768f",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/54306dd6-798f-41de-ba44-6a9645718c32/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5120,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "476d473f7e109d6a2fb6518ca0263361cd675def078a95582c99dbb8e987db4a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--47b138.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--f94aa0",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 2018",
+   "url": "https://begur.eadministracio.cat/preview-document/7ee407a2-35cc-42c1-8fcf-8ccc1c47619a",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--695b93",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "17013",
+   "titol": "Annex inversions",
+   "url": "https://begur.eadministracio.cat/preview-document/0a1bba32-f806-4ce1-894e-618080eb7ee5",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/54306dd6-798f-41de-ba44-6a9645718c32/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 557,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c367e3a28aa0f636475273561b75b3bb577ce2069f6246c44489a8f61f98d04f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--695b93.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--351681",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 2019",
+   "url": "https://begur.eadministracio.cat/preview-document/72a207da-93a0-4939-894c-a1a1de35a701",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6ebba8",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 2020",
+   "url": "https://begur.eadministracio.cat/preview-document/72a55496-2bd2-4fa0-9db8-0707ffd66a70",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--9cedb6",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 2021",
+   "url": "https://begur.eadministracio.cat/preview-document/91b0429e-a4c6-498d-af58-56e45196f0e2",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d2af27",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 2022",
+   "url": "https://begur.eadministracio.cat/preview-document/de60bff0-cdde-4a8a-a59d-200628d22fda",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--9cb51c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 2023",
+   "url": "https://begur.eadministracio.cat/preview-document/708cd9c2-02d1-40b6-92ff-bd61d5112b79",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--cc4821",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 2024",
+   "url": "https://begur.eadministracio.cat/preview-document/fafc1f90-db28-4a72-baf8-5ffbff2c6a25",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--67852f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 2025",
+   "url": "https://begur.eadministracio.cat/preview-document/c72a1d0b-9f54-4410-ad65-2914a72c0702",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--191f57",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 1R T 2026",
+   "url": "https://begur.eadministracio.cat/preview-document/c9e906fc-8d17-4768-93ae-eebf243b7edc",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--38248d",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 2N T 2026",
+   "url": "https://begur.eadministracio.cat/preview-document/7b08cb51-7304-40b9-a791-1f67b2412339",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--27e388",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "RELACIÓ CONTRACTES MENORS 3R T 2026",
+   "url": "https://begur.eadministracio.cat/preview-document/bedb518c-5aee-4bfe-a346-941a193b9e37",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/94f162c3-a27d-4a5d-83fa-043dc8ffb5da/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ad47b1",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "pla anual de contractació 2026",
+   "url": "https://begur.eadministracio.cat/preview-document/4a9ee6a8-ae51-44a4-a728-31912364f24b",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/c1145aea-130d-41b5-9ee2-d855cbbdf3e4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1218,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ee146440fea1a8f6994079180c8c04c6fd2e469f6c5f0736ebc6aab739f48e86",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ad47b1.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--caa89e",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "17013",
+   "titol": "Certificat d&#039;acord APROVACIÓ DEL PLA ANUAL DE CONTRACTACIÓ PER AL 2026 (EXP. 189/2026)",
+   "url": "https://begur.eadministracio.cat/preview-document/ebc70fbc-dee5-4c10-86eb-b5d384ba48e7",
+   "data": null,
+   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ad47b1",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1218,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ee146440fea1a8f6994079180c8c04c6fd2e469f6c5f0736ebc6aab739f48e86",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ad47b1)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c1f9fe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17013",
+   "titol": "CERTIFICAT ACORD PUNT 6.- DEL PLE 30-06-2020.",
+   "url": "https://begur.eadministracio.cat/preview-document/abd4251e-ffbc-4c1d-b341-2111ead0e5b6",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/652c46b3-8820-429b-9cbe-011058aa3c39/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 497,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ca1df76b74c5e7241183983ae674afc4b69b9c2361d50494b7fb36f7d1efbd9f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c1f9fe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7a4ae7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17013",
+   "titol": "A-4-6_vista",
+   "url": "https://begur.eadministracio.cat/preview-document/13df8fec-a007-4b9c-8991-e1a7c48bcb6b",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/652c46b3-8820-429b-9cbe-011058aa3c39/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 67,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "593236b6f365ebf881e714b9290acffc5234e8da0cea3601ed63072ea7b641bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7a4ae7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c7a6ed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17013",
+   "titol": "A-5-3_seccions_alçats",
+   "url": "https://begur.eadministracio.cat/preview-document/227a1d14-951b-4be8-be15-f56d96207bfd",
+   "data": null,
+   "dins_de": "https://begur.eadministracio.cat/transparency/652c46b3-8820-429b-9cbe-011058aa3c39/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 166,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7ecf704e5cfb00f073ec98e80f098dd7187515119b867dbdf24d430a4c176eb5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c7a6ed.md"
   }
  ],
- "pendents": 1152,
+ "pendents": 1103,
  "avisos": [
-  "begur: 1152 dels 1212 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "begur: 1092 dels 1152 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

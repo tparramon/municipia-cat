@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 910,
+  "total": 911,
   "pagines": 135,
   "pagines_text": 79,
-  "documents": 775,
-  "documents_text": 498,
+  "documents": 776,
+  "documents_text": 499,
   "sense_text": 59,
   "errors": 265,
-  "paraules": 3263166,
+  "paraules": 3277179,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 77,
   "seccions_antigues": 4,
   "actualitzat_propi": "2026-06-18",
   "seccions_propies_amb_data": 44,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 6099
+  "pagines_pdf": 6120
  },
  "documents": [
   {
@@ -15459,8 +15459,27 @@
    "avisos": "51 de 51 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--f147c7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--82c3be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "08075",
+   "titol": "RE_5199_2022_PDF2-1_Planols_Obres_PA_SOLA",
+   "url": "https://seu-e.cat/documents/1218885/15086578/RE_5199_2022_PDF2-1_Planols_Obres_PA_SOLA.pdf/9aa00d26-fb8e-409f-b0e5-b23ccc76f353",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1218885/15086578/RE_5199_2022_PDF2-1_Planols_Obres_PA_SOLA.pdf/9aa00d26-fb8e-409f-b0e5-b23ccc76f353",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 14013,
+   "pagines": 21,
+   "extraccio": "mixt",
+   "sha256": "c01f8b987aa12435de6f33efe1522d4a2f896a5ebc9f5f1d800310c5b46c2270",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 17 pagines i 2 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--82c3be.md"
   }
  ],
- "pendents": 1282,
+ "pendents": 1281,
  "en_curs": true
 }
