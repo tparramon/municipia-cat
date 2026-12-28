@@ -471,10 +471,13 @@ function enllacPagina(doc, fragment) {
 input,
 select {
   min-width: 12rem;
+  min-height: 44px;
   font: inherit;
-  padding: 0.6rem 0.7rem;
-  border: 1px solid var(--rule);
-  background: var(--paper);
+  font-size: var(--t-s);
+  padding: 0.55rem 0.7rem;
+  border: 1px solid var(--ink-faint);
+  border-radius: var(--radi);
+  background: var(--paper-alt);
   color: var(--ink);
 }
 input:focus-visible,
@@ -496,11 +499,18 @@ select:focus-visible {
   list-style: none;
   margin: 0;
   padding: 0;
-  border-top: 2px solid var(--ink);
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
+  overflow: hidden;
 }
 .resultat {
-  padding: 0.9rem 0.25rem;
+  padding: 0.9rem var(--e-4);
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+}
+.resultat:last-child {
+  border-bottom: 0;
 }
 .resultat-cap {
   display: flex;
@@ -574,15 +584,22 @@ select:focus-visible {
   list-style: none;
   margin: 0;
   padding: 0;
-  border-top: 2px solid var(--ink);
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
+  overflow: hidden;
 }
 .cataleg-fila {
   display: flex;
   gap: 1rem;
   justify-content: space-between;
   align-items: baseline;
-  padding: 0.55rem 0.25rem;
+  padding: 0.6rem var(--e-4);
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+}
+.cataleg-fila:last-child {
+  border-bottom: 0;
 }
 .cataleg-titol {
   color: var(--ink);
@@ -603,12 +620,15 @@ select:focus-visible {
   margin-top: 1rem;
   padding: 0.45rem 0.9rem;
   background: var(--paper-alt);
-  border: 1px solid var(--rule-strong);
+  border: 1px solid var(--ink-faint);
+  border-radius: var(--radi);
+  background: var(--paper-alt);
   cursor: pointer;
 }
 .boto-mes:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--ink);
+  color: var(--ink);
+  box-shadow: var(--ombra-1);
 }
 .buit {
   color: var(--ink-soft);

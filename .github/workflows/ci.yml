@@ -1,27 +1,59 @@
 name: CI
 
+# Comprovacions de codi. Els canvis que només toquen `dades/` o `docs/` no
+# passen per aquí: els de dades els valida `valida-dades.yml` i els de
+# documentació no tenen res a compilar.
+#
+# El checkout és parcial (sparse checkout): el corpus sencer són 13 GB i el
+# checkout complet eren 4 minuts de cada execució (issue #65). Els tests de
+# codi només necessiten els `_index.json`, els YAML, el directori i el cas de
+# Balenyà, que és el que inclou el patró. Els tests de text complet es salten
+# sols quan els `.md` no hi són, igual que en un clon net.
+
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'dades/**'
+      - 'docs/**'
   pull_request:
+    paths-ignore:
+      - 'dades/**'
+      - 'docs/**'
 
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  web:
+  codi:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            /*
+            !/dades/**
+            /dades/*.json
+            /dades/**/_index.json
+            /dades/**/_municipi.yaml
+            /dades/**/_taula.json
+            /dades/*/balenya/**
+            /dades/portals/
+          sparse-checkout-cone-mode: false
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+
       - run: npm ci
-      - name: Valida els esquemes dels fitxers de dades canviats
-        if: github.event_name == 'pull_request'
-        run: |
-          git fetch --depth=1 origin "+refs/heads/${{ github.base_ref }}:refs/remotes/origin/${{ github.base_ref }}"
-          node scripts/valida-esquemes.mjs --des "origin/${{ github.base_ref }}" --fins HEAD
-      - run: npm test
-      - run: npm run build
+      - name: Tests
+        run: npm test
+      - name: Build
+        run: npm run build

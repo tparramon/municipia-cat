@@ -2221,3 +2221,82 @@ La neteja de la query de les URLs signades que es va fer aquell mateix dia
 (PR #71 a `municipia-cat-ops`, commit `72ed4d5537` a `dades`) es va desfer: el
 parser torna a transcriure l'enllaç sencer (commit `e093ad3d18` a `dades`, PR
 #72 a ops).
+
+## 85. La cerca per municipi és incremental i els workflows es separen per responsabilitat
+
+Els workflows de `.github/workflows/` fan una cosa cadascun: `ci.yml` valida codi
+amb checkout parcial, `valida-dades.yml` valida els esquemes dels canvis a
+`dades/`, `desplega.yml` publica els derivats ràpids a cada push, `cerca-municipis.yml`
+recalcula els índexs per municipi cada 6 hores i `cerca-global.yml` fusiona tot
+el corpus, desplega i deixa la cau `cerca-complet-`. Abans `ci.yml` es disparava
+per qualsevol push de dades (cada 20-30 min) i `metriques.yml` feia totes les
+mètriques alhora.
+
+La cerca per municipi (`scripts/indexa-cerca.mjs`) ara és incremental: cada
+`cerca.json` porta la `clau` de la llista de documents i de l'empremta de cada
+text (`scripts/lib/cerca-clau.mjs`), i els municipis que no han canviat es
+reaprofitaven de la cau. La primera passada en fred tokenitza amb un pool de
+`worker_threads` (fins a 4 fils) perquè tokenitzar és CPU síncrona i el
+`Promise.all` antic no repartia feina de debò. Pujar `VERSIO_TOKENITZADOR`
+(`scripts/lib/termes.mjs`) invalida tots els índexs.
+
+`publica-text.mjs` pren l'empremta de cada `.md` del sha1 del blob de git
+(`git ls-files -s`), i només llegeix el fitxer quan és brut o no versionat
+(issue #64): la xifra continua sent una clau de cau de `/text/`, no una
+signatura.
+
+## 86. El frontend té un sistema visual propi i els comptes arribaran amb finestra temporal
+
+El frontend s'havia quedat amb un estil pla de ratlles i caixes sense radi, amb
+molt text explicatiu a cada secció i amb una pàgina `/dades` que era un
+currículum sencer de mètriques. El redisseny fa servir la mateixa paleta tancada
+(negre, groc, vermell, crema i blanc) i la mateixa Archivo, però hi afegeix les
+escales que faltaven: radis (`--r-s`, `--r-m`, `--r-l`, `--r-p`), ombres
+derivades del negre (`--ombra-1` a `--ombra-3`) i targetes blanques amb vora i
+ombra per a les xifres, els rànquings, els histogrames i les fitxes. La capçalera
+guanya una acció groga («Accés»), el peu passa a fons negre i la portada
+organitza la feina en tres casos d'ús (particulars, empreses i agents d'IA) amb
+una banda que anuncia els comptes. `/dades` es parteix en quatre pestanyes
+(`Resum`, `Portals`, `Plens`, `Corpus`) i es manté el text de cada nota curt.
+Cap `word-break` ni `overflow-wrap` fora de les URLs llargues de codi; els
+documents transcrits són l'única cosa que es parteix on calgui.
+
+El model d'accés que s'ha de posar en marxa (avui tot és obert, sense registre)
+és a `docs/acces.md` i a `/plans`: les mètriques i el directori sempre són
+oberts i gratuïts, els documents dels últims 6 mesos també; el compte gratuït
+amplia la finestra a 12 mesos, i el pla Pro i les entitats obren l'històric
+complet, les exportacions i l'API. La finestra es calcula sobre la data del
+document, no sobre la data de revisió, i el text pla per a agents continua obert
+per a la mateixa finestra. L'històric complet ja és al repositori públic en
+CC-BY 4.0: el límit és del servei web, no de la llicència.
+
+## 87. Els workflows no baixen el corpus sencer quan no el necessiten
+
+El checkout del repositori són 13 GB i 11 minuts al runner. Tres retocs el
+treuen del camí quan no cal:
+
+- `valida-dades.yml` fa checkout parcial com `ci.yml` (només `dades/*.json`,
+  `_index.json`, `_municipi.yaml` i `portals/`). El diff de git no depèn del
+  que hi hagi al disc i `valida-esquemes.mjs` ja salta els fitxers que no
+  existeixen, o sigui que la validació és la mateixa i passa d'uns 11 minuts a
+  segons.
+- `desplega.yml` comprova si el commit encara és el cap de `main` amb
+  `git ls-remote` ABANS del checkout, i si ja no ho és salta també el
+  checkout. Abans es baixaven els 13 GB per decidir que el run no tocava.
+- `cerca-municipis.yml` i `cerca-global.yml` tenen `cerca-complet-` com a
+  segona `restore-key`: si encara no hi ha la cau de la seva família (primera
+  passada d'un workflow nou), arrenquen dels índexs que ja va deixar el
+  desplegament complet en lloc de refabricar-los en fred. El timeout de
+  `cerca-municipis.yml` passa de 90 a 180 minuts perquè la primera passada en
+  fred s'hi acosta.
+
+També s'ha canviat la selecció de pestanyes de `/dades` de `tablist`/`tab` a
+un grup de botons amb `aria-pressed` (no hi havia `tabpanel` ni fletxes que
+fessin de debò de pestanyes) i s'ha afegit `scroll-margin-top` a `#vistes`.
+
+`deriva:metriques` torna a llançar `cerca` i `cerca:global` a la mateixa
+onada. La decisió 85 les havia posat en sèrie perquè tots dos són CPU, però la
+mesura del 28/12 diu el contrari: en paral·lel la segona onada va fer 69 min
+de paret (`cerca` 2325 s, `cerca:global` 4112 s) i en sèrie passa de 110 min
+(la suma). `cerca:global` és d'un sol procés i aprofita el nucli que li deixa
+lliure `cerca`, que reparteix la resta entre els seus `worker_threads`.

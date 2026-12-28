@@ -5,8 +5,8 @@ name: Desplega
 # Aquí només es regenera el que depèn de `dades/` i és barat (`indexa`,
 # `publica` i `estadistiques`, uns 5 min), es publica i prou. Els índexs de cerca
 # —que són els que costen una hora i mitja i 6 GB de memòria— no es refan aquí:
-# es baixen de la cau que deixa el workflow `Mètriques` cada 6 hores (vegeu
-# `metriques.yml`). Així el desplegament passa d'uns 100 minuts a uns 15 (el
+# es baixen de la cau que deixa el workflow `Cerca global i desplegament` cada 6 hores (vegeu
+# `cerca-global.yml`). Així el desplegament passa d'uns 100 minuts a uns 15 (el
 # checkout del repositori ja en són 8).
 #
 # Conseqüència que cal tenir present: la llista de documents d'un municipi i el
@@ -45,14 +45,11 @@ jobs:
     # desplegament perdut. 180 dona marge perquè el camí sense cau acabi.
     timeout-minutes: 180
     steps:
-      - uses: actions/checkout@v4
-        with:
-          # No cal historial: tot el que es genera surt de l'arbre de treball.
-          fetch-depth: 1
-
       # El bucle d'ingesta fa un push cada 20-30 minuts i un desplegament triga
-      # uns 4. Si mentrestant n'ha arribat un de més nou, aquest run construiria
+      # uns 20. Si mentrestant n'ha arribat un de més nou, aquest run construiria
       # un estat que ja no és el de main i ocuparia el torn del que sí que ho és.
+      # Es mira ABANS del checkout (que són 11 minuts de corpus) amb
+      # `git ls-remote`, que només demana una línia.
       - name: Mira si aquest commit encara és el cap de main
         id: fresc
         run: |
@@ -64,14 +61,26 @@ jobs:
             echo "salta=no" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git fetch --quiet --depth=1 origin main
-          ultim=$(git rev-parse origin/main)
-          aquest=$(git rev-parse HEAD)
+          ultim=$(git ls-remote "https://github.com/${{ github.repository }}.git" refs/heads/main | cut -f1)
+          aquest="${{ github.sha }}"
+          if [ -z "$ultim" ]; then
+            echo "No s'ha pogut llegir refs/heads/main; es continua igualment."
+            echo "salta=no" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [ "$ultim" != "$aquest" ]; then
             echo "Aquest run és per a ${aquest:0:8} i main ja és a ${ultim:0:8}."
             echo "salta=si" >> "$GITHUB_OUTPUT"
             echo "::notice::Hi ha un commit més nou a main; el desplegament en curs el publicarà."
+          else
+            echo "salta=no" >> "$GITHUB_OUTPUT"
           fi
+
+      - uses: actions/checkout@v4
+        if: steps.fresc.outputs.salta != 'si'
+        with:
+          # No cal historial: tot el que es genera surt de l'arbre de treball.
+          fetch-depth: 1
 
       - uses: actions/setup-node@v4
         if: steps.fresc.outputs.salta != 'si'
@@ -107,15 +116,15 @@ jobs:
         with:
           path: cau/cerca.tar
           # La clau no encerta mai (porta el run id): el que es vol és la més
-          # nova que comenci per `cerca-`, que és la que va deixar l'última
-          # passada de `Mètriques`.
-          key: cerca-${{ github.run_id }}-${{ github.run_attempt }}
+          # nova que comenci per `cerca-complet-`, que és la que va deixar
+          # l'última passada de `Cerca global i desplegament`.
+          key: cerca-complet-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
-            cerca-
+            cerca-complet-
 
       # Sense cau (el primer desplegament després d'aquest canvi, o després
       # d'esgotar-se la quota) el lloc es publicaria sense cerca i no es
-      # recuperaria fins al cron de Mètriques. En comptes d'això es refan aquí: el
+      # recuperaria fins al cron de `Cerca global i desplegament`. En comptes d'això es refan aquí: el
       # desplegament torna a trigar el que trigava, però la cerca no queda mai
       # trencada. La cau es desa tot seguit, o sigui que passa un sol cop.
       - name: Sense cau, refà els índexs de cerca
@@ -141,7 +150,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: cau/cerca.tar
-          key: cerca-${{ github.run_id }}-${{ github.run_attempt }}
+          key: cerca-complet-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Descomprimeix els índexs de cerca
         if: steps.fresc.outputs.salta != 'si' && steps.cau.outputs.cache-matched-key != ''
