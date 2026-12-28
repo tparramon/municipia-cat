@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/vandellosilhospitaletdelinfant/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 29,
   "amb_text": 27,
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-3af76f",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-9859dc",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-bed1ae",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-51f598",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-ac508f",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-9eb059",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-9cb3d3",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-d8af72",
@@ -197,26 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CVL-2022-1b9a4e",
-   "titol": "Addenda al Conveni entre el Consorci per a la Normalització Lingüística (CPNL) i l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant per a desplegar actuacions d'acolliment lingüístic al municipi.",
-   "data": "2022-11-09",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1322/2022_5_1322_0.pdf",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1322/2022_5_1322_0.pdf",
-   "fitxer": "documents/CVL-2022-1b9a4e.md",
-   "pagines": 3,
-   "paraules": 1241,
-   "sha256": "87d64f5b6b41d90a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 3,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-0f3b1b",
@@ -235,7 +225,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-1b9a4e",
+   "titol": "Addenda al Conveni entre el Consorci per a la Normalització Lingüística (CPNL) i l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant per a desplegar actuacions d'acolliment lingüístic al municipi.",
+   "data": "2022-11-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1322/2022_5_1322_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1322/2022_5_1322_0.pdf",
+   "fitxer": "documents/CVL-2022-1b9a4e.md",
+   "pagines": 3,
+   "paraules": 1241,
+   "sha256": "87d64f5b6b41d90a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-035cce",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-51248e",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-7ecb36",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-f11681",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-246481",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-895e05",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-1f903e",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-4b06da",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-747038",
@@ -406,7 +425,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-68d970",
@@ -425,7 +445,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-3f4597",
@@ -444,7 +465,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2020-e10a21",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-7b5a9e",
@@ -482,7 +505,8 @@
    "finestra": null,
    "pagines_text": 21,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-e7a28d",
@@ -501,7 +525,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2018-2333c1",
@@ -520,7 +545,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2017-74a407",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2016-75c7ad",
@@ -558,7 +585,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2016-1d8ee9",
@@ -577,7 +605,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

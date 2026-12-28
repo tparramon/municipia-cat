@@ -1,0 +1,160 @@
+---
+id: "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08192"
+titol: "Convocatòries de sessions del Ple"
+url: "https://seu-e.cat/ca/web/santpedor/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+data: "2026-12-10"
+font_ens: "Propi ens"
+pagines: 1
+paraules: 442
+extraccio: "html"
+motor: "6"
+---
+Plens municipals
+
+[https://www.santpedor.cat/ajuntament/organs-de-govern-i-funcions/el-ple/](https://www.santpedor.cat/ajuntament/organs-de-govern-i-funcions/el-ple/)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 11.01.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+11.01.2022.pdf/f7a502d1-a150-452e-a603-ef53740197b5)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 08.02.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+08.02.2022.pdf/82080c94-ef17-430d-8d87-bbb1be8b4006)
+
+- [Descarrega MODIFICACIÓ CONVOCATÒRIA PLE ORDINARI 08.02.2022.pdf](https://seu-e.cat/documents/1829519/0/MODIFICACI%C3%93+CONVOCAT%C3%92RIA+PLE+ORDINARI+08.02.2022.pdf/1949be66-2fda-4229-9d57-ee86e3633690)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 08.03.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+08.03.2022.pdf/7f985285-9e60-44ac-8456-8ebff54a45b1)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 12.04.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+12.04.2022.pdf/fb42f3a5-7e06-4170-bfda-569168cc18ac)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 10.05.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+10.05.2022.pdf/1287c1c3-743c-4da0-a668-a7f80af5987f)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.06.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.06.2022.pdf/5365ce1c-3332-47e3-bc84-dfe70923f007)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 12.07.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+12.07.2022.pdf/bc350719-3532-4074-a3a4-7dce4450abe5)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 13.09.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+13.09.2022.pdf/8eaccc4f-9154-4be0-b4c6-cdd7c7489dee)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 11.10.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+11.10.2022.pdf/abf1e201-6179-4884-864c-a7368f4eb8e5)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 08.11.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+08.11.2022.pdf/13daeeb7-9b49-4d48-ac66-8ba21ee83751)
+
+- [Descarrega CONVOCATORIA PLE ORDINARI 13.12.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCATORIA+PLE+ORDINARI+13.12.2022.pdf/29343392-f961-4aab-9696-e82082ea9a76)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 23.12.2022.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+23.12.2022.pdf/e743c993-0449-4ae6-8a09-5d56e48431ca)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 10.01.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+10.01.2023.pdf/f1f01c23-a8cc-4a81-807a-1825aad984f2)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 31.01.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+31.01.2023.pdf/e3a43afb-b26d-41c9-92c2-655ea0fd48f3)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI-URGENT 31.01.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI-URGENT+31.01.2023.pdf/2961daf7-6b97-4227-a1a7-0962a8660485)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.02.2023 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.02.2023+.pdf/c1a77212-f960-47ac-a230-3bc2459609ed)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.03.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.03.2023.pdf/c5134004-1bf3-4e38-aa1d-51e6a07305f8)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.04.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.04.2023.pdf/012c8c61-b965-4a47-a37d-a0c0a7cbedf5)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI-URGENT 02.05.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI-URGENT+02.05.2023.pdf/22d0da81-0f6e-4649-813e-4605962e80b0)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 09.05.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+09.05.2023.pdf/a1b844c0-fd3a-48d3-9b13-5004cab99692)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 14.06.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+14.06.2023.pdf/4b8481ee-21cc-47c1-8d83-b386f5c98f68)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI-URGENT 26.06.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI-URGENT+26.06.2023.pdf/290af3c6-831d-4112-9d65-23caac03899d)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 11.07.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+11.07.2023.pdf/8ad77968-31b7-4fed-8dd0-d6aaf53937c4)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 27.07.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+27.07.2023.pdf/2d3e35c7-c1e4-473a-9c4d-2e9aeb445a0f)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 12.09.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+12.09.2023.pdf/6d5c2f64-de78-4c25-bcfe-5920dae2d2f0)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 10.10.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+10.10.2023.pdf/741ba2a3-9c08-48b1-b0e0-a51993d233f5)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 24.10.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+24.10.2023.pdf/55cb165b-ebeb-480a-a18b-daeb6f96b547)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.11.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.11.2023.pdf/1372f4af-c7e8-414e-b134-c34ed37dfc49)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 12.12.2023 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+12.12.2023+.pdf/7942fc37-671b-430f-a60d-55afc9644985)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI-URGENT 22.12.2023.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI-URGENT+22.12.2023.pdf/1da05110-1fe8-45fe-af00-f38b815622a6)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 13.02.2024 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+13.02.2024+.pdf/78d47ece-533d-4560-8949-9381f6e5a900)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 12.03.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+12.03.2024.pdf/f0204d69-750f-4dfa-b045-d4e7a0ef4d90)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 09.04.2024 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+09.04.2024+.pdf/5a409476-530c-484c-a557-892d760af367)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 15.04.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+15.04.2024.pdf/a3c43704-cf0b-4cff-87cd-ee339ebf0baf)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 02.05.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+02.05.2024.pdf/bae5222b-7cdc-45ae-81ef-b84bf9bc9534)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI-URGENT 13.05.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI-URGENT+13.05.2024.pdf/c8ac5525-7825-4087-90bd-c6dd388160ff)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.05.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.05.2024.pdf/c4090a9c-9494-4aa8-b3bf-2d3bffa8df0c)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 11.06.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+11.06.2024.pdf/849053dc-cf63-451f-98b0-d91acf3f8e6f)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 09.07.2024 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+09.07.2024+.pdf/44896628-2b9f-4846-945b-4a4cffb457b6)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 10.09.2024 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+10.09.2024+.pdf/159efa4a-6ad2-4b18-a039-a5145e8ccee6)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 08.10.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+08.10.2024.pdf/a52cd588-e7d2-4018-85cf-8a0f0f937f9e)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 29.10.2024 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+29.10.2024+.pdf/7cf09c32-0eae-421c-bbeb-285523fdaec3)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 12.11.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+12.11.2024.pdf/621172d3-6fca-4504-bae5-a5010e627b65)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 10.12.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+10.12.2024.pdf/c8b302e2-724f-4357-87f8-93b8254c072a)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 23.12.2024.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+23.12.2024.pdf/7e912041-48bb-432a-97e3-06bad60d902b)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.01.2025.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.01.2025.pdf/25ea0696-3feb-4799-bee9-3e325d77fac3)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 11.02.2025.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+11.02.2025.pdf/1c3dd42d-6308-4622-afa6-772b0463bd2e)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 11.03.2025 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+11.03.2025+.pdf/3bb1dbb7-7b68-41fc-a43e-789a6eb9ff69)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 08.04.2025 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+08.04.2025+.pdf/16391f8d-847e-41a0-b836-42799c21c09f)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 13.05.2025.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+13.05.2025.pdf/03925d81-211a-42f3-9fbb-8dcc617137d1)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 10.06.2025.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+10.06.2025.pdf/c9c5b9ae-8469-42e7-8b21-5f1bc1629630)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 08.07.2025.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+08.07.2025.pdf/2cd9a9ba-e861-49f0-b34c-2ac521ae6b75)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 09.09.2025 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+09.09.2025+.pdf/1f5e41fe-32f1-4761-811e-711c9eae9865)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.10. 2025.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.10.+2025.pdf/42c629b2-0213-4d92-bced-5488fa6f4e57)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 11.11.2025.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+11.11.2025.pdf/3c259ab9-51b0-4d7e-a711-3db184d1f51e)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 09.12.2025.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+09.12.2025.pdf/97901209-46a7-4725-b745-27fef645337a)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 13.01.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+13.01.2026.pdf/f5b863ea-626d-42f6-8343-00d93c4bbb40)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 10.02.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+10.02.2026.pdf/36330cc8-59b5-4021-9232-861747484bee)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 10.03.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+10.03.2026.pdf/b7282bfa-de61-41a4-86d1-96745ba37124)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.04.2026 .pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.04.2026+.pdf/47def68f-bbe7-4eab-8949-d78cc7b391f9)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 12.05.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+12.05.2026.pdf/2d2f17e8-24e9-46b3-a06b-f8c96a63031c)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 02.06.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+02.06.2026.pdf/7b90498f-6e20-46f1-9047-81cdf6288823)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 09.06.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+09.06.2026.pdf/4e0f5242-3186-4e32-98df-267c4b0fb81d)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 14.07.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+14.07.2026.pdf/5c2de11c-b605-4d4e-ae71-7ac3fcae78ae)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 08.09.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+08.09.2026.pdf/c942b006-bb9b-433b-a24a-5e7a5792b195)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 13.10.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+13.10.2026.pdf/1e181165-39fd-4a79-8c2c-cfcabac39af8)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI 20.10.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI+20.10.2026.pdf/6d1aef40-7f87-41d0-a8ee-d7f5e666bbd0)
+
+- [Descarrega CONVOCATÒRIA PLE EXTRAORDINARI-URGENT 03.11.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+EXTRAORDINARI-URGENT+03.11.2026.pdf/df59d833-4a50-41e2-b0b9-d37ae31736f0)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 10.11.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+10.11.2026.pdf/175eff8d-210d-4a98-b396-2138a7012b63)
+
+- [Descarrega CONVOCATÒRIA PLE ORDINARI 15.12.2026.pdf](https://seu-e.cat/documents/1829519/0/CONVOCAT%C3%92RIA+PLE+ORDINARI+15.12.2026.pdf/c9ea68e6-e1c2-4990-92d5-b11e4e9532b3)

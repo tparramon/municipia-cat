@@ -133,44 +133,23 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 995,
+  "total": 1000,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 995,
-  "documents_text": 990,
+  "documents": 1000,
+  "documents_text": 995,
   "sense_text": 0,
   "errors": 1,
-  "paraules": 3215181,
+  "paraules": 3666324,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 7855
+  "pagines_pdf": 8901
  },
  "documents": [
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--4a637a",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08214",
-   "titol": "1r Trimestre",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Despeses_corrents.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Despeses_corrents.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 3119,
-   "pagines": 8,
-   "extraccio": "ocr",
-   "sha256": "3566cbb29899a16aaf55686b951cb14f0585c4e11d0ab512e23101fa33b8c4b3",
-   "format": "pdf",
-   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4a637a.md"
-  },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--cb043a",
    "classe": "document",
@@ -193,45 +172,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cb043a.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--7bf1a0",
+   "id": "doc--gestio-economica--pressupost--pressupost--4a637a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Deute viu",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Deute_viu.pdf",
+   "titol": "1r Trimestre",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Despeses_corrents.pdf",
    "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Deute_viu.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Despeses_corrents.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 529,
-   "pagines": 1,
+   "paraules": 3119,
+   "pagines": 8,
    "extraccio": "ocr",
-   "sha256": "c4f2f371fb5ae12e956bdc66a59ca7ef83df4207573662fe73ad71ae177990d7",
+   "sha256": "3566cbb29899a16aaf55686b951cb14f0585c4e11d0ab512e23101fa33b8c4b3",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7bf1a0.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--9a19b3",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08214",
-   "titol": "Devolucio ingressos indeguts",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Devolucio_ingressos_indeguts.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Devolucio_ingressos_indeguts.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 366,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "4f2dc369e9bdda858609bca071d8ec54b899948192e24859debd52aa506b3e05",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9a19b3.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4a637a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--ad68d5",
@@ -255,6 +214,26 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ad68d5.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--9a19b3",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "Devolucio ingressos indeguts",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Devolucio_ingressos_indeguts.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Devolucio_ingressos_indeguts.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 366,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4f2dc369e9bdda858609bca071d8ec54b899948192e24859debd52aa506b3e05",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9a19b3.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--1763a5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -276,27 +255,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1763a5.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--69fad4",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08214",
-   "titol": "Ingressos de capital i financers",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Ingressos_de_capital_i_financers.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Ingressos_de_capital_i_financers.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1306,
-   "pagines": 5,
-   "extraccio": "ocr",
-   "sha256": "77fe09a573970052ecc154254d737a1c2e508a2980ef84e4b1188bf3fc9b6a19",
-   "format": "pdf",
-   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--69fad4.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--dc40ea",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -316,6 +274,27 @@
    "avisos": "7 de 9 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dc40ea.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--69fad4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "Ingressos de capital i financers",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Ingressos_de_capital_i_financers.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Ingressos_de_capital_i_financers.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1306,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "77fe09a573970052ecc154254d737a1c2e508a2980ef84e4b1188bf3fc9b6a19",
+   "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--69fad4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--3d9a8c",
@@ -380,6 +359,27 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--dcaea0.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--7bf1a0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "Deute viu",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Deute_viu.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Deute_viu.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 529,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "c4f2f371fb5ae12e956bdc66a59ca7ef83df4207573662fe73ad71ae177990d7",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7bf1a0.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--1e00fc",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -398,6 +398,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1e00fc.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--971ee5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "413",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/413.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/413.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 361,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1d918eacea622f0cc8dd5ff27564cd3b101cb33cc89b8ea4f30b51f8f2eaaf65",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--971ee5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--aa7712",
@@ -419,26 +439,6 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--aa7712.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--125b06",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08214",
-   "titol": "Avals",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Avals.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Avals.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 352,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "1d471f62b7b8d5f6c089b2d033fbb47e0f6b83b94002039d3ada3a6c5df4f14f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--125b06.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--55ccb2",
@@ -605,24 +605,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6a3629.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--971ee5",
+   "id": "doc--gestio-economica--pressupost--pressupost--624352",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "413",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/413.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/413.pdf",
+   "titol": "F 1 1 2 Ingressos corrents",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_2_Ingressos_corrents.pdf",
+   "data": null,
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_2_Ingressos_corrents.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 361,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "1d918eacea622f0cc8dd5ff27564cd3b101cb33cc89b8ea4f30b51f8f2eaaf65",
+   "paraules": 2885,
+   "pagines": 9,
+   "extraccio": "mixt",
+   "sha256": "5d1423b6467ce294c8f277bed6e5a32e8c0b06b82b167f379244a24334b95fc1",
    "format": "pdf",
+   "avisos": "8 de 9 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--971ee5.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--624352.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--a1ecd1",
@@ -750,27 +751,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0805c6.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--624352",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08214",
-   "titol": "F 1 1 2 Ingressos corrents",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_2_Ingressos_corrents.pdf",
-   "data": null,
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_2_Ingressos_corrents.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2885,
-   "pagines": 9,
-   "extraccio": "mixt",
-   "sha256": "5d1423b6467ce294c8f277bed6e5a32e8c0b06b82b167f379244a24334b95fc1",
-   "format": "pdf",
-   "avisos": "8 de 9 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--624352.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--088e96",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -790,6 +770,27 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--088e96.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--743d94",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "F 1 1 14 Deute propers 10 anys",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_14_Deute_propers_10_anys.pdf",
+   "data": null,
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_14_Deute_propers_10_anys.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 650,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "5b666fea4669eea5a30a60479340a8fd49d054168ee2266f9bf61a4a7b321086",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--743d94.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--4ea029",
@@ -813,25 +814,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4ea029.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--743d94",
+   "id": "doc--gestio-economica--pressupost--pressupost--fd4fd6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "F 1 1 14 Deute propers 10 anys",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_14_Deute_propers_10_anys.pdf",
+   "titol": "F 2 1 Ajustos",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_2_1_Ajustos.pdf",
    "data": null,
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_1_1_14_Deute_propers_10_anys.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_2_1_Ajustos.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 650,
+   "paraules": 237,
    "pagines": 1,
    "extraccio": "ocr",
-   "sha256": "5b666fea4669eea5a30a60479340a8fd49d054168ee2266f9bf61a4a7b321086",
+   "sha256": "7c7a0393b042586bfc722450a021fb350e71cf47f60f66f0a63fa1026af04b8e",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--743d94.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fd4fd6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--c58df4",
@@ -876,27 +877,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--360f03.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--fd4fd6",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08214",
-   "titol": "F 2 1 Ajustos",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_2_1_Ajustos.pdf",
-   "data": null,
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2_trimestre/F_2_1_Ajustos.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 237,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "7c7a0393b042586bfc722450a021fb350e71cf47f60f66f0a63fa1026af04b8e",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fd4fd6.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--3c7033",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -915,6 +895,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3c7033.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--94d79a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "Annex IB9",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2025/2n_trimestre/Annex_IB9.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2025/2n_trimestre/Annex_IB9.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 611,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fd5d63e0d26a44f3ff7abccad6e9194b8d68e0869fcb3f2ed8a1155e6d41d269",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--94d79a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--37f753",
@@ -1177,24 +1177,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--5839a5.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--94d79a",
+   "id": "doc--gestio-economica--pressupost--pressupost--7a7eaf",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Annex IB9",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2025/2n_trimestre/Annex_IB9.pdf",
+   "titol": "Resum classificacio economica",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2025/2n_trimestre/Resum_classificacio_economica.pdf",
    "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2025/2n_trimestre/Annex_IB9.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2025/2n_trimestre/Resum_classificacio_economica.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 611,
+   "paraules": 780,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "fd5d63e0d26a44f3ff7abccad6e9194b8d68e0869fcb3f2ed8a1155e6d41d269",
+   "sha256": "f7af0a428112927336842513044e42d76348b019fa0b97d84baea3a7a75e3acd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--94d79a.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7a7eaf.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--2ce8c7",
@@ -1437,26 +1437,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--85dce6.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--7a7eaf",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08214",
-   "titol": "Resum classificacio economica",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2025/2n_trimestre/Resum_classificacio_economica.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Execucions_trimestrals_pressupost_2023/2025/2n_trimestre/Resum_classificacio_economica.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 780,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f7af0a428112927336842513044e42d76348b019fa0b97d84baea3a7a75e3acd",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7a7eaf.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--581bde",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1495,6 +1475,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f2c2f7.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--261c35",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "Ingressos corrents",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Ingressos_corrents.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Ingressos_corrents.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3501,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e2985294958404dd280c8844e1c5d935a58a6743e5582c52936196d5ffd701a6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--261c35.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--68a704",
@@ -1537,24 +1537,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--89f22f.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--013d76",
+   "id": "doc--gestio-economica--pressupost--pressupost--125b06",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Resum regla de gasto",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Resum_regla_de_gasto.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Resum_regla_de_gasto.pdf",
+   "titol": "Avals",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Avals.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/2023/1r_trimestre/Avals.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 621,
+   "paraules": 352,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "2ba18a5a4241f2b49f73ff070bf8617b306b04196fad7aed2d5e3ff46845e0e0",
+   "sha256": "1d471f62b7b8d5f6c089b2d033fbb47e0f6b83b94002039d3ada3a6c5df4f14f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--013d76.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--125b06.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--a999d2",
@@ -1657,24 +1657,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fa16af.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--261c35",
+   "id": "doc--gestio-economica--pressupost--pressupost--fe18e7",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Ingressos corrents",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Ingressos_corrents.pdf",
+   "titol": "Dotacio de plantilla",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Dotacio_de_plantilla.pdf",
    "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Ingressos_corrents.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Dotacio_de_plantilla.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3501,
-   "pagines": 4,
+   "paraules": 492,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "e2985294958404dd280c8844e1c5d935a58a6743e5582c52936196d5ffd701a6",
+   "sha256": "13fc204d7a8bf624c8abbf09214a766edd7d92667f4a1a739d2d1bb366b2d732",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--261c35.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fe18e7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--66818d",
@@ -1717,24 +1717,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--ea0561.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--63e518",
+   "id": "doc--gestio-economica--pressupost--pressupost--013d76",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "1r trimestre",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_1r_trimestre/Annex_IB12_Subvencions.pdf",
-   "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_1r_trimestre/Annex_IB12_Subvencions.pdf",
+   "titol": "Resum regla de gasto",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Resum_regla_de_gasto.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Resum_regla_de_gasto.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 935,
+   "paraules": 621,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "8545cf6be837b9a6de6a969d3d9c21100be2703a6a5e7d248e62b3f5c6ec021f",
+   "sha256": "2ba18a5a4241f2b49f73ff070bf8617b306b04196fad7aed2d5e3ff46845e0e0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--63e518.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--013d76.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--941324",
@@ -1877,24 +1877,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3088fd.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--fe18e7",
+   "id": "doc--gestio-economica--pressupost--pressupost--fe9bd7",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Dotacio de plantilla",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Dotacio_de_plantilla.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2025/Dotacio_de_plantilla.pdf",
+   "titol": "Deute viu",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_1r_trimestre/Deute_viu.pdf",
+   "data": "2026",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_1r_trimestre/Deute_viu.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 492,
+   "paraules": 663,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "13fc204d7a8bf624c8abbf09214a766edd7d92667f4a1a739d2d1bb366b2d732",
+   "sha256": "1083530f96c584d21a78b287eec81a5caafd495650da1e2345c4e6de949a159c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fe18e7.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fe9bd7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--b87463",
@@ -2137,24 +2137,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1169b4.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--fe9bd7",
+   "id": "doc--gestio-economica--pressupost--pressupost--4c7477",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Deute viu",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_1r_trimestre/Deute_viu.pdf",
+   "titol": "IA4 Avals",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/IA4_Avals.pdf",
    "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_1r_trimestre/Deute_viu.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/IA4_Avals.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 663,
+   "paraules": 582,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "1083530f96c584d21a78b287eec81a5caafd495650da1e2345c4e6de949a159c",
+   "sha256": "2718f56218745fc411c081ccb7c1b8f387f2074547679b332b7236a43a103414",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fe9bd7.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4c7477.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--d2f461",
@@ -2217,24 +2217,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1ce94a.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--4c7477",
+   "id": "doc--gestio-economica--pressupost--pressupost--b06b25",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "IA4 Avals",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/IA4_Avals.pdf",
+   "titol": "Deutes propers 10 anys",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/Deutes_propers_10_anys.pdf",
    "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/IA4_Avals.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/Deutes_propers_10_anys.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 582,
-   "pagines": 1,
+   "paraules": 916,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "2718f56218745fc411c081ccb7c1b8f387f2074547679b332b7236a43a103414",
+   "sha256": "7aa6043ba02b5f11303f39deb56efac9d5c6c34ef213cc713cd796604253ef32",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4c7477.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b06b25.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--fcc740",
@@ -2397,24 +2397,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--85c4e8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--b06b25",
+   "id": "doc--gestio-economica--pressupost--pressupost--9d1a78",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Deutes propers 10 anys",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/Deutes_propers_10_anys.pdf",
+   "titol": "Resum classificacio economica",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/Resum_classificacio_economica.pdf",
    "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/Deutes_propers_10_anys.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/Resum_classificacio_economica.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 916,
-   "pagines": 2,
+   "paraules": 778,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "7aa6043ba02b5f11303f39deb56efac9d5c6c34ef213cc713cd796604253ef32",
+   "sha256": "981201dd21f521b5ebc11ddd1e77b640bef745113d9572ba6c6be8b0a02dbc54",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b06b25.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9d1a78.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--a33231",
@@ -3492,24 +3492,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--383dfc.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--9d1a78",
+   "id": "doc--gestio-economica--pressupost--pressupost--d869e6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Resum classificacio economica",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/Resum_classificacio_economica.pdf",
-   "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_2n_trimestre/Resum_classificacio_economica.pdf",
+   "titol": "Annex IB4 Operacions atipiques",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/Annex_IB4_Operacions_atipiques.pdf",
+   "data": null,
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/Annex_IB4_Operacions_atipiques.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 778,
+   "paraules": 182,
    "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "981201dd21f521b5ebc11ddd1e77b640bef745113d9572ba6c6be8b0a02dbc54",
+   "extraccio": "ocr",
+   "sha256": "a55801db557fd454a31c1923523481031bd8ce43699adf22db9f00a0542bcc4e",
    "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9d1a78.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d869e6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--88e818",
@@ -3722,27 +3723,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7cc6df.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--d869e6",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08214",
-   "titol": "Annex IB4 Operacions atipiques",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/Annex_IB4_Operacions_atipiques.pdf",
-   "data": null,
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/Annex_IB4_Operacions_atipiques.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 182,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "a55801db557fd454a31c1923523481031bd8ce43699adf22db9f00a0542bcc4e",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d869e6.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--b1d801",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -3764,25 +3744,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b1d801.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--4edc56",
+   "id": "doc--gestio-economica--pressupost--pressupost--63e518",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "F.1.1.17 Beneficis fiscals",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/F.1.1.17_Beneficis_fiscals.pdf",
-   "data": null,
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/F.1.1.17_Beneficis_fiscals.pdf",
+   "titol": "1r trimestre",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_1r_trimestre/Annex_IB12_Subvencions.pdf",
+   "data": "2026",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/Execucio_1r_trimestre/Annex_IB12_Subvencions.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1005,
+   "paraules": 935,
    "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "0d9bf672d5e4eab195b19fdab6bfce6f29ad9c9a782bb8a5379b405b4b09499b",
+   "extraccio": "text-natiu",
+   "sha256": "8545cf6be837b9a6de6a969d3d9c21100be2703a6a5e7d248e62b3f5c6ec021f",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4edc56.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--63e518.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--900b69",
@@ -3804,6 +3783,27 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--900b69.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1de4dd",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "F.1.14 Venciment deute 10 anys",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/F.1.14_Venciment_deute_10_anys.pdf",
+   "data": null,
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/F.1.14_Venciment_deute_10_anys.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1289,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "65b713f465d99625688827afe5ba0e895d608581a81083b917281aebf675df08",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1de4dd.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--46c395",
@@ -6250,27 +6250,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--08d675.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--1de4dd",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08214",
-   "titol": "F.1.14 Venciment deute 10 anys",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/F.1.14_Venciment_deute_10_anys.pdf",
-   "data": null,
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/F.1.14_Venciment_deute_10_anys.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1289,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "65b713f465d99625688827afe5ba0e895d608581a81083b917281aebf675df08",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1de4dd.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--a13abc",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -6309,6 +6288,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f4e2c4.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--e2cde9",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "Nivell d'endeutament 2023",
+   "url": "https://www.vilassardedalt.cat/media/repository//Transparencia/2022/530_-_580_Dades_auditoria_2023.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository//Transparencia/2022/530_-_580_Dades_auditoria_2023.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/estabilitat-pressupostaria-i-endeutament-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1518,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "4fabbfd7a6552eb4a5d7053a51fea2a9037e43269f6f895eaee4266ec6727e0e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e2cde9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--158ae8",
@@ -6591,24 +6590,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4756d9.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--b283c7",
+   "id": "doc--gestio-economica--pressupost--pressupost--4edc56",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "2023",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2023/PMP_4T_DETALL.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2023/PMP_4T_DETALL.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/periode-mig-de-pagament-a-proveidors",
+   "titol": "F.1.1.17 Beneficis fiscals",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/F.1.1.17_Beneficis_fiscals.pdf",
+   "data": null,
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Hisenda/Execucions_trimestrals/Execucions_trimestrals_2022/2n_trimestre/F.1.1.17_Beneficis_fiscals.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/execucions-trimestrals-del-pressupost",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 110,
+   "paraules": 1005,
    "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "a970dd669bd6e8f436e7b404d3b961d75b0bfcda18dae665754dfce2d5edff3c",
+   "extraccio": "ocr",
+   "sha256": "0d9bf672d5e4eab195b19fdab6bfce6f29ad9c9a782bb8a5379b405b4b09499b",
    "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b283c7.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4edc56.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--1e483b",
@@ -6991,24 +6991,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9643f3.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--4e1603",
+   "id": "doc--gestio-economica--pressupost--pressupost--b283c7",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "PMP GLOBAL DETALL 3T",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2021/PMP_GLOBAL_DETALL_3T.pdf",
-   "data": "2021",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2021/PMP_GLOBAL_DETALL_3T.pdf",
+   "titol": "2023",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2023/PMP_4T_DETALL.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2023/PMP_4T_DETALL.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/periode-mig-de-pagament-a-proveidors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 130,
+   "paraules": 110,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "5e7ab33dabde7169e28735b4f1fa287d94fb309bcd64535887c26aa98d4c6178",
+   "sha256": "a970dd669bd6e8f436e7b404d3b961d75b0bfcda18dae665754dfce2d5edff3c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4e1603.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b283c7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--a8a377",
@@ -7051,24 +7051,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--98b6a0.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--f4a876",
+   "id": "doc--gestio-economica--pressupost--pressupost--4e1603",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "2020",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2020/PMP_GLOBAL_DETALLAT_1T_2020.pdf",
-   "data": "2020",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2020/PMP_GLOBAL_DETALLAT_1T_2020.pdf",
+   "titol": "PMP GLOBAL DETALL 3T",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2021/PMP_GLOBAL_DETALL_3T.pdf",
+   "data": "2021",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2021/PMP_GLOBAL_DETALL_3T.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/periode-mig-de-pagament-a-proveidors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 128,
+   "paraules": 130,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "972937627724047b7fa6c8c538dd6deee4c9cc34f9140b35d50ec204062e9d5d",
+   "sha256": "5e7ab33dabde7169e28735b4f1fa287d94fb309bcd64535887c26aa98d4c6178",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f4a876.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4e1603.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--297ff0",
@@ -7391,24 +7391,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7adaf7.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--cfa6b0",
+   "id": "doc--gestio-economica--pressupost--pressupost--f4a876",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Cuarto trimestre 09 08 214 aa 000",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/2018_cuarto_trimestre_09_08_214_aa_000.pdf",
-   "data": "2018",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/2018_cuarto_trimestre_09_08_214_aa_000.pdf",
+   "titol": "2020",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2020/PMP_GLOBAL_DETALLAT_1T_2020.pdf",
+   "data": "2020",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/Pagament_proveidors/2020/PMP_GLOBAL_DETALLAT_1T_2020.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/periode-mig-de-pagament-a-proveidors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 110,
+   "paraules": 128,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "9cfcb0619f7542f67d03ccf8548b816bbe7e82aaa5fd326a5f37bd8c2f1c91ba",
+   "sha256": "972937627724047b7fa6c8c538dd6deee4c9cc34f9140b35d50ec204062e9d5d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cfa6b0.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f4a876.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--069d06",
@@ -7551,24 +7551,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9f48ef.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--e2cde9",
+   "id": "doc--gestio-economica--pressupost--pressupost--4c3317",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Nivell d'endeutament 2023",
-   "url": "https://www.vilassardedalt.cat/media/repository//Transparencia/2022/530_-_580_Dades_auditoria_2023.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository//Transparencia/2022/530_-_580_Dades_auditoria_2023.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/estabilitat-pressupostaria-i-endeutament-municipal",
+   "titol": "Cuarto trimestre detall excel",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/2017_cuarto_trimestre__detall__excel_.pdf",
+   "data": "2018",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/2017_cuarto_trimestre__detall__excel_.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/periode-mig-de-pagament-a-proveidors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1518,
-   "pagines": 6,
+   "paraules": 166,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "4fabbfd7a6552eb4a5d7053a51fea2a9037e43269f6f895eaee4266ec6727e0e",
+   "sha256": "685998e0a1717e0c3be574241e3e30362bca038a10126bc2d34b2c7042f9fa1f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e2cde9.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4c3317.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--bb3fb6",
@@ -7831,24 +7831,24 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--749332.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--d29e57",
+   "id": "doc--gestio-economica--pressupost--pressupost--cfa6b0",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "08214",
-   "titol": "Campanyes institucionals 2017",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/campanyes_institucionals_2017.pdf",
-   "data": "2017",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/campanyes_institucionals_2017.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/cost-i-caracteristiques-de-les-campanyes-de-publicitat-institucional-en-mitjans-de-comunicacio",
+   "titol": "Cuarto trimestre 09 08 214 aa 000",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/2018_cuarto_trimestre_09_08_214_aa_000.pdf",
+   "data": "2018",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/2018_cuarto_trimestre_09_08_214_aa_000.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/periode-mig-de-pagament-a-proveidors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 83,
+   "paraules": 110,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "6d7003345f4ecf5b3ccdbc1ce1d07c05162a35b98542897f9736d1e6f6cf5eb0",
+   "sha256": "9cfcb0619f7542f67d03ccf8548b816bbe7e82aaa5fd326a5f37bd8c2f1c91ba",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d29e57.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cfa6b0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--60318f",
@@ -8513,24 +8513,40 @@
    }
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--4c3317",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72795a",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08214",
-   "titol": "Cuarto trimestre detall excel",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/2017_cuarto_trimestre__detall__excel_.pdf",
-   "data": "2018",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/2017_cuarto_trimestre__detall__excel_.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/periode-mig-de-pagament-a-proveidors",
+   "titol": "014-2027 Taxa ocupació Subsòl sòl i volada",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2027/014-2027_Taxa_ocupacio_Subsol_sol_i_volada.pdf",
+   "data": "2027",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2027/014-2027_Taxa_ocupacio_Subsol_sol_i_volada.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 166,
-   "pagines": 1,
+   "paraules": 2075,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "685998e0a1717e0c3be574241e3e30362bca038a10126bc2d34b2c7042f9fa1f",
+   "sha256": "0baec24dd9d256629eac82aa380505b82d6f923b53f4c997da7a396ac78a8998",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4c3317.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72795a.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "14"
+     ]
+    },
+    "exercici": 2027,
+    "detall": "014-2027 Taxa ocupació Subsòl sòl i volada"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ceda7b",
@@ -11037,39 +11053,39 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72795a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8db039",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08214",
-   "titol": "014-2027 Taxa ocupació Subsòl sòl i volada",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2027/014-2027_Taxa_ocupacio_Subsol_sol_i_volada.pdf",
-   "data": "2027",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2027/014-2027_Taxa_ocupacio_Subsol_sol_i_volada.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027",
+   "titol": "Impost sobre construccions, instal·lacions i obres",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2021/002-2020_Impost_sobre_Construccions_installacions_i_obres.pdf",
+   "data": "2021",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2021/002-2020_Impost_sobre_Construccions_installacions_i_obres.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 2075,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "0baec24dd9d256629eac82aa380505b82d6f923b53f4c997da7a396ac78a8998",
+   "paraules": 7505,
+   "pagines": 19,
+   "extraccio": "mixt",
+   "sha256": "51bc77a4e1f5334c73fce24c2f7704c355b8bf77e3f36c476595106c1cee8975",
    "format": "pdf",
+   "avisos": "6 de 19 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72795a.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8db039.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL"
+     "ICIO"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-OVP-GENERAL": [
-      "14"
+     "ICIO": [
+      "2"
      ]
     },
-    "exercici": 2027,
-    "detall": "014-2027 Taxa ocupació Subsòl sòl i volada"
+    "detall": "Impost sobre construccions, instal·lacions i obres"
    }
   },
   {
@@ -13131,42 +13147,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8db039",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "Impost sobre construccions, instal·lacions i obres",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2021/002-2020_Impost_sobre_Construccions_installacions_i_obres.pdf",
-   "data": "2021",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2021/002-2020_Impost_sobre_Construccions_installacions_i_obres.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 7505,
-   "pagines": 19,
-   "extraccio": "mixt",
-   "sha256": "51bc77a4e1f5334c73fce24c2f7704c355b8bf77e3f36c476595106c1cee8975",
-   "format": "pdf",
-   "avisos": "6 de 19 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8db039.md",
-   "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "ICIO": [
-      "2"
-     ]
-    },
-    "detall": "Impost sobre construccions, instal·lacions i obres"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4e0135",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -13200,6 +13180,38 @@
      ]
     },
     "detall": "Ordenanca PPPNT Abastament aigua i clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--516aa4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "Annex Carrerer 2024 Taxes",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2024/Annex_Carrerer_2024_Taxes.pdf",
+   "data": "2024",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2024/Annex_Carrerer_2024_Taxes.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1341,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "c734c7fa3208a9250ae2b7639d93fb384e398ae0b8bc9f8c57bd7a7b3f1bf3fa",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--516aa4.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "exercici": 2024,
+    "detall": "Annex Carrerer 2024 Taxes"
    }
   },
   {
@@ -13344,38 +13356,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--516aa4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "Annex Carrerer 2024 Taxes",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2024/Annex_Carrerer_2024_Taxes.pdf",
-   "data": "2024",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2024/Annex_Carrerer_2024_Taxes.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1341,
-   "pagines": 7,
-   "extraccio": "ocr",
-   "sha256": "c734c7fa3208a9250ae2b7639d93fb384e398ae0b8bc9f8c57bd7a7b3f1bf3fa",
-   "format": "pdf",
-   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--516aa4.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "exercici": 2024,
-    "detall": "Annex Carrerer 2024 Taxes"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7536cf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -13408,6 +13388,45 @@
      ]
     },
     "detall": "Taxa expedicio Documents Administratius"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d9b82",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "Taxa per la prestacio serveis intervencio activitats",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2024/007-2024_Taxa_per_la_prestacio_serveis_intervencio_activitats.pdf",
+   "data": "2024",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2024/007-2024_Taxa_per_la_prestacio_serveis_intervencio_activitats.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2121,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c2c14cc6b7555c71244696250a71e4d653efb0210f64e113fbc72cab03825b53",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d9b82.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "1"
+     ],
+     "TX-ACTIVITATS": [
+      "7"
+     ]
+    },
+    "detall": "Taxa per la prestacio serveis intervencio activitats"
    }
   },
   {
@@ -14891,6 +14910,26 @@
    }
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--d29e57",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08214",
+   "titol": "Campanyes institucionals 2017",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/campanyes_institucionals_2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/pressupostos/2018/campanyes_institucionals_2017.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/pressupost-informacio-economica/cost-i-caracteristiques-de-les-campanyes-de-publicitat-institucional-en-mitjans-de-comunicacio",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 83,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6d7003345f4ecf5b3ccdbc1ce1d07c05162a35b98542897f9736d1e6f6cf5eb0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d29e57.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--39f57e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -14960,41 +14999,6 @@
     },
     "exercici": 2026,
     "detall": "008-2026 Taxa recollida Escombraries"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6ffdb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "Taxa Connexió Xarxa Serveis Públics",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/009-2022_Taxa_Connexio_Xarxa_Serveis_Publics.pdf",
-   "data": "2022",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/009-2022_Taxa_Connexio_Xarxa_Serveis_Publics.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1058,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "bc996652156f0819d4f96f53f64d0bfefb1c3f65cb14cea7d26e342af75fb43e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6ffdb.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-GENERAL": [
-      "9"
-     ]
-    },
-    "detall": "Taxa Connexió Xarxa Serveis Públics"
    }
   },
   {
@@ -15486,45 +15490,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d9b82",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "Taxa per la prestacio serveis intervencio activitats",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2024/007-2024_Taxa_per_la_prestacio_serveis_intervencio_activitats.pdf",
-   "data": "2024",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2024/007-2024_Taxa_per_la_prestacio_serveis_intervencio_activitats.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2121,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "c2c14cc6b7555c71244696250a71e4d653efb0210f64e113fbc72cab03825b53",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8d9b82.md",
-   "classificacio": {
-    "codis": [
-     "IVTM",
-     "TX-ACTIVITATS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IVTM": [
-      "1"
-     ],
-     "TX-ACTIVITATS": [
-      "7"
-     ]
-    },
-    "detall": "Taxa per la prestacio serveis intervencio activitats"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bad352",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -15593,6 +15558,43 @@
      ]
     },
     "detall": "Taxa ocupació Subsòl sòl i volada"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f111e4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "015-2023 Taxa OVP Taules Cadires i Altres instal·lacions",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/015-2023_Taxa_OVP_Taules_Cadires_i_Altres_installacions.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/015-2023_Taxa_OVP_Taules_Cadires_i_Altres_installacions.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2023,
+   "pagines": 5,
+   "extraccio": "mixt",
+   "sha256": "cf8c79692865f263902c9091687c444884477d0ffd9d51cb1677ee3354422e57",
+   "format": "pdf",
+   "avisos": "1 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f111e4.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "15"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "015-2023 Taxa OVP Taules Cadires i Altres instal·lacions"
    }
   },
   {
@@ -15676,43 +15678,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f111e4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "015-2023 Taxa OVP Taules Cadires i Altres instal·lacions",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/015-2023_Taxa_OVP_Taules_Cadires_i_Altres_installacions.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/015-2023_Taxa_OVP_Taules_Cadires_i_Altres_installacions.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2023,
-   "pagines": 5,
-   "extraccio": "mixt",
-   "sha256": "cf8c79692865f263902c9091687c444884477d0ffd9d51cb1677ee3354422e57",
-   "format": "pdf",
-   "avisos": "1 de 5 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f111e4.md",
-   "classificacio": {
-    "codis": [
-     "TX-TAULES"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "TX-TAULES": [
-      "15"
-     ]
-    },
-    "exercici": 2023,
-    "detall": "015-2023 Taxa OVP Taules Cadires i Altres instal·lacions"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ada3a0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -15784,43 +15749,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--329855",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "015-2026 Taxa OVP Taules Cadires i Altres instal·lacions",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/015-2026_Taxa_OVP_Taules_Cadires_i_Altres_installacions.pdf",
-   "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/015-2026_Taxa_OVP_Taules_Cadires_i_Altres_installacions.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2459,
-   "pagines": 6,
-   "extraccio": "mixt",
-   "sha256": "568cb46c70e9911fb96b225d790a1d8bcd67be15439551e99d0fa7d557a5c7dc",
-   "format": "pdf",
-   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--329855.md",
-   "classificacio": {
-    "codis": [
-     "TX-TAULES"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "TX-TAULES": [
-      "15"
-     ]
-    },
-    "exercici": 2026,
-    "detall": "015-2026 Taxa OVP Taules Cadires i Altres instal·lacions"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7faf31",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -15855,6 +15783,43 @@
     },
     "exercici": 2025,
     "detall": "015-2025 Taxa OVP taules cadires i altres instal·lacions"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--329855",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "015-2026 Taxa OVP Taules Cadires i Altres instal·lacions",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/015-2026_Taxa_OVP_Taules_Cadires_i_Altres_installacions.pdf",
+   "data": "2026",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/015-2026_Taxa_OVP_Taules_Cadires_i_Altres_installacions.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2459,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "568cb46c70e9911fb96b225d790a1d8bcd67be15439551e99d0fa7d557a5c7dc",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--329855.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "15"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "015-2026 Taxa OVP Taules Cadires i Altres instal·lacions"
    }
   },
   {
@@ -16149,6 +16114,43 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90830e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "018-2026 Taxa OVP Mercat Setmanal",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/018-2026_Taxa_OVP_Mercat_Setmanal.pdf",
+   "data": "2026",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/018-2026_Taxa_OVP_Mercat_Setmanal.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 715,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "4acb3a4ae025d2aa53e32930c03fd0014a740a32891f38e0f6abb3362f991793",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90830e.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "18"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "018-2026 Taxa OVP Mercat Setmanal"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08fb69",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -16221,43 +16223,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90830e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "018-2026 Taxa OVP Mercat Setmanal",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/018-2026_Taxa_OVP_Mercat_Setmanal.pdf",
-   "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/018-2026_Taxa_OVP_Mercat_Setmanal.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 715,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "4acb3a4ae025d2aa53e32930c03fd0014a740a32891f38e0f6abb3362f991793",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90830e.md",
-   "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-PARADES": [
-      "18"
-     ]
-    },
-    "exercici": 2026,
-    "detall": "018-2026 Taxa OVP Mercat Setmanal"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9145ed",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -16291,41 +16256,6 @@
     },
     "exercici": 2025,
     "detall": "019-2025 Taxa OVP Materials construcció tanques contenidors"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f6129",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "Taxa pel subministrament Aigua",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/021-2022_Taxa_pel_subministrament_Aigua.pdf",
-   "data": "2022",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/021-2022_Taxa_pel_subministrament_Aigua.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 608,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "d07f38270728a3541aa6008858da82f39b8e21f9201fd0243ebe6fd4ab896c48",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f6129.md",
-   "classificacio": {
-    "codis": [
-     "TX-AIGUA"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-AIGUA": [
-      "21"
-     ]
-    },
-    "detall": "Taxa pel subministrament Aigua"
    }
   },
   {
@@ -16363,6 +16293,41 @@
     },
     "exercici": 2026,
     "detall": "019-2026 Taxa OVP Materials construcció tanques contenidors"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f6129",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "Taxa pel subministrament Aigua",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/021-2022_Taxa_pel_subministrament_Aigua.pdf",
+   "data": "2022",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/021-2022_Taxa_pel_subministrament_Aigua.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 608,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d07f38270728a3541aa6008858da82f39b8e21f9201fd0243ebe6fd4ab896c48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f6129.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "21"
+     ]
+    },
+    "detall": "Taxa pel subministrament Aigua"
    }
   },
   {
@@ -16618,6 +16583,43 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88a57b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "023-2023 Taxa Serveis Cementiri",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/023-2023_Taxa_Serveis_Cementiri.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/023-2023_Taxa_Serveis_Cementiri.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1508,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "39f2b2da2998555c635c33fe2611c16c1d609211fa8310f4cd272b73068f5709",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88a57b.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "23"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "023-2023 Taxa Serveis Cementiri"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83a5ec",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -16761,43 +16763,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88a57b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "023-2023 Taxa Serveis Cementiri",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/023-2023_Taxa_Serveis_Cementiri.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/023-2023_Taxa_Serveis_Cementiri.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1508,
-   "pagines": 6,
-   "extraccio": "ocr",
-   "sha256": "39f2b2da2998555c635c33fe2611c16c1d609211fa8310f4cd272b73068f5709",
-   "format": "pdf",
-   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--88a57b.md",
-   "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-CEMENTIRI": [
-      "23"
-     ]
-    },
-    "exercici": 2023,
-    "detall": "023-2023 Taxa Serveis Cementiri"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ec113",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -16902,6 +16867,43 @@
      ]
     },
     "detall": "Taxa Estacionament Zona Blava"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--927bc2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "025-2023 Taxa Estacionament Zona Blava",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/025-2023_Taxa_Estacionament_Zona_Blava.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/025-2023_Taxa_Estacionament_Zona_Blava.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 678,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "0a3930175945f86c4c88638106a48a591c312286e0abd5cddc1f9cce513b5a1e",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--927bc2.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "25"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "025-2023 Taxa Estacionament Zona Blava"
    }
   },
   {
@@ -17012,43 +17014,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--927bc2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "025-2023 Taxa Estacionament Zona Blava",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/025-2023_Taxa_Estacionament_Zona_Blava.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/025-2023_Taxa_Estacionament_Zona_Blava.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 678,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "0a3930175945f86c4c88638106a48a591c312286e0abd5cddc1f9cce513b5a1e",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--927bc2.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESTACIONAMENT": [
-      "25"
-     ]
-    },
-    "exercici": 2023,
-    "detall": "025-2023 Taxa Estacionament Zona Blava"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be3051",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -17123,41 +17088,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0f1c4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "Taxa per l'Assistència Centre Obert",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/027-2022_Taxa_per_l_Assistencia_Centre_Obert.pdf",
-   "data": "2022",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/027-2022_Taxa_per_l_Assistencia_Centre_Obert.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 617,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "a8336b8f5dc79baaaf5406ba6a7e5df43b53cf5e987801240efc05034d732768",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0f1c4.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-GENERAL": [
-      "27"
-     ]
-    },
-    "detall": "Taxa per l'Assistència Centre Obert"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--28256d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -17192,6 +17122,41 @@
     },
     "exercici": 2026,
     "detall": "027-2026 Taxa per assitència Centre Obert"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0f1c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "Taxa per l'Assistència Centre Obert",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/027-2022_Taxa_per_l_Assistencia_Centre_Obert.pdf",
+   "data": "2022",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/027-2022_Taxa_per_l_Assistencia_Centre_Obert.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 617,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a8336b8f5dc79baaaf5406ba6a7e5df43b53cf5e987801240efc05034d732768",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0f1c4.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
+    "detall": "Taxa per l'Assistència Centre Obert"
    }
   },
   {
@@ -17340,43 +17305,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0629b0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "030-2025 General de Preus Públics",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/030-2025_General_de_Preus_Publics.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/030-2025_General_de_Preus_Publics.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1336,
-   "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "35cba0563d419ba14a002282d020794f9aff9c609ad2e7d408f3846864404c7a",
-   "format": "pdf",
-   "avisos": "2 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0629b0.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "PP-GENERAL": [
-      "30"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "030-2025 General de Preus Públics"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1498f3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -17414,24 +17342,25 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--130418",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0629b0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08214",
-   "titol": "General de Preus Públics",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/030-2022_General_de_Preus_Publics.pdf",
-   "data": "2022",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/030-2022_General_de_Preus_Publics.pdf",
+   "titol": "030-2025 General de Preus Públics",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/030-2025_General_de_Preus_Publics.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/030-2025_General_de_Preus_Publics.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1252,
+   "paraules": 1336,
    "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "9b3e5497b3727194d2d39e1acdbbb07080a85a2c6224c9bf41a1232dd67142c4",
+   "extraccio": "mixt",
+   "sha256": "35cba0563d419ba14a002282d020794f9aff9c609ad2e7d408f3846864404c7a",
    "format": "pdf",
+   "avisos": "2 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--130418.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0629b0.md",
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -17445,7 +17374,8 @@
       "30"
      ]
     },
-    "detall": "General de Preus Públics"
+    "exercici": 2025,
+    "detall": "030-2025 General de Preus Públics"
    }
   },
   {
@@ -17486,35 +17416,38 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0578f2",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--130418",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08214",
-   "titol": "031-2025 Preu públic Publicitat Emissora",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/031-2025_Preu_public_Publicitat_Emissora.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/031-2025_Preu_public_Publicitat_Emissora.pdf",
+   "titol": "General de Preus Públics",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/030-2022_General_de_Preus_Publics.pdf",
+   "data": "2022",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/030-2022_General_de_Preus_Publics.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1332,
+   "paraules": 1252,
    "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "f297d2012125a0f949ef7809ba9e62a3ad50d5233c02bd425d77e5ff91b20048",
+   "extraccio": "text-natiu",
+   "sha256": "9b3e5497b3727194d2d39e1acdbbb07080a85a2c6224c9bf41a1232dd67142c4",
    "format": "pdf",
-   "avisos": "1 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0578f2.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--130418.md",
    "classificacio": {
     "codis": [
-     "TX-PUBLICITAT"
+     "PP-GENERAL"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1.0,
+    "confianca": 0.8,
     "contingut": "base",
-    "exercici": 2025,
-    "detall": "031-2025 Preu públic Publicitat Emissora"
+    "numeros": {
+     "PP-GENERAL": [
+      "30"
+     ]
+    },
+    "detall": "General de Preus Públics"
    }
   },
   {
@@ -17552,6 +17485,38 @@
     },
     "exercici": 2023,
     "detall": "030-2023 General de Preus Públics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0578f2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "031-2025 Preu públic Publicitat Emissora",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/031-2025_Preu_public_Publicitat_Emissora.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/031-2025_Preu_public_Publicitat_Emissora.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1332,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "f297d2012125a0f949ef7809ba9e62a3ad50d5233c02bd425d77e5ff91b20048",
+   "format": "pdf",
+   "avisos": "1 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0578f2.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2025,
+    "detall": "031-2025 Preu públic Publicitat Emissora"
    }
   },
   {
@@ -17617,37 +17582,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b33256",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "032-2025 Preu públic Publicitat Butlletí Municipal i altres publicacions",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/032-2025_Preu_public_Publicitat_Butlleti_Municipal_i_altres_publicacions.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/032-2025_Preu_public_Publicitat_Butlleti_Municipal_i_altres_publicacions.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1174,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "97b6885d8ee3639035cba04aba7f7a51379f68d496a4446edf6cf2e6468093ca",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b33256.md",
-   "classificacio": {
-    "codis": [
-     "TX-PUBLICITAT"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "exercici": 2025,
-    "detall": "032-2025 Preu públic Publicitat Butlletí Municipal i altres publicacions"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--334c1d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -17677,6 +17611,37 @@
     "contingut": "base",
     "exercici": 2023,
     "detall": "031-2023 Preu públic Publicitat Emissora"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b33256",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "032-2025 Preu públic Publicitat Butlletí Municipal i altres publicacions",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/032-2025_Preu_public_Publicitat_Butlleti_Municipal_i_altres_publicacions.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/032-2025_Preu_public_Publicitat_Butlleti_Municipal_i_altres_publicacions.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1174,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "97b6885d8ee3639035cba04aba7f7a51379f68d496a4446edf6cf2e6468093ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b33256.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "detall": "032-2025 Preu públic Publicitat Butlletí Municipal i altres publicacions"
    }
   },
   {
@@ -17741,6 +17706,38 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6516a6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "032-2023 Preu públic Publicitat Butlletí Municipal i altres publicacions",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/032-2023_Preu_public_Publicitat_Butlleti_Municipal_i_altres_publicacions.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/032-2023_Preu_public_Publicitat_Butlleti_Municipal_i_altres_publicacions.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1216,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "601f33af35be5ad3c0c68f6dba0620bdd4931a6d2bb88c0f4e9a506ce1d35e46",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6516a6.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2023,
+    "detall": "032-2023 Preu públic Publicitat Butlletí Municipal i altres publicacions"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--699625",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -17778,35 +17775,40 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6516a6",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2af8d4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08214",
-   "titol": "032-2023 Preu públic Publicitat Butlletí Municipal i altres publicacions",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/032-2023_Preu_public_Publicitat_Butlleti_Municipal_i_altres_publicacions.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/032-2023_Preu_public_Publicitat_Butlleti_Municipal_i_altres_publicacions.pdf",
+   "titol": "034-2026 Taxa per serveis especials de vigilància",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/034-2026_Taxa_per_serveis_especials_de_vigilancia.pdf",
+   "data": "2026",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/034-2026_Taxa_per_serveis_especials_de_vigilancia.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1216,
+   "paraules": 1468,
    "pagines": 4,
    "extraccio": "mixt",
-   "sha256": "601f33af35be5ad3c0c68f6dba0620bdd4931a6d2bb88c0f4e9a506ce1d35e46",
+   "sha256": "ffee10e947590f3f1b93aeaafa1363acea8c9fc3fa2191dd1863ade3f653d6c6",
    "format": "pdf",
-   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "2 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6516a6.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2af8d4.md",
    "classificacio": {
     "codis": [
-     "TX-PUBLICITAT"
+     "TX-ESPECTACLES"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
-    "exercici": 2023,
-    "detall": "032-2023 Preu públic Publicitat Butlletí Municipal i altres publicacions"
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "34"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "034-2026 Taxa per serveis especials de vigilància"
    }
   },
   {
@@ -17882,40 +17884,41 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2af8d4",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2aef2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08214",
-   "titol": "034-2026 Taxa per serveis especials de vigilància",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/034-2026_Taxa_per_serveis_especials_de_vigilancia.pdf",
-   "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2026/034-2026_Taxa_per_serveis_especials_de_vigilancia.pdf",
+   "titol": "035-2025 Taxa pe la prestació de serveis i aprofitament esp. dels edif",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/035-2025_Taxa_pe_la_prestacio_de_serveis_i_aprofitament_esp._dels_edif.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/035-2025_Taxa_pe_la_prestacio_de_serveis_i_aprofitament_esp._dels_edif.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1468,
-   "pagines": 4,
+   "paraules": 1754,
+   "pagines": 5,
    "extraccio": "mixt",
-   "sha256": "ffee10e947590f3f1b93aeaafa1363acea8c9fc3fa2191dd1863ade3f653d6c6",
+   "sha256": "70038f600c65827fad4e1412e56a4d847ed2166d8260940eb242394bf6e61cc2",
    "format": "pdf",
-   "avisos": "2 de 4 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "4 de 5 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2af8d4.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2aef2.md",
    "classificacio": {
     "codis": [
-     "TX-ESPECTACLES"
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 1.0,
+    "confianca": 0.8,
     "contingut": "base",
     "numeros": {
-     "TX-ESPECTACLES": [
-      "34"
+     "TX-OVP-GENERAL": [
+      "35"
      ]
     },
-    "exercici": 2026,
-    "detall": "034-2026 Taxa per serveis especials de vigilància"
+    "exercici": 2025,
+    "detall": "035-2025 Taxa pe la prestació de serveis i aprofitament esp. dels edif"
    }
   },
   {
@@ -17957,44 +17960,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2aef2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "035-2025 Taxa pe la prestació de serveis i aprofitament esp. dels edif",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/035-2025_Taxa_pe_la_prestacio_de_serveis_i_aprofitament_esp._dels_edif.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/035-2025_Taxa_pe_la_prestacio_de_serveis_i_aprofitament_esp._dels_edif.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1754,
-   "pagines": 5,
-   "extraccio": "mixt",
-   "sha256": "70038f600c65827fad4e1412e56a4d847ed2166d8260940eb242394bf6e61cc2",
-   "format": "pdf",
-   "avisos": "4 de 5 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2aef2.md",
-   "classificacio": {
-    "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-OVP-GENERAL": [
-      "35"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "035-2025 Taxa pe la prestació de serveis i aprofitament esp. dels edif"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--796d89",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -18027,43 +17992,6 @@
      ]
     },
     "detall": "Taxa per serveis especials de vigilància"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--669698",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "036-2025 Preu Públic Aules de Cultura",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/036-2025_Preu_Public_Aules_de_Cultura.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/036-2025_Preu_Public_Aules_de_Cultura.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1486,
-   "pagines": 5,
-   "extraccio": "mixt",
-   "sha256": "a24d6336228fccdecaa01dedc0b82fb4ab9a2419272e953ca4d6686bbefde75a",
-   "format": "pdf",
-   "avisos": "3 de 5 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--669698.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "PP-GENERAL": [
-      "36"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "036-2025 Preu Públic Aules de Cultura"
    }
   },
   {
@@ -18105,39 +18033,40 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d17919",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--669698",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08214",
-   "titol": "Taxa per la prestació de serveis i aprofitament esp. dels edif",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/035-2022_Taxa_pe_la_prestacio_de_serveis_i_aprofitament_esp._dels_edif.pdf",
-   "data": "2022",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/035-2022_Taxa_pe_la_prestacio_de_serveis_i_aprofitament_esp._dels_edif.pdf",
+   "titol": "036-2025 Preu Públic Aules de Cultura",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/036-2025_Preu_Public_Aules_de_Cultura.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/036-2025_Preu_Public_Aules_de_Cultura.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1739,
+   "paraules": 1486,
    "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "d1d21141eb506301c7b8c092ea2b294af5bbdace55e64ab5bae4d8fc60c8b090",
+   "extraccio": "mixt",
+   "sha256": "a24d6336228fccdecaa01dedc0b82fb4ab9a2419272e953ca4d6686bbefde75a",
    "format": "pdf",
+   "avisos": "3 de 5 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d17919.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--669698.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-GENERAL",
-     "TX-GENERAL"
+     "PP-GENERAL"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
-     "TX-OVP-GENERAL": [
-      "35"
+     "PP-GENERAL": [
+      "36"
      ]
     },
-    "detall": "Taxa per la prestació de serveis i aprofitament esp. dels edif"
+    "exercici": 2025,
+    "detall": "036-2025 Preu Públic Aules de Cultura"
    }
   },
   {
@@ -18175,6 +18104,42 @@
     },
     "exercici": 2026,
     "detall": "036-2026 Preu Públic Aules de Cultura"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d17919",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "Taxa per la prestació de serveis i aprofitament esp. dels edif",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/035-2022_Taxa_pe_la_prestacio_de_serveis_i_aprofitament_esp._dels_edif.pdf",
+   "data": "2022",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/035-2022_Taxa_pe_la_prestacio_de_serveis_i_aprofitament_esp._dels_edif.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1739,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d1d21141eb506301c7b8c092ea2b294af5bbdace55e64ab5bae4d8fc60c8b090",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d17919.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "35"
+     ]
+    },
+    "detall": "Taxa per la prestació de serveis i aprofitament esp. dels edif"
    }
   },
   {
@@ -18324,43 +18289,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54c421",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "038-2025 Preu públic Preus festa Major",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/038-2025_Preu_public_Preus_festa_Major.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/038-2025_Preu_public_Preus_festa_Major.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 964,
-   "pagines": 3,
-   "extraccio": "mixt",
-   "sha256": "4c8d3a1bba61c3ed3611a72e68ff57c9ad4463cc9b85252cb77fa3c9b7b43f48",
-   "format": "pdf",
-   "avisos": "2 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54c421.md",
-   "classificacio": {
-    "codis": [
-     "PP-ACTIVITATS"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "PP-ACTIVITATS": [
-      "38"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "038-2025 Preu públic Preus festa Major"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbbe53",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -18395,6 +18323,43 @@
     },
     "exercici": 2023,
     "detall": "037-2023 Preu Públic SEM Can Banús"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54c421",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "038-2025 Preu públic Preus festa Major",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/038-2025_Preu_public_Preus_festa_Major.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/038-2025_Preu_public_Preus_festa_Major.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 964,
+   "pagines": 3,
+   "extraccio": "mixt",
+   "sha256": "4c8d3a1bba61c3ed3611a72e68ff57c9ad4463cc9b85252cb77fa3c9b7b43f48",
+   "format": "pdf",
+   "avisos": "2 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--54c421.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "38"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "038-2025 Preu públic Preus festa Major"
    }
   },
   {
@@ -18470,43 +18435,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc1bd8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "039-2025 Preu públic activitats patrimonials de Vilassar de Dalt",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/039-2025_Preu_public_activitats_patrimonials_de_Vilassar_de_Dalt.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/039-2025_Preu_public_activitats_patrimonials_de_Vilassar_de_Dalt.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 971,
-   "pagines": 3,
-   "extraccio": "mixt",
-   "sha256": "aa1c436672a238ee8ad9d0a3cb3581318ef60b08c02dc1f917fd8836c145006d",
-   "format": "pdf",
-   "avisos": "2 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc1bd8.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "PP-GENERAL": [
-      "39"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "039-2025 Preu públic activitats patrimonials de Vilassar de Dalt"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--530785",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -18541,6 +18469,43 @@
     },
     "exercici": 2023,
     "detall": "038-2023 Preu públic Preus festa Major"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc1bd8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "039-2025 Preu públic activitats patrimonials de Vilassar de Dalt",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/039-2025_Preu_public_activitats_patrimonials_de_Vilassar_de_Dalt.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/039-2025_Preu_public_activitats_patrimonials_de_Vilassar_de_Dalt.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 971,
+   "pagines": 3,
+   "extraccio": "mixt",
+   "sha256": "aa1c436672a238ee8ad9d0a3cb3581318ef60b08c02dc1f917fd8836c145006d",
+   "format": "pdf",
+   "avisos": "2 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cc1bd8.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "39"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "039-2025 Preu públic activitats patrimonials de Vilassar de Dalt"
    }
   },
   {
@@ -18765,6 +18730,44 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd39a0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "040-2023 Preu públic Serveis Casal Gent Gran de Can Rafart",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/040-2023_Preu_public_Serveis_Casal_Gent_Gran_de_Can_Rafart.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/040-2023_Preu_public_Serveis_Casal_Gent_Gran_de_Can_Rafart.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1418,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "6685a69123d7fd3f44b5caa8e021a09c11fc3b72aa2c4c053b0f3b36710da349",
+   "format": "pdf",
+   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd39a0.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "40"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "040-2023 Preu públic Serveis Casal Gent Gran de Can Rafart"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--56b595",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -18875,44 +18878,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd39a0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "040-2023 Preu públic Serveis Casal Gent Gran de Can Rafart",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/040-2023_Preu_public_Serveis_Casal_Gent_Gran_de_Can_Rafart.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2023/040-2023_Preu_public_Serveis_Casal_Gent_Gran_de_Can_Rafart.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1418,
-   "pagines": 6,
-   "extraccio": "mixt",
-   "sha256": "6685a69123d7fd3f44b5caa8e021a09c11fc3b72aa2c4c053b0f3b36710da349",
-   "format": "pdf",
-   "avisos": "5 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd39a0.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESPORTS",
-     "TX-SERVEIS-SOCIALS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESPORTS": [
-      "40"
-     ]
-    },
-    "exercici": 2023,
-    "detall": "040-2023 Preu públic Serveis Casal Gent Gran de Can Rafart"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--35bba3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -18947,6 +18912,43 @@
     },
     "exercici": 2023,
     "detall": "041-2023 Taxa verificació habitatge buit"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7bcd9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "042-2025 Ordenança PPPNT Abastament aigua i clavegueram",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/042-2025_Ordenanca_PPPNT_Abastament_aigua_i_clavegueram.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/042-2025_Ordenanca_PPPNT_Abastament_aigua_i_clavegueram.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3799,
+   "pagines": 9,
+   "extraccio": "mixt",
+   "sha256": "6b3fc44d2ea20eaca892a5258d3510df9956826f8cf0adc924e1a3edb470b75f",
+   "format": "pdf",
+   "avisos": "2 de 9 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7bcd9.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "42"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "042-2025 Ordenança PPPNT Abastament aigua i clavegueram"
    }
   },
   {
@@ -19018,43 +19020,6 @@
      ]
     },
     "detall": "Taxa verificació habitatge buit"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7bcd9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "042-2025 Ordenança PPPNT Abastament aigua i clavegueram",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/042-2025_Ordenanca_PPPNT_Abastament_aigua_i_clavegueram.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/Ordenances/2025/042-2025_Ordenanca_PPPNT_Abastament_aigua_i_clavegueram.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 3799,
-   "pagines": 9,
-   "extraccio": "mixt",
-   "sha256": "6b3fc44d2ea20eaca892a5258d3510df9956826f8cf0adc924e1a3edb470b75f",
-   "format": "pdf",
-   "avisos": "2 de 9 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7bcd9.md",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "PP-GENERAL": [
-      "42"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "042-2025 Ordenança PPPNT Abastament aigua i clavegueram"
    }
   },
   {
@@ -19134,37 +19099,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--178717",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08214",
-   "titol": "Annex Carrerer 2022 Taxes",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/Annex_Carrerer_2022_Taxes.pdf",
-   "data": "2022",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/Annex_Carrerer_2022_Taxes.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1436,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "02a77fa14f307698d45cd841e45f14064e81d1ee316a9a2dcbdca722754c1fca",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--178717.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "exercici": 2022,
-    "detall": "Annex Carrerer 2022 Taxes"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6909a8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -19194,6 +19128,37 @@
     "contingut": "base",
     "exercici": 2026,
     "detall": "Annex Carrerer 2026 Taxes"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--178717",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08214",
+   "titol": "Annex Carrerer 2022 Taxes",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/Annex_Carrerer_2022_Taxes.pdf",
+   "data": "2022",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/Annex_Carrerer_2022_Taxes.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1436,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "02a77fa14f307698d45cd841e45f14064e81d1ee316a9a2dcbdca722754c1fca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--178717.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "exercici": 2022,
+    "detall": "Annex Carrerer 2022 Taxes"
    }
   },
   {
@@ -19227,26 +19192,6 @@
     "exercici": 2023,
     "detall": "Annex Carrerer 2023 Taxes"
    }
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8e03ed",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Conveni urbanístic per construir una rotonda provisional a la part alta de la riera de Targa",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2022/Conveni_urbanistic_rotonda_Riera_de_Targa.pdf",
-   "data": "2022",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2022/Conveni_urbanistic_rotonda_Riera_de_Targa.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2694,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "1ba498b7e3b8ea5f3f321491bc2f5df5ab6f079c1243a08908f89bb40db2c89b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8e03ed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8f7bd5",
@@ -19284,6 +19229,26 @@
     "exercici": 2024,
     "detall": "039-2024 Preu públic activitats patrimonials de Vilassar de Dalt"
    }
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8e03ed",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Conveni urbanístic per construir una rotonda provisional a la part alta de la riera de Targa",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2022/Conveni_urbanistic_rotonda_Riera_de_Targa.pdf",
+   "data": "2022",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2022/Conveni_urbanistic_rotonda_Riera_de_Targa.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2694,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "1ba498b7e3b8ea5f3f321491bc2f5df5ab6f079c1243a08908f89bb40db2c89b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8e03ed.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0d02ab",
@@ -19389,6 +19354,27 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f5152c.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2bdb6a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Conveni de col·laboració entre l'IE Sant Jordi i l'Ajuntament de Vilassar de Dalt en el marc del projecte de Servei Comunitari",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/conveni_s_jordi.pdf",
+   "data": null,
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/conveni_s_jordi.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1134,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "607c8d6b9e1c17123da6012c8a7132ca5fe744019a93f84ecadbb3ae88442d4e",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2bdb6a.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--58a993",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -19427,27 +19413,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--696cc8.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2bdb6a",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Conveni de col·laboració entre l'IE Sant Jordi i l'Ajuntament de Vilassar de Dalt en el marc del projecte de Servei Comunitari",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/conveni_s_jordi.pdf",
-   "data": null,
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/conveni_s_jordi.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1134,
-   "pagines": 3,
-   "extraccio": "ocr",
-   "sha256": "607c8d6b9e1c17123da6012c8a7132ca5fe744019a93f84ecadbb3ae88442d4e",
-   "format": "pdf",
-   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2bdb6a.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a6b723",
@@ -19552,6 +19517,26 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--47225d.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--24c78c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Convenio Casal Popular subvencion 2022 2025 castellano",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2022/Convenio_Casal_Popular_subvencion__2022-2025__castellano.pdf",
+   "data": "2022",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2022/Convenio_Casal_Popular_subvencion__2022-2025__castellano.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3226,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "eb1d1e9419bfcb1ef5f71ef15802209b73432b1280f6166ec512bef27301964f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--24c78c.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c2df95",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -19590,26 +19575,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e1113a.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--24c78c",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Convenio Casal Popular subvencion 2022 2025 castellano",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2022/Convenio_Casal_Popular_subvencion__2022-2025__castellano.pdf",
-   "data": "2022",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2022/Convenio_Casal_Popular_subvencion__2022-2025__castellano.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 3226,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "eb1d1e9419bfcb1ef5f71ef15802209b73432b1280f6166ec512bef27301964f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--24c78c.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b59bdf",
@@ -19652,6 +19617,27 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b7dc4d.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eae72a",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Conveni amb la Fundació privada Hospital de Sant Pere per a l'intercanvi de servei",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2023/Conveni_H.S.P_Publicacio_.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2023/Conveni_H.S.P_Publicacio_.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3392,
+   "pagines": 9,
+   "extraccio": "mixt",
+   "sha256": "9ad7f2b798be76d7d891dca747e551a0de97863987e831dfa76a5de7944261b8",
+   "format": "pdf",
+   "avisos": "3 de 9 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eae72a.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2d8989",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -19672,25 +19658,39 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2d8989.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eae72a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6ffdb",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08214",
-   "titol": "Conveni amb la Fundació privada Hospital de Sant Pere per a l'intercanvi de servei",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2023/Conveni_H.S.P_Publicacio_.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2023/Conveni_H.S.P_Publicacio_.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "titol": "Taxa Connexió Xarxa Serveis Públics",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/009-2022_Taxa_Connexio_Xarxa_Serveis_Publics.pdf",
+   "data": "2022",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/hisenda/2022/Ordenances2022/009-2022_Taxa_Connexio_Xarxa_Serveis_Publics.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/ordenances-fiscals-i-preus-publics-2027/ordenances-fiscals-anys-anteriors",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3392,
-   "pagines": 9,
-   "extraccio": "mixt",
-   "sha256": "9ad7f2b798be76d7d891dca747e551a0de97863987e831dfa76a5de7944261b8",
+   "paraules": 1058,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "bc996652156f0819d4f96f53f64d0bfefb1c3f65cb14cea7d26e342af75fb43e",
    "format": "pdf",
-   "avisos": "3 de 9 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eae72a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6ffdb.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "9"
+     ]
+    },
+    "detall": "Taxa Connexió Xarxa Serveis Públics"
+   }
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e3eed7",
@@ -19713,24 +19713,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e3eed7.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--10c05f",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--461935",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08214",
-   "titol": "Conveni amb la Fundació privada Hospital de Sant Pere per l'atorgament d'una subvenció nominativa",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2023/conveio_castellano.pdf",
-   "data": "2023",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2023/conveio_castellano.pdf",
+   "titol": "Conveni amb l'Associació fotogràfica Espai Foto per la subvenció nominativa per a la realització del festival Revela'T 2024",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2024/Conveni_Revela_T_2024_web.pdf",
+   "data": "2024",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2024/Conveni_Revela_T_2024_web.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3449,
-   "pagines": 9,
+   "paraules": 8301,
+   "pagines": 27,
    "extraccio": "text-natiu",
-   "sha256": "c9d2af6368554d234fd33a28fe1bb41cd948ac1fb0efe28705307b18afc489c3",
+   "sha256": "817f82bb7f2ba4f72556c6054a6c3589a1fa8247a22c9645a121015b587a747d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--10c05f.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--461935.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--578363",
@@ -19751,26 +19751,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--578363.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--461935",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Conveni amb l'Associació fotogràfica Espai Foto per la subvenció nominativa per a la realització del festival Revela'T 2024",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2024/Conveni_Revela_T_2024_web.pdf",
-   "data": "2024",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2024/Conveni_Revela_T_2024_web.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 8301,
-   "pagines": 27,
-   "extraccio": "text-natiu",
-   "sha256": "817f82bb7f2ba4f72556c6054a6c3589a1fa8247a22c9645a121015b587a747d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--461935.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--dc2c3d",
@@ -19813,26 +19793,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--fbc921.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5f7e00",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Conveni de col·laboració entre l'Ajuntament de Vilassar de Dalt i l'associació Petits i Grans Vilassar",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2024/Conveni_subv_nominativa_Petis_i_Grans_2025-2028_CAT.pdf",
-   "data": "2024",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2024/Conveni_subv_nominativa_Petis_i_Grans_2025-2028_CAT.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 3390,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "fde06f5232f6d35000d8d165feb99d19fb6eac9ca4461dcb097113a4c7e5d654",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5f7e00.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0db8e8",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -19851,6 +19811,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0db8e8.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5f7e00",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Vilassar de Dalt i l'associació Petits i Grans Vilassar",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2024/Conveni_subv_nominativa_Petis_i_Grans_2025-2028_CAT.pdf",
+   "data": "2024",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2024/Conveni_subv_nominativa_Petis_i_Grans_2025-2028_CAT.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3390,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "fde06f5232f6d35000d8d165feb99d19fb6eac9ca4461dcb097113a4c7e5d654",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5f7e00.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a0e79",
@@ -19913,6 +19893,27 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7a55de.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ff98d2",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Conveni de col·laboració entre l'Ajuntament i l'Associació Amics de la Gent Gran",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2025/Per_publicar_CONVENI_AMICS_DE_LA_GENT_GRAN_2025___2028.pdf",
+   "data": "2025",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2025/Per_publicar_CONVENI_AMICS_DE_LA_GENT_GRAN_2025___2028.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3429,
+   "pagines": 8,
+   "extraccio": "mixt",
+   "sha256": "39bfba1e01260a4f61281411df844f58e6da42f322fe397b667ac89b499c713f",
+   "format": "pdf",
+   "avisos": "2 de 8 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ff98d2.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9fd504",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -19933,25 +19934,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9fd504.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ff98d2",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8fd581",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08214",
-   "titol": "Conveni de col·laboració entre l'Ajuntament i l'Associació Amics de la Gent Gran",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2025/Per_publicar_CONVENI_AMICS_DE_LA_GENT_GRAN_2025___2028.pdf",
+   "titol": "Conveni amb la Fundació Pere Tarrés",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2025/Conveni_Pere_Tarres.pdf",
    "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2025/Per_publicar_CONVENI_AMICS_DE_LA_GENT_GRAN_2025___2028.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2025/Conveni_Pere_Tarres.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3429,
-   "pagines": 8,
-   "extraccio": "mixt",
-   "sha256": "39bfba1e01260a4f61281411df844f58e6da42f322fe397b667ac89b499c713f",
+   "paraules": 1749,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "b624ea0028fa7557964738fbce767fb7bf2e4870780ea28d18cda999b6177da9",
    "format": "pdf",
-   "avisos": "2 de 8 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ff98d2.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8fd581.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cdd64b",
@@ -20012,27 +20013,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4b893c.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8fd581",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Conveni amb la Fundació Pere Tarrés",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2025/Conveni_Pere_Tarres.pdf",
-   "data": "2025",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2025/Conveni_Pere_Tarres.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1749,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "b624ea0028fa7557964738fbce767fb7bf2e4870780ea28d18cda999b6177da9",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8fd581.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5702c2",
@@ -20355,26 +20335,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--79a93c.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ad9a19",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Conveni de col·laboració entre l'Ajuntament i l'Associació de la Colla de Diables de Vilassar de Dalt",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Conveni_subv._nom._Diables_2026-2029_BDNS_CAT.pdf",
-   "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Conveni_subv._nom._Diables_2026-2029_BDNS_CAT.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2756,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "95b8c2bad9fc6f128f8631db258928c72bbe0279bfe8708abefb78ecb707fe81",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ad9a19.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f92d66",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -20395,24 +20355,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f92d66.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ecab51",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ad9a19",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08214",
-   "titol": "Conveni de col·laboració entre l'Ajuntament i l'entitat \"Associació de veïns del Pi de Vilassar de Dalt\" per a la Festa del barri del Pi i la Festa de Nadal",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Conveni_Associacio_veins_del_Pi_2026-2029_BDNS_CAT.pdf",
+   "titol": "Conveni de col·laboració entre l'Ajuntament i l'Associació de la Colla de Diables de Vilassar de Dalt",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Conveni_subv._nom._Diables_2026-2029_BDNS_CAT.pdf",
    "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Conveni_Associacio_veins_del_Pi_2026-2029_BDNS_CAT.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Conveni_subv._nom._Diables_2026-2029_BDNS_CAT.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 2800,
+   "paraules": 2756,
    "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "fdda0fe9692bd66bf341e479c2b9d50982289f7945c68ab1f3abc11de379b323",
+   "sha256": "95b8c2bad9fc6f128f8631db258928c72bbe0279bfe8708abefb78ecb707fe81",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ecab51.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ad9a19.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6019d1",
@@ -20433,6 +20393,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6019d1.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ecab51",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Conveni de col·laboració entre l'Ajuntament i l'entitat \"Associació de veïns del Pi de Vilassar de Dalt\" per a la Festa del barri del Pi i la Festa de Nadal",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Conveni_Associacio_veins_del_Pi_2026-2029_BDNS_CAT.pdf",
+   "data": "2026",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Conveni_Associacio_veins_del_Pi_2026-2029_BDNS_CAT.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2800,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "fdda0fe9692bd66bf341e479c2b9d50982289f7945c68ab1f3abc11de379b323",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ecab51.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a310dd",
@@ -20515,6 +20495,26 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9915ca.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--10c05f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Conveni amb la Fundació privada Hospital de Sant Pere per l'atorgament d'una subvenció nominativa",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2023/conveio_castellano.pdf",
+   "data": "2023",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2023/conveio_castellano.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3449,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "c9d2af6368554d234fd33a28fe1bb41cd948ac1fb0efe28705307b18afc489c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--10c05f.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--da61fd",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -20535,24 +20535,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--da61fd.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7028ac",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--226d62",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08214",
-   "titol": "Convenio Geganters 2026 2029 BDNS CAST",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Convenio_Geganters_2026-2029_BDNS_CAST.pdf",
+   "titol": "Convenio subv nom. Assoc. empreses poligons 2026 BDNS CAST",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/Empresa_ocupacio/2026/Conveni/Convenio_subv_nom._Assoc._empreses_poligons_2026_BDNS_CAST.pdf",
    "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Convenio_Geganters_2026-2029_BDNS_CAST.pdf",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/Empresa_ocupacio/2026/Conveni/Convenio_subv_nom._Assoc._empreses_poligons_2026_BDNS_CAST.pdf",
    "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 3968,
-   "pagines": 14,
+   "paraules": 2857,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "ee0f0a38e9210f8391188ece41fa169607e6441c423553351ed79f0993215f8f",
+   "sha256": "9d047592994d1f9c5f1992fcc447a0134e7c5e2fc4fa89cf496e2ab92a5f69a7",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7028ac.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--226d62.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5a88c7",
@@ -20573,26 +20573,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5a88c7.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--226d62",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Convenio subv nom. Assoc. empreses poligons 2026 BDNS CAST",
-   "url": "https://www.vilassardedalt.cat/media/repository/temes/Empresa_ocupacio/2026/Conveni/Convenio_subv_nom._Assoc._empreses_poligons_2026_BDNS_CAST.pdf",
-   "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/Empresa_ocupacio/2026/Conveni/Convenio_subv_nom._Assoc._empreses_poligons_2026_BDNS_CAST.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2857,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "9d047592994d1f9c5f1992fcc447a0134e7c5e2fc4fa89cf496e2ab92a5f69a7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--226d62.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--549120",
@@ -20695,26 +20675,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b64129.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--10da20",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Convenio Revela t 2026 Castellano",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2026/Convenio_Revela-t_2026_Castellano.pdf",
-   "data": "2026",
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2026/Convenio_Revela-t_2026_Castellano.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f92d66",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 8063,
-   "pagines": 19,
-   "extraccio": "text-natiu",
-   "sha256": "93807eb482a2b65c0f22290295f5f2e78ec061d806be338180b9639d5b5ef729",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f92d66)."
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4dbbdb",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -20733,6 +20693,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4dbbdb.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--10da20",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Convenio Revela t 2026 Castellano",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2026/Convenio_Revela-t_2026_Castellano.pdf",
+   "data": "2026",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/2026/Convenio_Revela-t_2026_Castellano.pdf",
+   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f92d66",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8063,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "93807eb482a2b65c0f22290295f5f2e78ec061d806be338180b9639d5b5ef729",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f92d66)."
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--d1a70f",
@@ -20977,6 +20957,27 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ac09bb.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2512c9",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Conveni de cessió temporal dels terrenys dels antics horts de can Jaumetó",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/conveni_can_jaumeto.pdf",
+   "data": null,
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/conveni_can_jaumeto.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1526,
+   "pagines": 7,
+   "extraccio": "ocr",
+   "sha256": "3f131dc59fb65e7a1fadc8418f08a93cb960d74cc0308d58f80e32487e90f0c9",
+   "format": "pdf",
+   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2512c9.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--58e9a4",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -21036,27 +21037,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3751c1.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2512c9",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Conveni de cessió temporal dels terrenys dels antics horts de can Jaumetó",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/conveni_can_jaumeto.pdf",
-   "data": null,
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/conveni_can_jaumeto.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1526,
-   "pagines": 7,
-   "extraccio": "ocr",
-   "sha256": "3f131dc59fb65e7a1fadc8418f08a93cb960d74cc0308d58f80e32487e90f0c9",
-   "format": "pdf",
-   "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2512c9.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5b0933",
@@ -21119,6 +21099,27 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e70750.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a614f8",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Conveni entre l'Ajunament i la \"Cooperativa Obrera de Vivendas\"",
+   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/cov.pdf",
+   "data": null,
+   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/cov.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1493,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "c9c4e02a6ab7c5fbde8e422000aeb45fdf9338ff2a25808b113a768b6560d26c",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a614f8.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9a09a9",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -21159,27 +21160,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--fd1c3e.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a614f8",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08214",
-   "titol": "Conveni entre l'Ajunament i la \"Cooperativa Obrera de Vivendas\"",
-   "url": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/cov.pdf",
-   "data": null,
-   "pdf": "https://www.vilassardedalt.cat/media/repository/ajuntament/documentacio/convenis/cov.pdf",
-   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1493,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "c9c4e02a6ab7c5fbde8e422000aeb45fdf9338ff2a25808b113a768b6560d26c",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a614f8.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5925d9",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -21198,6 +21178,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5925d9.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7028ac",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08214",
+   "titol": "Convenio Geganters 2026 2029 BDNS CAST",
+   "url": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Convenio_Geganters_2026-2029_BDNS_CAST.pdf",
+   "data": "2026",
+   "pdf": "https://www.vilassardedalt.cat/media/repository/temes/cultura/2026/Convenis/Convenio_Geganters_2026-2029_BDNS_CAST.pdf",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/convenis",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3968,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "ee0f0a38e9210f8391188ece41fa169607e6441c423553351ed79f0993215f8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--7028ac.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--64eb57",
@@ -25119,8 +25119,108 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--830cde.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--5bfae5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08214",
+   "titol": "Aprovació projecte d'ampliació d’ instal·lació de sistema solar fotovoltaic en autoconsum instantani col·lectiu amb compensació d’excedents de 100 kWn executat a l’escola Francesc Macià (26.02.2026)",
+   "url": "https://seu-e.cat/documents/1139259/11774822/Aprovaci%C3%B3+projecte+ampliaci%C3%B3+instal%C2%B7laci%C3%B3+sistema+solar+fotovoltaic+escola+Francesc+Maci%C3%A0/a4b7021b-b4f4-4167-a0e4-cc9f090ddbca",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/1139259/11774822/Aprovaci%C3%B3+projecte+ampliaci%C3%B3+instal%C2%B7laci%C3%B3+sistema+solar+fotovoltaic+escola+Francesc+Maci%C3%A0/a4b7021b-b4f4-4167-a0e4-cc9f090ddbca",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/accio-de-govern-edictes-acords-anuncis/anuncis-i-exposicions-publiques-",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 349,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3b8f4ebb497c68f22ba31e5a725f57b5e2c257edf8c9b42014ae4e49f49be8cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--5bfae5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--ccc537",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08214",
+   "titol": "Consulta pública de l'Avantprojecte del Reglament d’ús dels espais i equipaments municipals de Vilassar de Dalt (17.12.25)",
+   "url": "https://seu-e.cat/documents/1139259/11774822/Consulta+p%C3%BAblica+Avantprojecte+Reglament+d%E2%80%99%C3%BAs+dels+espais+i+equipaments+municipals+de+Vilassar/e9788a70-6dc8-4aa1-8b7d-f1f43805ef40",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1139259/11774822/Consulta+p%C3%BAblica+Avantprojecte+Reglament+d%E2%80%99%C3%BAs+dels+espais+i+equipaments+municipals+de+Vilassar/e9788a70-6dc8-4aa1-8b7d-f1f43805ef40",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/accio-de-govern-edictes-acords-anuncis/anuncis-i-exposicions-publiques-",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8111,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "fdfbe372345c98383704e67fbaf3db9cb04e9748797a4a08bdf94ac5651e64f6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--ccc537.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--8e51b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08214",
+   "titol": "Aprovació projecte per la construcció de magatzems del poliesportiu Can Banús a Vilassar de Dalt (11.12.25)",
+   "url": "https://seu-e.cat/documents/1139259/11774822/Aprovaci%C3%B3+projecte+construcci%C3%B3+magatzems+poliesportiu+Can+Ban%C3%BAs+a+Vilassar+de+Dalt/a491b9b8-1e78-4d65-81ed-91584430f58e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1139259/11774822/Aprovaci%C3%B3+projecte+construcci%C3%B3+magatzems+poliesportiu+Can+Ban%C3%BAs+a+Vilassar+de+Dalt/a491b9b8-1e78-4d65-81ed-91584430f58e",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/accio-de-govern-edictes-acords-anuncis/anuncis-i-exposicions-publiques-",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 312,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "536d7d8c84c57cca5cffd8a6e1c5a2f014efdf7abb88bbf794aafb16acc205b1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--8e51b3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--5792ea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08214",
+   "titol": "Aprovació projecte de la instal·lació de climatització de la Biblioteca Can Manyer (08.05.2026)",
+   "url": "https://seu-e.cat/documents/1139259/11774822/Aprovaci%C3%B3+projecte+de+la+instal%C2%B7laci%C3%B3+de+climatitzaci%C3%B3+de+la+biblioteca+Can+Manyer/b3519fda-f5b1-4788-88c8-b7b8db654ee2",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/1139259/11774822/Aprovaci%C3%B3+projecte+de+la+instal%C2%B7laci%C3%B3+de+climatitzaci%C3%B3+de+la+biblioteca+Can+Manyer/b3519fda-f5b1-4788-88c8-b7b8db654ee2",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/accio-de-govern-edictes-acords-anuncis/anuncis-i-exposicions-publiques-",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 267988,
+   "pagines": 547,
+   "extraccio": "mixt",
+   "sha256": "2adda9ef5f7a92cd30eb1b621edfa54fe125b2239e85ab8e50d7c35e1f215e66",
+   "format": "pdf",
+   "avisos": "8 de 547 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--5792ea.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--26f555",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+   "ine": "08214",
+   "titol": "Aprovació projecte per a la climatització i ventilació de l’Espai cívic Les Escoles “Can Pons” (04.12.25)",
+   "url": "https://seu-e.cat/documents/1139259/11774822/Aprovaci%C3%B3+projecte+climatitzaci%C3%B3+i+ventilaci%C3%B3+de+Les+Escoles/e5202751-8f7e-4a4b-9431-2efeed4ced29",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1139259/11774822/Aprovaci%C3%B3+projecte+climatitzaci%C3%B3+i+ventilaci%C3%B3+de+Les+Escoles/e5202751-8f7e-4a4b-9431-2efeed4ced29",
+   "dins_de": "https://www.vilassardedalt.cat/353-ajuntament/informacio-oficial/accio-de-govern-edictes-acords-anuncis/anuncis-i-exposicions-publiques-",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 174383,
+   "pagines": 479,
+   "extraccio": "text-natiu",
+   "sha256": "8daaf66e9dd403e769bec8942e9857f87cf2111978426f4043d539c5ec4494e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--tauler-d-edictes-i-anuncis--26f555.md"
   }
  ],
- "pendents": 411,
- "en_curs": true
+ "pendents": 406
 }

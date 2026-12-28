@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 298,
-  "publicacions": 21,
-  "publicacions_text": 20,
-  "amb_text": 20
+  "pagines": 303,
+  "publicacions": 22,
+  "publicacions_text": 21,
+  "amb_text": 21
  },
  "exercicis": [
   2025,
@@ -57,6 +57,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -110,6 +111,7 @@
    "pagines_text": 102,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -164,6 +166,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -205,6 +208,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -246,6 +250,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -287,6 +292,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -328,6 +334,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -369,6 +376,7 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350464",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -410,6 +418,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20439374",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -451,6 +460,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20439374",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -492,6 +502,7 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20439374",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -533,6 +544,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20439374",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -574,6 +586,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22367358",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -623,6 +636,7 @@
    "pagines_text": 58,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22367358",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -648,6 +662,47 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "3 ordenances fiscals sobre impostos (1, 2 i 5)",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-763e37",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preu públic pel servei de residència assistida i centre de dia per a la gent gran Can Jorba (BOPB 0)",
+   "data": "2026-12-23",
+   "url": "http://bop.diba.cat/anunci/4029558",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029558",
+   "fitxer": "documents/OF-2026-763e37.md",
+   "pagines": 5,
+   "paraules": 1707,
+   "sha256": "48b358d9bae964d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22367358",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Preu públic pel servei de residència assistida i centre de dia per a la gent gran Can Jorba",
     "butlleti": {
      "nom": "BOPB",
      "num": 0
