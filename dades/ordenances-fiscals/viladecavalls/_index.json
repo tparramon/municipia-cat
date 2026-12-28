@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-25",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 571,
-  "publicacions": 20,
-  "publicacions_text": 8,
-  "amb_text": 8
+  "pagines": 686,
+  "publicacions": 21,
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2025,
@@ -57,6 +57,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18343588",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -118,6 +119,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18343588",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -151,6 +153,7 @@
    "pagines_text": 147,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18343588",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -185,6 +188,7 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18343588",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -225,6 +229,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18343588",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -261,6 +266,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18343588",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -294,6 +300,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20559403",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -406,6 +413,7 @@
    "pagines_text": 272,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20559403",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -440,6 +448,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20559403",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -481,6 +490,7 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20559403",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS",
@@ -527,6 +537,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22437954",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -551,6 +562,59 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-dc66ba",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 1 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4032179",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032179",
+   "fitxer": "documents/OF-2026-dc66ba.md",
+   "pagines": 115,
+   "paraules": 41918,
+   "sha256": "e34fda9875c3e949",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (115 pàgines). S'ha transcrit el que fa referència a Viladecavalls (pàg. 1–115); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–115",
+   "pagines_text": 115,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437954",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "OGGIR",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1",
+      "3"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "3 ordenances fiscals sobre impostos, 1 sobre taxes, 2 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
     "butlleti": {

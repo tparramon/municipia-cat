@@ -1,0 +1,66 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b7d8ed"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17020"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 2/25 (BOPG 80)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2025/80/20258003736.pdf"
+data: "2025-04-28"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2025/80/20258003736.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/18498659"
+pagines: 1
+paraules: 396
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Núm. Exp: 1627-2025-504  / ALCALDIA I HISENDA 
+
+# **E D I C T E** 
+
+L'expedient d´aprovació inicial de la modificació de crèdits del pressupost **nº 2/2025** del pressupost vigent de la corporació, fou publicat en el B.O.P. nº **61** del dia **28 de març** , i durant el termini d´informació pública, no s’hi ha presentat cap reclamació ni cap suggeriment, quedant l´expedient definitivament aprovat. 
+
+<u>Normativa que regula la publicació de l´edicte:</u> 
+
+Reial Decret Legislatiu 2/2004 “Text refós de la Llei Reguladora de les Hisendes Locals”, apartat 2on. article 177. 
+
+Contra l´aprovació definitiva, les persones legitimades podran interposar recurs contenciós-administratiu davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, en el termini de dos mesos des de l´endemà de la publicació d´aquest anunci. 
+
+<u>L´import dels crèdits i de les previsions definitives del pressupost a nivell de capítols és el següent:</u> 
+
+|**Capítols**|**Press.Inicial**|**MC nº 1**|**MC nº 2**|**Totals**|
+|---|---|---|---|---|
+|Ingressos|||||
+|Capítol 1|1.951.200,00|||1.951.200,00|
+|Capítol 2|250.000,00|||250.000,00|
+|Capítol 3|504.000,00|||504.000,00|
+|Capítol 4|2.618.200,00|||2.618.200,00|
+|Capítol 5|34.600,00|||34.600,00|
+|Capítol 6||||0,00|
+|Capítol 7||875.562,17||875.562,17|
+|Capítol 8||1.615.861,98|422.000,00|2.037.861,98|
+|Capítol 9|0,00|0,00|0,00|0,00|
+|Totals:|5.358.000,00|2.491.424,15|422.000,00|8.271.424,15|
+|Despeses|||||
+|Capítol 1|1.632.200,00|||1.632.200,00|
+|Capítol 2|3.184.500,00|||3.184.500,00|
+|Capítol 3|36.500,00|||36.500,00|
+|Capítol 4|415.800,00|||415.800,00|
+|Capítol 5||||0,00|
+|Capítol 6||2.132.424,15|422.000,00|2.554.424,15|
+|Capítol 7||359.000,00||359.000,00|
+|Capítol 9|89.000,00|0,00|0,00|89.000,00|
+|Totals:|5.358.000,00|2.491.424,15|422.000,00|8.271.424,15|
+
+
+Bescanó, a data de la signatura digital 
+
+Plaça Joan Maragall, 3- 17162 Bescanó Tel.972440005- A/ e:ajuntament@bescano.cat 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Xavier Vinyoles Compte - DNI  (TCAT) en data 24/04/2025
+

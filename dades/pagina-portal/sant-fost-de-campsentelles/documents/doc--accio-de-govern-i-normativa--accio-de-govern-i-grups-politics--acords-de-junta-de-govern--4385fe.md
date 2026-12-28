@@ -1,0 +1,128 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4385fe"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08209"
+titol: "Enllaç acta"
+url: "https://www.seu-e.cat/documents/39003/13816434/JGL_21_06_2022/da5f6ce4-317e-4d23-bd30-03d7d994d85f"
+pdf: "https://www.seu-e.cat/documents/39003/13816434/JGL_21_06_2022/da5f6ce4-317e-4d23-bd30-03d7d994d85f"
+pagines: 4
+paraules: 484
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**EXTRACTE DELS ACORDS DE LA JUNTA DE GOVERN LOCAL DE DATA 21 DE JUNY DE 2022, ADAPTAT A LA LLEI ORGÀNICA 15/1999, DE 13 DE DESEMBRE, DE PROTECCIÓ DE DADES DE CARÀCTER PERSONAL (LOPD)** 
+
+# **<u>ORDRE DEL DIA</u>** 
+
+# **1.- APROVACIÓ ACTES SESSIONS ANTERIORS** 
+
+Se sotmet a aprovació l’acta de la sessió anterior, la qual és aprovada per unanimitat. 
+
+# **2.- LLICÈNCIES URBANÍSTIQUES** 
+
+**2.1.1.- EXP.2414-108-2022 INSTAL·LACIÓ DE PLAQUES SOLARS FOTOVOLTAIQUES** 
+
+Se sotmet a votació la proposta, que és APROVADA. 
+
+**2.1.2.- EXP. 2414-158-2022 INSTAL·LACIÓ DE PLAQUES SOLARS FOTOVOLTAIQUES** 
+
+
+**2.1.3.- EXP. 2414-159-2022 INSTAL·LACIÓ DE PLAQUES SOLARS FOTOVOLTAIQUES** 
+
+
+# **2.1.4.- EXP. 2414-160-2022 ARRANJAMENT ESQUERDA MUR I PINTAR TRASTER** 
+
+
+# **2.1.5.- EXP. 2414-161-2022 PINTAR HABITATGE** 
+
+
+**2.1.6.- EXP. 2414-162-2022 INSTAL·LACIÓ DE PLAQUES SOLARS FOTOVOLTAIQUES** 
+
+
+# **2.1.7.- EXP. 2414-163-2022 INSTAL·LACIÓ DE PLAQUES SOLARS FOTOVOLTAIQUES** 
+
+1
+
+<!-- pàgina 2 -->
+
+# **2.1.8.- EXP. 2414-164-2022 ARRANJAMENT DE CUINA I LAVABO, PINTAR I PAVIMENTAR HABITATGE** 
+
+
+# **2.1.9.- EXP. 2414-165-2022 PAVIMENTACIÓ ENTRADA HABITATGE AMB FORMIGÓ IMPRÈS** 
+
+
+# **2.2.- DESPESES** 
+
+# **2.2.1.-EXP. 1432-163/2022 CONTRACTACIÓ TENDALS** 
+
+
+# **2.3.- MODIFICACIÓ CALENDARI CONTRACTACIONS 2022 - 2024** 
+
+# **2.3.1.- EXP 2022/1/1284 MODIFICACIÓ CALENDARI CONTRACTACIONS 2022-2024** 
+
+
+# **<u>3.- DEPARTAMENT DE SERVEIS SOCIALS</u>** 
+
+# **3.1.- 2183-8/2022 LIQUIDACIÓ ÀPATS A DOMICILI MAIG 2022** 
+
+
+# **3.2.- EXP. 2864 -14/2022 TARGETES MONEDER ABRIL 2022** 
+
+
+# **4.- MOCIONS D'URGÈNCIA** 
+
+Per unanimitat dels assistents, s’aprecia la urgència i s’acorda la incorporació d’aquests assumptes a l’ordre del dia de la sessió. 
+
+2
+
+<!-- pàgina 3 -->
+
+# **4.1.- EXP 1432-166/2022 CONTRACTACIÓ TOBOGAN AQUATIC URBÀ FESTA MAJOR 2022** 
+
+
+# **4.2.- EXP 1432-167/2022 CONTRACTACIÓ ACTUACIÓ DJ MARK ERENAS FESTA MAJOR 2022** 
+
+
+- **4.3.- EXP. 1432-168/2022 CONTRACTACIÓ SERVEI ESPAI BEBE JORNADA FAMILIAR FESTA MAJOR 2022** 
+
+
+# **4.4.- EXP 1432-170/2022 CONTRACTACIÓ SERVEI ACTUACIÓ TRIBUT RAFFAELLA CARRA NITS D'ESTIU JULIOL** 
+
+
+- **4.5.- EXP 1432-171/2022 CONTRACTACIÓ SERVEI ACTUACIÓ TRIBUT LUIS MIGUEL FESTA MAJOR 2022** 
+
+
+# **4.6.- EXP 1432-178/2022 CONTRACTACIÓ SERVEI ESPECTACLE DRONS FESTA MAJOR 2022** 
+
+
+# **4.7.- EXP 1432-179/2022 CONTRACTACIÓ DIVERSOS ESPECTACLES NITS ESTIU I FESTA MAJOR PRODUCCIONS VICTORY** 
+
+
+# **4.8.- EXP 1432-180/2022 SUBMINISTRAMENT BANDEROLES FANALS FESTA MAJOR 2022** 
+
+Se sotmet a votació la proposta, que és deixada a sobre la taula. 
+
+# **4.9.- EXP 1432-181/2022 CONTRACTACIÓ ACTUACIÓ BRIGITTA LAMOURE FESTA MAJOR 2022** 
+
+
+3
+
+<!-- pàgina 4 -->
+
+# **4.10.- EXP. 1432-089-2022 CONTRACTACIÓ DEL SERVEI DE VEHICLE ELÈCTRIC COMPARTIT** 
+
+Se sotmet a votació la proposta, que és deixada a sobre la taula. 
+
+**4.11.- EXP. 1376-14-2022 1A PRÓRROGA DE L'ACORD MARC PEL SUBMINISTRAMENT ELÈCTRIC DE L'ACM-CDDL** 
+
+
+# **<u>6.- PRECS I PREGUNTES</u>** 
+
+No se’n presenta cap. 
+
+4
+
