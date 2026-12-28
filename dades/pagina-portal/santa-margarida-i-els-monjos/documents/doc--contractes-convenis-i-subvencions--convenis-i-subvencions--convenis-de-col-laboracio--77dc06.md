@@ -1,0 +1,88 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--77dc06"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08251"
+titol: "191216 INSTITUT D'ESTUDIS PENEDESENCS"
+url: "https://seu-e.cat/documents/1181309/10824284/191216+INSTITUT+D%27ESTUDIS+PENEDESENCS.pdf/bb1a4c09-3ac8-4538-8cbd-8f71b9d0c22c"
+pdf: "https://seu-e.cat/documents/1181309/10824284/191216+INSTITUT+D%27ESTUDIS+PENEDESENCS.pdf/bb1a4c09-3ac8-4538-8cbd-8f71b9d0c22c"
+pagines: 9
+paraules: 711
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9eefb711-107d-4ea3-a6cd-14ffee35cf8e Origen: Administració Identificador document original: ES_L01081000_2020_5863058 Data d'impressió: 17/02/2020 14:11:24 Pàgina 1 de 9 
+
+ÒRGAN REFERÈNCIA SERVEIS PUBLICS E2020001328 SIGNATURES 1.- IMMA FERRET RAVENTOS - DNI 77114467K (SIG) (Alcaldessa), 17/02/2020 11:25 2.- 37728317Z MARIOA DOLORES GARCIA (R: G08885311), 06/02/2020 18:37 3.- CPISR-1 C ALBA ESTÉVEZ LÓPEZ (Secretària), 17/02/2020 13:50
+
+<!-- pàgina 2 -->
+
+ÒRGAN SERVEIS PUBLICS 
+
+REFERÈNCIA E2020001328 
+
+DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9eefb711-107d-4ea3-a6cd-14ffee35cf8e Origen: Administració Identificador document original: ES_L01081000_2020_5863058 Data d'impressió: 17/02/2020 14:11:24 Pàgina 2 de 9 
+
+SIGNATURES 1.- IMMA FERRET RAVENTOS - DNI 77114467K (SIG) (Alcaldessa), 17/02/2020 11:25 2.- 37728317Z MARIOA DOLORES GARCIA (R: G08885311), 06/02/2020 18:37 3.- CPISR-1 C ALBA ESTÉVEZ LÓPEZ (Secretària), 17/02/2020 13:50
+
+<!-- pàgina 3 -->
+
+DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9eefb711-107d-4ea3-a6cd-14ffee35cf8e Origen: Administració Identificador document original: ES_L01081000_2020_5863058 Data d'impressió: 17/02/2020 14:11:24 Pàgina 3 de 9 
+
+ÒRGAN REFERÈNCIA SERVEIS PUBLICS E2020001328 SIGNATURES 1.- IMMA FERRET RAVENTOS - DNI 77114467K (SIG) (Alcaldessa), 17/02/2020 11:25 2.- 37728317Z MARIOA DOLORES GARCIA (R: G08885311), 06/02/2020 18:37 3.- CPISR-1 C ALBA ESTÉVEZ LÓPEZ (Secretària), 17/02/2020 13:50
+
+<!-- pàgina 4 -->
+
+ÒRGAN SERVEIS PUBLICS 
+
+REFERÈNCIA E2020001328 
+
+DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9eefb711-107d-4ea3-a6cd-14ffee35cf8e Origen: Administració Identificador document original: ES_L01081000_2020_5863058 Data d'impressió: 17/02/2020 14:11:24 Pàgina 4 de 9 
+
+SIGNATURES 1.- IMMA FERRET RAVENTOS - DNI 77114467K (SIG) (Alcaldessa), 17/02/2020 11:25 2.- 37728317Z MARIOA DOLORES GARCIA (R: G08885311), 06/02/2020 18:37 3.- CPISR-1 C ALBA ESTÉVEZ LÓPEZ (Secretària), 17/02/2020 13:50
+
+<!-- pàgina 5 -->
+
+ÒRGAN SERVEIS PUBLICS 
+
+REFERÈNCIA E2020001328 
+
+DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9eefb711-107d-4ea3-a6cd-14ffee35cf8e Origen: Administració Identificador document original: ES_L01081000_2020_5863058 Data d'impressió: 17/02/2020 14:11:24 Pàgina 5 de 9 
+
+SIGNATURES 1.- IMMA FERRET RAVENTOS - DNI 77114467K (SIG) (Alcaldessa), 17/02/2020 11:25 2.- 37728317Z MARIOA DOLORES GARCIA (R: G08885311), 06/02/2020 18:37 3.- CPISR-1 C ALBA ESTÉVEZ LÓPEZ (Secretària), 17/02/2020 13:50
+
+<!-- pàgina 6 -->
+
+DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9eefb711-107d-4ea3-a6cd-14ffee35cf8e Origen: Administració Identificador document original: ES_L01081000_2020_5863058 Data d'impressió: 17/02/2020 14:11:24 Pàgina 6 de 9 
+
+ÒRGAN REFERÈNCIA SERVEIS PUBLICS E2020001328 SIGNATURES 1.- IMMA FERRET RAVENTOS - DNI 77114467K (SIG) (Alcaldessa), 17/02/2020 11:25 2.- 37728317Z MARIOA DOLORES GARCIA (R: G08885311), 06/02/2020 18:37 3.- CPISR-1 C ALBA ESTÉVEZ LÓPEZ (Secretària), 17/02/2020 13:50
+
+<!-- pàgina 7 -->
+
+ÒRGAN SERVEIS PUBLICS 
+
+REFERÈNCIA E2020001328 
+
+DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9eefb711-107d-4ea3-a6cd-14ffee35cf8e Origen: Administració Identificador document original: ES_L01081000_2020_5863058 Data d'impressió: 17/02/2020 14:11:24 Pàgina 7 de 9 
+
+SIGNATURES 1.- IMMA FERRET RAVENTOS - DNI 77114467K (SIG) (Alcaldessa), 17/02/2020 11:25 2.- 37728317Z MARIOA DOLORES GARCIA (R: G08885311), 06/02/2020 18:37 3.- CPISR-1 C ALBA ESTÉVEZ LÓPEZ (Secretària), 17/02/2020 13:50
+
+<!-- pàgina 8 -->
+
+DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9eefb711-107d-4ea3-a6cd-14ffee35cf8e Origen: Administració Identificador document original: ES_L01081000_2020_5863058 Data d'impressió: 17/02/2020 14:11:24 Pàgina 8 de 9 
+
+ÒRGAN REFERÈNCIA SERVEIS PUBLICS E2020001328 SIGNATURES 1.- IMMA FERRET RAVENTOS - DNI 77114467K (SIG) (Alcaldessa), 17/02/2020 11:25 2.- 37728317Z MARIOA DOLORES GARCIA (R: G08885311), 06/02/2020 18:37 3.- CPISR-1 C ALBA ESTÉVEZ LÓPEZ (Secretària), 17/02/2020 13:50
+
+<!-- pàgina 9 -->
+
+ÒRGAN SERVEIS PUBLICS 
+
+REFERÈNCIA E2020001328 
+
+DOCUMENT DOCUMENT REGISTRE UNIFICAT ENTRADA Codi Segur de Verificació: 9eefb711-107d-4ea3-a6cd-14ffee35cf8e Origen: Administració Identificador document original: ES_L01081000_2020_5863058 Data d'impressió: 17/02/2020 14:11:24 Pàgina 9 de 9 
+
+- SIGNATURES 1.- IMMA FERRET RAVENTOS - DNI 77114467K (SIG) (Alcaldessa), 17/02/2020 11:25 2.- 37728317Z MARIOA DOLORES GARCIA (R: G08885311), 06/02/2020 18:37 3.- CPISR-1 C ALBA ESTÉVEZ LÓPEZ (Secretària), 17/02/2020 13:50
+
