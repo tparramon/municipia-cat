@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 334,
-  "amb_text": 220,
+  "total": 336,
+  "amb_text": 222,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 114,
-  "pagines": 2482,
-  "ocr": 4,
-  "pendents": 2
+  "pagines": 2791,
+  "ocr": 6,
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-46aa5a",
@@ -1269,6 +1269,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "OR-2022-8d26a6",
+   "titol": "Reglament del servei municipal d'abastament i distribució d'aigua potable del sistema de Girona — Aprovació definitiva (BOPG 229)",
+   "data": "2022-11-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/229/2022229010456.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/229/2022229010456.pdf",
+   "fitxer": "documents/OR-2022-8d26a6.md",
+   "pagines": 212,
+   "paraules": 69912,
+   "sha256": "cbd84554b3f59f81",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "119 de 212 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 212,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/252070",
+   "revisat_obsolet": null
+  },
+  {
    "id": "OR-2022-46c38d",
    "titol": "Planejament urbanístic — Aprovació inicial — Conveni de cessió anticipada a l'Ajuntament de terreny qualificat d'equipament. Àmbit MPGOU 2/17 (BOPG 228)",
    "data": "2022-11-29",
@@ -1586,6 +1606,26 @@
    "pagines_text": 34,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/19421373",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2022-e30325",
+   "titol": "Pla estratègic de la bicicleta",
+   "data": "2022-04-15",
+   "url": "https://www.viladesalt.cat/wp-content/uploads/2025/04/Informe-Salt-PEB_LLIURAT.pdf",
+   "pdf": "https://www.viladesalt.cat/wp-content/uploads/2025/04/Informe-Salt-PEB_LLIURAT.pdf",
+   "fitxer": "documents/OR-2022-e30325.md",
+   "pagines": 97,
+   "paraules": 24789,
+   "sha256": "d49f7c56bd7ed56f",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "90 de 97 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 97,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21186762",
    "revisat_obsolet": null
   },
   {
