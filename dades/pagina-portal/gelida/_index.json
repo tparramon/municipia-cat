@@ -14,21 +14,21 @@
  "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
-  "total": 1184,
+  "total": 1195,
   "pagines": 135,
   "pagines_text": 46,
-  "documents": 1049,
-  "documents_text": 1024,
+  "documents": 1060,
+  "documents_text": 1035,
   "sense_text": 89,
   "errors": 18,
-  "paraules": 9286476,
+  "paraules": 9611289,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 45,
   "seccions_antigues": 8,
   "actualitzat_propi": "2026-12-02",
   "seccions_propies_amb_data": 15,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 14625
+  "pagines_pdf": 15759
  },
  "documents": [
   {
@@ -22155,8 +22155,485 @@
     "exercici": 2022,
     "detall": "Llibre Ordenances 2022"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf3417",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Índex Ordenances 2020",
+   "url": "https://seu-e.cat/documents/1005696/10497211/%C3%8DNDEX+LLIBRE+ORDENANCES+2020_GENE_191_2020.pdf/cdc3466e-774a-4b8e-b8f8-a4466a09a7e9",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1005696/10497211/%C3%8DNDEX+LLIBRE+ORDENANCES+2020_GENE_191_2020.pdf/cdc3466e-774a-4b8e-b8f8-a4466a09a7e9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 1300,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "46b094af7b4572f8e5b9eed39b834d1358e12cce6561b11365cd74ea22a212a5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf3417.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "11",
+      "40",
+      "41"
+     ],
+     "TX-CLAVEGUERAM": [
+      "29"
+     ],
+     "TX-AIGUA": [
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "21"
+     ],
+     "TX-TAULES": [
+      "18"
+     ],
+     "TX-PARADES": [
+      "19",
+      "24"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "25"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-PUBLICITAT": [
+      "30",
+      "46"
+     ],
+     "TX-ESTACIONAMENT": [
+      "33"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "14",
+      "42"
+     ],
+     "TX-ENSENYAMENT": [
+      "37"
+     ],
+     "TX-AUTOTAXI": [
+      "35"
+     ],
+     "TX-ANIMALS": [
+      "26"
+     ],
+     "TX-CASAMENTS": [
+      "22"
+     ],
+     "TX-EQUIPAMENTS": [
+      "23"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "Índex Ordenances 2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81f402",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Llibre Ordenances 2020",
+   "url": "https://seu-e.cat/documents/1005696/10497211/LLIBRE+ORDENANCES+2020_GENE-191-2020.pdf/5ccccb68-65d2-47b8-9260-342e19106f7e",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/1005696/10497211/LLIBRE+ORDENANCES+2020_GENE-191-2020.pdf/5ccccb68-65d2-47b8-9260-342e19106f7e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 25200,
+   "pagines": 393,
+   "extraccio": "text-natiu",
+   "sha256": "81efb39ba6595147f67169f148f9b3af8cbc537f314027c070903d82f2d12787",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81f402.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2020,
+    "detall": "Llibre Ordenances 2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c7969",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Índex Ordenances 2019",
+   "url": "https://seu-e.cat/documents/1005696/6502245/INDEX_Ordenances+Fiscals+2019.pdf/0c3fb363-98a1-446c-8aff-ea9009007c35",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1005696/6502245/INDEX_Ordenances+Fiscals+2019.pdf/0c3fb363-98a1-446c-8aff-ea9009007c35",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 139,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4c7499b5f7f761efe72e303a224da48bb5ad9d9c37c044f569fe67c12f50eb6e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9c7969.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2019,
+    "detall": "Índex Ordenances 2019"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4aa34",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Llibre Ordenances 2019: pàg. 01 a 50",
+   "url": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_01.pdf/7435fa61-7d64-4c56-a5da-7f103b2eac52",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_01.pdf/7435fa61-7d64-4c56-a5da-7f103b2eac52",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2968,
+   "pagines": 50,
+   "extraccio": "text-natiu",
+   "sha256": "1728f0e6120c20e67fcfc14d9f5eab04f38a22934f9d65e5a27e721d19eac863",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c4aa34.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2019,
+    "detall": "Llibre Ordenances 2019: pàg. 01 a 50"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--867908",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Llibre Ordenances 2019: pàg. 51 a 100",
+   "url": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_02.pdf/6ac21f15-109b-4925-bbf7-c86a2b61cca7",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_02.pdf/6ac21f15-109b-4925-bbf7-c86a2b61cca7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2976,
+   "pagines": 50,
+   "extraccio": "text-natiu",
+   "sha256": "60fdee40e98287b9f662c2173fc9b087489b845da3a0a06d399b3a67bc8d5856",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--867908.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2019,
+    "detall": "Llibre Ordenances 2019: pàg. 51 a 100"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be6014",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Llibre Ordenances 2019: pàg. 101 a 150",
+   "url": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_03.pdf/1792cc0a-3392-405a-8d8a-e12aeaac0470",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_03.pdf/1792cc0a-3392-405a-8d8a-e12aeaac0470",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2902,
+   "pagines": 50,
+   "extraccio": "text-natiu",
+   "sha256": "90501579b12d81f8fbe724ac31f7592497c6b36b5b142734f4aff3e9df850703",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be6014.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2019,
+    "detall": "Llibre Ordenances 2019: pàg. 101 a 150"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c66194",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Llibre Ordenances 2019: pàg. 151 a 200",
+   "url": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_04.pdf/0742a2a9-2689-4bdc-ab7a-c6a0f3050764",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_04.pdf/0742a2a9-2689-4bdc-ab7a-c6a0f3050764",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2970,
+   "pagines": 50,
+   "extraccio": "text-natiu",
+   "sha256": "354fee09e4badc37b8d430f8ec0f18e2ee76cb4ebaea70ae9fec500b5a3a5682",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c66194.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2019,
+    "detall": "Llibre Ordenances 2019: pàg. 151 a 200"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f8ca7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Llibre Ordenances 2019: pàg. 201 a 250",
+   "url": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_05.pdf/061d5d7f-e152-4a4a-a775-cfded56784bc",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_05.pdf/061d5d7f-e152-4a4a-a775-cfded56784bc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 3113,
+   "pagines": 50,
+   "extraccio": "text-natiu",
+   "sha256": "a29f230cd66b65c3af2ecc85ce3250f0b9d4dbe2212278e07c6f1c210402c9c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f8ca7.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2019,
+    "detall": "Llibre Ordenances 2019: pàg. 201 a 250"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1c759",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Llibre Ordenances 2021",
+   "url": "https://seu-e.cat/documents/1005696/11697025/LLIBRE+ORDENANCES+2021.pdf/bb19a39a-e028-464d-a795-a67d5e61b419",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/1005696/11697025/LLIBRE+ORDENANCES+2021.pdf/bb19a39a-e028-464d-a795-a67d5e61b419",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 277781,
+   "pagines": 393,
+   "extraccio": "text-natiu",
+   "sha256": "a9ebb6f1be01b2a117485c3ff6a77b76f6ad40fad99f0d8ae218d761b3dd61c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1c759.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "11"
+     ],
+     "TX-AIGUA": [
+      "15"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-URBANISME": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "Llibre Ordenances 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef249b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Llibre Ordenances 2019: pàg. 251 a 300",
+   "url": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_06.pdf/0088958e-2eb4-4939-9490-f541c8b3531c",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_06.pdf/0088958e-2eb4-4939-9490-f541c8b3531c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2995,
+   "pagines": 50,
+   "extraccio": "text-natiu",
+   "sha256": "687dcbf43b0cf6ddbeea76ca76cf2276cf7b892ad97e69dfdd9b1db5fe3b795a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef249b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2019,
+    "detall": "Llibre Ordenances 2019: pàg. 251 a 300"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a15520",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08091",
+   "titol": "Llibre Ordenances 2019: pàg. 351 a 391",
+   "url": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_08.pdf/d66fc40b-ab56-492e-8587-9ae2d1cab435",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1005696/6502245/Ordenances+Fiscals+2019_08.pdf/d66fc40b-ab56-492e-8587-9ae2d1cab435",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 2469,
+   "pagines": 41,
+   "extraccio": "text-natiu",
+   "sha256": "df92ce5bcbfe0ec9708bc2bdc489d6d1e61ef682c15fed87eaf104573d7221d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a15520.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2019,
+    "detall": "Llibre Ordenances 2019: pàg. 351 a 391"
+   }
   }
  ],
- "pendents": 985,
+ "pendents": 974,
  "en_curs": true
 }
