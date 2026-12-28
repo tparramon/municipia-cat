@@ -391,14 +391,12 @@ const activitat = computed(() =>
     <p v-if="carregant" class="buit" role="status">Carregant les dades del corpus…</p>
 
     <template v-else>
-      <div id="vistes" class="pestanyes pestanyes-dades" role="tablist" aria-label="Vistes de les dades">
+      <div id="vistes" class="pestanyes pestanyes-dades" role="group" aria-label="Vistes de les dades">
         <button
           v-for="v in VISTES"
           :key="v.clau"
           type="button"
-          role="tab"
           class="pestanya"
-          :aria-selected="vista === v.clau"
           :aria-pressed="vista === v.clau"
           @click="triaVista(v.clau)"
         >
@@ -703,6 +701,12 @@ const activitat = computed(() =>
 
 .cap-dades .xifres {
   margin-top: 2rem;
+}
+
+#vistes {
+  /* Les pestanyes són enganxoses sota la capçalera: enllaçar-hi no ha de
+     quedar tapat pel capdamunt. */
+  scroll-margin-top: 6rem;
 }
 
 .pestanyes-dades {

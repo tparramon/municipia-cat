@@ -2269,3 +2269,27 @@ complet, les exportacions i l'API. La finestra es calcula sobre la data del
 document, no sobre la data de revisió, i el text pla per a agents continua obert
 per a la mateixa finestra. L'històric complet ja és al repositori públic en
 CC-BY 4.0: el límit és del servei web, no de la llicència.
+
+## 87. Els workflows no baixen el corpus sencer quan no el necessiten
+
+El checkout del repositori són 13 GB i 11 minuts al runner. Tres retocs el
+treuen del camí quan no cal:
+
+- `valida-dades.yml` fa checkout parcial com `ci.yml` (només `dades/*.json`,
+  `_index.json`, `_municipi.yaml` i `portals/`). El diff de git no depèn del
+  que hi hagi al disc i `valida-esquemes.mjs` ja salta els fitxers que no
+  existeixen, o sigui que la validació és la mateixa i passa d'uns 11 minuts a
+  segons.
+- `desplega.yml` comprova si el commit encara és el cap de `main` amb
+  `git ls-remote` ABANS del checkout, i si ja no ho és salta també el
+  checkout. Abans es baixaven els 13 GB per decidir que el run no tocava.
+- `cerca-municipis.yml` i `cerca-global.yml` tenen `cerca-complet-` com a
+  segona `restore-key`: si encara no hi ha la cau de la seva família (primera
+  passada d'un workflow nou), arrenquen dels índexs que ja va deixar el
+  desplegament complet en lloc de refabricar-los en fred. El timeout de
+  `cerca-municipis.yml` passa de 90 a 180 minuts perquè la primera passada en
+  fred s'hi acosta.
+
+També s'ha canviat la selecció de pestanyes de `/dades` de `tablist`/`tab` a
+un grup de botons amb `aria-pressed` (no hi havia `tabpanel` ni fletxes que
+fessin de debò de pestanyes) i s'ha afegit `scroll-margin-top` a `#vistes`.

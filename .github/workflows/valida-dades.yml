@@ -6,6 +6,12 @@ name: Valida dades
 # web i passar tota la bateria de codi per un canvi que només són documents.
 # El que sí que ha de passar sempre és que cap `_index.json`, `_municipi.yaml`
 # o `portals/*.yaml` trenqui l'esquema.
+#
+# El checkout és parcial com a `ci.yml`: el corpus sencer són 13 GB i el
+# checkout complet eren 11 minuts per una validació de segons. `--des/--fins`
+# llegeix el diff de git, que no depèn del que hi hagi al disc, i
+# `valida-esquemes.mjs` salta els fitxers que no existeixen (esborrats o no
+# inclosos al sparse checkout).
 
 on:
   pull_request:
@@ -26,13 +32,21 @@ concurrency:
 jobs:
   esquemes:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           # Per al push a main cal el commit anterior per fer el diff; per a la
           # pull request es demana la branca base a baix.
           fetch-depth: ${{ github.event_name == 'push' && 2 || 1 }}
+          sparse-checkout: |
+            /*
+            !/dades/**
+            /dades/*.json
+            /dades/**/_index.json
+            /dades/**/_municipi.yaml
+            /dades/portals/
+          sparse-checkout-cone-mode: false
 
       - uses: actions/setup-node@v4
         with:

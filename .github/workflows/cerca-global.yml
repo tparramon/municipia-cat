@@ -66,8 +66,11 @@ jobs:
         with:
           path: cau/cerca-municipis.tar
           key: cerca-municipis-${{ github.run_id }}-${{ github.run_attempt }}
+          # La cau completa també porta els índexs per municipi: si la de
+          # `cerca-municipis-` no hi és, no cal refabricar-los de zero.
           restore-keys: |
             cerca-municipis-
+            cerca-complet-
 
       - name: Descomprimeix els índexs per municipi
         if: steps.cau-municipis.outputs.cache-matched-key != ''

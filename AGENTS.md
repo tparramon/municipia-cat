@@ -625,13 +625,18 @@ surten al final del pas a l'Action.
 
 A GitHub els derivats van partits per responsabilitat (decisió 85):
 
-- `desplega.yml`, a cada push: `npm run deriva:rapid` (`indexa`, i després
-  `publica` i `estadistiques`; uns 2-3 min en local i ~5 min a la CI) i
-  reaprofita els índexs de cerca de la cau `cerca-complet-`.
+- `desplega.yml`, a cada push: mira amb `git ls-remote` si el commit encara és
+  el cap de `main` abans de fer el checkout (si no ho és, s'atura sense baixar
+  el corpus), i llavors `npm run deriva:rapid` (`indexa`, i després `publica` i
+  `estadistiques`; uns 2-3 min en local i ~5 min a la CI) i reaprofita els
+  índexs de cerca de la cau `cerca-complet-`.
 - `cerca-municipis.yml`, cada 6 hores al minut 15: `npm run cerca` incremental
-  (reaprofita els municipis sense canvis) i desa la cau `cerca-municipis-`.
+  (reaprofita els municipis sense canvis) i desa la cau `cerca-municipis-`;
+  si aquesta no hi és, arrenca de `cerca-complet-`.
 - `cerca-global.yml`, cada 6 hores al minut 45: fusiona tot el corpus amb
   `npm run cerca:global`, desplega i desa la cau `cerca-complet-`.
+- `valida-dades.yml` fa checkout parcial (només índexs, `_municipi.yaml` i
+  portals) com `ci.yml`: validar esquemes no necessita els 13 GB de corpus.
 
 Conseqüència: durant unes hores la llista de documents d'un municipi pot anar
 per davant de la cerca. No és cap error i no dona resultats falsos (cada
