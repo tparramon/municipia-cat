@@ -16,13 +16,13 @@
  },
  "revisat": "2026-12-28",
  "resum": {
-  "total": 51,
-  "amb_text": 50,
+  "total": 50,
+  "amb_text": 49,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 311,
+  "pagines": 303,
   "ocr": 2,
   "pendents": 0
  },
@@ -1009,32 +1009,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-48cc82",
+   "id": "CP-2018-03591e",
    "titol": "1 plaça de Peó de la brigada",
    "data": "2018-10-25",
-   "url": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=832838&type=01&language=ca_ES",
-   "pdf": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=832838&type=01&language=ca_ES",
-   "fitxer": "documents/CP-2018-48cc82.md",
-   "pagines": 8,
-   "paraules": 4516,
-   "sha256": "26f537554b91be52",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 8,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8188756",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CP-2018-18302d",
-   "titol": "1 plaça de Peó de la brigada — Bases específiques. Convocatòria (BOPG 205)",
-   "data": "2018-10-24",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/205/201820508978.pdf",
+   "url": "https://cido.diba.cat/oposicions/8188756",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/205/201820508978.pdf",
-   "fitxer": "documents/CP-2018-18302d.md",
+   "fitxer": "documents/CP-2018-03591e.md",
    "pagines": 7,
    "paraules": 4507,
    "sha256": "564670d8dd01e5ce",
@@ -1045,7 +1025,7 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/8188756",
+   "fitxa": null,
    "revisat_obsolet": null
   }
  ]

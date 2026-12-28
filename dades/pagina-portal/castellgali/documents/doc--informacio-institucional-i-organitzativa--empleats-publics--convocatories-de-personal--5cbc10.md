@@ -1,0 +1,42 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5cbc10"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08061"
+titol: "1 plaça d'Arquitecte tècnic — Oferta pública (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3893074"
+data: "2026-02-06"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3893074"
+fitxa: "https://cido.diba.cat/oposicions/21043424"
+pagines: 1
+paraules: 144
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+Per Decret de l'Alcaldia-Presidència de data 28 de gener de 2026 (núm. 2026/43) s’ha aprovat l’Oferta Pública d’Ocupació del personal al servei de l’Ajuntament de Castellgalí, per l’any 2026, d’acord amb el que disposa l’article 70 del Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’Estatut Bàsic de l’Empleat, en els termes expressats a continuació: 
+
+## **OFERTA PÚBLICA 2026** 
+
+### PERSONAL FUNCIONARI 
+
+|**Plaça**|**Escala**<br>**(*)**|**Subescala**|**Grup /**<br>**Subgrup**|**Nombre**<br>**de vacants**|**Sistema selectiu**|
+|---|---|---|---|---|---|
+|Arquitecte/a tècnic/a|AE|Tècnica degrau mitjà|A2|1|Concurs-oposició|
+|Vigilant/a|AE|Serveis especials -<br>Vigilant local|AP|1|Concurs-oposició|
+
+
+**_(*)_** _AG: administració general_ 
+
+_AE: administració especial_ 
+
+Castellgalí, 29 de gener de 2026 
+
+L’alcalde, 
+
+Cristòfol Gimeno i Iglesias
+
