@@ -1,0 +1,72 @@
+{
+ "municipi": {
+  "ine": "43016",
+  "nom": "Arboç",
+  "comarca": "Baix Penedès",
+  "provincia": "Tarragona",
+  "web": "https://www.arbocenc.cat",
+  "slug_portal": "arboc"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/arboc/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-28",
+ "resum": {
+  "total": 2,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 2,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2005-b91423",
+   "titol": "Ajuntament de l'Arboç, personal laboral",
+   "data": "2005-03-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050317/DOGC_20050317_036_042.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050317/DOGC_20050317_036_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050317/DOGC_20050317_036_042.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2005-ed9a26",
+   "titol": "Ajuntament de l'Arboç, personal funcionari",
+   "data": "2005-03-17",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050317/DOGC_20050317_042_048.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050317/DOGC_20050317_042_048.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/03/20050317/DOGC_20050317_042_048.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

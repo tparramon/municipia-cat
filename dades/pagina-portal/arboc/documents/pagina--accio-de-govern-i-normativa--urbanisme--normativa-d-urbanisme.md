@@ -1,0 +1,20 @@
+---
+id: "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+municipi: "43016"
+titol: "Normativa d'urbanisme"
+url: "https://seu-e.cat/ca/web/arboc/govern-obert-i-transparencia/accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme"
+data: "2018-06-28"
+pagines: 1
+paraules: 171
+extraccio: "html"
+motor: "6"
+---
+| Normativa | Data de publicació | Enllaç | Documents | Més informació |
+| --- | --- | --- | --- | --- |
+| POUM - Memòria ambiental | 24-02-2016 |  | [Dictamen preliminar riscos geològics.pdf](https://seu-e.cat/documents/8061681/8643126/Dictamen+preliminar+riscos+geol%C3%B2gics.pdf/a0278b78-e492-4960-98d2-c62dc1253ab2) [Index.pdf](https://seu-e.cat/documents/8061681/8643126/Index.pdf/16be9fff-a525-4393-a953-2c2df00cdcdd) [Llegenda del Mapa de Capacitat Acústica, incorporant els usos del sòl](https://seu-e.cat/documents/8061681/8637318/Llegenda+del+Mapa+de+Capacitat+Ac%C3%BAstica%2C+incorporant+els+usos+del+s%C3%B2l/299c8cb7-6e12-40a5-8079-8c2f786897a2) [Portada informe sostenibilitat.pdf](https://seu-e.cat/documents/8061681/8643126/Portada+informe+sostenibilitat.pdf/3aafd3e8-c0d8-48d2-a39f-7876ca43fa17) [Portada.pdf](https://seu-e.cat/documents/8061681/8643126/Portada.pdf/75e1f2ea-18f1-479d-95ec-d45a9eb02aa2) |  |
+| POUM - Normativa | 24-02-2016 |  | [Agenda i estudi econòmic.pdf](https://seu-e.cat/documents/8061681/8642920/Agenda+i+estudi+econ%C3%B2mic.pdf/ef6ca389-b9dd-48a1-ace3-e36d7d68ec42) [Catàleg.pdf](https://seu-e.cat/documents/8061681/8642920/Cat%C3%A0leg.pdf/d3322a8a-796b-4868-8ae4-81ff9058980b) [Informe carreteres.pdf](https://seu-e.cat/documents/8061681/8642920/Informe+carreteres.pdf/614c5f3c-9d5d-4c5e-88cc-809d5b4d4e9a) [Memòria descriptiva.pdf](https://seu-e.cat/documents/8061681/8642920/Mem%C3%B2ria+descriptiva.pdf/73676f41-b178-41af-b2ff-158f48ea0087) [Memòria informativa.pdf](https://seu-e.cat/documents/8061681/8642920/Mem%C3%B2ria+informativa.pdf/1b2b9ac1-ef4d-4ab1-b233-889e36cab0e0) [Memòria social.pdf](https://seu-e.cat/documents/8061681/8642920/Mem%C3%B2ria+social.pdf/93b5673d-1ec5-41bc-aa7a-8be06f1af8c6) [Normativa.pdf](https://seu-e.cat/documents/8061681/8642920/Normativa.pdf/023813c8-d96b-40bb-ab02-f742e246d3a0) |  |
+| POUM - Annexos | 24-02-2016 |  | [Annex 1 - Fitxes](https://seu-e.cat/documents/8061681/8642787/Annex+1+-+Fitxes/5a5d3a44-088d-431d-9d08-0bf7db1e8612) [Annex 2 - Participacio ciutadana](https://seu-e.cat/documents/8061681/8642787/Annex+2+-+Participacio+ciutadana/eb66c2e3-45b1-40ba-8528-f684ec3f0c77) |  |
+| Mapa de Capacitat Acústica de l'Arboç | 25-02-2016 |  | [Criteris generals per determinar la zonificació del mapa de capacitat acústica](https://seu-e.cat/documents/8061681/8637318/Criteris+generals+per+determinar+la+zonificaci%C3%B3+del+mapa+de+capacitat+ac%C3%BAstica/34d2f426-869a-4bc4-8177-ccbb4e386097) [Informe sobre la delimitació de la zona de soroll del titular de la infraestructura](https://seu-e.cat/documents/8061681/8637318/Informe+sobre+la+delimitaci%C3%B3+de+la+zona+de+soroll+del+titular+de+la+infraestructura/aeb7c9b2-517a-47fe-8c35-bdfec1bad76f) [Llegenda del Mapa de Capacitat Acústica, incorporant els usos del sòl](https://seu-e.cat/documents/8061681/8637318/Llegenda+del+Mapa+de+Capacitat+Ac%C3%BAstica%2C+incorporant+els+usos+del+s%C3%B2l/299c8cb7-6e12-40a5-8079-8c2f786897a2) [Mapa de capacitat acústica del municipi de l'Arboç](https://seu-e.cat/documents/8061681/8637318/Mapa+de+capacitat+ac%C3%BAstica+del+municipi+de+l%27Arbo%C3%A7/17aa4ad1-8a9a-4a67-ab9f-74e2dc4ab85e) [Plànol del Mapa de Capacitat acústica del municipi](https://seu-e.cat/documents/8061681/8637318/Pl%C3%A0nol+del+Mapa+de+Capacitat+ac%C3%BAstica+del+municipi/ffa00399-7e34-49f2-af6d-432155811ff7) [Qualitat acústica del territori. Mapes de capacitat](https://seu-e.cat/documents/8061681/8637318/Qualitat+ac%C3%BAstica+del+territori.+Mapes+de+capacitat/b4fe7c87-2e6a-41a3-a507-ea81f28a288d) |  |
