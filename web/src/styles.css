@@ -15,8 +15,8 @@
       vermell, que es llegeix com un avís quan és el contrari.
    3. Cap text per sota de 4,5:1 de contrast. El gris clar anterior (3,4:1)
       s'ha enfosquit.
-   4. L'espaiat i la mida de lletra surten de les escales de sota. Un valor
-      solt en una vista és un error d'estil, no una excepció.
+   4. L'espaiat, la mida de lletra, el radi i l'ombra surten de les escales de
+      sota. Un valor solt en una vista és un error d'estil, no una excepció.
    ------------------------------------------------------------------ */
 
 /* Archivo, servida des de `public/fonts/` i precarregada a `index.html`: així
@@ -72,15 +72,17 @@
   --e-6: 2rem;
   --e-7: 3rem;
   --e-8: 4.5rem;
+  --e-9: 6rem;
 
   /* Escala tipogràfica. */
   --t-2xs: 0.75rem; /* lectura còmoda: abans 0,68 rem (issue #71) */
   --t-xs: 0.8125rem;
-  --t-s: 0.85rem;
+  --t-s: 0.875rem;
   --t-m: 1rem;
-  --t-l: 1.2rem;
+  --t-l: 1.1875rem;
   --t-xl: 1.5rem;
-  --t-2xl: clamp(2rem, 3.4vw, 2.8rem);
+  --t-2xl: clamp(2rem, 3.6vw, 3rem);
+  --t-hero: clamp(2.5rem, 5.6vw, 4.25rem);
 
   /* Mesures de lectura. Les notes curtes no es tanquen en una columna
      estreta: es col·loquen al costat del títol i aprofiten l'amplada. */
@@ -92,9 +94,23 @@
   --display: var(--sans);
   --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
 
-  --ample: 74rem;
+  /* Radis. */
+  --r-s: 6px;
+  --r-m: 12px;
+  --r-l: 20px;
+  --r-p: 999px;
+  --radi: var(--r-m);
+
+  /* Ombres: sempre derivades del negre, mai d'un gris blavós. */
+  --ombra-1: 0 1px 2px color-mix(in srgb, var(--negre) 7%, transparent),
+    0 1px 1px color-mix(in srgb, var(--negre) 4%, transparent);
+  --ombra-2: 0 6px 18px color-mix(in srgb, var(--negre) 8%, transparent),
+    0 2px 4px color-mix(in srgb, var(--negre) 5%, transparent);
+  --ombra-3: 0 18px 40px color-mix(in srgb, var(--negre) 12%, transparent),
+    0 4px 10px color-mix(in srgb, var(--negre) 6%, transparent);
+
+  --ample: 76rem;
   --vora: 1px solid var(--rule);
-  --radi: 0;
   /* Marca de secció: la barra groga que acompanya els sobretítols. */
   --marca-seccio: 1.5rem;
 }
@@ -196,16 +212,17 @@ p {
 
 /* Capçalera --------------------------------------------------------------
    La capçalera és la mateixa a tot el lloc: el símbol i el nom a l'esquerra
-   amb el lema, i la navegació a la dreta. La franja groga del damunt és
-   l'única taca de color permanent: la resta és paper i tinta. */
+   i la navegació a la dreta. La franja groga del damunt és l'única taca de
+   color permanent: la resta és paper i tinta. L'acció «Accés» va en groc perquè
+   és la porta als plans. */
 
 .capcalera {
   border-bottom: var(--vora);
-  background: color-mix(in srgb, var(--paper) 94%, transparent);
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
   position: sticky;
   top: 0;
   z-index: 5;
-  backdrop-filter: saturate(1.1) blur(8px);
+  backdrop-filter: saturate(1.2) blur(12px);
 }
 
 .capcalera .marc {
@@ -214,8 +231,8 @@ p {
   align-items: center;
   justify-content: space-between;
   gap: var(--e-2) var(--e-5);
-  padding-top: var(--e-3);
-  padding-bottom: var(--e-3);
+  padding-top: var(--e-2);
+  padding-bottom: var(--e-2);
 }
 
 .marca {
@@ -232,7 +249,7 @@ p {
 }
 
 .marca-simbol {
-  height: 1.8rem;
+  height: 1.9rem;
   width: auto;
   color: var(--ink);
 }
@@ -291,6 +308,7 @@ p {
   color: var(--ink);
   padding: 0.2rem 0.75rem;
   border: 1px solid var(--rule-strong);
+  border-radius: var(--r-p);
   min-height: 0;
   line-height: 1.5;
 }
@@ -300,6 +318,31 @@ p {
   border-color: var(--ink);
   border-bottom-color: var(--ink);
   background: var(--paper-alt);
+}
+
+/* L'accés és l'únic botó ple de la capçalera: groc de marca, negre a sobre. */
+.navegacio .navegacio-acces {
+  color: var(--negre);
+  background: var(--groc);
+  border: 1px solid var(--negre);
+  border-radius: var(--r-p);
+  padding: 0.25rem 0.9rem;
+  min-height: 0;
+  font-weight: 700;
+  line-height: 1.5;
+  box-shadow: var(--ombra-1);
+}
+
+.navegacio .navegacio-acces:hover,
+.navegacio .navegacio-acces[aria-current="page"] {
+  color: var(--negre);
+  background: var(--groc);
+  border-color: var(--negre);
+  border-bottom-color: var(--negre);
+}
+
+.navegacio .navegacio-acces:hover {
+  background: var(--blanc);
 }
 
 @media (max-width: 760px) {
@@ -318,8 +361,9 @@ p {
     font-size: var(--t-2xs);
   }
 
-  .navegacio .navegacio-contacte {
-    padding: 0.2rem 0.5rem;
+  .navegacio .navegacio-contacte,
+  .navegacio .navegacio-acces {
+    padding: 0.2rem 0.6rem;
   }
 }
 
@@ -329,20 +373,40 @@ p {
 }
 
 /* Peu --------------------------------------------------------------------
-   Tres columnes: què és el projecte, què hi pots fer i com contactar-nos.
-   Els enllaços legals hi són a totes les pàgines i són fàcils de trobar. */
+   El peu és l'única àrea fosca de la pàgina: tanca la composició amb el
+   negre de la marca i deixa els enllaços legals fàcils de trobar. */
 
 .peu {
-  border-top: 2px solid var(--ink);
+  background: var(--negre);
+  color: color-mix(in srgb, var(--crema) 78%, transparent);
   margin-top: var(--e-8);
-  padding: var(--e-6) 0 var(--e-7);
-  color: var(--ink-soft);
+  padding: var(--e-7) 0 var(--e-6);
   font-size: var(--t-s);
+}
+
+.peu a {
+  color: var(--crema);
+  text-decoration-color: color-mix(in srgb, var(--groc) 60%, transparent);
+}
+
+.peu a:hover {
+  color: var(--groc);
+  text-decoration-color: currentColor;
+}
+
+.peu .correu {
+  color: var(--crema);
+  text-decoration-color: color-mix(in srgb, var(--groc) 60%, transparent);
+}
+
+.peu .correu:hover {
+  color: var(--groc);
+  text-decoration-color: currentColor;
 }
 
 .peu-graella {
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.6fr) repeat(2, minmax(0, 1fr));
   gap: var(--e-5) var(--e-6);
 }
 
@@ -352,26 +416,31 @@ p {
   gap: 0.5rem;
   margin-bottom: var(--e-3);
   text-decoration: none;
-  color: var(--ink);
+  color: var(--crema);
   font-weight: 800;
   letter-spacing: 0.04em;
 }
 
+.peu-marca:hover {
+  color: var(--crema);
+}
+
 .peu-marca .marca-simbol {
   height: 1.4rem;
+  color: var(--groc);
 }
 
 .peu h2 {
   font-family: var(--sans);
   font-size: var(--t-2xs);
-  font-weight: 600;
-  color: var(--ink-faint);
-  margin: 0 0 var(--e-2);
-  letter-spacing: 0;
+  font-weight: 700;
+  color: var(--groc);
+  margin: 0 0 var(--e-3);
+  letter-spacing: 0.04em;
 }
 
 .peu p {
-  margin: 0 0 var(--e-2);
+  margin: 0 0 var(--e-3);
   max-width: var(--mesura);
 }
 
@@ -387,12 +456,13 @@ p {
 .peu li a {
   display: inline-block;
   padding: 0.2rem 0;
+  text-decoration: none;
 }
 
 .peu .mono {
   font-family: var(--mono);
   font-size: var(--t-xs);
-  color: var(--ink-faint);
+  color: color-mix(in srgb, var(--crema) 55%, transparent);
 }
 
 /* A la vista d'un document hi ha la barra del verificador fixa a baix: el peu
@@ -404,13 +474,13 @@ body:has(.verificador) .peu {
 .peu-legal {
   margin-top: var(--e-6);
   padding-top: var(--e-4);
-  border-top: var(--vora);
+  border-top: 1px solid color-mix(in srgb, var(--crema) 18%, transparent);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: var(--e-2) var(--e-5);
   font-size: var(--t-xs);
-  color: var(--ink-faint);
+  color: color-mix(in srgb, var(--crema) 60%, transparent);
 }
 
 .peu-legal p {
@@ -447,7 +517,7 @@ body:has(.verificador) .peu {
   text-decoration-color: currentColor;
 }
 
-/* Pàgines de text (contacte, avís legal, privacitat) -------------------- */
+/* Pàgines de text (contacte, avís legal, privacitat, plans) ------------ */
 
 .pagina-text {
   max-width: 46rem;
@@ -546,6 +616,7 @@ body:has(.verificador) .peu {
   flex: none;
   width: var(--marca-seccio);
   height: 3px;
+  border-radius: var(--r-p);
   background: var(--groc);
 }
 
@@ -573,7 +644,27 @@ body:has(.verificador) .peu {
 .targeta {
   background: var(--paper-alt);
   border: var(--vora);
+  border-radius: var(--r-l);
+  box-shadow: var(--ombra-1);
   padding: var(--e-5);
+}
+
+/* Targeta que és un enllaç: aixeca el vol en passar-hi. */
+.targeta-enllac {
+  display: flex;
+  flex-direction: column;
+  gap: var(--e-2);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.targeta-enllac:hover,
+.targeta-enllac:focus-visible {
+  color: var(--ink);
+  border-color: var(--ink);
+  box-shadow: var(--ombra-2);
+  transform: translateY(-2px);
 }
 
 /* Els desplegables tenen una zona de clic còmoda i el marcador natiu, que els
@@ -664,31 +755,33 @@ details > summary:focus-visible {
   color: var(--ink-faint);
 }
 
-/* Xifres grans en una fila: sempre amb el nom a sota i, si cal, una nota. */
+/* Xifres grans en una fila: targetes blanques amb el número a dalt. */
 .xifres {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
-  gap: 1px;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: var(--e-3);
   list-style: none;
   margin: var(--e-4) 0 0;
   padding: 0;
-  background: var(--rule);
-  border: 1px solid var(--rule);
 }
 
 .xifres li {
   display: flex;
   flex-direction: column;
   gap: var(--e-1);
-  padding: var(--e-4);
-  background: var(--paper);
+  min-width: 0;
+  padding: var(--e-4) var(--e-4) var(--e-4);
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
 }
 
 .xifra {
-  font-size: 1.7rem;
-  font-weight: 700;
+  font-size: clamp(1.35rem, 2.6vw, 2rem);
+  font-weight: 800;
   line-height: 1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.03em;
 }
 
 .xifra-nom {
@@ -705,7 +798,11 @@ details > summary:focus-visible {
   list-style: none;
   margin: 0;
   padding: 0;
-  border-top: 2px solid var(--ink);
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
+  overflow: hidden;
 }
 
 .barra-fila {
@@ -713,15 +810,20 @@ details > summary:focus-visible {
   grid-template-columns: 1.75rem minmax(6rem, 12rem) minmax(0, 1fr) 5rem;
   align-items: center;
   gap: var(--e-3);
-  padding: var(--e-2) var(--e-1);
+  padding: var(--e-2) var(--e-4);
   color: var(--ink);
   text-decoration: none;
   border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+  transition: background-color 120ms ease;
+}
+
+.barres li:last-child .barra-fila {
+  border-bottom: 0;
 }
 
 a.barra-fila:hover,
 a.barra-fila:focus-visible {
-  background: var(--paper-alt);
+  background: color-mix(in srgb, var(--groc) 14%, var(--paper-alt));
   color: var(--ink);
 }
 
@@ -740,12 +842,12 @@ button.barra-fila {
 
 button.barra-fila:hover,
 button.barra-fila:focus-visible {
-  background: var(--paper-alt);
+  background: color-mix(in srgb, var(--groc) 14%, var(--paper-alt));
   color: var(--ink);
 }
 
 button.barra-fila[aria-pressed="true"] {
-  background: color-mix(in srgb, var(--groc) 30%, var(--paper));
+  background: color-mix(in srgb, var(--groc) 34%, var(--paper));
 }
 
 .barra-posicio {
@@ -770,13 +872,16 @@ a.barra-fila:hover .barra-nom {
 .barra-pista {
   display: block;
   height: 0.7rem;
-  background: color-mix(in srgb, var(--rule) 55%, transparent);
+  background: color-mix(in srgb, var(--rule) 45%, transparent);
+  border-radius: var(--r-p);
+  overflow: hidden;
 }
 
 .barra {
   display: block;
   height: 100%;
-  min-width: 2px;
+  min-width: 3px;
+  border-radius: var(--r-p);
   background: var(--ink);
 }
 
@@ -790,6 +895,7 @@ a.barra-fila:hover .barra-nom {
 /* Una barra de forat, no de volum: mateixa amplada, una altra textura. */
 .barra.buida {
   background: repeating-linear-gradient(45deg, var(--rule-strong) 0 3px, transparent 3px 6px);
+  border-radius: 0;
 }
 
 .barres li:first-child .barra.buida {
@@ -805,9 +911,15 @@ a.barra-fila:hover .barra-nom {
 
 .barra-secundari {
   display: block;
-  margin: 0.1rem 0 0 2.75rem;
+  margin: 0 0 0 3.1rem;
+  padding: 0 var(--e-4) var(--e-2);
   font-size: var(--t-2xs);
   color: var(--ink-faint);
+  border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+}
+
+.barres li:last-child .barra-secundari {
+  border-bottom: 0;
 }
 
 /* Els noms llargs («Ordenances reguladores i reglaments») van a dues línies. */
@@ -840,8 +952,11 @@ a.barra-fila:hover .barra-nom {
   gap: var(--e-2);
   list-style: none;
   margin: 0;
-  padding: 0;
-  border-top: 2px solid var(--ink);
+  padding: var(--e-4);
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
 }
 
 .histograma li {
@@ -874,6 +989,7 @@ a.barra-fila:hover .barra-nom {
 .histograma-barra {
   display: block;
   width: 100%;
+  border-radius: var(--r-s) var(--r-s) 0 0;
   background: var(--ink);
 }
 
@@ -965,8 +1081,9 @@ a.barra-fila:hover .barra-nom {
    puntejat del que encara no hi és. */
 .badge {
   margin-left: var(--e-2);
-  padding: 0.1rem 0.4rem;
+  padding: 0.1rem 0.5rem;
   border: 1px solid var(--ink-faint);
+  border-radius: var(--r-p);
   color: var(--ink-soft);
   font-size: var(--t-2xs);
   font-weight: 500;
@@ -1018,40 +1135,53 @@ a.barra-fila:hover .barra-nom {
   min-height: 44px;
   font: inherit;
   font-size: var(--t-s);
+  font-weight: 600;
   cursor: pointer;
   background: none;
   border: 1px solid var(--ink-faint);
-  border-radius: var(--radi);
-  padding: 0.45rem 0.9rem;
+  border-radius: var(--r-m);
+  padding: 0.45rem 0.95rem;
   color: var(--ink);
-  transition: border-color 120ms ease, color 120ms ease, background 120ms ease;
+  transition: border-color 120ms ease, color 120ms ease, background 120ms ease,
+    box-shadow 120ms ease;
 }
 
 .boto:hover,
 .enllac-boto:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--ink);
+  color: var(--ink);
+  background: var(--paper-alt);
+  box-shadow: var(--ombra-1);
 }
 
 .enllac-boto {
   border: 0;
   border-bottom: 1px solid var(--ink-faint);
+  border-radius: 0;
   padding: 0 0 0.1rem;
+}
+
+.enllac-boto:hover {
+  box-shadow: none;
+  background: none;
 }
 
 /* Accions principals: una de forta (el portal oficial, cercar) i una de plana. */
 .boto-fort,
-.boto-pla {
+.boto-pla,
+.boto-groc {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  padding: 0.55rem 0.95rem;
+  padding: 0.55rem 1.05rem;
   font-size: var(--t-s);
+  font-weight: 600;
   text-decoration: none;
   border: 1px solid var(--ink);
-  border-radius: var(--radi);
-  transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+  border-radius: var(--r-m);
+  transition: background 120ms ease, border-color 120ms ease, color 120ms ease,
+    box-shadow 120ms ease;
 }
 
 .boto-fort {
@@ -1060,9 +1190,9 @@ a.barra-fila:hover .barra-nom {
 }
 
 .boto-fort:hover {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--blanc);
+  background: var(--groc);
+  border-color: var(--ink);
+  color: var(--negre);
 }
 
 .boto-pla {
@@ -1071,8 +1201,21 @@ a.barra-fila:hover .barra-nom {
 }
 
 .boto-pla:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--ink);
+  background: var(--paper-alt);
+  color: var(--ink);
+  box-shadow: var(--ombra-1);
+}
+
+.boto-groc {
+  background: var(--groc);
+  color: var(--negre);
+}
+
+.boto-groc:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
 }
 
 .buit {
@@ -1103,6 +1246,41 @@ a.barra-fila:hover .barra-nom {
   padding: var(--e-2) var(--e-3);
   border-bottom: var(--vora);
   vertical-align: top;
+}
+
+/* Pestanyes: el selector de vista de les pàgines amb moltes dades. */
+.pestanyes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-2);
+  margin-bottom: var(--e-4);
+}
+
+.pestanya {
+  flex: 1 1 auto;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  font: inherit;
+  font-size: var(--t-s);
+  font-weight: 600;
+  background: var(--paper-alt);
+  color: var(--ink-soft);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--r-p);
+  cursor: pointer;
+  transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+.pestanya:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.pestanya[aria-pressed="true"],
+.pestanya[aria-selected="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
 }
 
 @media (prefers-reduced-motion: reduce) {

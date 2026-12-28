@@ -55,6 +55,11 @@ export const router = createRouter({
     // vells) que hi apunten.
     { path: '/mcp', redirect: '/agents' },
     {
+      path: '/plans',
+      name: 'plans',
+      component: () => import('./views/Plans.vue'),
+    },
+    {
       path: '/contacte',
       name: 'contacte',
       component: () => import('./views/Contacte.vue'),

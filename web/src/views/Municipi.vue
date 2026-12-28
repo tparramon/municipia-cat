@@ -1050,20 +1050,21 @@ function enllacPortal() {
 .rajoles {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1px;
+  gap: var(--e-3);
   list-style: none;
   margin: var(--e-4) 0 0;
   padding: 0;
-  background: var(--rule);
-  border: 1px solid var(--ink);
 }
 
 .rajola {
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
-  padding: var(--e-3) var(--e-4);
+  padding: var(--e-4);
   background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
 }
 
 .rajola-titol {
@@ -1117,12 +1118,10 @@ function enllacPortal() {
 .portes-llista {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 1px;
+  gap: var(--e-3);
   list-style: none;
   margin: var(--e-2) 0 0;
   padding: 0;
-  background: var(--rule);
-  border: 1px solid var(--rule);
 }
 
 .porta {
@@ -1130,14 +1129,21 @@ function enllacPortal() {
   flex-direction: column;
   gap: 0.15rem;
   height: 100%;
-  padding: var(--e-3);
+  padding: var(--e-4);
   background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+  box-shadow: var(--ombra-1);
   color: var(--ink);
   text-decoration: none;
+  transition: border-color 140ms ease, box-shadow 140ms ease,
+    background-color 140ms ease;
 }
 
 .porta:hover {
   background: color-mix(in srgb, var(--groc) 22%, var(--paper-alt));
+  border-color: var(--ink);
+  box-shadow: var(--ombra-2);
   color: var(--ink);
 }
 

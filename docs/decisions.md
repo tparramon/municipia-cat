@@ -2244,3 +2244,28 @@ reaprofitaven de la cau. La primera passada en fred tokenitza amb un pool de
 (`git ls-files -s`), i només llegeix el fitxer quan és brut o no versionat
 (issue #64): la xifra continua sent una clau de cau de `/text/`, no una
 signatura.
+
+## 86. El frontend té un sistema visual propi i els comptes arribaran amb finestra temporal
+
+El frontend s'havia quedat amb un estil pla de ratlles i caixes sense radi, amb
+molt text explicatiu a cada secció i amb una pàgina `/dades` que era un
+currículum sencer de mètriques. El redisseny fa servir la mateixa paleta tancada
+(negre, groc, vermell, crema i blanc) i la mateixa Archivo, però hi afegeix les
+escales que faltaven: radis (`--r-s`, `--r-m`, `--r-l`, `--r-p`), ombres
+derivades del negre (`--ombra-1` a `--ombra-3`) i targetes blanques amb vora i
+ombra per a les xifres, els rànquings, els histogrames i les fitxes. La capçalera
+guanya una acció groga («Accés»), el peu passa a fons negre i la portada
+organitza la feina en tres casos d'ús (particulars, empreses i agents d'IA) amb
+una banda que anuncia els comptes. `/dades` es parteix en quatre pestanyes
+(`Resum`, `Portals`, `Plens`, `Corpus`) i es manté el text de cada nota curt.
+Cap `word-break` ni `overflow-wrap` fora de les URLs llargues de codi; els
+documents transcrits són l'única cosa que es parteix on calgui.
+
+El model d'accés que s'ha de posar en marxa (avui tot és obert, sense registre)
+és a `docs/acces.md` i a `/plans`: les mètriques i el directori sempre són
+oberts i gratuïts, els documents dels últims 6 mesos també; el compte gratuït
+amplia la finestra a 12 mesos, i el pla Pro i les entitats obren l'històric
+complet, les exportacions i l'API. La finestra es calcula sobre la data del
+document, no sobre la data de revisió, i el text pla per a agents continua obert
+per a la mateixa finestra. L'històric complet ja és al repositori públic en
+CC-BY 4.0: el límit és del servei web, no de la llicència.
