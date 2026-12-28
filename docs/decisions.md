@@ -2186,3 +2186,38 @@ dibaaps per provar-ho es va desfer el mateix dia.
 De passada, el mirall fa unes 1.000 peticions l'hora (analítica del Worker, 27/12
 a la tarda): molt per sota del límit gratuït de 100.000 al dia i del que va fer
 saltar el tall de Girona (1.500 peticions en un dia des de la mateixa IP).
+
+## 84. La transcripció és literal: una credencial publicada no es censura
+
+El 28/12 el GitHub Secret Scanning va obrir una alerta al repositori: una clau
+temporal d'AWS (`ASIA…`) dins del document de Vacarisses
+`pagina-portal/vacarisses/documents/…actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics.md`.
+Era una URL signada de S3 que l'Ajuntament de Vacarisses publica al seu portal
+de transparència per enllaçar el projecte del poliesportiu
+(`X-Amz-Date=20260616T090837Z`, `X-Amz-Expires=3600`). S3 ja respon **403
+«Request has expired»**: la credencial és morta, i la clau `ASIA…` és temporal
+d'STS (vida màxima 12 h).
+
+El corpus **no censura** el que publiquen les administracions. El text desat és
+la transcripció literal de la pàgina, també quan conté una credencial, un
+telèfon, un DNI o qualsevol dada que algú preferiria que no hi fos: si és a la
+web pública, és al corpus; i si l'ajuntament la retira, desapareix a la passada
+següent. Retocar el text obre la porta a decidir cada dia què s'amaga, i el que
+es publica ha de ser auditable contra la font. La regla val per a tot el motor
+de la ingesta: no hi ha cap filtre que esborri res del que transcriu.
+
+El procediment quan salta una alerta de Secret Scanning és:
+
+1. Mirar de quina pàgina ve i què és (aquí, una URL presigned d'un portal).
+2. Verificar si la credencial és viva (demanar-la: S3 respon 403 «Request has
+   expired») i si és temporal (les `ASIA…` són d'STS, com a molt 12 h; les
+   `AKIA…` són de llarga durada i aleshores sí que cal avisar).
+3. Resoldre l'alerta a GitHub amb la comprovació (aquí `revoked`, amb el
+   comentari de la data de caducitat i la resposta de S3).
+4. No tocar el text. Si la credencial fos viva, l'acció seria avisar
+   l'administració que l'ha publicada, no esborrar-la del corpus.
+
+La neteja de la query de les URLs signades que es va fer aquell mateix dia
+(PR #71 a `municipia-cat-ops`, commit `72ed4d5537` a `dades`) es va desfer: el
+parser torna a transcriure l'enllaç sencer (commit `e093ad3d18` a `dades`, PR
+#72 a ops).
