@@ -2294,6 +2294,13 @@ També s'ha canviat la selecció de pestanyes de `/dades` de `tablist`/`tab` a
 un grup de botons amb `aria-pressed` (no hi havia `tabpanel` ni fletxes que
 fessin de debò de pestanyes) i s'ha afegit `scroll-margin-top` a `#vistes`.
 
+Les cau de cerca (`cerca-municipis-` i `cerca-complet-`) fan servir totes el
+mateix camí `cau/cerca.tar` encara que el contingut difereixi. `actions/cache`
+calcula el hash de versió amb el camí i el mètode de compressió; amb camins
+diferents (`cau/cerca-municipis.tar` contra `cau/cerca-complet.tar`) les
+`restore-keys` creuades no encaixaven mai i el desplegament es quedava sense
+cau sense dir res.
+
 `deriva:metriques` torna a llançar `cerca` i `cerca:global` a la mateixa
 onada. La decisió 85 les havia posat en sèrie perquè tots dos són CPU, però la
 mesura del 28/12 diu el contrari: en paral·lel la segona onada va fer 69 min

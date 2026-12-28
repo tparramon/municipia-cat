@@ -57,7 +57,10 @@ jobs:
         id: cau
         uses: actions/cache/restore@v4
         with:
-          path: cau/cerca-municipis.tar
+          # El camí ha de ser el MATEIX a tots els workflows: `actions/cache`
+          # inclou el camí al hash de versió de la cau i, si no coincideix, les
+          # `restore-keys` d'una altra família no encaixen mai.
+          path: cau/cerca.tar
           key: cerca-municipis-${{ github.run_id }}-${{ github.run_attempt }}
           # Si encara no hi ha cap cau d'aquesta família (primera passada), la
           # del desplegament complet porta els mateixos `cerca.json` i serveix
@@ -70,7 +73,7 @@ jobs:
         if: steps.cau.outputs.cache-matched-key != ''
         run: |
           mkdir -p web/public/text
-          tar -xf cau/cerca-municipis.tar -C web/public/text
+          tar -xf cau/cerca.tar -C web/public/text
           echo "Índexs restaurats: $(find web/public/text -name cerca.json | wc -l)."
 
       - name: Índex de cerca incremental per municipi
@@ -83,13 +86,13 @@ jobs:
           mkdir -p cau
           cd web/public/text
           find . -name cerca.json -print > /tmp/llista-cau.txt
-          tar -cf "$GITHUB_WORKSPACE/cau/cerca-municipis.tar" -T /tmp/llista-cau.txt
-          ls -lh "$GITHUB_WORKSPACE/cau/cerca-municipis.tar"
+          tar -cf "$GITHUB_WORKSPACE/cau/cerca.tar" -T /tmp/llista-cau.txt
+          ls -lh "$GITHUB_WORKSPACE/cau/cerca.tar"
 
       - name: Desa la cau dels índexs
         uses: actions/cache/save@v4
         with:
-          path: cau/cerca-municipis.tar
+          path: cau/cerca.tar
           key: cerca-municipis-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Esborra les cau velles
