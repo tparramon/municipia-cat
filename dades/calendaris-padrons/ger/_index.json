@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/ger/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 165,
-  "amb_text": 35,
+  "amb_text": 75,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 130,
-  "pagines": 69,
+  "errors": 90,
+  "pagines": 142,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,57 +33,60 @@
    "titol": "Calendari i padrons fiscals per a l'any 2026",
    "data": "2026-10-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308886.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308886.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308886.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308886.pdf",
+   "fitxer": "documents/CF-2026-b4bc81.md",
+   "pagines": 1,
+   "paraules": 112,
+   "sha256": "641c5058a30ab64e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-ca82eb",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 153)",
    "data": "2026-08-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/153/202615307081.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/153/202615307081.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/153/202615307081.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/153/202615307081.pdf",
+   "fitxer": "documents/CF-2026-ca82eb.md",
+   "pagines": 3,
+   "paraules": 618,
+   "sha256": "6b2a702c8104efea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-aae133",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de l'impost sobre activitats econòmiques / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 151)",
    "data": "2026-08-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615107080.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615107080.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615107080.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/151/202615107080.pdf",
+   "fitxer": "documents/CF-2026-aae133.md",
+   "pagines": 2,
+   "paraules": 551,
+   "sha256": "689f148fa0dc91f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-e083b1",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21013338"
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-87e98d",
@@ -121,45 +125,48 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21013338"
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-b28086",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 91)",
    "data": "2026-05-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/91/20269103832.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/91/20269103832.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/91/20269103832.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/91/20269103832.pdf",
+   "fitxer": "documents/CF-2026-b28086.md",
+   "pagines": 1,
+   "paraules": 411,
+   "sha256": "b2ebd34dbee2a46d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-885d17",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per la prestació del servei de recollida, transport i tractament d'escombraries (BOPG 88)",
    "data": "2026-05-11",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803708.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803708.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803708.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/88/20268803708.pdf",
+   "fitxer": "documents/CF-2026-885d17.md",
+   "pagines": 1,
+   "paraules": 110,
+   "sha256": "417ca4b2ad527a31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-05250b",
@@ -178,45 +185,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21013338"
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-5846dc",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 74)",
    "data": "2026-04-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403049.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403049.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403049.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403049.pdf",
+   "fitxer": "documents/CF-2026-5846dc.md",
+   "pagines": 2,
+   "paraules": 766,
+   "sha256": "fea4ac0576555ddf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-b054ee",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 74)",
    "data": "2026-04-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403057.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403057.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403057.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/74/20267403057.pdf",
+   "fitxer": "documents/CF-2026-b054ee.md",
+   "pagines": 2,
+   "paraules": 493,
+   "sha256": "45c666bfd989afb7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-63da22",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21013338"
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-acd64f",
@@ -254,64 +265,68 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21013338"
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-9244c3",
    "titol": "Calendari i padrons fiscals per a l'any 2025",
    "data": "2026-02-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/33/20263301089.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/33/20263301089.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/33/20263301089.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/33/20263301089.pdf",
+   "fitxer": "documents/CF-2026-9244c3.md",
+   "pagines": 1,
+   "paraules": 113,
+   "sha256": "6c26ff8f773ddc42",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-8a0371",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de l'impost sobre vehicles de tracció mecànica / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 23)",
    "data": "2026-02-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/23/2026230677.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/23/2026230677.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/23/2026230677.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/23/2026230677.pdf",
+   "fitxer": "documents/CF-2026-8a0371.md",
+   "pagines": 2,
+   "paraules": 487,
+   "sha256": "088805456553859b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-831358",
    "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 2 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 23)",
    "data": "2026-02-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/23/2026230676.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/23/2026230676.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/23/2026230676.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/23/2026230676.pdf",
+   "fitxer": "documents/CF-2026-831358.md",
+   "pagines": 2,
+   "paraules": 449,
+   "sha256": "fbc6f981052e03a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-f41803",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21013338"
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-b238ec",
@@ -349,45 +365,48 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21013338"
+   "fitxa": "https://cido.diba.cat/normativa_local/21013338",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-dc1616",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa de subministrament d'aigua potable, 1r semestre (BOPG 190)",
    "data": "2025-10-06",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008754.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008754.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008754.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/190/202519008754.pdf",
+   "fitxer": "documents/CF-2025-dc1616.md",
+   "pagines": 1,
+   "paraules": 113,
+   "sha256": "06b8b8544ae056b2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-122ca3",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'impost sobre activitats econòmiques / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 184)",
    "data": "2025-09-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408602.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408602.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408602.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/184/202518408602.pdf",
+   "fitxer": "documents/CF-2025-122ca3.md",
+   "pagines": 2,
+   "paraules": 540,
+   "sha256": "7b0aec24b412885a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-6e786f",
@@ -406,26 +425,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18786895"
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-5b3c36",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 2 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 147)",
    "data": "2025-08-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/147/202514707133.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/147/202514707133.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/147/202514707133.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/147/202514707133.pdf",
+   "fitxer": "documents/CF-2025-5b3c36.md",
+   "pagines": 3,
+   "paraules": 635,
+   "sha256": "79716c7ffe5622db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-23804b",
@@ -444,26 +465,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18786895"
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-939e0c",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques (BOPG 91)",
    "data": "2025-05-14",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/91/20259104211.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/91/20259104211.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/91/20259104211.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/91/20259104211.pdf",
+   "fitxer": "documents/CF-2025-939e0c.md",
+   "pagines": 1,
+   "paraules": 412,
+   "sha256": "19be15030a73f014",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-57b014",
@@ -482,45 +505,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18786895"
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-44eca7",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 77)",
    "data": "2025-04-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703523.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703523.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703523.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/77/20257703523.pdf",
+   "fitxer": "documents/CF-2025-44eca7.md",
+   "pagines": 4,
+   "paraules": 844,
+   "sha256": "f1805ce620ead8c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-7b3aa8",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'IBI / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 75)",
    "data": "2025-04-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/75/20257503447.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/75/20257503447.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/75/20257503447.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/75/20257503447.pdf",
+   "fitxer": "documents/CF-2025-7b3aa8.md",
+   "pagines": 2,
+   "paraules": 494,
+   "sha256": "659661ae303d44a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-108324",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18786895"
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-e7a1fa",
@@ -558,45 +585,48 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18786895"
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-0d1f68",
    "titol": "Calendari i padrons fiscals per a l'any 2024",
    "data": "2025-02-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/39/20253901486.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/39/20253901486.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/39/20253901486.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/39/20253901486.pdf",
+   "fitxer": "documents/CF-2025-0d1f68.md",
+   "pagines": 1,
+   "paraules": 113,
+   "sha256": "5737f98c2abddfe1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-d6797c",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de l'impost sobre vehicles de tracció mecànica / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 22)",
    "data": "2025-02-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/22/2025220753.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/22/2025220753.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/22/2025220753.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/22/2025220753.pdf",
+   "fitxer": "documents/CF-2025-d6797c.md",
+   "pagines": 2,
+   "paraules": 487,
+   "sha256": "334eaebf6148686c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-246b52",
@@ -615,26 +645,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18786895"
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-17f011",
    "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — 2 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 16)",
    "data": "2025-01-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160471.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160471.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160471.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/16/2025160471.pdf",
+   "fitxer": "documents/CF-2025-17f011.md",
+   "pagines": 2,
+   "paraules": 452,
+   "sha256": "737c45dc511b9c51",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-c609b6",
@@ -653,45 +685,48 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18786895"
+   "fitxa": "https://cido.diba.cat/normativa_local/18786895",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-71f1f8",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de l'impost sobre activitats econòmiques / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 156)",
    "data": "2024-08-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607245.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607245.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607245.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607245.pdf",
+   "fitxer": "documents/CF-2024-71f1f8.md",
+   "pagines": 2,
+   "paraules": 544,
+   "sha256": "5332e149a93c6be5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-6129d7",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari de cobrança, 3r període / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 156)",
    "data": "2024-08-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607244.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607244.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607244.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/156/202415607244.pdf",
+   "fitxer": "documents/CF-2024-6129d7.md",
+   "pagines": 3,
+   "paraules": 831,
+   "sha256": "71718d291d4262e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-a0c6b4",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16821984"
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-b6945d",
@@ -729,26 +765,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16821984"
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-d6864d",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 131)",
    "data": "2024-07-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105817.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105817.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105817.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/131/202413105817.pdf",
+   "fitxer": "documents/CF-2024-d6864d.md",
+   "pagines": 1,
+   "paraules": 412,
+   "sha256": "a75f93b19b309e45",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-714682",
@@ -767,26 +805,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16821984"
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-e998ac",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padrons de l'impost sobre béns immobles de naturalesa urbana, de naturalesa rústica i de característiques especials / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 74)",
    "data": "2024-04-16",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/74/20247403189.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/74/20247403189.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/74/20247403189.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/74/20247403189.pdf",
+   "fitxer": "documents/CF-2024-e998ac.md",
+   "pagines": 2,
+   "paraules": 494,
+   "sha256": "b175d149e3a71098",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-267424",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16821984"
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-e96666",
@@ -824,83 +865,88 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16821984"
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-1c0713",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari de cobrança, 2n període / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 68)",
    "data": "2024-04-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/68/20246802874.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/68/20246802874.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/68/20246802874.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/68/20246802874.pdf",
+   "fitxer": "documents/CF-2024-1c0713.md",
+   "pagines": 4,
+   "paraules": 986,
+   "sha256": "248a299f506b7070",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-5e3a62",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa per la prestació del servei de subministrament d'aigua potable (BOPG 28)",
    "data": "2024-02-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/28/20242801128.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/28/20242801128.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/28/20242801128.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/28/20242801128.pdf",
+   "fitxer": "documents/CF-2024-5e3a62.md",
+   "pagines": 1,
+   "paraules": 113,
+   "sha256": "a96cd6b8feb3da3d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-aa8530",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de l'IVTM / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 28)",
    "data": "2024-02-08",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/28/2024280990.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/28/2024280990.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/28/2024280990.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/28/2024280990.pdf",
+   "fitxer": "documents/CF-2024-aa8530.md",
+   "pagines": 2,
+   "paraules": 487,
+   "sha256": "81a0771272f86abd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-b765bf",
    "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 25)",
    "data": "2024-02-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/25/2024250851.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/25/2024250851.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/25/2024250851.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/25/2024250851.pdf",
+   "fitxer": "documents/CF-2024-b765bf.md",
+   "pagines": 2,
+   "paraules": 441,
+   "sha256": "f7d0422bcca1e26e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-6125be",
@@ -919,7 +965,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16821984"
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-461994",
@@ -938,140 +985,148 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16821984"
+   "fitxa": "https://cido.diba.cat/normativa_local/16821984",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-2e28a6",
    "titol": "Calendari i padrons fiscals per a l'any 2023",
    "data": "2023-10-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/201/202320108592.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/201/202320108592.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/201/202320108592.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/201/202320108592.pdf",
+   "fitxer": "documents/CF-2023-2e28a6.md",
+   "pagines": 1,
+   "paraules": 113,
+   "sha256": "98f148e0bd4221ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/15274397",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-c5e0df",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari de cobrança de l'IAE / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 172)",
    "data": "2023-09-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/172/202317207643.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/172/202317207643.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/172/202317207643.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/172/202317207643.pdf",
+   "fitxer": "documents/CF-2023-c5e0df.md",
+   "pagines": 2,
+   "paraules": 550,
+   "sha256": "5dd72af5fa5dd228",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/15274397",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-d2be61",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 172)",
    "data": "2023-09-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/172/202317207641.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/172/202317207641.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/172/202317207641.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/172/202317207641.pdf",
+   "fitxer": "documents/CF-2023-d2be61.md",
+   "pagines": 2,
+   "paraules": 534,
+   "sha256": "c4653bf4144c952e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/15274397",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-e25de7",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 136)",
    "data": "2023-07-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605889.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605889.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605889.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/136/202313605889.pdf",
+   "fitxer": "documents/CF-2023-e25de7.md",
+   "pagines": 1,
+   "paraules": 400,
+   "sha256": "92cf72b63f00750f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/15274397",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-a652eb",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de l'impost sobre béns immobles de naturalesa urbana, de naturalesa rústica i de característiques especials / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 76)",
    "data": "2023-04-19",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/76/20237603104.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/76/20237603104.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/76/20237603104.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/76/20237603104.pdf",
+   "fitxer": "documents/CF-2023-a652eb.md",
+   "pagines": 2,
+   "paraules": 481,
+   "sha256": "f88708dd1191f60b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/15274397",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-bf98d1",
    "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 66)",
    "data": "2023-04-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/66/20236602639.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/66/20236602639.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/66/20236602639.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/66/20236602639.pdf",
+   "fitxer": "documents/CF-2023-bf98d1.md",
+   "pagines": 2,
+   "paraules": 610,
+   "sha256": "e5dc34d443b80424",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/15274397",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-b9c358",
    "titol": "Calendari i padrons fiscals per a l'any 2022",
    "data": "2023-02-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/35/20233501192.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/35/20233501192.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/35/20233501192.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/35/20233501192.pdf",
+   "fitxer": "documents/CF-2023-b9c358.md",
+   "pagines": 1,
+   "paraules": 113,
+   "sha256": "57f98ca2e78aed5b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12818703",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-f63c3a",
@@ -1090,7 +1145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-3f918f",
@@ -1109,7 +1165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-d15ce3",
@@ -1128,102 +1185,108 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-13506c",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 144)",
    "data": "2022-07-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/144/202214406691.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/144/202214406691.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/144/202214406691.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/144/202214406691.pdf",
+   "fitxer": "documents/CF-2022-13506c.md",
+   "pagines": 1,
+   "paraules": 400,
+   "sha256": "c249e91f0321ceca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12818703",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-19c409",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari de cobrança de 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 144)",
    "data": "2022-07-29",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/144/202214406687.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/144/202214406687.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/144/202214406687.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/144/202214406687.pdf",
+   "fitxer": "documents/CF-2022-19c409.md",
+   "pagines": 2,
+   "paraules": 523,
+   "sha256": "132a03bfef6ee6bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12818703",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-d21f96",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la taxa per a la prestació del servei de recollida, transport i tractament d'escombraries (BOPG 78)",
    "data": "2022-04-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/78/20227803205.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/78/20227803205.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/78/20227803205.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/78/20227803205.pdf",
+   "fitxer": "documents/CF-2022-d21f96.md",
+   "pagines": 1,
+   "paraules": 117,
+   "sha256": "a579c1807454d1d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12818703",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-eb35f1",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padrons de l'impost sobre béns immobles de naturalesa urbana i rústica / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 0)",
    "data": "2022-04-13",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/72/20227202888.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/72/20227202888.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/72/20227202888.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/72/20227202888.pdf",
+   "fitxer": "documents/CF-2022-eb35f1.md",
+   "pagines": 2,
+   "paraules": 487,
+   "sha256": "045d224e5791eae7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12818703",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-00adf4",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 59)",
    "data": "2022-03-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/59/20225902159.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/59/20225902159.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/59/20225902159.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/59/20225902159.pdf",
+   "fitxer": "documents/CF-2022-00adf4.md",
+   "pagines": 2,
+   "paraules": 605,
+   "sha256": "9569fcc8a672a7e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12818703",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-044881",
@@ -1242,26 +1305,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-561126",
    "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — 2 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 17)",
    "data": "2022-01-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/17/2022170357.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/17/2022170357.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/17/2022170357.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/17/2022170357.pdf",
+   "fitxer": "documents/CF-2022-561126.md",
+   "pagines": 2,
+   "paraules": 414,
+   "sha256": "ea2e1dc2c17e0785",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/12818703",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-a664e2",
@@ -1280,7 +1345,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-4ec902",
@@ -1299,7 +1365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-f5bb70",
@@ -1318,7 +1385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-1ede5d",
@@ -1337,7 +1405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-546bdd",
@@ -1356,7 +1425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-716812",
@@ -1375,7 +1445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-1c115d",
@@ -1394,7 +1465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-904aab",
@@ -1413,7 +1485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-c22a0a",
@@ -1432,7 +1505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-d095c2",
@@ -1451,7 +1525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-ba1c1c",
@@ -1470,7 +1545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-2fc9c8",
@@ -1489,7 +1565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-5c130a",
@@ -1508,7 +1585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-b1a926",
@@ -1527,7 +1605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-6b8dc1",
@@ -1546,7 +1625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-52c9c1",
@@ -1565,7 +1645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-0ff637",
@@ -1584,7 +1665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-5f7dd8",
@@ -1603,7 +1685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-a52243",
@@ -1622,7 +1705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-aebfba",
@@ -1641,7 +1725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-fb2b7c",
@@ -1660,7 +1745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-c22c80",
@@ -1679,7 +1765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-dc3a2a",
@@ -1698,7 +1785,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-d9f287",
@@ -1717,7 +1805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-923e23",
@@ -1736,7 +1825,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-d362be",
@@ -1755,7 +1845,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-c9d53c",
@@ -1774,7 +1865,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-3e7843",
@@ -1793,7 +1885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-082139",
@@ -1812,7 +1905,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-097a3f",
@@ -1831,7 +1925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-4ebccf",
@@ -1850,7 +1945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-6da863",
@@ -1869,7 +1965,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-0a96c4",
@@ -1888,7 +1985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-7f7a06",
@@ -1907,7 +2005,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-1d106d",
@@ -1926,7 +2025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-cde205",
@@ -1945,7 +2045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-ac4e03",
@@ -1964,7 +2065,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-5f7df4",
@@ -1983,7 +2085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-27a7be",
@@ -2002,7 +2105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-660623",
@@ -2021,7 +2125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-95e948",
@@ -2040,7 +2145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-fc4bcc",
@@ -2059,7 +2165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-9e9758",
@@ -2078,7 +2185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-7ebdeb",
@@ -2097,7 +2205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-4b5b06",
@@ -2116,7 +2225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-d5d76e",
@@ -2135,7 +2245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-6526d0",
@@ -2154,7 +2265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-96f63c",
@@ -2173,7 +2285,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-abf64f",
@@ -2192,7 +2305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-e87d34",
@@ -2211,7 +2325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-5fb851",
@@ -2230,7 +2345,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-074602",
@@ -2249,7 +2365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-d28767",
@@ -2268,7 +2385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-7b431d",
@@ -2287,7 +2405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-ae3dc4",
@@ -2306,7 +2425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-2adde1",
@@ -2325,7 +2445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-2877d9",
@@ -2344,7 +2465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-abf56c",
@@ -2363,7 +2485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-354462",
@@ -2382,7 +2505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-240d8b",
@@ -2401,7 +2525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-073c5f",
@@ -2420,7 +2545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-21a625",
@@ -2439,7 +2565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-80e85b",
@@ -2458,7 +2585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-c15beb",
@@ -2477,7 +2605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-1d2f90",
@@ -2496,7 +2625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-620df5",
@@ -2515,7 +2645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-de9819",
@@ -2534,7 +2665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-9ad650",
@@ -2553,7 +2685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-33b0da",
@@ -2572,7 +2705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-b2bda7",
@@ -2591,7 +2725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-83f2ce",
@@ -2610,7 +2745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-2d010a",
@@ -2629,7 +2765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-761957",
@@ -2648,7 +2785,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-82a416",
@@ -2667,7 +2805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-a971ec",
@@ -2686,7 +2825,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-7c07d2",
@@ -2705,7 +2845,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-b05d05",
@@ -2724,7 +2865,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-aefa45",
@@ -2743,7 +2885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-1ed6f4",
@@ -2762,7 +2905,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-79e41f",
@@ -2781,7 +2925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-645a60",
@@ -2800,7 +2945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-3aff60",
@@ -2819,7 +2965,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2008-b7e8c3",
@@ -2838,7 +2985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-bf606f",
@@ -2857,7 +3005,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-9b09b8",
@@ -2876,7 +3025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-4d03e6",
@@ -2895,7 +3045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-3fe057",
@@ -2914,7 +3065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/204097"
+   "fitxa": "https://cido.diba.cat/normativa_local/204097",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-a6f762",
@@ -2933,7 +3085,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/204097"
+   "fitxa": "https://cido.diba.cat/normativa_local/204097",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-eae45c",
@@ -2952,7 +3105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/204097"
+   "fitxa": "https://cido.diba.cat/normativa_local/204097",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-207f59",
@@ -2971,7 +3125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/204097"
+   "fitxa": "https://cido.diba.cat/normativa_local/204097",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-7883ff",
@@ -2990,7 +3145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/204097"
+   "fitxa": "https://cido.diba.cat/normativa_local/204097",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-f9ee41",
@@ -3009,7 +3165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/155143"
+   "fitxa": "https://cido.diba.cat/normativa_local/155143",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-1bb869",
@@ -3028,7 +3185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/155143"
+   "fitxa": "https://cido.diba.cat/normativa_local/155143",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-992a2a",
@@ -3047,7 +3205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/155143"
+   "fitxa": "https://cido.diba.cat/normativa_local/155143",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-794af7",
@@ -3066,7 +3225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/155143"
+   "fitxa": "https://cido.diba.cat/normativa_local/155143",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-e87acb",
@@ -3085,7 +3245,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/155143"
+   "fitxa": "https://cido.diba.cat/normativa_local/155143",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2004-f46b2a",
@@ -3104,7 +3265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/109353"
+   "fitxa": "https://cido.diba.cat/normativa_local/109353",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2004-c03546",
@@ -3123,7 +3285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/109353"
+   "fitxa": "https://cido.diba.cat/normativa_local/109353",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2004-5bc8d9",
@@ -3142,7 +3305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/109353"
+   "fitxa": "https://cido.diba.cat/normativa_local/109353",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2003-04fb6e",
@@ -3161,7 +3325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/66119"
+   "fitxa": "https://cido.diba.cat/normativa_local/66119",
+   "revisat_obsolet": null
   }
  ]
 }

@@ -14,76 +14,39 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/riudellotsdelaselva/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 76,
-  "amb_text": 37,
+  "total": 43,
+  "amb_text": 42,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 39,
-  "pagines": 118,
+  "errors": 1,
+  "pagines": 139,
   "ocr": 1,
-  "pendents": 0
+  "pendents": 33
  },
- "pendents": 0,
+ "pendents": 33,
  "documents": [
-  {
-   "id": "CS-2026-2758ee",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament de titularitat de l'Ajuntament",
-   "data": "2026-11-20",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/224/202622409904.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/224/202622409904.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/224/202622409904.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2026-f5b8a6",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament de titularitat de l'Ajuntament — Aprovació inicial (BOPG 194)",
-   "data": "2026-10-08",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408524.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408524.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/194/202619408524.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
   {
    "id": "CS-2026-35dbde",
    "titol": "Premis estudiants 2026",
    "data": "2026-07-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306642.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306642.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306642.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/143/202614306642.pdf",
+   "fitxer": "documents/CS-2026-35dbde.md",
+   "pagines": 2,
+   "paraules": 1076,
+   "sha256": "13deed4771606880",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22003476",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-388f53",
@@ -102,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/20712419"
+   "fitxa": "https://cido.diba.cat/subvencions/20712419",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-f55b51",
@@ -121,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21933094"
+   "fitxa": "https://cido.diba.cat/subvencions/21933094",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-c2d606",
@@ -140,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/20712419"
+   "fitxa": "https://cido.diba.cat/subvencions/20712419",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-ab3dee",
@@ -159,45 +125,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/20712419"
+   "fitxa": "https://cido.diba.cat/subvencions/20712419",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-02aad8",
    "titol": "Premis Jubilació 2025",
    "data": "2026-03-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401667.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401667.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401667.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/44/20264401667.pdf",
+   "fitxer": "documents/CS-2026-02aad8.md",
+   "pagines": 2,
+   "paraules": 771,
+   "sha256": "fe1fa2a79e4f56d8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2026-98953b",
-   "titol": "Adjudicació d'1 habitatge de lloguer social — Aprovació definitiva. Convocatòria (BOPG 21)",
-   "data": "2026-02-02",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/21/2026210468.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/21/2026210468.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/21/2026210468.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/21191846",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-feb284",
@@ -216,102 +165,48 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/20712419"
-  },
-  {
-   "id": "CS-2025-62765e",
-   "titol": "Adjudicació d'1 habitatge de lloguer social — Aprovació inicial (BOPG 230)",
-   "data": "2025-12-02",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230010765.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230010765.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/230/2025230010765.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/20712419",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-2316fb",
    "titol": "Subvencions a joves esportistes d'esports individuals o en parelles que participin en competicions federades",
    "data": "2025-11-27",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010761.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010761.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010761.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/227/2025227010761.pdf",
+   "fitxer": "documents/CS-2025-2316fb.md",
+   "pagines": 3,
+   "paraules": 1129,
+   "sha256": "91344a7f7d41823e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19941555",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-998aa0",
    "titol": "Ajuts a la formació en educació en el lleure per a joves",
    "data": "2025-11-26",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/226/2025226010723.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/226/2025226010723.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/226/2025226010723.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/226/2025226010723.pdf",
+   "fitxer": "documents/CS-2025-998aa0.md",
+   "pagines": 2,
+   "paraules": 936,
+   "sha256": "6a9d78b66489af78",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2025-725c7b",
-   "titol": "Subvencions a joves esportistes d'esports individuals o en parelles que participin en competicions federades — Aprovació definitiva (BOPG 212)",
-   "data": "2025-11-06",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/212/202521209897.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/212/202521209897.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/212/202521209897.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2025-0b2343",
-   "titol": "Ajuts a la formació en educació en el lleure per a joves — Aprovació definitiva (BOPG 211)",
-   "data": "2025-11-05",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109856.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109856.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/211/202521109856.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19941540",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-255134",
@@ -330,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19941555"
+   "fitxa": "https://cido.diba.cat/subvencions/19941555",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-dc4450",
@@ -349,83 +245,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19941540"
+   "fitxa": "https://cido.diba.cat/subvencions/19941540",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-fde163",
    "titol": "Subvencions a joves esportistes d'esports individuals o en parelles que participin en competicions federades — Aprovació inicial (BOPG 150)",
    "data": "2025-08-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007141.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007141.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007141.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007141.pdf",
+   "fitxer": "documents/CS-2025-fde163.md",
+   "pagines": 12,
+   "paraules": 4074,
+   "sha256": "bbe82afca9f8b2a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2025-0e5506",
-   "titol": "Ajuts a la formació en educació en el lleure per a joves — Aprovació inicial (BOPG 150)",
-   "data": "2025-08-07",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007140.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007140.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/150/202515007140.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2025-5c2936",
-   "titol": "Premis estudiants 2025",
-   "data": "2025-07-31",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514507027.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514507027.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/145/202514507027.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2025-d31938",
-   "titol": "Premis Jubilació 2024",
-   "data": "2025-03-27",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002574.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002574.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/60/20256002574.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19941555",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-da7a33",
@@ -444,26 +285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/18935582"
-  },
-  {
-   "id": "CS-2024-2ce45f",
-   "titol": "Premis estudiants 2024",
-   "data": "2024-07-31",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/147/202414706730.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/147/202414706730.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/147/202414706730.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/18935582",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-c958b5",
@@ -482,45 +305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/17421049"
-  },
-  {
-   "id": "CS-2024-c2b56d",
-   "titol": "Premis per a jubilats 2023",
-   "data": "2024-05-14",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/93/20249304130.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/93/20249304130.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/93/20249304130.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2024-82dca4",
-   "titol": "Pla estratègic de subvencions",
-   "data": "2024-04-02",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/64/20246402468.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/64/20246402468.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/64/20246402468.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/17421049",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-b6eed6",
@@ -539,7 +325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6682223"
+   "fitxa": "https://cido.diba.cat/subvencions/6682223",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-0cfef9",
@@ -558,7 +345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/17129167"
+   "fitxa": "https://cido.diba.cat/subvencions/17129167",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-245638",
@@ -577,26 +365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15785025"
-  },
-  {
-   "id": "CS-2023-18884c",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament de titularitat de l'Ajuntament — Concessió — Inclou llistat definitiu d'admesos i exclosos (BOPG 116)",
-   "data": "2023-06-15",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/116/202311604974.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/116/202311604974.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/116/202311604974.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/15785025",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-baaa99",
@@ -615,7 +385,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/14622498"
+   "fitxa": "https://cido.diba.cat/subvencions/14622498",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-f0049f",
@@ -634,26 +405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15031929"
-  },
-  {
-   "id": "CS-2023-cc3e3f",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament de titularitat de l'Ajuntament — Aprovació definitiva. Convocatòria (BOPG 39)",
-   "data": "2023-02-24",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/39/20233901351.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/39/20233901351.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/39/20233901351.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/15031929",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-4b1843",
@@ -672,26 +425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/14784370"
-  },
-  {
-   "id": "CS-2023-9032bf",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament de titularitat de l'Ajuntament — Aprovació inicial (BOPG 7)",
-   "data": "2023-01-11",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/7/20237020.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/7/20237020.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/7/20237020.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/14784370",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-92126b",
@@ -710,7 +445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13644600"
+   "fitxa": "https://cido.diba.cat/subvencions/13644600",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-1245e1",
@@ -729,26 +465,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22003476"
-  },
-  {
-   "id": "CS-2022-3100ad",
-   "titol": "Ajuts per a la quota d'alta a la fibra òptica",
-   "data": "2022-06-21",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/118/202211805689.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/118/202211805689.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/118/202211805689.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22003476",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-dcb952",
@@ -767,45 +485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13121580"
-  },
-  {
-   "id": "CS-2022-4bb7ef",
-   "titol": "Ajuts per a la quota d'alta a la fibra òptica — Aprovació inicial (BOPG 63)",
-   "data": "2022-03-31",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/63/20226302388.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/63/20226302388.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/63/20226302388.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2022-403499",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament de titularitat de l'Ajuntament",
-   "data": "2022-03-17",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/53/20225301930.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/53/20225301930.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/53/20225301930.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/13121580",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-9f8c2a",
@@ -824,26 +505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/12982656"
-  },
-  {
-   "id": "CS-2022-691817",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament de titularitat de l'Ajuntament — Aprovació definitiva. Convocatòria (BOPG 40)",
-   "data": "2022-02-28",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/40/20224001316.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/40/20224001316.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/40/20224001316.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/12982656",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-c56808",
@@ -862,7 +525,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/12705017"
+   "fitxa": "https://cido.diba.cat/subvencions/12705017",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-9321f1",
@@ -881,7 +545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-537784",
@@ -900,26 +565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/12705017"
-  },
-  {
-   "id": "CS-2022-c7c65d",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament de titularitat de l'Ajuntament — Aprovació inicial (BOPG 9)",
-   "data": "2022-01-14",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/9/20229011352.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/9/20229011352.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/9/20229011352.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/12705017",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-5d029a",
@@ -938,7 +585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11283538"
+   "fitxa": "https://cido.diba.cat/subvencions/11283538",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-12e9d0",
@@ -957,7 +605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11161033"
+   "fitxa": "https://cido.diba.cat/subvencions/11161033",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-1906b2",
@@ -976,45 +625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10729235"
-  },
-  {
-   "id": "CS-2020-81ed81",
-   "titol": "Ajuts a les famílies afectades per la COVID-19 — Convocatòria — BDNS: 527558 (BOPG 199)",
-   "data": "2020-10-15",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/199/202019907390.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/199/202019907390.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/199/202019907390.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2020-d26665",
-   "titol": "Ajuts a les famílies afectades per la COVID-19 — Aprovació inicial. Convocatòria (BOPG 195)",
-   "data": "2020-10-08",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/195/202019507013.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/195/202019507013.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/195/202019507013.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/10729235",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-1d0d60",
@@ -1033,7 +645,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10377919"
+   "fitxa": "https://cido.diba.cat/subvencions/10377919",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-b8d781",
@@ -1052,7 +665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10377919"
+   "fitxa": "https://cido.diba.cat/subvencions/10377919",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-2440ff",
@@ -1071,7 +685,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10328181"
+   "fitxa": "https://cido.diba.cat/subvencions/10328181",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-92b01b",
@@ -1090,64 +705,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10328181"
-  },
-  {
-   "id": "CS-2020-87287f",
-   "titol": "Ajuts excepcionals per subvencionar el sector comercial i de serveis afectats econòmicament per l'epidèmia originada per la COVID-19 — Aprovació inicial. Convocatòria (BOPG 122)",
-   "data": "2020-06-26",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/122/202012204215.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/122/202012204215.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/122/202012204215.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2020-5237a2",
-   "titol": "Ajuts excepcionals per subvencionar el sector comercial i de serveis afectats econòmicament per l'epidèmia originada per la COVID-19",
-   "data": "2020-06-26",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/122/202012204214.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/122/202012204214.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/122/202012204214.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2020-a5a1a0",
-   "titol": "Pla estratègic de subvencions — Aprovació inicial — 2020-2021 (BOPG 116)",
-   "data": "2020-06-17",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603723.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603723.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/116/202011603723.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/10328181",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-ba8815",
@@ -1166,7 +725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6682223"
+   "fitxa": "https://cido.diba.cat/subvencions/6682223",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-74708b",
@@ -1185,7 +745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/9693301"
+   "fitxa": "https://cido.diba.cat/subvencions/9693301",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-314eaf",
@@ -1204,7 +765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/9651736"
+   "fitxa": "https://cido.diba.cat/subvencions/9651736",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-5915db",
@@ -1223,64 +785,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6682223"
-  },
-  {
-   "id": "CS-2018-7d7d4f",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament titularitat de l'Ajuntament",
-   "data": "2018-01-24",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/17/2018170390.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/17/2018170390.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/17/2018170390.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2017-354941",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament titularitat de l'Ajuntament — Aprovació definitiva. Convocatòria (BOPG 150)",
-   "data": "2017-08-07",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/150/201715006735.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/150/201715006735.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/150/201715006735.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2017-fba2d3",
-   "titol": "Adjudicació, en règim de lloguer jove, d'habitatges i places d'aparcament titularitat de l'Ajuntament — Aprovació inicial (BOPG 115)",
-   "data": "2017-06-16",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/115/201711505028.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/115/201711505028.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/115/201711505028.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/6682223",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2017-b759cd",
@@ -1299,64 +805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6682223"
-  },
-  {
-   "id": "CS-2017-f817a6",
-   "titol": "Pla estratègic de subvencions — Aprovació definitiva (BOPG 23)",
-   "data": "2017-02-02",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230648.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230648.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/23/2017230648.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2017-52f5b4",
-   "titol": "Pla estratègic de subvencions — Aprovació definitiva (BOPG 18)",
-   "data": "2017-01-26",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180430.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180430.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2017/18/2017180430.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2016-afbc6d",
-   "titol": "Pla estratègic de subvencions — Aprovació inicial (BOPG 224)",
-   "data": "2016-11-23",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/224/201622409722.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/224/201622409722.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/224/201622409722.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/6682223",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2016-903fa3",
@@ -1375,7 +825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6682223"
+   "fitxa": "https://cido.diba.cat/subvencions/6682223",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2016-c45d15",
@@ -1394,45 +845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6221211"
-  },
-  {
-   "id": "CS-2016-7bee13",
-   "titol": "Ordenança general de subvencions — Aprovació definitiva (BOPG 9)",
-   "data": "2016-01-15",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/9/20169076.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2016/9/20169076.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2016/9/20169076.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
-  },
-  {
-   "id": "CS-2015-f39e74",
-   "titol": "Ordenança general de subvencions — Aprovació inicial (BOPG 224)",
-   "data": "2015-11-20",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/224/2015224010730.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2015/224/2015224010730.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2015/224/2015224010730.pdf: ssl4.ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/6221211",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2015-812e88",
@@ -1451,7 +865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/6221211"
+   "fitxa": "https://cido.diba.cat/subvencions/6221211",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2012-0e88a6",
@@ -1470,7 +885,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21191846"
+   "fitxa": "https://cido.diba.cat/subvencions/21191846",
+   "revisat_obsolet": null
   }
  ]
 }

@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/lapera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 17,
-  "amb_text": 11,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 6,
-  "pagines": 23,
+  "errors": 0,
+  "pagines": 72,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18659695"
+   "fitxa": "https://cido.diba.cat/oposicions/18659695",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-d7b93a",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18659695"
+   "fitxa": "https://cido.diba.cat/oposicions/18659695",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-1ae840",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18659695"
+   "fitxa": "https://cido.diba.cat/oposicions/18659695",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2025-c4e0cb",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18659695"
+   "fitxa": "https://cido.diba.cat/oposicions/18659695",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-e4788b",
@@ -121,64 +125,68 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18659695"
+   "fitxa": "https://cido.diba.cat/oposicions/18659695",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-487d0f",
    "titol": "2 places de Personal oficis varis brigada municipal — Bases específiques. Convocatòria. Temari (BOPG 249)",
    "data": "2024-12-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011703.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011703.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011703.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/249/2024249011703.pdf",
+   "fitxer": "documents/RP-2024-487d0f.md",
+   "pagines": 20,
+   "paraules": 8535,
+   "sha256": "a201a1bed46f38d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 20,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/18659695",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2024-ce0c8b",
    "titol": "2 places de Personal oficis varis brigada municipal — Oferta pública (BOPG 248)",
    "data": "2024-12-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011596.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011596.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011596.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/248/2024248011596.pdf",
+   "fitxer": "documents/RP-2024-ce0c8b.md",
+   "pagines": 1,
+   "paraules": 398,
+   "sha256": "cff0893079789282",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/18659695",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-f51338",
    "titol": "2 places de Personal oficis varis brigada municipal — Oferta pública (BOPG 239)",
    "data": "2023-12-15",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/239/2023239010558.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/239/2023239010558.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/239/2023239010558.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/239/2023239010558.pdf",
+   "fitxer": "documents/RP-2023-f51338.md",
+   "pagines": 1,
+   "paraules": 155,
+   "sha256": "5f1a4519989ecab6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/18659695",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-c26c43",
@@ -197,26 +205,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18659695"
+   "fitxa": "https://cido.diba.cat/oposicions/18659695",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-96cded",
    "titol": "1 plaça d'Administratiu",
    "data": "2023-10-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/196/202319608370.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/196/202319608370.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/196/202319608370.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/196/202319608370.pdf",
+   "fitxer": "documents/RP-2023-96cded.md",
+   "pagines": 1,
+   "paraules": 329,
+   "sha256": "60cedb4a3f908ecc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13374387",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-21c941",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13374387"
+   "fitxa": "https://cido.diba.cat/oposicions/13374387",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-5b24a6",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13374387"
+   "fitxa": "https://cido.diba.cat/oposicions/13374387",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2023-fe16c6",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13374387"
+   "fitxa": "https://cido.diba.cat/oposicions/13374387",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-582d64",
@@ -292,26 +305,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13374387"
+   "fitxa": "https://cido.diba.cat/oposicions/13374387",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-2488a1",
    "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria (BOPG 244)",
    "data": "2022-12-23",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011681.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011681.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011681.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/244/2022244011681.pdf",
+   "fitxer": "documents/RP-2022-2488a1.md",
+   "pagines": 24,
+   "paraules": 8454,
+   "sha256": "b88a3f7b4fbd024e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 24,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13374387",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-4a9118",
@@ -330,26 +345,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13374387"
+   "fitxa": "https://cido.diba.cat/oposicions/13374387",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-d1132c",
    "titol": "1 plaça d'Administratiu — Oferta pública (BOPG 96)",
    "data": "2022-05-19",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/96/20229604250.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/96/20229604250.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/96/20229604250.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/96/20229604250.pdf",
+   "fitxer": "documents/RP-2022-d1132c.md",
+   "pagines": 2,
+   "paraules": 454,
+   "sha256": "fb4e6dda59eaaa9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/13374387",
+   "revisat_obsolet": null
   }
  ]
 }

@@ -1,0 +1,38 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--78b7c5"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17217"
+titol: "Pressupost i plantilla per a l'any 2022 — Aprovació inicial (BOPG 225)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2021/225/202122509727.pdf"
+data: "2021-11-24"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2021/225/202122509727.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/12547022"
+pagines: 1
+paraules: 428
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT  DE  VILADAMAT Plaça de l’1 d’O **c** tubre, 1  17137 VILADAMAT Tel. 972788082 _<u>ajuntament@viladamat.cat</u>_ 
+
+
+Anunci d’aprovaci **ó** inicial del pressupost general i la plantilla **d** e personal per a l’exercici 2022. 
+
+Aprovat inicialmen **t** pel Ple d’aquesta Entitat Local, en sessió c **e** lebrada el dia 10 de novembre de 2021, el **p** ressupost general d’ingressos i despeses p **e** r a l’exercici de 2022, aquest quedarà ex **p** osat al públic durant el termini de quinze dies hàbils, a comptar des del dia següe **n** t a la data d’inserció del present anunci en **e** l Butlletí Oficial de la Província de Girona. Dins d’aquest termini, qualsevol persona i **n** teressada podrà examinar-lo i presentar l **e** s reclamacions que estimi convenients, ta **l** i com disposa l’article 169 del Reial dec **r** et legislatiu 2/2004, de 5 de març, pel qual s’aprovà el Text refós de la llei reguladora **d** e les hisendes locals. 
+
+Igualment s’ha apr **o** vat la plantilla de personal, que comprèn tots els llocs de treball reservats als funcio **n** aris, personal laboral i eventual. En compl **i** ment d’allò que assenyala l’article 283 del DL 2/2003, de 28 d’abril, pel qual s’aprovà el Text refós de la llei municipal i de règi **m** local de Catalunya, en concordança amb el **s** articles 25 a 32 del Decret 214/1990, de **3** 0 de juliol, pel qual s’aprovà el Reglamen **t** del personal al servei de les entitats locals **,** aquesta quedarà exposada al públic durant **e** l termini de vint dies hàbils, comptats a pa **r** tir del següent a la data d’inserció del pre **s** ent anunci en el Butlletí Oficial de la P **r** ovíncia de Girona. Dins d’aquest termi **n** i, les persones interessades podran presen **t** ar les al·legacions i reclamacions que estimi **n** pertinents. 
+
+El Pressupost i la P **l** antilla de Personal es consideraran definitiv **a** ment aprovats si durant els esmentats perí **o** des no es presenten reclamacions, de co **n** formitat amb la legislació vigent, procedin **t** -se a la publicació en aquest Diari Oficial d **e** la Província del resum del pressupost a niv **e** ll de capítols. 
+
+Viladamat, a setze **d** e novembre de dos mil vint-i-u. 
+
+L’alcaldessa, Dolors Pons Sais 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per DOLORS PONS SAIS en data 16/11/2021
+

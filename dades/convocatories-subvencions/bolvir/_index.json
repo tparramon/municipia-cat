@@ -14,15 +14,15 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/bolvir/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
   "total": 67,
-  "amb_text": 33,
+  "amb_text": 60,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 31,
-  "pagines": 83,
+  "errors": 4,
+  "pagines": 146,
   "ocr": 0,
   "pendents": 0
  },
@@ -33,19 +33,20 @@
    "titol": "Subvencions de l'escola llar infants i escola bressol, curs 2025-2026",
    "data": "2026-09-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808357.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808357.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808357.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/188/202618808357.pdf",
+   "fitxer": "documents/CS-2026-6580a5.md",
+   "pagines": 1,
+   "paraules": 441,
+   "sha256": "76a865f6f297c14e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22240286",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-75fb44",
@@ -64,45 +65,48 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22240286"
+   "fitxa": "https://cido.diba.cat/subvencions/22240286",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-00edf6",
    "titol": "Ajuts per a alumnes d'ESO i estudis postobligatoris, curs 2026-2027",
    "data": "2026-09-22",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208227.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208227.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208227.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/182/202618208227.pdf",
+   "fitxer": "documents/CS-2026-00edf6.md",
+   "pagines": 1,
+   "paraules": 378,
+   "sha256": "5bab3bd1f18109a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22167355",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-402004",
    "titol": "Ajuts a menors i adolescents entre 6 i 17 anys per a la pràctica esportiva fora d'horari escolar, curs 2026-2027",
    "data": "2026-09-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108112.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108112.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108112.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/181/202618108112.pdf",
+   "fitxer": "documents/CS-2026-402004.md",
+   "pagines": 1,
+   "paraules": 404,
+   "sha256": "a4f4174351b0f492",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22167382",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-a5fd75",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22167355"
+   "fitxa": "https://cido.diba.cat/subvencions/22167355",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-ee9cd0",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22167382"
+   "fitxa": "https://cido.diba.cat/subvencions/22167382",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-666d9e",
@@ -159,26 +165,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21135843"
+   "fitxa": "https://cido.diba.cat/subvencions/21135843",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-06bc69",
    "titol": "Ajuts a menors i adolescents entre 6 i 17 anys per a la pràctica esportiva fora d'horari escolar, curs 2025-2026 — Convocatòria — BDNS: 888341 (BOPG 37)",
    "data": "2026-02-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701370.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701370.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701370.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/37/20263701370.pdf",
+   "fitxer": "documents/CS-2026-06bc69.md",
+   "pagines": 1,
+   "paraules": 326,
+   "sha256": "484dd68b9824657c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/21135843",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2026-3d1d26",
@@ -197,26 +205,28 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/21135843"
+   "fitxa": "https://cido.diba.cat/subvencions/21135843",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-14baa8",
    "titol": "1r concurs de pessebres: Vivim el Nadal al Museu Espai Ceretània",
    "data": "2025-12-18",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/241/2025241011551.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/241/2025241011551.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/241/2025241011551.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/241/2025241011551.pdf",
+   "fitxer": "documents/CS-2025-14baa8.md",
+   "pagines": 4,
+   "paraules": 1129,
+   "sha256": "49019d261ab42b4e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/20799165",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-3ff399",
@@ -235,64 +245,68 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/20522244"
+   "fitxa": "https://cido.diba.cat/subvencions/20522244",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-62ec40",
    "titol": "Subvencions de l'escola llar infants i escola bressol, curs 2024-2025",
    "data": "2025-10-02",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/188/202518808835.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/188/202518808835.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/188/202518808835.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/188/202518808835.pdf",
+   "fitxer": "documents/CS-2025-62ec40.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "539bd95f2f6be4e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/20350876",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-caae18",
    "titol": "Ajuts per a alumnes d'ESO i estudis postobligatoris, curs 2025-2026",
    "data": "2025-10-01",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/187/202518708818.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/187/202518708818.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/187/202518708818.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/187/202518708818.pdf",
+   "fitxer": "documents/CS-2025-caae18.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "e13da52061221298",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19901862",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-097fa9",
    "titol": "Subvencions de l'escola llar infants i escola bressol, curs 2025-2026 — Aprovació definitiva de modificació — Text refós (BOPG 144)",
    "data": "2025-07-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406796.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406796.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406796.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/144/202514406796.pdf",
+   "fitxer": "documents/CS-2025-097fa9.md",
+   "pagines": 4,
+   "paraules": 1479,
+   "sha256": "7c2f3d1247fee9e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22240286",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-8c22ad",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/18137412"
+   "fitxa": "https://cido.diba.cat/subvencions/18137412",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-52fdec",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19199824"
+   "fitxa": "https://cido.diba.cat/subvencions/19199824",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-49aa75",
@@ -349,26 +365,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22167382"
+   "fitxa": "https://cido.diba.cat/subvencions/22167382",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-f88684",
    "titol": "Premi El Castellot de Bolvir, curs 2024-2025 — Aprovació inicial de modificació (BOPG 136)",
    "data": "2025-07-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/136/202513606532.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/136/202513606532.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/136/202513606532.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/136/202513606532.pdf",
+   "fitxer": "documents/CS-2025-f88684.md",
+   "pagines": 4,
+   "paraules": 1573,
+   "sha256": "7ccf7881acbb8d8f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/19199824",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-5343a4",
@@ -387,26 +405,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/19199824"
+   "fitxa": "https://cido.diba.cat/subvencions/19199824",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2025-1f95a9",
    "titol": "Ajuts a menors i adolescents entre 6 i 17 anys per a la pràctica esportiva fora d'horari escolar, curs 2026-2027 — Aprovació definitiva (BOPG 36)",
    "data": "2025-02-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/36/20253601331.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2025/36/20253601331.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2025/36/20253601331.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/36/20253601331.pdf",
+   "fitxer": "documents/CS-2025-1f95a9.md",
+   "pagines": 7,
+   "paraules": 3035,
+   "sha256": "3d9ef8ec16ee6968",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22167382",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-9ec424",
@@ -425,26 +445,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/18137412"
+   "fitxa": "https://cido.diba.cat/subvencions/18137412",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-18f286",
    "titol": "Ajuts a menors i adolescents entre 6 i 17 anys per a la pràctica esportiva fora d'horari escolar, curs 2026-2027 — Aprovació inicial (BOPG 229)",
    "data": "2024-11-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/229/2024229010226.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/229/2024229010226.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/229/2024229010226.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/229/2024229010226.pdf",
+   "fitxer": "documents/CS-2024-18f286.md",
+   "pagines": 1,
+   "paraules": 421,
+   "sha256": "e7157adbaa6cc4ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22167382",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-2cea3c",
@@ -463,7 +485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22240286"
+   "fitxa": "https://cido.diba.cat/subvencions/22240286",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-b12913",
@@ -482,45 +505,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22167382"
+   "fitxa": "https://cido.diba.cat/subvencions/22167382",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-14069c",
    "titol": "Subvencions de l'escola llar infants i escola bressol, curs 2025-2026 — Aprovació inicial de modificació (BOPG 211)",
    "data": "2024-11-04",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109327.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109327.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109327.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/211/202421109327.pdf",
+   "fitxer": "documents/CS-2024-14069c.md",
+   "pagines": 1,
+   "paraules": 424,
+   "sha256": "ed53e8479b80c5b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/22240286",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-28862d",
    "titol": "Ajuts de col·laboració econòmica per a alumnes d'ESO i d'estudis reglats post-obligatoris, curs 2024-2025 — Convocatòria — BDNS: 788012 (BOPG 191)",
    "data": "2024-10-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/191/202419108525.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/191/202419108525.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/191/202419108525.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/191/202419108525.pdf",
+   "fitxer": "documents/CS-2024-28862d.md",
+   "pagines": 1,
+   "paraules": 216,
+   "sha256": "c2e2ecd33efbe0e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/18137412",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-8a0a33",
@@ -539,7 +565,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/18137412"
+   "fitxa": "https://cido.diba.cat/subvencions/18137412",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-42bf49",
@@ -558,26 +585,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/17584090"
+   "fitxa": "https://cido.diba.cat/subvencions/17584090",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-aff1d1",
    "titol": "Premi Fundació el Castellot de Bolvir, curs 2023-2024",
    "data": "2024-06-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/117/202411705299.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2024/117/202411705299.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2024/117/202411705299.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/117/202411705299.pdf",
+   "fitxer": "documents/CS-2024-aff1d1.md",
+   "pagines": 1,
+   "paraules": 271,
+   "sha256": "c356293e5abb0433",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/17584090",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2024-fcf32b",
@@ -596,7 +625,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/17176669"
+   "fitxa": "https://cido.diba.cat/subvencions/17176669",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-f497b6",
@@ -615,7 +645,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16286696"
+   "fitxa": "https://cido.diba.cat/subvencions/16286696",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-94cced",
@@ -634,7 +665,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16054151"
+   "fitxa": "https://cido.diba.cat/subvencions/16054151",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-a01248",
@@ -653,7 +685,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16054151"
+   "fitxa": "https://cido.diba.cat/subvencions/16054151",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-7fb069",
@@ -672,26 +705,28 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16054151"
+   "fitxa": "https://cido.diba.cat/subvencions/16054151",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-b2b9fc",
    "titol": "Premi Fundació el Castellot de Bolvir - Oriol Mercadal, curs 2022-2023",
    "data": "2023-10-31",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/209/202320908892.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/209/202320908892.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/209/202320908892.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/209/202320908892.pdf",
+   "fitxer": "documents/CS-2023-b2b9fc.md",
+   "pagines": 1,
+   "paraules": 392,
+   "sha256": "84a13f78b436bc3f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/15655289",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-025f04",
@@ -710,7 +745,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/16286696"
+   "fitxa": "https://cido.diba.cat/subvencions/16286696",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-82a0f1",
@@ -729,26 +765,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15655289"
+   "fitxa": "https://cido.diba.cat/subvencions/15655289",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-25bdd2",
    "titol": "Adjudicació de 2 habitatges de protecció oficial — Aprovació inicial (BOPG 182)",
    "data": "2023-09-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2023/182/202318207968.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2023/182/202318207968.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2023/182/202318207968.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2023/182/202318207968.pdf",
+   "fitxer": "documents/CS-2023-25bdd2.md",
+   "pagines": 7,
+   "paraules": 2771,
+   "sha256": "02ef458d1b81f7fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/16054151",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-bdaef4",
@@ -767,7 +805,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15655289"
+   "fitxa": "https://cido.diba.cat/subvencions/15655289",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-895233",
@@ -786,7 +825,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15655289"
+   "fitxa": "https://cido.diba.cat/subvencions/15655289",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2023-6f9f32",
@@ -805,7 +845,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15263102"
+   "fitxa": "https://cido.diba.cat/subvencions/15263102",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-406d3b",
@@ -824,26 +865,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/14244247"
+   "fitxa": "https://cido.diba.cat/subvencions/14244247",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-83b1c5",
    "titol": "Ajuts de col·laboració econòmica per a alumnes d'ESO i d'estudis reglats post-obligatoris, curs 2022-2023 — Convocatòria — BDNS: 658742 (BOPG 220)",
    "data": "2022-11-17",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2022/220/2022220010087.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2022/220/2022220010087.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2022/220/2022220010087.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2022/220/2022220010087.pdf",
+   "fitxer": "documents/CS-2022-83b1c5.md",
+   "pagines": 1,
+   "paraules": 444,
+   "sha256": "82fc0070e2e45ba7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/14244247",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2022-a5108f",
@@ -862,7 +905,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/14244247"
+   "fitxa": "https://cido.diba.cat/subvencions/14244247",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-b4b259",
@@ -881,7 +925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/9504529"
+   "fitxa": "https://cido.diba.cat/subvencions/9504529",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-de0072",
@@ -900,45 +945,48 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-554c54",
    "titol": "Premi Fundació el Castellot de Bolvir - Oriol Mercadal, any 2021 — Aprovació inicial. Convocatòria (BOPG 98)",
    "data": "2021-05-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/98/20219804344.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/98/20219804344.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/98/20219804344.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/98/20219804344.pdf",
+   "fitxer": "documents/CS-2021-554c54.md",
+   "pagines": 3,
+   "paraules": 1218,
+   "sha256": "db1b12ad1273d91f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11758105",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-a0d41a",
    "titol": "Premi Fundació el Castellot de Bolvir - Oriol Mercadal, any 2021",
    "data": "2021-05-24",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/98/20219804345.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/98/20219804345.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/98/20219804345.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/98/20219804345.pdf",
+   "fitxer": "documents/CS-2021-a0d41a.md",
+   "pagines": 1,
+   "paraules": 439,
+   "sha256": "b95850c5ebec1604",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11758105",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-704031",
@@ -957,45 +1005,48 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11224385"
+   "fitxa": "https://cido.diba.cat/subvencions/11224385",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-62bff6",
    "titol": "Subvencions per al sector comercial i serveis afectat econòmicament per la COVID-19 — Convocatòria — BDNS: 547599 (BOPG 24)",
    "data": "2021-02-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/24/2021240883.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/24/2021240883.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/24/2021240883.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/24/2021240883.pdf",
+   "fitxer": "documents/CS-2021-62bff6.md",
+   "pagines": 1,
+   "paraules": 353,
+   "sha256": "ddfecd9efe7a633a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11224385",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-16bcdc",
    "titol": "Subvencions per al sector comercial i serveis afectat econòmicament per la COVID-19 — Aprovació inicial. Convocatòria (BOPG 24)",
    "data": "2021-02-05",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2021/24/2021240882.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2021/24/2021240882.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2021/24/2021240882.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2021/24/2021240882.pdf",
+   "fitxer": "documents/CS-2021-16bcdc.md",
+   "pagines": 5,
+   "paraules": 2022,
+   "sha256": "e6efdb88d1310791",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/11224385",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-651a6f",
@@ -1014,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11224385"
+   "fitxa": "https://cido.diba.cat/subvencions/11224385",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2021-4dabbe",
@@ -1033,7 +1085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-c3ca00",
@@ -1052,7 +1105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-8f7f49",
@@ -1071,7 +1125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-abde12",
@@ -1090,45 +1145,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/9264029"
+   "fitxa": "https://cido.diba.cat/subvencions/9264029",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2020-938fd8",
    "titol": "Ajuts puntuals a les persones grans, per tal de fer front al pagament d'una estada temporal limitada a la residència privada de Puigcerdà o de Bellver de la Cerdanya en espera de l'atorgament d'una plaça pública — Aprovació definitiva (BOPG 121)",
    "data": "2020-06-25",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2020/121/202012103984.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2020/121/202012103984.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2020/121/202012103984.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2020/121/202012103984.pdf",
+   "fitxer": "documents/CS-2020-938fd8.md",
+   "pagines": 5,
+   "paraules": 2046,
+   "sha256": "c8078e01c5be6f2c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/9264029",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-7a9a66",
    "titol": "Subvencions en l'àmbit de l'educació en relació al curs escolar 2020-2021 — Aprovació definitiva de modificació — Text íntegre (BOPG 235)",
    "data": "2019-12-10",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/235/201923509645.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/235/201923509645.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/235/201923509645.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/235/201923509645.pdf",
+   "fitxer": "documents/CS-2019-7a9a66.md",
+   "pagines": 3,
+   "paraules": 1440,
+   "sha256": "fab42a244d9222a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/9504529",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-f9e6c9",
@@ -1147,45 +1205,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/9504529"
+   "fitxa": "https://cido.diba.cat/subvencions/9504529",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-6c6d6b",
    "titol": "Subvencions en l'àmbit de l'educació en relació al curs escolar 2020-2021 — Aprovació inicial de modificació (BOPG 192)",
    "data": "2019-10-07",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/192/201919207698.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/192/201919207698.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/192/201919207698.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/192/201919207698.pdf",
+   "fitxer": "documents/CS-2019-6c6d6b.md",
+   "pagines": 1,
+   "paraules": 387,
+   "sha256": "da182741c8e441cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/9504529",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-1bf8ee",
    "titol": "Ajuts puntuals a les persones grans, per tal de fer front al pagament d'una estada temporal limitada a la residència privada de Puigcerdà o de Bellver de la Cerdanya en espera de l'atorgament d'una plaça pública — Aprovació inicial (BOPG 190)",
    "data": "2019-10-03",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/190/201919007620.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/190/201919007620.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/190/201919007620.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/190/201919007620.pdf",
+   "fitxer": "documents/CS-2019-1bf8ee.md",
+   "pagines": 1,
+   "paraules": 354,
+   "sha256": "8e2d648880746fca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/9264029",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-531504",
@@ -1204,26 +1265,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2019-10bb18",
    "titol": "Premi Fundació el Castellot de Bolvir - Oriol Mercadal, per a l'any 2019",
    "data": "2019-01-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2019/14/2019140211.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2019/14/2019140211.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2019/14/2019140211.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2019/14/2019140211.pdf",
+   "fitxer": "documents/CS-2019-10bb18.md",
+   "pagines": 4,
+   "paraules": 1405,
+   "sha256": "5fb2c426906e7258",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/8436723",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-486b4f",
@@ -1242,7 +1305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-236305",
@@ -1261,7 +1325,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-f65621",
@@ -1280,26 +1345,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/8004968"
+   "fitxa": "https://cido.diba.cat/subvencions/8004968",
+   "revisat_obsolet": null
   },
   {
    "id": "CS-2018-3fa004",
    "titol": "Ajuts per a les famílies amb nens escolaritzats a l'escola municipal de Santa Cecília i a l'escola bressol l'Oreneta: alumnes d'ESO i d'estudis reglats postobligatoris, curs 2018-2019 — Aprovació inicial (BOPG 146)",
    "data": "2018-07-30",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/146/201814606694.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2018/146/201814606694.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2018/146/201814606694.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/146/201814606694.pdf",
+   "fitxer": "documents/CS-2018-3fa004.md",
+   "pagines": 1,
+   "paraules": 338,
+   "sha256": "ac96bb15f34ca200",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/subvencions/8004968",
+   "revisat_obsolet": null
   }
  ]
 }

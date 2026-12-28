@@ -14,25 +14,25 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/elsplansdesio/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 1,
-  "amb_text": 0,
+  "total": 2,
+  "amb_text": 1,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 0,
+  "pagines": 1,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "CS-2018-68d924",
-   "titol": "Concurs d'idees per a l'execució d'una escultura commemorativa de Manuel de Pedrolo amb motiu del centenari del seu naixement, any 2018",
+   "id": "CS-2018-f7d33f",
+   "titol": "Concurs d'idees per a l'execució d'una escultura commemorativa de Manuel de Pedrolo amb motiu del centenari del seu naixement, any 2018 — Aprovació inicial (TA 0)",
    "data": "2018-05-14",
-   "url": "https://cido.diba.cat/subvencions/7805979",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=153901&idens=2591180001",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -40,12 +40,33 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2018-6b6d15",
+   "titol": "Concurs d'idees per a l'execució d'una escultura commemorativa de Manuel de Pedrolo amb motiu del centenari del seu naixement, any 2018",
+   "data": "2018-05-14",
+   "url": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_92_3394",
+   "pdf": "http://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2018_92_3394",
+   "fitxer": "documents/CS-2018-6b6d15.md",
+   "pagines": 1,
+   "paraules": 322,
+   "sha256": "09502018d035a327",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/7805979",
+   "revisat_obsolet": null
   }
  ]
 }

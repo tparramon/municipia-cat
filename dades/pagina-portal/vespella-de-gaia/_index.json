@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-28",
  "motor": "6",
  "resum": {
   "total": 739,
   "pagines": 135,
   "pagines_text": 45,
   "documents": 604,
-  "documents_text": 461,
+  "documents_text": 464,
   "sense_text": 94,
-  "errors": 138,
-  "paraules": 1796439,
+  "errors": 135,
+  "paraules": 1851455,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 43,
   "seccions_antigues": 0,
@@ -2192,22 +2192,22 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--088db1",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--976af4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43164",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4316490004/2025/d3a3ba55-b263-429a-8812-6879571bd95b/Acta%20ple%20ordinari%2030-7-2025.pdf",
-   "data": "2025-07-30",
-   "pdf": "https://media.seu-e.cat/acteca/4316490004/2025/d3a3ba55-b263-429a-8812-6879571bd95b/Acta%20ple%20ordinari%2030-7-2025.pdf",
+   "url": "https://media.seu-e.cat/acteca/4316490004/2025/dddffebb-7bbb-4e3d-84db-2cc0e2c055a6/Acta%20ple%20ordinari%201-10-2025.pdf",
+   "data": "2025-10-01",
+   "pdf": "https://media.seu-e.cat/acteca/4316490004/2025/dddffebb-7bbb-4e3d-84db-2cc0e2c055a6/Acta%20ple%20ordinari%201-10-2025.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 7051,
-   "pagines": 19,
+   "paraules": 3321,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "3bbafa5ecc15416e7e5491fea75e414f17f8417dad8cca81cc0080f0470f3173",
+   "sha256": "78fe0707dcff0d0998d75fd7ec8e6597b4302417b4bad1d2e7a483c5407ed3b8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--088db1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--976af4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21fcd6",
@@ -2226,6 +2226,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--21fcd6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--088db1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43164",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4316490004/2025/d3a3ba55-b263-429a-8812-6879571bd95b/Acta%20ple%20ordinari%2030-7-2025.pdf",
+   "data": "2025-07-30",
+   "pdf": "https://media.seu-e.cat/acteca/4316490004/2025/d3a3ba55-b263-429a-8812-6879571bd95b/Acta%20ple%20ordinari%2030-7-2025.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 7051,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "3bbafa5ecc15416e7e5491fea75e414f17f8417dad8cca81cc0080f0470f3173",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--088db1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b97f76",
@@ -3110,24 +3128,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--077173.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a8f6a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43164",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4316490004/2019/c084283f-7b4e-4ecb-b710-1eaaebb6c6c0/190429%20extra%20sorteig.pdf",
-   "data": "2019",
-   "pdf": "https://media.seu-e.cat/acteca/4316490004/2019/c084283f-7b4e-4ecb-b710-1eaaebb6c6c0/190429%20extra%20sorteig.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 386,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "638b5d89ef83662f9c8a9c23bbc07c11a42caa949b04d23bb1c71d38bf4e4f6a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a8f6a.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f2600d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3144,6 +3144,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f2600d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a8f6a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43164",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4316490004/2019/c084283f-7b4e-4ecb-b710-1eaaebb6c6c0/190429%20extra%20sorteig.pdf",
+   "data": "2019",
+   "pdf": "https://media.seu-e.cat/acteca/4316490004/2019/c084283f-7b4e-4ecb-b710-1eaaebb6c6c0/190429%20extra%20sorteig.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 386,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "638b5d89ef83662f9c8a9c23bbc07c11a42caa949b04d23bb1c71d38bf4e4f6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8a8f6a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--202714",
@@ -3486,24 +3504,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--70e29e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5efeb1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43164",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4316490004/2016/68f06976-28b4-4b06-85e9-6af8b73e8864/161216.pdf",
-   "data": "2016",
-   "pdf": "https://media.seu-e.cat/acteca/4316490004/2016/68f06976-28b4-4b06-85e9-6af8b73e8864/161216.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1017,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "c5fb8292af5dc9daaa89dba2cc080c4c1dac1d3a9259d7f0f7d5b2162f1859c0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5efeb1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1b7e10",
@@ -8337,11 +8337,15 @@
    "titol": "Registre de factures any 2021",
    "url": "https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2021/9fa72fed-4057-4ec2-9d6a-6f760e574e68",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2021/9fa72fed-4057-4ec2-9d6a-6f760e574e68",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2021/9fa72fed-4057-4ec2-9d6a-6f760e574e68 (https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2021/9fa72fed-4057-4ec2-9d6a-6f760e574e68: ZIP que no sabem llegir a https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2021/9fa72fed-4057-4ec2-)"
+   "paraules": 16068,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "982eb705fb8f2984cde56d786e1494e5a279809e80935a0c36ba2c19cdf59c8f",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--1ca00c.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--3cac5c",
@@ -8351,11 +8355,15 @@
    "titol": "Registre de factures any 2022",
    "url": "https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2022/eaaa6865-e0ef-442d-8c89-4569539162d1",
    "data": "2022",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2022/eaaa6865-e0ef-442d-8c89-4569539162d1",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2022/eaaa6865-e0ef-442d-8c89-4569539162d1 (https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2022/eaaa6865-e0ef-442d-8c89-4569539162d1: ZIP que no sabem llegir a https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2022/eaaa6865-e0ef-442d-)"
+   "paraules": 20228,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "dfce4061291b498d8e81837dc5edfe3d1953fc68ec26be62d8165b460a35b1f6",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--3cac5c.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--9594e3",
@@ -8365,11 +8373,15 @@
    "titol": "Registre de factures any 2023",
    "url": "https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2023/834f78c8-37db-425a-a41d-ecb152f4ceb5",
    "data": "2023",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2023/834f78c8-37db-425a-a41d-ecb152f4ceb5",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2023/834f78c8-37db-425a-a41d-ecb152f4ceb5 (https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2023/834f78c8-37db-425a-a41d-ecb152f4ceb5: ZIP que no sabem llegir a https://seu-e.cat/documents/1151743/17654571/Registre+de+factures+any+2023/834f78c8-37db-425a-)"
+   "paraules": 18720,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "2352389227a40df41ce14f26a4bfe0aa289957f337b8178981ba933dff7d8c3c",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--9594e3.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--e7778c",
@@ -8577,23 +8589,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--025366.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c256bf",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5efeb1",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43164",
-   "titol": "Execució pressupostària trimestral 3r trimestre 2023",
-   "url": "https://seu-e.cat/documents/1151743/20635075/Execuci%C3%B3+pressupost%C3%A0ria+trimestral+3r+trimestre+2023/b75ef04f-f9f7-4bf4-996a-7fe134098dfb",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/1151743/20635075/Execuci%C3%B3+pressupost%C3%A0ria+trimestral+3r+trimestre+2023/b75ef04f-f9f7-4bf4-996a-7fe134098dfb",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 722,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "503aba06df1712e80211925cb6db6b4f1eece37d81750e136418810ec84cf7d8",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4316490004/2016/68f06976-28b4-4b06-85e9-6af8b73e8864/161216.pdf",
+   "data": "2016",
+   "pdf": "https://media.seu-e.cat/acteca/4316490004/2016/68f06976-28b4-4b06-85e9-6af8b73e8864/161216.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1017,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "c5fb8292af5dc9daaa89dba2cc080c4c1dac1d3a9259d7f0f7d5b2162f1859c0",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c256bf.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5efeb1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--94fc56",
@@ -8651,6 +8662,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--1783e1.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c256bf",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "43164",
+   "titol": "Execució pressupostària trimestral 3r trimestre 2023",
+   "url": "https://seu-e.cat/documents/1151743/20635075/Execuci%C3%B3+pressupost%C3%A0ria+trimestral+3r+trimestre+2023/b75ef04f-f9f7-4bf4-996a-7fe134098dfb",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/1151743/20635075/Execuci%C3%B3+pressupost%C3%A0ria+trimestral+3r+trimestre+2023/b75ef04f-f9f7-4bf4-996a-7fe134098dfb",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 722,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "503aba06df1712e80211925cb6db6b4f1eece37d81750e136418810ec84cf7d8",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--c256bf.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--85f841",
@@ -8729,25 +8759,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--af7712.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--017f4c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
-   "ine": "43164",
-   "titol": "Execució pressupostària trimestral 3r.trimestre 2025",
-   "url": "https://seu-e.cat/documents/1151743/20635085/Execuci%C3%B3+pressupost%C3%A0ria+trimestral+3r.trimestre+2025/3cd23c4b-6926-4798-baab-d425959e5516",
-   "data": "2025",
-   "pdf": "https://seu-e.cat/documents/1151743/20635085/Execuci%C3%B3+pressupost%C3%A0ria+trimestral+3r.trimestre+2025/3cd23c4b-6926-4798-baab-d425959e5516",
-   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
-   "paraules": 687,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "e43c0df38472b1340ed3973d5ef9c06c5daf16efcdb91ef976fe532b2251b90c",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--017f4c.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6b502d",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
@@ -8765,6 +8776,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--6b502d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--017f4c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "43164",
+   "titol": "Execució pressupostària trimestral 3r.trimestre 2025",
+   "url": "https://seu-e.cat/documents/1151743/20635085/Execuci%C3%B3+pressupost%C3%A0ria+trimestral+3r.trimestre+2025/3cd23c4b-6926-4798-baab-d425959e5516",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/1151743/20635085/Execuci%C3%B3+pressupost%C3%A0ria+trimestral+3r.trimestre+2025/3cd23c4b-6926-4798-baab-d425959e5516",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 687,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "e43c0df38472b1340ed3973d5ef9c06c5daf16efcdb91ef976fe532b2251b90c",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--017f4c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d2598a",
@@ -8791,30 +8821,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d2598a.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6c9e5a",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43164",
-   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/354806",
-   "data": "2025-12-30",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354806",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/20703526",
-   "paraules": 428,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "24f063eef741f3b96e06140676048764281cd26d3675a0c6ffcbf1fd4a57f339",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6c9e5a.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a59295",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8837,6 +8843,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a59295.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6c9e5a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43164",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354806",
+   "data": "2025-12-30",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354806",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/20703526",
+   "paraules": 428,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "24f063eef741f3b96e06140676048764281cd26d3675a0c6ffcbf1fd4a57f339",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6c9e5a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--995f64",
@@ -8935,30 +8965,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6249a4.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e03af8",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43164",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11873&v=i",
-   "data": "2024-12-30",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11873&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/18510720",
-   "paraules": 416,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "159139abc4fb3ef591e0006053c992e598d99263d29a680ab9d3858f041d2360",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e03af8.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a6fc79",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8981,6 +8987,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a6fc79.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e03af8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43164",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11873&v=i",
+   "data": "2024-12-30",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11873&v=i",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/18510720",
+   "paraules": 416,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "159139abc4fb3ef591e0006053c992e598d99263d29a680ab9d3858f041d2360",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e03af8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fb7251",
@@ -9031,30 +9061,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f1a27c.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ac1e56",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43164",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 4/25 (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/349966",
-   "data": "2025-09-03",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349966",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/18510720",
-   "paraules": 387,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "a4ce14a33bf29c0e7bb7d0edb1225865cb4da29095c168ab160718d8cfdd4f42",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ac1e56.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2c958a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -9077,6 +9083,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2c958a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ac1e56",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43164",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 4/25 (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349966",
+   "data": "2025-09-03",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349966",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/18510720",
+   "paraules": 387,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a4ce14a33bf29c0e7bb7d0edb1225865cb4da29095c168ab160718d8cfdd4f42",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ac1e56.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6514da",
@@ -11071,30 +11101,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2d2bd8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--05f537",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43164",
-   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària — 2/15 (BOPT 285)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151210&anyp=2015&num=11481&v=i",
-   "data": "2015-12-10",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151210&anyp=2015&num=11481&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/1662116",
-   "paraules": 159,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "fc9fbea2c824f61fd17cac7393ae3389037e92692b95d16d99598e1b8d2410f5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--05f537.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--39b2d8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -11119,14 +11125,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--39b2d8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8b5a2d",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--05f537",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43164",
-   "titol": "Pressupost i plantilla per a l'any 2015 — Informació pública del compte general (BOPT 205)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161027&anyp=2016&num=08382&v=i",
-   "data": "2016-10-27",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161027&anyp=2016&num=08382&v=i",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària — 2/15 (BOPT 285)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151210&anyp=2015&num=11481&v=i",
+   "data": "2015-12-10",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20151210&anyp=2015&num=11481&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -11134,13 +11140,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/1662116",
-   "paraules": 126,
+   "paraules": 159,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "33fed4f360760a019f0b9cfaec76ca2780d0a3ffae14ac5e815092ab3328b2c9",
+   "sha256": "fc9fbea2c824f61fd17cac7393ae3389037e92692b95d16d99598e1b8d2410f5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8b5a2d.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--05f537.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c815f1",
@@ -11165,6 +11171,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c815f1.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8b5a2d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43164",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Informació pública del compte general (BOPT 205)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161027&anyp=2016&num=08382&v=i",
+   "data": "2016-10-27",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161027&anyp=2016&num=08382&v=i",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/1662116",
+   "paraules": 126,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "33fed4f360760a019f0b9cfaec76ca2780d0a3ffae14ac5e815092ab3328b2c9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8b5a2d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--db59e9",
@@ -11455,30 +11485,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8fccd1.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--454589",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43164",
-   "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPT 140)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140618&anyp=2014&num=06293&v=i",
-   "data": "2014-06-18",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140618&anyp=2014&num=06293&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/419970",
-   "paraules": 126,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f4db48842f8785e58344b6807b7d16556991d294c1e80a774f27ffe7d78bab25",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--454589.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2e1443",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -11519,28 +11525,28 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120203/BOPT_20120203_004_004.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120203/BOPT_20120203_004_004.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0f8c8c",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--454589",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43164",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva (DOGC 6074)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=600366&type=01&language=ca_ES",
-   "data": "2012-02-24",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=600366&type=01&language=ca_ES",
+   "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPT 140)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140618&anyp=2014&num=06293&v=i",
+   "data": "2014-06-18",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20140618&anyp=2014&num=06293&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/397248",
-   "paraules": 460,
-   "pagines": 2,
+   "fitxa": "https://cido.diba.cat/normativa_local/419970",
+   "paraules": 126,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "fbe7cad31fc78dcebd95fd75e44a87a0c54da055f511f356db91dce6f50d89dd",
+   "sha256": "f4db48842f8785e58344b6807b7d16556991d294c1e80a774f27ffe7d78bab25",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0f8c8c.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--454589.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b3cf4f",
@@ -11581,6 +11587,30 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120526/BOPT_20120526_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120526/BOPT_20120526_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0f8c8c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43164",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva (DOGC 6074)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=600366&type=01&language=ca_ES",
+   "data": "2012-02-24",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=600366&type=01&language=ca_ES",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/397248",
+   "paraules": 460,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fbe7cad31fc78dcebd95fd75e44a87a0c54da055f511f356db91dce6f50d89dd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0f8c8c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c61f31",
@@ -11677,30 +11707,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--560504.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f981d1",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43164",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Informació pública del compte general (BOPT 120)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=6438&ebop_any=2013",
-   "data": "2013-05-24",
-   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/97166",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/397248",
-   "paraules": 126,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c227be31324aa8789875b99bebb4ff66cb87c3bae8ee40f2c981238ee6e17f39",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f981d1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1a0a03",
@@ -11883,28 +11889,28 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120203/BOPT_20120203_003_003.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120203/BOPT_20120203_003_003.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bc4ca1",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f981d1",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43164",
-   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPT 144)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=08031&ebop_any=2012",
-   "data": "2012-06-22",
-   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/40514",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Informació pública del compte general (BOPT 120)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=6438&ebop_any=2013",
+   "data": "2013-05-24",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/97166",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/369874",
-   "paraules": 133,
+   "fitxa": "https://cido.diba.cat/normativa_local/397248",
+   "paraules": 126,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "0459d4e49b55eccf1174c80735b8f29a49c50c0aea3980094927e4fd503ac260",
+   "sha256": "c227be31324aa8789875b99bebb4ff66cb87c3bae8ee40f2c981238ee6e17f39",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bc4ca1.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f981d1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0a45bc",
@@ -13487,22 +13493,28 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030408/BOPT_20030408_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030408/BOPT_20030408_022_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--56117a",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bc4ca1",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43164",
-   "titol": "Certificat",
-   "url": "https://seu-e.cat/documents/1151743/13166054/Certificat/30e39985-8ac7-46f8-9479-c1502027b837",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1151743/13166054/Certificat/30e39985-8ac7-46f8-9479-c1502027b837",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
-   "paraules": 2435,
-   "pagines": 9,
+   "titol": "Pressupost i plantilla per a l'any 2011 — Informació pública del compte general (BOPT 144)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=anunci&id=08031&ebop_any=2012",
+   "data": "2012-06-22",
+   "pdf": "https://www.diputaciodetarragona.cat/bopt/web/anunci/descarrega-pdf/40514",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/369874",
+   "paraules": 133,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "e49f4bb54657b3ca8c7a34a56095849f8c92fbc61924eb0e08e4366931567f73",
+   "sha256": "0459d4e49b55eccf1174c80735b8f29a49c50c0aea3980094927e4fd503ac260",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--56117a.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bc4ca1.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--fae474",
@@ -13521,6 +13533,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--fae474.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--56117a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "ine": "43164",
+   "titol": "Certificat",
+   "url": "https://seu-e.cat/documents/1151743/13166054/Certificat/30e39985-8ac7-46f8-9479-c1502027b837",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1151743/13166054/Certificat/30e39985-8ac7-46f8-9479-c1502027b837",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "paraules": 2435,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "e49f4bb54657b3ca8c7a34a56095849f8c92fbc61924eb0e08e4366931567f73",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--56117a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5b6cdb",
@@ -14020,6 +14050,20 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--calendari-dies-inhabils--5e5fd6.md"
   },
   {
+   "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--3b8b09",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
+   "ine": "43164",
+   "titol": "Equipaments de Catalunya-Vespella de Gaià",
+   "url": "https://seu-e.cat/documents/1151743/5038403/Equipaments+de+Catalunya-Vespella+de+Gai%C3%A0/e55ed019-f702-4871-a62a-b5fe529a8997",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--serveis-i-tramits--serveis--equipaments-municipals",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1151743/5038403/Equipaments+de+Catalunya-Vespella+de+Gai%C3%A0/e55ed019-f702-4871-a62a-b5fe529a8997"
+  },
+  {
    "id": "doc--serveis-i-tramits--serveis--calendari-dies-inhabils--eabff4",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/calendari-dies-inhabils",
@@ -14036,38 +14080,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--calendari-dies-inhabils--eabff4.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--serveis--equipaments-municipals--3b8b09",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/equipaments-municipals",
-   "ine": "43164",
-   "titol": "Equipaments de Catalunya-Vespella de Gaià",
-   "url": "https://seu-e.cat/documents/1151743/5038403/Equipaments+de+Catalunya-Vespella+de+Gai%C3%A0/e55ed019-f702-4871-a62a-b5fe529a8997",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--serveis-i-tramits--serveis--equipaments-municipals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1151743/5038403/Equipaments+de+Catalunya-Vespella+de+Gai%C3%A0/e55ed019-f702-4871-a62a-b5fe529a8997"
-  },
-  {
-   "id": "doc--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments--b260c6",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments",
-   "ine": "43164",
-   "titol": "Model de Sol.licitud i Declaració Jurada",
-   "url": "https://seu-e.cat/documents/1151743/11307008/Model+de+Sol.licitud+i+Declaraci%C3%B3+Jurada/5b1568e2-cdd1-4888-9898-892b3e62f202",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1151743/11307008/Model+de+Sol.licitud+i+Declaraci%C3%B3+Jurada/5b1568e2-cdd1-4888-9898-892b3e62f202",
-   "dins_de": "pagina--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments",
-   "paraules": 196,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ff74381dda569f0a181528a1a0d94d6724bf5c243b743a9cda9d2252d9fbb155",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments--b260c6.md"
   },
   {
    "id": "doc--serveis-i-tramits--tramits--factures-electroniques--7b6bd5",
@@ -14102,23 +14114,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--tramits--instancia-generica--bc20cb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--976af4",
+   "id": "doc--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments--b260c6",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "serveis-i-tramits/tramits/cataleg-de-tramits-i-procediments",
    "ine": "43164",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4316490004/2025/dddffebb-7bbb-4e3d-84db-2cc0e2c055a6/Acta%20ple%20ordinari%201-10-2025.pdf",
-   "data": "2025-10-01",
-   "pdf": "https://media.seu-e.cat/acteca/4316490004/2025/dddffebb-7bbb-4e3d-84db-2cc0e2c055a6/Acta%20ple%20ordinari%201-10-2025.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3321,
-   "pagines": 8,
+   "titol": "Model de Sol.licitud i Declaració Jurada",
+   "url": "https://seu-e.cat/documents/1151743/11307008/Model+de+Sol.licitud+i+Declaraci%C3%B3+Jurada/5b1568e2-cdd1-4888-9898-892b3e62f202",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1151743/11307008/Model+de+Sol.licitud+i+Declaraci%C3%B3+Jurada/5b1568e2-cdd1-4888-9898-892b3e62f202",
+   "dins_de": "pagina--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments",
+   "paraules": 196,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "78fe0707dcff0d0998d75fd7ec8e6597b4302417b4bad1d2e7a483c5407ed3b8",
+   "sha256": "ff74381dda569f0a181528a1a0d94d6724bf5c243b743a9cda9d2252d9fbb155",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--976af4.md"
+   "fitxer": "documents/doc--serveis-i-tramits--tramits--cataleg-de-tramits-i-procediments--b260c6.md"
   }
  ],
- "pendents": 138
+ "pendents": 135
 }
