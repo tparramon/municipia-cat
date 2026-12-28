@@ -244,11 +244,11 @@ const preguntes = [
 }
 
 .presentacio .xifres {
-  margin-top: var(--e-6);
+  margin-top: var(--e-5);
 }
 
 .bloc {
-  padding: var(--e-7) 0;
+  padding: var(--e-6) 0;
   border-bottom: var(--vora);
 }
 
@@ -263,7 +263,7 @@ const preguntes = [
 }
 
 .porta {
-  padding: var(--e-6);
+  padding: var(--e-5) var(--e-4);
 }
 
 .porta-titol {

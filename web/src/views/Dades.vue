@@ -693,12 +693,12 @@ const activitat = computed(() =>
 #vistes {
   /* Les pestanyes són enganxoses sota la capçalera: enllaçar-hi no ha de
      quedar tapat pel capdamunt. */
-  scroll-margin-top: 6rem;
+  scroll-margin-top: 4.5rem;
 }
 
 .pestanyes-dades {
   position: sticky;
-  top: 4.25rem;
+  top: 3.5rem;
   z-index: 3;
   background: var(--paper);
   padding: var(--e-4) 0;
@@ -707,7 +707,7 @@ const activitat = computed(() =>
 }
 
 .bloc-dades {
-  padding: var(--e-7) 0;
+  padding: var(--e-5) 0;
   border-bottom: var(--vora);
 }
 
@@ -737,7 +737,7 @@ const activitat = computed(() =>
 }
 
 .enllac-dades {
-  margin: var(--e-7) 0 0;
+  margin: var(--e-6) 0 0;
   font-size: var(--t-s);
 }
 

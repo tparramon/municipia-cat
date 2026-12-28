@@ -424,7 +424,7 @@ function enllacPagina(doc, fragment) {
 <style scoped>
 .suggeriments-titol {
   margin: 1.5rem 0 0.6rem;
-  font-size: 0.7rem;
+  font-size: var(--t-2xs);
   letter-spacing: 0.04em;
   color: var(--ink-faint);
 }
@@ -441,7 +441,7 @@ function enllacPagina(doc, fragment) {
 
 .cap {
   margin: 0;
-  padding: var(--e-8) 0 var(--e-7);
+  padding: var(--e-6) 0 var(--e-5);
   border-bottom: 2px solid var(--ink);
 }
 .entrada {

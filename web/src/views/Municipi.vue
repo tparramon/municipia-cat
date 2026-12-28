@@ -985,14 +985,14 @@ function enllacPortal() {
 }
 
 .fitxa-cap {
-  padding: var(--e-6) 0 var(--e-5);
+  padding: var(--e-5) 0 var(--e-4);
   border-bottom: 2px solid var(--ink);
 }
 
 .dades-oficials {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--e-2) var(--e-6);
+  gap: var(--e-2) var(--e-5);
   margin: var(--e-4) 0 0;
   font-size: var(--t-s);
 }
@@ -1028,7 +1028,7 @@ function enllacPortal() {
 /* ---- Estat de les dades ---- */
 
 .estat {
-  padding: var(--e-6) 0 var(--e-5);
+  padding: var(--e-5) 0 var(--e-4);
   border-bottom: var(--vora);
 }
 
@@ -1073,7 +1073,7 @@ function enllacPortal() {
 }
 
 .rajola-valor {
-  font-size: clamp(1.9rem, 2.2vw, 2.35rem);
+  font-size: clamp(1.5rem, 2vw, 1.875rem);
   font-weight: 700;
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -1172,7 +1172,7 @@ function enllacPortal() {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   gap: var(--e-6);
-  padding: var(--e-6) 0 var(--e-5);
+  padding: var(--e-5) 0 var(--e-4);
   border-bottom: var(--vora);
 }
 
@@ -1291,7 +1291,7 @@ a.nova-titol {
 /* ---- Mapa del portal ---- */
 
 .mapa {
-  padding: var(--e-6) 0 var(--e-5);
+  padding: var(--e-5) 0 var(--e-4);
   border-bottom: var(--vora);
 }
 
@@ -1620,7 +1620,7 @@ a.nova-titol {
 }
 
 .fitxa-peu {
-  padding: var(--e-4) 0 var(--e-6);
+  padding: var(--e-4) 0 var(--e-5);
   font-size: var(--t-2xs);
   color: var(--ink-faint);
 }
