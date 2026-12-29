@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/mollerussa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 126,
+  "pagines": 186,
   "ocr": 0,
-  "pendents": 133
+  "pendents": 179
  },
- "pendents": 133,
+ "pendents": 179,
  "documents": [
   {
    "id": "OR-2026-2c38c7",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 37,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22120478"
+   "fitxa": "https://cido.diba.cat/normativa_local/22120478",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-72099f",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/29267"
+   "fitxa": "https://cido.diba.cat/normativa_local/29267",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1f05d7",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22239679"
+   "fitxa": "https://cido.diba.cat/normativa_local/22239679",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-5a8ec1",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 32,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21919051"
+   "fitxa": "https://cido.diba.cat/normativa_local/21919051",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-70e239",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21896121"
+   "fitxa": "https://cido.diba.cat/normativa_local/21896121",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-289395",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21896131"
+   "fitxa": "https://cido.diba.cat/normativa_local/21896131",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1d2721",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22120478"
+   "fitxa": "https://cido.diba.cat/normativa_local/22120478",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-567854",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22239679"
+   "fitxa": "https://cido.diba.cat/normativa_local/22239679",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-882f60",
@@ -197,7 +205,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21896121"
+   "fitxa": "https://cido.diba.cat/normativa_local/21896121",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-695549",
+   "titol": "Ordenança dels patrocinis privats d'activitats municipals — Aprovació inicial (DOGC 9706)",
+   "data": "2026-07-13",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1049678&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1049678&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-695549.md",
+   "pagines": 1,
+   "paraules": 395,
+   "sha256": "6bb57c784cb53c01",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21896131",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-971a30",
@@ -216,7 +245,188 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21919051"
+   "fitxa": "https://cido.diba.cat/normativa_local/21919051",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-9dde37",
+   "titol": "Planejament urbanístic",
+   "data": "2026-07-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/129/202612905742.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/129/202612905742.pdf",
+   "fitxer": "documents/OR-2026-9dde37.md",
+   "pagines": 2,
+   "paraules": 329,
+   "sha256": "c5cf3d0158dd2de2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6677095",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-363a68",
+   "titol": "Ordenança per a la instal·lació de carregadors elèctrics a la via pública — Aprovació inicial (BOPL 129)",
+   "data": "2026-07-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/129/202612905731.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/129/202612905731.pdf",
+   "fitxer": "documents/OR-2026-363a68.md",
+   "pagines": 1,
+   "paraules": 359,
+   "sha256": "1a517a40199d5c1d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21896121",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-c4ad53",
+   "titol": "Ordenança dels patrocinis privats d'activitats municipals — Aprovació inicial (BOPL 129)",
+   "data": "2026-07-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/129/202612905736.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/129/202612905736.pdf",
+   "fitxer": "documents/OR-2026-c4ad53.md",
+   "pagines": 1,
+   "paraules": 354,
+   "sha256": "652ed8f39f61c871",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21896131",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-05a999",
+   "titol": "Ordenança d'ús de la via i els espais públics — Aprovació inicial de modificació (BOPL 129)",
+   "data": "2026-07-09",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/129/202612905737.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/129/202612905737.pdf",
+   "fitxer": "documents/OR-2026-05a999.md",
+   "pagines": 1,
+   "paraules": 354,
+   "sha256": "74a8fb0d08efdc2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21919051",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-593ee9",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal, descatalogació de l'edifici de Cal Safont (fitxa CB28) (DOGC 9686)",
+   "data": "2026-06-15",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1047060&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1047060&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-593ee9.md",
+   "pagines": 1,
+   "paraules": 280,
+   "sha256": "12d1451e54fcd7a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6677095",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-add719",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal, descatalogació de l'edifici de Cal Safont (fitxa CB28) (BOPL 110)",
+   "data": "2026-06-11",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/110/202611004707.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/110/202611004707.pdf",
+   "fitxer": "documents/OR-2026-add719.md",
+   "pagines": 1,
+   "paraules": 247,
+   "sha256": "78d45427a47c6b7a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6677095",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-f8bfe0",
+   "titol": "Reglament de la Biblioteca Comarcal Jaume Vila — Aprovació inicial de modificació (BOPL 87)",
+   "data": "2026-05-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/87/20268703466.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/87/20268703466.pdf",
+   "fitxer": "documents/OR-2026-f8bfe0.md",
+   "pagines": 27,
+   "paraules": 12677,
+   "sha256": "3f614136d42a23af",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 27,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/29267",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-098d7f",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2026-05-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/83/20268303295.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/83/20268303295.pdf",
+   "fitxer": "documents/OR-2026-098d7f.md",
+   "pagines": 13,
+   "paraules": 3645,
+   "sha256": "8a04fa6bc8353c95",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19024392",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-4a3a3e",
+   "titol": "Reglament regulador de la modalitat de teletreball i els seus annexos operatius",
+   "data": "2026-04-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/82/20268203259.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/82/20268203259.pdf",
+   "fitxer": "documents/OR-2026-4a3a3e.md",
+   "pagines": 12,
+   "paraules": 3255,
+   "sha256": "86cb0a5d2d7c6ace",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21501870",
+   "revisat_obsolet": null
   }
  ]
 }

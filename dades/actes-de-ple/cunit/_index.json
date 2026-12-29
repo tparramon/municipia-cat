@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/cunit/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 14,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 3,
+  "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 602,
+  "pagines": 860,
   "ocr": 0,
-  "pendents": 234
+  "pendents": 230
  },
- "pendents": 234,
+ "pendents": 230,
  "documents": [
   {
    "id": "AP-2026-419d7f",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-8e5667",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-9e3e87",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 58,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-da07ed",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 155,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-4c6eb6",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-842853",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 229,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-401d19",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 30,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-204364",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 24,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-588268",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 64,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-f4b0e4",
@@ -216,7 +225,88 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-f521ad",
+   "titol": "Acta del Ple extraordinària del 30 de octubre de 2025",
+   "data": "2025-10-30",
+   "url": "https://media.seu-e.cat/acteca/4305160009/2025/13cd7fc4-3e2a-4fd2-b366-776e96f53ea3/ACTA%20DEL%20PLE%2030-10-2025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4305160009/2025/13cd7fc4-3e2a-4fd2-b366-776e96f53ea3/ACTA%20DEL%20PLE%2030-10-2025.pdf",
+   "fitxer": null,
+   "pagines": 99,
+   "paraules": 38650,
+   "sha256": "5c94f1fa7e89e7ce",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 98,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-5ebb96",
+   "titol": "Acta del Ple ordinària del 27 de octubre de 2025",
+   "data": "2025-10-27",
+   "url": "https://media.seu-e.cat/acteca/4305160009/2025/e1d68058-5792-40da-ac04-1928c2b01b44/ACTA%20DE%20JUNTA%20DE%20GOVERN%2027-10-2025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4305160009/2025/e1d68058-5792-40da-ac04-1928c2b01b44/ACTA%20DE%20JUNTA%20DE%20GOVERN%2027-10-2025.pdf",
+   "fitxer": null,
+   "pagines": 114,
+   "paraules": 41346,
+   "sha256": "cf58d4317e273482",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 109,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-3eb47d",
+   "titol": "Acta del Ple ordinària del 6 de octubre de 2025",
+   "data": "2025-10-06",
+   "url": "https://media.seu-e.cat/acteca/4305160009/2025/335520df-7320-4e6f-8267-b13a3cd77afa/ACTA%20DE%20JUNTA%20DE%20GOVERN%2006-10-2025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4305160009/2025/335520df-7320-4e6f-8267-b13a3cd77afa/ACTA%20DE%20JUNTA%20DE%20GOVERN%2006-10-2025.pdf",
+   "fitxer": "documents/AP-2025-3eb47d.md",
+   "pagines": 28,
+   "paraules": 9419,
+   "sha256": "842111fd190caef2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 28,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-8af346",
+   "titol": "Acta del Ple ordinària del 25 de setembre de 2025",
+   "data": "2025-09-25",
+   "url": "https://media.seu-e.cat/acteca/4305160009/2025/dbe95c22-3a96-4088-895c-ef65e49aa394/ACTA%20DEL%20PLE%202025-0010%20%2025.9.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4305160009/2025/dbe95c22-3a96-4088-895c-ef65e49aa394/ACTA%20DEL%20PLE%202025-0010%20%2025.9.pdf",
+   "fitxer": "documents/AP-2025-8af346.md",
+   "pagines": 23,
+   "paraules": 7730,
+   "sha256": "84e4ac607dea456d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

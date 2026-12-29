@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 20,
-  "amb_text": 14,
+  "total": 21,
+  "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 1203,
+  "pagines": 1303,
   "ocr": 0,
-  "pendents": 148
+  "pendents": 147
  },
- "pendents": 148,
+ "pendents": 147,
  "documents": [
   {
    "id": "AP-2026-2231b2",
@@ -404,6 +404,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 30,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-078e15",
+   "titol": "Acta del Ple ordinària del 25 de juliol de 2024",
+   "data": "2024-07-25",
+   "url": "https://media.seu-e.cat/acteca/825080001/2024/15581349-f5f1-41f4-afe0-e7688257f082/ACTA%20PLE%202024-0007.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/825080001/2024/15581349-f5f1-41f4-afe0-e7688257f082/ACTA%20PLE%202024-0007.pdf",
+   "fitxer": "documents/AP-2024-078e15.md",
+   "pagines": 100,
+   "paraules": 49877,
+   "sha256": "46d1f539edd967ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 100,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
