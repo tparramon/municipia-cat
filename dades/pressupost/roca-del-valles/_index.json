@@ -14,18 +14,40 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/larocadelvalles/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 313,
-  "amb_text": 223,
+  "total": 314,
+  "amb_text": 224,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 90,
-  "pagines": 673,
-  "ocr": 4
+  "pagines": 674,
+  "ocr": 4,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-7dfa65",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 22/26, 23/26 i 24/26 (BOPB 0)",
+   "data": "2026-12-23",
+   "url": "http://bop.diba.cat/anunci/4032101",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032101",
+   "fitxer": "documents/PR-2026-7dfa65.md",
+   "pagines": 1,
+   "paraules": 470,
+   "sha256": "f77371857e029dc0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
+  },
   {
    "id": "PR-2026-ff574a",
    "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 23/26 (BOPB 0)",
@@ -43,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-d2537c",
@@ -62,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-8b2efb",
@@ -81,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-33ea65",
@@ -100,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-eaffd2",
@@ -119,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-272587",
@@ -138,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-81c414",
@@ -157,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-02ad00",
@@ -176,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-031f82",
@@ -195,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-fd099f",
@@ -214,7 +245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-8865bd",
@@ -233,7 +265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-f58259",
@@ -252,7 +285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-414dca",
@@ -271,7 +305,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-d64898",
@@ -290,7 +325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-ed7234",
@@ -309,7 +345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-472553",
@@ -328,7 +365,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7735410"
+   "fitxa": "https://cido.diba.cat/normativa_local/7735410",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-a11379",
@@ -347,7 +385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7735410"
+   "fitxa": "https://cido.diba.cat/normativa_local/7735410",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-02ef25",
@@ -366,7 +405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-e2b29e",
@@ -385,7 +425,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-f95111",
@@ -404,7 +445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-ebea3e",
@@ -423,7 +465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21455777"
+   "fitxa": "https://cido.diba.cat/normativa_local/21455777",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-7fa57d",
@@ -442,7 +485,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-5d02ea",
@@ -461,7 +505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-41a1d9",
@@ -480,7 +525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-3f0af8",
@@ -499,7 +545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-084ad7",
@@ -518,7 +565,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-8cbd79",
@@ -537,7 +585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-420611",
@@ -556,7 +605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-82e588",
@@ -575,7 +625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-eadbab",
@@ -594,7 +645,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-b53c35",
@@ -613,7 +665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-635891",
@@ -632,7 +685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-d41820",
@@ -651,7 +705,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-354a67",
@@ -670,7 +725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-8df5cc",
@@ -689,7 +745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-fc9679",
@@ -708,7 +765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-bb419a",
@@ -727,7 +785,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-edfee5",
@@ -746,7 +805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-d3a081",
@@ -765,7 +825,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-46c2e9",
@@ -784,7 +845,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-37089d",
@@ -803,7 +865,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-d16ea3",
@@ -822,7 +885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-09d201",
@@ -841,7 +905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-16800b",
@@ -860,7 +925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-9d5d1f",
@@ -879,7 +945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-a8360e",
@@ -898,7 +965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-ed90ba",
@@ -917,7 +985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-a3c9d0",
@@ -936,7 +1005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-38db15",
@@ -955,7 +1025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-41e926",
@@ -974,7 +1045,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-70946a",
@@ -993,7 +1065,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-e5dcae",
@@ -1012,7 +1085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19146322"
+   "fitxa": "https://cido.diba.cat/normativa_local/19146322",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2025-b5a86f",
@@ -1031,7 +1105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-bff51a",
@@ -1050,7 +1125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-f10d4b",
@@ -1069,7 +1145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-2c5b9a",
@@ -1088,7 +1165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-cba6de",
@@ -1107,7 +1185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-ab4c1c",
@@ -1126,7 +1205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-43b0b0",
@@ -1145,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-702f9e",
@@ -1164,7 +1245,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-e541a8",
@@ -1183,7 +1265,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-b736d5",
@@ -1202,7 +1285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-aba28a",
@@ -1221,7 +1305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-e431a9",
@@ -1240,7 +1325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-8df250",
@@ -1259,7 +1345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-4fd9e7",
@@ -1278,7 +1365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-323b89",
@@ -1297,7 +1385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-e07bd4",
@@ -1316,7 +1405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-7d7711",
@@ -1335,7 +1425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-cf5782",
@@ -1354,7 +1445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-7df7f9",
@@ -1373,7 +1465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-18ff6f",
@@ -1392,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-fe5897",
@@ -1411,7 +1505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-669621",
@@ -1430,7 +1525,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-205b6d",
@@ -1449,7 +1545,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-f058ff",
@@ -1468,7 +1565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-3195a4",
@@ -1487,7 +1585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-ceb270",
@@ -1506,7 +1605,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-9edaec",
@@ -1525,7 +1625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-4f5fbb",
@@ -1544,7 +1645,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-9f848c",
@@ -1563,7 +1665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-f7958a",
@@ -1582,7 +1685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-2ba4f7",
@@ -1601,7 +1705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-c23294",
@@ -1620,7 +1725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-0cf9f1",
@@ -1639,7 +1745,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-b27987",
@@ -1658,7 +1765,8 @@
    "finestra": null,
    "pagines_text": 25,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-f9b181",
@@ -1677,7 +1785,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17000448"
+   "fitxa": "https://cido.diba.cat/normativa_local/17000448",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-ea7e96",
@@ -1696,7 +1805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-367070",
@@ -1715,7 +1825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-597ef5",
@@ -1734,7 +1845,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-5f65cc",
@@ -1753,7 +1865,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-187006",
@@ -1772,7 +1885,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2024-1c8e0c",
@@ -1791,7 +1905,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16690723"
+   "fitxa": "https://cido.diba.cat/normativa_local/16690723",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-d2029b",
@@ -1810,7 +1925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-79ee8d",
@@ -1829,7 +1945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-5fd35b",
@@ -1848,7 +1965,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-3197fa",
@@ -1867,7 +1985,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-ad8f89",
@@ -1886,7 +2005,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-9c774b",
@@ -1905,7 +2025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12730073"
+   "fitxa": "https://cido.diba.cat/normativa_local/12730073",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-8ee0a7",
@@ -1924,7 +2045,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-fa1d4b",
@@ -1943,7 +2065,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-84bfa3",
@@ -1962,7 +2085,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-81c511",
@@ -1981,7 +2105,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-e075c0",
@@ -2000,7 +2125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2023-726add",
@@ -2019,7 +2145,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15357318"
+   "fitxa": "https://cido.diba.cat/normativa_local/15357318",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-a34cfc",
@@ -2038,7 +2165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12730073"
+   "fitxa": "https://cido.diba.cat/normativa_local/12730073",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-8cee93",
@@ -2057,7 +2185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12730073"
+   "fitxa": "https://cido.diba.cat/normativa_local/12730073",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-57029c",
@@ -2076,7 +2205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11855880"
+   "fitxa": "https://cido.diba.cat/normativa_local/11855880",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-f68b8c",
@@ -2095,7 +2225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12730073"
+   "fitxa": "https://cido.diba.cat/normativa_local/12730073",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-ea8f0e",
@@ -2114,7 +2245,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12730073"
+   "fitxa": "https://cido.diba.cat/normativa_local/12730073",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-ffce7d",
@@ -2133,7 +2265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12730073"
+   "fitxa": "https://cido.diba.cat/normativa_local/12730073",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-c66709",
@@ -2152,7 +2285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12730073"
+   "fitxa": "https://cido.diba.cat/normativa_local/12730073",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2022-f9dc17",
@@ -2171,7 +2305,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12730073"
+   "fitxa": "https://cido.diba.cat/normativa_local/12730073",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-f65c4f",
@@ -2190,7 +2325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12730073"
+   "fitxa": "https://cido.diba.cat/normativa_local/12730073",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-b41393",
@@ -2209,26 +2345,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11855880"
-  },
-  {
-   "id": "PR-2021-5a6b59",
-   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària (BOPB 0)",
-   "data": "2021-08-25",
-   "url": "http://bop.diba.cat/anunci/3115693",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3115693",
-   "fitxer": "documents/PR-2021-5a6b59.md",
-   "pagines": 1,
-   "paraules": 366,
-   "sha256": "4fe26a7c69d53729",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11855880"
+   "fitxa": "https://cido.diba.cat/normativa_local/11855880",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-4899a0",
@@ -2247,7 +2365,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11855880"
+   "fitxa": "https://cido.diba.cat/normativa_local/11855880",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2021-5a6b59",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària (BOPB 0)",
+   "data": "2021-08-25",
+   "url": "http://bop.diba.cat/anunci/3115693",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3115693",
+   "fitxer": "documents/PR-2021-5a6b59.md",
+   "pagines": 1,
+   "paraules": 366,
+   "sha256": "4fe26a7c69d53729",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11855880",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-5bce95",
@@ -2266,7 +2405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-dc6150",
@@ -2285,26 +2425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11855880"
-  },
-  {
-   "id": "PR-2021-d56bab",
-   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària (BOPB 0)",
-   "data": "2021-07-26",
-   "url": "http://bop.diba.cat/anunci/3102819",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3102819",
-   "fitxer": "documents/PR-2021-d56bab.md",
-   "pagines": 2,
-   "paraules": 459,
-   "sha256": "030cab3182872437",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11855880"
+   "fitxa": "https://cido.diba.cat/normativa_local/11855880",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-9042f3",
@@ -2323,7 +2445,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11855880"
+   "fitxa": "https://cido.diba.cat/normativa_local/11855880",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2021-d56bab",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària (BOPB 0)",
+   "data": "2021-07-26",
+   "url": "http://bop.diba.cat/anunci/3102819",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3102819",
+   "fitxer": "documents/PR-2021-d56bab.md",
+   "pagines": 2,
+   "paraules": 459,
+   "sha256": "030cab3182872437",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11855880",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-dbe691",
@@ -2342,7 +2485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11855880"
+   "fitxa": "https://cido.diba.cat/normativa_local/11855880",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-0560e6",
@@ -2361,7 +2505,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11855880"
+   "fitxa": "https://cido.diba.cat/normativa_local/11855880",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-0819ec",
@@ -2380,7 +2525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-2de0ae",
@@ -2399,7 +2545,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-e68d7c",
@@ -2418,7 +2565,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-482fe6",
@@ -2437,7 +2585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-8e708f",
@@ -2456,7 +2605,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-055b65",
@@ -2475,7 +2625,8 @@
    "finestra": "1–49",
    "pagines_text": 49,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2021-72189a",
@@ -2494,7 +2645,8 @@
    "finestra": "1–48",
    "pagines_text": 48,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-135295",
@@ -2513,7 +2665,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-ee1dae",
@@ -2532,7 +2685,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-ffb785",
@@ -2551,7 +2705,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-746eaf",
@@ -2570,7 +2725,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-5533b2",
@@ -2589,7 +2745,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-d19f1f",
@@ -2608,7 +2765,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-700ce9",
@@ -2627,7 +2785,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-a1c191",
@@ -2646,7 +2805,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-d4d28d",
@@ -2665,7 +2825,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-1b1625",
@@ -2684,7 +2845,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-5661e4",
@@ -2703,7 +2865,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-25866d",
@@ -2722,7 +2885,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-4ad643",
@@ -2741,7 +2905,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-c4f666",
@@ -2760,7 +2925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-1d4af2",
@@ -2779,7 +2945,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-d486d9",
@@ -2798,7 +2965,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-b85274",
@@ -2817,7 +2985,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-9d13f4",
@@ -2836,7 +3005,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2020-b8f46d",
@@ -2855,7 +3025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9748993"
+   "fitxa": "https://cido.diba.cat/normativa_local/9748993",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-852365",
@@ -2874,7 +3045,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-f44afb",
@@ -2893,7 +3065,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-c8327d",
@@ -2912,7 +3085,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-98ff8e",
@@ -2931,7 +3105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-7661f8",
@@ -2950,7 +3125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-298e09",
@@ -2969,7 +3145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-549654",
@@ -2988,7 +3165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2019-0fd300",
@@ -3007,7 +3185,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-959062",
@@ -3026,7 +3205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8300100"
+   "fitxa": "https://cido.diba.cat/normativa_local/8300100",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-02633a",
@@ -3045,7 +3225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-17451b",
@@ -3064,7 +3245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-457883",
@@ -3083,7 +3265,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-531f81",
@@ -3102,7 +3285,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-5f638b",
@@ -3121,7 +3305,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-6ff502",
@@ -3140,7 +3325,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-857a67",
@@ -3159,7 +3345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-3cb017",
@@ -3178,7 +3365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7735410"
+   "fitxa": "https://cido.diba.cat/normativa_local/7735410",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-84879b",
@@ -3197,7 +3385,8 @@
    "finestra": "1–91",
    "pagines_text": 91,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-a72ad4",
@@ -3216,7 +3405,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-17539d",
@@ -3235,7 +3425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-6d6af4",
@@ -3254,7 +3445,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-8462ac",
@@ -3273,7 +3465,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2018-5f6523",
@@ -3292,7 +3485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-1883e1",
@@ -3311,7 +3505,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-839e26",
@@ -3330,7 +3525,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-bbebde",
@@ -3349,7 +3545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7389284"
+   "fitxa": "https://cido.diba.cat/normativa_local/7389284",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-8ecfd9",
@@ -3368,7 +3565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-a77721",
@@ -3387,7 +3585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-7872ac",
@@ -3406,7 +3605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-ea886f",
@@ -3425,7 +3625,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-f5a471",
@@ -3444,7 +3645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6607067"
+   "fitxa": "https://cido.diba.cat/normativa_local/6607067",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-f5a5ae",
@@ -3463,7 +3665,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-fcaa8e",
@@ -3482,7 +3685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-ee9dd5",
@@ -3501,7 +3705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2017-36c6f7",
@@ -3520,7 +3725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6966998"
+   "fitxa": "https://cido.diba.cat/normativa_local/6966998",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-da5b97",
@@ -3539,7 +3745,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6607067"
+   "fitxa": "https://cido.diba.cat/normativa_local/6607067",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-4f700f",
@@ -3558,7 +3765,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6607067"
+   "fitxa": "https://cido.diba.cat/normativa_local/6607067",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-65dd44",
@@ -3577,7 +3785,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6607067"
+   "fitxa": "https://cido.diba.cat/normativa_local/6607067",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-014f46",
@@ -3596,7 +3805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6607067"
+   "fitxa": "https://cido.diba.cat/normativa_local/6607067",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2016-141787",
@@ -3615,7 +3825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6003798"
+   "fitxa": "https://cido.diba.cat/normativa_local/6003798",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-08e484",
@@ -3634,7 +3845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1557867"
+   "fitxa": "https://cido.diba.cat/normativa_local/1557867",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-9f7da8",
@@ -3653,7 +3865,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6003798"
+   "fitxa": "https://cido.diba.cat/normativa_local/6003798",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-005e43",
@@ -3672,7 +3885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6003798"
+   "fitxa": "https://cido.diba.cat/normativa_local/6003798",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-77efe8",
@@ -3691,7 +3905,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6003798"
+   "fitxa": "https://cido.diba.cat/normativa_local/6003798",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2015-376b5a",
@@ -3710,7 +3925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6003798"
+   "fitxa": "https://cido.diba.cat/normativa_local/6003798",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-0a70f1",
@@ -3729,7 +3945,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1557867"
+   "fitxa": "https://cido.diba.cat/normativa_local/1557867",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-0266f0",
@@ -3748,7 +3965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/433797"
+   "fitxa": "https://cido.diba.cat/normativa_local/433797",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-d411cd",
@@ -3767,7 +3985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1557867"
+   "fitxa": "https://cido.diba.cat/normativa_local/1557867",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-d1ca4c",
@@ -3786,7 +4005,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1557867"
+   "fitxa": "https://cido.diba.cat/normativa_local/1557867",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2014-3e6d7c",
@@ -3805,7 +4025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1557867"
+   "fitxa": "https://cido.diba.cat/normativa_local/1557867",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-b659bd",
@@ -3824,7 +4045,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/433797"
+   "fitxa": "https://cido.diba.cat/normativa_local/433797",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-555655",
@@ -3843,7 +4065,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/433797"
+   "fitxa": "https://cido.diba.cat/normativa_local/433797",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-85d0cb",
@@ -3862,7 +4085,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/433797"
+   "fitxa": "https://cido.diba.cat/normativa_local/433797",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-7de200",
@@ -3881,7 +4105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/433797"
+   "fitxa": "https://cido.diba.cat/normativa_local/433797",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-518b54",
@@ -3900,7 +4125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/433797"
+   "fitxa": "https://cido.diba.cat/normativa_local/433797",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2013-0ce911",
@@ -3919,7 +4145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/402251"
+   "fitxa": "https://cido.diba.cat/normativa_local/402251",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-cb729a",
@@ -3938,7 +4165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/379827"
+   "fitxa": "https://cido.diba.cat/normativa_local/379827",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-82b197",
@@ -3957,7 +4185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/402251"
+   "fitxa": "https://cido.diba.cat/normativa_local/402251",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-8176d0",
@@ -3976,7 +4205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/402251"
+   "fitxa": "https://cido.diba.cat/normativa_local/402251",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-379782",
@@ -3995,7 +4225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/402251"
+   "fitxa": "https://cido.diba.cat/normativa_local/402251",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2012-981af3",
@@ -4014,7 +4245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/402251"
+   "fitxa": "https://cido.diba.cat/normativa_local/402251",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-722375",
@@ -4033,7 +4265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/379827"
+   "fitxa": "https://cido.diba.cat/normativa_local/379827",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-7ae5b0",
@@ -4052,13 +4285,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/348872"
+   "fitxa": "https://cido.diba.cat/normativa_local/348872",
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2011-0dd1c8",
+   "id": "PR-2011-c54458",
    "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva (DOGC 5871)",
    "data": "2011-05-04",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118037.pdf&2d4d8f16ed3cd0933e740bf771b6ec65f2134bd705dc7b2950a54af935738772",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118037.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4066,18 +4300,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118037.pdf&2d4d8f16ed3cd0933e740bf771b6ec65f2134bd705dc7b2950a54af935738772 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118037.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118037.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2011-e4f620",
+   "id": "PR-2011-9f0817",
    "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació definitiva (DOGC 5871)",
    "data": "2011-05-04",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118038.pdf&aa9560c6d5bd5b44fce7cc0e5c4a5e79256c8bc3ec33d3f29e20d47ad914eace",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118038.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4085,12 +4320,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118038.pdf&aa9560c6d5bd5b44fce7cc0e5c4a5e79256c8bc3ec33d3f29e20d47ad914eace (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118038.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/05/20110504/11118038.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-2637c4",
@@ -4109,7 +4345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/379827"
+   "fitxa": "https://cido.diba.cat/normativa_local/379827",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-05ec2f",
@@ -4128,7 +4365,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/379827"
+   "fitxa": "https://cido.diba.cat/normativa_local/379827",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-4925ea",
@@ -4147,7 +4385,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/379827"
+   "fitxa": "https://cido.diba.cat/normativa_local/379827",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2011-a88ac3",
@@ -4166,7 +4405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/379827"
+   "fitxa": "https://cido.diba.cat/normativa_local/379827",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-3a419b",
@@ -4185,7 +4425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/348872"
+   "fitxa": "https://cido.diba.cat/normativa_local/348872",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-ea88ea",
@@ -4204,7 +4445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/348872"
+   "fitxa": "https://cido.diba.cat/normativa_local/348872",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-eb80d8",
@@ -4223,7 +4465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/348872"
+   "fitxa": "https://cido.diba.cat/normativa_local/348872",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-7218d9",
@@ -4242,15 +4485,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/348872"
+   "fitxa": "https://cido.diba.cat/normativa_local/348872",
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-6a5b78",
-   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 7/10 (BOPB 0)",
+   "id": "PR-2010-4f18f3",
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva de modificació pressupostària — 7/10 (BOPB 0)",
    "data": "2010-08-30",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010025825.pdf&8c24acf30f8c63ae7636cc698f71dfb9c3eddcc43885433d3c8f60fccebf89b1",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010025825.pdf&8c24acf30f8c63ae7636cc698f71dfb9c3eddcc43885433d3c8f60fccebf89b1",
-   "fitxer": "documents/PR-2010-6a5b78.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010025825.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&08/022010025825.pdf",
+   "fitxer": "documents/PR-2010-4f18f3.md",
    "pagines": 1,
    "paraules": 393,
    "sha256": "96022b29fd86f529",
@@ -4261,7 +4505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/348872"
+   "fitxa": "https://cido.diba.cat/normativa_local/348872",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-dd219c",
@@ -4280,7 +4525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/348872"
+   "fitxa": "https://cido.diba.cat/normativa_local/348872",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2010-a71ec3",
@@ -4299,13 +4545,14 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/348872"
+   "fitxa": "https://cido.diba.cat/normativa_local/348872",
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-9408ca",
+   "id": "PR-2010-4de6d0",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació de bases d'execució (BOPB 130)",
    "data": "2010-06-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/06/20100601/BOPB_20100601_049_049.pdf&7b3fd059a5cea66463b8ef413855c4d030f12ff4d64bb9cdd3e21548ff44a4da",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/06/20100601/BOPB_20100601_049_049.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4313,18 +4560,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/06/20100601/BOPB_20100601_049_049.pdf&7b3fd059a5cea66463b8ef413855c4d030f12ff4d64bb9cdd3e21548ff44a4da (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/06/20100601/BOPB_20100601_049_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/06/20100601/BOPB_20100601_049_049.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-2076fd",
+   "id": "PR-2010-373b5f",
    "titol": "Pressupost i plantilla per a l'any 2009",
    "data": "2010-05-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/05/20100531/B901_20100531_153_154.pdf&f81e2131b9bfc46749eecaf86435b2962412b6e32ef32170e6a7ad2e5f4addda",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/05/20100531/B901_20100531_153_154.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4332,18 +4580,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/05/20100531/B901_20100531_153_154.pdf&f81e2131b9bfc46749eecaf86435b2962412b6e32ef32170e6a7ad2e5f4addda (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/05/20100531/B901_20100531_153_154.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/05/20100531/B901_20100531_153_154.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-974a63",
+   "id": "PR-2010-1c8b46",
    "titol": "Pressupost i plantilla per a l'any 2008",
    "data": "2010-04-12",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100412/BOPB_20100412_046_046.pdf&30d626baa85f9b51bcfafb2d159743574818fdea2273e8bd3a17a1a91676fb2c",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100412/BOPB_20100412_046_046.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4351,18 +4600,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100412/BOPB_20100412_046_046.pdf&30d626baa85f9b51bcfafb2d159743574818fdea2273e8bd3a17a1a91676fb2c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100412/BOPB_20100412_046_046.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/04/20100412/BOPB_20100412_046_046.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-a2ade9",
+   "id": "PR-2010-d69973",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (DOGC 5602)",
    "data": "2010-04-07",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100407/10088111.pdf&9c5a16fcf889dae64fb5d7ca6517295156ffb720e2a079e5e67eea2ef0e492fb",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100407/10088111.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4370,18 +4620,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100407/10088111.pdf&9c5a16fcf889dae64fb5d7ca6517295156ffb720e2a079e5e67eea2ef0e492fb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100407/10088111.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100407/10088111.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-057a9e",
+   "id": "PR-2010-965be5",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (DOGC 5601)",
    "data": "2010-04-06",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100406/10088110.pdf&9dcc40cfe3213f60aa2c20a9462c0709604490e084fed0024d219e15ac136d91",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100406/10088110.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4389,18 +4640,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100406/10088110.pdf&9dcc40cfe3213f60aa2c20a9462c0709604490e084fed0024d219e15ac136d91 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100406/10088110.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/04/20100406/10088110.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-47dc66",
+   "id": "PR-2010-88ecb8",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPB 77)",
    "data": "2010-03-31",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100331/BOPB_20100331_107_108.pdf&7399851f1e142a91d7b6c7f5914980da934b7ca8f146990a7191ef417800a7f1",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100331/BOPB_20100331_107_108.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4408,18 +4660,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100331/BOPB_20100331_107_108.pdf&7399851f1e142a91d7b6c7f5914980da934b7ca8f146990a7191ef417800a7f1 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100331/BOPB_20100331_107_108.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100331/BOPB_20100331_107_108.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-e21054",
+   "id": "PR-2010-8b4764",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva (BOPB 71)",
    "data": "2010-03-24",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100324/BOPB_20100324_115_117.pdf&6bcad8d4e00e2d1e8b5a3e7bed070f92d609a13d27fe8de0043bbe19a67247d8",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100324/BOPB_20100324_115_117.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4427,18 +4680,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100324/BOPB_20100324_115_117.pdf&6bcad8d4e00e2d1e8b5a3e7bed070f92d609a13d27fe8de0043bbe19a67247d8 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100324/BOPB_20100324_115_117.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/03/20100324/BOPB_20100324_115_117.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2010-dc466d",
+   "id": "PR-2010-50ebf7",
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial (BOPB 22)",
    "data": "2010-01-26",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100126/BOPB_20100126_087_087.pdf&b70b6a4e56d20b187087140ac5f2a233e16ec31900c422b1594495c44edbf9ef",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100126/BOPB_20100126_087_087.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4446,18 +4700,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100126/BOPB_20100126_087_087.pdf&b70b6a4e56d20b187087140ac5f2a233e16ec31900c422b1594495c44edbf9ef (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100126/BOPB_20100126_087_087.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/01/20100126/BOPB_20100126_087_087.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-bf9e80",
+   "id": "PR-2009-ae0fac",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva de modificació pressupostària — 15/09 (BOPB 304)",
    "data": "2009-12-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091221/BOPB_20091221_084_085.pdf&5fbe7184866258f75edd4d5de30f4b0fd40a2b462bfd732e0c2a2b6e229045dd",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091221/BOPB_20091221_084_085.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4465,18 +4720,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091221/BOPB_20091221_084_085.pdf&5fbe7184866258f75edd4d5de30f4b0fd40a2b462bfd732e0c2a2b6e229045dd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091221/BOPB_20091221_084_085.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091221/BOPB_20091221_084_085.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-7637a5",
+   "id": "PR-2009-375d8b",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva de modificació pressupostària — 14/09 (BOPB 289)",
    "data": "2009-12-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091203/BOPB_20091203_068_068.pdf&bc0a098c649c8505ae2a9c81b37d66ec1d5dab5195881095ad1836c3c62e5b88",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091203/BOPB_20091203_068_068.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4484,18 +4740,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091203/BOPB_20091203_068_068.pdf&bc0a098c649c8505ae2a9c81b37d66ec1d5dab5195881095ad1836c3c62e5b88 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091203/BOPB_20091203_068_068.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091203/BOPB_20091203_068_068.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-8762ee",
+   "id": "PR-2009-4b84d5",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 15/09 (BOPB 284)",
    "data": "2009-11-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091127/BOPB_20091127_081_081.pdf&ab6df2e5ffc9f35a93f46eb8787449ca1f891bd49a2c7bb693765df4d7298d9a",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091127/BOPB_20091127_081_081.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4503,18 +4760,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091127/BOPB_20091127_081_081.pdf&ab6df2e5ffc9f35a93f46eb8787449ca1f891bd49a2c7bb693765df4d7298d9a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091127/BOPB_20091127_081_081.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091127/BOPB_20091127_081_081.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-54fb52",
+   "id": "PR-2009-b603d6",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 14/09 (BOPB 268)",
    "data": "2009-11-09",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091109/BOPB_20091109_077_077.pdf&435c86061a06481df83e340da019906f138e2c900b944991df014ef2608b6938",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091109/BOPB_20091109_077_077.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4522,18 +4780,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091109/BOPB_20091109_077_077.pdf&435c86061a06481df83e340da019906f138e2c900b944991df014ef2608b6938 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091109/BOPB_20091109_077_077.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091109/BOPB_20091109_077_077.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-899cb8",
+   "id": "PR-2009-410af2",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva de modificació pressupostària — 8/09 (BOPB 186)",
    "data": "2009-08-05",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/08/20090805/BOPB_20090805_059_060.pdf&67ff0f33759a02b552f424f93b586eb08444c0dd96c617a74548ffba5633fc14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/08/20090805/BOPB_20090805_059_060.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4541,18 +4800,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/08/20090805/BOPB_20090805_059_060.pdf&67ff0f33759a02b552f424f93b586eb08444c0dd96c617a74548ffba5633fc14 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/08/20090805/BOPB_20090805_059_060.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/08/20090805/BOPB_20090805_059_060.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-e1a2f5",
+   "id": "PR-2009-47c896",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació pressupostària — 8/09 (BOPB 158)",
    "data": "2009-07-03",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090703/BOPB_20090703_058_058.pdf&cd1a40283230711e6efabeb6fe9e8648251de3062f9906098d788867e0b90a0e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090703/BOPB_20090703_058_058.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4560,18 +4820,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090703/BOPB_20090703_058_058.pdf&cd1a40283230711e6efabeb6fe9e8648251de3062f9906098d788867e0b90a0e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090703/BOPB_20090703_058_058.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/07/20090703/BOPB_20090703_058_058.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-b7e8fc",
+   "id": "PR-2009-d4ab43",
    "titol": "Pressupost i plantilla per a l'any 2007",
    "data": "2009-06-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/06/20090611/BOPB_20090611_066_066.pdf&a151136457d8eef91ebcf1042031b1be89a36167634891bce59ef0cb4cb9d56e",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/06/20090611/BOPB_20090611_066_066.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4579,18 +4840,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/06/20090611/BOPB_20090611_066_066.pdf&a151136457d8eef91ebcf1042031b1be89a36167634891bce59ef0cb4cb9d56e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/06/20090611/BOPB_20090611_066_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/06/20090611/BOPB_20090611_066_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-d46c24",
+   "id": "PR-2009-567459",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPB 110)",
    "data": "2009-05-08",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090508/B901_20090508_086_087.pdf&61841a63fe3e39fcbdb55b7e41a413445ed471032dcb7c9b8a1a78f117002462",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090508/B901_20090508_086_087.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4598,18 +4860,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090508/B901_20090508_086_087.pdf&61841a63fe3e39fcbdb55b7e41a413445ed471032dcb7c9b8a1a78f117002462 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090508/B901_20090508_086_087.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090508/B901_20090508_086_087.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-a7bf6d",
+   "id": "PR-2009-98a97e",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (DOGC 5371)",
    "data": "2009-05-04",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119044.pdf&a45e5ec752adb89c64218113b50e9520c1a308dfd57f784bc784180ff12de892",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119044.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4617,18 +4880,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119044.pdf&a45e5ec752adb89c64218113b50e9520c1a308dfd57f784bc784180ff12de892 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119044.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119044.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-51e5a7",
+   "id": "PR-2009-15f11e",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (DOGC 5371)",
    "data": "2009-05-04",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119006.pdf&bbc303bb2a91aea5b62cd281f5d7ee5e75fd6a3d6e2a3531b5e07251088e63d4",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119006.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4636,18 +4900,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119006.pdf&bbc303bb2a91aea5b62cd281f5d7ee5e75fd6a3d6e2a3531b5e07251088e63d4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090504/09119006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-6894c6",
+   "id": "PR-2009-84f446",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva (BOPB 103)",
    "data": "2009-04-30",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/04/20090430/BOPB_20090430_060_062.pdf&f1515ed2a728d4c7f9f5278e7f1ceb2713671da1a0628d266884feda579cac16",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/04/20090430/BOPB_20090430_060_062.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4655,18 +4920,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/04/20090430/BOPB_20090430_060_062.pdf&f1515ed2a728d4c7f9f5278e7f1ceb2713671da1a0628d266884feda579cac16 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/04/20090430/BOPB_20090430_060_062.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/04/20090430/BOPB_20090430_060_062.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2009-19faeb",
+   "id": "PR-2009-2f3265",
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPB 70)",
    "data": "2009-03-23",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090323/BOPB_20090323_077_077.pdf&9f7d2fcced6d5c35150e721da535b6325a6fd1ea6c7f8f82c0bedb90fd405a5b",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090323/BOPB_20090323_077_077.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4674,18 +4940,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090323/BOPB_20090323_077_077.pdf&9f7d2fcced6d5c35150e721da535b6325a6fd1ea6c7f8f82c0bedb90fd405a5b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090323/BOPB_20090323_077_077.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090323/BOPB_20090323_077_077.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-75f14f",
+   "id": "PR-2008-6c8569",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva de suplement de crèdit — 5/08 (BOPB 302)",
    "data": "2008-12-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081217/BOPB_20081217_088_088.pdf&bd97fdaf7dd01e1f9e6453fd9534e87ee5f37a4f4b1a61bed888ce7beb6d4dda",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081217/BOPB_20081217_088_088.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4693,18 +4960,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081217/BOPB_20081217_088_088.pdf&bd97fdaf7dd01e1f9e6453fd9534e87ee5f37a4f4b1a61bed888ce7beb6d4dda (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081217/BOPB_20081217_088_088.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081217/BOPB_20081217_088_088.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-fa0ff0",
+   "id": "PR-2008-ec2a97",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial de modificació de crèdit — 5/08 (BOPB 282)",
    "data": "2008-11-24",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081124/BOPB_20081124_092_093.pdf&d354a16bddf1a23d6f18a207b0ebf548ce4b645c711142d2ddf2f812e02ab498",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081124/BOPB_20081124_092_093.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4712,18 +4980,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081124/BOPB_20081124_092_093.pdf&d354a16bddf1a23d6f18a207b0ebf548ce4b645c711142d2ddf2f812e02ab498 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081124/BOPB_20081124_092_093.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081124/BOPB_20081124_092_093.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-c39c11",
+   "id": "PR-2008-19ecd1",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva de suplement de crèdit — 4/08 (BOPB 263)",
    "data": "2008-11-01",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081101/BOPB_20081101_074_074.pdf&3bee1ae0e185304a5374ed46884fe836cd0b35426351252349f57a1ec24e2dd0",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081101/BOPB_20081101_074_074.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4731,18 +5000,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081101/BOPB_20081101_074_074.pdf&3bee1ae0e185304a5374ed46884fe836cd0b35426351252349f57a1ec24e2dd0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081101/BOPB_20081101_074_074.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081101/BOPB_20081101_074_074.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-54ee94",
+   "id": "PR-2008-f9549f",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial de suplement de crèdit — 4/08 (BOPB 237)",
    "data": "2008-10-02",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081002/BOPB_20081002_052_052.pdf&0f2ddcb59e85db42baf9a05b7b67896a63a15e18cf9bc8f6f6d855fb146c55ef",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081002/BOPB_20081002_052_052.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4750,18 +5020,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081002/BOPB_20081002_052_052.pdf&0f2ddcb59e85db42baf9a05b7b67896a63a15e18cf9bc8f6f6d855fb146c55ef (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081002/BOPB_20081002_052_052.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/10/20081002/BOPB_20081002_052_052.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-010963",
+   "id": "PR-2008-67b20d",
    "titol": "Pressupost i plantilla per a l'any 2008 — Correcció d'errades (DOGC 5088)",
    "data": "2008-03-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080311/08064080.pdf&cdb3c718130dce6719db1b2fb977ed620ee5de75dfcf2ddc7cc926a639a3f884",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080311/08064080.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4769,18 +5040,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080311/08064080.pdf&cdb3c718130dce6719db1b2fb977ed620ee5de75dfcf2ddc7cc926a639a3f884 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080311/08064080.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080311/08064080.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-f7416e",
+   "id": "PR-2008-7a6a22",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPB 61)",
    "data": "2008-03-11",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/03/20080311/B901_20080311_046_047.pdf&a7294d4a319cf9b96ee550fe24d526b8bc3c2085421fb2de4204f2333f3635ab",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/03/20080311/B901_20080311_046_047.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4788,18 +5060,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/03/20080311/B901_20080311_046_047.pdf&a7294d4a319cf9b96ee550fe24d526b8bc3c2085421fb2de4204f2333f3635ab (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/03/20080311/B901_20080311_046_047.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/03/20080311/B901_20080311_046_047.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-b55fa9",
+   "id": "PR-2008-9e6dc2",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (DOGC 5076)",
    "data": "2008-02-22",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080222/08051048.pdf&36057ddf81d72bc5e1b8218c4396136fb3268d8251996c351410671675860c99",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080222/08051048.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4807,18 +5080,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080222/08051048.pdf&36057ddf81d72bc5e1b8218c4396136fb3268d8251996c351410671675860c99 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080222/08051048.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080222/08051048.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-45cfac",
+   "id": "PR-2008-d8eb3a",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (DOGC 5071)",
    "data": "2008-02-15",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080215/08044017.pdf&f0c12805d4189127c938cd4ced7bd2379e0109d788c563b594bbc19d5bc77610",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080215/08044017.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4826,18 +5100,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080215/08044017.pdf&f0c12805d4189127c938cd4ced7bd2379e0109d788c563b594bbc19d5bc77610 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080215/08044017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080215/08044017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-534d8d",
+   "id": "PR-2008-d527d6",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPB 39)",
    "data": "2008-02-14",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080214/BOPB_20080214_072_073.pdf&b2c070a590c2db5d6117749861635fec739178edae66f4429e484d3f51b9b615",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080214/BOPB_20080214_072_073.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4845,18 +5120,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080214/BOPB_20080214_072_073.pdf&b2c070a590c2db5d6117749861635fec739178edae66f4429e484d3f51b9b615 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080214/BOPB_20080214_072_073.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080214/BOPB_20080214_072_073.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-1ef6a4",
+   "id": "PR-2008-e65a6a",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (DOGC 5069)",
    "data": "2008-02-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080213/08042033.pdf&9a95d50425396b71263894a0ca50ef2358728afcc8c089ffd42362d7f7c102a5",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080213/08042033.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4864,18 +5140,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080213/08042033.pdf&9a95d50425396b71263894a0ca50ef2358728afcc8c089ffd42362d7f7c102a5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080213/08042033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080213/08042033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-a607d8",
+   "id": "PR-2008-051bcd",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació definitiva (BOPB 38)",
    "data": "2008-02-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080213/BOPB_20080213_103_104.pdf&05966a24e9b4d92abf7be8bde16bb27536f0335dd8a3fcfb5a0c287d87713a99",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080213/BOPB_20080213_103_104.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4883,18 +5160,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080213/BOPB_20080213_103_104.pdf&05966a24e9b4d92abf7be8bde16bb27536f0335dd8a3fcfb5a0c287d87713a99 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080213/BOPB_20080213_103_104.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080213/BOPB_20080213_103_104.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-83870c",
+   "id": "PR-2008-4b1dc8",
    "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial (BOPB 18)",
    "data": "2008-01-21",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/01/20080121/BOPB_20080121_054_055.pdf&2892045b5430f96f6f60f83fd758456c8789193fcc6f1b878e477b5e6203a947",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/01/20080121/BOPB_20080121_054_055.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4902,18 +5180,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/01/20080121/BOPB_20080121_054_055.pdf&2892045b5430f96f6f60f83fd758456c8789193fcc6f1b878e477b5e6203a947 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/01/20080121/BOPB_20080121_054_055.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/01/20080121/BOPB_20080121_054_055.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2007-95925e",
+   "id": "PR-2007-d42853",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de transferència de crèdit — 7/07 (BOPB 278)",
    "data": "2007-11-20",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071120/BOPB_20071120_060_060.pdf&2244091844f1a446612da85a5893f6cfadf3d7d55dab04b944130447c4f0dcdb",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071120/BOPB_20071120_060_060.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4921,12 +5200,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071120/BOPB_20071120_060_060.pdf&2244091844f1a446612da85a5893f6cfadf3d7d55dab04b944130447c4f0dcdb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071120/BOPB_20071120_060_060.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071120/BOPB_20071120_060_060.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2007-493e5f",
@@ -4945,13 +5225,14 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2007-bd06f4",
+   "id": "PR-2007-120ea7",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (DOGC 4801)",
    "data": "2007-01-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_073_074.pdf&1c0d9d02641af937ef9a7a72de3c0a7d1df73784fc7ff287220a50352900fcc7",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_073_074.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4959,18 +5240,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_073_074.pdf&1c0d9d02641af937ef9a7a72de3c0a7d1df73784fc7ff287220a50352900fcc7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_073_074.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_073_074.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2007-a7bb51",
+   "id": "PR-2007-e4f1e2",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (DOGC 4801)",
    "data": "2007-01-17",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_074_075.pdf&3e3ba98fe43e90ac353ce381556d79c80317d5e967672cdb875cfa1992409c04",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_074_075.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4978,18 +5260,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_074_075.pdf&3e3ba98fe43e90ac353ce381556d79c80317d5e967672cdb875cfa1992409c04 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_074_075.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070117/DOGC_20070117_074_075.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2007-f6b099",
+   "id": "PR-2007-f944be",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPB 14)",
    "data": "2007-01-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070116/BOPB_20070116_080_081.pdf&e4e4f6e286f958c2b483e337b4e27b9fd4fb67f2dd585761a8629f8aaf3cec8f",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070116/BOPB_20070116_080_081.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -4997,18 +5280,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070116/BOPB_20070116_080_081.pdf&e4e4f6e286f958c2b483e337b4e27b9fd4fb67f2dd585761a8629f8aaf3cec8f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070116/BOPB_20070116_080_081.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070116/BOPB_20070116_080_081.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2007-16bc9c",
+   "id": "PR-2007-397c70",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació definitiva (BOPB 12)",
    "data": "2007-01-13",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070113/BOPB_20070113_045_046.pdf&139926ed4b9eb9f2fee932816acdd655821d52045c2cd25c654042d4fb0ec4e9",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070113/BOPB_20070113_045_046.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -5016,18 +5300,19 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070113/BOPB_20070113_045_046.pdf&139926ed4b9eb9f2fee932816acdd655821d52045c2cd25c654042d4fb0ec4e9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070113/BOPB_20070113_045_046.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070113/BOPB_20070113_045_046.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
-   "id": "PR-2006-8163bf",
+   "id": "PR-2006-716ab1",
    "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial (BOPB 300)",
    "data": "2006-12-16",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061216/BOPB_20061216_068_068.pdf&9b7d16eb8c810f5533951681fa78d5ce7cc93ff05ac7bd69520edebe8458be14",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061216/BOPB_20061216_068_068.pdf",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
@@ -5035,12 +5320,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061216/BOPB_20061216_068_068.pdf&9b7d16eb8c810f5533951681fa78d5ce7cc93ff05ac7bd69520edebe8458be14 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pend",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061216/BOPB_20061216_068_068.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061216/BOPB_20061216_068_068.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-a3fd06",
@@ -5059,7 +5345,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-17bab7",
@@ -5078,7 +5365,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-7a5b1e",
@@ -5097,7 +5385,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-359bdd",
@@ -5116,7 +5405,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-3964de",
@@ -5135,7 +5425,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-b171ef",
@@ -5154,7 +5445,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-7f342e",
@@ -5173,7 +5465,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-b9a273",
@@ -5192,7 +5485,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-34f8b7",
@@ -5211,7 +5505,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-d9b6fd",
@@ -5230,7 +5525,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-1580e2",
@@ -5249,7 +5545,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-3ed28f",
@@ -5268,7 +5565,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-8997da",
@@ -5287,7 +5585,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2006-c56055",
@@ -5306,7 +5605,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2005-c00cb5",
@@ -5325,7 +5625,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2005-50f57b",
@@ -5344,7 +5645,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2005-4b0c8d",
@@ -5363,7 +5665,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2005-04fa4e",
@@ -5382,7 +5685,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2005-cb8724",
@@ -5401,7 +5705,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2005-fbacd1",
@@ -5420,7 +5725,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2005-16dea0",
@@ -5439,7 +5745,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-aeb6ca",
@@ -5458,7 +5765,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-f41cd0",
@@ -5477,7 +5785,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-8f2c15",
@@ -5496,7 +5805,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-2ada1c",
@@ -5515,7 +5825,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-9636bb",
@@ -5534,7 +5845,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-8d19d6",
@@ -5553,7 +5865,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-5a4daf",
@@ -5572,7 +5885,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-91f874",
@@ -5591,7 +5905,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-a74f6e",
@@ -5610,7 +5925,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2004-b52587",
@@ -5629,7 +5945,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-1af46e",
@@ -5648,7 +5965,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-05c78f",
@@ -5667,7 +5985,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-12d61b",
@@ -5686,7 +6005,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-028469",
@@ -5705,7 +6025,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-8df1d4",
@@ -5724,7 +6045,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-70a8dd",
@@ -5743,7 +6065,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-5cbf79",
@@ -5762,7 +6085,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-c22f58",
@@ -5781,7 +6105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-cf4907",
@@ -5800,7 +6125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2003-5f4087",
@@ -5819,7 +6145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-847c64",
@@ -5838,7 +6165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-01c04b",
@@ -5857,7 +6185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-81e737",
@@ -5876,7 +6205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-b7bec4",
@@ -5895,7 +6225,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-5f172f",
@@ -5914,7 +6245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-ec79d6",
@@ -5933,7 +6265,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2002-3b13c2",
@@ -5952,7 +6285,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2001-679f1d",
@@ -5971,7 +6305,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

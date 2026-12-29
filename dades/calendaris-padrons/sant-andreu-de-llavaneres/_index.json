@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/santandreudellavaneres/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 623,
+  "pagines": 1260,
   "ocr": 1,
-  "pendents": 129
+  "pendents": 143
  },
- "pendents": 129,
+ "pendents": 143,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 334,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22665145"
+   "fitxa": "https://cido.diba.cat/normativa_local/22665145",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-dd8f34",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911489"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911489",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-c88536",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911489"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911489",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-56c79d",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911489"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911489",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-7624db",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911489"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911489",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-0c8a8c",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18743683"
+   "fitxa": "https://cido.diba.cat/normativa_local/18743683",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-66b3e1",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 271,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911489"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911489",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-58b806",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18743683"
+   "fitxa": "https://cido.diba.cat/normativa_local/18743683",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-6308d4",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18743683"
+   "fitxa": "https://cido.diba.cat/normativa_local/18743683",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-0ef92c",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18743683"
+   "fitxa": "https://cido.diba.cat/normativa_local/18743683",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-ca088f",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Matrícula de les quotes municipals de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-03-28",
+   "url": "http://bop.diba.cat/anunci/3743867",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3743867",
+   "fitxer": "documents/CF-2025-ca088f.md",
+   "pagines": 5,
+   "paraules": 1346,
+   "sha256": "4741b444ab38306c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18743683",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-e68f3b",
+   "titol": "Calendari i padrons fiscals per a l'any 2024",
+   "data": "2025-02-18",
+   "url": "http://bop.diba.cat/anunci/3733167",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3733167",
+   "fitxer": "documents/CF-2025-e68f3b.md",
+   "pagines": 1,
+   "paraules": 191,
+   "sha256": "6099095341896b47",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16514977",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-04e730",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-12-17",
+   "url": "http://bop.diba.cat/anunci/3710750",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3710750",
+   "fitxer": "documents/CF-2024-04e730.md",
+   "pagines": 334,
+   "paraules": 125190,
+   "sha256": "8ac4a924ed162a30",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 334,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18743683",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-4001a3",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa pel subministrament d'aigua i de clavegueram, 3r trimestre (BOPB 0)",
+   "data": "2024-11-05",
+   "url": "http://bop.diba.cat/anunci/3691528",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691528",
+   "fitxer": "documents/CF-2024-4001a3.md",
+   "pagines": 1,
+   "paraules": 180,
+   "sha256": "6719ab8c401420d8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16514977",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-912c79",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa pel subministrament d'aigua i de clavegueram, 2n trimestre (BOPB 0)",
+   "data": "2024-08-09",
+   "url": "http://bop.diba.cat/anunci/3666479",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3666479",
+   "fitxer": "documents/CF-2024-912c79.md",
+   "pagines": 1,
+   "paraules": 179,
+   "sha256": "d0679aff1bc0c60d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16514977",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-ec6170",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — padró de la taxa pel subministrament d'aigua i de clavegueram, 1r trimestre (BOPB 0)",
+   "data": "2024-05-08",
+   "url": "http://bop.diba.cat/anunci/3623072",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3623072",
+   "fitxer": "documents/CF-2024-ec6170.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "f83fa7a3820333f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16514977",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-b01954",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Matrícula de quotes nacionals de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-05-02",
+   "url": "http://bop.diba.cat/anunci/3614895",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3614895",
+   "fitxer": "documents/CF-2024-b01954.md",
+   "pagines": 4,
+   "paraules": 822,
+   "sha256": "629871cb0fba8570",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16514977",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-3fd8ff",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Matrícula de quotes municipals de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2024-03-28",
+   "url": "http://bop.diba.cat/anunci/3602827",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3602827",
+   "fitxer": "documents/CF-2024-3fd8ff.md",
+   "pagines": 5,
+   "paraules": 1353,
+   "sha256": "28243148101fdec2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16514977",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-7da37f",
+   "titol": "Calendari i padrons fiscals per a l'any 2023",
+   "data": "2024-02-02",
+   "url": "http://bop.diba.cat/anunci/3583199",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3583199",
+   "fitxer": "documents/CF-2024-7da37f.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "499cc64a04ecde6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14852093",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-994f3f",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2023-12-11",
+   "url": "https://bop.diba.cat/anunci/3561744/aprovacio-del-calendari-fiscal-per-a-l-exercici-2024-i-anunci-de-cobranca-i-exposicio-publica-de-padrons-dels-ajuntaments-i-altres-ens-publics-que-tenen-delegades-funcions-de-recaptacio-tributaria-en-la-diputacio-de-barcelona-diputacio-de-barcelona-organisme-de-gestio-tributaria",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3561744",
+   "fitxer": "documents/CF-2023-994f3f.md",
+   "pagines": 284,
+   "paraules": 123023,
+   "sha256": "2ee47abcffe665a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 284,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16514977",
+   "revisat_obsolet": null
   }
  ]
 }

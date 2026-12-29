@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santandreudellavaneres/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 5,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 5,
+  "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 68,
+  "pagines": 143,
   "ocr": 0,
-  "pendents": 35
+  "pendents": 25
  },
- "pendents": 35,
+ "pendents": 25,
  "documents": [
   {
    "id": "CVL-2025-833c63",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-1fe214",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-aaf342",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-65bc26",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-31583b",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-52de2a",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-430400",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-f453c6",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-ffbc16",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-01c2cb",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-c0cfc8",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Andreu de Llavaneres i la Diputació de Barcelona per a la gestió integrada a la Xarxa de Biblioteques Municipals (XBM), de la biblioteca d'aquest municipi.",
+   "data": "2021-11-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1828/2021_11_1828_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1828/2021_11_1828_0.pdf",
+   "fitxer": null,
+   "pagines": 18,
+   "paraules": 6316,
+   "sha256": "19b6d96a7ff4a958",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-90b115",
+   "titol": "Conveni per a la cessió de fotografies del banc d'imatges del Consorci de Promoció Turística Costa del Maresme amb l'Ajuntament de Sant Andreu de Llavaneres.",
+   "data": "2021-09-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2692/2021_11_2692_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2692/2021_11_2692_0.pdf",
+   "fitxer": "documents/CVL-2021-90b115.md",
+   "pagines": 4,
+   "paraules": 1204,
+   "sha256": "e971035e8fecad94",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-2fc46b",
+   "titol": "Conveni de col.laboració per a l'establiment de les condicions de gestió i funcionament dels ajuts individuals de menjador per necessitats socioeconòmiques i/o geogràfiques del municipi.",
+   "data": "2021-07-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3779/2021_11_3779_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3779/2021_11_3779_0.pdf",
+   "fitxer": "documents/CVL-2021-2fc46b.md",
+   "pagines": 6,
+   "paraules": 2324,
+   "sha256": "aa9ececb10d4b4fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-982c42",
+   "titol": "Conveni de col·laboració per al finançament del transport escolar no obligatori entre el Consell Comarcal del Maresme i l'Ajuntament de Sant Andreu de Llavaneres amb alumnes usuaris del servei per al curs escolar 2020-2021.",
+   "data": "2021-05-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3753/2021_11_3753_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_3753/2021_11_3753_0.pdf",
+   "fitxer": "documents/CVL-2021-982c42.md",
+   "pagines": 7,
+   "paraules": 2236,
+   "sha256": "c050ff11285acf5c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-44f19d",
+   "titol": "Conveni adhesió a la Xarxa d'Arxius Municipals modalitat de Central de Serveis Tècnics entre la Diputació de Barcelona i l'Ajuntament de Sant Andreu de Llavaneres.",
+   "data": "2021-05-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1892/2021_11_1892_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_1892/2021_11_1892_0.pdf",
+   "fitxer": "documents/CVL-2021-44f19d.md",
+   "pagines": 8,
+   "paraules": 2945,
+   "sha256": "45b284af1fc45069",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-f960f7",
+   "titol": "Conveni entre la Diputació de Barcelona i l'Ajuntament de Sant Andreu de Llavaneres, per regular l'adhesió a la Xarxa de Museus Locals.",
+   "data": "2021-05-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0338/2021_11_0338_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0338/2021_11_0338_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 86,
+   "sha256": "d01e925f92ef3314",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-aab581",
+   "titol": "Conveni Caixa de Crèdit entre Diputació de Barcelona i l'Ajuntament de Sant Andreu de Llavaneres.",
+   "data": "2021-02-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0082/2021_11_0082_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_0082/2021_11_0082_0.pdf",
+   "fitxer": "documents/CVL-2021-aab581.md",
+   "pagines": 2,
+   "paraules": 786,
+   "sha256": "a50d0905e93cb9c8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2020-0dfc1d",
+   "titol": "Conveni-tipus entre la Diputació de Barcelona i l'Ajuntament de Sant Andreu de Llavaneres, sobre l´assumpció de la gestió informatitzada del Padró d'habitants dels ens locals (AGIPH).",
+   "data": "2020-12-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3253/2020_11_3253_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_3253/2020_11_3253_0.pdf",
+   "fitxer": "documents/CVL-2020-0dfc1d.md",
+   "pagines": 16,
+   "paraules": 5907,
+   "sha256": "82d2196c162663f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2020-4e9234",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Mataró i l'Ajuntament de Sant Andreu de Llavaneres per a la prestació de serveis de Reempresa",
+   "data": "2020-12-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2395/2020_11_2395_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_2395/2020_11_2395_0.pdf",
+   "fitxer": "documents/CVL-2020-4e9234.md",
+   "pagines": 5,
+   "paraules": 2032,
+   "sha256": "d4e36f6922223437",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2020-00f50b",
+   "titol": "Conveni entre Diputació de Barcelona i l'Ajuntament de Sant Andreu de Llavaneres. Conveni Caixa de Crèdit.",
+   "data": "2020-10-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0796/2020_11_0796_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2020/2020_11_0796/2020_11_0796_0.pdf",
+   "fitxer": "documents/CVL-2020-00f50b.md",
+   "pagines": 2,
+   "paraules": 786,
+   "sha256": "5f0d5df129ba25e7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

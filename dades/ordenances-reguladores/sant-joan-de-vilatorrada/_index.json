@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/santjoandevilatorrada/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 9,
-  "sense_document": 1,
+  "total": 19,
+  "amb_text": 19,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 62,
+  "pagines": 175,
   "ocr": 0,
-  "pendents": 138
+  "pendents": 195
  },
- "pendents": 138,
+ "pendents": 195,
  "documents": [
   {
    "id": "OR-2026-8a6024",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15520532"
+   "fitxa": "https://cido.diba.cat/normativa_local/15520532",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9abb74",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371580"
+   "fitxa": "https://cido.diba.cat/normativa_local/371580",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-677853",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/138243"
+   "fitxa": "https://cido.diba.cat/normativa_local/138243",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1c73a4",
@@ -102,26 +105,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6808393"
+   "fitxa": "https://cido.diba.cat/normativa_local/6808393",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-86f64b",
    "titol": "Pla normatiu",
    "data": "2026-06-02",
    "url": "https://tauler.seu-e.cat/detall?idEns=821880001&idEdicte=821880001_23481",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/cc2a8801-dd15-45b9-8515-8ac62c80e69f/info?ens=821880001",
+   "fitxer": "documents/OR-2026-86f64b.md",
+   "pagines": 3,
+   "paraules": 902,
+   "sha256": "a762f7d9323b401f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/20948835",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-c7e0e2",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10795267"
+   "fitxa": "https://cido.diba.cat/normativa_local/10795267",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-2e69a7",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/138243"
+   "fitxa": "https://cido.diba.cat/normativa_local/138243",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-60377f",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/138243"
+   "fitxa": "https://cido.diba.cat/normativa_local/138243",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-205e55",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10795267"
+   "fitxa": "https://cido.diba.cat/normativa_local/10795267",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-dccc95",
@@ -216,7 +225,188 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21283237"
+   "fitxa": "https://cido.diba.cat/normativa_local/21283237",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-93fdbc",
+   "titol": "Reglament regulador del servei de viver d'empreses del Centre d'Iniciatives per l'Ocupació Cal Gallifa",
+   "data": "2026-03-12",
+   "url": "http://bop.diba.cat/anunci/3909489",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3909489",
+   "fitxer": "documents/OR-2026-93fdbc.md",
+   "pagines": 9,
+   "paraules": 3448,
+   "sha256": "f73dd880d65e5760",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20835377",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-acc685",
+   "titol": "Ordenança reguladora de l'ús dels carregadors municipals per a vehicles elèctrics",
+   "data": "2026-02-27",
+   "url": "http://bop.diba.cat/anunci/3903628",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3903628",
+   "fitxer": "documents/OR-2026-acc685.md",
+   "pagines": 8,
+   "paraules": 2913,
+   "sha256": "f27e6817ab8cdef2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20728221",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-1a76ec",
+   "titol": "Ordenança reguladora de l'ús dels carregadors municipals per a vehicles elèctrics — Aprovació definitiva (BOPB 0)",
+   "data": "2026-02-25",
+   "url": "http://bop.diba.cat/anunci/3902846",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3902846",
+   "fitxer": "documents/OR-2026-1a76ec.md",
+   "pagines": 8,
+   "paraules": 2903,
+   "sha256": "b27366e80d29dc48",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20728221",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-44165e",
+   "titol": "Ordenança reguladora de la gestió de residus municipals",
+   "data": "2026-02-13",
+   "url": "http://bop.diba.cat/anunci/3897371",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3897371",
+   "fitxer": "documents/OR-2026-44165e.md",
+   "pagines": 38,
+   "paraules": 11928,
+   "sha256": "a817aa11aef119c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (38 pàgines). S'ha transcrit el que fa referència a Sant Joan de Vilatorrada (pàg. 1–15, 22–31, 34–35, 37–38); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–15, 22–31, 34–35, 37–38",
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/303166",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-88455a",
+   "titol": "Ordenança municipal de la via pública",
+   "data": "2026-01-28",
+   "url": "http://bop.diba.cat/anunci/3890925",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3890925",
+   "fitxer": "documents/OR-2026-88455a.md",
+   "pagines": 17,
+   "paraules": 6498,
+   "sha256": "db3b3b555e8078e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/309670",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-c74638",
+   "titol": "Reglament de participació ciutadana",
+   "data": "2026-01-27",
+   "url": "http://bop.diba.cat/anunci/3890958",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3890958",
+   "fitxer": "documents/OR-2026-c74638.md",
+   "pagines": 39,
+   "paraules": 2406,
+   "sha256": "d936ffd82d1943e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (39 pàgines). S'ha transcrit el que fa referència a Sant Joan de Vilatorrada (pàg. 1, 24–25, 37–39); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 24–25, 37–39",
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/211480",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-707468",
+   "titol": "Ordenança municipal de circulació",
+   "data": "2026-01-27",
+   "url": "http://bop.diba.cat/anunci/3890787",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3890787",
+   "fitxer": "documents/OR-2026-707468.md",
+   "pagines": 28,
+   "paraules": 12777,
+   "sha256": "75058e161adacc89",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 28,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20560061",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-c73e58",
+   "titol": "Pla normatiu — Aprovació definitiva — 2026 (TA 0)",
+   "data": "2026-01-20",
+   "url": "https://tauler.seu-e.cat/detall?idEns=821880001&idEdicte=821880001_21661",
+   "pdf": "https://tauler.seu-e.cat/api/documents/9768514d-73d0-497d-92eb-7d0d83bbd48a/info?ens=821880001",
+   "fitxer": "documents/OR-2026-c73e58.md",
+   "pagines": 4,
+   "paraules": 1247,
+   "sha256": "d71bbddf53960a74",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20948835",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-e324b7",
+   "titol": "Reglament regulador del servei de viver d'empreses del Centre d'Iniciatives per l'Ocupació Cal Gallifa — Aprovació inicial (DOGC 9573)",
+   "data": "2025-12-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033378&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1033378&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-e324b7.md",
+   "pagines": 1,
+   "paraules": 348,
+   "sha256": "03b755470ec93b06",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20835377",
+   "revisat_obsolet": null
   }
  ]
 }
