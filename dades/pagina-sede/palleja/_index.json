@@ -1528,21 +1528,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 176,
+  "total": 178,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 176,
-  "documents_text": 171,
+  "documents": 178,
+  "documents_text": 173,
   "sense_text": 3,
   "errors": 1,
-  "paraules": 1537204,
+  "paraules": 1545387,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 3868
+  "pagines_pdf": 3888
  },
  "documents": [
   {
@@ -3770,7 +3770,6 @@
    "titol": "Cartipàs municipal 2023-2027",
    "url": "https://palleja.eadministracio.cat/preview-document/151f4c47-0f4e-4fde-a1f9-89138d61df89",
    "data": null,
-   "pdf": null,
    "dins_de": "https://palleja.eadministracio.cat/transparency/7ce97a49-b5b8-4f6e-87ff-d8b67b53e4ad/",
    "tipus": "pagina-sede",
    "node": "sede",
@@ -5650,10 +5649,48 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--90b74a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--576c11",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 21.09.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/9a3a06bf-abae-4c0b-92b0-01684bdeac0e",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3241,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "8f8cc014063c2ccfb8d4cff077b8c1cb4e3aa53ea0b4977b2cf11c3b6466a724",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--576c11.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6643d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 07.09.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/96829b29-3070-4de0-8036-c61bf2ca3b54",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4942,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "4b1df9be4d308f805d2b1d9435a005f31b073674a8b6e201021bb9e607cbafe4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6643d3.md"
   }
  ],
- "pendents": 2396,
+ "pendents": 2393,
  "avisos": [
-  "palleja: 2395 dels 2455 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "palleja: 2339 dels 2399 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

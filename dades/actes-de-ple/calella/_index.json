@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/calella/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 9,
+  "total": 12,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 222,
+  "pagines": 269,
   "ocr": 0,
-  "pendents": 161
+  "pendents": 159
  },
- "pendents": 161,
+ "pendents": 159,
  "documents": [
   {
    "id": "AP-2026-bdd6b8",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 28,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-1392ab",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-132e92",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 21,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-1e28be",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 34,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-df8292",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-813b8b",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 21,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-941302",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-12142c",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 44,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-1b0ffb",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 25,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-76568f",
@@ -216,7 +225,48 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-b7465e",
+   "titol": "Acta del Ple ordinària del 5 de febrer de 2026",
+   "data": "2026-02-05",
+   "url": "https://media.seu-e.cat/acteca/803510007/2026/e88be54f-9dc3-4042-90e0-5936269a5fd6/Acta%20n%fam.%201%20Ple%205%20de%20febrer%20de%202026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/803510007/2026/e88be54f-9dc3-4042-90e0-5936269a5fd6/Acta%20n%fam.%201%20Ple%205%20de%20febrer%20de%202026.pdf",
+   "fitxer": "documents/AP-2026-b7465e.md",
+   "pagines": 27,
+   "paraules": 12442,
+   "sha256": "f461064ae892443f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 27,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-6e577f",
+   "titol": "Acta del Ple urgent del 19 de desembre de 2025",
+   "data": "2025-12-19",
+   "url": "https://media.seu-e.cat/acteca/803510007/2025/4a4c4d87-4ebd-4005-9b5b-98ca6a4d2f0e/Acta%20n%fam.%208%20Ple%20extraordinari%20i%20urgent%2019%20de%20desembre%20de%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/803510007/2025/4a4c4d87-4ebd-4005-9b5b-98ca6a4d2f0e/Acta%20n%fam.%208%20Ple%20extraordinari%20i%20urgent%2019%20de%20desembre%20de%202025.pdf",
+   "fitxer": "documents/AP-2025-6e577f.md",
+   "pagines": 20,
+   "paraules": 10850,
+   "sha256": "7cea8774017ebb85",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
