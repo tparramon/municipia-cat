@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/molinsderei/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
-  "sense_document": 0,
+  "total": 20,
+  "amb_text": 18,
+  "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 351,
-  "ocr": 0,
-  "pendents": 162
+  "pagines": 638,
+  "ocr": 1,
+  "pendents": 174
  },
- "pendents": 162,
+ "pendents": 174,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 334,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22664664"
+   "fitxa": "https://cido.diba.cat/normativa_local/22664664",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-0006e5",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911101"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-e66959",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911101"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-464ecd",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911101"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-20379b",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911101"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-5b08a2",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911101"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-0d5e5f",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911101"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-a46464",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911101"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-56c79d",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911101"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-7624db",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911101"
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-78089b",
+   "titol": "Calendari i padrons fiscals per a l'any 2025",
+   "data": "2026-01-14",
+   "url": "http://bop.diba.cat/anunci/3884095",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-66b3e1",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-12-12",
+   "url": "http://bop.diba.cat/anunci/3872372",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3872372",
+   "fitxer": "documents/CF-2025-66b3e1.md",
+   "pagines": 271,
+   "paraules": 127023,
+   "sha256": "31bf398a3595eaa2",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "3 de 271 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 271,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20911101",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-41b315",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró per la taxa per la conservació de sepultures (BOPB 0)",
+   "data": "2025-12-03",
+   "url": "http://bop.diba.cat/anunci/3865763",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3865763",
+   "fitxer": "documents/CF-2025-41b315.md",
+   "pagines": 6,
+   "paraules": 1440,
+   "sha256": "12cae19755cda86b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18698452",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-4b2d7d",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró del tribut metropolità dels béns immobles de naturalesa rústica / Anunci emès per l'Àrea Metropolitana de Barcelona (BOPB 0)",
+   "data": "2025-10-07",
+   "url": "http://bop.diba.cat/anunci/3822995",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3822995",
+   "fitxer": "documents/CF-2025-4b2d7d.md",
+   "pagines": 1,
+   "paraules": 354,
+   "sha256": "de446c17623c0c85",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18698452",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-ba9979",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró del preu públic per la prestació de serveis socials d'atenció domiciliària, teleassistència (BOPB 0)",
+   "data": "2025-10-07",
+   "url": "http://bop.diba.cat/anunci/3826419",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3826419",
+   "fitxer": "documents/CF-2025-ba9979.md",
+   "pagines": 1,
+   "paraules": 334,
+   "sha256": "b7e16e24aa6821ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18698452",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-d7477b",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa per la prestació dels serveis de manteniment anual de la franja exterior de prevenció d'incendis forestals al voltant de les urbanitzacions situades en terrenys forestals (BOPB 0)",
+   "data": "2025-10-07",
+   "url": "http://bop.diba.cat/anunci/3826410",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3826410",
+   "fitxer": "documents/CF-2025-d7477b.md",
+   "pagines": 1,
+   "paraules": 349,
+   "sha256": "6218dd5d0d7a6bec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18698452",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-e33d1b",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa per la prestació de serveis en el cementiri municipal (BOPB 0)",
+   "data": "2025-09-19",
+   "url": "http://bop.diba.cat/anunci/3817730",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3817730",
+   "fitxer": "documents/CF-2025-e33d1b.md",
+   "pagines": 1,
+   "paraules": 373,
+   "sha256": "ffb5616a855c0cad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18698452",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-fc0c0b",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-07-21",
+   "url": "http://bop.diba.cat/anunci/3797279",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3797279",
+   "fitxer": "documents/CF-2025-fc0c0b.md",
+   "pagines": 2,
+   "paraules": 513,
+   "sha256": "92e9b2a4644fbf99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18698452",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-903202",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró del tribut metropolità / Anunci emès per l'Àrea Metropolitana de Barcelona (BOPB 0)",
+   "data": "2025-06-10",
+   "url": "http://bop.diba.cat/anunci/3780607",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3780607",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 0,
+   "sha256": "364e093c782886f9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18698452",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-dc36ec",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "data": "2025-06-06",
+   "url": "http://bop.diba.cat/anunci/3780138",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3780138",
+   "fitxer": "documents/CF-2025-dc36ec.md",
+   "pagines": 3,
+   "paraules": 844,
+   "sha256": "47add1450380573b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18698452",
+   "revisat_obsolet": null
   }
  ]
 }

@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santaperpetuademogoda/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 3,
+  "total": 20,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 7,
+  "pendent_ocr": 16,
   "errors": 0,
-  "pagines": 56,
-  "ocr": 1,
-  "pendents": 284
+  "pagines": 96,
+  "ocr": 2,
+  "pendents": 274
  },
- "pendents": 284,
+ "pendents": 274,
  "documents": [
   {
    "id": "CVL-2026-f8fe69",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-bfe349",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-e6a9e9",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-5925d4",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-cbc8bc",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-ba159b",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-772274",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-d9ddd6",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b5fb2d",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-00169d",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-c4818f",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de  Santa Perpètua de Mogoda, relatiu al Programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-08-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0493/2025_5_0493_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0493/2025_5_0493_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "43d1a9c34ca15ff7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-435d0b",
+   "titol": "Addenda al Conveni de Col·laboració entre l'Ajuntament de Caldes de Montbui, l'Ajuntament de La Llagosta, l'Ajuntament de Palau-solità i Plegamans, l'Ajuntament de Polinyà, Santa Perpètua de Mogoda i l'Ajuntament de Sentmenat, per a l'execució del projecte del Catàleg 2025 del Pla de cooperació Xarxa Governs Locals 2024-2027 Go On Local 2025 Modernització del comerç de proximitat de la Riera de Caldes.",
+   "data": "2025-07-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1580/2025_11_1580_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1580/2025_11_1580_0.pdf",
+   "fitxer": "documents/CVL-2025-435d0b.md",
+   "pagines": 3,
+   "paraules": 989,
+   "sha256": "d9b3ef6c6bfd4e52",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-230767",
+   "titol": "Tercera addenda al Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació i Formació Professional, i l'Ajuntament de Santa Perpètua de Mogoda relatiu a l'assumpció de les despeses que deriven del funcionament de l'Institut Escola Can Filuà. Curs 2024-2025.",
+   "data": "2025-07-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0972/2025_5_0972_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0972/2025_5_0972_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "66eee949792332fd",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-301004",
+   "titol": "Conveni de patrocini signat entre l'empresa Montesa Honda S.A. i l'Ajuntament de Santa Perpètua de Mogoda.",
+   "data": "2025-07-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2545/2025_11_2545_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2545/2025_11_2545_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "810326beaccfeae6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-24bc84",
+   "titol": "Conveni de patrocini signat entre l'empresa Lípidos Santiga, SA i l'Ajuntament de Santa Perpètua de Mogoda per a la Festa Major d'estiu 2025.",
+   "data": "2025-06-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1908/2025_11_1908_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1908/2025_11_1908_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "9c891d61fd238aef",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-bab750",
+   "titol": "Conveni de patrocini signat entre l'empresa Distiller S.A. i l'Ajuntament de Santa Perpètua de Mogoda per a la Festa Major d'estiu 2025.",
+   "data": "2025-06-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2257/2025_11_2257_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2257/2025_11_2257_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "bc0ed6071e62c143",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-0e0042",
+   "titol": "Addenda amb ref. CN3202500022 al Conveni de col·laboració subscrit en data 13/07/2018 i prorrogat el 18/01/2022 entre l'Associació de Voluntaris de Protecció Civil de Santa Perpètua de Mogoda i l'Ajuntament de Santa Perpètua de Mogoda.",
+   "data": "2025-06-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2238/2025_11_2238_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2238/2025_11_2238_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "93203de8b74ae6ed",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-2b607e",
+   "titol": "Conveni de col·laboració entre Cassa Aigües i Depuració, S.L.U. i l'Ajuntament de Santa Perpètua de Mogoda per a la Festa Major d'estiu 2025.",
+   "data": "2025-06-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1776/2025_11_1776_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1776/2025_11_1776_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "e679f073783a48df",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-12ee40",
+   "titol": "Conveni de patrocini signat entre l'empresa Lípidos Santiga, SA i l'Ajuntament de Santa Perpètua de Mogoda per la Festa de l'Esport 2025.",
+   "data": "2025-06-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1909/2025_11_1909_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1909/2025_11_1909_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "f40269bfe9f8c856",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-e78324",
+   "titol": "Conveni de patrocini signat entre l'empresa Vandemoortele Ibérica, SA i l'Ajuntament de Santa Perpètua de Mogoda, any 2025.",
+   "data": "2025-06-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1981/2025_11_1981_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1981/2025_11_1981_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "11f4e2817c442b69",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
