@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 184,
+  "total": 186,
   "pagines": 135,
   "pagines_text": 82,
-  "documents": 49,
-  "documents_text": 48,
+  "documents": 51,
+  "documents_text": 50,
   "sense_text": 53,
   "errors": 1,
-  "paraules": 1471883,
+  "paraules": 1507648,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 82,
   "seccions_antigues": 17,
   "actualitzat_propi": "2026-11-03",
   "seccions_propies_amb_data": 42,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 2473
+  "pagines_pdf": 2574
  },
  "documents": [
   {
@@ -3000,8 +3000,46 @@
    "avisos": "28 de 28 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2ecda4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--33dcf3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08006",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/988208/17234663/Acta+JGL+2024-7+9+d%27abril/04eb6b42-07eb-4d8b-9468-d4a6e9355450",
+   "data": "2024",
+   "pdf": "https://www.seu-e.cat/documents/988208/17234663/Acta+JGL+2024-7+9+d%27abril/04eb6b42-07eb-4d8b-9468-d4a6e9355450",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 18660,
+   "pagines": 48,
+   "extraccio": "ocr",
+   "sha256": "9fe56bca6e2d846510e55fcd433d399af6e24f1d223da4e982e7a5fa03ed7482",
+   "format": "pdf",
+   "avisos": "48 de 48 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--33dcf3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--58b43d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08006",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/988208/17234663/Acta+JGL+2024-8+23+abril/4540d76a-51d1-40f2-b9b0-40dd5ff799b7",
+   "data": "2024",
+   "pdf": "https://www.seu-e.cat/documents/988208/17234663/Acta+JGL+2024-8+23+abril/4540d76a-51d1-40f2-b9b0-40dd5ff799b7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 17105,
+   "pagines": 53,
+   "extraccio": "ocr",
+   "sha256": "66307e7fd313df287b1da052c73d5fe2c02770cb0cee55b96e04d68ba03d6219",
+   "format": "pdf",
+   "avisos": "53 de 53 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--58b43d.md"
   }
  ],
- "pendents": 2306,
+ "pendents": 2304,
  "en_curs": true
 }

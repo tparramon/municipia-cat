@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 30,
-  "amb_text": 23,
-  "sense_document": 2,
+  "total": 32,
+  "amb_text": 24,
+  "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 4,
-  "pagines": 165,
+  "pagines": 168,
   "ocr": 0,
-  "pendents": 602
+  "pendents": 600
  },
- "pendents": 602,
+ "pendents": 600,
  "documents": [
   {
    "id": "CP-2026-292f5a",
@@ -626,6 +626,46 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/20941679",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-befaff",
+   "titol": "Borsa de treball de places de Tècnic de cultura — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2026-02-23",
+   "url": "https://tauler.seu-e.cat/detall?idEns=824010007&idEdicte=8855",
+   "pdf": "https://tauler.seu-e.cat/api/documents/5c934543-b79f-4cfe-a4de-3d69736c06c5/info?ens=824010007",
+   "fitxer": "documents/CP-2026-befaff.md",
+   "pagines": 3,
+   "paraules": 1287,
+   "sha256": "eebf79ce7c8528ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20941679",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-f26984",
+   "titol": "Borsa de treball de places d'Administratiu — Resultats (TA 0)",
+   "data": "2026-02-20",
+   "url": "https://seuelectronica.santsadurni.cat/siac/Tablon_ver_doc.aspx?id=8703&fichero=10586",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   }
  ]
