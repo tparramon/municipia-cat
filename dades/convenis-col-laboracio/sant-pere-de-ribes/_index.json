@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santperederibes/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 20,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 3,
+  "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 74,
+  "pagines": 139,
   "ocr": 0,
-  "pendents": 84
+  "pendents": 74
  },
- "pendents": 84,
+ "pendents": 74,
  "documents": [
   {
    "id": "CVL-2026-8668bc",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-f39839",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-dfec4c",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-66b37d",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-71ce8d",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-78486e",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-98a13d",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b66fb0",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-2edb33",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-a14e04",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-210e9d",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Pere de Ribes i la Comissió Central de Subministraments, en què s'estableixen les condicions de participació en el sistema central d'adquisicions de béns i serveis de la Generalitat de Catalunya.",
+   "data": "2024-06-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0373/2024_5_0373_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0373/2024_5_0373_0.pdf",
+   "fitxer": "documents/CVL-2024-210e9d.md",
+   "pagines": 4,
+   "paraules": 1384,
+   "sha256": "4c8fece6076616be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-32d765",
+   "titol": "Addenda al Conveni de cooperació interadministrativa per a la prestació conjunta del servei de taxi a la comarca del Garraf aprovat pels municipis de Canyelles, Cubelles, Olivella, Sitges, Sant Pere de Ribes i Vilanova i la Geltrú.",
+   "data": "2024-06-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2313/2024_11_2313_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2313/2024_11_2313_0.pdf",
+   "fitxer": "documents/CVL-2024-32d765.md",
+   "pagines": 6,
+   "paraules": 1735,
+   "sha256": "18614e93b471df78",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-c59941",
+   "titol": "Conveni entre la Diputació de Barcelona i l'Ajuntament de Sant Pere de Ribes relatiu a les obres del Projecte constructiu itinerari de vianants a la carretera BV-2112 al seu pas pel gual de la riera de Ribes fins a l'accés al Castell de Ribes.",
+   "data": "2024-06-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0635/2024_11_0635_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0635/2024_11_0635_0.pdf",
+   "fitxer": "documents/CVL-2024-c59941.md",
+   "pagines": 9,
+   "paraules": 2816,
+   "sha256": "0e9d8726b4d95d2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-1ce596",
+   "titol": "Conveni de col·laboració i d'encàrrec de gestió entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Sant Pere de Ribes relatiu a l'Oficina local d'habitatge situada en aquest municipi, per als anys 2024-2027.",
+   "data": "2024-04-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0152/2024_5_0152_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0152/2024_5_0152_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "537f9155a9c5c947",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-705aac",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Sant Pere de Ribes relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0487/2024_5_0487_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0487/2024_5_0487_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "359330c35c026445",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-e99961",
+   "titol": "Conveni entre l'Ajuntament de Sant Pere de Ribes i la Mancomunitat Penedès-Garraf per a la cessió de la deixalleria mòbil del municipi.",
+   "data": "2024-02-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0636/2024_11_0636_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0636/2024_11_0636_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "cbd93d6296eaeb38",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-0ccbf8",
+   "titol": "Conveni entre la Diputació de Barcelona i l'Ajuntament de Sant Pere de Ribes per a la millora de la seguretat viària de la carretera BV-2112, entre els punts quilomètrics 4+950 i 5+000, al seu pas per la riera de Ribes, mitjançant la instal·lació de dues barreres electromecàniques.",
+   "data": "2024-01-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0071/2024_11_0071_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0071/2024_11_0071_0.pdf",
+   "fitxer": "documents/CVL-2024-0ccbf8.md",
+   "pagines": 6,
+   "paraules": 1554,
+   "sha256": "e000e974cf40c2a7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-4668cc",
+   "titol": "Primera Addenda al Conveni de col·laboració del 26 de juliol de 2022 entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Sant Pere de Ribes per a l'execució de les obres de nova construcció de la part de secundària d'un Institut Escola de 2 línies d'aquesta localitat.",
+   "data": "2023-12-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0851/2023_5_0851_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0851/2023_5_0851_0.pdf",
+   "fitxer": "documents/CVL-2023-4668cc.md",
+   "pagines": 3,
+   "paraules": 1126,
+   "sha256": "993b7f93e08d97b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-39b660",
+   "titol": "Modificació del Conveni de col·laboració entre la Generalitat de Catalunya, mitjançant el Departament d'Igualtat i Feminismes, i l'Ajuntament de Sant Pere de Ribes per a l'impuls de les polítiques de promoció de la igualtat i els feminismes, per al període 2022-2025.",
+   "data": "2023-12-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1569/2023_5_1569_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1569/2023_5_1569_1.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "aaf3b957c5a310de",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-345b7d",
+   "titol": "Addenda de pròrroga al Conveni de col·laboració subscrit entre la Diputació de Barcelona i l'Ajuntament de Sant Pere de Ribes, per oferir el servei d'informació al Parc del Garraf. Any 2024.",
+   "data": "2023-12-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2107/2023_11_2107_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2107/2023_11_2107_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "a2457cca9d25e2c0",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
