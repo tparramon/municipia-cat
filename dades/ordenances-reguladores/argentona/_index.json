@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/argentona/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 82,
+  "pagines": 298,
   "ocr": 0,
-  "pendents": 181
+  "pendents": 515
  },
- "pendents": 181,
+ "pendents": 515,
  "documents": [
   {
    "id": "OR-2026-b6be95",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8885601"
+   "fitxa": "https://cido.diba.cat/normativa_local/8885601",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1740bb",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22601580"
+   "fitxa": "https://cido.diba.cat/normativa_local/22601580",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-96c587",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22601580"
+   "fitxa": "https://cido.diba.cat/normativa_local/22601580",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-00efc5",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22601580"
+   "fitxa": "https://cido.diba.cat/normativa_local/22601580",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-4ce9a7",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21898301"
+   "fitxa": "https://cido.diba.cat/normativa_local/21898301",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-3c2d37",
@@ -140,7 +145,8 @@
    "finestra": "1–47",
    "pagines_text": 47,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21898301"
+   "fitxa": "https://cido.diba.cat/normativa_local/21898301",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-49e9be",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6834927"
+   "fitxa": "https://cido.diba.cat/normativa_local/6834927",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-653a6d",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21898301"
+   "fitxa": "https://cido.diba.cat/normativa_local/21898301",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-16e464",
@@ -197,7 +205,68 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21898301"
+   "fitxa": "https://cido.diba.cat/normativa_local/21898301",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-b2dd06",
+   "titol": "Pla estratègic \"Argentona, vila amiga de les persones grans\" — Aprovació inicial (DOGC 9693)",
+   "data": "2026-06-25",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1047964&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1047964&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-b2dd06.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "5d647f5a5e298111",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21817206",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-093fe1",
+   "titol": "Pla estratègic \"Argentona, vila amiga de les persones grans\" — Aprovació inicial (BOPB 0)",
+   "data": "2026-06-25",
+   "url": "http://bop.diba.cat/anunci/3959450",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3959450",
+   "fitxer": "documents/OR-2026-093fe1.md",
+   "pagines": 1,
+   "paraules": 191,
+   "sha256": "3666d4b8b2544386",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21817206",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-aca306",
+   "titol": "Pla estratègic \"Argentona, vila amiga de les persones grans\"",
+   "data": "2026-06-25",
+   "url": "https://argentona.cat/ARXIUS/Gent_gran/PLA_ESTRATEGIC_Ciutats_amigues_amb_les_persones_grans_2025.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Gent_gran/PLA_ESTRATEGIC_Ciutats_amigues_amb_les_persones_grans_2025.pdf",
+   "fitxer": null,
+   "pagines": 172,
+   "paraules": 62738,
+   "sha256": "9101dd5a21b73ea9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 41 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 172,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21817206",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-520b6b",
@@ -216,7 +285,148 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21817206"
+   "fitxa": "https://cido.diba.cat/normativa_local/21817206",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-b340eb",
+   "titol": "Reglament de règim intern de les escoles bressol municipal",
+   "data": "2026-04-14",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1041853&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1041853&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-b340eb.md",
+   "pagines": 1,
+   "paraules": 149,
+   "sha256": "de90005ba5169ddc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-5baf4e",
+   "titol": "Reglament de règim intern de les escoles bressol municipal — Aprovació definitiva de modificació (BOPB 0)",
+   "data": "2026-04-07",
+   "url": "http://bop.diba.cat/anunci/3916188",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3916188",
+   "fitxer": "documents/OR-2026-5baf4e.md",
+   "pagines": 26,
+   "paraules": 10277,
+   "sha256": "ab90ec79fff1ce5b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-4b6a48",
+   "titol": "Pla d'emergència per situacions de sequera",
+   "data": "2026-03-13",
+   "url": "http://bop.diba.cat/anunci/3908592",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3908592",
+   "fitxer": "documents/OR-2026-4b6a48.md",
+   "pagines": 1,
+   "paraules": 263,
+   "sha256": "a5421a578f9c6299",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17670558",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-9db87d",
+   "titol": "Reglament per a la prestació de serveis en modalitat de teletreball",
+   "data": "2026-02-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1037038&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1037038&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-9db87d.md",
+   "pagines": 1,
+   "paraules": 154,
+   "sha256": "6edc2a11d77d5ca2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20752415",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-f4a6f0",
+   "titol": "Reglament de règim intern de les escoles bressol municipal — Aprovació inicial (BOPB 0)",
+   "data": "2026-02-09",
+   "url": "http://bop.diba.cat/anunci/3893609",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3893609",
+   "fitxer": "documents/OR-2026-f4a6f0.md",
+   "pagines": 1,
+   "paraules": 172,
+   "sha256": "6a74242dabee02ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-5d487c",
+   "titol": "Reglament per a la prestació de serveis en modalitat de teletreball — Aprovació definitiva (BOPB 0)",
+   "data": "2026-02-06",
+   "url": "http://bop.diba.cat/anunci/3893171",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3893171",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 4326,
+   "sha256": "8f8dc6222b9f940a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20752415",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-ebe73e",
+   "titol": "Reglament de règim intern de les escoles bressol municipal — Aprovació inicial de modificació (DOGC 9599)",
+   "data": "2026-02-06",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1036084&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1036084&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-ebe73e.md",
+   "pagines": 1,
+   "paraules": 225,
+   "sha256": "a18804c3c726f511",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/259104",
+   "revisat_obsolet": null
   }
  ]
 }

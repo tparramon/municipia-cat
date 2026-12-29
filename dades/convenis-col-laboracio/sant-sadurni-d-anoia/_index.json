@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santsadurnidanoia/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 3,
+  "total": 20,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 7,
+  "pendent_ocr": 13,
   "errors": 0,
-  "pagines": 49,
+  "pagines": 123,
   "ocr": 2,
-  "pendents": 133
+  "pendents": 123
  },
- "pendents": 133,
+ "pendents": 123,
  "documents": [
   {
    "id": "CVL-2025-88fed1",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-1e6762",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4cb904",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-232644",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-10df19",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b5ebc8",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-9a7bea",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-1d4657",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-30118a",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-e16978",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-13c4dd",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Sadurní d'Anoia i l'Ajuntament de Gelida, per a la prestació de serveis a persones emprenedores i empreses.",
+   "data": "2025-02-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0053/2025_11_0053_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0053/2025_11_0053_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "dad9e9ca674eecd3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-1f6ec3",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Sadurní d'Anoia i l'Ajuntament de Torrelavit, per a la prestació de serveis a persones emprenedores i empreses.",
+   "data": "2025-02-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0051/2025_11_0051_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0051/2025_11_0051_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "5c22d3262d819051",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-b722d0",
+   "titol": "Conveni de Caixa de Crèdit entre la Diputació de Barcelona i l'Ajuntament de Sant Sadurní d'Anoia. Actuació: Inversions en obres 2024.",
+   "data": "2024-10-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1049/2024_11_1049_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1049/2024_11_1049_0.pdf",
+   "fitxer": "documents/CVL-2024-b722d0.md",
+   "pagines": 3,
+   "paraules": 934,
+   "sha256": "c08d628be3790a34",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-77b8f5",
+   "titol": "Conveni de Caixa de Crèdit entre la Diputació de Barcelona i l'Ajuntament de Sant Sadurní d'Anoia. Actuació: Inversions Béns mobles 2024.",
+   "data": "2024-10-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1048/2024_11_1048_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1048/2024_11_1048_0.pdf",
+   "fitxer": "documents/CVL-2024-77b8f5.md",
+   "pagines": 3,
+   "paraules": 934,
+   "sha256": "dbdbc379f7f88a6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-5c7c41",
+   "titol": "Conveni específic de col·laboració a formalitzar entre la Diputació de Barcelona i l'Ajuntament de Sant Sadurní d'Anoia per a la realització del mapa de patrimoni cultural del terme municipal de Sant Sadurní d'Anoia.",
+   "data": "2024-07-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0755/2024_11_0755_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0755/2024_11_0755_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 1184,
+   "sha256": "5b6fd0977197ef35",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-df39a7",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, l'Ajuntament de Sant Sadurní i Vedruna Sant Sadurní d'Anoia per desenvolupar el Projecte singular Okupa't, per als cursos del 2023-2024 al 2026-2027.",
+   "data": "2024-05-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1207/2024_5_1207_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1207/2024_5_1207_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "e9d61cafdb077837",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-4e6453",
+   "titol": "Addenda de pròrroga del Conveni subscrit entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Sant Sadurní d'Anoia, relatiu a la cessió de la gestió de l'ús d'un habitatge de titularitat pública administrat per l'Agència.",
+   "data": "2024-04-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0666/2024_5_0666_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0666/2024_5_0666_0.pdf",
+   "fitxer": "documents/CVL-2024-4e6453.md",
+   "pagines": 2,
+   "paraules": 272,
+   "sha256": "1f64ca2e217548a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-5cc94f",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Sadurní d'Anoia i la Diputació de Barcelona per a la gestió integrada a la Xarxa de Biblioteques Municipals (XBM), de la biblioteca d'aquest municipi.",
+   "data": "2024-03-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0224/2024_11_0224_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0224/2024_11_0224_0.pdf",
+   "fitxer": "documents/CVL-2024-5cc94f.md",
+   "pagines": 17,
+   "paraules": 6265,
+   "sha256": "84c0c582741670d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-eecb27",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Sant Sadurní d'Anoia relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0491/2024_5_0491_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0491/2024_5_0491_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "607244d8ba1451c8",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-cbf710",
+   "titol": "Conveni de col·laboració i d'encàrrec de gestió entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Sant Sadurní d'Anoia relatiu a l'Oficina local d'habitatge situada en aquest/a municipi/comarca, per als anys 2024-2027.",
+   "data": "2024-02-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0052/2024_5_0052_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0052/2024_5_0052_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "4c31d8858f3a0f10",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

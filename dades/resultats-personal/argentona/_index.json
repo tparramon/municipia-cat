@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/argentona/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 54,
+  "pagines": 97,
   "ocr": 0,
-  "pendents": 151
+  "pendents": 334
  },
- "pendents": 151,
+ "pendents": 334,
  "documents": [
   {
    "id": "RP-2026-16d3ab",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22093776"
+   "fitxa": "https://cido.diba.cat/oposicions/22093776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-40f1f7",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22093776"
+   "fitxa": "https://cido.diba.cat/oposicions/22093776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-1fb38b",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22093776"
+   "fitxa": "https://cido.diba.cat/oposicions/22093776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-1dd206",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22093776"
+   "fitxa": "https://cido.diba.cat/oposicions/22093776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-51f21a",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21789165"
+   "fitxa": "https://cido.diba.cat/oposicions/21789165",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-253608",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22093776"
+   "fitxa": "https://cido.diba.cat/oposicions/22093776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-3d8fab",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22093776"
+   "fitxa": "https://cido.diba.cat/oposicions/22093776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-431a58",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 24,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22093776"
+   "fitxa": "https://cido.diba.cat/oposicions/22093776",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-c141e9",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21228026"
+   "fitxa": "https://cido.diba.cat/oposicions/21228026",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-ba5e1e",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21789165"
+   "fitxa": "https://cido.diba.cat/oposicions/21789165",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-dbd65c",
+   "titol": "1 plaça d'Arquitecte tècnic",
+   "data": "2026-07-17",
+   "url": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_finalitzacio_proces.7.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_finalitzacio_proces.7.pdf",
+   "fitxer": "documents/RP-2026-dbd65c.md",
+   "pagines": 3,
+   "paraules": 942,
+   "sha256": "a027a6c9a25c7b9d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21698066",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-5119bd",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-07-09",
+   "url": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_llistat_provisional.10.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_llistat_provisional.10.pdf",
+   "fitxer": "documents/RP-2026-5119bd.md",
+   "pagines": 4,
+   "paraules": 1428,
+   "sha256": "9d54be326f09eaaa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21789165",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-4ad737",
+   "titol": "1 plaça d'Operari de la brigada d'obres i serveis — Correcció d'errades — Anunci 29/06/2026 - Llista definitiva (TA 0)",
+   "data": "2026-06-30",
+   "url": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_errada_material_llistat_definitiu.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_errada_material_llistat_definitiu.pdf",
+   "fitxer": "documents/RP-2026-4ad737.md",
+   "pagines": 3,
+   "paraules": 790,
+   "sha256": "268ce692be51d9c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21228026",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-438138",
+   "titol": "1 plaça d'Operari de la brigada d'obres i serveis — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-06-29",
+   "url": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_llistat_definitiu.6.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_llistat_definitiu.6.pdf",
+   "fitxer": "documents/RP-2026-438138.md",
+   "pagines": 5,
+   "paraules": 1653,
+   "sha256": "b870f0f9a57b4a2e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21228026",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-d2b39d",
+   "titol": "1 plaça d'Arquitecte tècnic — Tribunal (TA 0)",
+   "data": "2026-06-23",
+   "url": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_designacio_comissio_seleccio.1.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_designacio_comissio_seleccio.1.pdf",
+   "fitxer": "documents/RP-2026-d2b39d.md",
+   "pagines": 3,
+   "paraules": 810,
+   "sha256": "31b2cb081f6fb7ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21698066",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-664e0e",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2026-06-19",
+   "url": "http://bop.diba.cat/anunci/3960177",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3960177",
+   "fitxer": "documents/RP-2026-664e0e.md",
+   "pagines": 9,
+   "paraules": 3898,
+   "sha256": "d5ac957db902f18e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21789165",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-f1271f",
+   "titol": "1 plaça de Tècnic de comunicació, transparència i participació",
+   "data": "2026-06-19",
+   "url": "https://argentona.cat/ARXIUS/Processosseleccio/06_ACTA_SISENA_VALORACIO_DE_MERITS_TECNIC_A_DE_COMUNICACIO_A2_anonim.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Processosseleccio/06_ACTA_SISENA_VALORACIO_DE_MERITS_TECNIC_A_DE_COMUNICACIO_A2_anonim.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "2e0d5f31c0d9cfeb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17241291",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-fe8df6",
+   "titol": "1 plaça de Periodista",
+   "data": "2026-06-19",
+   "url": "https://argentona.cat/ARXIUS/Processosseleccio/05_Acta__valoracio_de_merits_i_final.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Processosseleccio/05_Acta__valoracio_de_merits_i_final.pdf",
+   "fitxer": "documents/RP-2026-fe8df6.md",
+   "pagines": 5,
+   "paraules": 1277,
+   "sha256": "c0e155cb3743371b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17241263",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-4ee4ae",
+   "titol": "1 plaça d'Oficial de brigada d'obres i serveis",
+   "data": "2026-06-17",
+   "url": "https://argentona.cat/ARXIUS/Processosseleccio/04___Acta_fase_entrevista.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Processosseleccio/04___Acta_fase_entrevista.pdf",
+   "fitxer": "documents/RP-2026-4ee4ae.md",
+   "pagines": 2,
+   "paraules": 681,
+   "sha256": "7717ae7eddf64184",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21625074",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-ca8aa8",
+   "titol": "1 plaça d'Oficial de brigada d'obres i serveis — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-06-16",
+   "url": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_llistat_definitiu.5.pdf",
+   "pdf": "https://argentona.cat/ARXIUS/Processosseleccio/Resolucio_llistat_definitiu.5.pdf",
+   "fitxer": "documents/RP-2026-ca8aa8.md",
+   "pagines": 4,
+   "paraules": 1205,
+   "sha256": "13ff483cf258272c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21625074",
+   "revisat_obsolet": null
   }
  ]
 }
