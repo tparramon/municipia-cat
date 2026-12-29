@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 89,
-  "amb_text": 84,
+  "total": 90,
+  "amb_text": 85,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 2731,
+  "pagines": 2785,
   "ocr": 0,
-  "pendents": 136
+  "pendents": 135
  },
- "pendents": 136,
+ "pendents": 135,
  "documents": [
   {
    "id": "AP-2026-246a7e",
@@ -1804,6 +1804,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 33,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2020-166aaa",
+   "titol": "Acta del Ple ordinària del 18 de juny de 2020",
+   "data": "2020-06-18",
+   "url": "https://media.seu-e.cat/acteca/821880001/2020/6e564576-9d9b-4419-aafb-ba2888e803ad/Acta%20Ple%2018%20de%20juny%20de%202020.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/821880001/2020/6e564576-9d9b-4419-aafb-ba2888e803ad/Acta%20Ple%2018%20de%20juny%20de%202020.pdf",
+   "fitxer": "documents/AP-2020-166aaa.md",
+   "pagines": 54,
+   "paraules": 24518,
+   "sha256": "3ca1dfbac732187a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 54,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
