@@ -1,0 +1,52 @@
+{
+ "municipi": {
+  "ine": "17189",
+  "nom": "Cellera de Ter",
+  "comarca": "Selva",
+  "provincia": "Girona",
+  "web": "https://lacelleradeter.cat",
+  "slug_portal": "lacelleradeter"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/lacelleradeter/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-29",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 2,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2018-c012eb",
+   "titol": "Ajuntament de la Cellera de Ter, empleats públics",
+   "data": "2018-06-26",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/123/201812305603.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/123/201812305603.pdf",
+   "fitxer": "documents/CV-2018-c012eb.md",
+   "pagines": 2,
+   "paraules": 1049,
+   "sha256": "bd050741bf6581a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/7920159",
+   "revisat_obsolet": null
+  }
+ ]
+}

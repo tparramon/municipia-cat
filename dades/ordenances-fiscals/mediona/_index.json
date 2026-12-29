@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 181,
+  "pagines": 216,
   "publicacions": 15,
-  "publicacions_text": 13,
-  "amb_text": 13
+  "publicacions_text": 14,
+  "amb_text": 14
  },
  "exercicis": [
   2025,
@@ -57,6 +57,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18372168",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM",
@@ -102,6 +103,7 @@
    "pagines_text": 32,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18372168",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM",
@@ -147,6 +149,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558830",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -192,6 +195,7 @@
    "pagines_text": 43,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558830",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -237,6 +241,7 @@
    "pagines_text": 25,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558830",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -278,6 +283,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20834567",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -319,6 +325,7 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20834567",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -360,10 +367,13 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20834567",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
-     "TX-ESCOLA-BRESSOL"
+     "TX-DOCUMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
     ],
     "metode": "regla-numero",
     "versio_cataleg": 2,
@@ -373,8 +383,14 @@
      "TX-RESIDUS": [
       "18"
      ],
+     "TX-DOCUMENTS": [
+      "15"
+     ],
      "TX-ESCOLA-BRESSOL": [
       "12"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
      ]
     },
     "exercici": 2027,
@@ -392,34 +408,43 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre taxes (12, 14, 15, 18 i 27) (BOPB 0)",
    "data": "2026-12-23",
    "url": "http://bop.diba.cat/anunci/4029344",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029344",
+   "fitxer": "documents/OF-2026-b4e2f6.md",
+   "pagines": 35,
+   "paraules": 10181,
+   "sha256": "bc34985cccca8dd7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (35 pàgines). S'ha transcrit el que fa referència a Mediona (pàg. 1–35); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–35",
+   "pagines_text": 35,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/20834567",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS",
-     "TX-ESCOLA-BRESSOL"
+     "TX-DOCUMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
+    "confianca": 0.85,
+    "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
       "18"
      ],
+     "TX-DOCUMENTS": [
+      "15"
+     ],
      "TX-ESCOLA-BRESSOL": [
       "12"
+     ],
+     "TX-ENSENYAMENT": [
+      "27"
      ]
     },
     "exercici": 2027,

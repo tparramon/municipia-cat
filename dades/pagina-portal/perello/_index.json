@@ -11,17 +11,17 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 1257,
   "pagines": 135,
   "pagines_text": 61,
   "documents": 1122,
-  "documents_text": 858,
+  "documents_text": 868,
   "sense_text": 142,
-  "errors": 188,
-  "paraules": 3548661,
+  "errors": 178,
+  "paraules": 3713380,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 56,
   "seccions_antigues": 2,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9a25bf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43104",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2026/17f63c59-74f6-41fc-8566-411b656ac0cb/07.%20PLE%2024.09.26.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2026/17f63c59-74f6-41fc-8566-411b656ac0cb/07.%20PLE%2024.09.26.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 17780,
-   "pagines": 31,
-   "extraccio": "text-natiu",
-   "sha256": "76160ff50225fdf6a2019ed542fdbc13595e5f5c614b1a8d6ce8ed6e00eedf5e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9a25bf.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--f86515",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
@@ -2244,6 +2226,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--433998.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a74893",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43104",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2026/696bd2cb-04d9-4046-a18f-de6ba10498e5/05.%20PLE%2020.08.26.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2026/696bd2cb-04d9-4046-a18f-de6ba10498e5/05.%20PLE%2020.08.26.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 16188,
+   "pagines": 39,
+   "extraccio": "text-natiu",
+   "sha256": "9e4ced2f8c4a5c127800921ac0ae8bcb108b9ba937ac7fea5f8595480346f717",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a74893.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--35f1e8",
@@ -2282,22 +2282,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4a5231.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a74893",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b344",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43104",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2026/696bd2cb-04d9-4046-a18f-de6ba10498e5/05.%20PLE%2020.08.26.pdf",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2026/226afbb4-fdbf-4813-b2aa-a95e2ca9906e/02.%20PLE%2028.05.26.pdf",
    "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2026/696bd2cb-04d9-4046-a18f-de6ba10498e5/05.%20PLE%2020.08.26.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2026/226afbb4-fdbf-4813-b2aa-a95e2ca9906e/02.%20PLE%2028.05.26.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 16188,
-   "pagines": 39,
+   "paraules": 66847,
+   "pagines": 164,
    "extraccio": "text-natiu",
-   "sha256": "9e4ced2f8c4a5c127800921ac0ae8bcb108b9ba937ac7fea5f8595480346f717",
+   "sha256": "b30484505df2ccb5d06df7fc5fd23743139e857b9d94d9e3ebda2ff5b2dde27e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a74893.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b344.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6bf69c",
@@ -2354,24 +2354,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a6506.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b344",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43104",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2026/226afbb4-fdbf-4813-b2aa-a95e2ca9906e/02.%20PLE%2028.05.26.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2026/226afbb4-fdbf-4813-b2aa-a95e2ca9906e/02.%20PLE%2028.05.26.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 66847,
-   "pagines": 164,
-   "extraccio": "text-natiu",
-   "sha256": "b30484505df2ccb5d06df7fc5fd23743139e857b9d94d9e3ebda2ff5b2dde27e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--87b344.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8afb3d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2406,6 +2388,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2e3540.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c8e2d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43104",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2025/df1073e3-ce5c-4dc0-8398-664f954b56f3/06.%20PLE%2004.09.25.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2025/df1073e3-ce5c-4dc0-8398-664f954b56f3/06.%20PLE%2004.09.25.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 26006,
+   "pagines": 52,
+   "extraccio": "text-natiu",
+   "sha256": "5acef5f9320a7484071ddf123c1e9f788f2ccff89fdfb5e7c0d06c266c4bebd9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c8e2d0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--081dab",
@@ -2624,22 +2624,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a3e5d4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c8e2d0",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4a062b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43104",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2025/df1073e3-ce5c-4dc0-8398-664f954b56f3/06.%20PLE%2004.09.25.pdf",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2025/df1073e3-ce5c-4dc0-8398-664f954b56f3/06.%20PLE%2004.09.25.pdf",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2024/6e6384ff-cdad-4f3e-9ceb-e3d42710189e/08.%20PLE%2003.10.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2024/6e6384ff-cdad-4f3e-9ceb-e3d42710189e/08.%20PLE%2003.10.24.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 26006,
-   "pagines": 52,
+   "paraules": 10522,
+   "pagines": 20,
    "extraccio": "text-natiu",
-   "sha256": "5acef5f9320a7484071ddf123c1e9f788f2ccff89fdfb5e7c0d06c266c4bebd9",
+   "sha256": "10480e3e347264d4f3a2b6225cec5251f748fdfd67ef110d2536b49ba6cb994e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c8e2d0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4a062b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eb28c0",
@@ -2658,24 +2658,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eb28c0.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4a062b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43104",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2024/6e6384ff-cdad-4f3e-9ceb-e3d42710189e/08.%20PLE%2003.10.24.pdf",
-   "data": "2024",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2024/6e6384ff-cdad-4f3e-9ceb-e3d42710189e/08.%20PLE%2003.10.24.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 10522,
-   "pagines": 20,
-   "extraccio": "text-natiu",
-   "sha256": "10480e3e347264d4f3a2b6225cec5251f748fdfd67ef110d2536b49ba6cb994e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4a062b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--44fedd",
@@ -2712,6 +2694,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--946fd1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e0735c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43104",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2024/866b4194-e537-4981-893a-331057df43be/04.%20PLE%2014.05.24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2024/866b4194-e537-4981-893a-331057df43be/04.%20PLE%2014.05.24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 16307,
+   "pagines": 38,
+   "extraccio": "text-natiu",
+   "sha256": "c232680db395ca9eb1d43d97f974317206e9c3d7f75aabd6425780069bd18df5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e0735c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--957f60",
@@ -2894,24 +2894,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d682dd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e0735c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43104",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2024/866b4194-e537-4981-893a-331057df43be/04.%20PLE%2014.05.24.pdf",
-   "data": "2024",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2024/866b4194-e537-4981-893a-331057df43be/04.%20PLE%2014.05.24.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 16307,
-   "pagines": 38,
-   "extraccio": "text-natiu",
-   "sha256": "c232680db395ca9eb1d43d97f974317206e9c3d7f75aabd6425780069bd18df5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e0735c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cfde84",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2948,6 +2930,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0a4953.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--34a533",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43104",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2023/a4927a31-395c-4794-aacd-ec14c94c7f2e/04.%20PLE%2003.05.23.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2023/a4927a31-395c-4794-aacd-ec14c94c7f2e/04.%20PLE%2003.05.23.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2462,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "981d9ea4b3660c26444f508de54b78c12b2c5a538a4b8e6f417df595c33b0e87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--34a533.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9f34c7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2982,24 +2982,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--759031.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--34a533",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43104",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2023/a4927a31-395c-4794-aacd-ec14c94c7f2e/04.%20PLE%2003.05.23.pdf",
-   "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2023/a4927a31-395c-4794-aacd-ec14c94c7f2e/04.%20PLE%2003.05.23.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2462,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "981d9ea4b3660c26444f508de54b78c12b2c5a538a4b8e6f417df595c33b0e87",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--34a533.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--963b9e",
@@ -3072,6 +3054,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d637b3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2e5d4a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43104",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2022/8a52cb3d-4cec-4d0c-86aa-59c95b5316dd/05.%20PLE%2027.09.2022.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2022/8a52cb3d-4cec-4d0c-86aa-59c95b5316dd/05.%20PLE%2027.09.2022.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 16546,
+   "pagines": 33,
+   "extraccio": "text-natiu",
+   "sha256": "97cc095c47cfbc2e8a6d464179b152789b64f14a1087bb1ba5c9f97c3cf292c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2e5d4a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ee5a3d",
@@ -3290,22 +3290,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5ef4b9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2e5d4a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a13440",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43104",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2022/8a52cb3d-4cec-4d0c-86aa-59c95b5316dd/05.%20PLE%2027.09.2022.pdf",
-   "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2022/8a52cb3d-4cec-4d0c-86aa-59c95b5316dd/05.%20PLE%2027.09.2022.pdf",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2021/ba37f954-3ef6-47ea-9634-6b5b7c9d8a0c/03.%20PLE%2010.03.2021.pdf",
+   "data": "2021",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2021/ba37f954-3ef6-47ea-9634-6b5b7c9d8a0c/03.%20PLE%2010.03.2021.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 16546,
-   "pagines": 33,
+   "paraules": 20392,
+   "pagines": 43,
    "extraccio": "text-natiu",
-   "sha256": "97cc095c47cfbc2e8a6d464179b152789b64f14a1087bb1ba5c9f97c3cf292c8",
+   "sha256": "49ab7c8ae1ab26f1896f4825fd0da0234192d99bbb3827e3ee81999cc27c12e2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2e5d4a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a13440.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4d6eef",
@@ -3362,24 +3362,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eaf5f5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a13440",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43104",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2021/ba37f954-3ef6-47ea-9634-6b5b7c9d8a0c/03.%20PLE%2010.03.2021.pdf",
-   "data": "2021",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2021/ba37f954-3ef6-47ea-9634-6b5b7c9d8a0c/03.%20PLE%2010.03.2021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 20392,
-   "pagines": 43,
-   "extraccio": "text-natiu",
-   "sha256": "49ab7c8ae1ab26f1896f4825fd0da0234192d99bbb3827e3ee81999cc27c12e2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a13440.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a1d1b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3396,6 +3378,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1a1d1b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--051ef6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43104",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2020/2735178f-7eee-474f-a1ae-1bf8f76b6a51/08.%20PLE%2024112020.pdf",
+   "data": "2020-11-24",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2020/2735178f-7eee-474f-a1ae-1bf8f76b6a51/08.%20PLE%2024112020.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 15819,
+   "pagines": 34,
+   "extraccio": "text-natiu",
+   "sha256": "88eb2b6fcf94a16a75b7357a3090435dd0d354bc7590d9c235b6f080882a4d9b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--051ef6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6ca0c4",
@@ -3434,22 +3434,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--305cc5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--051ef6",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0fd799",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43104",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2020/2735178f-7eee-474f-a1ae-1bf8f76b6a51/08.%20PLE%2024112020.pdf",
-   "data": "2020-11-24",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2020/2735178f-7eee-474f-a1ae-1bf8f76b6a51/08.%20PLE%2024112020.pdf",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2020/df5124ee-ba07-4b6d-a6c8-e710a9f6d04e/05.%20PLE%2030062020.pdf",
+   "data": "2020-06-30",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2020/df5124ee-ba07-4b6d-a6c8-e710a9f6d04e/05.%20PLE%2030062020.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 15819,
-   "pagines": 34,
+   "paraules": 8622,
+   "pagines": 18,
    "extraccio": "text-natiu",
-   "sha256": "88eb2b6fcf94a16a75b7357a3090435dd0d354bc7590d9c235b6f080882a4d9b",
+   "sha256": "bce2859e7f02937e58cb3f159609edab8918b0538e87ecf5e36061e3aa16eeff",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--051ef6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0fd799.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--63eb94",
@@ -3468,24 +3468,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--63eb94.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0fd799",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43104",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2020/df5124ee-ba07-4b6d-a6c8-e710a9f6d04e/05.%20PLE%2030062020.pdf",
-   "data": "2020-06-30",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2020/df5124ee-ba07-4b6d-a6c8-e710a9f6d04e/05.%20PLE%2030062020.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 8622,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "bce2859e7f02937e58cb3f159609edab8918b0538e87ecf5e36061e3aa16eeff",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0fd799.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--016b73",
@@ -3540,6 +3522,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--db6969.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b06f4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43104",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2020/10aa9198-6478-4eb7-8692-b749d06412ba/01.%20PLE%2008.01.2020.pdf",
+   "data": "2020",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2020/10aa9198-6478-4eb7-8692-b749d06412ba/01.%20PLE%2008.01.2020.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1905,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5242b8f2e1e3e9a83522fceb9022f3406bf6582d76d4b5f9734f114da16c1b69",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b06f4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--01222d",
@@ -6385,7 +6385,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/251848",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070326/BOPT_20070326_002_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070326/BOPT_20070326_002_024.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070326/BOPT_20070326_002_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070326/BOPT_20070326_002_024.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7cf043",
@@ -6400,7 +6400,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/202980",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--489f2e",
@@ -6415,7 +6415,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/155061",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dd99b7",
@@ -6430,7 +6430,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/155061",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a6a22f",
@@ -6445,7 +6445,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/107800",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--452877",
@@ -6460,7 +6460,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/107800",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040330/BOPT_20040330_012_014.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--bd0047",
@@ -6475,7 +6475,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/69478",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/03/20030324/BOPT_20030324_003_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5b58ff",
@@ -6490,7 +6490,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/69478",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030425/BOPT_20030425_011_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030425/BOPT_20030425_011_013.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030425/BOPT_20030425_011_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030425/BOPT_20030425_011_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f45a86",
@@ -8069,7 +8069,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/390220",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276083.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276083.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276083.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276083.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d0f117",
@@ -8084,7 +8084,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/390220",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_010_010.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111010/BOPT_20111010_010_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2f64ae",
@@ -8099,7 +8099,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/390220",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111213/BOPT_20111213_022_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111213/BOPT_20111213_022_023.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111213/BOPT_20111213_022_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111213/BOPT_20111213_022_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--45286c",
@@ -8114,7 +8114,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/390220",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111220/11348096.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111220/11348096.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111220/11348096.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111220/11348096.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d87f76",
@@ -8167,7 +8167,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/170140",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051020/BOPT_20051020_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051020/BOPT_20051020_017_017.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051020/BOPT_20051020_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051020/BOPT_20051020_017_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cb5563",
@@ -8182,7 +8182,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/170140",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/12/20051209/BOPT_20051209_015_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/12/20051209/BOPT_20051209_015_016.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/12/20051209/BOPT_20051209_015_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/12/20051209/BOPT_20051209_015_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eb6372",
@@ -8197,7 +8197,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/170140",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100709/10186029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100709/10186029.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100709/10186029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100709/10186029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5c40f9",
@@ -8212,7 +8212,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/170140",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100709/BOPT_20100709_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100709/BOPT_20100709_015_015.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100709/BOPT_20100709_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100709/BOPT_20100709_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e81ede",
@@ -8227,7 +8227,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/170140",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/09/20100902/BOPT_20100902_014_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/09/20100902/BOPT_20100902_014_016.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/09/20100902/BOPT_20100902_014_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/09/20100902/BOPT_20100902_014_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fac002",
@@ -8299,7 +8299,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/385072",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/06/20110607/BOPT_20110607_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/06/20110607/BOPT_20110607_012_012.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/06/20110607/BOPT_20110607_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/06/20110607/BOPT_20110607_012_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4cd84f",
@@ -8466,7 +8466,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/121133",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/10/20041014/BOPT_20041014_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/10/20041014/BOPT_20041014_013_013.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/10/20041014/BOPT_20041014_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/10/20041014/BOPT_20041014_013_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a2d5aa",
@@ -8481,7 +8481,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/121133",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/12/20041203/BOPT_20041203_018_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/12/20041203/BOPT_20041203_018_027.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/12/20041203/BOPT_20041203_018_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/12/20041203/BOPT_20041203_018_027.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fadb7d",
@@ -8496,7 +8496,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/121133",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/01/20050118/DOGC_20050118_061_061.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/01/20050118/DOGC_20050118_061_061.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/01/20050118/DOGC_20050118_061_061.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/01/20050118/DOGC_20050118_061_061.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--812973",
@@ -8568,7 +8568,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328380",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090318/BOPT_20090318_026_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090318/BOPT_20090318_026_027.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090318/BOPT_20090318_026_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090318/BOPT_20090318_026_027.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2e8ccb",
@@ -8583,7 +8583,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328380",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/03/20090319/09071143.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/03/20090319/09071143.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/03/20090319/09071143.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/03/20090319/09071143.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2687b6",
@@ -8598,7 +8598,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328380",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090604/BOPT_20090604_062_062.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090604/BOPT_20090604_062_062.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090604/BOPT_20090604_062_062.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090604/BOPT_20090604_062_062.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--91f507",
@@ -8651,7 +8651,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356433",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100508/BOPT_20100508_054_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100508/BOPT_20100508_054_054.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100508/BOPT_20100508_054_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100508/BOPT_20100508_054_054.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2d1910",
@@ -8666,7 +8666,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356433",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100511/10125154.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100511/10125154.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100511/10125154.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100511/10125154.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37e8db",
@@ -8681,7 +8681,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356433",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100623/BOPT_20100623_024_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100623/BOPT_20100623_024_026.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100623/BOPT_20100623_024_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100623/BOPT_20100623_024_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fae195",
@@ -8696,7 +8696,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356433",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100702/10179044.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100702/10179044.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100702/10179044.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100702/10179044.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3f6856",
@@ -8711,7 +8711,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356433",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111215/11343053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111215/11343053.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111215/11343053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/12/20111215/11343053.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--694894",
@@ -8726,7 +8726,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356433",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111216/BOPT_20111216_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111216/BOPT_20111216_006_006.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111216/BOPT_20111216_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111216/BOPT_20111216_006_006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--333e31",
@@ -8779,7 +8779,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/390230",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276082.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276082.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276082.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/10/20111007/11276082.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0586af",
@@ -8794,7 +8794,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/390230",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111220/T900_20111220_064_096.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111220/T900_20111220_064_096.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111220/T900_20111220_064_096.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111220/T900_20111220_064_096.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5e3ac6",
@@ -8809,7 +8809,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356126",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100504/10118085.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100504/10118085.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100504/10118085.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100504/10118085.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c6e01",
@@ -8824,7 +8824,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356126",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100504/BOPT_20100504_029_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100504/BOPT_20100504_029_029.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100504/BOPT_20100504_029_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/05/20100504/BOPT_20100504_029_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4881f8",
@@ -8839,7 +8839,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356126",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100626/T900_20100626_006_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100626/T900_20100626_006_023.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100626/T900_20100626_006_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100626/T900_20100626_006_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--600ae1",
@@ -8854,7 +8854,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356126",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100705/10180053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100705/10180053.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100705/10180053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100705/10180053.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9f6917",
@@ -8869,7 +8869,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356127",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100504/10118086.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100504/10118086.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100504/10118086.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/05/20100504/10118086.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--16ae9f",
@@ -8884,7 +8884,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356127",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100626/T900_20100626_023_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100626/T900_20100626_023_036.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100626/T900_20100626_023_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/06/20100626/T900_20100626_023_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2d9143",
@@ -8899,7 +8899,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/356127",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100705/10180057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100705/10180057.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100705/10180057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/07/20100705/10180057.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4aff12",
@@ -8914,7 +8914,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/336265",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090711/BOPT_20090711_078_080.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090711/BOPT_20090711_078_080.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090711/BOPT_20090711_078_080.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090711/BOPT_20090711_078_080.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--34d3c2",
@@ -8929,7 +8929,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/336265",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090713/09187110.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090713/09187110.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090713/09187110.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090713/09187110.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b93658",
@@ -8950,7 +8950,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/313214",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/09/20080922/BOPT_20080922_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/09/20080922/BOPT_20080922_010_010.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/09/20080922/BOPT_20080922_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/09/20080922/BOPT_20080922_010_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5100fc",
@@ -8965,7 +8965,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/313214",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260102.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260102.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260102.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260102.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--16be79",
@@ -8980,7 +8980,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/313215",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260103.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260103.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260103.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260103.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8a9703",
@@ -8995,7 +8995,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/313216",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260104.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260104.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260104.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/09/20080923/08260104.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--07f790",
@@ -9010,7 +9010,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/201845",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060308/BOPT_20060308_027_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060308/BOPT_20060308_027_027.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060308/BOPT_20060308_027_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060308/BOPT_20060308_027_027.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2e2972",
@@ -9025,7 +9025,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/201845",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060313/DOGC_20060313_369_369.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060313/DOGC_20060313_369_369.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060313/DOGC_20060313_369_369.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/03/20060313/DOGC_20060313_369_369.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e8610",
@@ -9040,7 +9040,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/201845",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061110/BOPT_20061110_019_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061110/BOPT_20061110_019_022.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061110/BOPT_20061110_019_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061110/BOPT_20061110_019_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9f927c",
@@ -9055,7 +9055,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/201845",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/11/20061127/DOGC_20061127_240_240.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/11/20061127/DOGC_20061127_240_240.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/11/20061127/DOGC_20061127_240_240.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/11/20061127/DOGC_20061127_240_240.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--551b99",
@@ -9070,7 +9070,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/201845",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/01/20080119/T900_20080119_031_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/01/20080119/T900_20080119_031_031.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/01/20080119/T900_20080119_031_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/01/20080119/T900_20080119_031_031.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad9d84",
@@ -9085,7 +9085,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/201845",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080411/BOPT_20080411_021_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080411/BOPT_20080411_021_024.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080411/BOPT_20080411_021_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080411/BOPT_20080411_021_024.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08c920",
@@ -9100,7 +9100,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/201845",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/04/20080424/08108145.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/04/20080424/08108145.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/04/20080424/08108145.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/04/20080424/08108145.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb7d09",
@@ -9115,7 +9115,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/102254",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/01/20040127/BOPT_20040127_007_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/01/20040127/BOPT_20040127_007_007.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/01/20040127/BOPT_20040127_007_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/01/20040127/BOPT_20040127_007_007.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--56102d",
@@ -9130,7 +9130,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74749",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/05/20030523/DOGC_20030523_161_161.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/05/20030523/DOGC_20030523_161_161.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/05/20030523/DOGC_20030523_161_161.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/05/20030523/DOGC_20030523_161_161.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--17b981",
@@ -9145,7 +9145,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74749",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030524/BOPT_20030524_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030524/BOPT_20030524_015_015.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030524/BOPT_20030524_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030524/BOPT_20030524_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--25a228",
@@ -9160,7 +9160,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74749",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/07/20030718/BOPT_20030718_007_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/07/20030718/BOPT_20030718_007_010.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/07/20030718/BOPT_20030718_007_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/07/20030718/BOPT_20030718_007_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b4cba2",
@@ -9175,7 +9175,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74749",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030808/DOGC_20030808_064_064.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030808/DOGC_20030808_064_064.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030808/DOGC_20030808_064_064.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/08/20030808/DOGC_20030808_064_064.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--72eb0c",
@@ -9190,7 +9190,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74650",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/08/20030807/BOPT_20030807_037_039.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/08/20030807/BOPT_20030807_037_039.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/08/20030807/BOPT_20030807_037_039.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/08/20030807/BOPT_20030807_037_039.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e1edd0",
@@ -9205,7 +9205,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/30620",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020704/BOPT_20020704_020_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020704/BOPT_20020704_020_021.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020704/BOPT_20020704_020_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/07/20020704/BOPT_20020704_020_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fcd945",
@@ -9220,7 +9220,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/30620",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/07/20020705/DOGC_20020705_074_074.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/07/20020705/DOGC_20020705_074_074.pdf: dibaaps.diba.cat: 18 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/07/20020705/DOGC_20020705_074_074.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/07/20020705/DOGC_20020705_074_074.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--cd501e",
@@ -10684,11 +10684,15 @@
    "titol": "Descarrega 2023 - Relació de proveïdors, adjudicataris, contractistes - anualitat sencera",
    "url": "https://seu-e.cat/documents/35039/17999238/Descarrega+2023+-+Relaci%C3%B3+de+prove%C3%AFdors%2C+adjudicataris%2C+contractistes+-+anualitat+sencera/d3b5c1f0-1a42-4e25-a28d-f6eb6d37f4f6",
    "data": "2023",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/17999238/Descarrega+2023+-+Relaci%C3%B3+de+prove%C3%AFdors%2C+adjudicataris%2C+contractistes+-+anualitat+sencera/d3b5c1f0-1a42-4e25-a28d-f6eb6d37f4f6",
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/17999238/Descarrega+2023+-+Relaci%C3%B3+de+prove%C3%AFdors%2C+adjudicataris%2C+contractistes+-+anualitat+sencera/d3b5c1f0-1a42-4e25-a28d-f6eb6d37f4f6 (https://seu-e.cat/documents/35039/17999238/Descarrega+2023+-+Relaci%C3%B3+de+prove%C3%AFdors%2C+adjudicataris%2C+contractistes+-+anualitat+sencera/d3b5c1f0-1a42-4e25-a28d-f6eb6d37f4f6: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/17999238/Descarrega+2023+-+Relaci%C3%B3+de+prove%C3%AFdors%2)"
+   "paraules": 76589,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "231bfbd43a2961287a953d6f63c26559905818bf805dfba7382a6a0c5642c79a",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--7bfd65.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--134184",
@@ -10737,23 +10741,22 @@
    "fitxer": "documents/doc--gestio-economica--gestio-economica--auditories-de-comptes--55e4e6.md"
   },
   {
-   "id": "doc--gestio-economica--gestio-economica--auditories-de-comptes--dfbdf8",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9a25bf",
    "classe": "document",
-   "seccio": "gestio-economica/gestio-economica/auditories-de-comptes",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43104",
-   "titol": "PEMMP 2020 - MEMORÀNDUM",
-   "url": "https://seu-e.cat/documents/35039/3844134/PEMMP+2020+-+MEMOR%C3%80NDUM/2b542f13-2f5b-4de1-8eb9-a58c0f7b3d1d",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/35039/3844134/PEMMP+2020+-+MEMOR%C3%80NDUM/2b542f13-2f5b-4de1-8eb9-a58c0f7b3d1d",
-   "dins_de": "pagina--gestio-economica--gestio-economica--auditories-de-comptes",
-   "paraules": 1392,
-   "pagines": 3,
-   "extraccio": "ocr",
-   "sha256": "1f87d36539c20bf9d959fe0e3c46bbdd821848b451eeb2e0c6cac6f71eff8495",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4310420002/2026/17f63c59-74f6-41fc-8566-411b656ac0cb/07.%20PLE%2024.09.26.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/4310420002/2026/17f63c59-74f6-41fc-8566-411b656ac0cb/07.%20PLE%2024.09.26.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 17780,
+   "pagines": 31,
+   "extraccio": "text-natiu",
+   "sha256": "76160ff50225fdf6a2019ed542fdbc13595e5f5c614b1a8d6ce8ed6e00eedf5e",
    "format": "pdf",
-   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--gestio-economica--auditories-de-comptes--dfbdf8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9a25bf.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--auditories-de-comptes--65518a",
@@ -10800,11 +10803,15 @@
    "titol": "2014 Cost efectiu dels serveis",
    "url": "https://seu-e.cat/documents/35039/3844134/2014+Cost+efectiu+dels+serveis/cfc2229f-8981-45f8-a5cd-90707b427d6a",
    "data": "2014",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/3844134/2014+Cost+efectiu+dels+serveis/cfc2229f-8981-45f8-a5cd-90707b427d6a",
    "dins_de": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/3844134/2014+Cost+efectiu+dels+serveis/cfc2229f-8981-45f8-a5cd-90707b427d6a (https://seu-e.cat/documents/35039/3844134/2014+Cost+efectiu+dels+serveis/cfc2229f-8981-45f8-a5cd-90707b427d6a: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/3844134/2014+Cost+efectiu+dels+serveis/cfc2229f-8981-45f8-a5)"
+   "paraules": 8785,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "e10dd6f7a8322f8bf34389dfe62e72f93efdc7fe20c7470b4417550bb9da6c04",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--35018e.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--f8b515",
@@ -10814,11 +10821,15 @@
    "titol": "2015 Cost efectiu dels serveis",
    "url": "https://seu-e.cat/documents/35039/3844134/2015+Cost+efectiu+dels+serveis/aa0df664-87f6-4c9c-bd0a-95326a83821b",
    "data": "2015",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/3844134/2015+Cost+efectiu+dels+serveis/aa0df664-87f6-4c9c-bd0a-95326a83821b",
    "dins_de": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/3844134/2015+Cost+efectiu+dels+serveis/aa0df664-87f6-4c9c-bd0a-95326a83821b (https://seu-e.cat/documents/35039/3844134/2015+Cost+efectiu+dels+serveis/aa0df664-87f6-4c9c-bd0a-95326a83821b: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/3844134/2015+Cost+efectiu+dels+serveis/aa0df664-87f6-4c9c-bd)"
+   "paraules": 9735,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "db55498eddcde05bead5e61566f9c024efe68618f9c6c813310755578ec2d6b9",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--f8b515.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--bdd70c",
@@ -10828,11 +10839,15 @@
    "titol": "2016 Cost efectiu dels serveis",
    "url": "https://seu-e.cat/documents/35039/3844134/2016+Cost+efectiu+dels+serveis/cd27095a-c003-46d5-873e-6f8a157b2531",
    "data": "2016",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/3844134/2016+Cost+efectiu+dels+serveis/cd27095a-c003-46d5-873e-6f8a157b2531",
    "dins_de": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/3844134/2016+Cost+efectiu+dels+serveis/cd27095a-c003-46d5-873e-6f8a157b2531 (https://seu-e.cat/documents/35039/3844134/2016+Cost+efectiu+dels+serveis/cd27095a-c003-46d5-873e-6f8a157b2531: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/3844134/2016+Cost+efectiu+dels+serveis/cd27095a-c003-46d5-87)"
+   "paraules": 9521,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "0c58dd553d8512a65319325b8780f929cab345eabf5aea3714ef52909fa86275",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--bdd70c.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--c067db",
@@ -10842,11 +10857,15 @@
    "titol": "2017 Cost efectiu dels serveis",
    "url": "https://seu-e.cat/documents/35039/3844134/2017+Cost+efectiu+dels+serveis/63e7883a-62d1-4dc6-be40-8af23bfda2cd",
    "data": "2017",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/3844134/2017+Cost+efectiu+dels+serveis/63e7883a-62d1-4dc6-be40-8af23bfda2cd",
    "dins_de": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/3844134/2017+Cost+efectiu+dels+serveis/63e7883a-62d1-4dc6-be40-8af23bfda2cd (https://seu-e.cat/documents/35039/3844134/2017+Cost+efectiu+dels+serveis/63e7883a-62d1-4dc6-be40-8af23bfda2cd: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/3844134/2017+Cost+efectiu+dels+serveis/63e7883a-62d1-4dc6-be)"
+   "paraules": 10359,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "bea0f5ba42e4a1aeab70f05d8956e425712e501e4a7e4770263fb98f2d5d9a40",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--c067db.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--cd4c5f",
@@ -10856,11 +10875,15 @@
    "titol": "2018 Cost efectiu dels serveis",
    "url": "https://seu-e.cat/documents/35039/3844134/2018+Cost+efectiu+dels+serveis/663e10c3-19f7-4776-9ad6-b9bc09e44bd0",
    "data": "2018",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/3844134/2018+Cost+efectiu+dels+serveis/663e10c3-19f7-4776-9ad6-b9bc09e44bd0",
    "dins_de": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/3844134/2018+Cost+efectiu+dels+serveis/663e10c3-19f7-4776-9ad6-b9bc09e44bd0 (https://seu-e.cat/documents/35039/3844134/2018+Cost+efectiu+dels+serveis/663e10c3-19f7-4776-9ad6-b9bc09e44bd0: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/3844134/2018+Cost+efectiu+dels+serveis/663e10c3-19f7-4776-9a)"
+   "paraules": 683,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "eb33e8ae958ab4fbf46fc94d3895a31ae7723dabef69655d13049a37ae2a29a0",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--cd4c5f.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--b18ea6",
@@ -10870,11 +10893,15 @@
    "titol": "2019 Cost efectiu del serveis - AJ EL PERELLÓ",
    "url": "https://seu-e.cat/documents/35039/3844134/2019+Cost+efectiu+del+serveis+-+AJ+EL+PERELL%C3%93/83dd4596-c440-49d5-aac1-9245ad2cf1fa",
    "data": "2019",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/3844134/2019+Cost+efectiu+del+serveis+-+AJ+EL+PERELL%C3%93/83dd4596-c440-49d5-aac1-9245ad2cf1fa",
    "dins_de": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/3844134/2019+Cost+efectiu+del+serveis+-+AJ+EL+PERELL%C3%93/83dd4596-c440-49d5-aac1-9245ad2cf1fa (https://seu-e.cat/documents/35039/3844134/2019+Cost+efectiu+del+serveis+-+AJ+EL+PERELL%C3%93/83dd4596-c440-49d5-aac1-9245ad2cf1fa: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/3844134/2019+Cost+efectiu+del+serveis+-+AJ+EL+PERELL%C3%93/8)"
+   "paraules": 11755,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "df7037302bf30143af6e31c9b1736ff889d9f0d401fd83786a3759eb34cdb5b8",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--b18ea6.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--25dd73",
@@ -10884,11 +10911,15 @@
    "titol": "2020 Cost efectiu dels serveis",
    "url": "https://seu-e.cat/documents/35039/3844134/2020+Cost+efectiu+dels+serveis/df7d0016-84e7-452d-b1c1-a2721c91a5fb",
    "data": "2020",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/3844134/2020+Cost+efectiu+dels+serveis/df7d0016-84e7-452d-b1c1-a2721c91a5fb",
    "dins_de": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/3844134/2020+Cost+efectiu+dels+serveis/df7d0016-84e7-452d-b1c1-a2721c91a5fb (https://seu-e.cat/documents/35039/3844134/2020+Cost+efectiu+dels+serveis/df7d0016-84e7-452d-b1c1-a2721c91a5fb: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/3844134/2020+Cost+efectiu+dels+serveis/df7d0016-84e7-452d-b1)"
+   "paraules": 11819,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "751e3ec1a1347019f6b275b042816d83246e103dde96d23142615d01bd108d6d",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--25dd73.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--aec97f",
@@ -10898,11 +10929,15 @@
    "titol": "2021 Cost efectiu dels serveis",
    "url": "https://seu-e.cat/documents/35039/3844134/2021+Cost+efectiu+dels+serveis/1389264e-bf2b-472e-acfe-69574104cd76",
    "data": "2021",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/3844134/2021+Cost+efectiu+dels+serveis/1389264e-bf2b-472e-acfe-69574104cd76",
    "dins_de": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/3844134/2021+Cost+efectiu+dels+serveis/1389264e-bf2b-472e-acfe-69574104cd76 (https://seu-e.cat/documents/35039/3844134/2021+Cost+efectiu+dels+serveis/1389264e-bf2b-472e-acfe-69574104cd76: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/3844134/2021+Cost+efectiu+dels+serveis/1389264e-bf2b-472e-ac)"
+   "paraules": 12482,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "59e34488d3eb173a5eff859b74aa5e835b24a6e593c70b27f9cdb647341c3923",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--aec97f.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--7832ed",
@@ -10912,11 +10947,15 @@
    "titol": "2022 Cost efectiu dels serveis",
    "url": "https://seu-e.cat/documents/35039/3844134/2022+Cost+efectiu+dels+serveis/b5aa344e-18d9-4e34-9404-6c19034a46d5",
    "data": "2022",
-   "pdf": null,
+   "pdf": "https://seu-e.cat/documents/35039/3844134/2022+Cost+efectiu+dels+serveis/b5aa344e-18d9-4e34-9404-6c19034a46d5",
    "dins_de": "pagina--gestio-economica--gestio-economica--cost-efectiu-dels-serveis",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/35039/3844134/2022+Cost+efectiu+dels+serveis/b5aa344e-18d9-4e34-9404-6c19034a46d5 (https://seu-e.cat/documents/35039/3844134/2022+Cost+efectiu+dels+serveis/b5aa344e-18d9-4e34-9404-6c19034a46d5: ZIP que no sabem llegir a https://seu-e.cat/documents/35039/3844134/2022+Cost+efectiu+dels+serveis/b5aa344e-18d9-4e34-94)"
+   "paraules": 12991,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "b0c72a6b66e1aa5b0070e4520c3f133afab019bc1683f112d739d883fdf7b1f8",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--cost-efectiu-dels-serveis--7832ed.md"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--indicadors-de-gestio-economica--0620cf",
@@ -12436,28 +12475,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e18c9a.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ed085c",
+   "id": "doc--gestio-economica--gestio-economica--auditories-de-comptes--dfbdf8",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "gestio-economica/gestio-economica/auditories-de-comptes",
    "ine": "43104",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 5/25 (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/348789",
-   "data": "2025-08-04",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348789",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/18651872",
-   "paraules": 361,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "a2b4e081839dbd5e83031b30e50a3c43421642868044a9c09e7ebffa46675d8d",
+   "titol": "PEMMP 2020 - MEMORÀNDUM",
+   "url": "https://seu-e.cat/documents/35039/3844134/PEMMP+2020+-+MEMOR%C3%80NDUM/2b542f13-2f5b-4de1-8eb9-a58c0f7b3d1d",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/35039/3844134/PEMMP+2020+-+MEMOR%C3%80NDUM/2b542f13-2f5b-4de1-8eb9-a58c0f7b3d1d",
+   "dins_de": "pagina--gestio-economica--gestio-economica--auditories-de-comptes",
+   "paraules": 1392,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "1f87d36539c20bf9d959fe0e3c46bbdd821848b451eeb2e0c6cac6f71eff8495",
    "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ed085c.md"
+   "fitxer": "documents/doc--gestio-economica--gestio-economica--auditories-de-comptes--dfbdf8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6691b9",
@@ -12630,14 +12664,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--eec1ae.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4ebd23",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ed085c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43104",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 11/25 (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/353918",
-   "data": "2025-12-12",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353918",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 5/25 (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348789",
+   "data": "2025-08-04",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348789",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12645,13 +12679,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/18651872",
-   "paraules": 182,
-   "pagines": 1,
+   "paraules": 361,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "fb66ca61766b241fe798b2a48b3b909071a126394bebc3a5a90a3e45e8c31416",
+   "sha256": "a2b4e081839dbd5e83031b30e50a3c43421642868044a9c09e7ebffa46675d8d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4ebd23.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ed085c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a378ff",
@@ -13422,28 +13456,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--18bd14.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--81a8a6",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4ebd23",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43104",
-   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació pressupostària — 14/24 (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241120&anyp=2024&num=10378&v=i",
-   "data": "2024-11-20",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241120&anyp=2024&num=10378&v=i",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 11/25 (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353918",
+   "data": "2025-12-12",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353918",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/16619795",
-   "paraules": 313,
+   "fitxa": "https://cido.diba.cat/normativa_local/18651872",
+   "paraules": 182,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "b16e31ba9bcaa9c4517c772d779647cf7b846273107f8e18b32f5f1c5504aa25",
+   "sha256": "fb66ca61766b241fe798b2a48b3b909071a126394bebc3a5a90a3e45e8c31416",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--81a8a6.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4ebd23.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c6c6af",
@@ -13542,28 +13576,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4f0f4d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9b9cb",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--81a8a6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43104",
-   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230206&anyp=2023&num=00650&v=i",
-   "data": "2023-02-06",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230206&anyp=2023&num=00650&v=i",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació pressupostària — 14/24 (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241120&anyp=2024&num=10378&v=i",
+   "data": "2024-11-20",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241120&anyp=2024&num=10378&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/14588810",
-   "paraules": 824,
-   "pagines": 4,
+   "fitxa": "https://cido.diba.cat/normativa_local/16619795",
+   "paraules": 313,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "ed2a030167394361ef8006e0052d30cfa776c5dd6e403029c644fe6fe0ef50a0",
+   "sha256": "b16e31ba9bcaa9c4517c772d779647cf7b846273107f8e18b32f5f1c5504aa25",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9b9cb.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--81a8a6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5139d3",
@@ -13686,14 +13720,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8290b3.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--942751",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9b9cb",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43104",
-   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 3/23 (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230719&anyp=2023&num=06124&v=i",
-   "data": "2023-07-19",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230719&anyp=2023&num=06124&v=i",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230206&anyp=2023&num=00650&v=i",
+   "data": "2023-02-06",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230206&anyp=2023&num=00650&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13701,13 +13735,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/14588810",
-   "paraules": 345,
-   "pagines": 2,
+   "paraules": 824,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "1fbd3d28f1875a706fe3c847fc337a778271824d104677aa01ae8f693a56fcb6",
+   "sha256": "ed2a030167394361ef8006e0052d30cfa776c5dd6e403029c644fe6fe0ef50a0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--942751.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9b9cb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d665c2",
@@ -16159,6 +16193,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--05bda3.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--942751",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43104",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 3/23 (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230719&anyp=2023&num=06124&v=i",
+   "data": "2023-07-19",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230719&anyp=2023&num=06124&v=i",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/14588810",
+   "paraules": 345,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1fbd3d28f1875a706fe3c847fc337a778271824d104677aa01ae8f693a56fcb6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--942751.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3dba0a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -16181,30 +16239,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3dba0a.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--03f951",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43104",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Informació pública del compte general (BOPT 158)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170816&anyp=2017&num=07050&v=i",
-   "data": "2017-08-16",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170816&anyp=2017&num=07050&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6247890",
-   "paraules": 137,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "dbb0e8e58d380978d75d507c2b52b276876af68f10d5a4575625bf60090e8ce2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--03f951.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4771ea",
@@ -16680,7 +16714,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/400821",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120215/BOPT_20120215_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120215/BOPT_20120215_012_012.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120215/BOPT_20120215_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/02/20120215/BOPT_20120215_012_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1853d5",
@@ -16700,7 +16734,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/400821",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120322/BOPT_20120322_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120322/BOPT_20120322_006_006.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120322/BOPT_20120322_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/03/20120322/BOPT_20120322_006_006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5eafdb",
@@ -16720,7 +16754,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/400821",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120413/BOPT_20120413_011_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120413/BOPT_20120413_011_011.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120413/BOPT_20120413_011_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/04/20120413/BOPT_20120413_011_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--381fc8",
@@ -16740,7 +16774,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/400821",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120510/BOPT_20120510_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120510/BOPT_20120510_016_016.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120510/BOPT_20120510_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120510/BOPT_20120510_016_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0e607c",
@@ -16760,7 +16794,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/400821",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120511/BOPT_20120511_003_003.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120511/BOPT_20120511_003_003.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120511/BOPT_20120511_003_003.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120511/BOPT_20120511_003_003.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--728129",
@@ -16780,7 +16814,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/400821",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/06/20120619/BOPT_20120619_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/06/20120619/BOPT_20120619_013_013.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/06/20120619/BOPT_20120619_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/06/20120619/BOPT_20120619_013_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f521f8",
@@ -16872,7 +16906,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/375488",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/01/20110122/BOPT_20110122_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/01/20110122/BOPT_20110122_016_016.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/01/20110122/BOPT_20110122_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/01/20110122/BOPT_20110122_016_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ab988c",
@@ -16892,7 +16926,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/375488",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/02/20110228/BOPT_20110228_030_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/02/20110228/BOPT_20110228_030_030.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/02/20110228/BOPT_20110228_030_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/02/20110228/BOPT_20110228_030_030.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7dbfb9",
@@ -16912,7 +16946,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/375488",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110526/BOPT_20110526_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110526/BOPT_20110526_028_028.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110526/BOPT_20110526_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110526/BOPT_20110526_028_028.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e7f86",
@@ -16932,7 +16966,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/375488",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111007/BOPT_20111007_018_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111007/BOPT_20111007_018_018.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111007/BOPT_20111007_018_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111007/BOPT_20111007_018_018.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5ca264",
@@ -16952,7 +16986,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/375488",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111017/BOPT_20111017_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111017/BOPT_20111017_006_006.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111017/BOPT_20111017_006_006.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/10/20111017/BOPT_20111017_006_006.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--eab443",
@@ -16972,7 +17006,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/375488",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111108/BOPT_20111108_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111108/BOPT_20111108_013_013.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111108/BOPT_20111108_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111108/BOPT_20111108_013_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b9d58c",
@@ -16992,7 +17026,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/375488",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111201/BOPT_20111201_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111201/BOPT_20111201_016_016.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111201/BOPT_20111201_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111201/BOPT_20111201_016_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a89f09",
@@ -17012,7 +17046,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/375488",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111229/T900_20111229_065_065.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111229/T900_20111229_065_065.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111229/T900_20111229_065_065.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/12/20111229/T900_20111229_065_065.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3cc45b",
@@ -17056,7 +17090,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/350846",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/01/20100128/BOPT_20100128_068_068.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/01/20100128/BOPT_20100128_068_068.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/01/20100128/BOPT_20100128_068_068.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/01/20100128/BOPT_20100128_068_068.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d9d3cd",
@@ -17076,7 +17110,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/350846",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/03/20100302/BOPT_20100302_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/03/20100302/BOPT_20100302_042_042.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/03/20100302/BOPT_20100302_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/03/20100302/BOPT_20100302_042_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f04aa3",
@@ -17096,7 +17130,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/350846",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/04/20100414/BOPT_20100414_024_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/04/20100414/BOPT_20100414_024_024.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/04/20100414/BOPT_20100414_024_024.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/04/20100414/BOPT_20100414_024_024.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--44783f",
@@ -17116,7 +17150,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/350846",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100715/BOPT_20100715_023_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100715/BOPT_20100715_023_023.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100715/BOPT_20100715_023_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/07/20100715/BOPT_20100715_023_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9c20f2",
@@ -17136,7 +17170,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/350846",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/11/20101122/BOPT_20101122_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/11/20101122/BOPT_20101122_013_013.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/11/20101122/BOPT_20101122_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/11/20101122/BOPT_20101122_013_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--483527",
@@ -17156,7 +17190,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/350846",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110512/BOPT_20110512_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110512/BOPT_20110512_022_022.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110512/BOPT_20110512_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110512/BOPT_20110512_022_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--779b8f",
@@ -17176,7 +17210,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328961",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090325/BOPT_20090325_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090325/BOPT_20090325_022_022.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090325/BOPT_20090325_022_022.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/03/20090325/BOPT_20090325_022_022.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--005d0c",
@@ -17196,7 +17230,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328961",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/04/20090424/BOPT_20090424_017_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/04/20090424/BOPT_20090424_017_018.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/04/20090424/BOPT_20090424_017_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/04/20090424/BOPT_20090424_017_018.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dc516c",
@@ -17216,7 +17250,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328961",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090601/BOPT_20090601_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090601/BOPT_20090601_008_008.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090601/BOPT_20090601_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090601/BOPT_20090601_008_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aaa9c0",
@@ -17236,7 +17270,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328961",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090627/BOPT_20090627_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090627/BOPT_20090627_042_042.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090627/BOPT_20090627_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090627/BOPT_20090627_042_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e08773",
@@ -17256,7 +17290,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328961",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090715/BOPT_20090715_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090715/BOPT_20090715_016_016.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090715/BOPT_20090715_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/07/20090715/BOPT_20090715_016_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a032e",
@@ -17276,7 +17310,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328961",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/08/20090814/BOPT_20090814_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/08/20090814/BOPT_20090814_012_012.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/08/20090814/BOPT_20090814_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/08/20090814/BOPT_20090814_012_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--296913",
@@ -17296,7 +17330,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328961",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091215/BOPT_20091215_031_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091215/BOPT_20091215_031_031.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091215/BOPT_20091215_031_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/12/20091215/BOPT_20091215_031_031.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7d0127",
@@ -17316,7 +17350,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/328961",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100806/BOPT_20100806_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100806/BOPT_20100806_013_013.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100806/BOPT_20100806_013_013.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/08/20100806/BOPT_20100806_013_013.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f9787d",
@@ -17336,7 +17370,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300066",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080401/BOPT_20080401_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080401/BOPT_20080401_041_041.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080401/BOPT_20080401_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/04/20080401/BOPT_20080401_041_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--268e6d",
@@ -17356,7 +17390,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300066",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/05/20080506/BOPT_20080506_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/05/20080506/BOPT_20080506_019_019.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/05/20080506/BOPT_20080506_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/05/20080506/BOPT_20080506_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--088894",
@@ -17376,7 +17410,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300066",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080602/BOPT_20080602_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080602/BOPT_20080602_010_010.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080602/BOPT_20080602_010_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080602/BOPT_20080602_010_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8597bd",
@@ -17396,7 +17430,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300066",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080630/BOPT_20080630_010_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080630/BOPT_20080630_010_011.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080630/BOPT_20080630_010_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/06/20080630/BOPT_20080630_010_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ed014",
@@ -17416,7 +17450,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300066",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/10/20081022/BOPT_20081022_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/10/20081022/BOPT_20081022_028_028.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/10/20081022/BOPT_20081022_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/10/20081022/BOPT_20081022_028_028.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--92cdcd",
@@ -17436,7 +17470,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300066",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081119/BOPT_20081119_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081119/BOPT_20081119_041_041.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081119/BOPT_20081119_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/11/20081119/BOPT_20081119_041_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--431521",
@@ -17456,7 +17490,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300066",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081217/BOPT_20081217_022_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081217/BOPT_20081217_022_023.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081217/BOPT_20081217_022_023.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/12/20081217/BOPT_20081217_022_023.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b36070",
@@ -17476,7 +17510,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300066",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/08/20090824/BOPT_20090824_005_005.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/08/20090824/BOPT_20090824_005_005.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/08/20090824/BOPT_20090824_005_005.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/08/20090824/BOPT_20090824_005_005.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4c4984",
@@ -17496,7 +17530,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249354",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/02/20070217/BOPT_20070217_040_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/02/20070217/BOPT_20070217_040_040.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/02/20070217/BOPT_20070217_040_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/02/20070217/BOPT_20070217_040_040.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2fb7a4",
@@ -17516,7 +17550,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249354",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070321/BOPT_20070321_026_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070321/BOPT_20070321_026_027.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070321/BOPT_20070321_026_027.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/03/20070321/BOPT_20070321_026_027.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8e7ba0",
@@ -17536,7 +17570,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249354",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071109/BOPT_20071109_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071109/BOPT_20071109_015_015.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071109/BOPT_20071109_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/11/20071109/BOPT_20071109_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7684be",
@@ -17556,7 +17590,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249354",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071201/BOPT_20071201_049_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071201/BOPT_20071201_049_049.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071201/BOPT_20071201_049_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071201/BOPT_20071201_049_049.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--696877",
@@ -17576,7 +17610,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249354",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071210/BOPT_20071210_056_057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071210/BOPT_20071210_056_057.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071210/BOPT_20071210_056_057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071210/BOPT_20071210_056_057.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a7ddf",
@@ -17596,7 +17630,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249354",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071229/T900_20071229_063_063.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071229/T900_20071229_063_063.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071229/T900_20071229_063_063.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/12/20071229/T900_20071229_063_063.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7912b9",
@@ -17616,7 +17650,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/249354",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/08/20080830/BOPT_20080830_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/08/20080830/BOPT_20080830_008_008.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/08/20080830/BOPT_20080830_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/08/20080830/BOPT_20080830_008_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8d32b0",
@@ -17636,7 +17670,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/207661",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/05/20060511/BOPT_20060511_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/05/20060511/BOPT_20060511_020_020.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/05/20060511/BOPT_20060511_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/05/20060511/BOPT_20060511_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d9b032",
@@ -17656,7 +17690,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/207661",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/06/20060620/BOPT_20060620_057_057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/06/20060620/BOPT_20060620_057_057.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/06/20060620/BOPT_20060620_057_057.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/06/20060620/BOPT_20060620_057_057.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d39390",
@@ -17676,7 +17710,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/207661",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061118/BOPT_20061118_056_056.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061118/BOPT_20061118_056_056.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061118/BOPT_20061118_056_056.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/11/20061118/BOPT_20061118_056_056.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4c269b",
@@ -17696,7 +17730,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/207661",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/12/20061219/T900_20061219_006_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/12/20061219/T900_20061219_006_007.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/12/20061219/T900_20061219_006_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/12/20061219/T900_20061219_006_007.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6ba75d",
@@ -17716,7 +17750,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/207661",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/04/20070430/BOPT_20070430_014_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/04/20070430/BOPT_20070430_014_014.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/04/20070430/BOPT_20070430_014_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/04/20070430/BOPT_20070430_014_014.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e95e56",
@@ -17736,7 +17770,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/154305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050402/BOPT_20050402_025_025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050402/BOPT_20050402_025_025.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050402/BOPT_20050402_025_025.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050402/BOPT_20050402_025_025.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--98ac5c",
@@ -17756,7 +17790,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/154305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050430/BOPT_20050430_031_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050430/BOPT_20050430_031_031.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050430/BOPT_20050430_031_031.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050430/BOPT_20050430_031_031.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d3b7ea",
@@ -17776,7 +17810,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/154305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/05/20050526/BOPT_20050526_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/05/20050526/BOPT_20050526_019_019.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/05/20050526/BOPT_20050526_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/05/20050526/BOPT_20050526_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8c37b3",
@@ -17796,7 +17830,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/154305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/06/20050627/BOPT_20050627_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/06/20050627/BOPT_20050627_020_020.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/06/20050627/BOPT_20050627_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/06/20050627/BOPT_20050627_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--88b94b",
@@ -17816,7 +17850,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/154305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051024/BOPT_20051024_014_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051024/BOPT_20051024_014_014.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051024/BOPT_20051024_014_014.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/10/20051024/BOPT_20051024_014_014.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ee4325",
@@ -17836,7 +17870,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/154305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/11/20051121/BOPT_20051121_068_068.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/11/20051121/BOPT_20051121_068_068.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/11/20051121/BOPT_20051121_068_068.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/11/20051121/BOPT_20051121_068_068.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--308438",
@@ -17856,7 +17890,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/154305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/07/20060721/BOPT_20060721_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/07/20060721/BOPT_20060721_019_019.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/07/20060721/BOPT_20060721_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/07/20060721/BOPT_20060721_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3a1640",
@@ -17876,7 +17910,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/100816",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/01/20040117/BOPT_20040117_007_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/01/20040117/BOPT_20040117_007_007.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/01/20040117/BOPT_20040117_007_007.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/01/20040117/BOPT_20040117_007_007.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c52f3d",
@@ -17896,7 +17930,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/100816",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/02/20040224/BOPT_20040224_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/02/20040224/BOPT_20040224_021_021.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/02/20040224/BOPT_20040224_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/02/20040224/BOPT_20040224_021_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8b8f06",
@@ -17916,7 +17950,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/100816",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041106/BOPT_20041106_018_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041106/BOPT_20041106_018_018.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041106/BOPT_20041106_018_018.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/11/20041106/BOPT_20041106_018_018.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e722b",
@@ -17936,7 +17970,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/100816",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/12/20041204/BOPT_20041204_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/12/20041204/BOPT_20041204_008_008.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/12/20041204/BOPT_20041204_008_008.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/12/20041204/BOPT_20041204_008_008.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--982764",
@@ -17956,7 +17990,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/100816",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/08/20050817/BOPT_20050817_030_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/08/20050817/BOPT_20050817_030_030.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/08/20050817/BOPT_20050817_030_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/08/20050817/BOPT_20050817_030_030.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1309ff",
@@ -17976,7 +18010,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74651",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030203/BOPT_20030203_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030203/BOPT_20030203_017_017.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030203/BOPT_20030203_017_017.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/02/20030203/BOPT_20030203_017_017.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8343b7",
@@ -17996,7 +18030,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74651",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030408/BOPT_20030408_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030408/BOPT_20030408_015_015.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030408/BOPT_20030408_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/04/20030408/BOPT_20030408_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0133f7",
@@ -18016,7 +18050,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74651",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/08/20030807/BOPT_20030807_039_039.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/08/20030807/BOPT_20030807_039_039.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/08/20030807/BOPT_20030807_039_039.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/08/20030807/BOPT_20030807_039_039.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--da422b",
@@ -18036,7 +18070,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74651",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031103/BOPT_20031103_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031103/BOPT_20031103_015_015.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031103/BOPT_20031103_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/11/20031103/BOPT_20031103_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9b75a7",
@@ -18056,7 +18090,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74651",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040507/BOPT_20040507_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040507/BOPT_20040507_021_021.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040507/BOPT_20040507_021_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/05/20040507/BOPT_20040507_021_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d7a6b",
@@ -18076,7 +18110,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68416",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020213/BOPT_20020213_010_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020213/BOPT_20020213_010_011.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020213/BOPT_20020213_010_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/02/20020213/BOPT_20020213_010_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d14263",
@@ -18096,7 +18130,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68416",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020316/BOPT_20020316_025_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020316/BOPT_20020316_025_026.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020316/BOPT_20020316_025_026.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/03/20020316/BOPT_20020316_025_026.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0d5d0b",
@@ -18116,7 +18150,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68416",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021015/BOPT_20021015_004_004.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021015/BOPT_20021015_004_004.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021015/BOPT_20021015_004_004.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/10/20021015/BOPT_20021015_004_004.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7589c5",
@@ -18136,7 +18170,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68416",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/10/20021017/DOGC_20021017_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/10/20021017/DOGC_20021017_041_041.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/10/20021017/DOGC_20021017_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/10/20021017/DOGC_20021017_041_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8eb743",
@@ -18156,7 +18190,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68416",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021112/BOPT_20021112_009_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021112/BOPT_20021112_009_010.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021112/BOPT_20021112_009_010.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021112/BOPT_20021112_009_010.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--79fea6",
@@ -18176,7 +18210,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68416",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021112/BOPT_20021112_009_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021112/BOPT_20021112_009_009.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021112/BOPT_20021112_009_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/11/20021112/BOPT_20021112_009_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6dcdc8",
@@ -18196,7 +18230,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68416",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/12/20021212/BOPT_20021212_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/12/20021212/BOPT_20021212_016_016.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/12/20021212/BOPT_20021212_016_016.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/12/20021212/BOPT_20021212_016_016.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--b72324",
@@ -18279,7 +18313,7 @@
    "fitxa": "https://cido.diba.cat/convenis_collectius/526",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/06/20000602/DOGC_20000602_027_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/06/20000602/DOGC_20000602_027_030.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/06/20000602/DOGC_20000602_027_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2000/06/20000602/DOGC_20000602_027_030.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--1d2c88",
@@ -18294,7 +18328,7 @@
    "fitxa": "https://cido.diba.cat/convenis_collectius/526",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090522/09098001.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090522/09098001.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090522/09098001.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090522/09098001.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--4b7955",
@@ -18309,7 +18343,7 @@
    "fitxa": "https://cido.diba.cat/convenis_collectius/526",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/11/20091102/09280135.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/11/20091102/09280135.pdf: dibaaps.diba.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/11/20091102/09280135.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/11/20091102/09280135.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--fd3069",
@@ -18825,27 +18859,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6df6f5.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--10131d",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--03f951",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43104",
-   "titol": "Borsa de treball de places de Professor, de les especialitats de trompeta i de llenguatge musical elemental i mitjà, i piano — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://tauler.seu-e.cat/detall?idEns=4310420002&idEdicte=580625",
-   "data": "2025-07-30",
-   "pdf": "https://tauler.seu-e.cat/api/documents/0f4f1c7d-d8a3-498f-8666-56c6738172ac/info?ens=4310420002",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Informació pública del compte general (BOPT 158)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170816&anyp=2017&num=07050&v=i",
+   "data": "2017-08-16",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170816&anyp=2017&num=07050&v=i",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/19747134",
-   "paraules": 1555,
-   "pagines": 5,
+   "fitxa": "https://cido.diba.cat/normativa_local/6247890",
+   "paraules": 137,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "b84e2cbf21b98a5b7c92dd3770d9f611b2cf271aee46dfca8a90a6efb565d124",
+   "sha256": "dbb0e8e58d380978d75d507c2b52b276876af68f10d5a4575625bf60090e8ce2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--10131d.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--03f951.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c34bb9",
@@ -20527,27 +20562,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8dc86c.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d53b31",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--10131d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43104",
-   "titol": "1 plaça d'Auxiliar administratiu de serveis no qualificats — Correcció d'errades — Anunci 17/03/2023 (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240610&anyp=2024&num=05049&v=i",
-   "data": "2024-06-10",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240610&anyp=2024&num=05049&v=i",
+   "titol": "Borsa de treball de places de Professor, de les especialitats de trompeta i de llenguatge musical elemental i mitjà, i piano — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://tauler.seu-e.cat/detall?idEns=4310420002&idEdicte=580625",
+   "data": "2025-07-30",
+   "pdf": "https://tauler.seu-e.cat/api/documents/0f4f1c7d-d8a3-498f-8666-56c6738172ac/info?ens=4310420002",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/13278993",
-   "paraules": 385,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/oposicions/19747134",
+   "paraules": 1555,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "083db7f455fe93e3d862fd8b690421690400fa47c5d3be3aa80e8f583119d65d",
+   "sha256": "b84e2cbf21b98a5b7c92dd3770d9f611b2cf271aee46dfca8a90a6efb565d124",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d53b31.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--10131d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0c551e",
@@ -20688,6 +20723,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--94a396.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d53b31",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43104",
+   "titol": "1 plaça d'Auxiliar administratiu de serveis no qualificats — Correcció d'errades — Anunci 17/03/2023 (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240610&anyp=2024&num=05049&v=i",
+   "data": "2024-06-10",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240610&anyp=2024&num=05049&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13278993",
+   "paraules": 385,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "083db7f455fe93e3d862fd8b690421690400fa47c5d3be3aa80e8f583119d65d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d53b31.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1031b5",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -20709,29 +20767,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1031b5.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ff79b9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43104",
-   "titol": "1 plaça de Socorrista — Bases específiques. Convocatòria (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240509&anyp=2024&num=03851&v=i",
-   "data": "2024-05-09",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240509&anyp=2024&num=03851&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/17394779",
-   "paraules": 4613,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "617438e3ea5c5348eef910d17acd58ef1f5a9ef2903f679c041b26df0defe4f2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ff79b9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f16790",
@@ -21240,27 +21275,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8e0d7a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--803395",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ff79b9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43104",
-   "titol": "1 plaça de Professor de cant — Resultats (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=441260&idens=4310420002",
-   "data": "2023-07-10",
-   "pdf": "https://tauler.seu-e.cat/api/documents/d1dbfe38-e9ce-4ebc-b7ef-44409b699b62/info?ens=4310420002",
+   "titol": "1 plaça de Socorrista — Bases específiques. Convocatòria (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240509&anyp=2024&num=03851&v=i",
+   "data": "2024-05-09",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240509&anyp=2024&num=03851&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/13279180",
-   "paraules": 4026,
-   "pagines": 13,
+   "fitxa": "https://cido.diba.cat/oposicions/17394779",
+   "paraules": 4613,
+   "pagines": 11,
    "extraccio": "text-natiu",
-   "sha256": "c214b991603a0e13fa9fab70ea957e66a5c0a44e79714f13d5981aafa522aaec",
+   "sha256": "617438e3ea5c5348eef910d17acd58ef1f5a9ef2903f679c041b26df0defe4f2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--803395.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ff79b9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9b734e",
@@ -25082,22 +25117,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--4a65a1.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b06f4",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b0a0c5",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
    "ine": "43104",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4310420002/2020/10aa9198-6478-4eb7-8692-b749d06412ba/01.%20PLE%2008.01.2020.pdf",
-   "data": "2020",
-   "pdf": "https://media.seu-e.cat/acteca/4310420002/2020/10aa9198-6478-4eb7-8692-b749d06412ba/01.%20PLE%2008.01.2020.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1905,
-   "pagines": 5,
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de sessions del Ple (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354001",
+   "data": "2025-12-15",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354001",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15790716",
+   "paraules": 113,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "5242b8f2e1e3e9a83522fceb9022f3406bf6582d76d4b5f9734f114da16c1b69",
+   "sha256": "af672def31346bcc02d6c06890eda6d194951bd195a52255bf5156667d1ac6f0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b06f4.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b0a0c5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b216fc",
@@ -25121,29 +25161,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b216fc.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b0a0c5",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "43104",
-   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de sessions del Ple (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/354001",
-   "data": "2025-12-15",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354001",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/15790716",
-   "paraules": 113,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "af672def31346bcc02d6c06890eda6d194951bd195a52255bf5156667d1ac6f0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b0a0c5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b3a5f3",
@@ -25376,6 +25393,29 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--960dba.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f40c7b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "43104",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Govern Local i tinències d'Alcaldia (BOPT 195)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161013&anyp=2016&num=07875&v=i",
+   "data": "2016-10-13",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161013&anyp=2016&num=07875&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6114650",
+   "paraules": 260,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ed9dcb980b5d8e9739d8253c23accf5c6a1d135e1fc0505c6ffbecb4f06ea633",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f40c7b.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--085e2e",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions",
@@ -25408,28 +25448,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--fc4cae.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f40c7b",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--803395",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43104",
-   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Junta de Govern Local i tinències d'Alcaldia (BOPT 195)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161013&anyp=2016&num=07875&v=i",
-   "data": "2016-10-13",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20161013&anyp=2016&num=07875&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "titol": "1 plaça de Professor de cant — Resultats (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=441260&idens=4310420002",
+   "data": "2023-07-10",
+   "pdf": "https://tauler.seu-e.cat/api/documents/d1dbfe38-e9ce-4ebc-b7ef-44409b699b62/info?ens=4310420002",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6114650",
-   "paraules": 260,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/oposicions/13279180",
+   "paraules": 4026,
+   "pagines": 13,
    "extraccio": "text-natiu",
-   "sha256": "ed9dcb980b5d8e9739d8253c23accf5c6a1d135e1fc0505c6ffbecb4f06ea633",
+   "sha256": "c214b991603a0e13fa9fab70ea957e66a5c0a44e79714f13d5981aafa522aaec",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f40c7b.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--803395.md"
   }
  ],
- "pendents": 188
+ "pendents": 178
 }
