@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 39,
-  "amb_text": 39,
+  "total": 40,
+  "amb_text": 40,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 395,
+  "pagines": 430,
   "ocr": 0,
-  "pendents": 188
+  "pendents": 187
  },
- "pendents": 188,
+ "pendents": 187,
  "documents": [
   {
    "id": "OR-2026-f02134",
@@ -806,6 +806,26 @@
    "pagines_text": 56,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/16513337",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2024-4f2832",
+   "titol": "Pla d'actuació municipal (PAM)",
+   "data": "2024-01-31",
+   "url": "https://www.badiadelvalles.cat/ARXIUS/2024/PAM2327/PAM.pdf",
+   "pdf": "https://www.badiadelvalles.cat/ARXIUS/2024/PAM2327/PAM.pdf",
+   "fitxer": "documents/OR-2024-4f2832.md",
+   "pagines": 35,
+   "paraules": 9959,
+   "sha256": "a75bbeb18c8e8e22",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 35,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18147202",
    "revisat_obsolet": null
   }
  ]
