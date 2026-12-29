@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 49,
-  "amb_text": 48,
+  "total": 50,
+  "amb_text": 49,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 561,
+  "pagines": 563,
   "ocr": 0,
-  "pendents": 437
+  "pendents": 436
  },
- "pendents": 437,
+ "pendents": 436,
  "documents": [
   {
    "id": "OR-2026-da8e75",
@@ -1004,6 +1004,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6884732",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-a18064",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 7a modificació 7 del Pla d'ordenació urbanística municipal La Cornisa (PMU-4) (BOPB 0)",
+   "data": "2025-07-10",
+   "url": "http://bop.diba.cat/anunci/3790499",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3790499",
+   "fitxer": "documents/OR-2025-a18064.md",
+   "pagines": 2,
+   "paraules": 770,
+   "sha256": "dccc37351d4f3d3c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/6884732",
    "revisat_obsolet": null
