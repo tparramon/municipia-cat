@@ -1,0 +1,112 @@
+{
+ "municipi": {
+  "ine": "08033",
+  "nom": "Caldes de Montbui",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.caldesdemontbui.cat",
+  "slug_portal": "caldesdemontbui"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/caldesdemontbui/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-29",
+ "resum": {
+  "total": 4,
+  "amb_text": 0,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 4,
+  "pagines": 0,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2007-5c40ee",
+   "titol": "Estatuts de Caldes Habitatge, SL",
+   "data": "2007-05-29",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070529/DOGC_20070529_215_215.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070529/DOGC_20070529_215_215.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070529/DOGC_20070529_215_215.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "ET-2007-c1648c",
+   "titol": "Estatuts de Caldes Habitatge, SL — Aprovació definitiva (BOPB 113)",
+   "data": "2007-05-11",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070511/BOPB_20070511_030_032.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070511/BOPB_20070511_030_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070511/BOPB_20070511_030_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "ET-2007-fceee5",
+   "titol": "Estatuts de Caldes Habitatge, SL — Aprovació inicial (DOGC 4835)",
+   "data": "2007-03-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/03/20070306/DOGC_20070306_119_119.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/03/20070306/DOGC_20070306_119_119.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/03/20070306/DOGC_20070306_119_119.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "ET-2007-9a016a",
+   "titol": "Estatuts de Caldes Habitatge, SL — Aprovació inicial (BOPB 56)",
+   "data": "2007-03-06",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070306/BOPB_20070306_035_036.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070306/BOPB_20070306_035_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070306/BOPB_20070306_035_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

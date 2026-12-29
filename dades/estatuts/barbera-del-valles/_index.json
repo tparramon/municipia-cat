@@ -4,7 +4,7 @@
   "nom": "Barberà del Vallès",
   "comarca": "Vallès Occidental",
   "provincia": "Barcelona",
-  "web": "http://www.bdv.cat",
+  "web": "https://www.bdv.cat",
   "slug_portal": "barberadelvalles"
  },
  "font": {
@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/barberadelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-18",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 4,
   "amb_text": 4,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 6,
-  "ocr": 2
+  "ocr": 2,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2004-fd3e9b",
@@ -43,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/116024"
+   "fitxa": "https://cido.diba.cat/normativa_local/116024",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2004-7e0231",
@@ -62,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/116024"
+   "fitxa": "https://cido.diba.cat/normativa_local/116024",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2004-27dd4c",
@@ -81,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/116024"
+   "fitxa": "https://cido.diba.cat/normativa_local/116024",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2004-cfb0fd",
@@ -100,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/116024"
+   "fitxa": "https://cido.diba.cat/normativa_local/116024",
+   "revisat_obsolet": null
   }
  ]
 }

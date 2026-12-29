@@ -1,0 +1,33 @@
+---
+id: "PR-2018-ac6dac"
+tipus: "pressupost"
+municipi: "08033"
+titol: "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 10/18 (BOPB 0)"
+data: "2018-06-08"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&06/022018012053.pdf&1"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&06/022018012053.pdf&1"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "c981933eaa8a2aaa"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/7630042"
+---
+
+<!-- pàgina 1 -->
+
+# AJUNTAMENT DE CALDES DE MONTBUI 
+
+# EDICTE 
+
+de l’Ajuntament de Caldes de Montbui, sobre Modificació de crèdits núm. 10/2018, mitjançant crèdits extraordinaris 
+
+Als efectes d’allò que disposen els articles 169, 170 i 171 del Text refós de la Llei Reguladora de les Hisendes Locals, es posa en coneixement general que en aquesta entitat local es troba en exposició pública l'expedient de modificació de crèdits núm.10/2018, mitjançant crèdits extraordinaris de l’Ajuntament de Caldes de Montbui, expedient núm. 3790/2018, aprovat pel Ple de l’Ajuntament, en data 31 de maig de 2018. El termini d’exposició i presentació de les reclamacions és de quinze dies hàbils, comptats a partir del següent a la data de publicació d’aquest edicte en el Butlletí Oficial de la Província, i amb el benentès de que si no hi ha reclamacions quedi aprovat definitivament sense necessitat de cap acord posterior. 
+
+Caldes de Montbui, 4 de juny de 2018 
+
+L’alcalde accidental 
+
+Isidre Pineda Moncusí

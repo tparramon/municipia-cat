@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 50,
+  "total": 51,
   "amb_text": 38,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 12,
+  "pendent_ocr": 13,
   "errors": 0,
-  "pagines": 305,
+  "pagines": 310,
   "ocr": 4,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CVL-2026-c52bd5",
@@ -1024,6 +1024,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2014-361777",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de la Garriga i l'Agència Catalana de l'Aigua (ACA) sobre actuacions de manteniment i conservació de lleres públiques en trams urbans (Riu Congost).",
+   "data": "2014-06-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2014/2014_5_0096/2014_5_0096_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2014/2014_5_0096/2014_5_0096_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "7cdb68c96f3e01c2",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santvicencdelshorts/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 4,
+  "total": 22,
+  "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 6,
+  "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 56,
-  "ocr": 0,
-  "pendents": 824
+  "pagines": 144,
+  "ocr": 7,
+  "pendents": 812
  },
- "pendents": 824,
+ "pendents": 812,
  "documents": [
   {
    "id": "CVL-2026-96ab79",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-e00ffa",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-bc3188",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-1dc9a1",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-d30bf3",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-69e9e9",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-1a4be8",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f047c4",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-581c59",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-a15a96",
@@ -216,7 +225,248 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-fbb796",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Vicenç dels Horts i l'Àrea Metropolitana de Barcelona per al finançament de l'actuació de millora paisatgística del camí de servei d'ADIF des de la riera de Torrelles fins a la riera de Cervelló, al terme municipal de Sant Vicenç dels Horts. PSG 2020-2023. Exp.901517/25.",
+   "data": "2025-10-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2081/2025_11_2081_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2081/2025_11_2081_0.pdf",
+   "fitxer": "documents/CVL-2025-fbb796.md",
+   "pagines": 6,
+   "paraules": 1114,
+   "sha256": "d614bdcebe1a9529",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-07ee55",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Vicenç dels Horts, l'Ajuntament de Santa Coloma de Cervelló i l'Ajuntament de Torrelles del Llobregat per a la prestació de serveis a persones emprenedores i empreses.",
+   "data": "2025-10-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1914/2025_11_1914_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1914/2025_11_1914_0.pdf",
+   "fitxer": "documents/CVL-2025-07ee55.md",
+   "pagines": 5,
+   "paraules": 2216,
+   "sha256": "bc15b46568f6a30c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-05bb7c",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Vicenç dels Horts i l'Associació Colla de Diables Àngels Diabòlics per a l'any 2025.",
+   "data": "2025-10-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1566/2025_11_1566_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1566/2025_11_1566_0.pdf",
+   "fitxer": "documents/CVL-2025-05bb7c.md",
+   "pagines": 10,
+   "paraules": 3652,
+   "sha256": "7462580c524acba8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-1046da",
+   "titol": "Conveni entre la Diputació de Barcelona i l'Ajuntament de Sant Vicenç dels Horts relatiu a l'execució de les obres de la memòria valorada: Instal·lació semafòrica al barri de Sant Roc. BV-2002. PKi3+050 - PKf 3+100. TM Sant Vicenç dels Horts.",
+   "data": "2025-10-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1523/2025_11_1523_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1523/2025_11_1523_0.pdf",
+   "fitxer": "documents/CVL-2025-1046da.md",
+   "pagines": 7,
+   "paraules": 2333,
+   "sha256": "325e3cc5ad1d7707",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-60bc20",
+   "titol": "Pròrroga i modificació de l'import per a l'exercici 2025 del conveni de col·laboració entre l'Institut Català de la Salut i l'Ajuntament de Sant Vicenç dels Horts, per a la regulació i l'autorització de l'ús de determinats espais del CAP El Serral de Sant Vicenç dels Horts.",
+   "data": "2025-09-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0745/2025_5_0745_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0745/2025_5_0745_0.pdf",
+   "fitxer": "documents/CVL-2025-60bc20.md",
+   "pagines": 1,
+   "paraules": 324,
+   "sha256": "03a6f1e4c55b53b6",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-2ba6a0",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Llobregat i els Ajuntaments de Begues, Castelldefels, Castellví de Rosanes, Cervelló, Corbera de Llobregat, El Prat de Llobregat, Esplugues de Llobregat, Gavà, Pallejà, Sant Andreu de la Barca, Sant Boi de Llobregat, Santa Coloma de Cervelló, Sant Feliu de Llobregat, Sant Joan Despí, Sant Just Desvern, Sant Vicenç dels Horts, Torrelles de Llobregat I Viladecans, amb motiu de la 13a edició biennal del Premi Literari Delta de Narrativa Escrita per Dones 2025-2026.",
+   "data": "2025-07-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2315/2025_11_2315_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2315/2025_11_2315_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 2182,
+   "sha256": "25f124d07eab1ba5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-8d636e",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Vicenç dels Horts i el Consell Comarcal del Baix Llobregat en la prestació de serveis d'assistència tècnica en l'àmbit del desenvolupament econòmic inclusiu i sostenible a les administracions locals per a l'impuls socioeconòmic, el desplegament de l'estratègia comarcal i la reactivació.",
+   "data": "2025-07-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0797/2025_11_0797_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0797/2025_11_0797_0.pdf",
+   "fitxer": "documents/CVL-2025-8d636e.md",
+   "pagines": 9,
+   "paraules": 2739,
+   "sha256": "b779b6dfed9af9f8",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-cbdfc3",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Vicenç dels Horts i l'Associació de Discapacitats de Sant Vicenç dels Horts (ADISCAP). Any 2025.",
+   "data": "2025-06-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0597/2025_11_0597_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0597/2025_11_0597_0.pdf",
+   "fitxer": "documents/CVL-2025-cbdfc3.md",
+   "pagines": 9,
+   "paraules": 3873,
+   "sha256": "c50030400e75fe0d",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-b83781",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Vicenç dels Horts i l'Associació de Futbol Sant Vicenç dels Horts any 2025.",
+   "data": "2025-06-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0599/2025_11_0599_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0599/2025_11_0599_0.pdf",
+   "fitxer": "documents/CVL-2025-b83781.md",
+   "pagines": 9,
+   "paraules": 3522,
+   "sha256": "5d0ef3ab1564e3f7",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-c5e093",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Vicenç dels Horts i Penya Barcelonista Sant Vicenç dels Horts any 2025.",
+   "data": "2025-06-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0598/2025_11_0598_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0598/2025_11_0598_0.pdf",
+   "fitxer": "documents/CVL-2025-c5e093.md",
+   "pagines": 9,
+   "paraules": 3471,
+   "sha256": "90fbee95f963d1b1",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-9a1d96",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Vicenç dels Horts i El Club Excursionista Sant Vicenç, any 2025.",
+   "data": "2025-06-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0600/2025_11_0600_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0600/2025_11_0600_0.pdf",
+   "fitxer": "documents/CVL-2025-9a1d96.md",
+   "pagines": 8,
+   "paraules": 3426,
+   "sha256": "fbed3b532bc2c305",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "8 de 8 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-2b6cc2",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Sant Vicenç dels Horts, relatiu al Programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0424/2025_5_0424_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0424/2025_5_0424_0.pdf",
+   "fitxer": "documents/CVL-2025-2b6cc2.md",
+   "pagines": 9,
+   "paraules": 4418,
+   "sha256": "4c3a5dea387ae1e5",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

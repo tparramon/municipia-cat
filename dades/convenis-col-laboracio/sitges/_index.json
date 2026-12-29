@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/sitges/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 20,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 1,
-  "pendent_ocr": 7,
+  "pendent_ocr": 13,
   "errors": 0,
-  "pagines": 73,
+  "pagines": 135,
   "ocr": 0,
-  "pendents": 143
+  "pendents": 133
  },
- "pendents": 143,
+ "pendents": 133,
  "documents": [
   {
    "id": "CVL-2026-cac3ba",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-ba4e45",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-741268",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b6e527",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-55c158",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-63de1d",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-9371e3",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-252525",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-d0d075",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-85403b",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-3a362a",
+   "titol": "Conveni de col·laboració entre el Síndic de Greuges de Catalunya i l'Ajuntament de Sitges.",
+   "data": "2025-02-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_10_0002/2025_10_0002_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_10_0002/2025_10_0002_0.pdf",
+   "fitxer": "documents/CVL-2025-3a362a.md",
+   "pagines": 5,
+   "paraules": 2353,
+   "sha256": "700c967a4424d7c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-c90470",
+   "titol": "Conveni entre l'Ajuntament de Sitges i la Mancomunitat Penedès-Garraf, per a la realització de visites sanitàries i valoracions de risc als establiments alimentaris; visites sanitàries a instal·lacions de piscines d'ús públic.",
+   "data": "2024-12-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1662/2024_11_1662_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1662/2024_11_1662_0.pdf",
+   "fitxer": "documents/CVL-2024-c90470.md",
+   "pagines": 4,
+   "paraules": 1178,
+   "sha256": "b9a38ad2fc157f8c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-5da766",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sitges i la Diputació de Barcelona per a la gestió integrada a la Xarxa de Biblioteques Municipals (XBM), de la biblioteca d'aquest municipi.",
+   "data": "2024-12-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2061/2024_11_2061_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2061/2024_11_2061_0.pdf",
+   "fitxer": null,
+   "pagines": 18,
+   "paraules": 6462,
+   "sha256": "dc54ea440019761f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-fa123f",
+   "titol": "Conveni d'atorgament d'una subvenció nominativa de l'Ajuntament de Sitges a Càritas Diocesana de Sant Feliu de Llobregat per al manteniment i compra d'aliments per al centre de distribució d'aliments 2024.",
+   "data": "2024-11-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1444/2024_11_1444_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1444/2024_11_1444_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "4c99dc70bc3d9739",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-ca976f",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sitges i l'empresa Dacris 2000, SL.",
+   "data": "2024-11-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1445/2024_11_1445_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1445/2024_11_1445_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "6fbd3f5d1df4466b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-177903",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sitges i la Fundació Ave Maria per executar el Projecte de pisos per a persones vulnerables 2024.",
+   "data": "2024-10-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1235/2024_11_1235_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1235/2024_11_1235_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "093b80a4ee807286",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-dd03fc",
+   "titol": "Conveni Far de col·laboració entre l'Ajuntament de Sitges i l'empresa copisteria Art Bonaire SL per a les pràctiques d'un alumne de l'escola Pia.",
+   "data": "2024-10-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1077/2024_11_1077_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1077/2024_11_1077_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "11f17d1512b71c91",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-c20d16",
+   "titol": "Pròrroga del Conveni de col·laboració interadministrativa entre el Consell Comarcal del Garraf i l'Ajuntament de Sitges per al servei de transport adaptat i assistit, per a l'any 2024.",
+   "data": "2024-10-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2184/2024_11_2184_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2184/2024_11_2184_0.pdf",
+   "fitxer": "documents/CVL-2024-c20d16.md",
+   "pagines": 2,
+   "paraules": 859,
+   "sha256": "a6d2955e3d443ccf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-bef5b3",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sitges i l'Associació de bombers voluntaris de Sitges, per a l'any 2024.",
+   "data": "2024-09-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0936/2024_11_0936_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0936/2024_11_0936_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "d68c734a45f54463",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-08d642",
+   "titol": "Addenda al Conveni de col·laboració per l'assistència en matèria d'habitatge entre el Consell Comarcal del Garraf i l'Ajuntament de Sitges, per a l'any 2024.",
+   "data": "2024-06-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2312/2024_11_2312_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2312/2024_11_2312_0.pdf",
+   "fitxer": "documents/CVL-2024-08d642.md",
+   "pagines": 2,
+   "paraules": 749,
+   "sha256": "004eef3e2657aeaa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

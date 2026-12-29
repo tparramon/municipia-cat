@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "08006",
+  "nom": "Arenys de Mar",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://arenysdemar.cat",
+  "slug_portal": "arenysdemar"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/arenysdemar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-29",
+ "resum": {
+  "total": 3,
+  "amb_text": 3,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 33,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2024-ab5bb9",
+   "titol": "EPE Ràdio Arenys, empleats públics",
+   "data": "2024-11-11",
+   "url": "http://bop.diba.cat/anunci/3694558",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3694558",
+   "fitxer": "documents/CV-2024-ab5bb9.md",
+   "pagines": 45,
+   "paraules": 3552,
+   "sha256": "5fb9ebcb47756c38",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (45 pàgines). S'ha transcrit el que fa referència a Arenys de Mar (pàg. 1, 32–33, 38–40); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 32–33, 38–40",
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/17718167",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2024-3b16d1",
+   "titol": "EPE Ràdio Arenys, empleats públics — Acord o pacte — 2024 - 2025 — Aprovació inicial (BOPB)",
+   "data": "2024-07-08",
+   "url": "http://bop.diba.cat/anunci/3648558",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3648558",
+   "fitxer": "documents/CV-2024-3b16d1.md",
+   "pagines": 1,
+   "paraules": 270,
+   "sha256": "ba7638038fec1d22",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/17718167",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2019-9a7dea",
+   "titol": "Ajuntament d'Arenys de Mar, empleats públics",
+   "data": "2019-07-02",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/062019000344.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/062019000344.pdf&1",
+   "fitxer": "documents/CV-2019-9a7dea.md",
+   "pagines": 56,
+   "paraules": 14006,
+   "sha256": "cd987a8f94697693",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (56 pàgines). S'ha transcrit el que fa referència a Arenys de Mar (pàg. 1–9, 21–22, 28–31, 36–46); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–9, 21–22, 28–31, 36–46",
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/9002555",
+   "revisat_obsolet": null
+  }
+ ]
+}

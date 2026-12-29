@@ -1,0 +1,37 @@
+---
+id: "OR-2022-f3fddb"
+tipus: "ordenances-reguladores"
+municipi: "08033"
+titol: "Reglament d'organització i funcionament de l'emissora de ràdio — Aprovació inicial (BOPB 0)"
+data: "2022-11-22"
+font:
+  url: "http://bop.diba.cat/anunci/3339512"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3339512"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "2cd8d6c7448755b5"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/14299717"
+---
+
+<!-- pàgina 1 -->
+
+# AJUNTAMENT DE CALDES DE MONTBUI 
+
+# EDICTE 
+
+de l’Ajuntament de Caldes de Montbui, sobre l’aprovació del Reglament d'Organització i Funcionament de l'Emissora de Ràdio de l'Ajuntament de Caldes de Montbui 
+
+El Ple de l’Ajuntament, en la sessió ordinària del dia 27 d'octubre de 2022, va aprovar el Reglament d’Organització i Funcionament de l’Emissora de Ràdio de l’Ajuntament de Caldes de Montbui (expedient 5209/2022). 
+
+L’expedient i el text del reglament es sotmet a informació pública, per un termini de trenta dies hàbils, per tal que s’hi puguin presentar al·legacions, reclamacions o suggeriments, mitjançant la inserció de l’anunci corresponents al Butlletí Oficial de la Província de Barcelona (BOP), al Diari Oficial de la Generalitat de Catalunya ( DOGC), a un dels mitjans de comunicació escrita diària i al tauler d’anuncis de la web municipal. El termini d’informació pública començarà a comptar des de l’endemà de la darrera de les publicacions oficials esmentades. 
+
+L’acord aprovat disposa que, si no s’hi formula cap al·legació, reclamació o suggeriment durant el termini d’informació pública i d’audiència als interessats, el text de l’esmentat reglament es considerarà aprovat definitivament sense necessitat de cap tràmit ulterior. Un cop aprovat definitivament es publicarà íntegrament al Butlletí Oficial de la Província i a la web municipal. 
+
+Durant el termini indicat, l’expedient es podrà consultar al Departament d’Alcaldia de l’Ajuntament de Caldes de Montbui, en l’horari d’atenció al públic, de dilluns a divendres, de 9 h a 14 h, per tal que es puguin formular les al·legacions, les observacions, els suggeriments i/o les reclamacions que s’estimin pertinents. 
+
+Caldes de Montbui, 16 de novembre de 2022 
+
+Jaume Mauri Sala Alcalde accidental

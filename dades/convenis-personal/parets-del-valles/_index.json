@@ -1,0 +1,92 @@
+{
+ "municipi": {
+  "ine": "08159",
+  "nom": "Parets del Vallès",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.parets.cat",
+  "slug_portal": "paretsdelvalles"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/paretsdelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-29",
+ "resum": {
+  "total": 3,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 1,
+  "pagines": 36,
+  "ocr": 1,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2025-2e1aca",
+   "titol": "Ajuntament de Parets del Vallès, empleats públics",
+   "data": "2025-08-19",
+   "url": "http://bop.diba.cat/anunci/3807431",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3807431",
+   "fitxer": "documents/CV-2025-2e1aca.md",
+   "pagines": 62,
+   "paraules": 18206,
+   "sha256": "4d26e01c874cbf7a",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (62 pàgines). S'ha transcrit el que fa referència a Parets del Vallès (pàg. 1–3, 5–7, 16–19, 21–27, 31–32, 34–36, 42–44, 53–54, 56–57, 59–62); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–3, 5–7, 16–19, 21–27, 31–32, 34–36, 42–44, 53–54, 56–57, 59–62",
+   "pagines_text": 33,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/19967278",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2014-6064ae",
+   "titol": "Ajuntament de Parets del Vallès, personal laboral",
+   "data": "2014-06-19",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014015193.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014015193.pdf&1",
+   "fitxer": "documents/CV-2014-6064ae.md",
+   "pagines": 3,
+   "paraules": 1151,
+   "sha256": "458ee412722cfc32",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/1670",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-1996-b96654",
+   "titol": "Ajuntament de Parets del Vallès, personal laboral — Acord o pacte — 1996 - 1999 (DOGC 2283)",
+   "data": "1996-11-20",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/1996/11/19961120/DOGC_19961120_000_000.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/1996/11/19961120/DOGC_19961120_000_000.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/1996/11/19961120/DOGC_19961120_000_000.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}

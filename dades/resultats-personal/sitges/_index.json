@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/sitges/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
+  "total": 20,
   "amb_text": 1,
-  "sense_document": 9,
+  "sense_document": 19,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 2,
   "ocr": 0,
-  "pendents": 200
+  "pendents": 657
  },
- "pendents": 200,
+ "pendents": 657,
  "documents": [
   {
    "id": "RP-2026-c6ab80",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-8e5845",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-e8da1b",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-aaa27b",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-666c73",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-97e6a5",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-d907cf",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-22aca4",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-797e19",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22220496"
+   "fitxa": "https://cido.diba.cat/oposicions/22220496",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-428b13",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-0e99b8",
+   "titol": "1 plaça de Tècnic mitjà de turisme — Llista d'admesos i exclosos. Tribunal — Definitiva (TA 0)",
+   "data": "2026-09-04",
+   "url": "https://sitges.convoca.online/processDetail.html?id=25d82146-889c-47d0-904b-08dedb59648a&type=0#1f0d27be0dc7c7f9d15b67fcd4e4ac90",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-34d6a9",
+   "titol": "Borsa de treball de places de Psicòleg — Llista d'admesos i exclosos — Definitiva (TA 0)",
+   "data": "2026-08-14",
+   "url": "https://sitges.convoca.online/processDetail.html?id=e85d87ea-7645-4ed8-1344-08debc8847d7&type=1#f2569db4b2adc4d6ee805187a3856382",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-57f5f0",
+   "titol": "Borsa de treball de places d'Oficial inspector-disciplina — Llista d'admesos i exclosos — Definitiva (TA 0)",
+   "data": "2026-08-14",
+   "url": "https://sitges.convoca.online/processDetail.html?id=6ad90d69-eb73-4ac5-1343-08debc8847d7&type=1#b2cb0e3951e31788391b5c09920c4889",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-eba435",
+   "titol": "1 plaça de Tècnic mitjà de turisme — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-08-14",
+   "url": "https://sitges.convoca.online/processDetail.html?id=25d82146-889c-47d0-904b-08dedb59648a&type=0#b2b49ad07410db60b6d8a4f8aa7fca85",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-861b2b",
+   "titol": "6 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-08-10",
+   "url": "https://sitges.convoca.online/processDetail.html?id=baaafe27-04c0-4171-85c5-08ded1155793&type=0#455c12ba2e82bba9f0d41c82616b771f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-b1951e",
+   "titol": "1 plaça de Tècnic d'Administració Especial (Arquitecte) — Llista d'admesos i exclosos — Definitiva (TA 0)",
+   "data": "2026-08-06",
+   "url": "https://sitges.convoca.online/processDetail.html?id=90149f97-cc9d-4583-1345-08debc8847d7&type=0#19b29677f97b92672c2292a1b9b854a3",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-eec033",
+   "titol": "1 plaça de Tècnic de sanitat — Bases específiques. Convocatòria (TA 0)",
+   "data": "2026-08-05",
+   "url": "https://seu.sitges.cat/documentPublic/download/4366",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-a7195d",
+   "titol": "Borsa de treball de places de Psicòleg — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-07-23",
+   "url": "https://sitges.convoca.online/processDetail.html?id=e85d87ea-7645-4ed8-1344-08debc8847d7&type=1#fed63ffe55cad7e5b4f8a358cb5faffd",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-3c475c",
+   "titol": "Borsa de treball de places d'Oficial inspector-disciplina — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-07-23",
+   "url": "https://sitges.convoca.online/processDetail.html?id=6ad90d69-eb73-4ac5-1343-08debc8847d7&type=1#bbd7d00b4ccea52a7740f4e05408791c",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-0d5d85",
+   "titol": "Borsa de treball de places de Tècnic d'Administració Especial (Enginyer) — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-07-21",
+   "url": "https://sitges.convoca.online/processDetail.html?id=7dfeff54-cc90-4b0a-9bf1-08dea6b24852&type=1#dad80541d1b26cc91dc1ef59aa25c8a7",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

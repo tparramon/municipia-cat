@@ -1,0 +1,907 @@
+---
+id: "AP-2016-baef0c"
+tipus: "actes-de-ple"
+municipi: "08904"
+titol: "Acta del Ple extraordinària del 30 de maig de 2016"
+data: "2016-05-30"
+font:
+  url: "https://media.seu-e.cat/acteca/890450006/2016/a24eb857-87b1-4596-bf79-c0d588cb637a/ACTA%20DEL%20PLE%202016-0006%20[Ple%20extraordinari%20de%20sorteig%20meses%20electorals%2030.05.2016].doc"
+  pdf: "https://media.seu-e.cat/acteca/890450006/2016/a24eb857-87b1-4596-bf79-c0d588cb637a/ACTA%20DEL%20PLE%202016-0006%20[Ple%20extraordinari%20de%20sorteig%20meses%20electorals%2030.05.2016].doc"
+  format: "doc"
+  finestra: null
+  pagines_text: null
+  pagines: null
+  sha256: "f28d0d4f1e7200c3"
+  extraccio: "doc (textutil)"
+  fitxa: null
+---
+
+Acta 07/2016
+
+expte. 1340/2016
+
+ACTA DE LA SESSIÓ ORDINÀRIA CELEBRADA PEL PLE MUNICIPAL DE L'AJUNTAMENT DE BADIA DEL VALLÈS, EL DIA 30 DE MAIG DE 2016 A LES 12:30 HORES
+
+Badia del Vallès, trenta de maig de 2016
+
+El Ple de la corporació quan son les 12:30 hores, es reuneix a la sala de sessions de l'edifici de l'Ajuntament, en sessió ordinària sota la presidència de la Sra. Eva Menor Cantador.
+
+Hi concorren els regidors següents:
+
+Sr. Rafael Moya Camarón PSC
+
+Sra. Montserrat Jiménez Molina PSC
+
+Sr. Iván Sanz Pérez PSC
+
+Sra. Maria Encarnación Rodrigo Morales PSC
+
+Sra. María José Granados Martínez PSC
+
+Sra. María Teresa Carceller Labaleta AEB
+
+Sr. Miquel Rodríguez Rosillo AEB
+
+Sra. Elisabet Ruiz Romero BeC-E
+
+Sr. José Pérez Jiménez BeC-E
+
+Sra. María Pilar Paz Sierra BeC-E
+
+Sr. Rafael Muñoz Contreras PP
+
+Assistits per la secretària senyora Carme Coll Gaudéns que certifica, i l’interventor senyor Raúl López Borras.
+
+Excusen la seva assistència els regidors/res següents:
+
+Sr. Josep Martínez Valencia
+
+Sr. Antonio Rodríguez Yañez
+
+Sr. Joaquim Jesus Duran Redondo
+
+Sr. Alvaro José Pacheco Comino
+
+Sra. Ruth Escolà Sánchez
+
+Oberta la sessió per la Sra. Alcaldessa i amb el quòrum necessari, es procedeix a resoldre els assumptes de l'ordre del dia, adoptant-se els següents acords:
+
+1. SORTEIG COMPONENTS MESES ELECTORALS
+
+Convocades Eleccions Generals pel proper dia 26 de juny de 2016, segons Real Decret 184/2016, de 3 de maig i de conformitat amb l’article 42.3 de la Llei Orgànica 5/1985, de 19 de juny, del Règim Electoral General, que regula la designació per sorteig públic dels membres de les meses electorals, entre les persones censades al municipi, que reuneixin els requisits legals, el Ple d’aquesta Corporació va adoptar per unanimitat el següent acord:
+
+Únic. Procedir a realitzar el sorteig públic amb l’objecte de designar als Presidents i Vocals de cada Mesa Electoral, així com a els suplents d’aquest i d’acord amb la legislació expressada i arran el resultat d'aquest, designar als membres de les Meses Electorals.
+
+SECCIÓ 001 MESA A
+
+TITULARS
+
+President/a : MARIA TERESA CARCELLER LABALETA
+
+1r Vocal: VICENTE FERNÁNDEZ FERNÁNDEZ
+
+2n Vocal: ROSARIO CANO DURAN
+
+SUPLENTS
+
+De president/a: OSCAR JAVIER DIEZ ARIAS
+
+De president/a: JOSE MANUEL GONZÁLEZ CABRERA
+
+De president/a: RAUL AIRA ORCE
+
+De president/a: MARIA DE LOS ANGELES CABELLO VAZQUEZ
+
+1r Vocal: VICTOR ALFONSO GAMBOA CARDENAS
+
+1r Vocal: JUANA GARCIA ROMERA
+
+1r Vocal: FRANCISCO GONZALEZ JIMENEZ
+
+1r Vocal: RAMON GUTIERREZ FERNANDEZ
+
+2n Vocal: M ANGELES CHORRO SALVADOR
+
+2n Vocal: SARA CORTES BAUTISTA
+
+2n Vocal: MIRIAM DOMÍNGUEZ LÓPEZ
+
+2n Vocal: LIDIA FERRER GOMIZ
+
+SECCIÓ 001 MESA B
+
+TITULARS
+
+President/a : JUAN ANTONIO MOLINERO POLO
+
+1r Vocal: SONIA QUESADA SOBRINO
+
+2n Vocal: ERICA MESA CHULLO
+
+SUPLENTS
+
+De president/a: FRANCISCO PEREZ GINEL
+
+De president/a: JOSE ROS ALBALAT
+
+De president/a: MARTA TREMOSA GARCIA
+
+De president/a: FRANCISCO LÓPEZ MANZANO
+
+1r Vocal: SERGIO RODRÍGUEZ GRACIA
+
+1r Vocal: ELSA MARIA ROSAS TORRES
+
+1r Vocal: VENANCIO SÁNCHEZ FRIAS
+
+1r Vocal: EULALIA SERRANO RODRÍGUEZ
+
+2n Vocal: MANUEL JOSE MORENO CONTRERAS
+
+2n Vocal: MIGUEL ORTIZ SANCHEZ
+
+2n Vocal: ANA ISABEL PEREZ REAL
+
+2n Vocal: SERGIO SERAFIN REDONDO DURAN
+
+SECCIÓ 02 MESA U
+
+TITULARS
+
+President/a : MANUEL GARCIA RAIMUNDO
+
+1r Vocal: ERIC GONZÀLEZ DE TAPIA
+
+2n Vocal: ANTONIA CRUZ EXPOSITO
+
+SUPLENTS
+
+De president/a: JORGE MARCO LÓPEZ
+
+De president/a: SORAYA ONDOÑO GÓMEZ
+
+De president/a: ROSMERY BELU SARMIENTO LÓPEZ
+
+De president/a: RUBEN JULIO CANO ROMAN
+
+1r Vocal: ESTHER HERNÁNDEZ LOPERA
+
+1r Vocal: RAQUEL LÓPEZ CANO
+
+1r Vocal: DEBORA MARÍN GALAN
+
+1r Vocal: JESÚS ANGEL MOLINA MORILLAS
+
+2n Vocal: MOULAY LAHSEN EL AZHARI KOMAILI
+
+2n Vocal: CHRISTIAN GALLARDO PRIETO
+
+2n Vocal: MERCEDES GIBAJA PASTOR
+
+2n Vocal: ISABEL HEREDIA SALAZAR
+
+SECCIÓ 003 MESA A
+
+TITULARS
+
+President/a : CARLOS CERRUDO TORRES
+
+1r Vocal: SANDRA GIOVANN ESCOBAR URRUTIA
+
+2n Vocal: JUAN MIGUEL CAÑETE CANTERO
+
+SUPLENTS
+
+De president/a: WALTER MARIANO ESPINOZA LOZANO
+
+De president/a: MARCOS GÓMEZ CISNEROS
+
+De president/a: CONCEPCIÓN JIMÉNEZ GÓMEZ
+
+De president/a: JONAS BORJA ESPINOSA
+
+1r Vocal: DOLORES FERNÁNDEZ JIMÉNEZ
+
+1r Vocal: VANESSA GARCIA CARRIL
+
+1r Vocal: JOSE GARCIA SERENA
+
+1r Vocal: ANGEL GONZÁLEZ NUÑEZ
+
+2n Vocal: CRISTIAN CASTELLO AVARO
+
+2n Vocal: MARIA MAGDALENA CONTRERAS TORRES
+
+2n Vocal: SONIA EIZAGUIRRE ESPINAR
+
+2n Vocal: MARIA JOSE FELIPE VERDEJO
+
+SECCIÓ 003 MESA B
+
+TITULARS
+
+President/a : ANTONIO MORENO SALAS
+
+1r Vocal: VICTOR PÉREZ CABALLERO
+
+2n Vocal: DAVID MORALES ORTEGA
+
+SUPLENTS
+
+De president/a: ANGELA PEÑA ROMERO
+
+De president/a: MARIA DEL CARMEN RODRÍGUEZ LOUZAN
+
+De president/a: TEODORA TAFALLA MORENO
+
+De president/a: SERGIO MARTIN DEL JESÚS
+
+1r Vocal: AGUEDA PINEDA ORTEGA
+
+1r Vocal: ANDREA RATIA PÉREZ
+
+1r Vocal: LORENZO RODRÍGUEZ CALERO
+
+1r Vocal: JOSE RUBIO COTS
+
+2n Vocal: OSCAR MUÑOZ CAMPOS
+
+2n Vocal: JUAN ALVARO NOVAS CASAR
+
+2n Vocal: FUENSANTA PALOMAR ESTEVEZ
+
+2n Vocal: RICARDO AURELIO PÉREZ MELO
+
+SECCIÓ 004 MESA A
+
+TITULARS
+
+President/a : ASCENSION CASTILLEJO CABRERA
+
+1r Vocal: ANGEL ERASO GARCIA
+
+2n Vocal: ISAAC CANO PEREZ
+
+SUPLENTS
+
+De president/a: FRANCISCO FERNÁNDEZ ARTACHO
+
+De president/a: JUAN ANTONIO GRANADOS BLANCO
+
+De president/a: RAFAEL ARJONA FERNÁNDEZ
+
+De president/a: CARMEN CARBALLO VISPO
+
+1r Vocal: RAFAEL FERNÁNDEZ RODRÍGUEZ
+
+1r Vocal: PALOMA GARCIA ALAMO
+
+1r Vocal: JUAN MANUEL GARCIA SÁNCHEZ
+
+1r Vocal: CONCEPCIÓN GONZÁLEZ CASTELLON
+
+2n Vocal: JUAN CARLOS CASAS RUIZ
+
+2n Vocal: BELLA COLOMER PEREZ
+
+2n Vocal: JOAQUIN DOLZ BERTRAN
+
+2n Vocal: SEBASTIAN FERNÁNDEZ GONZÁLEZ
+
+SECCIÓ 004 MESA B
+
+TITULARS
+
+President/a : SUSANA MOLERO ESCLUSA
+
+1r Vocal: CARLOS PORTO GONZALEZ
+
+2n Vocal: MARIA NOHELIA MORA HERRERA
+
+SUPLENTS
+
+De president/a: PEDRO PEREA ARIAS
+
+De president/a: RAQUEL RODRÍGUEZ JIMÉNEZ
+
+De president/a: LEANDRO SANTOS GATA
+
+De president/a: JUAN ANTONIO LANCHO ACEITUNO
+
+1r Vocal: JORGE RIO GAGO
+
+1r Vocal: MARIA ROSA ROLDAN GARCIA
+
+1r Vocal: EDITA VIRGINIA SAMA VEGA
+
+1r Vocal: YERAY SANCHEZ PIZARRO
+
+2n Vocal: RAUL MOYA GRACIA
+
+2n Vocal: RICARDO OSORIO OSUNA
+
+2n Vocal: MANUEL PÉREZ VALENTE
+
+2n Vocal: FERNANDO RAFOLS CAÑELLAS
+
+SECCIÓ 005 MESA A
+
+TITULARS
+
+President/a : YOUSEPHE CARRERA BARRANCO
+
+1r Vocal: ELIAS FERNANDEZ ARTACHO
+
+2n Vocal: TRINIDAD CAÑAS PINO
+
+SUPLENTS
+
+De president/a: EVA MARIA FERNÁNDEZ ESPINOSA
+
+De president/a: YOLANDA GARCIA SALVADOR
+
+De president/a: CAROLINA ADOLFO BRIZ
+
+De president/a: M TERESA OLGA BELLOSO SÁNCHEZ
+
+1r Vocal: FELIX FERNÁNDEZ RANDEZ
+
+1r Vocal: DAVID GALLEGO HURTADO
+
+1r Vocal: JORGE GARCIA RUIZ
+
+1r Vocal: M CARMEN GOMEZ MACHADO
+
+2n Vocal: SONIA CEULAR NIETO
+
+2n Vocal: M JOSEFA DELGADO CAMUÑEZ
+
+2n Vocal: JOSE ESCUDERO SALAS
+
+2n Vocal: ALFONSO FERNÁNDEZ FERNÁNDEZ
+
+SECCIÓ 005 MESA B
+
+TITULARS
+
+President/a : ANGEL MUÑOZ-LOAISA CARNERO
+
+1r Vocal: DAMARIS PÉREZ ROCHE
+
+2n Vocal: MONICA MILAN BLANCO
+
+SUPLENTS
+
+De president/a: ISABEL POZO DE LACOBA
+
+De president/a: CRISTINA SERRANO PÉREZ
+
+De president/a: ESTHER LÓPEZ LECHUGA
+
+De president/a: MIREIA MIRA RAYA
+
+1r Vocal: ISIDRO PUJALT SOLEY
+
+1r Vocal: JONATAN RODRÍGUEZ CORTES
+
+1r Vocal: ANTONIO RUIZ ARANA
+
+1r Vocal: ANGEL SÁNCHEZ GARCIA
+
+2n Vocal: ZULEMA MUÑOZ PRIETO
+
+2n Vocal: ALEXANDRE OJEA OSORIO
+
+2n Vocal: MARIA CARMEN PÉREZ GARCIA
+
+2n Vocal: M PILAR PIÑERO NARANJO
+
+SECCIÓ 006 MESA A
+
+TITULARS
+
+President/a : OSCAR CABELLO MARTIN
+
+1r Vocal: DIEGO COLLADO CAMARENA
+
+2n Vocal: LORENA GRACIA BLANCO ALBA
+
+SUPLENTS
+
+De president/a: ROCIO CONEJO VIEJO
+
+De president/a: MANUEL FERNÁNDEZ RUBIO
+
+De president/a: ELENA GARCIA SERRANO
+
+De president/a: BARTOLOME ADAME CARMONA
+
+1r Vocal: ISABEL CRUZ GALEOTE
+
+1r Vocal: CARLOS DUEÑAS DE MARCO
+
+1r Vocal: FRANCISCO ESPINOSA CARRILLO
+
+1r Vocal: JAVIER FERNANDEZ RUBIO
+
+2n Vocal: SANTIAGO CABELLO JIMÉNEZ
+
+2n Vocal: CARMEN CAÑADAS ALCANTARA
+
+2n Vocal: ESTEBAN CASTEJON GÓMEZ
+
+2n Vocal: RAFAEL CORNAGO YANGUAS
+
+SECCIÓ 006 MESA B
+
+TITULARS
+
+President/a : JUAN CARLOS MARTÍNEZ BARON
+
+1r Vocal: ALICIA NIETO MONSERRAT
+
+2n Vocal: M TERESA MARTINET MANZANO
+
+SUPLENTS
+
+De president/a: ADOLFO JESUS MORAN LÓPEZ
+
+De president/a: FRANCISCO PELAYO DIEZ
+
+De president/a: MIREIA RISQUEZ MURILLO
+
+De president/a: SUSANA SAEZ MENDEZ
+
+1r Vocal: PEDRO PAHISSA PASCUAL
+
+1r Vocal: NURIA PÉREZ BENAVENT
+
+1r Vocal: GABRIEL DAVID PORTILLO BENITEZ
+
+1r Vocal: MONICA REY GONZÀLEZ
+
+2n Vocal: RICARDO MENDEZ GARACHANA
+
+2n Vocal: BETSABE MONTERO LOPEZ
+
+2n Vocal: JESUS MOYA DE LOS SANTOS
+
+2n Vocal: ISABEL OJEDA COBELO
+
+SECCIÓ 007 MESA A
+
+TITULARS
+
+President/a : SEBASTIAN GABRIEL DAMBEAN PIRJOL
+
+1r Vocal: FRANCISCO DIAZ GÓMEZ
+
+2n Vocal: PAU CADIERNO I GARCIA
+
+SUPLENTS
+
+De president/a: RICARDO GAZTAÑONDO DE LETANG
+
+De president/a: JOSE MARCOS LEON SORIANO
+
+De president/a: DEBORA CABOT ROMERO
+
+De president/a: ANTONIO FERNÁNDEZ IGLESIAS
+
+1r Vocal: ROSALIA EXPOSITO LEON
+
+1r Vocal: JONATAN GALINDO AYORA
+
+1r Vocal: RAUL GARCIA MORALES
+
+1r Vocal: HIXBELIA GOMEZ CAICEDO
+
+2n Vocal: MIKEL CAPARROS CASTILLO
+
+2n Vocal: JACINTO JOSE CHORRO SALVADOR
+
+2n Vocal: ANTONIO CORDOBA DIAZ
+
+2n Vocal: ANTONIO ENCINAS GAMEZ
+
+SECCIÓ 007 MESA B
+
+TITULARS
+
+President/a : ANGEL ORTEGA FRANCES
+
+1r Vocal: MARYURY JESSENIA RENDON BURGOS
+
+2n Vocal: JOSE MANUEL OCHOA SANZ
+
+SUPLENTS
+
+De president/a: MARIA CARMEN PUJOL ESCALONA
+
+De president/a: FRANCISCO MANUEL ROMERO ALFONSO
+
+De president/a: ANA SUAREZ CABANILLAS
+
+De president/a: EDUARDO MASCUÑANO SALVADOR
+
+1r Vocal: EMILIO ROIG MAS
+
+1r Vocal: MANUEL RUIZ MORIS
+
+1r Vocal: MARIA CARMEN SANCHEZ ESPINOSA
+
+1r Vocal: RICARDO ANTONI SEGOVIA GUERRERO
+
+2n Vocal: MARIA ANTONIA PERALES MULA
+
+2n Vocal: DAVID PORTO CALVO
+
+2n Vocal: GUADALUPE QUINTANAR CORTES
+
+2n Vocal: ALICIA RODRIGUEZ GALDON
+
+SECCIÓ 008 MESA A
+
+TITULARS
+
+President/a : JOSE MARIA CAMPILLO PÉREZ
+
+1r Vocal: DAVID ESCUDERO AMAYA
+
+2n Vocal: JUAN JOSE CAÑAMERO GARCIA
+
+SUPLENTS
+
+De president/a: JUANA CONTRERAS FERNANDEZ
+
+De president/a: JORGE FUSTER MORAL
+
+De president/a: ROSA MARIA GONZÁLEZ RODRÍGUEZ
+
+De president/a:HERMINIA JULIAN RUIZ
+
+1r Vocal: MARCOS FERNÁNDEZ MAYA
+
+1r Vocal: MARIA CARMEN FRANCCO GUTIÉRREZ
+
+1r Vocal: LUIS GARCIA GARCIA
+
+1r Vocal: LAIA GÓMEZ GÓMEZ
+
+2n Vocal: SANDRA CASTEL SÁNCHEZ
+
+2n Vocal: MARIA MAR COMINO ORTIZ
+
+2n Vocal: FRANCISCO ANTO DELGADO GARCIA
+
+2n Vocal: ANTONIO FERNÁNDEZ BOYERO
+
+SECCIÓ 008 MESA B
+
+TITULARS
+
+President/a : MIGUEL PUJOL RODRÍGUEZ
+
+1r Vocal: JAVIER RODRÍGUEZ OLMOS
+
+2n Vocal: VERONICA ORELLANA CHERTA
+
+SUPLENTS
+
+De president/a: ANDRES SÁNCHEZ SERRANO
+
+De president/a: MARIA CARMEN MOLINA MOYA
+
+De president/a: FERNANDO PUERTA LIMON
+
+De president/a:THAIS SALMERON JIMÉNEZ
+
+1r Vocal: LUISA RUBIA CANO
+
+1r Vocal: MIRIAM SÁNCHEZ MORENO
+
+1r Vocal: DANIEL SOTO PONCE
+
+1r Vocal: M CARMEN VERDEJO LECHUGA
+
+2n Vocal: ALBERTO PÉREZ HERNAREJOS
+
+2n Vocal: DOLORES PONS LÓPEZ
+
+2n Vocal: JUAN ROBLES MARTOS
+
+2n Vocal: JOSEFA ROMERO FERNÁNDEZ
+
+SECCIÓ 009 MESA A
+
+TITULARS
+
+President/a : RAQUEL FERNÁNDEZ VIZUETE
+
+1r Vocal: JOSE FOLCH FIGUERAS
+
+2n Vocal: ELIAS CAZORLA GONZÁLEZ
+
+SUPLENTS
+
+De president/a: GRACIANA ROSSELY GAVARRETE ROMERO
+
+De president/a: NURIA LANCHARRO RODRÍGUEZ
+
+De president/a: EMILIO RUBEN CALLEJO BETELU
+
+De president/a:JOSE ANTONIO FERNÁNDEZ SÁNCHEZ
+
+1r Vocal: ADOLFO GARCIA COLORADO
+
+1r Vocal: MARIA CRISTINA GARCIA REVALIENTE
+
+1r Vocal: MONTSERRAT GÓMEZ CORTES
+
+1r Vocal: JAVIER GONZÁLEZ ROCABRUNA
+
+2n Vocal: JOSE MANUEL CORRAL FERNÁNDEZ
+
+2n Vocal: RAQUEL DOMINGUEZ ROSELLO
+
+2n Vocal: PABLO FERNÁNDEZ FERNÁNDEZ
+
+2n Vocal: ANDRES GALAN RODRÍGUEZ
+
+SECCIÓ 009 MESA B
+
+TITULARS
+
+President/a : JOSE PAVON MUÑOZ
+
+1r Vocal: MARIA RODRÍGUEZ JIMÉNEZ
+
+2n Vocal: ISABEL ONTIVERO TOLEDANO
+
+SUPLENTS
+
+De president/a: JOSE ANTONIO RUBIO NIZA
+
+De president/a: ISABEL MARIA SUAREZ JIMÉNEZ
+
+De president/a: JOSE ANTONIO MARTÍNEZ PÉREZ
+
+De president/a:ANA PEÑARROYA CLAVER
+
+1r Vocal: AGUSTIN RUBIO RODRIGUEZ
+
+1r Vocal: ALEX SÁNCHEZ ESPAÑA
+
+1r Vocal: JUANA SEGARRA MORALES
+
+1r Vocal: ERIC TONDO PAEZ
+
+2n Vocal: MONTSERRAT PAEZ CUBEL
+
+2n Vocal: ADELA AMPARO PÉREZ PÉREZ
+
+2n Vocal: JORGE RIVERA MALVAREZ
+
+2n Vocal: PEDRO ROMANO LECHON
+
+SECCIÓ 010 MESA A
+
+TITULARS
+
+President/a : ANTONIO JOSE ESCALONA CARMONA
+
+1r Vocal: JAIRO GÓMEZ CRUZ
+
+2n Vocal: RAQUEL EGEA SÁNCHEZ
+
+SUPLENTS
+
+De president/a: CESAR GARCIA MUÑOZ
+
+De president/a: ELIECER FRANCISCO HERNÁNDEZ VEGA
+
+De president/a: RUBEN ALCAIDE VENDRELL
+
+De president/a:ANDRES JOSE COLOMERA VIDAL
+
+1r Vocal: DAVID GONZÁLEZ CALVO
+
+1r Vocal: RUBEN HERVAS PÉREZ
+
+1r Vocal: RUTH JIMÉNEZ TORIBIO
+
+1r Vocal: ADRIAN LORT LÓPEZ
+
+2n Vocal: ANA MARIA FERNÁNDEZ ZAPATA
+
+2n Vocal: JUAN FRANCISCO GAMBARTE AGUILAR
+
+2n Vocal: PEDRO GARCIA RODRÍGUEZ
+
+2n Vocal: ENGELS GÓMEZ DIAZ
+
+SECCIÓ 010 MESA B
+
+TITULARS
+
+President/a : M LUISA PASCASIO APARICIO
+
+1r Vocal: ALEJANDRO ROMAÑA SOBRINO
+
+2n Vocal: MIGUEL ORTEGA VAZQUEZ
+
+SUPLENTS
+
+De president/a: CRISTINA RUIZ-RUANO ESPADA
+
+De president/a: ANTONIO UTRILLA TORRES
+
+De president/a: TORCUATO MARTÍNEZ GÓMEZ
+
+De president/a: ALBERT PERERNAU BORRALLERAS
+
+1r Vocal: EMERENCIANA SÁNCHEZ IGLESIAS
+
+1r Vocal: JESSICA SILLERO RECHE
+
+1r Vocal: SERGIO URBANO PÉREZ
+
+1r Vocal: MARIA MERCEDES VEGA PÉREZ
+
+2n Vocal: CARMEN PÉREZ DOMINGUEZ
+
+2n Vocal: FRANCISCO REINA SENCIALES
+
+2n Vocal: PIEDAD ROLDAN ARJONA
+
+2n Vocal: GLORIA ALICIA RUIZ MARTÍNEZ
+
+SECCIÓ 011 MESA A
+
+TITULARS
+
+President/a : WILSON JAVIER CLAVIJO QUINCOS
+
+1r Vocal: M CARMEN AUX ERASO GARCIA
+
+2n Vocal: ESTEFANIA CAMPOS REYES
+
+SUPLENTS
+
+De president/a: SUSANA GALLARDO ROMAN
+
+De president/a: SALVADOR GUAL LAPARRA
+
+De president/a: EVA ALBA PÉREZ
+
+De president/a:MANUEL CARRASCO MACIAS
+
+1r Vocal: YOLANDA GALAN RODRÍGUEZ
+
+1r Vocal: DANIEL GARCIA CRUZ
+
+1r Vocal: SALVADOR GARRIDO HERNÁNDEZ
+
+1r Vocal: DAVID GONZÀLEZ VÁZQUEZ
+
+2n Vocal: DOLORES CASTILLO GARCIA
+
+2n Vocal: JESSICA CORDOBA PINTO
+
+2n Vocal: DAVID DIAZ VALENZUELA
+
+2n Vocal: MANUEL FERNÁNDEZ FERNÁNDEZ
+
+SECCIÓ 011 MESA B
+
+TITULARS
+
+President/a : ANTONIO PEDROSA PACHON
+
+1r Vocal: MARC RECHE VICENTE
+
+2n Vocal: PILAR NARANJO JIMÉNEZ
+
+SUPLENTS
+
+De president/a: ROSA MARIA RODRÍGUEZ JIMÉNEZ
+
+De president/a: JOSE MANUEL SALINAS RODRÍGUEZ
+
+De president/a: ELVA VALVERDE VILLANUEVA
+
+De president/a:OMAR RICARDO MOLANO CASTRILLON
+
+1r Vocal: YERAI RODRIGUEZ GONZALEZ
+
+1r Vocal: ANGELES RUANO GUILLEN
+
+1r Vocal: MONICA SÁNCHEZ FUENTES
+
+1r Vocal: TANIA SEQUERO GARCIA
+
+2n Vocal: MONICA ORDROÑEZ GARCIA
+
+2n Vocal: IBAN PERALTA RODENAS
+
+2n Vocal: MIGUEL ALFREDO POZUELO LÓPEZ
+
+2n Vocal: JOANA ROBLES NAVARRO
+
+SECCIÓ 012 MESA A
+
+TITULARS
+
+President/a : VANESSA CASTILLO VILLANUEVA
+
+1r Vocal: ANTONIO FERNÁNDEZ CALAHORRO
+
+2n Vocal: ANGEL JESUS CAÑESTRO GARCIA
+
+SUPLENTS
+
+De president/a: EMILIO ESPEJO BLANCO
+
+De president/a: FRANCISCA GARCIA SALAS
+
+De president/a: MARIA CARMEN HERRADOR GONZÁLEZ
+
+De president/a: GENOVEVA ANDRADES SANCHEZ
+
+1r Vocal: MERITXELL FORCA PÉREZ
+
+1r Vocal: MANUEL GARCIA GARCIA
+
+1r Vocal: EVA GARCIA TORRADO
+
+1r Vocal: MONTSERRAT GONZÁLEZ GONZÁLEZ
+
+2n Vocal: DESIREE CONTRERAS LARA
+
+2n Vocal: RAMON DENGRA IBAÑEZ
+
+2n Vocal: MONTSERRAT ESPIN CALVO
+
+2n Vocal: BEATRIZ FERNANDEZ DE PRADA
+
+SECCIÓ 012 MESA B
+
+TITULARS
+
+President/a : MIRIAM ORTIZ SABARIEGO
+
+1r Vocal: FRANCISCO PÉREZ ARJONA
+
+2n Vocal: JOSE MORENO MURILLO
+
+SUPLENTS
+
+De president/a: JOSE MARIA PUJOL SEGURA
+
+De president/a: INMACULADA SAAVEDRA MORA
+
+De president/a: JOSEFA TRIVIÑO VILLAVERDE
+
+De president/a: LORENZO MARTÍNEZ GARCIA
+
+1r Vocal: MARIA ANGELES PRIEGO HERNÁNDEZ
+
+1r Vocal: M ENCARNACION RETAMERO ROMAN
+
+1r Vocal: FRANCISCO MIGU RODRÍGUEZ TOMAS
+
+1r Vocal: ESTHER RUIZ DE LA ROSA
+
+2n Vocal: MELANIA NAVARRO HERRERA
+
+2n Vocal: GINES ORTIZ RODRÍGUEZ
+
+2n Vocal: YESSICA PEJO GIL
+
+2n Vocal: ANTONIA PÉREZ SÁNCHEZ
+
+I no havent més assumptes que tractar i complint l’objecte de l’acte, Eva María Menor Cantador Alcaldessa, aixeca la Sessió sent les 12:35 hores, del qual com Secretària municipal dono fe.
+
+Ajuntament de Badia del Vallès
+
+Avinguda Burgos s/n, Badia del Vallès. 08214 Barcelona. Tel. 937182216. Fax: 937182042
