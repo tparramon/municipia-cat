@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 614,
+  "total": 616,
   "pagines": 135,
   "pagines_text": 82,
-  "documents": 479,
-  "documents_text": 475,
+  "documents": 481,
+  "documents_text": 477,
   "sense_text": 53,
   "errors": 3,
-  "paraules": 10214866,
+  "paraules": 10356786,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 78,
   "seccions_antigues": 3,
   "actualitzat_propi": "2026-12-18",
   "seccions_propies_amb_data": 35,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 23824
+  "pagines_pdf": 24079
  },
  "documents": [
   {
@@ -10540,8 +10540,46 @@
    "avisos": "89 de 89 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9bb249.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4d86e4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08033",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/803330008/2024/47a09bf7-99a3-4635-b075-207e12788d50/ACTA%20PLE%2019-12-24.pdf",
+   "data": "2024",
+   "pdf": "https://media.seu-e.cat/acteca/803330008/2024/47a09bf7-99a3-4635-b075-207e12788d50/ACTA%20PLE%2019-12-24.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 98908,
+   "pagines": 176,
+   "extraccio": "mixt",
+   "sha256": "9c0e5296d8422090799ad09da07fb12f69048194d5c157284e4065e44c542b34",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 111 pagines i 65 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4d86e4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9ab1ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08033",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/803330008/2024/d0588bcb-b8b4-4d49-9fff-322779b470fa/13.%20ACTA%20PLE%2028-11-2024.pdf",
+   "data": "2024-11-28",
+   "pdf": "https://media.seu-e.cat/acteca/803330008/2024/d0588bcb-b8b4-4d49-9fff-322779b470fa/13.%20ACTA%20PLE%2028-11-2024.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 43012,
+   "pagines": 79,
+   "extraccio": "mixt",
+   "sha256": "f7463f2b13fe5d7cc34a7d45e2122088f12787a91ab202bee28e733424ff7921",
+   "format": "pdf",
+   "avisos": "78 de 79 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9ab1ec.md"
   }
  ],
- "pendents": 2922,
+ "pendents": 2920,
  "en_curs": true
 }

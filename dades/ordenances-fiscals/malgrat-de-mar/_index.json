@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 136,
+  "pagines": 135,
   "publicacions": 18,
-  "publicacions_text": 18,
-  "amb_text": 18
+  "publicacions_text": 17,
+  "amb_text": 17
  },
  "exercicis": [
   2025,
@@ -44,19 +44,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost sobre béns immobles (BOPB 0)",
    "data": "2024-10-30",
    "url": "http://bop.diba.cat/anunci/3691059",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691059",
-   "fitxer": "documents/OF-2024-42cae5.md",
-   "pagines": 1,
-   "paraules": 239,
-   "sha256": "96cdac0897b6601e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18339476",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -93,6 +94,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339476",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -129,6 +131,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339476",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -165,6 +168,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339476",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -200,6 +204,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20834539",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -234,6 +239,7 @@
    "pagines_text": 15,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20834539",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -301,6 +307,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22346373",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -337,6 +344,7 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22346373",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",

@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 645,
+  "pagines": 646,
   "publicacions": 24,
-  "publicacions_text": 23,
-  "amb_text": 23
+  "publicacions_text": 24,
+  "amb_text": 24
  },
  "exercicis": [
   2025,
@@ -248,19 +248,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 14, taxa per l'assistència a la llar d'infants municipal El Cabirol (BOPT 0)",
    "data": "2025-03-28",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250328&anyp=2025&num=02487&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 15 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250328&anyp=2025&num=02487&v=i",
+   "fitxer": "documents/OF-2025-b536ec.md",
+   "pagines": 1,
+   "paraules": 183,
+   "sha256": "17066b117d491fdc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18358254",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -272,7 +272,8 @@
     "contingut": "anunci",
     "numeros": {
      "TX-ESCOLA-BRESSOL": [
-      "14"
+      "14",
+      "24"
      ]
     },
     "exercici": 2025,
@@ -1414,9 +1415,9 @@
      "TX-SUBMINISTRAMENTS",
      "TX-PUBLICITAT"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
      "TX-SUBMINISTRAMENTS": [
