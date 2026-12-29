@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/alella/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 20,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 16,
   "errors": 0,
-  "pagines": 44,
+  "pagines": 105,
   "ocr": 0,
-  "pendents": 125
+  "pendents": 115
  },
- "pendents": 125,
+ "pendents": 115,
  "documents": [
   {
    "id": "CVL-2026-72891f",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4f5ce0",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-9d774a",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-60a28c",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-05b04a",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-5cf204",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-5f235c",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-def54b",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-6636bd",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-30e365",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-6af39e",
+   "titol": "Addenda de la pròrroga del Conveni de col·laboració entre l'Ajuntament d'Alella i el Centre de Telecomunicacions i Tecnologies de la Informació de la Generalitat de Catalunya (CTTI) relatiu a la cessió d'ús de terreny per a la gestió d'infraestructures de telecomunicacions de data 17 de juny de 2021 (n. conveni: 02921C101) (CE) Alella-el Mas Coll 1828).",
+   "data": "2025-03-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0091/2025_5_0091_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0091/2025_5_0091_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "1c225d008a1f5b71",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-cf3436",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya mitjançant el Departament de Territori, Habitatge i Transició Ecològica de l'Administració de la Generalitat de Catalunya, l'Autoritat del Transport Metropolità (ATM), l'Ajuntament d'Alella i l'empresa Compañia Reusense de Automóviles La Hispania, SA per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera entre Alella i el Masnou.",
+   "data": "2024-10-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1303/2024_5_1303_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1303/2024_5_1303_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "b94526bfbf1f339a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-6c9ab9",
+   "titol": "Conveni tipus d'adhesió al Programa anem al teatre, de l'Ajuntament d'Alella, organitzat per la Diputació de Barcelona en col·laboració amb els ajuntaments, per als cursos 2024-25, 2025-26, 2026-27, 2027-28 a les comarques de l'Alt Penedès, l'Anoia, el Bages, el Berguedà, el Garraf, el Lluçanès, el Maresme, el Moianès i Osona.",
+   "data": "2024-07-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0756/2024_11_0756_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0756/2024_11_0756_0.pdf",
+   "fitxer": null,
+   "pagines": 14,
+   "paraules": 1251,
+   "sha256": "8b6dde7b17570843",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 13 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-000435",
+   "titol": "Conveni de col·laboració subscrit entre l'Ajuntament d'Alella i el Club Esportiu Serra Marina Alella.",
+   "data": "2024-04-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3207/2024_11_3207_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3207/2024_11_3207_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 1947,
+   "sha256": "2f14b012f62242df",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-ea6fbc",
+   "titol": "Conveni de col·laboració subscrit entre l'Ajuntament d'Alella i el CE Alella F Sala.",
+   "data": "2024-04-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3198/2024_11_3198_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3198/2024_11_3198_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 1571,
+   "sha256": "cd7a63e2ef133f76",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-cf00ae",
+   "titol": "Conveni provinent de subvenció nominativa amb l'Associació de Famílies d'Alumnes de l'Institut d'Alella, exercici 2024.",
+   "data": "2024-04-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3199/2024_11_3199_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3199/2024_11_3199_0.pdf",
+   "fitxer": "documents/CVL-2024-cf00ae.md",
+   "pagines": 8,
+   "paraules": 2124,
+   "sha256": "b2302863763e6ec6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-81a7dd",
+   "titol": "Conveni provinent de subvenció nominativa de l'Ajuntament d'Alella a l'Associació de Famílies d'Alumnes de la Llar d'Infants Municipal Els Pinyons d'Alella, exercici 2025",
+   "data": "2024-04-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3169/2024_11_3169_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3169/2024_11_3169_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 1952,
+   "sha256": "0428b5da8e5ae260",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-bc7598",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Alella i el Consorci de promoció enoturística del territori DO Alella per a la promoció turística i la dinamització econòmica de l'àmbit territorial de la DO Alella.",
+   "data": "2024-03-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3167/2024_11_3167_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3167/2024_11_3167_0.pdf",
+   "fitxer": "documents/CVL-2024-bc7598.md",
+   "pagines": 4,
+   "paraules": 1603,
+   "sha256": "bdaf2ecf78872176",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-c8e680",
+   "titol": "Conveni provinent de subvenció nominativa amb l'Escola La Serreta, exercici 2024.",
+   "data": "2024-03-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1462/2024_5_1462_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1462/2024_5_1462_0.pdf",
+   "fitxer": "documents/CVL-2024-c8e680.md",
+   "pagines": 8,
+   "paraules": 2750,
+   "sha256": "0f6b3cbe1b660149",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-dbd995",
+   "titol": "Conveni provinent de subvenció nominativa amb l'Associació de Famílies d'Alumnes de l'Escola La Serreta, exercici 2024.",
+   "data": "2024-03-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3196/2024_11_3196_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3196/2024_11_3196_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 2032,
+   "sha256": "9b07343f0c234e35",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

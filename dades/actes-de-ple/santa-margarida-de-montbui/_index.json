@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/santamargaridademontbui/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 13,
+  "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 707,
+  "pagines": 891,
   "ocr": 0,
-  "pendents": 158
+  "pendents": 155
  },
- "pendents": 158,
+ "pendents": 155,
  "documents": [
   {
    "id": "AP-2026-2231b2",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-083543",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 65,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-aebe7c",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 48,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-0f6b5a",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 98,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-d77658",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 104,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-436d4c",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 66,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-bef49a",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 71,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-d1bd0b",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-25b2ef",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 101,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-4ecc7a",
@@ -216,7 +225,68 @@
    "finestra": null,
    "pagines_text": 134,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-abdd2c",
+   "titol": "Acta del Ple ordinària del 25 de setembre de 2025",
+   "data": "2025-09-25",
+   "url": "https://media.seu-e.cat/acteca/825080001/2025/8b49addf-26b7-4c17-a618-4555b5f54c8a/ACTA%20PLE%202025-0005.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/825080001/2025/8b49addf-26b7-4c17-a618-4555b5f54c8a/ACTA%20PLE%202025-0005.pdf",
+   "fitxer": "documents/AP-2025-abdd2c.md",
+   "pagines": 41,
+   "paraules": 19795,
+   "sha256": "79684fca88a67ba0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 41,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-9fb5a1",
+   "titol": "Acta del Ple ordinària del 24 de juliol de 2025",
+   "data": "2025-07-24",
+   "url": "https://media.seu-e.cat/acteca/825080001/2025/c59ada10-e5f8-49b1-8d19-0099e9aa9669/ACTA%20PLE%202025-0004.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/825080001/2025/c59ada10-e5f8-49b1-8d19-0099e9aa9669/ACTA%20PLE%202025-0004.pdf",
+   "fitxer": "documents/AP-2025-9fb5a1.md",
+   "pagines": 81,
+   "paraules": 44839,
+   "sha256": "bb016c33dcac04f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 81,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-32df60",
+   "titol": "Acta del Ple ordinària del 22 de maig de 2025",
+   "data": "2025-05-22",
+   "url": "https://media.seu-e.cat/acteca/825080001/2025/11093940-90ea-4e9b-8303-d2f2742a9048/ACTA%20PLE%202025-0003.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/825080001/2025/11093940-90ea-4e9b-8303-d2f2742a9048/ACTA%20PLE%202025-0003.pdf",
+   "fitxer": "documents/AP-2025-32df60.md",
+   "pagines": 62,
+   "paraules": 34359,
+   "sha256": "6c3319e2eb9333a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 62,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -14,20 +14,40 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/alella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 38,
+  "pagines": 194,
   "ocr": 0,
-  "pendents": 223
+  "pendents": 324
  },
- "pendents": 223,
+ "pendents": 324,
  "documents": [
+  {
+   "id": "OR-2026-5dfc9c",
+   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — Pla de millora urbana de la parcel·la situada al passeig Germans Aymar i Puig, núm. 9 (BOPB 0)",
+   "data": "2026-12-21",
+   "url": "http://bop.diba.cat/anunci/4029518",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4029518",
+   "fitxer": "documents/OR-2026-5dfc9c.md",
+   "pagines": 4,
+   "paraules": 2237,
+   "sha256": "1acacd04cfe93b35",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
+  },
   {
    "id": "OR-2026-652586",
    "titol": "Planejament urbanístic — Aprovació inicial de modificació — 15a modificació del Pla d'ordenació urbanística municipal a l'àmbit de Can Comulada (BOPB 0)",
@@ -45,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b72c8f",
@@ -64,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-902536",
@@ -83,7 +105,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-36603b",
@@ -102,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-fab543",
@@ -121,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-7391ab",
@@ -140,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-36cb94",
@@ -159,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-6d0e55",
@@ -178,7 +205,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-60e37d",
@@ -197,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-c167b5",
@@ -216,7 +245,188 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7109568"
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-a63a8e",
+   "titol": "Pla de protecció civil",
+   "data": "2025-11-06",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028585&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028585&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-a63a8e.md",
+   "pagines": 1,
+   "paraules": 315,
+   "sha256": "4ea92ca7a0fc4ddc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/449850",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-fb0b99",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Pla de prevenció d'incendis forestals al nucli de Mas Coll (PPU Mas Coll) (BOPB 0)",
+   "data": "2025-10-30",
+   "url": "http://bop.diba.cat/anunci/3846916",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3846916",
+   "fitxer": "documents/OR-2025-fb0b99.md",
+   "pagines": 1,
+   "paraules": 292,
+   "sha256": "dc893d82ca13b876",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/449850",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-f02c46",
+   "titol": "Planejament urbanístic — Aprovació definitiva — Pla especial urbanístic PE-2 per a la concreció d'usos i ordenació volumètrica de l'ampliació del cementiri / Anunci emès pel Departament de Territori, Habitatge i Transició Ecològica (DOGC 9476)",
+   "data": "2025-08-12",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1022336&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1022336&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-f02c46.md",
+   "pagines": 9,
+   "paraules": 2580,
+   "sha256": "b4e25eb5b9814a72",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-57cef0",
+   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — 11a modificació del Pla d'ordenació urbanística municipal a l'àmbit del PMU1, \"Torre del Governador\" / Anunci emès pel Departament de Territori, Habitatge i Transició Ecològica (DOGC 9435)",
+   "data": "2025-06-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1017011&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1017011&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-57cef0.md",
+   "pagines": 10,
+   "paraules": 3117,
+   "sha256": "8c66dabe9d5f5c81",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-5151cc",
+   "titol": "Planejament urbanístic — Aprovació definitiva — Pla especial urbanístic pel cobriment de la pista esportiva exterior del recinte esportiu municipal (BOPB 0)",
+   "data": "2025-06-11",
+   "url": "http://bop.diba.cat/anunci/3781585",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3781585",
+   "fitxer": "documents/OR-2025-5151cc.md",
+   "pagines": 7,
+   "paraules": 450,
+   "sha256": "84ac71b1f7f0e82b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-20a105",
+   "titol": "Pla d'equipaments culturals",
+   "data": "2025-02-11",
+   "url": "https://alella.cat/ARXIUS/2010_2015/2014/Cultura/PEC_Alella_2011.pdf",
+   "pdf": "https://alella.cat/ARXIUS/2010_2015/2014/Cultura/PEC_Alella_2011.pdf",
+   "fitxer": null,
+   "pagines": 123,
+   "paraules": 29911,
+   "sha256": "03b642af7f8adf28",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 123,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18904874",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-dac387",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla parcial del sector SUDT01-la Miralda (BOPB 0)",
+   "data": "2025-01-10",
+   "url": "http://bop.diba.cat/anunci/3718231",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3718231",
+   "fitxer": "documents/OR-2025-dac387.md",
+   "pagines": 2,
+   "paraules": 641,
+   "sha256": "f76302f80d7fa354",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-618b0a",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 14a modificació del Pla d'ordenació urbanística municipal de l'àmbit del sector de sòl urbanitzable delimitat SUDT01-La Miralda (BOPB 0)",
+   "data": "2025-01-08",
+   "url": "https://bop.diba.cat/anunci/3717067/",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717067",
+   "fitxer": "documents/OR-2025-618b0a.md",
+   "pagines": 2,
+   "paraules": 611,
+   "sha256": "1a8996dabb452726",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2024-3ca846",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla especial de protecció del paisatge i de conservació del medi rural, per a la implantació d'un celler en sòl no urbanitzable, amb estudi ambiental estratègic (BOPB 0)",
+   "data": "2024-12-11",
+   "url": "http://bop.diba.cat/anunci/3705491",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3705491",
+   "fitxer": "documents/OR-2024-3ca846.md",
+   "pagines": 1,
+   "paraules": 191,
+   "sha256": "31f10bef4f87c988",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7109568",
+   "revisat_obsolet": null
   }
  ]
 }

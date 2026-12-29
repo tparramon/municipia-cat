@@ -1,0 +1,108 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--15a168"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08120"
+titol: "Enllaç a la convocatòria"
+url: "https://seu-e.cat/documents/1834738/0/marc_201603311454.pdf/16280733-64be-4ef1-bf64-24867969842b"
+data: "2016-03-29"
+pdf: "https://seu-e.cat/documents/1834738/0/marc_201603311454.pdf/16280733-64be-4ef1-bf64-24867969842b"
+pagines: 2
+paraules: 408
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ú R
+
+23 MAC 2016
+
+Convocatòria aa
+Sortida núm. 3 Ç 4
+
+Òrgan: Ple de l'Ajuntament
+Sessió: ordinari
+
+Data: 29 de març de 2016
+Hora: 19:30
+
+D'acord amb el decret de convocatòria de Ple de l'Ajuntament dictat per l'Alcaldia
+en data d'avui, us convoco a la reunió que tindrà lloc a la Casa de la Vila, la data, i
+l'hora que es diu a l'encapçalament, d'acord amb el seguent ordre del dia:
+
+A) ACTES SESSIONS ANTERIORS:
+
+4.- LECTURA i APROVACIÓ, Si ESCAU, DE L'ACTA DE LA SESSIÓ ANTERIOR de data
+27/01/2016
+
+B) DECRETS ALCALDIA l REGIDORIES
+
+2.- DONAR COMPTES DELS DECRETS DICTATS PER L'ALCALDIA Il PER LES
+REGIDORIES
+
+C) DICTAMENS
+ALCALDIA
+
+3.- RENOVACIÓ DEL CARREC DE JUTGE/SSA DE PAU SUBSTITUT DE MATADEPERA.
+
+REGIDORIA HABITATGE
+
+4.- RATIFICACIÓ DEL DECRET D'ALCALDIA 98 DE DATA 29.2.2016 D'ADJUDICACIÓ DE
+LA TERCERA l DARRERA PRÒRROGA DEL CONTRACTE D'ARRENDAMENT DE
+L'HABITATGE NUMERO 14 DE L'AVINGUDA DEL MAS SOT 3-9 DE MATADEPERA,
+EXCLOSA LA PLAÇA D'APARCAMENT, AL SENYOR/A AMB DNI 39014953F PEL
+PERIODE D'UN ANY.
+
+REGIDORA D'ECONOMIA I HISENDA
+
+5.- DONAR COMPTE DE L'ACORD D'APROVACIÓ DE LA LIQUIDACIÓ DELS
+PRESSUPOSTOS DE L'AJUNTAMENT, EXERCICI 2015.
+
+<!-- pàgina 2 -->
+
+6.- FIXACIÓ DEL PREU PÚBLIC PER LA PRESTACIÓ DEL CASAL D'ESTIU JOVE
+ORGANITZAT PER LA REGIDORIA DE JOVENTUT DE LAJUNTAMENT DE
+MATADEPERA
+
+7.- RECTIFICACIÓ, PER ERROR MATERIAL l ARITMÉTIC, DE L'ACORD DE
+MODIFICACIÓ DE L'ORDENANÇA FISCAL DE L'ORDENANÇA FISCAL NÚM. 3.10
+REGULADORA DE LA TAXA PER LA PRESTACIÓ DE SERVEIS DE CEMENTIRI
+
+8.- APROVACIÓ EXPEDIENT NUM. 4 DE MODIFICACIÓ DE CRÈDITS DEL
+PRESSUPOST DE L'AJUNTAMENT DE MATADEPERA, EXERCICI 2016
+
+REGIDORIA DE GOVERNACIÓ
+
+9.- RESOLUCIÓ DE L'EXPEDIENT SANCIONADOR OTAP B152/000002/2015 PER
+INFRACCIÓ DEL TEXT REFÓS DE L'ORDENANÇA GENERAL MUNICIPAL DE TINENÇA I
+CONTROL D'ANIMALS DE MATADEPERA.
+
+REGIDORIA DE CULTURA
+
+10.- CANVI DE NOM DE LA PLAÇA ALFONS SALA PER PLAÇA DE CAL BALDIRÓ.
+
+11.- RESTITUCIÓ DE LA DENOMINACIÓ JOAQUIM SERRA l COROMINAS AL
+NOMENCLÀTOR.
+
+C) INFORMES DE GESTIÓ
+
+12.- INFORMES DE GESTIÓ
+
+D) CONTROL DE L'ACCIÓ DE GOVERN
+13.- CONTROL I FISCALITZACIÓ DELS ALTRES ÒRGANS DE GOVERN
+
+14.- PRECS I PREGUNTES
+
+Matadepera, 23 de març j de 2016
+
+en,
+CC a aa DN ra aa
+ana aa esa
+mar manera
+
+Rosa Castellà i Mata De
+
+Secretària General
+

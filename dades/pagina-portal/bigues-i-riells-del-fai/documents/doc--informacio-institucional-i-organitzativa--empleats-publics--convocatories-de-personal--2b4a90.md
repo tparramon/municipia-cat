@@ -1,0 +1,32 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2b4a90"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08023"
+titol: "1 plaça d'Oficial 1a ASP — Resolució de la convocatòria — Contractació (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3675282"
+data: "2024-09-26"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3675282"
+fitxa: "https://cido.diba.cat/oposicions/13478284"
+pagines: 1
+paraules: 116
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+# **Contractació personal laboral fix** 
+
+Per Resolució d'Alcaldia núm. 1632, de data 27 de juliol de 2023, s’ha autoritzat la contractació del Sr. Juan Luna Galera com a personal laboral fix a l’Ajuntament de Bigues i Riells del Fai, adscrit a la plaça d’oficial de primera Serveis a les persones, al cos personal d’oficis, grup C, subgrup C2. 
+
+El que es fa públic, de conformitat amb el que es preveu a l’article 82 del Reglament del personal al servei de les entitats locals, aprovat pel Decret 214/1990, de 30 de juliol. 
+
+Bigues i Riells del Fai, 18 de setembre de 2024 
+
+Joan Galiano Peralta Alcalde 
+
+1/1
+
