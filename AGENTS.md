@@ -345,6 +345,13 @@ transparència. `scripts/indexa-web.mjs` creua el catàleg (135 seccions) amb
   va revisar. És el que pinta `FontsDades.vue`.
 - **`novetats.json`** i **`novetats.xml`** (Atom): els últims documents amb data
   plausible del municipi, amb enllaç a la font o a la fitxa.
+- **`enllacos.json`**: els enllaços que l'ajuntament publica i que el servidor
+  ja no serveix (404 o 410), amb els hosts i els tipus que més en tenen i fins a
+  60 entrades amb títol, data i URL. Els edictes que el tauler ja ha retirat es
+  compten a part. Les xifres (trencats, retirats, hosts, tipus) també viatgen a
+  `estat.json` (`ajuntament.enllacos`), perquè la fitxa les pugui ensenyar sense
+  baixar aquest fitxer. No compten com a errors de lectura ni es reintenten
+  (decisió 90).
 - **`taules.json`** quan el municipi té taules grans (`pressupost`, `plantilla`,
   `carrecs`), carregades només en obrir la secció.
 

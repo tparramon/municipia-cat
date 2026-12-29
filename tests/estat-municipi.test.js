@@ -3,6 +3,7 @@ import test from 'node:test'
 import {
   atomFeed,
   butlletiDe,
+  construeixEnllacos,
   construeixEstat,
   construeixFonts,
   construeixLectura,
@@ -10,6 +11,7 @@ import {
   dataDeConvocatoria,
   dataDeTitol,
   documentsDeIndex,
+  estatEnllac,
   hostDe,
   keyDe,
 } from '../scripts/lib/estat-municipi.mjs'
@@ -338,4 +340,72 @@ test('una convocatòria a l índex de plens no compta com a sessió ni com a act
   assert.equal(p.ultima_convocatoria, '2026-11-17')
   assert.equal(p.convocatoria_sense_acta, true)
   assert.deepEqual(p.convocatories_sense_acta, ['2026-11-17'])
+})
+
+test('els enllaços trencats i els edictes retirats es compten a part dels errors de lectura', () => {
+  const totsDocs = [
+    {
+      doc: doc('a', {
+        url: 'https://www.x.cat/a.pdf',
+        estat: 'error',
+        data: '2024-05-01',
+        motiu:
+          "No s'ha pogut llegir https://www.x.cat/a.pdf (https://www.x.cat/a.pdf: HTTP Error 404: Not Found)",
+      }),
+      tipus: 'pressupost',
+    },
+    {
+      doc: doc('b', {
+        url: 'https://dibaaps.diba.cat/b.pdf',
+        estat: 'error',
+        data: '2019-01-02',
+        error: "No s'ha pogut llegir https://dibaaps.diba.cat/b.pdf (HTTP Error 410: Gone)",
+      }),
+      tipus: 'ordenances-reguladores',
+    },
+    {
+      doc: doc('c', {
+        url: 'https://tauler.seu-e.cat/c',
+        estat: 'error',
+        motiu: "L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/c",
+      }),
+      tipus: 'actes-de-ple',
+    },
+    {
+      doc: doc('d', {
+        url: 'https://bop.diba.cat/1',
+        estat: 'error',
+        motiu: "No s'ha pogut llegir https://bop.diba.cat/1 (timeout)",
+      }),
+      tipus: 'pressupost',
+    },
+    // La mateixa URL que el primer: no es compta dues vegades.
+    {
+      doc: doc('e', { url: 'https://www.x.cat/a.pdf', estat: 'error', motiu: 'HTTP Error 404: Not Found' }),
+      tipus: 'pagina-portal',
+    },
+  ]
+  const { lectura, unics } = construeixLectura(totsDocs)
+  // Només el timeout és un error de lectura nostre: el 404, el 410 i l'edicte
+  // retirat són enllaços morts i no s'hi tornen a comptar.
+  assert.equal(lectura.errors.length, 1)
+  assert.equal(lectura.errors[0].n, 1)
+  assert.equal(estatEnllac({ estat: 'error', motiu: 'HTTP Error 404: Not Found' }), 'trencat')
+  assert.equal(estatEnllac({ estat: 'error', motiu: 'HTTP Error 403: Forbidden' }), null)
+
+  const enllacos = construeixEnllacos(unics, { avui: '2026-12-29' })
+  assert.equal(enllacos.trencats, 2)
+  assert.equal(enllacos.retirats, 1)
+  assert.equal(enllacos.generat, '2026-12-29')
+  assert.deepEqual(enllacos.hosts, [
+    { host: 'dibaaps.diba.cat', n: 1 },
+    { host: 'x.cat', n: 1 },
+  ])
+  assert.deepEqual(enllacos.per_tipus, [
+    { tipus: 'ordenances-reguladores', n: 1 },
+    { tipus: 'pressupost', n: 1 },
+  ])
+  // La llista va de més recent a més antiga.
+  assert.equal(enllacos.enllacos[0].url, 'https://www.x.cat/a.pdf')
+  assert.equal(enllacos.enllacos[1].url, 'https://dibaaps.diba.cat/b.pdf')
 })
