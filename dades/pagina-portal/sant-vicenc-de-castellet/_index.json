@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 1649,
+  "total": 1651,
   "pagines": 135,
   "pagines_text": 78,
-  "documents": 1514,
-  "documents_text": 1340,
+  "documents": 1516,
+  "documents_text": 1342,
   "sense_text": 65,
   "errors": 135,
-  "paraules": 11752035,
+  "paraules": 11780181,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 78,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-12-16",
   "seccions_propies_amb_data": 44,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 26080
+  "pagines_pdf": 26138
  },
  "documents": [
   {
@@ -28899,8 +28899,46 @@
    "avisos": "S'ha fet OCR de 18 pagines i 10 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--e2d1d6.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--68f181",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08262",
+   "titol": "Execucio pressupostaria 1er trimestre 2024",
+   "url": "https://seu-e.cat/documents/2576402/17938039/Execucio+pressupostaria+1er+trimestre+2024.pdf/8f0dca28-0f04-448e-a3d9-d2b83032bf4c",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/2576402/17938039/Execucio+pressupostaria+1er+trimestre+2024.pdf/8f0dca28-0f04-448e-a3d9-d2b83032bf4c",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 14226,
+   "pagines": 29,
+   "extraccio": "mixt",
+   "sha256": "08370838acf1740ae11ddc00a14edfb90d2b52cda7f4981ca0530cf4e6a5d039",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 22 pagines i 5 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--68f181.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--92167c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08262",
+   "titol": "Execucio pressupostaria 4rt trimestre 2023",
+   "url": "https://seu-e.cat/documents/2576402/15840617/Execucio+pressupostaria+4rt+trimestre+2023.pdf/eebac674-55dc-4cc8-8d89-4b611ce83839",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/2576402/15840617/Execucio+pressupostaria+4rt+trimestre+2023.pdf/eebac674-55dc-4cc8-8d89-4b611ce83839",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 13920,
+   "pagines": 29,
+   "extraccio": "mixt",
+   "sha256": "d0a00c90a84bfbf7ee1550d30d46ad1fd2b3a170053c43e159a378f0649e20db",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 23 pagines i 5 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--92167c.md"
   }
  ],
- "pendents": 1264,
+ "pendents": 1262,
  "en_curs": true
 }

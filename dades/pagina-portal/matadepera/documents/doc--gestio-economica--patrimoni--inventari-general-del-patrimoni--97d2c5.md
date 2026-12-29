@@ -1,0 +1,72 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--97d2c5"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08120"
+titol: "Llibre B: Els afectes al seu patrimoni municipal de sòl"
+url: "https://seu-e.cat/documents/1686281/11530299/Llibre+B+Els+afectes+al+seu+patrimoni+municipal+del+s%C3%B2l/c5db6ea2-dbbd-4671-a657-2c3555762595"
+pdf: "https://seu-e.cat/documents/1686281/11530299/Llibre+B+Els+afectes+al+seu+patrimoni+municipal+del+s%C3%B2l/c5db6ea2-dbbd-4671-a657-2c3555762595"
+pagines: 2
+paraules: 334
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+L0'ZL9'8y5'Z DA 0 Vi
+
+LO'ZL9'8yS'Z "O'H'A o 30a 0 bpy'O euBidegns 1V.LOL
+VQIXOT4
+ycv8 0 C66LISOILL VI - HSdd 118V914I03 AN3Y4Y3L
+QI9VNOC
+O LVLAldOYd VI
+Ec'8£9'Zy8 0 —/3QVLINLVHO QISS3D 18€ L0L008
+I) HSdd TVI9NAQIS3H LNANVLIJONdV
+vgce 0 966L/Z0/L€ EINY 118V914/03 AN3UYAL
+VIUOLVOIMSO
+L8'96L'8C€ 0 —VOLLSINVSHN QISSAD 68€ L0L008
+SHJANIA NV9 - (88 V1-1498Vd)
+0 L66L/C1/61L NQIXO14 VT, SI9LVLISVH ANYHHAL
+VIUQLVONSO
+0 0 —VOLLSINVSHN QISSAD v8€ L0L008
+SH3ANIA NVO - (€ V1-1T398Vd VI
+)C6L'L 0 L66L/C1/6L 30 VIS3U) HSdd 318VO14I03 ANJYY IL
+VIHQLVONSO
+61 v96'Z6L'L 0 —VOLLSINVSHN QISSAD E8€ L0L008
+1VUNASLNON 30 39HJA
+y'€E9L 0 CLOCIVOILZ € NVd - (Sdd) 85 318VO14I03 ANJYYAL
+VIUOLVONSO
+9v'886'E91 0 —VOLLSINVAUN QISS3D L8€ L0L008
+QOVY 110 VIOS NVO - (II NO9/10d)
+roc 0 6861/90/LZ ZQ 391V.LI8VH.Q VANASAH ANAHHAL
+VIUOLVOISO
+9L'vgc'0c 0 —VOLLSINVAUN QISS3D ZS€ L0L008
+LHOINV "LOa IVdS1 Ol9V5IAN V.L1V -a 18092 Qlodixos1a
+'D'H'A VLNVId EE le) "INDGV LSOD OIDISINDQV 'L. OLS19'5 "LNVNO dd'N —VOIISSVIO
+'AVUOld3IaNS
+SA THOININI L'il 'dVUOIdA
+10OS 11d 1VdI9INNIA INOMNIULVd N3S 1V S4L934V S 114 : a 388171 a 33Y8171
+IOS 91jqnd lUOUI ed)
+L 'Bed
+8c:EL 0Z0Z/S0/VL 919U8390 EJEQq
+
+elodopejeiy 9p juovuejuníÍy-00ZL
+
+<!-- pàgina 2 -->
+
+LO ZL9'8p5'Z DA va
+L0'ZL9'8ps'Z — lO'HA 3oq 0 lbpV'O Q IVdI9INNIN INONIXLVd NAS 1V S31934V S71 : a 38a1T1 g 'JHSIT1 1VLOL
+LO ZL9'8p5'Z DA va
+LO'ZL9'8ps'Z — lO'HA Joq 0 l'bPV'O SA T8OIINI vu 1pe461d3 IV.LOL
+L8OINV 'LOa Ivdsa Ol9V5laN VL1V-a 1809'9 OlodiH9s3a
+"9'H'A VLNVId JHIN39 NDAV LSO5 QIDISINDQV 'L. O1839'9 "INVND Ja'N —VOIISSVIO
+'AVYOJdagNS
+SA TSOINUNI vu :dVYOIdA
+10OS 11d 1VdI9INNIA INOMNIULVd N3S 1V S4L934V S 114 : a 388171 a 3xa171
+IES 91994 tuoumed)
+d 'Bed
+8c:EL 0Z0Z/S0/VL 919U8390 EJEQq
+
+elodopejeiy 9p juovuejuníÍy-00ZL
+
