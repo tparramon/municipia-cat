@@ -1,0 +1,35 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2e8e53"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08136"
+titol: "Planejament urbanístic — Aprovació inicial de modificació — Pla general d'ordenació urbana a l'àmbit de la unitat d'actuació núm. 22 - Can Xec (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004237.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30"
+data: "2018-03-02"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004237.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30"
+fitxa: "https://cido.diba.cat/normativa_local/6852383"
+pagines: 1
+paraules: 165
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Àrea del Territori Serveis Jurídics i Administratius** 
+
+
+Data:  06/02/2018 Exp. Gral.:  X2017002741 Exp. Tipus:  TSGP2017000005 
+
+# **ANUNCI** 
+
+El Ple de la Corporació, en sessió ordinària de l’1 de febrer de 2018, ha aprovat aprovar provisionalment la Modificació Puntual del Pla General d’Ordenació Urbana a l’àmbit de la Unitat d’Actuació núm. 22 – Can Xec i ha acordat publicar l’anunci al Butlletí Oficial de la Província, al Diari Oficial de la Generalitat, a un diari de gran difusió, a l’e-Tauler, al tauler d’edictes i al web municipal i ha disposat que s’elevi l’expedient administratiu a la Comissió Territorial d’Urbanisme per tal de procedir a la seva aprovació definitiva. 
+
+Montornès del Vallès, 6 de febrer de 2018 
+
+L’alcalde 
+
+José A. Montero Domínguez 
+
+CIF P-0813500-F ·  Av. de la Llibertat, 2 ·  08170 Montornès del Vallès ·  Tel. 93 572 11 70 ·  Fax 93 568 27 62 <u>www.montornes.cat</u> ·  ajuntament@montornes.cat
+
