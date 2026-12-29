@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 138,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--1a317d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-   "ine": "08050",
-   "titol": "Aprovació de la plantilla per l'any 2022",
-   "url": "https://seu-e.cat/documents/4947267/0/PLANTILLA+2022+%28Pag.+20%29.pdf/5980ff82-955e-432f-8bee-4908e74f91fd",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/4947267/0/PLANTILLA+2022+%28Pag.+20%29.pdf/5980ff82-955e-432f-8bee-4908e74f91fd",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
-   "paraules": 34579,
-   "pagines": 77,
-   "extraccio": "text-natiu",
-   "sha256": "cee0b262fb7cf7d8cc73431e23c136ba5a8c024becb2074ebf1088090b63f250",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--1a317d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--a9a40d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--a9a40d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--1a317d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+   "ine": "08050",
+   "titol": "Aprovació de la plantilla per l'any 2022",
+   "url": "https://seu-e.cat/documents/4947267/0/PLANTILLA+2022+%28Pag.+20%29.pdf/5980ff82-955e-432f-8bee-4908e74f91fd",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/4947267/0/PLANTILLA+2022+%28Pag.+20%29.pdf/5980ff82-955e-432f-8bee-4908e74f91fd",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics",
+   "paraules": 34579,
+   "pagines": 77,
+   "extraccio": "text-natiu",
+   "sha256": "cee0b262fb7cf7d8cc73431e23c136ba5a8c024becb2074ebf1088090b63f250",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--1a317d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--grups-politics-municipals--3209a3",

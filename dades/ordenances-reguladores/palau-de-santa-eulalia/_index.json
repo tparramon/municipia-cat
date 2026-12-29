@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/palaudesantaeulalia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 63,
   "amb_text": 60,
@@ -40,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/PalauSantaEulalia/pla%20incendis%20forestals/Projecte%20PPIF.pdf (https://www.ddgi.cat/municipis/PalauSantaEulalia/pla%20incendis%20forestals/Projecte%20PPIF.pdf: ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/PalauSantaEulalia/pla%20incendis%20forestals/Projecte%20PPIF.pdf (https://www.ddgi.cat/municipis/PalauSantaEulalia/pla%20incendis%20forestals/Projecte%20PPIF.pdf: <urlopen error [Errno 61] Connection refused>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -300,7 +300,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/PalauSantaEulalia/PAESC_TERRAPRIMS%20juliol%202022.pdf (https://www.ddgi.cat/municipis/PalauSantaEulalia/PAESC_TERRAPRIMS%20juliol%202022.pdf: ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/PalauSantaEulalia/PAESC_TERRAPRIMS%20juliol%202022.pdf (https://www.ddgi.cat/municipis/PalauSantaEulalia/PAESC_TERRAPRIMS%20juliol%202022.pdf: <urlopen error [Errno 61] Connection refused>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

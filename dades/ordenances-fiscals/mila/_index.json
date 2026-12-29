@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elmila/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 46,
+  "pagines": 8,
   "publicacions": 4,
-  "publicacions_text": 4,
-  "amb_text": 4
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2025,
@@ -36,19 +36,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre contribucions especials i 1 sobre autoritzacions ambientals (BOPT 0)",
    "data": "2024-11-08",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241108&anyp=2024&num=10155&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241108&anyp=2024&num=10155&v=i",
-   "fitxer": "documents/OF-2024-9f647b.md",
-   "pagines": 1,
-   "paraules": 226,
-   "sha256": "a33602bc9a360146",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374524",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
@@ -71,54 +71,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — 4 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre contribucions especials i 1 sobre autoritzacions ambientals (BOPT 0)",
    "data": "2024-12-31",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=11839&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241231&anyp=2024&num=11839&v=i",
-   "fitxer": "documents/OF-2024-9d9fbc.md",
-   "pagines": 37,
-   "paraules": 24837,
-   "sha256": "4c89a2245714a48d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 37,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18374524",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "CE",
-     "TX-RESIDUS",
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "TX-RESIDUS": [
-      "5"
-     ],
-     "TX-CEMENTIRI": [
-      "7"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "detall": "4 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre contribucions especials i 1 sobre autoritzacions ambientals",

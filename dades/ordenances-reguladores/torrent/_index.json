@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/torrent/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 69,
   "amb_text": 43,
@@ -140,7 +140,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/Torrent/DUPROCIM/DUPROCIM%202025_Torrent_P.pdf (https://www.ddgi.cat/municipis/Torrent/DUPROCIM/DUPROCIM%202025_Torrent_P.pdf: ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/Torrent/DUPROCIM/DUPROCIM%202025_Torrent_P.pdf (https://www.ddgi.cat/municipis/Torrent/DUPROCIM/DUPROCIM%202025_Torrent_P.pdf: <urlopen error [Errno 61] Connection refused>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -320,7 +320,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/Torrent/ordenances/Pla%20emerg%C3%A8ncia%20sequera%20Torrent%20diligenciat%202024.pdf (https://www.ddgi.cat/municipis/Torrent/ordenances/Pla%20emerg%C3%A8ncia%20sequera%20Torrent%20diligenciat%202024.pdf: ddgi.cat: 15 fallades seguides; no es torna",
+   "error": "No s'ha pogut llegir https://www.ddgi.cat/municipis/Torrent/ordenances/Pla%20emerg%C3%A8ncia%20sequera%20Torrent%20diligenciat%202024.pdf (https://www.ddgi.cat/municipis/Torrent/ordenances/Pla%20emerg%C3%A8ncia%20sequera%20Torrent%20diligenciat%202024.pdf: <urlopen error [Errno 61] Connection refuse",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
