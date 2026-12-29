@@ -2653,20 +2653,34 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ddaa4c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a64a24",
    "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08122",
-   "titol": "DECRETS 2022",
-   "url": "https://seu-e.cat/documents/712907/20458351/DECRETS+2022/6f5f462e-f197-40fa-be0a-68383e4c2f8f",
-   "pagines": 4,
-   "paraules": 4188,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ddaa4c.md",
-   "data": "2022",
-   "pdf": "https://seu-e.cat/documents/712907/20458351/DECRETS+2022/6f5f462e-f197-40fa-be0a-68383e4c2f8f"
+   "titol": "OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024",
+   "url": "https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/a91c6fc3-5578-4fd2-9395-2ede6b15a1aa",
+   "data": "2024",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/a91c6fc3-5578-4fd2-9395-2ede6b15a1aa",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "resum",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "12"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c9848",
@@ -3065,36 +3079,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a64a24",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08122",
-   "titol": "OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024",
-   "url": "https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/a91c6fc3-5578-4fd2-9395-2ede6b15a1aa",
-   "data": "2024",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/712907/10167083/OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024/a91c6fc3-5578-4fd2-9395-2ede6b15a1aa",
-   "classificacio": {
-    "codis": [
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "resum",
-    "numeros": {
-     "TX-ESCOLA-BRESSOL": [
-      "12"
-     ]
-    },
-    "exercici": 2024,
-    "detall": "OF12_TAXA+RESTACIO+SERVEI+ESCOLA+BRESSOL+2024"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d91642",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -3123,6 +3107,37 @@
      ]
     },
     "detall": "OF-26 Taxa per l'assistència a l'esplai d'estiu"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b40fc",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08122",
+   "titol": "OF-27 Taxa per la prestació dels serveis d'ensenyament especials en establiments municipals i altres organitzades per l'ajuntament",
+   "url": "https://www.seu-e.cat/documents/712907/10167083/OF27_TAXA+PRESTACI%C3%93+SERVEIS+ENSENYAMENT+ESPECIAL+EN+ESTABLIMENTS+MUNICIPALS+I+ATRES+2024.pdf/2fd0ab1a-3e5a-4cef-8da4-062b6ee1fc55",
+   "pagines": 4,
+   "paraules": 1093,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b40fc.md",
+   "data": "2024",
+   "pdf": "https://www.seu-e.cat/documents/712907/10167083/OF27_TAXA+PRESTACI%C3%93+SERVEIS+ENSENYAMENT+ESPECIAL+EN+ESTABLIMENTS+MUNICIPALS+I+ATRES+2024.pdf/2fd0ab1a-3e5a-4cef-8da4-062b6ee1fc55",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "27"
+     ]
+    },
+    "detall": "OF-27 Taxa per la prestació dels serveis d'ensenyament especials en establiments municipals i altres organitzades per l'ajuntament"
    }
   },
   {
@@ -3340,37 +3355,6 @@
    "avisos": "18 de 18 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a20655.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b40fc",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08122",
-   "titol": "OF-27 Taxa per la prestació dels serveis d'ensenyament especials en establiments municipals i altres organitzades per l'ajuntament",
-   "url": "https://www.seu-e.cat/documents/712907/10167083/OF27_TAXA+PRESTACI%C3%93+SERVEIS+ENSENYAMENT+ESPECIAL+EN+ESTABLIMENTS+MUNICIPALS+I+ATRES+2024.pdf/2fd0ab1a-3e5a-4cef-8da4-062b6ee1fc55",
-   "pagines": 4,
-   "paraules": 1093,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2b40fc.md",
-   "data": "2024",
-   "pdf": "https://www.seu-e.cat/documents/712907/10167083/OF27_TAXA+PRESTACI%C3%93+SERVEIS+ENSENYAMENT+ESPECIAL+EN+ESTABLIMENTS+MUNICIPALS+I+ATRES+2024.pdf/2fd0ab1a-3e5a-4cef-8da4-062b6ee1fc55",
-   "classificacio": {
-    "codis": [
-     "TX-ENSENYAMENT"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-ENSENYAMENT": [
-      "27"
-     ]
-    },
-    "detall": "OF-27 Taxa per la prestació dels serveis d'ensenyament especials en establiments municipals i altres organitzades per l'ajuntament"
-   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--637f06",
@@ -3608,6 +3592,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb66a4.md",
    "data": "2014",
    "pdf": "http://www.mediona.cat/web/wp-content/uploads/2014/07/Reglament-regulador-del-funcionament-del-registre-municipal-dacolliments.pdf"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fbe07a",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08122",
+   "titol": "Reglament de funcionament de la llar d'infants de Mediona",
+   "url": "http://www.mediona.cat/web/wp-content/uploads/2014/07/Reglament-regulador-del-funcionament-de-la-llar-dinfants-de-Mediona.pdf",
+   "pagines": 12,
+   "paraules": 2633,
+   "extraccio": "ocr",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fbe07a.md",
+   "data": "2014",
+   "pdf": "http://www.mediona.cat/web/wp-content/uploads/2014/07/Reglament-regulador-del-funcionament-de-la-llar-dinfants-de-Mediona.pdf"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8f53ac",
@@ -5075,6 +5075,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9017f6.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ddaa4c",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08122",
+   "titol": "DECRETS 2022",
+   "url": "https://seu-e.cat/documents/712907/20458351/DECRETS+2022/6f5f462e-f197-40fa-be0a-68383e4c2f8f",
+   "pagines": 4,
+   "paraules": 4188,
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ddaa4c.md",
+   "data": "2022",
+   "pdf": "https://seu-e.cat/documents/712907/20458351/DECRETS+2022/6f5f462e-f197-40fa-be0a-68383e4c2f8f"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8dbfbc",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -5091,24 +5107,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--8dbfbc.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--66d437",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08122",
-   "titol": "Conveni Institut Estudis Penedesencs 2021",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+Institut+Estudis+Penedesencs+2021/7b52ac30-819c-495a-aad2-b0f8ed85d222",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+Institut+Estudis+Penedesencs+2021/7b52ac30-819c-495a-aad2-b0f8ed85d222",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 633,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "f661aa81d5f43245d2315b560bd2a0cb22f55d51ee373c76c43cc6d10a8d7444",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--66d437.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--d3d1bf",
@@ -5651,20 +5649,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--95c786.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fbe07a",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3f3ce4",
    "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08122",
-   "titol": "Reglament de funcionament de la llar d'infants de Mediona",
-   "url": "http://www.mediona.cat/web/wp-content/uploads/2014/07/Reglament-regulador-del-funcionament-de-la-llar-dinfants-de-Mediona.pdf",
-   "pagines": 12,
-   "paraules": 2633,
-   "extraccio": "ocr",
+   "titol": "Conveni universitat de BCN per recerca arqueològica al jaciment de Mediona 18072023",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni++universitat++de+BCN+per+recerca++arqueol%C3%B2gica+al+jaciment+de+Mediona+18072023/181502e2-4d55-49bd-980e-d90b868f4303",
+   "data": "2023-07-18",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni++universitat++de+BCN+per+recerca++arqueol%C3%B2gica+al+jaciment+de+Mediona+18072023/181502e2-4d55-49bd-980e-d90b868f4303",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 2227,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "41b3755f576e3be82962fad6a08ad18c48f821064fa89199cd33942fa46b12aa",
+   "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fbe07a.md",
-   "data": "2014",
-   "pdf": "http://www.mediona.cat/web/wp-content/uploads/2014/07/Reglament-regulador-del-funcionament-de-la-llar-dinfants-de-Mediona.pdf"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3f3ce4.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--05b79a",
@@ -5704,22 +5704,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--58ed5f.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3f3ce4",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--640692",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08122",
-   "titol": "Conveni universitat de BCN per recerca arqueològica al jaciment de Mediona 18072023",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni++universitat++de+BCN+per+recerca++arqueol%C3%B2gica+al+jaciment+de+Mediona+18072023/181502e2-4d55-49bd-980e-d90b868f4303",
-   "data": "2023-07-18",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni++universitat++de+BCN+per+recerca++arqueol%C3%B2gica+al+jaciment+de+Mediona+18072023/181502e2-4d55-49bd-980e-d90b868f4303",
+   "titol": "Conveni Institut d'estudis penedesencs 2023",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni++Institut+d%27estudis+penedesencs+2023/6f96e788-67d3-4cba-8a02-5638504243e3",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni++Institut+d%27estudis+penedesencs+2023/6f96e788-67d3-4cba-8a02-5638504243e3",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 2227,
-   "pagines": 5,
+   "paraules": 650,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "41b3755f576e3be82962fad6a08ad18c48f821064fa89199cd33942fa46b12aa",
+   "sha256": "4ea91a8b40cc6a4d4ff52eafff548680dc380db03327e9b2f1f984c74a496fd2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3f3ce4.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--640692.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--b008b0",
@@ -6899,22 +6899,28 @@
    "fitxer": "documents/doc--gestio-economica--gestio-economica--auditories-de-comptes--37a6cc.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--640692",
+   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7584c7",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
    "ine": "08122",
-   "titol": "Conveni Institut d'estudis penedesencs 2023",
-   "url": "https://seu-e.cat/documents/712907/7647049/Conveni++Institut+d%27estudis+penedesencs+2023/6f96e788-67d3-4cba-8a02-5638504243e3",
-   "data": "2023",
-   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni++Institut+d%27estudis+penedesencs+2023/6f96e788-67d3-4cba-8a02-5638504243e3",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 650,
-   "pagines": 2,
+   "titol": "INVENTARI GENERAL DEL PATRIMONI",
+   "url": "https://seu-e.cat/documents/712907/10034688/INVENTARI+GENERAL+DEL+PATRIMONI/0ba544ed-3e55-475d-af9f-d2f6e498ba27",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/712907/10034688/INVENTARI+GENERAL+DEL+PATRIMONI/0ba544ed-3e55-475d-af9f-d2f6e498ba27",
+   "dins_de": "pagina--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni",
+   "seccions": [
+    "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
+    "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
+    "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
+    "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+   ],
+   "paraules": 59760,
+   "pagines": 408,
    "extraccio": "text-natiu",
-   "sha256": "4ea91a8b40cc6a4d4ff52eafff548680dc380db03327e9b2f1f984c74a496fd2",
+   "sha256": "482c2c09fb6b2bf4995eaef09dd33bf6feeb6f73fc3396cca0f4bb9d44bb0fe5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--640692.md"
+   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7584c7.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--41cde2",
@@ -7187,28 +7193,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--informacio-historica-sobre-el-municipi--6e7c4a.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7584c7",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--713086",
    "classe": "document",
-   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
    "ine": "08122",
-   "titol": "INVENTARI GENERAL DEL PATRIMONI",
-   "url": "https://seu-e.cat/documents/712907/10034688/INVENTARI+GENERAL+DEL+PATRIMONI/0ba544ed-3e55-475d-af9f-d2f6e498ba27",
+   "titol": "ORGANIGRAMA INSTITUCIONAL",
+   "url": "https://seu-e.cat/documents/712907/20458351/ORGANIGRAMA+INSTITUCIONAL/2366a262-d01e-48d3-a656-6784857e9d64",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/712907/10034688/INVENTARI+GENERAL+DEL+PATRIMONI/0ba544ed-3e55-475d-af9f-d2f6e498ba27",
-   "dins_de": "pagina--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni",
-   "seccions": [
-    "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
-    "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
-    "gestio-economica/patrimoni/inventari-de-vehicles-oficials",
-    "gestio-economica/patrimoni/inventari-general-del-patrimoni"
-   ],
-   "paraules": 59760,
-   "pagines": 408,
-   "extraccio": "text-natiu",
-   "sha256": "482c2c09fb6b2bf4995eaef09dd33bf6feeb6f73fc3396cca0f4bb9d44bb0fe5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7584c7.md"
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/712907/20458351/ORGANIGRAMA+INSTITUCIONAL/2366a262-d01e-48d3-a656-6784857e9d64"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--ac1149",
@@ -7682,18 +7678,22 @@
    "fitxer": "documents/doc--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana--b25cb8.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--713086",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--66d437",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08122",
-   "titol": "ORGANIGRAMA INSTITUCIONAL",
-   "url": "https://seu-e.cat/documents/712907/20458351/ORGANIGRAMA+INSTITUCIONAL/2366a262-d01e-48d3-a656-6784857e9d64",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/712907/20458351/ORGANIGRAMA+INSTITUCIONAL/2366a262-d01e-48d3-a656-6784857e9d64"
+   "titol": "Conveni Institut Estudis Penedesencs 2021",
+   "url": "https://seu-e.cat/documents/712907/7647049/Conveni+Institut+Estudis+Penedesencs+2021/7b52ac30-819c-495a-aad2-b0f8ed85d222",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/712907/7647049/Conveni+Institut+Estudis+Penedesencs+2021/7b52ac30-819c-495a-aad2-b0f8ed85d222",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 633,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f661aa81d5f43245d2315b560bd2a0cb22f55d51ee373c76c43cc6d10a8d7444",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--66d437.md"
   }
  ],
  "pendents": 3

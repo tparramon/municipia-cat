@@ -14,14 +14,14 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/elpapiol/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 313,
   "amb_text": 281,
-  "sense_document": 19,
+  "sense_document": 18,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 13,
+  "errors": 14,
   "pagines": 1015,
   "ocr": 0,
   "pendents": 0
@@ -5779,8 +5779,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "elpapiol-back-prd.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
