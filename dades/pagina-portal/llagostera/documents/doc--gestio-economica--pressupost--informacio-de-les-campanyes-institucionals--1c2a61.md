@@ -1,0 +1,126 @@
+---
+id: "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--1c2a61"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+municipi: "17089"
+titol: "Llistat de publicitat institucional contractada per l'Ajuntament de Llagostera durant el 2019"
+url: "https://www.seu-e.cat/documents/27933/10250422/Publicitat+2019/64b234c0-c214-4846-b7d7-d976d896027b"
+data: "2019"
+pdf: "https://www.seu-e.cat/documents/27933/10250422/Publicitat+2019/64b234c0-c214-4846-b7d7-d976d896027b"
+pagines: 2
+paraules: 557
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **LLISTAT DE PUBLICITAT INSTITUCIONAL CONTRACTADA PER L'AJUNTAMENT DE LLAGOSTERA DURANT L'ANY 2019** 
+
+# **DIARI DE GIRONA, SA** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|DIARI DE GIRONA SA|15/01/2019|6.222,73|DIAIRI DE GIRONA, PUBLICITAT 2019<br>|
+|DIARI DE GIRONA SA|06/02/2019|496,90|DIARI DE GIRONA, SUBSCRIPCIÓ DE GENER A DESEMBRE 2019<br>|
+|DIARI DE GIRONA SA|06/02/2019|517,60|DIARI DE GIRONA,SUBSCRIPCIÓ DE GENER A DESEMBRE 2019|
+|||**7.237,23**||
+
+
+# **DIARI EL PUNT-AVUI** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|HERMES COMUNICACIONS S.A.|23/01/2019|7.070,00|HERMES COMUNICACIONS SA, 10 SUBSCRIPCIONS I PUBLICITAT 2019 AL PUNT AVUI|
+|||**7.070,00**||
+
+
+# **RAC1** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|GODO STRATEGIES S.L.U.|04/04/2019|762,30|GODO STRATEGIES SLU, PUBLICITAT RAC1 MERCAT ROMA|
+|GODO STRATEGIES S.L.U.|21/10/2019|1.125,30|GODO STRATEGIES SLU,FALQUES PUBLICITARIES FIRA DEL BOLET|
+|||**1.887,60**||
+
+
+# **RÀDIO CASSA** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**<br>|
+|---|---|---|---|
+|AJUNTAMENT DE CASSA DE LA SELVA|27/06/2019|120,03|RADIO CASSÀ,  FALQUES MERCAT ROMÀ<br>|
+|AJUNTAMENT DE CASSA DE LA SELVA|24/07/2019|120,03|RÀDIO CASSÀ, FALQUES DIÀRIES MERCAT ROMÀ 2019<br>|
+|AJUNTAMENT DE CASSA DE LA SELVA|06/11/2019|146,39|RADIO CASSÀ, FALQUES DIÀRIES CAMPANYA FIRA DEL BOLET<br>|
+|AJUNTAMENT DE CASSA DE LA SELVA|13/11/2019|1.335,00|RÀDIO CASSÀ,CURS DE NATACIÓ 2018/2019 ESCOLA PUIG DE LES CADIRETES|
+|||**1.721,45**||
+
+
+# **RÀDIO PLATJA D'ARO** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**<br>|
+|---|---|---|---|
+|MARIA AYALA GARCIA|09/05/2019|121,48|RÀDIO PLATJA D'ARO, PUBLICITAT DE MERCAT ROMA I CUINA DELS MANAIES 2019<br>|
+|MARIA AYALA GARCIA|30/10/2019|121,48|RÀDIO PLATJA D'ARO,FALQUES PUBLICITARIES FIRA DEL BOLET 2019|
+|||**242,96**||
+
+
+# **DIARI ARA** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|EDICIO DE PREMSA PERIODICA ARA,SL|06/11/2019|363,00|DIARI ARA,PUBLICITAT FIRA DEL BOLET 2019|
+|||**363,00**||
+
+<!-- pàgina 2 -->
+
+# **TELEVISIÓ DE GIRONA** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|TELEVISIO DE GIRONA, S.L.|04/04/2019|471,90|TELEVISIO DE GIRONA, PUBLICITAT MERCAT ROMA 2019|
+|TELEVISIO DE GIRONA, S.L.|24/05/2019|471,90|TELEVISIO DE GIRONA, PUBLICITAT FIRA DEL BOLET 2018|
+|TELEVISIO DE GIRONA,S.L.|21/10/2019|471,90|TELEVISIO DE GIRONA,SPOTS PUBLICITARIS FIRA DEL BOLET 2019|
+|||**1.415,70**||
+
+
+# **NATURA LOCAL** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|NATURA LOCAL S.L.|11/03/2019|907,50|NATURA LOCAL SL,MANTENIMENT PLATAFORMA TURISME ACTIU 2019|
+|||**907,50**||
+
+
+# **CATALUNYA RADIO** 
+
+|**Tercer**<br>|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|CORPORACIÓ CATALANA DE MITJANS||||
+|AUDIOVISUALS, S.A.<br>|27/03/2019|1.209,81|CORPORACIO CATALANA AUDIOVISUALS, PUBLICITAT A ICAT.CAT FESTIVAL ESPURNES|
+|CORPORACIÓ CATALANA DE MITJANS||||
+|AUDIOVISUALS,S.A.|21/10/2019|687,86|CORPORACIO CATALANA MITJANS AUDIOVISUALS,ANUNCIS FIRA DEL BOLET|
+|||**1.897,67**||
+
+
+# **EVA VIDAL RUIZ** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|VIDAL RUIZ,EVA|30/10/2019|290,40|EVA VIDAL RUIZ,PUBLICITAT FIRA DEL BOLET 2019|
+|||**290,40**||
+|**NEW TOTOCI WORLD**||||
+
+
+|**Tercer**|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|NEW TOTOCI WORLD SL|30/10/2019|290,40|TOOCI WORLD,PUBLICITAT FIRA DEL BOLET|
+|||**290,40**||
+
+
+# **ICONNA COMUNICACIO AUDIOVISUAL, SL** 
+
+|**Tercer**|**Data**|**Import**|**Text lliure**|
+|---|---|---|---|
+|ICONNA COMUNICACIO AUDIOVISUAL,SL|23/01/2019|2.057,00|ICONNA COMUNICACIO,SERVEI PUBLICITAT A PLATAFORMA GAVARRES 365|
+|||**2.057,00**||
+
