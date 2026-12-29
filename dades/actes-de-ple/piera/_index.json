@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 157,
-  "amb_text": 153,
+  "total": 158,
+  "amb_text": 154,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 4511,
-  "ocr": 46,
-  "pendents": 15
+  "pagines": 4556,
+  "ocr": 47,
+  "pendents": 14
  },
- "pendents": 15,
+ "pendents": 14,
  "documents": [
   {
    "id": "AP-2026-d6b040",
@@ -3164,6 +3164,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2011-dc11bf",
+   "titol": "Acta del Ple ordinària del 30 de novembre de 2011",
+   "data": "2011-11-30",
+   "url": "https://media.seu-e.cat/acteca/816140003/2011/eddc0add-2838-4ed4-9c96-145c5e3c4d77/ActaPle30112011.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/816140003/2011/eddc0add-2838-4ed4-9c96-145c5e3c4d77/ActaPle30112011.pdf",
+   "fitxer": "documents/AP-2011-dc11bf.md",
+   "pagines": 46,
+   "paraules": 21627,
+   "sha256": "36f35f19caa3d578",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "45 de 46 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 45,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 60,
+  "total": 61,
   "amb_text": 41,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 19,
+  "pendent_ocr": 20,
   "errors": 0,
-  "pagines": 2074,
+  "pagines": 2097,
   "ocr": 0,
-  "pendents": 183
+  "pendents": 182
  },
- "pendents": 183,
+ "pendents": 182,
  "documents": [
   {
    "id": "AP-2026-aef685",
@@ -1224,6 +1224,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 110,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2022-b89527",
+   "titol": "Acta del Ple ordinària del 4 de agost de 2022",
+   "data": "2022-08-04",
+   "url": "https://media.seu-e.cat/acteca/1719970005/2022/f5d89be5-26cb-4321-9800-c56f42974202/8_acta_Ple%204.08.22.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1719970005/2022/f5d89be5-26cb-4321-9800-c56f42974202/8_acta_Ple%204.08.22.pdf",
+   "fitxer": null,
+   "pagines": 23,
+   "paraules": 5684,
+   "sha256": "b15f1fbd0fcb2892",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 23 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

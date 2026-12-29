@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 1535,
+  "total": 1547,
   "pagines": 135,
   "pagines_text": 38,
-  "documents": 1400,
-  "documents_text": 1008,
+  "documents": 1412,
+  "documents_text": 1017,
   "sense_text": 99,
-  "errors": 383,
-  "paraules": 11858757,
+  "errors": 386,
+  "paraules": 11886213,
   "actualitzat": "2026-12-29",
   "seccions_amb_data": 27,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": "2026-12-29",
-  "pagines_pdf": 8068
+  "pagines_pdf": 8147
  },
  "documents": [
   {
@@ -31011,7 +31011,273 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--08a965.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e8b690",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "1 plaça de Tècnic d'ocupació (promoció econòmica) — Oferta pública (DOGC 7796)",
+   "url": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=839828&type=01&language=ca_ES",
+   "data": "2019-01-25",
+   "pdf": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=839828&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/8378187",
+   "paraules": 208,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b444b71c999975fc95bb227ff8a868dae7b8fb13a0948bb05c5f5734d9eb1fa4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e8b690.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--76dbf7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "1 plaça de Tècnic d'ocupació (promoció econòmica) — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3167008",
+   "data": "2021-12-24",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3167008",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/8378187",
+   "paraules": 7790,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "caf083a77e6e2b64af5ee5d6f4dfcb34973c524dd438577b5c4ef0dacb254ef5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--76dbf7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--164f72",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "1 plaça de Tècnic d'esports — Oferta pública (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3095638",
+   "data": "2021-07-07",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3095638",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11987200",
+   "paraules": 120,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ecd81ecda617e7b0993bba3d1b111897ededc524e37853037ee39a6e307cb107",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--164f72.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a841f8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "1 plaça de Tècnic d'esports — Oferta pública (DOGC 8457)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=906196&type=01&language=ca_ES",
+   "data": "2021-07-14",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=906196&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11987200",
+   "paraules": 136,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0c9a51f9373a90565a8793614f903c0b6f622f4ddabfbb9ec1f542922b28e7ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a841f8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f5e2b5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "1 plaça de Tècnic d'esports — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3096004",
+   "data": "2021-07-08",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3096004",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11987200",
+   "paraules": 9328,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "2626b27b6c6f9575a9742a7b93ba3b8fb1f486fb4c4dc3f48ddb99eb8326a199",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f5e2b5.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--19d7fd",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "1 plaça de Tècnic d'esports — Convocatòria (DOGC 8458)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=906338&type=01&language=ca_ES",
+   "data": "2021-07-15",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=906338&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11987200",
+   "paraules": 265,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "49ddd10923bd0a6b2a56098476815f5d771f3eea261d768cf525a7da4b905a3b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--19d7fd.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5ad317",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "1 plaça de Tècnic d'esports — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://palleja.eadministracio.cat/transparency/754306e5-7911-4a6b-917f-3e7dadac5176/",
+   "data": "2021-10-11",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11987200",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://palleja.eadministracio.cat/transparency/754306e5-7911-4a6b-917f-3e7dadac5176/"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e789e7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "1 plaça de Tècnic d'esports — Convocatòria (BOE 177)",
+   "url": "https://www.boe.es/boe/dias/2021/07/26/pdfs/BOE-A-2021-12465.pdf",
+   "data": "2021-07-26",
+   "pdf": "https://www.boe.es/boe/dias/2021/07/26/pdfs/BOE-A-2021-12465.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/11987200",
+   "paraules": 207,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1cdebb09792fe8d032778b812eb1ea19a0a3361577cea6e616e6ac97358db377",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e789e7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--53c30e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "Borsa de treball de places de Mestre director per a l'escola bressol — Convocatòria (TA 0)",
+   "url": "https://palleja.eadministracio.cat/transparency/aee31efd-1ccc-4087-9d5e-b9449173e688/",
+   "data": "2020-07-17",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10369636",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://palleja.eadministracio.cat/transparency/aee31efd-1ccc-4087-9d5e-b9449173e688/"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--852a38",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "Borsa de treball de places de Mestre director per a l'escola bressol — Bases específiques. Convocatòria (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020009318.pdf&1",
+   "data": "2020-07-06",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020009318.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10369636",
+   "paraules": 5396,
+   "pagines": 14,
+   "extraccio": "ocr",
+   "sha256": "887983387741bcb3f35fb9c83458ea0e5c6305fd508161bae8debc2639939644",
+   "format": "pdf",
+   "avisos": "14 de 14 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--852a38.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0f35de",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "Borsa de treball de places de Tècnic mitjà de promoció econòmica — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://palleja.eadministracio.cat/transparency/62614cf9-fbd4-4932-8b6f-e712bb82097f/",
+   "data": "2021-11-13",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12202904",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://palleja.eadministracio.cat/transparency/62614cf9-fbd4-4932-8b6f-e712bb82097f/"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6096c0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08157",
+   "titol": "Borsa de treball de places de Tècnic mitjà de promoció econòmica — Bases específiques. Convocatòria (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3117271",
+   "data": "2021-09-03",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3117271",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12202904",
+   "paraules": 4006,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "a7995f55401f51a0e4e5ca3698f63f15d097df4362094bd43af1e3e9093bb5ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6096c0.md"
   }
  ],
- "pendents": 527
+ "pendents": 132,
+ "en_curs": true
 }
