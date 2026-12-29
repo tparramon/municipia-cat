@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/canovelles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 8,
+  "total": 20,
+  "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 2,
+  "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 84,
+  "pagines": 151,
   "ocr": 1,
-  "pendents": 67
+  "pendents": 57
  },
- "pendents": 67,
+ "pendents": 57,
  "documents": [
   {
    "id": "CVL-2026-97e60e",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-cc0faa",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-312534",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-22c6c6",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-394f6f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-d1b222",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-e4f0c3",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-b6e378",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-09d7b4",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-7c196c",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-827f82",
+   "titol": "Conveni de col·laboració entre l'Agència de Ciberseguretat de Catalunya i les entitats locals que s'adhereixin, l'Ajuntament de Canovelles.",
+   "data": "2023-02-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0076/2023_5_0076_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0076/2023_5_0076_0.pdf",
+   "fitxer": "documents/CVL-2023-827f82.md",
+   "pagines": 9,
+   "paraules": 2907,
+   "sha256": "5dbc417632caee0e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-aec583",
+   "titol": "Sisena addenda al Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Canovelles per a les actuacions del Pla educatiu d'entorn, per al curs acadèmic 2022-2023.",
+   "data": "2023-01-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0011/2023_5_0011_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0011/2023_5_0011_0.pdf",
+   "fitxer": "documents/CVL-2023-aec583.md",
+   "pagines": 11,
+   "paraules": 5945,
+   "sha256": "effbb14f07ac7709",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-00b9e3",
+   "titol": "Conveni marc de col·laboració entre el Consorci d'Educació Especial Montserrat Montero i l'Ajuntament de Canovelles per l'exercici de la competència pròpia local de sosteniment de l'equipament públic d'educació especial.",
+   "data": "2022-12-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2119/2022_11_2119_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2119/2022_11_2119_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 0,
+   "sha256": "478e53daefc700ce",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-efaf5d",
+   "titol": "Addenda al Conveni marc de col·laboració entre el Consorci d'Educació Especial Montserrat Montero i l'Ajuntament de Canovelles per l'exercici de la competència pròpia local de sosteniment de l'equipament públic d'educació especial.",
+   "data": "2022-12-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2120/2022_11_2120_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2120/2022_11_2120_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "5768d864babc38d4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-0d1c8a",
+   "titol": "Conveni marc de col·laboració entre el Servei Català de Trànsit i l'Ajuntament de Canovelles en matèria de seguretat viària.",
+   "data": "2022-08-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0399/2022_5_0399_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0399/2022_5_0399_0.pdf",
+   "fitxer": "documents/CVL-2022-0d1c8a.md",
+   "pagines": 7,
+   "paraules": 2752,
+   "sha256": "7830ddb9bfd9dc1c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-880561",
+   "titol": "Annex 5 al Conveni marc referit a la col·laboració en matèria de controls d'estupefaents amb aportació de kits de detecció de substàncies estupefaents i material de suport, entre el Servei Català de Trànsit i l'Ajuntament de Canovelles.",
+   "data": "2022-08-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0435/2022_5_0435_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0435/2022_5_0435_0.pdf",
+   "fitxer": "documents/CVL-2022-880561.md",
+   "pagines": 5,
+   "paraules": 1292,
+   "sha256": "4868fd73d3dbd35e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-5a8a95",
+   "titol": "Annex 4 al Conveni marc de col·laboració en matèria de controls d'alcoholèmia amb aportació d'etilòmetre entre el Servei Català de Trànsit i l'Ajuntament de Canovelles.",
+   "data": "2022-08-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0434/2022_5_0434_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0434/2022_5_0434_0.pdf",
+   "fitxer": "documents/CVL-2022-5a8a95.md",
+   "pagines": 6,
+   "paraules": 1578,
+   "sha256": "bf344dee3bc8b989",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-4f5823",
+   "titol": "Annex 3 al Conveni marc referit a la col·laboració en matèria de controls de velocitat amb aportació d'aparell cinemòmetre entre el Servei Català de Trànsit i l'Ajuntament de Canovelles.",
+   "data": "2022-08-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0433/2022_5_0433_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0433/2022_5_0433_0.pdf",
+   "fitxer": "documents/CVL-2022-4f5823.md",
+   "pagines": 5,
+   "paraules": 1550,
+   "sha256": "35e72124075ed545",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-4a3e0c",
+   "titol": "Annex 2 al Conveni marc referit a la col·laboració entre el Servei Català de Trànsit i l'Ajuntament de Canovelles per a l'adhesió al sistema d'informació i atenció a les víctimes i afectats d'accidents de trànsit a Catalunya del Servei Català de Trànsit.",
+   "data": "2022-08-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0432/2022_5_0432_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0432/2022_5_0432_0.pdf",
+   "fitxer": "documents/CVL-2022-4a3e0c.md",
+   "pagines": 4,
+   "paraules": 1732,
+   "sha256": "7002d2ed6fd14f0f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-01acbd",
+   "titol": "Conveni pel qual es regula l'adhesió a la Xarxa d'Arxius Municipals en la seva modalitat de Central de Serveis Tècnics entre la Diputació de Barcelona i l'Ajuntament Canovelles.",
+   "data": "2022-05-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0613/2022_11_0613_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0613/2022_11_0613_0.pdf",
+   "fitxer": "documents/CVL-2022-01acbd.md",
+   "pagines": 7,
+   "paraules": 2582,
+   "sha256": "29b5e4c1f83f526d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

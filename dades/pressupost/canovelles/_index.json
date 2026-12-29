@@ -14,19 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/canovelles/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 10,
+  "pagines": 30,
   "ocr": 0,
-  "pendents": 447
+  "pendents": 520
  },
- "pendents": 447,
+ "pendents": 520,
  "documents": [
   {
    "id": "PR-2026-563536",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718267"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-e456aa",
@@ -64,7 +65,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22594503"
+   "fitxa": "https://cido.diba.cat/normativa_local/22594503",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-1a46ef",
+   "titol": "Pressupost i plantilla per a l'any 2027 — Aprovació inicial de modificació — Relació de llocs de treball (BOPB 0)",
+   "data": "2026-12-03",
+   "url": "http://bop.diba.cat/anunci/4023022",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4023022",
+   "fitxer": "documents/PR-2026-1a46ef.md",
+   "pagines": 1,
+   "paraules": 188,
+   "sha256": "a58a2d5cf6be92f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22594503",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-96644a",
+   "titol": "Pressupost i plantilla per a l'any 2027",
+   "data": "2026-12-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1060755&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1060755&type=01&language=ca_ES",
+   "fitxer": "documents/PR-2026-96644a.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "11a63b24f3be0b2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22594503",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-ecbf34",
@@ -83,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22594503"
+   "fitxa": "https://cido.diba.cat/normativa_local/22594503",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-86f5f9",
@@ -102,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22594503"
+   "fitxa": "https://cido.diba.cat/normativa_local/22594503",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-acd44d",
@@ -121,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718267"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-48e121",
@@ -140,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718267"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-b822dd",
@@ -159,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718267"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-d39a20",
@@ -178,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718267"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-9b5c45",
@@ -197,7 +245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718267"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-f953c2",
@@ -216,7 +265,168 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718267"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-41ea91",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 2/26 (BOPB 0)",
+   "data": "2026-06-01",
+   "url": "http://bop.diba.cat/anunci/3950696",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3950696",
+   "fitxer": "documents/PR-2026-41ea91.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "abc24a6cd87130b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-35ea2f",
+   "titol": "Pressupost i plantilla per a l'any 2025",
+   "data": "2026-06-01",
+   "url": "http://bop.diba.cat/anunci/3950658",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3950658",
+   "fitxer": "documents/PR-2026-35ea2f.md",
+   "pagines": 1,
+   "paraules": 229,
+   "sha256": "c4471cce7e2fea21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18588577",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-f3f062",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació — Relació de llocs de treball (DOGC 9675)",
+   "data": "2026-05-29",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045579&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045579&type=01&language=ca_ES",
+   "fitxer": "documents/PR-2026-f3f062.md",
+   "pagines": 1,
+   "paraules": 409,
+   "sha256": "39bd2471b9fec918",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-40f3d9",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació — Relació de llocs de treball (DOGC 9675)",
+   "data": "2026-05-29",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045617&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045617&type=01&language=ca_ES",
+   "fitxer": "documents/PR-2026-40f3d9.md",
+   "pagines": 8,
+   "paraules": 5398,
+   "sha256": "f8a709cc2a2eb2d3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-afdee0",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació — Relació de llocs de treball (DOGC 9675)",
+   "data": "2026-05-29",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045631&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045631&type=01&language=ca_ES",
+   "fitxer": "documents/PR-2026-afdee0.md",
+   "pagines": 2,
+   "paraules": 445,
+   "sha256": "94ed9b60dc29fa09",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-5af91c",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació — Relació de llocs de treball (BOPB 0)",
+   "data": "2026-05-29",
+   "url": "http://bop.diba.cat/anunci/3947289",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3947289",
+   "fitxer": "documents/PR-2026-5af91c.md",
+   "pagines": 1,
+   "paraules": 362,
+   "sha256": "f37468a2925103e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-d41ca1",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació — Relació de llocs de treball (BOPB 0)",
+   "data": "2026-05-29",
+   "url": "http://bop.diba.cat/anunci/3947371",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3947371",
+   "fitxer": "documents/PR-2026-d41ca1.md",
+   "pagines": 2,
+   "paraules": 379,
+   "sha256": "18e4331d42a01778",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-ad2aef",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació — Plantilla (DOGC 9675)",
+   "data": "2026-05-29",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045599&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045599&type=01&language=ca_ES",
+   "fitxer": "documents/PR-2026-ad2aef.md",
+   "pagines": 2,
+   "paraules": 480,
+   "sha256": "7e6ea33d1c8d1d3a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718267",
+   "revisat_obsolet": null
   }
  ]
 }
