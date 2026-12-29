@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/castellbisbal/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 26,
+  "pagines": 115,
   "ocr": 0,
-  "pendents": 196
+  "pendents": 420
  },
- "pendents": 196,
+ "pendents": 420,
  "documents": [
   {
    "id": "OR-2026-eb99af",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22383615"
+   "fitxa": "https://cido.diba.cat/normativa_local/22383615",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e6077e",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22383615"
+   "fitxa": "https://cido.diba.cat/normativa_local/22383615",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-fd05ab",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22383615"
+   "fitxa": "https://cido.diba.cat/normativa_local/22383615",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-12556f",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22383615"
+   "fitxa": "https://cido.diba.cat/normativa_local/22383615",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-857679",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/278022"
+   "fitxa": "https://cido.diba.cat/normativa_local/278022",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-c80b28",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404998"
+   "fitxa": "https://cido.diba.cat/normativa_local/404998",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-7041d4",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 17,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404998"
+   "fitxa": "https://cido.diba.cat/normativa_local/404998",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-72ff73",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21656886"
+   "fitxa": "https://cido.diba.cat/normativa_local/21656886",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-5a5eb1",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404998"
+   "fitxa": "https://cido.diba.cat/normativa_local/404998",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e2c28b",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/404998"
+   "fitxa": "https://cido.diba.cat/normativa_local/404998",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-4550a2",
+   "titol": "Bases generals reguladores per a l'atorgament de subvencions",
+   "data": "2026-03-11",
+   "url": "http://bop.diba.cat/anunci/3906233",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3906233",
+   "fitxer": null,
+   "pagines": 20,
+   "paraules": 0,
+   "sha256": "79e78d408270b1e1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21230528",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-e17221",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3876600",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3876600",
+   "fitxer": "documents/OR-2025-e17221.md",
+   "pagines": 5,
+   "paraules": 1447,
+   "sha256": "a883a60956443286",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/13785209",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-49379b",
+   "titol": "Programa d'inspecció per a la detecció d'habitatges buits",
+   "data": "2025-11-27",
+   "url": "http://bop.diba.cat/anunci/3862686",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3862686",
+   "fitxer": "documents/OR-2025-49379b.md",
+   "pagines": 2,
+   "paraules": 473,
+   "sha256": "fffd3f8f1a336486",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18692554",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-9bae5b",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació definitiva de modificació — Servei d'abastament d'aigua potable / Anunci emès per Àrea Metropolitana de Barcelona (BOPB 0)",
+   "data": "2025-08-26",
+   "url": "http://bop.diba.cat/anunci/3810292",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3810292",
+   "fitxer": "documents/OR-2025-9bae5b.md",
+   "pagines": 5,
+   "paraules": 1601,
+   "sha256": "5b70a7e77c97acb9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/13785209",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-e69d3d",
+   "titol": "Planejament urbanístic",
+   "data": "2025-08-12",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1022328&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1022328&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-e69d3d.md",
+   "pagines": 21,
+   "paraules": 7949,
+   "sha256": "62aa0b51b8f6c6c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6718213",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-eb25e7",
+   "titol": "Reglament de prestació dels serveis municipals d'atenció domiciliària",
+   "data": "2025-06-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1017792&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1017792&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-eb25e7.md",
+   "pagines": 1,
+   "paraules": 157,
+   "sha256": "de5e10c84969a15a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19642515",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-ec740f",
+   "titol": "Reglament de prestació dels serveis municipals d'atenció domiciliària — Aprovació definitiva (BOPB 0)",
+   "data": "2025-06-16",
+   "url": "http://bop.diba.cat/anunci/3781148",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3781148",
+   "fitxer": "documents/OR-2025-ec740f.md",
+   "pagines": 19,
+   "paraules": 6846,
+   "sha256": "993d70201f161a1b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19642515",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-af22fe",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació inicial de modificació — Servei d'abastament d'aigua potable / Anunci emès per Àrea Metropolitana de Barcelona (DOGC 9429)",
+   "data": "2025-06-06",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1016124&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1016124&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-af22fe.md",
+   "pagines": 7,
+   "paraules": 1569,
+   "sha256": "559f627d30aa0c59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/13785209",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-f1d033",
+   "titol": "Reglament regulador del Registre municipal d'habitatges buits",
+   "data": "2025-05-23",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014720&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014720&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-f1d033.md",
+   "pagines": 1,
+   "paraules": 157,
+   "sha256": "9cff4bc9b3e25c73",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18881945",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-35e786",
+   "titol": "Reglament regulador del Registre municipal d'habitatges buits — Aprovació definitiva (BOPB 0)",
+   "data": "2025-04-22",
+   "url": "http://bop.diba.cat/anunci/3757056",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3757056",
+   "fitxer": "documents/OR-2025-35e786.md",
+   "pagines": 8,
+   "paraules": 3448,
+   "sha256": "f05600fc6a2cfe64",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18881945",
+   "revisat_obsolet": null
   }
  ]
 }

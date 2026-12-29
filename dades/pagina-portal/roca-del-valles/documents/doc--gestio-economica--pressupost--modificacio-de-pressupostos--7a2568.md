@@ -1,0 +1,74 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7a2568"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08181"
+titol: "14/2026"
+url: "https://seu-e.cat/documents/4198878/21759305/14-2026/aba5fa4c-5fc8-4b2e-a273-4977555bfed3"
+data: "2026"
+pdf: "https://seu-e.cat/documents/4198878/21759305/14-2026/aba5fa4c-5fc8-4b2e-a273-4977555bfed3"
+pagines: 1
+paraules: 163
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de la Roca del Vallès Data obtenció 03/09/2026 7:51:49AM
+
+Pàg. 1
+RESUM DE MODIFICACIONS DE CRÈDIT
+Expedient: 14/2026
+Grup apunts: Data: 01/09/2026
+Text explicatiu: TRANSFERÈNCIA DE CRÈDITS PER FESTES MAJORS
+Situació expedient: Contabilizado Data comptabilització: 02/09/2026
+PRESSUPOST DE DESPESES
+CAPÍTOLS DENOMINACIÓ ALTES BAIXE
+
+A) OPERACIONS CORRENTS
+
+1.- DESPESES DE PERSONAL
+
+2.- DESPESES CORRENTS EN BÉNS I SERVEIS 17.918,00 17.918,00
+3.- DESPESES FINANCERES
+
+4.- TRANSFERÈNCIES CORRENTS
+5.- FONS DE CONTINGÈNCIA
+
+B) OPERACIONS DE CAPITAL
+
+6.- INVERSIONS REALS
+
+7.- TRANSFERÈNCIES DE CAPITAL
+8.- ACTIUS FINANCERS
+
+9.- PASSIUS FINANCERS
+
+TOTAL PRESSUPOST DE DESPESES 17.918,00 17.918,00
+
+PRESSUPOST D'INGRESSOS
+
+CAPÍTOLS DENOMINACIÓ ALTES BAIXE
+
+A) OPERACIONS CORRENTS
+
+1.- IMPOSTOS DIRECTES
+
+2.- IMPOSTOS INDIRECTES
+
+3.- TAXES, PREUS PÚBLICS I ALTRES INGRESSOS
+4.- TRANSFERÈNCIES CORRENTS
+5.- INGRESSOS PATRIMONIALS
+
+B) OPERACIONS DE CAPITAL
+
+6.- ALIENACIÓ D'INVERSIONS
+
+7.- TRANSFERÈNCIES DE CAPITAL
+8.- ACTIUS FINANCERS
+
+9.- PASSIUS FINANCERS
+
+TOTAL PRESSUPOST D'INGRESSOS
+
