@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 706,
+  "total": 708,
   "pagines": 135,
   "pagines_text": 78,
-  "documents": 571,
-  "documents_text": 526,
+  "documents": 573,
+  "documents_text": 528,
   "sense_text": 57,
   "errors": 45,
-  "paraules": 3727219,
+  "paraules": 3776535,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 78,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-12-16",
   "seccions_propies_amb_data": 44,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 8528
+  "pagines_pdf": 8635
  },
  "documents": [
   {
@@ -11183,7 +11183,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--388609.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e90cd8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08262",
+   "titol": "Ple Ordinari de 26 d'abril de 2017",
+   "url": "https://seu-e.cat/documents/2576402/7775862/Ple+Ordinari+de+26+d%27abril+de+2017/e1c4aee8-d3f6-44b6-895d-12d75f001025",
+   "data": "2017-04-26",
+   "pdf": "https://seu-e.cat/documents/2576402/7775862/Ple+Ordinari+de+26+d%27abril+de+2017/e1c4aee8-d3f6-44b6-895d-12d75f001025",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 20722,
+   "pagines": 46,
+   "extraccio": "text-natiu",
+   "sha256": "1c45245edde0c164590e28db996ba278196c87dcb3bf9787253d3f47644ccc12",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e90cd8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1eef07",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08262",
+   "titol": "Ple Ordinari de 29 de març de 2017",
+   "url": "https://seu-e.cat/documents/2576402/7775862/Ple+Ordinari+de+29+de+mar%C3%A7+de+2017/0f4c6a3e-8a2f-4cb7-853a-cfa5fe01d7dd",
+   "data": "2017-03-29",
+   "pdf": "https://seu-e.cat/documents/2576402/7775862/Ple+Ordinari+de+29+de+mar%C3%A7+de+2017/0f4c6a3e-8a2f-4cb7-853a-cfa5fe01d7dd",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 28594,
+   "pagines": 61,
+   "extraccio": "text-natiu",
+   "sha256": "6735ff126966d6924d232ee90804ff8e4522bc53a212ff001a8612552083d9a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1eef07.md"
   }
  ],
- "pendents": 2252
+ "pendents": 2205,
+ "en_curs": true
 }
