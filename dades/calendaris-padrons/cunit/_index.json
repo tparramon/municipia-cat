@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/cunit/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
-  "sense_document": 0,
+  "total": 20,
+  "amb_text": 19,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 43,
+  "pagines": 99,
   "ocr": 0,
-  "pendents": 165
+  "pendents": 185
  },
- "pendents": 165,
+ "pendents": 185,
  "documents": [
   {
    "id": "CF-2026-da55c8",
@@ -45,7 +45,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22329547"
+   "fitxa": "https://cido.diba.cat/normativa_local/22329547",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-80afdb",
+   "titol": "Calendari i padrons fiscals per a l'any 2026",
+   "data": "2026-08-07",
+   "url": "https://cido.diba.cat/normativa_local/20574247",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "La fitxa del CIDO no té cap publicació al butlletí.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-632ef6",
@@ -64,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20574247"
+   "fitxa": "https://cido.diba.cat/normativa_local/20574247",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-3474bb",
@@ -83,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20574247"
+   "fitxa": "https://cido.diba.cat/normativa_local/20574247",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-9ab8b3",
@@ -102,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20574247"
+   "fitxa": "https://cido.diba.cat/normativa_local/20574247",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-c2c1d3",
@@ -121,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20574247"
+   "fitxa": "https://cido.diba.cat/normativa_local/20574247",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-6fc8ee",
@@ -140,7 +165,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18552104"
+   "fitxa": "https://cido.diba.cat/normativa_local/18552104",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-4a80a2",
@@ -159,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20574247"
+   "fitxa": "https://cido.diba.cat/normativa_local/20574247",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-d7cf7a",
@@ -178,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20574247"
+   "fitxa": "https://cido.diba.cat/normativa_local/20574247",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-59de40",
@@ -197,7 +225,8 @@
    "finestra": null,
    "pagines_text": 29,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20574247"
+   "fitxa": "https://cido.diba.cat/normativa_local/20574247",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-a7506d",
@@ -216,7 +245,188 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20574247"
+   "fitxa": "https://cido.diba.cat/normativa_local/20574247",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-f2993c",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró del preu públic per la recollida de residus d'activitats econòmiques (BOPT 0)",
+   "data": "2025-09-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349846",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349846",
+   "fitxer": "documents/CF-2025-f2993c.md",
+   "pagines": 1,
+   "paraules": 297,
+   "sha256": "8b08dc1641cb21a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18552104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-e56a1c",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa per l'entrada de vehicles a través de les voreres i reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena (BOPT 0)",
+   "data": "2025-09-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/349784",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349784",
+   "fitxer": "documents/CF-2025-e56a1c.md",
+   "pagines": 1,
+   "paraules": 309,
+   "sha256": "12b404aa4858665f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18552104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-c023b7",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa per utilitzacions privatives o aprofitaments especials del domini públic local (BOPT 0)",
+   "data": "2025-07-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/348094",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348094",
+   "fitxer": "documents/CF-2025-c023b7.md",
+   "pagines": 1,
+   "paraules": 295,
+   "sha256": "4141d6c72dfedd43",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18552104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-90f1e0",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa per recollida de residus sòlids urbans (BOPT 0)",
+   "data": "2025-04-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/344913",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/344913",
+   "fitxer": "documents/CF-2025-90f1e0.md",
+   "pagines": 1,
+   "paraules": 195,
+   "sha256": "596e548d2f2796ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18552104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-a510a5",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Matrícules de l'Impost sobre Activitats Econòmiques / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
+   "data": "2025-03-10",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250310&anyp=2025&num=01869&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250310&anyp=2025&num=01869&v=i",
+   "fitxer": "documents/CF-2025-a510a5.md",
+   "pagines": 6,
+   "paraules": 990,
+   "sha256": "1d9614c934d605e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18552104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-df5e0c",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
+   "data": "2025-01-27",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250127&anyp=2025&num=00416&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250127&anyp=2025&num=00416&v=i",
+   "fitxer": "documents/CF-2025-df5e0c.md",
+   "pagines": 42,
+   "paraules": 32739,
+   "sha256": "cdeca0e8da91ebd2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 42,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18552104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-d5b915",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal (BOPT 0)",
+   "data": "2024-12-09",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241209&anyp=2024&num=11016&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241209&anyp=2024&num=11016&v=i",
+   "fitxer": "documents/CF-2024-d5b915.md",
+   "pagines": 2,
+   "paraules": 427,
+   "sha256": "12ca5ce142b84885",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18552104",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-f70c42",
+   "titol": "Calendari i padrons fiscals per a l'any 2024",
+   "data": "2024-09-04",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240904&anyp=2024&num=07723&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240904&anyp=2024&num=07723&v=i",
+   "fitxer": "documents/CF-2024-f70c42.md",
+   "pagines": 1,
+   "paraules": 344,
+   "sha256": "7f100df809762bbc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16323677",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-84f919",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa per a l'entrada de vehicles a traves de les voreres i reserves de via pública per a l'aparcament, càrrega i descàrrega de mercaderies de qualsevol mena (BOPT 0)",
+   "data": "2024-06-14",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240614&anyp=2024&num=05083&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240614&anyp=2024&num=05083&v=i",
+   "fitxer": "documents/CF-2024-84f919.md",
+   "pagines": 1,
+   "paraules": 308,
+   "sha256": "99d1f5440163f7f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16323677",
+   "revisat_obsolet": null
   }
  ]
 }

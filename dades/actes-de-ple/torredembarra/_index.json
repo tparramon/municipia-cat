@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/torredembarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 6,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 3,
-  "pagines": 249,
+  "errors": 6,
+  "pagines": 438,
   "ocr": 0,
-  "pendents": 250
+  "pendents": 240
  },
- "pendents": 250,
+ "pendents": 240,
  "documents": [
   {
    "id": "AP-2026-1141e9",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 51,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-6d798e",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 67,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-853106",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 68,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-d5caf5",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-367cab",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-ae2a4b",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 32,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-be436d",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-c8d1f7",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-96363b",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-0771b0",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-f14434",
+   "titol": "Acta del Ple ordinària del 23 de març de 2026",
+   "data": "2026-03-23",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2026/a0965ef5-1c15-4bdc-8bee-f889adc4f420/05.%202026-03-23.%20Acta%20signada.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/4315360009/2026/a0965ef5-1c15-4bdc-8bee-f889adc4f420/05.%202026-03-23.%20Acta%20signada.pdf (https://media.seu-e.cat/acteca/4315360009/2026/a0965ef5-1c15-4bdc-8bee-f889adc4f420/05.%202026-03-23.%20Acta%20signada.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-ec6e52",
+   "titol": "Acta del Ple ordinària del 23 de març de 2026",
+   "data": "2026-03-23",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2026/1b1eff04-d331-41c0-83ce-9dbaa0000fe8/07.%202026-03-23.%20Certificat%20acta%20Ple.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4315360009/2026/1b1eff04-d331-41c0-83ce-9dbaa0000fe8/07.%202026-03-23.%20Certificat%20acta%20Ple.pdf",
+   "fitxer": "documents/AP-2026-ec6e52.md",
+   "pagines": 22,
+   "paraules": 7475,
+   "sha256": "436c16efd3982398",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-af1fb7",
+   "titol": "Acta del Ple ordinària del 9 de març de 2026",
+   "data": "2026-03-09",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2026/d222260f-0505-45e9-b590-8d084cec9197/04.%202026-03-09.%20Acta%20JGL%20signada.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/4315360009/2026/d222260f-0505-45e9-b590-8d084cec9197/04.%202026-03-09.%20Acta%20JGL%20signada.pdf (https://media.seu-e.cat/acteca/4315360009/2026/d222260f-0505-45e9-b590-8d084cec9197/04.%202026-03-09.%20Acta%20JGL%20signada.pdf: HTTP Error 404: Not",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-4cd614",
+   "titol": "Acta del Ple ordinària del 16 de febrer de 2026",
+   "data": "2026-02-16",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2026/3489f95e-e705-429e-916f-05b6a901e022/08.%202026-02-16.%20Certificat%20acta%20Ple.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4315360009/2026/3489f95e-e705-429e-916f-05b6a901e022/08.%202026-02-16.%20Certificat%20acta%20Ple.pdf",
+   "fitxer": "documents/AP-2026-4cd614.md",
+   "pagines": 44,
+   "paraules": 18270,
+   "sha256": "d71fee9ed0eb1d97",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 44,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-7768c8",
+   "titol": "Acta del Ple ordinària del 16 de febrer de 2026",
+   "data": "2026-02-16",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2026/0f2c05b8-d380-4496-9212-f67bd0c67ce0/05.%202026-02-16.%20Acta%20signada.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/4315360009/2026/0f2c05b8-d380-4496-9212-f67bd0c67ce0/05.%202026-02-16.%20Acta%20signada.pdf (https://media.seu-e.cat/acteca/4315360009/2026/0f2c05b8-d380-4496-9212-f67bd0c67ce0/05.%202026-02-16.%20Acta%20signada.pdf: HTTP Error 404: Not Found)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-b071a2",
+   "titol": "Acta del Ple ordinària del 19 de gener de 2026",
+   "data": "2026-01-19",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2026/c912022f-26e9-44dd-8c8d-55f7f5e4023a/2026-01-19%20Certificat%20acta%20ple.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4315360009/2026/c912022f-26e9-44dd-8c8d-55f7f5e4023a/2026-01-19%20Certificat%20acta%20ple.pdf",
+   "fitxer": "documents/AP-2026-b071a2.md",
+   "pagines": 6,
+   "paraules": 2371,
+   "sha256": "42a1226edf2ca45d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-8ce795",
+   "titol": "Acta del Ple extraordinària del 29 de desembre de 2025",
+   "data": "2025-12-29",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2025/f1c7c46b-df68-409b-bbed-bf17612f0a86/06.%202025-12-29.%20Acta%20Ple%20certificada.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4315360009/2025/f1c7c46b-df68-409b-bbed-bf17612f0a86/06.%202025-12-29.%20Acta%20Ple%20certificada.pdf",
+   "fitxer": "documents/AP-2025-8ce795.md",
+   "pagines": 9,
+   "paraules": 3709,
+   "sha256": "27a33224f345f1f3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-594e8a",
+   "titol": "Acta del Ple ordinària del 22 de desembre de 2025",
+   "data": "2025-12-22",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2025/994becf4-1d78-4376-9c30-7aa58e9262d7/07.%202025-12-22.%20Acta%20Ple%20certificada.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4315360009/2025/994becf4-1d78-4376-9c30-7aa58e9262d7/07.%202025-12-22.%20Acta%20Ple%20certificada.pdf",
+   "fitxer": "documents/AP-2025-594e8a.md",
+   "pagines": 42,
+   "paraules": 17064,
+   "sha256": "d4985314ca7b5a2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 42,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-798dc5",
+   "titol": "Acta del Ple ordinària del 22 de desembre de 2025",
+   "data": "2025-12-22",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2025/94a89713-c767-4892-80c9-e6838340028d/04.%202025-12-22.%20Acta%20JGL%20-%20signada.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4315360009/2025/94a89713-c767-4892-80c9-e6838340028d/04.%202025-12-22.%20Acta%20JGL%20-%20signada.pdf",
+   "fitxer": "documents/AP-2025-798dc5.md",
+   "pagines": 25,
+   "paraules": 12850,
+   "sha256": "f93c53c4d01a14e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-f4b1a2",
+   "titol": "Acta del Ple ordinària del 17 de novembre de 2025",
+   "data": "2025-11-17",
+   "url": "https://media.seu-e.cat/acteca/4315360009/2025/299dd5a5-1a4f-418b-91aa-e68daaabff58/06.%202025-11-17.%20Certificat%20acta.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4315360009/2025/299dd5a5-1a4f-418b-91aa-e68daaabff58/06.%202025-11-17.%20Certificat%20acta.pdf",
+   "fitxer": "documents/AP-2025-f4b1a2.md",
+   "pagines": 41,
+   "paraules": 16978,
+   "sha256": "20dc01b181abce5d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 41,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

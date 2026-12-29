@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/cunit/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 9,
-  "sense_document": 1,
+  "total": 20,
+  "amb_text": 18,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 37,
+  "pagines": 169,
   "ocr": 0,
-  "pendents": 292
+  "pendents": 517
  },
- "pendents": 292,
+ "pendents": 517,
  "documents": [
   {
    "id": "OR-2026-daa63b",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6598165"
+   "fitxa": "https://cido.diba.cat/normativa_local/6598165",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-223e87",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6598165"
+   "fitxa": "https://cido.diba.cat/normativa_local/6598165",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-622edc",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6598165"
+   "fitxa": "https://cido.diba.cat/normativa_local/6598165",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-5904f2",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6598165"
+   "fitxa": "https://cido.diba.cat/normativa_local/6598165",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-6bce0f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6598165"
+   "fitxa": "https://cido.diba.cat/normativa_local/6598165",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-090ddf",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6598165"
+   "fitxa": "https://cido.diba.cat/normativa_local/6598165",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-d5f55c",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-20526d",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18401598"
+   "fitxa": "https://cido.diba.cat/normativa_local/18401598",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-4a84bb",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18401598"
+   "fitxa": "https://cido.diba.cat/normativa_local/18401598",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-d781f6",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6598165"
+   "fitxa": "https://cido.diba.cat/normativa_local/6598165",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-d0f0a2",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 12a modificació puntual del Pla d'ordenació urbanística municipal per millorar la connectivitat i seguretat a les urbanitzacions Els Jardins i Segur de Dalt colindants i pertanyents, respectivament, als municipis de Cunit i Calafell (BOPT 0)",
+   "data": "2025-04-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/344582",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/344582",
+   "fitxer": "documents/OR-2025-d0f0a2.md",
+   "pagines": 1,
+   "paraules": 265,
+   "sha256": "698592476e25830a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6598165",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-8372bf",
+   "titol": "Reglament del Consell de les Persones Grans",
+   "data": "2025-03-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1009988&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1009988&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-8372bf.md",
+   "pagines": 1,
+   "paraules": 271,
+   "sha256": "60f30e2fcb54a785",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18797394",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-c8f71e",
+   "titol": "Reglament del Consell de les Persones Grans — Aprovació definitiva (BOPT 0)",
+   "data": "2025-03-19",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250319&anyp=2025&num=02163&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250319&anyp=2025&num=02163&v=i",
+   "fitxer": "documents/OR-2025-c8f71e.md",
+   "pagines": 9,
+   "paraules": 3070,
+   "sha256": "41266d8f86e41d1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18797394",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-bdb869",
+   "titol": "Pla anual normatiu",
+   "data": "2025-02-27",
+   "url": "https://cunit.eadministracio.cat/preview-document.3",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-b989a9",
+   "titol": "Ordenança reguladora del servei de gestió de residus municipals i neteja viària",
+   "data": "2025-02-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250212&anyp=2025&num=01011&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250212&anyp=2025&num=01011&v=i",
+   "fitxer": "documents/OR-2025-b989a9.md",
+   "pagines": 72,
+   "paraules": 24718,
+   "sha256": "fa469814773aa2e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 72,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18203579",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-8197c8",
+   "titol": "Ordenança reguladora del servei de gestió de residus municipals i neteja viària — Aprovació definitiva (DOGC 9348)",
+   "data": "2025-02-11",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1006079&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1006079&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-8197c8.md",
+   "pagines": 45,
+   "paraules": 24824,
+   "sha256": "bad4ac00082f6112",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 45,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18203579",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-1c3cd3",
+   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil (DUPROCIM) (BOPT 0)",
+   "data": "2025-02-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250205&anyp=2025&num=00766&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250205&anyp=2025&num=00766&v=i",
+   "fitxer": "documents/OR-2025-1c3cd3.md",
+   "pagines": 1,
+   "paraules": 285,
+   "sha256": "be7a8833c72a2f6c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18401598",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-c3dc6b",
+   "titol": "Reglament del Consell de les Persones Grans — Aprovació inicial (BOPT 0)",
+   "data": "2025-01-24",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250124&anyp=2025&num=00380&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250124&anyp=2025&num=00380&v=i",
+   "fitxer": "documents/OR-2025-c3dc6b.md",
+   "pagines": 1,
+   "paraules": 249,
+   "sha256": "dc0a9efe795828d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18797394",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-76b45a",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 11a modificació Pla d'ordenació urbanística municipal del per a l'ajust dels sistemes en quatre àmbits discontinus (BOPT 0)",
+   "data": "2025-01-08",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250108&anyp=2024&num=12336&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250108&anyp=2024&num=12336&v=i",
+   "fitxer": "documents/OR-2025-76b45a.md",
+   "pagines": 1,
+   "paraules": 278,
+   "sha256": "0abff582bfdde588",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6598165",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2024-6086f8",
+   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil (DUPROCIM) (BOPT 0)",
+   "data": "2024-11-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241113&anyp=2024&num=10103&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241113&anyp=2024&num=10103&v=i",
+   "fitxer": "documents/OR-2024-6086f8.md",
+   "pagines": 1,
+   "paraules": 287,
+   "sha256": "d116a6231c8a9a46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18401598",
+   "revisat_obsolet": null
   }
  ]
 }

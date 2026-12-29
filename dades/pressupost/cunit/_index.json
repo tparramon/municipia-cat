@@ -14,19 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/cunit/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 64,
+  "pagines": 84,
   "ocr": 0,
-  "pendents": 261
+  "pendents": 351
  },
- "pendents": 261,
+ "pendents": 351,
  "documents": [
   {
    "id": "PR-2026-34ba92",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718232"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-4dae59",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 52,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718232"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-d37a0d",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22469695"
+   "fitxa": "https://cido.diba.cat/normativa_local/22469695",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-be4ee8",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718232"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-346a6f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718232"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-6a6d4f",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718232"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-5a50ac",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18517915"
+   "fitxa": "https://cido.diba.cat/normativa_local/18517915",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-e66176",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718232"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-7c2cba",
@@ -197,7 +205,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718232"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-18549b",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 13/26 (BOPT 0)",
+   "data": "2026-07-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362794",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362794",
+   "fitxer": "documents/PR-2026-18549b.md",
+   "pagines": 1,
+   "paraules": 141,
+   "sha256": "e42d153293702906",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-bc832e",
@@ -216,7 +245,188 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20718232"
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-11f552",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 9/26 (BOPT 0)",
+   "data": "2026-07-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361862",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361862",
+   "fitxer": "documents/PR-2026-11f552.md",
+   "pagines": 2,
+   "paraules": 384,
+   "sha256": "d4079b4fc732c1ad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-e0924b",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 9/26 (BOPT 0)",
+   "data": "2026-06-09",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360673",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360673",
+   "fitxer": "documents/PR-2026-e0924b.md",
+   "pagines": 1,
+   "paraules": 144,
+   "sha256": "b3dc8aae42a72111",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-be0f16",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 6/26 (BOPT 0)",
+   "data": "2026-05-15",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359771",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359771",
+   "fitxer": "documents/PR-2026-be0f16.md",
+   "pagines": 2,
+   "paraules": 419,
+   "sha256": "4f06f071eaeb2c79",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-c36406",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 6/26 (BOPT 0)",
+   "data": "2026-04-02",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358147",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358147",
+   "fitxer": "documents/PR-2026-c36406.md",
+   "pagines": 1,
+   "paraules": 144,
+   "sha256": "8a161c1489cf8f3f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2025-200236",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva (BOPT 0)",
+   "data": "2025-12-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/354748",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354748",
+   "fitxer": "documents/PR-2025-200236.md",
+   "pagines": 7,
+   "paraules": 1188,
+   "sha256": "44d7f17f373aade8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2025-04e84c",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 22/25 (BOPT 0)",
+   "data": "2025-12-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353692",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353692",
+   "fitxer": "documents/PR-2025-04e84c.md",
+   "pagines": 2,
+   "paraules": 402,
+   "sha256": "a6b09605fbe5a8ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18517915",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2025-262c44",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial (BOPT 0)",
+   "data": "2025-12-01",
+   "url": "https://www.dipta.cat/bopt/web/anunci/353554",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353554",
+   "fitxer": "documents/PR-2025-262c44.md",
+   "pagines": 1,
+   "paraules": 260,
+   "sha256": "ede669afc81ba470",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20718232",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2025-b9803f",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 22/25 (BOPT 0)",
+   "data": "2025-11-12",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352480",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352480",
+   "fitxer": "documents/PR-2025-b9803f.md",
+   "pagines": 1,
+   "paraules": 141,
+   "sha256": "1959a23ff8fcc9d8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18517915",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2025-0dbbac",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 18/25 (BOPT 0)",
+   "data": "2025-10-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352061",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352061",
+   "fitxer": "documents/PR-2025-0dbbac.md",
+   "pagines": 2,
+   "paraules": 395,
+   "sha256": "a47b21627399b7c9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18517915",
+   "revisat_obsolet": null
   }
  ]
 }

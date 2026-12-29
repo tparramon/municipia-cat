@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/balaguer/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 12,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 611,
+  "pagines": 723,
   "ocr": 0,
-  "pendents": 103
+  "pendents": 101
  },
- "pendents": 103,
+ "pendents": 101,
  "documents": [
   {
    "id": "AP-2026-a8449e",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 116,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-ef5a2f",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 51,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-9e8deb",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 86,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-422f98",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 67,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-f4affb",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 79,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-250d98",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 79,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-d681e7",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-bc7a0e",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 55,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-e90a1b",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 51,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2025-a67d74",
@@ -216,7 +225,48 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-9df1da",
+   "titol": "Acta del Ple ordinària del 25 de setembre de 2025",
+   "data": "2025-09-25",
+   "url": "https://media.seu-e.cat/acteca/2504040003/2025/a8d62585-c868-4917-a378-516848f9630e/8-Acta%20Ple%20ordinari%20de%2025%20de%20setembre%20de%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2504040003/2025/a8d62585-c868-4917-a378-516848f9630e/8-Acta%20Ple%20ordinari%20de%2025%20de%20setembre%20de%202025.pdf",
+   "fitxer": "documents/AP-2025-9df1da.md",
+   "pagines": 38,
+   "paraules": 14580,
+   "sha256": "cd097d9256d7e12b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 38,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-d91d27",
+   "titol": "Acta del Ple ordinària del 31 de juliol de 2025",
+   "data": "2025-07-31",
+   "url": "https://media.seu-e.cat/acteca/2504040003/2025/d8f8a3b7-7e42-4adf-b84b-4790ce18339e/7-Acta%20Ple%20ordinari%20de%2031%20de%20juliol%20de%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2504040003/2025/d8f8a3b7-7e42-4adf-b84b-4790ce18339e/7-Acta%20Ple%20ordinari%20de%2031%20de%20juliol%20de%202025.pdf",
+   "fitxer": "documents/AP-2025-d91d27.md",
+   "pagines": 74,
+   "paraules": 29267,
+   "sha256": "65b202bcaed8410b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 74,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
