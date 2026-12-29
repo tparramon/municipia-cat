@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/badiadelvalles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 20,
+  "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 3,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 61,
+  "pagines": 149,
   "ocr": 2,
-  "pendents": 70
+  "pendents": 60
  },
- "pendents": 70,
+ "pendents": 60,
  "documents": [
   {
    "id": "CVL-2025-c67ed2",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-c4632e",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-c742a0",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-e5b298",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-852c0f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-31019a",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-617db4",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-e1a97a",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-a8a6ca",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-6cee2c",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-17ccb7",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Badia del Vallès per al desenvolupament del Programa de suport a l'ocupació juvenil de la convocatòria 2023, que promou el Servei Públic d'Ocupació de Catalunya (SOC).",
+   "data": "2024-04-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0367/2024_11_0367_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0367/2024_11_0367_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "a209646bcae7b728",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-12c105",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Badia del Vallès relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0388/2024_5_0388_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0388/2024_5_0388_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "86b0f4ef922c8182",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-cfeb52",
+   "titol": "Conveni de col·laboració i d'encàrrec de gestió entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Badia del Vallès relatiu a l'Oficina local d'habitatge situada en aquest/a municipi/comarca, per als anys 2024-2027.",
+   "data": "2024-02-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0023/2024_5_0023_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0023/2024_5_0023_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "eb64b4d6f19e25b9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-58f639",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Badia del Vallès i la Diputació de Barcelona per a la gestió integrada a la Xarxa de Biblioteques Municipals (XBM), de la biblioteca d'aquest municipi.",
+   "data": "2023-12-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1864/2023_11_1864_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1864/2023_11_1864_0.pdf",
+   "fitxer": "documents/CVL-2023-58f639.md",
+   "pagines": 17,
+   "paraules": 6241,
+   "sha256": "3216c372206d66d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-f48ff0",
+   "titol": "Conveni de col·laboració entre l'Àrea Metropolitana de Barcelona (AMB) i l'Ajuntament de Badia del Vallès per a la instal·lació, l'explotació i el manteniment de punts de recàrrega per a vehicles elèctrics al seu municipi.",
+   "data": "2023-12-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2822/2023_11_2822_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2822/2023_11_2822_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 4284,
+   "sha256": "e7c2f5421ef567c0",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-a622e7",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès occidental i l'Ajuntament de Badia del Vallès per al desenvolupament del programa referents d'ocupació juvenil de la convocatòria 2022, que promou el Servei Públic d'Ocupació (SOC) de Catalunya.",
+   "data": "2023-12-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2115/2023_11_2115_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2115/2023_11_2115_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "723b4890a04e6fbd",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-9f8938",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Badia del Vallès per al desenvolupament dels serveis de la Xarxa itinerant per a la dinamització de l'ocupació i el comerç, de les anualitats 2023 i 2024.",
+   "data": "2023-12-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1892/2023_11_1892_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1892/2023_11_1892_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "843c9b6aaaf510d7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-834f7b",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Badia del Vallès per al Pla educatiu d'entorn.",
+   "data": "2023-08-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1496/2023_5_1496_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1496/2023_5_1496_0.pdf",
+   "fitxer": "documents/CVL-2023-834f7b.md",
+   "pagines": 9,
+   "paraules": 4157,
+   "sha256": "cd17c0272c8cbece",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-81b676",
+   "titol": "Setena addenda al Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Badia del Vallès per a les actuacions del Pla educatiu d'entorn.",
+   "data": "2023-07-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0423/2023_5_0423_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0423/2023_5_0423_0.pdf",
+   "fitxer": "documents/CVL-2023-81b676.md",
+   "pagines": 11,
+   "paraules": 6018,
+   "sha256": "152e2b0fe6b4ec04",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-16eafb",
+   "titol": "Addenda al Conveni de col·laboració entre l'Ajuntament de Badia del Vallès i l'Àrea Metropolitana de Barcelona (AMB) per al finançament de les obres de millora de les instal·lacions esportives exteriors al complex esportiu de l'Avinguda Tibidabo a Badia del Vallès.",
+   "data": "2023-06-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2839/2023_11_2839_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2839/2023_11_2839_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "b00f8bade8d7d7a8",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

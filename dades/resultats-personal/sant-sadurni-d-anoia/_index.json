@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santsadurnidanoia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
-  "sense_document": 2,
+  "total": 20,
+  "amb_text": 5,
+  "sense_document": 4,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 6,
-  "pagines": 15,
+  "errors": 11,
+  "pagines": 27,
   "ocr": 0,
-  "pendents": 120
+  "pendents": 253
  },
- "pendents": 120,
+ "pendents": 253,
  "documents": [
   {
    "id": "RP-2026-db3cab",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-967388",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-6a9795",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-3f6a49",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-596510",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21302410"
+   "fitxa": "https://cido.diba.cat/oposicions/21302410",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-363bf3",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-d1ec50",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21302410"
+   "fitxa": "https://cido.diba.cat/oposicions/21302410",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-fba19a",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-f26984",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-2ec9bb",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-1cc6f1",
+   "titol": "Borsa de treball de places de Tècnic mitjà de recursos humans",
+   "data": "2026-02-09",
+   "url": "https://seuelectronica.santsadurni.cat/siac/Tablon_ver_doc.aspx?id=8705&fichero=10561",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-a7a2ab",
+   "titol": "Borsa de treball de places de Tècnic mitjà de recursos humans — Resultats (TA 0)",
+   "data": "2026-02-05",
+   "url": "https://seuelectronica.santsadurni.cat/siac/Tablon_ver_doc.aspx?id=8705&fichero=10539",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-e1263c",
+   "titol": "Borsa de treball de places d'Administratiu — Modificació — Anunci 16/01/2026 (TA 0)",
+   "data": "2026-01-22",
+   "url": "https://seuelectronica.santsadurni.cat/siac/Tablon_ver_doc.aspx?id=8703&fichero=10500",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "seuelectronica.santsadurni.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-8a0540",
+   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Data de la prova — Català (TA 0)",
+   "data": "2026-01-16",
+   "url": "https://seuelectronica.santsadurni.cat/siac/Tablon_ver_doc.aspx?id=8703&fichero=10491",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "seuelectronica.santsadurni.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-d3e329",
+   "titol": "Borsa de treball de places de Tècnic mitjà de gestió — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "data": "2026-01-15",
+   "url": "https://seuelectronica.santsadurni.cat/siac/Tablon_ver_doc.aspx?id=8674&fichero=10488",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "seuelectronica.santsadurni.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-1de908",
+   "titol": "Borsa de treball de places de Tècnic mitjà de recursos humans — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "data": "2026-01-13",
+   "url": "https://seuelectronica.santsadurni.cat/siac/Tablon_ver_doc.aspx?id=8705&fichero=10479",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "seuelectronica.santsadurni.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-6337fa",
+   "titol": "Borsa de treball de places d'Educador de l'escola bressol",
+   "data": "2026-01-13",
+   "url": "https://tauler.seu-e.cat/detall?idEns=824010007&idEdicte=8787",
+   "pdf": "https://tauler.seu-e.cat/api/documents/0f23a114-3233-4756-a71d-381a25f58f39/info?ens=824010007",
+   "fitxer": "documents/RP-2026-6337fa.md",
+   "pagines": 6,
+   "paraules": 2130,
+   "sha256": "cb2224e0552c32c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20488240",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-1d4adc",
+   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2026-01-07",
+   "url": "https://tauler.seu-e.cat/detall?idEns=824010007&idEdicte=8773",
+   "pdf": "https://tauler.seu-e.cat/api/documents/940c9d40-1b6b-4dbf-a3a2-2c25dfc1b5ad/info?ens=824010007",
+   "fitxer": "documents/RP-2026-1d4adc.md",
+   "pagines": 5,
+   "paraules": 1931,
+   "sha256": "db08c136698433d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20625339",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2025-78afd1",
+   "titol": "Borsa de treball de places de Tècnic mitjà de gestió — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "data": "2025-12-31",
+   "url": "https://seuelectronica.santsadurni.cat/siac/Tablon_ver_doc.aspx?id=8674&fichero=10456",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "seuelectronica.santsadurni.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2025-2bf8a8",
+   "titol": "1 plaça de Tècnic mitjà de gestió - tècnic de serveis econòmics",
+   "data": "2025-12-19",
+   "url": "https://tauler.seu-e.cat/detall?idEns=824010007&idEdicte=8750",
+   "pdf": "https://tauler.seu-e.cat/api/documents/77b80339-c12f-4f4d-a7a8-8132cf60437e/info?ens=824010007",
+   "fitxer": "documents/RP-2025-2bf8a8.md",
+   "pagines": 1,
+   "paraules": 597,
+   "sha256": "15c668578e6dbff7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20480643",
+   "revisat_obsolet": null
   }
  ]
 }
