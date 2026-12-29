@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 69,
-  "amb_text": 59,
+  "total": 70,
+  "amb_text": 60,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 2635,
+  "pagines": 2652,
   "ocr": 0,
-  "pendents": 175
+  "pendents": 174
  },
- "pendents": 175,
+ "pendents": 174,
  "documents": [
   {
    "id": "AP-2026-419d7f",
@@ -1404,6 +1404,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2022-d3577b",
+   "titol": "Acta del Ple extraordinària del 22 de abril de 2022",
+   "data": "2022-04-22",
+   "url": "https://media.seu-e.cat/acteca/4305160009/2022/0d6d7eb1-8087-4ce4-8454-baaeb165b1c5/Acta%20ple%2022-04-2022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4305160009/2022/0d6d7eb1-8087-4ce4-8454-baaeb165b1c5/Acta%20ple%2022-04-2022.pdf",
+   "fitxer": "documents/AP-2022-d3577b.md",
+   "pagines": 17,
+   "paraules": 6103,
+   "sha256": "a36a4f1b6b3a4407",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
