@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 20,
-  "amb_text": 20,
+  "total": 21,
+  "amb_text": 21,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 686,
+  "pagines": 729,
   "ocr": 0,
-  "pendents": 185
+  "pendents": 184
  },
- "pendents": 185,
+ "pendents": 184,
  "documents": [
   {
    "id": "AP-2026-cc3065",
@@ -424,6 +424,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 32,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-13579e",
+   "titol": "Acta del Ple ordinària del 25 de febrer de 2025",
+   "data": "2025-02-25",
+   "url": "https://media.seu-e.cat/acteca/805170005/2025/4e997487-9b51-4e2d-8057-6380c10c5018/7.1%20Acta%20Ple%20anonimitzada%20de%2025%20de%20febrer.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/805170005/2025/4e997487-9b51-4e2d-8057-6380c10c5018/7.1%20Acta%20Ple%20anonimitzada%20de%2025%20de%20febrer.pdf",
+   "fitxer": "documents/AP-2025-13579e.md",
+   "pagines": 43,
+   "paraules": 19742,
+   "sha256": "49623e2a47de198f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 43,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

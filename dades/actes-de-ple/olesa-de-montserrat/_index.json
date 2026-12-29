@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 20,
-  "amb_text": 20,
+  "total": 21,
+  "amb_text": 21,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 832,
+  "pagines": 889,
   "ocr": 0,
-  "pendents": 169
+  "pendents": 168
  },
- "pendents": 169,
+ "pendents": 168,
  "documents": [
   {
    "id": "AP-2026-125a05",
@@ -424,6 +424,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-bb6f29",
+   "titol": "Acta del Ple ordinària del 19 de desembre de 2024",
+   "data": "2024-12-19",
+   "url": "https://media.seu-e.cat/acteca/814770005/2024/c7c2febd-6648-422f-872a-1494e5cf86bc/(14)%20Acta%20Ple%2019-12-24%20Ordin%e0ria.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/814770005/2024/c7c2febd-6648-422f-872a-1494e5cf86bc/(14)%20Acta%20Ple%2019-12-24%20Ordin%e0ria.pdf",
+   "fitxer": "documents/AP-2024-bb6f29.md",
+   "pagines": 57,
+   "paraules": 28033,
+   "sha256": "acbb49a864821780",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 57,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

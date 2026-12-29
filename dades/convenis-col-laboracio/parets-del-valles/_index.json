@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/paretsdelvalles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 13,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 75,
-  "ocr": 1,
-  "pendents": 97
+  "pagines": 96,
+  "ocr": 4,
+  "pendents": 94
  },
- "pendents": 97,
+ "pendents": 94,
  "documents": [
   {
    "id": "CVL-2025-41657d",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-2a7585",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-9fd942",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-76be2a",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-772274",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-61db6b",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-fb49db",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-c576a7",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f599ae",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-be0a4a",
@@ -216,7 +225,68 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-d3192f",
+   "titol": "Conveni entre l'Ajuntament de Parets del Vallès i l'Escola ACESCO per a l'articulació de la col·laboració per al Programa de reutilització dels llibres de text i projectes d'innovació educativa per als ensenyaments de secundària.",
+   "data": "2025-07-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1563/2025_11_1563_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1563/2025_11_1563_0.pdf",
+   "fitxer": "documents/CVL-2025-d3192f.md",
+   "pagines": 7,
+   "paraules": 3184,
+   "sha256": "253411907c5bdafd",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-6ee5a2",
+   "titol": "Conveni entre l'Ajuntament de Parets del Vallès i l'Institut La Sínia per a l'articulació de la col·laboració per al Programa de reutilització dels llibres de text i projectes d'innovació educativa per als ensenyaments de secundària.",
+   "data": "2025-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0322/2025_5_0322_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0322/2025_5_0322_0.pdf",
+   "fitxer": "documents/CVL-2025-6ee5a2.md",
+   "pagines": 7,
+   "paraules": 3105,
+   "sha256": "4ccf4b8f6625f45f",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-bd9db4",
+   "titol": "Conveni entre l'Ajuntament de Parets del Vallès i l'Escola Vila Parietes per a l'articulació de la col·laboració per al Programa de reutilització dels llibres de text i projectes d'innovació educativa per als ensenyaments de primària.",
+   "data": "2025-05-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0321/2025_5_0321_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0321/2025_5_0321_0.pdf",
+   "fitxer": "documents/CVL-2025-bd9db4.md",
+   "pagines": 7,
+   "paraules": 3057,
+   "sha256": "75b38eb6cc5418ed",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
