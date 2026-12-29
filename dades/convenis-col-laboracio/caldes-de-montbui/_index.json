@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/caldesdemontbui/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 21,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 50,
-  "ocr": 0,
-  "pendents": 126
+  "pagines": 107,
+  "ocr": 9,
+  "pendents": 115
  },
- "pendents": 126,
+ "pendents": 115,
  "documents": [
   {
    "id": "CVL-2026-50dda1",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-b2d4d8",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-97ad17",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-530996",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-1ba2ab",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-a56858",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b12d3f",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-e26d4a",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4d8f74",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-3fde0e",
@@ -216,7 +225,228 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-e3434a",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Caldes de Montbui i l'entitat AMPA CEIP Montbui de Caldes de Montbui per al desenvolupament d'accions i activitats socioeducatives.",
+   "data": "2025-10-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1667/2025_11_1667_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1667/2025_11_1667_0.pdf",
+   "fitxer": "documents/CVL-2025-e3434a.md",
+   "pagines": 4,
+   "paraules": 1859,
+   "sha256": "4ccb0435449b6286",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-772274",
+   "titol": "Conveni de coordinació intermunicipal entre l'Ajuntament de Santa Eulàlia de Ronçana i diferents Ajuntaments de les comarques del Vallès Occidental i el Vallès Oriental per a la prestació conjunta del servei de taxi en l'àmbit territorial.",
+   "data": "2025-10-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2222/2025_11_2222_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2222/2025_11_2222_0.pdf",
+   "fitxer": "documents/CVL-2025-772274.md",
+   "pagines": 12,
+   "paraules": 2923,
+   "sha256": "2122a4b5b00d7157",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-8a45d6",
+   "titol": "Primera addenda al Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya i l'Ajuntament de Caldes de Montbui en relació amb l'Oficina de Rehabilitació Comarcal per a la gestió dels ajuts en matèria de rehabilitació residencial aprovats per la Generalitat de Catalunya en el marc del Pla estatal de recuperació, transformació i resiliència per fer front a la crisi derivada de la COVID-19 i de l'instrument de recuperació Next Generation EU.",
+   "data": "2025-09-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0804/2025_5_0804_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0804/2025_5_0804_0.pdf",
+   "fitxer": "documents/CVL-2025-8a45d6.md",
+   "pagines": 4,
+   "paraules": 1995,
+   "sha256": "7614f46ea2f2037e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-e1b5e4",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Caldes de Montbui i l'entitat Colla de Bastoners de Caldes de Montbui per al desenvolupament de programes culturals.",
+   "data": "2025-07-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0813/2025_11_0813_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0813/2025_11_0813_0.pdf",
+   "fitxer": "documents/CVL-2025-e1b5e4.md",
+   "pagines": 4,
+   "paraules": 1432,
+   "sha256": "a87f6b067cba7e1c",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "2 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-435d0b",
+   "titol": "Addenda al Conveni de Col·laboració entre l'Ajuntament de Caldes de Montbui, l'Ajuntament de La Llagosta, l'Ajuntament de Palau-solità i Plegamans, l'Ajuntament de Polinyà, Santa Perpètua de Mogoda i l'Ajuntament de Sentmenat, per a l'execució del projecte del Catàleg 2025 del Pla de cooperació Xarxa Governs Locals 2024-2027 Go On Local 2025 Modernització del comerç de proximitat de la Riera de Caldes.",
+   "data": "2025-07-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1580/2025_11_1580_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1580/2025_11_1580_0.pdf",
+   "fitxer": "documents/CVL-2025-435d0b.md",
+   "pagines": 3,
+   "paraules": 989,
+   "sha256": "d9b3ef6c6bfd4e52",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-3e1862",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Caldes de Montbui i l'entitat Colla de Geganters de Caldes de Montbui per al desenvolupament de programes culturals.",
+   "data": "2025-07-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0814/2025_11_0814_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0814/2025_11_0814_0.pdf",
+   "fitxer": "documents/CVL-2025-3e1862.md",
+   "pagines": 4,
+   "paraules": 1647,
+   "sha256": "0155d7b15a8d890b",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-45476a",
+   "titol": "Pròrroga del Conveni d'adhesió a la Xarxa de Museus Locals, formalitzat en data 1 de juliol de 2021 per la Diputació de Barcelona i l'Ajuntament de Caldes de Montbui, per prorrogar la seva vigència fins el 30 de juny de 2026.",
+   "data": "2025-07-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1197/2025_11_1197_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1197/2025_11_1197_0.pdf",
+   "fitxer": "documents/CVL-2025-45476a.md",
+   "pagines": 3,
+   "paraules": 762,
+   "sha256": "6a75b6394cc8509f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-3fa450",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Caldes de Montbui, relatiu al programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0264/2025_5_0264_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0264/2025_5_0264_0.pdf",
+   "fitxer": "documents/CVL-2025-3fa450.md",
+   "pagines": 9,
+   "paraules": 4669,
+   "sha256": "77ace3bf59f79814",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-6707b3",
+   "titol": "Conveni de Col·laboració entre l'Ajuntament de Caldes de Montbui, l'Ajuntament de La Llagosta, l'Ajuntament de Palau-solità i Plegamans, l'Ajuntament de Polinyà, Santa Perpètua de Mogoda i l'Ajuntament de Sentmenat, per a l'execució del projecte del Catàleg 2025 del Pla de cooperació Xarxa Governs Locals 2024-2027 Go On Local 2025 Modernització del comerç de proximitat de la Riera de Caldes.",
+   "data": "2025-05-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1430/2025_11_1430_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1430/2025_11_1430_0.pdf",
+   "fitxer": "documents/CVL-2025-6707b3.md",
+   "pagines": 4,
+   "paraules": 1430,
+   "sha256": "3499ab3105fb8562",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-84fa91",
+   "titol": "Conveni de Col·laboració entre l'Ajuntament de Montbui, l'Ajuntament de La Llagosta, l'Ajuntament de Palau-solità i Plegamans, l'Ajuntament de Polinyà, l'Ajuntament de Santa Perpètua de Mogoda i l'Ajuntament de Sentmenat, per a la contractació del servei de manteniment 2025 de la plataforma compraprop.rieradecaldes.com.",
+   "data": "2025-05-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1489/2025_11_1489_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1489/2025_11_1489_0.pdf",
+   "fitxer": "documents/CVL-2025-84fa91.md",
+   "pagines": 3,
+   "paraules": 1148,
+   "sha256": "f52f1cd9edf916f7",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-239495",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament de Territori, Habitatge i Transició Ecològica, l'Autoritat del Transport Metropolità (ATM), l'Ajuntament de Caldes de Montbui i l'empresa Ferrocarriles y Transportes, SA per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera a Caldes de Montbui.",
+   "data": "2025-04-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0648/2025_5_0648_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0648/2025_5_0648_0.pdf",
+   "fitxer": "documents/CVL-2025-239495.md",
+   "pagines": 7,
+   "paraules": 4047,
+   "sha256": "47154f3fa8cc7465",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
