@@ -63,7 +63,7 @@ test('el JSON-LD enllaça el portal i la web oficial si hi són', () => {
 
 test('un municipi sense documents té una descripció honesta', () => {
   const m = metadadesMunicipi({ ine: '17001', nom: 'Agullana', comarca: null, documents: 0 })
-  assert.match(m.description, /Encara no hi ha cap document transcrit/)
+  assert.match(m.description, /Encara no hi ha cap document amb text/)
   assert.equal(m.jsonLd.address.addressRegion, 'Catalunya')
 })
 
@@ -130,12 +130,12 @@ test('la fitxa en markdown té les dades, les adreces i la citació', () => {
     portal: 'https://seu-e.cat/ca/web/agullana/govern-obert-i-transparencia',
   })
   assert.ok(md.startsWith('# Agullana (Alt Empordà)'))
-  assert.match(md, /INE 17001/)
+  assert.match(md, /Codi INE: 17001/)
   assert.match(md, /Documents amb text: 128/)
   assert.match(md, /\/text\/17001\/index\.json/)
   assert.match(md, /\/text\/17001\/llms\.txt/)
   assert.match(md, /\/municipi\/17001\.md/)
   assert.match(md, /\/dades\/agullana\/novetats\.xml/)
-  assert.match(md, /CC-BY 4\.0/)
+  assert.match(md, /CC BY 4.0/)
   assert.equal(municipiMarkdown(null), null)
 })

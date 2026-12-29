@@ -5,17 +5,17 @@ import Correu from '@/components/Correu.vue'
 
 <template>
   <div class="marc">
-    <article class="pagina-text">
-      <p class="eyebrow">Contacte</p>
-      <h1 class="titular">Escriu-nos</h1>
+    <header class="cap-pagina">
+      <h1 class="titular">Contacte</h1>
       <p class="entradeta">
-        MunicipIA és un projecte obert i col·laboratiu. No té formularis perquè
-        no recollim dades: per parlar amb nosaltres només cal un correu
-        electrònic. Els botons d’aquesta pàgina obren el teu programa de correu
-        amb l’adreça ja posada.
+        Escriu-nos un correu. Els botons d’aquesta pàgina obren el teu programa de
+        correu amb l’adreça posada.
       </p>
+    </header>
 
-      <div class="contacte-bloc">
+    <article class="pagina-text">
+
+      <section>
         <h2>Incidències, errors i supressió de dades</h2>
         <p>
           Per avisar d’un document que no es llegeix bé, d’una transcripció amb
@@ -23,31 +23,29 @@ import Correu from '@/components/Correu.vue'
           També és el canal per demanar que s’esborri informació de MunicipIA.
         </p>
         <p>
-          <Correu compte="incidencies" class="boto-fort" />
+          <Correu compte="incidencies" class="boto fort" />
         </p>
-      </div>
+      </section>
 
-      <div class="contacte-bloc">
+      <section>
         <h2>Dubtes, col·laboració i mitjans</h2>
         <p>
           Per a ajuntaments que volen corregir alguna cosa o aportar una font
           nova, per a institucions i mitjans, i per a qui vulgui col·laborar o
-          preguntar com reutilitzar el corpus.
+          preguntar com reutilitzar els textos.
         </p>
         <p>
-          <Correu compte="general" text="Escriu-nos un correu" class="boto-pla" />
+          <Correu compte="general" text="Escriu-nos un correu" class="boto" />
         </p>
-      </div>
+      </section>
 
       <h2>Què pots demanar</h2>
       <ul>
         <li>
-          Que esborrem de MunicipIA un document o una dada que t’afecta, o que
-          el desindexem dels cercadors.
+          Que esborrem de MunicipIA un document o una dada que t’afecta, o que el document deixi de sortir als cercadors.
         </li>
         <li>
-          Que corregim una transcripció mal llegida. Si pots, enllaça el
-          document i digues-nos el fragment.
+          Que corregim un text mal llegit. Si pots, envia’ns l’enllaç del document i indica’ns el fragment.
         </li>
         <li>
           Que afegim una font oficial d’un ajuntament que encara no en té cap.
@@ -58,12 +56,12 @@ import Correu from '@/components/Correu.vue'
       <p>
         Les dades personals que apareixen dins dels documents les publiquen els
         ajuntaments i la Generalitat: qui respon del tractament és l’organisme
-        que les va publicar. Tot i així, podem retirar la nostra còpia. Ho
-        expliquem a l’<RouterLink to="/avis-legal">avís legal</RouterLink> i a
-        la <RouterLink to="/privacitat">privacitat</RouterLink>.
+        que les va publicar. Tot i això, podem retirar la nostra còpia. Ho
+        expliquem a l’<RouterLink to="/avis-legal">avís legal</RouterLink> i a la pàgina de
+        <RouterLink to="/privacitat">privacitat</RouterLink>.
       </p>
 
-      <p class="meta-pagina">Revisat el 26 de desembre de 2026.</p>
+      <p class="revisio">Darrera revisió: 26 de desembre de 2026.</p>
     </article>
   </div>
 </template>

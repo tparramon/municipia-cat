@@ -1,108 +1,91 @@
 <script setup>
 import { computed, onMounted, ref } from 'vue'
-import { RouterLink } from 'vue-router'
-import directori from '@dades/municipis.json'
 import { carregaXifres } from '@/lib/estadistiques.js'
 import { formataNombre } from '@/lib/dades.js'
 import Xifres from '@/components/Xifres.vue'
 
-// Les xifres són un actiu estàtic petit (`/dades/xifres.json`, uns quants KB):
-// es demana en muntar la vista, no a l'arrencar l'aplicació (issue #69).
 const dades = ref(null)
 
 onMounted(async () => {
   dades.value = await carregaXifres()
 })
 
-// Les xifres surten de les estadístiques, no de sumar els municipis u a u:
-// `resum.json` té una entrada per a tots els 947 (els que no tenen portal hi
-// són amb zero) i comptar-ne les claus deia que els 947 estaven ingerits.
-const documents = computed(() => dades.value?.totals?.documents ?? 0)
-const pagines = computed(() => dades.value?.totals?.pagines ?? 0)
-const ingressats = computed(() => dades.value?.ingerits ?? 0)
-const rpuc = computed(() => dades.value?.rpuc ?? null)
+const xifres = computed(() => {
+  const d = dades.value
+  if (!d) return []
+  return [
+    { valor: formataNombre(d.totals.documents), etiqueta: 'documents dels ajuntaments' },
+    { valor: formataNombre(d.totals.pagines), etiqueta: 'pàgines llegides' },
+    {
+      valor: formataNombre(d.rpuc.documents),
+      etiqueta: 'documents de planejament',
+      nota: `Registre de Planejament Urbanístic, ${formataNombre(d.rpuc.amb_text)} amb text`,
+    },
+    { valor: formataNombre(d.ingerits), etiqueta: 'municipis revisats' },
+  ]
+})
 
-const xifres = computed(() => [
-  { valor: formataNombre(documents.value), etiqueta: 'documents del portal' },
-  { valor: formataNombre(pagines.value), etiqueta: 'pàgines transcrites' },
+// Les adreces d'accés, agrupades pel que es vol fer. Les que porten un
+// paràmetre entre claus no són enllaços: només se n'explica la forma.
+const grups = [
   {
-    valor: formataNombre(ingressats.value),
-    etiqueta: 'municipis ingerits',
-    nota: `de ${formataNombre(directori.meta.total_municipis)}`,
-  },
-  {
-    valor: rpuc.value ? formataNombre(rpuc.value.documents) : '—',
-    etiqueta: 'documents de planejament',
-    nota: rpuc.value ? `${rpuc.value.municipis} municipis · RPUC` : '',
-  },
-])
-
-// Les portes d'entrada, agrupades per com comencen: el mapa, el municipi i el
-// que es pot anar seguint.
-const portes = [
-  {
-    titol: 'Comença pel mapa',
-    enllacos: [
-      {
-        url: '/llms.txt',
-        text: 'Mapa general del corpus per a un model de llenguatge.',
-      },
+    titol: 'Per començar',
+    adreces: [
+      { url: '/llms.txt', text: 'Guia general per a un model de llenguatge.' },
       {
         url: '/.well-known/municipia.json',
-        text: 'Tots els endpoints, formats, llicència i com citar.',
+        text: 'Adreces d’accés, formats, llicència i com citar-ho.',
       },
       {
         url: '/text/index.json',
-        text: 'Municipis disponibles, amb INE, comarca i enllaç al resum.',
+        text: 'Llista de municipis, amb el codi INE, la comarca i l’enllaç al resum.',
       },
     ],
   },
   {
-    titol: 'Dins d’un municipi',
-    enllacos: [
+    titol: 'D’un municipi',
+    adreces: [
       {
-        url: '/text/<ine>/llms.txt',
-        text: 'Resum del municipi: portal, compte de documents i els més recents.',
+        url: '/text/{ine}/llms.txt',
+        exemple: '/text/08298/llms.txt',
+        text: 'Resum: portal, nombre de documents i els més recents.',
       },
       {
-        url: '/text/<ine>/index.json',
-        text: 'Catàleg del municipi, amb la URL oficial de cada document.',
+        url: '/text/{ine}/index.json',
+        exemple: '/text/08298/index.json',
+        text: 'Catàleg de documents, amb l’adreça oficial de cadascun.',
       },
       {
-        url: '/text/<ine>/<id>.md',
-        text: 'El text, en markdown amb frontmatter de procedència.',
+        url: '/text/{ine}/{id}.md',
+        text: 'El text d’un document en markdown, amb la procedència a la capçalera.',
       },
       {
-        url: '/municipi/<ine>.md',
+        url: '/municipi/{ine}.md',
+        exemple: '/municipi/08298.md',
         text: 'La fitxa del municipi en markdown.',
       },
     ],
   },
   {
-    titol: 'Segueix les novetats',
-    enllacos: [
+    titol: 'Novetats i cerca',
+    adreces: [
       {
-        url: '/dades/<slug>/novetats.xml',
-        text: 'Feed Atom de novetats del municipi (i un per comarca).',
+        url: '/dades/{municipi}/novetats.xml',
+        exemple: '/dades/vic/novetats.xml',
+        text: 'Canal Atom amb les novetats del municipi. N’hi ha un per comarca.',
       },
       {
         url: '/text/tothom/index.json',
-        text: 'Índex de la cerca global.',
+        text: 'Dades de la cerca a tots els municipis.',
       },
-      {
-        url: '/robots.txt',
-        text: 'Obert a tots els cercadors, amb els rastrejadors d’IA nomenats.',
-      },
+      { url: '/robots.txt', text: 'Quins rastrejadors hi poden accedir.' },
     ],
   },
 ]
 
-// Preguntes que el corpus ha de poder respondre quan hi hagi un model de
-// llenguatge al damunt (fase 2). Avui la feina és recollir-ho tot i deixar-ho
-// net; aquestes són la raó per fer-ho.
 const preguntes = [
-  'Quines ordenances fiscals li falten al meu municipi respecte als de la comarca?',
-  'A quants plens ha assistit aquesta regidora aquest mandat?',
+  'Quines ordenances fiscals falten al meu municipi respecte dels altres de la comarca?',
+  'A quants plens ha assistit aquesta regidora durant el mandat?',
   'Quin dia es va parlar del pla d’igualtat al ple, i què es va votar?',
   'Quins municipis de menys de 5.000 habitants han aprovat una taxa de residus per generació?',
 ]
@@ -110,262 +93,204 @@ const preguntes = [
 
 <template>
   <div class="marc">
-    <header class="cap-pagina presentacio">
-      <p class="eyebrow">Per a agents d’IA i cercadors</p>
-      <h1 class="titular">Les dades dels ajuntaments, a punt per a la intel·ligència artificial</h1>
+    <header class="cap-pagina">
+      <h1 class="titular">Els documents dels ajuntaments, en text pla per a la IA</h1>
       <p class="entradeta">
-        El que publiquen els 947 ajuntaments de Catalunya, en text pla i amb la
-        font oficial al costat de cada document. Un <code class="mono">fetch</code>
-        i prou.
+        El que publiquen els 947 ajuntaments de Catalunya, en fitxers de text i
+        amb la font oficial al costat de cada document.
       </p>
-      <Xifres v-if="dades" :items="xifres" />
     </header>
 
-    <section class="bloc" aria-labelledby="portes-titol">
-      <div class="cap-seccio">
-        <h2 id="portes-titol" class="subtitular">Text pla, fet per llegir-se</h2>
-        <p class="nota-dades">
-          El corpus es publica com a fitxers de text. És la porta per a
-          qualsevol agent d’IA, cercador o persona que hi vulgui consultar.
+    <Xifres v-if="dades" :items="xifres" />
+
+    <section class="bloc" aria-labelledby="adreces-titol">
+      <div class="bloc-cap">
+        <h2 id="adreces-titol" class="subtitular">Adreces d’accés</h2>
+        <p class="nota">
+          Els documents se serveixen en markdown, els resums en text pla i els
+          catàlegs en JSON. Es poden demanar des de qualsevol origen (CORS).
         </p>
       </div>
-      <div class="portes">
-        <div v-for="grup in portes" :key="grup.titol" class="targeta porta">
-          <h3 class="porta-titol">{{ grup.titol }}</h3>
-          <ul class="porta-llista">
-            <li v-for="e in grup.enllacos" :key="e.url">
-              <a
-                v-if="e.url.startsWith('/') && !e.url.includes('<')"
-                :href="e.url"
-                class="mono porta-url"
-                >{{ e.url }}</a
-              >
-              <code v-else class="mono porta-url">{{ e.url }}</code>
-              <span class="porta-text">{{ e.text }}</span>
-            </li>
-          </ul>
+      <div class="panell taula-marc">
+        <table class="adreces">
+          <caption class="sr-only">Adreces d’accés als documents i a les dades</caption>
+          <tbody v-for="grup in grups" :key="grup.titol">
+            <tr>
+              <th colspan="2" scope="rowgroup">{{ grup.titol }}</th>
+            </tr>
+            <tr v-for="a in grup.adreces" :key="a.url">
+              <td>
+                <a v-if="!a.url.includes('{')" :href="a.url" class="codi">{{ a.url }}</a>
+                <code v-else class="codi">{{ a.url }}</code>
+              </td>
+              <td>
+                {{ a.text }}
+                <a v-if="a.exemple" :href="a.exemple">Exemple de Vic</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="parella">
+      <section class="bloc" aria-labelledby="citar-titol">
+        <div class="bloc-cap">
+          <h2 id="citar-titol" class="subtitular">Com citar-ho</h2>
+          <p class="nota">
+            Cita MunicipIA i, sempre que puguis, la font oficial del document.
+          </p>
         </div>
-      </div>
-    </section>
-
-    <section class="bloc" aria-labelledby="rastrejadors-titol">
-      <div class="cap-seccio">
-        <h2 id="rastrejadors-titol" class="subtitular">Rastrejadors i models</h2>
-        <p class="nota-dades">
-          <a href="/robots.txt" class="mono">/robots.txt</a> obre el lloc a tots
-          els cercadors i nomena un a un els rastrejadors i cercadors d’IA
-          (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot,
-          PerplexityBot, Google-Extended, CCBot i companyia).
+        <p class="panell amb-aire">
+          MunicipIA (municipia.cat), «Nom del municipi»,
+          https://municipia.cat/municipi/08298, CC BY 4.0.
         </p>
-      </div>
-      <p class="text">
-        El corpus es publica amb CORS obert i amb el tipus de contingut
-        correcte: markdown per als documents, text pla per als resums i JSON per
-        als catàlegs. La fitxa de cada municipi anuncia les seves
-        versions alternatives amb <code class="mono">rel="alternate"</code> i
-        capçaleres <code class="mono">Link</code>, i el JSON-LD descriu el
-        municipi i el seu <code class="mono">Dataset</code>.
-      </p>
-    </section>
-
-    <section class="bloc" aria-labelledby="citar-titol">
-      <div class="cap-seccio">
-        <h2 id="citar-titol" class="subtitular">Com citar-ho</h2>
-        <p class="nota-dades">
-          Si fas servir el text en una resposta, una publicació o un informe, cita
-          MunicipIA i, quan puguis, la font oficial de cada document.
+        <p class="nota peu-bloc">
+          Les metadades i el text extret tenen llicència CC BY 4.0. Els documents
+          originals són dels ajuntaments i de la Generalitat, i cada entrada del
+          catàleg enllaça amb la font oficial.
         </p>
-      </div>
-      <p class="cita mono">
-        MunicipIA (municipia.cat), «Nom del municipi»,
-        https://municipia.cat/municipi/&lt;ine&gt; · dades CC-BY 4.0.
-      </p>
-      <p class="text">
-        La llicència de les metadades i del text extret és CC-BY 4.0; els
-        documents originals són dels ajuntaments i de la Generalitat, i cada
-        entrada del catàleg enllaça la seva font oficial.
-      </p>
-    </section>
+      </section>
+
+      <section class="bloc" aria-labelledby="rastrejadors-titol">
+        <div class="bloc-cap">
+          <h2 id="rastrejadors-titol" class="subtitular">Qui hi pot accedir</h2>
+          <p class="nota">
+            Ho diu el fitxer <a href="/robots.txt">robots.txt</a>.
+          </p>
+        </div>
+        <dl class="panell acces">
+          <div>
+            <dt>Hi tenen accés</dt>
+            <dd>
+              Els cercadors i els assistents d’IA que citen la font:
+              OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User,
+              PerplexityBot, DuckAssistBot.
+            </dd>
+          </div>
+          <div>
+            <dt>No hi tenen accés</dt>
+            <dd>
+              Els rastrejadors que només entrenen models: GPTBot, ClaudeBot,
+              Google-Extended, CCBot, Bytespider i similars.
+            </dd>
+          </div>
+        </dl>
+      </section>
+    </div>
 
     <section class="bloc" aria-labelledby="preguntes-titol">
-      <div class="cap-seccio">
+      <div class="bloc-cap">
         <h2 id="preguntes-titol" class="subtitular">Què s’hi podrà preguntar</h2>
-        <p class="nota-dades">
-          Quan el corpus estigui complet, la segona fase hi posarà al damunt un
-          model de llenguatge perquè secretaris, interventors, regidors i
-          periodistes hi puguin fer preguntes com aquestes, amb la font citada a
-          cada resposta.
+        <p class="nota">
+          Més endavant, un model de llenguatge respondrà preguntes com aquestes i
+          citarà la font a cada resposta.
         </p>
       </div>
       <ul class="preguntes">
         <li v-for="pregunta in preguntes" :key="pregunta">{{ pregunta }}</li>
       </ul>
     </section>
-
-    <section class="bloc bloc-final" aria-labelledby="estat-titol">
-      <div class="cap-seccio">
-        <h2 id="estat-titol" class="subtitular">Estat</h2>
-        <p class="nota-dades">
-          El directori té {{ directori.meta.total_municipis }} municipis i
-          {{ directori.meta.total_comarques }} comarques, amb dades de
-          {{ directori.meta.organisme }}.
-        </p>
-      </div>
-      <div class="targeta estat-targeta">
-        <p class="mono estat">
-          {{ documents.toLocaleString('ca') }} documents del portal ·
-          {{ pagines.toLocaleString('ca') }} pàgines ·
-          {{ ingressats.toLocaleString('ca') }} municipi{{ ingressats === 1 ? '' : 's' }}
-          revisat{{ ingressats === 1 ? '' : 's' }}
-        </p>
-        <p v-if="rpuc" class="mono estat">
-          Planejament del RPUC: {{ rpuc.expedients.toLocaleString('ca') }} expedients ·
-          {{ rpuc.documents.toLocaleString('ca') }} documents ·
-          {{ rpuc.amb_text.toLocaleString('ca') }} amb text ·
-          {{ rpuc.municipis }} municipis
-        </p>
-        <p class="mono estat">font: {{ directori.meta.id }}</p>
-      </div>
-      <p class="enllac-agents">
-        <RouterLink class="boto-pla" to="/dades">Veure les xifres del corpus</RouterLink>
-        <RouterLink class="boto-pla" to="/plans">Plans i accés</RouterLink>
-      </p>
-    </section>
   </div>
 </template>
 
 <style scoped>
-.presentacio .titular {
-  max-width: 20ch;
+.adreces {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--t-s);
 }
 
-.presentacio .entradeta {
-  max-width: 60ch;
+.adreces :is(th, td) {
+  padding: var(--e-3) var(--e-5);
+  text-align: left;
+  vertical-align: baseline;
+  border-top: var(--vora);
 }
 
-.presentacio .xifres {
-  margin-top: var(--e-5);
+.adreces tbody:first-of-type tr:first-child th {
+  border-top: 0;
 }
 
-.bloc {
-  padding: var(--e-6) 0;
-  border-bottom: var(--vora);
+.adreces th {
+  padding-top: var(--e-5);
+  font-size: var(--t-m);
 }
 
-.bloc-final {
-  border-bottom: 0;
+.adreces td:first-child {
+  width: 24rem;
 }
 
-.portes {
+.adreces td:last-child {
+  color: var(--ink-soft);
+}
+
+.parella {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
-  gap: var(--e-5);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--e-8);
 }
 
-.porta {
-  padding: var(--e-5) var(--e-4);
+.acces > div {
+  padding: var(--e-4) var(--e-5);
 }
 
-.porta-titol {
-  font-size: var(--t-l);
-  margin-bottom: var(--e-4);
+.acces > div + div {
+  border-top: var(--vora);
 }
 
-.porta-llista {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: var(--e-4);
+.acces dt {
+  font-weight: 600;
 }
 
-.porta-llista li {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
+.acces dd {
+  margin-top: var(--e-1);
+  font-size: var(--t-s);
+  color: var(--ink-soft);
 }
 
-.porta-url {
-  font-size: var(--t-xs);
-  color: var(--ink);
-  background: var(--paper);
-  border: 1px solid var(--rule-strong);
-  border-radius: var(--r-s);
-  padding: 0.15rem 0.5rem;
-  align-self: flex-start;
-  text-decoration: none;
-  word-break: break-all;
-}
-
-a.porta-url:hover {
-  background: var(--groc);
-  border-color: var(--ink);
-  color: var(--negre);
-}
-
-.porta-text {
-  font-size: var(--t-xs);
-  line-height: 1.55;
-  color: var(--ink-faint);
-}
-
-/* Les preguntes van com a cites curtes, una per línia, amb la barra groga de
-   la paleta: són exemples, no enllaços. */
 .preguntes {
-  list-style: none;
-  margin: 0;
-  padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
-  gap: var(--e-4);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--e-8);
+  padding: 0;
+  list-style: none;
 }
 
 .preguntes li {
-  padding: var(--e-4) var(--e-5);
-  background: var(--paper-alt);
-  border: var(--vora);
-  border-left: 4px solid var(--groc);
-  border-radius: var(--r-s);
-  color: var(--ink);
-  font-size: var(--t-s);
-  line-height: 1.55;
+  padding: var(--e-4) 0;
+  font-size: var(--t-l);
+  line-height: 1.4;
+  text-wrap: pretty;
+  border-top: var(--vora);
 }
 
-.text {
-  max-width: var(--mesura);
-  color: var(--ink-soft);
-  line-height: 1.65;
+@media (max-width: 800px) {
+  .parella,
+  .preguntes {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
-.cita {
-  max-width: var(--mesura);
-  margin: 0 0 var(--e-4);
-  padding: var(--e-4) var(--e-5);
-  background: var(--ink);
-  color: var(--crema);
-  border-radius: var(--r-m);
-  font-size: var(--t-s);
-  line-height: 1.55;
-  overflow-x: auto;
-}
+/* Al mòbil, l'adreça a sobre i l'explicació a sota. */
+@media (max-width: 640px) {
+  .adreces :is(tbody, tr, th, td) {
+    display: block;
+    width: auto;
+  }
 
-.estat-targeta p {
-  margin: 0 0 var(--e-2);
-}
+  .adreces :is(th, td) {
+    padding-inline: var(--e-4);
+  }
 
-.estat-targeta p:last-child {
-  margin-bottom: 0;
-}
+  .adreces td:first-child {
+    width: auto;
+    padding-bottom: 0;
+  }
 
-.estat {
-  font-size: var(--t-xs);
-  color: var(--ink-soft);
-}
-
-.enllac-agents {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--e-3);
-  margin: var(--e-5) 0 0;
+  .adreces td:last-child {
+    padding-top: var(--e-1);
+    border-top: 0;
+  }
 }
 </style>

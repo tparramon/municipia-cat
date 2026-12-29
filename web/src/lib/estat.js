@@ -90,6 +90,16 @@ export function minimLegalPlens(poblacio) {
   return 12
 }
 
+// L'any que es pot jutjar per al mínim legal de plens: l'últim que fa tres mesos
+// que és tancat. L'any en curs encara no ha tingut totes les sessions, i l'acta
+// de l'última de l'any no es penja fins que s'aprova a la següent. Amb l'any en
+// curs, cada 1 de gener tots els ajuntaments passarien a estar per sota.
+export function anyDePlens(avui = new Date()) {
+  const iso = typeof avui === 'string' ? avui : avui.toISOString()
+  const any = Number(iso.slice(0, 4))
+  return Number(iso.slice(5, 7)) > 3 ? any - 1 : any - 2
+}
+
 // Normalitza el camp lliure `organ` de les sessions a una de les quatre
 // categories que la web sap tractar. El text original es conserva a l'índex:
 // això només és per filtrar i per pintar.
@@ -115,9 +125,90 @@ export function normalitzaOrgan(organ) {
 // Una sessió fusionada (convocatòria i acta el mateix dia) porta el document
 // de l'acta a dins i sí que compta.
 export function teActa(sessio) {
+  if (sessio?.amb_acta) return true
   const docs = sessio?.documents ?? []
   if (docs.some((d) => String(d.id ?? '').includes('actes-de-ple'))) return true
   return !String(sessio?.seccio ?? '').endsWith('/convocatories-de-sessions-del-ple')
+}
+
+export function esExtraordinaria(sessio) {
+  return /extraord|urgent/i.test(String(sessio?.tipus ?? ''))
+}
+
+// «5/2026», «05/2026» i «2026/5» són el mateix número de sessió.
+function numeroDeSessio(numero) {
+  const xifres = (String(numero ?? '').match(/\d+/g) ?? []).map(Number)
+  return xifres.length > 1 ? (xifres.find((n) => n < 1900) ?? null) : (xifres[0] ?? null)
+}
+
+function origenDe(sessio) {
+  return String(sessio.seccio ?? '').split('/').at(-1) || String(sessio.origen ?? '')
+}
+
+function uneix(desti, sessio) {
+  const documents = [...(desti.documents ?? [])]
+  const vistos = new Set(documents.flatMap((d) => [d.id, d.url]).filter(Boolean))
+  for (const d of sessio.documents ?? []) {
+    if (!vistos.has(d.id) && !vistos.has(d.url)) documents.push(d)
+  }
+  const unida = { ...sessio, ...desti, documents, amb_acta: teActa(desti) || teActa(sessio) }
+  for (const [camp, valor] of Object.entries(sessio)) {
+    if (unida[camp] === null || unida[camp] === undefined || unida[camp] === '') unida[camp] = valor
+  }
+  return unida
+}
+
+// El mateix ple pot arribar per tres camins: la taula d'actes del portal, la de
+// convocatòries i el PDF de l'acta. Són la mateixa sessió quan coincideixen
+// l'òrgan, el dia i el caràcter, i s'han d'ajuntar: comptades per separat, un
+// ajuntament sembla que faci el doble de plens dels que fa. Dues sessions del
+// mateix camí el mateix dia, o amb números diferents, són dues sessions.
+export function uneixSessions(sessions) {
+  const sortida = []
+  const perDia = new Map()
+  const ordre = (s) => (numeroDeSessio(s.numero) === null ? 1 : 0)
+  const llista = (sessions ?? []).map((sessio, posicio) => ({ sessio, posicio }))
+  for (const { sessio, posicio } of [...llista].sort((a, b) => ordre(a.sessio) - ordre(b.sessio) || a.posicio - b.posicio)) {
+    const organ = sessio.organ_normalitzat ?? normalitzaOrgan(sessio.organ)
+    if (organ !== 'ple' || !dataIso(sessio.data)) {
+      sortida.push({ sessio, posicio })
+      continue
+    }
+    const clau = `${sessio.data}|${esExtraordinaria(sessio)}`
+    const germanes = perDia.get(clau) ?? []
+    const numero = numeroDeSessio(sessio.numero)
+    const origen = origenDe(sessio)
+    const lliure = (g) => !g.origens.has(origen)
+    const trobada =
+      germanes.find((g) => lliure(g) && numero !== null && g.numero === numero) ??
+      germanes.find((g) => lliure(g) && (numero === null || g.numero === null))
+    if (trobada) {
+      trobada.sessio = uneix(trobada.sessio, sessio)
+      trobada.posicio = Math.min(trobada.posicio, posicio)
+      trobada.numero ??= numero
+      trobada.origens.add(origen)
+      continue
+    }
+    const nova = { sessio, posicio, numero, origens: new Set([origen]) }
+    perDia.set(clau, [...germanes, nova])
+    sortida.push(nova)
+  }
+  return sortida.sort((a, b) => a.posicio - b.posicio).map((g) => g.sessio)
+}
+
+// Les xifres de les sessions un cop ajuntades. Les que només sap la ingesta
+// (sessions sense data o amb una data impossible) es conserven tal com venen.
+export function resumSessions(sessions, resum = {}) {
+  const anys = {}
+  for (const s of sessions) if (/^\d{4}$/.test(String(s.any ?? ''))) anys[s.any] = (anys[s.any] ?? 0) + 1
+  return {
+    ...resum,
+    sessions: sessions.length,
+    amb_documents: sessions.filter((s) => s.documents?.length).length,
+    documents: sessions.reduce((n, s) => n + (s.documents?.length ?? 0), 0),
+    amb_ordre_del_dia: sessions.filter((s) => s.ordre_del_dia).length,
+    anys,
+  }
 }
 
 export const NOMS_ORGAN = {

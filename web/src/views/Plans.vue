@@ -11,10 +11,10 @@ const plans = [
     resum: 'Per a qualsevol persona.',
     punts: [
       'Directori dels 947 municipis de Catalunya',
-      'Mètriques i estat del corpus',
+      'Xifres i estat de les dades',
       'Cercador dins del text dels documents',
       'Documentació recent i ordenances vigents',
-      'Text pla per a agents: llms.txt, catàlegs i feeds Atom',
+      'Text pla per a agents: llms.txt, catàlegs i canals Atom',
     ],
   },
   {
@@ -23,8 +23,8 @@ const plans = [
     resum: 'Per seguir el teu municipi.',
     destacat: true,
     punts: [
-      'Tot el de l’accés públic',
-      'Finestra més àmplia de documents',
+      'Tot el que inclou l’accés públic',
+      'Període més ampli de documents',
       'Municipis i seccions desades',
       'Alertes quan un ajuntament publica alguna cosa nova',
       'Historial de cerques',
@@ -58,217 +58,151 @@ const plans = [
 
 <template>
   <div class="marc">
-    <header class="cap-pagina cap-plans">
-      <p class="eyebrow">Accés</p>
+    <header class="cap-pagina">
       <h1 class="titular">Accés a MunicipIA</h1>
       <p class="entradeta">
-        MunicipIA té una capa pública de consulta i un model de compte per a qui
-        hi treballa cada dia. El directori, les xifres i la cerca són la porta
-        d’entrada; els nivells amb compte hi afegeixen seguiment, historial i
-        eines d’exportació.
+        MunicipIA té un accés públic de consulta i comptes per a qui hi treballa
+        cada dia. El directori, les xifres i la cerca són públics; els comptes hi
+        afegeixen seguiment, historial i eines d’exportació.
       </p>
     </header>
 
-    <section class="plans" aria-labelledby="plans-titol">
+    <section aria-labelledby="plans-titol">
       <h2 id="plans-titol" class="sr-only">Tipus d’accés</h2>
-      <div class="plans-graella">
-        <article
-          v-for="pla in plans"
-          :key="pla.clau"
-          class="targeta pla"
-          :class="{ destacat: pla.destacat }"
-        >
-          <header class="pla-cap">
-            <h3 class="pla-nom">{{ pla.nom }}</h3>
-            <p class="pla-resum">{{ pla.resum }}</p>
-          </header>
-          <ul class="pla-punts">
+      <ul class="plans panell">
+        <li v-for="pla in plans" :key="pla.clau" :class="{ destacat: pla.destacat }">
+          <h3 class="subtitular">{{ pla.nom }}</h3>
+          <p class="nota">{{ pla.resum }}</p>
+          <ul class="punts">
             <li v-for="punt in pla.punts" :key="punt">{{ punt }}</li>
           </ul>
-        </article>
-      </div>
+        </li>
+      </ul>
     </section>
 
-    <section class="bloc-plans" aria-labelledby="model-titol">
-      <div class="cap-seccio">
+    <section class="bloc" aria-labelledby="model-titol">
+      <div class="bloc-cap">
         <h2 id="model-titol" class="subtitular">Com funciona</h2>
-        <p class="nota-dades">
-          La consulta bàsica ha de ser directa: qui vol saber com està el seu
-          ajuntament hi ha de poder arribar sense passar per cap porta. El seguiment i les
-          eines de treball són el que justifica un compte.
+        <p class="nota">
+          La consulta bàsica ha de ser senzilla: qui vol saber com està el seu
+          ajuntament hi ha de poder arribar directament. El seguiment i les eines
+          de treball justifiquen tenir un compte.
         </p>
       </div>
-      <div class="principis">
-        <div class="targeta principi">
-          <h3>Les xifres són la porta d’entrada</h3>
-          <p>
-            Cobertura, frescor, lectura, plens i planejament són públics i
-            expliquen la veritat del corpus sense demanar res a canvi.
-          </p>
+      <dl class="principis">
+        <div>
+          <dt>Les xifres són públiques</dt>
+          <dd>
+            Cobertura, actualització, lectura, plens i planejament mostren l’estat
+            real de les dades sense demanar res a canvi.
+          </dd>
         </div>
-        <div class="targeta principi">
-          <h3>Una finestra recent, a mà</h3>
-          <p>
-            La documentació recent es pot llegir i cercar des de la capa
-            pública. El compte amplia la finestra i dona accés a l’històric
-            complet.
-          </p>
+        <div>
+          <dt>Els documents recents, a mà</dt>
+          <dd>
+            La documentació recent es pot llegir i cercar des de l’accés públic.
+            El compte amplia el període i dona accés a l’històric complet.
+          </dd>
         </div>
-        <div class="targeta principi">
-          <h3>La font oficial mana</h3>
-          <p>
-            Cada document enllaça el PDF original de l’ajuntament o de la
+        <div>
+          <dt>La font oficial preval</dt>
+          <dd>
+            Cada document enllaça amb el PDF original de l’ajuntament o de la
             Generalitat, que continua sent públic al seu portal.
-          </p>
+          </dd>
         </div>
-        <div class="targeta principi">
-          <h3>El text pla, per als agents</h3>
-          <p>
-            Els catàlegs, el markdown i els feeds Atom mantenen el mateix format
+        <div>
+          <dt>El text pla, per als agents</dt>
+          <dd>
+            Els catàlegs, el markdown i els canals Atom mantenen el mateix format
             i la llicència CC BY 4.0.
-          </p>
+          </dd>
         </div>
-      </div>
+      </dl>
     </section>
 
-    <section class="bloc-plans" aria-labelledby="contacte-titol">
-      <div class="cap-seccio">
+    <section class="bloc" aria-labelledby="contacte-titol">
+      <div class="bloc-cap">
         <h2 id="contacte-titol" class="subtitular">Parlem-ne</h2>
-        <p class="nota-dades">
+        <p class="nota">
           Per a dubtes sobre l’accés, col·laboracions o un acord per a la teva
-          entitat, escriu-nos i ho mirem.
+          entitat, escriu-nos i en parlem.
         </p>
       </div>
-      <p class="accions-plans">
-        <Correu compte="general" text="Escriu-nos un correu" class="boto-groc" />
-        <RouterLink class="boto-pla" to="/dades">Veure l’estat del corpus</RouterLink>
-        <RouterLink class="boto-pla" to="/agents">Per a agents d’IA</RouterLink>
+      <p class="accions">
+        <Correu compte="general" text="Escriu-nos un correu" class="boto fort" />
+        <RouterLink class="boto" to="/dades">Consulta l’estat de les dades</RouterLink>
+        <RouterLink class="boto" to="/agents">Consulta l’accés per a agents d’IA</RouterLink>
       </p>
     </section>
   </div>
 </template>
 
 <style scoped>
-.cap-plans .titular {
-  max-width: 20ch;
-}
-
+/* Un sol panell partit en quatre: es comparen de costat. */
 .plans {
-  padding: var(--e-6) 0 0;
-}
-
-.plans-graella {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--e-4);
-}
-
-.pla {
-  display: flex;
-  flex-direction: column;
-  gap: var(--e-4);
-  padding: var(--e-5) var(--e-4);
-  position: relative;
-}
-
-.pla.destacat {
-  border-color: var(--ink);
-  box-shadow: var(--ombra-2);
-}
-
-.pla.destacat::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto 0;
-  height: 5px;
-  border-radius: var(--r-l) var(--r-l) 0 0;
-  background: var(--groc);
-}
-
-.pla-cap {
-  display: flex;
-  flex-direction: column;
-  gap: var(--e-2);
-}
-
-.pla-nom {
-  font-size: var(--t-xl);
-  letter-spacing: -0.03em;
-}
-
-.pla-resum {
-  font-size: var(--t-s);
-  color: var(--ink-soft);
-}
-
-.pla-punts {
-  list-style: none;
-  margin: 0;
+  gap: 1px;
   padding: 0;
-  display: grid;
-  gap: var(--e-3);
+  overflow: hidden;
+  list-style: none;
+  background: var(--rule);
+}
+
+.plans > li {
+  padding: var(--e-5) var(--e-5) var(--e-6);
+  background: var(--paper-alt);
+}
+
+.plans > li.destacat {
+  background: var(--tria);
+  box-shadow: inset 0 4px 0 var(--groc);
+}
+
+.punts {
+  margin-top: var(--e-4);
+  padding: 0;
+  list-style: none;
   font-size: var(--t-s);
-  color: var(--ink-soft);
 }
 
-.pla-punts li {
-  padding-left: 1.15rem;
-  position: relative;
-  line-height: 1.55;
-}
-
-.pla-punts li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.5em;
-  width: 0.45rem;
-  height: 0.45rem;
-  border-radius: var(--r-p);
-  background: var(--groc);
-  box-shadow: inset 0 0 0 1px var(--ink);
-}
-
-.bloc-plans {
-  padding: var(--e-7) 0 0;
+.punts li {
+  padding: var(--e-2) 0;
+  border-top: var(--vora);
 }
 
 .principis {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
-  gap: var(--e-4);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--e-8);
 }
 
-.principi {
-  padding: var(--e-5) var(--e-4);
+.principis > div {
+  padding: var(--e-4) 0;
+  border-top: var(--vora);
 }
 
-.principi h3 {
-  font-size: var(--t-l);
-  margin-bottom: var(--e-3);
+.principis dt {
+  font-weight: 600;
 }
 
-.principi p {
+.principis dd {
+  max-width: var(--mesura);
+  margin-top: var(--e-1);
   font-size: var(--t-s);
-  line-height: 1.6;
   color: var(--ink-soft);
 }
 
-.accions-plans {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--e-3);
-  margin: 0;
-}
-
 @media (max-width: 1024px) {
-  .plans-graella {
+  .plans {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
-  .plans-graella {
+  .plans,
+  .principis {
     grid-template-columns: minmax(0, 1fr);
   }
 }

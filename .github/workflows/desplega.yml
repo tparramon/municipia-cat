@@ -5,9 +5,14 @@ name: Desplega
 # Aquí només es regenera el que depèn de `dades/` i és barat (`indexa`,
 # `publica` i `estadistiques`, uns 5 min), es publica i prou. Els índexs de cerca
 # —que són els que costen una hora i mitja i 6 GB de memòria— no es refan aquí:
-# es baixen de la cau que deixa el workflow `Cerca global i desplegament` cada 6 hores (vegeu
+# es baixen de la cau que deixa el workflow `Cerca global` cada 6 hores (vegeu
 # `cerca-global.yml`). Així el desplegament passa d'uns 100 minuts a uns 15 (el
 # checkout del repositori ja en són 8).
+#
+# La cau porta el prefix `cerca-complet-v3-`: el format 3 de l'índex global
+# (documents ordenats per data, títols a part i fitxes en blocs) no és
+# compatible amb el 2, i la cau vella no ha de servir mai al codi nou. El primer
+# desplegament amb aquest codi no troba cap cau v3 i refà els índexs.
 #
 # Conseqüència que cal tenir present: la llista de documents d'un municipi i el
 # percentatge de cobertura s'actualitzen a cada push, però la cerca pot trigar
@@ -27,7 +32,9 @@ permissions:
   actions: write
 
 concurrency:
-  group: desplega-${{ github.ref }}
+  # `cerca-global.yml` no publica: quan acaba demana aquest workflow. Així hi ha
+  # un sol publicador i el grup és només aquest.
+  group: desplega-produccio
   # No es cancel·la el desplegament que ja corre. Amb el bucle d'ingesta fent
   # push cada 20-30 minuts, `cancel-in-progress: true` el matava sempre abans
   # d'arribar a Cloudflare i el web no s'actualitzava mai. Millor que s'encuin:
@@ -56,8 +63,10 @@ jobs:
           # Un llançament a mà és una decisió d'una persona: es publica el que
           # hi ha a la referència que s'ha demanat, encara que no sigui el cap
           # de main. Serveix per desplegar una branca sense fusionar quan el
-          # desplegament automàtic està trencat.
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          # desplegament automàtic està trencat. El llançament que fa
+          # `cerca-global.yml` amb el token del bot no hi compta: aquell sí que
+          # ha de saltar si mentrestant main ha avançat.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.actor }}" != "github-actions[bot]" ]; then
             echo "salta=no" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -116,15 +125,15 @@ jobs:
         with:
           path: cau/cerca.tar
           # La clau no encerta mai (porta el run id): el que es vol és la més
-          # nova que comenci per `cerca-complet-`, que és la que va deixar
-          # l'última passada de `Cerca global i desplegament`.
-          key: cerca-complet-${{ github.run_id }}-${{ github.run_attempt }}
+          # nova que comenci per `cerca-complet-v3-`, que és la que va deixar
+          # l'última passada de `Cerca global`.
+          key: cerca-complet-v3-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
-            cerca-complet-
+            cerca-complet-v3-
 
-      # Sense cau (el primer desplegament després d'aquest canvi, o després
+      # Sense cau (el primer desplegament amb el format 3, o després
       # d'esgotar-se la quota) el lloc es publicaria sense cerca i no es
-      # recuperaria fins al cron de `Cerca global i desplegament`. En comptes d'això es refan aquí: el
+      # recuperaria fins al cron de `Cerca global`. En comptes d'això es refan aquí: el
       # desplegament torna a trigar el que trigava, però la cerca no queda mai
       # trencada. La cau es desa tot seguit, o sigui que passa un sol cop.
       - name: Sense cau, refà els índexs de cerca
@@ -150,7 +159,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: cau/cerca.tar
-          key: cerca-complet-${{ github.run_id }}-${{ github.run_attempt }}
+          key: cerca-complet-v3-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Descomprimeix els índexs de cerca
         if: steps.fresc.outputs.salta != 'si' && steps.cau.outputs.cache-matched-key != ''
@@ -162,13 +171,6 @@ jobs:
           else
             echo "::warning::La cau no portava l'índex global de la cerca."
           fi
-
-      # Una cau d'abans de la issue #60 porta l'índex global amb un fitxer per
-      # porció (unes 5.000) i el desplegament passaria del topall de fitxers.
-      # Això el posa en paquets en uns segons; si ja hi és, no fa res.
-      - name: Empaqueta les porcions de la cerca global
-        if: steps.fresc.outputs.salta != 'si'
-        run: node scripts/empaqueta-porcions.mjs
 
       - name: Build
         if: steps.fresc.outputs.salta != 'si'

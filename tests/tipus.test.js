@@ -24,7 +24,7 @@ test('cada tipus de document del corpus té nom visible', () => {
 
 test('un tipus desconegut es mostra tal qual, no buit', () => {
   assert.equal(nomTipus('tipus-que-no-existeix'), 'tipus-que-no-existeix')
-  assert.equal(nomTipus('actes-de-ple'), 'Actes de Ple')
+  assert.equal(nomTipus('actes-de-ple'), 'Actes de ple')
   // El nom alternatiu (el de la secció del portal) només s'usa si cal.
   assert.equal(nomTipus('desconegut', 'Un altre nom'), 'Un altre nom')
 })
@@ -32,7 +32,7 @@ test('un tipus desconegut es mostra tal qual, no buit', () => {
 test('el tipus dominant és el que té més documents', () => {
   assert.deepEqual(tipusDominant({ pressupost: 12, 'actes-de-ple': 40 }), {
     id: 'actes-de-ple',
-    nom: 'Actes de Ple',
+    nom: 'Actes de ple',
     documents: 40,
   })
   // Un municipi sense documents no té tipus dominant.

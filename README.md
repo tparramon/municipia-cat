@@ -13,7 +13,7 @@ Les administracions publiquen en PDF, i els PDF no es poden cercar ni copiar bé
 
 - **Text, no resum.** La transcripció és literal, amb marques de pàgina per contrastar-la amb l'original.
 - **Font oficial a cada document.** Aquí no s'allotja cap PDF: els originals són dels ajuntaments i de la Generalitat i cada entrada hi enllaça.
-- **Llegible per la IA.** Text pla a `/text/`, `llms.txt`, catàlegs JSON i feeds Atom, amb la font oficial a cada entrada.
+- **Llegible per la IA.** Text pla a `/text/`, `llms.txt`, catàlegs JSON i canals Atom, amb la font oficial a cada entrada.
 
 ## Estat
 
@@ -70,9 +70,9 @@ A la CI els derivats van partits: `npm run deriva:rapid` (`indexa`, `publica` i 
 |---|---|---|
 | `ci.yml` | pull request i push a `main` (fora de `dades/` i `docs/`) | checkout parcial, `npm ci`, tests i build |
 | `valida-dades.yml` | canvis a `dades/` | checkout parcial i valida els esquemes dels fitxers que canvien |
-| `desplega.yml` | push a `main` i a mà | `deriva:rapid`, build i desplegament, reaprofita la cau `cerca-complet-` |
+| `desplega.yml` | push a `main` i a mà | `deriva:rapid`, build i desplegament; reaprofita la cau `cerca-complet-v3-` i, si no hi és, refà els índexs de cerca i la desa |
 | `cerca-municipis.yml` | cada 6 h (minut 15) | cerca incremental per municipi; desa la cau `cerca-municipis-` |
-| `cerca-global.yml` | cada 6 h (minut 45) | cerca global, desplegament complet i cau `cerca-complet-` |
+| `cerca-global.yml` | cada 6 h (minut 45) | cerca global i cau `cerca-complet-v3-`; en acabar demana un desplegament |
 | `recull.yml` | cada 20 min i push a `dades` | posa `dades` al dia amb `main` i obre o actualitza la pull request |
 
 L'adquisició (`ingesta.yml`, `ingesta-nuvol.yml`) viu al repositori d'operació. El detall de per què cada workflow fa una sola cosa és a la decisió 85 de `docs/decisions.md`.
@@ -82,13 +82,13 @@ L'adquisició (`ingesta.yml`, `ingesta-nuvol.yml`) viu al repositori d'operació
 MunicipIA no és un servidor MCP ni un xat: és un corpus en text pla pensat perquè el pugui llegir qualsevol model de llenguatge. Agent o persona, comença per `AGENTS.md` o per `https://municipia.cat/llms.txt`.
 
 - `https://municipia.cat/llms.txt` — mapa del corpus.
-- `https://municipia.cat/.well-known/municipia.json` — endpoints, formats, llicència i com citar.
+- `https://municipia.cat/.well-known/municipia.json` — adreces d’accés, formats, llicència i com citar.
 - `https://municipia.cat/text/index.json` — municipis disponibles.
 - `https://municipia.cat/text/<ine>/llms.txt` — resum del municipi per a un model.
 - `https://municipia.cat/text/<ine>/index.json` — catàleg del municipi amb la URL oficial de cada document.
 - `https://municipia.cat/text/<ine>/<id>.md` — el text, en markdown amb frontmatter de procedència.
 - `https://municipia.cat/municipi/<ine>.md` — la fitxa del municipi en markdown.
-- `https://municipia.cat/dades/<slug>/novetats.xml` — feed Atom de novetats (i un per comarca).
+- `https://municipia.cat/dades/<slug>/novetats.xml` — canal Atom de novetats (i un per comarca).
 
 `robots.txt` obre el lloc a tots els cercadors i nomena els rastrejadors d'IA. Si una petició automàtica rep un 403 amb `error code: 1010`, és la protecció de `pages.dev` i no el corpus: demana-ho al domini `municipia.cat` amb un `User-Agent` identificatiu.
 

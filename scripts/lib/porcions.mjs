@@ -3,10 +3,11 @@
 // (`tothom/index.json`) diu on és cada una amb `paquets: { clau: [n, inici,
 // llargada] }`. El perquè és al capçal de `indexa-cerca-global.mjs`.
 //
-// Abans (format 1) cada porció era un fitxer `<clau>.json`. `llegeixPorcio`
-// encara el llegeix, i `empaqueta-porcions.mjs` converteix un directori vell.
+// Les fitxes dels documents (`docs-<n>.bin`) fan servir el mateix empaquetador
+// amb un altre nom. `llegeixPorcio` llegeixen les proves; el client (la web) té
+// el seu propi lector amb `Range` a `web/src/lib/cerca.js`.
 
-import { closeSync, openSync, readFileSync, readSync, writeSync } from 'node:fs'
+import { closeSync, openSync, readSync, writeSync } from 'node:fs'
 import { join } from 'node:path'
 import { gunzipSync, gzipSync } from 'node:zlib'
 
@@ -15,7 +16,7 @@ import { gunzipSync, gzipSync } from 'node:zlib'
 // no s'acosta als 25 MiB per fitxer de Cloudflare Pages.
 export const TOPALL_PAQUET = 8 * 1024 * 1024
 
-export function empaquetador(dir) {
+export function empaquetador(dir, nom = 'paquet') {
   const paquets = {}
   let actual = -1
   let mida = Infinity
@@ -28,7 +29,7 @@ export function empaquetador(dir) {
       if (mida + comprimit.length > TOPALL_PAQUET) {
         if (fd !== null) closeSync(fd)
         actual += 1
-        fd = openSync(join(dir, `paquet-${actual}.bin`), 'w')
+        fd = openSync(join(dir, `${nom}-${actual}.bin`), 'w')
         mida = 0
       }
       writeSync(fd, comprimit)
@@ -46,7 +47,7 @@ export function empaquetador(dir) {
 
 export function llegeixPorcio(dir, manifest, clau) {
   const lloc = manifest.paquets?.[clau]
-  if (!lloc) return JSON.parse(readFileSync(join(dir, `${clau}.json`), 'utf8'))
+  if (!lloc) throw new Error(`La porció ${clau} no és a cap paquet del manifest`)
   const [n, inici, llargada] = lloc
   const fd = openSync(join(dir, `paquet-${n}.bin`), 'r')
   try {
