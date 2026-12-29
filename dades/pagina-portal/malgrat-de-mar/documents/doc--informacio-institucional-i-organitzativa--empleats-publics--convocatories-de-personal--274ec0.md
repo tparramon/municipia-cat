@@ -1,0 +1,100 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--274ec0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08110"
+titol: "2 places d'Auxiliar informador turístic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)"
+url: "https://tauler.seu-e.cat/detall?idEns=811080001&idEdicte=811080001_1285"
+data: "2026-03-06"
+pdf: "https://tauler.seu-e.cat/api/documents/411adcc0-be83-4444-a80e-4ed58a1bcb53/info?ens=811080001"
+fitxa: "https://cido.diba.cat/oposicions/21054177"
+pagines: 2
+paraules: 565
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Codi d’expedient: C220. Processos selectius de personal Número d’expedient: C2202026000003 
+
+# [FirmaDecreto] **DECRET NÚM: 2026/758** 
+
+# Antecedents 
+
+Expedient per a la selecció temporal de dos Auxiliars d’Informació i Turisme, assimilats a grup C2, per a la seva contractació temporal en règim laboral pel servei de temporada estival 2026 a l’Oficina d’Informació i Turisme de la plaça de l’Àncora. 
+
+La modalitat de contractació temporal que es proposa és la d’Eventual per circumstàncies de la producció, per causes imprevisibles, ja que la cobertura de l’oficina dependrà de la demanda i ocupació d’establiments hotelers i extrahotelers: 
+
+- 402 plaça 100% jornada, inici 25.03.2026 fins 25.09.2026 incloses vacances. 
+
+- 502 plaça 85,71% jornada, inici 15.06.2026 fins 15.09.2026 incloses vacances. 
+
+Informe de necessitats de l’auxiliar tècnic, de data 02.02.2026. 
+
+Informe del tècnic de RH. 
+
+Informe de la Intervenció municipal. 
+
+Acords de Junta de Govern Local, de data 05.02.2026, d’aprovació de les bases específiques reguladores del procés de selecció, i simultània convocatòria, i publicades íntegrament al web, portal de transparència i E-Tauler municipals en data 06.02.2026. 
+
+El termini per la presentació d’instàncies s’estengué del 06.02.2026 fins el 23.02.2026. 
+
+Candidatures presentades dintre de termini,10. 
+
+És per tot el que precedeix que, i vista la proposta de resolució de la regidoria de data 6 de març de 2026, en virtut del decret d’organització institucional i delegacions d’alcaldia a regidors del cartipàs 2023/2027. 
+
+En virtut del que precedeix i en exercici de les facultats que legalment tinc atribuïdes 
+
+RESOLC:
+
+<!-- pàgina 2 -->
+
+Primer. Declarar admeses a les següents persones aspirants: 
+
+Aspirant 
+
+MOYA CANGUEIRO ADRIA MUELAS GIBERT FRANCESC 
+
+Segon. Declarar provisionalment excloses a les següents persones aspirants: 
+
+|Aspirant|Motiu exclusióprovisional|
+|---|---|
+|BARBERAN COSTA LAIA|No acredita la titulació i manca declaraciójurada signada.|
+|CRUZ FERRER CARLOS|No acredita DNI,ni nivell catalàció i manca declaraciójurada signada.|
+|DER  SELENA|Acredita certificatprofessionalitat, però ha d'anar acompanyat de titulació.|
+|M RIKATTE  LATIFA|Manca declaraciójurada signada.|
+|NAVARRO SONNENFELD SONIA|No acredita la titulació.|
+|SÁNCHEZ COSTERO ALEX|Manca declaraciójurada signada.|
+|VIZCAINO GAMBIN JOAN|No acredita la titulació.|
+
+
+Tercer. Declarar definitivament exclosa a la següent persona aspirant: 
+
+|Aspirant|Motiu exclusió definitiva|
+|---|---|
+|ARNO BENEIT SILVIA|No acredita caprequisit exigit a les bases.|
+
+
+Quart. Nomenar a les següents persones membres del Tribunal Qualificador que ha de jutjar i decidir el present procés selectiu: 
+
+|President:|Antoni Riera Santarén|
+|---|---|
+|Vocal:|Àngel del Rey Morris|
+|Secretària:|Cristina Valls Martínez|
+
+
+Cinquè. Fixar com a data de constitució del Tribunal Qualificador el dimecres 18 de març de 2026, a les 08.15 hores, a l’Ajuntament de Malgrat de Mar. 
+
+El mateix dia 18.03.2026, a les 08.30 hores, es convoca a les persones aspirants per a la realització de les proves previstes a les bases. 
+
+Sisè. Atorgar un termini de 5 dies hàbils per a l’esmena de defectes detectats a l’acord segon d’aquesta resolució o per a la presentació de possibles reclamacions, d’acord amb allò establert a la base 7a. En cas de no aportar la documentació requerida les persones aspirants es declararan definitivament excloses, sense necessitat d’ulterior Resolució. 
+
+Setè. Notificar aquesta Resolució a les persones membres del Tribunal i representació sindical. 
+
+Vuitè. Fer pública la present Resolució al web municipal i E-Tauler. 
+
+Secretari 
+
+Alcaldessa
+
