@@ -14,20 +14,60 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/masquefa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 40,
+  "pagines": 190,
   "ocr": 0,
-  "pendents": 190
+  "pendents": 326
  },
- "pendents": 190,
+ "pendents": 326,
  "documents": [
+  {
+   "id": "OR-2026-66e5df",
+   "titol": "Reglament municipal de venda no sedentària - Mercat setmanal — Derogació — Veure Disposició derogatòria (DOGC 9822)",
+   "data": "2026-12-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062475&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062475&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-66e5df.md",
+   "pagines": 24,
+   "paraules": 12292,
+   "sha256": "e51e0de1d6e442c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/263422",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-dc947d",
+   "titol": "Reglament municipal de venda no sedentària - Mercat setmanal — Derogació — Veure Disposició derogatòria (BOPB 0)",
+   "data": "2026-12-22",
+   "url": "http://bop.diba.cat/anunci/4030053",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030053",
+   "fitxer": "documents/OR-2026-dc947d.md",
+   "pagines": 32,
+   "paraules": 13910,
+   "sha256": "5e2c8dbb647295b5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (32 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 1–32); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–32",
+   "pagines_text": 32,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/263422",
+   "revisat_obsolet": null
+  },
   {
    "id": "OR-2026-9ae40c",
    "titol": "Plànol de delimitació d'urbanitzacions, nuclis de població, edificis i instal·lacions del municipi",
@@ -45,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16137444"
+   "fitxa": "https://cido.diba.cat/normativa_local/16137444",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-eee45a",
@@ -64,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6826557"
+   "fitxa": "https://cido.diba.cat/normativa_local/6826557",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-6738a1",
@@ -83,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6826557"
+   "fitxa": "https://cido.diba.cat/normativa_local/6826557",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-12de5e",
@@ -102,7 +145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6826557"
+   "fitxa": "https://cido.diba.cat/normativa_local/6826557",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-8caacd",
@@ -121,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20729807"
+   "fitxa": "https://cido.diba.cat/normativa_local/20729807",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e8ba26",
@@ -140,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1498619"
+   "fitxa": "https://cido.diba.cat/normativa_local/1498619",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-7e6456",
@@ -159,7 +205,8 @@
    "finestra": null,
    "pagines_text": 24,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1498619"
+   "fitxa": "https://cido.diba.cat/normativa_local/1498619",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-a67a46",
@@ -178,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20729807"
+   "fitxa": "https://cido.diba.cat/normativa_local/20729807",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-f1c7e1",
@@ -197,7 +245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20500698"
+   "fitxa": "https://cido.diba.cat/normativa_local/20500698",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-9f723b",
@@ -216,7 +265,168 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6826557"
+   "fitxa": "https://cido.diba.cat/normativa_local/6826557",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-8fc78b",
+   "titol": "Reglament orgànic municipal — Aprovació inicial de modificació (BOPB 0)",
+   "data": "2025-11-04",
+   "url": "http://bop.diba.cat/anunci/3844632",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3844632",
+   "fitxer": "documents/OR-2025-8fc78b.md",
+   "pagines": 3,
+   "paraules": 1373,
+   "sha256": "69cf73c5c3bcc295",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1498619",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-4c7b1f",
+   "titol": "Reglament orgànic municipal — Aprovació inicial de modificació (DOGC 9533)",
+   "data": "2025-11-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028334&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028334&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-4c7b1f.md",
+   "pagines": 3,
+   "paraules": 1334,
+   "sha256": "57bdeaa32452574a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/1498619",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-9958ec",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla general d'ordenació urbanística a l'àmbit del carrer Granollers (BOPB 0)",
+   "data": "2025-11-03",
+   "url": "http://bop.diba.cat/anunci/3849802",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3849802",
+   "fitxer": "documents/OR-2025-9958ec.md",
+   "pagines": 1,
+   "paraules": 295,
+   "sha256": "5e8015e6bf7f25bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6826557",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-0a43fc",
+   "titol": "Pla d'acció cultural — Aprovació definitiva — 2025-2031 (TA 0)",
+   "data": "2025-10-24",
+   "url": "https://ajmasquefa-multimedia-wp.s3.eu-central-1.amazonaws.com/wp-content/uploads/sites/22/2025/10/24142804/CULTURA-AprovacioPAC-1.pdf",
+   "pdf": "https://ajmasquefa-multimedia-wp.s3.eu-central-1.amazonaws.com/wp-content/uploads/sites/22/2025/10/24142804/CULTURA-AprovacioPAC-1.pdf",
+   "fitxer": "documents/OR-2025-0a43fc.md",
+   "pagines": 22,
+   "paraules": 1017,
+   "sha256": "0927dd9a96879845",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "Document gran (22 pàgines, plànols o imatges): 4 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20500698",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-268cc9",
+   "titol": "Reglament del servei públic Escola Municipal de Música",
+   "data": "2025-08-01",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1021321&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1021321&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-268cc9.md",
+   "pagines": 1,
+   "paraules": 280,
+   "sha256": "a9e4146e1818f744",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19509908",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-a6a2d6",
+   "titol": "Reglament del servei públic Escola Municipal de Música — Aprovació definitiva (BOPB 0)",
+   "data": "2025-07-21",
+   "url": "http://bop.diba.cat/anunci/3794497",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3794497",
+   "fitxer": "documents/OR-2025-a6a2d6.md",
+   "pagines": 34,
+   "paraules": 17455,
+   "sha256": "cafe07052363d58c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (34 pàgines). S'ha transcrit el que fa referència a Masquefa (pàg. 1–34); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–34",
+   "pagines_text": 34,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19509908",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-31b34e",
+   "titol": "Reglament del servei públic Escola Municipal de Música — Aprovació inicial (DOGC 9420)",
+   "data": "2025-05-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014851&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014851&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-31b34e.md",
+   "pagines": 1,
+   "paraules": 376,
+   "sha256": "acef330ec1a53bda",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19509908",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-1f5177",
+   "titol": "Reglament del servei públic Escola Municipal de Música — Aprovació inicial (DOGC 9420)",
+   "data": "2025-05-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014821&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014821&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-1f5177.md",
+   "pagines": 33,
+   "paraules": 15933,
+   "sha256": "8c60d249f1f8b24f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 33,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19509908",
+   "revisat_obsolet": null
   }
  ]
 }
