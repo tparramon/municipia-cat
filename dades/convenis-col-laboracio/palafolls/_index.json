@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/palafolls/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 3,
+  "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 39,
+  "pagines": 93,
   "ocr": 0,
-  "pendents": 199
+  "pendents": 189
  },
- "pendents": 199,
+ "pendents": 189,
  "documents": [
   {
    "id": "CVL-2026-b8287c",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-9f96ef",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-080467",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-815f14",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-ff8b0a",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-265fea",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-845312",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-1e67f1",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-6a4db1",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-1e2e6e",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-9d0dcd",
+   "titol": "Acord de col·laboració per a la formació pràctica en centres de treball entre l'Ajuntament de Palafolls, l'Institut Serrallarga i un estudiant (AFC).",
+   "data": "2025-10-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0811/2025_5_0811_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0811/2025_5_0811_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "4629bc1af9c10e2b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-765206",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Palafolls, l'Associació Comissió d'Agermanament de Palafolls, el Club Deportivo Palafolls, l'AMPA IES Palafolls, la Colla Castellera  de l'Alt Maresme i la Selva Marítima, l'entitat Glop de Bosc, el Club Patí Palafolls, la Penya Barcelonista Josep Suñol i Garriga, la Colla Gegantera de Palafolls, l'Associació Diablesfolls, el Club Muay Thay Ayutthaya Palafolls i el Club Futbol Sala San Luis Palafolls, per a l'organització de Sopars a la Fresca i Barraques durant la Festa Major 2025.",
+   "data": "2025-09-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1843/2025_11_1843_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1843/2025_11_1843_0.pdf",
+   "fitxer": "documents/CVL-2025-765206.md",
+   "pagines": 9,
+   "paraules": 3318,
+   "sha256": "0644cbc0594639d8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-20a104",
+   "titol": "Conveni de col·laboració en matèria de protecció civil entre els Ajuntaments de Palafolls, l'Ajuntament de Malgrat de Mar i l'Associació de Voluntaris de Protecció Civil de Palafolls.",
+   "data": "2025-08-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1844/2025_11_1844_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1844/2025_11_1844_0.pdf",
+   "fitxer": "documents/CVL-2025-20a104.md",
+   "pagines": 6,
+   "paraules": 1954,
+   "sha256": "e28add5bdaa841ba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-9ae401",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Palafolls i l'entitat Ye Yes Moteros, per la Trobada Motera amb motiu de la Festa Major, any 2025.",
+   "data": "2025-07-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1841/2025_11_1841_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1841/2025_11_1841_0.pdf",
+   "fitxer": "documents/CVL-2025-9ae401.md",
+   "pagines": 5,
+   "paraules": 1787,
+   "sha256": "db4b927c7b655642",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-31b2f9",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Palafolls i l'Associació Diablesfolls, per la realització de diverses activitats en el marc de la Festa Major de Palafolls 2025.",
+   "data": "2025-07-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1840/2025_11_1840_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1840/2025_11_1840_0.pdf",
+   "fitxer": "documents/CVL-2025-31b2f9.md",
+   "pagines": 6,
+   "paraules": 1934,
+   "sha256": "ce66de0bdc051d7c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-f5cfb9",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Palafolls i el Club Muay Thai Ayutthaya Palafolls, per la realització de la segona vetllada de Muay Thai el dia 15 de novembre de 2025.",
+   "data": "2025-07-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1842/2025_11_1842_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1842/2025_11_1842_0.pdf",
+   "fitxer": "documents/CVL-2025-f5cfb9.md",
+   "pagines": 6,
+   "paraules": 2490,
+   "sha256": "2521da6d59aa172a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-022341",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Palafolls i Grup Bon Preu, SAU per a l'obertura del nou establiment a Palafolls.",
+   "data": "2025-07-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1781/2025_11_1781_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1781/2025_11_1781_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "2d674006bc358fc9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-4bb605",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Tordera i l'Ajuntament de Palafolls, per donar suport en matèria d'hisenda local, serveis econòmics i intervenció.",
+   "data": "2025-07-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1310/2025_11_1310_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1310/2025_11_1310_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "4efd9df9a9005220",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-1c5de3",
+   "titol": "Conveni de col·laboració entre l'Associació Comissió de Reis i Carnestoltes de Palafolls i l'Ajuntament de Palafolls per a la realització de les activitats relacionades amb la celebració de la Festa dels 80, any 2025.",
+   "data": "2025-07-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1838/2025_11_1838_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1838/2025_11_1838_0.pdf",
+   "fitxer": "documents/CVL-2025-1c5de3.md",
+   "pagines": 6,
+   "paraules": 2260,
+   "sha256": "2a057241a7d7184e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-1e478c",
+   "titol": "Conveni de cooperació educativa entre l'Ajuntament de Palafolls, una estudiant (LOJ) i la Universitat Pompeu Fabra per a la realització de pràctiques acadèmiques externes.",
+   "data": "2025-06-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1837/2025_11_1837_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1837/2025_11_1837_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "fd8e508e1300e1f6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

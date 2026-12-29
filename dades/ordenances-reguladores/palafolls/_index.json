@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/palafolls/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 99,
+  "pagines": 171,
   "ocr": 0,
-  "pendents": 189
+  "pendents": 404
  },
- "pendents": 189,
+ "pendents": 404,
  "documents": [
   {
    "id": "OR-2026-2994f8",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22586704"
+   "fitxa": "https://cido.diba.cat/normativa_local/22586704",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-5f83fa",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22586704"
+   "fitxa": "https://cido.diba.cat/normativa_local/22586704",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-16b7ad",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6898252"
+   "fitxa": "https://cido.diba.cat/normativa_local/6898252",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-800638",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21833066"
+   "fitxa": "https://cido.diba.cat/normativa_local/21833066",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9eb965",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21833066"
+   "fitxa": "https://cido.diba.cat/normativa_local/21833066",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-4e298c",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21980662"
+   "fitxa": "https://cido.diba.cat/normativa_local/21980662",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-5b6f6f",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21833066"
+   "fitxa": "https://cido.diba.cat/normativa_local/21833066",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-acf875",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21833066"
+   "fitxa": "https://cido.diba.cat/normativa_local/21833066",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-a3972d",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12394465"
+   "fitxa": "https://cido.diba.cat/normativa_local/12394465",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9810da",
@@ -216,7 +225,208 @@
    "finestra": "1–67",
    "pagines_text": 67,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12394465"
+   "fitxa": "https://cido.diba.cat/normativa_local/12394465",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-fbc5c4",
+   "titol": "Protocol d'assetjament dels empleats de l'Ajuntament",
+   "data": "2026-03-23",
+   "url": "http://bop.diba.cat/anunci/3911535",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3911535",
+   "fitxer": "documents/OR-2026-fbc5c4.md",
+   "pagines": 7,
+   "paraules": 2551,
+   "sha256": "49994a0e46337efc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16914082",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-3a83ea",
+   "titol": "Pla local de joventut — Aprovació inicial — 2026-2030 (DOGC 9586)",
+   "data": "2026-01-20",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1034579&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1034579&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-3a83ea.md",
+   "pagines": 4,
+   "paraules": 1767,
+   "sha256": "b8596e1318a011c6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12394465",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-c34431",
+   "titol": "Pla local de joventut — Aprovació inicial — 2026-2030 (BOPB 0)",
+   "data": "2026-01-16",
+   "url": "http://bop.diba.cat/anunci/3886300",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3886300",
+   "fitxer": "documents/OR-2026-c34431.md",
+   "pagines": 5,
+   "paraules": 2214,
+   "sha256": "2a275a07ed018598",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12394465",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-9fc430",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2025-12-31",
+   "url": "http://bop.diba.cat/anunci/3882672",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882672",
+   "fitxer": "documents/OR-2025-9fc430.md",
+   "pagines": 1,
+   "paraules": 121,
+   "sha256": "276372a8ee036f2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19024511",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-2147b1",
+   "titol": "Pla estratègic de subvencions — Aprovació definitiva — 2026 (TA 0)",
+   "data": "2025-12-30",
+   "url": "https://seu-e.cat/documents/14304757/15413320/PLA_ESTRATEGIC_SUBVENCIONS_AJUNTAMENT_PALAFOLLS_2026.pdf/3fcbcf12-7e76-4c95-aae1-3708ef8b498c",
+   "pdf": "https://seu-e.cat/documents/14304757/15413320/PLA_ESTRATEGIC_SUBVENCIONS_AJUNTAMENT_PALAFOLLS_2026.pdf/3fcbcf12-7e76-4c95-aae1-3708ef8b498c",
+   "fitxer": "documents/OR-2025-2147b1.md",
+   "pagines": 11,
+   "paraules": 4124,
+   "sha256": "82e52e2636d9e05b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19024511",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-fb841c",
+   "titol": "Pla anual normatiu",
+   "data": "2025-12-23",
+   "url": "https://tauler.seu-e.cat/detall?idEns=815550006&idEdicte=815550006_22901",
+   "pdf": "https://tauler.seu-e.cat/api/documents/f8fc55e5-e0ff-4b39-8306-9eea3d513ff5/info?ens=815550006",
+   "fitxer": "documents/OR-2025-fb841c.md",
+   "pagines": 2,
+   "paraules": 703,
+   "sha256": "0c7b21f0290430c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18575355",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-da9832",
+   "titol": "Pla de transició energètica",
+   "data": "2025-12-16",
+   "url": "http://bop.diba.cat/anunci/3871634",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3871634",
+   "fitxer": "documents/OR-2025-da9832.md",
+   "pagines": 5,
+   "paraules": 2302,
+   "sha256": "664e6c5aa155d973",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20786705",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-32109a",
+   "titol": "Pla d'igualtat per a les empleades i empleats públics",
+   "data": "2025-10-28",
+   "url": "http://bop.diba.cat/anunci/3838941",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3838941",
+   "fitxer": null,
+   "pagines": 32,
+   "paraules": 16675,
+   "sha256": "ff201bd263a47dff",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (32 pàgines). S'ha transcrit el que fa referència a Palafolls (pàg. 1–32); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–32",
+   "pagines_text": 32,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20512058",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-98fb38",
+   "titol": "Plànol de delimitació de les urbanitzacions, edificacions i instal·lacions sense continuïtat amb la trama urbana",
+   "data": "2025-09-26",
+   "url": "http://bop.diba.cat/anunci/3819823",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3819823",
+   "fitxer": "documents/OR-2025-98fb38.md",
+   "pagines": 4,
+   "paraules": 1274,
+   "sha256": "a5dd91551e30fe49",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20328141",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-426029",
+   "titol": "Reglament del Consell de Participació Territorial dels Infants",
+   "data": "2025-09-18",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024570&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024570&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-426029.md",
+   "pagines": 1,
+   "paraules": 243,
+   "sha256": "f36c3b73ca2a87f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17698699",
+   "revisat_obsolet": null
   }
  ]
 }

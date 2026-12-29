@@ -1,0 +1,129 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--285974"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08068"
+titol: "ACORDS JUNTA DE GOVERN LOCAL 11-2026_24032026_3"
+url: "https://seu-e.cat/documents/5127589/20597007/ACORDS+JUNTA+DE+GOVERN+LOCAL+11-2026_24032026_3/46bb176b-ebe4-4e9c-8c36-ba8bcceb3d9a"
+data: "2026-03-24"
+pdf: "https://seu-e.cat/documents/5127589/20597007/ACORDS+JUNTA+DE+GOVERN+LOCAL+11-2026_24032026_3/46bb176b-ebe4-4e9c-8c36-ba8bcceb3d9a"
+pagines: 3
+paraules: 434
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **CERTIFICAT** 
+
+**Expedient núm. Òrgan col·legiat** JGL/2026/11 La junta de govern local 
+
+**Jordi Esteban Español, EN QUALITAT DE SECRETARI D’AQUEST ÒRGAN, CERTIFICO:** 
+
+Que en la sessió celebrada el 24 / de març / 2026 s’adoptaren els acords següents: 
+
+**APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR DE JUNTA DE GOVERN LOCAL 10/2026 DE DATA 17 03 2026** 
+
+**Resolució:** 
+
+S’aprova per unanimitat dels membres 
+
+**Expedient 118/2026. DESESTIMENT RECLAMACIÓ RESPONSABILITAT PATRIMONIAL DESESTIMENT RECLAMACIÓ RESPONSABILITAT PATRIMONIAL** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 865/2026.DESISTIMENT DEL PROCEDIMENT DE LICITACIÓ DE LA CONTRACTACIÓ DEL CONTRACTE DEL SERVEI DE NETEJAD’EDIFICIS I EQUIPAMENTS MUNICIPALS DE CERVELLÓ** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 6/2026. LICITACIÓ MANTENIMENT I REPARACIÓ DE VEHÍCLES** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Ajuntament de Cervelló** 
+
+Carrer Major núm. 146-148, Cervelló. 08758 (Barcelona). Tel. 936600070. Fax: 936600659
+
+<!-- pàgina 2 -->
+
+**Expedient 253/2026. CONCESSIÓ DE LLICÈNCIA URBANÍSTICA D’OBRES I LIQUIDACIÓ TRIBUTÀRIA. CONCESSIÓ DE LLICÈNCIA URBANÍSTICA D’OBRES I LIQUIDACIÓ TRIBUTÀRIA.** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 685/2026. CONCESSIÓ DE LLICÈNCIA URBANÍSTICA D’OBRES I LIQUIDACIÓ TRIBUTÀRIA.** 
+
+**CONCESSIÓ DE LLICÈNCIA URBANÍSTICA D’OBRES I LIQUIDACIÓ TRIBUTÀRIA.** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 674/2026. CONCESSIÓ LLICÈNCIA URBANÍSTICA PER TALA I APROVACIÓLIQUIDACIÓ TRIBUTÀRIA.** 
+
+**CONCESSIÓ LLICÈNCIA URBANÍSTICA PER TALA I APROVACIÓ LIQUIDACIÓ TRIBUTÀRIA.** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 864/2026. PRESA DE CONEIXEMENT, CONFORMITAT I APROVACIÓ DE LIQUIDACIÓTRIBUTÀRIA A LA COMUNICACIÓ PRÈVIA D’AMPLIACIÓ DE LA COMUNICACIÓPRÈVIA DE L’ACTIVITAT DE CENTRE DE SALUT I FISIOTERÀPIA CARRER CORALDIANA, NÚM. 29 LOCAL 5 DEL NUCLI URBÀ** 
+
+**PRESA DE CONEIXEMENT, CONFORMITAT I APROVACIÓ DE LIQUIDACIÓ TRIBUTÀRIA A LA COMUNICACIÓ PRÈVIA D’AMPLIACIÓ DE LA COMUNICACIÓ PRÈVIA DE L’ACTIVITAT  DE CENTRE DE SALUT I FISIOTERÀPIA CARRER CORAL DIANA, NÚM. 29 LOCAL 5 DEL NUCLI URBÀ** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 797/2026. ORDRE D’EXECUCIÓ D’OBRES DE CONSERVACIÓ I REHABILITACIÓ** 
+
+Sotmesa a votació: 
+
+**Ajuntament de Cervelló** 
+
+Carrer Major núm. 146-148, Cervelló. 08758 (Barcelona). Tel. 936600070. Fax: 936600659
+
+<!-- pàgina 3 -->
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 1035/2026. APROVACIÓ BASES PARTICIPACIÓ A LA FIRA DE SANT JORDI 2026** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 548/2026. LIQUIDACIÓ ANUALITATS 2024 i 2025 BAR CAMP D'ESPORTS MUNICIPAL** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 929/2026. CENS ANIMAL DE COMPANYIA GOSSA PETUNIA** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**Expedient 838/2026. ALTA CENS GOS MILO_CABRERA** 
+
+Sotmesa a votació: 
+
+APROVAT PER UNANIMITAT 
+
+**ALTA CENS ANIMAL DE COMPANYIA_LUNA ROBLEDA** 
+
+**DOCUMENT SIGNAT ELECTRÒNICAMENT** 
+
+**Ajuntament de Cervelló** 
+
+Carrer Major núm. 146-148, Cervelló. 08758 (Barcelona). Tel. 936600070. Fax: 936600659
+
