@@ -1,0 +1,275 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--resultats-de-les-convocatories-de-personal--7c9326"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+municipi: "08105"
+titol: "Acta final del procés de selecció per constituir una borsa de treball de personal administratiu"
+url: "https://seu-e.cat/documents/29295/11608664/20210721_ACTA+DEFINITIVA+DEL+PROC%C3%89S+SELECTIU+PER+LA+CONSTITUCI%C3%93+D%27UNA+BORSA+DE+TREBALL+DE+PERSONAL+ADMINISTRATIU.pdf/cdc5c3ae-d719-4a84-82ca-706e662e8f46"
+pdf: "https://seu-e.cat/documents/29295/11608664/20210721_ACTA+DEFINITIVA+DEL+PROC%C3%89S+SELECTIU+PER+LA+CONSTITUCI%C3%93+D%27UNA+BORSA+DE+TREBALL+DE+PERSONAL+ADMINISTRATIU.pdf/cdc5c3ae-d719-4a84-82ca-706e662e8f46"
+pagines: 7
+paraules: 1517
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Acta de constitució del tribunal i desenvolupament dels exercicis del procés per a la selecció per a constituir una borsa de treball de personal administratiu** 
+
+<mark>El 28 de juny de 2021 a les 9.30 hores es va constituir el Tribunal qualificador, format per la Sra. Eva Redondo Ramírez, la qual actua en la seva condició de Presidenta del Tribunal Qualificador,  Miriam Rascón Bermejo, com a Secretària, i els vocals: Sra. M. Carmen Ortiz Arrontes, Sra. Trinidad Ruiz González i el Sr. Rubén Gómez Ibáñez.</mark> 
+
+<mark>Les persones que van ser admeses al procés selectiu són les següents:</mark> 
+
+|**COGNOMS, NOM**|**DNI**|
+|---|---|
+|AGUILERA CRUZ, LIDIA|….5448Y|
+|AREVALO ALMIRON, VERONICA|….4246D|
+|BACHOT FLORES, SANDRA RAQUEL<br>|….1329E<br>|
+|BAREA CANCHO, ANA ISABEL|….5401H|
+|BAUTISTA PERAL, HECTOR|….8239E|
+|BLANCH ROVIRA, NURIA|….0414N|
+|BONILLA CASTRO, MARIA TERESA|….1306J|
+|BRULL CASTELLS, TERESA|….1568V|
+|CABEZUELO NAVARRO, CRISTINA|….3689E|
+|CABRERA JURADO, LOURDES<br>|….8629R<br>|
+|CALERO ZORRILLA, NURIA|….7125V|
+|CALVILLO LOPEZ, JENIFER|….5517N|
+|CALVO CAIGA, FATIMA<br>|….0450W|
+|CORTELLES RODRIGO, BLANCA MARIA|….9721V|
+|CRUZ CABRERA, JEANNE|….9640K|
+|CRUZ PULIDO, ANA ISABEL|….6488P|
+|DIAZ LORCA, ALBA|….2062S|
+|FERNANDEZ ALFARO, PAULA|….1688J|
+|FORS PEREZ, RAQUEL|….4241Z|
+|FUENTES RODRIGUEZ, SILVIA|….3350K|
+|GALLEGO BASTIDA, CLAUDIA|….7765W|
+|GARCIA GASCON, MARINA|….2654S|
+|GARCIA GONZALEZ, INMACULADA|….3600D|
+|GARCIA HIDALGO, SERGIO|….9807Z|
+|GARCIA LOPEZ, NATALIA<br>|….5904D|
+|GARCÍA ROMÁN, MARÍA DEL CARMEN|….4191G|
+|GIRO MUÑOZ, JESSICA|….3754C|
+|GOMEZ BRAVO, CRISTINA|….1986F|
+|GONZALEZ VELEZ, MONTSERRAT|….5972F|
+
+
+**Ajuntament de La Llagosta** 
+
+Plaça Antoni Baqué, 1, La Llagosta. 08120 Barcelona. Tel. 935603911. Fax: 935741142
+
+<!-- pàgina 2 -->
+
+|**COGNOMS, NOM**|**DNI**|
+|---|---|
+|GUILLAMON ROMERO, MARIA TERESA|….7809P|
+|HERNANDEZ MARTIN, NURIA|….1381N|
+|IMTIAZ, KAINAT|….8503D|
+|JIMENEZ VILAN, MANUELA|….2238D|
+|JORDAN ROTES, DAVID|….3363M|
+|LLAMAS CUENCA, ALEJANDRO|….9279S|
+|LOPEZ CLEMENTE, JESUS<br>|….1702D|
+|LÓPEZ OCHOA, ALEJANDRO JAVIER|….1691R|
+|MARTIN AGUSTI, MERITXELL|….6114Q|
+|MARTIN GARCIA, IMANOL|….7961N|
+|MARTIN MARIN, RAQUEL|….3928Y|
+|MARTIN SALVADOR, GEORGINA|….0137G|
+|MARTINEZ GARCIA, MONICA|….3488G|
+|MARTINEZ MENDEZ, ESTEFANIA|….6801V|
+|MARTINEZ SAGRISTA, LUIS|….0533D|
+|MATE ALONSO, MARIA ELENA|….6836A|
+|MEDINA ROMERO, JAVIER|….9221K|
+|MENDEZ CAÑAMERO, BEATRIZ|….8407T|
+|MOLINA BARRACHINA, ROBERT|….4700G|
+|MOLONS GALOBARDES, MARIA CRISTINA|….9745Z|
+|MORA BERBEL, SILVIA|….8729M|
+|MORENO BARRANCO, ALICIA|….1991S|
+|MOTWANI MOTWANI, GEETA|….0386S|
+|NABONNE MORENO, NOEMI<br>|….6474D|
+|ONDATEGUI SUÁREZ, ROSA MARÍA|….5860R|
+|ORTEGA PARRA, JOSE|….6525H|
+|OTERO GARCIA, LIDIA<br>|….0346S<br>|
+|PAREDES BASAGAÑA, RAQUEL|….0033B|
+|PI ESCOBAR, ALEJANDRO|….4279V|
+|PLANA BONADA, ORIOL|….9417Y|
+|POVEDANO NAVASCUES, JAVIER|….5182M|
+|RAMAL CALVET, FRANCISCO JOSE|….4190B|
+|RICO COROLEU, FRANCISCO<br>|….8043J|
+|RODRÍGUEZ CANO, SUSANA|….9398Q|
+|ROMERO VICENTE, PEDRO|….3613X|
+|RUA BLANCO, MARC|….6974H|
+|RUIZ VICENTE, ELISABETH|….3756H|
+|SALLENT TORRA, MARTA|….1835M|
+|SANCHEZ FERRIZ, EVA MARIA|….8348R|
+|SESTAYO LESTON, ENRIQUE|….6742T|
+|SORIANO SAMPER, MIREIA|….6161Y|
+|TRONCOSO ALONSO, ANA ISABEL|….9524B|
+|VARGAS ALVAREZ, MIGUEL ANGEL|….2008C|
+|VAZ RODRIGUEZ, INGRID|….2370H|
+|VILES ARRUFAT, MIREIA|….0993M|
+
+
+**Ajuntament de La Llagosta**
+
+<!-- pàgina 3 -->
+
+Es convoca a les persones admeses, el dia 28 de juny de 2021 a les 10:00 hores,  per a la realització de la primera prova (prova escrita) al Centre de Formació d’Adults, Carrer Estació, 28, la Llagosta. Les persones que han superat la prova son les següents: 
+
+|**COGNOMS, NOM**|**DNI**|**NOTA PROVA**|
+|---|---|---|
+|AGUILERA CRUZ, LIDIA|….5448Y|9,5|
+|BAREA CANCHO, ANA ISABEL|….5401H|9,5|
+|BLANCH ROVIRA, NURIA|….0414N|7,5|
+|BRULL CASTELLS, TERESA|….1568V|7|
+|CALERO ZORRILLA, NURIA|….7125V|9,5|
+|CALVILLO LOPEZ, JENIFER|….5517N|5,5|
+|CORTELLES RODRIGO, BLANCA MARIA|….9721V|8|
+|CRUZ PULIDO, ANA ISABEL|….6488P|9|
+|DIAZ LORCA, ALBA|….2062S|7|
+|FERNANDEZ ALFARO, PAULA|….1688J|6,5|
+|FORS PEREZ, RAQUEL|….4241Z|8|
+|GALLEGO BASTIDA, CLAUDIA|….7765W|6|
+|GARCÍA ROMÁN, MARÍA DEL CARMEN|….4191G|7|
+|GIRO MUÑOZ, JESSICA|….3754C|6,5|
+|GOMEZ BRAVO, CRISTINA|….1986F|8|
+|IMTIAZ, KAINAT|….8503D|5,5|
+|JIMENEZ VILAN, MANUELA|….2238D|9,5|
+|LLAMAS CUENCA, ALEJANDRO|….9279S|7|
+|LOPEZ CLEMENTE, JESUS|….1702D|7|
+|LÓPEZ OCHOA, ALEJANDRO JAVIER|….1691R|9,5|
+|MARTIN GARCIA, IMANOL|….7961N|7|
+|MARTIN SALVADOR, GEORGINA|….0137G|9|
+|MARTINEZ SAGRISTA, LUIS|….0533D|7,5|
+|MATE ALONSO, MARIA ELENA|….6836A|9|
+
+
+**Ajuntament de La Llagosta**
+
+<!-- pàgina 4 -->
+
+|**COGNOMS, NOM**|**DNI**|**NOTA PROVA**|
+|---|---|---|
+|MENDEZ CAÑAMERO, BEATRIZ|….8407T|8|
+|MOLONS GALOBARDES, MARIA CRISTINA|….9745Z|9,5|
+|ONDATEGUI SUÁREZ, ROSA MARÍA|….5860R|9,5|
+|OTERO GARCIA, LIDIA|….0346S|8|
+|SANCHEZ FERRIZ, EVA MARIA|….8348R|9,5|
+|TRONCOSO ALONSO, ANA ISABEL|….9524B|6|
+|VARGAS ALVAREZ, MIGUEL ANGEL|….2008C|6,5|
+|VILES ARRUFAT, MIREIA|….0993M|6,5|
+
+
+Es convoca als/les aspirants que han superat la prova, per a la realització de la segona prova, prova pràctica, el dia 6 de juliol de 2021, a les 10:00 hores a Can Pelegrí, C/ Jaume I, 7-9, la Llagosta. Els resultats de les persones que han superat la prova són les següents: 
+
+|**COGNOMS, NOM**|**DNI**|**NOTA PROVA**|
+|---|---|---|
+|AGUILERA CRUZ, LIDIA|….5448Y|5,25|
+|BAREA CANCHO, ANA ISABEL|….5401H|6,25|
+|BLANCH ROVIRA, NURIA|….0414N|7,5|
+|BRULL CASTELLS, TERESA|….1568V|5,25|
+|CALERO ZORRILLA, NURIA|….7125V|5,75|
+|CALVILLO LOPEZ, JENIFER|….5517N|7,75|
+|CORTELLES RODRIGO, BLANCA MARIA|….9721V|7,75|
+|CRUZ PULIDO, ANA ISABEL|….6488P|5|
+|FERNANDEZ ALFARO, PAULA|….1688J|5,5|
+|FORS PEREZ, RAQUEL|….4241Z|6,25|
+|GALLEGO BASTIDA, CLAUDIA|….7765W|8,5|
+|GARCÍA ROMÁN, MARÍA DEL CARMEN|….4191G|8,25|
+|GOMEZ BRAVO, CRISTINA|….1986F|5,75|
+|JIMENEZ VILAN, MANUELA|….2238D|8,75|
+|MARTINEZ SAGRISTA, LUIS|….0533D|7,5|
+|MATE ALONSO, MARIA ELENA|….6836A|8|
+|MENDEZ CAÑAMERO, BEATRIZ|….8407T|8,5|
+
+
+**Ajuntament de La Llagosta**
+
+<!-- pàgina 5 -->
+
+|MOLONS GALOBARDES, MARIA CRISTINA|….9745Z|8|
+|---|---|---|
+|**COGNOMS, NOM**|**DNI**|**NOTA PROVA**|
+|ONDATEGUI SUÁREZ, ROSA MARÍA|….5860R|6,25|
+|OTERO GARCIA, LIDIA|….0346S|6,25|
+|SANCHEZ FERRIZ, EVA MARIA|….8348R|8|
+|VARGAS ALVAREZ, MIGUEL ANGEL|….2008C|6|
+
+
+Tots els aspirants que han superat aquesta prova estan exempts de la realització de la tercera prova (prova de llengües: prova de català). 
+
+El 16 de juliol de 2021 es fa la valoració de mèrits essent els resultats els següents: 
+
+|**COGNOMS, NOM**|**DNI**|**MÈRITS**|
+|---|---|---|
+|AGUILERA CRUZ, LIDIA|….5448Y|1,1|
+|BAREA CANCHO, ANA ISABEL|….5401H|3,75|
+|BLANCH ROVIRA, NURIA|….0414N|2,2|
+|BRULL CASTELLS, TERESA|….1568V|3|
+|CALERO ZORRILLA, NURIA|….7125V|1|
+|CALVILLO LOPEZ, JENIFER|….5517N|1,90|
+|CORTELLES RODRIGO, BLANCA MARIA|….9721V|2,70|
+|CRUZ PULIDO, ANA ISABEL|….6488P|2,10|
+|FERNANDEZ ALFARO, PAULA|….1688J|1|
+|FORS PEREZ, RAQUEL|….4241Z|1|
+|GALLEGO BASTIDA, CLAUDIA|….7765W|1,1|
+|GARCÍA ROMÁN, MARÍA DEL CARMEN|….4191G|4,55|
+|GOMEZ BRAVO, CRISTINA|….1986F|1,2|
+|JIMENEZ VILAN, MANUELA|….2238D|1,1|
+|MARTINEZ SAGRISTA, LUIS|….0533D|0|
+|MATE ALONSO, MARIA ELENA|….6836A|3,35|
+|MENDEZ CAÑAMERO, BEATRIZ|….8407T|1,80|
+|MOLONS GALOBARDES, MARIA CRISTINA|….9745Z|4|
+|ONDATEGUI SUÁREZ, ROSA MARÍA|….5860R|0|
+|OTERO GARCIA, LIDIA|….0346S|3|
+|SANCHEZ FERRIZ, EVA MARIA|….8348R|2,70|
+|VARGAS ALVAREZ, MIGUEL ANGEL|….2008C|1,1|
+
+
+**Ajuntament de La Llagosta**
+
+<!-- pàgina 6 -->
+
+Una vegada realitzades totes les proves, el tribunal qualificador decideix no portar a terme l’entrevista personal prevista a les bases de la convocatòria. 
+
+Les persones que han superat el procés selectiu formaran part d’una borsa de treball la qual queda constituïda de la següent manera: 
+
+|**COGNOMS, NOM**|**DNI**|**1a**<br>**PROVA**|**2na**<br>**PROVA**|**MÈRITS**|**TOTAL**|
+|---|---|---|---|---|---|
+|MOLONS GALOBARDES,MARIA CRISTINA|….9745Z|9,5|8|4|21,5|
+|MATE ALONSO,MARIA ELENA|….6836A|9|8|3,35|20,35|
+|SANCHEZ FERRIZ,EVA MARIA|….8348R|9,5|8|2,7|20,2|
+|GARCÍA ROMÁN,MARÍA DEL CARMEN|….4191G|7|8,25|4,55|19,8|
+|BAREA CANCHO,ANA ISABEL|….5401H|9,5|6,25|3,75|19,5|
+|JIMENEZ VILAN,MANUELA|….2238D|9,5|8,75|1,1|19,35|
+|CORTELLES RODRIGO,BLANCA MARIA|….9721V|8|7,75|2,7|18,45|
+|MENDEZ CAÑAMERO,BEATRIZ|….8407T|8|8,5|1,8|18,3|
+|OTERO GARCIA,LIDIA|….0346S|8|6,25|3|17,25|
+|BLANCH ROVIRA,NURIA|….0414N|7,5|7,5|2,2|17,2|
+|CALERO ZORRILLA,NURIA|….7125V|9,5|5,75|1|16,25|
+|CRUZ PULIDO,ANA ISABEL|….6488P|9|5|2,1|16,1|
+|AGUILERA CRUZ,LIDIA|….5448Y|9,5|5,25|1,1|15,85|
+|ONDATEGUI SUÁREZ,ROSA MARÍA|….5860R|9,5|6,25|0|15,75|
+|GALLEGO BASTIDA,CLAUDIA|….7765W|6|8,5|1,1|15,6|
+|BRULL CASTELLS,TERESA|….1568V|7|5,25|3|15,25|
+|FORS PEREZ,RAQUEL|….4241Z|8|6,25|1|15,25|
+|CALVILLO LOPEZ,JENIFER|….5517N|5,5|7,75|1,9|15,15|
+|MARTINEZ SAGRISTA,LUIS|….0533D|7,5|7,5|0|15|
+|GOMEZ BRAVO,CRISTINA|….1986F|8|5,75|1,2|14,95|
+|VARGAS ALVAREZ,MIGUEL ANGEL|….2008C|6,5|6|1,1|13,6|
+|FERNANDEZ ALFARO,PAULA|….1688J|6,5|5,5|1|13|
+
+<!-- pàgina 7 -->
+
+## La Llagosta, document signat electrònicament. 
+
+La Presidenta, 
+
+Firmado Eva Redondo digitalmente por Ramírez - DNI Eva Redondo Ramírez - DNI 52178292D 52178292D (SIG) (SIG) Fecha: 2021.07.21 12:19:24 +02'00' 
+
+## La Secretaria, 
+
+## Els vocals, 
+
+Firmado CPISR-1 C Rubén Firmado digitalmente por digitalmente por Mari Carmen CPISR-1 C Mari Gómez Rubén Gómez Carmen Ortiz Ibañez - DNI Ibañez - DNI Ortiz Arrontes 77319532H 77319532H (AUT) Fecha: 2021.07.20 Fecha: 2021.07.20 Arrontes (AUT) 14:04:08 +02'00' 13:52:01 +02'00' 
+
+Trinidad Ruíz Firmado digitalmente por González - Trinidad Ruíz DNI González - DNI 52435895N (AUT) 52435895N Fecha: 2021.07.21 (AUT) 09:48:10 +02'00'
+

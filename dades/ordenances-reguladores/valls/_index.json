@@ -14,20 +14,80 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/valls/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
-  "sense_document": 0,
+  "total": 20,
+  "amb_text": 19,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 73,
+  "pagines": 98,
   "ocr": 0,
-  "pendents": 146
+  "pendents": 308
  },
- "pendents": 146,
+ "pendents": 308,
  "documents": [
+  {
+   "id": "OR-2026-c3e9d1",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic d'usos i activitats en l'àmbit del centre històric (BOPT 0)",
+   "data": "2026-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367579",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367579",
+   "fitxer": "documents/OR-2026-c3e9d1.md",
+   "pagines": 2,
+   "paraules": 812,
+   "sha256": "62150a673c64b208",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-dcdbf5",
+   "titol": "Planejament urbanístic — Aprovació inicial — 6a modificació del Pla d'ordenació urbanística municipal, la fitxa 2, codi C2/pl. de l'Oli del Catàleg de Béns a Protegir, àmbit de la pl. de l'Oli, núm. 3 (BOPT 0)",
+   "data": "2026-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367578",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367578",
+   "fitxer": "documents/OR-2026-dcdbf5.md",
+   "pagines": 1,
+   "paraules": 468,
+   "sha256": "746ea38a11db2a25",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-bdbf24",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'Ordenació Urbana Municipal relativa a la modificació d'errades d'ordenació al c/ Josep Busquets, 6 de Fontscaldes (BOPT 0)",
+   "data": "2026-12-23",
+   "url": "https://www.dipta.cat/bopt/web/anunci/367577",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367577",
+   "fitxer": "documents/OR-2026-bdbf24.md",
+   "pagines": 2,
+   "paraules": 497,
+   "sha256": "4fe5e62c0961ae81",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
+  },
   {
    "id": "OR-2026-ffa84c",
    "titol": "Pla d'impuls del català",
@@ -45,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22569879"
+   "fitxa": "https://cido.diba.cat/normativa_local/22569879",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e4a975",
@@ -64,7 +125,8 @@
    "finestra": null,
    "pagines_text": 46,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22569879"
+   "fitxa": "https://cido.diba.cat/normativa_local/22569879",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-6145d8",
@@ -83,7 +145,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22390627"
+   "fitxa": "https://cido.diba.cat/normativa_local/22390627",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-8ede74",
@@ -102,7 +165,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22390627"
+   "fitxa": "https://cido.diba.cat/normativa_local/22390627",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-119e10",
@@ -121,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9890776"
+   "fitxa": "https://cido.diba.cat/normativa_local/9890776",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-d654ed",
@@ -140,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6815063"
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-8c36a6",
@@ -159,7 +225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6815063"
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-432806",
@@ -178,7 +245,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6815063"
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b4510a",
@@ -197,7 +265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6815063"
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-7de78a",
@@ -216,7 +285,148 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6815063"
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-bf6f8e",
+   "titol": "Pla de control i gestió ètica de colònies felines — Aprovació definitiva (TA 0)",
+   "data": "2026-07-27",
+   "url": "https://nuvol.valls.cat/index.php/s/cx8R4zcyFK9R2BK#pdfviewer",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-61f7a7",
+   "titol": "Pla de control i gestió ètica de colònies felines",
+   "data": "2026-07-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/362446",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362446",
+   "fitxer": "documents/OR-2026-61f7a7.md",
+   "pagines": 1,
+   "paraules": 261,
+   "sha256": "cbdef13a5086a1e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21995162",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-4c2674",
+   "titol": "Reglament regulador dels usos de l'equipament municipal Ca Xapes",
+   "data": "2026-07-03",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048785&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048785&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-4c2674.md",
+   "pagines": 1,
+   "paraules": 190,
+   "sha256": "4582e64f24ca12a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21411310",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-062086",
+   "titol": "Reglament regulador dels usos de l'equipament municipal Ca Xapes — Aprovació definitiva (BOPT 0)",
+   "data": "2026-06-26",
+   "url": "https://www.dipta.cat/bopt/web/anunci/361307",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361307",
+   "fitxer": "documents/OR-2026-062086.md",
+   "pagines": 13,
+   "paraules": 5353,
+   "sha256": "987b3b93b9a8308c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21411310",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-bc6a00",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal relatiu a la fitxa VCH48 Ca Serra de la Plana, c/ Nou núm. 8 del catàleg de béns a protegir (BOPT 0)",
+   "data": "2026-05-20",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359478",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359478",
+   "fitxer": "documents/OR-2026-bc6a00.md",
+   "pagines": 2,
+   "paraules": 628,
+   "sha256": "319ed63628b95626",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-8e5e90",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal a l'àmbit del c/ dels Metges núm. 14, 16 i 18 del centre històric (BOPT 0)",
+   "data": "2026-05-20",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359479",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359479",
+   "fitxer": "documents/OR-2026-8e5e90.md",
+   "pagines": 2,
+   "paraules": 931,
+   "sha256": "d3475e84323fe5be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6815063",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-2874d1",
+   "titol": "Reglament regulador dels usos de l'equipament municipal Ca Xapes — Aprovació inicial (BOPT 0)",
+   "data": "2026-04-17",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358486",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358486",
+   "fitxer": "documents/OR-2026-2874d1.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "53808930ad28711d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21411310",
+   "revisat_obsolet": null
   }
  ]
 }

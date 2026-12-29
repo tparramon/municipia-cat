@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/vilaseca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
-  "sense_document": 8,
+  "total": 20,
+  "amb_text": 4,
+  "sense_document": 15,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 1,
+  "pagines": 11,
   "ocr": 0,
-  "pendents": 190
+  "pendents": 378
  },
- "pendents": 190,
+ "pendents": 378,
  "documents": [
   {
    "id": "RP-2026-717109",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-434463",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21946913"
+   "fitxa": "https://cido.diba.cat/oposicions/21946913",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-364ab5",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-7af75e",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-3dc044",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-369652",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-d8fb02",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-b553b3",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-cff143",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-f0fed5",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-93cdad",
+   "titol": "Borsa de treball de places de Tècnic mitjà en polítiques digitals i innovació — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-10-22",
+   "url": "https://vila-seca.convoca.online/processDetail.html?id=5ff51d6a-1c53-4cf5-0efe-08df034a903e&type=1#230c9ca0771c3bd3fcf2d34011be1610",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-6d4808",
+   "titol": "5 places d'Agent de la Policia Local",
+   "data": "2026-10-21",
+   "url": "https://vila-seca.convoca.online/processDetail.html?id=a0a17360-bd36-476d-d46d-08decabd866e&type=0#ec2e8adf8448b387f7ccf9dd5a7ae93f",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-9d8557",
+   "titol": "2 places de Tècnic mitjà de cultura — Modificació — Tribunal i data i lloc de les proves (TA 0)",
+   "data": "2026-10-20",
+   "url": "https://vila-seca.convoca.online/processDetail.html?id=feb9178f-3cfd-4023-0ef3-08df034a903e&type=0#acbc79026ed8f1a037d20ecf5217a32b",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-00b083",
+   "titol": "1 plaça de Coordinador de l'Àrea de Cultura — Modificació — Data i lloc de les proves (TA 0)",
+   "data": "2026-10-20",
+   "url": "https://vila-seca.convoca.online/processDetail.html?id=5eca58bf-983f-4871-e1ba-08df034839ef&type=0#483e004a850320b7c45952370713a16c",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-8ea2a6",
+   "titol": "1 plaça d'Administratiu de serveis educatius — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
+   "data": "2026-10-20",
+   "url": "https://vila-seca.convoca.online/processDetail.html?id=372a0fae-d5e8-44d1-3128-08defc4142a0&type=0#bdb5809f98564e40b8fa31e0970b0162",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-9c7c71",
+   "titol": "1 plaça de Cap de l'Àrea de Governació i Règim Intern — Convocatòria (BOE 257)",
+   "data": "2026-10-16",
+   "url": "https://www.boe.es/boe/dias/2026/10/16/pdfs/BOE-A-2026-21566.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2026/10/16/pdfs/BOE-A-2026-21566.pdf",
+   "fitxer": "documents/RP-2026-9c7c71.md",
+   "pagines": 1,
+   "paraules": 221,
+   "sha256": "aaf18837761663e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22277579",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-fb5ded",
+   "titol": "2 places de Tècnic mitjà de cultura — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-10-15",
+   "url": "https://vila-seca.convoca.online/processDetail.html?id=feb9178f-3cfd-4023-0ef3-08df034a903e&type=0#8b8faa9de282842d184b70385bd21040",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-8c29bb",
+   "titol": "1 plaça de Coordinador de l'Àrea de Cultura — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-10-15",
+   "url": "https://vila-seca.convoca.online/processDetail.html?id=5eca58bf-983f-4871-e1ba-08df034839ef&type=0#9c182dc8e105dca53b12f5b1f58ff755",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-c0cc6c",
+   "titol": "1 plaça de Cap de l'Àrea de Governació i Règim Intern — Convocatòria (DOGC 9770)",
+   "data": "2026-10-09",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056540&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056540&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2026-c0cc6c.md",
+   "pagines": 1,
+   "paraules": 292,
+   "sha256": "f82f53f8cfd8f21d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22277579",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-8dafcc",
+   "titol": "1 plaça de Cap de l'Àrea de Governació i Règim Intern — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2026-10-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/364819",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/364819",
+   "fitxer": "documents/RP-2026-8dafcc.md",
+   "pagines": 8,
+   "paraules": 2941,
+   "sha256": "627b1fc9106efff9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22277579",
+   "revisat_obsolet": null
   }
  ]
 }
