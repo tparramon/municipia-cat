@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/aiguaviva/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 68,
+  "total": 65,
   "amb_text": 48,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 16,
+  "errors": 13,
   "pagines": 293,
   "ocr": 0,
-  "pendents": 0
+  "pendents": 3
  },
- "pendents": 0,
+ "pendents": 3,
  "documents": [
   {
    "id": "CP-2026-d19957",
@@ -1269,46 +1269,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-2b61e9",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (TA 0)",
-   "data": "2018-07-05",
-   "url": "http://aiguaviva.cat/documents/noticia/noticia520.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir http://aiguaviva.cat/documents/noticia/noticia520.pdf (http://aiguaviva.cat/documents/noticia/noticia520.pdf: HTTP Error 403: Forbidden)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CP-2018-5f9e1d",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "data": "2018-06-20",
-   "url": "http://aiguaviva.cat/documents/noticia/noticia518.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir http://aiguaviva.cat/documents/noticia/noticia518.pdf (http://aiguaviva.cat/documents/noticia/noticia518.pdf: HTTP Error 403: Forbidden)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CP-2018-eb7458",
    "titol": "1 plaça d'Auxiliar administratiu — Convocatòria (DOGC 7628)",
    "data": "2018-05-28",
@@ -1346,26 +1306,6 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7839453",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CP-2015-105603",
-   "titol": "1 plaça de Peó de brigada",
-   "data": "2015-02-10",
-   "url": "http://www.aiguaviva.info/documents/noticia/noticia213.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir http://www.aiguaviva.info/documents/noticia/noticia213.pdf (http://www.aiguaviva.info/documents/noticia/noticia213.pdf: <urlopen error timed out>)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
    "revisat_obsolet": null
   },
   {

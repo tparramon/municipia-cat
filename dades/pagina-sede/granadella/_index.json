@@ -25,7 +25,7 @@
    }
   ]
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 7,
@@ -45,6 +45,25 @@
   "pagines_pdf": 15
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d3fdd4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25101",
+   "titol": "Pla Normatiu 2025",
+   "url": "https://granadella.eadministracio.cat/preview-document/255f842c-e344-47d1-8a61-14c0ec3b1b5d",
+   "data": null,
+   "dins_de": "https://granadella.eadministracio.cat/transparency/aeeea240-fc83-4938-93bd-50fc9f5c6421/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 538,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3aa821e9619672d328aaebbcd9154ff5646657f789b847d63440803cf63c144f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d3fdd4.md"
+  },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b85be9",
    "classe": "document",
@@ -84,44 +103,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5ff5a3.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d3fdd4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25101",
-   "titol": "Pla Normatiu 2025",
-   "url": "https://granadella.eadministracio.cat/preview-document/255f842c-e344-47d1-8a61-14c0ec3b1b5d",
-   "data": null,
-   "dins_de": "https://granadella.eadministracio.cat/transparency/aeeea240-fc83-4938-93bd-50fc9f5c6421/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 538,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3aa821e9619672d328aaebbcd9154ff5646657f789b847d63440803cf63c144f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d3fdd4.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--09de0b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25101",
-   "titol": "Anunci",
-   "url": "https://granadella.eadministracio.cat/preview-document/b3a5ac02-b8e4-4f7b-ae53-a99acbec27c6",
-   "data": null,
-   "dins_de": "https://granadella.eadministracio.cat/transparency/a932ab1a-0eba-4b26-b5cc-39c3a9465f71/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 307,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "0953067b1c0c87c775c874bd3b619c66fcd98f6cd352a074c7460ab741f8560f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--09de0b.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e0a444",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -158,6 +139,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b27969.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--09de0b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25101",
+   "titol": "Anunci",
+   "url": "https://granadella.eadministracio.cat/preview-document/b3a5ac02-b8e4-4f7b-ae53-a99acbec27c6",
+   "data": null,
+   "dins_de": "https://granadella.eadministracio.cat/transparency/a932ab1a-0eba-4b26-b5cc-39c3a9465f71/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 307,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0953067b1c0c87c775c874bd3b619c66fcd98f6cd352a074c7460ab741f8560f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--09de0b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f5b630",

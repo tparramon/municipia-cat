@@ -53,7 +53,7 @@
    }
   ]
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 61,
@@ -74,23 +74,23 @@
  },
  "documents": [
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--af9deb",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fe57b6",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "25225",
-   "titol": "2025",
-   "url": "https://tornabous.eadministracio.cat/preview-document/9541be65-ac43-4cb9-93ec-070f1dbbbaeb",
+   "titol": "Declaracions activitats regidors",
+   "url": "https://tornabous.eadministracio.cat/preview-document/cde0c2f4-68c0-492b-bc3a-6bdd23b61956",
    "data": null,
-   "dins_de": "https://tornabous.eadministracio.cat/transparency/b091c5f3-897f-4adc-9f2b-edd354877453/",
+   "dins_de": "https://tornabous.eadministracio.cat/transparency/3d9f6463-f2cb-43bf-a28d-19371b07ae43/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 475,
-   "pagines": 2,
+   "paraules": 98,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "668365424c7f3c67d367e83498d4da6943872b047a84dff911fa984cc19d7bea",
+   "sha256": "39ef2688d9bf62fe2e7f08503dafef9654438dc437d293348136940efb8c8a36",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--af9deb.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fe57b6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--83a49c",
@@ -112,23 +112,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--83a49c.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fe57b6",
+   "id": "doc--gestio-economica--pressupost--pressupost--af9deb",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25225",
-   "titol": "Declaracions activitats regidors",
-   "url": "https://tornabous.eadministracio.cat/preview-document/cde0c2f4-68c0-492b-bc3a-6bdd23b61956",
+   "titol": "2025",
+   "url": "https://tornabous.eadministracio.cat/preview-document/9541be65-ac43-4cb9-93ec-070f1dbbbaeb",
    "data": null,
-   "dins_de": "https://tornabous.eadministracio.cat/transparency/3d9f6463-f2cb-43bf-a28d-19371b07ae43/",
+   "dins_de": "https://tornabous.eadministracio.cat/transparency/b091c5f3-897f-4adc-9f2b-edd354877453/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 98,
-   "pagines": 1,
+   "paraules": 475,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "39ef2688d9bf62fe2e7f08503dafef9654438dc437d293348136940efb8c8a36",
+   "sha256": "668365424c7f3c67d367e83498d4da6943872b047a84dff911fa984cc19d7bea",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fe57b6.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--af9deb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--a5366b",
@@ -148,25 +148,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a5366b.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--8be02e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25225",
-   "titol": "2024",
-   "url": "https://tornabous.eadministracio.cat/preview-document/0b3dc26c-f04b-49aa-8876-734e81da3874",
-   "data": null,
-   "dins_de": "https://tornabous.eadministracio.cat/transparency/b091c5f3-897f-4adc-9f2b-edd354877453/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 482,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3c37bcc0ffb8aeb88f8d526613b6e07e65b656ea18a802fa67fa39b62ced12c4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8be02e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--77b163",
@@ -205,6 +186,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--eb6fea.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--8be02e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25225",
+   "titol": "2024",
+   "url": "https://tornabous.eadministracio.cat/preview-document/0b3dc26c-f04b-49aa-8876-734e81da3874",
+   "data": null,
+   "dins_de": "https://tornabous.eadministracio.cat/transparency/b091c5f3-897f-4adc-9f2b-edd354877453/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 482,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3c37bcc0ffb8aeb88f8d526613b6e07e65b656ea18a802fa67fa39b62ced12c4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8be02e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9d9d7d",
@@ -341,25 +341,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5eaf6d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8d6744",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25225",
-   "titol": "O.4.1a_Ordenació_SU_Tornabous",
-   "url": "https://tornabous.eadministracio.cat/preview-document/4b10cde5-913a-42a5-a462-d22d525a9a2b",
-   "data": null,
-   "dins_de": "https://tornabous.eadministracio.cat/transparency/a37b42ca-7883-45ad-9ec9-d81e6da0c437/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 344,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8c83173877218097d68507732a487744f090b48d7065c843968015a22ac1c40a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8d6744.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--649ade",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -398,25 +379,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e0a5db.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--533ae8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25225",
-   "titol": "O.3.5_Ordenació SNU",
-   "url": "https://tornabous.eadministracio.cat/preview-document/ab06d6c4-4ec1-4650-b017-6e7c2f4db506",
-   "data": null,
-   "dins_de": "https://tornabous.eadministracio.cat/transparency/a37b42ca-7883-45ad-9ec9-d81e6da0c437/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2263,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e38eb7665237337a9b504017b28bafaf801f71684fb2c11029e0a38b43a59385",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--533ae8.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a63e76",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -434,6 +396,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a63e76.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8d6744",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25225",
+   "titol": "O.4.1a_Ordenació_SU_Tornabous",
+   "url": "https://tornabous.eadministracio.cat/preview-document/4b10cde5-913a-42a5-a462-d22d525a9a2b",
+   "data": null,
+   "dins_de": "https://tornabous.eadministracio.cat/transparency/a37b42ca-7883-45ad-9ec9-d81e6da0c437/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 344,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8c83173877218097d68507732a487744f090b48d7065c843968015a22ac1c40a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8d6744.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1f0a1e",
@@ -1021,23 +1002,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--8eaf4b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--529bc4",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--533ae8",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "25225",
-   "titol": "18. Anunci convocatoria i admesos",
-   "url": "https://tornabous.eadministracio.cat/preview-document/2906b751-8edd-4f8b-8870-b04a9c9f1066",
+   "titol": "O.3.5_Ordenació SNU",
+   "url": "https://tornabous.eadministracio.cat/preview-document/ab06d6c4-4ec1-4650-b017-6e7c2f4db506",
    "data": null,
-   "dins_de": "https://tornabous.eadministracio.cat/transparency/2b6caa56-9db5-43c7-aa67-52933bf49787/",
+   "dins_de": "https://tornabous.eadministracio.cat/transparency/a37b42ca-7883-45ad-9ec9-d81e6da0c437/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 982,
-   "pagines": 4,
+   "paraules": 2263,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "58fb521c531dcae356cc855339bc1ba715a1c84ee5569543ecc4dad07580c082",
+   "sha256": "e38eb7665237337a9b504017b28bafaf801f71684fb2c11029e0a38b43a59385",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--529bc4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--533ae8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--5f7047",
@@ -1211,6 +1192,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fdda9e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--529bc4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "ine": "25225",
+   "titol": "18. Anunci convocatoria i admesos",
+   "url": "https://tornabous.eadministracio.cat/preview-document/2906b751-8edd-4f8b-8870-b04a9c9f1066",
+   "data": null,
+   "dins_de": "https://tornabous.eadministracio.cat/transparency/2b6caa56-9db5-43c7-aa67-52933bf49787/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 982,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "58fb521c531dcae356cc855339bc1ba715a1c84ee5569543ecc4dad07580c082",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--529bc4.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--01d693",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1230,23 +1230,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--01d693.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--4181e0",
+   "id": "doc--gestio-economica--pressupost--pressupost--baa581",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25225",
-   "titol": "Edicte definitiu num. 3/2025",
-   "url": "https://tornabous.eadministracio.cat/preview-document/80a2206d-cfbb-4dd9-8496-50608f326a8f",
+   "titol": "Edicte definitiu núm. 5/2025",
+   "url": "https://tornabous.eadministracio.cat/preview-document/03fa1ecf-bdb6-44e6-a4af-1a9702b26524",
    "data": null,
    "dins_de": "https://tornabous.eadministracio.cat/transparency/8afae733-f6d9-49dd-9a5e-f44e20b661f8/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 311,
+   "paraules": 262,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "dd0dd52a160ab9fbe6ceae8b3558f543cfb16ce28fc6f25d3ccc4371a576a169",
+   "sha256": "e3b13c6fb82ea053e2018d02a547acaae1e658c0b37a65b08937fae198511ac1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4181e0.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--baa581.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c036c4",
@@ -1265,23 +1265,23 @@
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--baa581",
+   "id": "doc--gestio-economica--pressupost--pressupost--4181e0",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25225",
-   "titol": "Edicte definitiu núm. 5/2025",
-   "url": "https://tornabous.eadministracio.cat/preview-document/03fa1ecf-bdb6-44e6-a4af-1a9702b26524",
+   "titol": "Edicte definitiu num. 3/2025",
+   "url": "https://tornabous.eadministracio.cat/preview-document/80a2206d-cfbb-4dd9-8496-50608f326a8f",
    "data": null,
    "dins_de": "https://tornabous.eadministracio.cat/transparency/8afae733-f6d9-49dd-9a5e-f44e20b661f8/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 262,
+   "paraules": 311,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "e3b13c6fb82ea053e2018d02a547acaae1e658c0b37a65b08937fae198511ac1",
+   "sha256": "dd0dd52a160ab9fbe6ceae8b3558f543cfb16ce28fc6f25d3ccc4371a576a169",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--baa581.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--4181e0.md"
   }
  ],
  "pendents": 1
