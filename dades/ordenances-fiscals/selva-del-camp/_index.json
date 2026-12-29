@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/laselvadelcamp/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 174,
+  "pagines": 312,
   "publicacions": 26,
-  "publicacions_text": 19,
-  "amb_text": 19
+  "publicacions_text": 26,
+  "amb_text": 26
  },
  "exercicis": [
   2025,
@@ -38,19 +38,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF 2.10, taxa de la recollida i tractament d'escombraries (BOPT 0)",
    "data": "2024-10-17",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241017&anyp=2024&num=09094&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241017&anyp=2024&num=09094&v=i",
+   "fitxer": "documents/OF-2024-1f775f.md",
+   "pagines": 1,
+   "paraules": 173,
+   "sha256": "1a11640561661813",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18250810",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -79,26 +79,33 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 9 sobre taxes, 2 sobre preus públics i l'ordenança reguladora de les contribucions especials (BOPT 0)",
    "data": "2024-10-17",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241017&anyp=2024&num=09092&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241017&anyp=2024&num=09092&v=i",
+   "fitxer": "documents/OF-2024-9c8a80.md",
+   "pagines": 2,
+   "paraules": 386,
+   "sha256": "dcd720853c64f0dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18250810",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "CE": [
+      "4.01"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -114,19 +121,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 2.10, taxa pels serveis de recollida, transport i tractament dels residus municipals (BOPT 0)",
    "data": "2024-12-24",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11744&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11744&v=i",
+   "fitxer": "documents/OF-2024-e78d90.md",
+   "pagines": 9,
+   "paraules": 3227,
+   "sha256": "f5e9971a736cdc95",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 9,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18250810",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -135,7 +142,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
       "2.10"
@@ -155,26 +162,74 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i 1 sobre contribucions especials (BOPT 0)",
    "data": "2024-12-24",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11741&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11741&v=i",
+   "fitxer": "documents/OF-2024-8b6fce.md",
+   "pagines": 123,
+   "paraules": 54068,
+   "sha256": "92248f17c1722fdd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 123,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18250810",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IAE": [
+      "1.02"
+     ],
+     "IVTM": [
+      "1.03"
+     ],
+     "IIVTNU": [
+      "1.05"
+     ],
+     "CE": [
+      "4.01"
+     ],
+     "TX-RESIDUS": [
+      "2.09"
+     ],
+     "TX-CLAVEGUERAM": [
+      "5.03"
+     ],
+     "TX-AIGUA": [
+      "5.02"
+     ],
+     "TX-DOCUMENTS": [
+      "2.01"
+     ],
+     "TX-GRUA": [
+      "2.08"
+     ],
+     "TX-PUBLICITAT": [
+      "2.07"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -190,19 +245,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic corresponent a l'activitat \"Taller d'iniciació a l'Ukulele\" (BOPT 0)",
    "data": "2025-01-31",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250131&anyp=2025&num=00591&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250131&anyp=2025&num=00591&v=i",
+   "fitxer": "documents/OF-2025-413742.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "b1c6a6dca155e8da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18250810",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -226,19 +281,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa del cementiri, article 2n (BOPT 0)",
    "data": "2025-02-21",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250221&anyp=2025&num=01365&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250221&anyp=2025&num=01365&v=i",
+   "fitxer": "documents/OF-2025-506e2b.md",
+   "pagines": 1,
+   "paraules": 170,
+   "sha256": "931a20563cff70f2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18250810",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -263,19 +318,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preus públics del curs de monitor/a de lleure i curs de monitor/a de menjador (BOPT 0)",
    "data": "2025-02-28",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250228&anyp=2025&num=01568&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250228&anyp=2025&num=01568&v=i",
+   "fitxer": "documents/OF-2025-591d98.md",
+   "pagines": 1,
+   "paraules": 207,
+   "sha256": "7700162c417e042f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18250810",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -782,7 +837,8 @@
       "2.01"
      ],
      "TX-GRUA": [
-      "2.07"
+      "2.07",
+      "2.08"
      ]
     },
     "exercici": 2026,
