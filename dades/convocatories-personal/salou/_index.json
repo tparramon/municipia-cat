@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/salou/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 35,
+  "pagines": 116,
   "ocr": 0,
-  "pendents": 389
+  "pendents": 915
  },
- "pendents": 389,
+ "pendents": 915,
  "documents": [
   {
    "id": "CP-2026-983e7d",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17189331"
+   "fitxa": "https://cido.diba.cat/oposicions/17189331",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-e644e0",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/17189331"
+   "fitxa": "https://cido.diba.cat/oposicions/17189331",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-81a32a",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21831951"
+   "fitxa": "https://cido.diba.cat/oposicions/21831951",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-0b6def",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/119114"
+   "fitxa": "https://cido.diba.cat/oposicions/119114",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-856675",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/119114"
+   "fitxa": "https://cido.diba.cat/oposicions/119114",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-575a24",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/119114"
+   "fitxa": "https://cido.diba.cat/oposicions/119114",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-851601",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21831951"
+   "fitxa": "https://cido.diba.cat/oposicions/21831951",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-29fba9",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22209176"
+   "fitxa": "https://cido.diba.cat/oposicions/22209176",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-124d57",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19272377"
+   "fitxa": "https://cido.diba.cat/oposicions/19272377",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-aca6c2",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19272377"
+   "fitxa": "https://cido.diba.cat/oposicions/19272377",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-fc9452",
+   "titol": "1 plaça de Tècnic superior en arquitectura",
+   "data": "2026-11-10",
+   "url": "https://seu.salou.cat/siac/Tablon_ver_doc.aspx?id=6617&fichero=8786",
+   "pdf": "https://seu.salou.cat/siac/Tablon_ver_doc.aspx?id=6617&fichero=8786",
+   "fitxer": "documents/CP-2026-fc9452.md",
+   "pagines": 3,
+   "paraules": 861,
+   "sha256": "10b9a2b98c10c046",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21831947",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-1271a4",
+   "titol": "Borsa de treball de places de Professor de música per a l'Escola de Música Municipal — Llista d'admesos i exclosos. Tribunal — Diverses especialitats (TA 0)",
+   "data": "2026-10-29",
+   "url": "https://seu.salou.cat/siac/Tablon_ver_doc.aspx?id=11&fichero=8735",
+   "pdf": "https://seu.salou.cat/siac/Tablon_ver_doc.aspx?id=11&fichero=8735",
+   "fitxer": "documents/CP-2026-1271a4.md",
+   "pagines": 25,
+   "paraules": 8310,
+   "sha256": "f67afba50f35f66e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/119114",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-d0d3fb",
+   "titol": "1 plaça de Tècnic superior en enginyeria — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
+   "data": "2026-10-20",
+   "url": "https://seu.salou.cat/siac/Tablon_ver_doc.aspx?id=6626&fichero=8725",
+   "pdf": "https://seu.salou.cat/siac/Tablon_ver_doc.aspx?id=6626&fichero=8725",
+   "fitxer": "documents/CP-2026-d0d3fb.md",
+   "pagines": 3,
+   "paraules": 897,
+   "sha256": "193202742f3aa76d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21831951",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-a96780",
+   "titol": "1 plaça de Tècnic mitjà d'arquitectura-enginyeria - Tècnic d'activitats",
+   "data": "2026-10-20",
+   "url": "https://seu.salou.cat/siac/Publicacion_ver_doc.aspx?coddoc=PER1AS01BS&id=6627",
+   "pdf": "https://seu.salou.cat/siac/Publicacion_ver_doc.aspx?coddoc=PER1AS01BS&id=6627",
+   "fitxer": "documents/CP-2026-a96780.md",
+   "pagines": 3,
+   "paraules": 897,
+   "sha256": "193202742f3aa76d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21831954",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-fa228e",
+   "titol": "1 plaça de Tècnic superior en enginyeria — Llista d'admesos i exclosos. Tribunal — Provisional (BOPT 0)",
+   "data": "2026-10-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365344",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365344",
+   "fitxer": "documents/CP-2026-fa228e.md",
+   "pagines": 1,
+   "paraules": 432,
+   "sha256": "505ec79fd3c1f4c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21831951",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-b3ac08",
+   "titol": "1 plaça de Tècnic mitjà d'arquitectura-enginyeria - Tècnic d'activitats — Llista d'admesos i exclosos. Tribunal — Provisional (BOPT 0)",
+   "data": "2026-10-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365328",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365328",
+   "fitxer": "documents/CP-2026-b3ac08.md",
+   "pagines": 1,
+   "paraules": 415,
+   "sha256": "9e9f93dbc03b23c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21831954",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-a0f2d0",
+   "titol": "1 plaça de Tècnic mitjà d'administració general — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2026-10-16",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365151",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365151",
+   "fitxer": "documents/CP-2026-a0f2d0.md",
+   "pagines": 34,
+   "paraules": 12399,
+   "sha256": "3ce79ca70b0199f4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 34,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19272377",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-43fec9",
+   "titol": "1 plaça de Tècnic mitjà d'administració general — Convocatòria (DOGC 9773)",
+   "data": "2026-10-15",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056946&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056946&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-43fec9.md",
+   "pagines": 1,
+   "paraules": 361,
+   "sha256": "38a3cb1bfb27cf2c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19272377",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-59e8b5",
+   "titol": "1 plaça d'Agent dinamitzador de polítiques actives d'ocupació. Pla d'Ocupació Local Jaume I 2026",
+   "data": "2026-10-13",
+   "url": "https://seu.salou.cat/siac/Tablon_ver_doc.aspx?id=6598&fichero=8708",
+   "pdf": "https://seu.salou.cat/siac/Tablon_ver_doc.aspx?id=6598&fichero=8708",
+   "fitxer": "documents/CP-2026-59e8b5.md",
+   "pagines": 8,
+   "paraules": 2777,
+   "sha256": "7cc48fe3df8e3aa9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21845616",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-e50bfe",
+   "titol": "Borsa de treball de places de Professor d'adults en l'àmbit de la comunicació",
+   "data": "2026-10-09",
+   "url": "https://seu.salou.cat/siac/Publicacion_ver_doc.aspx?coddoc=PER1AI026V&id=6517",
+   "pdf": "https://seu.salou.cat/siac/Publicacion_ver_doc.aspx?coddoc=PER1AI026V&id=6517",
+   "fitxer": "documents/CP-2026-e50bfe.md",
+   "pagines": 2,
+   "paraules": 634,
+   "sha256": "c425357e2d96848f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21472634",
+   "revisat_obsolet": null
   }
  ]
 }
