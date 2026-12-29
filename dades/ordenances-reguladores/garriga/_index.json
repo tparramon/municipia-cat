@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/lagarriga/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 9,
+  "total": 12,
+  "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 1,
+  "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 170,
+  "pagines": 259,
   "ocr": 0,
-  "pendents": 146
+  "pendents": 271
  },
- "pendents": 146,
+ "pendents": 271,
  "documents": [
   {
    "id": "OR-2026-1c751f",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22625527"
+   "fitxa": "https://cido.diba.cat/normativa_local/22625527",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-705bc7",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22619740"
+   "fitxa": "https://cido.diba.cat/normativa_local/22619740",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-dce4b7",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22491930"
+   "fitxa": "https://cido.diba.cat/normativa_local/22491930",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-881e55",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22491930"
+   "fitxa": "https://cido.diba.cat/normativa_local/22491930",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1e4f48",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6895439"
+   "fitxa": "https://cido.diba.cat/normativa_local/6895439",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e0c7ae",
@@ -140,7 +145,28 @@
    "finestra": null,
    "pagines_text": 24,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21888253"
+   "fitxa": "https://cido.diba.cat/normativa_local/21888253",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-fe1b05",
+   "titol": "Ordenança de la protecció, control i tinença d'animals",
+   "data": "2026-09-15",
+   "url": "https://cido.diba.cat/normativa_local/21721076",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3951595",
+   "fitxer": null,
+   "pagines": 82,
+   "paraules": 36022,
+   "sha256": "92d716c051934579",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (82 pàgines). S'ha transcrit el que fa referència a Garriga (pàg. 1–82); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–82",
+   "pagines_text": 82,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-5e4ebb",
@@ -159,7 +185,8 @@
    "finestra": "1–79",
    "pagines_text": 79,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21721076"
+   "fitxa": "https://cido.diba.cat/normativa_local/21721076",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-af369b",
@@ -178,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21428668"
+   "fitxa": "https://cido.diba.cat/normativa_local/21428668",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-4b7d39",
@@ -197,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21888253"
+   "fitxa": "https://cido.diba.cat/normativa_local/21888253",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-8fa0d3",
@@ -216,7 +245,28 @@
    "finestra": "1–48",
    "pagines_text": 48,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21428668"
+   "fitxa": "https://cido.diba.cat/normativa_local/21428668",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-772786",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries",
+   "data": "2026-05-12",
+   "url": "http://bop.diba.cat/anunci/3939514",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3939514",
+   "fitxer": "documents/OR-2026-772786.md",
+   "pagines": 7,
+   "paraules": 3273,
+   "sha256": "0b4d20e2ccc846c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19195964",
+   "revisat_obsolet": null
   }
  ]
 }
