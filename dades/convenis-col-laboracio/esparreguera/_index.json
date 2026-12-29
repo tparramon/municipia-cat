@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/esparreguera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 4,
+  "total": 20,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 5,
+  "pendent_ocr": 8,
   "errors": 1,
-  "pagines": 64,
-  "ocr": 0,
-  "pendents": 195
+  "pagines": 125,
+  "ocr": 1,
+  "pendents": 185
  },
- "pendents": 195,
+ "pendents": 185,
  "documents": [
   {
    "id": "CVL-2026-d51cd9",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-4222b1",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-a227b7",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-9cfa3a",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-94fcb4",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-c5789c",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-13c46e",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-34caf9",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-af7ad1",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-502e04",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-4eba9d",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Esparreguera i el Consell Comarcal del Baix Llobregat en la prestació de serveis d'assistència tècnica en l'àmbit del desenvolupament econòmic inclusiu i sostenible a les administracions locals per a l'impuls socioeconòmic, el desplegament de l'estratègia comarcal i la reactivació.",
+   "data": "2025-12-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2352/2025_11_2352_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2352/2025_11_2352_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "d17c29f897c568de",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-ddfb01",
+   "titol": "Conveni de col·laboració interadministrativa entre l'Ajuntament d'Esparreguera i l'Ajuntament de Collbató per a la utilització de borses de treball.",
+   "data": "2025-12-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2476/2025_11_2476_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2476/2025_11_2476_0.pdf",
+   "fitxer": "documents/CVL-2025-ddfb01.md",
+   "pagines": 6,
+   "paraules": 2322,
+   "sha256": "09b12074cef01a4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-3e4194",
+   "titol": "Conveni de col·laboració regulador del finançament de l'equip d'atenció a la infància i l'adolescència (EAIA-IV) del Baix Llobregat, per al període 2025-2028.",
+   "data": "2025-11-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2477/2025_11_2477_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2477/2025_11_2477_0.pdf",
+   "fitxer": "documents/CVL-2025-3e4194.md",
+   "pagines": 6,
+   "paraules": 2973,
+   "sha256": "46de76740b47e4d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-a73b50",
+   "titol": "Conveni de col.laboració entre l'Agència de l'Habitatge de Catalunya i l'Ajuntament d'Esparraguera, per al foment de la conservació, manteniment i rehabilitació dels edificis d'habitatges mitjançant la inspecció tècnica",
+   "data": "2025-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0703/2025_5_0703_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0703/2025_5_0703_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "140e79ccbce0926b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-e3d47b",
+   "titol": "Conveni entre l'Ajuntament d'Esparreguera i l'Agència de l'Habitatge de Catalunya per facilitar l'accés a la plataforma informàtica de gestió de les ITES (PITES).",
+   "data": "2025-10-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_1050/2025_5_1050_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_1050/2025_5_1050_0.pdf",
+   "fitxer": "documents/CVL-2025-e3d47b.md",
+   "pagines": 5,
+   "paraules": 2511,
+   "sha256": "dc6a6dc0ad9b667d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-b48232",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Esparreguera, l'Ajuntament d'Abrera, l'Ajuntament d'Olesa de Montserrat i l'Ajuntament de Sant Esteve Sesrovires per la realització del Pla Intermunicipal sobre Drogues i Comportaments de Risc - Cabalbaix 2025-2028.",
+   "data": "2025-09-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1479/2025_11_1479_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1479/2025_11_1479_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 691,
+   "sha256": "2de2621a5bba159c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-7a3e93",
+   "titol": "Addenda al conveni de col·laboració signat entre l'Ajuntament d'Esparreguera i l'entitat mercantil Prezero Gestión de Residuos, SA, per establir un marc de diàleg i la determinació de les mesures necessàries per minimitzar l'impacte ambiental que genera per al municipi d'Esparreguera el dipòsit controlat de Can Mata, ubicat al terme municipal dels Hostalets de Pierola.",
+   "data": "2025-09-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2554/2025_11_2554_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2554/2025_11_2554_0.pdf",
+   "fitxer": "documents/CVL-2025-7a3e93.md",
+   "pagines": 4,
+   "paraules": 1092,
+   "sha256": "b116e82a241cc0dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-b15115",
+   "titol": "Conveni entre l'Ajuntament d'Esparreguera i l'Ajuntament d'Olesa de Montserrat per a la cessió d'ús i utilització d'equipaments municipals i el seu material.",
+   "data": "2025-09-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1478/2025_11_1478_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1478/2025_11_1478_0.pdf",
+   "fitxer": "documents/CVL-2025-b15115.md",
+   "pagines": 6,
+   "paraules": 2854,
+   "sha256": "cac8dbd09ed19713",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-b7fd1f",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Sant Esteve Sesrovires i l'Ajuntament d'Esparreguera per a la cessió d'ús temporal del camp de futbol municipal de Sant Esteve Sesrovires, a favor del Centre d'Esports Esparreguera per a la temporada 2025- 2026.",
+   "data": "2025-09-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1439/2025_11_1439_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1439/2025_11_1439_0.pdf",
+   "fitxer": "documents/CVL-2025-b7fd1f.md",
+   "pagines": 5,
+   "paraules": 1333,
+   "sha256": "50572b0c97ba7122",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "4 de 5 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-00cf23",
+   "titol": "Addenda reguladora de la pròrroga del conveni signat entre l'Ajuntament d'Esparreguera i l'Ajuntament de Castellgalí per l'ús esportiu de les instal·lacions del camp de futbol municipal.",
+   "data": "2025-07-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1442/2025_11_1442_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1442/2025_11_1442_0.pdf",
+   "fitxer": "documents/CVL-2025-00cf23.md",
+   "pagines": 4,
+   "paraules": 1241,
+   "sha256": "edd301c04bf11cf2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
