@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 59,
+  "total": 60,
   "amb_text": 46,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 13,
+  "pendent_ocr": 14,
   "errors": 0,
-  "pagines": 3125,
+  "pagines": 3162,
   "ocr": 0,
-  "pendents": 54
+  "pendents": 53
  },
- "pendents": 54,
+ "pendents": 53,
  "documents": [
   {
    "id": "AP-2026-a8449e",
@@ -1204,6 +1204,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 62,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2022-1b45ec",
+   "titol": "Acta del Ple ordinària del 24 de febrer de 2022",
+   "data": "2022-02-24",
+   "url": "https://media.seu-e.cat/acteca/2504040003/2022/043bce07-82db-4ad4-818a-2ec333744282/2-Acta%20de%20la%20sessi%f3%20orin%e0ria%20del%20Ple%20de%2024%20febrer%202022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2504040003/2022/043bce07-82db-4ad4-818a-2ec333744282/2-Acta%20de%20la%20sessi%f3%20orin%e0ria%20del%20Ple%20de%2024%20febrer%202022.pdf",
+   "fitxer": null,
+   "pagines": 37,
+   "paraules": 0,
+   "sha256": "2eb82ac531b0f7d1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 37 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

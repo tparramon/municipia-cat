@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/martorell/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 6,
+  "total": 15,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 52,
-  "ocr": 1,
-  "pendents": 118
+  "pagines": 84,
+  "ocr": 5,
+  "pendents": 113
  },
- "pendents": 118,
+ "pendents": 113,
  "documents": [
   {
    "id": "CVL-2026-d4289e",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-a570ae",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f7ec97",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-310050",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-a60797",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-32ea89",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-d93735",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-893189",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-77f552",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-409224",
@@ -216,7 +225,108 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-6a235b",
+   "titol": "Conveni pel qual es regula l'adhesió a la Xarxa d'Arxius Municipals en la seva modalitat de Central de Serveis Tècnics de la Diputació de Barcelona, de l'Ajuntament de Martorell.",
+   "data": "2025-06-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2116/2025_11_2116_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2116/2025_11_2116_0.pdf",
+   "fitxer": "documents/CVL-2025-6a235b.md",
+   "pagines": 12,
+   "paraules": 3294,
+   "sha256": "9934f33b0ef89fa3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-0fe47e",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Martorell, relatiu al programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0282/2025_5_0282_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0282/2025_5_0282_0.pdf",
+   "fitxer": "documents/CVL-2025-0fe47e.md",
+   "pagines": 9,
+   "paraules": 4607,
+   "sha256": "c67910df7f04178b",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-0b4616",
+   "titol": "Conveni de col·laboració entre el Consorci de Turisme del Baix Llobregat, el Consell Comarcal del Baix Llobregat i els ajuntaments de la zona nord per a la implementació del projecte Desenvolupament econòmic i turístic de la zona nord del Baix Llobregat  (Ajuntament de Martorell).",
+   "data": "2025-03-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0665/2025_11_0665_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0665/2025_11_0665_0.pdf",
+   "fitxer": "documents/CVL-2025-0b4616.md",
+   "pagines": 7,
+   "paraules": 2694,
+   "sha256": "0172dbf2f89778d9",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-7c8157",
+   "titol": "Conveni específic de cooperació educativa per a la realització de pràctiques acadèmiques externes (curriculars) en entitats col·laboradores entre la Universitat Autònoma de Barcelona, l'Ajuntament de Martorell i un/a estudiant (AMN).",
+   "data": "2025-02-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0175/2025_11_0175_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0175/2025_11_0175_0.pdf",
+   "fitxer": "documents/CVL-2025-7c8157.md",
+   "pagines": 2,
+   "paraules": 1459,
+   "sha256": "90fe73ced2491d82",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-dd5200",
+   "titol": "Addenda de pròrroga del Conveni de col·laboració entre el Departament d'Interior i Seguretat Pública de la Generalitat de Catalunya i l'Ajuntament de Martorell per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (RESCAT).",
+   "data": "2024-10-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0952/2024_5_0952_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0952/2024_5_0952_0.pdf",
+   "fitxer": "documents/CVL-2024-dd5200.md",
+   "pagines": 2,
+   "paraules": 760,
+   "sha256": "40a742b9e9ea5d71",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
