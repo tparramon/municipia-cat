@@ -14,20 +14,60 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/mont-roigdelcamp/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 8,
+  "total": 20,
+  "amb_text": 17,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 0,
-  "pagines": 65,
+  "errors": 1,
+  "pagines": 96,
   "ocr": 0,
-  "pendents": 174
+  "pendents": 277
  },
- "pendents": 174,
+ "pendents": 277,
  "documents": [
+  {
+   "id": "OR-2026-340370",
+   "titol": "Ordenança de la venda no sedentària als mercats — Aprovació inicial (DOGC 9819)",
+   "data": "2026-12-21",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062118&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1062118&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-340370.md",
+   "pagines": 18,
+   "paraules": 9004,
+   "sha256": "1cab633b63b4d337",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/199611",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-c55d53",
+   "titol": "Pla estratègic de subvencions",
+   "data": "2026-12-17",
+   "url": "https://mont-roig.eadministracio.cat/preview-document/f3aa90f2-2caa-49e9-a46a-78507376207b/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://mont-roig.eadministracio.cat/preview-document/f3aa90f2-2caa-49e9-a46a-78507376207b/ (https://mont-roig.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt2vuE_ggTPy_E9974eY7YJ2-bWOi1ubR3Jn0FOVuwP6COWUW74MAK66m9A3G_7B92xBcahb6P1Bdm4H3A-xDMylzBTAtTxCFac1zs5JC3G7VLz5Rgs2y",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
   {
    "id": "OR-2026-5df9ad",
    "titol": "Pla estratègic de subvencions",
@@ -45,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-451f87",
@@ -64,7 +105,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7441265"
+   "fitxa": "https://cido.diba.cat/normativa_local/7441265",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-de7e1e",
@@ -83,7 +125,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22521367"
+   "fitxa": "https://cido.diba.cat/normativa_local/22521367",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-587ac4",
@@ -102,7 +145,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22521367"
+   "fitxa": "https://cido.diba.cat/normativa_local/22521367",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f6dea1",
@@ -121,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/335042"
+   "fitxa": "https://cido.diba.cat/normativa_local/335042",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-2752ce",
@@ -140,7 +185,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/335042"
+   "fitxa": "https://cido.diba.cat/normativa_local/335042",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-73edcb",
@@ -159,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22367890"
+   "fitxa": "https://cido.diba.cat/normativa_local/22367890",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-dece2c",
@@ -178,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/328667"
+   "fitxa": "https://cido.diba.cat/normativa_local/328667",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9d9465",
@@ -197,7 +245,8 @@
    "finestra": null,
    "pagines_text": 30,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6026676"
+   "fitxa": "https://cido.diba.cat/normativa_local/6026676",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-8a9616",
@@ -216,7 +265,168 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/335042"
+   "fitxa": "https://cido.diba.cat/normativa_local/335042",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-2581b8",
+   "titol": "Ordenança de tancaments — Pròrroga d'exposició al públic (DOGC 9714)",
+   "data": "2026-07-23",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1050711&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1050711&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-2581b8.md",
+   "pagines": 1,
+   "paraules": 497,
+   "sha256": "446aba409d860f47",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/335042",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-d46083",
+   "titol": "Planejament urbanístic — Aprovació definitiva de modificació — 27a modificació del Pla d'ordenació urbanística municipal pel canvi de qualificació d'una finca a l'avinguda Califòrnia com a equipament públic i ajust de les qualificacions a dues finques a l'avinguda Barcelona/ Anunci emès pel Departament de Territori, Habitatge i Transició Ecològica (DOGC 9698)",
+   "data": "2026-07-02",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048661&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048661&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-d46083.md",
+   "pagines": 6,
+   "paraules": 1914,
+   "sha256": "8ce8e5e389c4400a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7441265",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-86eb89",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 26a modificació del Pla d'ordenació urbanística municipal, usos permesos a la clau 8, zona comercial av. Barcelona (DOGC 9697)",
+   "data": "2026-07-01",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048525&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048525&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-86eb89.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "e2385467b99685f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7441265",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-290ddc",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 25a modificació del Pla d'ordenació urbanística municipal per l'adequació de condicions d'agrupació i segregació de parcel·les (DOGC 9697)",
+   "data": "2026-07-01",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048555&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048555&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-290ddc.md",
+   "pagines": 1,
+   "paraules": 249,
+   "sha256": "6a4873b81ad2d963",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7441265",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-bd864b",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 26a modificació del Pla d'ordenació urbanística municipal, usos permesos a la clau 8, zona comercial av. Barcelona (DOGC 9696)",
+   "data": "2026-06-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048468&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048468&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-bd864b.md",
+   "pagines": 1,
+   "paraules": 250,
+   "sha256": "b9b482d5aed3e2f9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7441265",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-c6846e",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 25a modificació del Pla d'ordenació urbanística municipal per l'adequació de condicions d'agrupació i segregació de parcel·les (DOGC 9696)",
+   "data": "2026-06-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048403&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048403&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-c6846e.md",
+   "pagines": 1,
+   "paraules": 248,
+   "sha256": "95bcf66c2e634472",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7441265",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-6831c2",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 28a modificació del Pla d'ordenació urbanística municipal per a la delimitació d'un sector de sòl urbanitzable delimitat agroindustrial a la zona de Terres Noves (DOGC 9695)",
+   "data": "2026-06-29",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048140&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048140&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-6831c2.md",
+   "pagines": 1,
+   "paraules": 299,
+   "sha256": "58e1ddd4e1edc8e4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7441265",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-157064",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — 28a modificació del Pla d'ordenació urbanística municipal per a la delimitació d'un sector de sòl urbanitzable delimitat agroindustrial a la zona de Terres Noves (DOGC 9694)",
+   "data": "2026-06-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048019&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048019&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-157064.md",
+   "pagines": 1,
+   "paraules": 261,
+   "sha256": "4e7c5da86fafcc36",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7441265",
+   "revisat_obsolet": null
   }
  ]
 }

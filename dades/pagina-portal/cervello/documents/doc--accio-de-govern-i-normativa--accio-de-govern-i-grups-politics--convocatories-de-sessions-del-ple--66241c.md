@@ -1,0 +1,97 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--66241c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08068"
+titol: "Convocatòria_Ordinària_28092020"
+url: "https://seu-e.cat/documents/5127589/10208325/Convocat%C3%B2ria_Ordin%C3%A0ria_28092020/8891eebd-9e26-4858-8434-86738650e37d"
+data: "2020-09-28"
+pdf: "https://seu-e.cat/documents/5127589/10208325/Convocat%C3%B2ria_Ordin%C3%A0ria_28092020/8891eebd-9e26-4858-8434-86738650e37d"
+pagines: 2
+paraules: 744
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ajuntament de Cervelló** 
+
+**Decret** 1326/2020 
+
+**Assumpte: Convocatòria de Ple ordinari de data 28 de setembre de 2020.** 
+
+# **Identificació de l’expedient** 
+
+Expedient número: 0001-0004-1032-2020-6 Àrea gestora: Serveis Generals Departament: Secretaria general i assessoria jurídica Interessat/s: Ajuntament de Cervelló Procediment: Convocatòria de Ple ordinari Data d’inici: 2020/09/23 
+
+# **Fets** 
+
+Tenint en compte el règim de periodicitat de les sessions acordat en Ple municipal en sessió de data 9 de juliol de 2019, modificat per acord de Ple de 24 de setembre de 2019. 
+
+# **Fonaments de dret** 
+
+En virtut de les facultats que em confereix l’article 21.1.c) de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local i l’article 53.1.c) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya i l’article 41.1 del Reglament orgànic municipal, aprovat pel Ple municipal, el 3 de març de 1989, i publicat al BOP de Barcelona el 9 d’agost de 1989, i modificat pel Ple municipal, el 27 de setembre de 2011, i publicat al BOP de 29 de febrer de 2012. 
+
+És per la qual cosa que, en ús de les facultats conferides legalment, que 
+
+# **RESOLC:** 
+
+**1r. Convocar** la sessió ordinària del Ple municipal, que tindrà lloc el dia 28 de setembre de 2020, a les 19 hores, a la Sala de Plens de l’Ajuntament de Cervelló, a porta tancada degut a l’evolució de la pandèmia de la Covid-19, però que podreu seguir en directe mitjançant la subscripció al canal YouTube de l’Ajuntament de Cervelló. 
+
+**2n. Fixar** el següent ordre del dia: 
+
+# **O R D R E    D E L    D I A** 
+
+- **1.- Aprovació de l’acta de la sessió anterior corresponent a la sessió ordinària de 27 de juliol de 2020 (núm. 5/2020).-** 
+
+# **<u>ÀREA DE SERVEIS GENERALS</u>** 
+
+- **2.- Modificació de la plantilla del personal funcionari de l’Ajuntament de Cervelló.-** 
+
+- **3.- Aprovació d’ampliació de la delegació de funcions en la Diputació de Barcelona, alhora que confirmació i clarificació de l’abast d’anteriors acords de delegació de les funcions de gestió, liquidació, inspecció i recaptació dels tributs locals i demés ingressos de dret públic.-** 
+
+# **<u>ÀREA DE TERRITORI I SOSTENIBILITAT</u>** 
+
+- **4.- Aprovació de la liquidació de l’any 2019 del servei de transport interurbà nocturn a Cervelló corresponent a la línia N52 entre els municipis de Molins de Rei i Vallirana.-**
+
+<!-- pàgina 2 -->
+
+- **5.- Suspensió de tramitacions i de llicències en l’àmbit del PE-2 “Can Bonastre” i el sector no consolidat de la urbanització Granja Garcia.-** 
+
+- **6.- Suspensió de tramitacions i de llicències en els espais oberts i els cursos fluvials de Cervelló.-** 
+
+# **<u>CONTROL I FISCALITZACIÓ DELS ÒRGANS DE GOVERN</u>** 
+
+- **7.- Dacions en compte de decrets amb caràcter generalitzat.-** 
+
+- **8.- Dació en compte de les actes de la Junta de Govern Local de dates 13 i 27 de juliol i 7 de setembre de 2020 aprovades.-** 
+
+# **<u>MOCIONS</u>** 
+
+- **9.- Moción del grupo municipal Ciudadanos de Cervelló, para la elaboración de un plan municipal en contra de la** **_okupación_ ilegal de viviendas.-** 
+
+- **10.- Moció del grup municipal d’Esquerra Republicana de Catalunya-Sumem-Mes en protesta sobre l’actuació de l’Àrea Metropolitana de Barcelona (AMB) a Cervelló.-** 
+
+- **11.- Moció del grup municipal M’Estimo Cervelló PSC CP, amb l’adhesió del grup municipal Ciudadanos de Cervelló, per reclamar la reobertura total del CAP de Cervelló.-** 
+
+- **12.- Precs i preguntes.-** 
+
+**3r. Notificar** la present resolució als regidors i regidores de la Corporació i **fer-la pública** als efectes escaients. 
+
+Així ho disposa i signa l’alcalde, en el dia d’avui, de la qual cosa jo, com a secretari general accidental, en dono fe. 
+
+Cervelló, a la data de la signatura electrònica de l’alcalde 
+
+L’alcalde. El secretari general acctal. 
+
+José Firmado digitalmente Ignacio por José Ignacio Aparicio Aparicio Ciria - DNI 46560077G Ciria - DNI (AUT) 46560077 Fecha: 2020.09.23 G (AUT) 14:01:19 +02'00' 
+
+Fernando Firmado Rivas digitalmente por Martínez - Fernando Rivas Martínez - DNI DNI 02511841B (TCAT) 02511841B Fecha: 2020.09.23 14:18:23 +02'00' (TCAT) 
+
+José Ignacio Aparicio Ciria 
+
+Fernando Rivas Martínez 
+
+Ref:SSGG/SGAJ/FRM/mbb/S:\SSJJ\Comu SSJJ\Mis documentosSecretaria\PLENS\2020\6-PLE-20200928\6-DA XXXX_2020_Convocatòria Ple ordinari 20200928.doc
+

@@ -14,20 +14,60 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/mont-roigdelcamp/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 5,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 0,
-  "errors": 4,
-  "pagines": 22,
+  "pendent_ocr": 1,
+  "errors": 5,
+  "pagines": 151,
   "ocr": 0,
-  "pendents": 392
+  "pendents": 718
  },
- "pendents": 392,
+ "pendents": 718,
  "documents": [
+  {
+   "id": "CP-2026-4e135e",
+   "titol": "1 plaça d'Administratiu per a l'àrea d'esports — Resolució de la convocatòria (TA 0)",
+   "data": "2026-12-24",
+   "url": "https://nostreserveis.eadministracio.cat/preview-document/7e5e2c63-f7d6-4e76-85d3-74c02c1d6b69/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://nostreserveis.eadministracio.cat/preview-document/7e5e2c63-f7d6-4e76-85d3-74c02c1d6b69/ (https://nostreserveis.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJieJENSPdwWnyzWZuuaAFP6LcVlnOZpk6Q71YW58guAh3RcSEk8WO5gOg4OQ3RzheWxBcahb6P1Bdm4H3A-xDMzaX3mlGMQirSzRLgblKzfp-",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-7ad711",
+   "titol": "1 plaça de Tècnic mitjà en gent gran — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-12-23",
+   "url": "https://mont-roig.cat/wp-content/uploads/DECRET-2026-7516-Resolucio-PR_2026_7782-Circuit-decrets-Sr.-Alcalde-Recursos-Humans-val.-M.-LL.-P.pdf",
+   "pdf": "https://mont-roig.cat/wp-content/uploads/DECRET-2026-7516-Resolucio-PR_2026_7782-Circuit-decrets-Sr.-Alcalde-Recursos-Humans-val.-M.-LL.-P.pdf",
+   "fitxer": "documents/CP-2026-7ad711.md",
+   "pagines": 6,
+   "paraules": 1763,
+   "sha256": "6eb7912d18601cc1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18011934",
+   "revisat_obsolet": null
+  },
   {
    "id": "CP-2026-364e3f",
    "titol": "1 plaça de Tècnic superior en dret",
@@ -45,7 +85,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21038832"
+   "fitxa": "https://cido.diba.cat/oposicions/21038832",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-3b808c",
@@ -64,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21638596"
+   "fitxa": "https://cido.diba.cat/oposicions/21638596",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-eee353",
@@ -83,7 +125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21039079"
+   "fitxa": "https://cido.diba.cat/oposicions/21039079",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-2c9bcc",
@@ -102,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-f44daf",
@@ -121,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-6be9e6",
@@ -140,7 +185,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18011934"
+   "fitxa": "https://cido.diba.cat/oposicions/18011934",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-11e46d",
@@ -159,7 +205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-2748c5",
@@ -178,7 +225,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22547660"
+   "fitxa": "https://cido.diba.cat/oposicions/22547660",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-9efcd4",
@@ -197,7 +245,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-cf50df",
@@ -216,7 +265,168 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-695c47",
+   "titol": "1 plaça de Cap del Servei de Recursos Humans — Bases específiques. Convocatòria (BOPT 0)",
+   "data": "2026-11-24",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366916",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366916",
+   "fitxer": "documents/CP-2026-695c47.md",
+   "pagines": 8,
+   "paraules": 3060,
+   "sha256": "c1d0bb925f5794b1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22547660",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-50b8c6",
+   "titol": "21 places d'Operari de neteja viària — Llista d'admesos i exclosos — Provisional (TA 0)",
+   "data": "2026-11-19",
+   "url": "https://mont-roig.cat/wp-content/uploads/RESOLUCIO-PRESIDENCIA-2026-0128-Llistat-provisional-del-proces-selectiu-per-a-la-provisio-de-21-places-doperaris-aires-d.pdf",
+   "pdf": "https://mont-roig.cat/wp-content/uploads/RESOLUCIO-PRESIDENCIA-2026-0128-Llistat-provisional-del-proces-selectiu-per-a-la-provisio-de-21-places-doperaris-aires-d.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 1230,
+   "sha256": "e911564ead41fe41",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22315849",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-f61840",
+   "titol": "3 places d'Operari adscrit a la brigada de neteja d'edificis municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-11-10",
+   "url": "https://mont-roig.cat/wp-content/uploads/RESOLUCIO-PRESIDENCIA-2026-0122-Llistat-definitiu-del-proces-selectiu-per-a-la-provisio-de-3-places-doperaris-aries-adsc.pdf",
+   "pdf": "https://mont-roig.cat/wp-content/uploads/RESOLUCIO-PRESIDENCIA-2026-0122-Llistat-definitiu-del-proces-selectiu-per-a-la-provisio-de-3-places-doperaris-aries-adsc.pdf",
+   "fitxer": "documents/CP-2026-f61840.md",
+   "pagines": 4,
+   "paraules": 1113,
+   "sha256": "81247d1e4e4319d6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16245146",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-c20aa6",
+   "titol": "1 plaça de Tècnic mitjà en gent gran — Bases específiques. Convocatòria. Temari (DOGC 9789)",
+   "data": "2026-11-06",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1058616&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1058616&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-c20aa6.md",
+   "pagines": 21,
+   "paraules": 12727,
+   "sha256": "a5fece2fa9fc1d2a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18011934",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-6586b2",
+   "titol": "1 plaça de Tècnic mitjà en gent gran — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2026-11-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/366136",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366136",
+   "fitxer": "documents/CP-2026-6586b2.md",
+   "pagines": 30,
+   "paraules": 12768,
+   "sha256": "d48683ab56ff9856",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18011934",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-46d6eb",
+   "titol": "1 plaça de Tècnic superior en dret — Convocatòria (DOGC 9788)",
+   "data": "2026-11-05",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1058525&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1058525&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-46d6eb.md",
+   "pagines": 16,
+   "paraules": 9882,
+   "sha256": "f247a987a91ca51d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21038832",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-b0c8d0",
+   "titol": "1 plaça de Tècnic superior en dret — Convocatòria (BOPT 0)",
+   "data": "2026-11-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365882",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365882",
+   "fitxer": "documents/CP-2026-b0c8d0.md",
+   "pagines": 23,
+   "paraules": 9782,
+   "sha256": "8321eab316c4be18",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21038832",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-bcd6a9",
+   "titol": "1 plaça d'Administratiu per a l'àrea d'esports — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2026-11-04",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365796",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365796",
+   "fitxer": "documents/CP-2026-bcd6a9.md",
+   "pagines": 16,
+   "paraules": 6688,
+   "sha256": "da7d32982db28e1c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21039079",
+   "revisat_obsolet": null
   }
  ]
 }

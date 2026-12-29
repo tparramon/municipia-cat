@@ -1,0 +1,73 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d7bdcf"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08068"
+titol: "Convocatòria_extraordinària_17062023"
+url: "https://seu-e.cat/documents/5127589/15305579/Convocat%C3%B2ria_extraordin%C3%A0ria_17062023/eb694643-4082-4e90-9e61-ecf0e2e7fade"
+data: "2023-06-17"
+pdf: "https://seu-e.cat/documents/5127589/15305579/Convocat%C3%B2ria_extraordin%C3%A0ria_17062023/eb694643-4082-4e90-9e61-ecf0e2e7fade"
+pagines: 2
+paraules: 494
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Signat electrònicament per Signat electrònicament per Jose Fernando Rivas Martínez . Ignacio Aparicio Ciria . Data: Data: 14/06/2023 09:15:56 14/06/2023 08:28:38 CEST 
+
+
+**Decret** 
+
+**Assumpte: Convocatòria de Ple extraordinari de Constitució de l’Ajuntament de data 17 de juny de 2023.** 
+
+**Identificació de l’expedient** 
+
+Expedient número: <mark>1032-2223/2023</mark> Àrea gestora: Serveis Generals Departament: Secretaria general i assessoria jurídica Interessat/s: Ajuntament de Cervelló Procediment: Convocatòria de Ple extraordinari de Constitució de l’Ajuntament. Data d’inici: 2023/06/14 
+
+# **Fets** 
+
+En virtut d’allò que disposa l’article 37 del Reglament d’organització, funcionament i règim jurídic de les entitats locals, aprovat pel Reial decret 2568/1986, de 28 de novembre i l’article 47.2 del Text refós de les disposicions legals vigents en matèria de règim local aprovat per Reial decret legislatiu 781/1986, de 18 d’abril. 
+
+# **Fonaments de dret** 
+
+En virtut de les facultats que em confereix l’article 21.1.c) de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local i l’article 53.1.c) del Decret legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya i l’article 41.1 del Reglament orgànic municipal, aprovat pel Ple municipal, el 3 de març de 1989, i publicat al BOP de Barcelona el 9 d’agost de 1989, i modificat pel Ple municipal, el 27 de setembre de 2011, i publicat al BOP de 29 de febrer de 2012. 
+
+És per la qual cosa que, en ús de les facultats conferides legalment, que 
+
+# **RESOLC:** 
+
+**1r. Convocar** la sessió extraordinària del Ple municipal de Constitució de l’Ajuntament, que tindrà lloc el dia 17 de juny de 2023, a les 12 hores, a la Sala de Plens de l’Ajuntament de Cervelló. 
+
+**2n. Fixar** el següent ordre del dia: 
+
+# **O R D R E    D E L    D I A** 
+
+**1.-  Constitució de la nova Corporació municipal a la vista dels resultats de les eleccions municipals del passat 28 de maig de 2023 i elecció d’alcalde.** 
+
+- Constitució de la Mesa d’edat 
+
+- Acreditació de les regidores i regidors electes 
+
+- Jurament o promesa del càrrec de regidores i regidors 
+
+- Declaració de constitució de la Corporació 
+
+- Elecció de l’alcalde de l’Ajuntament de Cervelló 
+
+**3r. Notificar** la present resolució als regidors i regidores electes de la Corporació i **fer-la pública** als efectes escaients.
+
+<!-- pàgina 2 -->
+
+Així ho disposa i signa l’alcalde, en el dia d’avui, de la qual cosa jo, com a secretari general acctal., en dono fe. 
+
+Cervelló, a la data de la signatura electrònica de l’alcalde 
+
+|L’alcalde.|El secretari general acctal..|
+|---|---|
+|José Ignacio Aparicio Ciria|Fernando Rivas Martínez|
+
+
+Ref.SSGG/SGAJ/FRM/mbb/lS:\SSJJ\ComuSSJJ\MisdocumentosSecretaria\PLENS\2023\8-PLE20230617_ConstitucióAjuntament\8-Decret_XXXX-2023_Convocatòria Ple extraordinari Constitució Ajuntament 20230617.doc
+

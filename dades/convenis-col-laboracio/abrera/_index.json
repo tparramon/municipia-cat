@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 6,
+  "total": 20,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 81,
+  "pagines": 149,
   "ocr": 0,
-  "pendents": 40
+  "pendents": 30
  },
- "pendents": 40,
+ "pendents": 30,
  "documents": [
   {
    "id": "CVL-2025-92a476",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-980fb6",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b6826f",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b48232",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-efe25d",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-00b83e",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f354e0",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-601b6f",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-dc0ee8",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-7709b3",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-32cd61",
+   "titol": "Conveni entre el Departament d'Interior de la Generalitat de Catalunya i l'Ajuntament d'Abrera per a l'adhesió de l'Ajuntament a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (Rescat) en l'àmbit de l'Associació de Voluntaris de Protecció Civil.",
+   "data": "2024-06-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0294/2024_5_0294_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0294/2024_5_0294_0.pdf",
+   "fitxer": "documents/CVL-2024-32cd61.md",
+   "pagines": 9,
+   "paraules": 3758,
+   "sha256": "99dea9ecdf594a68",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-a8bdb7",
+   "titol": "Conveni de col·laboració entre els ajuntaments d'Abrera, Castellví de Rosanes, Collbató, Esparreguera, Martorell, Olesa de Montserrat, Sant Andreu de la Barca i Sant Esteve Sesrovires, per dur a terme un projecte supramunicipal en l'àmbit d'actuació dels centres locals de serveis a les empreses.",
+   "data": "2024-01-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1754/2024_11_1754_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1754/2024_11_1754_0.pdf",
+   "fitxer": "documents/CVL-2024-a8bdb7.md",
+   "pagines": 8,
+   "paraules": 2718,
+   "sha256": "4b3f297258fe0e3c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-5b75be",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Abrera i el Consorci del Bages per a la gestió de residus.",
+   "data": "2023-05-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1193/2023_11_1193_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1193/2023_11_1193_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 50,
+   "sha256": "47a5e8d0e35be502",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-827de7",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Abrera i l'Assemblea Comarcal de la Creu Roja al Baix Llobregat Nord per al foment del projecte 'Donem suport' d'entrega d'aliments i material d'higiene.",
+   "data": "2022-12-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1831/2022_11_1831_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1831/2022_11_1831_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "502ae4ca650610cf",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-233b57",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Abrera i la Xarxa d'Espectacle Infantil i Juvenil d'Abrera, 2022.",
+   "data": "2022-10-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1654/2022_11_1654_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1654/2022_11_1654_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "08c94990f3cf7a63",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-5abad8",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Abrera i l'Associació de Gastronomia i Turisme del Prat i Baix Llobregat per a la producció i l'organització conjuntes de la Fira dels Porrons d'Abrera, any 2022.",
+   "data": "2022-10-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1653/2022_11_1653_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1653/2022_11_1653_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "272494ab435825d3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-2842c1",
+   "titol": "Conveni de col·laboració entre l'Ajuntament d'Abrera i la Parròquia Sant Pere d'Abrera per regular el manteniment del Banc d'aliments a través de la gestió del transport i la recollida d'aliments, anualitat 2022.",
+   "data": "2022-10-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1655/2022_11_1655_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1655/2022_11_1655_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "c1b9090f68b0f907",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-14275c",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Llobregat i l'Ajuntament d'Abrera regulador del finançament del Servei Especialitzat d'Atenció a les Persones (SEAP), per al període 2022-2024.",
+   "data": "2022-06-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0798/2022_11_0798_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0798/2022_11_0798_0.pdf",
+   "fitxer": "documents/CVL-2022-14275c.md",
+   "pagines": 5,
+   "paraules": 2791,
+   "sha256": "5d1edcb76e62885c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-37ae9d",
+   "titol": "Conveni de col·laboració entre els ajuntaments d'Abrera, Castellví de Rosanes, Collbató, Esparreguera, Martorell, Olesa de Montserrat, Sant Andreu de la Barca i Sant Esteve Sesrovires per dur a terme un projecte supramunicipal en l'àmbit d'actuació dels centres locals de serveis a les empreses.",
+   "data": "2022-03-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0239/2022_11_0239_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0239/2022_11_0239_0.pdf",
+   "fitxer": "documents/CVL-2022-37ae9d.md",
+   "pagines": 7,
+   "paraules": 2241,
+   "sha256": "7e87fbc66f0542ca",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-e1d957",
+   "titol": "Conveni de col.laboració entre el Consell Comarcal del Baix Llobregat i l'Ajuntament d'Abrera relatiu al transport escolar no obligatori.",
+   "data": "2022-03-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0270/2022_11_0270_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_0270/2022_11_0270_0.pdf",
+   "fitxer": "documents/CVL-2022-e1d957.md",
+   "pagines": 9,
+   "paraules": 4144,
+   "sha256": "082e30b3dc3423da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

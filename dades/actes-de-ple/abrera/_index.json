@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 19,
+  "total": 20,
   "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 10,
+  "pendent_ocr": 11,
   "errors": 0,
-  "pagines": 1849,
+  "pagines": 1882,
   "ocr": 0,
-  "pendents": 140
+  "pendents": 139
  },
- "pendents": 140,
+ "pendents": 139,
  "documents": [
   {
    "id": "AP-2026-9ae89d",
@@ -404,6 +404,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 82,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2024-36a8ec",
+   "titol": "Acta del Ple ordinària del 30 de maig de 2024",
+   "data": "2024-05-30",
+   "url": "https://media.seu-e.cat/acteca/800180001/2024/659e699f-a61e-47b0-b9e8-c2baecb9217b/ACTA%20DE%20PLE%202024-0004%20[ACTA%20PLE%2030-05-2024]pdf.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/800180001/2024/659e699f-a61e-47b0-b9e8-c2baecb9217b/ACTA%20DE%20PLE%202024-0004%20[ACTA%20PLE%2030-05-2024]pdf.pdf",
+   "fitxer": null,
+   "pagines": 33,
+   "paraules": 10836,
+   "sha256": "0342a4c48bdcd1de",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 33 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 33,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
