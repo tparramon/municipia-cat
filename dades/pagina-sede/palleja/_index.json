@@ -1528,21 +1528,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 154,
+  "total": 172,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 154,
-  "documents_text": 149,
+  "documents": 172,
+  "documents_text": 167,
   "sense_text": 3,
   "errors": 1,
-  "paraules": 1378856,
+  "paraules": 1506876,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 3473
+  "pagines_pdf": 3797
  },
  "documents": [
   {
@@ -4977,9 +4977,604 @@
     "fase": "inicial",
     "detall": "Edicte_aprovació provisional tercera revisió ordenances fiscals 2024"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5959f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "Certificado acuerdos JGL 29.02.2024. Convenio Mº Educación i Formación Profesional . Aula Mentor",
+   "url": "https://palleja.eadministracio.cat/preview-document/ee5a4e2b-c9ea-4fe8-9330-d13df74a29ab",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/745ef4a7-b250-4cd0-ae71-5726da94a626/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3998,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "831bccdcab5a6fb37ddad36e02106e5bcc6fcda1216a5cd01a18d40e02160dd1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e5959f.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "exercici": 2024,
+    "detall": "Certificado acuerdos JGL 29.02.2024. Convenio Mº Educación i Formación Profesional . Aula Mentor"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d34c5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "20240710 estudi costos ordenança fiscal matrimoni civil",
+   "url": "https://palleja.eadministracio.cat/preview-document/057738e9-f4da-4608-b4ef-bacd17553569",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/66a1eebf-724b-411f-a535-cba8f73f9808/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1261,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d9392cb54f0322b7dbcfca40099babb2d686cc162685155745d13194e5e2cbbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d34c5.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "2.38"
+     ]
+    },
+    "detall": "20240710 estudi costos ordenança fiscal matrimoni civil"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf8c98",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "PROPOSTA PLE_Aprovació provisional tercera revisió de les Ordenances fiscals 2024",
+   "url": "https://palleja.eadministracio.cat/preview-document/a48d6c73-64eb-47bc-9f89-4b7756abd0b5",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/66a1eebf-724b-411f-a535-cba8f73f9808/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6509,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "00dc951029ed9613bcaebcb8e9b8f053b4919b99e1a7cba6130099e85118b3e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf8c98.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "38"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "PROPOSTA PLE_Aprovació provisional tercera revisió de les Ordenances fiscals 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6efe40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "Certificat Ple 25.07.24_Aprovació provisional de la tercera revisió de les Ordenances Fiscals per a l&#039;exercici 2024",
+   "url": "https://palleja.eadministracio.cat/preview-document/b6e13696-6ef6-4032-ae3f-9d605e705964",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/66a1eebf-724b-411f-a535-cba8f73f9808/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6081,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "b253372cfe1bba1940eb022e0e4d236d1ad66be42bc77178d08d84ff2a9123b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6efe40.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "38"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Certificat Ple 25.07.24_Aprovació provisional de la tercera revisió de les Ordenances Fiscals per a l'exercici 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83825d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "Provisió_Regidor_Aprovació de la tercera revisió de les ordenances fiscals 2024",
+   "url": "https://palleja.eadministracio.cat/preview-document/bac99e93-1507-40fb-996e-8c6f3cf6745d",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/66a1eebf-724b-411f-a535-cba8f73f9808/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 397,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d26bf2827cff485f965263034dfb442f2b9d48e055425b419ed5740c3173db50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--83825d.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2024,
+    "detall": "Provisió_Regidor_Aprovació de la tercera revisió de les ordenances fiscals 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8061c7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "Dictamen_Aprovació provisional de la tercera revisió de les Ordenances Fiscals per a l’exercici 2024",
+   "url": "https://palleja.eadministracio.cat/preview-document/4af5e15f-fef0-46a2-a69c-d923c77fa142",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/66a1eebf-724b-411f-a535-cba8f73f9808/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6182,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "cc1fbf44067b59eb635018dc0b273d3a189246f17c614071a3aefe270794f738",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8061c7.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "38"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "Dictamen_Aprovació provisional de la tercera revisió de les Ordenances Fiscals per a l’exercici 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--700495",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "BOP 30-07-2024 aprovació provisional tercera revisió de les ordenances fiscals 2024",
+   "url": "https://palleja.eadministracio.cat/preview-document/e57a25d2-42ad-45d3-a495-f6d42b7f3476",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/66a1eebf-724b-411f-a535-cba8f73f9808/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 386,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ca9c4893a8d170ba58d985d6514e99b8df5dab0edd5c52ce88a7bb61a63aa2ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--700495.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "38"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "inicial",
+    "detall": "BOP 30-07-2024 aprovació provisional tercera revisió de les ordenances fiscals 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa2de9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "PUBLICACIÓ OFICIAL DIARI 01-08-2024",
+   "url": "https://palleja.eadministracio.cat/preview-document/665877e3-4fa6-454c-a3b0-5fd09bf63c9c",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/66a1eebf-724b-411f-a535-cba8f73f9808/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2857,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cf26ad92ca0b2df5de52505f239ac33e5dfbbff1c7feae9d4768e0f71908d323",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa2de9.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "38"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "PUBLICACIÓ OFICIAL DIARI 01-08-2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3b74b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "Edicte_aprovació definitiva tercera revisió ordenances fiscals 2024",
+   "url": "https://palleja.eadministracio.cat/preview-document/772b0525-d873-440a-9578-5c170c442883",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/66a1eebf-724b-411f-a535-cba8f73f9808/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5536,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "6c05eeca6eb99d2ac248577808a0619e913ec28e10116fd2894391771d1e3ab6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3b74b.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "38"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "detall": "Edicte_aprovació definitiva tercera revisió ordenances fiscals 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2041ed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "20240710 Informe tecnicoeconomic OF20 correcte",
+   "url": "https://palleja.eadministracio.cat/preview-document/682fba07-007b-4480-adc0-7a674fb6da60",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/66a1eebf-724b-411f-a535-cba8f73f9808/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 14528,
+   "pagines": 53,
+   "extraccio": "text-natiu",
+   "sha256": "8b369ce6c2e86024de743993a7ff6f8bb63a90435be329c33b905055b63fcfd4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2041ed.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "2.20",
+      "20"
+     ]
+    },
+    "detall": "20240710 Informe tecnicoeconomic OF20 correcte"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a2f41",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 02.02.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/0c9d6a72-455f-474a-abb7-4255adaace96",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 443,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bdead46fde1b4310dc801ab2bdcbca3add8f5759c95e68d269a0d08015794f21",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a2f41.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--97509b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 16.02.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/6b1efee1-542e-404b-b7c2-295987fd2fc5",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5713,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "2c80921e062cc3fdb1636724328deebbbcb7d56c90ae4ae440b473b879b27d66",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--97509b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--70a2c0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 19.01.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/b59f7339-ecc3-4ca0-846f-01f2a5be9d31",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 16827,
+   "pagines": 36,
+   "extraccio": "text-natiu",
+   "sha256": "776ced978c588f20f71dcdb0f669b1d1108154a45cac91ca839671d46e489a48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--70a2c0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a20954",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 02.03.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/ac5fd0fe-ca4c-41d9-8240-971c61b2586b",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8344,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "f7fba80def6165bf4b283be354938f61f9bb3c876aaa094b763517907299210b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a20954.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7368dd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 16.03.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/ec5e1772-fc52-4a92-bf30-2dc30615c83e",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19962,
+   "pagines": 46,
+   "extraccio": "mixt",
+   "sha256": "f9168ffedb8009f2ebef47092ca76d96d14f0d7103996c1331e18589f6a69e9f",
+   "format": "pdf",
+   "avisos": "5 de 46 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7368dd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d89c86",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 06.04.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/6e6baf2e-e130-4e8a-a170-7ab400a33e8f",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 17744,
+   "pagines": 40,
+   "extraccio": "mixt",
+   "sha256": "fc976650db74904d795d6917e95ae1c3f323e95a3a9c9068034d8d3028056aac",
+   "format": "pdf",
+   "avisos": "1 de 40 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d89c86.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e1873f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 18.05.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/fd694e91-f6b0-417b-bd9d-024c6fb4b3da",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3210,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "836fa3b00f702fa71346ebe2d5a19043a3729f3c153f622f486a10e7134b2df1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e1873f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ce9596",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08157",
+   "titol": "ACTA JUNTA DE GOVERN LOCAL DEL 20.04.2017",
+   "url": "https://palleja.eadministracio.cat/preview-document/5f102ad1-a10c-4ee8-952d-f119824e32d5",
+   "data": null,
+   "dins_de": "https://palleja.eadministracio.cat/transparency/7b8cd1d7-7079-444b-a894-0ed7dabb0887/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8042,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "bb7959af790c153759b9cd4ac4c3551d590e8f0e23c37298ce948bb1f5af0cd7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ce9596.md"
   }
  ],
- "pendents": 2417,
+ "pendents": 2399,
  "avisos": [
   "palleja: 2395 dels 2455 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
