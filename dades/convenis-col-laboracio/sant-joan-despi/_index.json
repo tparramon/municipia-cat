@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santjoandespi/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 4,
+  "total": 20,
+  "amb_text": 6,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 6,
+  "pendent_ocr": 14,
   "errors": 0,
-  "pagines": 53,
+  "pagines": 121,
   "ocr": 0,
-  "pendents": 76
+  "pendents": 66
  },
- "pendents": 76,
+ "pendents": 66,
  "documents": [
   {
    "id": "CVL-2026-68ccd6",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-a97be6",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-f1f8d5",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b8c2c3",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-dd3449",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-69e9e9",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-8328eb",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-66924b",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-2ba6a0",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4055e6",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-d9b7bc",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya i l'Ajuntament de Sant Joan Despí, relatiu al Programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0359/2025_5_0359_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0359/2025_5_0359_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "b15ae9d701ca0e3e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-68fbc7",
+   "titol": "Conveni de col·laboració entre l'Àrea Metropolitana de Barcelona i l'Ajuntament de Sant Joan Despí per a la implantació d'una aplicació per a l'estacionament per a Residents.",
+   "data": "2025-03-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1511/2025_11_1511_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1511/2025_11_1511_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 1862,
+   "sha256": "8a22484e0bcbc963",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-a24ae3",
+   "titol": "Conveni de delegació de l'Ajuntament de Sant Joan Despí de protecció de la legalitat urbanística a l'àmbit del Parc Agrari del Baix Llobregat a favor de l'Àrea Metropolitana de Barcelona (AMB).",
+   "data": "2025-01-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0254/2025_11_0254_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0254/2025_11_0254_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 3201,
+   "sha256": "388aa944bcca57d7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-e030d4",
+   "titol": "Projecte formatiu de pràctiques acadèmiques externes dels estudiants del grau en Seguretat de l'Institut de Seguretat Pública de Catalunya (ISPC), com a centre adscrit a la Universitat de Barcelona, en entitats col·laboradores (Ajuntament de Sant Joan Despí). Estudiant POM.",
+   "data": "2024-09-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1021/2024_5_1021_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1021/2024_5_1021_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "5bba0d2257a9473a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-06c8fb",
+   "titol": "Conveni de cooperació educativa de l'Institut de Seguretat Pública de Catalunya (ISPC), com a centre adscrit a la Universitat de Barcelona (UB), per a la realització de pràctiques acadèmiques externes dels estudiants del Grau en Seguretat a l'Ajuntament de Sant Joan Despí.",
+   "data": "2024-08-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0543/2024_5_0543_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0543/2024_5_0543_0.pdf",
+   "fitxer": "documents/CVL-2024-06c8fb.md",
+   "pagines": 5,
+   "paraules": 4526,
+   "sha256": "e166f47f479d1471",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-87ab83",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i de l'Ajuntament de Sant Joan Despí, per al foment de la conservació, manteniment i rehabilitació dels edificis d'habitatges, mitjançant la inspecció tècnica.",
+   "data": "2024-07-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0784/2024_5_0784_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0784/2024_5_0784_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "4edbc3dc71bfed59",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-7cbadc",
+   "titol": "Adhesió de l'Ajuntament de Sant Joan Despí al Conveni entre l'Administració General de l'Estat, a través del Ministeri d'Indústria i Turisme (Direcció General d'Indústria i de la Petita i Mitjana Empresa) i la Diputació Provincial de Barcelona, per a l'establiment de Punts d'Atenció a l'Emprenedor (PAE) integrats en la xarxa CIRCE.",
+   "data": "2024-06-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0825/2024_11_0825_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0825/2024_11_0825_0.pdf",
+   "fitxer": "documents/CVL-2024-7cbadc.md",
+   "pagines": 15,
+   "paraules": 5679,
+   "sha256": "faf3cf84a88f225f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-57bc45",
+   "titol": "Conveni de col·laboració entre el Consorci del Parc Agrari del Baix Llobregat i l'Ajuntament de Sant Joan Despí per a la millora de les infraestructures i dels serveis agraris del municipi (2024-2027).",
+   "data": "2024-05-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0321/2024_11_0321_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0321/2024_11_0321_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 1868,
+   "sha256": "b52c59cf31cdb443",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-9776e6",
+   "titol": "Addenda al Conveni de col·laboració entre el Consorci del Parc Agrari del Baix Llobregat i l'Ajuntament de Sant Joan Despí per a la millora de les infraestructures i dels serveis agraris del municipi (2024-2027): Pla de treball corresponent a les actuacions i millores de l'any 2024.",
+   "data": "2024-04-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0322/2024_11_0322_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0322/2024_11_0322_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 555,
+   "sha256": "8dece671adb2e5a3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-4243ac",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Sant Joan Despí relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0486/2024_5_0486_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0486/2024_5_0486_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "c9955c68f14d4f16",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
