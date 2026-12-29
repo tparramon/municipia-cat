@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 90,
-  "amb_text": 84,
+  "total": 91,
+  "amb_text": 85,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 4686,
+  "pagines": 4780,
   "ocr": 0,
-  "pendents": 174
+  "pendents": 173
  },
- "pendents": 174,
+ "pendents": 173,
  "documents": [
   {
    "id": "AP-2026-b66884",
@@ -1824,6 +1824,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2021-cdc029",
+   "titol": "Acta del Ple ordinària del 21 de gener de 2021",
+   "data": "2021-01-21",
+   "url": "https://media.seu-e.cat/acteca/811920002/2021/b90f6cc8-72f5-4065-8c41-3b584d99b8a1/PO210121.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/811920002/2021/b90f6cc8-72f5-4065-8c41-3b584d99b8a1/PO210121.pdf",
+   "fitxer": "documents/AP-2021-cdc029.md",
+   "pagines": 94,
+   "paraules": 48825,
+   "sha256": "ef136ffcce66cd53",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 94,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
