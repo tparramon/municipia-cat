@@ -1,0 +1,45 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--a264dd"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08086"
+titol: "Elements de seguretat i comunicació"
+url: "https://seu-e.cat/documents/2663179/22227850/320103-ELEMENTS+DE+SEGURETAT+I+COMUNICACI%C3%93.pdf/d7ad118a-0b94-4131-8984-288638adf0d5"
+pdf: "https://seu-e.cat/documents/2663179/22227850/320103-ELEMENTS+DE+SEGURETAT+I+COMUNICACI%C3%93.pdf/d7ad118a-0b94-4131-8984-288638adf0d5"
+pagines: 1
+paraules: 580
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**Bé**<br>**Descripció**|**Situació**|**Import**<br>**Brut c**|**omptable total**<br>|**Base total**<br>**Dot. amo**|**rt. total exercici**|**Fons amort. total**<br>|**Deteriorament**<br>**Valor**|**Contable Total**|
+|---|---|---|---|---|---|---|---|---|
+|943 EMISSORA|Contabilizado|159,72|159,72|159,72|22,81|148,23|0|11,49|
+|1048 CÀMARES SEGURETAT|Contabilizado|3.262,16|3.262,16|3.262,16|0,00|3.262,16|0|0,00|
+|1049 ALARMA|Contabilizado|510,94|510,94|510,94|0,00|510,94|0|0,00|
+|1050 EQUIPS CONFERÈNCIES|Contabilizado|2.144,89|2.144,89|2.144,89|0,00|2.144,89|0|0,00|
+|1056 CÀMERES EXTERIOR|Contabilizado|1.935,23|1.935,23|1.935,23|276,46|1.877,65|0|57,58|
+|1094 XARXA SISTEMA VIDEOVIGILÀNCIA URB-INVERSIÓ ANY 2019|Contabilizado|11.092,93|11.092,93|11.092,93|1.584,70|9.683,11|0|1.409,82|
+|1137 TRASSIR MININVR 16 CHANNEL|Contabilizado|5.806,68|5.806,68|5.806,68|829,52|4.554,40|0|1.252,28|
+|1138 DRONS|Contabilizado|3.627,00|3.627,00|3.627,00|518,14|2.849,06|0|777,94|
+|1139 ESTACION BASE CAMARA POLICIAL AXON BODY 2|Contabilizado|1.063,76|1.063,76|1.063,76|151,96|767,71|0|296,05|
+|1186 PRISMÀTIC|Contabilizado|254,96|254,96|254,96|36,42|135,60|0|119,36|
+|1204 PORTÀTIL BANDA AÈRIA (WALKIE)|Contabilizado|302,50|302,50|302,50|43,21|138,15|0|164,35|
+|1215 INTERCOMUNICADOR|Contabilizado|607,74|607,74|607,74|86,82|234,29|0|373,45|
+|1216 INTERCOMUNICADOR|Contabilizado|607,74|607,74|607,74|86,82|234,29|0|373,45|
+|1290 SISTEMA SEGURETAT|Contabilizado|363,00|363,00|363,00|51,85|245,33|0|117,67|
+|1301 CÀMBRA|Contabilizado|3.616,52|3.616,52|3.616,52|516,64|1.607,95|0|2.008,57|
+|1468 EQUIP DE RÀDIO COMUNICACIÓ|Contabilizado|37.164,55|37.164,55|37.164,55|5.309,22|27.433,39|0|9.731,16|
+|1612 DRON|Contabilizado|11.444,49|11.444,49|11.444,49|1.505,02|1.505,02|0|9.939,47|
+|1614 CAIXA FORTA DE CLAUS - KEYBOX 9500|Contabilizado|14.206,43|14.206,43|14.206,43|1.846,00|1.846,00|0|12.360,43|
+|1634 ALARMA LIGHTSYS GRAU 2|Contabilizado|1.294,51|1.294,51|1.294,51|120,07|120,07|0|1.174,44|
+|1640 GÀBIA DE GAT PLEGABLE|Contabilizado|91,45|91,45|91,45|6,94|6,94|0|84,51|
+|1648 VIDEOPORTER RECEPCIÓ ÀREA ESPORTS|Contabilizado|1.122,70|1.122,70|1.122,70|18,89|18,89|0|1.103,81|
+|1660 INSTAL·LACIÓ EXTINTORS|Contabilizado|1.453,94|1.453,94|1.453,94|92,18|92,18|0|1.361,76|
+|1761 EXTINTORS|Contabilizado|121,00|121,00|121,00|39,88|39,88|0|81,12|
+|1781 CÀMARA VIDEO VIGILÀNCIA|Contabilizado|1.750,00|1.750,00|1.750,00|292,23|292,23|0|1.457,77|
+|1782 CÀMERES ANALISI DE JOC I VIDEO VIGILÀNCIA|Contabilizado|6.500,00|6.500,00|6.500,00|1.085,45|1.085,45|0|5.414,55|
+|TOTAL: 320103-ELEMENTS DE SEGURETAT I COMUNICACIÓ||110.504,84|110.504,84|110.504,84|14.521,23|60.833,81|0|49.671,03|
+
