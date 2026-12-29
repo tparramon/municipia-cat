@@ -594,7 +594,7 @@ const nous = computed(() =>
   }
 
   .eines > .camp {
-    flex: 1 1 9rem;
+    flex: 1 1 100%;
   }
 
   .eines > .creix {
