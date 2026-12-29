@@ -17,6 +17,7 @@
 import { readFile, writeFile } from 'node:fs/promises'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { anyDePlens } from '../web/src/lib/estat.js'
 import { nomTipus, tipusDominant } from '../web/src/lib/tipus.js'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -246,8 +247,8 @@ const manteniment = (() => {
   const ambData = municipis.filter((m) => m.pct_antigues !== null)
   const talls = [
     { etiqueta: 'cap secció aturada', min: 0, max: 1 },
-    { etiqueta: 'fins a una de cinc', min: 1, max: 21 },
-    { etiqueta: 'una de cinc a la meitat', min: 21, max: 51 },
+    { etiqueta: 'fins a una cinquena part', min: 1, max: 21 },
+    { etiqueta: 'd’una cinquena part a la meitat', min: 21, max: 51 },
     { etiqueta: 'més de la meitat', min: 51, max: 101 },
   ]
   const perAny = new Map()
@@ -357,6 +358,8 @@ const sortida = {
   tipus_dominant: repartimentDominant,
   manteniment,
   plens: {
+    // L'any que es compara amb el mínim legal (vegeu `anyDePlens`).
+    any: anyDePlens(),
     // Redactat al client amb molta prudència: és el que consta publicat, no
     // una acusació que no facin plens.
     no_arriben: plensNoArriben.length,

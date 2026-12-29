@@ -226,3 +226,25 @@ export function reflueix(text) {
     .filter((bloc) => bloc.trim() !== '')
     .join('\n\n')
 }
+
+// Els fulls de càlcul arriben amb una fila per paràgraf i les cel·les separades
+// per « | ». Tres files seguides o més amb les mateixes columnes són una taula.
+export function taulesDeFulls(text) {
+  const blocs = String(text).split(/\n{2,}/)
+  const columnes = (bloc) =>
+    bloc.includes('\n') || bloc.startsWith('|') ? 0 : bloc.split(' | ').length
+  const sortida = []
+  for (let i = 0; i < blocs.length; ) {
+    const n = columnes(blocs[i])
+    let fi = i + 1
+    while (n > 1 && fi < blocs.length && columnes(blocs[fi]) === n) fi += 1
+    if (n > 1 && fi - i > 2) {
+      const files = blocs.slice(i, fi).map((bloc) => `| ${bloc} |`)
+      sortida.push([files[0], `|${' --- |'.repeat(n)}`, ...files.slice(1)].join('\n'))
+    } else {
+      sortida.push(...blocs.slice(i, fi))
+    }
+    i = fi
+  }
+  return sortida.join('\n\n')
+}

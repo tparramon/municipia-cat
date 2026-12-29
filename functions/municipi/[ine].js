@@ -126,8 +126,14 @@ export async function onRequestGet({ request, env, params }) {
   )
   if (!resposta.ok) return resposta
 
-  // Un INE que no és al mapa (o un seo.json que no respon) es queda amb
-  // l'HTML de la SPA tal com és: no hi ha res millor a injectar.
+  // Un INE que no és al mapa, amb el mapa carregat, no existeix: la SPA ha de
+  // rebre un 404 de debò (i no indexar-se). Si el que falla és `seo.json`, es
+  // queda l'HTML tal com és i el client ja decidirà.
+  if (!entrada && mapa) {
+    const capcaleres404 = new Headers(resposta.headers)
+    capcaleres404.set('x-robots-tag', 'noindex')
+    return new Response(resposta.body, { status: 404, headers: capcaleres404 })
+  }
   const metadades = entrada ? metadadesMunicipi(entrada) : null
   if (!metadades) return resposta
 

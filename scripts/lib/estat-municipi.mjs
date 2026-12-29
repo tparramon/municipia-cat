@@ -12,6 +12,7 @@ import {
   normalitzaOrgan,
   teActa,
 } from '../../web/src/lib/estat.js'
+import { titolNet } from '../../web/src/lib/titols.js'
 
 // Els portals daten moltes convocatòries només amb l'any (el camp `data` és
 // «2026») i la data de la sessió és al títol: «Convocatòria Ple 27 de juliol
@@ -277,7 +278,7 @@ export function construeixNovetats({ nom, ine, unics, avui, revisat, limit = 30 
     llista.push({
       id: doc.id,
       tipus,
-      titol: doc.titol,
+      titol: titolNet(doc.titol, { url: doc.url ?? doc.pdf ?? doc.fitxa ?? null, alternatiu: doc.id }),
       data,
       seccio: doc.seccio ?? null,
       url: doc.url ?? doc.pdf ?? doc.fitxa ?? null,
@@ -465,7 +466,7 @@ export function construeixFonts({
       afegeix({
         tipus: 'dataset-aoc',
         id: dataset,
-        nom: `Dataset de dades obertes · ${dataset}`,
+        nom: `Conjunt de dades obertes · ${dataset}`,
         url: `https://dadesobertes.seu-e.cat/dataset/${dataset}`,
         revisat: t.revisat ?? null,
         metode: 'dataset',

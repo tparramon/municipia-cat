@@ -23,7 +23,7 @@ const fallats = []
 for (const clau of manifest.porcions) {
   const { termes } = llegeixPorcio(ARREL, manifest, clau)
   for (const terme of Object.keys(termes)) {
-    const trobada = porcioGlobal(manifest, terme)
+    const trobada = porcioGlobal(manifest, terme.replace(/^~/, ''))
     if (trobada !== clau) fallats.push([terme, clau, trobada])
     comprovats += 1
   }
@@ -31,7 +31,7 @@ for (const clau of manifest.porcions) {
 
 console.log(
   `${comprovats} termes a ${manifest.porcions.length} porcions, ${fallats.length} incoherències · ` +
-    `${manifest.documents} documents en ${manifest.blocs} blocs`
+    `${manifest.documents} documents en ${manifest.blocs.length} blocs`
 )
 if (fallats.length > 0) {
   for (const [terme, es, trobada] of fallats.slice(0, 20)) {

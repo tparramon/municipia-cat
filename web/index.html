@@ -6,7 +6,7 @@
     <title>MunicipIA · Els 947 municipis de Catalunya</title>
     <meta
       name="description"
-      content="Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text cercable: plens, pressupostos, ordenances i planejament urbanístic, amb l’enllaç a la font oficial."
+      content="Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text que es pot cercar: plens, pressupostos, ordenances i planejament urbanístic, amb l’enllaç a la font oficial."
     />
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#14120F" />
@@ -25,7 +25,7 @@
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="describedby" type="text/plain" href="/llms.txt" />
     <link rel="describedby" type="application/json" href="/.well-known/municipia.json" />
-    <link rel="alternate" type="application/json" href="/text/index.json" title="Índex de municipis en JSON" />
+    <link rel="alternate" type="application/json" href="/text/index.json" title="Llista de municipis en JSON" />
 
     <!-- Vocabulari del lloc i del corpus per a cercadors i models d'IA
          (decisió 75). La fitxa de cada municipi hi afegeix el seu propi
@@ -40,7 +40,7 @@
             "name": "MunicipIA",
             "url": "https://municipia.cat/",
             "inLanguage": "ca",
-            "description": "Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text cercable: plens, pressupostos, ordenances i planejament urbanístic, amb l’enllaç a la font oficial.",
+            "description": "Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text que es pot cercar: plens, pressupostos, ordenances i planejament urbanístic, amb l’enllaç a la font oficial.",
             "publisher": { "@id": "https://municipia.cat/#organitzacio" }
           },
           {
@@ -54,7 +54,7 @@
             "@type": "Dataset",
             "@id": "https://municipia.cat/#corpus",
             "name": "Text pla de la documentació dels ajuntaments de Catalunya",
-            "description": "Corpus en català dels portals de transparència dels 947 municipis de Catalunya i del planejament urbanístic del RPUC, amb l’enllaç a la font oficial de cada document.",
+            "description": "Textos en català dels portals de transparència dels 947 municipis de Catalunya i del planejament urbanístic del RPUC, amb l’enllaç a la font oficial de cada document.",
             "url": "https://municipia.cat/text/index.json",
             "inLanguage": "ca",
             "isAccessibleForFree": true,
@@ -65,19 +65,19 @@
             "distribution": [
               {
                 "@type": "DataDownload",
-                "name": "Índex de municipis en JSON",
+                "name": "Llista de municipis en JSON",
                 "encodingFormat": "application/json",
                 "contentUrl": "https://municipia.cat/text/index.json"
               },
               {
                 "@type": "DataDownload",
-                "name": "Mapa del corpus per a models de llenguatge",
+                "name": "Guia general per a models de llenguatge",
                 "encodingFormat": "text/plain",
                 "contentUrl": "https://municipia.cat/llms.txt"
               },
               {
                 "@type": "DataDownload",
-                "name": "Manifest de descobriment d’endpoints",
+                "name": "Adreces d’accés i llicència",
                 "encodingFormat": "application/json",
                 "contentUrl": "https://municipia.cat/.well-known/municipia.json"
               }
@@ -93,7 +93,7 @@
     <meta property="og:title" content="MunicipIA · Els 947 municipis de Catalunya" />
     <meta
       property="og:description"
-      content="Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text cercable: plens, pressupostos, ordenances i planejament urbanístic."
+      content="Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text que es pot cercar: plens, pressupostos, ordenances i planejament urbanístic."
     />
     <!-- El canonical i og:url els posa el router a cada ruta (router.js). Aquí
          no n'hi ha cap: és el mateix HTML per a totes les rutes, i un canonical

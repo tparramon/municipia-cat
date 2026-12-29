@@ -6,34 +6,35 @@
 // a l'HTML abans que el JavaScript s'executi. Tot és text pla perquè els tests
 // el puguin comprovar sense navegador.
 
+import { deNom, nomMunicipi, tipografia } from './noms.js'
+
 export const ORIGEN = 'https://municipia.cat'
 export const MARCA = 'MunicipIA'
 
 export const DESCRIPCIO_BASE =
-  'Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament en text cercable: plens, pressupostos, ordenances i planejament urbanístic, amb l’enllaç a la font oficial.'
+  'Els 947 municipis de Catalunya amb la documentació que publica cada ajuntament, en text que es pot cercar: plens, pressupostos, ordenances i planejament urbanístic, amb l’enllaç a la font oficial.'
 
 function formata(numero) {
   return new Intl.NumberFormat('ca-ES').format(Number(numero) || 0)
 }
 
-// «de Vidrà» però «d'Agullana»: els noms que comencen per vocal demanen
-// apostrofació. No és una regla completa de català (la «h» i les semivocals
-// hi tornen), però encaixa amb la majoria de noms de municipi.
-function deNom(nom) {
-  const net = String(nom ?? '').trim()
-  return /^[aeiouàèéíòóú]/i.test(net) ? `d'${net}` : `de ${net}`
+// El nom amb l'article i, entre parèntesis, la comarca: «L’Escala (Alt Empordà)».
+function llocDe(entrada) {
+  const nom = nomMunicipi(entrada.nom, entrada.ine, { inici: true })
+  return entrada.comarca ? `${nom} (${tipografia(entrada.comarca)})` : nom
 }
 
 // Metadades d'una fitxa de municipi a partir de l'entrada de `dades/seo.json`.
 export function metadadesMunicipi(entrada) {
   if (!entrada) return null
-  const lloc = entrada.comarca ? `${entrada.nom} (${entrada.comarca})` : entrada.nom
+  const lloc = llocDe(entrada)
+  const ajuntament = `Ajuntament ${deNom(entrada.nom, entrada.ine)}`
   const title = `${lloc}: documents de l’ajuntament · ${MARCA}`
   const url = `${ORIGEN}/municipi/${entrada.ine}`
   const documents = Number(entrada.documents) || 0
   const description = documents
-    ? `Documents publicats per l’Ajuntament ${deNom(entrada.nom)}${entrada.comarca ? ` (${entrada.comarca})` : ''} en text cercable: plens, pressupostos, ordenances i planejament. ${formata(documents)} documents a ${formata(entrada.seccions)} seccions del portal de transparència.`
-    : `Fitxa de ${lloc}: el portal de transparència, les fonts de dades i què s’hi ha pogut llegir. Encara no hi ha cap document transcrit.`
+    ? `Documents que publica l’${ajuntament}${entrada.comarca ? ` (${tipografia(entrada.comarca)})` : ''}, en text que es pot cercar: plens, pressupostos, ordenances i planejament. ${documents === 1 ? '1 document' : `${formata(documents)} documents`} amb l’enllaç a la font oficial.`
+    : `Fitxa de ${lloc}: el portal de transparència, les fonts de dades i què s’hi ha pogut llegir. Encara no hi ha cap document amb text.`
 
   const base = `${ORIGEN}/text/${entrada.ine}`
   const sameAs = [...new Set([entrada.portal, entrada.web].filter(Boolean))]
@@ -41,7 +42,7 @@ export function metadadesMunicipi(entrada) {
     '@context': 'https://schema.org',
     '@type': 'GovernmentOrganization',
     '@id': `${url}#organitzacio`,
-    name: `Ajuntament de ${entrada.nom}`,
+    name: ajuntament,
     alternateName: entrada.nom,
     identifier: { '@type': 'PropertyValue', propertyID: 'INE', value: String(entrada.ine) },
     url,
@@ -55,7 +56,7 @@ export function metadadesMunicipi(entrada) {
     subjectOf: {
       '@type': 'Dataset',
       '@id': `${url}#dades`,
-      name: `Documentació pública de ${entrada.nom} a ${MARCA}`,
+      name: `Documentació pública ${deNom(entrada.nom, entrada.ine)} a ${MARCA}`,
       description,
       url: `${base}/index.json`,
       isAccessibleForFree: true,
@@ -75,19 +76,19 @@ export function metadadesMunicipi(entrada) {
       distribution: [
         {
           '@type': 'DataDownload',
-          name: `Catàleg de documents de ${entrada.nom} en JSON`,
+          name: `Catàleg de documents ${deNom(entrada.nom, entrada.ine)} en JSON`,
           encodingFormat: 'application/json',
           contentUrl: `${base}/index.json`,
         },
         {
           '@type': 'DataDownload',
-          name: `Resum de ${entrada.nom} per a models de llenguatge`,
+          name: `Resum ${deNom(entrada.nom, entrada.ine)} per a models de llenguatge`,
           encodingFormat: 'text/plain',
           contentUrl: `${base}/llms.txt`,
         },
         {
           '@type': 'DataDownload',
-          name: `Fitxa de ${entrada.nom} en markdown`,
+          name: `Fitxa ${deNom(entrada.nom, entrada.ine)} en markdown`,
           encodingFormat: 'text/markdown',
           contentUrl: `${ORIGEN}/municipi/${entrada.ine}.md`,
         },
@@ -118,28 +119,25 @@ export function metadadesMunicipi(entrada) {
 export function municipiMarkdown(entrada) {
   if (!entrada) return null
   const url = `${ORIGEN}/municipi/${entrada.ine}`
-  const lloc = entrada.comarca ? `${entrada.nom} (${entrada.comarca})` : entrada.nom
+  const lloc = llocDe(entrada)
   const docs = Number(entrada.documents) || 0
   const linies = [
     `# ${lloc}`,
     '',
-    `> Documentació pública de l'Ajuntament ${deNom(entrada.nom)} en text pla i cercable, publicada per ${MARCA}.`,
+    `> Documentació pública de l’Ajuntament ${deNom(entrada.nom, entrada.ine)} en text pla, publicada per ${MARCA}.`,
     '',
-    `- Municipi: ${entrada.nom} · INE ${entrada.ine}`,
-    ...(entrada.comarca
-      ? [
-          `- Comarca: ${entrada.comarca}` +
-            (entrada.provincia ? ` · Província: ${entrada.provincia}` : ''),
-        ]
-      : []),
+    `- Municipi: ${nomMunicipi(entrada.nom, entrada.ine, { inici: true })}`,
+    `- Codi INE: ${entrada.ine}`,
+    ...(entrada.comarca ? [`- Comarca: ${tipografia(entrada.comarca)}`] : []),
+    ...(entrada.provincia ? [`- Província: ${entrada.provincia}`] : []),
     ...(entrada.poblacio ? [`- Població: ${formata(entrada.poblacio)}`] : []),
     ...(entrada.portal ? [`- Portal de transparència: ${entrada.portal}`] : []),
     ...(entrada.web ? [`- Web municipal: ${entrada.web}`] : []),
-    `- Documents amb text: ${formata(docs)}` +
-      (entrada.seccions ? ` · seccions del portal: ${formata(entrada.seccions)}` : '') +
-      (entrada.amb_dades ? ` · amb documents: ${formata(entrada.amb_dades)}` : ''),
-    ...(entrada.actualitzat ? [`- Darrer document: ${entrada.actualitzat}`] : []),
-    ...(entrada.revisat ? [`- Revisat: ${entrada.revisat}`] : []),
+    `- Documents amb text: ${formata(docs)}`,
+    ...(entrada.seccions ? [`- Seccions del portal: ${formata(entrada.seccions)}`] : []),
+    ...(entrada.amb_dades ? [`- Seccions amb contingut: ${formata(entrada.amb_dades)}`] : []),
+    ...(entrada.actualitzat ? [`- Últim document: ${entrada.actualitzat}`] : []),
+    ...(entrada.revisat ? [`- Última revisió: ${entrada.revisat}`] : []),
     '',
     '## Com llegir-ho',
     '',
@@ -154,12 +152,12 @@ export function municipiMarkdown(entrada) {
           `- Estat de les dades: ${ORIGEN}/dades/${encodeURIComponent(entrada.slug)}/estat.json`,
         ]
       : []),
-    `- Mapa de tot el corpus: ${ORIGEN}/llms.txt`,
-    `- Descobriment i llicència: ${ORIGEN}/.well-known/municipia.json`,
+    `- Guia general: ${ORIGEN}/llms.txt`,
+    `- Adreces d’accés i llicència: ${ORIGEN}/.well-known/municipia.json`,
     '',
     '## Com citar',
     '',
-    `${MARCA}, «${entrada.nom}», ${url} · dades CC-BY 4.0 · la font oficial és el document enllaçat a cada entrada.`,
+    `${MARCA}, «${lloc}», ${url}, CC BY 4.0. La font oficial és el document enllaçat a cada entrada.`,
     '',
   ]
   return linies.join('\n')
@@ -184,44 +182,44 @@ export function metadadesRuta(ruta) {
       }
     case 'dades':
       return {
-        title: `Com està el corpus dels ajuntaments · ${MARCA}`,
+        title: `Estat de les dades · ${MARCA}`,
         description:
-          'Xifres del corpus de MunicipIA: cobertura dels portals de transparència, frescor de les dades, lectura dels documents, fonts i planejament urbanístic.',
+          'Xifres de MunicipIA: cobertura dels portals de transparència, actualització de les dades, lectura dels documents, fonts i planejament urbanístic.',
         noindex: false,
       }
     case 'agents':
       return {
         title: `MunicipIA per a agents d’IA`,
         description:
-          'Text pla de la documentació dels ajuntaments de Catalunya: catàlegs, documents en markdown, llms.txt per municipi, feeds Atom i manifest .well-known.',
+          'Text pla de la documentació dels ajuntaments de Catalunya: catàlegs, documents en markdown, llms.txt per municipi, canals Atom i adreces d’accés.',
         noindex: false,
       }
     case 'ordenances-fiscals':
       return {
         title: `Ordenances fiscals dels municipis de Catalunya · ${MARCA}`,
         description:
-          'Qui té publicada cada ordenança fiscal (IBI, IAE, IVTM, ICIO, taxes i preus públics) als portals de transparència.',
+          'Quines ordenances fiscals té publicades cada municipi (IBI, IAE, IVTM, ICIO, taxes i preus públics) als portals de transparència.',
         noindex: false,
       }
     case 'plans':
       return {
         title: `Accés · ${MARCA}`,
         description:
-          'El model d’accés de MunicipIA: la capa pública de consulta, els comptes per seguir municipis i l’accés professional per a exportacions i API.',
+          'El model d’accés de MunicipIA: la consulta pública, els comptes per seguir municipis i l’accés professional per a exportacions i API.',
         noindex: false,
       }
     case 'contacte':
       return {
         title: `Contacte · ${MARCA}`,
         description:
-          'Com escriure a MunicipIA: errors de transcripció, documents que cal retirar, col·laboració i dubtes sobre la reutilització de les dades obertes.',
+          'Com escriure a MunicipIA: errors en els textos, documents que cal retirar, col·laboració i dubtes sobre la reutilització de les dades obertes.',
         noindex: false,
       }
     case 'avis-legal':
       return {
         title: `Avís legal · ${MARCA}`,
         description:
-          'MunicipIA és un agregador de la informació que publiquen els ajuntaments: la responsabilitat del tractament de les dades és de cada ajuntament, i cada document enllaça la seva font oficial.',
+          'MunicipIA aplega la informació que publiquen els ajuntaments: la responsabilitat del tractament de les dades és de cada ajuntament, i cada document enllaça amb la font oficial.',
         noindex: false,
       }
     case 'privacitat':
@@ -243,8 +241,14 @@ export function metadadesRuta(ruta) {
       return {
         title: `Plens i òrgans de govern · ${MARCA}`,
         description:
-          'Cronologia de les sessions del Ple i dels òrgans de govern d’un municipi, amb el mínim legal de sessions.',
+          'Cronologia dels plens i de les sessions dels òrgans de govern d’un municipi, amb el mínim legal de plens.',
         noindex: false,
+      }
+    case 'no-trobada':
+      return {
+        title: `Pàgina no trobada · ${MARCA}`,
+        description: DESCRIPCIO_BASE,
+        noindex: true,
       }
     default:
       return { title: `${MARCA} · Els 947 municipis de Catalunya`, description: DESCRIPCIO_BASE, noindex: false }
@@ -266,7 +270,7 @@ export function etiquetesSeo(metadades) {
     ? [
         `<link rel="alternate" type="text/markdown" href="${escapa(`${ORIGEN}/municipi/${metadades.ine}.md`)}" title="Fitxa en markdown"/>`,
         `<link rel="alternate" type="application/json" href="${escapa(`${ORIGEN}/text/${metadades.ine}/index.json`)}" title="Catàleg del municipi en JSON"/>`,
-        `<link rel="alternate" type="text/plain" href="${escapa(`${ORIGEN}/text/${metadades.ine}/llms.txt`)}" title="Resum per a models"/>`,
+        `<link rel="alternate" type="text/plain" href="${escapa(`${ORIGEN}/text/${metadades.ine}/llms.txt`)}" title="Resum per a models de llenguatge"/>`,
       ]
     : []
   return [
@@ -278,8 +282,18 @@ export function etiquetesSeo(metadades) {
 }
 
 // Actualitza el títol, la descripció i el canonical al DOM (navegació SPA).
-export function actualitzaMetadades({ title, description, url = null } = {}) {
+export function actualitzaMetadades({ title, description, url = null, noindex = false } = {}) {
   if (typeof document === 'undefined') return
+  let robots = document.head.querySelector('meta[name="robots"][data-spa]')
+  if (noindex && !robots) {
+    robots = document.createElement('meta')
+    robots.name = 'robots'
+    robots.content = 'noindex'
+    robots.dataset.spa = ''
+    document.head.appendChild(robots)
+  } else if (!noindex) {
+    robots?.remove()
+  }
   if (title) document.title = title
   const meta = document.head.querySelector('meta[name="description"]')
   if (meta && description) meta.setAttribute('content', description)

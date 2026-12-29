@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs'
 import { readFile } from 'node:fs/promises'
 import { Readable } from 'node:stream'
 import { fileURLToPath, URL } from 'node:url'
@@ -50,6 +51,53 @@ function proxyPdf() {
   }
 }
 
+// Amb un checkout parcial no hi ha ni el corpus ni l'índex de la cerca global.
+// `MUNICIPIA_ORIGEN=https://municipia.cat npx vite` demana a la web publicada
+// el que falta en local; sense la variable no es demana res a fora.
+const ORIGEN_RESERVA = process.env.MUNICIPIA_ORIGEN ?? null
+
+async function deLaReserva(req, res) {
+  if (!ORIGEN_RESERVA) return false
+  const resposta = await fetch(new URL(req.url, ORIGEN_RESERVA), {
+    headers: req.headers.range ? { range: req.headers.range } : {},
+  })
+  res.statusCode = resposta.status
+  for (const nom of ['content-type', 'content-range', 'accept-ranges']) {
+    const valor = resposta.headers.get(nom)
+    if (valor) res.setHeader(nom, valor)
+  }
+  res.end(Buffer.from(await resposta.arrayBuffer()))
+  return true
+}
+
+function indexGlobal() {
+  // La mateixa variable que fa servir el generador per deixar l'índex en un
+  // altre lloc.
+  const propia = process.env.MUNICIPIA_TOTHOM
+  const carpeta = propia ?? fileURLToPath(new URL('./public/text/tothom', import.meta.url))
+  return {
+    name: 'municipia-index-global',
+    configureServer(server) {
+      server.middlewares.use('/text/tothom', async (req, res, next) => {
+        if (propia) {
+          const [cami] = req.url.split('?')
+          const bytes = await readFile(resolve(propia, `.${cami}`)).catch(() => null)
+          const rang = /bytes=(\d+)-(\d+)/.exec(req.headers.range ?? '')
+          res.statusCode = bytes ? (rang ? 206 : 200) : 404
+          res.end(rang && bytes ? bytes.subarray(+rang[1], +rang[2] + 1) : bytes)
+          return
+        }
+        if (existsSync(carpeta)) return next()
+        req.url = req.originalUrl ?? `/text/tothom${req.url}`
+        if (!(await deLaReserva(req, res).catch(() => false))) {
+          res.statusCode = 404
+          res.end('Falta l’índex global: `npm run cerca:global`')
+        }
+      })
+    },
+  }
+}
+
 // El text d'un document (`/text/<ine>/<id>.md`) el serveix la Pages Function
 // `functions/text/[[path]].js` llegint el `.md` del corpus. En desenvolupament
 // Vite respondria la `index.html` (200) per a qualsevol ruta desconeguda i el
@@ -74,13 +122,14 @@ function textLocal() {
             (cataleg.documents ?? []).find((d) => d.fitxer === `/text/${ine}/${id}.md`)
           if (!doc?.ruta) {
             res.statusCode = 404
-            res.end('Aquest document no té text transcrit')
+            res.end('No tenim el text d’aquest document')
             return
           }
           const text = await readFile(resolve(arrel, doc.ruta), 'utf8')
           res.setHeader('content-type', 'text/markdown; charset=utf-8')
           res.end(text)
         } catch {
+          if (await deLaReserva(req, res).catch(() => false)) return
           res.statusCode = 404
           res.end('Document no trobat')
         }
@@ -90,7 +139,7 @@ function textLocal() {
 }
 
 export default defineConfig({
-  plugins: [vue(), proxyPdf(), textLocal()],
+  plugins: [vue(), proxyPdf(), textLocal(), indexGlobal()],
   build: {
     // Les dades del directori es demanen amb `fetch` a dalt de tot del mòdul
     // (top-level await): és el que fa que canviar dades no obligui a recompilar

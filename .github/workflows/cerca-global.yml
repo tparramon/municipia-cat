@@ -1,23 +1,23 @@
-name: Cerca global i desplegament
+name: Cerca global
 
-# L'índex de cerca de tot el corpus (`web/public/text/tothom/`) i el
-# desplegament complet. Va cada 6 hores, mitja hora després de
-# `cerca-municipis.yml` perquè els índexs per municipi ja estiguin fets.
+# Només construeix l'índex de cerca de tot el corpus (`web/public/text/tothom/`)
+# i deixa la cau `cerca-complet-v3-` amb els dos índexs. No publica: quan acaba
+# demana el desplegament a `desplega.yml`, que és l'únic que publica. Va cada 6
+# hores, mitja hora després de `cerca-municipis.yml` perquè els índexs per
+# municipi ja estiguin fets.
 #
 # Per què separat de `cerca-municipis.yml`: la cerca global és la que costa
-# memòria i CPU (fusiona tot el corpus en porcions) i només té sentit publicar
-# quan ha acabat; la per municipi és incremental i barata, i no ha de bloquejar
-# el desplegament. També és el workflow que deixa la cau `cerca-complet-` amb
-# els dos índexs, que `desplega.yml` reaprofita a cada push de `dades`.
+# memòria i CPU (fusiona tot el corpus en porcions); la per municipi és
+# incremental i barata.
 #
 # El que fa, en ordre:
 #   1. `deriva:rapid` (`indexa`, `publica`, `estadistiques`)
 #   2. restaura els índexs per municipi de `cerca-municipis-` (o els refà si no
 #      n'hi ha cap)
 #   3. `cerca:global`
-#   4. desa els dos índexs a `cerca-complet-`, build i desplega a Pages
+#   4. desa els dos índexs a `cerca-complet-v3-` i demana el desplegament
 #
-# Es pot llançar a mà (Actions → Cerca global i desplegament → Run workflow).
+# Es pot llançar a mà (Actions → Cerca global → Run workflow).
 
 on:
   schedule:
@@ -32,9 +32,9 @@ permissions:
   actions: write
 
 concurrency:
-  # El mateix grup que `desplega.yml`: tots dos publiquen a Cloudflare Pages i
-  # si correguessin alhora el que acabi més tard publicaria un estat més vell.
-  group: desplega-${{ github.ref }}
+  # Grup propi: aquest workflow no publica. Quan acaba demana `desplega.yml`,
+  # que s'encua darrere del que estigui corrent.
+  group: cerca-global
   cancel-in-progress: false
 
 jobs:
@@ -73,7 +73,7 @@ jobs:
           # `cerca-municipis-` no hi és, no cal refabricar-los de zero.
           restore-keys: |
             cerca-municipis-
-            cerca-complet-
+            cerca-complet-v3-
 
       - name: Descomprimeix els índexs per municipi
         if: steps.cau-municipis.outputs.cache-matched-key != ''
@@ -109,58 +109,27 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: cau/cerca.tar
-          key: cerca-complet-${{ github.run_id }}-${{ github.run_attempt }}
+          key: cerca-complet-v3-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Cada passada n'afegeix una i la quota del repositori és de 10 GB: es
-      # guarden les dues més noves de cada família de cau.
+      # guarden les dues més noves de la família v3 i s'esborra tot el que
+      # sigui d'una família anterior (el format 2 no el pot llegir el codi nou).
       - name: Esborra les cau velles
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh api --paginate "/repos/${{ github.repository }}/actions/caches?per_page=100" \
-            --jq '.actions_caches[] | select(.key | startswith("cerca-complet-")) | "\(.created_at) \(.id)"' \
-            | sort -r | tail -n +3 | awk '{print $2}' \
+            --jq '.actions_caches[] | select(.key | startswith("cerca-complet-")) | "\(.created_at) \(.key) \(.id)"' \
+            | sort -r > /tmp/caues.txt
+          awk '$2 ~ /^cerca-complet-v3-/ { n += 1; if (n > 2) print $3; next } { print $3 }' /tmp/caues.txt \
             | while read -r id; do
                 [ -n "$id" ] || continue
                 echo "esborro la cau $id"
                 gh api -X DELETE "/repos/${{ github.repository }}/actions/caches/$id" > /dev/null
               done
 
-      - name: Build
-        run: npm run build
-
-      - name: Comprova els límits de Cloudflare Pages
-        run: |
-          n=$(find web/dist -type f | wc -l)
-          echo "Fitxers al desplegament: $n (topall 20.000)"
-          if [ "$n" -gt 19000 ]; then
-            echo "Massa fitxers per a Cloudflare Pages (topall 20.000)."
-            exit 1
-          fi
-          if [ -n "$(find web/dist -type f -size +25M -print -quit)" ]; then
-            echo "Cloudflare Pages no accepta cap fitxer de més de 25 MiB:"
-            find web/dist -type f -size +25M -exec ls -lh {} \;
-            exit 1
-          fi
-
-      - name: Publica a Cloudflare Pages
+      - name: Demana el desplegament amb l'índex nou
+        if: github.ref == 'refs/heads/main'
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "Sense CLOUDFLARE_API_TOKEN: no es desplega."
-            exit 0
-          fi
-          npx --yes wrangler@4 pages deploy web/dist --project-name municipia-cat --branch main
-
-      - name: Neteja els desplegaments vells
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "Sense CLOUDFLARE_API_TOKEN: no es netegen els desplegaments."
-            exit 0
-          fi
-          node scripts/neta-desplegaments.mjs --projecte municipia-cat --conserva 1 --aplica
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run desplega.yml --repo "${{ github.repository }}" --ref main

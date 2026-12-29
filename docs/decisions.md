@@ -2430,3 +2430,53 @@ mesura els dies», «En termes absoluts», «Neteja els filtres» (a `Dades` i
 bàsica ha de ser directa» a `Plans`, «els publiquen els ajuntaments» a
 `AvisLegal` i els accents que faltaven a `functions/api/pdf.js`,
 `functions/text/[[path]].js` i `scripts/publica-text.mjs`.
+
+## 91. Redisseny de la fitxa, sistema visual únic i cerca global en format 3
+
+El frontend s'ha revisat de dalt a baix amb un sol sistema visual
+(`web/src/styles.css`): espais, línies, mides i radis surten de tokens, una
+sola Archivo, cap blau i cap degradat (decisió 89). Les vistes que encara
+feien servir classes i tokens retirats (`.eyebrow`, `.targeta`, `.boto-pla`,
+`--r-l`, `--ombra-2`…) s'han passat al sistema comú: Agents, Plans, Contacte,
+Avís legal i Privacitat, a més de les ja reescrites.
+
+**La fitxa del municipi** (`Municipi.vue`) ja no comença per targetes de
+resum: el contingut principal visible és el directori de les 135 seccions del
+portal, amb el filtre «Amb contingut» per defecte, i l'estat de les dades
+(cobertura, actualització, lectura i fonts) va al final, amb els desplegables
+de mètode, fonts, enllaços trencats, comparació i text pla. Les quatre xifres
+no es combinen mai (decisió 62).
+
+**El document** (`Document.vue`) té el text a l'esquerra i, a la dreta, la
+procedència i l'índex obert; el visor del PDF només s'obre al costat a partir
+de 1100 px (al mòbil va a part). Una barra fixa `.verificador` porta la pàgina
+anterior i la següent, i `PaginaSeleccio.vue` ofereix l'enllaç a la pàgina quan
+se selecciona text. El markdown deixa de fer llistes dins de llistes amb
+«1.-» i els fulls de càlcul (`taulesDeFulls`) es pinten com a taules.
+
+**Plens.** El mateix ple arribava per la taula d'actes, la de convocatòries i
+el PDF: `uneixSessions()` (a `web/src/lib/estat.js`) ajunta les sessions del
+mateix dia, òrgan i caràcter quan són de camins diferents, i `resumSessions()`
+recalcula les xifres. L'any de referència dels plens surt d'`anyDePlens()`: el
+2026 es jutja contra el 2025 perquè l'última acta de l'any es penja quan
+s'aprova el següent.
+
+**La cerca global, format 3.** El format 2 obligava el navegador a baixar la
+fitxa de tots els documents que coincidien (84 fitxers de 1,5 MB per consulta) i
+topava amb el límit de Cloudflare de 60 peticions cada 10 segons. El format 3
+(`scripts/indexa-cerca-global.mjs`) numera els documents per data descendent
+(el número és l'ordre dels resultats), posa els termes del títol amb prefix
+`~` a la mateixa porció i desa les fitxes en blocs de 250 comprimits dins
+`docs-<n>.bin`. El client (`web/src/lib/cerca.js`) només baixa els blocs que
+ensenya (`fitxesGlobals`) i el text dels resultats visibles (`ambFragments`).
+Un error de porció o de bloc llança una excepció: no es diu «cap resultat» si
+el que ha fallat és la xarxa.
+
+**Transició i workflows.** La cau de la cerca global passa a dir-se
+`cerca-complet-v3-`; la vella (format 2) no la llegeix el codi nou i
+`cerca-global.yml` l'esborra. `cerca-global.yml` ja no publica: només
+construeix l'índex, el desa i demana `desplega.yml`, que és l'únic que publica
+(grup de concurrència `desplega-produccio`). Si `desplega` no troba cap cau v3,
+refà els índexs ell mateix. `empaqueta-porcions.mjs` s'ha retirat. `recull.yml`
+deixa de mirar l'hora d'actualització de la pull request i mira si `main` ja és
+dins de `dades`.

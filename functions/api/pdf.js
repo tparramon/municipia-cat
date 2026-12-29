@@ -13,7 +13,7 @@ import { esTauler, permes, resolTauler } from '../../lib/pdf-hosts.mjs'
 export async function onRequestGet({ request }) {
   const url = new URL(request.url).searchParams.get('url')
   if (!url) {
-    return new Response('Falta el parametre url', { status: 400 })
+    return new Response('Falta el paràmetre url', { status: 400 })
   }
   if (!permes(url)) {
     return new Response('Aquest origen no està permès', { status: 403 })

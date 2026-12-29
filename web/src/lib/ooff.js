@@ -160,11 +160,12 @@ export async function taulaDe(slug, tipus) {
 export const ESTATS = {
   publicada: 'Publicada',
   extret: 'Text complet',
-  'dins-anunci': "Dins d'un anunci",
+  'dins-anunci': 'Dins d’un anunci',
   modificada: 'Només la modificació',
   'no-publicada': 'No publicada',
   'sense-document': 'Sense document',
   'sense-text': 'Sense text llegible',
-  error: 'Error',
-  duplicat: 'Ja transcrit en un altre tipus',
+  'pendent-ocr': 'Escanejat, pendent de llegir',
+  error: 'No s’ha pogut llegir',
+  duplicat: 'Repetit en una altra secció',
 }

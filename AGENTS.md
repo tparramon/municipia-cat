@@ -98,7 +98,7 @@ Regles:
    vista estandarditzada surt d'aquí (vegeu «Ordenances fiscals: catàleg i
    classificació»). El registre antic de Balenyà conserva les seves 37 posicions
    (`OF-01`…`OF-37`): una ordenanca que no es troba no és un forat, és un fitxer
-   amb el motiu i on s'ha buscat.
+   amb el motiu i on s'ha cercat.
 2. **Cada document porta la seva font**: url del portal, fitxer, pagines i hash
    quan n'hi hagi.
 3. **Cap PDF al repositori.** Nomes text i metadades.
@@ -181,7 +181,7 @@ cada ajuntament (issue #75):
 | `dins-anunci` | el text complet és dins d'un anunci de modificacio (`contingut: annex`) |
 | `nomes-modificacio` | només consta la modificacio; el text base no apareix enlloc (posició antiga `modificada`) |
 | `referenciada` | un anunci la cita però el document no en porta el text (`contingut: anunci`) |
-| `no-publicada` | no hi ha cap rastre; consta on s'ha buscat i quan |
+| `no-publicada` | no hi ha cap rastre; consta on s'ha cercat i quan |
 | `extret` | el document s'ha transcrit; el text és al fitxer |
 | `sense-text` | no hi ha text llegible: un document oficial que és un stub o un escaneig buit, o una pàgina del portal que només té la descripció de plantilla de l'AOC |
 | `sense-document` | la fitxa oficial no enllaça cap document |
@@ -189,7 +189,7 @@ cada ajuntament (issue #75):
 | `duplicat` | el mateix document (mateix `sha256` o mateixa URL) ja és en un altre tipus del municipi; `veure: <tipus>/<id>` diu on. No es torna a comptar ni a indexar |
 
 Confondre `modificada` amb `no-publicada` és un error de fons: son coses
-diferents i la segona només es pot afirmar després de buscar.
+diferents i la segona només es pot afirmar després de cercar.
 
 I una pàgina del portal que només té la descripció de plantilla de l'AOC no és
 `extret`: és `sense-text`. La descripció és la mateixa frase a tots els
@@ -362,7 +362,8 @@ I a l'arrel de `web/public/dades/`:
   derivats; no el baixa cap portada.
 - **`resums-curt.json`**: el mateix resum sense el detall que no cal (237 KB en
   lloc de 1,2 MB): slug, nom, comarca, província, població, documents, pàgines,
-  seccions, `amb_dades`, les quatre dimensions, `plens_any` i `revisat`. El
+  seccions, `amb_dades`, les quatre dimensions, `plens_any`, `revisat` i les
+  coordenades `x`/`y` al mapa de la portada (`posicioAlMapa`). El
   demanen la portada (llistat i comparació de comarques), la fitxa (comparació
   amb municipis semblants) i `Llistat.vue`, que en treu el directori sense
   carregar `municipis.json` al bundle.
@@ -375,7 +376,7 @@ I a l'arrel de `web/public/dades/`:
 - **`seo.json`**: el títol, la descripció i les dades de cada ruta de municipi
   per a la Pages Function de SEO.
 - **`index.json`**: INE → slug; `novetats-catalunya.json`: el que s'ha publicat
-  aquesta setmana al conjunt del país; `comarques/<slug>.xml`: feed Atom per
+  aquesta setmana al conjunt del país; `comarques/<slug>.xml`: canal Atom per
   comarca; `ooff-matriu.json` i `ooff-cataleg.json`: matriu «qui té què»
   d'ordenances fiscals.
 
@@ -426,7 +427,7 @@ es serveix des de `web/public/fonts/` i es precarrega a `index.html`.
 **Descobribilitat per a la IA (decisió 75).** `publica-text` genera
 `/text/<ine>/llms.txt` (resum del municipi), `/llms.txt` (mapa general),
 `robots.txt` amb els rastrejadors i cercadors d'IA nomenats un a un,
-`/.well-known/municipia.json` (endpoints, formats, llicència i citació) i el
+`/.well-known/municipia.json` (adreces d'accés, formats, llicència i citació) i el
 sitemap. La mateixa Function de `/municipi/:ine` serveix `/municipi/<ine>.md`
 (la fitxa en markdown), posa `Link` headers amb les versions alternatives i
 afegeix al JSON-LD el `Dataset` amb `distribution` (catàleg JSON, resum de text
@@ -438,7 +439,18 @@ exclòs de Functions a `_routes.json` perquè el serveixi la CDN.
 
 ### La cerca
 
-L'índex invertit és a nivell de document (terme → documents), sense posicions.
+**Cerca global (format 3).** `scripts/indexa-cerca-global.mjs` escriu a
+`web/public/text/tothom/`: `index.json` (manifest amb `format: 3`, `paquets`,
+`perBloc: 250`, `blocs: [[paquet, inici, llargada]…]` i `llocs: [[ine, nom]…]`),
+`paquet-N.bin` (porcions gzip) i `docs-N.bin` (blocs gzip de 250 fitxes
+`[[posicions a llocs], id, títol, data, classe]`). Els documents es
+dedupliquen per `sha256 || ruta` i es numeren per data descendent: el número és
+l'ordre dels resultats. Els termes del títol van amb prefix `~` a la mateixa
+porció. El client (`web/src/lib/cerca.js`: `cercaGlobal`, `fitxesGlobals`,
+`ambFragments`) només baixa les porcions i els blocs que li calen. Les dates de
+més de 60 dies enllà compten com a sense data. El format 2 ja no es llegeix.
+
+L'índex invertit per municipi és a nivell de document (terme → documents), sense posicions.
 Perquè «josep maria» no sigui un AND de dues paraules que apareixen en llocs
 diferents, `parellesDe()` indexa les parelles de paraules seguides que comencen
 amb majúscula («josep·maria», «santa·maria»), separades només per espais. El
@@ -599,6 +611,8 @@ tests/      tests de node
 ```bash
 npm install                  # instal·la la web
 npm run dev                  # Vite a http://localhost:5173
+#   MUNICIPIA_ORIGEN=https://municipia.cat  demana a producció el text que no és al checkout
+#   MUNICIPIA_TOTHOM=/ruta/tothom           serveix un índex global d'un altre directori
 npm run build                # build estatic a web/dist (uns 15 s)
 npm test                     # tests de dades, text, cerca, portal, SEO i esquemes
 npm run indexa               # regenera l'arbre de la web des de dades/ (inclou OOFF)
@@ -635,12 +649,14 @@ A GitHub els derivats van partits per responsabilitat (decisió 85):
   el cap de `main` abans de fer el checkout (si no ho és, s'atura sense baixar
   el corpus), i llavors `npm run deriva:rapid` (`indexa`, i després `publica` i
   `estadistiques`; uns 2-3 min en local i ~5 min a la CI) i reaprofita els
-  índexs de cerca de la cau `cerca-complet-`.
+  índexs de cerca de la cau `cerca-complet-v3-` (si no n'hi ha cap, els refà).
 - `cerca-municipis.yml`, cada 6 hores al minut 15: `npm run cerca` incremental
   (reaprofita els municipis sense canvis) i desa la cau `cerca-municipis-`;
   si aquesta no hi és, arrenca de `cerca-complet-`.
 - `cerca-global.yml`, cada 6 hores al minut 45: fusiona tot el corpus amb
-  `npm run cerca:global`, desplega i desa la cau `cerca-complet-`.
+  `npm run cerca:global`, desa la cau `cerca-complet-v3-` i demana el
+  desplegament amb `gh workflow run desplega.yml`. No publica mai ell mateix:
+  `desplega.yml` és l'únic publicador (grup `desplega-produccio`).
 - `valida-dades.yml` fa checkout parcial (només índexs, `_municipi.yaml` i
   portals) com `ci.yml`: validar esquemes no necessita els 13 GB de corpus.
 
@@ -661,8 +677,8 @@ part. Hi ha dues portes, totes públiques i totes amb la mateixa font
    `https://municipia.cat`: `/llms.txt` (mapa general), `/text/<ine>/llms.txt`
    (resum del municipi), `/text/index.json` (municipis), `/text/<ine>/index.json`
    (catàleg), `/text/<ine>/<id>.md` (el text), `/municipi/<ine>.md` (fitxa en
-   markdown), `/dades/<slug>/novetats.xml` (feed Atom) i
-   `/.well-known/municipia.json` (descobriment d'endpoints i llicència). Cada
+   markdown), `/dades/<slug>/novetats.xml` (canal Atom) i
+   `/.well-known/municipia.json` (descobriment d'adreces d'accés i llicència). Cada
    entrada de catàleg porta `url` (la font oficial) i `fitxer`. Si reps un 403
    amb `error code: 1010`, és la protecció anti-bot de `pages.dev` i no el
    corpus (el domini propi no la té): envia un `User-Agent` identificatiu.
@@ -674,7 +690,7 @@ Regles per a un agent que respongui amb aquest corpus:
   PDF enllaçat. En el planejament, `fontDe(doc)` dona el visor de l'expedient del
   RPUC i `pdfDe(doc)` el PDF.
 - **No barregis «no publicat» amb «no llegible».** `no-publicada` vol dir que
-  s'ha buscat i no hi és; `sense-text` vol dir que hi és i no té capa de text.
+  s'ha cercat i no hi és; `sense-text` vol dir que hi és i no té capa de text.
   El camp `motiu` ho explica.
 - **El planejament no és del portal.** Si una pregunta és d'urbanisme, mira
   `planejament-rpuc` i digues que la font és el registre de la Generalitat.

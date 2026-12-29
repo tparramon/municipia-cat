@@ -1,12 +1,17 @@
 <script setup>
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+// Un document: el text que n'hem llegit, amb la pàgina de l'original sempre a
+// la vista per poder-ho comprovar.
+import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
-import { arbreDe, documentDe, seccionsDelArbre, textDe } from '@/lib/ooff.js'
-import { actualitzaMetadades, ORIGEN } from '@/lib/seo.js'
-import { renderitza } from '@/lib/markdown.js'
-import directori from '@dades/municipis.json'
-import { fontDe, formataNombre, pdfDe } from '@/lib/dades.js'
 import EnllacExtern from '@/components/EnllacExtern.vue'
+import PaginaSeleccio from '@/components/PaginaSeleccio.vue'
+import { compta, fontDe, formataData, formataNombre, normalitza, pdfDe } from '@/lib/dades.js'
+import { renderitza } from '@/lib/markdown.js'
+import { deNom, nomMunicipi, tipografia } from '@/lib/noms.js'
+import { arbreDe, documentDe, ESTATS, seccionsDelArbre, textDe } from '@/lib/ooff.js'
+import { nomSeccio } from '@/lib/seccions.js'
+import { actualitzaMetadades, metadadesRuta, ORIGEN } from '@/lib/seo.js'
+import { titolNet } from '@/lib/titols.js'
 
 const props = defineProps({
   ine: { type: String, required: true },
@@ -17,833 +22,585 @@ const route = useRoute()
 const router = useRouter()
 
 const doc = ref(null)
-const municipi = computed(() => directori.municipis.find((m) => m.ine === props.ine))
-
+const municipi = ref(null)
 const contingut = ref('')
 const carregant = ref(true)
-const pagina = ref(1)
-const totalPagines = ref(0)
-const contenidor = ref(null)
-const index = ref([])
-const panellPdf = ref(false)
-const iframePdf = ref(null)
+const errorText = ref(false)
+const carregantText = ref(false)
 
-let observador = null
+const nomDelMunicipi = computed(() => nomMunicipi(municipi.value?.nom, props.ine, { inici: true }))
+const base = computed(() => `/municipi/${props.ine}`)
+const titol = computed(() => titolNet(doc.value?.titol, { url: doc.value?.url, alternatiu: doc.value?.id }))
 
-// Les adreces senceres al peu de procedència es partien per qualsevol lloc i
-// el text quedava fet un manyoc de trossos d'URL. Es mostra l'amfitrió amb el camí escapçat a sota; l'adreça sencera va
-// a l'enllaç i al `title`, i els lectors de pantalla la reben igual perquè
-// l'el·lipsi és només visual.
-function partsUrl(url) {
-  if (!url) return null
-  try {
-    const u = new URL(url)
-    const host = u.host.replace(/^www\./, '')
-    const cami = decodeURI(u.pathname + u.search)
-    return { host, cami: cami === '/' ? '' : cami }
-  } catch {
-    return { host: url, cami: '' }
-  }
-}
+// ---- Càrrega ----
 
-const slug = (text, i) =>
-  `s-${String(text)
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/\p{Diacritic}/gu, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '')
-    .slice(0, 50)}-${i}`
-
-onMounted(() => carrega())
-
-// El mateix component serveix tots els documents: si es passa d'un document a
-// un altre sense desmuntar-lo (historial, enllaços), el text s'ha de tornar a
-// carregar; si no, es veu el document anterior.
-watch(
-  () => [props.ine, props.id],
-  () => carrega()
-)
+let peticio = 0
 
 async function carrega() {
+  const meva = ++peticio
+  const { ine, id } = props
   carregant.value = true
-  observador?.disconnect()
-  observador = null
-  amagaBadge(true)
+  doc.value = null
   contingut.value = ''
-  index.value = []
-  totalPagines.value = 0
-  pagina.value = 1
-  const arbre = await arbreDe(props.ine)
-  doc.value = await documentDe(props.ine, props.id)
+  buida()
 
-  // Una pàgina del portal que no té text no és un document del catàleg: el que
-  // hi ha és la secció, amb el motiu pel qual és buida o amb els documents que
-  // en pengen. En comptes de dir «no s'ha trobat el document», hi anem.
-  if (!doc.value && props.id.startsWith('pagina--')) {
-    const slug = props.id.slice('pagina--'.length)
-    const seccio = seccionsDelArbre(arbre).find((s) => s.slug === slug)
-    if (seccio) {
-      await router.replace(`/municipi/${props.ine}/seccio/${slug}`)
+  const [arbre, trobat] = await Promise.all([arbreDe(ine), documentDe(ine, id)])
+  if (meva !== peticio) return
+  municipi.value = arbre?.municipi ?? null
+
+  if (!trobat) {
+    // Una pàgina del portal sense text no és al catàleg: el que hi ha és la
+    // secció, amb els seus documents o amb el motiu pel qual és buida.
+    const slug = id.startsWith('pagina--') ? id.slice('pagina--'.length) : ''
+    if (slug && seccionsDelArbre(arbre).some((s) => s.slug === slug)) {
+      router.replace(`/municipi/${ine}/seccio/${slug}`)
       return
     }
+    carregant.value = false
+    actualitzaMetadades(metadadesRuta({ name: 'no-trobada' }))
+    return
   }
 
-  const text = doc.value?.fitxer
-    ? await textDe(props.ine, props.id, doc.value.fitxer)
-    : null
-  contingut.value = text ? renderitza(text) : ''
-  if (doc.value) {
-    const nom = arbre?.municipi?.nom ?? ''
-    actualitzaMetadades({
-      title: `${doc.value.titol ?? doc.value.id}${nom ? ` · ${nom}` : ''} · MunicipIA`,
-      description: `${doc.value.titol ?? doc.value.id} — document oficial de l’Ajuntament de ${nom}, en text consultable.`,
-      url: `${ORIGEN}${window.location.pathname}`,
-    })
-  }
+  doc.value = trobat
   carregant.value = false
+  actualitzaMetadades({
+    title: `${titol.value}: ${nomDelMunicipi.value} · MunicipIA`,
+    description: `${titol.value}. Document oficial ${deNom(municipi.value?.nom, ine)}, en text que es pot cercar.`,
+    url: `${ORIGEN}/municipi/${ine}/document/${encodeURIComponent(id)}`,
+  })
+  await carregaText(meva)
+}
+
+async function carregaText(meva = peticio) {
+  errorText.value = false
+  if (!doc.value?.fitxer) return
+  carregantText.value = true
+  try {
+    const text = await textDe(props.ine, props.id, doc.value.fitxer)
+    if (meva !== peticio) return
+    contingut.value = text ? renderitza(text) : ''
+  } catch {
+    if (meva !== peticio) return
+    errorText.value = true
+  }
+  carregantText.value = false
   await nextTick()
+  if (meva !== peticio) return
   preparaIndex()
   preparaPagines()
-  saltaAHash()
+  await nextTick()
+  // Un enllaç amb `#p12` arriba abans que el text: s'hi va quan ja hi és.
+  const desti = decodeURIComponent(route.hash.slice(1))
+  if (desti) document.getElementById(desti)?.scrollIntoView({ block: 'start' })
 }
 
-// Un enllaç directe amb `#seccio` arriba abans que el text sigui al DOM: el
-// router no pot desplaçar-s'hi, així que es fa quan els encapçalaments ja hi
-// són.
-function saltaAHash() {
-  const id = decodeURIComponent(route.hash.slice(1))
-  if (!id) return
-  document.getElementById(id)?.scrollIntoView({ block: 'start', behavior: 'smooth' })
-}
+// ---- Índex i pàgines ----
 
-onBeforeUnmount(() => observador?.disconnect())
+const contenidor = ref(null)
+const index = ref([])
+const pantallaAmpla = globalThis.matchMedia?.('(min-width: 1100px)').matches ?? false
+const pagines = ref([])
+const pagina = ref(0)
+let observador = null
+
+function buida() {
+  observador?.disconnect()
+  observador = null
+  index.value = []
+  pagines.value = []
+  pagina.value = 0
+}
 
 function preparaIndex() {
-  const nodes = [...(contenidor.value?.querySelectorAll('h1, h2, h3, h4') ?? [])]
+  // El primer encapçalament sol repetir el títol, que ja és a dalt de tot.
+  const primer = contenidor.value?.querySelector('h1, h2')
+  if (primer && normalitza(primer.textContent).endsWith(normalitza(titol.value))) primer.remove()
   const vistos = new Set()
-  const llista = []
-  nodes.forEach((node, i) => {
+  const entrades = []
+  for (const node of contenidor.value?.querySelectorAll('h1, h2, h3, h4') ?? []) {
     const text = node.textContent.trim().replace(/\s+/g, ' ')
-    if (!text || text.length > 120) return
     const clau = text.toLowerCase()
-    if (vistos.has(clau)) return
+    if (!text || text.length > 120 || vistos.has(clau)) continue
     vistos.add(clau)
-    const id = slug(text, i)
-    node.id = id
-    llista.push({ id, text, nivell: Number(node.tagName.slice(1)) })
-  })
-  // El primer encapçalament sol repetir el títol del document.
-  index.value = llista.length > 1 ? llista.slice(1) : llista
+    node.id = `s-${entrades.length + 1}`
+    entrades.push({ id: node.id, text, nivell: Number(node.tagName.slice(1)) })
+  }
+  const minim = Math.min(...entrades.map((e) => e.nivell))
+  index.value = entrades.map((e) => ({ ...e, sagnat: e.nivell - minim }))
 }
 
+// La pàgina que es llegeix és la de l'última marca que ha passat per sota de la
+// capçalera. S'observa cada marca i es recalcula quan en creua la ratlla.
 function preparaPagines() {
   const marques = [...(contenidor.value?.querySelectorAll('.marca-pagina') ?? [])]
-  totalPagines.value = marques.length
-  if (marques.length === 0) return
-  pagina.value = Number(marques[0].dataset.pagina) || 1
-  observador = new IntersectionObserver(
-    (entrades) => {
-      for (const entrada of entrades) {
-        if (entrada.isIntersecting) {
-          pagina.value = Number(entrada.target.dataset.pagina) || 1
-        }
-      }
-    },
-    { rootMargin: '-45% 0px -45% 0px' }
-  )
+  pagines.value = marques.map((m) => Number(m.dataset.pagina))
+  if (!marques.length) return
+  const recalcula = () => {
+    let actual = marques[0]
+    for (const marca of marques) {
+      if (marca.getBoundingClientRect().top > window.innerHeight * 0.4) break
+      actual = marca
+    }
+    pagina.value = Number(actual.dataset.pagina)
+  }
+  observador = new IntersectionObserver(recalcula, { rootMargin: '0px 0px -60% 0px' })
   marques.forEach((marca) => observador.observe(marca))
 }
 
-function vesAPagina(numero) {
-  const desti = contenidor.value?.querySelector(`.marca-pagina[data-pagina="${numero}"]`)
-  desti?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-}
-
-// ── Pàgina del text seleccionat ──
-// El text transcrit porta marques de pàgina (`id="p12"`, `data-pagina="12"`).
-// Quan se'n selecciona un tros, la pàgina és la de l'última marca que queda
-// abans del punt on comença la selecció: no cal preguntar res al PDF.
-
-const badge = ref(null) // { pagina, x, y }
-const badgeEl = ref(null)
-const potCopiar = ref(false)
-const estatCopia = ref('')
-
-let rangeSeleccio = null
-let temporitzador = null
-let temporitzadorCopia = null
-// Tocar el badge al mòbil desfà la selecció abans que arribi el `click`: durant
-// uns instants no s'amaga, perquè el clic es pugui completar.
-let protegitFins = 0
-
-onMounted(() => {
-  potCopiar.value = Boolean(globalThis.navigator?.clipboard?.writeText)
-  document.addEventListener('selectionchange', onSelectionChange)
-  document.addEventListener('mouseup', onMouseUp)
-  document.addEventListener('touchend', onTouchEnd)
-  document.addEventListener('pointerdown', onPointerDown)
-  document.addEventListener('keydown', onKeyDown)
-  window.addEventListener('scroll', repositiona, { passive: true })
-  window.addEventListener('resize', repositiona)
-})
-
 onBeforeUnmount(() => {
-  document.removeEventListener('selectionchange', onSelectionChange)
-  document.removeEventListener('mouseup', onMouseUp)
-  document.removeEventListener('touchend', onTouchEnd)
-  document.removeEventListener('pointerdown', onPointerDown)
-  document.removeEventListener('keydown', onKeyDown)
-  window.removeEventListener('scroll', repositiona)
-  window.removeEventListener('resize', repositiona)
-  clearTimeout(temporitzador)
-  clearTimeout(temporitzadorCopia)
-  amagaBadge(true)
+  peticio += 1
+  observador?.disconnect()
 })
 
-function programa(delay) {
-  clearTimeout(temporitzador)
-  if (delay === 0) {
-    actualitzaSeleccio()
-    return
-  }
-  temporitzador = setTimeout(actualitzaSeleccio, delay)
+const posicio = computed(() => pagines.value.indexOf(pagina.value))
+const total = computed(() => Math.max(doc.value?.pagines ?? 0, pagines.value.at(-1) ?? 0))
+
+function ves(salt) {
+  const numero = pagines.value[posicio.value + salt]
+  document.getElementById(`p${numero}`)?.scrollIntoView({ block: 'start' })
 }
 
-// `selectionchange` també salta amb el teclat: es deixa reposar perquè el
-// navegador acabi d'ajustar el `Range` abans de mesurar-lo.
-function onSelectionChange() {
-  programa(100)
-}
-
-function onMouseUp() {
-  programa(0)
-}
-
-// Al mòbil, els tiradors de la selecció es mouen una estona després del dit.
-function onTouchEnd() {
-  programa(220)
-}
-
-function onPointerDown(event) {
-  if (!badge.value) return
-  if (badgeEl.value?.contains(event.target)) {
-    protegitFins = Date.now() + 800
-    return
-  }
-  amagaBadge(true)
-}
-
-function onKeyDown(event) {
-  if (event.key === 'Escape') amagaBadge()
-}
-
-function actualitzaSeleccio() {
-  const seleccio = document.getSelection()
-  if (!contenidor.value || !seleccio || seleccio.isCollapsed || seleccio.rangeCount === 0) {
-    amagaBadge()
-    return
-  }
-  const range = seleccio.getRangeAt(0)
-  if (!contenidor.value.contains(range.commonAncestorContainer) || !range.toString().trim()) {
-    amagaBadge()
-    return
-  }
-  const numero = paginaDelRange(range)
-  const rect = rectDelRange(range)
-  if (!numero || !rect) {
-    amagaBadge()
-    return
-  }
-  rangeSeleccio = range.cloneRange()
-  if (!badge.value || badge.value.pagina !== numero) estatCopia.value = ''
-  posaBadge(numero, rect)
-}
-
-// Les marques surten en ordre de document: la pàgina és la de l'última que
-// queda abans de l'inici de la selecció. Si la selecció comença dins d'una
-// marca (l'usuari ha seleccionat «pàg. 12»), també compta.
-function paginaDelRange(range) {
-  const article = contenidor.value
-  if (!article || !article.contains(range.startContainer)) return 0
-  let numero = 0
-  for (const marca of article.querySelectorAll('.marca-pagina')) {
-    const relacio = marca.compareDocumentPosition(range.startContainer)
-    if (!(relacio & Node.DOCUMENT_POSITION_FOLLOWING)) break
-    numero = Number(marca.dataset.pagina) || numero
-  }
-  if (numero) return numero
-  // Xarxa de seguretat: un bloc amb `data-pagina` val tant com una marca.
-  let node =
-    range.startContainer.nodeType === Node.ELEMENT_NODE
-      ? range.startContainer
-      : range.startContainer.parentElement
-  while (node && node !== article) {
-    const valor = Number(node.dataset?.pagina)
-    if (valor) return valor
-    node = node.parentElement
-  }
-  return 0
-}
-
-// Una selecció pot ocupar diverses línies: s'ancora a l'últim rectangle, que és
-// on sol acabar el gest del ratolí o del dit.
-function rectDelRange(range) {
-  // Els navegadors afegeixen un rectangle buit al final de la selecció (el
-  // cursor); no ha de fer d'àncora.
-  const rects = [...range.getClientRects()].filter((r) => r.width > 1 && r.height > 1)
-  if (rects.length) return rects[rects.length - 1]
-  const rect = range.getBoundingClientRect()
-  return rect.width || rect.height ? rect : null
-}
-
-function posaBadge(numero, rect) {
-  const marge = 8
-  const amplada = Math.min(300, window.innerWidth - marge * 2)
-  const alcada = 42
-  // La barra de verificació és fixa a baix: el badge no hi ha de caure a sobre.
-  const limit = window.innerHeight - 76
-  const x = Math.max(marge, Math.min(rect.left, window.innerWidth - amplada - marge))
-  let y = rect.bottom + marge
-  if (y + alcada > limit) y = rect.top - marge - alcada
-  y = Math.max(marge, Math.min(y, Math.max(marge, limit - alcada)))
-  badge.value = { pagina: numero, x, y }
-}
-
-// Si es fa scroll amb la selecció viva, el badge segueix el text.
-function repositiona() {
-  if (!badge.value || !rangeSeleccio) return
-  const rect = rectDelRange(rangeSeleccio)
-  if (rect) posaBadge(badge.value.pagina, rect)
-}
-
-function amagaBadge(forca = false) {
-  if (!badge.value || (!forca && Date.now() < protegitFins)) return
-  badge.value = null
-  estatCopia.value = ''
-  rangeSeleccio = null
-}
-
-const textPagina = computed(() => {
-  if (!badge.value) return ''
-  const numero = formataNombre(badge.value.pagina)
-  return totalPagines.value
-    ? `pàg. ${numero} de ${formataNombre(totalPagines.value)}`
-    : `pàg. ${numero}`
-})
-
-const textBoto = computed(() => {
-  if (estatCopia.value === 'copiat') return 'Copiat'
-  if (estatCopia.value === 'error') return "No s'ha pogut copiar"
-  return 'Enllaçar aquesta pàgina'
-})
-
-async function copiaEnllac() {
-  if (!badge.value || !potCopiar.value) return
-  const url = `${location.origin}${location.pathname}#p${badge.value.pagina}`
-  try {
-    await navigator.clipboard.writeText(url)
-    estatCopia.value = 'copiat'
-  } catch {
-    estatCopia.value = 'error'
-  }
-  clearTimeout(temporitzadorCopia)
-  temporitzadorCopia = setTimeout(() => {
-    estatCopia.value = ''
-  }, 2200)
-}
-
-const potNavegar = computed(() => totalPagines.value > 0)
-
-function obrePdf() {
-  const url = pdfDe(doc.value) ?? fontDe(doc.value)
-  if (!url) return
-  window.open(`${url}#page=${pagina.value}`, '_blank', 'noopener')
-}
-
-const esPdf = computed(() => !doc.value || (doc.value.format ?? 'pdf') === 'pdf')
-
-const textOriginal = computed(() =>
-  doc.value?.format === 'html'
-    ? 'Obre la pàgina oficial'
-    : `Obre el ${nomFormat.value.toLowerCase()} original`
-)
-
-const urlPdf = computed(() => {
-  if (!esPdf.value) return null
-  const url = pdfDe(doc.value) ?? fontDe(doc.value)
-  if (!url) return null
-  return `/api/pdf?url=${encodeURIComponent(url)}#page=${pagina.value}`
-})
+// ---- L'original ----
 
 const FORMATS = {
-  docx: 'Word',
-  doc: 'Word antic',
-  rtf: 'RTF',
-  odt: 'OpenDocument',
-  xlsx: 'Full de càlcul',
-  html: 'Pàgina web',
+  docx: { nom: 'Word', article: 'del' },
+  doc: { nom: 'Word', article: 'del' },
+  rtf: { nom: 'RTF', article: 'de l’' },
+  odt: { nom: 'OpenDocument', article: 'de l’' },
+  xlsx: { nom: 'full de càlcul', article: 'del' },
+  html: { nom: 'pàgina web', article: 'de la' },
+  pdf: { nom: 'PDF', article: 'del' },
 }
-const nomFormat = computed(() => FORMATS[doc.value?.format] ?? 'PDF')
+const format = computed(() => FORMATS[doc.value?.format ?? 'pdf'] ?? FORMATS.pdf)
+const esPdf = computed(() => format.value === FORMATS.pdf)
 
-const estatText = computed(() => {
-  if (!doc.value) return ''
-  if (doc.value.estat === 'publicada') return 'Publicada'
-  if (doc.value.estat === 'extret') return 'Text complet'
-  if (doc.value.estat === 'dins-anunci') return `Dins de l'anunci ${doc.value.dins_de}`
-  if (doc.value.estat === 'duplicat') return 'Ja transcrit'
-  if (doc.value.estat === 'sense-text') return 'Sense text llegible'
-  return 'No publicada'
+const font = computed(() => fontDe(doc.value))
+const fitxerOriginal = computed(() => pdfDe(doc.value))
+const original = computed(() => {
+  const url = fitxerOriginal.value ?? font.value
+  return url && esPdf.value && pagina.value ? `${url}#page=${pagina.value}` : url
+})
+const textOriginal = computed(() => {
+  if (doc.value?.format === 'html') return 'Obre la pàgina oficial'
+  return esPdf.value ? 'Obre el PDF original' : `Obre el ${format.value.nom} original`
+})
+
+const veuPdf = ref(false)
+watch(() => props.id, () => (veuPdf.value = false))
+// El PDF s'obre per la pàgina que s'està llegint, i no es torna a carregar a
+// cada pàgina que passa.
+const paginaPdf = ref(1)
+const urlPdf = computed(() =>
+  esPdf.value && (fitxerOriginal.value ?? font.value)
+    ? `/api/pdf?url=${encodeURIComponent(fitxerOriginal.value ?? font.value)}#page=${paginaPdf.value}`
+    : null
+)
+
+// Les columnes canvien d'amplada: es torna al començament de la mateixa pàgina.
+async function commutaPdf() {
+  const numero = pagina.value
+  paginaPdf.value = numero || 1
+  veuPdf.value = !veuPdf.value
+  await nextTick()
+  if (numero > pagines.value[0]) document.getElementById(`p${numero}`)?.scrollIntoView({ block: 'start' })
+}
+
+// ---- Estat i procedència ----
+
+const ESTATS_NORMALS = ['extret', 'publicada']
+const estat = computed(() =>
+  ESTATS_NORMALS.includes(doc.value?.estat) ? '' : (ESTATS[doc.value?.estat] ?? '')
+)
+
+const metadades = computed(() => {
+  const parts = []
+  if (doc.value.data) parts.push(formataData(doc.value.data))
+  if (doc.value.pagines) parts.push(compta(doc.value.pagines, 'pàgina', 'pàgines'))
+  if (doc.value.grup) parts.push(tipografia(doc.value.grup))
+  return parts.join(', ')
 })
 
 const metode = computed(() => {
   const m = String(doc.value?.extraccio ?? '')
-  if (!m) return null
-  if (m === 'ocr') return 'OCR'
-  if (m === 'mixt') return 'text del PDF + OCR'
-  if (m === 'text-natiu') return 'text del PDF'
-  if (m.startsWith('doc')) return `text del ${FORMATS.doc.toLowerCase()}`
-  if (m === 'docx') return 'text del Word'
-  if (m === 'rtf') return 'text del RTF'
-  if (m === 'odt') return 'text de l\'OpenDocument'
-  if (m === 'xlsx') return 'text del full de càlcul'
-  return m
+  if (m === 'ocr') return 'llegit amb OCR d’un document escanejat'
+  if (m === 'mixt') return 'tret del PDF i, a les pàgines escanejades, llegit amb OCR'
+  const { nom, article } = format.value
+  return `tret ${article}${article.endsWith('’') ? '' : ' '}${nom}`
 })
+
+// L'adreça sencera no hi cap: es mostra el domini i el camí escapçat.
+function partsUrl(url) {
+  try {
+    const u = new URL(url)
+    const cami = decodeURI(u.pathname + u.search)
+    return { domini: u.host.replace(/^www\./, ''), cami: cami === '/' ? '' : cami }
+  } catch {
+    return { domini: url, cami: '' }
+  }
+}
+
+const adreces = computed(() => {
+  const llista = []
+  if (font.value) llista.push({ nom: 'Font oficial', url: font.value })
+  if (fitxerOriginal.value && fitxerOriginal.value !== font.value) {
+    llista.push({ nom: 'Fitxer original', url: fitxerOriginal.value })
+  }
+  return llista.map((a) => ({ ...a, ...partsUrl(a.url) }))
+})
+
+// Al final: `carrega` fa servir tot el d'amunt.
+watch(() => [props.ine, props.id], carrega, { immediate: true })
 </script>
 
 <template>
-  <div class="marc" :class="{ 'amb-panell': panellPdf }">
-    <p class="tornar">
-      <RouterLink :to="`/municipi/${ine}/seccio/${doc?.seccio?.slug ?? ''}`">
-        Torna a {{ doc?.seccio?.nom ?? municipi?.nom ?? 'la fitxa' }}
-      </RouterLink>
-    </p>
+  <div class="marc">
+    <p v-if="carregant" class="buit" role="status">Carregant el document…</p>
 
-    <div v-if="carregant" class="carregant">Carregant…</div>
+    <header v-else-if="!doc" class="cap-pagina">
+      <h1 class="titular">No trobem aquest document</h1>
+      <p class="entradeta">
+        L’adreça no correspon a cap document {{ municipi ? deNom(municipi.nom, ine) : 'del municipi' }}, o no
+        se n’han pogut carregar les dades.
+      </p>
+      <p class="accions peu-cap">
+        <RouterLink class="boto fort" :to="base">Torna a la fitxa del municipi</RouterLink>
+        <button type="button" class="boto" @click="carrega">Torna-ho a provar</button>
+      </p>
+    </header>
 
-    <template v-else-if="doc">
-      <div class="disposicio">
-        <div class="columna-text">
-          <header class="cap">
-            <p class="eyebrow">
-              <RouterLink :to="`/municipi/${ine}`">{{ municipi?.nom }}</RouterLink>
-            </p>
-            <h1 class="titol">{{ doc.titol ?? `${doc.id} — no publicada` }}</h1>
-            <p class="meta">
-              <span class="estat" :class="doc.estat">{{ estatText }}</span>
-              <span v-if="doc.grup">{{ doc.grup }}</span>
-              <span v-if="doc.data">{{ doc.data }}</span>
-              <span v-if="doc.pagines">{{ doc.pagines }} pàgines</span>
-              <span v-if="metode">{{ metode }}</span>
-              <span v-if="!esPdf">{{ nomFormat }}</span>
-            </p>
-          </header>
+    <template v-else>
+      <header class="cap-pagina">
+        <ol class="engrunes">
+          <li><RouterLink to="/">Municipis</RouterLink></li>
+          <li><RouterLink :to="base">{{ nomDelMunicipi }}</RouterLink></li>
+          <li v-if="doc.seccio">
+            <RouterLink :to="`${base}/seccio/${doc.seccio.slug}`">{{ nomSeccio(doc.seccio) }}</RouterLink>
+          </li>
+        </ol>
+        <h1 class="titular titol">{{ titol }}</h1>
+        <p v-if="metadades || estat" class="metadades">
+          <span v-if="estat" class="badge">{{ estat }}</span>
+          {{ metadades }}
+        </p>
 
-          <p v-if="doc.estat === 'no-publicada'" class="avis">
-            Aquesta ordenança no consta al portal de transparència ni dins de cap dels
-            documents revisats. El text de sota recull què s'ha comprovat i quan, perquè
-            no es confongui una absència amb un error de lectura.
+        <p v-if="doc.estat === 'no-publicada'" class="avis peu-cap">
+          No hem trobat aquesta ordenança al portal de transparència ni als documents
+          revisats. A sota hi ha què hem comprovat i quan.
+        </p>
+        <p v-else-if="doc.estat === 'duplicat' && doc.dins_de" class="avis peu-cap">
+          Aquest document també és en una altra secció del portal.
+          <RouterLink :to="`${base}/document/${encodeURIComponent(doc.dins_de)}`">Llegeix-ne el text</RouterLink>.
+        </p>
+        <p v-else-if="['dins-anunci', 'modificada'].includes(doc.estat) && doc.dins_de" class="avis peu-cap">
+          {{
+            doc.estat === 'modificada'
+              ? 'Només se n’ha publicat la modificació, dins d’un anunci oficial.'
+              : 'El text d’aquesta ordenança és dins d’un anunci oficial.'
+          }}
+          <RouterLink :to="`${base}/document/${encodeURIComponent(doc.dins_de)}`">Consulta l’anunci</RouterLink>.
+        </p>
+      </header>
+
+      <div class="cos-document" :class="{ 'amb-pdf': veuPdf }">
+        <details v-if="index.length > 2" class="panell desplegable index-document" :open="pantallaAmpla">
+          <summary>
+            Índex del document
+            <span class="desplegable-xifra">{{ compta(index.length, 'apartat', 'apartats') }}</span>
+          </summary>
+          <ol class="desplegable-cos">
+            <li v-for="e in index" :key="e.id" :style="{ paddingLeft: `${e.sagnat}rem` }">
+              <a :href="`#${e.id}`">{{ e.text }}</a>
+            </li>
+          </ol>
+        </details>
+
+        <div class="text-document">
+          <p v-if="carregantText" class="buit" role="status">Carregant el text…</p>
+          <div v-else-if="errorText" class="panell buit" role="status">
+            <p>No s’ha pogut carregar el text.</p>
+            <button type="button" class="boto" @click="carregaText()">Torna-ho a provar</button>
+          </div>
+          <p v-else-if="!contingut" class="panell buit">
+            No tenim el text d’aquest document.{{ font ? ' Consulta’l a la font oficial.' : '' }}
           </p>
-
-          <p v-else-if="doc.estat === 'duplicat'" class="avis">
-            Aquest document és exactament el mateix que
-            <RouterLink :to="`/municipi/${ine}/document/${doc.dins_de}`" class="mono">{{ doc.dins_de }}</RouterLink>,
-            que ja tenim transcrit. Aquí enllacem la font original per no duplicar el text
-            al repositori.
-          </p>
-
-          <p v-else-if="doc.estat === 'dins-anunci' && !fontDe(doc)" class="avis">
-            El text vigent d'aquesta ordenança és dins de l'anunci {{ doc.dins_de }},
-            que no té un enllaç directe al portal.
-          </p>
-
-          <details v-if="index.length >= 3" class="index-doc">
-            <summary>Índex del document ({{ index.length }})</summary>
-            <ol>
-              <li
-                v-for="entrada in index"
-                :key="entrada.id"
-                :class="`nivell-${entrada.nivell}`"
-              >
-                <a :href="`#${entrada.id}`">{{ entrada.text }}</a>
-              </li>
-            </ol>
-          </details>
-
-          <article ref="contenidor" class="text" v-html="contingut" />
-
-          <p v-if="!contingut && doc.estat !== 'no-publicada'" class="avis">
-            D'aquest document no en tenim el text transcrit. La font oficial
-            enllaçada a sota és l'única que el conté.
-          </p>
-
-          <footer class="procedencia">
-            <h2>D'on surt aquest text</h2>
-            <dl>
-              <div v-if="fontDe(doc)">
-                <dt>Font oficial</dt>
-                <dd>
-                  <EnllacExtern
-                    :href="fontDe(doc)"
-                    :title="fontDe(doc)"
-                    class="url-curta"
-                  >
-                    <span class="url-host">{{ partsUrl(fontDe(doc))?.host }}</span>
-                    <span v-if="partsUrl(fontDe(doc))?.cami" class="url-cami">{{
-                      partsUrl(fontDe(doc)).cami
-                    }}</span>
-                  </EnllacExtern>
-                </dd>
-              </div>
-              <div v-if="doc.estat === 'extret' || doc.estat === 'duplicat'">
-                <dt>Text pla</dt>
-                <dd>
-                  <EnllacExtern :href="`/text/${ine}/${doc.id}.md`">
-                    Descarrega el text (markdown)
-                  </EnllacExtern>
-                  — per citar-lo o perquè el llegeixi un agent.
-                </dd>
-              </div>
-              <div v-if="doc.rpuc">
-                <dt>Expedient urbanístic</dt>
-                <dd>
-                  <EnllacExtern :href="doc.rpuc">
-                    RPUC, expedient {{ doc.rpuc_expedient ?? '—' }}
-                  </EnllacExtern>
-                  — el registre oficial on consten els documents aprovats.
-                </dd>
-              </div>
-              <div v-if="pdfDe(doc) && pdfDe(doc) !== fontDe(doc)">
-                <dt>{{ nomFormat }}</dt>
-                <dd>
-                  <EnllacExtern
-                    :href="pdfDe(doc)"
-                    :title="pdfDe(doc)"
-                    class="url-curta"
-                  >
-                    <span class="url-host">{{ partsUrl(pdfDe(doc))?.host }}</span>
-                    <span v-if="partsUrl(pdfDe(doc))?.cami" class="url-cami">{{
-                      partsUrl(pdfDe(doc)).cami
-                    }}</span>
-                  </EnllacExtern>
-                </dd>
-              </div>
-              <div v-if="doc.estat !== 'publicada'">
-                <dt>Transcripció</dt>
-                <dd>
-                  Automàtica{{ metode ? ` (${metode})` : '' }}. El document
-                  oficial és el {{ nomFormat.toLowerCase() }}; el text serveix per cercar i
-                  llegir, no substitueix la font.
-                </dd>
-              </div>
-            </dl>
-          </footer>
+          <!-- eslint-disable-next-line vue/no-v-html -->
+          <article v-else ref="contenidor" class="text" v-html="contingut" />
         </div>
 
-        <aside v-if="panellPdf" class="panell-pdf" aria-label="PDF original">
-          <div class="panell-cap">
-            <span class="mono">PDF oficial · pàg. {{ pagina }}</span>
-            <button type="button" class="tanca" @click="panellPdf = false">Tanca</button>
-          </div>
-          <iframe
-            v-if="urlPdf"
-            ref="iframePdf"
-            :src="urlPdf"
-            title="Document PDF original"
-          ></iframe>
+        <section class="procedencia" aria-labelledby="procedencia-titol">
+          <h2 id="procedencia-titol" class="subtitular bloc-cap">D’on surt aquest text</h2>
+          <dl class="panell">
+            <div v-for="a in adreces" :key="a.url">
+              <dt>{{ a.nom }}</dt>
+              <dd>
+                <EnllacExtern :href="a.url" :title="a.url">{{ a.domini }}</EnllacExtern>
+                <span v-if="a.cami" class="cami">{{ a.cami }}</span>
+              </dd>
+            </div>
+            <div v-if="doc.rpuc">
+              <dt>Expedient urbanístic</dt>
+              <dd>
+                <EnllacExtern :href="doc.rpuc"
+                  >Registre de Planejament Urbanístic{{
+                    doc.rpuc_expedient ? `, expedient ${doc.rpuc_expedient}` : ''
+                  }}</EnllacExtern
+                >
+              </dd>
+            </div>
+            <div v-if="doc.extraccio">
+              <dt>Com s’ha llegit</dt>
+              <dd>Text {{ metode }}. Pot contenir errors: només el document original té valor oficial.</dd>
+            </div>
+            <div v-if="contingut">
+              <dt>Text pla</dt>
+              <dd><EnllacExtern :href="doc.fitxer">Baixa’l en markdown</EnllacExtern></dd>
+            </div>
+          </dl>
+        </section>
+
+        <aside v-if="veuPdf && urlPdf" class="panell visor" aria-label="PDF original">
+          <iframe :src="urlPdf" title="PDF original"></iframe>
         </aside>
       </div>
 
-      <div class="verificador">
-        <div class="marc verificador-interior">
-          <p v-if="potNavegar" class="paginacio mono">
-            <button type="button" class="fletxa" :disabled="pagina <= 1" @click="vesAPagina(pagina - 1)">
-              ←
-            </button>
-            pàgina {{ formataNombre(pagina) }} de {{ formataNombre(totalPagines) }}
+      <div v-if="original || pagines.length" class="verificador">
+        <div class="marc verificador-cos">
+          <p v-if="pagines.length" class="paginacio">
             <button
               type="button"
-              class="fletxa"
-              :disabled="pagina >= totalPagines"
-              @click="vesAPagina(pagina + 1)"
+              class="pas"
+              aria-label="Pàgina anterior"
+              :disabled="posicio <= 0"
+              @click="ves(-1)"
             >
-              →
+              <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M6.5 1.5 3 5l3.5 3.5" /></svg>
+            </button>
+            <span><span class="nom-pagina">Pàgina </span>{{ formataNombre(pagina) }} de {{ formataNombre(total) }}</span>
+            <button
+              type="button"
+              class="pas"
+              aria-label="Pàgina següent"
+              :disabled="posicio >= pagines.length - 1"
+              @click="ves(1)"
+            >
+              <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3.5 1.5 7 5 3.5 8.5" /></svg>
             </button>
           </p>
-          <p v-else class="paginacio mono">Text transcrit</p>
+          <p v-else class="paginacio text-comprova">Comprova-ho a l’original</p>
 
-          <div class="accions">
-            <button
-              v-if="esPdf"
-              type="button"
-              class="boto-pdf pla"
-              :aria-pressed="panellPdf"
-              @click="panellPdf = !panellPdf"
+          <p class="accions">
+            <button v-if="urlPdf" type="button" class="boto petit costat" :aria-pressed="veuPdf" @click="commutaPdf">
+              {{ veuPdf ? 'Amaga el PDF' : 'Mostra el PDF al costat' }}
+            </button>
+            <a v-if="original" class="boto petit principal" :href="original" target="_blank" rel="noopener"
+              >{{ textOriginal }}<span class="sr-only"> (s’obre en una pestanya nova)</span></a
             >
-              {{ panellPdf ? 'Amaga el PDF' : 'PDF al costat' }}
-            </button>
-            <button type="button" class="boto-pdf" @click="obrePdf">
-              {{ textOriginal }}
-            </button>
-          </div>
+          </p>
         </div>
       </div>
-    </template>
 
-    <template v-else>
-      <h1 class="titol">No s'ha trobat el document {{ id }}</h1>
-      <p class="entradeta">
-        <RouterLink :to="`/municipi/${ine}`">Torna a la fitxa del municipi</RouterLink>.
-      </p>
+      <PaginaSeleccio :contenidor="contenidor" :total="total" />
     </template>
-
-    <div
-      v-if="badge"
-      ref="badgeEl"
-      class="badge-seleccio"
-      role="status"
-      aria-live="polite"
-      aria-atomic="true"
-      :style="{ left: `${badge.x}px`, top: `${badge.y}px` }"
-    >
-      <span class="mono">{{ textPagina }}</span>
-      <button
-        v-if="potCopiar"
-        type="button"
-        class="boto-enllac"
-        :class="estatCopia"
-        @mousedown.prevent
-        @click="copiaEnllac"
-      >
-        {{ textBoto }}
-      </button>
-    </div>
   </div>
 </template>
 
 <style scoped>
-.tornar {
-  margin: 2.5rem 0 0;
-  font-size: var(--t-s);
-}
-
-.disposicio {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 0;
-}
-
-.amb-panell .disposicio {
-  grid-template-columns: minmax(0, 1fr) minmax(22rem, 45%);
-  gap: 2rem;
-}
-
-.cap {
-  padding: var(--e-5) 0 var(--e-5);
-  border-bottom: 2px solid var(--ink);
-}
-
 .titol {
-  font-size: clamp(1.625rem, 2.2vw, 2.125rem);
-  line-height: 1.1;
-  max-width: 42ch;
+  max-width: 44ch;
+  overflow-wrap: anywhere;
 }
 
-.cap .eyebrow a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.cap .eyebrow a:hover {
-  color: var(--ink);
-  text-decoration: underline;
-  text-decoration-color: var(--rule-strong);
-}
-
-.meta {
+.metadades {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--e-2) var(--e-4);
-  margin: var(--e-4) 0 0;
-  font-size: var(--t-s);
+  gap: var(--e-2) var(--e-3);
+  margin-top: var(--e-3);
   color: var(--ink-soft);
 }
 
-.estat {
-  font-family: var(--mono);
-  font-size: var(--t-2xs);
-  letter-spacing: 0.03em;
-  padding: 0.2rem 0.55rem;
-  border: 1px solid var(--rule-strong);
-  border-radius: var(--r-p);
+.peu-cap {
+  margin-top: var(--e-4);
 }
 
-.estat.extret,
-.estat.publicada {
-  border-color: var(--ink);
+.cos-document {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--e-6);
 }
 
-.estat.dins-anunci {
-  background: var(--groc);
-  border-color: var(--groc);
-  color: var(--negre);
+.visor {
+  overflow: hidden;
 }
 
-.avis {
-  margin: var(--e-5) 0 0;
-  padding: var(--e-4) var(--e-5);
-  background: var(--paper-alt);
-  border: var(--vora);
-  border-left: 4px solid var(--groc);
-  border-radius: var(--r-s);
-  color: var(--ink-soft);
-  line-height: 1.6;
+.visor iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.index-document,
+.text-document,
+.procedencia {
   max-width: var(--mesura);
 }
 
-.carregant {
-  padding: 3rem 0;
-  color: var(--ink-faint);
+@media (min-width: 1100px) {
+  .cos-document {
+    grid-template: 'text procedencia' auto 'text index' 1fr / minmax(0, var(--mesura)) minmax(18rem, 28rem);
+    justify-content: space-between;
+    column-gap: var(--e-8);
+  }
+
+  .text-document {
+    grid-area: text;
+  }
+
+  .procedencia {
+    grid-area: procedencia;
+  }
+
+  .index-document {
+    grid-area: index;
+    position: sticky;
+    top: var(--e-4);
+    align-self: start;
+  }
+
+  /* Amb el PDF obert, la segona columna és per al PDF. */
+  .cos-document.amb-pdf {
+    grid-template: 'index visor' auto 'text visor' auto 'procedencia visor' auto / minmax(0, 1fr) minmax(0, 1fr);
+    justify-content: stretch;
+  }
+
+  .amb-pdf .index-document {
+    position: static;
+  }
+
+  .visor {
+    grid-area: visor;
+    position: sticky;
+    top: var(--e-4);
+    height: calc(100dvh - 6rem);
+  }
 }
 
-.index-doc {
-  margin-top: 1.5rem;
-  border: var(--vora);
-  border-radius: var(--r-m);
-  background: var(--paper-alt);
-  box-shadow: var(--ombra-1);
-  padding: 0.75rem 1rem;
-  max-width: var(--mesura-text);
-}
-
-.index-doc summary {
-  cursor: pointer;
+.index-document ol {
+  max-height: min(28rem, 50vh);
+  overflow-y: auto;
+  margin: 0;
+  list-style: none;
   font-size: var(--t-s);
-  font-weight: 600;
-  color: var(--ink-soft);
 }
 
-.index-doc ol {
-  margin: 0.75rem 0 0;
-  padding-left: 1.1rem;
-  font-size: var(--t-s);
-}
-
-.index-doc li {
-  margin-bottom: 0.25rem;
-}
-
-.index-doc li.nivell-2 {
-  margin-left: 0.8rem;
-}
-
-.index-doc li.nivell-3 {
-  margin-left: 1.6rem;
-}
-
-.index-doc li.nivell-4 {
-  margin-left: 2.2rem;
-}
-
-.index-doc a {
-  color: var(--ink-soft);
-  text-decoration: none;
-}
-
-.index-doc a:hover {
-  color: var(--accent);
+.index-document li + li {
+  margin-top: var(--e-2);
 }
 
 .text {
-  max-width: var(--mesura-text);
-  padding: var(--e-5) 0 4.5rem;
+  max-width: var(--mesura);
   line-height: 1.65;
+  overflow-wrap: break-word;
 }
 
-.text :deep(h1),
-.text :deep(h2),
-.text :deep(h3) {
+.text :deep(:is(h1, h2, h3, h4, h5, h6)) {
+  margin: var(--e-6) 0 var(--e-3);
   font-size: var(--t-l);
-  margin: 2.25rem 0 0.85rem;
-  scroll-margin-top: 1rem;
+  line-height: 1.3;
+  scroll-margin-top: var(--e-5);
 }
 
-.text :deep(p) {
-  margin: 0 0 1rem;
+.text :deep(:is(h1, h2, h3, h4, h5, h6) strong) {
+  font-weight: inherit;
 }
 
-.text :deep(ol),
-.text :deep(ul) {
-  margin: 0 0 1rem;
-  padding-left: 1.4rem;
+.text :deep(:is(h1, h2)) {
+  font-size: var(--t-xl);
 }
 
-.text :deep(li) {
-  margin-bottom: 0.35rem;
+.text :deep(:is(p, ol, ul, blockquote)) {
+  margin: 0 0 var(--e-4);
 }
 
-/* Les taules del portal arriben com a taula markdown de veritat (calendari de
-   conservació, plans territorials, ajuts atorgats...). Una graella de quatre
-   columnes dins de 70ch no hi cap: es deixa fer-se ampla dins del marc i, si
-   no hi ha lloc, es desplaça en horitzontal en lloc de trencar-se. */
-.text :deep(table) {
-  border-collapse: collapse;
-  margin: 1.4rem 0;
-  font-size: var(--t-xs);
-  font-variant-numeric: tabular-nums;
-  display: block;
-  width: max-content;
-  max-width: 100%;
-  overflow-x: auto;
+.text :deep(:is(ol, ul)) {
+  padding-left: var(--e-6);
 }
 
-.text :deep(thead) {
-  background: var(--crema);
-}
-
-.text :deep(th),
-.text :deep(td) {
-  border-bottom: 1px solid var(--rule);
-  padding: 0.45rem 0.65rem;
-  text-align: left;
-  vertical-align: top;
-  min-width: 6rem;
-}
-
-.text :deep(th) {
-  font-weight: 700;
-  border-bottom-color: var(--ink);
-  white-space: normal;
+.text :deep(li + li) {
+  margin-top: var(--e-1);
 }
 
 .text :deep(blockquote) {
-  margin: 1.25rem 0;
-  padding-left: 1rem;
-  border-left: 2px solid var(--rule-strong);
+  padding-left: var(--e-4);
+  border-left: 1px solid var(--rule-strong);
   color: var(--ink-soft);
 }
 
-.text :deep(.marca-pagina) {
-  display: inline-block;
-  font-family: var(--mono);
-  font-size: var(--t-2xs);
-  color: var(--ink-faint);
-  border-left: 2px solid var(--groc);
-  padding-left: 0.5rem;
-  letter-spacing: 0.03em;
-  scroll-margin-top: 1rem;
-}
-
-.procedencia {
+.text :deep(hr) {
+  margin: var(--e-6) 0;
+  border: 0;
   border-top: var(--vora);
-  padding: 1.5rem 0 7rem;
-  max-width: var(--mesura-text);
 }
 
-.procedencia h2 {
-  font-size: var(--t-m);
-  margin: 0 0 0.75rem;
+.text :deep(img) {
+  max-width: 100%;
+  height: auto;
+}
+
+.text :deep(:is(pre, code)) {
+  font-family: inherit;
+  white-space: pre-wrap;
+}
+
+/* Una taula de moltes columnes es desplaça dins seu. */
+.text :deep(table) {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  margin: var(--e-5) 0;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: var(--t-s);
+  font-variant-numeric: tabular-nums;
+  background: var(--paper-alt);
+  border: var(--vora);
+  border-radius: var(--r-m);
+}
+
+.text :deep(:is(th, td)) {
+  min-width: 6rem;
+  max-width: 24rem;
+  padding: var(--e-2) var(--e-3);
+  text-align: left;
+  vertical-align: top;
+  border-bottom: var(--vora);
+}
+
+.text :deep(tbody tr:last-child td) {
+  border-bottom: 0;
+}
+
+/* El número de pàgina, amb una ratlla: és on comença la pàgina de l'original. */
+.text :deep(.marca-pagina) {
+  display: flex;
+  align-items: center;
+  gap: var(--e-3);
+  margin: var(--e-5) 0 var(--e-3);
+  font-size: var(--t-xs);
+  line-height: 1.4;
+  color: var(--ink-faint);
+  scroll-margin-top: var(--e-4);
+}
+
+.text :deep(.marca-pagina)::after {
+  content: '';
+  flex: 1;
+  border-top: var(--vora);
+}
+
+.text :deep(> :first-child),
+.text :deep(p:first-child .marca-pagina) {
+  margin-top: 0;
 }
 
 .procedencia dl {
@@ -851,281 +608,129 @@ const metode = computed(() => {
   font-size: var(--t-s);
 }
 
-.procedencia div {
+.procedencia dl > div {
   display: grid;
-  grid-template-columns: 8.5rem minmax(0, 1fr);
-  gap: var(--e-3);
-  padding: var(--e-2) 0;
-  border-bottom: 1px solid color-mix(in srgb, var(--rule) 60%, transparent);
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--e-1);
+  padding: var(--e-3) var(--e-5);
+}
+
+.procedencia dl > div + div {
+  border-top: var(--vora);
 }
 
 .procedencia dt {
-  font-size: var(--t-xs);
-  font-weight: 600;
   color: var(--ink-faint);
 }
 
 .procedencia dd {
   margin: 0;
-  color: var(--ink-soft);
-  line-height: 1.5;
 }
 
-/* Una adreça en dues peces: l'amfitrió a la primera i el camí escapçat a la
-   segona. Així no es trenca mai a mig camí i l'amplada de la columna no
-   depèn de la llargada de la URL. */
-.url-curta {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0 var(--e-2);
-  max-width: 100%;
-  text-decoration: none;
-}
-
-.url-host {
-  flex: 0 1 auto;
-  min-width: 4rem;
-  max-width: 100%;
+.cami {
+  display: block;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-weight: 600;
-  color: var(--ink);
-  text-decoration: underline;
-  text-decoration-color: var(--rule-strong);
-  text-underline-offset: 0.2em;
-}
-
-.url-cami {
-  flex: 1 1 0;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  font-size: var(--t-xs);
   color: var(--ink-faint);
-}
-
-.url-curta:hover .url-host,
-.url-curta:hover .url-cami {
-  color: var(--accent);
-}
-
-.panell-pdf {
-  position: sticky;
-  top: 1rem;
-  align-self: start;
-  height: calc(100vh - 8rem);
-  display: flex;
-  flex-direction: column;
-  border: 1px solid var(--rule-strong);
-  background: var(--paper-alt);
-}
-
-.panell-cap {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0.4rem 0.6rem;
-  border-bottom: var(--vora);
-  font-size: var(--t-2xs);
-  color: var(--ink-faint);
-}
-
-.tanca {
-  font: inherit;
-  font-size: var(--t-2xs);
-  background: none;
-  border: 0;
-  cursor: pointer;
-  color: var(--ink-soft);
-}
-
-.tanca:hover {
-  color: var(--accent);
-}
-
-.panell-pdf iframe {
-  flex: 1;
-  width: 100%;
-  border: 0;
 }
 
 .verificador {
   position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  inset: auto 0 0;
   z-index: 20;
+  color: var(--crema);
   background: var(--ink);
-  color: var(--paper);
 }
 
-.verificador-interior {
+.verificador-cos {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  padding-top: 0.6rem;
-  padding-bottom: 0.6rem;
+  gap: var(--e-3);
+  padding-block: var(--e-3);
 }
 
 .paginacio {
-  margin: 0;
-  font-size: var(--t-xs);
-  color: var(--paper);
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--e-3);
+  font-size: var(--t-s);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
-.fletxa {
-  font: inherit;
-  background: transparent;
-  border: 1px solid color-mix(in srgb, var(--paper) 35%, transparent);
-  color: var(--paper);
+.pas {
+  display: grid;
+  place-items: center;
+  width: var(--control-petit);
+  height: var(--control-petit);
+  padding: 0;
+  color: inherit;
+  background: none;
+  border: 1px solid color-mix(in srgb, var(--crema) 40%, transparent);
+  border-radius: var(--r-m);
   cursor: pointer;
-  width: 1.6rem;
-  height: 1.6rem;
-  line-height: 1;
 }
 
-.fletxa:disabled {
-  opacity: 0.3;
-  cursor: default;
+.pas svg {
+  width: 0.75rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
 }
 
-.fletxa:not(:disabled):hover {
-  background: var(--groc);
+.pas:not(:disabled):hover {
   color: var(--negre);
+  background: var(--groc);
   border-color: var(--groc);
 }
 
-.accions {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.boto-pdf {
-  font: inherit;
-  font-size: var(--t-xs);
-  font-weight: 600;
-  cursor: pointer;
-  background: var(--groc);
-  color: var(--negre);
-  border: 1px solid var(--groc);
-  padding: 0.45rem 0.8rem;
-}
-
-.boto-pdf.pla {
-  background: transparent;
-  color: var(--paper);
-  border-color: color-mix(in srgb, var(--paper) 35%, transparent);
-  font-weight: 400;
-}
-
-.boto-pdf:hover {
-  background: var(--paper);
-  color: var(--negre);
-  border-color: var(--paper);
-}
-
-.badge-seleccio {
-  position: fixed;
-  z-index: 30;
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  max-width: min(18rem, calc(100vw - 1.5rem));
-  padding: 0.3rem 0.45rem 0.3rem 0.55rem;
-  background: var(--paper);
-  border: 1px solid var(--ink);
-  box-shadow: 0 2px 6px color-mix(in srgb, var(--ink) 16%, transparent);
-  color: var(--ink);
-  font-family: var(--mono);
-  font-size: var(--t-2xs);
-  letter-spacing: 0.02em;
-  /* El text de sota ha de continuar rebent el gest de selecció i el scroll. */
-  pointer-events: none;
-  animation: apareix-badge 120ms ease-out;
-}
-
-.badge-seleccio > span {
-  white-space: nowrap;
-}
-
-.boto-enllac {
-  pointer-events: auto;
-  font: inherit;
-  font-size: var(--t-2xs);
-  line-height: 1.2;
-  padding: 0.22rem 0.4rem;
-  background: var(--groc);
-  color: var(--negre);
-  border: 1px solid var(--groc);
-  cursor: pointer;
-  white-space: nowrap;
-}
-
-.boto-enllac:hover,
-.boto-enllac:focus-visible {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
-}
-
-.boto-enllac.copiat {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+.pas:disabled {
+  opacity: 0.4;
   cursor: default;
 }
 
-.boto-enllac.error {
-  background: transparent;
-  border-color: var(--rule-strong);
-  color: var(--ink-soft);
+.verificador .boto.costat {
+  color: var(--crema);
+  border-color: color-mix(in srgb, var(--crema) 40%, transparent);
 }
 
-@keyframes apareix-badge {
-  from {
-    opacity: 0;
-    transform: translateY(2px);
+.verificador .boto.costat:hover {
+  background: color-mix(in srgb, var(--crema) 14%, transparent);
+}
+
+.verificador .boto {
+  white-space: nowrap;
+}
+
+.verificador .boto.principal {
+  color: var(--negre);
+  background: var(--groc);
+  border-color: var(--groc);
+}
+
+.verificador .boto.principal:hover {
+  background: var(--crema);
+  border-color: var(--crema);
+}
+
+.verificador :focus-visible {
+  outline-color: var(--groc);
+}
+
+/* Sense prou amplada, el PDF al costat no es llegeix: s'obre a part. */
+@media (max-width: 1099px) {
+  .visor,
+  .costat {
+    display: none;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .badge-seleccio {
-    animation: none;
-  }
-}
-
-@media (max-width: 900px) {
-  .amb-panell .disposicio {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .panell-pdf {
-    position: relative;
-    height: 70vh;
-    margin-bottom: 6rem;
-  }
-}
-
-@media (max-width: 640px) {
-  .verificador-interior {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.5rem;
-  }
-
-  .accions {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .boto-pdf {
-    width: 100%;
+@media (max-width: 560px) {
+  .nom-pagina,
+  .text-comprova {
+    display: none;
   }
 }
 </style>

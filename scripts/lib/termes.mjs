@@ -149,6 +149,11 @@ const MOT = /[\p{L}\p{M}\p{N}]+/gu
 const SEPARADOR = /^ {1,2}$/
 export const PARELLA = '·'
 
+// Davant d'un terme de l'índex global: els documents que el tenen AL TÍTOL. No
+// surt mai de cap text i, com que la clau de porció només mira lletres i xifres,
+// `~pressupost` cau a la mateixa porció que `pressupost`.
+export const TITOL = '~'
+
 // Un mot comença amb majúscula si el primer caràcter ho és. Es mira el
 // caràcter i prou: `toUpperCase()` sobre una lletra és barat.
 function comencaAmbMajuscula(mot) {
