@@ -1,0 +1,626 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--dd5dd7"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "- 03-1 factures març 2018"
+url: "https://seu-e.cat/documents/822132/0/03-1+Relaci%C3%B3+factures+mar%C3%A7.pdf/31963187-d87a-468b-a0f8-9d26749540af"
+data: "2018"
+pdf: "https://seu-e.cat/documents/822132/0/03-1+Relaci%C3%B3+factures+mar%C3%A7.pdf/31963187-d87a-468b-a0f8-9d26749540af"
+pagines: 18
+paraules: 6957
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/107|A81440786|SIEMENS RENTING,<br>S.A.|53140094592351|Registrada|2018<br>02<br>920<br>64800<br>2017 / 2 / SERGE / 2 / 1<br>2018<br>02<br>920<br>35800|AD:220170007111<br>AD:220170007111|275,71<br>7,04||2018<br>40004|282,83|282,83|
+||||||2018<br>02<br>920<br>35800|AD:220180002303|0,08|||||
+|08/01/2018|ARRENDAME<br>SERV. GENE<br>24/11/17 AL 2|NT FINANCER PC'S<br>RALS I TERRITORI DEL<br>3/12/17|10/11/2017|||||||||
+|F/2018/108|A81440786|SIEMENS RENTING,<br>S.A.|53140094592351BIS|Registrada|2018<br>12<br>9293<br>64800<br>2017 / 2 / ROURE / 1 / 1<br>2018<br>12<br>9293<br>35800|AD:220170007112<br>AD:220170007112|87,08<br>2,23||2018<br>40004|89,31|89,31|
+|08/01/2018|ARRENDAME<br>ROURE DEL|NT FINANCER PC'S EL<br>24/11/17 AL 23/12/17|10/11/2017|||||||||
+|F/2018/202|B58779786|CALSI, S.L.|804000141|Registrada|2018<br>18<br>451<br>22199|AD:220180000932|60,50||||60,50|
+|18/01/2018|MATERIAL C<br>MANTENIME|ONSERGE<br>NT ROURE|15/01/2018|||||||||
+|F/2018/207<br>18/01/2018|37327546H<br>REPARACIÓ<br>PERE CALDE|BALDOMERO<br>BARROSO FENÁNDEZ<br>(ROSBAL)<br>PERSIANES ESCOLA<br>RS|2018003<br>15/01/2018|Registrada|2018<br>18<br>3230<br>21200||254,10||||254,10|
+|F/2018/226<br>18/01/2018|A28500916<br>CONNEXIÓ M<br>METEOROLÒ|DESARROLLO<br>INFORMATICO (<br>DINSA)<br>ENSUAL ESTACIÓ<br>GICA GENER 2018|418000026<br>15/01/2018|Registrada|2018<br>07<br>1722<br>21300|AD:220180001471|50,82||||50,82|
+|F/2018/229|B61855789|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)|31/18|Registrada|2018<br>18<br>333<br>21200||225,06||||225,06|
+|25/01/2018|REPARACIÓ<br>PREFABRICA|<br>FINESTRA MÒDUL<br>T DEL C/ ESCOLES, 2|25/01/2018|||||||||
+
+<!-- pàgina 2 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/230<br>25/01/2018|B61855789<br>LLOGUER GE<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>NER MÒDUL<br>T C/ JOAN MIRÓ|32/18<br>25/01/2018|Registrada|2018<br>07<br>1622<br>20800|AD:220180000938|66,55||||66,55|
+|F/2018/231<br>25/01/2018|B61855789<br>LLOGUER GE<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>NER MÒDULS<br>TS C/ ESCOLES, 2|33/18<br>25/01/2018|Registrada|2018<br>08<br>333<br>20800|AD:220180000937|375,10||||375,10|
+|F/2018/232<br>25/01/2018|B61855789<br>LLOGUER GE<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>NER MÒDULS<br>TS ESCOLA POLINYÀ|34/18<br>25/01/2018|Registrada|2018<br>11<br>3230<br>20800|AD:220180000936|355,74||||355,74|
+|F/2018/233<br>25/01/2018|B61855789<br>LLOGUER GE<br>AUTÒNOMS|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>NER SANITARIS<br>PISTA PATINATGE|35/18<br>25/01/2018|Registrada|2018<br>13<br>342<br>20800||237,16||||237,16|
+|F/2018/234<br>25/01/2018|B61855789<br>LLOGUER GE<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>NER MÒDUL<br>T PISTA PATINATGE|36/18<br>25/01/2018|Registrada|2018<br>13<br>342<br>20800||111,32||||111,32|
+|F/2018/237|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 218|Registrada|2018<br>18<br>1622<br>21200||116,69||||116,69|
+|26/01/2018|DEIXALLERIA<br>JOAN MIRO R<br>ALARMA Y C<br>TRABAJOS Y<br>DEIXALLE|MUNICIPAL PINTOR<br>EPARAR CABLES<br>AMBIAR LA BATERIA.<br>COMPROBACIONES. (|26/01/2018|||||||||
+|F/2018/238|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 219|Registrada|2018<br>18<br>430<br>21200|AD:220170010249|60,00|12,60|||72,60|
+|26/01/2018|REPARACIÓ<br>GAVARRA|ALARMA CAN|26/01/2018|||||||||
+
+<!-- pàgina 3 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/239|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 220|Registrada|2018<br>18<br>342<br>21200|AD:220180001743|185,86||||185,86|
+|26/01/2018|Pròrroga contr<br>intrusió Nº Co<br>SANLLEHY P<br>1-11-2018 ( Pr|acte manteniment<br>ntracte: SMR000507 PG.<br>eriode: 1-11-2017 a<br>òrroga c|23/01/2018|||||||||
+|F/2018/242|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|1 301801006|Registrada|2018<br>18<br>9290<br>21200|AD:220180002295|59,23||||59,23|
+|29/01/2018|INCIDÈNCIA|CLIMA LOCAL AAPP|16/01/2018|||||||||
+|F/2018/244|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|1 301801008|Registrada|2018<br>18<br>9290<br>21200|AD:220180002295|78,96||||78,96|
+|29/01/2018|CORRECTIU|CLIMA LOCAL AAPP|16/01/2018|||||||||
+|F/2018/245|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|1 301801009|Registrada|2018<br>18<br>9290<br>21200|AD:220180002295|314,12||||314,12|
+|29/01/2018|CORRECTIU|CLIMA LOCAL AAPP|16/01/2018|||||||||
+|F/2018/247|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-16|Registrada|2018<br>18<br>430<br>21200|AD:220180002299|297,50|62,48|||359,98|
+|29/01/2018|MANTENIME<br>GAVARRA GE|NT CLIMA CAN<br>NER 2018|29/01/2018|||||||||
+|F/2018/248|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-17|Registrada|2018<br>06<br>920<br>22713|AD:220180002290|189,75||||899,27|
+||||||2018<br>06<br>231<br>22713|AD:220180002290|65,20|||||
+||||||2018<br>06<br>3231<br>22713|AD:220180002290|148,83|||||
+||||||2018<br>06<br>3230<br>22713|AD:220180002290|148,83|||||
+||||||2018<br>06<br>3230<br>22713|AD:220180002290|227,07|||||
+||||||2018<br>06<br>3321<br>22713|AD:220180002290|8,99|||||
+||||||2018<br>06<br>337<br>22713|AD:220180002290|14,84|||||
+||||||2018<br>06<br>333<br>22713|AD:220180002290|95,76|||||
+|29/01/2018|MANTENIMIE|NT CLIMA GENER 2018|29/01/2018|||||||||
+
+<!-- pàgina 4 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/249|B64215031|ECOCLIMA VALLÈS,<br>SL|PI-02|Registrada|2018<br>18<br>3230<br>21200|AD:220170012182|1.069,37||||1.069,37|
+|29/01/2018|SUBSTITUCIÓ<br>ESCOLA PER|2 RADIADORS<br>E CALDERS|29/01/2018|||||||||
+|F/2018/250|B64215031|ECOCLIMA VALLÈS,<br>SL|RP-03|Registrada|2018<br>18<br>3230<br>21200|AD:220180002297|266,54||||266,54|
+|29/01/2018|REPARACIÓ<br>CAPDEVILA|CLIMA ESCOLA ROSER|29/01/2018|||||||||
+|F/2018/256|A20202487|SABICO SEGURIDAD|FVB+ 2018B10037|Registrada|2018<br>18<br>3230<br>21200|AD:220180002297|175,00||||175,00|
+|30/01/2018|ASSISTÈNCIA<br>ALARMES ES|TÈCNICA FALSES<br>COLA PERE CALDERS|29/01/2018|||||||||
+|F/2018/257|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|FA205915|Registrada|2018<br>15<br>311<br>22709|AD:220180002273|619,23||||619,23|
+|30/01/2018|PROGRAMA|DDD GENER 2018|30/01/2018|||||||||
+|F/2018/258|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|FA205920|Registrada|2018<br>15<br>311<br>22709|AD:220180002273|28,10|4,49|||32,59|
+|30/01/2018|PROGRAMA<br>GENER 2018|DDD CAN GAVARRA|30/01/2018|||||||||
+|F/2018/264|A79384525|ILUNION LIMPIEZA Y<br>MEDIOAMBIENTE, SAU|6400661228|Registrada|2018<br>18<br>430<br>21200|AD:220180002298|284,70|59,79|||344,49|
+|31/01/2018|NETEJA MÒD<br>GENER 2018|ULS CAN GAVARRA|31/01/2018|||||||||
+|F/2018/269|B64215031|ECOCLIMA VALLÈS,<br>SL|PI-05|Registrada|2018<br>18<br>3231<br>21200|AD:220180002296|194,97||||194,97|
+|31/01/2018|CORRECTIU<br>BADABADOC|CLIMA EBM|31/01/2018|||||||||
+|F/2018/276|A28833218|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>S.A.|P 2018/P/2|Registrada|2018<br>08<br>338<br>22612||139,63||||139,63|
+|31/01/2018|SERVEI NETE<br>TOMBS|JA FESTA TRES|31/01/2018|||||||||
+
+<!-- pàgina 5 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/282|BUENO LUPLÓN, LUIS<br>52178496Y|01121217|Registrada|2018<br>17<br>242<br>22707||300,00||||300,00|
+|31/01/2018|CURS INICIACIÓ FOTOGRAFIA<br>DIGITAL DESEMBRE 2017 I GENER<br>2018|12/12/2017|||||||||
+|F/2018/283|BUENO LUPLÓN, LUIS<br>52178496Y|01061117|Registrada|2018<br>17<br>242<br>22707||300,00||||300,00|
+|31/01/2018|CURS INICIACIÓ FOTOGRAFIA<br>DIGITAL NOVEMBRE 2017|06/11/2017|||||||||
+|F/2018/289|REIXACH PIÑAR, EVA<br>77614973R|060118|Registrada|2018<br>15<br>311<br>22709|AD:220180002262|88,97||||88,97|
+|31/01/2018|VISITA REFUGI I DESPARASITACIÓ<br>GATS|29/01/2018|||||||||
+|F/2018/290|REIXACH PIÑAR, EVA<br>77614973R|050118|Registrada|2018<br>15<br>311<br>22709|AD:220180002262|50,00||||50,00|
+|31/01/2018|VISITA REFUGI GATS|26/01/2018|||||||||
+|F/2018/291|REIXACH PIÑAR, EVA<br>77614973R|040118|Registrada|2018<br>15<br>311<br>22709|AD:220180002262|114,95||||114,95|
+|31/01/2018|VISITA REFUGI I DESPARASITACIÓ<br>GATS|25/01/2018|||||||||
+|F/2018/292|REIXACH PIÑAR, EVA<br>77614973R|030118|Registrada|2018<br>15<br>311<br>22709|AD:220180002262|140,93||||140,93|
+|31/01/2018|VISITA REFUGI I DESPARASITACIÓ<br>GATS|19/01/2018|||||||||
+|F/2018/293|REIXACH PIÑAR, EVA<br>77614973R|020118|Registrada|2018<br>15<br>311<br>22709|AD:220180002262|126,57||||126,57|
+|31/01/2018|VISITA REFUGI, DESPARASITACIÓ I<br>INCINERACIÓ GATS|15/01/2018|||||||||
+|F/2018/297|CAMACHO JIMÉNEZ,<br>ANTONIO<br>34731355K|1813|Registrada|2018<br>18<br>1530<br>21000||205,70||||205,70|
+|31/01/2018|ACTUACIÓ VIA PUBLICA AL<br>RETIRAR CARTELLS AL COSTAT<br>CENTRE CIVIC|25/01/2018|||||||||
+
+<!-- pàgina 6 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/312<br>01/02/2018|B58715863<br>MANTENIMEN|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>T JOCS INFANTILS|267516<br>31/01/2018|Registrada|2018<br>18<br>451<br>22199|AD:220180000759|108,90||||108,90|
+|F/2018/313<br>01/02/2018|B58715863<br>MANTENIMEN<br>CALDERS|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>T ESCOLA PERE|267514<br>31/01/2018|Registrada|2018<br>18<br>451<br>22199|AD:220180000932|29,71||||29,71|
+|F/2018/314<br>01/02/2018|B58715863<br>MATERIAL BR<br>MANTENIMEN|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>IGADES<br>T INTERNS|267513<br>31/01/2018|Registrada|2018<br>18<br>451<br>22199|AD:220180000932|215,13||||215,13|
+|F/2018/315<br>01/02/2018|B58715863<br>MANTENIME<br>VIA PUBLICA|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>NT MOBILIARI URBÀ|267515<br>31/01/2018|Registrada|2018<br>18<br>451<br>22199|AD:220180000759|214,17||||214,17|
+|F/2018/316|B61235107|MACOPOL|18001|Registrada|2018<br>18<br>451<br>22199|AD:220180000759|98,83||||98,83|
+|01/02/2018|MATERIAL MA<br>PÚBLICA|NTENIMENT VIA|31/01/2018|||||||||
+|F/2018/317|B61235107|MACOPOL|18002|Registrada|2018<br>18<br>451<br>22199|AD:220180000759|358,47||||358,47|
+|01/02/2018|MATERIAL MA<br>PÚBLICA|NTENIMENT VIA|31/01/2018|||||||||
+|F/2018/318|39018542P|GARCIA GARCIA,<br>ANTONIO|1475|Registrada|2018<br>18<br>9290<br>21200|AD:220180002295|106,48||||106,48|
+|01/02/2018|REPARACIÓ<br>DESPENJADA|PORTA BATENT<br>LOCAL AAPP|28/11/2017|||||||||
+|F/2018/326|A08362741|SERVICIOS JAF, SA|2018V0-0305|Registrada|2018<br>18<br>3230<br>21200|AD:220180000031|434,24||||434,24|
+|01/02/2018|NETEJA WC I<br>CALDERS GE|CUINA ESCOLA PERE<br>NER 2018|31/01/2018|||||||||
+
+<!-- pàgina 7 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/330|44985198G|CANALS BOLAÑOS,<br>ALICIA|170189|Registrada|2018|18<br>451<br>22199|AD:220180000932|1,78||||1,78|
+|02/02/2018|MATERIAL C|AMP DE FUTBOL|31/07/2017||||||||||
+|F/2018/332|44985198G|CANALS BOLAÑOS,<br>ALICIA|180001|Registrada|2018|18<br>451<br>22199|AD:220180000932|7,65||||7,65|
+|02/02/2018|MATERIAL M<br>CÍVIC|ANTENIMENT CENTRE|31/01/2018||||||||||
+|F/2018/333|44985198G|CANALS BOLAÑOS,<br>ALICIA|180002|Registrada|2018|18<br>451<br>22199|AD:220180000932|17,40||||17,40|
+|02/02/2018|MATERIAL M<br>DE FORMACI|ANTENIMENT CENTRE<br>Ó|31/01/2018||||||||||
+|F/2018/334|44985198G|CANALS BOLAÑOS,<br>ALICIA|180003|Registrada|2018|18<br>451<br>22199|AD:220180000932|19,92||||19,92|
+|02/02/2018|MATERIAL M<br>PERE CALDE|ANTENIMENT ESCOLA<br>RS|31/01/2018||||||||||
+|F/2018/335|44985198G|CANALS BOLAÑOS,<br>ALICIA|180004|Registrada|2018|18<br>451<br>22199|AD:220180000932|290,68||||290,68|
+|02/02/2018|MATERIAL M<br>ROSER CAPD|ANTENIMENT ESCOLA<br>EVILA|31/01/2018||||||||||
+|F/2018/351|B59581827|NEUMATICOS<br>POLINYA, S.L.|A18/73|Registrada|2018|18<br>451<br>21400||1.237,10||||1.237,10|
+|05/02/2018|MANTENIME|NT VEHICLES BRIGADA|31/01/2018||||||||||
+|F/2018/358|A08815516|COMERCIAL LIDER,<br>S.A.|804100188|Registrada|2018|18<br>451<br>22199|AD:220180000932|157,15||||157,15|
+|05/02/2018|MATERIALS B<br>MANTENIME|RIGADA<br>NT CASAL DE JOVES|30/01/2018||||||||||
+|F/2018/367|44985198G|CANALS BOLAÑOS,<br>ALICIA|180006|Registrada|2018|18<br>451<br>22199|AD:220180000932|192,39||||192,39|
+|06/02/2018|MATERIAL M<br>POLINYÀ|ANTENIMENT ESCOLA|31/01/2018||||||||||
+
+<!-- pàgina 8 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/368|44985198G|CANALS BOLAÑOS,<br>ALICIA|180005|Registrada|2018<br>18<br>451<br>22199|AD:220180000932|85,46||||85,46|
+|06/02/2018|MATERIAL M<br>FUTBOL|ANTENIMENT CAMP DE|31/01/2018|||||||||
+|F/2018/370|44985198G|CANALS BOLAÑOS,<br>ALICIA|180008|Registrada|2018<br>18<br>451<br>22199|AD:220180000932|3,61||||3,61|
+|06/02/2018|CÒPIA CLAU|S BRIGADA D'OBRES|31/01/2018|||||||||
+|F/2018/401|B62788021|HELP-GUAU|A 18026|Registrada|2018<br>15<br>311<br>22709|AD:220180002262|678,81||||678,81|
+|09/02/2018|RECOLLIDA I<br>PERDUTS GE|ACOLLIDA ANIMALS<br>NER 2018|31/01/2018|||||||||
+|F/2018/403|B61098638|INTEGRACION SOCIAL<br>DE MINUSVALIDOS, SL|021-18|Registrada|2018<br>06<br>342<br>22707<br>2018<br>13<br>342<br>22707|AD:220180002289<br>AD:220180002289|1.438,03<br>794,93||||2.232,96|
+|09/02/2018|CONDUCCIÓ<br>DE FUTBOL G|I MANTENIMENT CAMP<br>ENER 2018|31/01/2018|||||||||
+|F/2018/406|B64686439|SPORT AQUA<br>POLINYA, S.L.|4/2018|Registrada|2018<br>13<br>341<br>22609||194,81||||194,81|
+|07/02/2018|TALLER MOV<br>GENER 2018|ILITAT FUNCIONAL|31/01/2018|||||||||
+|F/2018/412|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|10005|Registrada|2018<br>18<br>1530<br>21000|AD:220180001470|162,00|34,02|||196,02|
+|12/02/2018|MANTENIMEN<br>CAN GAVARR|T ZONES VERDES<br>A GENER 2018|31/01/2018|||||||||
+|F/2018/415|A80907397|VODAFONE ESPAÑA,<br>SAU|CI0907593215|Registrada|2018<br>02<br>920<br>22200<br>2018<br>20<br>430<br>22200||37,52<br>29,57||||95,15|
+||||||2018<br>12<br>9290<br>22200||0,76|||||
+||||||2018<br>12<br>9293<br>22200||27,30|||||
+|12/02/2018|CONSUM LIN|IES FIXES GENER 2018|01/02/2018|||||||||
+
+<!-- pàgina 9 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/416|A80907397|VODAFONE ESPAÑA,<br>SAU|CI0907594230|Registrada|2018<br>03<br>130<br>22200||37,03||||37,03|
+|12/02/2018|CONSUM MO<br>GENER 2018|BIL POLICIA LOCAL|01/02/2018|||||||||
+|F/2018/428<br>13/02/2018|A61868147<br>LLOGUER CÀ<br>CEMENTIRI|FOMENT DEL<br>RECICLATGE, S.A.<br>RREGA FRONTAL|FR/18-495441<br>31/01/2018|Registrada|2018<br>06<br>1621<br>22700|AD:220180000039|8,29||||8,29|
+|F/2018/433|B67140335|SONICA LIVE, SL|18 4|Registrada|2018<br>08<br>338<br>20800|AD:220180000767|592,90||||592,90|
+|14/02/2018|CARNESTOL<br>10/02/17   / À<br>Array estacat<br>top +  2 sub d|TES POLINYÀ -<br>UDIO 1 Sistema PA Line<br>TWAUDiO VERA10 (2<br>oble) 1 Taula|13/02/2018|||||||||
+|F/2018/439|B12528543|VALLAS & TOILETS<br>SLU|10 1018000248|Registrada|2018<br>08<br>338<br>22612|AD:220180000767|399,30||||399,30|
+|14/02/2018|SANITARIS P<br>CARNESTOL|ORTÀTILS<br>TES|12/02/2018|||||||||
+|F/2018/482|A28017895|EL CORTE INGLES|0095483190|Registrada|2018<br>12<br>9290<br>22199||79,00||||79,00|
+|15/02/2018|MICROONDA<br>LOCAL AT. P|S GRILL/CONVECCION<br>ERSONES|15/02/2018|||||||||
+|F/2018/483<br>13/02/2018|52196799R<br>SERVEI DISC<br>CASAL GENT|RIERA FULQUET,<br>ENRIQUE (<br>ANIMAESPECTACLES)<br>O MÒBIL CARNAVAL<br>GRAN|001/18<br>08/02/2018|Registrada|2018<br>21<br>337<br>22611||701,80||||701,80|
+|F/2018/497<br>15/02/2018|Q0818002H<br>FORMACIÓ P<br>EN PARELLA|UNIVERSITAT<br>AUTONOMA DE<br>BARCELONA<br>ROGRAMA RAONEM|869<br>06/02/2018|Registrada|2018<br>11<br>326<br>22707|AD:220170013807|1.200,00||||1.200,00|
+
+<!-- pàgina 10 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/505|44188140B|PUIGBÓ MARTORELL,<br>ORIOL|18|Registrada|2018<br>09<br>9230<br>22706|AD:220170012725|574,75||2018<br>20001<br>% Descuento:<br>Base Imponible:|90,25<br>475,00<br>19,00|574,75|
+|16/02/2018|IMATGE PINT<br>ROMÀNIQUE<br>SALVADOR P|URES MURALS<br>S ESGLÉSIA DE SANT<br>OLINYÀ|15/02/2018|||||||||
+|F/2018/510|33871188P|TARRUELL LLOCH,<br>PAU MARIA|7/2.018|Registrada|2018<br>08<br>3321<br>22609|AD:220180000762|140,00||2018<br>20001<br>% Descuento:<br>Base Imponible:|17,35<br>115,70<br>15,00|140,00|
+|19/02/2018|HORA DEL C|ONTE 16/02/18|16/02/2018|||||||||
+|F/2018/519<br>20/02/2018|Q0871001D<br>CAMPANYA P|COL·LEGI DE<br>VETERINARIS DE<br>BARCELONA<br>OSA'M EL XIP 2017|125/2018<br>20/02/2018|Registrada|2018<br>15<br>311<br>22608|AD:220170002435|950,00||||950,00|
+|F/2018/523<br>20/02/2018|Q2866001G<br>SERVEI PRE<br>CARNESTOL|CREU ROJA -<br>Assemblea local de<br>Sentmenat<br>VENTIU<br>TES|08267-2018-02-1-N<br>20/02/2018|Registrada|2018<br>15<br>311<br>22709|AD:220180000760|252,61||||252,61|
+|F/2018/524|45478255X|CANALS PARELLADA,<br>ROGER|18F013|Registrada|2018<br>08<br>338<br>22612|AD:220180000767|1.089,00||2018<br>20001<br>% Descuento:<br>Base Imponible:|135,00<br>900,00<br>15,00|1.089,00|
+|20/02/2018|Espectacle "E<br>trio el 11/02/1|l Gran ReBOOOMbori" a<br>9|16/02/2018|||||||||
+|F/2018/526|F63065593|LA PAPARRA S.C.C.L.|18/023|Registrada|2018<br>08<br>338<br>22612|AD:220180000767|726,00||||726,00|
+|20/02/2018|SPEAKER DI<br>CARNESTOL|NAMITZACIÓ<br>TES|20/02/2018|||||||||
+|F/2018/527|33923876A|CANO DE ARRIBAS,<br>JOSEP|08/18|Registrada|2018<br>09<br>9232<br>22706|AD:220180000737|302,50||2018<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|21/02/2018|REPORTATG<br>CARNAVAL I|E FOTOGRÀFIC<br>NFANTIL 11/02/18|18/02/2018|||||||||
+
+<!-- pàgina 11 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/540<br>22/02/2018|A08815516<br>BRIDES 203X|COMERCIAL LIDER,<br>S.A.<br>704  2278-0 100|804100352-dup<br>15/02/2018|Registrada|2018<br>03<br>130<br>22699||33,96||||33,96|
+|F/2018/543<br>22/02/2018|B66221078<br>REPARACIO<br>/ PARELLA D<br>MUNTADORS<br>SUBMINISTR<br>0.65MM D'ES|COBREZINC<br>ARQUITECTURA, S.L.<br>DE COBERTA DE ZINC<br>E DOS OFICIALS<br>DE ZINC  /<br>E DE ZINC NATURAL<br>PESSO|20180015<br>22/02/2018|Registrada|2018<br>18<br>342<br>21200|AD:220180001466|4.895,66||||4.895,66|
+|F/2018/544<br>22/02/2018|A82850611<br>CLAVEGUER<br>DESRATITZA|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA<br>AM, DESINSECTACIÓ I<br>CIÓ FEBRER 2018|FA213406<br>22/02/2018|Registrada|2018<br>15<br>311<br>22709|AD:220180002273|619,23||||619,23|
+|F/2018/545<br>22/02/2018|A82850611<br>DESINSECTA<br>CAN GAVARR|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA<br>CIÓ I DESRATITZACIÓ<br>A FEBRER 2018|FA213407<br>22/02/2018|Registrada|2018<br>15<br>311<br>22709|AD:220180002273|28,10|4,49|||32,59|
+|F/2018/552|J67063255|REPARTO<br>PUBLICITARIO JC,<br>SCP|15|Registrada|2018<br>08<br>338<br>22612|AD:220180000767|27,22||||27,22|
+|23/02/2018|ENGANXADA<br>CARNESTOL|...<br>CARTELLS<br>TES 2018|22/02/2018|||||||||
+|F/2018/553|J67063255|REPARTO<br>PUBLICITARIO JC,<br>S.C.P.|14|Registrada|2018<br>08<br>338<br>22612|AD:220180000767|32,67||||32,67|
+|23/02/2018|ENGANXADA<br>CARNESTOL|CARTELLS<br>TES 2018|22/02/2018|||||||||
+|F/2018/555|J67063255|REPARTO<br>PUBLICITARIO JC,<br>S.C.P.|12|Registrada|2018<br>11<br>320<br>22602||27,22||||27,22|
+|23/02/2018|ENGANXADA<br>JORNADES P<br>ESCOLES|CARTELLS<br>ORTES OBERTES|22/02/2018|||||||||
+
+<!-- pàgina 12 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/558<br>23/02/2018|A59202861<br>TRACTAMEN|CESPA GESTIÓN DE<br>RESIDUOS, S.A.<br>T FORM GENER 2018|18J9PZ000042<br>22/02/2018|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|4.197,72||||4.197,72|
+|F/2018/563<br>26/02/2018|B61855789<br>LLOGUER FE<br>AUTÒNOMS P|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>BRER SANITARIS<br>ISTA PATINATGE|282/18<br>25/02/2018|Registrada|2018<br>13<br>342<br>20800||237,16||||237,16|
+|F/2018/564<br>26/02/2018|B61855789<br>LLOGUER FE<br>MARITIM PIS|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>BRER CONTENIDOR<br>TA PATINATGE|283/18<br>25/02/2018|Registrada|2018<br>13<br>342<br>20800||111,32||||111,32|
+|F/2018/568|B65392615|7 D'AVENTURA S.L.|2018/E4|Registrada|2018<br>10<br>337<br>22707|AD:220180000758|1.410,65||||1.410,65|
+|26/02/2018|SERVEI PIJ F|EBRER 2018|26/02/2018|||||||||
+|F/2018/571|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|FA215205|Registrada|2018<br>15<br>311<br>22709|AD:220180002273|164,56||||164,56|
+|27/02/2018|REFUGI DE G<br>1, 08213 POLI<br>DESINSECTA|ATS - PL. DE LA VILA<br>NYA<br>CION PUNTUAL|27/02/2018|||||||||
+|F/2018/572|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|FA215206|Registrada|2018<br>15<br>311<br>22709|AD:220180002273|164,56||||164,56|
+|27/02/2018|REFUGI DE G<br>1, 08213 POLI<br>DESINSECTA|ATS - PL. DE LA VILA<br>NYA<br>CION PUNTUAL|27/02/2018|||||||||
+|F/2018/575|G60729084|ASSISTÈNCIA I<br>GESTIÓ INTEGRAL|A 2018/A/4098|Registrada|2018<br>14<br>231<br>22706<br>2018<br>14<br>231<br>22706|AD:220180000747<br>AD:220180002292|453,33<br>5,00||||458,33|
+|28/02/2018|SUPORT PSI<br>FEBRER 2018|COLÒGIC A DONES<br>|28/02/2018|||||||||
+
+<!-- pàgina 13 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/578<br>28/02/2018|P0800121F<br>ENTRADA TO<br>CTR-VALLÈS|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>NES RESTA<br>MES DE GENER 2018|036/2018<br>27/02/2018|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|15.953,11||||15.953,11|
+|F/2018/590|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2018/D/5|Registrada|2018<br>06<br>1621<br>22700<br>2018<br>06<br>1622<br>22700|AD:220180000039<br>AD:220180000041|36.271,50<br>3.077,10||||39.348,60|
+|01/03/2018|RECOLLIDA R<br>DEIXALLERIA|ESIDUS I GESTIÓ<br>FEBRER 2018|28/02/2018|||||||||
+|F/2018/592|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2018/D/6|Registrada|2018<br>06<br>1621<br>22700|AD:220180000039|51,18||||51,18|
+|01/03/2018|RETIRADA R|AEE CAN GAVARRA|28/02/2018|||||||||
+|F/2018/595|A28833218|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>S.A.|P 2018/P/5|Registrada|2018<br>18<br>1530<br>21000||231,38||||231,38|
+|01/03/2018|MILLORA RE<br>ESCALES PÀ|G ARBUSTIVES<br>RQUING PISTA TURÓ|28/02/2018|||||||||
+|F/2018/596|A28833218|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>S.A.|P 2018/P/6|Registrada|2018<br>18<br>451<br>22199||363,00||||363,00|
+|01/03/2018|DECORACIÓ|ARBRES DE NADAL|28/02/2018|||||||||
+|F/2018/600|G17125832|FONS CATALA DE<br>COOPERACIO AL<br>DESENVOLUPAMENT|950|Registrada|2018<br>19<br>231<br>22608||875,00||||875,00|
+|27/02/2018|QUOTA SOCI|FONS CATALÀ 2018|19/02/2018|||||||||
+|F/2018/601|G63606370|EL GRUP DE POLINYA|02/18|Registrada|2018<br>16<br>231<br>22709|AD:220180002187|3.989,80||||3.989,80|
+|28/02/2018|DINAMITZACI<br>FEBRER 2018|Ó AULA DE TARDA<br>|28/02/2018|||||||||
+|F/2018/603|B08338436|JOMAG, SL|0102|Registrada|2018<br>18<br>451<br>20200|AD:220180000586|1.610,44||||1.610,44|
+|01/03/2018|LLOGUER LO<br>2018|CAL BRIGADA MARÇ|01/03/2018|||||||||
+
+<!-- pàgina 14 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/610<br>01/03/2018|A28833218<br>MANTENIMEN<br>FEBRER 2018|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>S.A.<br>T JARDINERIA<br>|P 2018/P/10<br>28/02/2018|Registrada|2018<br>06<br>171<br>22716|AD:220180000753|24.549,18||||24.549,18|
+|F/2018/614|B60915279|URBE SBD,SL|1 104733|Registrada|2018<br>06<br>171<br>22709|AD:220180000756|1.469,69||||1.469,69|
+|01/03/2018|MANTENIMEN<br>SALUDABLES|T JOCS INFANTILS I<br>FEBRER 2018|28/02/2018|||||||||
+|F/2018/616|B64309313|MIRADA LOCAL, SL|671|Registrada|2018<br>09<br>9232<br>22602|AD:220180000022|936,00||||936,00|
+|01/03/2018|REDACCIÓ I<br>FEBRER 2018|DISSENY BUTLLETÍ<br>|01/03/2018|||||||||
+|F/2018/617<br>01/03/2018|J64670375<br>MANTENIMEN<br>FEBRER 2018|SOLUCIONES<br>INFORMATICAS ISGO<br>T INFORMÀTIC<br>|180061<br>28/02/2018|Registrada|2018<br>02<br>920<br>21600|AD:220180000006|193,60||||193,60|
+|F/2018/618<br>01/03/2018|P0800121F<br>ENTRADA TO<br>PLANTA INTE<br>GENER 2018|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>NES VOLUMINOSOS<br>RCOMARCAL MES DE|052/2018<br>27/02/2018|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|690,39||||690,39|
+|F/2018/619<br>02/03/2018|A48265169<br>COMISSIÓ PE|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.<br>R US SERVEI|180504A00118926<br>28/02/2018|Registrada|2018<br>02<br>920<br>22699||0,18||2018<br>40004|0,18|0,18|
+|F/2018/628|47153412P|COLOMER MAS,<br>MONTSERRAT|7/2018|Registrada|2018<br>08<br>338<br>22612|AD:220180000767|363,00||2018<br>20001<br>% Descuento:<br>Base Imponible:|45,00<br>300,00<br>15,00|363,00|
+|21/02/2018|ACTUALITZA<br>EMERGÈNCIA<br>CARNESTOLT|CIÓ PROTOCOL<br>RUA DE<br>ES|12/02/2018|||||||||
+
+<!-- pàgina 15 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/629|47153412P|COLOMER MAS,<br>MONTSERRAT|6/2018|Registrada|2018<br>08<br>338<br>22611|AD:220180000001|907,50||2018<br>20001<br>% Descuento:<br>Base Imponible:|112,50<br>750,00<br>15,00|907,50|
+|21/02/2018|PROTOCOL E<br>CAVALCADA|MERGÈNCIA<br>REIS 2018|12/02/2018|||||||||
+|F/2018/630|47153412P|COLOMER MAS,<br>MONTSERRAT|5/2018|Registrada|2018<br>10<br>337<br>22609|AD:220170012741|605,00||2018<br>20001<br>% Descuento:<br>Base Imponible:|75,00<br>500,00<br>15,00|605,00|
+|21/02/2018|PROTOCOL P<br>PARC INFAN|LA EMERGÈNCIA<br>TIL DE NADAL|12/02/2018|||||||||
+|F/2018/631|44005214G|CARRILLO TORRAS,<br>MERCÈ|06/18|Registrada|2018<br>08<br>3321<br>22609|AD:220180000763|100,00||2018<br>20001<br>% Descuento:<br>Base Imponible:|15,00<br>100,00<br>15,00|100,00|
+|22/02/2018|CLUB LECTU|RA 21/02/18|22/02/2018|||||||||
+|F/2018/633|A08423048|SANTOS JORGE, S.A.|2018 175|Registrada|2018<br>06<br>1621<br>22700|AD:220180000039|11,13||||11,13|
+|05/03/2018|SERVEI MEN<br>DE 7M3 PER<br>RESTES VEG|SUAL CONTENIDORS<br>LA RECOLLIDA DE<br>ETALS|28/02/2018|||||||||
+|F/2018/638|A08815516|COMERCIAL LIDER,<br>S.A.|804100558|Registrada|2018<br>03<br>130<br>22699||67,92||||67,92|
+|05/03/2018|BRIDES POLI|CIA LOCAL|28/02/2018|||||||||
+|F/2018/643<br>05/03/2018|G08546665<br>CONSULTA P<br>Comanda web|INSTITUT DE<br>TECNOLOGIA DE LA<br>CONSTRUCCIÓ DE<br>CATALUNYA-ITEC<br>REMIUM ANUAL /<br>: 7387|20182598<br>05/03/2018|Registrada|2018<br>04<br>150<br>22001||121,00||2018<br>40004|121,00|121,00|
+|F/2018/651|A08939720|PRODER,S.A.|195900|Registrada|2018<br>11<br>3231<br>22199|AD:220180002284|99,32||||99,32|
+|05/03/2018|GUANTS DE<br>BRESSOL GI|VINIL ESCOLA<br>NESTA|28/02/2018|||||||||
+
+<!-- pàgina 16 -->
+
+**15/03/2018 Número relació: F/2018/4 Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/655|B64686439|SPORT AQUA<br>POLINYA, S.L.|6/2018|Registrada|2018<br>13<br>341<br>22609||222,64||||222,64|
+|05/03/2018|8 SESSIONS<br>FUNCIONAL|TALLER MOVILITAT<br>GENER 2018|28/02/2018|||||||||
+|F/2018/658|G64777725|FUNDACIÓ PRIVADA<br>EDUCACIÓ I ART|18-007|Registrada|2018<br>11<br>326<br>22707||200,00||||200,00|
+|05/03/2018|JORNADA ED<br>24/02/18|UCACIÓ INFANTIL|27/02/2018|||||||||
+|F/2018/672|B84070937|DISA PENINSULA,<br>S.L.U.|8400009134|Registrada|2018<br>03<br>130<br>22103|AD:220180000018|305,76||2018<br>40004|305,76|305,76|
+|07/03/2018|BENZINA VE<br>FEBRER 2018|HICLES POLICIA LOCAL<br>|28/02/2018|||||||||
+||||||**Totals . . . . . . . .**||127.893,94|177,8|7|1.326,68|128.071,81|
+
+
+POLINYA , 15 de  Març 
+
+de 2018
+
+<!-- pàgina 17 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2018|02|920|21600|MANTENIMENT EQUIPS INFORMÀTICS|1|193,60|
+|2018|02|920|22200|SERVEIS DE TELECOMUNICACIONS|1|37,52|
+|2018|02|920|22699|DESPESES DIVERSES|1|0,18|
+|2018|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|1|7,12|
+|2018|02|920|64800|QUOTES ARRENDAMENT FINANCER FOTOCOPIADORES I ORDINADORS||275,71|
+|2018|03|130|22103|SUBMINISTRAMENT  COMBUSTIBLE|1|305,76|
+|2018|03|130|22200|SERVEIS DE TELECOMUNICACIONS|1|37,03|
+|2018|03|130|22699|DESPESES DIVERSES|2|101,88|
+|2018|04|150|22001|Premsa, revistes, llibres i altres publicacions.|1|121,00|
+|2018|06|1621|22700|RECOLLIDA DE RESIDUS|4|36.342,10|
+|2018|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|1|3.077,10|
+|2018|06|1623|22700|TRACTAMENT DE RESIDUS|3|20.841,22|
+|2018|06|171|22709|MANTENIMENT JOCS INFANTILS|1|1.469,69|
+|2018|06|171|22716|MANTENIMENT JARDINERIA|1|24.549,18|
+|2018|06|231|22713|CLIMATITZACIÓ DEPENDÈNCIES SERVEIS SOCIALS|1|65,20|
+|2018|06|3230|22713|CLIMATITZACIÓ ESCOLES PÚBLIQUES||375,90|
+|2018|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS||148,83|
+|2018|06|3321|22713|CLIMATITZACIÓ BIBLIOTECA||8,99|
+|2018|06|333|22713|CLIMATITZACIÓ EQUIPAMENTS CULTURA||95,76|
+|2018|06|337|22713|CLIMATITZACIÓ CASAL DE JOVES||14,84|
+|2018|06|342|22707|MANTENIMENT ZONA ESPORTIVA|1|1.438,03|
+|2018|06|920|22713|CLIMATITZACIÓ EDIFICIS MUNICIPALS|1|189,75|
+|2018|07|1622|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|66,55|
+|2018|07|1722|21300|REPARACIO, MANTENIMENT I CONSERVACIO MAQ. INST. UTILL.|1|50,82|
+|2018|08|3321|22609|ACTIVITATS BIBLIOTECA|2|240,00|
+|2018|08|333|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|375,10|
+|2018|08|338|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|592,90|
+|2018|08|338|22611|FESTES NADALENQUES|1|907,50|
+|2018|08|338|22612|ALTRES FESTES POPULARS|7|2.776,82|
+|2018|09|9230|22706|CAMPANYES DE COMUNICACIÓ|1|574,75|
+|2018|09|9232|22602|BUTLLETÍ, AGENDA I ALTRES PUBLIC MUNICIPALS -TRANSPARÈNCIA-|1|936,00|
+|2018|09|9232|22706|ESTUDIS I TREBALLS TÈCNICS|1|302,50|
+|2018|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|1|605,00|
+|2018|10|337|22707|PUNT D'INFORMACIÓ JUVENIL|1|1.410,65|
+|2018|11|320|22602|PUBLICITAT I PROPAGANDA EDUCACIÓ|1|27,22|
+
+<!-- pàgina 18 -->
+
+**15/03/2018** 
+
+**Número relació:** 
+
+
+**F/2018/4** 
+
+**Full: 18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES MARÇ 2018 
+
+|2018|11|3230|20800|LLOGUERS D'ALTRE INMOBILITZAT MATERIAL|1|355,74|
+|---|---|---|---|---|---|---|
+|2018|11|3231|22199|ALTRES SUBMINISTRAMENTS|1|99,32|
+|2018|11|326|22707|FORMACIÓ|2|1.400,00|
+|2018|12|9290|22199|ALTRES SUBMINISTRAMENTS AAPP|1|79,00|
+|2018|12|9290|22200|SERVEIS DE TELECOMUNICACIONS|1|0,76|
+|2018|12|9293|22200|SERVEIS DE TELECOMUNICACIONS||27,30|
+|2018|12|9293|35800|INTERESSOS ARRENDAMENTS FINANCERS|1|2,23|
+|2018|12|9293|64800|Quotes netes de int per operacions de arrento fro leasing||87,08|
+|2018|13|341|22609|ACTIVITATS DINAMITZACIÓ ESPORTIVA|2|417,45|
+|2018|13|342|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|4|696,96|
+|2018|13|342|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|794,93|
+|2018|14|231|22706|SERVEIS ATENCIÓ A LA DONA|1|458,33|
+|2018|15|311|22608|PROGRAMES SALUT I CONSUM|1|950,00|
+|2018|15|311|22709|ACTUACIONS SALUT I CONSUM|13|3.076,62|
+|2018|16|231|22709|AULA DE TARDA|1|3.989,80|
+|2018|17|242|22707|FORMACIÓ|2|600,00|
+|2018|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|3|599,08|
+|2018|18|1622|21200|MANTENIMENT EDIFICIS SERV.MUNICIPALS DEIXALLERIA|1|116,69|
+|2018|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|5|2.199,25|
+|2018|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS|1|194,97|
+|2018|18|333|21200|MANTENIMENT EQUIPAMENTS CULTURALS|1|225,06|
+|2018|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|2|5.081,52|
+|2018|18|430|21200|MANTENIMENT CAN GAVARRA|3|642,20|
+|2018|18|451|20200|LLOGUER D'EDIFICIS I ALTRES CONSTRUCCIONS|1|1.610,44|
+|2018|18|451|21400|MANTENIMENT VEHICLES|1|1.237,10|
+|2018|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|17|2.224,75|
+|2018|18|9290|21200|MANTENIMENT LOCAL ATENCIÓ A LES PERSONES|4|558,79|
+|2018|19|231|22608|ACTIVITATS SOLIDARITAT|1|875,00|
+|2018|20|430|22200|SERVEIS DE TELECOMUNICACIONS|1|29,57|
+|2018|21|337|22611|ACTIVITATS GENT GRAN|1|701,80|
+
+
+POLINYA , 15 de  Març de 2018
+

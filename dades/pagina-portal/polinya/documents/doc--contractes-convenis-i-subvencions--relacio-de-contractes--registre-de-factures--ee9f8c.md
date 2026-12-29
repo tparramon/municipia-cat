@@ -1,0 +1,536 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--ee9f8c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "-10-2 factures octubre 2018"
+url: "https://seu-e.cat/documents/822132/0/10-2+relaci%C3%B3+de+factures+octubre+2018.pdf/1c869ef6-6f01-4b58-aa03-305927e66a5c"
+data: "2018"
+pdf: "https://seu-e.cat/documents/822132/0/10-2+relaci%C3%B3+de+factures+octubre+2018.pdf/1c869ef6-6f01-4b58-aa03-305927e66a5c"
+pagines: 16
+paraules: 5789
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/110|SIEMENS RENTING,<br>S.A.<br>A81440786|53140094640869BIS|Registrada|2018<br>02<br>920<br>64800<br>2018<br>02<br>920<br>35800|AD:220180011233<br>AD:220180011233|276,90<br>5,93||2018<br>40004|282,83|282,83|
+|08/01/2018|ARRENDAMENT FINANCER PC'S<br>SERV. GENERALS I TERRITORI<br>DEL 24/12/17 AL 23/01/18|11/12/2017|||||||||
+|F/2018/224|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit-186760A 550|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>35800|AD:220180011175<br>AD:220180011175|113,35<br>15,86||2018<br>40003|137,64|137,64|
+|||||2018<br>03<br>130<br>21500|AD:220180011175|6,47|||||
+|||||2018<br>02<br>920<br>22400|AD:220180011175|1,96|||||
+|24/01/2018|CONTRACTE DE<br>SUBMINISTRAMENT DE TRES<br>EQUIPS DE RADIOCOMUNICACIÓ<br>DEL 25-01-18 AL 24-02-18|24/01/2018|||||||||
+|F/2018/225|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit-186761A 551|Registrada|2018<br>03<br>130<br>64800|AD:220180011176|224,30||2018<br>40003|305,05|305,05|
+|||||2018<br>03<br>130<br>35800|AD:220180011176|46,81|||||
+|||||2018<br>03<br>130<br>21500|AD:220180011176|29,68|||||
+|||||2018<br>02<br>920<br>22400|AD:220180011176|4,26|||||
+|24/01/2018|ARRENDAMENT FINANCER<br>SUBMINISTRAMENT DE 14<br>TERMINALS PORTÀTILS DEL<br>25-01-18 AL 24-02-18|24/01/2018|||||||||
+|F/2018/323|TRANSTEL, S.A.<br>A46063814|18A 000589|Registrada|2018<br>03<br>130<br>64800|AD:220180011194|906,29||2018<br>40003|1.119,25|1.119,25|
+|||||2018<br>03<br>130<br>21400|AD:220180011194|212,96|||||
+|01/02/2018|6273 JFD NISSAN QASHQAI<br>EQUIPAMIENTO POLICIAL ( Alquiler<br>del 01/01/2018 al 31/01/2018 )|31/01/2018|||||||||
+
+<!-- pàgina 2 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/608|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit-186840A 585|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>35800|AD:220180011175<br>AD:220180011175|113,35<br>15,86||2018<br>40003|137,64|137,64|
+|||||2018<br>03<br>130<br>21500|AD:220180011175|6,47|||||
+|||||2018<br>02<br>920<br>22400|AD:220180011175|1,96|||||
+|01/03/2018|ARRENDAMENT TRES EQUIPS DE<br>RADIOCOMUNICACIO HOMOLOGAT<br>POLCIA LOCAL DEL 25/02/18 AL<br>24/03/18|23/02/2018|||||||||
+|F/2018/609|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit-186841A 586|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>35800|AD:220180011176<br>AD:220180011176|224,30<br>46,81||2018<br>40003|305,05|305,05|
+|||||2018<br>03<br>130<br>21500|AD:220180011176|29,68|||||
+|||||2018<br>02<br>920<br>22400|AD:220180011176|4,26|||||
+|01/03/2018|ARRENDAMENT 14 TERMINALS<br>PORTÀTILS HOMOLOGATS PER LA<br>POLICIA LOCAL DEL 25/02/18 AL<br>24/03/18|23/02/2018|||||||||
+|F/2018/644|TRANSTEL, S.A.<br>A46063814|18A 001358|Registrada|2018<br>03<br>130<br>64800|AD:220180011194|906,29||2018<br>40003|1.119,25|1.119,25|
+|||||2018<br>03<br>130<br>21400|AD:220180011194|212,96|||||
+|06/03/2018|ARRENDAMENT FINANCER<br>VEHICLE 6273 JFD NISSAN<br>QASHQAI  POLICIAL LOCAL (<br>01/02/2018 al 28/02/2018 )|28/02/2018|||||||||
+
+<!-- pàgina 3 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/779|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit-186903A 619|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>35800|AD:220180011176<br>AD:220180011176|224,30<br>46,81||2018<br>40003|305,05|305,05|
+|||||2018<br>03<br>130<br>21500|AD:220180011176|29,68|||||
+|||||2018<br>02<br>920<br>22400|AD:220180011176|4,26|||||
+|22/03/2018|ARRENDAMENT FINANCER<br>SUBMINISTRAMENT DE 14<br>TERMINALS RADIOFREQUENCIA<br>POLICIA LOCAL MARÇ-ABRIL 18|20/03/2018|||||||||
+|F/2018/911|TRANSTEL, S.A.<br>A46063814|18A 002128|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>21400|AD:220180011194<br>AD:220180011194|906,29<br>212,96||2018<br>40003|1.119,25|1.119,25|
+|05/04/2018|6273 JFD NISSAN QASHQAI<br>EQUIPAMIENTO POLICIAL ( Alquiler<br>del 01/03/2018 al 31/03/2018 )|31/03/2018|||||||||
+|F/2018/1081|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit-186971A 655|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>35800|AD:220180011176<br>AD:220180011176|224,30<br>46,81||2018<br>40003|305,05|305,05|
+|||||2018<br>03<br>130<br>21500|AD:220180011176|29,68|||||
+|||||2018<br>02<br>920<br>22400|AD:220180011176|4,26|||||
+|24/04/2018|ARRENDAMENT FINANCER 14<br>EQUIPS DE RADIOFREQUENCIA DE<br>POLICIA LOCAL DEL 25/4 AL 24/5/18|23/04/2018|||||||||
+|F/2018/1192|SIEMENS RENTING,<br>S.A.<br>A81440786|53140094693454|Registrada|2018<br>02<br>920<br>64800<br>2018<br>02<br>920<br>35800|AD:220180011233<br>AD:220180011233|278,06<br>4,77||2018<br>40004|282,83|282,83|
+|02/05/2018|ARRENDAMENT FINANCER PC'S<br>SERV. GENERALS I TERRITORI DEL<br>24/01 AL 28/02/18|09/01/2018|||||||||
+
+<!-- pàgina 4 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/1195|A81440786|SIEMENS RENTING,<br>S.A.|53140100092960|Registrada|2018<br>02<br>920<br>64800<br>2018<br>02<br>920<br>35800|AD:220180011233<br>AD:220180011233|281,63<br>1,20||2018<br>40004|282,83|282,83|
+|02/05/2018|ARRENDAME<br>FOTOCOPIAD<br>GENERALS I<br>23/5/18|NT FINANCER<br>ORA SERV.<br>TERRITORI 24/4 AL|09/04/2018|||||||||
+|F/2018/1196|A81440786|SIEMENS RENTING,<br>S.A.|53140100039430|Registrada|2018<br>02<br>920<br>64800<br>2018<br>02<br>920<br>35800|AD:220180011233<br>AD:220180011233|280,44<br>2,39||2018<br>40004|282,83|282,83|
+|02/05/2018|ARRENDAME<br>FOTOCOPIAD<br>GENERALS I<br>23/4/18|NT FINANCER<br>ORA SERV.<br>TERRITORI 24/3 AL|07/03/2018|||||||||
+|F/2018/1206|A81440786|SIEMENS RENTING,<br>S.A.|53140094746267|Registrada|2018<br>02<br>920<br>64800<br>2018<br>02<br>920<br>35800|AD:220180011233<br>AD:220180011233|279,24<br>3,59||2018<br>40004|282,83|282,83|
+|02/05/2018|ARRENDAME<br>FOTOCOPIAD<br>GENERALS I<br>23/03/18|NT FINANCER<br>ORA SERV.<br>TERRITORI 24/2 AL|09/02/2018|||||||||
+|F/2018/1215|A46063814|TRANSTEL, S.A.|18A 002908|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>21400|AD:220180011194<br>AD:220180011194|906,29<br>212,96||2018<br>40003|1.119,25|1.119,25|
+|07/05/2018|ARRENDAME<br>VEHICLE 627<br>QASHQAI EQ<br>ABRIL 2018|NT FINANCER<br>3 JFD NISSAN<br>UIPAMIENTO POLICIAL|30/04/2018|||||||||
+
+<!-- pàgina 5 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/1404|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit-187042A 691|Registrada|2018<br>2018|03<br>130<br>64800<br>03<br>130<br>35800|AD:220180011176<br>AD:220180011176|224,30<br>46,81||2018<br>40003|305,05|305,05|
+|||||2018|03<br>130<br>21500|AD:220180011176|29,68|||||
+|||||2018|02<br>920<br>22400|AD:220180011176|4,26|||||
+|25/05/2018|ARRENDAMENT FINANCER PER EL<br>SUBMINISTRAMENT DE 14<br>TERMINALS PORTÀTILS POLICIA<br>LOCAL MAIG - JUNY 2018|23/05/2018||||||||||
+|F/2018/1613|TRANSTEL, S.A.<br>A46063814|18A 003713|Registrada|2018|03<br>130<br>64800|AD:220180011194|906,29||2018<br>40003|1.119,25|1.119,25|
+|||||2018|03<br>130<br>21400|AD:220180011194|212,96|||||
+|12/06/2018|ARRENDAMENT FINANCER 6273<br>JFD NISSAN QASHQAI<br>EQUIPAMIENTO POLICIAL (<br>01/05/2018 al 31/05/2018 )|31/05/2018||||||||||
+|F/2018/1791|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit-187128A 729|Registrada|2018|03<br>130<br>64800|AD:220180011176|224,30||2018<br>40003|305,05|305,05|
+|||||2018|03<br>130<br>35800|AD:220180011176|46,81|||||
+|||||2018|03<br>130<br>21500|AD:220180011176|29,68|||||
+|||||2018|02<br>920<br>22400|AD:220180011176|4,26|||||
+|22/06/2018|ARRENDAMENT FINANCER<br>SUBMINISTRAMENT DE 14<br>TERMINALS PORTÀTILS POLICIA<br>LOCAL DEL  25/06/18 A 24/07/18|22/06/2018||||||||||
+
+<!-- pàgina 6 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/1947|TRANSTEL, S.A.<br>A46063814|18A 004544|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>21400|AD:220180011194<br>AD:220180011194|906,29<br>212,96||2018<br>40003|1.119,25|1.119,25|
+|04/07/2018|6273 JFD NISSAN QASHQAI<br>EQUIPAMIENTO POLICIAL ( Alquiler<br>del 01/06/2018 al 30/06/2018 )|30/06/2018|||||||||
+|F/2018/2176|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit- 766|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>35800|AD:220180011176<br>AD:220180011176|224,30<br>46,81||2018<br>40003|305,05|305,05|
+|||||2018<br>03<br>130<br>21500|AD:220180011176|29,68|||||
+|||||2018<br>02<br>920<br>22400|AD:220180011176|4,26|||||
+|24/07/2018|ARRENDAMENT FINANCER PER 14<br>EQUIPS RADIOFREQUENCIA<br>POLICIA LOCAL JULIOL - AGOST<br>2018|24/07/2018|||||||||
+|F/2018/2220<br>30/07/2018|PRECOCAT 2011, SL<br>B65615320<br>TREBALLS FUNCIONAMENT PISA<br>TURÓ FINS EL REINICI DE LES<br>OBRES|20180198<br>30/07/2018|Registrada|2018<br>13<br>933<br>63200<br>2016 / 2 / ESPOR / 2 / 1||4.986,41||2018<br>40003|4.986,41|4.986,41|
+|F/2018/2309|TRANSTEL, S.A.<br>A46063814|18A 005371|Registrada|2018<br>03<br>130<br>64800|AD:220180011194|906,29||2018<br>40003|1.119,25|1.119,25|
+|||||2018<br>03<br>130<br>21400|AD:220180011194|212,96|||||
+|04/08/2018|6273 JFD NISSAN QASHQAI<br>EQUIPAMIENTO POLICIAL ( Alquiler<br>del 01/07/2018 al 31/07/2018 )|31/07/2018|||||||||
+|F/2018/2437|SIEMENS RENTING,<br>S.A.<br>A81440786|53140100196621|Registrada|2018<br>02<br>920<br>64800|AD:220180011233|282,83||2018<br>40004|282,83|282,83|
+|22/08/2018|ARRENDAMENT FINANCER<br>FOTOCOPIADORES S GENERALS I<br>TERRITORI DEL 24/06/18 AL<br>23/07/18|08/06/2018|||||||||
+
+<!-- pàgina 7 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/2446|ZENON DIGITAL<br>RADIO, SL.<br>B65135410|Emit-187250A 794|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>35800|AD:220180011176<br>AD:220180011176|224,30<br>46,81||2018<br>40003|305,05|305,05|
+|||||2018<br>03<br>130<br>21500|AD:220180011176|29,68|||||
+|||||2018<br>02<br>920<br>22400|AD:220180011176|4,26|||||
+|24/08/2018|ARRENDAMENT FINANCER 14<br>TERMINALS PORTÀTILS POLICIA<br>LOCAL DEL 25/08/18 AL 24/09/18|23/08/2018|||||||||
+|F/2018/2496|MACOPOL<br>B61235107|18184|Registrada|2018<br>18<br>451<br>22199||134,38||||134,38|
+|03/09/2018|MATERIAL MANTENIMENT EL<br>ROURE|31/08/2018|||||||||
+|F/2018/2503|TRANSTEL, S.A.<br>A46063814|18A 006202|Registrada|2018<br>03<br>130<br>64800|AD:220180011194|906,29||2018<br>40003|1.119,25|1.119,25|
+|||||2018<br>03<br>130<br>21400|AD:220180011194|212,96|||||
+|04/09/2018|ARRENDAMENT FINANCER 6273<br>JFD NISSAN QASHQAI<br>EQUIPAMIENTO POLICIAL (<br>01/08/2018 AL 31/08/2018 )|31/08/2018|||||||||
+|F/2018/2504|CALSI, S.L.<br>B58779786|804005957|Registrada|2018<br>18<br>451<br>22199|AD:220180006155|1.475,79||||1.817,98|
+|||||2018<br>18<br>9293<br>21200|AD:220180002599|342,19|||||
+|04/09/2018|MATERIAL ADAPTACIÓ SITEMES<br>AUDIOVISUALS CAN GAVARRA. I<br>MATERIALS PEL ROURE|31/08/2018|||||||||
+|F/2018/2515|PLANA FÀBREGA<br>SABADELL, SL<br>B58094632|Emit- 281|Registrada|2018<br>18<br>337<br>21200||252,30||||252,30|
+|06/09/2018|PRÒRROGA CONTRACTE<br>INTRUSSIÓ CASAL DE JOVES<br>Període: 1-7-2018 a 1-7-2019|10/08/2018|||||||||
+
+<!-- pàgina 8 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/2516<br>06/09/2018|B58094632<br>PRÒRROGA<br>INTRUSSIÓ E<br>Període 1-7-2|PLANA FÀBREGA<br>SABADELL, SL<br>CONTRACTE<br>SCOLA POLINYÀ<br>018 a 1-7-2019|Emit- 282<br>10/08/2018|Registrada|2018<br>18<br>3230<br>21200||116,35||||116,35|
+|F/2018/2517<br>06/09/2018|B61855789<br>LLOGUER MÒ<br>AGOST 2018|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>DUL DEIXALLERIA|2040/18<br>30/08/2018|Registrada|||||||203,28|
+|F/2018/2518<br>06/09/2018|B61855789<br>LLOGUER AG<br>PREFABRICA<br>AOC:4923847|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>OST MÒDULS<br>TS C/ ESCOLES, 2<br>9|2041/18<br>30/08/2018|Registrada|2018<br>08<br>333<br>20800|AD:220180000937|375,10||||375,10|
+|F/2018/2519<br>06/09/2018|B61855789<br>LLOGUER AG<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>OST MÒDULS<br>TS ESCOLA POLINYÀ|2042/18<br>30/08/2018|Registrada|2018<br>11<br>3230<br>20800|AD:220180000936|355,74||||355,74|
+|F/2018/2528<br>06/09/2018|39034118J<br>REPARACIÓ<br>CALDERS|SANZ MURCIA,<br>CLAUDIO<br>PORTA ESCOLA PERE|B 401<br>04/09/2018|Registrada|2018<br>18<br>3230<br>21200||134,67||||134,67|
+|F/2018/2529|B59104612|ABAST SYSTEMS, SA|18005463|Registrada|2018<br>02<br>920<br>64800|AD:220180008900|387,20||||387,20|
+|07/09/2018|ARRENDAME<br>DEL 01/09/18|NT FINANCER 20 PC'S<br>AL 30/09/18|07/09/2018|||||||||
+|F/2018/2594|A08362741|SERVICIOS JAF, SA|2018V0-2854|Registrada|2018<br>06<br>3230<br>22700||2.778,16||||2.778,16|
+|12/09/2018|SERVEI NETE<br>L'ESCOLA PE<br>2018|JA POSADA A PUNT<br>RE CALDERS AGOST|31/08/2018|||||||||
+
+<!-- pàgina 9 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/2595|SERVICIOS JAF, SA<br>A08362741|2018V0-2855|Registrada|2018<br>06<br>3230<br>22700||1.355,20||||1.355,20|
+|12/09/2018|NETEJA POSADA A PUNT L'<br>ESCOLA ROSER CAPDEVILA<br>AGOST 2018|31/08/2018|||||||||
+|F/2018/2596|SERVICIOS JAF, SA<br>A08362741|2018V0-2856|Registrada|2018<br>06<br>3231<br>22700||1.931,16||||1.931,16|
+|12/09/2018|SERVEI NETEJA POSADA A PUNT<br>L'ESCOLA BRESSOL LA GINESTA<br>AGOST 2018|31/08/2018|||||||||
+|F/2018/2601<br>14/09/2018|ILUNION LIMPIEZA Y<br>MEDIOAMBIENTE,<br>SAU<br>A79384525<br>SERVEI NETEJA MODUL CAN<br>GAVARRA JULIOL 2018|6400686206<br>13/09/2018|Registrada|2018<br>18<br>430<br>21200|AD:220180002298|137,76|28,93|||166,69|
+|F/2018/2602|PUIGFEL, SAU<br>A08135139|14361A FA1803337|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|63,36||||63,36|
+|14/09/2018|CAN CANYADELL / RUNA NETA /<br>DIPOSIT CLASE I / CANON ARC|31/08/2018|||||||||
+|F/2018/2603|SERVICIOS JAF, SA<br>A08362741|2018V0-2859|Registrada|2018<br>06<br>342<br>22700||98,01||||98,01|
+|14/09/2018|SERVEI NETEJA POSADA A PUNT<br>DE LA PISTA SETEMBRE 2018|01/09/2018|||||||||
+|F/2018/2604<br>14/09/2018|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>P0800121F<br>AOC:49672728 ENTRADES TONES<br>RESTA CTR-VALLÈS MES DE<br>JULIOL 2018|235/2018<br>13/09/2018|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|15.738,86||||15.738,86|
+|F/2018/2607<br>14/09/2018|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>P0800121F<br>AOC:49723259 ENTRADA TONES<br>VOLUMINOSOS PLANTA<br>INTERCOMARCAL MES DE JULIOL<br>2018|251/2018<br>13/09/2018|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|1.176,63||||1.176,63|
+
+<!-- pàgina 10 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/2614<br>17/09/2018|B59549071<br>CORRECTIU<br>D'ATENCIÓ A|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>CLIMATITZACIÓ AREA<br>LES PERSONES|8 181808076<br>27/08/2018|Registrada|2018<br>18<br>9290<br>21200|AD:220180002295|90,37||||90,37|
+|F/2018/2621|B63607071|COMPUTER BAGES,<br>SL|A/2180242|Registrada|2018<br>02<br>920<br>62601|AD:220180009893|356,95||||356,95|
+|17/09/2018|DISC DUR HP<br>DESPESES D|1Tb SAS / PORTS I<br>E GESTIO|31/08/2018|||||||||
+|F/2018/2622|A08815516|COMERCIAL LIDER,<br>S.A.|804102524|Registrada|2018<br>18<br>3231<br>21200||107,13||||107,13|
+|18/09/2018|MATERIAL ES<br>BADABADOC|COLA  BRESSOL|15/09/2018|||||||||
+|F/2018/2623|A08815516|COMERCIAL LIDER,<br>S.A.|804102523|Registrada|2018<br>18<br>3231<br>21200||43,00||||43,00|
+|18/09/2018|MATERIAL M<br>BRESSOL BA|AGATZEM ESCOLA<br>DABADOC|15/09/2018|||||||||
+|F/2018/2625|B66545963|MAC UNIFORMES, SL|FV18/18205|Registrada|2018<br>03<br>130<br>22104||707,85||||707,85|
+|19/09/2018|VESTUARI P|OLICIA LOCAL|18/09/2018|||||||||
+|F/2018/2627|B61098638|INTEGRACION<br>SOCIAL DE<br>MINUSVALIDOS, SL|474-18|Registrada|2018<br>06<br>342<br>22707<br>2018<br>13<br>342<br>22707|AD:220180002289<br>AD:220180002289|1.438,03<br>794,93||||2.232,96|
+|19/09/2018|SERVEI DE C<br>MANTENIME<br>CAMP DE FU|ONDUCCIÓ I<br>NT DEL RECINTE DEL<br>TBOL / MES D'AGOST|31/08/2018|||||||||
+|F/2018/2629|A59202861|CESPA GESTIÓN DE<br>RESIDUOS, S.A.|18J9PZ000160|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|3.779,41||||3.779,41|
+|19/09/2018|UTILITZACIÓ<br>CAN BARBA.<br>AGOST 2018|DE LA PLANTA DE<br>TRACTAMENT FORM -<br>-|18/09/2018|||||||||
+
+<!-- pàgina 11 -->
+
+**30/10/2018** 
+
+
+**Número relació:** 
+
+**F/2018/21** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/2630|B63428247|ARGOT GRÀFIC<br>DESIGN, S.L.|18199|Registrada|2018<br>17<br>242<br>22707|AD:220180006384|635,25||||635,25|
+|20/09/2018|TRIPTICS CF|A|30/07/2018|||||||||
+|F/2018/2631|B64076482|QUIRÓN<br>PREVENCIÓN SLU|0118325987|Registrada|2018<br>02<br>920<br>22706|AD:220180000024|399,97||||399,97|
+|20/09/2018|SERVEI PRE<br>LABORALS S|VENCIÓ RISCOS<br>ETEMBRE 2018|01/09/2018|||||||||
+|F/2018/2634|B64956030|TOTCARRER, S.L.|197|Registrada|2018<br>18<br>1530<br>22199|AD:220180006942|173,22||||173,22|
+|20/09/2018|SENYALITZA|CIONS VIA PUBLICA|20/09/2018|||||||||
+|F/2018/2635|B64821432|RIPOLLET<br>AUTOCARS, SL|RAU2018A09-0021|Registrada|2018<br>21<br>337<br>22611|AD:220180009903|297,00||||297,00|
+|21/09/2018|TRASLLAT C<br>16/9/18|ASAL GENT GRAN|17/09/2018|||||||||
+|F/2018/2638|A81440786|SIEMENS RENTING,<br>S.A.|53140100343341|Registrada|2018<br>12<br>9290<br>64800<br>2018<br>12<br>9290<br>35800|AD:220180008896<br>AD:220180008896|97,90<br>4,26||2018<br>40004|102,16|102,16|
+|21/09/2018|ARRENDAME<br>FOTOCOPIAD<br>18/09 AL 17/1|NT FINANCER<br>ORA AT. PERSONES<br>0/18|10/09/2018|||||||||
+|F/2018/2654<br>21/09/2018|A63207492<br>VERIFICACIÓ<br>DRAGER, Mo<br>LOCAL|APPLUS - LGAI<br>TECHNOLOGICAL<br>CENTER, S.A.<br>ETILOMETRE<br>d: 7110 N/S: POLICIA|0118015178<br>20/09/2018|Registrada|2018<br>03<br>130<br>22699||523,81||||523,81|
+|F/2018/2655|B61898367|GRAFIQUES MOGENT,<br>SL|2013740|Registrada|2018<br>02<br>920<br>22000||90,75||||90,75|
+|22/09/2018|100 SOBRES|GRANS MIDA A3|31/03/2018|||||||||
+
+<!-- pàgina 12 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/2656|B61898367|GRAFIQUES MOGENT,<br>SL|2014201|Registrada|2018<br>20<br>430<br>22199||53,24||||53,24|
+|22/09/2018|AOC:5008178<br>ref.:ALEX SAN|4 300 Targetes<br>TIGOSA|22/09/2018|||||||||
+|F/2018/2657|B61898367|GRAFIQUES MOGENT,<br>SL|2014202|Registrada|2018<br>20<br>430<br>22606|AD:220180004776|302,50||||302,50|
+|22/09/2018|4000 FLYERS<br>PAGESIA|DE LA FIRA DE LA|22/09/2018|||||||||
+|F/2018/2658|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|18C1 020220|Registrada|2018<br>20<br>430<br>22199||25,23||||25,23|
+|24/09/2018|MATERIAL IN|FORMATIC|21/09/2018|||||||||
+|F/2018/2659<br>24/09/2018|A61868147<br>CARREGA FR|FOMENT DEL<br>RECICLATGE, S.A.<br>ONTAL|FR/18-513452<br>31/08/2018|Registrada|2018<br>06<br>1621<br>22700|AD:220180000039|8,29||||8,29|
+|F/2018/2660|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2018-06778|Registrada|2018<br>02<br>920<br>21500|AD:220180000033|372,14||||372,14|
+|24/09/2018|COPIES FOT<br>SERVEIS GE|OCOPIADORES<br>NERALS 24/09/18|24/09/2018|||||||||
+|F/2018/2661<br>24/09/2018|P0800121F<br>ENTRADES T<br>CTR-VALLÈS|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES RESTA<br>MES D'AGOST 2018|268/2018<br>24/09/2018|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|13.550,40||||13.550,40|
+|F/2018/2662<br>25/09/2018|P0800121F<br>ENTRADES T<br>PLANTA INTE<br>D'AGOST 201|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES VOLUMINOSOS<br>RCOMARCAL MES<br>8|284/2018<br>24/09/2018|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|1.083,33||||1.083,33|
+
+<!-- pàgina 13 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full:** 
+
+**13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/2663|B65135410|ZENON DIGITAL<br>RADIO, SL.|ct-Emit-187316A 825|Registrada|2018<br>03<br>130<br>64800<br>2018<br>03<br>130<br>35800|AD:220180011176<br>AD:220180011176|224,30<br>46,81||||305,05|
+||||||2018<br>03<br>130<br>21500|AD:220180011176|29,68|||||
+||||||2018<br>02<br>920<br>22400|AD:220180011176|4,26|||||
+|25/09/2018|ARRENDAME<br>TERMINALS P<br>LOCAL DE SE|NT FINANCER 14<br>ORTATILS POLICIA<br>PT. A OCT. 2018|25/09/2018|||||||||
+|F/2018/2669|37385823J|SANTIAGO I<br>CASASSES, ROGER|5/2018|Registrada|2018<br>09<br>924<br>22706|AD:220180008809|300,00||2018<br>20001<br>% Descuento:<br>Base Imponible:|45,00<br>300,00<br>15,00|300,00|
+|26/09/2018|CURS SIGNA<br>22/09/2018|TURA DIGITAL  el dia|22/09/2018|||||||||
+|F/2018/2672|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>SA|18C1 020509|Registrada|2018<br>02<br>920<br>22002|AD:220180000009|71,49||||71,49|
+|26/09/2018|FILTRO ANTI<br>MONITOR 21,|..<br>REFLEJOS 3M TM<br>5"|25/09/2018|||||||||
+|F/2018/2673<br>26/09/2018|52392120Y<br>SERVEI GRU|MUELAS NAVARRETE,<br>RAFAEL - GRUAS<br>SANTA COLOMA<br>A AGOST 2018|1 180071<br>31/08/2018|Registrada|2018<br>03<br>130<br>21500||1.004,30||||1.004,30|
+|F/2018/2674|A08716854|BASSO,S.A.|2018-184781|Registrada|2018<br>20<br>430<br>21500|AD:220180000033|77,10||||77,10|
+|27/09/2018|COPIES AL18<br>LASER COLO<br>GAVARRA|013356 IMPRESORA<br>R OKI ES8451 - CAN|27/09/2018|||||||||
+|F/2018/2677<br>27/09/2018|S5800004C<br>ANUNCI PUB<br>CASAL GENT|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>LICACIÓ MODIF.<br>GRAN|AB/1811529<br>26/09/2018|Registrada|2018<br>02<br>920<br>22603||218,40||2018<br>40004|218,40|218,40|
+
+<!-- pàgina 14 -->
+
+**30/10/2018** 
+
+**Número relació:** 
+
+
+**F/2018/21** 
+
+**Full: 14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/2678<br>28/09/2018|A25027145<br>EPSON EB-G<br>LCD - 7000 L<br>(1920 X 1200)|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>7905U - PROYECTOR<br>ÚMENES - WUXGA<br>CENTRE CIVIC|18C1 020501<br>25/09/2018|Registrada|2018<br>08<br>333<br>62601<br>2017 / 2 / MOBI / 1 / 1|AD:220180005693|10.264,91||||10.264,91|
+|F/2018/2679|B60915279|URBE SBD,SL|1 105166|Registrada|2018<br>06<br>171<br>22709|AD:220180000756|1.469,69||||1.469,69|
+|28/09/2018|SERVEI MAN<br>INFANTILS I S<br>SETEMBRE 2|TENIMENT JOCS<br>ALUDABLES<br>018|28/09/2018|||||||||
+|F/2018/2682|B63211643|MARCTECNIC<br>POLINYA, S. L.|01554|Registrada|2018<br>17<br>241<br>22000||38,57||||38,57|
+|29/09/2018|AOC:5041762<br>LETRATAG (Y|6 CINTA DYMO 91201<br>OLANDA EL ROURE)|29/09/2018|||||||||
+|F/2018/2683|B63211643|MARCTECNIC<br>POLINYA, S. L.|01555|Registrada|2018<br>02<br>920<br>22000||34,58||||34,58|
+|29/09/2018|GRAPADOR<br>24/8 (MAGDA|A S50 + CAJA GRAPAS<br>ARCHIVO)|29/09/2018|||||||||
+|F/2018/2870|A81440786|SIEMENS RENTING,<br>S.A.|53140100398700|Registrada|2018<br>12<br>9290<br>64800|AD:220180008896|98,20||2018<br>40004|102,16|102,16|
+||||||2018<br>12<br>9290<br>35800|AD:220180008896|3,96|||||
+|16/10/2018|ARRENDAME<br>FOTOCOPIAD<br>PERSONES 1|NT FINANCER<br>ORA AT. A LES<br>8/10 AL 17/11/18|10/10/2018|||||||||
+||||||**Totals . . . . . . . .**||84.027,14|28,9|3|18.820,79|84.259,35|
+
+
+POLINYA , 30 d´Octubre de 2018
+
+<!-- pàgina 15 -->
+
+**30/10/2018 Número relació: F/2018/21 Full: 15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2018|02|920|21500|MANTENIMENT MOBILIARI I ESTRIS|1|372,14|
+|2018|02|920|22000|MATERIAL D'OFICINA|2|125,33|
+|2018|02|920|22002|MATERIAL INFORMÀTIC NO INVENTARIABLE|1|71,49|
+|2018|02|920|22400|PRIMES ASSEGURANCES|11|42,26|
+|2018|02|920|22603|PUBLICACIÓ DIARIS OFICIALS|1|218,40|
+|2018|02|920|22706|TREBALLS TECNICS REALITZATS ALTRES EMPRESES|1|399,97|
+|2018|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|5|17,88|
+|2018|02|920|62601|EQUIPS PER A PROCESSOS D'INFORMACIO|1|356,95|
+|2018|02|920|64800|QUOTES ARRENDAMENT FINANCER FOTOCOPIADORES I ORDINADORS|7|2.066,30|
+|2018|03|130|21400|MANTENIMENT VEHICLES|8|1.703,68|
+|2018|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|12|1.284,36|
+|2018|03|130|22104|SUBMINISTRAMENT  VESTUARI|1|707,85|
+|2018|03|130|22699|DESPESES DIVERSES|1|523,81|
+|2018|03|130|35800|INTERESSOS ARRENDAMENTS FINANCERS|11|453,01|
+|2018|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|19|9.495,72|
+|2018|06|1621|22700|RECOLLIDA DE RESIDUS|1|8,29|
+|2018|06|1623|22700|TRACTAMENT DE RESIDUS|6|35.391,99|
+|2018|06|171|22709|MANTENIMENT JOCS INFANTILS|1|1.469,69|
+|2018|06|3230|22700|NETEJA ESCOLES PÚBLIQUES|2|4.133,36|
+|2018|06|3231|22700|NETEJA ESCOLES BRESSOL MUNICIPALS|1|1.931,16|
+|2018|06|342|22700|NETEJA EQUIPAMENTS ESPORTIUS|1|98,01|
+|2018|06|342|22707|MANTENIMENT ZONA ESPORTIVA|1|1.438,03|
+|2018|08|333|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|375,10|
+|2018|08|333|62601|EQUIPS PER A PROCESSOS D'INFORMACIO|1|10.264,91|
+|2018|09|924|22706|PARTICIPACIÓ CIUTADADA|1|300,00|
+|2018|11|3230|20800|LLOGUERS D'ALTRE INMOBILITZAT MATERIAL|1|355,74|
+|2018|12|9290|35800|INTERESSOS ARRENDAMENTS FINANCERS|2|8,22|
+|2018|12|9290|64800|Quotes netes de int per operacions de arrento fro leasing|2|196,10|
+|2018|13|342|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|794,93|
+|2018|13|933|63200|Inv. repos.ass. edificis i construcc.|1|4.986,41|
+|2018|17|241|22000|MATERIAL D'OFICINA|1|38,57|
+|2018|17|242|22707|FORMACIÓ|1|635,25|
+|2018|18|1530|22199|ALTRES SUBMINISTRAMENTS|1|173,22|
+|2018|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|2|251,02|
+
+<!-- pàgina 16 -->
+
+**30/10/2018 Número relació: F/2018/21 Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+|||||2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2018|||
+|---|---|---|---|---|---|---|
+|2018|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS|2|150,13|
+|2018|18|337|21200|MANTENIMENT CASAL CULTURA I JOVENTUT|1|252,30|
+|2018|18|430|21200|MANTENIMENT CAN GAVARRA|1|137,76|
+|2018|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|2|1.610,17|
+|2018|18|9290|21200|MANTENIMENT LOCAL ATENCIÓ A LES PERSONES|1|90,37|
+|2018|18|9293|21200|MANTENIMENT EDIFICI "EL ROURE"|1|342,19|
+|2018|20|430|21500|MANTENIMENT MOBILIARI I ESTRIS|1|77,10|
+|2018|20|430|22199|ALTRES SUBMINISTRAMENTS|2|78,47|
+|2018|20|430|22606|DINAMITZACIÓ COMERCIAL|1|302,50|
+|2018|21|337|22611|ACTIVITATS GENT GRAN|1|297,00|
+
+
+POLINYA , 30 d´Octubre de 2018
+
