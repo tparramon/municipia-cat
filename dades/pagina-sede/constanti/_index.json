@@ -1112,21 +1112,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 447,
+  "total": 449,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 447,
-  "documents_text": 329,
+  "documents": 449,
+  "documents_text": 331,
   "sense_text": 13,
   "errors": 71,
-  "paraules": 3436183,
+  "paraules": 3454790,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 10449
+  "pagines_pdf": 10519
  },
  "documents": [
   {
@@ -10014,9 +10014,49 @@
    "avisos": "5 de 293 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f5245b.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2fe950",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43047",
+   "titol": "2018-075 1 PROJECTE_LINIA_ELECTRICA modificat",
+   "url": "https://constanti.eadministracio.cat/preview-document/21adebd8-28f7-407d-900b-ab07fdb505b6",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/fd0a43eb-9e8f-44c2-b024-72106068bdd2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 17309,
+   "pagines": 59,
+   "extraccio": "mixt",
+   "sha256": "c7a2efa778cb60d40378a7b186293809ac637b623f23a24c74d6a3917e8c37f4",
+   "format": "pdf",
+   "avisos": "5 de 59 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2fe950.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--20e610",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43047",
+   "titol": "PROJECTE ANNEX CAT",
+   "url": "https://constanti.eadministracio.cat/preview-document/29ee3b06-5e3f-416b-b10b-6417d587c674",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/761c569c-72da-4fe1-8525-eb715479ec75/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1298,
+   "pagines": 11,
+   "extraccio": "mixt",
+   "sha256": "f3ba818fd2a8a68f0c8589c978dbfeaff2ec7d9cba974c8edf05187f0ec3fa43",
+   "format": "pdf",
+   "avisos": "4 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--20e610.md"
   }
  ],
- "pendents": 1276,
+ "pendents": 1274,
  "avisos": [
   "constanti: 1236 dels 1296 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
