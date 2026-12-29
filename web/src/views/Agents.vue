@@ -126,7 +126,7 @@ const preguntes = [
         <h2 id="portes-titol" class="subtitular">Text pla, fet per llegir-se</h2>
         <p class="nota-dades">
           El corpus es publica com a fitxers de text. És la porta per a
-          qualsevol agent d’IA, cercador o consulta a mà.
+          qualsevol agent d’IA, cercador o persona que hi vulgui consultar.
         </p>
       </div>
       <div class="portes">
@@ -216,7 +216,7 @@ const preguntes = [
           {{ documents.toLocaleString('ca') }} documents del portal ·
           {{ pagines.toLocaleString('ca') }} pàgines ·
           {{ ingressats.toLocaleString('ca') }} municipi{{ ingressats === 1 ? '' : 's' }}
-          ingerit{{ ingressats === 1 ? '' : 's' }}
+          revisat{{ ingressats === 1 ? '' : 's' }}
         </p>
         <p v-if="rpuc" class="mono estat">
           Planejament del RPUC: {{ rpuc.expedients.toLocaleString('ca') }} expedients ·
@@ -244,11 +244,11 @@ const preguntes = [
 }
 
 .presentacio .xifres {
-  margin-top: var(--e-6);
+  margin-top: var(--e-5);
 }
 
 .bloc {
-  padding: var(--e-7) 0;
+  padding: var(--e-6) 0;
   border-bottom: var(--vora);
 }
 
@@ -263,7 +263,7 @@ const preguntes = [
 }
 
 .porta {
-  padding: var(--e-6);
+  padding: var(--e-5) var(--e-4);
 }
 
 .porta-titol {

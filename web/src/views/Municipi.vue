@@ -12,7 +12,7 @@ import { computed, onMounted, ref, watch } from 'vue'
 import { RouterLink } from 'vue-router'
 import { formataData, formataNombre } from '@/lib/dades.js'
 import { nomTipus } from '@/lib/tipus.js'
-import { arbreDe, estatDe, fontsDe, novetatsDe, seccionsDelArbre } from '@/lib/ooff.js'
+import { arbreDe, enllacosDe, estatDe, fontsDe, novetatsDe, seccionsDelArbre } from '@/lib/ooff.js'
 import { comparacioSemblant } from '@/lib/comarques.js'
 import { carregaResumsCurt } from '@/lib/resums.js'
 import { actualitzaMetadades, metadadesMunicipi, ORIGEN } from '@/lib/seo.js'
@@ -33,6 +33,7 @@ const arbre = ref(null)
 const estat = ref(null)
 const fonts = ref(null)
 const novetats = ref([])
+const enllacos = ref(null)
 const resums = ref(null)
 const carregant = ref(true)
 
@@ -58,6 +59,7 @@ async function carrega() {
   estat.value = null
   fonts.value = null
   novetats.value = []
+  enllacos.value = null
   resums.value = null
 
   // El que es veu per sobre la línia de flotació (capçalera i estat de les
@@ -69,6 +71,7 @@ async function carrega() {
     novetatsDe(props.ine),
     fontsDe(props.ine),
     carregaResumsCurt(),
+    enllacosDe(props.ine),
   ])
   const [a, e] = await Promise.all([arbreDe(props.ine), estatDe(props.ine)])
   if (meva !== peticio) return
@@ -91,10 +94,11 @@ async function carrega() {
     if (m) actualitzaMetadades({ ...m, url: `${ORIGEN}/municipi/${props.ine}` })
   }
 
-  const [n, f, r] = await resta
+  const [n, f, r, en] = await resta
   if (meva !== peticio) return
   novetats.value = n?.novetats ?? []
   fonts.value = f
+  enllacos.value = en
   // La comparació surt de `resums-curt.json`: arriba amb la resta de la fitxa
   // perquè la secció no aparegui després i mogui el contingut (CLS).
   resums.value = r
@@ -190,6 +194,47 @@ const fraseLectura = computed(() => {
   if (l.pendent_ocr) {
     trossos.push(
       `${formataNombre(l.pendent_ocr)} són escaneigs pendents d’OCR: també és feina nostra.`
+    )
+  }
+  return trossos.join(' ')
+})
+
+// ---- Enllaços trencats ----
+//
+// Documents que l'ajuntament enllaça i que el servidor ja no serveix (404 o
+// 410), i edictes que el tauler ha retirat. No són errors de lectura nostres:
+// són enllaços publicats que apunten a un fitxer que ja no hi és, i el motor
+// no els torna a provar. La xifra arriba amb `estat.json` (per pintar-la a
+// dalt de tot) i la llista amb `enllacos.json`.
+
+const enllacosResum = computed(() => estat.value?.ajuntament?.enllacos ?? null)
+const enllacosTrencats = computed(() => enllacosResum.value?.trencats ?? 0)
+const enllacosRetirats = computed(() => enllacosResum.value?.retirats ?? 0)
+const enllacosHosts = computed(() => enllacosResum.value?.hosts ?? [])
+const enllacosLlista = computed(() => enllacos.value?.enllacos ?? [])
+const enllacosVisibles = computed(() => enllacosLlista.value.slice(0, 40))
+const enllacosOmes = computed(() =>
+  Math.max(0, enllacosTrencats.value - enllacosVisibles.value.length)
+)
+
+const fraseEnllacos = computed(() => {
+  const e = enllacosResum.value
+  if (!e || (!e.trencats && !e.retirats)) return null
+  const trossos = []
+  if (e.trencats) {
+    trossos.push(
+      `El portal també publica ${formataNombre(e.trencats)} ${
+        e.trencats === 1 ? 'enllaç trencat' : 'enllaços trencats'
+      }: documents que enllaça i que ja no existeixen.`
+    )
+  }
+  if (e.retirats) {
+    trossos.push(
+      `${e.trencats ? 'I ' : 'El portal també enllaça '}${formataNombre(e.retirats)} ${
+        e.retirats === 1
+          ? 'edicte que el tauler ja ha retirat'
+          : 'edictes que el tauler ja ha retirat'
+      }.`
     )
   }
   return trossos.join(' ')
@@ -644,6 +689,7 @@ function enllacPortal() {
           <div class="estat-textos">
             <p>{{ fraseAjuntament }}</p>
             <p v-if="frasePlens">{{ frasePlens }}</p>
+            <p v-if="fraseEnllacos">{{ fraseEnllacos }}</p>
             <p v-if="fraseLectura" class="nostre">{{ fraseLectura }}</p>
           </div>
         </div>
@@ -939,7 +985,82 @@ function enllacPortal() {
         </p>
       </section>
 
-      <!-- 7. D'on surten aquestes dades -->
+      <!-- 7. Enllaços trencats -->
+      <section
+        v-if="enllacosTrencats || enllacosRetirats"
+        class="enllacos"
+        aria-labelledby="enllacos-titol"
+      >
+        <div class="cap-seccio">
+          <h2 id="enllacos-titol" class="subtitular">Enllaços trencats</h2>
+          <p class="nota-dades">
+            <template v-if="enllacosTrencats">
+              L’ajuntament enllaça {{ formataNombre(enllacosTrencats) }}
+              {{
+                enllacosTrencats === 1
+                  ? 'document que ja no existeix'
+                  : 'documents que ja no existeixen'
+              }}: el portal o la web municipal els publiquen, però el servidor respon 404 o 410
+              quan els demanem. Són enllaços morts, no documents buits, i no els tornem a
+              provar.
+            </template>
+            <template v-if="enllacosRetirats">
+              {{ enllacosTrencats ? 'A més, el' : 'El' }} tauler electrònic ja no serveix
+              {{ formataNombre(enllacosRetirats) }}
+              {{ enllacosRetirats === 1 ? 'edicte' : 'edictes' }} que el portal encara
+              enllaça: els edictes es retiren quan acaba el termini.
+            </template>
+          </p>
+        </div>
+
+        <ul v-if="enllacosHosts.length" class="enllacos-hosts">
+          <li v-for="h in enllacosHosts" :key="h.host">
+            <span class="mono">{{ formataNombre(h.n) }}</span>
+            {{ nomHost(h.host) }}
+          </li>
+        </ul>
+
+        <details v-if="enllacosLlista.length" class="enllacos-plegat">
+          <summary>
+            <template v-if="enllacosOmes">
+              Veure els primers {{ formataNombre(enllacosVisibles.length) }} enllaços
+            </template>
+            <template v-else>
+              Veure {{ enllacosLlista.length === 1 ? 'l’enllaç' : 'els enllaços' }}
+              ({{ formataNombre(enllacosLlista.length) }})
+            </template>
+          </summary>
+          <ul class="enllacos-llista">
+            <li v-for="e in enllacosVisibles" :key="e.id ?? e.url">
+              <span class="enllac-titol">{{ e.titol ?? e.url }}</span>
+              <span class="enllac-meta mono">
+                {{ nomTipus(e.tipus) }}<template v-if="e.data">
+                  · {{ formataData(e.data) }}</template
+                >
+                · {{ nomHost(e.host) }}
+              </span>
+              <a
+                v-if="e.url"
+                class="enllac-url mono"
+                :href="e.url"
+                target="_blank"
+                rel="noopener nofollow"
+              >{{ e.url }}</a>
+            </li>
+          </ul>
+          <p v-if="enllacosOmes" class="nota-dades">
+            I {{ formataNombre(enllacosOmes) }} enllaços més que no llistem aquí.
+          </p>
+        </details>
+
+        <p class="peu-dades">
+          Comprovat el {{ formataData(enllacos.value?.generat ?? estat?.generat) }}. No
+          compten com a documents ni com a errors de lectura: són enllaços que l’ajuntament
+          encara té publicats.
+        </p>
+      </section>
+
+      <!-- 8. D'on surten aquestes dades -->
       <section v-if="fonts" class="fonts-bloc" aria-labelledby="fonts-titol">
         <div class="cap-seccio">
           <h2 id="fonts-titol" class="subtitular">D’on surten aquestes dades</h2>
@@ -955,7 +1076,7 @@ function enllacPortal() {
         />
       </section>
 
-      <!-- 8. Per a la IA -->
+      <!-- 9. Per a la IA -->
       <section class="per-ia" aria-labelledby="ia-titol">
         <div class="cap-seccio">
           <h2 id="ia-titol" class="subtitular">Per a la IA i els cercadors</h2>
@@ -985,14 +1106,14 @@ function enllacPortal() {
 }
 
 .fitxa-cap {
-  padding: var(--e-6) 0 var(--e-5);
+  padding: var(--e-5) 0 var(--e-4);
   border-bottom: 2px solid var(--ink);
 }
 
 .dades-oficials {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--e-2) var(--e-6);
+  gap: var(--e-2) var(--e-5);
   margin: var(--e-4) 0 0;
   font-size: var(--t-s);
 }
@@ -1028,7 +1149,7 @@ function enllacPortal() {
 /* ---- Estat de les dades ---- */
 
 .estat {
-  padding: var(--e-6) 0 var(--e-5);
+  padding: var(--e-5) 0 var(--e-4);
   border-bottom: var(--vora);
 }
 
@@ -1073,7 +1194,7 @@ function enllacPortal() {
 }
 
 .rajola-valor {
-  font-size: clamp(1.9rem, 2.2vw, 2.35rem);
+  font-size: clamp(1.5rem, 2vw, 1.875rem);
   font-weight: 700;
   line-height: 1.05;
   letter-spacing: -0.02em;
@@ -1172,7 +1293,7 @@ function enllacPortal() {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   gap: var(--e-6);
-  padding: var(--e-6) 0 var(--e-5);
+  padding: var(--e-5) 0 var(--e-4);
   border-bottom: var(--vora);
 }
 
@@ -1291,7 +1412,7 @@ a.nova-titol {
 /* ---- Mapa del portal ---- */
 
 .mapa {
-  padding: var(--e-6) 0 var(--e-5);
+  padding: var(--e-5) 0 var(--e-4);
   border-bottom: var(--vora);
 }
 
@@ -1606,6 +1727,78 @@ a.nova-titol {
   font-size: var(--t-xs);
 }
 
+/* ---- Enllaços trencats ---- */
+
+.enllacos {
+  padding: var(--e-5) 0 var(--e-4);
+  border-bottom: var(--vora);
+}
+
+.enllacos-hosts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-2);
+  list-style: none;
+  margin: 0 0 var(--e-4);
+  padding: 0;
+}
+
+.enllacos-hosts li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--e-2);
+  padding: var(--e-1) var(--e-3);
+  border: var(--vora);
+  border-radius: var(--r-p);
+  font-size: var(--t-xs);
+}
+
+.enllacos-plegat {
+  border-top: 2px solid var(--ink);
+  border-bottom: var(--vora);
+}
+
+.enllacos-plegat > summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: var(--e-2) 0;
+  cursor: pointer;
+  font-size: var(--t-s);
+  font-weight: 600;
+}
+
+.enllacos-llista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.enllacos-llista li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--e-2) 0;
+  border-top: var(--vora);
+}
+
+.enllac-titol {
+  font-size: var(--t-s);
+  font-weight: 600;
+}
+
+.enllac-meta {
+  font-size: var(--t-2xs);
+  color: var(--ink-faint);
+}
+
+.enllac-url {
+  font-size: var(--t-2xs);
+  color: var(--ink-faint);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+}
+
 /* ---- Fonts ---- */
 
 .fonts-bloc {
@@ -1620,7 +1813,7 @@ a.nova-titol {
 }
 
 .fitxa-peu {
-  padding: var(--e-4) 0 var(--e-6);
+  padding: var(--e-4) 0 var(--e-5);
   font-size: var(--t-2xs);
   color: var(--ink-faint);
 }

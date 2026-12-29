@@ -7,6 +7,7 @@
 //   web/public/dades/<slug>/families/<id>.json   documents de cada familia (6)
 //   web/public/dades/<slug>/estat.json     cobertura, frescor, lectura i fonts
 //   web/public/dades/<slug>/fonts.json     d'on surt cada document
+//   web/public/dades/<slug>/enllacos.json  enllaços trencats (404/410) i edictes retirats
 //   web/public/dades/<slug>/novetats.json  i novetats.xml (Atom)
 //   web/public/dades/<slug>/taules.json   totes les taules grans del municipi
 //                                         (pressupostos, plantilles...), un sol
@@ -53,6 +54,7 @@ import {
   SITE,
   arbreDe,
   atomFeed,
+  construeixEnllacos,
   construeixEstat,
   construeixFonts,
   construeixLectura,
@@ -554,6 +556,10 @@ for (const [ine, dadesMunicipi] of municipis) {
     }
   }
   const { lectura, unics: unicsDocs } = construeixLectura(totsDocs)
+  // Els enllaços que l'ajuntament publica i que ja no porten enlloc (404/410) i
+  // els edictes que el tauler ha retirat: són una dada sobre el manteniment de
+  // la seva web, no un error de lectura nostre.
+  const enllacos = construeixEnllacos(unicsDocs, { avui: AVUI })
   const clausDades = new Set()
   for (const tipus of dadesMunicipi.tipus) {
     if (ES_PAGINA.has(tipus.id)) continue
@@ -1061,6 +1067,7 @@ for (const [ine, dadesMunicipi] of municipis) {
     població: municipiDirectori.poblacio ?? null,
     revisat: revisatMuni ?? AVUI,
     avui: AVUI,
+    enllacos,
   })
   const dimensions = resumDimensions(estat)
   const novetats = construeixNovetats({
@@ -1159,6 +1166,11 @@ for (const [ine, dadesMunicipi] of municipis) {
   }
   await writeFile(resolve(destiMun, 'estat.json'), `${JSON.stringify(estat)}\n`, 'utf8')
   await writeFile(resolve(destiMun, 'fonts.json'), `${JSON.stringify(fonts)}\n`, 'utf8')
+  await writeFile(
+    resolve(destiMun, 'enllacos.json'),
+    `${JSON.stringify({ ...enllacos, ine, municipi: nomMunicipi })}\n`,
+    'utf8'
+  )
   const novetatsPubliques = novetats.map((n) => ({
     id: n.id,
     tipus: n.tipus,

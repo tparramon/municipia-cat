@@ -2337,3 +2337,96 @@ El que s'ha fet:
 
 Els tests de SEO no canvien de contracte: les rutes segueixen tenint títol i
 descripció, i el JSON-LD del municipi continua sent el mateix.
+
+## 89. El ritme vertical s'ajusta a 27" i una sola Archivo per a tot
+
+La revisió de la web en una pantalla de 27" va deixar clar que el problema no
+era la paleta sinó l'escala: l'espaiat i la tipografia havien pujat massa a la
+decisió 88 i la pàgina «respirava» amb un buit entre blocs de 72-128 px, amb
+títols de fins a 80 px que empenyien el contingut útil fora de la primera
+pantalla. El tipus de lletra també es llegia com una barreja de veus: pes 800
+en xifres, sobretítols i el wordmark, pes 700 als títols, i mides fixes de
+0,62–0,7 rem en taules i marques, algunes per sota de 12 px.
+
+S'han mirat webs de consulta i dades amb molta permanència (GOV.UK, Our World
+in Data, Idescat, Open Data Barcelona, data.europa.eu, data.gov.uk) i totes
+comparteixen el mateix patró: una sola família tipogràfica (GDS Transport,
+Lato, Open Sans, Inter) amb dos o tres pesos com a molt, cos de 16 px,
+jerarquia per mida i pes, i una escala d'espaiat de 16-40 px entre blocs.
+
+Això es tradueix aquí en:
+
+- **Una sola veu tipogràfica**: Archivo per a tot (la regla d'identitat no
+  canvia). Els títols van en 700 i el wordmark en 800, com manava l'identitat;
+  les xifres grans passen de 800 a 700 i els textos fixes de menys de 12 px
+  passen tots als tokens (`--t-2xs` o `--t-xs`). El mono queda només per a
+  identificadors i rutes, amb una mida relativa coherent (`0.9em`).
+- **Escala d'espaiat comprimida**: `--e-5` 1,25 rem, `--e-6` 1,75 rem,
+  `--e-7` 2,5 rem, `--e-8` 3,5 rem i `--e-9` 4,5 rem. El que abans era un
+  buit de 104 px entre seccions ara són 40 px; el ritme es manté perquè les
+  separacions internes (targetes, llistes, taules) també es redueixen.
+- **Escala tipogràfica continguda**: cos 16 px, `--t-l` 18 px, `--t-xl`
+  fins a 24 px, `--t-2xl` fins a 34 px i `--t-hero` fins a 52 px. El títol de
+  portada, els capçals de pàgina i els de secció comparteixen la mateixa
+  relació (~1,4×).
+- **Densitat de dades**: les targetes de xifres i els blocs passen a
+  `padding` de 16-20 px, les pestanyes i botons a 38-40 px d'alçada, i les
+  taules a 8 px de padding vertical. A 2560 px la graella de xifres ja no
+  deixa mitja fila buida i a 390 px les xifres van de dues en dues.
+- **Amplada**: `--ample` passa de 96 rem a 100 rem (1600 px) per aprofitar la
+  pantalla de 27" sense estirar les línies, que es queden dins `--mesura`
+  (68-72 ch) i `--mesura-text` (64-68 ch).
+
+Els canvis són només a `web/src/` (tokens i espaiat de les vistes); no toquen
+dades, rutes ni copy.
+
+## 90. Els enllaços trencats són del manteniment de l'ajuntament, no errors nostres
+
+Un document que l'ajuntament enllaça i que el servidor ja no serveix (404 o
+410) no és una baixada que hagi fallat: és un enllaç publicat que apunta a un
+fitxer que ja no hi és. Fins ara aquests documents quedaven barrejats amb els
+errors de lectura (timeouts, portals caiguts, extraccions fallides) i
+s'inflaven les xifres que la fitxa atribuïa a la nostra feina. Ara es compten a
+part, amb nom propi, i diuen com es manté la web de l'ajuntament sense
+acusar-lo de res: el portal o la web municipal encara els publiquen, però el
+servidor respon 404 o 410 quan els demanem.
+
+Al corpus hi ha **18.833 enllaços trencats en 603 municipis** i **1.538 edictes
+que el tauler electrònic ja ha retirat**. La meitat dels trencats són de
+`dibaaps.diba.cat` (11.969, la situació que descriu la decisió 83), seguits de
+`tauler.seu.cat` (886), `media.seu-e.cat` (559) i `seu-e.cat` (277); per tipus,
+manen `pressupost` (6.537), `convocatories-personal` (3.471),
+`ordenances-reguladores` (3.203), `calendaris-padrons` (1.895) i
+`pagina-portal` (1.582). Els edictes retirats es compten sols perquè no són un
+enllaç mort: el tauler deixa de servir-los quan acaba el termini.
+
+Què canvia:
+
+- **`scripts/lib/estat-municipi.mjs`** defineix `estatEnllac()` (404/410 →
+  `trencat`; «ja no és visible al tauler (retirat)» → `retirat`) i
+  `construeixEnllacos()`, que compta per host i per tipus i desa fins a 60
+  enllaços amb títol, data i URL. Els enllaços permanents surten de
+  `lectura.errors` i de `fonts.errors`: no són errors de lectura nostres.
+- **`indexa-web.mjs`** escriu `enllacos.json` per municipi i passa les xifres
+  (trencats, retirats, hosts i tipus) a `estat.json` (`ajuntament.enllacos`),
+  que és el que la fitxa té a la mà de seguida; la llista viatja a part amb la
+  resta de càrrega diferida.
+- **`Municipi.vue`** té la secció 7 «Enllaços trencats» amb la frase de dalt
+  (també a «Estat de les dades»), els xips per host, la llista dins un
+  `<details>` (els primers 40) i el peu «Comprovat el …». No compta com a
+  document ni com a error de lectura.
+- **El motor ja no els reintenta.** `ERROR_PERMANENT` a `ingesta.py` i
+  `portal.py` cobria els 404/410 i els retirats des d'abans; ara la decisió és
+  explícita i els errors permanents queden fora de la cua de reintents. Per
+  repassar-los a posta (si un ajuntament torna a publicar els fitxers),
+  `reintenta-errors.py --trencats` posa `MUNICIPIA_REINTENTA_TRENCATS=1` a
+  l'entorn del motor i els dos mòduls deixen de tractar-los com a permanents
+  durant aquella passada.
+
+De passada s'ha revisat el català de les vistes: «sense adorns», «La barra
+mesura els dies», «En termes absoluts», «Neteja els filtres» (a `Dades` i
+`Plens`), «cercador o persona que hi vulgui consultar» i «revisats» a `Agents`,
+«dades personals de les persones que el mantenen» a `Privacitat`, «la consulta
+bàsica ha de ser directa» a `Plans`, «els publiquen els ajuntaments» a
+`AvisLegal` i els accents que faltaven a `functions/api/pdf.js`,
+`functions/text/[[path]].js` i `scripts/publica-text.mjs`.

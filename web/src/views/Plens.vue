@@ -328,7 +328,7 @@ function teOrdre(sessio) {
         {{ visibles.length }} de {{ sessions.length }} sessions
         <template v-if="filtreAny || filtreOrgan || consulta">
           · <button type="button" class="net" @click="filtreAny = null; filtreOrgan = null; consulta = ''">
-            treu els filtres
+            Neteja els filtres
           </button>
         </template>
       </p>
@@ -399,12 +399,12 @@ function teOrdre(sessio) {
 }
 
 .cap {
-  padding: var(--e-6) 0 var(--e-6);
+  padding: var(--e-5) 0 var(--e-5);
   border-bottom: 2px solid var(--ink);
 }
 
 .cap .titular {
-  font-size: clamp(1.9rem, 3vw, 2.75rem);
+  font-size: clamp(1.625rem, 2.2vw, 2.125rem);
   margin: 0;
 }
 
@@ -490,7 +490,7 @@ function teOrdre(sessio) {
 }
 
 .grup {
-  margin-bottom: var(--e-7);
+  margin-bottom: var(--e-6);
 }
 
 .any-capitol {
@@ -526,24 +526,24 @@ function teOrdre(sessio) {
 }
 
 .data {
-  font-size: 0.8rem;
+  font-size: var(--t-xs);
   min-width: 9.5rem;
   color: var(--ink);
 }
 
 .hora {
-  font-size: 0.8rem;
+  font-size: var(--t-xs);
   color: var(--ink-soft);
 }
 
 .organ {
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: var(--t-m);
 }
 
 .numero {
   font-weight: 400;
-  font-size: 0.75rem;
+  font-size: var(--t-xs);
   color: var(--ink-faint);
   margin-left: 0.35rem;
 }
@@ -563,7 +563,7 @@ function teOrdre(sessio) {
 }
 
 .lloc {
-  font-size: 0.8rem;
+  font-size: var(--t-xs);
   color: var(--ink-faint);
 }
 
@@ -580,7 +580,7 @@ function teOrdre(sessio) {
   display: inline-flex;
   align-items: baseline;
   gap: 0.4rem;
-  font-size: 0.8rem;
+  font-size: var(--t-xs);
   color: var(--ink);
   border-bottom: 1px solid var(--rule-strong);
   text-decoration: none;
@@ -600,7 +600,7 @@ function teOrdre(sessio) {
 .obre-ordre {
   font: inherit;
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: var(--t-2xs);
   background: transparent;
   border: 0;
   padding: 0.35rem 0 0;
@@ -614,7 +614,7 @@ function teOrdre(sessio) {
   padding: 0.75rem 0.9rem;
   background: var(--paper-alt);
   border-left: 3px solid var(--groc);
-  font-size: 0.85rem;
+  font-size: var(--t-s);
   line-height: 1.55;
 }
 
@@ -721,7 +721,7 @@ function teOrdre(sessio) {
 }
 
 .crono-mes-nom {
-  font-size: 0.55rem;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
   line-height: 1;
 }
@@ -741,7 +741,7 @@ function teOrdre(sessio) {
 }
 
 .crono-minim-text {
-  font-size: 0.6rem;
+  font-size: var(--t-2xs);
   color: var(--accent);
   white-space: nowrap;
 }

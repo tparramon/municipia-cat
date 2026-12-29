@@ -176,13 +176,13 @@ const grups = computed(() =>
 }
 
 .codi {
-  font-size: 0.72rem;
+  font-size: var(--t-2xs);
   white-space: nowrap;
   color: var(--ink-soft);
 }
 
 .num-local {
-  font-size: 0.68rem;
+  font-size: var(--t-2xs);
   white-space: nowrap;
   color: var(--ink-faint);
 }
@@ -240,13 +240,13 @@ const grups = computed(() =>
 }
 
 .slot-id {
-  font-size: 0.7rem;
+  font-size: var(--t-2xs);
 }
 
 .slot-estat,
 .slot-codis {
   color: var(--ink-faint);
-  font-size: 0.66rem;
+  font-size: var(--t-2xs);
 }
 
 @media (max-width: 720px) {

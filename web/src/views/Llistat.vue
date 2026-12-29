@@ -608,15 +608,15 @@ onMounted(async () => {
 /* ---- Portada ---------------------------------------------------------- */
 
 .heroi {
-  padding: var(--e-7) 0 var(--e-7);
+  padding: var(--e-6) 0 var(--e-6);
   border-bottom: 2px solid var(--ink);
 }
 
 .heroi-titular {
   font-size: var(--t-hero);
-  max-width: 26ch;
-  line-height: 1;
-  letter-spacing: -0.04em;
+  max-width: 30ch;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
 }
 
 /* El text de presentació i el cercador comparteixen fila: qui arriba ja sap
@@ -624,9 +624,9 @@ onMounted(async () => {
 .portada-cos {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 32rem);
-  gap: var(--e-4) var(--e-8);
+  gap: var(--e-4) var(--e-6);
   align-items: end;
-  margin-top: var(--e-6);
+  margin-top: var(--e-5);
 }
 
 .portada-cos .entradeta {
@@ -686,7 +686,7 @@ onMounted(async () => {
 }
 
 .xifres-portada {
-  margin-top: var(--e-7);
+  margin-top: var(--e-6);
 }
 
 .accions-portada {
@@ -707,22 +707,22 @@ onMounted(async () => {
 /* ---- Què hi pots fer --------------------------------------------------- */
 
 .casos {
-  margin: var(--e-8) 0 0;
+  margin: var(--e-7) 0 0;
 }
 
 .casos .subtitular {
-  margin-bottom: var(--e-5);
+  margin-bottom: var(--e-4);
 }
 
 .casos-graella {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--e-5);
+  gap: var(--e-4);
 }
 
 .cas {
-  padding: var(--e-6);
-  gap: var(--e-3);
+  padding: var(--e-5) var(--e-4);
+  gap: var(--e-2);
 }
 
 .cas-etiqueta {
@@ -761,7 +761,7 @@ onMounted(async () => {
 /* ---- Aquesta setmana ---- */
 
 .setmana {
-  margin: var(--e-8) 0 0;
+  margin: var(--e-7) 0 0;
 }
 
 .setmana-llista {
@@ -869,7 +869,7 @@ a.setmana-titol:hover {
 /* ---- Comarques ---- */
 
 .comarques {
-  margin: var(--e-8) 0 0;
+  margin: var(--e-7) 0 0;
 }
 
 .comarques :deep(.barres.llargues .barra-fila) {
@@ -885,7 +885,7 @@ a.setmana-titol:hover {
 /* ---- Directori ---- */
 
 .directori {
-  margin: var(--e-8) 0 0;
+  margin: var(--e-7) 0 0;
   scroll-margin-top: 6rem;
 }
 
@@ -956,7 +956,7 @@ a.setmana-titol:hover {
 }
 
 .fletxa {
-  font-size: 0.62rem;
+  font-size: var(--t-2xs);
   line-height: 1;
   color: var(--ink-faint);
 }

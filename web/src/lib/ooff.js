@@ -59,6 +59,10 @@ export function novetatsDe(ine) {
   return dadesDe(ine, 'novetats.json')
 }
 
+export function enllacosDe(ine) {
+  return dadesDe(ine, 'enllacos.json')
+}
+
 export async function familiaDe(ine, familiaId) {
   const dades = await dadesDe(ine, `families/${encodeURIComponent(familiaId)}.json`)
   return dades?.familia ?? null

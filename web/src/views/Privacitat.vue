@@ -20,7 +20,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
       <p>
         El responsable de MunicipIA és el projecte MunicipIA, obert i
         col·laboratiu, que no té ànim de lucre. No publiquem dades personals
-        del seu manteniment. Per a qualsevol qüestió de privacitat o per
+        de les persones que el mantenen. Per a qualsevol qüestió de privacitat o per
         exercir els teus drets, <Correu compte="incidencies" text="escriu-nos" />.
       </p>
       <p>

@@ -481,7 +481,7 @@ function indentacio(fila) {
 .fitxa {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.9rem;
+  font-size: var(--t-s);
   border-top: 2px solid var(--ink);
 }
 
@@ -531,7 +531,7 @@ function indentacio(fila) {
 .any-boto {
   font: inherit;
   font-family: var(--mono);
-  font-size: 0.75rem;
+  font-size: var(--t-xs);
   cursor: pointer;
   background: transparent;
   border: 1px solid var(--rule);
@@ -561,7 +561,7 @@ function indentacio(fila) {
 }
 
 .recompte {
-  font-size: 0.72rem;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
   margin: 0 0 0.75rem;
 }
@@ -575,7 +575,7 @@ function indentacio(fila) {
 .taula {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.85rem;
+  font-size: var(--t-s);
 }
 
 .taula th {
@@ -625,7 +625,7 @@ function indentacio(fila) {
 }
 
 .cap-fletxa {
-  font-size: 0.62rem;
+  font-size: var(--t-2xs);
   line-height: 1;
   opacity: 0.45;
 }

@@ -427,7 +427,7 @@ const linies = [
   '- Cada municipi té un catàleg propi: `/text/<ine>/index.json`, amb una entrada',
   '  per document (id, títol, data, secció del portal, URL oficial, paraules,',
   '  pàgines i el camí del fitxer de text).',
-  '  Les entrades amb estat no-publicada o modificada no tenen text: el camp',
+  '  Les entrades amb estat no-publicada o referenciada no tenen text: el camp',
   '  motiu diu per què i on s\'ha buscat.',
   '- Cada document és markdown amb frontmatter YAML i es pot llegir directament:',
   '  `/text/<ine>/<id>.md`.',
@@ -437,8 +437,8 @@ const linies = [
   '- Els endpoints, els formats i la llicència: `/.well-known/municipia.json`.',
   '- Els documents originals són sempre al portal oficial del municipi; aquí no',
   '  se n\'allotja cap còpia binària.',
-  '- Si una peticio automatica rep un 403 amb `error code: 1010`, es la',
-  '  proteccio anti-bot del domini `pages.dev` (no pas el corpus): torna-ho a',
+  '- Si una petició automàtica rep un 403 amb `error code: 1010`, és la',
+  '  protecció anti-bot del domini `pages.dev` (no pas el corpus): torna-ho a',
   '  demanar al domini municipia.cat amb un `User-Agent` identificatiu',
   '',
   '## Planejament urbanístic',
@@ -658,7 +658,7 @@ await writeFile(resolve(PUBLIC, 'robots.txt'), robots, 'utf8')
 
 // `.well-known/municipia.json`: el manifest de descobriment per a agents. Diu
 // on és cada cosa, amb quin format, quina llicència té i com es cita, sense
-// haver de llegir la web (que es una SPA).
+// haver de llegir la web (que és una SPA).
 await mkdir(resolve(PUBLIC, '.well-known'), { recursive: true })
 const manifestAgents = {
   nom: 'MunicipIA',

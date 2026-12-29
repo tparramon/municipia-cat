@@ -357,7 +357,7 @@ function externUrl(d) {
   display: flex;
   flex-wrap: wrap;
   gap: var(--e-2);
-  margin: var(--e-6) 0 0;
+  margin: var(--e-4) 0 0;
   font-size: var(--t-xs);
   color: var(--ink-faint);
 }
@@ -369,11 +369,11 @@ function externUrl(d) {
 /* No es diu `.cap-seccio`: aquest nom és el patró global de títol+nota en dues
    columnes i aquí el que hi ha és la capçalera de la pàgina. */
 .cap-pagina {
-  padding-top: var(--e-5);
+  padding-top: var(--e-4);
 }
 
 .cap-pagina .titular {
-  font-size: clamp(1.9rem, 3vw, 2.75rem);
+  font-size: clamp(1.625rem, 2.2vw, 2.125rem);
   max-width: 42ch;
   margin: 0;
 }
@@ -388,7 +388,7 @@ function externUrl(d) {
 }
 
 .grup-docs + .grup-docs {
-  margin-top: var(--e-7);
+  margin-top: var(--e-6);
 }
 
 .recompte-grup {
@@ -399,7 +399,7 @@ function externUrl(d) {
 }
 
 .bloc {
-  padding: var(--e-5) 0 var(--e-6);
+  padding: var(--e-4) 0 var(--e-5);
 }
 
 
@@ -441,7 +441,7 @@ function externUrl(d) {
 }
 
 .taula-seccio + .taula-seccio {
-  margin-top: var(--e-7);
+  margin-top: var(--e-6);
 }
 
 
@@ -530,7 +530,7 @@ function externUrl(d) {
   padding: 0.7rem 0.9rem;
   border-left: 3px solid var(--accent);
   background: var(--paper-alt);
-  font-size: 0.88rem;
+  font-size: var(--t-s);
 }
 
 .doc-enllac {
@@ -565,7 +565,7 @@ a.doc-enllac:hover .doc-titol {
 
 .doc-meta {
   text-align: right;
-  font-size: 0.7rem;
+  font-size: var(--t-2xs);
   color: var(--ink-faint);
 }
 
