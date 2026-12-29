@@ -1,0 +1,4246 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--d332c6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "- 05-factures juliol, agost 2024"
+url: "https://seu-e.cat/documents/822132/0/2024-7-8-FACTURES+JULIOL+AGOST.pdf/7dde46e6-0d15-4cdd-b78c-95dd427d9ddc"
+data: "2024"
+pdf: "https://seu-e.cat/documents/822132/0/2024-7-8-FACTURES+JULIOL+AGOST.pdf/7dde46e6-0d15-4cdd-b78c-95dd427d9ddc"
+pagines: 129
+paraules: 46401
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1582|A28421170|ADENOR ENERGY,<br>S.A|CRT0025276|Registrada|2024<br>03<br>130<br>22103||138,41||||138,41|
+|14/05/2024|CARBURANT<br>LOCAL 11/04/|VEHICLES POLICIA<br>2024 A 22/04/2024|30/04/2024|||||||||
+|F/2024/1637|G08918773|CLUB DE TIR DE<br>PRECISIÓ TERRASSA|24-01|Registrada|2024<br>03<br>130<br>22699||490,05||2024<br>20001<br>% Descuento:<br>Base Imponible:|76,95<br>405,00<br>19,00|490,05|
+|23/05/2024|CESSIÓ ÚS I<br>27,28 I 29 DE|NSTALACIONS DE TIR<br>FEBRER|23/05/2024|||||||||
+|F/2024/1643<br>24/05/2024|A63207492<br>MANTENIME<br>POLICIA LOC|APPLUS - LGAI<br>TECHNOLOGICAL<br>CENTER, S.A.<br>NT ETILOMETRE<br>AL|0124011958<br>23/05/2024|Registrada|2024<br>03<br>130<br>21300||597,74||||597,74|
+|F/2024/1707|B64692916|PORTACABOT, SL|2024088|Registrada|2024<br>04<br>1521<br>22703||3.593,70||||3.593,70|
+|31/05/2024|SERVEI GES<br>REHABILITAC<br>2024|TIÓ OFICINA TÈCNICA<br>IÓ HABITATGES MAIG|31/05/2024|||||||||
+|F/2024/1715<br>31/05/2024|B66545963<br>ADQUISICIÓ<br>CÀMERA POL|MAC UNIFORMES, SL<br>PISTOLA TÀSSER I<br>ICIA LOCAL|FV24/24203<br>31/05/2024|Registrada|2024<br>03<br>130<br>62501<br>2024 / 2 / POLIC / 1 / 1|AD:220240005480|7.057,91||||7.057,91|
+|F/2024/1723|B65001893|DRAGCLIC, S.L.|Factura 897|Registrada|2024<br>03<br>130<br>21900|AD:220240001068|483,87||||483,87|
+|02/06/2024|MANTENIME<br>POLICIA LOC|NT PROGRAMA<br>AL JUNY 2024|02/06/2024|||||||||
+|F/2024/1725|43680283V|GOMEZ MACIA,<br>FRANCISCO JOSÉ|1829 2024|Registrada|2024<br>03<br>130<br>22699||304,92||2024<br>20001<br>% Descuento:<br>Base Imponible:|37,80<br>252,00<br>15,00|304,92|
+|02/06/2024|PROCES POL<br>INTERI|ICIA LOCAL CAPORAL|02/06/2024|||||||||
+
+<!-- pàgina 2 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1743|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,|1240175307|Registrada|2024<br>03<br>130<br>64800|AD:220240002013|680,52||||1.235,03|
+|||<br>SA|||2024<br>03<br>130<br>21400|AD:220240002013|318,64|||||
+||||||2024<br>02<br>920<br>22400|AD:220240002013|235,87|||||
+|03/06/2024|QUOTA ARRE<br>VEHICLE POL<br>JUNY 2024 8/|NDAMENT FINANCER<br>ICIAL FORD KUGA -<br>48|31/05/2024|||||||||
+|F/2024/1751|A80292667|ALD AUTOMOTIVE,<br>S.A.U|183 240531183002437|Registrada|2024<br>03<br>130<br>64800|AD:220240002573|789,32||||1.356,05|
+||||||2024<br>03<br>130<br>21400|AD:220240002573|331,92|||||
+||||||2024<br>02<br>920<br>22400|AD:220240002573|234,81|||||
+|04/06/2024|ARRENDAME<br>VEHICLE POL<br>ATECA MAIG|NT FINANCER<br>ICIA LOCAL SEAT<br>2024|31/05/2024|||||||||
+|F/2024/1755|B64146632|COOLTRA MOTOS, SL.|1- 1055653|Registrada|2024<br>03<br>130<br>64800|AD:220240002474|308,92||||672,76|
+||||||2024<br>03<br>130<br>35800|AD:220240002474|33,64|||||
+||||||2024<br>03<br>130<br>21400|AD:220240002474|61,10|||||
+||||||2024<br>02<br>920<br>22400|AD:220240002474|269,10|||||
+|04/06/2024|ARRENDAME<br>VEHICLE POL<br>ATECA MAIG|NT FINANCER<br>ICIA LOCAL SEAT<br>2024|14/05/2024|||||||||
+|F/2024/1759|A63207492|APPLUS - LGAI<br>TECHNOLOGICAL<br>CENTER, S.A.|0124013122|Registrada|2024<br>03<br>130<br>21300||477,95||||477,95|
+|04/06/2024|MANTENIME<br>POLICIA LOC|<br>NT PISTOLA LASER<br>AL|04/06/2024|||||||||
+|F/2024/1768<br>05/06/2024|B97611164<br>VESTUARI P|INSIGNA UNIFORMES,<br>SL<br>OLICIA LOCAL|FV2401981<br>05/06/2024|Registrada|2024<br>03<br>130<br>22104|AD:220240008386|63,16||||63,16|
+
+<!-- pàgina 3 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1775|B63211643|MARCTECNIC<br>POLINYA, S. L.|14629|Registrada|2024<br>03<br>130<br>22199||26,17||||26,17|
+|05/06/2024|COMPRA MA<br>POLICIA LOC|TERIAL OFICINA<br>AL|05/06/2024|||||||||
+|F/2024/1787|47154606Y|CAPEL SANCHEZ,<br>NOEMI|24218N|Registrada|2024<br>11<br>3260<br>22610||465,25||||465,25|
+|06/06/2024|SUBMINISTR<br>- ACTIVITAT|AMENT 33 TANGRAMS<br>EDUCACIÓ|05/06/2024|||||||||
+|F/2024/1804|52392120Y|MUELAS NAVARRETE,<br>RAFAEL|1 240064|Registrada|2024<br>03<br>130<br>20400|AD:220240003363|544,50||||544,50|
+|10/06/2024|SERVEI GRU<br>MAIG 2024|A POLICIA LOCAL|31/05/2024|||||||||
+|F/2024/1806|B58696683|SUMINISTROS SANTA<br>PERPETUA, SL|1-387|Registrada|2024<br>18<br>451<br>22199||17,55||||17,55|
+|10/06/2024|COMPRA SA<br>BRIGADA|C PROPAM - MATERIAL|30/05/2024|||||||||
+|F/2024/1811|A28421170|ADENOR ENERGY,<br>S.A|CRT0026349|Registrada|2024<br>18<br>451<br>22103||178,40||||178,40|
+|10/06/2024|CARBURANT<br>16/05/2024|VEHICLE BRIGADA -|31/05/2024|||||||||
+|F/2024/1817|U66332040|RICOH, SISTEMAS<br>UTE|28116|Registrada|2024<br>03<br>130<br>21500||161,63||||161,63|
+|10/06/2024|COPIES FOT<br>LOCAL ABRIL|OCOPIADORA POLICIA<br>2024|04/06/2024|||||||||
+|F/2024/1828|B58951328|IBERVALLES, SLU|A      485|Registrada|2024<br>16<br>231<br>21400||771,74||||771,74|
+|11/06/2024|MANTENIME<br>SOCIALS|NT VEHICLE SERVEIS|10/06/2024|||||||||
+|F/2024/1834|B59421867|GUANTES BASPIN,<br>S.L.|INV/2024/06/0031|Registrada|2024<br>21<br>337<br>22199||87,59||||87,59|
+|11/06/2024|ROBA CONS|ERGE EL ROURE|10/06/2024|||||||||
+
+<!-- pàgina 4 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1835<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 10/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 10/05/2024|0275 PLR401N0224486<br>04/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|67,28||||67,28|
+|F/2024/1836<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1240 PNR401N0252371<br>05/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|65,05||||65,05|
+|F/2024/1837<br>12/06/2024|A81948077<br>CONSUM EL<br>COTXES ELE<br>POLICIA DEL<br>31/05/2024|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CARREGA<br>CTRICS SITUATS A LA<br>30/04/2024 A|0303 PMR401N0336942<br>10/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|326,31||||326,31|
+|F/2024/1838|A81948077|ENDESA<br>ENERGIA,S.A.|1668 PPR401N0058415|Registrada|2024<br>18<br>9290<br>22100<br>2024<br>18<br>9290<br>22100|AD:220240001081<br>AD:220240007214|30,62<br>109,24||||139,86|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC LOCAL ACIDS<br>24 A 31/05/2024|05/06/2024|||||||||
+|F/2024/1839|A81948077|ENDESA<br>ENERGIA,S.A.|1626 PPR401N0059664|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|91,34||||91,34|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024|||||||||
+|F/2024/1840|A81948077|ENDESA<br>ENERGIA,S.A.|1611 PPR401N0059661|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|123,04||||123,04|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024|||||||||
+|F/2024/1841|A81948077|ENDESA<br>ENERGIA,S.A.|1653 PPR401N0061099|Registrada|2024<br>18<br>9293<br>22102|AD:220240000064|1.039,35||||1.039,35|
+|12/06/2024|CONSUM EL<br>30/04/2024 A|ECTRIC EL ROURE DEL<br>31/05/2024|07/06/2024|||||||||
+
+<!-- pàgina 5 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1842<br>12/06/2024|A81948077<br>CONSUM EL<br>VILA DEL 30/|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ESCOLA DE LA<br>04/2024 A 31/05/2024|1593 PPR401N0061141<br>07/06/2024|Registrada|2024<br>18<br>3230<br>22100|AD:220240007214|878,13||||878,13|
+|F/2024/1843|A81948077|ENDESA<br>ENERGIA,S.A.|1626 PPR401N0061100|Registrada|2024<br>18<br>337<br>22100<br>2024<br>18<br>337<br>22100|AD:220240006089<br>AD:220240007214|138,40<br>33,59||||171,99|
+|12/06/2024|CONSUM EL<br>JOVES DE 30|ECTRIC CASAL DE<br>/04/2024 A 31/05/2024|07/06/2024|||||||||
+|F/2024/1844<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC EBM GINESTA<br>24 A 31/05/2024|1651 PPR401N0061101<br>07/06/2024|Registrada|2024<br>18<br>3231<br>22102|AD:220240000064|352,70||||352,70|
+|F/2024/1845|A81948077|ENDESA<br>ENERGIA,S.A.|1698 PPR401N0060321|Registrada|2024<br>18<br>342<br>22100|AD:220240008363|220,14||||220,14|
+|12/06/2024|CONSUM EL<br>MUNICIPAL D<br>31/05/2024|ECTRIC PISCINA<br>EL 30/04/2024 A|06/06/2024|||||||||
+|F/2024/1846|A81948077|ENDESA<br>ENERGIA,S.A.|1611 PPR401N0059665|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|80,91||||80,91|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024|||||||||
+|F/2024/1847|A81948077|ENDESA<br>ENERGIA,S.A.|0865 PPR401N0060706|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|157,15||||157,15|
+|12/06/2024|CONSUM EL<br>DEL 01/04/20|ECTRIC ENLL.PUBLIC<br>24 A 02/06/2024|06/06/2024|||||||||
+|F/2024/1848|A81948077|ENDESA<br>ENERGIA,S.A.|1626 PPR401N0062170|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|500,94||||500,94|
+|12/06/2024|CONSUM EL<br>AJUNTAMEN<br>31/05/2024|ECTRIC EDIFICI<br>T DE 30/04/2024 A|10/06/2024|||||||||
+
+<!-- pàgina 6 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1849|A81948077|ENDESA<br>ENERGIA,S.A.|1919 PPR401N0062386|Registrada|2024<br>18<br>333<br>22100|AD:220240001081|27,96||||168,60|
+||||||2024<br>18<br>333<br>22100|AD:220240003376|140,64|||||
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC CENTRE CIVIC<br>24 A 31/05/2024|10/06/2024|||||||||
+|F/2024/1850|A81948077|ENDESA<br>ENERGIA,S.A.|1630 PPR401N0062171|Registrada|2024<br>18<br>3231<br>22100<br>2024<br>18<br>3231<br>22100|AD:220240006088<br>AD:220240007214|31,60<br>269,77||||301,37|
+|12/06/2024|CONSUM EL<br>BADABADOC<br>31/05/2024|ECTRIC EBM<br>DEL 30/04/2024 A|10/06/2024|||||||||
+|F/2024/1851|A81948077|ENDESA<br>ENERGIA,S.A.|1611 PPR401N0062169|Registrada|2024<br>18<br>3230<br>22100|AD:220240007214|619,33||||619,33|
+|12/06/2024|CONSUM EL<br>ROSER CAP<br>A 31/05/2024|ECTRIC ESCOLA<br>DEVILA DEL 30/04/2024|10/06/2024|||||||||
+|F/2024/1856|A81948077|ENDESA<br>ENERGIA,S.A.|0315 PMR401N0303778|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|103,61||||103,61|
+|12/06/2024|CONSUM EL<br>DE PAU DEL<br>16/04/2024|ECTRIC LOCAL JUTJAT<br>18/02/2024 A|04/06/2024|||||||||
+|F/2024/1857<br>12/06/2024|A81948077<br>CONSUM EL<br>COTXES ELE<br>POLICIA DE 3|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CARREGA<br>CTRICS SITUATS A LA<br>1/03/2024 A 30/04/2024|0297 PMR401N0305013<br>04/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|306,77||||306,77|
+|F/2024/1858|A81948077|ENDESA<br>ENERGIA,S.A.|1415 PNR401N0234417|Registrada|2024<br>18<br>451<br>22100<br>2024<br>18<br>451<br>22100|AD:220240006092<br>AD:220240007214|8,10<br>176,70||||184,80|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC NAU BRIGADA<br>24 A 30/04/2024|04/06/2024|||||||||
+
+<!-- pàgina 7 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1859|A81948077|ENDESA<br>ENERGIA,S.A.|1411 PNR401N0234416|Registrada|2024<br>18<br>430<br>22100<br>2024<br>18<br>430<br>22100|AD:220240006091<br>AD:220240007214|66,76<br>318,84||||385,60|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC CAN GAVARRA<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1860<br>12/06/2024|A81948077<br>CONSUM EL<br>ZONA ANTIG<br>DEL 31/03/20|ENDESA<br>ENERGIA,S.A.<br>ECRIC ENLL.PUBLIC<br>A ESCOLA POLINYA<br>24 A 30/04/2024|1390 PNR401N0234418<br>04/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|165,38||||165,38|
+|F/2024/1861<br>12/06/2024|A81948077<br>CONSUM EL<br>COTXES ELE<br>VICTOR CAT<br>30/04/2024|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CARREGA<br>CTRICS SITUATS AL C/<br>ALÀ DEL 26/03/2024 A|0038 PNR401N0238785<br>04/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|111,48||||111,48|
+|F/2024/1862<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 29/02/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|0874 PNR401N0239152<br>04/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|305,04||||305,04|
+|F/2024/1863<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 31/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|1217 PNR401N0239148<br>04/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|23,86||||23,86|
+|F/2024/1864|A81948077|ENDESA<br>ENERGIA,S.A.|0855 PNR401N0239137|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|136,91||||136,91|
+|12/06/2024|CONSUM EL<br>DEL 29/02/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1865|A81948077|ENDESA<br>ENERGIA,S.A.|1162 PNR401N0239402|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|47,31||||47,31|
+|12/06/2024|CONSUM EL<br>DEL 03/03/20|ECTRIC ENLL.PUBLIC<br>24 A 04/05/2024|04/06/2024|||||||||
+
+<!-- pàgina 8 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1866|A81948077|ENDESA<br>ENERGIA,S.A.|0781 PNR401N0239341|Registrada|2024<br>2024|18<br>1622<br>22100<br>18<br>1622<br>22100|AD:220240004717<br>AD:220240007218|16,43<br>65,86||||82,29|
+|12/06/2024|CONSUM EL<br>DEL 02/03/20|ECTRIC DEIXALLERIA<br>24 A 03/05/2024|04/06/2024||||||||||
+|F/2024/1867|A81948077|ENDESA<br>ENERGIA,S.A.|1255 PNR401N0239145|Registrada|2024|18<br>165<br>22100|AD:220240001081|21,05||||21,05|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024||||||||||
+|F/2024/1868|A81948077|ENDESA<br>ENERGIA,S.A.|0781 PNR401N0239401|Registrada|2024|18<br>920<br>22100|AD:220240001081|286,65||||286,65|
+|12/06/2024|CONSUM EL<br>PIRINEOS DE<br>04/05/2024|ECTRIC LOCAL<br>L 04/03/2024 A|04/06/2024||||||||||
+|F/2024/1869<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 31/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|1217 PNR401N0239138<br>04/06/2024|Registrada|2024|18<br>165<br>22100|AD:220240001081|20,98||||20,98|
+|F/2024/1870<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 29/02/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|0889 PNR401N0239151<br>04/06/2024|Registrada|2024|18<br>165<br>22100|AD:220240001081|292,46||||292,46|
+|F/2024/1871<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 31/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|1221 PNR401N0239143<br>04/06/2024|Registrada|2024|18<br>165<br>22100|AD:220240001081|80,91||||80,91|
+|F/2024/1872|A81948077|ENDESA<br>ENERGIA,S.A.|0743 PNR401N0239403|Registrada|2024|18<br>165<br>22100|AD:220240001081|220,34||||220,34|
+|12/06/2024|CONSUM EL<br>DEL 02/03/20|ECTRIC ENLL.PUBLIC<br>24 A 04/05/2024|04/06/2024||||||||||
+
+<!-- pàgina 9 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1873|A81948077|ENDESA<br>ENERGIA,S.A.|0758 PNR401N0239400|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|242,65||||242,65|
+|12/06/2024|CONSUM EL<br>DEL 03/03/20|ECTRIC ENLL.PUBLIC<br>24 A 04/05/2024|04/06/2024|||||||||
+|F/2024/1874<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 31/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|1236 PNR401N0239147<br>04/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|79,82||||79,82|
+|F/2024/1875<br>12/06/2024|A81948077<br>CONSUM GA<br>CAPDEVILA D<br>05/04/2024|ENDESA<br>ENERGIA,S.A.<br>S ESCOLA ROSER<br>EL 06/03/2024 A|1231 P0Z401Y0545130<br>22/05/2024|Registrada|2024<br>18<br>3230<br>22102|AD:220240000064|4.748,32||||4.748,32|
+|F/2024/1876|A81948077|ENDESA<br>ENERGIA,S.A.|1128 P0Z401Y0545131|Registrada|2024<br>18<br>342<br>22102|AD:220240000064|795,68||||795,68|
+|12/06/2024|CONSUM GA<br>DEL 06/03/20|S CAMP DE FUTBOL<br>24 A 05/04/2024|22/05/2024|||||||||
+|F/2024/1877|A81948077|ENDESA<br>ENERGIA,S.A.|0699 PNR401N0234505|Registrada|2024<br>18<br>165<br>22100|AD:220240006086|642,53||||642,53|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1878|A81948077|ENDESA<br>ENERGIA,S.A.|0777 PNR401N0239285|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|190,54||||190,54|
+|12/06/2024|CONSUM EL<br>DEL 02/03/20|ECTRIC ENLL.PUBLIC<br>24 A 01/05/2024|04/06/2024|||||||||
+|F/2024/1879|A81948077|ENDESA<br>ENERGIA,S.A.|1236 PNR401N0239139|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|63,49||||63,49|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1880|A81948077|ENDESA<br>ENERGIA,S.A.|1221 PNR401N0252367|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|21,22||||21,22|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024|||||||||
+
+<!-- pàgina 10 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1881|A81948077|ENDESA<br>ENERGIA,S.A.|1039 P0Z401Y0545128|Registrada|2024|18<br>3231<br>22102|AD:220240000064|982,48||||982,48|
+|12/06/2024|CONSUM GA<br>06/03/2024 A|S EBM GINESTA DEL<br>05/04/2024|22/05/2024||||||||||
+|F/2024/1882<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 31/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|1217 PNR401N0239169<br>04/06/2024|Registrada|2024|18<br>165<br>22100|AD:220240001081|191,72||||191,72|
+|F/2024/1883<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 02/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 04/05/2024|0743 PNR401N0239404<br>04/06/2024|Registrada|2024|18<br>165<br>22100|AD:220240001081|221,16||||221,16|
+|F/2024/1884|A81948077|ENDESA<br>ENERGIA,S.A.|0601 P0Z401Y0540776|Registrada|2024|18<br>9293<br>22102|AD:220240000064|113,99||||113,99|
+|12/06/2024|CONSUM GA<br>26/01/2024 A|S EL ROURE DEL<br>03/04/2024|20/05/2024||||||||||
+|F/2024/1885|A81948077|ENDESA<br>ENERGIA,S.A.|1426 PNR401N0250009|Registrada|2024<br>2024|18<br>430<br>22100<br>18<br>430<br>22100|AD:220240001081<br>AD:220240007214|42,85<br>233,67||||276,52|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC CAN GAVARRA<br>24 A 31/05/2024|05/06/2024||||||||||
+|F/2024/1886|A81948077|ENDESA<br>ENERGIA,S.A.|1407 PNR401N0250010|Registrada|2024|18<br>165<br>22100|AD:220240007214|170,91||||170,91|
+|12/06/2024|CONSUM EL<br>ESCOLA POL<br>31/05/2024|ECTRIC ZONA ANTIGA<br>INYA DEL 30/04/2024 A|05/06/2024||||||||||
+|F/2024/1887|A81948077|ENDESA<br>ENERGIA,S.A.|1240 PNR401N0252368|Registrada|2024|18<br>165<br>22100|AD:220240001081|59,08||||59,08|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024||||||||||
+
+<!-- pàgina 11 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1888<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1221 PNR401N0252396<br>05/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|173,74||||173,74|
+|F/2024/1889<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1231 PNR401N0252369<br>05/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|35,66||||35,66|
+|F/2024/1890<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1261 PNR401N0252374<br>05/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|19,89||||19,89|
+|F/2024/1891|A81948077|ENDESA<br>ENERGIA,S.A.|1240 PNR401N0252379|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|84,98||||84,98|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024|||||||||
+|F/2024/1892|A81948077|ENDESA<br>ENERGIA,S.A.|1240 PNR401N0252376|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|74,34||||74,34|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024|||||||||
+|F/2024/1893<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1244 PNR401N0252370<br>05/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|90,10||||90,10|
+|F/2024/1894|A81948077|ENDESA<br>ENERGIA,S.A.|1231 PNR401N0239141|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|98,29||||98,29|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1895<br>12/06/2024|A81948077<br>CONSUM EL<br>COTXES ELE<br>RAMBLA RAF<br>25/04/2024 A|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CARREGA<br>CTRICS SITUATS A LA<br>AEL CASANOVAS DEL<br>31/05/2024|0031 PNR401N0256539<br>06/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|246,76||||246,76|
+
+<!-- pàgina 12 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1896<br>12/06/2024|A81948077<br>CONSUM EL<br>COTXES ELE<br>VICTOR CAT<br>31/05/2024|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CARREGA<br>CTRICS SITUATS AL C/<br>ALA DEL 30/04/2024 A|0042 PNR401N0256634<br>06/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|98,75||||98,75|
+|F/2024/1897<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 02/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC BIBLIOTECA<br>24 A 03/05/2024|0711 PNR401N0239340<br>04/06/2024|Registrada|2024<br>18<br>3321<br>22100|AD:220240005519|31,71||||31,71|
+|F/2024/1898<br>12/06/2024|A81948077<br>CONSUM EL<br>VILA DEL 06/|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ESCOLA DE LA<br>03/2024 A 05/04/2024|1318 P0Z401Y0545129<br>22/05/2024|Registrada|2024<br>18<br>3230<br>22100|AD:220240007214|3.094,96||||3.094,96|
+|F/2024/1899<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|0705 PNR401N0263985<br>10/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|721,28||||721,28|
+|F/2024/1900|A81948077|ENDESA<br>ENERGIA,S.A.|1421 PNR401N0263938|Registrada|2024<br>18<br>451<br>22100|AD:220240007214|159,12||||159,12|
+|12/06/2024|CONSUM EL<br>BIRGADA DE<br>31/05/2024|ECTRIC NAU DE LA<br>L 30/04/2024 A|10/06/2024|||||||||
+|F/2024/1901|A81948077|ENDESA<br>ENERGIA,S.A.|1240 PNR401N0239149|Registrada|2024<br>18<br>165<br>22100<br>2024<br>18<br>165<br>22100|AD:220240001081<br>AD:220240006086|42,39<br>66,44||||108,83|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1903|A81948077|ENDESA<br>ENERGIA,S.A.|1586 PPR401N0054850|Registrada|2024<br>18<br>342<br>22100|AD:220240008363|322,30||||322,30|
+|12/06/2024|CONSUM EL<br>POLIESPORT<br>30/04/2024|ECTRIC PISTA<br>IVA DEL 31/03/2024 A|04/06/2024|||||||||
+
+<!-- pàgina 13 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1904|A81948077|ENDESA<br>ENERGIA,S.A.|1738 PPR401N0054840|Registrada|2024<br>18<br>165<br>22100<br>2024<br>18<br>165<br>22100|AD:220240006086<br>AD:220240007214|81,94<br>121,42||||203,36|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1905<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 31/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC LOCAL ACIDS<br>24 A 30/04/2024|1653 PPR401N0054848<br>04/06/2024|Registrada|2024<br>18<br>9290<br>22100|AD:220240007214|154,90||||154,90|
+|F/2024/1906<br>12/06/2024|A81948077<br>CONSUM EL<br>FUTBOL DEL<br>30/04/2024|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CAMP DE<br>31/03/2024 A|1738 PPR401N0054832<br>04/06/2024|Registrada|2024<br>18<br>342<br>22100|AD:220240008363|340,69||||340,69|
+|F/2024/1907|A81948077|ENDESA<br>ENERGIA,S.A.|1589 PPR401N0054866|Registrada|2024<br>18<br>3230<br>22100|AD:220240007214|890,44||||890,44|
+|12/06/2024|CONSUM EL<br>VILA DEL 31/|ECTRIC ESCOLA DE LA<br>03/2024 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1908|A81948077|ENDESA<br>ENERGIA,S.A.|1611 PPR401N0054842|Registrada|2024<br>18<br>337<br>22100|AD:220240007214|167,46||||167,46|
+|12/06/2024|CONSUM EL<br>JOVES DEL 3|ECTRIC CASAL DE<br>1/03/2024 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1909|A81948077|ENDESA<br>ENERGIA,S.A.|1607 PPR401N0054849|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|170,54||||170,54|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1910|A81948077|ENDESA<br>ENERGIA,S.A.|1626 PPR401N0054847|Registrada|2024<br>18<br>3231<br>22100|AD:220240007214|293,53||||293,53|
+|12/06/2024|CONSUM EL<br>BADABADOC<br>30/04/2024|ECTRIC EBM<br>31/03/2024 A|04/06/2024|||||||||
+
+<!-- pàgina 14 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1911<br>12/06/2024|A81948077<br>CONSUM ELE<br>31/03/2024 A|ENDESA<br>ENERGIA,S.A.<br>CTRIC BIBLIOTECA<br>30/04/2024|1679 PPR401N0054844<br>04/06/2024|Registrada|2024<br>18<br>3321<br>22100|AD:220240005519|333,84||||333,84|
+|F/2024/1912<br>12/06/2024|A81948077<br>CONSUM ELE<br>AJUNTAMEN<br>30/04/2024|ENDESA<br>ENERGIA,S.A.<br>CTRIC EDIFICI<br>T 31/03/2024 A|1611 PPR401N0054843<br>04/06/2024|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|544,32||||544,32|
+|F/2024/1913<br>12/06/2024|A81948077<br>CONSUM ELE<br>ROSER CAPD<br>A 30/04/2024|ENDESA<br>ENERGIA,S.A.<br>CTRIC ESCOLA<br>EVILA DEL 31/03/2024|1607 PPR401N0054839<br>04/06/2024|Registrada|2024<br>18<br>3230<br>22100|AD:220240007214|598,97||||598,97|
+|F/2024/1914|A81948077|ENDESA<br>ENERGIA,S.A.|1704 PPR401N0054846|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|158,79||||158,79|
+|12/06/2024|CONSUM ELE<br>DEL 31/03/20|CTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1915|A81948077|ENDESA<br>ENERGIA,S.A.|1904 PPR401N0055301|Registrada|2024<br>18<br>333<br>22100|AD:220240003376|217,68||||217,68|
+|12/06/2024|CONSUM ELE<br>DEL 31/03/20|CTRIC CENTRE CIVIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1916|A81948077|ENDESA<br>ENERGIA,S.A.|0025 PNR401N0229870|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|1.415,49||||1.415,49|
+|12/06/2024|CONSUM ELE<br>COTXES ELE<br>RAMBLA RAF<br>25/03/2024 A|CTRIC CARREGA<br>CTRICS SITUATS A LA<br>AEL CASANOVAS DEL<br>25/04/2024|04/06/2024|||||||||
+|F/2024/1917|A81948077|ENDESA<br>ENERGIA,S.A.|1236 PNR401N0239142|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|72,99||||72,99|
+|12/06/2024|CONSUM ELE<br>DEL 31/03/20|CTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+
+<!-- pàgina 15 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1918<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 31/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|1611 PPR401N0056409<br>04/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|96,92||||96,92|
+|F/2024/1919|A81948077|ENDESA<br>ENERGIA,S.A.|1607 PPR401N0056406|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|131,51||||131,51|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1920|A81948077|ENDESA<br>ENERGIA,S.A.|1664 PPR401N0056407|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|101,29||||101,29|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1921|A81948077|ENDESA<br>ENERGIA,S.A.|1607 PPR401N0056410|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|86,94||||86,94|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1922|A81948077|ENDESA<br>ENERGIA,S.A.|1668 PPR401N0056408|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|188,71||||188,71|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1923|A81948077|ENDESA<br>ENERGIA,S.A.|0865 PPR401N0056691|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|350,80||||350,80|
+|12/06/2024|CONSUM EL<br>DEL 03/03/20|ECTRIC ENLL.PUBLIC<br>24 A 04/05/2024|04/06/2024|||||||||
+|F/2024/1924|A81948077|ENDESA<br>ENERGIA,S.A.|0850 PPR401N0056676|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|208,30||||208,30|
+|12/06/2024|CONSUM EL<br>DEL 02/03/20|ECTRIC ENLL.PUBLIC<br>24 A 03/05/2024|04/06/2024|||||||||
+|F/2024/1925|A81948077|ENDESA<br>ENERGIA,S.A.|0996 PPR401N0056690|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|312,62||||312,62|
+|12/06/2024|CONSUM EL<br>DEL 03/03/20|ECTRIC ENLL.PUBLIC<br>24 A 04/05/2024|04/06/2024|||||||||
+
+<!-- pàgina 16 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1926<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1651 PPR401N0058411<br>05/06/2024|Registrada|2024|18<br>165<br>22100|AD:220240001081|273,82||||273,82|
+|F/2024/1927<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|0850 PPR401N0056677<br>04/06/2024|Registrada|2024|18<br>165<br>22100|AD:220240001081|199,35||||199,35|
+|F/2024/1928<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 03/03/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 03/05/2024|1225 PNR401N0239140<br>04/06/2024|Registrada|2024|18<br>165<br>22100|AD:220240001081|38,18||||38,18|
+|F/2024/1929|A81948077|ENDESA<br>ENERGIA,S.A.|1719 PPR401N0058414|Registrada|2024|18<br>165<br>22100|AD:220240007214|155,94||||155,94|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ECTRIC ENLL.PUBLIC<br>24 A 30/04/2024|05/06/2024||||||||||
+|F/2024/1930|A81948077|ENDESA<br>ENERGIA,S.A.|1742 PPR401N0058358|Registrada|2024|18<br>165<br>22100|AD:220240001081|326,85||||326,85|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024||||||||||
+|F/2024/1931<br>12/06/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1742 PPR401N0058412<br>05/06/2024|Registrada|2024|18<br>165<br>22100|AD:220240001081|193,39||||193,39|
+|F/2024/1932|A81948077|ENDESA<br>ENERGIA,S.A.|1683 PPR401N0058413|Registrada|2024|18<br>3321<br>22100|AD:220240001081|134,57||||382,05|
+||||||2024|18<br>3321<br>22100|AD:220240005519|247,48|||||
+|12/06/2024|CONSUM EL<br>30/04/2024 A|ECTRIC BIBLIOTECA<br>31/05/2024|05/06/2024||||||||||
+|F/2024/1933|A81948077|ENDESA<br>ENERGIA,S.A.|1679 PPR401N0059662|Registrada|2024|18<br>165<br>22100|AD:220240001081|94,55||||94,55|
+|12/06/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024||||||||||
+
+<!-- pàgina 17 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1934|A81948077|ENDESA<br>ENERGIA,S.A.|0956 PMR401N0292491|Registrada|2024<br>18<br>3231<br>22102|AD:220240000064|16,32||||16,32|
+|12/06/2024|CONSUM GA<br>DEL 02/04/20|S EBM BADABADOC<br>24 A 29/05/2024|03/06/2024|||||||||
+|F/2024/1935<br>12/06/2024|A81948077<br>CONSUM ELE<br>31/03/2024 A|ENDESA<br>ENERGIA,S.A.<br>CTRIC EBM GINESTA<br>30/04/2024|1645 PPR401N0054845<br>04/06/2024|Registrada|2024<br>18<br>3231<br>22100|AD:220240007214|348,19||||348,19|
+|F/2024/1938|B86479078|ALMAS INDUSTRIES<br>B+SAFE|C IN-14-202406/7268|Registrada|2024<br>15<br>311<br>21500|AD:220240001130|122,21||||122,21|
+|12/06/2024|MANTENIME<br>JUNY 2024|NT DESFIBRILADORS|10/06/2024|||||||||
+|F/2024/1940|A81948077|ENDESA<br>ENERGIA,S.A.|1672 PPR401N0059663|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|171,83||||171,83|
+|13/06/2024|CONSUM ELE<br>DEL 30/04/20|CTRIC ENLL.PUBLIC<br>24 A 31/05/2024|05/06/2024|||||||||
+|F/2024/1953|B93087138|TIENDANIMAL COM.<br>ELECTROC. DE ART.<br>PARA MASCOTAS<br>SLU|VFA-T0806-02- 232|Registrada|2024<br>15<br>313<br>22199||734,65||||734,65|
+|14/06/2024|COMPRA PIN|SO GATS|03/06/2024|||||||||
+|F/2024/1954|B93087138|TIENDANIMAL COM.<br>ELECTROC. DE ART.<br>PARA MASCOTAS<br>SLU|VFA-T0806-01- 183|Registrada|2024<br>15<br>313<br>22199||714,83||||714,83|
+|14/06/2024|COMPRA PIN|SO GATS|04/05/2024|||||||||
+|F/2024/1956|B86479078|ALMAS INDUSTRIES<br>B+SAFE|C IN-14-202406/7728|Registrada|2024<br>15<br>311<br>21500|AD:220240001130|61,11||||61,11|
+|14/06/2024|MANTENIME<br>JUNY 2024|NT APARELLS DEA|10/06/2024|||||||||
+|F/2024/1958|B66810771|SALTOKI BARBERÀ,<br>SL|52009|Registrada|2024<br>18<br>451<br>22199||370,39||||370,39|
+|16/06/2024|COMPRA MA<br>MANTENIME|TERIAL BRIGADA<br>NT ESCOLA DE LA VILA|15/06/2024|||||||||
+
+<!-- pàgina 18 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1959|B66810771|SALTOKI BARBERÀ,<br>SL|52010|Registrada|2024<br>18<br>451<br>22199||425,79||||425,79|
+|16/06/2024|COMPRA MAT<br>MANTENIMEN|ERIAL BRIGADA<br>T ESCOLA DE LA VILA|15/06/2024|||||||||
+|F/2024/1960|B66810771|SALTOKI BARBERÀ,<br>SL|52011|Registrada|2024<br>18<br>451<br>22199||129,72||||129,72|
+|16/06/2024|COMPRA MAT<br>MANTENIMEN<br>MUNICIPALS|ERIAL BRIGADA<br>T PISCINES|15/06/2024|||||||||
+|F/2024/1961|B66810771|SALTOKI BARBERÀ,<br>SL|52012|Registrada|2024<br>18<br>451<br>22199||10,15||||10,15|
+|16/06/2024|COMPRA MAT<br>MANTENIMEN<br>MUNICIPALS|ERIAL BRIGADA<br>T PISCINES|15/06/2024|||||||||
+|F/2024/1962|B66810771|SALTOKI BARBERÀ,<br>SL|52013|Registrada|2024<br>18<br>451<br>22199||178,00||||178,00|
+|16/06/2024|COMPRA MAT<br>MANTENIMEN|ERIAL BRIGADA<br>T PISICNA MUNICIPAL|15/06/2024|||||||||
+|F/2024/1963|B66810771|SALTOKI BARBERÀ,<br>SL|52014|Registrada|2024<br>18<br>451<br>22199||169,05||||169,05|
+|16/06/2024|COMPRA MAT<br>MANTENIMEN<br>MUNICIPALS|ERIAL BRIGADA<br>T PISCINES|15/06/2024|||||||||
+|F/2024/1967|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|248650|Registrada|2024<br>18<br>451<br>22199||14,13||||14,13|
+|17/06/2024|COMPRA MAT<br>MANTENIMEN<br>MUNICIPALS|ERIAL BRIGADA<br>T PISCINES|15/06/2024|||||||||
+|F/2024/1968<br>17/06/2024|B61917316<br>COMPRA MAT|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.<br>ERIAL BRIGADA|248648<br>15/06/2024|Registrada|2024<br>18<br>451<br>22199||125,16||||125,16|
+
+<!-- pàgina 19 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**19** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1969<br>17/06/2024|A58653676<br>SERVEI DE M<br>CAMP DE FU|FIELDTURF<br>POLIGRAS, S.A.<br>ANTENIMENT GESPA<br>TBOL|2013932<br>13/06/2024|Registrada|2024<br>06<br>342<br>22706|AD:220240002442|1.346,13||||1.346,13|
+|F/2024/1976<br>17/06/2024|P0800121F<br>ENTRADES T<br>RESTA AL CT<br>DE MAIG 202|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>R-VALLÈS DEL MES<br>4|2024/287<br>14/06/2024|Registrada|2024<br>06<br>1623<br>22700|AD:220240003343|23.484,33||||23.484,33|
+|F/2024/1977<br>17/06/2024|P0800121F<br>ENTRADES T<br>VOLUMINOS<br>INTERCOMA<br>2024|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>OS A LA PLANTA<br>RCAL MES DE MAIG|2024/296<br>14/06/2024|Registrada|2024<br>06<br>1623<br>22700|AD:220240003343|1.741,19||||1.741,19|
+|F/2024/1978<br>17/06/2024|P0800121F<br>ENTRADES T<br>MES MAIG 20|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ FORM<br>24|2024/305<br>17/06/2024|Registrada|2024<br>06<br>1623<br>22700|AD:220240003343|5.711,82||||5.711,82|
+|F/2024/1982|U66332040|RICOH, SISTEMAS<br>UTE|28172|Registrada|2024<br>03<br>130<br>21500||150,21||||150,21|
+|18/06/2024|COPIES FOT<br>LOCAL MAIG|OCOPIADORA POLICIA<br>2024|18/06/2024|||||||||
+|F/2024/1983<br>18/06/2024|U66332040<br>COPIES FOT<br>BADABADOC|RICOH, SISTEMAS<br>UTE<br>OCOPIADORA EBM<br>MAIG 2024|28175<br>18/06/2024|Registrada|2024<br>11<br>3231<br>21500||39,16||||39,16|
+|F/2024/1985|B58094632|PLANA FABREGA<br>SABADELL, SL|FPSAB2402013|Registrada|2024<br>18<br>342<br>21200||156,54||||156,54|
+|18/06/2024|PRORROGA<br>ALARMES CO<br>MUNICIPAL|MANTENIMENT<br>DIFICADES PISCINA|18/06/2024|||||||||
+
+<!-- pàgina 20 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**20** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1986|B61865697|SPIN VILANOVA, SL|20240180|Registrada|2024<br>20<br>430<br>21900||3.775,20||||3.775,20|
+|19/06/2024|PROGRAMA<br>OCUPACIÓ I<br>ANY 2023|CRM SERVEIS<br>EMPRESA MUNICIPAL|17/06/2024|||||||||
+|F/2024/1987<br>19/06/2024|A08662553<br>COMPRA SA|CONFECCIONES<br>INDUSTRIALES<br>VALLS, SA<br>BATES BRIGADA|Emit- 3952<br>15/06/2024|Registrada|2024<br>18<br>451<br>22104||251,68||||251,68|
+|F/2024/1989|B58696683|SUMINISTROS SANTA<br>PERPETUA, SL|1-441|Registrada|2024<br>18<br>451<br>22199||69,53||||69,53|
+|19/06/2024|MATERIAL M|ANTENIMENT BRIGADA|19/06/2024|||||||||
+|F/2024/1992|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|24/101|Registrada|2024<br>18<br>342<br>21200||463,79||||463,79|
+|20/06/2024|MANTENIME<br>PISCINA|NT LECTOR USUARIS|20/06/2024|||||||||
+|F/2024/1994|B58715863|SUBMINISTRES<br>ROVIRA,SL|124002053|Registrada|2024<br>18<br>451<br>22199||241,94||||241,94|
+|21/06/2024|COMPRA MA|TERIAL BRIGADA|20/06/2024|||||||||
+|F/2024/1995|B58715863|SUBMINISTRES<br>ROVIRA,SL|124002054|Registrada|2024<br>18<br>451<br>22199||78,99||||78,99|
+|21/06/2024|COMPRA MA|TERIAL BRIGADA|20/06/2024|||||||||
+|F/2024/1997|B90399577|INGADE CONNECT,<br>SL|1042 6749|Registrada|2024<br>17<br>241<br>22707|AD:220240007588|338,80||||338,80|
+|21/06/2024|AUDITORIA I<br>CERTIFICACI|NTERNA<br>Ó QUALITAT FOAP|20/06/2024|||||||||
+|F/2024/1998<br>21/06/2024|G08171407<br>ASSEGURAN<br>MATRICULA<br>21-06-2024 A|FIATC MUTUA DE<br>SEGUROS Y<br>REASEGUROS<br>ÇA VEHICLE<br>B003419UC DEL<br>21-06-2025|APS 000038441<br>21/06/2024|Registrada|2024<br>02<br>920<br>22400|AD:220240001382|320,00||||320,00|
+
+<!-- pàgina 21 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 21** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1999<br>21/06/2024|B67233858<br>CERTIFICAT<br>SANT JOAN 2|DAMO PROJECTES I<br>ESTUDIS, SL<br>TARIMA REVETLLA<br>024|7/2024<br>21/06/2024|Registrada|2024<br>08<br>338<br>22710|AD:220240006972|399,30||||399,30|
+|F/2024/2003|B66810771|SALTOKI BARBERÀ,<br>SL|54006|Registrada|2024<br>18<br>451<br>22199||86,16||||86,16|
+|25/06/2024|COMPRA MA<br>MANTENIME|TERIAL BRIGADA<br>NT PISCINA MUNICIPAL|22/06/2024|||||||||
+|F/2024/2004|B66810771|SALTOKI BARBERÀ,<br>SL|54007|Registrada|2024<br>18<br>451<br>22199||29,67||||29,67|
+|25/06/2024|COMPRA MA<br>MANTENIME|TERIAL BRIGADA<br>NT PISCINA MUNICIPAL|22/06/2024|||||||||
+|F/2024/2005|49272735L|APERADOR<br>MONTOYA, MARIA|03/2024|Registrada|2024<br>14<br>231<br>22608||200,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|30,00<br>200,00<br>15,00|200,00|
+|02/05/2024|TALLER CIBE<br>DE JOVES 04|RSEGURETAT CASAL<br>/05/2024|23/04/2024|||||||||
+|F/2024/2007|34764811N|MIRANDA ZAMBRANA,<br>SILVIA|2024/010|Registrada|2024<br>17<br>241<br>22605|AD:220240003937|1.226,40||2024<br>20001<br>% Descuento:<br>Base Imponible:|183,96<br>1.226,40<br>15,00|1.226,40|
+|25/06/2024|LOT.10 - FAM<br>INFORMATIC<br>TECNOLOGIE|ILIA PROFESSIONAL,<br>A I NOVES<br>S - EL ROURE|18/06/2024|||||||||
+|F/2024/2008|47154606Y|CAPEL SANCHEZ,<br>NOEMI|24227N|Registrada|2024<br>11<br>3260<br>22610||237,39||||237,39|
+|25/06/2024|PERSONALIT<br>CONSELL D'I|ZACIÓ LLIBRETES<br>NFANTS|20/06/2024|||||||||
+|F/2024/2009|52212811M|ALEMANY CLAVERO,<br>MARIA MERCE|M224.62|Registrada|2024<br>11<br>3231<br>22610||462,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|63,00<br>420,00<br>15,00|462,00|
+|25/06/2024|ESPECTACLE<br>RIU - EBM BA|LA FILOMENA VA AL<br>DABADOC|25/06/2024|||||||||
+
+<!-- pàgina 22 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**22** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2010|53031376T|CEREZO AVILA,<br>MARTA|AD 2023/229 41/2024|Registrada|2024<br>11<br>3262<br>22707<br>2024<br>11<br>3262<br>22707|AD:220240000057<br>AD:220240008333|270,00<br>546,00||||816,00|
+|25/06/2024|CLASSES AN<br>JUNY 2024|GLÈS NIVEL A1 CFA|25/06/2024|||||||||
+|F/2024/2012|B67391052|HIDRO AIR CONTROL,<br>SL|HAC-20240825|Registrada|2024<br>18<br>342<br>21200|AD:220240008335|4.452,80||||4.452,80|
+|25/06/2024|REPARACIO<br>ESTIU|NS PISCINA MPAL|24/06/2024|||||||||
+|F/2024/2014<br>25/06/2024|47154606Y<br>VESTUARI B|CAPEL SANCHEZ,<br>NOEMI<br>RIGADA|24236N<br>25/06/2024|Registrada|2024<br>18<br>451<br>22104||924,08||||924,08|
+|F/2024/2015<br>26/06/2024|A08503930<br>MATERIAL PI|FLUIDRA ESPAÑA,<br>S.A.U.<br>SCINA CONTROL PH|N- 413388<br>15/06/2024|Registrada|2024<br>18<br>342<br>21200||95,40||||95,40|
+|F/2024/2017|G63606370|EL GRUP DE POLINYA|2024 16|Registrada|2024<br>16<br>231<br>22709|AD:220240001179|4.979,00||||4.979,00|
+|26/06/2024|DINAMITZAC<br>2024|IÓ AULA TARDA - JUNY|25/06/2024|||||||||
+|F/2024/2018<br>26/06/2024|B66339292<br>SERVEI CON<br>REVETLLA S|SERVICIOS<br>AUXILIARES DE<br>CONTROL<br>INTEGRADOS XXI, SL<br>TROLADORS D'ACCÉS<br>ANT JOAN 2024|45<br>25/06/2024|Registrada|2024<br>08<br>338<br>22612|AD:220240006970|559,02||||559,02|
+
+<!-- pàgina 23 -->
+
+**10/07/2024** 
+
+
+**Número relació:** 
+
+**F/2024/24** 
+
+**Full: 23** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL I 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2019|VODAFONE ESPAÑA,<br>SAU<br>A80907397|9420009746|Registrada|2024<br>02<br>920<br>22200|A:220240001181|242,66||||2.857,63|
+|||||2024<br>02<br>920<br>22203|A:220240001182|1.217,56|||||
+|||||2024<br>03<br>130<br>22200|A:220240001181|15,60|||||
+|||||2024<br>08<br>3321<br>22200|A:220240001181|142,72|||||
+|||||2024<br>10<br>337<br>22203|A:220240001182|217,80|||||
+|||||2024<br>11<br>3230<br>22200|A:220240001181|128,88|||||
+|||||2024<br>11<br>3231<br>22200|A:220240001181|236,78|||||
+|||||2024<br>12<br>9290<br>22200|A:220240001181|194,08|||||
+|||||2024<br>12<br>9293<br>22200|A:220240001181|17,07|||||
+|||||2024<br>13<br>342<br>22200|A:220240001181|96,80|||||
+|||||2024<br>13<br>342<br>22203|A:220240001182|56,87|||||
+|||||2024<br>18<br>1622<br>22200|A:220240002453|96,80|||||
+|||||2024<br>18<br>451<br>22203|A:220240001182|96,80|||||
+|||||2024<br>20<br>430<br>22200|A:220240001181|0,41|||||
+|||||2024<br>20<br>430<br>22203|A:220240001182|96,80|||||
+|26/06/2024|CONSUM FIXES + DADES JUNY<br>2024|01/06/2024|||||||||
+|F/2024/2020|RASDAL DXT, SL<br>B62826946|416|Registrada|2024<br>10<br>337<br>22199||59,57||||59,57|
+|26/06/2024|COMPRA XARXA VOLEI CASAL DE<br>JOVES|26/06/2024|||||||||
+
+<!-- pàgina 24 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**24** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2021|A50878842|AULOCE, S.A.|2024 202413409|Registrada|2024<br>02<br>920<br>21900||1.642,28||||1.642,28|
+|26/06/2024|SERVEIS GE<br>MANTENIME|STIONA:SUSCRIPCIÓ<br>NT 1ª GENERACIÓ|26/06/2024|||||||||
+|F/2024/2022|39349633Z|OLIVERAS SALA,<br>ALBERT|37/2024|Registrada|2024<br>11<br>3231<br>22610||330,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|45,00<br>300,00<br>15,00|330,00|
+|26/06/2024|ESPECTACLE<br>GINESTA|PETIT O GRAN - EBM|21/06/2024|||||||||
+|F/2024/2025<br>27/06/2024|B59987529<br>ADQUISICIÓ|BENITO URBAN, S.L.U.<br>8 BANCS VIA PUBLICA|0210580442<br>19/06/2024|Registrada|2024<br>06<br>1530<br>62501<br>2021 / 2 / SERMU / 1 / 1|AD:220240007164|2.487,47||||2.487,47|
+|F/2024/2027<br>27/06/2024|B63768550<br>SUBMINISTR<br>BIODEGRADA|HAPPYLUDIC<br>PLAYGROUND AND<br>URBAN EQUIPMENT,<br>S.L.<br>AMENT DE BOSSES<br>BLES|20240734<br>26/06/2024|Registrada|2024<br>18<br>1530<br>22199||193,60||||193,60|
+|F/2024/2028|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|24/103|Registrada|2024<br>18<br>342<br>21200||51,41||||51,41|
+|27/06/2024|COMPRA MA<br>PORTES ZON<br>TURO|TERIAL BURLETES<br>A ESPORTIVA DEL|27/06/2024|||||||||
+|F/2024/2029<br>27/06/2024|B65700734<br>COMPRA DE<br>PISCINA MPA|SPORTISE CREATIVE<br>SOLUTIONS, SL<br>SBROÇADORA<br>L|24/104<br>27/06/2024|Registrada|2024<br>18<br>342<br>22199||178,39||||178,39|
+|F/2024/2030|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|24/105|Registrada|2024<br>18<br>342<br>22199||35,25||||35,25|
+|27/06/2024|MATERIAL M<br>ESTIU|ANTENIMENT PISCINA|27/06/2024|||||||||
+
+<!-- pàgina 25 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**25** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2031<br>27/06/2024|B65700734<br>MATERIAL M<br>ESTIU|SPORTISE CREATIVE<br>SOLUTIONS, SL<br>ANTENIMENT PISCINA|24/106<br>27/06/2024|Registrada|2024<br>18<br>342<br>22199||31,05||||31,05|
+|F/2024/2032<br>27/06/2024|B65700734<br>COMPRA BLI<br>PLASTICS PI|SPORTISE CREATIVE<br>SOLUTIONS, SL<br>STER TAPS ROPONS<br>SCINA MPAL|24/107<br>27/06/2024|Registrada|2024<br>18<br>342<br>22199||31,68||||31,68|
+|F/2024/2033<br>28/06/2024|B66084591<br>AUDITORIA E<br>CERTIFICACI|ICDQ INSTITUTO DE<br>CERTIFICACION, SL<br>XTERNA DE<br>Ó QUALITAT FOAP|Emit- 374<br>27/06/2024|Registrada|2024<br>17<br>241<br>22707|AD:220240007587|607,42||||607,42|
+|F/2024/2035|B60915279|URBE SBD,SL|1 109261|Registrada|2024<br>06<br>171<br>22709||1.469,69||||1.469,69|
+|28/06/2024|MANTENIMEN<br>JUNY 2024|T JOCS INFANTILS|28/06/2024|||||||||
+|F/2024/2053|B62826946|RASDAL DXT, SL|427|Registrada|2024<br>11<br>3230<br>63200<br>2023 / 2 / EDUC / 2 / 1|AD:220240006967|1.917,85||||1.917,85|
+|28/06/2024|INSTAL·LACI<br>BÀSQUET A L<br>CAPDEVILA|Ó CISTELLES DE<br>'ESCOLA ROSER|27/06/2024|||||||||
+|F/2024/2054|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|24/109|Registrada|2024<br>06<br>342<br>22707|AD:220240001176|15.449,86||||15.449,86|
+|28/06/2024|SERVEI CON<br>MANTENIMEN<br>DEL TURÓ JU|DUCCIÓ I<br>T ZONA ESPORTIVA<br>NY 2024|27/06/2024|||||||||
+|F/2024/2055|A82018474|TELEFONICA DE<br>ESPAÑA|60FDRR010342|Registrada|2024<br>08<br>333<br>22203<br>2024<br>12<br>9293<br>22200|A:220240001182<br>A:220240001181|39,58<br>9,68||||49,26|
+|28/06/2024|CONSUM RE<br>JUNY 2024|STA DE DADES LOT.3 -|27/06/2024|||||||||
+
+<!-- pàgina 26 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**26** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2056|A82018474|TELEFONICA DE<br>ESPAÑA|60FDRR010341|Registrada|2024<br>02<br>920<br>22203|A:220240001182|71,73||||270,58|
+||||||2024<br>08<br>333<br>22203|A:220240001182|71,73|||||
+||||||2024<br>12<br>9293<br>22200|A:220240001181|55,39|||||
+||||||2024<br>13<br>342<br>22203|A:220240001182|71,73|||||
+|28/06/2024|CONSUM DE<br>2024|DADES LOT.3 - JUNY|27/06/2024|||||||||
+|F/2024/2057|A80907397|VODAFONE ESPAÑA,<br>SAU|9420012340|Registrada|2024<br>02<br>920<br>22200|A:220240001181|470,73||||1.838,21|
+||||||2024<br>03<br>130<br>22200|A:220240001181|212,62|||||
+||||||2024<br>04<br>150<br>22200|A:220240001181|220,22|||||
+||||||2024<br>07<br>170<br>22200|A:220240001181|36,54|||||
+||||||2024<br>11<br>3230<br>22200|A:220240001181|33,06|||||
+||||||2024<br>11<br>3231<br>22200|A:220240001181|32,67|||||
+||||||2024<br>12<br>9290<br>22200|A:220240001181|458,48|||||
+||||||2024<br>12<br>9293<br>22200|A:220240001181|58,08|||||
+||||||2024<br>13<br>342<br>22200|A:220240001181|15,73|||||
+||||||2024<br>18<br>451<br>22200|A:220240001181|210,54|||||
+||||||2024<br>20<br>430<br>22200|A:220240001181|73,81|||||
+||||||2024<br>21<br>337<br>22200|A:220240001181|15,73|||||
+|29/06/2024|SERVEIS MO|BILS JUNY 2024|01/06/2024|||||||||
+
+<!-- pàgina 27 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**27** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2060|B63211643|MARCTECNIC<br>POLINYA, S. L.|14769|Registrada|2024<br>12<br>9290<br>22199||4,08||||4,08|
+|29/06/2024|COMPRA MA|TERIAL OFICINA ACIDS|29/06/2024|||||||||
+|F/2024/2061|B63211643|MARCTECNIC<br>POLINYA, S. L.|14770|Registrada|2024<br>10<br>337<br>22199||52,19||||52,19|
+|29/06/2024|COMPRA MA<br>CASAL DE JO|TERIAL OFICINA<br>VES|29/06/2024|||||||||
+|F/2024/2064|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|249396|Registrada|2024<br>18<br>451<br>22199||12,33||||12,33|
+|29/06/2024|COMPRA MA<br>MANTENIME<br>AJUNTAMEN|TERIAL BRIGADA<br>NT EDIFICI<br>T|29/06/2024|||||||||
+|F/2024/2065|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|249395|Registrada|2024<br>18<br>451<br>22199||120,42||||120,42|
+|29/06/2024|COMPRA MA|TERIAL BRIGADA|29/06/2024|||||||||
+|F/2024/2066|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|249397|Registrada|2024<br>18<br>451<br>22199||33,98||||33,98|
+|29/06/2024|COMPRA MA<br>MANTENIME|TERIAL BRIGADA<br>NT BIBLIOTECA|29/06/2024|||||||||
+|F/2024/2068|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|249401|Registrada|2024<br>18<br>451<br>22199||43,56||||43,56|
+|29/06/2024|COMPRA MA<br>MANTENIME|TERIAL BRIGADA<br>NT PISCINA MUNICIPAL|29/06/2024|||||||||
+|F/2024/2069|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|249400|Registrada|2024<br>20<br>430<br>22199||46,04||||46,04|
+|29/06/2024|COMPRA MA|TERIAL CAN GAVARRA|29/06/2024|||||||||
+|F/2024/2072|A28017895|EL CORTE INGLES|0095694458|Registrada|2024<br>14<br>231<br>22608||20,88||||20,88|
+|01/07/2024|PEL·LÍCULA|PROJECCIÓ IGUALTAT|29/06/2024|||||||||
+
+<!-- pàgina 28 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**28** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2073|A08362741|SERVICIOS JAF, SA|2024V0-2384|Registrada|2024<br>06<br>430<br>22700|AD:220240001186|599,26|125,84|||725,10|
+|01/07/2024|SERVEI NETE<br>VIVERS DE C<br>2024|JA PRESTATS ALS<br>AN GAVARRA JUNY|30/06/2024|||||||||
+|F/2024/2074|A08362741|SERVICIOS JAF, SA|2024V0-2385|Registrada|2024<br>06<br>430<br>22700|AD:220240003824|156,84||||156,84|
+|01/07/2024|5% SERVEI N<br>CAN GAVARR<br>2024|ETEJA VIVERS DE<br>A D'ABRIL A JUNY|30/06/2024|||||||||
+|F/2024/2075|46546575A|MOLINA HIGUERAS,<br>RAMON|19|Registrada|2024<br>11<br>3260<br>22610||24,20||||24,20|
+|01/07/2024|VARIS ACTIV|ITAT EDUCACIÓ|18/06/2024|||||||||
+|F/2024/2076|B59975953|EL CEDRE<br>JARDINERIA, SL|24 240467|Registrada|2024<br>18<br>1530<br>21000||1.438,12||||1.438,12|
+|01/07/2024|MANTENIMEN<br>TERRASSES<br>2024|T JARDINERES<br>RESTAURACIÓ JUNY|30/06/2024|||||||||
+|F/2024/2077<br>01/07/2024|B59975953<br>MANTENIMEN<br>AVINGUDA S|EL CEDRE<br>JARDINERIA, SL<br>T ZONES VERDES<br>ENTMENAT JUNY 2024|24 240468<br>30/06/2024|Registrada|2024<br>06<br>171<br>22716||621,27||||621,27|
+|F/2024/2079|A28833218|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>SA|P 2024/P/18|Registrada|2024<br>06<br>171<br>22716||24.549,18||||24.549,18|
+|01/07/2024|MANTENIMEN<br>(EX.CAN ROV<br>SENTMENAT)|..<br>T JARDINERIA<br>IRA I AV.<br>JUNY 2024|30/06/2024|||||||||
+|F/2024/2080<br>01/07/2024|A39016464<br>NETEJA VIÀR|SERVICIOS SEMAT,<br>S.A.<br>IA JUNY 2024|D 2024/D/74<br>30/06/2024|Registrada|2024<br>06<br>163<br>22700|AD:220240001106|39.276,70||||39.276,70|
+
+<!-- pàgina 29 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**29** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL I 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2081|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/75|Registrada|2024<br>06<br>1621<br>22700<br>2024<br>06<br>1622<br>22700|AD:220240001108<br>AD:220240001108|39.554,46<br>3.671,35||||43.225,81|
+|01/07/2024|RECOLLIDA RESIDUS I GESTIÓ<br>DEIXALLERIA JUNY 2024|30/06/2024|||||||||
+|F/2024/2082<br>01/07/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>AMPLIACIÓ BATERIAL RAFAEL<br>ALBERTI/LLUIS COMPANYS - JUNY<br>2024|D 2024/D/76<br>30/06/2024|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|506,06||||506,06|
+|F/2024/2083<br>01/07/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>LLOGUER RECOL·LECTOR<br>CÀRREGA POSTERIOR JUNY 2024|D 2024/D/77<br>30/06/2024|Registrada|2024<br>06<br>1621<br>22700||4.362,05||||4.362,05|
+|F/2024/2084|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/78|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|128,71||||128,71|
+|01/07/2024|COL·LOCACIÓ, RECOLLIDA I<br>RETIRADA CONTENIDORS<br>TORNEIG FUTBOL 01-06-2024|30/06/2024|||||||||
+|F/2024/2085|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/79|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|514,81||||514,81|
+|01/07/2024|RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS 25/06/2024|30/06/2024|||||||||
+|F/2024/2086|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/80|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|257,41||||257,41|
+|01/07/2024|COL·LOCACIÓ, RECOLLIDA I<br>RETIRADA CONTENIDORS<br>ACTIVITAT VEHICLES CLÀSSICS|30/06/2024|||||||||
+|F/2024/2087|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/81|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|257,41||||257,41|
+|01/07/2024|COL·LOCACIÓ, RECOLLIDA I<br>RETIRADA CONTENIDORS<br>ACTIVITAT GIMCANÀTICA 06 I<br>07/06/2024|30/06/2024|||||||||
+
+<!-- pàgina 30 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**30** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2088|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/82|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|471,92||||471,92|
+|01/07/2024|COL·LOCACIÓ, RECOLLIDA I<br>RETIRADA DE 3 ILLES<br>CONTENIDORS SOPAR ATLETICO<br>08/06/2024|30/06/2024|||||||||
+|F/2024/2089<br>01/07/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>COL·LOCACIÓ, RECOLLIDA I<br>RETIRADA DE 2 ILLES<br>CONTENIDORS ESPAI PLATANERS<br>09/06/2024|D 2024/D/83<br>30/06/2024|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|257,41||||257,41|
+|F/2024/2090|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/84|Registrada|2024<br>06<br>1621<br>22700<br>2024<br>06<br>1621<br>22700|AD:220240006079<br>AD:220240008385|657,08<br>4.375,87||||5.032,95|
+|01/07/2024|RECOLLIDA ADICIONAL DE PAPER I<br>ENVASOS JUNY 2024|30/06/2024|||||||||
+|F/2024/2091|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/85|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|214,51||||214,51|
+|01/07/2024|RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS DEL 03/06/2024|30/06/2024|||||||||
+|F/2024/2092|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/86|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|514,81||||514,81|
+|01/07/2024|COL·LOCACIÓ, RECOLLIDA I<br>RETIRADA CONTENIDORS<br>FESTIVAL BODY&SOUL 29/06/2024|30/06/2024|||||||||
+|F/2024/2093|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/87|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|257,41||||257,41|
+|01/07/2024|RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSO DEL 10/06/2024|30/06/2024|||||||||
+|F/2024/2095|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/89|Registrada|2024<br>06<br>1621<br>22700|AD:220240006079|257,41||||257,41|
+|01/07/2024|RECOLLLIDA EXTRAORDINARIA DE<br>VOLUMINOSOS DEL 17/06/2024|30/06/2024|||||||||
+
+<!-- pàgina 31 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+**F/2024/24** 
+
+
+**Full:** 
+
+**31** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2096|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/90|Registrada|2024<br>06<br>1622<br>22700|AD:220240000049|2.004,17||||2.004,17|
+|01/07/2024|SERVEI TRANSPORT CAIXES<br>DEIXALLERIA 2N TRIMESTRE|30/06/2024|||||||||
+|F/2024/2100|EDEN SPRINGS<br>ESPAÑA, SAU<br>A62247879|75 75/04622205|Registrada|2024<br>18<br>451<br>22105||88,66||||755,15|
+|||||2024<br>02<br>920<br>22105||239,91|||||
+|||||2024<br>11<br>3231<br>22105||152,13|||||
+|||||2024<br>12<br>9290<br>22105||43,56|||||
+|||||2024<br>20<br>430<br>22105||162,36|||||
+|||||2024<br>12<br>9290<br>22105||45,10|||||
+|||||2024<br>08<br>3321<br>22105||23,43|||||
+|01/07/2024|SUBMINISTRAMENT AIGUA<br>DEPENDENCIES MUNICIPALS JUNY<br>2024|30/06/2024|||||||||
+|F/2024/2104|JOMAG, SL<br>B08338436|0353-2024|Registrada|2024<br>18<br>451<br>20200|AD:220240000075|1.610,44||||1.610,44|
+|01/07/2024|LLOGUER MAGATZEM BRIGADA<br>JULIOL 2024|01/07/2024|||||||||
+|F/2024/2105|BEXBE SERVEIS, SLU<br>B17833328|9074|Registrada|2024<br>11<br>3261<br>20800|AD:220240001183|1.102,07||||1.305,71|
+|||||2024<br>07<br>1622<br>20800|AD:220240001183|203,64|||||
+|01/07/2024|LLOGUER MÒDULS PROJECTE<br>NOX I DEIXALLERIA - JUNY 2024|30/06/2024|||||||||
+|F/2024/2107|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>B59878827|VV/VV01 207824|Registrada|2024<br>20<br>430<br>22701|AD:220240001192|295,83|62,12|||357,95|
+|01/07/2024|SERVEI VIGILANCIA CAN GAVARRA<br>JUNY 2024|30/06/2024|||||||||
+
+<!-- pàgina 32 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**32** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2108|B64692916|PORTACABOT, SL|2024107|Registrada|2024<br>04<br>1521<br>22703||3.593,70||||3.593,70|
+|01/07/2024|SERVEI GES<br>REHABILITAC<br>2024|TIÓ OFICINA TÈCNICA<br>IÓ HABITATGES JUNY|30/06/2024|||||||||
+|F/2024/2109<br>01/07/2024|U67273987<br>CÒPIES IMPR<br>PAU JUNY 20|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ, SA<br>ESSORA JUTJAT DE<br>24|S 2024/S/4537<br>30/06/2024|Registrada|2024<br>02<br>920<br>21500||2,23||||2,23|
+|F/2024/2110<br>01/07/2024|U67273987<br>CÒPIES IMPR<br>JUNY 2024|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ, SA<br>ESSORA ESPAI JOVE|S 2024/S/4538<br>30/06/2024|Registrada|2024<br>10<br>337<br>20500||24,20||||24,20|
+|F/2024/2111<br>01/07/2024|B58094632<br>PRORROGA I<br>ALARMA COD<br>JOVES|PLANA FABREGA<br>SABADELL, SL<br>MANTENIMENT<br>IFICADA CASAL DE|FSSAB2400657<br>01/07/2024|Registrada|2024<br>18<br>337<br>21200||478,14||||478,14|
+|F/2024/2112<br>01/07/2024|B58094632<br>PRORROGA I<br>ALARMA COD<br>SOCIALS|PLANA FABREGA<br>SABADELL, SL<br>MANTENIMENT<br>IFICADA SERVEIS|FSSAB2400660<br>01/07/2024|Registrada|2024<br>18<br>231<br>21200||629,32||||629,32|
+|F/2024/2115|B43411602|SPORTS FEVI, SL|A 00000617|Registrada|2024<br>13<br>341<br>22609||111,85||||111,85|
+|02/07/2024|TROFEUS XV<br>JULIOL|I LLIGA ENGANXES|29/06/2024|||||||||
+|F/2024/2129<br>02/07/2024|G62356159<br>TALLER NOX|FUNDACIÓ PRIVADA<br>MAIN<br>JUNY 2024|60<br>02/07/2024|Registrada|2024<br>11<br>3261<br>22707|AD:220240001374|3.040,00||||3.040,00|
+
+<!-- pàgina 33 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+**33** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2134<br>03/07/2024|A28634046<br>ARRENDAME<br>PORTÀTILS F<br>GAVARRA - J|ALGORITMOS,<br>PROCESOS Y<br>DISEÑOS, S.A.<br>NT DE 17 EQUIPS<br>ORMACIO DE CAN<br>UNY 2024|A34 34442652<br>30/06/2024|Registrada|2024<br>20<br>430<br>64800|AD:220240001993|266,38||||266,38|
+|F/2024/2135<br>03/07/2024|G62100045<br>QUOTA DE P<br>MUNICIPAL (<br>l'ATLETICO P|CONSELL ESPORTIU<br>DEL VALLÈS<br>OCCIDENTAL<br>SABADELL<br>ARTICIPACIÓ<br>Participants de<br>OLINYA )|LL2324- 783<br>03/07/2024|Registrada|2024<br>13<br>341<br>22609||352,80||||352,80|
+|F/2024/2139|B17767583|ANNCON LLEURE I<br>OCI, SL|A 2902|Registrada|2024<br>11<br>3231<br>22610|AD:220240001358|10.203,74||||10.203,74|
+|03/07/2024|MONITORAT<br>BRESSOL JU|GE ESCOLES<br>NY 2024|30/06/2024|||||||||
+|F/2024/2140|B65279911|CASTELAO<br>PICTURES, SL|C 243097|Registrada|2024<br>14<br>231<br>22608||363,00||||363,00|
+|03/07/2024|PROJECCIÓ<br>ESTOY AMAN<br>28/06/24 - IGU|PEL·LÍCULA "TE<br>DO LOCAMENTE" EL<br>ALTAT|28/06/2024|||||||||
+|F/2024/2141<br>03/07/2024|A83052407<br>SERVEI COR|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.<br>REUS JUNY 2024|4004044629<br>30/06/2024|Registrada|2024<br>02<br>920<br>22201||628,41||||628,41|
+|F/2024/2144|B17849852|MESTRAS<br>VIDEO-CINEMA II, S.L.|11|Registrada|2024<br>14<br>231<br>22608||725,00||||725,00|
+|03/07/2024|CINEMA A LA<br>L'AJUNTAME|FRESCA PLAÇA DE<br>NT|03/07/2024|||||||||
+|F/2024/2147|A83052407|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.|4004044630|Registrada|2024<br>02<br>920<br>22201||83,90||||83,90|
+|03/07/2024|RECOLLIDA<br>JUNY 2024|ESTÀNDAR CORREUS|30/06/2024|||||||||
+
+<!-- pàgina 34 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/24** 
+
+**Full: 34** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL I 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2148|P0800000B|DIPUTACIO DE<br>BARCELONA|202404796|Registrada|2024<br>16<br>231<br>46100|AD:220240001123|6.260,17||||6.260,17|
+|04/07/2024|SERVEI TELE<br>GENER A AB|ASSISTÈNCIA DE<br>RIL 2024|23/05/2024|||||||||
+|F/2024/2159|Q0801175A|Consorci Administració<br>Oberta Cat|A 59022|Registrada|2024<br>02<br>920<br>22699||47,77||||47,77|
+|04/07/2024|PROGRAMAR|I T-CAT - R.M.M / J.S.P|30/06/2024|||||||||
+|F/2024/2165|43527421J|ADAMUZ PASTOR,<br>MONICA|27|Registrada|2024<br>14<br>231<br>22706|AD:220240001359|1.198,26|2|024<br>20001<br>% Descuento:<br>Base Imponible:|179,74<br>1.198,26<br>15,00|1.198,26|
+|05/07/2024|SERVEI PSIC<br>FILLS EN SIT<br>VULNERABIL<br>2024|OLOGIC A LA DONA I<br>UACIÓ DE<br>ITAT SOCIAL JUNY|30/06/2024|||||||||
+|F/2024/2217|B61892733|DOMUS VALLES<br>FINQUES, SL|2|Registrada|2024<br>08<br>338<br>22614|AD:220240008111|4.290,00||||4.290,00|
+|10/07/2024|PAELLA POP<br>ESTIU 2024|ULAR FESTA MAJOR|08/07/2024|||||||||
+||||||**Totals . . . . . . . .**||296.925,51|187,96||616,45|297.113,47|
+
+
+POLINYA , 10 
+
+de  Juliol de 2024
+
+<!-- pàgina 35 -->
+
+**10/07/2024 Número relació: F/2024/24 Full: 35** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2024|02|920|21500|MANTENIMENT MOBILIARI I ESTRIS|1|2,23|
+|2024|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|1.642,28|
+|2024|02|920|22105|PRODUCTES ALIMENTARIS|1|239,91|
+|2024|02|920|22200|SERVEIS DE TELECOMUNICACIONS|2|713,39|
+|2024|02|920|22201|COMUNICACIONS POSTALS|2|712,31|
+|2024|02|920|22203|COMUNICACIONS INFORMÀTIQUES|2|1.289,29|
+|2024|02|920|22400|PRIMES ASSEGURANCES|4|1.059,78|
+|2024|02|920|22699|DESPESES DIVERSES|1|47,77|
+|2024|03|130|20400|LLOGUER DE MATERIAL DE TRANSPORT|1|544,50|
+|2024|03|130|21300|MANTENIMENT MAQUINARIA, INSTAL.LACIONS I UTILLATGE|2|1.075,69|
+|2024|03|130|21400|MANTENIMENT VEHICLES|3|711,66|
+|2024|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|2|311,84|
+|2024|03|130|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|483,87|
+|2024|03|130|22103|SUBMINISTRAMENT  COMBUSTIBLE|1|138,41|
+|2024|03|130|22104|SUBMINISTRAMENT  VESTUARI|1|63,16|
+|2024|03|130|22199|ALTRES SUBMINISTRAMENTS|1|26,17|
+|2024|03|130|22200|SERVEIS DE TELECOMUNICACIONS|2|228,22|
+|2024|03|130|22699|DESPESES DIVERSES|2|794,97|
+|2024|03|130|35800|INTERESSOS ARRENDAMENTS FINANCERS|1|33,64|
+|2024|03|130|62501|MOBILIARI I ESTRIS POLICIA LOCAL|1|7.057,91|
+|2024|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|3|1.778,76|
+|2024|04|150|22200|SERVEIS DE TELECOMUNICACIONS|1|220,22|
+|2024|04|1521|22703|TREBALLS REALITZATS PER ALTRES EMPRESES I PROFESSIONALS|2|7.187,40|
+|2024|06|1530|62501|MOBILIARI I ESTRIS ESPAI PÚBLIC|1|2.487,47|
+|2024|06|1621|22700|RECOLLIDA DE RESIDUS|14|52.587,33|
+|2024|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|2|5.675,52|
+|2024|06|1623|22700|TRACTAMENT DE RESIDUS|3|30.937,34|
+|2024|06|163|22700|NETEJA VIÀRIA|1|39.276,70|
+|2024|06|171|22709|MANTENIMENT JOCS INFANTILS|1|1.469,69|
+|2024|06|171|22716|MANTENIMENT JARDINERIA|2|25.170,45|
+|2024|06|342|22706|MANTENIMENT GESPA ARTIFICIAL I SISTEMA DE REG CAMP DE FUTBOL|1|1.346,13|
+|2024|06|342|22707|MANTENIMENT EQUIPAMENTS ESPORTIUS|1|15.449,86|
+|2024|06|430|22700|NETEJA CENTRE DE EMPRESES CAN GAVARRA|2|756,10|
+|2024|07|1622|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|203,64|
+
+<!-- pàgina 36 -->
+
+**10/07/2024** 
+
+
+**Número relació:** 
+
+**F/2024/24** 
+
+**Full:** 
+
+**36** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL I 
+
+|2024|07|170|22200|SERVEIS DE TELECOMUNICACIONS|1|36,54|
+|---|---|---|---|---|---|---|
+|2024|08|3321|22105|PRODUCTES ALIMENTARIS|1|23,43|
+|2024|08|3321|22200|SERVEIS DE TELECOMUNICACIONS|1|142,72|
+|2024|08|333|22203|INFORMÀTIQUES|2|111,31|
+|2024|08|338|22612|ALTRES FESTES POPULARS|1|559,02|
+|2024|08|338|22614|FESTA MAJOR D'ESTIU|1|4.290,00|
+|2024|08|338|22710|SERVEIS D'ENGINYERIA|1|399,30|
+|2024|10|337|20500|LLOGUER DE MOBILIARI I ESTRIS|1|24,20|
+|2024|10|337|22199|ALTRES SUBMINISTRAMENTS|2|111,76|
+|2024|10|337|22203|COMUNICACCIONS INFORMATIQUES|1|217,80|
+|2024|11|3230|22200|SERVEIS DE TELECOMUNICACIONS|1|161,94|
+|2024|11|3230|63200|INVERSIONS DE REPOSICIÓ ED.I ALTRES CONSTRUCCIONS|1|1.917,85|
+|2024|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|1|39,16|
+|2024|11|3231|22105|PRODUCTES ALIMENTARIS|1|152,13|
+|2024|11|3231|22200|SERVEIS DE TELECOMUNICACIONS|2|269,45|
+|2024|11|3231|22610|ALTRES DESPESES|3|10.995,74|
+|2024|11|3260|22610|PROGRAMES EDUCATIUS|3|726,84|
+|2024|11|3261|20800|LLOGUER MÒDUL|1|1.102,07|
+|2024|11|3261|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|3.040,00|
+|2024|11|3262|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|816,00|
+|2024|12|9290|22105|PRODUCTES ALIMENTARIS|1|88,66|
+|2024|12|9290|22199|ALTRES SUBMINISTRAMENTS|1|4,08|
+|2024|12|9290|22200|SERVEIS DE TELECOMUNICACIONS|2|652,56|
+|2024|12|9293|22200|SERVEIS DE TELECOMUNICACIONS|4|140,22|
+|2024|13|341|22609|ACTIVITATS DINAMITZACIÓ ESPORTIVA|2|464,65|
+|2024|13|342|22200|SERVEIS DE TELECOMUNICACIONS|2|112,53|
+|2024|13|342|22203|COMUNICACIONS INFORMÀTIQUES EQUIPAMENTS ESPORTIUS|2|128,60|
+|2024|14|231|22608|PROGRAMA DE LA DONA|4|1.308,88|
+|2024|14|231|22706|SERVEIS ATENCIÓ A LA DONA|1|1.198,26|
+|2024|15|311|21500|MANTENIMENT APARELLS DEA I SMART|2|183,32|
+|2024|15|313|22199|ALTRES SUBMINISTRAMENTS|2|1.449,48|
+|2024|16|231|21400|MANTENIMENT VEHICLES|1|771,74|
+|2024|16|231|22709|SERVEI D'INTERVENCIÓ SOCIOEDUCATIVA|1|4.979,00|
+|2024|16|231|46100|SERVEI TELEASSISTENCIA DIPUTACIO BARCELONA|1|6.260,17|
+|2024|17|241|22605|CURSOS FORMACIÓ|1|1.226,40|
+|2024|17|241|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|2|946,22|
+|2024|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|1|1.438,12|
+|2024|18|1530|22199|ALTRES SUBMINISTRAMENTS|1|193,60|
+|2024|18|1622|22100|SUMINISTRAMENT ENERGIA ELÈCTRICA DEIXALLERIA|1|82,29|
+
+<!-- pàgina 37 -->
+
+**10/07/2024** 
+
+**Número relació:** 
+
+**37** 
+
+
+**F/2024/24** 
+
+**Full:** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL I 
+
+|2024|18|1622|22200|SERVEIS DE TELECOMUNICACIONS DEIXALLERIA|1|96,80|
+|---|---|---|---|---|---|---|
+|2024|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|61|11.231,48|
+|2024|18|231|21200|MANTENIMENT DEPENDÈNCIES SERVEIS SOCIALS|1|629,32|
+|2024|18|3230|22100|SUB. ENERGIA ELÈCTRICA ESCOLES PÚBLIQUES|5|6.081,83|
+|2024|18|3230|22102|SUB. GAS ESCOLES PÚBLIQUES|1|4.748,32|
+|2024|18|3231|22100|SUB. ENERGIA ELÈCTRICA ESCOLES BRESSOL MUNICIPALS|3|943,09|
+|2024|18|3231|22102|SUB. GAS ESCOLES BRESSOL MUNICIPALS|3|1.351,50|
+|2024|18|3321|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA BIBLIOTECA|3|747,60|
+|2024|18|333|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENTS CULTURALS|2|386,28|
+|2024|18|337|21200|MANTENIMENT EQUIPAMENT ESPAI JOVE|1|478,14|
+|2024|18|337|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENT ESPAI JOVE|2|339,45|
+|2024|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|5|5.219,94|
+|2024|18|342|22100|SUMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENTS ESPORTIUS|3|883,13|
+|2024|18|342|22102|SUBMINISTRAMENT GAS EQUIPAMENTS ESPORTIUS|1|795,68|
+|2024|18|342|22199|ALTRES SUBMINISTRAMENTS|4|276,37|
+|2024|18|430|22100|SUBMINISTRAMENT ELÈCTRIC CAN GAVARRA|2|662,12|
+|2024|18|451|20200|LLOGUER NAU MAGATZEM BRIGADA|1|1.610,44|
+|2024|18|451|22100|SUBMINISTRAMENT ELECTRIC MAGATZEM BRIGADA|2|343,92|
+|2024|18|451|22103|SUBMINISTRAMENT COMBUSTIBLE|1|178,40|
+|2024|18|451|22104|SUBMINISTRAMENT VESTUARI|2|1.175,76|
+|2024|18|451|22105|PRODUCTES ALIMENTARIS|1|88,66|
+|2024|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|18|2.156,52|
+|2024|18|451|22200|SERVEIS DE TELECOMUNICACIONS|1|210,54|
+|2024|18|451|22203|COMUNICACIONS INFORMATIQUES|1|96,80|
+|2024|18|920|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI AJUNTAMENT I ALTRE|4|1.435,52|
+|2024|18|9290|22100|SUBM.ENERG.ELÈCTRICA LOCAL ACCIÓ CIUTADANA I DRETS SOCIALS|2|294,76|
+|2024|18|9293|22102|SUBMINISTRAMENT GAS "EL ROURE"|2|1.153,34|
+|2024|20|430|21900|MANTENIMENT PROGRAMES INFORMÀTICS CAN GAVARRA|1|3.775,20|
+|2024|20|430|22105|PRODUCTES ALIMENTARIS|1|162,36|
+|2024|20|430|22199|ALTRES SUBMINISTRAMENTS|1|46,04|
+|2024|20|430|22200|SERVEIS DE TELECOMUNICACIONS|2|74,22|
+|2024|20|430|22203|COMUNICACIONS INFORMATIQUES|1|96,80|
+|2024|20|430|22701|SEGURETAT|1|295,83|
+|2024|20|430|64800|ARRENDAMENT FINANCER ORDINADORS|1|266,38|
+|2024|21|337|22199|ALTRES SUBMINISTRAMENTS|1|87,59|
+|2024|21|337|22200|SERVEIS DE TELECOMUNICACIONS|1|15,73|
+
+
+POLINYA , 10 de  Juliol de 2024
+
+<!-- pàgina 38 -->
+
+**27/06/2024** 
+
+
+**Número relació:** 
+
+**J/2024/15** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+JUSTIFICACIÓ BESTRETA JOVENTUT 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|J/2024/121<br>27/06/2024|14269877X<br>MATERIAL DI<br>- BESTRETA|VARELA MARTINEZ,<br>EVA   (TOT A CENT)<br>VERS CARNESTOLTES<br>JOVENTUT|310<br>09/02/2024|Registrada|2024<br>10<br>337<br>22609||16,65||||16,65|
+|J/2024/122<br>27/06/2024|14269877X<br>MATERIAL DI<br>- BESTRETA|VARELA MARTINEZ,<br>EVA   (TOT A CENT)<br>VERS CARNESTOLTES<br>JOVENTUT|250<br>11/01/2024|Registrada|2024<br>10<br>337<br>22609||59,00||||59,00|
+|J/2024/123<br>27/06/2024|14269877X<br>MATERIAL DI<br>TRIMESTRAL<br>JOVENTUT|VARELA MARTINEZ,<br>EVA   (TOT A CENT)<br>VERS ACTIVITATS<br>S  - BESTRETA|4381<br>18/04/2024|Registrada|2024<br>10<br>337<br>22609||54,70||||54,70|
+|J/2024/124|34753774S|GARCIA VILA, LUIS|51|Registrada|2024<br>10<br>337<br>22609||6,60||||6,60|
+|27/06/2024|MATERIAL DI<br>JORDI - BEST|VERS TALLER ST<br>RETA JOVENTUT|23/04/2024|||||||||
+|J/2024/125|F58143512|LA PERPETUENCA,<br>SCCL|FR24047007|Registrada|2024<br>10<br>337<br>22609||22,56||||22,56|
+|27/06/2024|MATERIAL H<br>BESTRETA J|ORT TALLER CUINA -<br>OVENTUT|25/04/2024|||||||||
+|J/2024/126|B55265607|VRANCKEN TURISMO,<br>SL|218|Registrada|2024<br>10<br>337<br>22609||290,03||||290,03|
+|27/06/2024|CAMPING ES<br>BESTRETA J|TARTIT AGORA -<br>OVENTUT|30/04/2024|||||||||
+|J/2024/127|A79935607|DECATHLON ESPAÑA<br>SAU|12400050001687235|Registrada|2024<br>10<br>337<br>22609||28,97||||28,97|
+|27/06/2024|MATERIAL ES<br>TRIMESTRAL<br>JOVENTUT|PORTIU ACTIVITATS<br>S - BESTRETA|02/05/2024|||||||||
+||||||**Totals . . . . . . . .**||478,51||||478,51|
+
+<!-- pàgina 39 -->
+
+**27/06/2024 Número relació: J/2024/15 Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+JUSTIFICACIÓ BESTRETA JOVENTUT 
+
+POLINYA , 27 de  Juny de 2024
+
+<!-- pàgina 40 -->
+
+**27/06/2024** 
+
+**Número relació: J/2024/15 Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+JUSTIFICACIÓ BESTRETA JOVENTUT 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+|**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|
+|2024<br>22609<br>337<br>10|ACTIVITATS INFANTILS I JUVENILS||7|478,51|
+
+
+POLINYA 27 
+
+de  Juny 
+
+de 2024
+
+<!-- pàgina 41 -->
+
+**09/07/2024 Número relació: F/2024/23 Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## CERTIFICACIÓ DECRET APROVACIÓ JULIOL I 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|<br>**Conceptes descompte**|<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1609<br>15/05/2024|CATALANA D'OBRES<br>DEL PENEDES, S.A.<br>A67503631<br>CERTIFICACIÓ 5 - MILLORA DE LA<br>ZONA ESPORTIVA DEL TURÓ A<br>POLINYA|5<br>15/05/2024|Estado Inicial|2024<br>05<br>1530<br>61000<br>2018 / 2 / OBRES / 2 / 1|AD:220240005482|27.261,31||||27.261,31|
+|F/2024/2166|EUROCATALANA<br>OBRES I SERVEIS, SL<br>B62554035|7|Estado Inicial|2024<br>06<br>164<br>63201<br>2020 / 2 / CEMEN / 1 / 1|AD:220240003701|81.850,41||||81.850,41|
+|04/07/2024|CERTIFICACIÓ 7 - OBRES DE<br>CONSTRUCCIÓ DEL PROJECTE<br>AMPLIACIÓ CEMENTIRI|28/06/2024|||||||||
+|||||**Totals . . . . . . . .**||109.111,72||||109.111,72|
+
+
+POLINYA , 9 de  Juliol 
+
+de 2024
+
+<!-- pàgina 42 -->
+
+**09/07/2024 Número relació: F/2024/23 Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+CERTIFICACIÓ DECRET APROVACIÓ JULIOL I 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Aplicación**|||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2024|1530<br>05|61000|INVERSIONS EN TERRENYS||1|27.261,31|
+|2024|164<br>06|63201|EIDIFICIS I ALTRES CONSTRUCCIONS||1|81.850,41|
+
+
+POLINYA 
+
+, 9 de  Juliol 
+
+de 2024
+
+<!-- pàgina 43 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1608|33923876A|CANO DE ARRIBAS,<br>JOSEP|18/24|Registrada|2024<br>09<br>9232<br>22706|AD:220240001092|302,50||2024<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|20/05/2024|FOTOGRAFIE|S URBAN FEST|20/05/2024|||||||||
+|F/2024/1623|A43066299|CARLOS CASTILLA<br>INGENIEROS, S.A.|V-FAC+ N24007820|Registrada|2024<br>02<br>920<br>21900|AD:220240001078|809,01||||809,01|
+|21/05/2024|MANTENIME<br>2024|NT EPSILON MARÇ|29/04/2024|||||||||
+|F/2024/1644|A43066299|CARLOS CASTILLA<br>INGENIEROS, S.A.|V-FAC+ N24009565|Registrada|2024<br>02<br>920<br>21900|AD:220240001078|892,17||||892,17|
+|25/05/2024|MANTENIME<br>2024|NT EPSILON ABRIL|24/05/2024|||||||||
+|F/2024/1650|B66545963|MAC UNIFORMES, SL|FV24/24194|Registrada|2024<br>03<br>130<br>22104||512,75||||512,75|
+|27/05/2024|UNIFORMITA|T POLICIA LOCAL|27/05/2024|||||||||
+|F/2024/1660|B64076482|QUIRON<br>PREVENCION SLU|FC 2240283372|Registrada|2024<br>02<br>920<br>22706||475,54||||475,54|
+|30/05/2024|VIGILANCIA D<br>2024|E LA SALUT JUNY|24/05/2024|||||||||
+|F/2024/1664<br>30/05/2024|B63706162<br>DESMUNTAT<br>ANTIOCUPES<br>12|HIERROS Y<br>ESTRUCTURAS<br>SIMON, SL<br>GE DE 2 PORTES<br>C/MARGARIDA XIRGU|1<br>30/05/2024|Registrada|2024<br>18<br>920<br>21200||287,38||||287,38|
+|F/2024/1669|B24301871|PRODUCCIONES MIC,<br>SL|L 120769|Registrada|2024<br>09<br>9232<br>22602|AD:220240000061|1.110,44||||1.110,44|
+|30/05/2024|IMPRESSIÓ R<br>N.219 - JUNY|EVISTA LA BOMBA<br>2024|29/05/2024|||||||||
+
+<!-- pàgina 44 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1717|47617190Z|FORNIES ANDREU,<br>DAVID|05/2024|Registrada|2024<br>09<br>9232<br>22602||722,80||2024<br>20001<br>% Descuento:<br>Base Imponible:|104,25<br>695,00<br>15,00|722,80|
+|01/06/2024|MAQUETACI<br>BUTLLETÍ LA|Ó EDITACIÓ DEL<br>BOMBA Nº.219|01/06/2024|||||||||
+|F/2024/1735|33923876A|CANO DE ARRIBAS,<br>JOSEP|20/24|Registrada|2024<br>09<br>9232<br>22706|AD:220240001092|242,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|30,00<br>200,00<br>15,00|242,00|
+|03/06/2024|ENTRADA A<br>FARRERAS 2|ALBERT ESTRADA I<br>2/05/2024|03/06/2024|||||||||
+|F/2024/1736|33923876A|CANO DE ARRIBAS,<br>JOSEP|21/24|Registrada|2024<br>21<br>337<br>22611|AD:220240001092|968,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|120,00<br>800,00<br>15,00|968,00|
+|03/06/2024|REPORTATG<br>JORNADES D|E FOTOGRAFIC XXXI<br>E LA GENT GRAN|03/06/2024|||||||||
+|F/2024/1745|B62395058|DROPEL XXI, SL|185/24|Registrada|2024<br>09<br>9232<br>22602|AD:220240000062|719,97||||719,97|
+|03/06/2024|SERVEI DE R<br>IMPRESSIÓ B|EPARTIMENT<br>UTLLETÍ MAIG 2024|31/05/2024|||||||||
+|F/2024/1746<br>03/06/2024|B55667562<br>MANTENIME<br>RECÀRREGA<br>ELÈCTIRCS (<br>AV. SENTME|ETECNIC MOVILIDAD<br>ELECTRICA, SRL<br>NT 2 PUNTS<br>VEHICLES<br>ONZE DE SETEMBRE -<br>NAT) MAIG 2024|FA24-508<br>31/05/2024|Registrada|2024<br>18<br>1530<br>21300|AD:220240002403|229,90||||229,90|
+
+<!-- pàgina 45 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1756|A29018637|A. EMBARBA, SA|R24 98940|Registrada|2024<br>06<br>3230<br>22712|AD:220240002404|57,10||||399,71|
+||||||2024<br>06<br>920<br>22712|AD:220240002404|57,10|||||
+||||||2024<br>06<br>3231<br>22712|AD:220240002404|57,10|||||
+||||||2024<br>06<br>3230<br>22712|AD:220240002404|57,10|||||
+||||||2024<br>06<br>9293<br>22712|AD:220240002404|57,09|||||
+||||||2024<br>06<br>3321<br>22712|AD:220240002404|57,10|||||
+||||||2024<br>06<br>430<br>22712|AD:220240002404|57,12|||||
+|04/06/2024|MANTENIME<br>EDIFICIS MP|NT ASCENSORS<br>ALS MAIG 2024|31/05/2024|||||||||
+|F/2024/1793|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|240992A00273185|Registrada|2024<br>02<br>920<br>64800<br>2024<br>02<br>920<br>35800|AD:220240001989<br>AD:220240001989|328,24<br>25,68||||353,92|
+|07/06/2024|ARRENDAME<br>EQUIPS VT. 0|NT FINANCER 23<br>6-06-2024|06/06/2024|||||||||
+|F/2024/1794|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|240992A00273079|Registrada|2024<br>02<br>920<br>64800<br>2024<br>02<br>920<br>35800|AD:220240001988<br>AD:220240001988|74,36<br>3,34||||77,70|
+|07/06/2024|ARRENFAME<br>WORKSTATI<br>06-06-2024|NT FINANCER 2<br>ON TERRITORI - VT.|06/06/2024|||||||||
+|F/2024/1795|B97611164|INSIGNA UNIFORMES,<br>SL|FV2402003|Registrada|2024<br>03<br>130<br>22104||578,28||||578,28|
+|07/06/2024|VESTUARI P|OLICIA LOCAL|06/06/2024|||||||||
+
+<!-- pàgina 46 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1801|33923876A|CANO DE ARRIBAS,<br>JOSEP|23/24|Registrada|2024<br>09<br>9232<br>22706|AD:220240001092|242,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|30,00<br>200,00<br>15,00|242,00|
+|08/06/2024|FOTOGRAFIE<br>ROGER PAD|S A ENTREVISTA<br>ROS 07/06/2024|08/06/2024|||||||||
+|F/2024/1830|B95437810|INFOBIBLIOTECAS, SL|1 5147|Registrada|2024<br>08<br>3321<br>22001||1.290,65||||1.290,65|
+|11/06/2024|ADQUISICIÓ<br>BIBLIOTECA|FONS BIBLIOGRÀFIC<br>MUNICIPAL|11/06/2024|||||||||
+|F/2024/1902|A81948077|ENDESA<br>ENERGIA,S.A.|1645 PPR401N0054838|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|290,91||||290,91|
+|12/06/2024|CONSUM EL<br>DEL 31/03/20|ETRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/1939|A25027145|SERVICIOS<br>MICROINFORMATICA<br>SA|24C1 00021273|Registrada|2024<br>02<br>920<br>22002||119,63||||119,63|
+|12/06/2024|COMPRA MA|..<br>TERIAL INFORMATIC|12/06/2024|||||||||
+|F/2024/1957|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|240992A00285170|Registrada|2024<br>02<br>920<br>64800<br>2024<br>02<br>920<br>35800|AD:220240001986<br>AD:220240001986|528,10<br>18,94||||547,04|
+|15/06/2024|ARRENDAME<br>EQUIPS VTO.|NT FINANCER 23<br>14-06-2024|14/06/2024|||||||||
+|F/2024/1991|B62175575|SERVEIS VIALS DEL<br>VALLES, S.L.U.|2024//241643|Registrada|2024<br>03<br>130<br>22199||58,06||||58,06|
+|20/06/2024|SENYALS SE|RVEI POLICIAL|20/06/2024|||||||||
+|F/2024/1996|B61515474|USIS GUIRAO, S.L.|F24 240665|Registrada|2024<br>03<br>130<br>22199||51,41||||51,41|
+|21/06/2024|MATERIAL U<br>LOCAL|NIFORMITAT POLICIA|17/06/2024|||||||||
+
+<!-- pàgina 47 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2000|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|240992A00296873|Registrada|2024<br>02<br>920<br>64800<br>2024<br>02<br>920<br>35800|AD:220240002401<br>AD:220240002401|108,51<br>8,48||||116,99|
+|22/06/2024|ARRENDAME<br>WORKSTATIO<br>21-06-2024|NT FINANCER 3<br>N + 3 MONITORS - VT.|21/06/2024|||||||||
+|F/2024/2001|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|240992A00302950|Registrada|2024<br>02<br>920<br>64800<br>2024<br>02<br>920<br>35800|AD:220240009063<br>AD:220240009063|222,01<br>69,30||||291,31|
+|25/06/2024|ARRENDAME<br>PORTATILS +<br>L'AJUNTAME|NT FINANCER 12<br>5 MONITORS PER<br>NT JUNY 2024 1/48|24/06/2024|||||||||
+|F/2024/2002|B66810771|SALTOKI BARBERÀ,<br>SL|54005|Registrada|2024<br>18<br>451<br>22199||421,26||||421,26|
+|25/06/2024|MATERIAL M<br>MPAL ESTIU|ANTENIMENT PISCINA|22/06/2024|||||||||
+|F/2024/2006|38080770S|PUERTAS OCAÑA,<br>CARMEN|20240601|Registrada|2024<br>21<br>337<br>22611|AD:220240001376|425,92||||425,92|
+|21/06/2024|TALLER DE B<br>2024|ALL GENT GRAN JUNY|21/06/2024|||||||||
+|F/2024/2011<br>25/06/2024|A60186921<br>REDACCIÓ A<br>LA URBANITZ<br>SENTMENAT<br>ROTONDES|TEC ENGINEERING,<br>SA<br>VANTPROJECTE DE<br>ACIÓ CARRETERA<br>(B-142) ENTRE|2024056<br>21/06/2024|Registrada|2024<br>05<br>1530<br>64000<br>2023 / 2 / PROJE / 2 / 1|AD:220230012859|18.143,95||||18.143,95|
+
+<!-- pàgina 48 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2013|47154606Y|CAPEL SANCHEZ,<br>NOEMI|24235N|Registrada|2024<br>21<br>337<br>22104||105,11||||735,74|
+||||||2024<br>08<br>333<br>22104||105,11|||||
+||||||2024<br>11<br>3230<br>22104||420,41|||||
+||||||2024<br>20<br>430<br>22104||105,11|||||
+|25/06/2024|VESTUARI CO|NSERGES|25/06/2024|||||||||
+|F/2024/2016|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|240992A00304437|Registrada|2024<br>08<br>3321<br>64800<br>2024<br>08<br>3321<br>35800|AD:220240002402<br>AD:220240002402|216,29<br>25,87||||242,16|
+|26/06/2024|ARRENDAME<br>PORTATILS B<br>25/06/2024|NT FINANCER 12<br>IBLIOTECA VT.|25/06/2024|||||||||
+|F/2024/2023|B64076482|QUIRON<br>PREVENCION SLU|FC 2240343667|Registrada|2024<br>02<br>920<br>22706||475,54||||475,54|
+|26/06/2024|VIGILANCIA D<br>2024|E LA SALUT JULIOL|21/06/2024|||||||||
+|F/2024/2026|34751818Z|LOPEZ SERRANO,<br>ENRIC|144|Registrada|2024<br>08<br>3321<br>22609|D:220240009061|190,85||2024<br>20001<br>% Descuento:<br>Base Imponible:|23,66<br>157,73<br>15,00|190,85|
+|27/06/2024|ANIMADOR S<br>DE LECTURA|ESSIÓ DE JUNY CLUB|27/06/2024|||||||||
+|F/2024/2034|B64161250|PUNT INFORMATIC I<br>CREATIU, SL|G- 2401935|Registrada|2024<br>02<br>920<br>22002||531,50||||531,50|
+|28/06/2024|COMPRA MA|TERIAL INFORMATICA|27/06/2024|||||||||
+|F/2024/2036|A28421170|ADENOR ENERGY,<br>S.A|CRT0026800|Registrada|2024<br>18<br>451<br>22103<br>2024<br>04<br>150<br>22103||8,86<br>54,00||||62,86|
+|28/06/2024|CARBURANT<br>DEL 12/05/24|VEHICLE TERRITORI|24/06/2024|||||||||
+
+<!-- pàgina 49 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2037|A28421170|ADENOR ENERGY,<br>S.A|CRT0026799|Registrada|2024<br>03<br>130<br>22103||206,54||||206,54|
+|28/06/2024|CARBURANT<br>LOCAL|VEHICLES POLICIA|24/06/2024|||||||||
+|F/2024/2038|B61721643|PERES SPORT, SL|Emit- 240269|Registrada|2024<br>03<br>130<br>22699||236,00||||236,00|
+|28/06/2024|FORMACIÓ O<br>POLICIA LOC|FICIAL PIEXON -<br>AL|28/06/2024|||||||||
+|F/2024/2039|B61721643|PERES SPORT, SL|Emit- 240270|Registrada|2024<br>03<br>130<br>22199||203,10||||203,10|
+|28/06/2024|FUNDES VEG|A - POLICIA LOCAL|28/06/2024|||||||||
+|F/2024/2040<br>28/06/2024|A81948077<br>CONSUM ELE<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1236 PNR401N0252372<br>05/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|68,64||||68,64|
+|F/2024/2041<br>28/06/2024|A81948077<br>CONSUM ELE<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1221 PNR401N0252377<br>05/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|22,93||||22,93|
+|F/2024/2042<br>28/06/2024|A81948077<br>CONSUM ELE<br>DEL 28/02/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 30/04/2024|0239 PMR401N0304557<br>04/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|35,27||||35,27|
+|F/2024/2043|A81948077|ENDESA<br>ENERGIA,S.A.|1683 P0Z402N0118880|Registrada|2024<br>18<br>342<br>22100|AD:220240001081|590,88||||590,88|
+|28/06/2024|CONSUM ELE<br>MUNICIPAL D<br>30/04/2024|CTRIC PISCINA<br>EL 31/03/2024 A|31/05/2024|||||||||
+|F/2024/2044|A81948077|ENDESA<br>ENERGIA,S.A.|0027 PMR401N0303428|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|160,97||||160,97|
+|28/06/2024|CONSUM ELE<br>C/MONTSENY<br>06/04/2024|CTRIC LOCAL<br>DEL 07/02/2024 A|04/06/2024|||||||||
+
+<!-- pàgina 50 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2045<br>28/06/2024|A81948077<br>CONSUM ELE<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1255 PNR401N0252378<br>05/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|100,44||||100,44|
+|F/2024/2046<br>28/06/2024|A81948077<br>CONSUM ELE<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 31/05/2024|1611 PPR401N0058416<br>05/06/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|168,54||||168,54|
+|F/2024/2047<br>28/06/2024|A81948077<br>CONSUM ELE<br>31/03/2024 A|ENDESA<br>ENERGIA,S.A.<br>CTRIC EL ROURE DEL<br>30/04/2024|1649 PPR401N0054841<br>04/06/2024|Registrada|2024<br>18<br>9293<br>22100|AD:220240001081|952,32||||952,32|
+|F/2024/2048|A81948077|ENDESA<br>ENERGIA,S.A.|0871 PPR401N0056723|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|331,04||||331,04|
+|28/06/2024|CONSUM ELE<br>DEL 05/03/20|CTRIC ENLL.PUBLIC<br>24 A 06/05/2024|04/06/2024|||||||||
+|F/2024/2049|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|24FA073476|Registrada|2024<br>15<br>311<br>22709||937,75||||937,75|
+|28/06/2024|TRACTAMEN<br>GARRAPATE|T CORRECTIU<br>S JUNY 2024|27/06/2024|||||||||
+|F/2024/2050|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|24FA075728|Registrada|2024<br>15<br>311<br>22709|AD:220240001093|1.454,01||||1.454,01|
+|28/06/2024|DESINSECTA<br>CONTROL DE|CIÓ, DESRATITZACIÓ I<br>PLAGUES JUNY 2024|28/06/2024|||||||||
+|F/2024/2051|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|24FA075764|Registrada|2024<br>15<br>311<br>22709|AD:220240001093|63,98|13,44|||77,42|
+|28/06/2024|DESINFECTA<br>CAN GAVARR|CIÓ, DESRATITZACIÓ<br>A JUNY 2024|28/06/2024|||||||||
+|F/2024/2052|52144423L|PEREZ REMESAL,<br>MARIA DEL CARMEN|2640|Registrada|2024<br>08<br>338<br>20800|AD:220240007212|378,73||||378,73|
+|28/06/2024|LLOGUER TA<br>METÀL·LIQUE|NQUES<br>S SANT JOAN 2024|26/06/2024|||||||||
+
+<!-- pàgina 51 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2058|A43066299|CARLOS CASTILLA<br>INGENIEROS, S.A.|V-FAC+ N24011542|Registrada|2024<br>02<br>920<br>21900|AD:220240001078|869,59||||869,59|
+|29/06/2024|MANTENIMEN|T EPSILON MAIG 2024|28/06/2024|||||||||
+|F/2024/2059|B63211643|MARCTECNIC<br>POLINYA, S. L.|14768|Registrada|2024<br>08<br>338<br>22199||10,55||||10,55|
+|29/06/2024|COMPRA MA|TERIAL CULTURA|29/06/2024|||||||||
+|F/2024/2062|B58715863|SUBMINISTRES<br>ROVIRA,SL|124002056|Registrada|2024<br>18<br>451<br>22199||131,84||||131,84|
+|29/06/2024|COMPRA MA|TERIAL BRIGADA|29/06/2024|||||||||
+|F/2024/2063|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|249398|Registrada|2024<br>18<br>451<br>22199||209,69||||209,69|
+|29/06/2024|COMPRA MA<br>MANTENIMEN|TERIAL CONSERGE<br>T CENTRE CIVIC|29/06/2024|||||||||
+|F/2024/2067|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|249399|Registrada|2024<br>08<br>338<br>22199||207,60||||207,60|
+|29/06/2024|COMPRA MA|TERIAL CULTURA|29/06/2024|||||||||
+|F/2024/2070|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|249402|Registrada|2024<br>03<br>130<br>22199||23,62||||23,62|
+|29/06/2024|MATERIAL PO|LICIA LOCAL|29/06/2024|||||||||
+|F/2024/2071|47617190Z|FORNIES ANDREU,<br>DAVID|06/2024|Registrada|2024<br>09<br>9232<br>22602||722,80||2024<br>20001<br>% Descuento:<br>Base Imponible:|104,25<br>695,00<br>15,00|722,80|
+|30/06/2024|MAQUETACIÓ<br>BUTLLETÍ LA|EDITACIÓ DEL<br>BOMBA Nº.220|30/06/2024|||||||||
+|F/2024/2078|B58951328|IBERVALLES, SLU|A      542|Registrada|2024<br>16<br>231<br>21400||338,80||||338,80|
+|01/07/2024|MANTENIMEN|T VEHICLE BRIGADA|30/06/2024|||||||||
+
+<!-- pàgina 52 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2094|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2024/D/88|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|207,81||||207,81|
+|01/07/2024|NETEJA EXT<br>DE LA VILA A<br>30-06-2024|RAORDINARIA PLAÇA<br>CTIVITAT CULTURA|30/06/2024|||||||||
+|F/2024/2097<br>01/07/2024|A39016464<br>BUIDAT CON<br>PINEDA ABRI|SERVICIOS SEMAT,<br>S.A.<br>TENIDORS PARC<br>L, MAIG I JUNY 2024|D 2024/D/91<br>30/06/2024|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|185,12||||185,12|
+|F/2024/2098<br>01/07/2024|B93087138<br>PINSO GATS|TIENDANIMAL COM.<br>ELECTROC. DE ART.<br>PARA MASCOTAS<br>SLU|VFA-T0806-01- 185<br>01/07/2024|Registrada|2024<br>15<br>313<br>22199||1.575,52||||1.575,52|
+|F/2024/2099|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA|1240210786|Registrada|2024<br>03<br>130<br>64800<br>2024<br>03<br>130<br>21400|AD:220240002013<br>AD:220240002013|680,52<br>318,64||||1.235,03|
+||||||2024<br>02<br>920<br>22400|AD:220240002013|235,87|||||
+|01/07/2024|ARRENDAME<br>VEHICLE POL<br>JULIOL 2024|NT FINANCER<br>ICIAL FORD KUGA -<br>9/48|30/06/2024|||||||||
+|F/2024/2101|54331413P|NASIR IQBAL NADEEM<br>NZIR|240049|Registrada|2024<br>18<br>451<br>22199||9,37||||9,37|
+|01/07/2024|MATERIAL C<br>MANTENIMEN|ONSERGE<br>T ESCOLA DE LA VILA|29/06/2024|||||||||
+|F/2024/2102|54331413P|NASIR IQBAL NADEEM<br>NZIR|240050|Registrada|2024<br>18<br>451<br>22199||34,29||||34,29|
+|01/07/2024|MATERIAL C<br>MANTENIMEN<br>CAPDEVILA|ONSERGE<br>T ESCOLA ROSER|29/06/2024|||||||||
+
+<!-- pàgina 53 -->
+
+**25/07/2024** 
+
+
+**Número relació:** 
+
+**F/2024/25** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|<br>**deduïble**<br>**Euros**|<br>**Conceptes descompte**|<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2103|NASIR IQBAL NADEEM<br>NZIR<br>54331413P|240042-2|Registrada|2024<br>18<br>451<br>22199||20,96||||20,96|
+|01/07/2024|MATERIAL BRIGADA LOCAL<br>INFORMÀTICA|29/06/2024|||||||||
+|F/2024/2106<br>01/07/2024|ETECNIC MOVILIDAD<br>ELECTRICA, SRL<br>B55667562<br>MANTENIMENT 2 PUNTS<br>RECÀRREGA VEHICLES<br>ELÈCTRICS (ONZE DE SETEMBRE -<br>AV. SENTMENAT) JUNY|FA24-634<br>30/06/2024|Registrada|2024<br>18<br>1530<br>21300|AD:220240002403|229,90||||229,90|
+|F/2024/2114|PRODUCCIONES MIC,<br>SL<br>B24301871|C 000244|Registrada|2024<br>09<br>9232<br>22602|AD:220240000061|1.110,44||||1.110,44|
+|02/07/2024|IMPRESSIO BUTTLETI MUNICIPAL<br>LA BOMBA NÚM. 220 -  JULIOL 2024|28/06/2024|||||||||
+
+<!-- pàgina 54 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2116|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182420197|Registrada|2024<br>06<br>920<br>22713|AD:220240001126|140,89||||2.233,71|
+||||||2024<br>06<br>9290<br>22713|AD:220240001126|61,92|||||
+||||||2024<br>06<br>9293<br>22713|AD:220240001126|284,56|||||
+||||||2024<br>06<br>451<br>22713|AD:220240001126|10,44|||||
+||||||2024<br>06<br>920<br>22713|AD:220240001126|72,36|||||
+||||||2024<br>06<br>3230<br>22713|AD:220240001126|384,75|||||
+||||||2024<br>06<br>333<br>22713|AD:220240001126|61,92|||||
+||||||2024<br>06<br>337<br>22713|AD:220240001126|61,92|||||
+||||||2024<br>06<br>430<br>22713|AD:220240001126|258,47|||||
+||||||2024<br>06<br>342<br>22713|AD:220240001126|591,04|||||
+||||||2024<br>06<br>3231<br>22713|AD:220240007610|305,44|||||
+|02/07/2024|SERVEI MAN<br>EDIFICIS MU|TENIMENT DE CLIMA<br>NICIPALS JUNY 2024|28/06/2024|||||||||
+|F/2024/2118|B98680887|ADNCANINO, SL|1 000282|Registrada|2024<br>15<br>313<br>22710|AD:220240002461|163,59||||163,59|
+|02/07/2024|ALTA CENS G|ENÈTICS JUNY 2024|30/06/2024|||||||||
+|F/2024/2119|B98680887|ADNCANINO, SL|1 000283|Registrada|2024<br>15<br>313<br>22710|AD:220240002461|384,78||||384,78|
+|02/07/2024|ANÀLISI CON<br>JUNY 2024|TRASTOS ADN CANÍ -|30/06/2024|||||||||
+|F/2024/2120|A58132135|ASCENSORS<br>CAMPRUBI, SA|245057|Registrada|2024<br>18<br>333<br>21200||187,13||||187,13|
+|02/07/2024|MANTENIMEN<br>CENTRE CÍVI|T ASCENSOR<br>C 3R TRIMESTRE 2024|01/07/2024|||||||||
+
+<!-- pàgina 55 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2121|ASCENSORS<br>CAMPRUBI, SA<br>A58132135|245735|Registrada|2024<br>18<br>333<br>21200||35,55||||35,55|
+|02/07/2024|LLOGUER LÍNIA TELEFÒNICA<br>ASCENSOR CENTRE CÍVIC 3R<br>TRIMESTRE 2024|01/07/2024|||||||||
+|F/2024/2122|SERVICIOS JAF, SA<br>A08362741|2024V0-2386/1|Registrada|2024<br>06<br>3321<br>22700|AD:220240001124|1.430,49||||41.078,16|
+|||||2024<br>06<br>451<br>22700|AD:220240001124|414,75|||||
+|||||2024<br>06<br>3231<br>22700|AD:220240001124|4.188,17|||||
+|||||2024<br>06<br>337<br>22700|AD:220240001124|1.044,79|||||
+|||||2024<br>06<br>333<br>22700|AD:220240001124|783,02|||||
+|||||2024<br>06<br>9293<br>22700|AD:220240001124|2.774,97|||||
+|||||2024<br>06<br>9290<br>22700|AD:220240001124|626,86|||||
+|||||2024<br>06<br>3230<br>22700|AD:220240001124|8.828,20|||||
+|||||2024<br>06<br>3230<br>22700|AD:220240001124|8.870,79|||||
+|||||2024<br>06<br>3231<br>22700|AD:220240001124|3.994,17|||||
+|||||2024<br>06<br>920<br>22700|AD:220240001124|5.521,35|||||
+|||||2024<br>06<br>430<br>22700|AD:220240001124|1.150,96|||||
+|||||2024<br>06<br>3230<br>22700|AD:220240001124|830,07|||||
+|||||2024<br>06<br>1622<br>22700|AD:220240001124|204,53|||||
+|||||2024<br>06<br>3261<br>22700|AD:220240001124|415,04|||||
+|02/07/2024|SERVEI NETEJA EQUIPAMENTS<br>MUNICIPALS - JUNY 2024|30/06/2024|||||||||
+
+<!-- pàgina 56 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2123|SERVICIOS JAF, SA<br>A08362741|2024V0-2387/1|Registrada|2024<br>06<br>451<br>22700|AD:220240009097|65,49||||6.485,98|
+|||||2024<br>06<br>920<br>22700|AD:220240009097|529,15|||||
+|||||2024<br>06<br>3231<br>22700|AD:220240009097|661,28|||||
+|||||2024<br>06<br>337<br>22700|AD:220240009097|164,98|||||
+|||||2024<br>06<br>333<br>22700|AD:220240009097|123,64|||||
+|||||2024<br>06<br>9293<br>22700|AD:220240009097|438,14|||||
+|||||2024<br>06<br>9290<br>22700|AD:220240009097|98,99|||||
+|||||2024<br>06<br>920<br>22700|AD:220240009097|276,13|||||
+|||||2024<br>06<br>430<br>22700|AD:220240009097|181,72|||||
+|||||2024<br>06<br>3230<br>22700|AD:220240009097|1.393,92|||||
+|||||2024<br>06<br>3230<br>22700|AD:220240009097|1.400,63|||||
+|||||2024<br>06<br>3231<br>22700|AD:220240009097|630,68|||||
+|||||2024<br>06<br>920<br>22700|AD:220240009097|33,25|||||
+|||||2024<br>06<br>920<br>22700|AD:220240009097|33,25|||||
+|||||2024<br>06<br>3261<br>22700|AD:220240009097|65,52|||||
+|||||2024<br>06<br>3230<br>22700|AD:220240009097|131,08|||||
+|||||2024<br>06<br>1622<br>22700|AD:220240009097|32,27|||||
+|||||2024<br>06<br>3321<br>22700|AD:220240009097|225,86|||||
+|02/07/2024|5% NETEJA EQUIPAMENTS<br>MUNICIPALS D'ABRIL A JUNY 2024|30/06/2024|||||||||
+
+<!-- pàgina 57 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2124<br>02/07/2024|B10512432<br>BANDERA IG|VIA PUBLICA<br>COMUNICACION<br>VISUAL, SL<br>UALTAT|00970<br>28/06/2024|Registrada|2024<br>14<br>231<br>22608||95,64||||95,64|
+|F/2024/2125|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|24/118|Registrada|2024<br>18<br>342<br>21200||2.276,01||||2.276,01|
+|02/07/2024|LLOGUER NE<br>ESTIU (11/06/|TEJA FONS PISCINA<br>24 al 09/09/2024)|02/07/2024|||||||||
+|F/2024/2126<br>02/07/2024|B65700734<br>MATERIAL M<br>DEL TURÓ|SPORTISE CREATIVE<br>SOLUTIONS, SL<br>ANTENIMENT PISTA|24/119<br>02/07/2024|Registrada|2024<br>18<br>342<br>21200||108,36||||108,36|
+|F/2024/2127|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|24/120|Registrada|2024<br>18<br>342<br>21200||129,43||||129,43|
+|02/07/2024|MATERIAL M<br>DEL TURÓ|ANTENIMENT PISTA|02/07/2024|||||||||
+|F/2024/2128<br>02/07/2024|B65700734<br>MATERIAL M<br>ESTIU|SPORTISE CREATIVE<br>SOLUTIONS, SL<br>ANTENIMENT PISCINA|24/121<br>02/07/2024|Registrada|2024<br>18<br>342<br>21200||458,29||||458,29|
+|F/2024/2130|B65001893|DRAGCLIC, S.L.|Factura 1071|Registrada|2024<br>03<br>130<br>21900|AD:220240001068|483,87||||483,87|
+|02/07/2024|MANTENIME<br>GESTIÓ POLI|NT PROGRAMA<br>CIAL - JULIOL 2024|02/07/2024|||||||||
+|F/2024/2131|B66810771|SALTOKI BARBERÀ,<br>SL|57220|Registrada|2024<br>18<br>338<br>22199||367,65||||367,65|
+|02/07/2024|MATERIAL B<br>ESTIU 2024|RIGADA FESTA MAJOR|29/06/2024|||||||||
+|F/2024/2132|B66810771|SALTOKI BARBERÀ,<br>SL|57221|Registrada|2024<br>18<br>338<br>22199||203,79||||203,79|
+|02/07/2024|MATERIAL B<br>ESTIU 2024|RIGADA FESTA MAJOR|29/06/2024|||||||||
+
+<!-- pàgina 58 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2133|A80292667|ALD AUTOMOTIVE,<br>S.A.U|183 240630183002438|Registrada|2024<br>03<br>130<br>64800<br>2024<br>03<br>130<br>21400|AD:220240002573<br>AD:220240002573|789,32<br>331,92||||1.356,05|
+||||||2024<br>02<br>920<br>22400|AD:220240002573|234,81|||||
+|03/07/2024|ARRENDAME<br>VEHICLE POL<br>JUNY 2024|NT FINANCER<br>ICIAL SEAT ATECA -|30/06/2024|||||||||
+|F/2024/2136<br>03/07/2024|B59549071<br>SUBSTITUCI<br>ÀREA ADM.P|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>Ó AIRE ACONDICIONAT<br>ERSONAL|182407003<br>01/07/2024|Registrada|2024<br>06<br>920<br>22713|AD:220240006926|2.014,46||||2.014,46|
+|F/2024/2137|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407004|Registrada|2024<br>06<br>430<br>22713<br>2024<br>06<br>430<br>22713|AD:220240003345<br>AD:220240009084|119,41<br>741,12||||860,53|
+|03/07/2024|CORRECTIU<br>CAN GAVARR|CLIMA DESPATX 3<br>A|01/07/2024|||||||||
+|F/2024/2142|A08939720|PRODER,S.A.|1 00239839|Registrada|2024<br>18<br>451<br>22106||113,37||||226,74|
+||||||2024<br>03<br>130<br>22106||113,37|||||
+|03/07/2024|GEL DESINFE<br>POLICIA|CTANT BRIGADA I|20/06/2024|||||||||
+|F/2024/2143<br>03/07/2024|A62518121<br>LLOGUER SA<br>REVETLLA S|TOI TOI SANITARIOS<br>MÓVILES, S.A.<br>NITARIS PORTÀTILS<br>ANT JOAN 2024|A A24010043<br>25/06/2024|Registrada|2024<br>08<br>338<br>20800|AD:220240006971|626,15||||626,15|
+|F/2024/2145|B67365262|GESTPRO TECNICS,<br>SL|23-2024|Registrada|2024<br>06<br>164<br>63201<br>2020 / 2 / CEMEN / 1 / 1|AD:220240003703|1.842,44||||1.842,44|
+|03/07/2024|DIRECCIÓ EX<br>COORDINACI<br>SALUT OBRA<br>CEMENTIRI 1|ECUCIÓ OBRA I<br>Ó DE SEGURETAT I<br>AMPLIACIÓ<br>1,03%|28/06/2024|||||||||
+
+<!-- pàgina 59 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2146|52392120Y|MUELAS NAVARRETE,<br>RAFAEL|1 240074|Registrada|2024<br>03<br>130<br>20400|AD:220240003363|1.119,25||||1.119,25|
+|03/07/2024|SERVEI GRU|A JUNY 2024|30/06/2024|||||||||
+|F/2024/2149<br>04/07/2024|B59549071<br>MANTENIMEN<br>ESPORTIVA D|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>T CORRECTIU PISTA<br>EL TURÓ|182407016<br>01/07/2024|Registrada|2024<br>06<br>342<br>22713|AD:220240008893|993,45||||993,45|
+|F/2024/2150<br>04/07/2024|B59549071<br>MANTENIMEN<br>DE FUTBOL|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>T CORRECTIU CAMP|182407017<br>01/07/2024|Registrada|2024<br>06<br>342<br>22713|AD:220240008893|672,02||||672,02|
+|F/2024/2151<br>04/07/2024|B59549071<br>MANTENIMEN<br>AJUNTAMEN|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>T CORRECTIU EDIFICI<br>T|182407018<br>01/07/2024|Registrada|2024<br>06<br>920<br>22713|AD:220240008893|52,03||||52,03|
+|F/2024/2152<br>04/07/2024|B65931610<br>CONFIGURAC<br>INSTAL·LAR T<br>3CX|LOOPS CLOUD<br>COMPUTING, SL<br>IÓ I SUPORT PER<br>runk-Sip Vodafone a|1-001221<br>25/06/2024|Registrada|2024<br>02<br>920<br>22200||698,78||||698,78|
+|F/2024/2153<br>04/07/2024|Q2866001G<br>SERVEI PREV<br>INTEREMPRE<br>20-04-2024|CREU ROJA -<br>ASSAMBLEA LOCAL<br>DE SENTMENAT<br>ENTIU CURSA<br>SES. DATA:|08267-2024-07-1-N<br>04/07/2024|Registrada|2024<br>15<br>311<br>22709|AD:220240001111|459,75||||459,75|
+|F/2024/2154<br>04/07/2024|45964636X<br>ACTUACIÓ JO|PORCEL DE PERALTA<br>BAUDRACCO, ULISES<br>DAMIAN<br>RNADES GENT GRAN|2024 2024/1206<br>01/07/2024|Registrada|2024<br>21<br>337<br>22611|AD:220240004516|302,50||||302,50|
+|F/2024/2155|B61220075|OXI-COLORS<br>EXPORT, SLU|A 1405|Registrada|2024<br>18<br>1530<br>22199||1.119,02||||1.119,02|
+|04/07/2024|MATERIAL M<br>PÚBLICA|ANTENIMENT VIA|30/06/2024|||||||||
+
+<!-- pàgina 60 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2156|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2024-14593|Registrada|2024<br>20<br>430<br>21500||69,79||||69,79|
+|04/07/2024|COPIES IMPR<br>GAVARRA DE<br>27/06/2024|ESSORA CAN<br>30/05/2024 A|30/06/2024|||||||||
+|F/2024/2157<br>04/07/2024|B61402855<br>COPIES IMPR<br>DE 30/01/202|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>ESSORA TERRITORI<br>4 A 23/05/2024|2024-10643<br>30/05/2024|Registrada|2024<br>02<br>920<br>21500||498,29||||498,29|
+|F/2024/2158|B62826946|RASDAL DXT, SL|452|Registrada|2024<br>18<br>451<br>22199||556,60||||556,60|
+|04/07/2024|MATERIAL M<br>DEL TURÓ|ANTENIMENT PISTA|04/07/2024|||||||||
+|F/2024/2161<br>04/07/2024|G08171407<br>ASSEGURAN<br>MATRICULA<br>01/07/2024 A|FIATC MUTUA DE<br>SEGUROS Y<br>REASEGUROS<br>ÇA VEHÍCLE<br>2922JGM DEL<br>01/07/2025|APS 000038629<br>02/07/2024|Registrada|2024<br>02<br>920<br>22400|AD:220240001382|320,00||||320,00|
+|F/2024/2162|G65643405|TALLER D'ART,<br>CULTURA I CREACIO,<br>L|0240262|Registrada|2024<br>10<br>337<br>22707|AD:220240003341|1.086,73||||1.086,73|
+|04/07/2024|SERVEI PUN<br>JUVENIL - PA<br>JUNY 2024|S<br>T INFORMACIÓ<br>RT PROPORCIONAL|04/07/2024|||||||||
+|F/2024/2163|G65643405|TALLER D'ART,<br>CULTURA I CREACIO,<br>SL|0240263|Registrada|2024<br>10<br>337<br>22709|AD:220240003340|1.977,46||||1.977,46|
+|04/07/2024|SERVEI DINA<br>PART PROPO|MITZACIÓ JUVENIL -<br>RCIONAL JUNY 2024|04/07/2024|||||||||
+|F/2024/2164|G65643405|TALLER D'ART,<br>CULTURA I CREACIO,<br>SL|0240264|Registrada|2024<br>10<br>337<br>22709|AD:220240009094|3.762,42||||3.762,42|
+|04/07/2024|SERVEI DINA<br>INFORMACIÓ<br>PROPORCIO|MITZACIÓ I<br>JUVENIL - PART<br>NAL JUNY 2024|04/07/2024|||||||||
+
+<!-- pàgina 61 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 19** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2167|26591789V|CARDENAS<br>ORELLANA, YORDAN<br>ALEX|00001|Registrada|2024<br>10<br>337<br>22609||121,00||||121,00|
+|04/07/2024|SERVEI DE C<br>JOVENTUT|ATERING ACTIVITAT|18/06/2024|||||||||
+|F/2024/2168|38839333S|ROIG RAIG, LAURA|F-003-2024|Registrada|2024<br>17<br>241<br>22606<br>2023 / 3 / OCUPA / 2 / 1|AD:220230016225|960,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|144,00<br>960,00<br>15,00|960,00|
+|05/07/2024|MODUL DE P<br>PROFESSION<br>23/FOAP/680/|RACTIQUES<br>ALS NO LABORALS<br>0184408/003|05/07/2024|||||||||
+|F/2024/2169|A08423048|SANTOS JORGE, S.A.|2024 734|Registrada|2024<br>06<br>1623<br>22700||14,32||||14,32|
+|05/07/2024|TRACTAMEN<br>HORTS JUNY|T RESTES VEGETALS<br>2024|30/06/2024|||||||||
+|F/2024/2170|46591296N|RAMIREZ RAMIREZ,<br>JUAN MANUEL|701-2024|Registrada|2024<br>18<br>451<br>22199||292,82||2024<br>20001<br>% Descuento:<br>Base Imponible:|36,30<br>242,00<br>15,00|292,82|
+|05/07/2024|MATERIAL M<br>DEL TURÓ|ANTENIMENT PISTA|05/07/2024|||||||||
+|F/2024/2171|46591296N|RAMIREZ RAMIREZ,<br>JUAN MANUEL|702-2024|Registrada|2024<br>18<br>165<br>21000||847,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|105,00<br>700,00<br>15,00|847,00|
+|05/07/2024|LEGALITZACI<br>ENLLUMENA|Ó QUADRE<br>T PÚBLIC|05/07/2024|||||||||
+|F/2024/2172<br>05/07/2024|B62945365<br>MANTENNIM<br>CAN ROVIRA|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>ENT ZONES VERDES<br>JUNY 2024|20<br>30/06/2024|Registrada|2024<br>06<br>171<br>22716||2.297,69||||2.297,69|
+|F/2024/2173|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|21|Registrada|2024<br>06<br>171<br>22716||200,26||||200,26|
+|05/07/2024|MANTENIME<br>CAN GAVARR|NT ZONES VERDES<br>A JUNY 2024|30/06/2024|||||||||
+
+<!-- pàgina 62 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 20** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2174<br>05/07/2024|B63554794<br>CONFETTI FE<br>2024|GIRAMÓN EDUCACIÓ<br>CULTURA I<br>ESDEVENIMENTS SLL<br>STA MAJOR ESTIU|24-270<br>05/07/2024|Registrada|2024<br>08<br>338<br>22614|AD:220240008343|225,06||||225,06|
+|F/2024/2175|B62788021|HELP-GUAU, SL|A 24190|Registrada|2024<br>15<br>313<br>22710|AD:220240004509|1.571,79||||1.571,79|
+|05/07/2024|SERVEI REC<br>ANIMALS JUN|OLLIDA I ESTADA<br>Y 2024|30/06/2024|||||||||
+|F/2024/2176|B62788021|HELP-GUAU, SL|A 24191|Registrada|2024<br>15<br>313<br>22710|AD:220240004509|1.845,86||||1.845,86|
+|05/07/2024|SERVEI CAP<br>2024|TURES ANIMALS JUNY|30/06/2024|||||||||
+|F/2024/2177<br>06/07/2024|46060785L<br>DESPESES P|RUÍZ CARMONA,<br>NADIA (EL JARDINET<br>DE LES FADES)<br>ROTOCOL|019<br>04/07/2024|Registrada|2024<br>01<br>912<br>22601||50,00||||50,00|
+|F/2024/2178<br>06/07/2024|46060785L<br>DESPESES P|RUÍZ CARMONA,<br>NADIA (EL JARDINET<br>DE LES FADES)<br>ROTOCOL|020<br>05/07/2024|Registrada|2024<br>01<br>912<br>22601||50,00||||50,00|
+|F/2024/2179|B67233858|DAMO PROJECTES I<br>ESTUDIS, SL|9/2024|Registrada|2024<br>08<br>338<br>22710<br>2024<br>08<br>338<br>22710|AD:220240008118<br>AD:220240008119|1.246,30<br>847,00||||2.093,30|
+|06/07/2024|REDACCIÓ P<br>D'EMERGEN<br>TARIMES FE<br>2024|ROTOCOL<br>CIA + CERTIFICAT<br>STA MAJOR ESTIU|05/07/2024|||||||||
+|F/2024/2181|34743252G|VILAPLANA DE JUAN,<br>SUSANNA|4/3T|Registrada|2024<br>15<br>313<br>22710||1.274,77||2024<br>20001<br>% Descuento:<br>Base Imponible:|159,04<br>1.060,26<br>15,00|1.274,77|
+|08/07/2024|ACTUACIONS|COLONIES GATS|07/07/2024|||||||||
+
+<!-- pàgina 63 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 21** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2182<br>08/07/2024|B64654478<br>AMPLIACIÓ S<br>ACTUACIONS<br>2024|SO I LLUM JOAN<br>CARLES, SLU<br>ONORITZACIÓ<br>FESTA MAJOR ESTIU|24 366<br>05/07/2024|Registrada|2024<br>08<br>338<br>20800|AD:220240008346|1.829,52||||1.829,52|
+|F/2024/2183|B64654478|SO I LLUM JOAN<br>CARLES, SLU|24 371|Registrada|2024<br>08<br>338<br>20800|AD:220240004140|9.752,60||||9.752,60|
+|08/07/2024|SONORITZAC<br>FESTA MAJO|IÓ ACTUACIONS<br>R ESTIU 2024|07/07/2024|||||||||
+|F/2024/2184|B64654478|SO I LLUM JOAN<br>CARLES, SLU|24 372|Registrada|2024<br>10<br>337<br>20800|AD:220240003848|10.890,00||||10.890,00|
+|08/07/2024|LLOGUER MA<br>FESTA MAJO|TERIAL AUDIOVISUAL<br>R JOVENTUT|07/07/2024|||||||||
+|F/2024/2185|B64146632|COOLTRA MOTOS, SL.|1- 1056047|Registrada|2024<br>03<br>130<br>64800|AD:220240002474|308,92||||672,76|
+||||||2024<br>03<br>130<br>35800|AD:220240002474|33,64|||||
+||||||2024<br>03<br>130<br>21400|AD:220240002474|61,10|||||
+||||||2024<br>02<br>920<br>22400|AD:220240002474|269,10|||||
+|08/07/2024|ARRENDAME<br>VEHICLE POL<br>JUNY 2024|NT FINANCER<br>ICIAL SEAT ATECA -|14/06/2024|||||||||
+|F/2024/2187|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|24/126|Registrada|2024<br>18<br>342<br>21200||458,29||||458,29|
+|08/07/2024|SAL PISCINA|MUNICIPAL|08/07/2024|||||||||
+|F/2024/2188|B67183970|DENA SEGURIDAD, SL|A24/948|Registrada|2024<br>18<br>1622<br>21200||116,66||||116,66|
+|08/07/2024|MANTENIMEN<br>DEIXALLERIA|T ALARMA<br>|08/07/2024|||||||||
+
+<!-- pàgina 64 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 22** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2189|B62975396|SAMCLA-ESIC, SL|872058960|Registrada|2024<br>06<br>171<br>22710||142,99||||142,99|
+|08/07/2024|SERVEI MAN<br>TELEGESTIÓ|TENIMENT SISTEMA<br>DE REG - JUNY 2024|30/06/2024|||||||||
+|F/2024/2191|A65232357|ADAMO TELECOM<br>IBERIA, SA|6606438564|Registrada|2024<br>20<br>430<br>22203||157,30||||157,30|
+|08/07/2024|SERVEI INTE<br>GAVARRA JU|RNET I IPO CAN<br>NY 2024|01/07/2024|||||||||
+|F/2024/2192|47154606Y|CAPEL SANCHEZ,<br>NOEMI|24249N|Registrada|2024<br>09<br>9230<br>22706||4.803,70||||4.803,70|
+|08/07/2024|DISSENY, MA<br>IMPRESSSIÓ<br>FESTA MAJO|QUETACIÓ I<br>PROGRAMA I LONES<br>R ESTIU 2024|08/07/2024|||||||||
+|F/2024/2193|47154606Y|CAPEL SANCHEZ,<br>NOEMI|24250N|Registrada|2024<br>13<br>341<br>22199||30,25||||30,25|
+|08/07/2024|ETIQUETES T|ROFEUS|08/07/2024|||||||||
+|F/2024/2194|B55316764|PROACTUA BY<br>MONTSOL. SL|1/ 000252|Registrada|2024<br>10<br>337<br>22609|AD:220240008120|1.270,50||||1.270,50|
+|08/07/2024|SUPORT FES|TA MAJOR ESTIU 2024|08/07/2024|||||||||
+|F/2024/2195|B86479078|ALMAS INDUSTRIES<br>B+SAFE|C IN-14-202407/8637|Registrada|2024<br>15<br>311<br>21500|AD:220240001130|122,21||||122,21|
+|08/07/2024|MANTENIME<br>JULIOL 2024|NT DESFIBRILADORS|05/07/2024|||||||||
+|F/2024/2196<br>08/07/2024|P0800121F<br>ENTRADES T<br>RESTA AL CT<br>DE JUNY 202|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>R-VALLÈS DEL MES<br>4|2024/338<br>08/07/2024|Registrada|2024<br>06<br>1623<br>22700|AD:220240003343|22.484,83||||22.484,83|
+
+<!-- pàgina 65 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full:** 
+
+**23** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2197<br>08/07/2024|P0800121F<br>ENTRADES T<br>VOLUMINOS<br>INTERCOMA<br>JUNY 2024|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>OS A LA PLANTA<br>RCAL DEL MES DE|2024/347<br>08/07/2024|Registrada|2024<br>06<br>1623<br>22700|AD:220240003343|1.485,40||||1.485,40|
+|F/2024/2198<br>08/07/2024|P0800121F<br>ENTRADES T<br>MES JUNY 20|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ FORM<br>24|2024/356<br>08/07/2024|Registrada|2024<br>06<br>1623<br>22700|AD:220240003343|5.739,14||||5.739,14|
+|F/2024/2199|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|240992A00325368|Registrada|2024<br>02<br>920<br>64800<br>2024<br>02<br>920<br>35800|AD:220240001989<br>AD:220240001989|329,30<br>24,62||||353,92|
+|09/07/2024|ARRENDAME<br>EQUIPS VT. 0|NT FINANCER 23<br>6-07-2024|08/07/2024|||||||||
+|F/2024/2200|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|240992A00325257|Registrada|2024<br>02<br>920<br>64800<br>2024<br>02<br>920<br>35800|AD:220240001988<br>AD:220240001988|74,59<br>3,11||||77,70|
+|09/07/2024|ARRENDAME<br>WORKSTATIO<br>06-07-2024|NT FINANCER 2<br>N TERRITORI - VT.|08/07/2024|||||||||
+|F/2024/2201|A61868147|FOMENT DEL<br>RECICLATGE, S.A.|7111139098|Registrada|2024<br>06<br>1623<br>22700||8,80||||8,80|
+|09/07/2024|TRACTAMEN<br>CONTENIDO<br>2024|T RESIDUS<br>R CEMENTIRI JUNY|30/06/2024|||||||||
+|F/2024/2202|B25742156|RAIBOR<br>ESPECTACLES, SL|139|Registrada|2024<br>08<br>338<br>22614|AD:220240004075|5.445,00||||5.445,00|
+|09/07/2024|ESPECTACLE<br>FETSA MAJO|"DISCO PER XICS"<br>R ESTIU 2024|08/07/2024|||||||||
+
+<!-- pàgina 66 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 24** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2203|47923590P|LACUEVA ARNAL,<br>EDUARD|B039-24|Registrada|2024<br>10<br>337<br>22609|AD:220240003844|968,00||||968,00|
+|09/07/2024|DJ+ANIMACI|Ó FESTA MAJOR|06/07/2024|||||||||
+|F/2024/2204|B67707349|URBAN TOT FIRA, SL|Emit- 57|Registrada|2024<br>18<br>338<br>22707|AD:220240007401|6.884,90||||6.884,90|
+|09/07/2024|GESTIÓ I OR<br>I NORMATIVA<br>D'ATRACCIO<br>FESTA MAJO|GANITZACIÓ TÈCNICA<br>DE LA FIRA<br>NS I PARADES DE LA<br>R 2024|09/07/2024|||||||||
+|F/2024/2205|B66894619|ÈXITS ESPECTACLES,<br>SL|24-07-0023|Registrada|2024<br>08<br>338<br>22614|AD:220240004078|5.687,00||||5.687,00|
+|09/07/2024|ESPECTACLE<br>FESTA MAJO|"LA LOCA HISTERIA"<br>R ESTIU 2024|06/07/2024|||||||||
+|F/2024/2206|B66894619|ÈXITS ESPECTACLES,<br>SL|24-07-0024|Registrada|2024<br>08<br>338<br>20800|AD:220240004142|2.601,50||||2.601,50|
+|09/07/2024|SONORITZAI<br>FESTA MAJO|Ó "LA LOCA HISTERIA"<br>R ESTIU 2024|06/07/2024|||||||||
+|F/2024/2207|34749545H|NOGUE, ELISENDA|754/24|Registrada|2024<br>10<br>337<br>22609||423,50||2024<br>20001<br>% Descuento:<br>Base Imponible:|52,50<br>350,00<br>15,00|423,50|
+|09/07/2024|CONCERT UR|BAN 17/05/24|01/07/2024|||||||||
+|F/2024/2208|46041644Z|DURA APARICIO,<br>SALVADOR|202410|Registrada|2024<br>08<br>338<br>22612|AD:220240006969|3.581,60||||3.581,60|
+|09/07/2024|ACTUACIÓ D<br>JOAN 2024|J REVETLLA SANT|05/07/2024|||||||||
+|F/2024/2209|B58325697|CAN COLL, SL|1188328|Registrada|2024<br>08<br>338<br>22614||1.435,01||||1.435,01|
+|09/07/2024|COL·LABORA<br>ESTIU 2024|CIÓ FESTA MAJOR|09/07/2024|||||||||
+|F/2024/2210|B86479078|ALMAS INDUSTRIES<br>B+SAFE|C IN-14-202407/9083|Registrada|2024<br>15<br>311<br>21500|AD:220240001130|61,11||||61,11|
+|09/07/2024|MANTENIME<br>JULIOL 2024|NT APARELLS DEA|05/07/2024|||||||||
+
+<!-- pàgina 67 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 25** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2211|B58492570|ILBA,S.L.|0100000242|Registrada|2024<br>08<br>334<br>22609||11,70||||11,70|
+|09/07/2024|AIGUA ACTIV|ITAT CULTURAL|02/07/2024|||||||||
+|F/2024/2212|B58492570|ILBA,S.L.|0100000243|Registrada|2024<br>14<br>231<br>22608||86,41||||86,41|
+|09/07/2024|COMPRA ALI|MENTS IGUALTAT|05/07/2024|||||||||
+|F/2024/2213|G67132720|ASSOCIACIÓ<br>CULTURAL ACTURA|2024-ASC-1019|Registrada|2024<br>08<br>338<br>22614|AD:220240004134|1.500,00||||1.500,00|
+|09/07/2024|HAVANERES<br>2024|FESTA MAJOR ESTIU|08/07/2024|||||||||
+|F/2024/2215|40345184X|RODRÍGUEZ MARTÍN,<br>RAUL|58/24|Registrada|2024<br>08<br>338<br>22614|AD:220240004080|1.512,50||||1.512,50|
+|10/07/2024|ANIMACIÓ M<br>FESTA MAJO|ÀGIA I GLOBUSFLÈXIA<br>R ESTIU 2024|09/07/2024|||||||||
+|F/2024/2218<br>10/07/2024|G61524070<br>QUOTA 2024|PACTE IND.REGIO<br>METROPOLITANA<br>BARCELONA|QUOTA 2024<br>12/06/2024|Registrada|2024<br>20<br>942<br>46700||201,44||||201,44|
+|F/2024/2219<br>10/07/2024|52176445W<br>SERVEI DJ F<br>2024|SANCHEZ<br>CARRETERO,<br>ADRIANA<br>ESTA MAJOR ESTIU|F240029<br>06/07/2024|Registrada|2024<br>10<br>337<br>22609|AD:220240003843|1.606,03||||1.606,03|
+|F/2024/2220|A28421170|ADENOR ENERGY,<br>S.A|CRT0027344|Registrada|2024<br>03<br>130<br>22103||269,59||||269,59|
+|10/07/2024|CARBURANT<br>- JUNY 2024|VEHICLES POLICIALS|30/06/2024|||||||||
+|F/2024/2221|A28421170|ADENOR ENERGY,<br>S.A|CRT0027345|Registrada|2024<br>16<br>231<br>22103||119,58||||119,58|
+|10/07/2024|CARBURANT<br>SOCIALS|VEHICLE SERVEIS|30/06/2024|||||||||
+
+<!-- pàgina 68 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 26** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2222|A28421170|ADENOR ENERGY,<br>S.A|CRT0027346|Registrada|2024<br>18<br>451<br>22103||288,73||||288,73|
+|10/07/2024|CARBURANT<br>MAQUINÀRIA|VEHICLES I<br>BRIGADA|30/06/2024|||||||||
+|F/2024/2224|A28017895|EL CORTE INGLES|0095695493|Registrada|2024<br>18<br>451<br>22199||130,90||||130,90|
+|10/07/2024|MATERIAL M<br>BIBLIOTECA|ANTENIMENT|10/07/2024|||||||||
+|F/2024/2225|B67391052|HIDRO AIR CONTROL,<br>SL|HAC-20240941|Registrada|2024<br>18<br>342<br>21200||1.769,50||||1.769,50|
+|10/07/2024|CORRECTIUS<br>ESTIU|PISCINES MPALS|10/07/2024|||||||||
+|F/2024/2226|A25027145|SERVICIOS<br>MICROINFORMATICA<br>SA|24C1 00024106|Registrada|2024<br>20<br>430<br>22203|AD:220240007192|3.811,60||||3.811,60|
+|10/07/2024|INSTAL·LACI|..<br>Ó WIFI CAN GAVARRA|08/07/2024|||||||||
+|F/2024/2227|46604299C|RUIZ PALMA, RAFAEL<br>MARIA|418|Registrada|2024<br>11<br>3262<br>22707|AD:220240000058|1.980,00||||1.980,00|
+|11/07/2024|CURS FOTOG<br>ADULTS|RAFIA FORMACIÓ|05/07/2024|||||||||
+|F/2024/2228|46604299C|RUIZ PALMA, RAFAEL<br>MARIA|419|Registrada|2024<br>11<br>3262<br>22707<br>2024<br>11<br>3262<br>22707|AD:220240000058<br>AD:220240009069|1.620,00<br>360,00||||1.980,00|
+|11/07/2024|CURS FOTOG<br>ADULTS|RAFIA FORMACIÓ|05/07/2024|||||||||
+|F/2024/2230|B66339292|SERVICIOS<br>AUXILIARES DE<br>CONTROL<br>INTEGRADOS XXI, SL|54|Registrada|2024<br>08<br>338<br>22614<br>2024<br>10<br>337<br>22609|AD:220240008113<br>AD:220240008122|1.410,26<br>1.029,71||||2.439,97|
+|11/07/2024|CONTROLAD<br>MAJOR D'ES|ORS D'ACCÈS FESTA<br>TIU 2024|10/07/2024|||||||||
+
+<!-- pàgina 69 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full:** 
+
+**27** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2231|B62175575|SERVEIS VIALS DEL<br>VALLES, S.L.U.|2024//241859|Registrada|2024<br>18<br>1530<br>22199||894,65||||894,65|
+|11/07/2024|SENYALS VIA|PÚBLICA|11/07/2024|||||||||
+|F/2024/2232|A29018637|A. EMBARBA, SA|R24 109270|Registrada|2024<br>06<br>3230<br>22712|AD:220240004715|57,10||||399,71|
+||||||2024<br>06<br>920<br>22712|AD:220240004715|57,10|||||
+||||||2024<br>06<br>3231<br>22712|AD:220240004715|57,10|||||
+||||||2024<br>06<br>3230<br>22712|AD:220240004715|57,10|||||
+||||||2024<br>06<br>9293<br>22712|AD:220240004715|57,10|||||
+||||||2024<br>06<br>3321<br>22712|AD:220240004715|57,10|||||
+||||||2024<br>06<br>430<br>22712|AD:220240004715|57,11|||||
+|11/07/2024|MANTENIMEN<br>EDIFICIS MU|T ASCENSOR<br>NICIPALS - JUNY 2024|30/06/2024|||||||||
+|F/2024/2233|B67139394|EL ULTIMO TRIBUTO,<br>SL|24. 19|Registrada|2024<br>08<br>338<br>22614|AD:220240004126|5.445,00||||5.445,00|
+|11/07/2024|ACTUACIO M<br>2024 POLINY|USICAL FESTA MAJOR<br>À|08/07/2024|||||||||
+|F/2024/2234|B55287445|DRAKONIA<br>PRODUCTIONS, SL|DK 33-24|Registrada|2024<br>08<br>338<br>22614|AD:220240004093|3.993,00||||3.993,00|
+|11/07/2024|ESPECTACLE<br>MAJOR D'EST|DE FOC FESTA<br>IU 2024|10/07/2024|||||||||
+|F/2024/2235|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2024000077|Registrada|2024<br>08<br>338<br>22614||59,90||||59,90|
+|11/07/2024|REPARTIMEN<br>INFORMATIV<br>ESTIU 2024|T CARTES<br>ES FESTA MAJOR|11/07/2024|||||||||
+
+<!-- pàgina 70 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 28** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2236|40358576Q|CANOSA,<br>CANTALOZELLA,<br>ENRIC|32|Registrada|2024<br>08<br>338<br>22614<br>2024<br>08<br>338<br>20800|AD:220240004071<br>AD:220240004141|2.420,00<br>1.452,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|480,00<br>3.200,00<br>15,00|3.872,00|
+|11/07/2024|ACTUACIÓ F<br>ESTIU 2024|AMILIAR FESTA MAJOR|10/07/2024|||||||||
+|F/2024/2237<br>11/07/2024|A08502437<br>MANTENIME<br>AUTOMÀTICA|TALLERES ALFA<br>TORRES, S.A.<br>NT PORTA<br>AJUNTAMENT|MTTO 269<br>11/07/2024|Registrada|2024<br>18<br>920<br>21200||587,53||||587,53|
+|F/2024/2238<br>11/07/2024|A08502437<br>MANTENIME<br>AUTOMÀTICA<br>LA ROSA)|TALLERES ALFA<br>TORRES, S.A.<br>NT PORTA<br>BIBLIOTECA (C/ DE|MTTO 310<br>11/07/2024|Registrada|2024<br>18<br>3321<br>21200||407,36||||407,36|
+|F/2024/2239<br>11/07/2024|G62697172<br>ACTUACIÓ C<br>ESTIU 2024|AGRUPACIO MUSICAL<br>TETIS<br>OBLA FESTA MAJOR|4<br>10/07/2024|Registrada|2024<br>08<br>338<br>22614|AD:220240004081|1.350,00||||1.350,00|
+|F/2024/2240|J65304255|BEGUDES PARERA,<br>SCP|11670|Registrada|2024<br>08<br>338<br>20800|AD:220240008116|869,81||||869,81|
+|11/07/2024|LLOGUER NE<br>FESTA MAJO|VERA I BEGUDES<br>R ESTIU 2024|11/07/2024|||||||||
+|F/2024/2241<br>11/07/2024|S5800004C<br>TAXA PUBLIC<br>APROVACIÓ<br>MUNICIPALS|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ACIÓ ANUNCI<br>INICIAL REGLAMENTS|A/20240007673<br>11/07/2024|Registrada|2024<br>02<br>920<br>22603||227,25||2024<br>40004|227,25|227,25|
+|F/2024/2242|34742924K|GIRAVENT<br>PALLEROLA, SONIA|5|Registrada|2024<br>08<br>334<br>22609||256,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|38,40<br>256,00<br>15,00|256,00|
+|11/07/2024|TALLER DIBU<br>2024|IX I PINTURA MAIG|11/07/2024|||||||||
+
+<!-- pàgina 71 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full:** 
+
+**29** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2243|34742924K|GIRAVENT<br>PALLEROLA, SONIA|6|Registrada|2024<br>08<br>334<br>22609||192,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|28,80<br>192,00<br>15,00|192,00|
+|11/07/2024|TALLER DIBU<br>2024|IX I PINTURA JUNY|11/07/2024|||||||||
+|F/2024/2244<br>12/07/2024|B65466997<br>SERVEIS D'A|COMERCIA GLOBAL<br>PAYMENTS ENTIDAD<br>DE PAGO, S.L.<br>DQUIRENCIA 06/2024|08975MH 7411567<br>10/07/2024|Registrada|2024<br>02<br>920<br>22699||36,00||2024<br>40004|36,00|36,00|
+|F/2024/2246<br>12/07/2024|G65760027<br>CORREFOC|ASSOCIACIÓ<br>DEIXEBLES DEL<br>DIMONI DE LA PEDRA<br>LLARGA<br>DE FESTA MAJOR 2024|004<br>12/07/2024|Registrada|2024<br>08<br>338<br>22614|AD:220240004137|2.000,00||||2.000,00|
+|F/2024/2247|77108443T|SELLÉS PUIG, ROSER|S24133|Registrada|2024<br>20<br>430<br>22608|AD:220240004482|1.296,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|194,40<br>1.296,00<br>15,00|1.296,00|
+|12/07/2024|ACCIÓ FORM<br>COMPETÈNC|ATIVA MILLORA<br>IES PROFESSIONALS|11/07/2024|||||||||
+|F/2024/2248<br>12/07/2024|G65009284<br>CESSIÓ EXP<br>MATEMÀTIQ|MUSEU DE<br>MATEMÀTIQUES DE<br>CATALUNYA<br>OSICIÓ DE LES<br>UES DE CATALUNYA|E E02-2024<br>11/07/2024|Registrada|2024<br>11<br>3260<br>22610|AD:220240007185|4.635,00||||4.635,00|
+|F/2024/2249<br>12/07/2024|S5800004C<br>TAXA PUBLIC<br>MODIFICACIÓ<br>D'OCUPACIÓ|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ACIÓ ANUNCI<br>OFERTA PÚBLICA<br>2023|A/20240007717<br>12/07/2024|Registrada|2024<br>02<br>920<br>22603||227,25||2024<br>40004|227,25|227,25|
+|F/2024/2250<br>12/07/2024|A25027145<br>MATERIAL IN|SERVICIOS<br>MICROINFORMATICA<br>S.A.<br>FORMÀTIC|24C1 00024806<br>11/07/2024|Registrada|2024<br>02<br>920<br>22002||55,12||||55,12|
+
+<!-- pàgina 72 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 30** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2251|A43066299|CARLOS CASTILLA<br>INGENIEROS, S.A.|V-FAC+ N24013233|Registrada|2024<br>02<br>920<br>21900|AD:220240001078|911,30||||911,30|
+|13/07/2024|MANTENIME<br>2024|NT EPSILON - JUNY|12/07/2024|||||||||
+|F/2024/2252|A58907726|MAQUINÀRIA<br>AGRÍCOLA RUSIÑOL,<br>S.A.|2024A2400583|Registrada|2024<br>18<br>451<br>21300||411,36||||411,36|
+|13/07/2024|REPARACIÓ|MOTOCULTOR|30/06/2024|||||||||
+|F/2024/2253|A81948077|ENDESA<br>ENERGIA,S.A.|1043 PMR401N0351479|Registrada|2024<br>18<br>3231<br>22102|AD:220240000064|381,26||||381,26|
+|13/07/2024|CONSUM GA<br>06/05/2024 A|S EBM GINESTA DEL<br>06/06/2024|19/06/2024|||||||||
+|F/2024/2254|A81948077|ENDESA<br>ENERGIA,S.A.|0321 PMR401N0356855|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|86,54||||86,54|
+|13/07/2024|CONSUM EL<br>DE PAU DEL<br>19/06/2024|ECTRIC LOCAL JUTJAT<br>16/04/2024 A|24/06/2024|||||||||
+|F/2024/2255|A81948077|ENDESA<br>ENERGIA,S.A.|0031 PMR401N0339451|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|18,73||||18,73|
+|13/07/2024|CONSUM EL<br>C/MONTSEN<br>05/06/2024|ECTRIC LOCAL<br>Y DEL 06/04/2024 A|11/06/2024|||||||||
+|F/2024/2256|A81948077|ENDESA<br>ENERGIA,S.A.|1337 PMR401N0386536|Registrada|2024<br>18<br>3230<br>22102|AD:220240000064|82,30||||82,30|
+|13/07/2024|CONSUM DE<br>VILA DEL 06/|GAS ESCOLA DE LA<br>06/2024 A 05/07/2024|10/07/2024|||||||||
+|F/2024/2257|A81948077|ENDESA<br>ENERGIA,S.A.|1058 PMR401N0386535|Registrada|2024<br>18<br>3231<br>22102|AD:220240000064|428,53||||428,53|
+|13/07/2024|CONSUM DE<br>DEL 06/06/20|GAS EBM GINESTA<br>24 A 05/07/2024|10/07/2024|||||||||
+
+<!-- pàgina 73 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 31** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2258<br>13/07/2024|A81948077<br>CONSUM ELE<br>ROSER CAPD<br>A 05/07/2024|ENDESA<br>ENERGIA,S.A.<br>CTRIC ESCOLA<br>EVILA DEL 06/06/2024|1259 PMR401N0386537<br>10/07/2024|Registrada|2024<br>18<br>3230<br>22100|AD:220240001081|449,82||||449,82|
+|F/2024/2259<br>13/07/2024|A81948077<br>CONSUM DE<br>DEL 28/03/20|ENDESA<br>ENERGIA,S.A.<br>GAS CENTRE CIVIC<br>24 A 04/06/2024|0709 PMR401N0351896<br>19/06/2024|Registrada|2024<br>18<br>333<br>22102|AD:220240000064|145,24||||145,24|
+|F/2024/2260|A81948077|ENDESA<br>ENERGIA,S.A.|1244 PMR401N0351481|Registrada|2024<br>18<br>3230<br>22102|AD:220240000064|616,31||||616,31|
+|13/07/2024|CONSUM GA<br>CAPDEVILA D<br>06/06/2024|S ESCOLA ROSER<br>EL 06/05/2024 A|19/06/2024|||||||||
+|F/2024/2261|A81948077|ENDESA<br>ENERGIA,S.A.|0616 PMR401N0351719|Registrada|2024<br>18<br>9293<br>22102|AD:220240000064|64,35||||64,35|
+|13/07/2024|CONSUM GA<br>03/04/2024 A|S EL ROURE DEL<br>29/05/2024|19/06/2024|||||||||
+|F/2024/2262|A81948077|ENDESA<br>ENERGIA,S.A.|0243 PMR401N0373598|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|33,32||||33,32|
+|13/07/2024|CONSUM ELE<br>DEL 30/04/20|CTRIC ENLL.PUBLIC<br>24 A 29/06/2024|03/07/2024|||||||||
+|F/2024/2263|A81948077|ENDESA<br>ENERGIA,S.A.|1132 PMR401N0351482|Registrada|2024<br>18<br>342<br>22100|AD:220240001081|321,67||||321,67|
+|13/07/2024|CONSUM ELE<br>FUTBOL DEL<br>06/06/2024|CTRIC CAMP DE<br>06/05/2024 A|19/06/2024|||||||||
+|F/2024/2264|A81948077|ENDESA<br>ENERGIA,S.A.|1322 PMR401N0351480|Registrada|2024<br>18<br>3230<br>22102|AD:220240000064|120,01||||120,01|
+|13/07/2024|CONSUM GA<br>DEL 06/05/20|S ESCOLA DE LA VILA<br>24 A 06/06/2024|19/06/2024|||||||||
+
+<!-- pàgina 74 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 32** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2265<br>13/07/2024|A81948077<br>CONSUM GA<br>DEL 06/06/20|ENDESA<br>ENERGIA,S.A.<br>S CAMP DE FUTBOL<br>24 A 05/07/2024|1147 PMR401N0386538<br>10/07/2024|Registrada|2024<br>18<br>342<br>22102|AD:220240000064|341,10||||341,10|
+|F/2024/2266<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 30/04/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|0861 PNR408N0016621<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|91,88||||91,88|
+|F/2024/2267<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CAN GAVARRA<br>24 A 30/06/2024|1430 PNR408N0016370<br>03/07/2024|Registrada|2024<br>18<br>430<br>22100|AD:220230010869|294,60||||294,60|
+|F/2024/2268|A81948077|ENDESA<br>ENERGIA,S.A.|0318 PMR408N0021719|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|331,23||||331,23|
+|13/07/2024|CONSUM EL<br>COTXES ELE<br>POLICIA DEL<br>30/06/2024|ECTRIC CARREGA<br>CTRICS SITUATS A LA<br>31/05/2024 A|09/07/2024|||||||||
+|F/2024/2269|A81948077|ENDESA<br>ENERGIA,S.A.|0796 PNR401N0298908|Registrada|2024<br>18<br>1622<br>22100|AD:220230000235|76,71||||76,71|
+|13/07/2024|CONSUM EL<br>DEL 03/05/20|ECTRIC DEIXALLERIA<br>24 A 29/06/2024|08/07/2024|||||||||
+|F/2024/2270|A81948077|ENDESA<br>ENERGIA,S.A.|1244 PNR408N0016624|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|33,05||||33,05|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2271|A81948077|ENDESA<br>ENERGIA,S.A.|0046 PMR408N0022065|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|7,33||||7,33|
+|13/07/2024|CONSUM EL<br>C/MONTSEN<br>30/06/2024|ECTRIC LOCAL<br>Y DEL 05/06/2024 A|10/07/2024|||||||||
+
+<!-- pàgina 75 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 33** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2272|A81948077|ENDESA<br>ENERGIA,S.A.|1259 PNR408N0016625|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|82,27||||82,27|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2273<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1261 PNR408N0016633<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|91,65||||91,65|
+|F/2024/2274<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1255 PNR408N0016634<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|77,26||||77,26|
+|F/2024/2275|A81948077|ENDESA<br>ENERGIA,S.A.|1236 PNR408N0016622|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|20,56||||20,56|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2276|A81948077|ENDESA<br>ENERGIA,S.A.|1255 PNR408N0016626|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|59,85||||59,85|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2277|A81948077|ENDESA<br>ENERGIA,S.A.|1411 PNR408N0016371|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|165,38||||165,38|
+|13/07/2024|CONSUM EL<br>ANTIGA ZON<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>A ESCOLA POLINYA<br>24 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2278|A81948077|ENDESA<br>ENERGIA,S.A.|0889 PNR408N0016636|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|194,66||||194,66|
+|13/07/2024|CONSUM EL<br>DEL 30/04/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2279|A81948077|ENDESA<br>ENERGIA,S.A.|1255 PNR408N0016631|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|68,56||||68,56|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|03/07/2024|||||||||
+
+<!-- pàgina 76 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 34** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2280<br>13/07/2024|A81948077<br>CONSUM ELE<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1255 PNR408N0016623<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|54,45||||54,45|
+|F/2024/2281<br>13/07/2024|A81948077<br>CONSUM ELE<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1274 PNR408N0016629<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|18,77||||18,77|
+|F/2024/2282<br>13/07/2024|A81948077<br>CONSUM ELE<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1240 PNR408N0016627<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|64,63||||64,63|
+|F/2024/2283|A81948077|ENDESA<br>ENERGIA,S.A.|1236 PNR408N0016632|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|21,27||||21,27|
+|13/07/2024|CONSUM ELE<br>DEL 31/05/20|CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2284|A81948077|ENDESA<br>ENERGIA,S.A.|0893 PNR408N0016635|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|184,90||||184,90|
+|13/07/2024|CONSUM ELE<br>DEL 30/04/20|CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2285<br>13/07/2024|A81948077<br>CONSUM ELE<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1236 PNR408N0016643<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|155,76||||155,76|
+|F/2024/2286|A81948077|ENDESA<br>ENERGIA,S.A.|1704 PPR408N0003318|Registrada|2024<br>18<br>342<br>22100|AD:220240001081|476,47||||476,47|
+|13/07/2024|CONSUM ELE<br>MUNICIPAL D<br>30/06/2024|CTRIC PISCINA<br>EL 31/05/2024 A|08/07/2024|||||||||
+|F/2024/2287|A81948077|ENDESA<br>ENERGIA,S.A.|1757 PPR408N0002749|Registrada|2024<br>18<br>342<br>22100|AD:220240001081|301,85||||301,85|
+|13/07/2024|CONSUM ELE<br>FUTBOL DEL<br>30/06/2024|CTRIC CAMP DE<br>31/05/2024 A|03/07/2024|||||||||
+
+<!-- pàgina 77 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 35** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2288<br>13/07/2024|A81948077<br>CONSUM EL<br>C/PIRINEUS<br>30/06/2024|ENDESA<br>ENERGIA,S.A.<br>ECTRIC LOCAL<br>DEL 04/05/2024 A|0796 PNR408N0017861<br>08/07/2024|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|170,36||||170,36|
+|F/2024/2289|A81948077|ENDESA<br>ENERGIA,S.A.|0023 PNR408N0018142|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|723,35||||723,35|
+|13/07/2024|CONSUM EL<br>COTXES ELE<br>COMPANYS<br>30/06/2024|ECTRIC CARREGA<br>CTRIC AV. LLUIS<br>DEL 02/05/2024 A|09/07/2024|||||||||
+|F/2024/2290|A81948077|ENDESA<br>ENERGIA,S.A.|1672 PPR408N0002756|Registrada|2024<br>18<br>9290<br>22100<br>2024<br>18<br>9290<br>22100|AD:220230000235<br>AD:220240001081|47,86<br>103,04||||150,90|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC LOCAL ACIDS<br>24 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2291|A81948077|ENDESA<br>ENERGIA,S.A.|1434 PNR408N0017534|Registrada|2024<br>18<br>451<br>22100|AD:220240001081|128,64||||128,64|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC NAU BRIGADA<br>24 A 30/06/2024|08/07/2024|||||||||
+|F/2024/2292<br>13/07/2024|A81948077<br>CONSUM EL<br>31/05/2024 A|ENDESA<br>ENERGIA,S.A.<br>ECTRIC EL ROURE DEL<br>30/06/2024|1668 PPR408N0003571<br>09/07/2024|Registrada|2024<br>18<br>9293<br>22100|AD:220240001081|1.272,63||||1.272,63|
+|F/2024/2293|A81948077|ENDESA<br>ENERGIA,S.A.|0865 PPR408N0003465|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|148,09||||148,09|
+|13/07/2024|CONSUM EL<br>DEL 03/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+|F/2024/2294|A81948077|ENDESA<br>ENERGIA,S.A.|1683 PPR408N0003045|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|87,06||||87,06|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|03/07/2024|||||||||
+
+<!-- pàgina 78 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 36** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2295|A81948077|ENDESA<br>ENERGIA,S.A.|0884 PPR408N0003702|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|204,73||||204,73|
+|13/07/2024|CONSUM EL<br>06/05/2024 A|ECTRIC ENLL.PUBLICA<br>30/06/2024|09/07/2024|||||||||
+|F/2024/2296<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1687 PPR408N0003046<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|154,71||||154,71|
+|F/2024/2297<br>13/07/2024|A81948077<br>CONSUM GA<br>02/04/2024 A|ENDESA<br>ENERGIA,S.A.<br>S PIS SOCIAL DEL<br>04/06/2024|0248 PPR401N0065085<br>19/06/2024|Registrada|2024<br>18<br>231<br>22102|AD:220240000064|108,74||||108,74|
+|F/2024/2298|A81948077|ENDESA<br>ENERGIA,S.A.|0724 PNR408N0017860|Registrada|2024<br>18<br>3321<br>22100|AD:220230000235|29,66||||29,66|
+|13/07/2024|CONSUM EL<br>MUNICIPAL D<br>30/06/2024|ECTRIC BIBLIOTECA<br>EL 03/05/2024 A|08/07/2024|||||||||
+|F/2024/2299|A81948077|ENDESA<br>ENERGIA,S.A.|1757 PPR408N0003317|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|184,77||||184,77|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+|F/2024/2300<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1664 PPR408N0002753<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|261,23||||261,23|
+|F/2024/2301|A81948077|ENDESA<br>ENERGIA,S.A.|1003 PPR408N0003464|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|205,57||||205,57|
+|13/07/2024|CONSUM EL<br>DEL 04/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+|F/2024/2302|A81948077|ENDESA<br>ENERGIA,S.A.|0762 PNR408N0017859|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|148,07||||148,07|
+|13/07/2024|CONSUM EL<br>DEL 04/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+
+<!-- pàgina 79 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 37** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2303|A81948077|ENDESA<br>ENERGIA,S.A.|1626 PPR408N0003570|Registrada|2024<br>18<br>3230<br>22100|AD:220240001081|613,39||||613,39|
+|13/07/2024|CONSUM EL<br>ROSER CAP<br>A 30/06/2024|ECTRIC ESCOLA<br>DEVILA DEL 31/05/2024|09/07/2024|||||||||
+|F/2024/2304|A81948077|ENDESA<br>ENERGIA,S.A.|1630 PPR408N0003573|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|531,31||||531,31|
+|13/07/2024|CONSUM EL<br>AJUNTAMEN<br>30/06/2024|ECTRIC EDIFICI<br>T DEL 31/05/2024 A|09/07/2024|||||||||
+|F/2024/2305|A81948077|ENDESA<br>ENERGIA,S.A.|0758 PNR408N0017864|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|150,31||||150,31|
+|13/07/2024|CONSUM EL<br>DEL 04/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+|F/2024/2306|A81948077|ENDESA<br>ENERGIA,S.A.|1923 PPR408N0003629|Registrada|2024<br>18<br>333<br>22100|AD:220230000235|217,32||||217,32|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC CENTRE CIVIC<br>24 A 30/06/2024|09/07/2024|||||||||
+|F/2024/2307|A81948077|ENDESA<br>ENERGIA,S.A.|0711 PNR408N0018573|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|719,18||||719,18|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|09/07/2024|||||||||
+|F/2024/2308|A81948077|ENDESA<br>ENERGIA,S.A.|0057 PNR408N0017712|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|95,55||||95,55|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+|F/2024/2309|A81948077|ENDESA<br>ENERGIA,S.A.|0758 PNR408N0017863|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|149,11||||149,11|
+|13/07/2024|CONSUM EL<br>DEL 04/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+
+<!-- pàgina 80 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 38** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2310<br>13/07/2024|A81948077<br>CONSUM EL<br>BADABADOC<br>30/06/2024|ENDESA<br>ENERGIA,S.A.<br>ECTRIC EBM<br>DEL 31/05/2024 A|1645 PPR408N0003575<br>09/07/2024|Registrada|2024<br>18<br>3231<br>22100|AD:220240001081|347,71||||347,71|
+|F/2024/2311<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC EBM GINESTA<br>24 A 30/06/2024|1664 PPR408N0003574<br>09/07/2024|Registrada|2024<br>18<br>3231<br>22100|AD:220240001081|409,43||||409,43|
+|F/2024/2312<br>13/07/2024|A81948077<br>CONSUM EL<br>POLIESPORT<br>30/04/2024 A|ENDESA<br>ENERGIA,S.A.<br>ECTRIC PISTA<br>IVA DEL TURO DEL<br>31/05/2024|1590 PPR401N0062992<br>11/06/2024|Registrada|2024<br>18<br>342<br>22100|AD:220240001081|291,03||||291,03|
+|F/2024/2313|A81948077|ENDESA<br>ENERGIA,S.A.|1607 PPR408N0003741|Registrada|2024<br>18<br>342<br>22100|AD:220240001081|277,60||||277,60|
+|13/07/2024|CONSUM EL<br>POLIESPORT<br>31/05/2024 A|ECTRIC PISTA<br>IVA DEL TURO DEL<br>30/06/2024|10/07/2024|||||||||
+|F/2024/2314|A81948077|ENDESA<br>ENERGIA,S.A.|1601 PPR408N0003579|Registrada|2024<br>18<br>3230<br>22100|AD:220240001081|824,40||||824,40|
+|13/07/2024|CONSUM EL<br>VILA DEL 31/|ECTRIC ESCOLA DE LA<br>05/2024 A 30/06/2024|09/07/2024|||||||||
+|F/2024/2315|A81948077|ENDESA<br>ENERGIA,S.A.|1630 PPR408N0003572|Registrada|2024<br>18<br>337<br>22100|AD:220240001081|177,43||||177,43|
+|13/07/2024|CONSUM EL<br>JOVES DEL 3|ECTRIC CASAL DE<br>1/05/2024 A 30/06/2024|09/07/2024|||||||||
+|F/2024/2316|A81948077|ENDESA<br>ENERGIA,S.A.|0781 PNR408N0019129|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|154,63||||154,63|
+|13/07/2024|CONSUM EL<br>DEL 01/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|10/07/2024|||||||||
+
+<!-- pàgina 81 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 39** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2317<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1626 PPR408N0003044<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|111,15||||111,15|
+|F/2024/2318<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1626 PPR408N0003047<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|75,59||||75,59|
+|F/2024/2319<br>13/07/2024|A81948077<br>CONSUM EL<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1626 PPR408N0002757<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|162,41||||162,41|
+|F/2024/2320|A81948077|ENDESA<br>ENERGIA,S.A.|1698 PPR408N0002754|Registrada|2024<br>18<br>3321<br>22100<br>2024<br>18<br>3321<br>22100|AD:220230000235<br>AD:220240001081|94,70<br>415,99||||510,69|
+|13/07/2024|CONSUM EL<br>MPAL DEL 31|ECTRIC BIBLIOTECA<br>/05/2024 A 30/06/2024|03/07/2024|||||||||
+|F/2024/2321|A81948077|ENDESA<br>ENERGIA,S.A.|0044 PNR408N0017639|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|205,65||||205,65|
+|13/07/2024|CONSUM EL<br>COTXES SIT<br>RAFAEL CAS<br>31/05/2024 A|ECTRIC CARREGA<br>UATS A LA RAMBLA<br>ANOVAS DEL<br>30/06/2024|08/07/2024|||||||||
+|F/2024/2322|A81948077|ENDESA<br>ENERGIA,S.A.|1630 PPR408N0003461|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|84,77||||84,77|
+|13/07/2024|CONSUM EL<br>DEL 31/05/20|ECTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+|F/2024/2323|A81948077|ENDESA<br>ENERGIA,S.A.|0871 PPR401N0069812|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|219,92||||219,92|
+|13/07/2024|CONSUM EL<br>DEL 04/05/20|ECTRIC ENLL.PUBLIC<br>24 A 29/06/2024|08/07/2024|||||||||
+
+<!-- pàgina 82 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 40** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2324<br>13/07/2024|A81948077<br>CONSUM ELE<br>DEL 31/05/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|1723 PPR408N0002755<br>03/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|150,11||||150,11|
+|F/2024/2325|A81948077|ENDESA<br>ENERGIA,S.A.|0865 PPR408N0003462|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|145,64||||145,64|
+|13/07/2024|CONSUM ELE<br>DEL 03/05/20|CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+|F/2024/2326<br>13/07/2024|A81948077<br>CONSUM ELE<br>DEL 02/06/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|0871 PPR408N0003463<br>08/07/2024|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|65,85||||65,85|
+|F/2024/2327<br>13/07/2024|B61415576<br>LLOGUER IN<br>FESTA MAJO|FESTES INFANTILS<br>MOBILPARC,S.L.<br>FLABLES AQUÀTICS<br>R ESTIU 2024|9.118<br>08/07/2024|Registrada|2024<br>08<br>338<br>20800|AD:220240004138|3.218,60||||3.218,60|
+|F/2024/2328|A81948077|ENDESA<br>ENERGIA,S.A.|1177 PNR408N0017862|Registrada|2024<br>18<br>165<br>22100|AD:220230000235|42,79||||42,79|
+|13/07/2024|CONSUM ELE<br>DEL 04/05/20|CTRIC ENLL.PUBLIC<br>24 A 30/06/2024|08/07/2024|||||||||
+|F/2024/2330|B64654478|SO I LLUM JOAN<br>CARLES, SLU|24 387|Registrada|2024<br>13<br>342<br>20800|AD:220240008894|4.114,00||||4.114,00|
+|15/07/2024|LLOGUER PA<br>VILA - EUROC|NTALLA PLAÇA DE LA<br>OPA|14/07/2024|||||||||
+|F/2024/2331|52585892A|MARTIN LLAMAS,<br>MARIA JESUS|74|Registrada|2024<br>16<br>231<br>20200|AD:220240007710|695,00||||695,00|
+|15/07/2024|LLOGUER PI<br>- AGOST 202|S SOCIAL C/ ROMANI 2<br>4|15/07/2024|||||||||
+|F/2024/2332|75382544K|LISBONA MILLAN,<br>CARMEN|64|Registrada|2024<br>02<br>920<br>20200|AD:220240001112|494,68||2024<br>20001<br>% Descuento:<br>Base Imponible:|77,68<br>408,83<br>19,00|494,68|
+|15/07/2024|LLOGUER LO<br>AGOST 2024|CAL JUTJAT DE PAU -|15/07/2024|||||||||
+
+<!-- pàgina 83 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full:** 
+
+**41** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2333|B16674053|GAUDIRE CONTINGUT<br>CREATIU, SL|G24065014|Registrada|2024<br>08<br>338<br>22614<br>2024<br>08<br>338<br>22614|AD:220240004079<br>AD:220240008344|2.128,39<br>278,30||||2.406,69|
+|15/07/2024|ESCAPE ROO<br>ESTIU 2024|M FESTA MAJOR|12/07/2024|||||||||
+|F/2024/2334|B08622888|AVANT GRUP<br>BARDET, SL|J5-24|Registrada|2024<br>11<br>3261<br>22300|AD:220240000094|326,06||||326,06|
+|15/07/2024|TRANSPORT<br>ENSENYAME<br>BARCELONA<br>(COSMOCAIX|SORTIDA<br>NT POLINYA -<br> <br>A)-POLINYA|13/06/2024|||||||||
+|F/2024/2335|B08622888|AVANT GRUP<br>BARDET, SL|J6-24|Registrada|2024<br>11<br>3261<br>22300<br>2024<br>11<br>3261<br>22300|AD:220240000094<br>AD:220240009103|1.394,50<br>0,01||||1.394,51|
+|15/07/2024|TRASLLAT P|ROVES PAU|13/06/2024|||||||||
+|F/2024/2336|B08622888|AVANT GRUP<br>BARDET, SL|J361-24|Registrada|2024<br>10<br>337<br>22609||999,86||||999,86|
+|15/07/2024|TRASLLAT JO<br>ESTARTIT|VES CAMPING|30/06/2024|||||||||
+|F/2024/2340|B58951328|IBERVALLES, SLU|A      596|Registrada|2024<br>18<br>451<br>21400||478,13||||478,13|
+|16/07/2024|REPARACIÓ|VEHICLE BRIGADA|15/07/2024|||||||||
+|F/2024/2341|A62247879|EDEN SPRINGS<br>ESPAÑA, SAU|74 74/00341996|Registrada|2024<br>01<br>912<br>22601||36,08||||36,08|
+|16/07/2024|AIGUA ELEC|CIONS|15/07/2024|||||||||
+|F/2024/2343<br>16/07/2024|A62247879<br>AIGUA ELEC|EDEN SPRINGS<br>ESPAÑA, SAU<br>CIONS|74 74/00341997<br>15/07/2024|Registrada|2024<br>01<br>912<br>22601||9,02||||9,02|
+
+<!-- pàgina 84 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 42** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2344<br>16/07/2024|A62247879<br>AIGUA ELEC|EDEN SPRINGS<br>ESPAÑA, SAU<br>CIONS|74 74/00341999<br>15/07/2024|Registrada|2024<br>01<br>912<br>22601||7,81||||7,81|
+|F/2024/2345|A62247879|EDEN SPRINGS<br>ESPAÑA, SAU|74 74/00341998|Registrada|2024<br>01<br>912<br>22601||9,02||||9,02|
+|16/07/2024|AIGUA ELEC|CIONS|15/07/2024|||||||||
+|F/2024/2346|52144423L|PEREZ REMESAL,<br>MARIA DEL CARMEN|2672|Registrada|2024<br>08<br>338<br>20800|AD:220240008114|2.087,25||||2.087,25|
+|16/07/2024|LLOGUER TA<br>ESTIU 2024|NQUES FESTA MAJOR|12/07/2024|||||||||
+|F/2024/2347<br>16/07/2024|52144423L<br>LLOGUER TA<br>ESTIU 2024|PEREZ REMESAL,<br>MARIA DEL CARMEN<br>NQUES FESTA MAJOR|2676<br>12/07/2024|Registrada|2024<br>08<br>338<br>20800|AD:220240008345|108,90||||108,90|
+|F/2024/2351|A08659617|MORRILLO ENERGY<br>RENT SAU|24-C-0955|Registrada|2024<br>10<br>337<br>20800|AD:220240008123|2.025,41||||2.025,41|
+|17/07/2024|LLOGUER GR<br>FESTA MAJO<br>JOVENTUT|UPS ELECTRÒGENS<br>R ESTIU 2024 -|10/07/2024|||||||||
+|F/2024/2352<br>17/07/2024|A08659617<br>LLOGUER GR<br>FESTA MAJO|MORRILLO ENERGY<br>RENT SAU<br>UPS ELECTRÒGENS<br>R ESTIU 2024|24-C-0951<br>10/07/2024|Registrada|2024<br>08<br>338<br>20800|AD:220240008117|6.601,66||||6.601,66|
+|F/2024/2354|B66274986|IMPREMTA<br>CASTELLAR, SL|A 240358|Registrada|2024<br>01<br>336<br>22606|AD:220240008338|2.359,50||||2.359,50|
+|17/07/2024|100 LLIBRES<br>DE PAGÈS"|"QUAN A CASA FEIEM|17/07/2024|||||||||
+|F/2024/2355<br>17/07/2024|G66461336<br>ESPECTACLE<br>FESTA MAJO|ASSOCIACIÓ<br>CULTURAL IMPRO<br>BARCELONA<br>IMPROVISACIÓ<br>R ESTIU 2024|F-24-074<br>16/07/2024|Registrada|2024<br>08<br>338<br>22614|AD:220240004072|2.359,50||||2.359,50|
+
+<!-- pàgina 85 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full: 43** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2356|A62518121|TOI TOI SANITARIOS<br>MÓVILES, S.A.|A A24010354|Registrada|2024<br>08<br>338<br>20800|AD:220240008115|2.592,35||||2.592,35|
+|17/07/2024|LLOGUER SA<br>MAJOR ESTI|NITARIS FESTA<br>U 2024|17/07/2024|||||||||
+|F/2024/2360|B08958209|ANTIGA CASA<br>MANUEL ESTALELLA,<br>SL|F02 50768|Registrada|2024<br>08<br>338<br>22614<br>2024<br>08<br>338<br>22614|AD:220240007402<br>AD:220240009095|4.138,80<br>0,01||||4.138,81|
+|18/07/2024|CASTELL DE|FOCS 08-07-2024|10/07/2024|||||||||
+|F/2024/2361|E64745896|MARSAL SOLER<br>ANGEL I CIA, CB|8-Emit- 2026|Registrada|2024<br>16<br>231<br>20200|AD:220240000154|611,49||||611,49|
+|18/07/2024|LLOGUER PI<br>AGOST 2024|S SOCIAL C/ CADÍ, 10 -|18/07/2024|||||||||
+|F/2024/2362|B10687861|ECITYCLIC<br>SOLUTIONS, SL|24C1 00001135|Registrada|2024<br>02<br>920<br>21900|AD:220240001131|290,40||||290,40|
+|18/07/2024|MANTENIME<br>VIDEO-ACTE|NT SISTEMA<br>S DEL 18/07 AL 17/08|18/07/2024|||||||||
+|F/2024/2369|33907332L|MANUBENS VIDAL,<br>JOANA|2024008|Registrada|2024<br>16<br>231<br>20200|AD:220240003348|549,73||||549,73|
+|18/07/2024|LLOGUER PI<br>AGOST + FAC|S SOCIAL C/ CADÍ, 12 -<br>TURES CONSUMS|18/07/2024|||||||||
+|F/2024/2370|P5800007F|CONSELL COMARCAL<br>DEL VALLES<br>OCCIDENTAL|59879/2024|Registrada|2024<br>16<br>231<br>46500|AD:220240003349|9.630,51||||9.630,51|
+|19/07/2024|SERVEI SAD|MAIG 2024|03/07/2024|||||||||
+|F/2024/2373|E16938896|ALARTE SANZ Y CIA<br>CB|83|Registrada|2024<br>16<br>231<br>20200|AD:220240000153|741,60||||741,60|
+|20/07/2024|LLOGUER PI<br>- AGOST 202|S SOCIAL C/ BALMES, 7<br>4|19/07/2024|||||||||
+
+<!-- pàgina 86 -->
+
+**25/07/2024 Número relació: F/2024/25 Full: 44** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2378|B61045555|SERVICIOS<br>ESPECIALES XXI, S.L.|196|Registrada|2024<br>08<br>338<br>22614|AD:220240008112|2.916,48||||6.269,10|
+||||||2024<br>10<br>337<br>22609|AD:220240008121|3.352,62|||||
+|22/07/2024|VIGILANTS S<br>MAJOR ESTI|EGURETAT FESTA<br>U|10/07/2024|||||||||
+||||||**Totals . . . . . . . .**||337.651,99|13,44||2.256,28|337.665,43|
+
+
+POLINYA , 25 de  Juliol 
+
+de 2024
+
+<!-- pàgina 87 -->
+
+**25/07/2024 Número relació: F/2024/25 Full: 45** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2024|01|336|22606|PATRIMONI|1|2.359,50|
+|2024|01|912|22601|DESPESES DIVERSES|6|161,93|
+|2024|02|920|20200|LLOGUER LOCAL JUTJAT|1|494,68|
+|2024|02|920|21500|MANTENIMENT MOBILIARI I ESTRIS|1|498,29|
+|2024|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|5|3.772,47|
+|2024|02|920|22002|MATERIAL INFORMÀTIC NO INVENTARIABLE|3|706,25|
+|2024|02|920|22200|SERVEIS DE TELECOMUNICACIONS|1|698,78|
+|2024|02|920|22400|PRIMES ASSEGURANCES|4|1.059,78|
+|2024|02|920|22603|PUBLICACIÓ DIARIS OFICIALS|2|454,50|
+|2024|02|920|22699|DESPESES DIVERSES|1|36,00|
+|2024|02|920|22706|TREBALLS TECNICS REALITZATS ALTRES EMPRESES|2|951,08|
+|2024|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|7|153,47|
+|2024|02|920|64800|QUOTES ARRENDAMENTS FINANCERS|7|1.665,11|
+|2024|03|130|20400|LLOGUER DE MATERIAL DE TRANSPORT|1|1.119,25|
+|2024|03|130|21400|MANTENIMENT VEHICLES|3|711,66|
+|2024|03|130|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|483,87|
+|2024|03|130|22103|SUBMINISTRAMENT  COMBUSTIBLE|2|476,13|
+|2024|03|130|22104|SUBMINISTRAMENT  VESTUARI|2|1.091,03|
+|2024|03|130|22106|PRODUCTES FARMACÈUTISC I MATERIAL SANITARI|1|113,37|
+|2024|03|130|22199|ALTRES SUBMINISTRAMENTS|4|336,19|
+|2024|03|130|22699|DESPESES DIVERSES|1|236,00|
+|2024|03|130|35800|INTERESSOS ARRENDAMENTS FINANCERS|1|33,64|
+|2024|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|3|1.778,76|
+|2024|04|150|22103|SUBMINISTRAMENT COMBUSTIBLE|1|54,00|
+|2024|05|1530|64000|DESPESES EN INVERSIONS IMMATERIALS|1|18.143,95|
+|2024|06|1621|22700|RECOLLIDA DE RESIDUS|2|392,93|
+|2024|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|2|236,80|
+|2024|06|1623|22700|TRACTAMENT DE RESIDUS|5|29.732,49|
+|2024|06|164|63201|EIDIFICIS I ALTRES CONSTRUCCIONS|1|1.842,44|
+|2024|06|171|22710|MANTENIMENT PROGRAMA GESTIÓ XARXA DE REG|1|142,99|
+|2024|06|171|22716|MANTENIMENT JARDINERIA|2|2.497,95|
+|2024|06|3230|22700|NETEJA ESCOLES PÚBLIQUES|2|21.454,69|
+|2024|06|3230|22712|MANTENIMENT ASCENSOR ESCOLES PUBLIQUES|2|228,40|
+|2024|06|3230|22713|CLIMATITZACIÓ ESCOLES PÚBLIQUES|1|384,75|
+
+<!-- pàgina 88 -->
+
+**25/07/2024** 
+
+**Número relació:** 
+
+
+**F/2024/25** 
+
+**Full:** 
+
+**46** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+|2024|06|3231|22700|NETEJA ESCOLES BRESSOL MUNICIPALS|2|9.474,30|
+|---|---|---|---|---|---|---|
+|2024|06|3231|22712|MANTENIMENT ASCENSOR ESCOLES BRESSOLS MUNICIPALS|2|114,20|
+|2024|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS|1|305,44|
+|2024|06|3261|22700|NETEJA I ACONDICIONAMENT|2|480,56|
+|2024|06|3321|22700|NETEJA BIBLIOTECA|2|1.656,35|
+|2024|06|3321|22712|TREBALLS REALITZATS PER ALTRES EMPRESES|2|114,20|
+|2024|06|333|22700|NETEJA EQUIPAMENTS CULTURA|2|906,66|
+|2024|06|333|22713|CLIMATITZACIÓ EQUIPAMENTS CULTURA|1|61,92|
+|2024|06|337|22700|NETEJA EQUIPAMENT ESPAI JOVE|2|1.209,77|
+|2024|06|337|22713|CLIMATITZACIÓ EQUIPAMENT ESPAI JOVE|1|61,92|
+|2024|06|342|22713|CLIMATITZACIÓ EQUIPAMENTS ESPORTIUS|2|2.256,51|
+|2024|06|430|22700|NETEJA CENTRE DE EMPRESES CAN GAVARRA|2|1.332,68|
+|2024|06|430|22712|MANTENIMENT ASCENSOR CENTRE D'EMPRESES CAN GAVARRA|2|114,23|
+|2024|06|430|22713|CLIMATITZACIO CENTRE D'EMPRESES CAN GAVARRA|2|1.119,00|
+|2024|06|451|22700|NETEJA MAGATZEM BRIGADA|2|480,24|
+|2024|06|451|22713|CLIMATITZACIÓ LOCAL BRIGADA MUNICIPAL|1|10,44|
+|2024|06|920|22700|NETEJA EDIFICIS MUNICIPALS|2|6.393,13|
+|2024|06|920|22712|MANTENIMENT ASCENSOR EDIFICI MUNICIPAL|2|114,20|
+|2024|06|920|22713|CLIMATITZACIÓ EDIFICIS MUNICIPALS|3|2.279,74|
+|2024|06|9290|22700|NETEJA LOCAL D'ÀREA ATENCIÓ A LES PERSONES|2|725,85|
+|2024|06|9290|22713|CLIMATITZACIÓ LOCAL ÀREA ATENCIÓ A LES PERSONES|1|61,92|
+|2024|06|9293|22700|NETEJA EQUIPAMENT EL ROURE|2|3.213,11|
+|2024|06|9293|22712|MANTENIMENT ASCENSOR EQUIPAMENT EL ROURE|2|114,19|
+|2024|06|9293|22713|CLIMATITZACIÓ EQUIPAMENT EL ROURE|1|284,56|
+|2024|08|3321|22001|LLIBRES BIBLIOTECA|1|1.290,65|
+|2024|08|3321|22609|ACTIVITATS BIBLIOTECA|1|190,85|
+|2024|08|3321|35800|INTERESSOS ARRENDAMENT FINANCERS|1|25,87|
+|2024|08|3321|64800|QUOTES ARRENDAMENTS FINANCERS||216,29|
+|2024|08|333|22104|VESTUARI CONSERGES CULTURA|1|105,11|
+|2024|08|334|22609|ACTIVITATS CULTURA|3|459,70|
+|2024|08|338|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|12|32.119,07|
+|2024|08|338|22199|ALTRES SUBIMINISTRAMENTS CULTURA|2|218,15|
+|2024|08|338|22612|ALTRES FESTES POPULARS|1|3.581,60|
+|2024|08|338|22614|FESTA MAJOR D'ESTIU|17|44.304,21|
+|2024|08|338|22710|SERVEIS D'ENGINYERIA|1|2.093,30|
+|2024|09|9230|22706|CAMPANYES DE COMUNICACIÓ|1|4.803,70|
+|2024|09|9232|22602|BUTLLETÍ, AGENDA I ALTRES PUBLIC MUNICIPALS -TRANSPARÈNCIA-|5|4.386,45|
+|2024|09|9232|22706|SERVEIS DE FOTOGRAFIA|3|786,50|
+|2024|10|337|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|2|12.915,41|
+
+<!-- pàgina 89 -->
+
+**25/07/2024** 
+
+
+**Número relació:** 
+
+**F/2024/25** 
+
+**Full: 47** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+|2024|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|8|9.771,22|
+|---|---|---|---|---|---|---|
+|2024|10|337|22707|PUNT D'INFORMACIÓ JUVENIL|1|1.086,73|
+|2024|10|337|22709|SERVEI  DINAMITZACIÓ ESPAI JOVE|2|5.739,88|
+|2024|11|3230|22104|VESTUARI CONSERGES ESCOLES|1|420,41|
+|2024|11|3260|22610|PROGRAMES EDUCATIUS|1|4.635,00|
+|2024|11|3261|22300|TRANSPORT PROGRAMES EDUCATIUS|2|1.720,57|
+|2024|11|3262|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|2|3.960,00|
+|2024|13|341|22199|ALTRES SUBMINISTRAMENTS|1|30,25|
+|2024|13|342|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|4.114,00|
+|2024|14|231|22608|PROGRAMA DE LA DONA|2|182,05|
+|2024|15|311|21500|MANTENIMENT APARELLS DEA I SMART|2|183,32|
+|2024|15|311|22709|ACTUACIONS SALUT I CONSUM|4|2.915,49|
+|2024|15|313|22199|ALTRES SUBMINISTRAMENTS|1|1.575,52|
+|2024|15|313|22710|ACTUACIONS BENESTAR ANIMAL|5|5.240,79|
+|2024|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|4|2.597,82|
+|2024|16|231|21400|MANTENIMENT VEHICLES|1|338,80|
+|2024|16|231|22103|SUBMINISTRAMENT COMBUSTIBLE|1|119,58|
+|2024|16|231|46500|ATENCIO DOMICILIARIA EAIA CONSELL COMARCAL DEL V. OCCIDENTAL|1|9.630,51|
+|2024|17|241|22606|REUNIONS, CONFERÈNCIES I CURSOS|1|960,00|
+|2024|18|1530|21300|MANTENIMENT MAQUINARIA, INSTAL.LACIONS I UTILLATGE|2|459,80|
+|2024|18|1530|22199|ALTRES SUBMINISTRAMENTS|2|2.013,67|
+|2024|18|1622|21200|MANTENIMENT EDIFICIS SERV.MUNICIPALS DEIXALLERIA|1|116,66|
+|2024|18|1622|22100|SUMINISTRAMENT ENERGIA ELÈCTRICA DEIXALLERIA|1|76,71|
+|2024|18|165|21000|INSTAL.LACIONS ENLLUMENAT|1|847,00|
+|2024|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|49|7.417,46|
+|2024|18|231|22102|SUBMINISTRAMENT GAS|1|108,74|
+|2024|18|3230|22100|SUB. ENERGIA ELÈCTRICA ESCOLES PÚBLIQUES|3|1.887,61|
+|2024|18|3230|22102|SUB. GAS ESCOLES PÚBLIQUES|3|818,62|
+|2024|18|3231|22100|SUB. ENERGIA ELÈCTRICA ESCOLES BRESSOL MUNICIPALS|2|757,14|
+|2024|18|3231|22102|SUB. GAS ESCOLES BRESSOL MUNICIPALS|2|809,79|
+|2024|18|3321|21200|MANTENIMENT BIBLIOTECA|1|407,36|
+|2024|18|3321|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA BIBLIOTECA|2|540,35|
+|2024|18|333|21200|MANTENIMENT EQUIPAMENTS CULTURALS|2|222,68|
+|2024|18|333|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENTS CULTURALS|1|217,32|
+|2024|18|333|22102|SUBMINISTRAMENT GAS EQUIPAMENTS CULTURALS|1|145,24|
+|2024|18|337|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENT ESPAI JOVE|1|177,43|
+|2024|18|338|22199|ALTRES SUBMINISTRAMENTS|2|571,44|
+|2024|18|338|22707|TREBALLS REALITZATS PER ALTRES EMPRESES PER FESTES|1|6.884,90|
+|2024|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|6|5.199,88|
+
+<!-- pàgina 90 -->
+
+**25/07/2024** 
+
+
+**Número relació:** 
+
+**F/2024/25** 
+
+**Full: 48** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ JULIOL 2024 II 
+
+|2024|18|342|22100|SUMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENTS ESPORTIUS|6|2.259,50|
+|---|---|---|---|---|---|---|
+|2024|18|342|22102|SUBMINISTRAMENT GAS EQUIPAMENTS ESPORTIUS|1|341,10|
+|2024|18|430|22100|SUBMINISTRAMENT ELÈCTRIC CAN GAVARRA|1|294,60|
+|2024|18|451|21300|MANTENIMENT MAQUINÀRIA , INSTAL.LACIONS I UTILLATGE|1|411,36|
+|2024|18|451|21400|MANTENIMENT VEHICLES|1|478,13|
+|2024|18|451|22100|SUBMINISTRAMENT ELECTRIC MAGATZEM BRIGADA|1|128,64|
+|2024|18|451|22103|SUBMINISTRAMENT COMBUSTIBLE|2|297,59|
+|2024|18|451|22106|PRODUCTES FARMACEUTICS I MATERIAL SANITARI|1|113,37|
+|2024|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|9|1.807,73|
+|2024|18|920|21200|MANTENIMENT EDIFICI AJUNTAMENT I ALTRES|2|874,91|
+|2024|18|920|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI AJUNTAMENT I ALTRE|6|975,24|
+|2024|18|9290|22100|SUBM.ENERG.ELÈCTRICA LOCAL ACCIÓ CIUTADANA I DRETS SOCIALS|1|150,90|
+|2024|18|9293|22100|SUBMINISTRAMENT ENERGIA ELECTRICA EDIFICI EL ROURE|2|2.224,95|
+|2024|18|9293|22102|SUBMINISTRAMENT GAS "EL ROURE"|1|64,35|
+|2024|20|430|21500|MANTENIMENT MOBILIARI I ESTRIS|1|69,79|
+|2024|20|430|22104|VESTUARI CONSERGES PROMOCIÓ ECONÒMICA|1|105,11|
+|2024|20|430|22203|COMUNICACIONS INFORMATIQUES|2|3.968,90|
+|2024|20|430|22608|ALTRES DESPESES PROMOCIÓ ECONÒMICA|1|1.296,00|
+|2024|20|942|46700|A CONSORCIS|1|201,44|
+|2024|21|337|22104|VESTUARI CONSERGE CASAL GENT GRAN|1|105,11|
+|2024|21|337|22611|ACTIVITATS GENT GRAN|3|1.696,42|
+
+
+POLINYA , 25 de  Juliol de 2024
+
+<!-- pàgina 91 -->
+
+**Número relació: J/2024/16** 
+
+
+**17/07/2024 Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## BESTRETA GENT GRAN JULIOL 
+
+||||||**- AP**<br><br><br>|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**<br>||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|J/2024/132|A46103834|MERCADONA|A-V2024-0000240706|Registrada|2024<br>21<br>337<br>22199||31,32||||31,32|
+|17/07/2024|COMPRA VA<br>GRAN|RIS - BESTRETA GENT|27/05/2024|||||||||
+|J/2024/133<br>17/07/2024|14269877X<br>COMPRA VA<br>GRAN|VARELA MARTINEZ,<br>EVA   (TOT A CENT)<br>RIS - BESTRETA GENT|7517<br>23/05/2024|Registrada|2024<br>21<br>337<br>22611||52,35||||52,35|
+|J/2024/134|39036501G|CARRION MOLINA,<br>FRANCISCO JOSE|001/24|Registrada|2024<br>21<br>337<br>22611||43,50||||43,50|
+|17/07/2024|COMPRA VA<br>GRAN|RIS - BESTRETA GENT|09/01/2024|||||||||
+|J/2024/135|F08226714|ABACUS, S.COOP.C.L.|D240630200000500|Registrada|2024<br>21<br>337<br>22611||39,91||||39,91|
+|17/07/2024|COMPRA VA<br>GRAN|RIS - BESTRETA GENT|21/06/2024|||||||||
+|J/2024/136<br>17/07/2024|A28647451<br>COMPRA VA<br>GRAN|MAKRO<br>AUTOSERVICIO<br>MAYORISTA, S.A.<br>RIS - BESTRETA GENT|00220007/2024144132<br>23/05/2024|Registrada|2024<br>21<br>337<br>22611||79,83||||79,83|
+||||||**Totals . . . . . . . .**||246,91||||246,91|
+
+
+POLINYA , 
+
+de  Juliol de 2024 
+
+17
+
+<!-- pàgina 92 -->
+
+**17/07/2024 Número relació: J/2024/16 Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+BESTRETA GENT GRAN JULIOL 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Aplicación**|||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2024|337<br>21|22199|ALTRES SUBMINISTRAMENTS||1|31,32|
+|2024|337<br>21|22611|ACTIVITATS GENT GRAN||4|215,59|
+
+
+POLINYA , 17 de  Juliol de 2024
+
+<!-- pàgina 93 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2138<br>03/07/2024|B67164384<br>CREACIÓ OM<br>PARC CALIST<br>RIERA|PERSONALITZACIÓ<br>D'ESPAIS PÚBLICS<br>BRA NOU PARC I<br>ÈNCIA CAMÍ DE LA|1306<br>03/07/2024|Registrada|2024<br>05<br>171<br>61000<br>2024 / 2 / PARCS / 1 / 1|AD:220240005744|19.148,25||||19.148,25|
+|F/2024/2186|B62395058|DROPEL XXI, SL|225/24|Registrada|2024<br>09<br>9232<br>22602||359,99||||359,99|
+|08/07/2024|REPARTIMEN<br>MAJOR ESTI|T PROGRAMA FESTA<br>U 2024|29/06/2024|||||||||
+|F/2024/2214|33923876A|CANO DE ARRIBAS,<br>JOSEP|26/24|Registrada|2024<br>09<br>9232<br>22706|AD:220240001092|1.854,93||2024<br>20001<br>% Descuento:<br>Base Imponible:|229,95<br>1.533,00<br>15,00|1.854,93|
+|10/07/2024|REPORTATG<br>MAJOR ESTI|E FOTOGRÀFIC FESTA<br>U 2024|09/07/2024|||||||||
+|F/2024/2245|B62395058|DROPEL XXI, SL|245/24|Registrada|2024<br>09<br>9232<br>22602|AD:220240000062|359,99||||359,99|
+|12/07/2024|SERVEI REP<br>BOMBA JULI|ARTIMENT REVISTA LA<br>OL 2024|12/07/2024|||||||||
+|F/2024/2337|B66810771|SALTOKI BARBERÀ,<br>SL|61264|Registrada|2024<br>18<br>1530<br>22199||122,88||||122,88|
+|15/07/2024|MATERIAL M<br>PÚBLICA|ANTENIMENT VIA|13/07/2024|||||||||
+|F/2024/2338|B66810771|SALTOKI BARBERÀ,<br>SL|61265|Registrada|2024<br>18<br>1530<br>22199||63,07||||63,07|
+|15/07/2024|MATERIAL M<br>PÚBLICA|ANTENIMENT VIA|13/07/2024|||||||||
+|F/2024/2348|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|22|Registrada|2024<br>06<br>171<br>22716||696,96||||696,96|
+|16/07/2024|TALA XOP EN<br>SERRA DE P|LA RIERA DE CAN<br>OLINYÀ|16/07/2024|||||||||
+
+<!-- pàgina 94 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2349|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|250532|Registrada|2024<br>18<br>451<br>22199||53,64||||53,64|
+|17/07/2024|MATERIAL M<br>MUNICIPALS|ANTENIMENT EDIFICIS|15/07/2024|||||||||
+|F/2024/2350|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|250533|Registrada|2024<br>18<br>451<br>22199||15,83||||15,83|
+|17/07/2024|MATERIAL M<br>CÍVIC|ANTENIMENT CENTRE|15/07/2024|||||||||
+|F/2024/2353|F62011812|DOBLE VIA (SERVEIS<br>SOCIOEDUCATIUS),<br>SL|EI 2023/EI/431|Registrada|2024<br>14<br>231<br>22608<br>2024<br>14<br>231<br>22608|AD:220240008341<br>AD:220240009579|1.717,00<br>113,00||||1.830,00|
+|17/07/2024|SERVEI PUN<br>ESTIU 2024|T LILA FESTA MAJOR|17/07/2024|||||||||
+|F/2024/2357|B58094632|PLANA FABREGA<br>SABADELL, SL|FSSAB2400544|Registrada|2024<br>18<br>342<br>21200||445,30||||445,30|
+|17/07/2024|PRÒRROGA<br>CODIFICACD<br>TURÓ - 6-202|RECEPCIÓ ALARMES<br>ES PISCINA ZONA<br>4 - 5-2025 -|03/06/2024|||||||||
+|F/2024/2358|B58094632|PLANA FABREGA<br>SABADELL, SL|FSSAB2400545|Registrada|2024<br>18<br>342<br>21200||477,21||||477,21|
+|17/07/2024|PRÒRROGA<br>CODIFICACD<br>6-2024 - 5-202|RECEPCIÓ ALARMES<br>ES PISTA DEL TURÓ -<br>5 -|03/06/2024|||||||||
+|F/2024/2359|A81948077|ENDESA<br>ENERGIA,S.A.|0233 P0Z401Y0540891|Registrada|2024<br>18<br>231<br>22102|AD:220240000064|141,16||||141,16|
+|18/07/2024|CONSUM GA<br>30/01/24 AL 0|S PIS SOCIAL DEL<br>2/04/24|20/05/2024|||||||||
+|F/2024/2363|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407058|Registrada|2024<br>06<br>337<br>22713|AD:220240010259|99,05||||99,05|
+|18/07/2024|CORRECTIU<br>JOVES|CLIMA CASAL DE|16/07/2024|||||||||
+
+<!-- pàgina 95 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2364|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407059|Registrada|2024<br>06<br>342<br>22713|AD:220240010258|52,03||||52,03|
+|18/07/2024|CORRECITU<br>FUTBOL|CLIMA CAMP DE|16/07/2024|||||||||
+|F/2024/2365|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407060|Registrada|2024<br>06<br>342<br>22713|AD:220240010257|3.362,27||||3.362,27|
+|18/07/2024|CORRECTIU<br>TURÓ|CLIMA BAR ZONA DEL|16/07/2024|||||||||
+|F/2024/2366|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407061|Registrada|2024<br>06<br>342<br>22713|AD:220240010256|78,05||||78,05|
+|18/07/2024|CORRECTIU<br>D'ESTIU MPA|CLIMA PISCINA<br>L|16/07/2024|||||||||
+|F/2024/2367|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407062|Registrada|2024<br>06<br>430<br>22713|AD:220240010255|78,05||||78,05|
+|18/07/2024|CORRECTIU|CLIMA CAN GAVARRA|16/07/2024|||||||||
+|F/2024/2368|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407063|Registrada|2024<br>06<br>3231<br>22713|AD:220240007610|65,04||||65,04|
+|18/07/2024|MANTENIME<br>EBM GINEST|NT CORRECTIU CLIMA<br>A|16/07/2024|||||||||
+|F/2024/2372|47153412P|COLOMER MAS,<br>MONTSERRAT|16/2024|Registrada|2024<br>08<br>338<br>22710||338,80||||338,80|
+|20/07/2024|CERTIFICACI<br>COSTAT DEL<br>ESPORTIVA|Ó ESCENARI AL<br>CAP PER ACTIVITAT|19/07/2024|||||||||
+|F/2024/2375|B58715863|SUBMINISTRES<br>ROVIRA,SL|124002459|Registrada|2024<br>18<br>451<br>22199||30,65||||30,65|
+|21/07/2024|MATERIAL B<br>EDIFICIS MP|RIGADA MANTENIMENT<br>ALS|21/07/2024|||||||||
+|F/2024/2376|B58715863|SUBMINISTRES<br>ROVIRA,SL|124002460|Registrada|2024<br>18<br>451<br>22199||165,24||||165,24|
+|21/07/2024|MATERIAL M<br>CÍVIC|ANTENIMENT CENTRE|21/07/2024|||||||||
+
+<!-- pàgina 96 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2379<br>22/07/2024|GESTPRO TECNICS,<br>SL<br>B67365262<br>DIRECCIÓ EXECUCIÓ OBRA I<br>COORDINACIÓ SEGURETAT I<br>SALUT OBRA AMPLIACIÓ<br>CEMENTIRI 4,25%|24-2024<br>22/07/2024|Registrada|2024<br>06<br>164<br>63201<br>2020 / 2 / CEMEN / 1 / 1|AD:220240003703|710,32||||710,32|
+|F/2024/2382|SALTOKI BARBERÀ,<br>SL<br>B66810771|63396|Registrada|2024<br>18<br>451<br>22199||233,82||||233,82|
+|23/07/2024|MATERIAL MANTENIMENT EDIFICIS<br>MUNICIPALS|20/07/2024|||||||||
+|F/2024/2383|SALTOKI BARBERÀ,<br>SL<br>B66810771|63397|Registrada|2024<br>18<br>451<br>22199||147,24||||147,24|
+|23/07/2024|MATERIAL MANTENIMENT PISCINA<br>MPAL ESTIU|20/07/2024|||||||||
+|F/2024/2384|SALTOKI BARBERÀ,<br>SL<br>B66810771|63398|Registrada|2024<br>18<br>1530<br>22199||175,67||||175,67|
+|23/07/2024|MATERIAL ELÈCTRIC<br>MANTENIMENT VIA PÚBLICA|20/07/2024|||||||||
+|F/2024/2385<br>23/07/2024|AEBI SCHMIDT<br>IBÉRICA, SAU<br>A81657934<br>ESCOMBRADORA VIA PÚBLICA|Emit- 7055827<br>27/06/2024|Registrada|2024<br>06<br>163<br>63300<br>2023 / 2 / SERVE / 1 / 1|AD:220230016150|140.474,95||||140.474,95|
+|F/2024/2387<br>23/07/2024|MUSICS DE<br>CATALUNYA, SCCL<br>F17678640<br>ACTUACIÓ REALITZADA PER<br>L'ORQUESTRA " ROSALEDA" EL DIA<br>6 DE JULIOL DE 2024 - FESTA<br>MAJOR|A901670<br>23/07/2024|Registrada|2024<br>08<br>338<br>22614|AD:220240004076|7.623,00||||7.623,00|
+|F/2024/2389<br>24/07/2024|TOPLUDI, SL<br>B64606619<br>MATERIAL SUBSTITUCIÓ<br>CISTELLES DE BASQUET ESCOLA<br>DE LA VILA|101115<br>24/07/2024|Registrada|2024<br>11<br>3230<br>63200<br>2023 / 2 / EDUC / 2 / 1|AD:220240006968|3.031,00||||3.031,00|
+
+<!-- pàgina 97 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2390|GOTADEGUST, SLNE<br>B64792187|074|Registrada|2024<br>08<br>338<br>22614|AD:220240004136|605,00||||605,00|
+|24/07/2024|ROM CREMAT FESTA MAJOR ESTIU<br>2024|08/07/2024|||||||||
+|F/2024/2392|VIDAL GARCIA, IVAN<br>34754441S|1054|Registrada|2024<br>21<br>337<br>22608|AD:220240002462|966,00||2024<br>20001<br>% Descuento:<br>Base Imponible:|144,90<br>966,00<br>15,00|966,00|
+|25/07/2024|SERVEI PODOLOGIA GENT GRAN<br>DE L'01/04/24 AL 25/07/24|25/07/2024|||||||||
+|F/2024/2393|JORDI GIRIBETS<br>MONTAL, SLU<br>B64060254|2024 452|Registrada|2024<br>18<br>451<br>22199||337,90||||337,90|
+|25/07/2024|MATERIAL MANTENIMENT EBM<br>BADABADOC|25/07/2024|||||||||
+|F/2024/2394|BEXBE SERVEIS, SLU<br>B17833328|9127|Registrada|2024<br>11<br>3261<br>20800|AD:220240001183|1.102,07||||1.305,71|
+|||||2024<br>07<br>1622<br>20800|AD:220240001183|203,64|||||
+|25/07/2024|LLOGUER MÒDULS PROJECTE<br>NOX I DEIXALLERAIA - JULIOL 2024|25/07/2024|||||||||
+|F/2024/2395|SPORTISE CREATIVE<br>SOLUTIONS, SL<br>B65700734|24/131|Registrada|2024<br>06<br>342<br>22707|AD:220240001176|15.449,86||||15.449,86|
+|25/07/2024|CONDUCCIÓ I MANTENIMENT ZONA<br>ESPORTIVA DEL TURÓ - JULIOL<br>2024|25/07/2024|||||||||
+
+<!-- pàgina 98 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2396|FOCSA CONTRA<br>INCENDIOS, SL<br>B65976821|24212|Registrada|2024<br>18<br>920<br>21200||65,69||||635,25|
+|||||2024<br>18<br>920<br>21200||43,83|||||
+|||||2024<br>18<br>3231<br>21200||36,53|||||
+|||||2024<br>18<br>9293<br>21200||58,44|||||
+|||||2024<br>18<br>333<br>21200||32,84|||||
+|||||2024<br>18<br>3230<br>21200||109,52|||||
+|||||2024<br>18<br>342<br>21200||18,23|||||
+|||||2024<br>18<br>451<br>21200||25,54|||||
+|||||2024<br>18<br>342<br>21200||54,76|||||
+|||||2024<br>18<br>3321<br>21200||21,92|||||
+|||||2024<br>18<br>337<br>21200||21,92|||||
+|||||2024<br>18<br>3231<br>21200||36,53|||||
+|||||2024<br>18<br>3230<br>21200||109,50|||||
+|25/07/2024|REVISIÓ EXTINTORS 2N<br>TRIMESTRE 2024|25/07/2024|||||||||
+|F/2024/2400|CAPEL SANCHEZ,<br>NOEMI<br>47154606Y|24268N|Registrada|2024<br>08<br>338<br>22614|AD:220240008342|5.259,27||||5.259,27|
+|25/07/2024|SAMARRETES FESTA MAJOR<br>ESTIU 2024|22/07/2024|||||||||
+|F/2024/2401|FOCSA CONTRA<br>INCENDIOS, SL<br>B65976821|24213|Registrada|2024<br>18<br>342<br>21200||1.340,10||||1.340,10|
+|25/07/2024|SUBSTITUCIÓ EXTINTORS PISTA<br>DEL TURÓ|25/07/2024|||||||||
+
+<!-- pàgina 99 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2402<br>25/07/2024|B65976821<br>CANVI EXTIN|FOCSA CONTRA<br>INCENDIOS, SL<br>TORS AJUNTAMENT|24214<br>25/07/2024|Registrada|2024<br>18<br>920<br>21200||340,13||||340,13|
+|F/2024/2403|B65976821|FOCSA CONTRA<br>INCENDIOS, SL|24215|Registrada|2024<br>18<br>920<br>21200||182,23||||182,23|
+|25/07/2024|RECÀRREGA|EXTINTORS POLICIA|25/07/2024|||||||||
+|F/2024/2404|B65976821|FOCSA CONTRA<br>INCENDIOS, SL|24216|Registrada|2024<br>18<br>337<br>21200||178,11||||178,11|
+|25/07/2024|NOU EXTINT|OR CASAL DE JOVES|25/07/2024|||||||||
+|F/2024/2405|B65976821|FOCSA CONTRA<br>INCENDIOS, SL|24217|Registrada|2024<br>18<br>3230<br>21200||390,25||||390,25|
+|25/07/2024|RECÀRREGA<br>DE LA VILA|EXTINTOR ESCOLA|25/07/2024|||||||||
+|F/2024/2406|B65976821|FOCSA CONTRA<br>INCENDIOS, SL|24218|Registrada|2024<br>18<br>3231<br>21200||58,56||||58,56|
+|25/07/2024|RECÀRREGA<br>GINESTA|EXTINTOR EBM|25/07/2024|||||||||
+|F/2024/2407|B65976821|FOCSA CONTRA<br>INCENDIOS, SL|24219|Registrada|2024<br>18<br>342<br>21200||258,58||||258,58|
+|25/07/2024|RECÀRREGA<br>FUTBOL|EXTINTORS CAMP DE|25/07/2024|||||||||
+|F/2024/2408|B65976821|FOCSA CONTRA<br>INCENDIOS, SL|24220|Registrada|2024<br>18<br>451<br>21200||137,59||||137,59|
+|25/07/2024|NOUS EXTIN<br>BRIGADA|TORS MAGATZEM|25/07/2024|||||||||
+|F/2024/2409|B65976821|FOCSA CONTRA<br>INCENDIOS, SL|24221|Registrada|2024<br>18<br>9290<br>21200<br>2024<br>18<br>430<br>21200||67,91<br>67,91||||135,82|
+|25/07/2024|RECÀRREGA<br>GAVARRA I A|EXTINTORS CAN<br>CiDS|25/07/2024|||||||||
+
+<!-- pàgina 100 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2411|U66332040|RICOH, SISTEMAS<br>UTE|28224|Registrada|2024<br>02<br>920<br>21500||139,33||||139,33|
+|25/07/2024|CÒPIES IMPR<br>AJUNTAMEN|ESSORA RECPECIÓ<br>T - JUNY 2024|25/07/2024|||||||||
+|F/2024/2412|U66332040|RICOH, SISTEMAS<br>UTE|28238|Registrada|2024<br>11<br>3231<br>21500||46,37||||46,37|
+|25/07/2024|CÒPIES IMPR<br>GINESTA - JU|ESSORA EBM<br>NY 2024|25/07/2024|||||||||
+|F/2024/2413|U66332040|RICOH, SISTEMAS<br>UTE|28194|Registrada|2024<br>11<br>3231<br>21500||24,96||||24,96|
+|25/07/2024|CÒPIES IMPR<br>GINESTA - M|ESSORA EBM<br>AIG 2024|25/07/2024|||||||||
+|F/2024/2414|U66332040|RICOH, SISTEMAS<br>UTE|28212|Registrada|2024<br>11<br>3231<br>21500||138,18||||138,18|
+|25/07/2024|CÒPIES IMPR<br>BADABADOC|ESSORA EBM<br>- JUNY 2024|25/07/2024|||||||||
+|F/2024/2415|B58094632|PLANA FABREGA<br>SABADELL, SL|FPSAB2402568|Registrada|2024<br>18<br>337<br>21200||273,85||||273,85|
+|25/07/2024|PRÒRROGA<br>MANTEMENT<br>JOVES DE L'|CONTRACTE<br>INTRUSIÓ CASAL DE<br>1-7-2024 A L' 1-7-2025|25/07/2024|||||||||
+|F/2024/2416|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|240992A00356608|Registrada|2024<br>08<br>3321<br>64800<br>2024<br>08<br>3321<br>35800|AD:220240002402<br>AD:220240002402|216,98<br>25,16||||242,16|
+||||||2024<br>08<br>3321<br>64800|AD:220240009879|0,01|||||
+||||||2024<br>08<br>3321<br>35800|AD:220240009879|0,01|||||
+|26/07/2024|ARRENDAME<br>PORTATILS B<br>25-07-2024|NT FINANCER 12<br>IBLIOTECA VT.|25/07/2024|||||||||
+
+<!-- pàgina 101 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2417<br>26/07/2024|51669540V<br>FOTOGRAFIE|FERNANDEZ LOPEZ,<br>MANUELA  - IMAFER<br>FOTOGRAFÍA<br>S CFA ROURE|2024-8<br>24/07/2024|Registrada|2024<br>11<br>3262<br>22610||115,87||||115,87|
+|F/2024/2418|B66696782|U98MUSIC, SL|75|Registrada|2024<br>08<br>338<br>22614|AD:220240004073|4.235,00||||4.235,00|
+|26/07/2024|ACTUACIÓ R<br>MAJOR ESTI|OGER PADROS FESTA<br>U 2024|26/07/2024|||||||||
+|F/2024/2419|33923876A|CANO DE ARRIBAS,<br>JOSEP|27/24|Registrada|2024<br>09<br>9232<br>22706|AD:220240001092|181,50||2024<br>20001<br>% Descuento:<br>Base Imponible:|22,50<br>150,00<br>15,00|181,50|
+|26/07/2024|FOTOGRAFIE<br>CAN HUMET|S INCENDI POLÍGON<br>19/07/24|26/07/2024|||||||||
+|F/2024/2423|A50878842|AULOCE, S.A.|2024 202415212|Registrada|2024<br>02<br>920<br>21900||1.642,28||||1.642,28|
+|29/07/2024|SERVEIS GE<br>MANTENIME<br>JULIOL 2024|STIONA-SUBSCRIPCIÓ<br>NT 1a GENERACIÓ -|29/07/2024|||||||||
+|F/2024/2424|B66810771|SALTOKI BARBERÀ,<br>SL|65615|Registrada|2024<br>18<br>451<br>22199||351,48||||351,48|
+|29/07/2024|MATERIAL M<br>BIBLIOTECA|ANTENIMENT|27/07/2024|||||||||
+|F/2024/2426|A62588421|JM BRUNEAU<br>ESPAÑA, S.A.|Emit- 1752051|Registrada|2024<br>02<br>920<br>22000||232,97||||232,97|
+|30/07/2024|MATERIAL D'|OFICINA|19/07/2024|||||||||
+|F/2024/2427|A58653676|FIELDTURF<br>POLIGRAS, S.A.|2014129|Registrada|2024<br>18<br>451<br>22199||1.633,50||||1.633,50|
+|30/07/2024|MATERIAL M<br>DE FUTBOL|ANTENIMENT CAMP|30/07/2024|||||||||
+|F/2024/2429<br>30/07/2024|47890286P<br>DJ ESPAI JOV|NAVARRO GARCIA,<br>NÉSTOR<br>E|E E28/2024<br>07/07/2024|Registrada|2024<br>10<br>337<br>22609|AD:220240003846|1.923,90||2024<br>20001<br>% Descuento:<br>Base Imponible:|238,50<br>1.590,00<br>15,00|1.923,90|
+
+<!-- pàgina 102 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2430<br>30/07/2024|B61809208<br>FESTA REALI<br>NIT BOLO S.D<br>M.GONZALEZ|MEDIA MANGA<br>MANGOTIÉRE, SL<br>TZADA PER FLAIX FM<br>OMENE, H.ORTEGA I<br>07/07/24|MI1 240003<br>28/07/2024|Registrada|2024<br>10<br>337<br>22609|AD:220240003847|3.146,00||||3.146,00|
+|F/2024/2431<br>31/07/2024|B59975953<br>MANTENIMEN<br>TERRASSES<br>JULIOL 2024|EL CEDRE<br>JARDINERIA, SL<br>T JARDINERES<br>RESTAURACIÓ -|24 240568<br>31/07/2024|Registrada|2024<br>18<br>1530<br>21000||1.438,12||||1.438,12|
+|F/2024/2432<br>31/07/2024|B59975953<br>MANTENIMEN<br>AVINGUDA S<br>2024|EL CEDRE<br>JARDINERIA, SL<br>T ZONES VERDES<br>ENTMENAT - JULIOL|24 240569<br>31/07/2024|Registrada|2024<br>06<br>171<br>22716||621,27||||621,27|
+|F/2024/2433|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2024/D/92|Registrada|2024<br>06<br>163<br>22700|AD:220240001106|39.276,70||||39.276,70|
+|31/07/2024|NETEJA VIÀR|IA - JULIOL 2024|31/07/2024|||||||||
+|F/2024/2434|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2024/D/93|Registrada|2024<br>06<br>1621<br>22700<br>2024<br>06<br>1622<br>22700|AD:220240001108<br>AD:220240001108|39.554,46<br>3.671,35||||43.225,81|
+|31/07/2024|RECOLLIDA R<br>DEIXALLERIA|ESIDUS I GESTIÓ<br>- JULIOL 2024|31/07/2024|||||||||
+|F/2024/2435|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2024/D/94|Registrada|2024<br>06<br>1621<br>22700<br>2024<br>06<br>1621<br>22700|AD:220240009070<br>AD:220240010290|140,24<br>9,52||||506,06|
+||||||2024<br>06<br>1621<br>22700|AD:220240010293|356,30|||||
+|31/07/2024|AMPLIACIÓ B<br>ALBERTI/LLU<br>JULIOL 2024|ATERIA RAFAEL<br>IS COMPANYS -|31/07/2024|||||||||
+
+<!-- pàgina 103 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2436<br>31/07/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>LLOGUER RECOL·LECTOR<br>CÀRREGA POSTERIOR JULIIOL<br>2024|D 2024/D/95<br>31/07/2024|Registrada|2024<br>06<br>1621<br>22700||4.362,05||||4.362,05|
+|F/2024/2437<br>31/07/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>RECOLLIDA EXTRAORDINARIA<br>RECEPECIÓ FESTA MAJOR ESTIU|D 2024/D/96<br>31/07/2024|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|128,71||||128,71|
+|F/2024/2438<br>31/07/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS 07-07-24|D 2024/D/97<br>31/07/2024|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|514,81||||514,81|
+|F/2024/2439|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/98|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|471,92||||471,92|
+|31/07/2024|RECOLLIDA EXTRAORDINARIA<br>SOPAR BALONMANO 12-07-2024|31/07/2024|||||||||
+|F/2024/2440|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/99|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|278,85||||278,85|
+|31/07/2024|RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS 01-07-2024|31/07/2024|||||||||
+|F/2024/2441|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/100|Registrada|2024<br>06<br>163<br>22700|AD:220240010291|298,32||||298,32|
+|31/07/2024|NETEJA EXTRAORDINAR PLAÇA DE<br>LA VILA I PARC PAU CASALS|31/07/2024|||||||||
+|F/2024/2442|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/101|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|214,51||||214,51|
+|31/07/2024|RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS 15-07-2024|31/07/2024|||||||||
+|F/2024/2443|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2024/D/102|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|343,21||||343,21|
+|31/07/2024|RECOLLIDA RESIDUS<br>EXTRAORDINARIA PLAÇA DE LA<br>VILA|31/07/2024|||||||||
+
+<!-- pàgina 104 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2444|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2024/D/103|Registrada|2024<br>06<br>1621<br>22700|AD:220240010290|4.990,48||||4.990,48|
+|31/07/2024|RECOLLIDA A<br>ENVASOS JU|DDICIONAL PAPER I<br>LIOL 2024|31/07/2024|||||||||
+|F/2024/2445<br>31/07/2024|A39016464<br>RECOLLIDA E<br>VOLUMINOS|SERVICIOS SEMAT,<br>S.A.<br>XTRAORDINARIA<br>OS  22-07-2024|D 2024/D/104<br>31/07/2024|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|257,41||||257,41|
+|F/2024/2446<br>31/07/2024|A39016464<br>RECOLLIDA E<br>VOLUMINOS|SERVICIOS SEMAT,<br>S.A.<br>XTRAORDINARIA<br>OS  29-07-2024|D 2024/D/105<br>31/07/2024|Registrada|2024<br>06<br>1621<br>22700|AD:220240009070|257,41||||257,41|
+|F/2024/2447<br>31/07/2024|A28833218<br>MANTENIME<br>CAN ROVIRA<br>JULIOL 2024|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>S.A.<br>NT JARDINERIA (EX.<br>I AV. SENTMENAT)|P 2024/P/20<br>31/07/2024|Registrada|2024<br>06<br>171<br>22716||24.549,18||||24.549,18|
+|F/2024/2448|A08362741|SERVICIOS JAF, SA|2024V0-2502|Registrada|2024<br>06<br>430<br>22700|AD:220240010276|725,10||||725,10|
+|31/07/2024|NETEJA VIVE<br>JULIOL 2024|RS CAN GAVARRA -|31/07/2024|||||||||
+
+<!-- pàgina 105 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2449|SERVICIOS JAF, SA<br>A08362741|2024V0-2503|Registrada|2024<br>06<br>3321<br>22700|AD:220240010275|1.430,49||||41.078,16|
+|||||2024<br>06<br>451<br>22700|AD:220240010275|414,75|||||
+|||||2024<br>06<br>337<br>22700|AD:220240010275|1.044,79|||||
+|||||2024<br>06<br>3231<br>22700|AD:220240010275|4.188,17|||||
+|||||2024<br>06<br>333<br>22700|AD:220240010275|783,02|||||
+|||||2024<br>06<br>9293<br>22700|AD:220240010275|2.774,97|||||
+|||||2024<br>06<br>9290<br>22700|AD:220240010275|626,86|||||
+|||||2024<br>06<br>3230<br>22700|AD:220240010275|8.828,20|||||
+|||||2024<br>06<br>3230<br>22700|AD:220240010275|8.870,79|||||
+|||||2024<br>06<br>3231<br>22700|AD:220240010275|3.994,17|||||
+|||||2024<br>06<br>920<br>22700|AD:220240010275|5.521,35|||||
+|||||2024<br>06<br>430<br>22700|AD:220240010275|1.150,96|||||
+|||||2024<br>06<br>3261<br>22700|AD:220240010275|415,04|||||
+|||||2024<br>06<br>3230<br>22700|AD:220240010275|830,07|||||
+|||||2024<br>06<br>1622<br>22700|AD:220240010275|204,53|||||
+|31/07/2024|NETEJA EDIFICIS MPALS JULIOL<br>2024|31/07/2024|||||||||
+|F/2024/2451|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>B61402855|2024-15836|Registrada|2024<br>20<br>430<br>21500||84,39||||84,39|
+|31/07/2024|CÒPIES IMPRESSORA CAN<br>GAVARRA DE 27/06/2024 A<br>30/07/2024|30/07/2024|||||||||
+
+<!-- pàgina 106 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2452|B65392615|7 D'AVENTURA S.L.|2024/E22|Registrada|2024<br>16<br>231<br>22613|AD:220240005405|3.910,87||||3.910,87|
+|31/07/2024|SERVEI VETL<br>D'ESTIU JOV|LADORS CASAL<br>ES|30/07/2024|||||||||
+|F/2024/2454|B65392615|7 D'AVENTURA S.L.|2024/E23|Registrada|2024<br>10<br>337<br>22609||143,00||||143,00|
+|31/07/2024|PARTICIPANT<br>JOVENTUT|EXTRA ACAMPADA|30/07/2024|||||||||
+|F/2024/2456|B60915279|URBE SBD,SL|1 109332|Registrada|2024<br>06<br>171<br>22709||1.469,69||||1.469,69|
+|31/07/2024|MANTENIME<br>JULIOL 2024|NT JOCS INFANTILS|31/07/2024|||||||||
+|F/2024/2457|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407110|Registrada|2024<br>06<br>342<br>22713|AD:220240010274|654,91||||654,91|
+|31/07/2024|CORRECTIU<br>ESTIU|CLIMA PISCINA MPAL|22/07/2024|||||||||
+|F/2024/2458|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407111|Registrada|2024<br>06<br>9293<br>22713|AD:220240010273|51,28||||51,28|
+|31/07/2024|CORRECTIU|CLIMA ROURE|22/07/2024|||||||||
+|F/2024/2459|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182407112|Registrada|2024<br>06<br>920<br>22713|AD:220240010272|39,02||||39,02|
+|31/07/2024|CORRECTIU|CLIMA AJUNTAMENT|22/07/2024|||||||||
+|F/2024/2460|G65643405|TALLER D'ART,<br>CULTURA I CREACIO,<br>SL|0240308|Registrada|2024<br>10<br>337<br>22709|AD:220240009094|7.054,54||||7.054,54|
+|31/07/2024|SERVEI DINA<br>INFORMACIÓ|MITZACIÓ I<br>JUVENIL JULIOL 2024|31/07/2024|||||||||
+|F/2024/2461|47617190Z|FORNIES ANDREU,<br>DAVID|07/2024|Registrada|2024<br>09<br>9232<br>22602||722,80||2024<br>20001<br>% Descuento:<br>Base Imponible:|104,25<br>695,00<br>15,00|722,80|
+|31/07/2024|MAQUETACIÓ<br>LA BOMBA N|I EDICIÓ BUTLLETÍ<br>ÚM. 221|31/07/2024|||||||||
+
+<!-- pàgina 107 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2465|B63211643|MARCTECNIC<br>POLINYA, S. L.|14912|Registrada|2024<br>16<br>231<br>22199||30,41||||30,41|
+|31/07/2024|MATERIAL SE|RVEIS SOCIALS|31/07/2024|||||||||
+|F/2024/2466|B63211643|MARCTECNIC<br>POLINYA, S. L.|14913|Registrada|2024<br>20<br>430<br>22199||11,48||||11,48|
+|31/07/2024|IMPRESSIÓ P<br>GAVARRA|LOTTER CAN|31/07/2024|||||||||
+|F/2024/2469<br>01/08/2024|U67273987<br>CÒPIES IMPR<br>PAU - JULIOL|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ, SA<br>ESSORA JUTJAT DE<br>2024|S 2024/S/5261<br>31/07/2024|Registrada|2024<br>02<br>920<br>21500||0,97||||0,97|
+|F/2024/2470<br>01/08/2024|U67273987<br>LLOGUER IM<br>JOVES JULIO|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ, SA<br>PRESSORA CASAL DE<br>L 2024|S 2024/S/5267<br>31/07/2024|Registrada|2024<br>10<br>337<br>20500||24,20||||24,20|
+|F/2024/2472|A81948077|ENDESA<br>ENERGIA,S.A.|1236 PNR401N0239150|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|92,75||||92,75|
+|01/08/2024|CONSUM ELE<br>DEL 31/03/20|CTRIC ENLL.PUBLIC<br>24 A 30/04/2024|04/06/2024|||||||||
+|F/2024/2473|V61343505|PUNT VERD SERVEIS<br>S.A.T. CAT|1 024170|Registrada|2024<br>06<br>1623<br>22700||574,75||||574,75|
+|01/08/2024|TRACTAMEN<br>2024|T PODA NETA - JULIOL|31/07/2024|||||||||
+|F/2024/2474|B58951328|IBERVALLES, SLU|A      673|Registrada|2024<br>16<br>231<br>21400|AD:220240009630|3.362,35||||3.362,35|
+|01/08/2024|REPARACIÓ<br>SOCIALS|VEHICLE SERVEIS|30/07/2024|||||||||
+|F/2024/2475|A58996448|VIATGES PLUS, S.A.|07247T0049|Registrada|2024<br>10<br>337<br>22609|AD:220240007165|2.266,00||||2.266,00|
+|01/08/2024|SORTIDA A P<br>ESTIU JOVE|ORT AVENTURA|31/07/2024|||||||||
+
+<!-- pàgina 108 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2476|39178381C|CABALLE SALAS,<br>ESTEVE|240260|Registrada|2024<br>06<br>171<br>22716||302,50||||302,50|
+|01/08/2024|MANTENIME<br>VOLTANTS A|NT DE JARDINERIA<br>CiDS JULIOL 2024|31/07/2024|||||||||
+|F/2024/2477|54331413P|NASIR IQBAL NADEEM<br>NZIR|240055|Registrada|2024<br>18<br>451<br>22199||17,47||||17,47|
+|01/08/2024|CÒPIES CLA|US CONSERGES|31/07/2024|||||||||
+|F/2024/2478|B08338436|JOMAG, SL|0411-2024|Registrada|2024<br>18<br>451<br>20200|AD:220240000075|1.610,44||||1.610,44|
+|01/08/2024|LLOGUER NA<br>2024|U BRIGADA AGOST|01/08/2024|||||||||
+|F/2024/2479|B17763467|TANATORI DE<br>MASCOTES 2021, S.L.|24003249|Registrada|2024<br>06<br>1623<br>22700||48,95||||48,95|
+|01/08/2024|SERVEI INCIN<br>MORTS VIA P|ERACIÓ ANIMALS<br>ÚBLICA|30/06/2024|||||||||
+|F/2024/2480|B62826946|RASDAL DXT, SL|522|Registrada|2024<br>13<br>342<br>22199||607,02||||607,02|
+|01/08/2024|XARXES POR|TERIES FUTBOL SALA|31/07/2024|||||||||
+|F/2024/2484|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|24/142|Registrada|2024<br>18<br>342<br>21200||673,49||||673,49|
+|01/08/2024|MATEIRAL M<br>ESPORTIVA|ANTENIMENT ZONA<br>DEL TURÓ|01/08/2024|||||||||
+|F/2024/2491|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|251437|Registrada|2024<br>18<br>451<br>22199||5,37||||5,37|
+|01/08/2024|MATERIAL M<br>D'ESTIU MPA|ANTENIMENT PISCINA<br>L|31/07/2024|||||||||
+|F/2024/2494|54331413P|NASIR IQBAL NADEEM<br>NZIR|240042-3|Registrada|2024<br>18<br>451<br>22199||177,12||||177,12|
+|01/08/2024|MATERIAL BR<br>EDIFICS MPA|IGADA MANTENIMENT<br>LS|31/07/2024|||||||||
+
+<!-- pàgina 109 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2496|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|25|Registrada|2024<br>06<br>171<br>22716||2.297,69||||2.297,69|
+|01/08/2024|MANTENIMEN<br>CAN ROVIRA|T ZONES VERDES<br>- JULIOL 2024|31/07/2024|||||||||
+|F/2024/2497|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|26|Registrada|2024<br>06<br>171<br>22716||200,26||||200,26|
+|01/08/2024|MANTENIMEN<br>CAN GAVARR|T ZONES VERDES<br>A - JULIOL 2024|31/07/2024|||||||||
+|F/2024/2498<br>02/08/2024|A28634046<br>ARRENDAME<br>PORTÀTILS F<br>GAVARRA - J|ALGORITMOS,<br>PROCESOS Y<br>DISEÑOS, S.A.<br>NT DE 17 EQUIPS<br>ORMACIÓ DE CAN<br>ULIOL 2024|A34 34442683<br>31/07/2024|Registrada|2024<br>20<br>430<br>64800|AD:220240001993|266,38||||266,38|
+|F/2024/2499<br>02/08/2024|B59878827<br>SERVEI DE V<br>GAVARRA JU|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>IGILANCIA CAN<br>LIOL 2024|VV/VV01 209084<br>30/07/2024|Registrada|2024<br>20<br>430<br>22701|AD:220240001192|357,95||||357,95|
+|F/2024/2506|B61786117|CARNICAS<br>HERMANOS MOTOS,<br>S.L.|A 2400007|Registrada|2024<br>10<br>337<br>22609|AD:220240007169|122,49||||122,49|
+|02/08/2024|BOTIFARRAD|A ESTIU JOVE 2024|31/07/2024|||||||||
+|F/2024/2508<br>02/08/2024|B67575811<br>50% RESTAN<br>ARBRAT POL|CASA DELS OCELLS,<br>SL - ELISEU<br>PAISATGISTA<br>T PLA GESTIÓ<br>INYÀ|044-r<br>02/08/2024|Registrada|2024<br>05<br>171<br>61000<br>2018 / 2 / PARCS / 1 / 1|AD:220200006767|5.916,28||||5.916,28|
+|F/2024/2509|B66810771|SALTOKI BARBERÀ,<br>SL|68459|Registrada|2024<br>18<br>451<br>22199||338,13||||338,13|
+|02/08/2024|MATERIAL M<br>ZONA TURÓ|ANTENIMENT BAR|31/07/2024|||||||||
+
+<!-- pàgina 110 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2510|B66810771|SALTOKI BARBERÀ,<br>SL|68460|Registrada|2024<br>18<br>451<br>22199||69,18||||69,18|
+|02/08/2024|MATERIAL M<br>ZONA TURÓ|ANTENIMENT BAR|31/07/2024|||||||||
+|F/2024/2511|B66810771|SALTOKI BARBERÀ,<br>SL|68461|Registrada|2024<br>18<br>451<br>22199||69,03||||69,03|
+|02/08/2024|MATERIAL M<br>AJUNTAMEN|ANTENIMENT<br>T|31/07/2024|||||||||
+|F/2024/2513<br>03/08/2024|A83052407<br>SERVEI COR|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.<br>REUS JULIOL 2024|4004056608<br>31/07/2024|Registrada|2024<br>02<br>920<br>22201||673,01||||673,01|
+|F/2024/2514<br>03/08/2024|A83052407<br>SERVEI COR<br>ESTANDAR -|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.<br>REUS - RECOLLIDA<br>JULIOL 2024|4004056609<br>31/07/2024|Registrada|2024<br>02<br>920<br>22201||83,90||||83,90|
+|F/2024/2515|B65897787|TASTAU CATERING,<br>SL|2024 106|Registrada|2024<br>08<br>338<br>22614|AD:220240004077|1.694,00||||1.694,00|
+|05/08/2024|ESPECTACLE<br>ITINERANTES<br>ESTIU 2024|"3 MAGOS<br>" FESTA MAJOR|01/08/2024|||||||||
+|F/2024/2516<br>05/08/2024|A79206223<br>PAPER D'OFI|LYRECO ESPAÑA, SA.<br>( OFISERVICE -<br>ANTALIS )<br>CINA|7010423005<br>31/07/2024|Registrada|2024<br>02<br>920<br>22000|AD:220240007653|183,92||||183,92|
+|F/2024/2517<br>05/08/2024|A79206223<br>PAPER D'OFI|LYRECO ESPAÑA, SA.<br>( OFISERVICE -<br>ANTALIS )<br>CINA|7010423006<br>31/07/2024|Registrada|2024<br>02<br>920<br>22000|AD:220240007653|459,80||||459,80|
+|F/2024/2519|B59975953|EL CEDRE<br>JARDINERIA, SL|24 240603|Registrada|2024<br>06<br>171<br>22716||1.664,80||||1.664,80|
+|05/08/2024|INSTAL·LACI<br>SISTEMA RE|Ó PROGRAMADORS<br>G JARDINERIA|05/08/2024|||||||||
+
+<!-- pàgina 111 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**19** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2520|SANTOS JORGE, S.A.<br>A08423048|2024 863|Registrada|2024<br>06<br>1623<br>22700||14,32||||14,32|
+|05/08/2024|SERVEI MENSUAL CONTENIDORS<br>DE 7M3 PER LA RECOLLIDA DE<br>RESTES VEGETALS - JULIOL 2024|31/07/2024|||||||||
+|F/2024/2522|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>B61402855|2024-15884|Registrada|2024<br>02<br>920<br>21500||188,54||||188,54|
+|05/08/2024|CÒPIES IMPRESSORA SERVEIS<br>INTERNS - JULIOL 2024|30/07/2024|||||||||
+|F/2024/2523|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>B61402855|2024-15885|Registrada|2024<br>11<br>3262<br>21500||290,61||||290,61|
+|05/08/2024|CÒPIES IMPRESSORA FORMACIÓ<br>ADUTLS JULIOL 2024|30/07/2024|||||||||
+|F/2024/2525<br>05/08/2024|FIATC MUTUA DE<br>SEGUROS Y<br>REASEGUROS<br>G08171407<br>ASSEGURANÇA VEHICLE<br>MATRÍCULA E1656BHZ - DEL<br>19-07-2024 FINS 19-07-2025|APS 000038987<br>03/08/2024|Registrada|2024<br>02<br>920<br>22400|AD:220240001382|207,38||||207,38|
+|F/2024/2526|PUIGFEL, SAU<br>A08135139|FA2402301|Registrada|2024<br>06<br>1623<br>22700||73,70||||73,70|
+|06/08/2024|TRACTAMENT RUNA JULIOL 2024|31/07/2024|||||||||
+|F/2024/2529|SAMCLA-ESIC, SL<br>B62975396|872059400|Registrada|2024<br>06<br>171<br>22710||142,99||||142,99|
+|08/08/2024|SERVEI DE MANTENIMENT DEL<br>SISTEMA DE TELEGESTIÓ DEL REG<br>- QUOTA JULIOL|30/07/2024|||||||||
+
+<!-- pàgina 112 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full: 20** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2532|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>B59549071|182420259|Registrada|2024<br>06<br>920<br>22713|AD:220240001126|140,89||||2.233,71|
+|||||2024<br>06<br>9290<br>22713|AD:220240001126|61,92|||||
+|||||2024<br>06<br>9293<br>22713|AD:220240001126|284,56|||||
+|||||2024<br>06<br>451<br>22713|AD:220240001126|10,44|||||
+|||||2024<br>06<br>920<br>22713|AD:220240001126|72,36|||||
+|||||2024<br>06<br>3230<br>22713|AD:220240001126|384,75|||||
+|||||2024<br>06<br>333<br>22713|AD:220240001126|61,92|||||
+|||||2024<br>06<br>337<br>22713|AD:220240001126|61,92|||||
+|||||2024<br>06<br>430<br>22713|AD:220240001126|258,47|||||
+|||||2024<br>06<br>342<br>22713|AD:220240001126|591,04|||||
+|||||2024<br>06<br>3231<br>22713|AD:220240007610|305,44|||||
+|08/08/2024|MANTENIMENT CLIMA<br>EQUIPAMENTS MPALS  - JULIOL<br>2024|31/07/2024|||||||||
+|F/2024/2536|FOMENT DEL<br>RECICLATGE, S.A.<br>A61868147|7111141659|Registrada|2024<br>06<br>1623<br>22700||8,80||||8,80|
+|08/08/2024|TRACTAMENT RESIDUS LLOGAT<br>CEMENTIRI - JULIOL 2024|31/07/2024|||||||||
+|F/2024/2542|ADENOR ENERGY,<br>S.A<br>A28421170|CRT0028330|Registrada|2024<br>01<br>912<br>22103||82,24||||82,24|
+|09/08/2024|CARBURANT VEHICLE<br>PRESIDENCIA - 05/07/2024|31/07/2024|||||||||
+|F/2024/2544|ADAMO TELECOM<br>IBERIA, SA<br>A65232357|6606634498|Registrada|2024<br>20<br>430<br>22203||157,30||||157,30|
+|09/08/2024|SERVEI INTERNET I IPO CAN<br>GAVARRA JULIOL 2024|01/08/2024|||||||||
+
+<!-- pàgina 113 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**21** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2545<br>09/08/2024|G67086033<br>ANIMACIÓ C<br>MAJOR ESTI|ASSOCIACIÓ NEXART<br>ARTISTIC & MEDIA<br>PROJECT<br>ORREBARS FESTA<br>U 2024|E 04<br>07/08/2024|Registrada|2024<br>10<br>337<br>22609|AD:220240003845|2.420,00||||2.420,00|
+|F/2024/2547<br>12/08/2024|B65466997<br>SERVEIS D'A|COMERCIA GLOBAL<br>PAYMENTS ENTIDAD<br>DE PAGO, S.L.<br>DQUIRENCIA 07/2024|08975MH 7811464<br>10/08/2024|Registrada|2024<br>02<br>920<br>22699||36,24||2024<br>40004|36,24|36,24|
+|F/2024/2548|46546575A|MOLINA HIGUERAS,<br>RAMON|21|Registrada|2024<br>10<br>337<br>22609||26,40||||26,40|
+|12/08/2024|PA ACTIVITA|T JOVENTUT|26/07/2024|||||||||
+|F/2024/2550|B66810771|SALTOKI BARBERÀ,<br>SL|71441|Registrada|2024<br>18<br>451<br>22199||159,36||||159,36|
+|12/08/2024|MATERIAL M<br>DE LA VILA|ANTENIMENT ESCOLA|10/08/2024|||||||||
+|F/2024/2552|B58696683|SUMINISTROS SANTA<br>PERPETUA, SL|1-594|Registrada|2024<br>18<br>3230<br>21200||49,21||||49,21|
+|14/08/2024|REPARACIÓ<br>DE LA VILA|BARANA PATI ESCOLA|13/08/2024|||||||||
+|F/2024/2555<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-06-10 YHN0159<br>10/06/2024|Registrada|2024<br>10<br>337<br>22609||8,53||||8,53|
+|F/2024/2556<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-04-22 YHN0099<br>22/04/2024|Registrada|2024<br>10<br>337<br>22609||13,49||||13,49|
+|F/2024/2557<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-06-03 YHN0152<br>03/06/2024|Registrada|2024<br>10<br>337<br>22609||19,97||||19,97|
+
+<!-- pàgina 114 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**22** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2559<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-06-07 YHN0157<br>07/06/2024|Registrada|2024<br>10<br>337<br>22609||16,10||||16,10|
+|F/2024/2560<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-05-24 YHN0128<br>24/05/2024|Registrada|2024<br>10<br>337<br>22609||22,90||||22,90|
+|F/2024/2561<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-06-26 YHN0169<br>26/06/2024|Registrada|2024<br>10<br>337<br>22609||50,06||||50,06|
+|F/2024/2562<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-06-25 YHN0168<br>25/06/2024|Registrada|2024<br>10<br>337<br>22609||213,65||||213,65|
+|F/2024/2563<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-05-27 YHN0131<br>27/05/2024|Registrada|2024<br>10<br>337<br>22609||21,19||||21,19|
+|F/2024/2564<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-04-26 YHN0101<br>26/04/2024|Registrada|2024<br>10<br>337<br>22609||10,72||||10,72|
+|F/2024/2565<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-05-06 YHN0119<br>06/05/2024|Registrada|2024<br>10<br>337<br>22609||27,46||||27,46|
+|F/2024/2566<br>14/08/2024|A25445131<br>ACTIVITAT JO|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>VENTUT|2024-05-08 YHN0121<br>08/05/2024|Registrada|2024<br>10<br>337<br>22609||7,75||||7,75|
+
+<!-- pàgina 115 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**23** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2567<br>14/08/2024|A25445131<br>ACTIVITAT J|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>OVENTUT|2024-05-13 YHN0123<br>13/05/2024|Registrada|2024<br>10<br>337<br>22609||20,90||||20,90|
+|F/2024/2570<br>14/08/2024|A25445131<br>ACTIVITAT J|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>OVENTUT|2024-06-11 YHN0160<br>11/06/2024|Registrada|2024<br>10<br>337<br>22609||5,21||||5,21|
+|F/2024/2571|A81948077|ENDESA<br>ENERGIA,S.A.|1062 PMR401N0415911|Registrada|2024<br>18<br>3231<br>22102|AD:220240000064|345,39||||345,39|
+|14/08/2024|CONSUM GA<br>05/07/2024 A|S EBM GINESTA DEL<br>06/08/2024|12/08/2024|||||||||
+|F/2024/2572|A81948077|ENDESA<br>ENERGIA,S.A.|0960 PMR401N0409479|Registrada|2024<br>18<br>3231<br>22102|AD:220240000064|18,02||||18,02|
+|14/08/2024|CONSUM GA<br>DEL 29/05/20|S EBM BADABADOC<br>24 A 31/07/2024|07/08/2024|||||||||
+|F/2024/2573|A81948077|ENDESA<br>ENERGIA,S.A.|0713 PMR401N0403810|Registrada|2024<br>18<br>333<br>22102|AD:220240000064|57,49||||57,49|
+|14/08/2024|CONSUM GA<br>04/06/2024 A|S CENTRE CIVIC DEL<br>31/07/2024|05/08/2024|||||||||
+|F/2024/2574<br>14/08/2024|A81948077<br>CONSUM GA<br>DEL 05/07/20|ENDESA<br>ENERGIA,S.A.<br>S CAMP DE FUTBOL<br>24 A 06/08/2024|1151 PMR401N0415914<br>12/08/2024|Registrada|2024<br>18<br>342<br>22102|AD:220240000064|293,06||||293,06|
+|F/2024/2575|A81948077|ENDESA<br>ENERGIA,S.A.|0334 PMR408N0023613|Registrada|2024<br>18<br>920<br>22100|AD:220240001081|14,31||||14,31|
+|14/08/2024|CONSUM EL<br>DE PAU DEL<br>30/06/2024|ECTRIC LOCAL JUTJAT<br>19/06/2024 A|23/07/2024|||||||||
+
+<!-- pàgina 116 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**24** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2576|A81948077|ENDESA<br>ENERGIA,S.A.|0322 PMR401N0414014|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|492,99||||492,99|
+|14/08/2024|CONSUM EL<br>COTXES ELE<br>POLICIA DEL<br>31/07/2024|ECTRIC CARREGA<br>CTRICS SITUATS A LA<br>30/06/2024 A|09/08/2024|||||||||
+|F/2024/2577<br>14/08/2024|A81948077<br>CONSUM GA<br>DEL 05/07/20|ENDESA<br>ENERGIA,S.A.<br>S ESCOLA DE LA VILA<br>24 A 06/08/2024|1341 PMR401N0415912<br>12/08/2024|Registrada|2024<br>18<br>3230<br>22102|AD:220240000064|54,63||||54,63|
+|F/2024/2578|A81948077|ENDESA<br>ENERGIA,S.A.|1263 PMR401N0415913|Registrada|2024<br>18<br>3230<br>22102|AD:220240000064|418,73||||418,73|
+|14/08/2024|CONSUM GA<br>CAPDEVILA D<br>06/08/2024|S ESCOLA ROSER<br>EL 05/07/2024 A|12/08/2024|||||||||
+|F/2024/2579<br>14/08/2024|A81948077<br>CONSUM GA<br>29/05/2024 A|ENDESA<br>ENERGIA,S.A.<br>S EL ROURE DEL<br>29/07/2024|0620 PMR401N0396553<br>01/08/2024|Registrada|2024<br>18<br>9293<br>22102|AD:220240000064|62,10||||62,10|
+|F/2024/2620|A81948077|ENDESA<br>ENERGIA,S.A.|0061 PNR401N0321354|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|98,75||||98,75|
+|17/08/2024|CONSUM EL<br>COTXES ELE<br>C/VICTOR CA<br>A 31/07/2024|ECTRIC CARREGA<br>CTRICS SITUATS AL<br>TALA DEL 30/06/2024|06/08/2024|||||||||
+|F/2024/2621|A81948077|ENDESA<br>ENERGIA,S.A.|1240 PNR401N0321687|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|216,99||||216,99|
+|17/08/2024|CONSUM EL<br>DEL 30/06/20|ECTRIC ENLL.PUBLIC<br>24 A 31/07/2024|06/08/2024|||||||||
+|F/2024/2622|A81948077|ENDESA<br>ENERGIA,S.A.|1274 PNR401N0325423|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|120,21||||120,21|
+|17/08/2024|CONSUM EL<br>DEL 30/06/20|ECTRIC ENLL.PUBLIC<br>24 A 31/07/2024|08/08/2024|||||||||
+
+<!-- pàgina 117 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**25** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2623<br>17/08/2024|A81948077<br>CONSUM EL<br>COTXES ELE<br>C/JOAN OLIV<br>31/07/2024|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CARREGA<br>CTRICS SITUATS AL<br>ER DEL  30/06/2024 A|0724 PNR401N0324968<br>08/08/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|1.063,26||||1.063,26|
+|F/2024/2624<br>17/08/2024|A81948077<br>CONSUM EL<br>DEL 30/06/20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>24 A 31/07/2024|1261 PNR401N0325422<br>08/08/2024|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|80,51||||80,51|
+|F/2024/2625|A81948077|ENDESA<br>ENERGIA,S.A.|1449 PNR401N0328211|Registrada|2024<br>18<br>451<br>22100|AD:220240001081|184,68||||184,68|
+|17/08/2024|CONSUM EL<br>DEL 30/06/20|ECTRIC NAU BRIGADA<br>24 A 31/07/2024|12/08/2024|||||||||
+|F/2024/2626|A81948077|ENDESA<br>ENERGIA,S.A.|1259 PNR401N0325421|Registrada|2024<br>18<br>165<br>22100|AD:220240007214|40,65||||40,65|
+|17/08/2024|CONSUM EL<br>DEL 30/06/20|ECTRIC ENLL.PUBLIC<br>24 A 31/07/2024|08/08/2024|||||||||
+|F/2024/2627|A81948077|ENDESA<br>ENERGIA,S.A.|0796 PNR401N0323356|Registrada|2024<br>18<br>165<br>22100<br>2024<br>18<br>165<br>22100|AD:220240001081<br>AD:220240007214|61,29<br>34,89||||96,18|
+|17/08/2024|CONSUM EL<br>DEL 30/06/20|ECTRIC ENLL.PUBLIC<br>24 A 31/07/2024|07/08/2024|||||||||
+|F/2024/2628|A81948077|ENDESA<br>ENERGIA,S.A.|1261 PNR401N0325420|Registrada|2024<br>18<br>165<br>22100|AD:220240001081|71,64||||71,64|
+|17/08/2024|CONSUM EL<br>DEL 30/06/20|ECTRIC ENLL.PUBLIC<br>24 A 31/07/2024|08/08/2024|||||||||
+|F/2024/2629|52585892A|MARTIN LLAMAS,<br>MARIA JESUS|75|Registrada|2024<br>16<br>231<br>20200|AD:220240007710|695,00||||695,00|
+|17/08/2024|LLOGUER PI<br>SETEMBRE 2|S SOCIAL C/ROMANI 2 -<br>024|16/08/2024|||||||||
+
+<!-- pàgina 118 -->
+
+**23/08/2024** 
+
+
+**Número relació: F/2024/26** 
+
+**Full: 26** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2630|75382544K|LISBONA MILLAN,<br>CARMEN|66|Registrada|2024<br>02<br>920<br>20200|AD:220240001112|494,68||2024<br>20001<br>% Descuento:<br>Base Imponible:|77,68<br>408,83<br>19,00|494,68|
+|17/08/2024|LLOGUER LO<br>SEPTIEMBRE|CAL JUTJAT DE PAU -<br>2024|16/08/2024|||||||||
+|F/2024/2631|33907332L|MANUBENS VIDAL,<br>JOANA|20240009|Registrada|2024<br>16<br>231<br>20200|AD:220240003348|500,00||||500,00|
+|19/08/2024|LLOGUER PIS<br>SETEMBRE 2|SOCIAL C/CADÍ 12 -<br>024|19/08/2024|||||||||
+|F/2024/2634|E16938896|ALARTE SANZ Y CIA<br>CB|86|Registrada|2024<br>16<br>231<br>20200|AD:220240000153|741,60||||741,60|
+|19/08/2024|LLOGUER SO<br>SETEMBRE 2|CIAL C/ BALMES, 7 -<br>024|19/08/2024|||||||||
+||||||**Totals . . . . . . . .**||438.702,37|||854,02|438.702,37|
+
+
+, 23 de  Agost de 2024
+
+<!-- pàgina 119 -->
+
+**23/08/2024 Número relació: F/2024/26 Full: 27** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2024|01|912|22103|COMBUSTIBLE VEHICLE PRESIDÈNCIA|1|82,24|
+|2024|02|920|20200|LLOGUER LOCAL JUTJAT|1|494,68|
+|2024|02|920|21500|MANTENIMENT MOBILIARI I ESTRIS|3|328,84|
+|2024|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|1.642,28|
+|2024|02|920|22000|MATERIAL D'OFICINA|3|876,69|
+|2024|02|920|22201|COMUNICACIONS POSTALS|2|756,91|
+|2024|02|920|22400|PRIMES ASSEGURANCES|1|207,38|
+|2024|02|920|22699|DESPESES DIVERSES|1|36,24|
+|2024|05|171|61000|INVERSIONS EN TERRENYS|2|25.064,53|
+|2024|06|1621|22700|RECOLLIDA DE RESIDUS|12|51.879,88|
+|2024|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|2|3.875,88|
+|2024|06|1623|22700|TRACTAMENT DE RESIDUS|5|720,52|
+|2024|06|163|22700|NETEJA VIÀRIA|2|39.575,02|
+|2024|06|163|63300|MAQUINÀRIA, INSTAL·LACIONS I UTILLATGGE|1|140.474,95|
+|2024|06|164|63201|EIDIFICIS I ALTRES CONSTRUCCIONS|1|710,32|
+|2024|06|171|22709|MANTENIMENT JOCS INFANTILS|1|1.469,69|
+|2024|06|171|22710|MANTENIMENT PROGRAMA GESTIÓ XARXA DE REG|1|142,99|
+|2024|06|171|22716|MANTENIMENT JARDINERIA|7|30.332,66|
+|2024|06|3230|22700|NETEJA ESCOLES PÚBLIQUES|1|18.529,06|
+|2024|06|3230|22713|CLIMATITZACIÓ ESCOLES PÚBLIQUES|1|384,75|
+|2024|06|3231|22700|NETEJA ESCOLES BRESSOL MUNICIPALS|1|8.182,34|
+|2024|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS|2|370,48|
+|2024|06|3261|22700|NETEJA I ACONDICIONAMENT|1|415,04|
+|2024|06|3321|22700|NETEJA BIBLIOTECA||1.430,49|
+|2024|06|333|22700|NETEJA EQUIPAMENTS CULTURA||783,02|
+|2024|06|333|22713|CLIMATITZACIÓ EQUIPAMENTS CULTURA|1|61,92|
+|2024|06|337|22700|NETEJA EQUIPAMENT ESPAI JOVE|1|1.044,79|
+|2024|06|337|22713|CLIMATITZACIÓ EQUIPAMENT ESPAI JOVE|2|160,97|
+|2024|06|342|22707|MANTENIMENT EQUIPAMENTS ESPORTIUS|1|15.449,86|
+|2024|06|342|22713|CLIMATITZACIÓ EQUIPAMENTS ESPORTIUS|5|4.738,30|
+|2024|06|430|22700|NETEJA CENTRE DE EMPRESES CAN GAVARRA|2|1.876,06|
+|2024|06|430|22713|CLIMATITZACIO CENTRE D'EMPRESES CAN GAVARRA|2|336,52|
+|2024|06|451|22700|NETEJA MAGATZEM BRIGADA|1|414,75|
+|2024|06|451|22713|CLIMATITZACIÓ LOCAL BRIGADA MUNICIPAL|1|10,44|
+
+<!-- pàgina 120 -->
+
+**23/08/2024** 
+
+**Número relació:** 
+
+
+**F/2024/26** 
+
+**Full:** 
+
+**28** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|2024|06|920|22700|NETEJA EDIFICIS MUNICIPALS|1|5.521,35|
+|---|---|---|---|---|---|---|
+|2024|06|920|22713|CLIMATITZACIÓ EDIFICIS MUNICIPALS|2|252,27|
+|2024|06|9290|22700|NETEJA LOCAL D'ÀREA ATENCIÓ A LES PERSONES|1|626,86|
+|2024|06|9290|22713|CLIMATITZACIÓ LOCAL ÀREA ATENCIÓ A LES PERSONES|1|61,92|
+|2024|06|9293|22700|NETEJA EQUIPAMENT EL ROURE|1|2.774,97|
+|2024|06|9293|22713|CLIMATITZACIÓ EQUIPAMENT EL ROURE|2|335,84|
+|2024|07|1622|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|203,64|
+|2024|08|3321|35800|INTERESSOS ARRENDAMENT FINANCERS|1|25,17|
+|2024|08|3321|64800|QUOTES ARRENDAMENTS FINANCERS||216,99|
+|2024|08|338|22614|FESTA MAJOR D'ESTIU|5|19.416,27|
+|2024|08|338|22710|SERVEIS D'ENGINYERIA|1|338,80|
+|2024|09|9232|22602|BUTLLETÍ, AGENDA I ALTRES PUBLIC MUNICIPALS -TRANSPARÈNCIA-|3|1.442,78|
+|2024|09|9232|22706|SERVEIS DE FOTOGRAFIA|2|2.036,43|
+|2024|10|337|20500|LLOGUER DE MOBILIARI I ESTRIS|1|24,20|
+|2024|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|20|10.485,72|
+|2024|10|337|22709|SERVEI  DINAMITZACIÓ ESPAI JOVE|1|7.054,54|
+|2024|11|3230|63200|INVERSIONS DE REPOSICIÓ ED.I ALTRES CONSTRUCCIONS|1|3.031,00|
+|2024|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|3|209,51|
+|2024|11|3261|20800|LLOGUER MÒDUL|1|1.102,07|
+|2024|11|3262|21500|MANTENIMENT MOBILIARI I ESTRIS|1|290,61|
+|2024|11|3262|22610|ALTRES DESPESES|1|115,87|
+|2024|13|342|22199|ALTRES SUBMINISTRAMENTS|1|607,02|
+|2024|14|231|22608|PROGRAMA DE LA DONA|1|1.830,00|
+|2024|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|3|1.936,60|
+|2024|16|231|21400|MANTENIMENT VEHICLES|1|3.362,35|
+|2024|16|231|22199|ALTRES SUBMINISTRAMENTS|1|30,41|
+|2024|16|231|22613|ALTRES DESPESES CASALS ESTIU|1|3.910,87|
+|2024|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|1|1.438,12|
+|2024|18|1530|22199|ALTRES SUBMINISTRAMENTS|3|361,62|
+|2024|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|10|2.373,93|
+|2024|18|231|22102|SUBMINISTRAMENT GAS|1|141,16|
+|2024|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|3|658,48|
+|2024|18|3230|22102|SUB. GAS ESCOLES PÚBLIQUES|2|473,36|
+|2024|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS|2|131,62|
+|2024|18|3231|22102|SUB. GAS ESCOLES BRESSOL MUNICIPALS|2|363,41|
+|2024|18|3321|21200|MANTENIMENT BIBLIOTECA|1|21,92|
+|2024|18|333|21200|MANTENIMENT EQUIPAMENTS CULTURALS||32,84|
+|2024|18|333|22102|SUBMINISTRAMENT GAS EQUIPAMENTS CULTURALS|1|57,49|
+|2024|18|337|21200|MANTENIMENT EQUIPAMENT ESPAI JOVE|3|473,88|
+
+<!-- pàgina 121 -->
+
+**23/08/2024** 
+
+
+**Número relació:** 
+
+**F/2024/26** 
+
+**Full:** 
+
+**29** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|2024|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|6|3.267,67|
+|---|---|---|---|---|---|---|
+|2024|18|342|22102|SUBMINISTRAMENT GAS EQUIPAMENTS ESPORTIUS|1|293,06|
+|2024|18|430|21200|MANTENIMENT CAN GAVARRA|1|67,91|
+|2024|18|451|20200|LLOGUER NAU MAGATZEM BRIGADA|1|1.610,44|
+|2024|18|451|21200|MANTENIMENT MAGATZEM BRIGADA|2|163,13|
+|2024|18|451|22100|SUBMINISTRAMENT ELECTRIC MAGATZEM BRIGADA|1|184,68|
+|2024|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|16|3.804,96|
+|2024|18|920|21200|MANTENIMENT EDIFICI AJUNTAMENT I ALTRES|3|631,88|
+|2024|18|920|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI AJUNTAMENT I ALTRE|1|14,31|
+|2024|18|9290|21200|MANTENIMENT LOCAL AREA ACCIÓ CIUTADANA I DRETS SOCIALS|1|67,91|
+|2024|18|9293|21200|MANTENIMENT EDIFICI "EL ROURE"|1|58,44|
+|2024|18|9293|22102|SUBMINISTRAMENT GAS "EL ROURE"|1|62,10|
+|2024|20|430|21500|MANTENIMENT MOBILIARI I ESTRIS|1|84,39|
+|2024|20|430|22199|ALTRES SUBMINISTRAMENTS|1|11,48|
+|2024|20|430|22203|COMUNICACIONS INFORMATIQUES|1|157,30|
+|2024|20|430|22701|SEGURETAT|1|357,95|
+|2024|20|430|64800|ARRENDAMENT FINANCER ORDINADORS|1|266,38|
+|2024|21|337|22608|SERVEI DE PODOLOGIA|1|966,00|
+
+
+, 23 de  Agost de 2024
+
+<!-- pàgina 122 -->
+
+**23/08/2024 Número relació: F/2024/27 Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## CERTIFICACIÓ DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/2471|B62554035|EUROCATALANA<br>OBRES I SERVEIS, SL|8|Estado Inicial|2024<br>06<br>164<br>63201<br>2020 / 2 / CEMEN / 1 / 1|AD:220240003701|12.924,57||||31.556,10|
+||||||2024<br>06<br>164<br>63201<br>2020 / 2 / CEMEN / 1 / 1|AD:220240003701|18.631,53|||||
+|31/07/2024|CERTIFICACI<br>CEMENTIRI M|Ó 8 OBRA AMPLIACIÓ<br>PAL|31/07/2024|||||||||
+||||||**Totals . . . . . . . .**||31.556,10||||31.556,10|
+
+
+POLINYA , 
+
+d´Agost 
+
+de 2024 
+
+23
+
+<!-- pàgina 123 -->
+
+**23/08/2024 Número relació: F/2024/27 Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+CERTIFICACIÓ DECRET APROVACIÓ 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+|**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|
+|2024<br>63201<br>164<br>06|EIDIFICIS I ALTRES CONSTRUCCIONS||1|31.556,10|
+
+
+POLINYA 
+
+d´Agost 
+
+de 2024 
+
+23
+
+<!-- pàgina 124 -->
+
+**01/08/2024** 
+
+**Número relació:** 
+
+
+**J/2024/17** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## COMPTE JUSTIFICATIU BESTRETA TRESORERIA 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|J/2024/87<br>11/04/2024|B61553327<br>RENOVACIÓ<br>GAVARRA - B<br>TRESORERIA|NOMINALIA<br>INTERNET, SL<br>DOMINI CAN<br>ESTRETA<br>|7223138815<br>10/04/2024|Registrada|2024<br>02<br>920<br>21900||9,56||||9,56|
+|J/2024/91<br>02/05/2024|Q2826004J<br>FNMT - BEST<br>TRESORERIA|FÁBRICA NACIONAL<br>DE MONEDA Y<br>TIMBRE - RCM<br>RETA DE<br>|8240402155<br>16/04/2024|Registrada|2024<br>02<br>920<br>22699||16,94||||16,94|
+|J/2024/92<br>02/05/2024|P5890049I<br>PROJECTE A<br>TRANSPORT<br>TRESORERIA|AUTORITAT DELS<br>TRANSPORT<br>METROPOLITÀ<br>GORA TARGETES<br>- BESTRETA<br>|TUS196/2024<br>25/04/2024|Registrada|2024<br>16<br>231<br>22709||60,90||||60,90|
+|J/2024/144<br>31/07/2024|B61553327<br>RENOVACIÓ|NOMINALIA<br>INTERNET, SL<br>DOMINIS - BESTRETA|7223136891<br>04/04/2024|Registrada|2024<br>02<br>920<br>21900||227,48||||227,48|
+|J/2024/145|W0184081H|AMAZON|ES4VR4YHAEUS|Registrada|2024<br>01<br>912<br>22601||37,12||||37,12|
+|31/07/2024|LLIBRE SIGN|ATURES - BESTRETA|27/06/2024|||||||||
+|J/2024/146|15902659E|MUÑOZ RONCERO,<br>JOSE MANUEL|2024/1248|Registrada|2024<br>16<br>231<br>22199||10,91||2024<br>20001<br>% Descuento:<br>Base Imponible:|1,35<br>9,02<br>14,97|10,91|
+|31/07/2024|NOTA REGIS<br>SOCIAL - BES|TRAL PER AJUT<br>TRETA|30/07/2024|||||||||
+|J/2024/147<br>31/07/2024|P5890049I<br>TARGETES T<br>METROPOLIT<br>BESTRETA|AUTORITAT DELS<br>TRANSPORT<br>METROPOLITÀ<br>RANSPORT<br>À PROJECTE ÀGORA -|TUS250/2024<br>23/05/2024|Registrada|2024<br>16<br>231<br>22709||60,90||||60,90|
+
+<!-- pàgina 125 -->
+
+**Número relació: J/2024/17** 
+
+
+**01/08/2024 Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## COMPTE JUSTIFICATIU BESTRETA TRESORERIA 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|<br>**deduïble**<br>**Euros**|<br>**Conceptes descompte**|<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|J/2024/149|Q0840005C|GENERALITAT DE<br>CATALUNYA|4356197|Registrada|2024<br>15<br>311<br>22608||164,20||||164,20|
+|01/08/2024|TAXA SEGUI<br>CAMP DE FU|MENT LEGIONEL·LA<br>TBOL - BESTRETA|18/02/2024|||||||||
+|J/2024/150<br>01/08/2024|Q0840005C<br>TAXA SEGUI<br>ALIMENTARI<br>BESTRETA|GENERALITAT DE<br>CATALUNYA<br>MENT CONTROL<br>EBM GINESTA -|4029074<br>01/07/2023|Registrada|2024<br>15<br>311<br>22608||164,20||||164,20|
+|J/2024/151|Q0840005C|GENERALITAT DE<br>CATALUNYA|4416818|Registrada|2024<br>15<br>311<br>22608||164,20||||164,20|
+|01/08/2024|TAXA SEGUI<br>LEGIONEL·LA<br>BESTRETA|MENT CONTROL<br>CAMP DE FUTBOL -|29/03/2024|||||||||
+|J/2024/152|Q0840005C|GENERALITAT DE<br>CATALUNYA|4440325|Registrada|2024<br>15<br>311<br>22608||61,90||||61,90|
+|01/08/2024|TAXA SEGUI<br>LEGIONEL·LA<br>BESTRETA|MENT CONTROL<br>CAMP DE FUTBOL -|13/04/2024|||||||||
+||||||**Totals . . . . . . . .**||978,31|||1,35|978,31|
+
+
+POLINYA , 
+
+1 d´Agost de 2024
+
+<!-- pàgina 126 -->
+
+**01/08/2024 Número relació: J/2024/17 Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## COMPTE JUSTIFICATIU BESTRETA TRESORERIA 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2024|01|912|22601|DESPESES DIVERSES|1|37,12|
+|2024|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|2|237,04|
+|2024|02|920|22699|DESPESES DIVERSES|1|16,94|
+|2024|15|311|22608|PROGRAMES SALUT I CONSUM|4|554,50|
+|2024|16|231|22199|ALTRES SUBMINISTRAMENTS|1|10,91|
+|2024|16|231|22709|SERVEI D'INTERVENCIÓ SOCIOEDUCATIVA|2|121,80|
+
+
+POLINYA 1 
+
+d´Agost de 2024
+
+<!-- pàgina 127 -->
+
+**05/08/2024** 
+
+
+**Número relació:** 
+
+**J/2024/18** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+COMPTE JUSTIFICATIU BESTRETA CAN GAVARRA 
+
+|||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|J/2024/158|ABACUS, S.COOP.C.L.<br>F08226714|9090046070|Registrada|2024<br>20<br>430<br>22608||9,76||||9,76|
+|05/08/2024|MATERIAL ACTIVITAT CAN<br>GAVARRA - BESTRETA|13/04/2024|||||||||
+|J/2024/159|XIAOE YIN<br>X2515093C|2024001499|Registrada|2024<br>20<br>430<br>22608||19,25||||19,25|
+|05/08/2024|MATERIAL CURSA<br>INTEREMPRESES CAN GAVARRA -<br>BESTRETA|08/04/2024|||||||||
+|J/2024/160|LA PERPETUENCA,<br>SCCL<br>F58143512|FR24036206|Registrada|2024<br>20<br>430<br>22199||29,79||||29,79|
+|05/08/2024|MATERIAL MANTENIMENT CAN<br>GAVARRA - BESTRETA|03/04/2024|||||||||
+|J/2024/161|LA PERPETUENCA,<br>SCCL<br>F58143512|FR24062092|Registrada|2024<br>20<br>430<br>22199||36,70||||36,70|
+|05/08/2024|MATERIAL MANTENIMENT CAN<br>GAVARRA - BESTRETA|28/05/2024|||||||||
+|J/2024/162|MERCADONA<br>A46103834|A-V2024-00003175816|Registrada|2024<br>20<br>430<br>22608||9,78||||9,78|
+|05/08/2024|CAFÈ ACTIVITAT CAN GAVARRA -<br>BESTRETA|05/07/2024|||||||||
+|J/2024/163|MERCADONA<br>A46103834|A-V2024-00003420261|Registrada|2024<br>20<br>430<br>22199||52,45||||52,45|
+|05/08/2024|MATERIAL MANTENIMENT CAN<br>GAVARRA - BESTRETA|19/07/2024|||||||||
+|J/2024/164|MERCADONA<br>A46103834|A-V2024-00002298057|Registrada|2024<br>20<br>430<br>22199||59,55||||59,55|
+|05/08/2024|MATERIAL MANTENIMENT CAN<br>GAVARRA - BESTRETA|20/05/2024|||||||||
+|J/2024/165|ESCLUSA RECIO,<br>SANDRA - FLECA<br>PASTISSERIA<br>SANDRA<br>47150405Z|09390|Registrada|2024<br>20<br>430<br>22608||20,00||||20,00|
+|05/08/2024|CATERING ACTIVITAT CAN<br>GAVARRA - BESTRETA|03/05/2024|||||||||
+
+<!-- pàgina 128 -->
+
+**05/08/2024 Número relació: J/2024/18 Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+COMPTE JUSTIFICATIU BESTRETA CAN GAVARRA 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|J/2024/166<br>05/08/2024|47150405Z<br>ENTREPANS<br>GAVARRA - B|ESCLUSA RECIO,<br>SANDRA - FLECA<br>PASTISSERIA<br>SANDRA<br>ACTIVITAT CAN<br>ESTRETA|20349<br>05/07/2024|Registrada|2024<br>20<br>430<br>22608||16,00||||16,00|
+|J/2024/167<br>05/08/2024|47150405Z<br>PASTES ACT<br>- BESTRETA|ESCLUSA RECIO,<br>SANDRA - FLECA<br>PASTISSERIA<br>SANDRA<br>IVITAT CAN GAVARRA|14343<br>30/05/2024|Registrada|2024<br>20<br>430<br>22608||12,00||||12,00|
+||||||**Totals . . . . . . . .**||265,28||||265,28|
+
+
+POLINYA , 5 
+
+d´Agost 
+
+de 2024
+
+<!-- pàgina 129 -->
+
+**05/08/2024 Número relació: J/2024/18 Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+COMPTE JUSTIFICATIU BESTRETA CAN GAVARRA 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Aplicación**|||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2024|430<br>20|22199|ALTRES SUBMINISTRAMENTS||4|178,49|
+|2024|430<br>20|22608|ALTRES DESPESES PROMOCIÓ ECONÒMICA||6|86,79|
+
+
+POLINYA 
+
+, 5 d´Agost 
+
+de 2024
+

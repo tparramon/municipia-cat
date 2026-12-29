@@ -1,0 +1,200 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--81f6d0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "08120"
+titol: "Ajuts per al lloguer d'habitatges públics (promocions de La Florida, Mas Sot i Turó del Pujol) 2020 — Convocatòria — BDNS: 529205 (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020016073.pdf&1"
+data: "2020-10-26"
+pdf: "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020016073.pdf&1"
+fitxa: "https://cido.diba.cat/subvencions/10789415"
+pagines: 4
+paraules: 2236
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Matadepera** 
+
+## **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+## ANUNCIO 
+
+Extracto del acuerdo de fecha 19.10.2020 de la Junta de Gobierno Local por el que se convocan las ayudas en régimen de concurrencia competitiva para el pago de alquiler a personas con rentas bajas, de las viviendas públicas de Matadepera (promociones de La Florida, Mas Sot y Turó del Pujol). 
+
+BDNS (Identif.): 529205 
+
+De acuerdo con lo previsto en los artículos 17.3 b) y 20.8 a) de la Ley 38/2003, de 17 de noviembre, general de subvenciones (LGS), se publica el extracto de la convocatoria, el texto completo de la que se puede consultar en la Base de Datos Nacional de Subvenciones <u>http://www.pap.minhap.gob.es/bdnstrans/index</u> 
+
+El texto íntegro de las bases y los modelos normalizados de solicitud y justificación de las subvenciones se pueden encontrar en la sede electrónica https://www.seu-e.cat/web/matadepera/seu-electronica 
+
+Primero. Beneficiarios (requisitos para solicitar las ayudas y forma de acreditarlos): 
+
+Pueden solicitar las ayudas reguladas en estas bases las personas físicas que cumplan los siguientes requisitos: 
+
+a) Ser arrendatarias y estar empadronadas en una de las viviendas públicas de Matadepera destinados al alquiler de las promociones del Mas Sot, La Florida o Turó del Pujol (el Ayuntamiento hará la comprobación de oficio). 
+
+b) No encontrarse en ninguna de las circunstancias previstas por el artículo 13 de la Ley 38/2003, de 17 de noviembre, general de subvenciones (acredita mediante presentación del modelo normalizado de declaración responsable). 
+
+c) Haber solicitado las ayudas existentes del año en curso en materia de alquiler de vivienda ante las administraciones de mayor nivel territorial, o bien acreditar no cumplir, durante el plazo de vigencia de la convocatoria, alguno de los siguientes requisitos para poder ser una persona beneficiaria (el Ayuntamiento hará la comprobación de oficio): 
+
+- Superar, la unidad de convivencia, el nivel de renta máximo permitido. 
+
+- Encontrarse en ese momento en alguno de los supuestos recogidos en el artículo 13 de la LGS. 
+
+- Ser deudor de algún recibo de alquiler del año en curso. 
+
+- No poder ser solicitante durante la convocatoria abierta en el año en curso por no haberse presentado a la convocatoria abierta el año anterior o bien por haber obtenido ese año una resolución desfavorable. 
+
+d) Tener un nivel de renta, el conjunto de la unidad de convivencia, correspondiente al último período impositivo con plazo de presentación vencido, inferior a (el Ayuntamiento hará la comprobación de oficio, de acuerdo con los datos obtenidos de la agencia Estatal de la Administración Tributaria (AEAT)): 
+
+- Unidades de convivencia (UC) de 1 miembro: 2 veces el IRSC (15.935,46 euros en 2017). 
+
+- UC de 2 miembros: 3 veces el IRSC (23.903,19 euros en el año 2019). 
+
+- UC de 3 miembros: 4 veces el IRSC (31.870,92 euros en el año 2019). 
+
+- UC de 4 miembros: 5 veces el IRSC (39.838,65 euros el año 2019). 
+
+- UC de 5 miembros: 6 veces el IRSC (47.806,38 euros en el año 2019). 
+
+- UC de 6 miembros: 7 veces el IRSC (55.774,11 euros en el año 2019). 
+
+- UC de 7 miembros: 8 veces el IRSC (63.741,84 euros en el año 2019). 
+
+- UC de 8 miembros: 9 veces el IRSC (71.709,57 euros en el año 2019). 
+
+- *IRSC = Indicador de renta de suficiencia de Cataluña (para el año 2019 es de 7.967,73 euros anuales).
+
+<!-- pàgina 2 -->
+
+# **Ajuntament de Matadepera** 
+
+## **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+e) No ser deudor de ningún recibo de alquiler del año en curso (el Ayuntamiento hará la comprobación de oficio). 
+
+Segundo. Objeto: 
+
+El objeto de las ayudas en régimen de concurrencia es facilitar el pago del alquiler a las personas con las rentas más bajas de las viviendas públicas de Matadepera (promociones de La Florida, Mas Sot y Turó del Pujol) y así prevenir situaciones de riesgo de exclusión social. 
+
+Tercero. Bases Reguladoras: 
+
+La convocatoria se regirá por las bases aprobadas por el Pleno de fecha 15.10.2018 y publicadas íntegramente en el tablón de edictos electrónico de la corporación <u>https://tauler.seu.cat/inici.do?idens=812060009  en fecha 16.10.2018 y en el Boletín Oficial de la Provincia</u> de Barcelona de fecha 23.10.2018 y CVE 2018038180. 
+
+Cuarto. Cuantía: 
+
+Para determinar la cuantía individual de la ayuda se tendrá en cuenta la puntuación obtenida, distribuyéndose de forma proporcional entre los solicitantes la cantidad fijada a la aplicación presupuestaria 15 1521 480.05 "Subvenciones alquiler" de los presupuestos de la corporación por el ejercicio 2020, por importe de 8.000,00 euros. 
+
+No obstante, la cuantía individual podrá modularse teniendo en cuenta los siguientes criterios: 
+
+- El importe máximo por unidad familiar a subvencionar no podrá sobrepasar el importe de 1.000,00 euros, a menos que todos los beneficiarios hayan llegado a este importe y no se haya agotado la aplicación presupuestaria. Aplicado este límite, el sobrante se repartirá (proporcionalmente según la puntuación obtenida) entre las demás personas beneficiarias. 
+
+- En el caso de concurrencia de ayudas por parte de otras administraciones o entidades, la cuantía individual de la ayuda municipal se minorará por la cuantía del importe obtenido. El sobrante se repartirá (proporcionalmente según la puntuación obtenida) entre las demás personas beneficiarias. 
+
+- En el supuesto de contar con una bonificación del alquiler de acuerdo con las Bases específicas para la concesión de ayudas al alquiler para personas arrendatarias de viviendas públicas en Matadepera, aprobadas inicialmente por el Ayuntamiento en sesión de fecha 25.7.2005, publicadas íntegramente en el Boletín Oficial de la Provincia de Barcelona número 280 de 23.11.2005 y en vigor desde el 24.11.2005 , la cuantía individual de la ayuda se minorará por la cuantía anual de la bonificación obtenida. El sobrante se repartirá (proporcionalmente según la puntuación obtenida) entre las demás personas beneficiarias. 
+
+- En cualquier caso, la suma de las ayudas obtenidas para la misma finalidad (ayudas de alquiler) no podrá superar el importe pagado en este concepto. 
+
+En el supuesto de que el beneficiario tenga deudas vencidas, líquidas y exigibles con el Ayuntamiento, especialmente los correspondientes a recibos del alquiler anteriores al año en curso, se destinará la ayuda obtenida a compensar estas deudas. 
+
+Quinto. Plazo de presentación de solicitudes: 
+
+El plazo para la presentación de solicitudes será de 20 días hábiles a contar desde el día siguiente de la publicación de la convocatoria en el Boletín Oficial de la Provincia de Barcelona. 
+
+Matadepera, 20 de octubre de 2020 El Alcalde, Nil-Òscar López Crespo
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Matadepera** 
+
+## **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+## ANUNCI 
+
+Extracte de l’acord de data 19.10.2020 de la Junta de Govern Local pel qual es convoquen els ajuts en règim de concurrència competitiva pel pagament de lloguer a persones amb rendes baixes, dels habitatges públics de Matadepera (promocions de La Florida, Mas Sot i Turó del Pujol). 
+
+BDNS (Identif.): 529205. 
+
+D’acord amb allò previst als articles 17.3 b) i 20.8 a) de la Llei 38/2003, de 17 de novembre, general de subvencions (LGS), es publica l’extracte de la convocatòria, el text complert de la qual es pot consultar a la Base de Dades Nacional de Subvencions http://www.pap.minhap.gob.es/bdnstrans/index 
+
+El text íntegre de les bases i els models normalitzats de sol·licitud i justificació de les subvencions es poden trobar a la seu electrònica https://www.seu-e.cat/web/matadepera/seu-electronica 
+
+Primer. Beneficiaris (requisits per a sol·licitar els ajuts i forma d’acreditar-los): 
+
+Poden sol·licitar els ajuts regulats en aquestes bases les persones físiques que compleixin els següents requisits: 
+
+a) Ser arrendatàries i estar empadronades en un dels habitatges públics de Matadepera destinats al lloguer de les promocions del Mas Sot, La Florida o Turó del Pujol (l’Ajuntament farà la comprovació d’ofici). 
+
+b) No trobar-se en cap de les circumstàncies previstes per l’article 13 de la Llei 38/2003, de 17 de novembre, general de subvencions (s’acredita mitjançant presentació del model normalitzat de declaració responsable). 
+
+c) Haver sol·licitat els ajuts existents de l’any en curs en matèria de lloguer d’habitatge davant les administracions de major nivell territorial, o bé acreditar no complir, durant el termini de vigència de la convocatòria, algun dels següents requisits per poder ser una persona beneficiària (l’Ajuntament farà la comprovació d’ofici): 
+
+- Superar, la unitat de convivència, el nivell de renda màxim permès. 
+
+- Trobar-se en aquell moment en algun dels supòsits recollits a l’article 13 de la LGS. 
+
+- Ser deutor d’algun rebut de lloguer de l’any en curs. 
+
+- No poder ser sol·licitant durant la convocatòria oberta en l’any en curs per no haver-se presentat a la convocatòria oberta l’any anterior o bé per haver obtingut aquell any una resolució desfavorable. 
+
+d) Tenir un nivell de renda, el conjunt de la unitat de convivència, corresponent al darrer període impositiu amb termini de presentació vençut, inferior a (l’Ajuntament farà la comprovació d’ofici, d’acord amb les dades obtingues de l’Agència Estatal de l’Administració Tributària (AEAT)): 
+
+- Unitats de convivència (UC) d’1 membre: 2 vegades l’IRSC (15.935,46 euros l’any 2017). 
+
+- UC de 2 membres: 3 vegades l’IRSC (23.903,19 euros l’any 2019). 
+
+- UC de 3 membres: 4 vegades l’IRSC (31.870,92 euros l’any 2019). 
+
+- UC de 4 membres: 5 vegades l’IRSC (39.838,65euros l’any 2019). 
+
+- UC de 5 membres: 6 vegades l’IRSC (47.806,38 euros l’any 2019). 
+
+- UC de 6 membres: 7 vegades l’IRSC (55.774,11 euros l’any 2019). 
+
+- UC de 7 membres: 8 vegades l’IRSC (63.741,84 euros l’any 2019). 
+
+- UC de 8 membres: 9 vegades l’IRSC (71.709,57 euros l’any 2019). 
+
+- *IRSC = Indicador de renda de suficiència de Catalunya (per a l’any 2019 és de 7.967,73 euros anuals).
+
+<!-- pàgina 4 -->
+
+# **Ajuntament de Matadepera** 
+
+## **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+e) No ser deutor de cap rebut de lloguer de l’any en curs (l’Ajuntament farà la comprovació d’ofici). 
+
+Segon. Objecte: 
+
+L’objecte dels ajuts en règim de concurrència és facilitar el pagament del lloguer a les persones amb les rendes més baixes dels habitatges públics de Matadepera (promocions de La Florida, Mas Sot i Turó del Pujol) i així prevenir situacions de risc d’exclusió social. 
+
+Tercer. Bases Reguladores: 
+
+La convocatòria es regirà per les bases aprovades per Ple de data data 15.10.2018 i publicades íntegrament en el tauler d’edictes electrònic de la corporació <u>https://tauler.seu.cat/inici.do?idens=812060009  en data 16.10.2018 i en el Butlletí Oficial de la Província</u> de Barcelona de data 23.10.2018 i CVE 2018038180. 
+
+Quart. Quantia: 
+
+Per determinar la quantia individual de l’ajut es tindrà en compte la puntuació obtinguda, distribuint-se de forma proporcional entre els sol·licitants la quantitat fixada a l’aplicació pressupostària 15 1521 480.05 ‘subvencions lloguer- dels pressupostos de la corporació per l’exercici 2020, per un import de 8.000,00 euros. 
+
+No obstant, la quantia individual podrà modular-se tenint en compte els següents criteris: 
+
+- L’import màxim per unitat familiar a subvencionar no podrà ultrapassar l’import de 1.000,00 euros, llevat que tots els beneficiaris hagin arribar a aquest import i no s’hagi esgotat l’aplicació pressupostària. Aplicat aquest límit, el sobrant es repartirà (proporcionalment segons la puntuació obtinguda) entre les altres persones beneficiàries. 
+
+- En el cas de concurrència d’ajuts per part d’altres administracions o entitats, la quantia individual de l’ajut municipal es minorarà per la quantia de l’import obtingut. El sobrant es repartirà (proporcionalment segons la puntuació obtinguda) entre les altres persones beneficiàries. 
+
+- En el supòsit de comptar amb una bonificació del lloguer d’acord amb les Bases específiques per a la concessió d’ajuts al lloguer per a persones arrendatàries d’habitatges públics a Matadepera, aprovades inicialment pel Ple de l’Ajuntament en sessió de data 25.7.2005, publicades íntegrament en el Butlletí Oficial de la Província de Barcelona número 280 de 23.11.2005 i en vigor des del 24.11.2005, la quantia individual de l’ajut es minorarà per la quantia anual de la bonificació obtinguda. El sobrant es repartirà (proporcionalment segons la puntuació obtinguda) entre les altres persones beneficiàries. 
+
+- En qualsevol cas, la suma dels ajuts obtinguts per a la mateixa finalitat (ajuts de lloguer) no podrà superar l’import pagat en aquest concepte. 
+
+En el supòsit que el beneficiari tingui deutes vençuts, líquids i exigibles amb l’Ajuntament, especialment els corresponents a rebuts del lloguer anteriors a l’any en curs, es destinarà l’ajut obtingut a compensar aquests deutes. 
+
+Cinquè. Termini de presentació de sol·licituds: 
+
+El termini per a la presentació de sol·licituds serà de 20 dies hàbils a comptar des de l’endemà de la publicació de la convocatòria al Butlletí Oficial de la Província de Barcelona. 
+
+Matadepera, 20 d’octubre de 2020 L’Alcalde, Nil-Òscar López Crespo
+

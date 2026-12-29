@@ -1,0 +1,83 @@
+---
+id: "doc--gestio-economica--gestio-economica--indicadors-de-gestio-economica--6986da"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
+municipi: "08120"
+titol: "Financers_Patrimonials_Pressupostaris_2015"
+url: "https://seu-e.cat/documents/1686281/6995666/Financers_Patrimonials_Pressupostaris_2015.pdf/04e31c1e-587e-4476-9760-4c24b0846e1c"
+pdf: "https://seu-e.cat/documents/1686281/6995666/Financers_Patrimonials_Pressupostaris_2015.pdf/04e31c1e-587e-4476-9760-4c24b0846e1c"
+pagines: 2
+paraules: 496
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Data obtenció 13/10/2016 Pàg. 1 
+
+**Ajuntament de Matadepera** 
+
+Pàg. 
+
+# **INDICADORS FINANCERS, PATRIMONIALS I PRESSUPOSTARIS.** 
+
+# 1. INDICADORS FINANCERS I PATRIMONIALS 
+
+## A) LIQUIDITAT IMMEDIATA 
+
+|A) LIQUIDITAT IMMEDIATA<br>**FONS LÍQUIDS (1)**|**PASSIU COR**|**RENT (2)**|EXERCICI<br>2015<br>**LIQUIDITAT IMMEDIATA (1/2)**|
+|---|---|---|---|
+|3.860.793,65|3.003.92|3,31|1,29|
+|B) LIQUIDITAT A CURT TERMINI||||
+|**DRETS PENDENTS DE COBRAME**|**NT (2)**<br>**FONS LÍQUIDS (1)**|**PASSIU CORRENT (3)**|**LIQUIDITAT A CURT TERMINI ((1+2**|
+|2.637.716,49|3.860.793,65|3.003.923,31|2,16|
+|C) LIQUIDITAT GENERAL||||
+|**ACTIU CORRENT (1)**|**PASSIU CORR**|**ENT (2)**|**LIQUIDITAT GENERAL (1/2)**|
+|5.554.057,59|3.003.923|,31|1,85|
+|D) ENDEUTAMENT PER HABITANT||||
+|**PASSIU CORRENT (1)**|**PASSIU NO CORRENT (2)**|**NOMBRE D´HABITANTS (3)**|**ENDEUTAMENT PER HABITANT**<br>**((1+2)/3)**|
+|3.003.923,31|1.475.802,90|8900|503,34|
+|E) ENDEUTAMENT||||
+|**PASSIU CORRENT (1)**|**PASSIU NO CORRENT (2)**|**PATRIMONI NET (3)**|**ENDEUTAMENT ((1+2)/(1+2+3))**|
+|3.003.923,31|1.475.802,90|41.362.481,97|0,10|
+|F) RELACIÓ D´ENDEUTAMENT||||
+|**PASSIU CORRENT (1)**|**PASSIU NO C**|**ORRENT (2)**|**RELACIÓ D´ENDEUTAMENT (1/2)**|
+|3.003.923,31|1.475.80|2,90|2,04|
+|G) CASH-FLOW||||
+|**PASSIU NO CORRENT (1)**|**FLUXOS NETS DE GESTIÓ (2)**|**PASSIU CORRENT (3)**|**CASH-FLOW ((1/2) + (3/2))**|
+|1.475.802,90|3.594.107,61|3.003.923,31|1,25|
+|H) PERÍODE MITJÀ DE PAGAMENT A C|REDITORS COMERCIALS|||
+|**SUMATORI DE NOMBRE DE DIES**<br>**PAGAMENT X IMPORT DE PAG**|**PERÍODE DE**<br>**AMENT (1)**<br>**SUMATORI**|**de IMPORT DE PAGAMENT**<br>**(2)**|**PERÍODE MITJÀ DE PAGAMENT A**<br>**CREDITORS COMERCIALS (1/2)**|
+|101.231.026,13||4.568.003,09|22,16|
+|I) PERÍODE MITJÀ DE COBRAMENT||||
+|**SUMATORI DE NOMBRE DE DIES**<br>**COBRAMENT X IMPORT DE COB**|**PERÍODE DE**<br>**RAMENT (1)**<br>**SUMATORI I**|**MPORT DE COBRAMENT (2)**|**PERÍODE MITJÀ DE COBRAMENT (1/2)**|
+|1.133.284.436,50||9.248.965,68|122,53|
+
+<!-- pàgina 2 -->
+
+Data obtenció 13/10/2016 Pàg. 2 
+
+**Ajuntament de Matadepera** 
+
+J) RÀTIOS DEL COMPTE DEL RESULTAT ECONÒMIC PATRIMONIAL 
+
+## 1) ESTRUCTURA DELS INGRESSOS 
+
+|**INGRESSOS DE GESTIÓ**<br>**ORDINÀRIA (1)**<br>12.555.820,45|**INGRESSOS TRIBUTARIS I**<br>**URBANÍSTICS / (1)**<br>0,74|**TRANSFERÈNCIES I**<br>**SUBVENCIONS REBUDES**<br>**/ (1)**<br>0,21|**VENDES I PRESTACIÓ**<br>**DE SERVEIS / (1)**<br>0,03|**RESTA D´INGRESSOS DE**<br>**GESTIÓ ORDINÀRIA / (1)**<br>0,03|
+|---|---|---|---|---|
+
+
+## 2) ESTRUCTURA DE LES DESPESES 
+
+|**DESPESES DE GESTIÓ**<br>**ORDINÀRIA (1)**|**DESPESES DE PERSONAL**<br>**/ (1)**|**TRANSFERÈNCIES I**<br>**SUBVENCIONS**<br>**CONCEDIDES / (1)**|**APROVISIONAMENTS /**<br>**(1)**|**RESTA DESPESES DE**<br>**GESTIÓ ORDINÀRIA / (1)**|
+|---|---|---|---|---|
+|10.538.071,05|0,44|0,03|0,00|0,53|
+
+
+## 3) COBERTURA DE LES DESPESES CORRENTS 
+
+|**DESPESES DE GESTIÓ ORDINÀRIA (**|**INGRESSOS DE GESTIÓ ORDINÀRIA (2)**|**COBERTURA DE LES DESPESES CORRENTS (1/2)**|
+|---|---|---|
+|10.538.071,05|12.555.820,45|0,84|
+
