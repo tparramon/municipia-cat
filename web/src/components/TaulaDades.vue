@@ -265,5 +265,15 @@ function esConcepte(col) {
     gap: 0;
     padding-inline: var(--e-4);
   }
+
+  /* Amb menys marge i una columna de concepte més estreta, les taules de tres
+     columnes (codi, concepte i valor) caben senceres al mòbil. */
+  .taula-dades :is(th, td) {
+    padding-inline: var(--e-3);
+  }
+
+  .concepte {
+    min-width: 8rem;
+  }
 }
 </style>
