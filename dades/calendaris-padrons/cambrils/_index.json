@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/cambrils/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 8,
+  "total": 20,
+  "amb_text": 15,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 2,
+  "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 16,
+  "pagines": 46,
   "ocr": 0,
-  "pendents": 44
+  "pendents": 87
  },
- "pendents": 44,
+ "pendents": 87,
  "documents": [
   {
    "id": "CF-2026-028d90",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20951617"
+   "fitxa": "https://cido.diba.cat/normativa_local/20951617",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-225d5c",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20951617"
+   "fitxa": "https://cido.diba.cat/normativa_local/20951617",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-7ba264",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20951617"
+   "fitxa": "https://cido.diba.cat/normativa_local/20951617",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-0a20b6",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18685431"
+   "fitxa": "https://cido.diba.cat/normativa_local/18685431",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-ab51da",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18685431"
+   "fitxa": "https://cido.diba.cat/normativa_local/18685431",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-611496",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16837217"
+   "fitxa": "https://cido.diba.cat/normativa_local/16837217",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-a3d333",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16837217"
+   "fitxa": "https://cido.diba.cat/normativa_local/16837217",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-493547",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14411619"
+   "fitxa": "https://cido.diba.cat/normativa_local/14411619",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-408dbb",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14411619"
+   "fitxa": "https://cido.diba.cat/normativa_local/14411619",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-607c60",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12494388"
+   "fitxa": "https://cido.diba.cat/normativa_local/12494388",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-c318bc",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal (BOPT 0)",
+   "data": "2021-11-12",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211112&anyp=2021&num=09670&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20211112&anyp=2021&num=09670&v=i",
+   "fitxer": "documents/CF-2021-c318bc.md",
+   "pagines": 2,
+   "paraules": 676,
+   "sha256": "c30c8b6adf5ebfc5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12494388",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-8eb888",
+   "titol": "Calendari i padrons fiscals per a l'any 2021",
+   "data": "2021-06-11",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210611&anyp=2021&num=05247&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210611&anyp=2021&num=05247&v=i",
+   "fitxer": "documents/CF-2021-8eb888.md",
+   "pagines": 1,
+   "paraules": 280,
+   "sha256": "fb7a7238174036fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11282589",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-9d8ec4",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal (BOPT 0)",
+   "data": "2021-02-11",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210211&anyp=2021&num=00951&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210211&anyp=2021&num=00951&v=i",
+   "fitxer": "documents/CF-2021-9d8ec4.md",
+   "pagines": 2,
+   "paraules": 690,
+   "sha256": "2ccde2829c3bb19f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/11282589",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-de2f16",
+   "titol": "Calendari i padrons fiscals per a l'any 2020",
+   "data": "2020-05-19",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200519&anyp=2020&num=02706&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200519&anyp=2020&num=02706&v=i",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 266,
+   "sha256": "d1970dd5a9af41fd",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9450987",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-fb9b62",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — 2/20 - Calendari fiscal (BOPT 0)",
+   "data": "2020-05-05",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200505&anyp=2020&num=02508&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200505&anyp=2020&num=02508&v=i",
+   "fitxer": "documents/CF-2020-fb9b62.md",
+   "pagines": 2,
+   "paraules": 692,
+   "sha256": "03445596a678f21d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9450987",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-d99e29",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal (BOPT 0)",
+   "data": "2020-04-03",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200403&anyp=2020&num=02195&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200403&anyp=2020&num=02195&v=i",
+   "fitxer": "documents/CF-2020-d99e29.md",
+   "pagines": 1,
+   "paraules": 276,
+   "sha256": "327eb1cbaf2e55d4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9450987",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-51434c",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal (BOPT 0)",
+   "data": "2019-11-26",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191126&anyp=2019&num=10440&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191126&anyp=2019&num=10440&v=i",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 513,
+   "sha256": "fc1c2f64967b973e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9450987",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-13cb3b",
+   "titol": "Calendari i padrons fiscals per a l'any 2019",
+   "data": "2019-04-16",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190416&anyp=2019&num=03593&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190416&anyp=2019&num=03593&v=i",
+   "fitxer": null,
+   "pagines": 1,
+   "paraules": 265,
+   "sha256": "4ae3407490865f95",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8334313",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2018-c53d45",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal (BOPT 240)",
+   "data": "2018-12-17",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181217&anyp=2018&num=10567&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181217&anyp=2018&num=10567&v=i",
+   "fitxer": "documents/CF-2018-c53d45.md",
+   "pagines": 2,
+   "paraules": 707,
+   "sha256": "994023a6b02ab3d9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8334313",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2018-bbeb82",
+   "titol": "Calendari i padrons fiscals per a l'any 2018",
+   "data": "2018-05-02",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180502&anyp=2018&num=03791&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180502&anyp=2018&num=03791&v=i",
+   "fitxer": "documents/CF-2018-bbeb82.md",
+   "pagines": 16,
+   "paraules": 6326,
+   "sha256": "9d9997e5f6ad6218",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7510273",
+   "revisat_obsolet": null
   }
  ]
 }

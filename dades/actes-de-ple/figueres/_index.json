@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/figueres/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 16,
+  "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 584,
+  "pagines": 1083,
   "ocr": 0,
-  "pendents": 276
+  "pendents": 270
  },
- "pendents": 276,
+ "pendents": 270,
  "documents": [
   {
    "id": "AP-2026-efe218",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-c249d8",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 143,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-4bdf86",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 47,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-40fb29",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 40,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-734a7b",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 82,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-4e39c6",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 25,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-260930",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 55,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-00beac",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-875f41",
@@ -197,7 +205,28 @@
    "finestra": null,
    "pagines_text": 130,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-23f594",
+   "titol": "Acta del Ple ordinària del 5 de març de 2026",
+   "data": "2026-03-05",
+   "url": "https://media.seu-e.cat/acteca/1706690004/2026/56b1bd12-89cc-494a-8e92-07dfee8e6f55/Acta%20del%20Ple%20de%20data%205%20de%20mar%e7%20de%202026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706690004/2026/56b1bd12-89cc-494a-8e92-07dfee8e6f55/Acta%20del%20Ple%20de%20data%205%20de%20mar%e7%20de%202026.pdf",
+   "fitxer": "documents/AP-2026-23f594.md",
+   "pagines": 54,
+   "paraules": 24232,
+   "sha256": "41c6f0a01baffa9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 54,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-8e3bcc",
@@ -216,7 +245,108 @@
    "finestra": null,
    "pagines_text": 54,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-555d43",
+   "titol": "Acta del Ple ordinària del 5 de febrer de 2026",
+   "data": "2026-02-05",
+   "url": "https://media.seu-e.cat/acteca/1706690004/2026/666c5f65-de7f-4ff1-a4ee-b6aeeba57837/Acta%20del%20Ple%20de%20data%205%20de%20febrer%20de%202026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706690004/2026/666c5f65-de7f-4ff1-a4ee-b6aeeba57837/Acta%20del%20Ple%20de%20data%205%20de%20febrer%20de%202026.pdf",
+   "fitxer": "documents/AP-2026-555d43.md",
+   "pagines": 50,
+   "paraules": 21507,
+   "sha256": "994f9543bbf5df80",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 50,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-69f4f2",
+   "titol": "Acta del Ple ordinària del 8 de gener de 2026",
+   "data": "2026-01-08",
+   "url": "https://media.seu-e.cat/acteca/1706690004/2026/b469357d-e5f7-430e-85c0-f10ffbd87b27/Acta%20del%20Ple%20de%208%20de%20gener_Censurada.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706690004/2026/b469357d-e5f7-430e-85c0-f10ffbd87b27/Acta%20del%20Ple%20de%208%20de%20gener_Censurada.pdf",
+   "fitxer": "documents/AP-2026-69f4f2.md",
+   "pagines": 50,
+   "paraules": 23271,
+   "sha256": "f016c5b3a8756f5d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 50,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-96d553",
+   "titol": "Acta del Ple ordinària del 18 de desembre de 2025",
+   "data": "2025-12-18",
+   "url": "https://media.seu-e.cat/acteca/1706690004/2025/a954d709-e169-4ce6-a923-eb81bbbbaea3/Acta%20del%20Ple%20de%20l%27Ajuntament%20de%20Figueres%20del%20dia%2018%20de%20desembre%20de%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706690004/2025/a954d709-e169-4ce6-a923-eb81bbbbaea3/Acta%20del%20Ple%20de%20l%27Ajuntament%20de%20Figueres%20del%20dia%2018%20de%20desembre%20de%202025.pdf",
+   "fitxer": "documents/AP-2025-96d553.md",
+   "pagines": 166,
+   "paraules": 79179,
+   "sha256": "2156c15d3a748ae8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 166,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-8582ea",
+   "titol": "Acta del Ple ordinària del 6 de novembre de 2025",
+   "data": "2025-11-06",
+   "url": "https://media.seu-e.cat/acteca/1706690004/2025/11855337-cea7-4dd8-af75-70f15d6a1142/Acta%20del%20Ple%20de%20l%27Ajuntament%20de%20Figueres%20del%20dia%206%20de%20novembre%20de%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706690004/2025/11855337-cea7-4dd8-af75-70f15d6a1142/Acta%20del%20Ple%20de%20l%27Ajuntament%20de%20Figueres%20del%20dia%206%20de%20novembre%20de%202025.pdf",
+   "fitxer": "documents/AP-2025-8582ea.md",
+   "pagines": 86,
+   "paraules": 38415,
+   "sha256": "3176e9fdc5da9bce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 86,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-e8ac18",
+   "titol": "Acta del Ple ordinària del 9 de octubre de 2025",
+   "data": "2025-10-09",
+   "url": "https://media.seu-e.cat/acteca/1706690004/2025/786e69b5-a5e8-41f7-bab4-c84e6a11caf1/Acta%20del%20Ple%20de%20l%27Ajuntament%20de%20Figueres%20del%20dia%209%20d%27octubre%20de%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1706690004/2025/786e69b5-a5e8-41f7-bab4-c84e6a11caf1/Acta%20del%20Ple%20de%20l%27Ajuntament%20de%20Figueres%20del%20dia%209%20d%27octubre%20de%202025.pdf",
+   "fitxer": "documents/AP-2025-e8ac18.md",
+   "pagines": 93,
+   "paraules": 43047,
+   "sha256": "772bb672b9fbab21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 93,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

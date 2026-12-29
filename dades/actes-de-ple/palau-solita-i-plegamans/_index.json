@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/palau-solitaiplegamans/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 15,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 3,
+  "pendent_ocr": 6,
   "errors": 0,
-  "pagines": 612,
+  "pagines": 923,
   "ocr": 0,
-  "pendents": 152
+  "pendents": 147
  },
- "pendents": 152,
+ "pendents": 147,
  "documents": [
   {
    "id": "AP-2026-6c9972",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 59,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-c55b1b",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-15122d",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 58,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-315d1d",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-37a15f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 43,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-40eb1b",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 212,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-55da9f",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-44ca69",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-a6d42e",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 169,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-f9dad9",
@@ -216,7 +225,108 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-f1db10",
+   "titol": "Acta del Ple ordinària del 19 de març de 2026",
+   "data": "2026-03-19",
+   "url": "https://media.seu-e.cat/acteca/815680001/2026/da6de23f-96d2-408c-8dcd-49524781b3a7/20260319.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/815680001/2026/da6de23f-96d2-408c-8dcd-49524781b3a7/20260319.pdf",
+   "fitxer": "documents/AP-2026-f1db10.md",
+   "pagines": 147,
+   "paraules": 57878,
+   "sha256": "6b12368c5eeb065d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 147,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-006766",
+   "titol": "Acta del Ple ordinària del 26 de febrer de 2026",
+   "data": "2026-02-26",
+   "url": "https://media.seu-e.cat/acteca/815680001/2026/0169a7ca-8934-47d6-8a74-ec2d60015a5e/Extracte%20d%27acords%2026.02.2026.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/815680001/2026/0169a7ca-8934-47d6-8a74-ec2d60015a5e/Extracte%20d%27acords%2026.02.2026.pdf",
+   "fitxer": null,
+   "pagines": 37,
+   "paraules": 12123,
+   "sha256": "a9781066154624c7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 37,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-47e84c",
+   "titol": "Acta del Ple ordinària del 29 de gener de 2026",
+   "data": "2026-01-29",
+   "url": "https://media.seu-e.cat/acteca/815680001/2026/9c7cdee3-3969-4311-a09a-2b4b56c5891b/Extracte%20d%27acords.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/815680001/2026/9c7cdee3-3969-4311-a09a-2b4b56c5891b/Extracte%20d%27acords.pdf",
+   "fitxer": null,
+   "pagines": 35,
+   "paraules": 13220,
+   "sha256": "51134c9d4b35f2f1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 34,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-d00a44",
+   "titol": "Acta del Ple extraordinària del 29 de desembre de 2025",
+   "data": "2025-12-29",
+   "url": "https://media.seu-e.cat/acteca/815680001/2025/0000c0c5-2349-4ff2-960a-875e479f6e4e/Extracte%20d%27acords.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/815680001/2025/0000c0c5-2349-4ff2-960a-875e479f6e4e/Extracte%20d%27acords.pdf",
+   "fitxer": null,
+   "pagines": 52,
+   "paraules": 16862,
+   "sha256": "02c0c28cac1641bf",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 51,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-4b918d",
+   "titol": "Acta del Ple ordinària del 27 de novembre de 2025",
+   "data": "2025-11-27",
+   "url": "https://media.seu-e.cat/acteca/815680001/2025/e5d45355-64b1-4e03-9b5d-84a648044952/Extracte%20d%27acords.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/815680001/2025/e5d45355-64b1-4e03-9b5d-84a648044952/Extracte%20d%27acords.pdf",
+   "fitxer": "documents/AP-2025-4b918d.md",
+   "pagines": 42,
+   "paraules": 15960,
+   "sha256": "11bb404ef80d591b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 42,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/elvendrell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
-  "sense_document": 0,
+  "total": 20,
+  "amb_text": 19,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 176,
+  "pagines": 242,
   "ocr": 0,
-  "pendents": 190
+  "pendents": 428
  },
- "pendents": 190,
+ "pendents": 428,
  "documents": [
   {
    "id": "OR-2026-e6343f",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6922071"
+   "fitxa": "https://cido.diba.cat/normativa_local/6922071",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b1cc16",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6922071"
+   "fitxa": "https://cido.diba.cat/normativa_local/6922071",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-37a4e1",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20948521"
+   "fitxa": "https://cido.diba.cat/normativa_local/20948521",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f0525a",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20948521"
+   "fitxa": "https://cido.diba.cat/normativa_local/20948521",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9fdf94",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6922071"
+   "fitxa": "https://cido.diba.cat/normativa_local/6922071",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-045b74",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6922071"
+   "fitxa": "https://cido.diba.cat/normativa_local/6922071",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-687aba",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/380169"
+   "fitxa": "https://cido.diba.cat/normativa_local/380169",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f59d8e",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 28,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/380169"
+   "fitxa": "https://cido.diba.cat/normativa_local/380169",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f49561",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21721299"
+   "fitxa": "https://cido.diba.cat/normativa_local/21721299",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-d41c00",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 118,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21721299"
+   "fitxa": "https://cido.diba.cat/normativa_local/21721299",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-0c7844",
+   "titol": "Pla local d'igualtat — Aprovació inicial — 2026-2029 (DOGC 9682)",
+   "data": "2026-06-09",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1046614&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1046614&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-0c7844.md",
+   "pagines": 1,
+   "paraules": 281,
+   "sha256": "b5bb6b36511f261f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21721299",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-942476",
+   "titol": "Reglament del servei de transport adaptat de la Regidoria de Serveis Socials",
+   "data": "2026-06-02",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045815&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045815&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-942476.md",
+   "pagines": 1,
+   "paraules": 228,
+   "sha256": "a11148c37c211f20",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21218163",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-f33483",
+   "titol": "Ordenança reguladora de les instal·lacions de serveis en el domini públic municipal",
+   "data": "2026-05-26",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045024&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045024&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-f33483.md",
+   "pagines": 1,
+   "paraules": 254,
+   "sha256": "76c8002faa196d7a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19800651",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-aad5eb",
+   "titol": "Reglament del servei de transport adaptat de la Regidoria de Serveis Socials — Aprovació definitiva (BOPT 0)",
+   "data": "2026-05-21",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359939",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-d5a334",
+   "titol": "Reglament regulador de l'estacionament controlat de vehicles a la via pública (aparcament horari)",
+   "data": "2026-05-18",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1044525&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1044525&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-d5a334.md",
+   "pagines": 1,
+   "paraules": 236,
+   "sha256": "f831488017006ab1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21182976",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-82ae99",
+   "titol": "Pla de verificació d'activitats",
+   "data": "2026-05-14",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1044292&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1044292&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-82ae99.md",
+   "pagines": 1,
+   "paraules": 110,
+   "sha256": "b4061ba58e4f3bb9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12889693",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-88f8d2",
+   "titol": "Reglament regulador de l'estacionament controlat de vehicles a la via pública (aparcament horari) — Aprovació definitiva de modificació (BOPT 0)",
+   "data": "2026-05-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359220",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359220",
+   "fitxer": "documents/OR-2026-88f8d2.md",
+   "pagines": 5,
+   "paraules": 1543,
+   "sha256": "30c787613399ad58",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21182976",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-96f4ef",
+   "titol": "Pla d'inspecció i control de les activitats del municipi",
+   "data": "2026-04-30",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358896",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358896",
+   "fitxer": "documents/OR-2026-96f4ef.md",
+   "pagines": 1,
+   "paraules": 171,
+   "sha256": "7ccc7bbed50a59e2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21504784",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-37ec1c",
+   "titol": "Ordenança reguladora de les instal·lacions de serveis en el domini públic municipal — Aprovació definitiva (BOPT 0)",
+   "data": "2026-04-21",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358768",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358768",
+   "fitxer": "documents/OR-2026-37ec1c.md",
+   "pagines": 54,
+   "paraules": 22871,
+   "sha256": "97bc96509826b32f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 54,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19800651",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-dfacb5",
+   "titol": "Ordenança del civisme i la convivència — Aprovació inicial (BOPT 0)",
+   "data": "2026-04-21",
+   "url": "https://www.dipta.cat/bopt/web/anunci/358563",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358563",
+   "fitxer": "documents/OR-2026-dfacb5.md",
+   "pagines": 1,
+   "paraules": 258,
+   "sha256": "3cc4dd120bd63308",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/380169",
+   "revisat_obsolet": null
   }
  ]
 }
