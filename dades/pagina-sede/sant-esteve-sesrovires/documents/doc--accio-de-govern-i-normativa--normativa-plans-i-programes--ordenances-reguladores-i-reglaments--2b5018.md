@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "DILIGÈNCIA I QUADRE INFRACCIONS I SANCIONS DE TRANSIT LOCAL"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/bf9960e2-5cdd-4bbd-8831-25e32e2e4fb4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuy-tsV-1_gqniLfCVuxP2XSTnNdCd36qJj8GJQAe46UfsvrIOjZaeT2_J7ty0t9p2xBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrU9xGS8-2uWDtkN68pkriyiziGUIHsXP8JqiKCKczoMgqwFlF-3lqTY3eb9z9dwr2xBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 45
 paraules: 20593
 extraccio: "text-natiu"

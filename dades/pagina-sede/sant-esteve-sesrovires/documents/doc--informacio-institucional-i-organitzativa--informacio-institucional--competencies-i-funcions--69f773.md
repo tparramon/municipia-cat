@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Plantilla de personal"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e9159525-854e-4861-b2e0-5207d4e5fdf5"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvtZfB5SywzyKYQO1L3tk4l2ujIGdZ8kRciWx1i0Hg3DFDXzU_7PKB6-qJ4A7YRg22xBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtyftckAA5du5o95YWod2g5B3jv_0bfq5ylIkKbWCYjn4O_ApdYNcQ8Ug_n82slxY2xBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1193
 extraccio: "text-natiu"

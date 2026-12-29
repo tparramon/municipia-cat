@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTIFICAT ACORD PLE 25.07.2019 (NOMENAMENT REPRESENTANTS ASSEMBLEA MANCOMUNITAT LA BEGUDA ALTA)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/88a017a4-38b3-4df5-ac7a-2c99c26dcad1"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtLM4DKgizHr6MyZvAfvPGVS6HHkQFx3no6LKmYC9GDVZe0QZbOG8mtydEe_8hDrf2xBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpqSkopQbxK9AhsthHY69JxXcx_4TZn_KnYtBGMikh6qpe9sPE8wKFI6uzrS-P_1YGxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 616
 extraccio: "text-natiu"

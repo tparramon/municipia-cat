@@ -14,7 +14,7 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/cornelladelterri/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 22,
   "amb_text": 20,
@@ -200,7 +200,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://docs.gestionaweb.cat/1251/pla-estrategic-de-subvencions-2398419.pdf (https://docs.gestionaweb.cat/1251/pla-estrategic-de-subvencions-2398419.pdf: docs.gestionaweb.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://docs.gestionaweb.cat/1251/pla-estrategic-de-subvencions-2398419.pdf (https://docs.gestionaweb.cat/1251/pla-estrategic-de-subvencions-2398419.pdf: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -320,7 +320,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://docs.gestionaweb.cat/1251/modificacio-del-pla-estrategic-de-subvencions-2014010.pdf (https://docs.gestionaweb.cat/1251/modificacio-del-pla-estrategic-de-subvencions-2014010.pdf: docs.gestionaweb.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "error": "No s'ha pogut llegir https://docs.gestionaweb.cat/1251/modificacio-del-pla-estrategic-de-subvencions-2014010.pdf (https://docs.gestionaweb.cat/1251/modificacio-del-pla-estrategic-de-subvencions-2014010.pdf: <urlopen error [Errno 8] nodename nor servname provided, or not known>)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

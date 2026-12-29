@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Declaracions regidors (2023-2027) MAIG 2026"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/4655a355-3b51-4065-8958-7a07da469bf8"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgfMVJDF3SilwbG4UrytLbz89D3bvuXcoHyH5rU_N6NJmBbgnAMAIXhxSBnCRN69gWxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhpsVNPm4LhtR7da--7cidzaPKnskk_4nBEToLRGvt9SJm-FxD1B9DYcjDdx0CQkw2xBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 825
 extraccio: "text-natiu"

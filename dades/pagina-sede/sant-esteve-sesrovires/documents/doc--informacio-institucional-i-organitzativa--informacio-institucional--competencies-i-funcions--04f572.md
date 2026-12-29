@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "JA049-2022 Aprovació projecte mesures eficiencia energética Complex aquatic - Exp 865-2022 v2"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f9ca3a26-44ee-489c-b4d2-388bff8d848d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnf3SWbFAIHFH6tV8QDa3KyoszJxR5aKTLtrM8nSaU7zTaHmolaug86BQvfAadxE52xBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnLL3o_OGrd2a5etjKswwkBqaq__A7qRJ0J5H1TSssfMSds3jKFyV2j71lHK_FLh1GxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 14
 paraules: 4877
 extraccio: "text-natiu"

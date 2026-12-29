@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte relatiu al servei d&#039;assistencia tècnica de redacció del projecte executiu i direcció d&#039;obra del projecte d&#039;adequació del Pavello poliesportiu municipal de Sant Esteve Sesrovires"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/5124d365-463f-45a4-8b90-c327fd0e3488"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt3sG6omy8Sb-sber1n2pUj6K6RX0qRJRKkFUeEKbFqGODArmRByg8IBpfYEP4HcK2xBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtHMXAZiIncWhMVlupbO120cqH8Lk8vcYTOpMvgpj3kDWdazoZQC2Ek4nYklng2RqmxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 68
 paraules: 22148
 extraccio: "mixt"

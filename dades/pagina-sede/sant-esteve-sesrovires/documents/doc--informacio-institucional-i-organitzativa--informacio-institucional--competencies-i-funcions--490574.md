@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Aprovació inicial projecte executiu de reforma de la Plaça Rosa Comajuncosa de Sant Esteve Sesrovires V1"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/ff48e395-2bb5-4325-9ac0-122af439c1a8"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnGfDp1314CbcMCoyVGfKQv7HYIQf7qai2G-x6IyJCvcxR4eYfyxC2RN3f56-3z672xBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtY4ttyX36BA2kk5H1usk-kcCHL0cfD2bhRq_QoEEOO9oUnsFn7U5VbC3iu8ao3VtmxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 21
 paraules: 8113
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08208"
 titol: "PAU Can Serra"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/9c56e22e-5814-4166-87a2-f3024a5f2bb4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoiM0KM5EAvYNAOnNYcJWn-BCVlAAPEFI1BIgXGYWbKEwnL0aeD471tad35oTIQlGmxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtbAD5ViBhqqQ7WraavuEOWRxvbM3BdtEL6oVUmlaeO1JvXx6Mva1FWi3HUnLIJd_2xBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 84
 paraules: 18640
 extraccio: "text-natiu"

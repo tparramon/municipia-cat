@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "MOROSITAT AJUNTAMENT I SMM - INFORMACIÓ"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/8b05e6bd-14c1-4e2e-8829-9a0e2d79f749"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq0eO_P88opv2OVgIoN54m4jahYgnUAsoINe60P8fvSI00skojjqne8TjOmQuKXU82xBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJthNTCfETZrjQ27RgNfIv41haDrBj0-WcGUJosxBOid7ruRVD25bHHWTX1yXdFD-rGxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 262
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "9-ProjExec_FV_vallserratV2_Publicació"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/4b12d419-52c4-4d20-a0b9-0f74abe2353d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlETH4Qvj0MBkDtmMdW86M0jgeiqhcyj-bdO8X6mlyTTzxjY17sMgCbQtHrAMvNiS2xBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqKdScDNTH8ah0spZK5FAzeaPziYJhVmVPgHKZKP8qZlj7DDWuDjvWeCrsNCroELK2xBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 223
 paraules: 78706
 extraccio: "mixt"

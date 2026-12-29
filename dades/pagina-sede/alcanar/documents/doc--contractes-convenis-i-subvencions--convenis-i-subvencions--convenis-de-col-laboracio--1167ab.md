@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43004"
 titol: "2020 - Certificat d&#039;acord Ple, de data 30/01/2020, aprovació protocol recollida animals via pública"
 url: "https://alcanar.eadministracio.cat/preview-document/8894604d-1e70-45cc-be48-ec4989e4f4a3"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj8YszyERJLhNSyDY1qHxrIqYR161z0LKfsFOTLlNREDrY72AXepLx1LXAfEoHR9I2xBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvapGw94IX6iFfmhW5EhGHa7YxcXQur1pLyOSvhWbykV9eFm5bETcrRxmSpH68vASmxBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1925
 extraccio: "text-natiu"

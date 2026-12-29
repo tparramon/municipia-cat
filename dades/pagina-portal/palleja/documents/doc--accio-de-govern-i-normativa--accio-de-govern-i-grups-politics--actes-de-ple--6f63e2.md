@@ -1,0 +1,916 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6f63e2"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08157"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/815740003/2014/ce694408-3661-4d71-8408-89334f01e91a/ACTA%20PLE%2029.04.2014.doc"
+data: "2014"
+pdf: "https://media.seu-e.cat/acteca/815740003/2014/ce694408-3661-4d71-8408-89334f01e91a/ACTA%20PLE%2029.04.2014.doc"
+pagines: 1
+paraules: 1907
+extraccio: "doc (textutil)"
+motor: "6"
+---
+ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE DE L’AJUNTAMENT DEL DIA 29 D’ABRIL DE 2014
+
+Pallejà, 29 d’abril de 2014
+
+A les 9.30 hores es reuneix a la Sala de Sessions d’aquesta Casa Consistorial, en sessió ordinària en primera convocatòria, la Corporació Municipal en Ple, sota la presidència del senyor Alcalde, Ismael Àlvarez Serrano, a la qual assisteixen els regidors/res senyors/res Jaume Boronat Olivart, Roser Amorós Nieto, Esther Moreno Gómez, Oriol Badia Villa, José Antonio Rubio Leiva, Juan Parera García, Josep Xavier Saldaña Muñoz, Luz Maria Castillo Rodríguez, Rafael Martín Pérez, Maria Montserrat Rodrigálvarez Codina, Mireia Sala Pérez i Miguel Fradera Torredemer, assistits de la Secretària, senyora Isabel Aríñez Álamo.
+
+Assisteixen als efectes de donar suport tècnic: el funcionari de carrera Sr. José Mª López Batalla, Cap de RR.HH, i la treballadora de l’Àrea d’Administració General, Sra. Marisa Guevara Fernández.
+
+Excusen la seva absència els regidors/res senyors/res Ascensión Ratia Checa, Eduard Cruz Tomás, Nadia Castellà Rodríguez i Carlos Benegas Barreto.
+
+ORDRE DEL DIA:
+
+Part resolutiva
+
+Punt únic.- Sorteig dels membres de les meses electorals amb motiu de les Eleccions al Parlament Europeu del dia 25 de maig de 2014.
+
+A) PART RESOLUTIVA
+
+PUNT ÚNIC.- SORTEIG DELS MEMBRES DE LES MESES ELECTORALS AMB MOTIU DE LES ELECCIONS AL PARLAMENT EUROPEU DEL DIA 25 DE MAIG DE 2014.
+
+Oberta la sessió el Sr. Alcalde cedeix la paraula al funcionari de carrera, Sr. José Mª López, qui explica que, tal i com s’ha fet en els darrers processos electorals, el sorteig es realitza mitjançant la utilització d’un programa informàtic facilitat per l’ Oficina del Cens Electoral. El cens que s’utilitza ha estat tancat a 31 de gener de 2014, per tant, no es tenen en compte les altes que han tingut lloc a partir de l’1 de febrer, sí les baixes. No ha estat exclosa cap persona, per tant, si resultés seleccionat/da algú que legalment no pugui ser membre de Mesa Electoral (p.e.x la Jutgessa de Pau, o un representant de l’administració) s’hauria de presentar excusa. El cens inclou espanyols i estrangers residents a Espanya.
+
+El sorteig permetrà escollir, a més dels titulars de les Meses, a nou suplents per cadascun, per si es presentessin excuses davant la JEZ que fossin acceptades. A diferència d’altres processos electorals, en lloc de 13 taules, només n’hi haurà 10. S’han eliminat 3 corresponents a La Garalda, La Molinada i l’Espurna, perquè es considera que l’índex de participació en les eleccions al Parlament Europeu és habitualment més baix que en la resta de processos electorals.
+
+A continuació es procedeix a realitzar el sorteig i, un cop realitzat, es facilita còpia dels llistats, una per cadascun dels grups municipals.
+
+COMPOSICIÓ MESA 01/001/A
+
+President
+
+ARNAU VEDRI, MIGUEL ANGEL
+
+President suplent 1r
+
+BELMONTE MIRAS, SONIA
+
+President suplent 2n
+
+ALVAREZ BALLESTER, SERGIO
+
+Suplents
+
+GONZALEZ PIZARRO, MARIA ANGELES
+
+ARMENGOU SALA, RAMON
+
+CANDELA ANDREU, JOAN
+
+ACEVEDO RAPOSO, JUAN
+
+JURADO ROCA, LUIS
+
+GARCIA GARCIA, ANTONIO
+
+COSTA CABRE, CRISTINA
+
+Vocal 1r
+
+ALVAREZ MILLAN, SONIA
+
+Vocal 1r suplent 1r
+
+AGUILAR SANCHEZ, NARCISO
+
+Vocal 1r suplent 2n
+
+COBACHO PEREZ, DOLORES
+
+Suplents
+
+GALVEZ LORCA, JULIAN
+
+IÑIGO GRIERA, JORDI
+
+FERNANDEZ ESCUDERO, ANTONIO
+
+HIERRO NEIRO, ERICA
+
+DE LA FUENTE ORTEGA, EUGENIO
+
+GARCIA ORTEGA, MARIANA
+
+BONET ARAGALL, FRANCESC D'ASSIS
+
+Vocal 2n
+
+GONZALEZ MORALES, DAVID
+
+Vocal 2n suplent 1r
+
+AGUILELLA GIL, MARTA
+
+Vocal 2n suplent 2n
+
+JARAMILLO ROSAURO, MERCEDES
+
+Suplents
+
+BELTRAN AGUDO, LIDIA
+
+BADIA BLANES, XAVIER
+
+FELGUERA RUBIO, JOSE M.
+
+ACEVEDO BALLESTEROS, ANGEL
+
+CRUZ ALONSO, SUSANA
+
+FERNANDEZ BARBANCHO, TOMAS
+
+DIAZ JIMENEZ, FRANCISCO
+
+COMPOSICIÓ MESA 01/001/B
+
+President
+
+MIGUEL GARRIDO, MIGUEL MATEO
+
+President suplent 1r
+
+ZAMORA MARTINEZ, MIGUEL
+
+President suplent 2n
+
+LIRAS CAUDET, VANESSA
+
+Suplents
+
+MATEOS TARDIO, MIGUEL ANGEL
+
+ORTEGA FERNANDEZ, ANA MARIA
+
+MORENO ESPINOSA, MARI CARMEN
+
+TERMES PARERA, EMMA
+
+MARTINEZ GOMEZ, ALFREDO
+
+PONCE BARBA, JUAN
+
+VALENZUELA SABORIDO, RAFAEL ANTONIO
+
+Vocal 1r
+
+MORALES MORALES, ANA
+
+Vocal 1r suplent 1r
+
+MONTERO RIVAS, JOSE ANTONIO
+
+Vocal 1r suplent 2n
+
+MARTINEZ LLAMAS, ALEXANDRE
+
+Suplents
+
+VILAPLANA MOLTO, RAFAEL
+
+SANCHEZ FERNANDEZ, ELIA
+
+VERGES MARTINEZ, ALEJANDRO
+
+VILA MADRID, ROSA MARIA
+
+VAZQUEZ CARBONELL, JOSEFA
+
+LOPEZ BARCOS, IRENE
+
+RUIZ PIERNAGORDA, MANUEL
+
+Vocal 2n
+
+RAMIREZ PARIS, DIEGO
+
+Vocal 2n suplent 1r
+
+REYES MARTINEZ, PEDRO
+
+Vocal 2n suplent 2n
+
+RUIZ RIVAS, ANGELES
+
+Suplents
+
+MOYANO RODRIGUEZ, JESUS JORGE
+
+RAMIREZ GOMEZ, FRANCISCA
+
+PUIGVERT BORRAS, JORDI
+
+TERMES ADRIA, JOAN
+
+VELEZ DELGADO, VERONICA
+
+SIÑOL CASAS, JORDI
+
+MORGADO SANCHEZ, JOSE CARLOS
+
+COMPOSICIÓ MESA 01/002/A
+
+President
+
+GUTIEZ SERRANO, MARIA ANGELES
+
+President suplent 1r
+
+BADAL CORTADELLAS, MERCEDES
+
+President suplent 2n
+
+BEGUERIE RIERA, ALBA
+
+Suplents
+
+EXPOSITO CRUZ, VICTORIA
+
+ARTUÑEDO HERNANDO, JORDI
+
+BONFILL BORREGO, JOAQUIN
+
+DABAN FERNANDEZ, SUSANA
+
+FUENTES ALBERTO, SONIA
+
+ALGABA GOMEZ, REBECA
+
+CARRERAS GIMENEZ, ANA
+
+Vocal 1r
+
+GIL LAZARO, ENRIQUE
+
+Vocal 1r suplent 1r
+
+ANDRADE RODRIGUEZ, MARIA DOLORES
+
+Vocal 1r suplent 2n
+
+GONZALEZ DIEZ, PATRICIA
+
+Suplents
+
+CASTILLO LOPEZ, FRANCISCO
+
+GHADDARI GHADDARI, KARIOUH
+
+GARRIDO GARCIA, ANA MARIA
+
+CARRASCO AGUADO, JOSE
+
+HOUNTOLDJI CHANGOTADE, GIL CHRIS
+
+CANDELA ANDREU, MARIA ROSA
+
+JIMENEZ SANGUINO, ALEJANDRO
+
+Vocal 2n
+
+DANTA BERMUDEZ, GERARDO
+
+Vocal 2n suplent 1r
+
+ALVAREZ VILLAR, MONTSERRAT
+
+Vocal 2n suplent 2n
+
+FERNANDEZ DIEZ, FELISA
+
+Suplents
+
+AMIGO GUERRERO, MARIA DOLORES
+
+CARRASCO MENDEZ, JOSE
+
+BERZOSA LAFUENTE, VICTOR
+
+ESCUDERO ALAS, JESUS
+
+DELGADO MOYA, MARIA SOLEDAT
+
+HERRADOR PLATERO, MARIA FRANCISCA
+
+CASTILLO DIAZ, CARMEN
+
+COMPOSICIÓ MESA 01/002/B
+
+President
+
+MONTALBAN MOLINA, SILVIA
+
+President suplent 1r
+
+MONTALBAN BAIZAN, ANTONIO
+
+President suplent 2n
+
+REYES AGÜERA, RUBEN
+
+Suplents
+
+TORRES VERA, CARLOS
+
+MORENO CHAPARRO, ISABEL
+
+LUCENA VELEZ, LAURA
+
+MIRON PALAZON, ALEXANDER
+
+RUIZ MULERO, CARLOS
+
+REIG CORONADO, MIREIA
+
+MARTINEZ MATEO, NURIA
+
+Vocal 1r
+
+MARTIN MEDINA, CARLOS
+
+Vocal 1r suplent 1r
+
+MATEU REÑE, JOSEFA
+
+Vocal 1r suplent 2n
+
+SOTO NUÑEZ, VICENTE
+
+Suplents
+
+MELIA LLOPIS, SALVADOR JOAN
+
+MORO ESTEBAN, CRISTINA
+
+PEREZ MARTINEZ, VANESA
+
+MONGE AGUSTIN, SILVIA
+
+TORTOSA PUIG, SILVIA
+
+LOZANO ARENAS, PATRICIA
+
+LUNA BONET, ISABEL
+
+Vocal 2n
+
+LOZANO ARENA, JOSE MANUEL
+
+Vocal 2n suplent 1r
+
+LOPEZ FRESNEDA, SILVIA
+
+Vocal 2n suplent 2n
+
+MARTIN PEANILLA, MARIA INMACULADA
+
+Suplents
+
+RAMIREZ SANCHEZ, ANA MARIA
+
+RUIZ MELIA, YOLANDA
+
+TEODORO CAMPAÑA, JOAQUIN
+
+PARRADO GONZALEZ-NICOLAS, VICENTA
+
+RONDON LLEONART, MARGARITA
+
+RODRIGUEZ SALGUERO, ANA MARIA
+
+VINTRO MATAS, FRANCISCO JAVIER
+
+COMPOSICIÓ MESA 01/003/A
+
+President
+
+COLL CORTIELLA, SILVIA
+
+President suplent 1r
+
+GREGORIO DE VELAZQUEZ, MIGUEL ANGEL
+
+President suplent 2n
+
+BALANYA PEREZ, GISELA
+
+Suplents
+
+ANGULO PAHISSA, LOURDES
+
+GARCIA CARCELES, MARTINA
+
+CARBONELL BADIA, MONTSERRAT
+
+CASADO PEINADO, SONIA
+
+GOMEZ PICO, AURORA
+
+CARBAJAL DURAN, GEORGINA
+
+CASTRO TALAVERA, IGNACIO
+
+Vocal 1r
+
+DUASO GALINDO, OSCAR AUGUSTO
+
+Vocal 1r suplent 1r
+
+GARCIA CASTELLANO, ALEJANDRO
+
+Vocal 1r suplent 2n
+
+FIDEL ALFEREZ, CARLOS JUAN
+
+Suplents
+
+CARBONELL BADIA, LUISA
+
+ESPALLARGAS LOPEZ, JORDI
+
+ARMENGOU SALA, NURIA
+
+ARMENGOU SALA, CARME
+
+ESTELLE GARCIA, LAURA
+
+GARCIA RUIZ, M. DOLORES
+
+ALVAREZ ALVAREZ, MARIA
+
+Vocal 2n
+
+CASTILLO LOPEZ, JUAN
+
+Vocal 2n suplent 1r
+
+DIAZ SERRANO, MONICA
+
+Vocal 2n suplent 2n
+
+JARQUE GOMEZ DE CADIÑANOS, MARIA JOSE
+
+Suplents
+
+DELGADO PAVON, JUAN CARLOS
+
+ALCAIDE GARCIA, ELISABETH
+
+CARBONELL VAZQUEZ, ENRIQUE
+
+GONZALEZ GONZALEZ, ANDRES
+
+CARDENAS GALAN, MIGUEL
+
+DOMINGUEZ ESCUDERO, CONCEPCION
+
+CERON SEGUER, ANA MARIA
+
+COMPOSICIÓ MESA 01/003/B
+
+President
+
+MARTINEZ GARCIA, OSCAR
+
+President suplent 1r
+
+VIZCAINO LINERO, JENNIFER
+
+President suplent 2n
+
+MARTINEZ MONTABES, CASIMIRA JUANA
+
+Suplents
+
+MULERO GARCIA, ALEJANDRO
+
+MENESES PEREZ, FRANCISCO JAVIER
+
+PINEDA DAVILA, SONIA
+
+SANZ CRESPO, MARC
+
+LLORENS SANTOS, LORENZO
+
+MATILLAS RODRIGUEZ, ESTHER
+
+MIQUEL ACERO, MONTSERRAT
+
+Vocal 1r
+
+SUÑOL MUÑOZ, JAIME
+
+Vocal 1r suplent 1r
+
+PALOU CHARLEZ, ANA MARIA
+
+Vocal 1r suplent 2n
+
+TERMES SOTO, JOAN
+
+Suplents
+
+SANCHEZ PASCUAL, LAURA
+
+MUÑOZ MARQUEZ, JUAN LUCAS
+
+NOVA SAMPER, SERGI
+
+YAÑEZ ALVAREZ, JORGE
+
+MALAGON NAVA, SERGIO
+
+PINA JULIA, JAVIER
+
+ROJAS LOZANO, MARINA
+
+Vocal 2n
+
+MORATA ROMAN, ANA BELEN
+
+Vocal 2n suplent 1r
+
+PELLEJERO GARCIA, MARIA CARMEN
+
+Vocal 2n suplent 2n
+
+LLUNELL ARASA, MONTSERRAT
+
+Suplents
+
+VIDAL MUNNE, JOAN
+
+VILLAR DEL SAEZ VALLADOLID, CARIDAD
+
+VERA RAMIREZ, MANUELA
+
+LLADOS DIEZ, ELENA MARIA
+
+SANCHEZ DELGADO, ALBERTO
+
+TERRES RIBERA, LLUIS
+
+LAOSA GARCIA, JUANA
+
+COMPOSICIÓ MESA 01/004/A
+
+President
+
+GOMEZ SAEZ, JUAN JOSE
+
+President suplent 1r
+
+FARRES VALLS, GABRIEL
+
+President suplent 2n
+
+CASTRO SALILLAS, SERGIO
+
+Suplents
+
+COMAS MANRESA, MERCE
+
+CANO MOLINA, DAVID
+
+GOMEZ MERIDA, FRANCISCO MANUEL
+
+CARO GUERRERO, JOSE LUIS
+
+JIMENEZ COZAR, FRANCISCA
+
+HERNANDEZ MARIN, JAVIER
+
+EDO CONDE, DANIEL
+
+Vocal 1r
+
+CARLAVILLA RODRIGUEZ, ALEJANDRA
+
+Vocal 1r suplent 1r
+
+GARZON ZAFRA, DAVID
+
+Vocal 1r suplent 2n
+
+ESCAMILLA CHIA, ALEJANDRO
+
+Suplents
+
+CASAS ROS, FRANCESC
+
+FORTUNY CRUZ, KEVIN
+
+GRAS FONT, CAROLINA
+
+DIAZ MUÑOZ, FRANCISCO
+
+DIAZ LEON, CELSO
+
+BRACERO MORENO, ANTONIA
+
+BROSA ROJAS, JOAN
+
+Vocal 2n
+
+CAÑELLAS MONCLUS, MIQUEL
+
+Vocal 2n suplent 1r
+
+GOMEZ GOMA, FRANCISCO JAVIER
+
+Vocal 2n suplent 2n
+
+BASSONS CASTELLS, PEDRO JUAN
+
+Suplents
+
+GARRIDO MARTINEZ, PABLO
+
+ANGULO MARTINEZ, MONICA
+
+GARCIA MONEDERO, ALBERTO
+
+BARCELO CASTELLVI, FRANCISCO
+
+DIAZ WORTH, ROGER RYAN
+
+GIBERT ALVAREZ, JORDI
+
+DIEGUEZ BANDE, MARIA CARMEN
+
+COMPOSICIÓ MESA 01/004/B
+
+President
+
+VIVES BEGLIONINI, EVA
+
+President suplent 1r
+
+MARTINEZ HARRIS, DANIEL
+
+President suplent 2n
+
+RIU VIDAL, EDUARDO
+
+Suplents
+
+MORODO LINARES, ANGEL
+
+PORRAS MIMOSO, M. MILAGROS
+
+ROCA LIZA, MARIA
+
+QUERA FONT, JOSE LUIS
+
+SARRA RUIZ, AMADEO
+
+LOPEZ CONESA, JORGE MARIO
+
+LORCA ARCE, CELIA
+
+Vocal 1r
+
+TERMENS MEMBRADO, MARTI
+
+Vocal 1r suplent 1r
+
+PREHN FAURA, RICARDO
+
+Vocal 1r suplent 2n
+
+RAJA VILAFRANCA, MARTA
+
+Suplents
+
+SANCHEZ HERRERO, ROSA MARIA
+
+MATEO SANDOVAL, IVAN
+
+SIMON SUÑER, YARI
+
+PAÑELLA MASSANA, CARLES
+
+ROVIRA CARVALLO, RAQUEL
+
+NAVARRO LOPEZ, ANNA
+
+PEREA MESA, JULIAN
+
+Vocal 2n
+
+MIRET FUERTES, CRISTINA
+
+Vocal 2n suplent 1r
+
+SERRANO GIL, ENRIQUE
+
+Vocal 2n suplent 2n
+
+VIDAL GIRONA, SILVIA
+
+Suplents
+
+SANCHO ARIAS, MARIA ROSA
+
+PADRO MARTIN DE POZUELO, JOAQUIN
+
+MORENO RIVERA, JORGE
+
+MOVILLA PICH, M. ANTONIA
+
+MONTERO DE ESPINOS TASSARA, PEDRO JOSE
+
+OLMO LUGO, DOLORES
+
+LLOP CANALS, JOSE SIMON
+
+COMPOSICIÓ MESA 01/005/A
+
+President
+
+CORPAS MORALES, ANTONIO
+
+President suplent 1r
+
+FORCADELL REÑE, MARINA
+
+President suplent 2n
+
+COBOS ZAPATERO, MARIA JOSE
+
+Suplents
+
+GALLEGO MEGIAS, SALVADOR
+
+GARROTE VERA, FRANCISCO JAVIER
+
+GONZALEZ DONATE, IVANA
+
+FONTANALS PUJOL, ALICIA
+
+BERLANGA SILVENTE, VANESSA
+
+GALVEZ LOPEZ, JOSE MANUEL
+
+CARRILLO ROMAN, MARIA DEL MAR
+
+Vocal 1r
+
+FERNANDEZ ALONSO, VICENTE
+
+Vocal 1r suplent 1r
+
+ALAMI VIDAL, SARA
+
+Vocal 1r suplent 2n
+
+ISANTA ORTEGA, MARIA DOLORES
+
+Suplents
+
+GARCIA GARCIA, ANTONIO
+
+BADIA RESINA, REMEI
+
+IBARRETA GARCIA, XANTI ARITZ
+
+GARCIA PATON, JUANA
+
+AIRES PRADAS, CONCEPCION
+
+BRAVO EDO, ISABEL
+
+GUTIERREZ FERNANDEZ, JORDI
+
+Vocal 2n
+
+BLANCO VIZUETE, REYES
+
+Vocal 2n suplent 1r
+
+GUIRAO ROMERO, EULALIA
+
+Vocal 2n suplent 2n
+
+FERNANDEZ RAMIREZ, EVA MARIA
+
+Suplents
+
+CARDUS ROSELLO, JOSEP
+
+GONZALEZ DIEZ, HECTOR
+
+CAMINO MONTE, MARIA ANDREA
+
+DAUNIS RIVAS, MIGUEL
+
+GARROS CASTELLO, ANGEL AGUSTIN
+
+COLLADOS CAMON, MARIA ISABEL
+
+GARCIA ROLDAN, JOSEFA
+
+COMPOSICIÓ MESA 01/005/B
+
+President
+
+VIZCAINO HERNANDEZ, NOELIA
+
+President suplent 1r
+
+MORAN DE HARO, JORDI
+
+President suplent 2n
+
+MOLINA ZAMBRANO, RITA ALEXANDRA
+
+Suplents
+
+MARTINEZ ESTIBALIS, DAVID
+
+PIRO GALITO, JORGE
+
+PAZ DE GONZALEZ, SERGIO
+
+TRUNK, FREDERIQUE EMMANUELL
+
+MORAL MARTOS, PEDRO
+
+SANCHEZ NIETO ALISEDA, LUIS FELIPE
+
+VALDEZ SANTANA, ALICIA EMILIA
+
+Vocal 1r
+
+LOPEZ SANAHUJA, MARIA DEL CARMEN
+
+Vocal 1r suplent 1r
+
+SERRANO GALIANO, RAMONA
+
+Vocal 1r suplent 2n
+
+LOPEZ MENDOZA, EDUARD
+
+Suplents
+
+MARQUEZ GORDILLO, SUSANA
+
+ORTIZ LLOBET, JOSE MARIA
+
+SASTRON TORO, GEMMA MAGDALENA
+
+SILLOUBI BELLAFKIH, KHADDOUJ
+
+LOPEZ ESPINOSA, ALBERTO
+
+MERA MORELLA, GINA ALEXANDRA
+
+MARCE LLAVERIA, MARIA DEL MAR
+
+Vocal 2n
+
+RANCHAL MURIEL, MARIA DE LAS MERCEDES
+
+Vocal 2n suplent 1r
+
+ROSUA FUNES, JOSE LUIS
+
+Vocal 2n suplent 2n
+
+VITORIA ESCUDER, FERNANDO
+
+Suplents
+
+MOYA GRIMALDOS, APARICIO
+
+RUZ GARCIA, FRANCISCO
+
+MAESTRO CARBALLA, RAQUEL
+
+XANCO ARNAUS, JOAN MIQUEL
+
+SANCHEZ RUIZ, JUANA JULIA
+
+ORTEGON FERNANDEZ, SUSANA
+
+RAPOSO CONDE, FRANCISCO
+
+I com que no hi ha altres assumptes per tractar, el Sr. Alcalde aixeca la sessió a les 9.45 hores, de la qual estenc, com a Secretària, aquesta acta que serà sotmesa a l’aprovació del Ple de l’Ajuntament en la propera sessió.
+
+Vist i plau
+
+L’ALCALDE LA SECRETÀRIA
+
+(signada electrònicament) (signada electrònicament)
+
+PAGE
+
+PAGE 1
+
+Carrer del Sol, 1 · Telèfon 93 663 00 00 · Fax 93 663 16 40 · 08780 Pallejà (Barcelona)
+
+Correu electrònic: palleja@palleja.cat · HYPERLINK "http://www.palleja.cat" www.palleja.cat · CIF: P0815600B

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08208"
 titol: "Edicte d&#039;aprovació CONVOCATÒRIA_SUBVENCIONS INFANTS 0 A 3 ANYS SERVEI ESCOLARITAT I CRIANÇA LLAR D INFANTS, 2023-2026"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/326ac696-16ce-4d4e-9bac-2dd11c3a4e72"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpnqDliCkaJsX238CchV9hRKRBlDeTIN6C2sNepPWcMW0TCoEaN0By4TxULXP21mtWxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgjEEF3lAxoF5C3NKxXePJZLJwuT6AN27i7nPAbPqJaBcBY3jdHWgwiFdnOEmum0nGxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 2264
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "ANNEX1_Ubicacions PdC"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/94dae35d-31ae-433c-96ae-995e7ac723f8"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu_2sCSvZMr0OogsxqT1hLcPixgt6sQD64sK6bPDDJhHjWVBpjbphwW0MTG0DPmE-mxBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj6LSCZhBlhnSWRRA6Ov3HYgliKzRay3b0I1QbFml96GamkI-LeDUkROD_x1IoaJh2xBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 294
 extraccio: "text-natiu"

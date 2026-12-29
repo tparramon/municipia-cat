@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "EDICTE INFORMACIÓ PUBLICA EXP 64-2025"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/de362978-8f4a-41dc-a2f2-2035aaf31b90"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJisdKA2qiUmH7G1qkWB12uzJ56I34eYKyNNUqqHBdqddwBR1X5SY1ZVauU_Lt0NvdWxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqHoQntEc2jO5th5fVSXyI0SZf3kCcjlplRWWCSKKRlAhEDO2jHzc42gQeMKOy4Oo2xBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 460
 extraccio: "text-natiu"

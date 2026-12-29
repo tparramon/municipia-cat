@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "CÒPIA DILIGÈNCIA ANNEXE FINCA JARDINS (EXPD. 416 2018)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/677e09a7-1300-4d6c-9f25-4485f0ea5cf2"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmdi9AQYVGn1OKiwj4gg6CzRj9jW5-symVsHydEeojc8TpcFYYo326ISACR6oEWYdmxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp3OrUhJk_xWL4wwvxbTN-beWVzmOIm2uZGUf0urgoXnKNjerv0ZIaoQJ412PiQpWGxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 694
 extraccio: "text-natiu"

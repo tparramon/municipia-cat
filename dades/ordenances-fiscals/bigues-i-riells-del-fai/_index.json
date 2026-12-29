@@ -12,9 +12,15 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/biguesiriells/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/biguesiriells/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "023",
+   "nom": "BIGUES I RIELLS DEL FAI",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2026
+  }
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 45,
-  "publicacions": 7,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "pagines": 92,
+  "publicacions": 11,
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2025,
@@ -51,6 +57,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18291657",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -120,6 +127,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18291657",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -160,6 +168,7 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18291657",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -229,6 +238,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18291657",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -269,6 +279,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20538552",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IAE",
@@ -339,6 +350,7 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20538552",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IAE",
@@ -392,6 +404,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22386621",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -445,6 +458,164 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-2026-5f06c6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança de contribucions especials (BOPB 0)",
+   "data": "2026-12-21",
+   "url": "http://bop.diba.cat/anunci/4028023",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4028023",
+   "fitxer": "documents/OF-2026-5f06c6.md",
+   "pagines": 77,
+   "paraules": 9332,
+   "sha256": "b0541246a2f9f6d1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (77 pàgines). S'ha transcrit el que fa referència a Bigues i Riells del Fai (pàg. 18–19, 25–26, 36–37, 43–44, 51–52, 56–57, 59–60, 69–70, 75–77); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "18–19, 25–26, 36–37, 43–44, 51–52, 56–57, 59–60, 69–70, 75–77",
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22386621",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "24"
+     ],
+     "TX-RESIDUS": [
+      "20"
+     ],
+     "TX-DOCUMENTS": [
+      "12"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança de contribucions especials",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-e2517d",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "e2517df665ff3263",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "023",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-e70fe9",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "e70fe91e03498591",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "023",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-873d80",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 0,
+   "sha256": "873d802187627f38",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "023",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2026
    }
   }
  ]

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Òscar Rodríguez"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c21c4d62-d963-4399-90b8-f1b8299750a4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn0HTaP4DsuxkfJWfnVQ-wQQzgAdl8GnIboQYu37iH9Tv99nlISpMtN13DyqXsrjsWxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv9C5w0JKjqqRWJPj_gJMibCsuSqY_uxxW6DLKL_AZtYnLUU0uJ8SoFOBSJwIhy7smxBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 515
 extraccio: "text-natiu"

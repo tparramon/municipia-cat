@@ -1,0 +1,148 @@
+---
+id: "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--2b9834"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+municipi: "08022"
+titol: "Cost de les campanyes institucionals 2019"
+url: "https://seu-e.cat/documents/2646871/6649897/Cost+de+les+campanyes+institucionals+2019/79c04f0e-fd03-45bc-a3db-6934fb160dbb"
+data: "2019"
+pdf: "https://seu-e.cat/documents/2646871/6649897/Cost+de+les+campanyes+institucionals+2019/79c04f0e-fd03-45bc-a3db-6934fb160dbb"
+pagines: 3
+paraules: 2706
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **COST DE LES CAMPANYES INSTITUCIONALS 2019** 
+
+Data actualització: 16/10/2019 
+
+|**Data**<br>**Nom**<br>|**Concepte**<br>|**Import IVA inclòs**<br>|
+|---|---|---|
+|27/03/2019 BIFIDUS PRODUCCIONS S.L. (RADIO BERGA)<br>27/06/2019 BIFIDUS PRODUCCIONS S.L. (RADIO BERGA)|AOC:57957572 REVISTA AQUI BERGUEDA Nº89 / Programació Teatre Municiapl de Berga Febrer/Abril 2019<br>AOC:60899483 REVISTA AQUI BERGUEDA Nº91|363,00<br>453,75|
+|15/10/2019 BIFIDUS PRODUCCIONS S.L. (RADIO BERGA)|CULTURA_ SONA B_ REVISTA AQUI BERGUEDA Nº94 / CAMPANYA PUBLICARIA SONA B / NºOPERACIO-220190005431|453,75|
+|**Total BIFIDUS PRODUCCIONS S.L. (RADIO BERGA)**||1.270,50|
+|29/04/2019 CASALS IMPREMTA (Antoni Galisteo Casals)|IMPRESSIÓ 40 CARTELLS A3 COLOR 3 SESSIONS DEL CICLE GAUDÍ (GENER, FERBER, MARÇ TOTAL 120 UNIT|87,12|
+|**Total CASALS IMPREMTA (Antoni Galisteo Casals)**||87,12|
+|16/09/2019 CASTILLA TRASERRA, LAURA|JOVENTUT_ Disseny activitats Revetlla Patumaire. AD: 220190005386|145,00|
+|**Total CASTILLA TRASERRA, LAURA**||145,00|
+|12/08/2019 CORPORACIO CATALANA DE MITJANS AUDIOVISUALS S.A. (TV3)<br>|Facturació publicitat :  31/07/2017  COMANDA Nº31.531-AJUNTAMENT DE BERGA|2.014,21<br>|
+|**Total CORPORACIO CATALANA DE MITJANS AUDIOVISUALS S.A. (TV3)**||2.014,21|
+|09/09/2019 DE HARO VIÑAS, RAÜL<br>|APATUM  Desenvolupament complet App de la Patum de Berga (informació + geolocalització).  / Contracte administratiu<br>|4.059,80<br>|
+|09/09/2019 DE HARO VIÑAS, RAÜL|APATUM  Desenvolupament complet App de la Patum de Berga (informació + geolocalització).  / Contracte administratiu|574,50|
+|**Total DE HARO VIÑAS, RAÜL**||4.634,30|
+|<br>16/09/2019 Forradelles Subias, Montse|JOVENTUTDisseny i il·lustracions etiquetes d'aigua #patumaigua|220,00|
+|15/10/2019 Forradelles Subias, Montse<br>|FESTES_  DISSENY PROGRAMA ELOIS|620,00<br>|
+|**Total Forradelles Subias, Montse**<br>12/08/2019 GODO STRATEGIES S.L.U|DIFUSIÓ DE LA FIRA DE MAIG 2019 A RAC 1.<br>|840,00<br>941,38|
+|12/08/2019 GODO STRATEGIES S.L.U|DIFUSIÓ DE LA FIRA DE MAIG 2019 A RAC 1.|36,30|
+|16/09/2019 GODO STRATEGIES S.L.U|FIRA MAIG_ 01.05.2019-RAC1 Loc MAN-AJ. BERGA-FIRA MAIG-R1 MR ( 01.05.2019-RAC1 Loc MAN-AJ. BERGA-FIRA MAIG-R1|326,70|
+|**Total GODO STRATEGIES S.L.U**||1.304,38|
+|20/05/2019 GUINO ROTGERS S.L.|AOC:58828838 IMPRESSIO MATERIAL DIFUSIO TEATRE MUNICIPAL DE BERGA. Febrer-Abril 2019. 2 Cartells A2 / 180 Cartells A3 pl|923,23|
+|15/10/2019 GUINO ROTGERS S.L.|FESTES_ MATERIAL PROMOCIONAL DE LA""LA PATUM""|2.013,86|
+|09/09/2019 GUINO ROTGERS S.L.|CULTURA_ LLIBRE""THE PATUM IN DANGER"".  Referencia 22019002684. 1000 Llibres 18*25.5cm. Vetical 36 pàgines a color|2.958,80|
+|**Total GUINO ROTGERS S.L.**||5.895,89|
+|03/06/2019 GUIXE ANGLES, MARIA ANTONIA|readaptació ill·lustracions, disseny marxandatge campanya vull la nit i xapes nou disseny|783,34|
+|<br>03/06/2019 GUIXE ANGLES, MARIA ANTONIA|<br>readaptació ill·lustracions, disseny marxandatge campanya vull la nit i xapes nou disseny|110,85|
+|03/06/2019 GUIXE ANGLES, MARIA ANTONIA|DISSENY CARTELLERA FORMACIO ENTITATS|84,80|
+|03/06/2019 GUIXE ANGLES, MARIA ANTONIA|DISSENY CARTELLERA FORMACIO ENTITATS|12,00|
+|19/09/2019 GUIXE ANGLES, MARIA ANTONIA<br>|AOC:64565998 Disseny i maquetació de flyer en ocasió de Patum, en base a creativitats existents / Disseny i maquetació d<br>|665,50<br>|
+|19/09/2019 GUIXE ANGLES, MARIA ANTONIA<br>19/09/2019 GUIXE ANGLES, MARIA ANTONIA|AOC:64566015 Disseny i maquetació de material de campanya""Vull la Nit""per a mitjans de comunicació en base a creativit<br>AOC:64566015 Disseny i maquetació de material de campanya""Vull la Nit""per a mitjans de comunicació en base a creativit|63,60<br>9,00|
+|<br>**Total GUIXE ANGLES, MARIA ANTONIA**||1.729,09|
+|15/10/2019 HUCH CAMPRUBI, JAUME|PATUM _Talonaris Salts de Plens / Referència AD: 22019002965|394,94|
+|15/10/2019 HUCH CAMPRUBI, JAUME|CULTURA_Patum. Impressió quadríptics Sardanes de Corpus / Referència: 22019003065|475,26|
+|**Total HUCH CAMPRUBI, JAUME**||870,20|
+|<br>16/09/2019 IDEA&ENGINY|AOC:65431964 Programa i cartell Sona B-Disseny i maquetació|290,40|
+|**Total IDEA&ENGINY**<br>||290,40<br>|
+|19/04/2019 Joan Francesc Bonet Ruiz|IMPRESSIO CARTELLS TALLER SKATE NADAL|38,42|
+|19/04/2019 Joan Francesc Bonet Ruiz|500 FULLETONS A5 A TOT COLOR-CAMPANYA FESTES NO SEXISTES CAP D'ANY|96,88|
+|03/06/2019 Joan Francesc Bonet Ruiz|Làmines de dibuix Concurs de cartells Patum infantil|75,38|
+|03/06/2019 Joan Francesc Bonet Ruiz|TRIPTICS 400 ANY ADMINISTRADORS I ADMINITRADORES|39,70|
+|03/06/2019 Joan Francesc Bonet Ruiz|TRIPTICS 400 ANY ADMINISTRADORS I ADMINITRADORES|189,03|
+|19/04/2019 Joan Francesc Bonet Ruiz|FESTES REIS_CARTELLS, FANALETS I ACREDETACIONS|297,99|
+|03/06/2019 Joan Francesc Bonet Ruiz|Impressió material promocional Carnaval|730,10|
+|03/06/2019 Joan Francesc Bonet Ruiz<br>|Impressió campanya vull la nit.315 cartells A3 a tot color<br>|174,03<br>|
+|03/06/2019 Joan Francesc Bonet Ruiz|IMPRESSIÓ CARTELLS A3 tot color_Concert Pupil·les Campanya 8 de març_Vull La Nit|67,52|
+|27/06/2019 Joan Francesc Bonet Ruiz<br>26/06/2019 Joan Francesc Bonet Ruiz|7 acreditacions PVC _ Concert Pupil·les<br>Sobres americans|20,57<br>93,63|
+|16/09/2019 Joan Francesc Bonet Ruiz|AOC:62711145 ÀREA DE JOVENTUT  taller skate treball amb joves 100 cartells A-3 a tot color|67,52|
+|09/09/2019 Joan Francesc Bonet Ruiz|AOC:62710876 FESTIVITAT DE SANT MARC 50 Cartells A-3 a tot color|38,42|
+|09/09/2019 Joan Francesc Bonet Ruiz|EDUCACIÓ JORNADA DE PORTES OBERTES Escola Bressol Flor de Neu 40 cartells A-3 a tot color|32,28|
+|16/09/2019 Joan Francesc Bonet Ruiz|_<br>AOC:62711305 CAMPANYA TALLERS SETMANA SANTA AMB JOVES 100 cartells A-3 a tot color / 2000 fulletons 4+4 tintes tamany A-|186,53|
+|15/10/2019 Joan Francesc Bonet Ruiz|<br>FESTES_ PATUM 2019 1.000 cartells de La Patum i 500 cartells de La Patum Infantil, 4+0 tintes, de 38x60 cm / 700 pr|3.094,01|
+|09/09/2019 Joan Francesc Bonet Ruiz|EDUCACIÓ _MERCAT DE COOPERATIVES ESCOLARS DEL BERGUEDÀ 2000 fulletons 15x15cm. paper de 120grs. 4+4 tintes<br>|286,66|
+|16/09/2019 Joan Francesc Bonet Ruiz|AOC:64780947 ORQUESTRES DE SUPERFILHARMÒNICS 70 cartells A-3-4+0 tintes paper de 120grs. / INTERCANVI-CORO AURORA-|31481|
+|<br>09/09/2019 Joan Francesc Bonet Ruiz|, <br>ARXIU COMARCAL DEL BERGUEDÀ TARGETONS EXPOSICIÓ PATUM XAVIER GASSÓ 60 A-5-4+4 tintes cartolina de 300grs.|,<br>35,82|
+|15/10/2019Joan Francesc Bonet Ruiz|<br>PARTICIPACIÓ CIUTADANAPATUM3300 rorames PATUM (reetició)|89540|
+|<br>15/10/2019 Joan Francesc Bonet Ruiz|__ pg  p<br>CULTURA_ ARXIU COMARCAL 170 sobres 229 x 324mm. / 8 boligrafs|,<br>20,00|
+|15/10/2019 Joan Francesc Bonet Ruiz<br>|CULTURA_ SONAB-festival dels vespres d'estiu Berga 2019 250 cartells 4+0 tintes tamany 21x60cm. paper de 150grs. /|478,40<br>|
+|**Total Francesc Bonet Ruiz**<br>27/03/2019 LA PATUMAIRE EDICIONS S.L.|FESTES REIS_ IMPRESSIÓ 600 ENGANXINES REIS|7.273,10<br>101,64|
+
+<!-- pàgina 2 -->
+
+|01/07/2019 LA PATUMAIRE EDICIONS S.L.<br>**Total LA PATUMAIRE EDICIONS SL**|80 cartells A3 i 20 cartells A2 dels Elois del 2017. El val de comanda ja estava fet amb número 31.713|106,48<br>20812|
+|---|---|---|
+|**..**<br>26/06/2019 LLARGUES ESCLUSA, ANTONI|DISSENY CARTELL JORNADA PARTICIPATIVA ESPAI JOVE|,<br>70,50|
+|26/06/2019 LLARGUES ESCLUSA, ANTONI<br>**Total LLARGUES ESCLUSA ANTONI**|DISSENY CARTELL JORNADA PARTICIPATIVA ESPAI JOVE|498,20<br>56870|
+|**,**<br>03/06/2019 MENDEZ MARTINEZ, CRISTINA|disseny i creació cartells 8.03.19|,<br>333,90|
+|03/06/2019 MENDEZ MARTINEZ, CRISTINA<br>**Total MENDEZ MARTINEZ, CRISTINA**|disseny i creació cartells 8.03.19|47,25<br>381,15|
+|19/04/2019 MORALES&MASCARELLA SCP<br>19/04/2019MORALES&MASCARELLA SCP|AOC:55696587 Publicitat a NacióBerguedà de la Fira del Joc i de Nadal de Berga. Intersitial + columna + disseny<br>AOC:55696595 Publicitat a NacióBeruedà de les Jornades articiatives joves Intersitial  col 1  dissen|255,61<br>33880|
+|<br>11/10/2019 MORALES&MASCARELLA SCP|g    pp .  +   + y<br>ÀREA COMNICA Publicitat a NacióBerguedà de la programació teatral (febrer-abril). Intersitial + columna 2 x 5 + disseny|,<br>608,03|
+|09/09/2019 MORALES&MASCARELLA SCP<br>16/09/2019 MORALES&MASCARELLA SCP<br>|FIRA MAIG_Factura de publicitat a NacióBerguedà de la Fira de Maig de Berga. Intersitial + columna 1<br>JOVENTUT_ Publicitat a NacióBerguedà de la campanya Vull la Nit, de Patum. Billboard + disseny interactiu dels bàners<br>|689,70<br>285,56<br>|
+|15/10/2019 MORALES&MASCARELLA SCP|CULTRA_ SONA B_Publicitat a NacióBerguedà de la campanya de Sona B Veu + disseny dels baners|494,29|
+|**Total MORALES&MASCARELLA SCP**||267199|
+|<br>16/09/2019 PREPOSTPRINT S.L. (LA COPISTERIA)|ÀREA INCLUSIÓ_CARTELLS I PROGRAMES""A LES TARDES JUGA AL CARRER""|.,<br>56,00|
+|19/09/2019 PREPOSTPRINT S.L. (LA COPISTERIA)|FIRA JOC I NADAL_ CARTELLS, BUTLLETES I FLUERS|616,70|
+|07/03/2019 PREPOSTPRINT S.L. (LA COPISTERIA)<br>07/03/2019 PREPOSTPRINT S.L. (LA COPISTERIA)|100 CARTELLS A3 SALVADOR VINYES CLAU AGORA (TURISME)<br>CARTELLS A3 SALVADOR VINYES BUST COMTE FIGOLS<br>|85,00<br>85,00|
+|12/08/2019 PREPOSTPRINT S.L. (LA COPISTERIA)|3 CÒPIES COLOR A3 PLASTIFICADES PLANS OCUPACIÓ.|1200|
+|<br>12/08/2019 PREPOSTPRINT S.L. (LA COPISTERIA)<br>|_<br>DEPT. RENDES_ PLASTIFICACIÓ DOCUMENTS<br>|,<br>15,90<br>|
+|19/09/2019 PREPOSTPRINT S.L. (LA COPISTERIA)|Impressió a color fitxes A3 experimentació sensibilització|54,40|
+|<br>19/09/2019 PREPOSTPRINT S.L. (LA COPISTERIA)<br>|<br>Impressió de cartells i díptics Memorial Jacint Codina 2019<br>|87,40<br>|
+|16/09/2019 PREPOSTPRINT S.L. (LA COPISTERIA)|CARTELLS I TRÍPTICS DEL PROJECTE COMPARSA DEL MES.<br>|567,61|
+|16/09/2019 PREPOSTPRINT S.L. (LA COPISTERIA)<br>**Total PREPOSTPRINT SL (LA COPISTERIA)**|IMPRESSIÓ POSTALS I CARTELLS DE LA PEÇA DEL MES.|230,00<br>181001|
+|**..**<br>29/04/2019 PUIG RODRIGUEZ, ANNA EMILIA|disseny i maquetació triptic A3 i presparació material per penjar al web i xarxes socials 400 anys administradors|.,<br>127,50|
+|29/04/2019 PUIG RODRIGUEZ, ANNA EMILIA<br>**Total PUIG RODRIGUEZ, ANNA EMILIA**|disseny i maquetació triptic A3 i presparació material per penjar al web i xarxes socials 400 anys administradors|22,50<br>150,00|
+|12/08/2019 REGIO 7 EDICIONS INTERCOMARCALS|AOC:60940771 Publicidad: A0000359609 Tamaño: 4X2 EDICTE-PRO. ELS PEDREGALS-AJ. DE BERGA-26/03/2019 ( _ )|377,52|
+|27/06/2019 REGIO 7 EDICIONS INTERCOMARCALS<br>|AOC:60940758 Publicidad: A0000359789 Tamaño: 1X1 ESQUELA AGUSTÍ FERRER-AJ DE BERGA-30/03/2019 ( _ )<br>|239,58<br>|
+|19/09/2019 REGIO 7 EDICIONS INTERCOMARCALS|AOC:62827965 Publicidad: A0000360264 Tamaño: 1X1 FIRA DE MAIG DE BERGA-03/05/2019 ( _ )<br>|484,00|
+|19/09/2019 REGIO 7 EDICIONS INTERCOMARCALS<br>12/08/2019REGIO 7 EDICIONS INTERCOMARCALS|AOC:64065634 Publicidad: A0000360933 Tamaño: 4X2 EDICTE-DESAFECTACIÓ FINCA HOSPITAL-AJ. DE BERGA-23/05/2019 ( _ )<br>AOC62260122 Pbliidd A0000359792 Tñ 6X3 FIRA DE MAIG DE BERGA27/04/2019|377,52<br>12100|
+|<br>|: uca:  amao:-( _ )<br>|,<br>|
+|16/09/2019 REGIO 7 EDICIONS INTERCOMARCALS|CARLINADA _ Publicidad: A0000361230 Tamaño: 1X1 LA CARLINADA-AJUNTAMENT DE BERGA-29/06/2019 ( _ )|484,00|
+|16/09/2019REGIO 7 EDICIONS INTERCOMARCALS|ÀREA JOVENTUTTamaño: 6X3 AJUNTAMENT DE BERGA-FESTES LLIURES DE SEXISME-15/06/2019 (  )|10890|
+|<br>16/09/2019 REGIO 7 EDICIONS INTERCOMARCALS|_ _<br>ÀREA JOVENTUT_ Publicidad: A0000361424 Tamaño: 6X3 AJUNTAMENT DE BERGA-FESTES LLIURES DE SEXISME-22/06/2019 ( _ )|,<br>108,90|
+|16/09/2019 REGIO 7 EDICIONS INTERCOMARCALS|CULTURA: SOBA BPublicidad: A0000361565 Tamaño: 1X1 SONAB-AJUNTAMENT DE BERGA-20/06/2019 (  )|242,00|
+|16/09/2019 REGIO 7 EDICIONS INTERCOMARCALS<br>|__<br>CULTURA_ SONA B_ Publicidad: A0000361583 Tamaño: 4X3 SONAB-AJUNTAMENT DE BERGA (DIA 27)-27/06/2019 ( _ )<br>|121,00<br>|
+|15/10/2019 REGIO 7 EDICIONS INTERCOMARCALS|CULTURA _ SONA B_PUBLICITAT 4-11-25-18 JULIOL 2019.|484,00|
+|15/10/2019 REGIO 7 EDICIONS INTERCOMARCALS<br>**Ttl REGIO 7 EDICIONS INTERCOMARCALS**|CULTURA_ Publicidad: A0000362014 Tamaño: 4X3 SONAB-AJUNTAMENT DE BERGA-31/07/2019 ( _ )|121,00<br>326942|
+|**oa**<br>03/06/2019 RIU PUIG, FERMI|Inserció de publicitat de la programació carnestoltes revista Tasta|.,<br>133,10|
+|03/06/2019 RIU PUIG, FERMI<br>|Inserció de publicitat de la programació del teatre municipal de febrer-abril, a la revista Tasta<br> '|133,10<br>|
+|16/09/2019 RIU PUIG, FERMI<br>**Total RIU PUIG, FERMI**|FIRA MAIG_DIFUSIÓ DE LA FIRA DE MAIG A LA REVISTA TASTA.CAT DEL MES DABRIL .|157,30<br>423,50|
+|<br>19/04/2019 TELEVISIÓ DEL BERGUEDA SL<br>|AOC:55541921 PROGRAMA CULTURA SEGONS / EXPEDIENT 115/08/33 / CORRESPONENT AL MES / DE DESEMBRE 2018 / PUBLICITAR DIFEREN<br>|459,80<br>|
+|19/04/2019 TELEVISIÓ DEL BERGUEDA SL<br>|AOC:57634775 PROGRAMA CULTURA SEGONS / EXPEDIENT 115/08/33 / CORRESPONENT AL MES / DE GENER 2019 / PUBLICITAR DIFERENTS|459,80|
+|27/06/2019TELEVISIÓ DEL BERGUEDA SL|AOC:60797182 PROGRAMA CULTURA SEGONS / EXPEDIENT 115/08/33 / CORRESPONENT AL / MES DE MARÇ 2019 / PUBLICITAR DIFERENTS A|45980|
+|<br>27/06/2019 TELEVISIÓ DEL BERGUEDA SL<br>|<br>AOC:62178516 PROGRAMA CULTURA SEGONS / EXPEDIENT 115/08/33 / CORRESPONENT AL MES / D'ABRIL 2019 / PUBLICITAR DIFERENTS A|,<br>459,80|
+|09/09/2019 TELEVISIÓ DEL BERGUEDA SL<br>11/10/2019TELEVISIÓ DEL BERGUEDA SL|PATUM_CABLE DE VIDEO SDI SO TV / IMPORT TOTAL<br>CULTURA PROGRAMA TV CULTURA  DE MAIG 2019 / PUBLICITAR DIFERENTES|544,50<br>45980|
+|<br>11/10/2019 TELEVISIÓ DEL BERGUEDA SL<br>|_<br>CULTURA_ PROGRAMA TV CULTURA SEGONS / EXPEDIENT 115/08/33  / MES DE JUNY 2019 / PUBLICITAR DIFERENTS A|,<br>459,80|
+|**Total TELEVISIÓ DEL BERGUEDA SL**||3.303,30|
+|03/06/2019 TORRES LEON, RUBEN<br>|PUBLICITAT PROGRAMACIÓTEATRE MPL FEBRER/ABRIL 2019.<br>|210,80<br>|
+|03/06/2019 TORRES LEON, RUBEN|PUBLICITAT PROGRAMACIÓTEATRE MPL FEBRER/ABRIL 2019.|37,20|
+|16/09/2019TORRES LEON RUBEN|CARNESTOLTES disseny material promocional Carnaval 2019|31025|
+|,<br>16/09/2019 TORRES LEON, RUBEN|.<br>CARNESTOLTES disseny material promocional Carnaval 2019.|,<br>54,75|
+|15/10/2019 TORRES LEON, RUBEN|CULTURA il·lustració patum in danger-primera edició-|461,25|
+|11/10/2019 TORRES LEON, RUBEN<br>|COMUNICACIÓ_Disseny del material de difusió de la campanya'Salut a l'estiu'de 2019<br> ' ''|193,80<br>|
+|11/10/2019 TORRES LEON, RUBEN<br>15/10/2019 TORRES LEON, RUBEN|COMUNICACIÓ_Disseny del material de difusió de la campanyaSalut a lestiude 2019<br>CULTURAIL.L.USTRACIÓ CARTELL I MATERIAL PROMOCIONAL PATUM IN DANGER 1A EDICIÓ|34,20<br>8,85|
+|<br>15/10/2019 TORRES LEON, RUBEN<br>09/09/2019 TORRES LEON, RUBEN|_<br>CULTURA_IL.L.USTRACIÓ CARTELL I MATERIAL PROMOCIONAL PATUM IN DANGER 1A EDICIÓ<br>CARLINADA_ DISSENY CARTELLS, PROGRAMES I BÀNNERS CARLINADA 2019|50,15<br>44,70|
+|09/09/2019 TORRES LEON, RUBEN<br>|CARLINADA_ DISSENY CARTELLS, PROGRAMES I BÀNNERS CARLINADA 2019|253,30<br>|
+|**Total TORRES LEON, RUBEN**<br>27/06/2019 VINYES REIG, SALVADOR<br>27/06/2019VINYES REIG SALVADOR|FIRA STA TECLA_ CARTELL TRIPTICS I ADAPTACIONSPUBLICITAT<br>FIRA STA TECLA CARTELL TRIPTICS I ADAPTACIONSPUBLICITAT|1.659,25<br>45,00<br>31800|
+|,<br>03/06/2019 VINYES REIG, SALVADOR|_<br>SENYALITZACIÓ TURISTICA RUTA CARLINA<br>|,<br>10.500,00|
+|03/06/2019 VINYES REIG, SALVADOR<br>09/09/2019VINYES REIG SALVADOR|SENYALITZACIÓ TURISTICA RUTA CARLINA<br>AOC63276309 FIRA MAIG 2019tt iió i diió|1.485,85<br>39750|
+|,<br>09/09/2019 VINYES REIG, SALVADOR|:   _munage exposc  coornac<br>AOC:63276309 FIRA MAIG 2019_muntatge exposició i coordinació|,<br>2.809,00|
+
+<!-- pàgina 3 -->
+
+|09/09/2019 VINYES REIG, SALVADOR|FIRA DE MAIG Disseny gràfic per la fira de Maig 2019|795,00|
+|---|---|---|
+|15/10/2019 VINYES REIG, SALVADOR|PATUM _DISSENY VARIS SALVADOR VINYES  PATUM2019:  Personalització de títols i diplomes (3 models: patumaire, admin|239,58|
+|09/09/2019 VINYES REIG, SALVADOR|FIRA DE MAIG Disseny gràfic per la fira de Maig 2019|112,50|
+|**Total VINYES REIG, SALVADOR**||16.702,43|
+

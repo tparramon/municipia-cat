@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Aprovació fixació sessions ordinàries Ple (JG)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/d3281d96-e74f-4e6f-ba35-b77cab6dd182"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkSMjIAUwpCt6ffmx-jPNd7DFpLXpXTWaefH1PVIWPvh68FLX29d0CNEx9w_3roA8WxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkuZ327WLr9XAb0ENfBKmew6E6fR1fMPu2QY4Xq_iEQ8vhDnTc6cOkcGI14D9vDue2xBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 650
 extraccio: "text-natiu"

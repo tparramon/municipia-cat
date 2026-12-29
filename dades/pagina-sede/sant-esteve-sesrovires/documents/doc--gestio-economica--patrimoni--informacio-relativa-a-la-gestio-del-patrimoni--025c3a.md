@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "ESCRIPTURA 1351 (AGRUPACIÓ DE FINQUES I RECTIFICACIÓ DE SUPERFÍCIE, SEGREGACIÓ DE FINCA I DECLARACIÓ D&#039;OBRA ANTIGA ACABADA I DESCRIPCIÓ DE RESTA) FINQUES CA N&#039;AMAT"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/77f2211b-91a2-4aa8-8d61-a023a85ea375"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiawGfh6Cu6I9aMBZep9G0E0WcO5sEA4B4kyCKpzTUm1PF8yiutqX6fjnzD3vgNtKmxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlBXGopwrvz0ZLpsDT03PKvAMApNIiX69okxwv5Mm_oS57q8CrfW00dOdqyhk5WWsWxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 118
 paraules: 27267
 extraccio: "mixt"

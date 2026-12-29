@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT D&#039;USOS DELS GEGANTS DE SANT ESTEVE"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/014424b6-3fe2-432a-8ea5-85672b6b56bb"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkwua64Cmho0Ag9_E2juM47ZNcK8ghJsZYJetoD4CvHzHoMRe_QGzxsHi1VuaeW1uWxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJndzkwWosdv2ikQ378R6y3r5lPmfwJ4gJdSW2FkJdsBGusIfF0YS3RBleCB8KweViWxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1063
 extraccio: "text-natiu"

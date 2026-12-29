@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Creacio i composicio de la Junta de Regidors/es"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/bb4cf49c-9f2b-4792-8d7c-d15cab22aa8a"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJssBk-4pVpsN-VvTJvKxDQDWrFq2mHGAPKxHvAhHfXy_gNkTlUV6gxJilbXMewrL0GxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtHaVnyg2x06bS3jBhTi5gPJr2QLk8SyofYVeiOcqCXtZt_cXuYjC9IEE2l97A9sqmxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 575
 extraccio: "text-natiu"

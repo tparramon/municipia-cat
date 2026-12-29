@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08208"
 titol: "CB016-2025 Aprovacio inicial Projecte reforç estructural coberta Pavelló - Exp 2241-2024"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c49fa73a-a259-47ac-931f-a24b3d952aaf"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmMNHgeTuobXken569cWbifaJ2XknCYPSUf-fDXaVfEnKVptWLLZ7zqyAIW7IzEL-WxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvzBZXW8J6kf7OdpkOt5x-aVIEfUN_ACvlMsn4Gh440GNxj_Pxwb7KKctYgiN93INGxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 16
 paraules: 6254
 extraccio: "text-natiu"

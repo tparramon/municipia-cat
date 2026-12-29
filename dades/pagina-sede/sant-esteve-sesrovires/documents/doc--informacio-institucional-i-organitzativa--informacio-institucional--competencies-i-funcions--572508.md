@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord aprovació constitució &quot;Comitè Tècnic Municipal de Sequera&quot;"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/3e7ab771-65fa-4e42-9f68-919244444e0e"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm94e6XBLuZQTpnXNGDkmEZlC71ZcofYNAmASX56MbjJ55gnwAQjWgeJS5lPV2DI4GxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkEqvCyj4CS02udAfMI5qXSZTYRz5ZeA6yDDKk-LoW3u6xtr5TIPnO6Lm4-VMklVW2xBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 809
 extraccio: "text-natiu"

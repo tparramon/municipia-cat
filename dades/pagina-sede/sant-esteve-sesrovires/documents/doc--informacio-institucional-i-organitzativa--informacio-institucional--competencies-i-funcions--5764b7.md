@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Informe_JA027-2025 APROVACIO PROJECTE CLIMATITZACIO I VENTILACIO CENTRE GERONTOLOGIC"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/7711c97e-c306-4353-956d-e453e82fedc6"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg0aZlB2p6me9E5w5Lf9ASbrPXDuIlWTgwvlxxWA8FgY2HmdwYVJvJa55YuwqSRYiWxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv4pQY6_j13BwAOmndU50YSWOhvnNJ1ZmqpxmYLalSfOIk-aYFaGaKCaFPxES2Qjn2xBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 12
 paraules: 3940
 extraccio: "mixt"

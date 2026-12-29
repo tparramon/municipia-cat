@@ -1,0 +1,449 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--0472fa"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+municipi: "08262"
+titol: "Annex"
+url: "https://seu-e.cat/documents/2576402/21747366/ANNEX+PLA+LOCAL+DE+SEGURETAT.pdf/fc591b16-dfae-426c-b8b3-4005a4ced0f7"
+pdf: "https://seu-e.cat/documents/2576402/21747366/ANNEX+PLA+LOCAL+DE+SEGURETAT.pdf/fc591b16-dfae-426c-b8b3-4005a4ced0f7"
+pagines: 4
+paraules: 570
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+27
+29
+31
+33
+35
+37
+15
+13
+16
+18
+20
+40
+26
+28
+30
+23
+38
+42
+39
+41
+S-47
+TERRASSA
+TERRASSA
+TERRASSA
+R-303
+R-101
+R-101
+P
+AV. SECRETARI CANAL
+C. CASTELLET
+43
+2
+44
+48
+50
+54
+56
+60
+64
+66
+68
+70
+49
+51
+53
+61
+65
+67
+45
+47
+71
+73
+75
+77
+79
+74
+76
+78
+80
+82
+55
+TERRASSA
+TERRASSA
+TE
+R-400
+R-101
+R-101
+P
+P
+R-101
+STOP
+P
+MOTOS
+R-101
+R-2
+STOP
+C. GENERAL PRIM
+C. MESTRA
+CARME BALDELLÓ
+R-2 STOP
+STOP
+C-D
+S-47
+57
+43
+91
+92
+94
+96
+98
+100
+102
+110
+112
+114
+9
+81
+83
+82
+84
+86
+88
+90
+106
+108
+TERRASSA
+TERRASSA
+P
+S-48
+S-47
+R-101
+R-303
+R-2
+STOP
+R-101
+R-2
+R-101
+P
+P
+P
+R-2 STOP
+R-101
+STOP
+R-101
+S-48
+S-47
+S-47
+P
+MOTOS
+STOP
+C. PRIMER
+DE MAIG
+C. MESTRE
+MASSANA
+C. BARCELONA
+STOP
+C-D
+S-47
+S-48
+S-48
+R-100
+excepte serveis
+
+<!-- pàgina 2 -->
+
+27
+29
+31
+33
+35
+37
+15
+13
+16
+18
+20
+40
+26
+28
+30
+23
+38
+42
+39
+41
+S-47
+TERRASSA
+TERRASSA
+TERRASSA
+R-303
+R-101
+R-101
+P
+AV. SECRETARI CANAL
+C. CASTELLET
+43
+2
+44
+48
+50
+54
+56
+60
+64
+66
+68
+70
+49
+51
+53
+61
+65
+67
+45
+47
+71
+73
+75
+77
+79
+74
+76
+78
+80
+82
+55
+TERRASSA
+TERRASSA
+TE
+R-400
+R-101
+R-101
+P
+P
+R-101
+STOP
+P
+MOTOS
+R-101
+R-2
+STOP
+C. GENERAL PRIM
+C. MESTRA
+CARME BALDELLÓ
+R-2 STOP
+STOP
+C-D
+S-47
+57
+43
+91
+92
+94
+96
+98
+100
+102
+110
+112
+114
+9
+81
+83
+82
+84
+86
+88
+90
+106
+108
+TERRASSA
+TERRASSA
+P
+S-48
+S-47
+R-101
+R-303
+R-2
+STOP
+R-101
+R-2
+R-101
+P
+P
+P
+R-2 STOP
+R-101
+STOP
+R-101
+S-48
+S-47
+S-47
+P
+MOTOS
+STOP
+C. PRIMER
+DE MAIG
+C. MESTRE
+MASSANA
+C. BARCELONA
+STOP
+C-D
+S-47
+S-48
+S-48
+R-100
+excepte serveis
+
+<!-- pàgina 3 -->
+
+27
+29
+31
+33
+35
+37
+15
+13
+16
+18
+20
+40
+26
+28
+30
+23
+38
+42
+39
+41
+S-47
+TERRASSA
+TERRASSA
+TERRASSA
+R-303
+R-101
+R-101
+P
+AV. SECRETARI CANAL
+C. CASTELLET
+43
+2
+44
+48
+50
+54
+56
+60
+64
+66
+68
+70
+49
+51
+53
+61
+65
+67
+45
+47
+71
+73
+75
+77
+79
+74
+76
+78
+80
+82
+55
+TERRASSA
+TERRASSA
+TE
+R-400
+R-101
+R-101
+P
+P
+R-101
+STOP
+P
+MOTOS
+R-101
+R-2
+STOP
+C. GENERAL PRIM
+C. MESTRA
+CARME BALDELLÓ
+R-2 STOP
+STOP
+C-D
+S-47
+57
+43
+91
+92
+94
+96
+98
+100
+102
+110
+112
+114
+9
+81
+83
+82
+84
+86
+88
+90
+106
+108
+TERRASSA
+TERRASSA
+P
+S-48
+S-47
+R-101
+R-303
+R-2
+STOP
+R-101
+R-2
+R-101
+P
+P
+P
+R-2 STOP
+R-101
+STOP
+R-101
+S-48
+S-47
+S-47
+P
+MOTOS
+STOP
+C. PRIMER
+DE MAIG
+C. MESTRE
+MASSANA
+C. BARCELONA
+STOP
+C-D
+S-47
+S-48
+S-48
+R-100
+excepte serveis
+

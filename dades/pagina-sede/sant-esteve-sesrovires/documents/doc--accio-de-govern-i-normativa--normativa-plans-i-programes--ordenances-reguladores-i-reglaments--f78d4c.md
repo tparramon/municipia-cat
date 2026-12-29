@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT DE LA GESTIÓ DEL SERVEI PÚBLIC D&#039;ABASTAMENT D&#039;AIGUA POTABLE I REGLAMENT DE LA GESTIÓ DEL SERVEI PÚBLIC DE CLAVEGUERAM I DE DEPURACIÓ DE LES AIGÜES RESIDUALS"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/a4ff9ca1-e3c2-4f7e-ac49-78c796ebaee6"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgqRbXYG84J8IdagE5jn6lgjaZQJp7wbi_eySQkawSGEF6umeH75SMZidXKFOpxESmxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqHPo2Q1EDMUs1KYhyy2UaZornlhn83xpLZOgb20HN-KDFI9friC8G6UCfvzOBWcO2xBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 126
 paraules: 48040
 extraccio: "mixt"

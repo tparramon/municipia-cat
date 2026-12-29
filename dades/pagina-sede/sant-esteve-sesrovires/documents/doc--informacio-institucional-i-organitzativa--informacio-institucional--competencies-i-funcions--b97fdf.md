@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Nova fitxa del lloc de treball - INSPECTOR-A"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f03f60fa-7460-44e3-a978-216a89dd8e04"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg0RRV1iQEbqg2U2d4YyyBgYM4gKjYyMnBlhzV8oryZGnjUOmknkxEbb3lSZYMR59mxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjrad8NxiUjzz1gh8kHtGj9oMC-m4XBpK_Z_TezR_1yZ1HzYYUM96wiP2fxEpjNBC2xBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 314
 extraccio: "text-natiu"

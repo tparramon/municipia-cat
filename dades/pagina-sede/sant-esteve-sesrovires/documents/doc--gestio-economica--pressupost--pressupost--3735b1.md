@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "MOROSITAT 4R. TRIM. 2018 - DETALL DE DADES"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/5fdd7924-bf01-4ff2-806f-955c5a73b09d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqyXSugT_djx78bAabw0eKMMlvDkWu9E-4mF5e5LmiHx2Q6GSkIZXMtRJDYzILSXtmxBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn99jWMdeVm2qNDp3pZbNyhXHAMs2JWtN9J43YTyFnWojIhsLpo2SPCOgGXt9bQAz2xBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 217
 extraccio: "text-natiu"

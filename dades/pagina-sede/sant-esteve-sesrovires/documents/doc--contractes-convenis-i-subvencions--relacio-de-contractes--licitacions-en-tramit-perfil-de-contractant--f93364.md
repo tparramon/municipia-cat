@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "08208"
 titol: "NOVA FITXA - SE 20 - Fitxa Tècnic de compres i contractació"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f800c145-f616-4af8-8b97-d570724e0e2e"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhhj8v5qzKJy43SG8BP8IQMKG383Bk1xhh3G4R9LtjaAIB4hJXTkGpv_5YhT1ALGX2xBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpxAsXcNnJdJq0zzbcMQUBk9PuBBcBRNDVz-R2MUw_o3vBLqgFLt8PUCu7V9JSG86WxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 719
 extraccio: "mixt"

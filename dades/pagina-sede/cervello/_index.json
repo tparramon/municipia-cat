@@ -4,7 +4,7 @@
   "nom": "Cervelló",
   "comarca": "Baix Llobregat",
   "provincia": "Barcelona",
-  "web": "http://www.cervello.cat",
+  "web": "https://www.cervello.cat",
   "slug_portal": "cervello"
  },
  "font": {
@@ -21,7 +21,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 3,
@@ -41,6 +41,25 @@
   "pagines_pdf": 33
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--097da0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08068",
+   "titol": "DECRET 2026-1315 [Resolució PR/2026/2987 - Disposicions Normatives (Aprovació, Modificació o Derogació)]",
+   "url": "https://cervello.eadministracio.cat/preview-document/e73f0b67-98ed-42a3-8730-c81ca09d0a86",
+   "data": null,
+   "dins_de": "https://cervello.eadministracio.cat/transparency/0d225d9d-f9ba-4cae-b866-2e6ad7f55d74/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2169,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "8d85787c979965db4dd2c76d64b65e1040ab756b5634bbbe5adb8a21e5aadf38",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--097da0.md"
+  },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a7e321",
    "classe": "document",
@@ -78,25 +97,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3bef8e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--097da0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08068",
-   "titol": "DECRET 2026-1315 [Resolució PR/2026/2987 - Disposicions Normatives (Aprovació, Modificació o Derogació)]",
-   "url": "https://cervello.eadministracio.cat/preview-document/e73f0b67-98ed-42a3-8730-c81ca09d0a86",
-   "data": null,
-   "dins_de": "https://cervello.eadministracio.cat/transparency/0d225d9d-f9ba-4cae-b866-2e6ad7f55d74/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2169,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "8d85787c979965db4dd2c76d64b65e1040ab756b5634bbbe5adb8a21e5aadf38",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--097da0.md"
   }
  ],
  "pendents": 0

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord 2ª modificació de l&#039;acord de retribucions, indemnitzacions per assistències i dietes als càrrecs electes i aportació als grups municipals pel període 2023-2027"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/848baac7-77d0-4ddf-9916-b9acd0a5cc85"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJseXCfPggMI3DT0pa8buYTfMPbt5IQYyAA7oEeMX0VduRjWkwMPJ06UqisJLhifSfGxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoFI98-6Y6ysJqMlCDtM4XAel5X2fY5VzIpfyVhGGqrOhfnh1a20cPdk8z5he7gEC2xBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1005
 extraccio: "text-natiu"

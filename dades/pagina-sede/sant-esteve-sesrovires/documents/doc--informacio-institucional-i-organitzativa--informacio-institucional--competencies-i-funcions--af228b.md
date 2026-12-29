@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Informe_Informe tècnic_CB132-2026 Aprovacio inicial Projecte reurbanització camí can Tobelleta - Exp 239-2025"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/494cad6b-5850-4131-bfb4-407a36df8021"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnhgGApjjEA6jlDkLGAIelhUV70OaFah072BhtBm7CGQzAyjeyeN3vcPWAxcpZD9pmxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtj6d5BpKG9bZJ9PAS-9_rpyiuwd7vyXJs-WKDY4-F2IP77dV8_YsTCKPyE9ZTcz7GxBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 25
 paraules: 8302
 extraccio: "text-natiu"

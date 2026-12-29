@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08208"
 titol: "Edicte convocatòria_SUBVENCIONS USUARIS MENJADOR LA GINESTA 2025-2026"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/be60e5e8-a01c-40ec-bf53-6880a9b9ff54"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkYgZd62ZD_DoOGwkg5m1JEyswJbdxp6adpwu9MptDy7zR8ZryRGU4pmntPlZUskR2xBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiHzr6nbaYxHyNsLyKntLR3xpabvLe8F0RuE9q_aEq2ikloAC4ScJKvVdanmQHVg02xBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 9
 paraules: 2964
 extraccio: "mixt"

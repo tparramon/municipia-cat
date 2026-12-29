@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "BIOGRAFIA ROSER BROSED"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/12069e51-2583-46b2-9a65-1a6db04ff0e8"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmnxtpvoYaKJt0vMYy26cb2sxSCXGDBEV8UEfiVVhynp2if_f3rSa8OaOwU95IorgmxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl56E_Wv6xfwLegAlenmTRluKlYv3DnIFHkznw7dAOwMrMCPWeeJJ-MWzUKv5OFVsGxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 316
 extraccio: "text-natiu"

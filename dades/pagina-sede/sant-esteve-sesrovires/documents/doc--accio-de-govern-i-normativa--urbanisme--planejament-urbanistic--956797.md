@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08208"
 titol: "OBRA DE REFORMA DE L&#039;ÀREA DE JOCS INFANTILS DE LA PLAÇA ROSA COMAJUNCOSA EXP. 3048-2024"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/27fb3de5-204d-4e7e-a629-f3099252e6fc"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpFxm48lTRoWMMGy5-b69ltLtauS45UJUQX4KlCY9tV3YXx35UBleTvwDbK1SVJR1mxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvs6P_NAnpJyeL-V5Y1wmbRVQpb4W9CHMw8wX2jGzWrH5F0fRreLXmhYid-jqup90GxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 792
 extraccio: "text-natiu"

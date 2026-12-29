@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Quadre amb la puntuació del complement específc del lloc de treball d&#039;Inspector-a"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/dbb36738-adbe-4966-981d-a7c53a63cb26"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpC7PWZ1D8ENyIerjj9fR2xgdlkCgTsHdByN904n18rOErkgOyj0lqCLRnWI4x_fmmxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj9_gmXbhYgCCG1_3HlAwzu1dz9P0hj0PItw-yE3m9JNvJDJJIhcio3njsUY7dpSIWxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 161
 extraccio: "text-natiu"

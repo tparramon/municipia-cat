@@ -45,7 +45,7 @@
    }
   ]
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 12,
@@ -65,25 +65,6 @@
   "pagines_pdf": 104
  },
  "documents": [
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--288ce8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25143",
-   "titol": "Anunci en el Butlletí Oficial de la Província i e-Tauler aprovació inicial",
-   "url": "https://montornesdesegarra.eadministracio.cat/preview-document/e36738b9-2106-452f-b129-ae4ad322d41b",
-   "data": null,
-   "dins_de": "https://montornesdesegarra.eadministracio.cat/transparency/c4c9b6d4-f189-415f-a4a8-a05830dbe8fa/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4174,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "cbfc419fe95c4b0d82874217daf3a359657d456502c178c8945a9ff06ea348e9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--288ce8.md"
-  },
   {
    "id": "doc--participacio--processos-participatius-en-tramit--606658",
    "classe": "document",
@@ -123,23 +104,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--49f2f2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f56d00",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--288ce8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "25143",
-   "titol": "Anunci aprovació definitiva en el [BOP] i e- Tauler",
-   "url": "https://montornesdesegarra.eadministracio.cat/preview-document/52782c03-4d12-44ac-b819-088d076cdf20",
+   "titol": "Anunci en el Butlletí Oficial de la Província i e-Tauler aprovació inicial",
+   "url": "https://montornesdesegarra.eadministracio.cat/preview-document/e36738b9-2106-452f-b129-ae4ad322d41b",
    "data": null,
-   "dins_de": "https://montornesdesegarra.eadministracio.cat/transparency/32779cce-fcb6-42f6-9204-84a262d9ffac/",
+   "dins_de": "https://montornesdesegarra.eadministracio.cat/transparency/c4c9b6d4-f189-415f-a4a8-a05830dbe8fa/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 7200,
-   "pagines": 15,
+   "paraules": 4174,
+   "pagines": 14,
    "extraccio": "text-natiu",
-   "sha256": "bfb041f18bd451a963ffc292bb6cd94d03298e1f84d247a499341fffabe48864",
+   "sha256": "cbfc419fe95c4b0d82874217daf3a359657d456502c178c8945a9ff06ea348e9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f56d00.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--288ce8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f5253a",
@@ -161,6 +142,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f5253a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f56d00",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25143",
+   "titol": "Anunci aprovació definitiva en el [BOP] i e- Tauler",
+   "url": "https://montornesdesegarra.eadministracio.cat/preview-document/52782c03-4d12-44ac-b819-088d076cdf20",
+   "data": null,
+   "dins_de": "https://montornesdesegarra.eadministracio.cat/transparency/32779cce-fcb6-42f6-9204-84a262d9ffac/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7200,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "bfb041f18bd451a963ffc292bb6cd94d03298e1f84d247a499341fffabe48864",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f56d00.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d0a56d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -178,25 +178,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d0a56d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2619a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25143",
-   "titol": "CERTIFICAT 2026-0045 [Certificat d&#039;acord Ple 01.06.26 aprovació Festes Locals 2027]",
-   "url": "https://montornesdesegarra.eadministracio.cat/preview-document/22356f6d-f844-45d7-a073-a93c7f6620e4",
-   "data": null,
-   "dins_de": "https://montornesdesegarra.eadministracio.cat/transparency/c5798c48-760c-4588-9888-093c8e931b3a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 389,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "c4765437f6090eeb27b13149674041146db7f0b85a32248d927479fc6a4c29ff",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2619a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--514c9e",
@@ -219,6 +200,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--514c9e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2619a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25143",
+   "titol": "CERTIFICAT 2026-0045 [Certificat d&#039;acord Ple 01.06.26 aprovació Festes Locals 2027]",
+   "url": "https://montornesdesegarra.eadministracio.cat/preview-document/22356f6d-f844-45d7-a073-a93c7f6620e4",
+   "data": null,
+   "dins_de": "https://montornesdesegarra.eadministracio.cat/transparency/c5798c48-760c-4588-9888-093c8e931b3a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 389,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c4765437f6090eeb27b13149674041146db7f0b85a32248d927479fc6a4c29ff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2619a.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--823a3c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -238,25 +238,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--823a3c.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc1245",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25143",
-   "titol": "Anunci en el Butlletí Oficial de la Província",
-   "url": "https://montornesdesegarra.eadministracio.cat/preview-document/be0fd9aa-6366-4ca0-900b-bbf3a16aa825",
-   "data": null,
-   "dins_de": "https://montornesdesegarra.eadministracio.cat/transparency/f32a9d16-ec61-4b43-8f70-73136c74575c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 215,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8b703148489a6f486e0701a474bc9ff27bd2a62dfda61337820a5c28a8447a2d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc1245.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--976869",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -274,6 +255,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--976869.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc1245",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25143",
+   "titol": "Anunci en el Butlletí Oficial de la Província",
+   "url": "https://montornesdesegarra.eadministracio.cat/preview-document/be0fd9aa-6366-4ca0-900b-bbf3a16aa825",
+   "data": null,
+   "dins_de": "https://montornesdesegarra.eadministracio.cat/transparency/f32a9d16-ec61-4b43-8f70-73136c74575c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 215,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8b703148489a6f486e0701a474bc9ff27bd2a62dfda61337820a5c28a8447a2d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--bc1245.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bab07b",

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "BIOGRAFIA ÒSCAR RODRÍGUEZ"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/fae88419-4c6b-4326-9d7f-73af9c2279b7"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrftHcrLQ2tSsJMKSoOLyfeZVSZQJfu6nhzHPSdPxNIH7baELO0Scbs_-WjJZRomN2xBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsFdLunFuK7p38L_Wjo26ZB05yf81te7jcpUO0hLrbCUswEHJDjsmq906aaSCBPMp2xBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 471
 extraccio: "text-natiu"

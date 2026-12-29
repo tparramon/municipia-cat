@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "DILIGENCIA VIGENCIA ORPIME 2024"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2bcd0aa9-ab26-4ce2-a7ce-f112c75db2d7"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJplmHxQnoYH-BWTQ96qRcXWYHDSOPGFxwiNn_UBEG24jw5iJChZbHwd87pAFpUtfpmxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiZlJch_buzUic1ywVZkvdcz_Kh07p-e_WU4wWUDpxE9fdnLQmmv8eRK5LvRBtiObWxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 112
 paraules: 45249
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "ANNEX - Plantilla de personal 2022 - CODIFICADA"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/0e2ffad0-d480-48eb-a89a-3fa91cc110a0"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlzc8yIuDcEhD4ybx_PPPonWef_qJwAzz24ycROJdqZPvdAMq_Pn8ayuZ2Xm8Nt53GxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhglrMB_KN1cp7uFvF5Bcfh8cg7X5Ka7hT9YkYmBJ8HN761mO7FUQtlqiRQ5cL0hrmxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 2600
 extraccio: "text-natiu"

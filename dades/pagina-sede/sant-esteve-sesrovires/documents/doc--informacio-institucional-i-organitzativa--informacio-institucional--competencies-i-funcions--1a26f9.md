@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "PE_Rotonda_PI_Ca_N_Estella_SES_censurat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/b888573c-9822-4749-af96-e84c5dd56f42"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJllxQRAMwfTdfDoasyk-SH-0GJ5aj1DevT618sQQNEdzdCAkxkaPwQecZ-xD8WrU7mxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuL_VGAI9neLKYVn4d_U5PLtjZPL8Pvo1c1TrtKRfAW1epK81lb-goskNzHSK8d5hmxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 233
 paraules: 180655
 extraccio: "mixt"

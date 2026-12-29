@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "i01 - Situació territorial.dgn"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e0fb812d-0633-49de-a45e-fba3b7e5fdc5"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp15uief2AMsGsihKPJwrxBx5Y69knwIxTU2v4ZA3-csN5Lia1PJ2lKPXFwMguhTTmxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsj8BReNyTmZFLrIanXyMUu0HXNOGe6RN2enW4FZeUcPq9D8grNAQad0z5ZF8hSpT2xBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 69
 extraccio: "ocr"

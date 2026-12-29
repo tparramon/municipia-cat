@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "240531_PE_III_Plec de condicions_signat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/ff0fed5c-0a39-4cd3-ae12-79ad578eff7f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlUvpfCigfrCnRS9u9DTYN7kopgPjYk5kxV-VIbIXHBqGmOtp25KovOTQI1Nq3xrx2xBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjU-6zQDcgyg_4PuxpKn3xKugzRmCq0P-KNEvdYJTDtxSMmZdm6XavrpK-4AQhxrBWxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1160
 paraules: 675912
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "ORDENANÇA MUNICIPAL PROTECCIÓ ARBRAT"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/a2251786-54af-49e6-974b-7dc0c9c12fd3"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqxCds3u5HCAM2Ne6yYnnl82q82fuEAWPdYKd6KnnQRz_Y7JaWCvpxMTn66IThPZvGxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkzNg7j68HWCGIi2eXY_CDcfnwgOFncQxYC-3shkBfcTgiJfVTlx0r4phTLmGXkwjmxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 14
 paraules: 3698
 extraccio: "text-natiu"

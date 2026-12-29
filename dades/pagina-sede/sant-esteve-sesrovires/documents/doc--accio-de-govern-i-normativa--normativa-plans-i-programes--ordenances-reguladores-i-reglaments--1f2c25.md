@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "MODIFICACIO REGLAMENT NORMATIVA CARNET CASAL GENT GRAN"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/cec2f6a5-d289-400a-900e-9e5d22cde87d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJguEa-BlN6oMSsE2NY_sTW1ONaLjqp1fbbR41FpHXqBHTZXtxwVZ7rYl24ilb1c1dGxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsiV6MOVj2FrLoXx0-cdKqc0RKL4WL_LqtE0krMqSxloeHouvmTrMNijHYTK1-8v2mxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 775
 extraccio: "mixt"

@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/molinsderei/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 85,
+  "pagines": 184,
   "ocr": 0,
-  "pendents": 122
+  "pendents": 249
  },
- "pendents": 122,
+ "pendents": 249,
  "documents": [
   {
    "id": "OR-2026-1ea23b",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 22,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22322794"
+   "fitxa": "https://cido.diba.cat/normativa_local/22322794",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f0097e",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22644694"
+   "fitxa": "https://cido.diba.cat/normativa_local/22644694",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-890402",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6952166"
+   "fitxa": "https://cido.diba.cat/normativa_local/6952166",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-dd5ebc",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6952166"
+   "fitxa": "https://cido.diba.cat/normativa_local/6952166",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-4d717e",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 33,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22322794"
+   "fitxa": "https://cido.diba.cat/normativa_local/22322794",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-df2047",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22322794"
+   "fitxa": "https://cido.diba.cat/normativa_local/22322794",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-fb46c3",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6952166"
+   "fitxa": "https://cido.diba.cat/normativa_local/6952166",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1c738e",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6952166"
+   "fitxa": "https://cido.diba.cat/normativa_local/6952166",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-69e211",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6952166"
+   "fitxa": "https://cido.diba.cat/normativa_local/6952166",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-062fff",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6952166"
+   "fitxa": "https://cido.diba.cat/normativa_local/6952166",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-876a77",
+   "titol": "Reglament de les escoles bressol",
+   "data": "2026-06-08",
+   "url": "http://bop.diba.cat/anunci/3951492",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3951492",
+   "fitxer": "documents/OR-2026-876a77.md",
+   "pagines": 23,
+   "paraules": 10031,
+   "sha256": "862dbb5b75549e83",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20992823",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-adfc3e",
+   "titol": "Reglament del sistema d'identificació per codi dels professionals dels serveis socials bàsics",
+   "data": "2026-05-06",
+   "url": "http://bop.diba.cat/anunci/3935283",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3935283",
+   "fitxer": "documents/OR-2026-adfc3e.md",
+   "pagines": 5,
+   "paraules": 1822,
+   "sha256": "915345e2577176da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20992805",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-28b2c1",
+   "titol": "Reglament del servei d'atenció domiciliària",
+   "data": "2026-02-18",
+   "url": "http://bop.diba.cat/anunci/3897792",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3897792",
+   "fitxer": "documents/OR-2026-28b2c1.md",
+   "pagines": 1,
+   "paraules": 285,
+   "sha256": "44a1efcbb81e672a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21106994",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-e60468",
+   "titol": "Reglament d'organització i funcionament del Consell municipal de les persones amb discapacitat",
+   "data": "2026-02-17",
+   "url": "http://bop.diba.cat/anunci/3897474",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3897474",
+   "fitxer": "documents/OR-2026-e60468.md",
+   "pagines": 1,
+   "paraules": 303,
+   "sha256": "3ea92cdf2fff6abd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21099845",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-7c13d0",
+   "titol": "Reglament del sistema d'identificació per codi dels professionals dels serveis socials bàsics — Aprovació inicial (BOPB 0)",
+   "data": "2026-01-29",
+   "url": "http://bop.diba.cat/anunci/3889875",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3889875",
+   "fitxer": "documents/OR-2026-7c13d0.md",
+   "pagines": 1,
+   "paraules": 295,
+   "sha256": "758094a7fdff67aa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20992805",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-6a8eb2",
+   "titol": "Reglament de les escoles bressol — Aprovació inicial (BOPB 0)",
+   "data": "2026-01-29",
+   "url": "http://bop.diba.cat/anunci/3890050",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3890050",
+   "fitxer": "documents/OR-2026-6a8eb2.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "fd3ca0177a09431c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20992823",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-902d54",
+   "titol": "Ordenança municipal reguladora de les autoritzacions de terrasses",
+   "data": "2026-01-29",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1035415&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1035415&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-902d54.md",
+   "pagines": 1,
+   "paraules": 181,
+   "sha256": "9440cc9076fb65f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20583704",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-2d7341",
+   "titol": "Ordenança municipal reguladora de les autoritzacions de terrasses — Aprovació definitiva (BOPB 0)",
+   "data": "2026-01-07",
+   "url": "http://bop.diba.cat/anunci/3883234",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3883234",
+   "fitxer": "documents/OR-2026-2d7341.md",
+   "pagines": 30,
+   "paraules": 11460,
+   "sha256": "b2e160329908e49d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20583704",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-3e3963",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries",
+   "data": "2025-12-22",
+   "url": "http://bop.diba.cat/anunci/3876604",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3876604",
+   "fitxer": "documents/OR-2025-3e3963.md",
+   "pagines": 6,
+   "paraules": 1745,
+   "sha256": "093c9e9d8d096379",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8184785",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-cbbde3",
+   "titol": "Ordenança municipal reguladora de les autoritzacions de terrasses — Aprovació inicial (BOPB 0)",
+   "data": "2025-11-07",
+   "url": "http://bop.diba.cat/anunci/3851620",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3851620",
+   "fitxer": "documents/OR-2025-cbbde3.md",
+   "pagines": 30,
+   "paraules": 11574,
+   "sha256": "e1a6d7bb1d609fbf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 30,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20583704",
+   "revisat_obsolet": null
   }
  ]
 }

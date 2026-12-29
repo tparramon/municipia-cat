@@ -1,0 +1,69 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b05ec9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08262"
+titol: "Convocatoria PLE extraordinari urgent de 19 de maig de 2021"
+url: "https://seu-e.cat/documents/2576402/11325282/Convocatoria+PLE+extraordinari+urgent+de+19+de+maig+de+2021/5cad531f-cb5d-406b-972f-66297a98a678"
+data: "2021-05-19"
+pdf: "https://seu-e.cat/documents/2576402/11325282/Convocatoria+PLE+extraordinari+urgent+de+19+de+maig+de+2021/5cad531f-cb5d-406b-972f-66297a98a678"
+pagines: 2
+paraules: 305
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+Sessió extraordinària urgent el proper **19 de maig de 2021, a les 19:30 hores** la Biblioteca i amb el següent: 
+
+# **ORDRE DEL DIA:** 
+
+**1.- RATIFICAR EL 2.- REGIDORIA DE RECURSOS HUMANS, COMUNICACIÓ I IMATGE, URBANISME I HABITATGE** 2.1.- PROP_PLE APROVACIÓ MODIFICACIÓ PLA ESTRATÈGIC SUBVENCIONS 20202022 
+
+- **3.- REGIDORIA DE SERVEIS MUNICIPALS I VIA PÚBLICA, ESPORTS I SEGURETAT CIUTADANA** 
+
+3.1.- 
+
+SUBVENCIONS PER A ACTIVITATS ESPORTIVES 
+
+- **4.- REGIDORIA DE PARTICIPACIÓ CIUTADANA, TURISME I COMERÇ I IGUALTAT** 4.1.- APROVACIÓ DE LES BASES PER A LA CONCESSIÓ DE SUBVENCIONS A AUTÒNOMS I COMERÇOS AFECTATS PER LA COVID19 DE L'ANY 2021 4.2.- APROVACIÓ BASES MESURES EXTRAORDINÀRIES A FAMÍLIES I ESTABLIMENTS COMERCIALS AFECTATS PER LA COVID-19 ANY 2021 
+
+- **5.- REGIDORIA D'ADMINISTRACIÓ I CULTURA** 
+
+5.1.- APROVACIÓ DE LES BASES SUBVENCIONS PER A ACTIVITATS CULTURALS 
+
+- **6.- REGIDORIA DE PROMOCIÓ ECONÒMICA I OCUPACIÓ** 
+
+- 6.1.- APROVACIÓ BASES PER A LA CONCESSIÓ DE SUBVENCIONS A AUTÒNOMS EN NOVA CONSTITUCIÓ DE L'ANY 2021 
+
+- 6.2.- APROVACIÓ DE LES BASES ESPECÍFIQUES PER LA CONCESSIÓ DE MICROCRÈDITS PER LA REACTIVACIÓ EMPRESARIAL A SANT VICENÇ DE CASTELLET 
+
+6.3.- APROVACIÓ DE LES BASES ESPECIFIQUES PER A LA CONCESSIÓ DE SUBVENCIONS A LES ACTIVITATS ECONÒMIQUES QUE CONTRACTIN HABITANTS DE SANT VICENÇ DE - PROJECTE SOM-HI! 2021 (EXP. X2021001115) 
+
+
+**- 08295 Sant Vicenç** de Castellet. Tel. 936930611 - Fax 936930610 - www.svc.cat - A/e: svcastellet@svc.cat
+
+<!-- pàgina 2 -->
+
+- **7.- REGIDORIA DE BENESTAR SOCIAL I ENSENYAMENT** 
+
+- 7.1.- PROP_PLE APROVACIÓ BASES SUBVENCIONS EDUCATIVES 
+
+- 7.2.- PROP_PLE APROVACIÓ BASES SUBVENCIONS ACCIÓ SOCIAL 
+
+- 7.3.- PROP_PLE APROVACIÓ BASES EXTRAESCOLARS ESPORTIVES 
+
+- 7.4.- PROP_PLE APROVACIÓ BASES AJUTS ACTIVITATS CASAL ESTIU 
+
+- 7.5.- PROP_PLE APROVACIÓ BASES EXTRAESCOLARS NO ESPORTIVES 
+
+- 7.6.- PROP_PLE APROVACIÓ BASES LLIBRES 
+
+**Signat electrònicament,** 
+
+
+**- 08295 Sant Vicenç** de Castellet. Tel. 936930611 - Fax 936930610 - www.svc.cat - A/e: svcastellet@svc.cat
+

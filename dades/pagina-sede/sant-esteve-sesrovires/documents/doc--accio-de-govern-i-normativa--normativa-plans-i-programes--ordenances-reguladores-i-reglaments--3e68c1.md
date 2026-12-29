@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "DILIGÈNCIA I ORDENANÇA GENERAL DE SUBVENCIONS"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/cc0380ed-8071-4c42-b68c-e1c33d04021c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmJLeUjnRATrxctoBIWQy2u9-SZ-Ijz1ubD77ZnR44avN9tqEeRtVLq5ok2fQR2t1WxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmFVCut6sLnVDPECzNm0hdSrS_ZdSJytIepEpjvPiNdE3EJwSB1HNSUB22dvt7__aWxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 32
 paraules: 14838
 extraccio: "text-natiu"

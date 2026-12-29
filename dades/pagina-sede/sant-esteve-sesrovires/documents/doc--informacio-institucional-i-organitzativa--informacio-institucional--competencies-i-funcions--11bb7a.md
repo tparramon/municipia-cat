@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/27729735-c46d-4605-8125-14dd202e18ee"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqGdB672nNNXhGAtQMRrlHUNWqroqVbG_uaN8kXUF7_ozoiwzDCJOxaAVQQp6P9eV2xBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn7irg4wRRhibZqoYp7hydPl7ir6m8IjwafY3mFd83XtaWMHLxMToZt8LVc-SVzjNGxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 15
 paraules: 6084
 extraccio: "text-natiu"

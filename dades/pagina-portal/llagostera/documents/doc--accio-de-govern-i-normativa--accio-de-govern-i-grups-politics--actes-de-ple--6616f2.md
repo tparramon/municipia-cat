@@ -1,0 +1,119 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6616f2"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17089"
+titol: "enllaç"
+url: "https://media.seu-e.cat/acteca/1708900000/2015/bc4814dd-5aef-457b-a513-8efb300c403a/po20150427.pdf"
+data: "2015"
+pdf: "https://media.seu-e.cat/acteca/1708900000/2015/bc4814dd-5aef-457b-a513-8efb300c403a/po20150427.pdf"
+pagines: 3
+paraules: 1006
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Exp. Gen: 2015/636 02.03.37 
+
+# **ACTA NÚM.: PLE2015/4 DE LA SESSIÓ  EXTRAORDINÀRIA DEL PLE DE L’AJUNTAMENT DE LLAGOSTERA REALITZADA EL DIA 27 D' ABRIL DE 2015** 
+
+A la vila de Llagostera a les nou del vespre del dia vint-i-set d' abril de dos mil quinze es reuneix el Ple municipal per tenir sessió extraordinària sota la Presidència del primer tinent d’alcalde Sr. Josep Aliu Mundet  i amb l’assistència dels regidors  Srs.  Montserrat Vilà Añón, Jesús Malagón Granados, Xavier Vilella Bayé, Anna Hereu Masó, Sergi Miquel Valentí, Pilar Aliu Bou, Olga González Gómez, Carles Serrat Tur, Àlex Puig Mayol  i David Parron Ojeda. Excusen la seva absència  l’alcalde,  Sr. Fermí Santamaria Molero i el regidor Sr. Ramon Soler Salvadó. 
+
+Actua de secretari el Sr. Josep Rovira i Jofre. 
+
+# **1. Propostes** 
+
+# **1.1. Dictàmens, propostes o mocions resolutòries** 
+
+**1.1.1. PRP2015/554 Realitzar sorteig per a la designació dels membres de les meses electorals a les eleccions municipals del 24 de maig de 2015. Exp. núm. 2014/1406** 
+
+Es posa en consideració del Ple la següent proposta: 
+
+Atesa la necessitat de fer el sorteig per a la designació dels membres de les meses electorals a les eleccions municipals de 24 de maig de 2015. 
+
+De conformitat amb l’article 26-2 de la Llei orgànica de règim electoral general. El Ple de l’Ajuntament acorda per majoria absoluta (vot favorable de tots els regidors/es presents de CiU, ERC i AxLL) : 
+
+**Primer.-** Realitzar mitjançant ordinador el sorteig dels membres que formaran part de les meses electorals en les eleccions municipals de 24 de maig de 2015. **Segon.-** S’acorda que,  en cas d’exclusions i/o excuses admeses per la Junta Electoral de Zona,  es designarà la persona suplent designada pel sorteig que compleixi els requisits per formar part de la mesa. 
+
+El resultat del sorteig és el següent: 
+
+# **<u>DISTRICTE: 01  SECCIÓ: 001   MESA: A</u>** 
+
+PRESIDENT O PRESIDENTA   DANIEL GÓMEZ PIQUER PRESIDENT O PRESIDENTA SUPLENT 1r ANA MARIA JIMÉNEZ MONTALBAN PRESIDENT O PRESIDENTA SUPLENT 2n MIGUEL FONFRIA SUBIRÓS 
+
+VOCAL 1r  SEBASTIAN GARCÍA VALVERDE VOCAL 1r SUPLENT 1r  ELENA FRIGOLA PUIG VOCAL 1r SUPLENT 2n  NÚRIA ARTERO MORÉ 
+
+VOCAL 2n JESÚS MARIA DELGADO GONZÁLEZ VOCAL 2n SUPLENT 1r  JOSÉ FUGAROLAS BOIX VOCAL 2n SUPLENT 2n FRANCESC XAVIER FERRER GONZÁLEZ 
+
+# **<u>DISTRICTE: 01  SECCIÓ: 001   MESA: B</u>** 
+
+PRESIDENT O PRESIDENTA  MOISÉS ORTI PANADES PRESIDENT O PRESIDENTA SUPLENT 1r JUAN CARLOS TORRES GÓMEZ PRESIDENT O PRESIDENTA SUPLENT 2n JORGE OLIVERAS MATEU
+
+<!-- pàgina 2 -->
+
+VOCAL 1r  JESÚS QUIJADA MALAGÓN VOCAL 1r SUPLENT 1r  MARIA  ÀNGELA MIR MIQUEL VOCAL 1r SUPLENT 2n JUAN CARLOS RAMOS AGUILAR 
+
+VOCAL 2n  ANNA RESTRUDIS ARNAU VOCAL 2n SUPLENT 1r MONTSERRAT SOLÀ RIBES VOCAL 2n SUPLENT 2n OLGA ROMERO PANIAGUA 
+
+# **<u>DISTRICTE: 01  SECCIÓ: 002   MESA: A</u>** 
+
+PRESIDENT O PRESIDENTA   MARIA ISABEL LLOBET GUEVARA PRESIDENT O PRESIDENTA SUPLENT 1r DAVID ESTEVE COMAS PRESIDENT O PRESIDENTA SUPLENT 2n JORDI CABARROCAS LLOVERAS 
+
+VOCAL 1r JORDI CLARA COROMINOLA VOCAL 1r SUPLENT 1r  IVONNE HOUDIJK VEEN VAN VOCAL 1r SUPLENT 2n  NARCISO BAGUÉ LLINÀS 
+
+VOCAL 2n GRISELDA ANA GARCIA MUGLIOTTI VOCAL 2n SUPLENT 1r  CARMEN MARIA ANAYA SANCHEZ VOCAL 2n SUPLENT 2n  CRISTIAN GONZÁLEZ MOLINA 
+
+# **<u>DISTRICTE: 01  SECCIÓ: 002   MESA: B</u>** 
+
+PRESIDENT O PRESIDENTA   NORA ROIG BARCELÓ PRESIDENT O PRESIDENTA SUPLENT 1r  PAULA TURON LOREN PRESIDENT O PRESIDENTA SUPLENT 2n  PABLO MARTIN MACHIN 
+
+VOCAL 1r ALFONS MARTIN REIG VOCAL 1r SUPLENT 1r  MARIA DOLORS XIRGO RABASEDAS VOCAL 1r SUPLENT 2n  M ISABEL MALAGON HIDALGO 
+
+VOCAL 2n  BORJA VILALLONGA GARCIA VOCAL 2n SUPLENT 1r  LUIS TURON QUER VOCAL 2n SUPLENT 2n MARIA DE LA O TEJERO BARRANCO 
+
+# **<u>DISTRICTE: 01  SECCIÓ: 003   MESA: A</u>** 
+
+PRESIDENT O PRESIDENTA  SERGIO ESCOBAR SERRANO PRESIDENT O PRESIDENTA SUPLENT 1r JOSE MARIA DUBE ROURA PRESIDENT O PRESIDENTA SUPLENT 2n JORDI BOADELLA GISPERT 
+
+VOCAL 1r  VERONICA FERNÁNDEZ SANSANO VOCAL 1r SUPLENT 1r  ANNA MARIA ESQUIVA CAMPAYO VOCAL 1r SUPLENT 2n  ROSA MARIA ARBOS CROSA 
+
+VOCAL 2n GENIS FREIXAS GISPERT VOCAL 2n SUPLENT 1r  ESTER CANO GARCIA VOCAL 2n SUPLENT 2n GEORGE JOHN FONTANALS 
+
+# **<u>DISTRICTE: 01  SECCIÓ: 003   MESA: B</u>** 
+
+PRESIDENT O PRESIDENTA CLARA LIPKAU CABAU PRESIDENT O PRESIDENTA SUPLENT 1r AROA LAURA NAVARRO GARCIA PRESIDENT O PRESIDENTA SUPLENT 2n   JOSEP MARIA MAÑACH PARADAS
+
+<!-- pàgina 3 -->
+
+VOCAL 1r  RICARDO MONTIEL AGUILÓ VOCAL 1r SUPLENT 1r  JORDI MOVILLA MAGRI VOCAL 1r SUPLENT 2n  ANTONIO GÁMEZ MARTIN 
+
+VOCAL 2n  JOSE MANUEL LÓPEZ ARANDA VOCAL 2n SUPLENT 1r  MARIA VICTORIA GUIRADO POSTIGO VOCAL 2n SUPLENT 2n  FRANCISCO J GARCIA PADILLA 
+
+# **<u>DISTRICTE: 01  SECCIÓ: 003   MESA: C</u>** 
+
+PRESIDENT O PRESIDENTA  JUAN SASTRE FERRÀNDIZ PRESIDENT O PRESIDENTA SUPLENT 1r  EMILIO ROGET ARMENGOL PRESIDENT O PRESIDENTA SUPLENT 2n  ANTONIO TERÉS MASCORT 
+
+VOCAL 1r PEDRO VIDAL SÁBAT VOCAL 1r SUPLENT 1r CARLOS SERRANO CARRANZA VOCAL 1r SUPLENT 2n SANTIAGO ROIG BERNAL 
+
+VOCAL 2n  JOSE ANTONIO RODRIGUEZ RODRIGUEZ VOCAL 2n SUPLENT 1r  LAIA RIGAU MESTRES VOCAL 2n SUPLENT 2n ROSA AMELIA RIO LOPEZ 
+
+# **<u>DISTRICTE: 01  SECCIÓ: 004   MESA: A</u>** 
+
+PRESIDENT O PRESIDENTA MARCO ANTONIO GAMBOA ESPINOSA PRESIDENT O PRESIDENTA SUPLENT 1r  MARINA FERNÁNDEZ LUNA PRESIDENT O PRESIDENTA SUPLENT 2n  MONTSERRAT CUELLO HIGUERO 
+
+VOCAL 1r MARIA IRENE LLACH CARLES VOCAL 1r SUPLENT 1r  MARC COLELL CLARET VOCAL 1r SUPLENT 2n  MONTSERRAT GENOVÉ FRIGOLA 
+
+VOCAL 2n  VANESA GARCÍA BERMÚDEZ VOCAL 2n SUPLENT 1r MONTSERRAT LÓPEZ GRUART VOCAL 2n SUPLENT 2n  ANA MARIA ANTON RODRIGUEZ 
+
+# **<u>DISTRICTE: 01  SECCIÓ: 004   MESA: B</u>** 
+
+PRESIDENT O PRESIDENTA  JOAN SURIOL GIRALT PRESIDENT O PRESIDENTA SUPLENT 1r MONTSERRAT PÉREZ MURILLO PRESIDENT O PRESIDENTA SUPLENT 2n  ANNA MARIA VENDRELL DEULOFEU 
+
+VOCAL 1r JONATHAN ROZAS GALLEGO VOCAL 1r SUPLENT 1r PASCUAL RAMÍREZ RAMÍREZ VOCAL 1r SUPLENT 2n  ELIGIO MORALES LOPEZ 
+
+VOCAL 2n  ÒSCAR SERRANO PRIM VOCAL 2n SUPLENT 1r  ALEJANDRO MARTIN ROBLES VOCAL 2n SUPLENT 2n  ROSA MARIA MARTIN DIAZ 
+
+I no havent-hi més temes per tractar, a les nou i deu minuts del vespre s’aixeca la sessió de la qual s’estén la present acta que és signada pel Sr. alcalde  amb mi el secretari, que ho certifico.
+

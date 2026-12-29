@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2020-0120 [Decret Alcaldia Considerar Assessors grups polítics PSC-CP i ARAses]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/98ea1dc9-6e2a-4f6c-978b-2046d51a0bd3"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoZShEkQ4SXkqa5epyxpHGFUzb3dPAdVvT25iO99CNLZcmyohqfeMg3XMPCIgftFfGxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs7ri05_a9cKvUiqh1eDNLGxSxLfmaXE9ZYYCejc6SMwKImRRLUk_TvEH4PULsZ0L2xBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 579
 extraccio: "text-natiu"

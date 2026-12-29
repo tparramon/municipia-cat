@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "PROJECTE TECNIC MODERNITZACIÓ CEAM_firma V4 SIGNAT"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f35ff43f-0bd0-4cf8-87ae-cec11884a512"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhkOnuOBLAp0TYLeAA8c7f6xm9Hl9A54GWNSkoBcOIMkSIdzuiBy0y1qKkhqLlDYzGxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvDcuz8pjObQgU0NEBeO4xmIcSEAUpmGeHMCpPeFkDYUMTuw9382XE1PAOOkivH8bGxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 453
 paraules: 96823
 extraccio: "text-natiu"

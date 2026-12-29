@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Ple 30.09.2026"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/4e961009-1c05-458c-999c-b3e125253f47"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJueb7B0pWjHcpEDMfqRDCK_dBLRVzjlBWQ2Smn4WvVG137SormdIMCWAITK7Z1ZnF2xBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnI06k7pvl6CH6iCs3qqH5Ss4N8fGvUO15ysHcVAyZcvlRrrdBpQ4Ce_Uux0Q7o0xWxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 539
 extraccio: "text-natiu"

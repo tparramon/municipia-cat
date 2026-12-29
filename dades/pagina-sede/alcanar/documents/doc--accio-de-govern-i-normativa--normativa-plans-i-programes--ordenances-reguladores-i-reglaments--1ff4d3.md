@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43004"
 titol: "Ordenança ocupacio domini públic-rases-darrera versió"
 url: "https://alcanar.eadministracio.cat/preview-document/08455077-708f-4391-9ff6-42714e07782f"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJozSzAr2IrA_dTFge3jGBcSZsaoRECfWrdPhkMv6PROC4G8tj6s-QUrIigk1KzLZ3GxBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJprE3n-MCQkJSsuMsfigMLaYEAf98pPZuSVgMVfH2x0c3OcaKAMlN2SZRzAAXnOVx2xBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 28
 paraules: 13259
 extraccio: "text-natiu"

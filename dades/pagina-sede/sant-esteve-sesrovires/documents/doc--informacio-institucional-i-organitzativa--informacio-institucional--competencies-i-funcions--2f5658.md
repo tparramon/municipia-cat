@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "PROJECTE AULES 5i6 ESCOLA LA ROUREDA 2025 C"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/33879b4a-d2ea-4fbc-982f-846a356d5094"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlMmwncQ2aPXrf8d_wNNK0B4mKtpdfWFqzuBTV9IP1z0wbCjAcioMEFJTDQZ0qHJf2xBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpCoIdbRpDQBhrAF8TEQEhG6svoY_s-kGM5Cx3hvP9QFLMxLw0fwfuOiYfz9sQrbkmxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 108
 paraules: 56425
 extraccio: "mixt"

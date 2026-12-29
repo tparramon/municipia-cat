@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT DE REGIM INTERN I FUNCIONAMENT DELS HORTS DE TITULARITAT MUNICIPAL"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/b87f2469-0fa9-4ed5-b409-7f2b9a622b86"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoTt3RyyuksFB05KHZzpMSyCjGxcl99pr-Fr21dV6IHN60PZfb2LmqLm5Z6uCkyWNmxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqcY3NgIkOROYKXpD63ljZKRyP26aQRxlq3km4VBWmnM1Z6IpQqXmBGcsR_Ol-4whGxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1586
 extraccio: "text-natiu"

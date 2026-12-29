@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Maria Àngels Ríos"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2fc78167-9c5b-4ada-b46e-7cbba7fe4110"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJub3NG1bpOeqQDKdtsgJl2patUS5UvAiqRtGi2oy5fIffc1LNo6s3CJABZ0rb3zrPWxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkI9b4ZegE3k5uhnlxaGIIip_b1r7dKdsVEcPgHH3rOAGjzrl9K1wTamxrFU7KJV2WxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 378
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2021-0348 [DELEGACIÓ ATRIBUCIONS 3a TINENT D&#039;ALCALDE]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/8b994112-6381-46b0-96b7-eb08c38fb89b"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuxeScKrHATuz5UK7gmtXZhZce5WG7i1kT9LavXJrWjxdl9DIZbTrqv3UepsBnMy4WxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmk8w68cc0RsOLZ03xUAiPNuCJZItye_PVTBfwO4p2nhzv87-D7fg6yxwaNr-CPIkWxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 970
 extraccio: "text-natiu"

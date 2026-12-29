@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0754 [DECRET ALCALDIA (Nous nomenaments Tinents d&#039;Alcalde)]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/8cc55261-fad1-40a5-8a59-2df4eb0dcdb8"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr3744WdisONJkwLw3R4XYLNFYue5InYorXt3xckh8Nhl6Nz-D5iFLrtuUE1fla6t2xBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvAcxDm5F2YbSnkJxN6Ys3DcaX7oFAYvb7GUq6Ri8UAfSYum2OEwX3zICFTHUCLHS2xBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 2
 paraules: 518
 extraccio: "text-natiu"

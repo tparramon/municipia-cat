@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08208"
 titol: "PROJECTE TÈCNIC Reforma i Adequació Casa Consistorial SES 2023-39-ER MEM 241213_sig SMV ABA"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/ff6446c0-4761-4487-9547-296c1725b31f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgMmmwuHgSWs3nVn1HZqieu9um77DgpJkSkKaAFYRj9C3fxjw00dXiXdk9K8wMPsyWxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkoVG31hh3POTMW3sWUc8z3n3v4Ko9cNuX8PoBHVFiT4I-JL3EXuNTf96AZGQPpJBGxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 241
 paraules: 268838
 extraccio: "mixt"

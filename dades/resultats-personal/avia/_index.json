@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/avia/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 5,
-  "amb_text": 4,
+  "total": 6,
+  "amb_text": 5,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 20,
+  "pagines": 31,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-a87970",
+   "titol": "Borsa de treball de places de Cuidador del Centre de Dia",
+   "data": "2026-07-07",
+   "url": "https://cido.diba.cat/oposicions/21843986",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3964417",
+   "fitxer": "documents/RP-2026-a87970.md",
+   "pagines": 11,
+   "paraules": 6297,
+   "sha256": "680891e9c99a994d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-f04d3e",
@@ -64,7 +85,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21673229"
+   "fitxa": "https://cido.diba.cat/oposicions/21673229",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-d90c55",
@@ -83,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13444532"
+   "fitxa": "https://cido.diba.cat/oposicions/13444532",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-fd665f",
@@ -102,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13444532"
+   "fitxa": "https://cido.diba.cat/oposicions/13444532",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2022-4adb95",
@@ -121,7 +145,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/13444532"
+   "fitxa": "https://cido.diba.cat/oposicions/13444532",
+   "revisat_obsolet": null
   }
  ]
 }

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTIFICAT ACORD PLE 25.07.2019 (FIXACIÓ HORARI JUNTA DE PORTAVEUS)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/857b09d4-2041-4337-98fb-aa8469dadd3d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjAU2ng48HWrGcyFC2COPvk3otDYuInxa06Ppd0uMkzoeokKuJohNBrh3cZuLONWvWxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm4RGli8OrTyaQhrCNRH4wGS7LjdNDtr3Vshe9bypuepOPjjtCufs-mZgLXWPTPRR2xBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 503
 extraccio: "text-natiu"

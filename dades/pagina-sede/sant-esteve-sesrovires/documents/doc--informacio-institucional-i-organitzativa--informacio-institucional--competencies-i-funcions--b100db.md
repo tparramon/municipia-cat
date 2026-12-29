@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat Acord JGL 12.06.2025 C"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/23eaf209-62cb-4ade-a1c9-768e2734e673"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr2-SVy6_PQwf3o621Axm_jXEIlFZBt6_QisLSlR9noM_21XP60-mSYOaGuCEG78y2xBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrlB1OR2LIGY9WQ_i-1wNZgsqw6btTnpR71FRgXo7u1-nCEtoso6YgzuHo7JNPgHyWxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 11
 paraules: 4350
 extraccio: "ocr"

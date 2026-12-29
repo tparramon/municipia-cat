@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08208"
 titol: "QR OBRES RENOVACIÓ XARXA AIGUA POTABLE AL PASSEIG DE L&#039;ESTACIÓ (EXP. 58-2019) - V4"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/80b13fde-4e60-4821-b5d3-ce2f3decf8b3"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu1QHluaGrQakJiTtFYrsp9ChMNALHLTVXVpcOr2Hh9kiDgeywjxHHzRofJjSmcw7GxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo1K9sbN4rJNXDDeBmt4pzE41QJXEr1TJ5p9ehBQuZFk8rBypzAB1CXBI5hYZdPk5GxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 382
 extraccio: "text-natiu"

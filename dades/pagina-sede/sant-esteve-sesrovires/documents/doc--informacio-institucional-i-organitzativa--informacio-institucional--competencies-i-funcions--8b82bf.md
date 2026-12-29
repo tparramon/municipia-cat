@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2019-0629 [Creació i atorgament de regidories]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/d0f0a7b3-f811-4dc8-ad0b-59a4cc81557e"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrY_YgZZK-p-noJZjf5uVyfUu3z9BVj_vLrOVvLf-NLiAdrnNn6uECt9-6w8Zxw-62xBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjcguAZnT5mV6RC7WtkKq09W53mTTkrVdow-Vlxvx1Iy-q0VAQIeK5mj9gRIfcby8WxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 13
 paraules: 4017
 extraccio: "text-natiu"

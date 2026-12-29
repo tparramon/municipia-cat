@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/pinedademar/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 3,
+  "total": 20,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 7,
+  "pendent_ocr": 12,
   "errors": 0,
-  "pagines": 75,
+  "pagines": 132,
   "ocr": 1,
-  "pendents": 70
+  "pendents": 60
  },
- "pendents": 70,
+ "pendents": 60,
  "documents": [
   {
    "id": "CVL-2026-456355",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-20e912",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-332a31",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-e8a881",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-97286f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-27c143",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-975f03",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-1bae58",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-23ec7c",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-875c55",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-ab263d",
+   "titol": "Conveni entre l'Ajuntament de Pineda de Mar i la Fundació privada Marpi per rticular la subvenció en règim de concessió directa pel desenvolupament del projecte 'Servei ocupacional d'inserció del Taller Horitzó'.",
+   "data": "2024-04-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3212/2024_11_3212_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3212/2024_11_3212_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "fa223e87c01f9f0a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-0a61fe",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Pineda de mar i el Casal d'Avis de Poblenou per articular la subvenció en règim de concessió directa pel desenvolupament del projecte 'Cursos i activitats diverses per la gent gran'.",
+   "data": "2024-04-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3214/2024_11_3214_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3214/2024_11_3214_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "dbc073ffed5bc9e1",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-1f81b0",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Pineda de Mar i l'Agrupació Escolta i Guia Montpalau per articular la subvenció en règim de concessió directa pel desenvolupament del Projecte d'activitats 2024.",
+   "data": "2024-04-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3210/2024_11_3210_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3210/2024_11_3210_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "2cc8cc99b3ea3deb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-d0884d",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Pineda de Mar i el Casal d'Avis Les Mèlies.",
+   "data": "2024-04-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3216/2024_11_3216_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3216/2024_11_3216_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "7db18a81119faf27",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-d0244b",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Pineda de mar i l'Ajuntament de Sant cebrià de Vallalta per a la prestació de serveis a persones emprenedores i empreses.",
+   "data": "2024-02-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2780/2024_11_2780_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2780/2024_11_2780_0.pdf",
+   "fitxer": "documents/CVL-2024-d0244b.md",
+   "pagines": 3,
+   "paraules": 1183,
+   "sha256": "54b87242e17dddd0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-5168db",
+   "titol": "Conveni de col·laboració de l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Pineda de Mar per a la realització de programes de formació i inserció organitzats en la modalitat Pla de transició al treball (PTT), per a joves que han finalitzat l'ensenyament obligatori sense obtenir el títol de graduat/da en educació secundària obligatòria.",
+   "data": "2024-01-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0285/2024_5_0285_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0285/2024_5_0285_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 0,
+   "sha256": "0b70408662507d8c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-5a3101",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Tordera i l'Ajuntament de Pineda de Mar en el marc de les polítiques de teixit productiu del Catàleg de Serveis 2021-2023 de la Diputació de Barcelona, referent al recurs Projecte singular de suport al teixit productiu i a l'actuació que porta per nom: 'Consultoria i consolidació empresarial'. Codi Actuació: 23/Y/344862",
+   "data": "2023-12-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3313/2023_11_3313_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3313/2023_11_3313_1.pdf",
+   "fitxer": "documents/CVL-2023-5a3101.md",
+   "pagines": 7,
+   "paraules": 2242,
+   "sha256": "1bb04b079e0564a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-7c1ad0",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Pineda de Mar i el Casal d'Avis Les Mèlies per articular la subvenció directa per realitzar el projecte 'Activitats Gent Gran'.",
+   "data": "2023-12-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3414/2023_11_3414_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3414/2023_11_3414_0.pdf",
+   "fitxer": "documents/CVL-2023-7c1ad0.md",
+   "pagines": 5,
+   "paraules": 1932,
+   "sha256": "14ce290f401a4065",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-b3c7a9",
+   "titol": "Modificació del Conveni interadministratiu de col·laboració entre la Generalitat de Catalunya, mitjançant el Departament d'Igualtat i Feminismes (IFE), i l'Ajuntament Pineda de Mar per a l'impuls de les polítiques de promoció de la igualtat i els feminismes, pel període 2022-2025.",
+   "data": "2023-11-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1333/2023_5_1333_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1333/2023_5_1333_0.pdf",
+   "fitxer": "documents/CVL-2023-b3c7a9.md",
+   "pagines": 6,
+   "paraules": 3031,
+   "sha256": "be745bca925c930d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-bcd71d",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Pineda de Mar i el Casal d'Avis Poblenou per articular la subvenció directa per realitzar el projecte 'Cursos i activitats psíquiques i esportives per a la gent gran'.",
+   "data": "2023-11-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3410/2023_11_3410_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3410/2023_11_3410_0.pdf",
+   "fitxer": "documents/CVL-2023-bcd71d.md",
+   "pagines": 5,
+   "paraules": 1979,
+   "sha256": "c3a73b194e89f98f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

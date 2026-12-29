@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Acord sobre organitzacio, funcionament i regim juridic dels diferents organs de l&#039;Ajuntament de Sant Esteve Sesrovires"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/9a087e7c-0841-4ef0-b0b8-195d988367df"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoy9U5fzoP2rq01nT65zH-f9MhodS3gPiGw0B4VaHwZ8p10_nhQDC4_80xFOF572PmxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgsnG5Wdjh7MQ2pZp8_aG-08QxtKjtjBZ0g9rJSYw80HMUOEk_mT-v47wP_lnrPLQWxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 1612
 extraccio: "text-natiu"

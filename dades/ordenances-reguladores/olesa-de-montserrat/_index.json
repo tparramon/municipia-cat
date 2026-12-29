@@ -14,38 +14,39 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/olesademontserrat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 9,
-  "sense_document": 1,
+  "total": 19,
+  "amb_text": 18,
+  "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 27,
+  "pagines": 693,
   "ocr": 0,
-  "pendents": 180
+  "pendents": 364
  },
- "pendents": 180,
+ "pendents": 364,
  "documents": [
   {
    "id": "OR-2026-7637f1",
    "titol": "Pla de transició energètica",
    "data": "2026-11-11",
    "url": "https://tauler.seu-e.cat/detall?idEns=814770005&idEdicte=814770005_25361",
-   "pdf": null,
+   "pdf": "https://tauler.seu-e.cat/api/documents/711ed5b1-747b-460c-a422-47da40a327fb/info?ens=814770005",
    "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pagines": 447,
+   "paraules": 162639,
+   "sha256": "ca1e4c59c18b024e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 447,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/22582300",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b3b6ec",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22582300"
+   "fitxa": "https://cido.diba.cat/normativa_local/22582300",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e959b1",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/338779"
+   "fitxa": "https://cido.diba.cat/normativa_local/338779",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b8fb22",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/338779"
+   "fitxa": "https://cido.diba.cat/normativa_local/338779",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-4b7102",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13136713"
+   "fitxa": "https://cido.diba.cat/normativa_local/13136713",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-d1b486",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7296955"
+   "fitxa": "https://cido.diba.cat/normativa_local/7296955",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-cd3103",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7296955"
+   "fitxa": "https://cido.diba.cat/normativa_local/7296955",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-c18f6c",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7296955"
+   "fitxa": "https://cido.diba.cat/normativa_local/7296955",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-2ec182",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7296955"
+   "fitxa": "https://cido.diba.cat/normativa_local/7296955",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e41ce5",
@@ -216,7 +225,188 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13136713"
+   "fitxa": "https://cido.diba.cat/normativa_local/13136713",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-b70329",
+   "titol": "Pla local d'habitatge",
+   "data": "2026-08-27",
+   "url": "http://bop.diba.cat/anunci/3985809",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3985809",
+   "fitxer": "documents/OR-2026-b70329.md",
+   "pagines": 1,
+   "paraules": 210,
+   "sha256": "78a9b6d3f8f96740",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21681495",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-49288c",
+   "titol": "Reglament municipal regulador de les reserves d'estacionament i ocupacions de via pública",
+   "data": "2026-06-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048410&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048410&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-49288c.md",
+   "pagines": 1,
+   "paraules": 168,
+   "sha256": "d1a1378766a99ff0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/13047325",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-4b8375",
+   "titol": "Reglament de la biblioteca municipal Santa Oliva",
+   "data": "2026-06-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048426&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1048426&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-4b8375.md",
+   "pagines": 1,
+   "paraules": 151,
+   "sha256": "dfb6eddf9f3b8673",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21368144",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-6ff9ee",
+   "titol": "Reglament municipal regulador de les reserves d'estacionament i ocupacions de via pública — Aprovació definitiva de modificació (BOPB 0)",
+   "data": "2026-06-19",
+   "url": "http://bop.diba.cat/anunci/3960238",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3960238",
+   "fitxer": "documents/OR-2026-6ff9ee.md",
+   "pagines": 19,
+   "paraules": 7324,
+   "sha256": "094f99104443d8b2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/13047325",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-094724",
+   "titol": "Reglament de la biblioteca municipal Santa Oliva — Aprovació definitiva (BOPB 0)",
+   "data": "2026-06-19",
+   "url": "http://bop.diba.cat/anunci/3960239",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3960239",
+   "fitxer": "documents/OR-2026-094724.md",
+   "pagines": 16,
+   "paraules": 6356,
+   "sha256": "03ced4642662b4b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21368144",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-01ec74",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla parcial urbanístic (PPU) del Sector Sud 8 - La Puda 2 (DOGC 9687)",
+   "data": "2026-06-16",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1047205&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1047205&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-01ec74.md",
+   "pagines": 2,
+   "paraules": 592,
+   "sha256": "7db94e853a70856b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7296955",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-322c37",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació inicial de modificació — Servei d'abastament d'aigua potable (BOPB 0)",
+   "data": "2026-06-08",
+   "url": "http://bop.diba.cat/anunci/3954045",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3954045",
+   "fitxer": "documents/OR-2026-322c37.md",
+   "pagines": 1,
+   "paraules": 186,
+   "sha256": "d83acac6a6b45a3e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/13136713",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-561d41",
+   "titol": "Pla local d'habitatge — Aprovació inicial — 2026-2031 (TA 0)",
+   "data": "2026-06-02",
+   "url": "https://seu-e.cat/documents/2909194/21337468/Pla+Local+Habitatge+2026-2031/1631e319-184e-4494-8bda-912864093294",
+   "pdf": "https://seu-e.cat/documents/2909194/21337468/Pla+Local+Habitatge+2026-2031/1631e319-184e-4494-8bda-912864093294",
+   "fitxer": "documents/OR-2026-561d41.md",
+   "pagines": 182,
+   "paraules": 51753,
+   "sha256": "eee9ed336a954db9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "Document gran (182 pàgines, plànols o imatges): 5 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 177,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21681495",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-44a493",
+   "titol": "Pla local d'habitatge — Aprovació inicial — 2026-2031 (BOPB 0)",
+   "data": "2026-06-02",
+   "url": "http://bop.diba.cat/anunci/3951452",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3951452",
+   "fitxer": "documents/OR-2026-44a493.md",
+   "pagines": 1,
+   "paraules": 294,
+   "sha256": "2f7591fdba01b4f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21681495",
+   "revisat_obsolet": null
   }
  ]
 }

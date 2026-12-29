@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Antonio González"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/a800f38e-0005-425e-88fb-31a1607225cc"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuUOhmJbc0yJPd_kts8woSQAwDPtxrp-ptTSv-Pxip7sAWc-IIIaTeTt4qZGYn3NimxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiggzumlZn5odk7_efpTZojC18ulAQUnwOtJVssdlAX6szT52aKsP1-Q5VGUQAU6h2xBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 172
 extraccio: "text-natiu"

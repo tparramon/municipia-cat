@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "Anunci aprovació inicial projecte constructiu d&#039;un camp de gespa artificial per a futbol7 a les instal·lacions esportives de La Fanecada d&#039;Alcanar"
 url: "https://alcanar.eadministracio.cat/preview-document/3b080039-1615-4c63-83f2-6a20402803ce"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjn3l1kWETG2uaAlCT97DrUn0n7ZRkDg5ENp45-2Rte9JxiN-vY_bXSC6YJd2LeY9GxBcahb6P1Bdm4H3A-xDMySyCiZrVFIhfoAZugfDyuQhRhS30EAeT0uWNWRyEwNki8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkFhOfr6zf4lSHAf-pctuFSHuU0NLkkZsqc9moXHcQcwTJPX9Z6w3dm-G3PCjf2Uu2xBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 365
 extraccio: "text-natiu"

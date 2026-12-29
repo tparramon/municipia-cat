@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "BIOGRAFIA ALBERT URRUTIA"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/9db1c484-0444-4f3e-b7bf-24263003b252"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv2kf3Y1AA3wmXuOsVhtEIYuySxTvqcB0LYJDoJXMmRPR1dI4vOIit-mj4rjmcgHGmxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnti1pWbf0o-PEc7vxHPKXredbXGF6W5JRwAauGBLQTbSTjrzYbqQOXh89tnAlOg92xBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 248
 extraccio: "text-natiu"

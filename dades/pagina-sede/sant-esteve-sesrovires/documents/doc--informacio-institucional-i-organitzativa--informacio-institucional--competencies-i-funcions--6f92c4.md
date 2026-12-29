@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "LLISTAT PERSONAL DIRECTIU, CÀRRECS CONFIANÇA I ASSESSORS 2019-2020"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/012d490c-0941-42ef-bc5a-1568438c3b87"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoAJzBQrA-GJeOnamHqNa0O6WBg9rCGYa26EYoIVlxfJgdYcEFXdjj6k6j-bGA0H1WxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsesK3Dqn_i5gEr7qIid-OwqQexCOS153Ph6BJ86sTwbKww-eJfyBbQmiy7ra72PWWxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 586
 extraccio: "text-natiu"

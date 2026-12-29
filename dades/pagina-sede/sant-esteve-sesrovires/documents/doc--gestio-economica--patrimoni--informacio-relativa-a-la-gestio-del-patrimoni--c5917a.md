@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "assentament inventari béns Ajuntament Jardins (Finca 3836) Abril 2018"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/a1e56727-6f55-4d7e-84dc-47cb90a96725"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoaIlqXXgXl1ioa9U-SFsSNxVwlC7dw_0Gxwl4o75kt7zPqq2SBN0M6enGrTdNAXPmxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpNMiRp_EDMEeBpT4gV2PsnfHug4Y8xGkDh1hcOfrwRtmrmVLsE8a2Xdxp8TxQzUM2xBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 268
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "Anunci aprovació inicial Projecte de Renaturalització del Barranc de Sant Jaume en la seva desembocadura."
 url: "https://alcanar.eadministracio.cat/preview-document/abc55c99-8e9d-4a5e-a9ec-af0f4cfd5d90"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJitDeKmJeFUNzLUQJlqhLUToN1njep2BHT_j7cakYakbemFmCM7IShnIdkBQFtv5R2xBcahb6P1Bdm4H3A-xDMxnjsf4m3rsc1gV7azhK3L4JupkiGci-gHmLoyuS8I-z9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqxcw9maNM2CENaGU31rGlbwbVFnEMj738TIeYHJzmHJtpGOR918XaIJSYs_pZxTC2xBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 339
 extraccio: "text-natiu"

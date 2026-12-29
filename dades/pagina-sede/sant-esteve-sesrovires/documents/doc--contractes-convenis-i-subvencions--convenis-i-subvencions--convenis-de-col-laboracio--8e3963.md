@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte Obres del projecte constructiu de la pantalla de contenció del lliscament del carrer Merce Rodoreda"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/06a44e9e-252e-40b6-b9dd-1b8238215b1b"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJub7QBCL8w7axkKxj1oph7-S7KQ-t3YU6xLvKvELz9KYqyTHV68RotRIBG9QUvbwB2xBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtsQ_Uw3c3E_e9Ww06E8mcKsLrIbHUN3Cdz-nxaQ4o0o3jiGpCXd8VRmT11VgtuUvGxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 54
 paraules: 20403
 extraccio: "mixt"

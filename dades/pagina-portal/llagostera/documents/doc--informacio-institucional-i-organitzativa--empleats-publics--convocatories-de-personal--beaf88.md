@@ -1,0 +1,948 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--beaf88"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17089"
+titol: "Publicació al DOGC"
+url: "https://portaldogc.gencat.cat/utilsEADOP/PDF/9309/2061510.pdf"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/PDF/9309/2061510.pdf"
+pagines: 17
+paraules: 8445
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/17 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 9309 - 12.12.2024 
+
+CVE-DOGC-A-24333069-2024 
+
+# **<mark>ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE LLAGOSTERA** 
+
+### **EDICTE sobre aprovació de la convocatòria i les bases reguladores per a la cobertura definitiva d'una plaça de tècnic/a d'administració general, cap de Recursos Humans.** 
+
+En data 27 de novembre de 2024 mitjançant Decret d'Alcaldia 2995/2024 s'ha aprovat el següent: 
+
+#### RESOLC 
+
+Primer.- Aprovar les bases reguladores per a la cobertura definitiva d'una plaça de tècnic/a d'administració general, cap de Recursos Humans, que consten com annex. 
+
+Segon.- Convocar el procés de selecció, pel procediment de concurs-oposició lliure, per a la cobertura en règim de funcionari de carrera, d'una plaça de tècnic d'administració general, cap de Recursos Humans i obrir el termini de 20 dies naturals presentació de les instàncies per prendre part en el procediment de selecció, de conformitat amb el contingut de les bases referenciades. 
+
+Tercer.- Publicar el text íntegre de les bases al tauler d'edictes de l'Ajuntament de Llagostera, el BOP de Girona i el DOGC. 
+
+#### ANNEX 
+
+BASES REGULADORES PER A LA COBERTURA DEFINITIVA D'1 PLAÇA DE TÈCNIC/A D'ADMINISTRACIÓ GENERAL, CAP DEL SERVEI DE RECURSOS HUMANS PEL SISTEMA DE CONCURS-OPOSICIÓ. 
+
+#### ÍNDEX 
+
+Base 1. Objecte de la convocatòria. 
+
+Base 2. Publicitat 
+
+Base 3. Característiques de la plaça: 
+
+Base 4.- Condicions dels aspirants 
+
+Base 5.- Tramitació de les sol·licituds 
+
+Base 6.- Admissió dels aspirants 
+
+Base 7.- Tribunal qualificador 
+
+Base 8.- Desenvolupament del procés de selecció 
+
+FASE DE CONCURS: 20 punts. 
+
+FASE D’OPOSICIÓ: 80 punts. 
+
+8.1.- Coneixement de llengües oficials. 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+
+<!-- pàgina 2 -->
+
+2/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+- 8.1.1. Prova de coneixements de català 
+
+- 8.1.2. Prova de coneixements de llengua espanyola 
+
+- 8.2.- Fase oposició 
+
+8.2.1.- Prova 1. Teòrica: 25 punts. Test. Obligatòria i eliminatòria. 
+
+- 8.2.2.- Prova 2. Pràctica: 25 punts. 2 casos pràctics Obligatòria i eliminatòria. 
+
+8.2.3.- Prova 3. Projecte de millora: 30 punts. Prova obligatòria i no eliminatòria. 
+
+Base 9.- Relació d’aprovats 
+
+Base 10.- Nomenament i presa de possessió 
+
+Base 11.- Període de prova 
+
+Base 12.- Funcionament de la borsa de treball 
+
+Base 13. Incidències. Règim d’impugnacions. 
+
+Base 14. Règim jurídic 
+
+Base 15. Dret supletori 
+
+Annex I: Temari 
+
+Base 1. Objecte de la convocatòria. 
+
+L'objecte d'aquestes bases és: 
+
+1) Regular el procés de selecció, pel procediment de concurs-oposició, per a la cobertura en règim de funcionari de carrera, 1 plaça de tècnic d'administració general, cap del servei de recursos humans, subgrup A1 i complement de destí 22 i amb una jornada del 100%. 
+
+2) La constitució d'una borsa de treball per efectuar nomenaments amb caràcter temporal per cobrir vacants o realitzar substitucions en aquesta categoria de l'Ajuntament de Llagostera. 
+
+La vigència de la borsa de treball serà de 2 anys (a comptar de la data de l'acord de constitució de la borsa), prorrogable un any més com a màxim, per resolució de l'Alcaldia. Tot això sense perjudici que es pugui convocar un procés selectiu per a la cobertura definitiva de la plaça referenciada o s'exhaureixi la llista de persones aspirants seleccionades en un termini inferior, moment en el qual la borsa deixarà de ser vigent. 
+
+Es podrà aplicar als aprovats sense plaça, sense que això impliqui cap compromís ni obligació per a la Corporació, la disposició addicional 30a del Decret Legislatiu 1/1997, d'acord amb la qual: 
+
+“1. Per a limitar al màxim el nomenament de personal interí en llocs de treball dels cossos, escales i especialitats de personal funcionari, les convocatòries de proves selectives poden incloure, a més de les places autoritzades a les ofertes d'ocupació pública, un nombre de places addicionals per a cobrir futures vacants, a càrrec de les ofertes d'ocupació pública dels dos anys següents. 
+
+2. El nombre de places addicionals que es poden incloure s'ha de justificar degudament d'acord amb la finalitat establerta per aquesta disposició, i en cap cas no pot obstaculitzar ni impedir la convocatòria ordinària de les ofertes d'ocupació previstes per als dos anys següents. 
+
+3. Les noves vacants s'adjudiquen als aspirants que hagin aprovat el procés selectiu sense obtenir plaça, segons l'ordre d'aspirants aprovats, els quals es nomenen funcionaris de carrera i es destinen amb caràcter provisional amb motiu de l'adjudicació d'aquestes vacants. 
+
+4. La relació d'aspirants aprovats sense plaça resta automàticament sense efecte un cop transcorreguts tres anys a comptar de la data de resolució de la convocatòria del procés selectiu corresponent o quan es resolgui una posterior convocatòria d'un altre procés selectiu del mateix cos, escala o especialitat. 
+
+5. En el supòsit de convocatòries mitjançant un sistema selectiu que reguli la realització de cursos selectius o períodes de pràctiques, cal establir els mecanismes pertinents per a poder fer efectiva aquesta disposició. 
+
+6. Sens perjudici del que estableix aquesta disposició, les convocatòries dels processos selectius poden disposar
+
+<!-- pàgina 3 -->
+
+3/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+que la superació de proves selectives anteriors sense obtenir plaça pugui eximir de la realització d'alguna prova o exercici, o bé que es valori com a mèrit en la fase de concurs.” 
+
+#### Base 2. Publicitat 
+
+Les bases i la convocatòria es publicaran 
+
+- Íntegrament: 
+
+- Al Butlletí Oficial de la Província de Girona 
+
+- A l'e-tauler de l'Ajuntament 
+
+- I a la seu electrònica de l'Ajuntament de Llagostera, concretament en l'apartat de “ _Convocatòries de personal_ ” (disponible al següent enllaç: https://www.seu-e.cat/ca/web/llagostera/govern-obert-itransparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal) 
+
+- En extracte en el Diari Oficial de la Generalitat de Catalunya (DOGC) on constarà el número i data del BOP en el qual apareixen publicades íntegrament les bases de la convocatòria. 
+
+El termini de presentació de sol·licituds serà de 20 DIES NATURALS, comptadors a partir de l'endemà de la publicació de la convocatòria al Diari Oficial de la Generalitat de Catalunya (DOGC). 
+
+Les successives publicacions dels actes de tràmit d'aquest procés selectiu (llistes de persones aspirants admeses i excloses, data de les proves de selecció, resolucions del tribunal qualificador, resultats definitius i qualsevol altra notificació) es publicaran exclusivament a la seu electrònica de l'Ajuntament de Llagostera, concretament en l'apartat de “Convocatòries de personal” i al tauler d'edicte electrònic (https://tauler.seu.cat/inici.do?idens=1708900000). 
+
+#### Base 3. Característiques de la plaça: 
+
+- Plaça: Tècnic d'administració general, cap del servei de recursos humans 
+
+- Nombre de places a proveir: 1 
+
+- Règim: Funcionari/ària de carrera 
+
+- Grup de classificació: A1 
+
+- Nivell de destí: 22 
+
+- Complement específic: 15.161,86 
+
+- Retribució bruta anual: 41.262,36 (14 pagues) 
+
+- Jornada completa: 37,5 hores setmanals 
+
+Funcions bàsiques assignades a aquest lloc de treball, a títol orientatiu i sense que limitin o impossibilitin que se'n puguin derivar altres, són les següents: 
+
+#### FUNCIONS DE DIRECCIÓ DEL SERVEI 
+
+1. Coordinar-se i comunicar-se amb els regidors per tal d'establir els objectius i les prioritats existents de la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional, des del punt de vista administratiu 
+
+2. Direcció estratègica i operativa de la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional, exercint el comandament adient per tal d'assolir els objectius definits, d'acord amb les prioritats existents 
+
+3. Impulsar, planificar, dirigir, executar i avaluar l'activitat d'unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional, per tal d'assolir els objectius definits, d'acord amb les prioritats existents 
+
+4. Impulsar, participar i coordinar programes i projectes transversal de la organització 
+
+5. Supervisar i controlar l'estat d'execució dels projectes, programes i activitats de la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional
+
+<!-- pàgina 4 -->
+
+4/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+6. Dissenyar instruments, mètodes i procediments relacionats amb matèries pròpies de la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional 
+
+7. Planificar, dirigir, coordinar, controlar i avaluar els recursos humans, econòmics i materials unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional 
+
+8. Distribuir les tasques a realitzar per part dels empleats sobre els quals té comandament 
+
+9. Supervisar les tasques dels empleats sobre el quals té comandament 
+
+10. Representar internament i externament a la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional 
+
+11. Assessorament tècnics a polítics i empleats de l'organització, així com pertanyents a altres organitzacions externes 
+
+12. Informes tècnics propis de la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional 
+
+13. Propostes de resolució pròpies d'unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional 
+
+14. Elaborar estudis i documentació especialitzada pròpia de la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional 
+
+15. Formar altres empleats del seu àmbit funcional quan tinguin la mateixa categoria o inferior 
+
+16. Impartir formació pròpia del seu àmbit funcional 
+
+17. Planificar i dirigir arxius, registres, inventaris i bases de dades pròpies de la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional 
+
+18. Elaborar documentació estadística pròpia de la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional 
+
+19. Col·laborar amb la resta de Caps d'àrea o unitat, així com amb Secretaria, Intervenció, Tresoreria en les tasques assignades pròpies de la unitat organitzativa d'adscripció i d'acord amb el seu àmbit funcional 
+
+#### FUNCIONS ADMINISTRATIVES SUPERIORS 
+
+1. Planificar, dirigir, executar i avaluar programes i projectes propis del seu àmbit funcional 
+
+2. Participar i coordinar programes i projectes transversals de la organització 
+
+3. Dissenyar instruments, mètodes i procediments relacionats amb matèries pròpies de la unitat a la qual pertany, seguint les directrius del superior jeràrquic 
+
+4. Planificar, dirigir, coordinar i avaluar la tramitació dels expedients propis de el seu àmbit funcional, seguint les directius del superior jeràrquic 
+
+5. Realitzar gestions i tràmits propis de les matèries competència de la unitat a la qual pertanyen 
+
+6. Responsabilitzar-se de la gestió d'arxius, registres, inventaris i bases de dades pròpies del seu àmbit funcional 
+
+FUNCIONS DE CONTROL DEL PRESSUPOST I COMPTABILITAT EN RELACIÓ COMPTABILITAT DELS PROGRAMES, PROJECTES, ACTIVITATS I EXPEDIENTS ASSIGNATS 
+
+7. Gestió pressupostària de les partides relatives als programes, projectes, activitats i expedients assignats 
+
+8. Control i supervisió de les fases comptables d'ingrés i despesa en relació amb els programes, projectes, activitats i expedients assignats 
+
+9. Conformar factures relatives als programes, projectes, activitats i expedients assignats 
+
+#### FUNCIONS D'ASSESSORAMENT TÈCNIC I PROPOSTA DE RESOLUCIÓ 
+
+10. Assessorament tècnic a polítics i resta de personal en relació amb el seu àmbit funcional
+
+<!-- pàgina 5 -->
+
+5/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+11. Elaborar estudis i documentació especialitzada del seu àmbit funcional 
+
+12. Informes tècnics propis del seu àmbit funcional 
+
+13. Instrucció i tramitació d'expedients propis del seu àmbit funcional 
+
+14. Propostes de resolució pròpies del seu àmbit funcional 
+
+15. Inspeccionar serveis i obres pròpies del seu àmbit funcional 
+
+16. Contactes amb tercers i subministraments d'informació a tercers (administracions, empreses i altres institucions o organismes) propis del seu àmbit funcional 
+
+17. Elaborar documentació estadística pròpia del seu àmbit funcional 
+
+#### FUNCIONS DE FORMACIÓ 
+
+18. Formar altres empleats del seu àmbit funcional quan tinguin la mateixa categoria o inferior 
+
+19. Impartir formació pròpia del seu àmbit funcional 
+
+#### FUNCIONS DE COL·LABORACIÓ 
+
+20. Col·laborar amb el seu superior jeràrquic, amb el Cap d'àrea o unitat, així com amb Secretaria, Intervenció, Tresoreria en les tasques assignades i pròpies del seu àmbit funcional 
+
+#### FUNCIONS DE PROTECCIÓ DE DADES 
+
+21. Vetllar per la protecció de dades de caràcter personal i actuar d'acord amb criteris d'ètica i transparència 
+
+#### FUNCIONS SEGURETAT I SALUT 
+
+22. Vetllar per la seguretat i salut en el seu lloc de treball, utilitzant adequadament els equips relacionats amb la seva activitat, d'acord amb els procediments establerts i la normativa vigent en matèria de prevenció de riscos laborals 
+
+#### ALTRES 
+
+23. I, en general, totes aquelles funcions de caràcter similar que li siguin atribuïdes 
+
+#### FUNCIONS ESPECÍFIQUES 
+
+24. Formar part de les meses de negociació col·lectiva 
+
+25. Substitució de la persona que exerceixi la secretaria de la Corporació 
+
+26. Suport en relació amb les funcions d'assessorament legal preceptiu, fe pública i, en general, les funcions encomanades a la secretària de la Corporació per la normativa vigent 
+
+#### Base 4.- Condicions dels aspirants 
+
+Per ser admesos i prendre part en el procés selectiu és necessari que els aspirants reuneixin els requisits següents: 
+
+a) Tenir nacionalitat espanyola, d'acord amb la legislació vigent, o la de qualsevol dels estats membres de la Unió Europea o d'aquells estats membres als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per l'Estat espanyol, els sigui d'aplicació la lliure circulació de treballadors en els termes en què es troba definida en el tractat constitutiu de la Comunitat Europea. També podran ser admesos el cònjuge,
+
+<!-- pàgina 6 -->
+
+6/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+els descendents i els descendents del cònjuge, tant dels ciutadans espanyols com dels nacionals dels altres estats membres de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per l'Estat espanyol, els sigui aplicable la lliure circulació de treballadors, tinguin la nacionalitat que tinguin, sempre que els cònjuges no estiguin separats de dret i, pel que fa als descendents, siguin menors de 21 anys o majors d'aquesta edat, però visquin a càrrec dels seus progenitors. Els aspirants que no tinguin nacionalitat espanyola hauran de demostrar coneixements suficients de llengua espanyola i hauran de superar les proves establertes amb aquesta finalitat. 
+
+b) Haver complert 16 anys i no excedir de l'edat màxima de jubilació forçosa. 
+
+c) Estar en possessió de grau o titulació equivalent, d'acord amb el que preveu l'article 76 del text refós de la Llei de l'Estatut Bàsic de l'Empleat públic, aprovat pel Reial decret legislatiu 5/2015, de 30 d'octubre, per a l'ingrés en els cossos o escales classificats en el subgrup A1. 
+
+d) Posseir la capacitat funcional per a l'exercici de les tasques. Aquest requisit s'entén referit al fet de no patir cap malaltia o defecte físic que impedeixi l'exercici de les funcions pròpies de la plaça per a la qual es convoca aquest procés de selecció. 
+
+e) Tenir nivell de suficiència de coneixements de llengua catalana nivell C1, corresponent a l'anterior nivell C expedit per la Secretaria de Política Lingüística (abans, Direcció General de Política Lingüística) o un dels altres títols, diplomes i certificats que són considerats equivalents, o un certificat de nivell superior de coneixements de català. Qui no acrediti documentalment els coneixements exigits de llengua catalana, haurà de superar una prova específica en el moment del procediment que es determini. 
+
+f) Els aspirants que no tinguin la nacionalitat espanyola han de tenir coneixements de llengua castellana del nivell C2. Aquest coneixement s'acredita mitjançant la superació de la prova o l'exercici establert a aquest efecte o la presentació d'un dels documents que s'indiquen a continuació: 
+
+- Certificat que acrediti que s'ha cursat la primària, la secundària o el batxillerat a l'Estat espanyol. 
+
+- Diploma de nivell superior d'espanyol C2 (Reial Decret 1137/2002) o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l'obtenció d'aquest. 
+
+- Certificat d'aptitud en espanyol per a estrangers expedit per les escoles oficials d'idiomes. 
+
+També estan exempts de realitzar l'exercici de coneixements de llengua castellana els aspirants nacionals de països en què la llengua castellana sigui llengua oficial o que hagin cursat en llengua castellana els estudis conduents a obtenir la titulació exigida com a requisit d'accés. 
+
+Tots els requisits anteriors podran complir-se i acreditar-se fins a l'últim dia de presentació de sol·licituds, sense perjudici del termini que es concedeixi per a esmena de sol·licituds. 
+
+En cas de no acreditar-se degudament en l'esmentada data tenir els coneixements de català exigits, podrà acreditar-se a través de les proves programades en el procés selectiu. 
+
+Els aspirants discapacitats han de fer constar en la sol·licitud aquesta condició, així com les adequacions de temps i mitjans materials específics que sol·liciten per realitzar les proves. 
+
+Només es tindran en compte aquelles sol·licituds relatives a adaptacions que tinguin relació directa amb la prova a realitzar. Correspon al Tribunal qualificador resoldre sobre l'oportunitat i la concreció de l'adaptació en funció de les circumstàncies específiques de cada prova selectiva. 
+
+Les persones aspirants que no tinguin la nacionalitat espanyola hauran d'acreditar un coneixement adequat de la llengua castellana, i en concret, el nivell C2. L'acreditació d'aquest coneixement es realitzarà mitjançant la presentació d'un dels documents que s'indiquen a continuació: 
+
+- Certificat d'aptitud en espanyol per a estrangers expedit per les escoles oficials d'idiomes. 
+
+- Certificació acadèmica en la qual consti que s'han realitzat a l'Estat espanyol tots els estudis conduents a l'obtenció de la titulació al·legada per a l'accés a les places convocades. 
+
+- Diploma d'espanyol que estableix el RD 1137/2002, de 31 d'octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l'obtenció d'aquest diploma. 
+
+Estaran exempts/es aquells/es estranger/es originaris/àries de països en què el castellà és llengua oficial. Les persones aspirants que no acreditin documentalment els coneixements de llengua castellana hauran de realitzar un exercici que consistirà en una redacció de 200 paraules, com a mínim, i a mantenir una conversa amb membres del tribunal, la qual es qualificarà d'apte o no apte. L'exercici tindrà caràcter obligatori i eliminatori. L'acreditació del nivell de llengua espanyola es podrà efectuar fins a la realització de les proves.
+
+<!-- pàgina 7 -->
+
+7/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+L'acreditació documental es pot aportar fins al moment de realització de la prova de llengua castellana. 
+
+g) No estar inhabilitat per sentència ferma per a l'exercici de les funcions públiques ni haver estat separat, per resolució disciplinària ferma, del servei de cap administració pública. 
+
+h) No trobar-se sotmès en cap de les causes d'incapacitat o incompatibilitat previstes a la legislació vigent. 
+
+i) Fer el pagament de la taxa corresponent. D'acord amb l'ordenança número 5 de l'Ajuntament de Llagostera la taxa per drets d'examen d'oposició és de 20 euros. No obstant, el personal laboral i funcionari de l'Ajuntament, així com la gent que demostri que està a l'atur, no hauran de satisfer aquesta taxa per drets d'examen a oposicions municipals. 
+
+#### Base 5.- Tramitació de les sol·licituds 
+
+La sol·licitud per prendre part en el procés selectiu s'ha de presentar mitjançant formulari normalitzat disponible a la seu electrònica de l'Ajuntament de Llagostera, concretament en l'apartat de “ _Convocatòries de personal_ ” de l'Ajuntament de Llagostera, en la qual es farà constar que es reuneixen les condicions exigides en aquestes bases, referides a la data d'acabament del termini de presentació de sol·licituds. 
+
+La sol·licitud es pot presentar: 
+
+a) Presencialment, en suport paper, a l'Oficina d'Assistència en Matèria de Registre de l'Ajuntament de Llagostera (Pg. Romeu, 6, baixos, de 9 a 14 hores). En aquest supòsit cal presentar el formulari normalitzat disponible a la seu electrònica de l'Ajuntament de Llagostera, juntament amb la resta de documents aportats. 
+
+b) Telemàticament (amb signatura electrònica), a través de la seu electrònica de l'Ajuntament de Llagostera. En aquest supòsit cal presentar una _Instància genèrica_ , a la qual s'adjuntarà el formulari normalitzat i la resta de documents aportats. 
+
+c) En qualsevol altra forma que regula l'article 16.4 de la Llei 39/2015, d'1 d'octubre, del procediment administratiu comú de les administracions públiques. 
+
+#### DOCUMENTACIÓ A PRESENTAR: 
+
+a) Formulari normalitzat disponible a la seu electrònica de l'Ajuntament de Llagostera, concretament en l'apartat de “ _Convocatòries de personal_ ” de l'Ajuntament de Llagostera. 
+
+b) Fotocòpia de la titulació requerida, o resguard d'haver abonat els drets perquè s'expedeixi. 
+
+c) Certificat de suficiència de coneixements de llengua catalana (nivell C1, corresponent a l'anterior nivell C). 
+
+d) Si s'escau, certificat de coneixements de llengua castellana, nivell C2. 
+
+e) Acreditació dels mèrits al·legats. 
+
+f) Justificant del pagament de la taxa o acreditació documental d'estar a l'atur per aplicar l'exempció. 
+
+Per la mera concurrència als processos selectius s'entén que l'aspirant accepta íntegrament aquestes bases, tret que, prèviament, hagi exercit el seu dret a impugnar-les. 
+
+Amb la formalització i la presentació de la sol·licitud, l'aspirant dona el consentiment al tractament de les dades de caràcter personal que són necessàries per prendre part en la convocatòria i per a la resta de la tramitació del procés selectiu, d'acord amb la normativa vigent. Així mateix, l'aspirant dona el seu consentiment a la publicació de les seves dades al portal de transparència de l'Ajuntament de Llagostera, d'acord amb l'article 9.1.g) de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública i bon govern. 
+
+#### Base 6.- Admissió dels aspirants 
+
+Finalitzat el termini de presentació de sol·licituds, l'Alcaldia, en el termini màxim d'un mes, dictarà resolució i declararà aprovada la llista provisional d'admesos i exclosos. En l'esmentada resolució es farà públic el llistat d'aspirants admesos i exclosos, la data, hora i lloc de la celebració de les proves del procés i la composició del Tribunal qualificador. 
+
+La publicació d'aquesta resolució es farà a la seu electrònica de l'Ajuntament de Llagostera, concretament en l'apartat de “ _Convocatòries de personal_ ” i es concedirà un termini de 10 dies hàbils, a comptar de l'endemà de
+
+<!-- pàgina 8 -->
+
+8/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+la publicació, per formular esmenes i possibles reclamacions. Si no s'esmenen les deficiències, la persona quedarà exclosa de la llista d'admesos i s'arxivarà la petició, amb els efectes i d'acord amb el procediment previst a la Llei 39/2015, d'1 d'octubre. 
+
+Si no es presenten reclamacions, es considerarà elevada a definitiva la llista d'aspirants admesos i exclosos sense necessitat de nova publicació. En cas que se'n produeixin, l'Alcaldia resoldrà estimar-les o desestimar-les en el termini màxim d'un mes, a comptar de la finalització del termini per a la presentació. Transcorregut aquest termini sense que s'hagi dictat resolució, les al·legacions es consideraran desestimades. 
+
+Si el Tribunal té coneixement que algun dels aspirants no reuneix íntegrament els requisits per participar en la convocatòria, en qualsevol moment del procés selectiu podrà proposar, amb audiència prèvia de l'interessat, excloure'l i, si s'escau, es posaran en coneixement de les autoritats pertinents les inexactituds o les falsedats comprovades als efectes pertinents. 
+
+#### Base 7.- Tribunal qualificador 
+
+El Tribunal qualificador dels exercicis i mèrits dels aspirants es designarà segons disposa l'article 60 del Reial Decret Legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic (TREBEP) i l'article 72 del Decret 214/1990, de 30 de juliol, pel qual s'aprova el Reglament del personal al servei de les entitats locals (RPEL). El Tribunal qualificador, designat per l'Alcaldia, es constituirà de la forma següent: 
+
+Presidenta: La Secretaria de la Corporació o persona en qui delegui. 
+
+Vocals : 
+
+Un funcionari/ària de carrera de l'Ajuntament de Llagostera. 
+
+Un vocal tècnic o expert en la matèria de la plaça objecte de la convocatòria, que podrà ser personal extern a l'Ajuntament. 
+
+Un vocal designat per l'Escola d'Administració Pública de Catalunya. 
+
+Secretari/ària: Un empleat públic de l'Ajuntament de Llagostera. 
+
+Es designarà un membre suplent per a cada membre del Tribunal qualificador. Tots els membres del Tribunal qualificador tindran veu i vot, excepte el secretari/ària, que tindrà veu però no vot. 
+
+La totalitat dels membres haurà de posseir un nivell de titulació igual o superior a l'exigit per a l'ingrés en el cos o escala de la plaça que es convoca. 
+
+El Tribunal no es podrà constituir ni actuar sense l'assistència de la meitat dels seus membres, bé siguin titulars o suplents. Serà necessària la presència de la presidenta i del secretari/ària. Les decisions s'hauran d'adoptar per majoria dels membres del Tribunal i, en cas d'empat, resoldrà el vot de la presidenta, que serà de qualitat. Tots actuaran amb veu i vot, excepte el secretari/ària, que ho farà únicament amb veu. 
+
+A les sessions del Tribunal hi podrà assistir un observador sindical, amb veu i sense vot, nomenat per l'Alcaldia, a proposta dels òrgans de representació sindical. 
+
+Quan concorrin les circumstàncies previstes a l'article 24 de la Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic, els aspirants podran formular recusació contra els membres del Tribunal. 
+
+El Tribunal pot disposar la incorporació a les seves tasques de persones tècniques especialistes per a totes o algunes de les proves, les quals actuaran amb veu, però sense vot per debatre, en les sessions del Tribunal, les qüestions que se'ls sotmetin, relatives a les matèries de la seva competència. 
+
+El Tribunal queda facultat per resoldre els dubtes que es presentin i prendre els acords necessaris per al bon ordre de les proves en tot el que no preveuen aquestes bases. 
+
+Als efectes previstos en el Reial Decret 462/2002, de 24 de maig, sobre indemnitzacions per raó del servei, el Tribunal qualificador es classifica en la categoria primera. 
+
+#### Base 8.- Desenvolupament del procés de selecció 
+
+El procediment de selecció és el de concurs-oposició.
+
+<!-- pàgina 9 -->
+
+9/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+Els aspirants seran convocats per a cada exercici en única crida i s'identificaran amb el corresponent document d'identitat. La no presentació d'un opositor a qualsevol de les proves en el moment de ser cridat determinarà automàticament la pèrdua del dret a participar en aquell exercici i en els successius i, en conseqüència, quedarà exclòs del procediment selectiu. 
+
+#### FASE DE CONCURS: 20 punts. 
+
+#### Experiència professional: màxim de 15 punts 
+
+- Mesos treballats com a personal d'administracions públiques exercint funcions anàlogues a les de la plaça objecte de convocatòria en una plaça d'igual grup i subgrup (A1): 0,5 per cada mes treballat. 
+
+- Mesos treballats com a personal d'administracions públiques en una plaça d'inferior grup o subgrup (inferior a A1): 0,4 per cada mes treballat. 
+
+- Mesos treballats desenvolupant funcions anàlogues a les de la plaça objecte de la convocatòria en un lloc de treball d'igual categoria professional en entitats de règim jurídic privat: 0,3 per cada mes treballat. 
+
+Formació: màxim de 5 punts 
+
+- Formacions específiques en l'àmbit de la funció pública, dret laboral o els recursos humans: 
+
+- Fins a 10 hores: 0,25 punts. 
+
+- De 10 a 30 hores: 0,5 punts. 
+
+- De 31 a 50 hores: 1 punt. 
+
+- Màsters o postgraus: 3 punts. 
+
+- Formacions específiques en l'àmbit del dret administratiu: 
+
+- Fins a 10 hores: 0,15 punts. 
+
+- De 10 a 30 hores: 0,30 punts. 
+
+- De 31 a 50 hores: 0,90 punts. 
+
+- Màsters o postgraus: 2 punts. 
+
+#### FASE D'OPOSICIÓ: 80 punts. 
+
+#### 8.1.- Coneixement de llengües oficials. 
+
+Proves de caràcter OBLIGATORI I ELIMINATORI. 
+
+- 8.1.1. Prova de coneixements de català 
+
+Consisteix en la realització d'exercicis de coneixements de suficiència de la llengua catalana (expressió escrita, comprensió lectora, expressió oral, gramàtica i vocabulari), corresponent al nivell C1 del Marc europeu comú de referència (MECR) segons estableix el Decret 161/2002, d'11 de juny. 
+
+La qualificació d'aquest exercici serà d'apte o no apte. Aquests darrers quedaran eliminats del procés selectiu. La durada màxima s'estableix en 2 hores aproximadament. 
+
+Quedaran exemptes d'acreditar aquests coneixements les persones que hagin participat i obtingut plaça en processos anteriors de selecció de personal per accedir a la mateixa administració, en què hi hagués establerta una prova de català del mateix nivell o superior, o que hagin superat la prova de català, del mateix nivell o superior. 
+
+Quedaran exemptes d'aquesta prova els aspirants que presentin un certificat de coneixement del català del nivell corresponent a la plaça convocada expedit per la Direcció General de Política Lingüística (DGPL) o algun dels altres títols, diplomes i certificats considerats equivalents en la Llista de titulacions equivalents als certificats de coneixements de català de la DGPL, elaborada a partir de l'Ordre VCP/491/2009, de 12 de novembre, modificada per l'Ordre VCP/233/2010, de 12 d'abril. 
+
+Per realitzar aquestes proves, el Tribunal ha de comptar amb l'assessorament de persones tècniques
+
+<!-- pàgina 10 -->
+
+10/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+especialitzades en normalització lingüística. 
+
+#### 8.1.2. Prova de coneixements de llengua espanyola 
+
+Els coneixements de la llengua espanyola hauran de ser acreditats per aquells aspirants que no tinguin la nacionalitat espanyola. 
+
+La prova de coneixements de la llengua espanyola consistirà a mantenir una conversa, amb els assessors que el Tribunal de selecció nomeni, de manera que quedi demostrat un domini suficient de l'idioma per part de l'aspirant. 
+
+Quedaran exempts de realitzar aquesta prova els aspirants provinents d'un Estat diferent a l'Estat espanyol que tingui com a llengua oficial l'idioma espanyol o que hagin presentat, juntament amb la instància sol·licitant prendre part en el procés de selecció, fotocòpia compulsada d'algun dels documents següents: 
+
+- Certificat que acrediti que s'ha cursat la primària, la secundària o el batxillerat a l'Estat espanyol. 
+
+- Diploma de nivell superior d'espanyol C2 (Reial Decret 1137/2002) o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l'obtenció d'aquest. 
+
+- Certificat d'aptitud en espanyol per a estrangers expedit per les escoles oficials d'idiomes. 
+
+La qualificació d'aquests exercicis serà d'apte o no apte. Aquests darrers quedaran eliminats del procés selectiu. La durada màxima s'estableix en 2 hores aproximadament. 
+
+#### 8.2.- Fase oposició 
+
+La fase d'oposició constarà de 3 proves diferenciades amb una puntuació màxima total de 80 punts. 
+
+8.2.1.- Prova 1. Teòrica: 25 punts. Test. Obligatòria i eliminatòria. 
+
+- 25 preguntes tipus test sobre la TOTALITAT del temari (general i específic). 
+
+- Les preguntes correctes sumaran 1 punt. Les preguntes incorrectes ni sumen, ni resten. 
+
+- Durada: màxima 30 minuts. 
+
+- Puntuació màxima: 25 punts. 
+
+- Puntuació mínima necessària per a superar la prova: 12,5 punts. 
+
+- 8.2.2.- Prova 2. Pràctica: 25 punts. 2 casos pràctics Obligatòria i eliminatòria. 
+
+- Resolució de 2 casos pràctics. Un versarà sobre el TEMARI GENERAL i l'altre sobre el TEMARI ESPECÍFIC. 
+
+- Durada: 1 hora. 
+
+- Puntuació màxima: 25 punts; 12,5 punts per cada cas pràctic. 
+
+- Puntuació mínima per superar la prova: 12,5 punts. 
+
+Per realitzar la prova els aspirants podran consultar el text o textos legals necessaris per resoldre- la, que es facilitaran per part de la Corporació el mateix dia de la prova. 
+
+8.2.3.- Prova 3. Projecte de millora: 30 punts. Prova obligatòria i no eliminatòria. 
+
+- La persona aspirant haurà de presentar un projecte de millora del servei de recursos humans. 
+
+- Les problemàtiques a les quals haurà de donar resposta el projecte de millora es publicaran a la seu electrònica juntament amb la llista provisional d'admesos i exclosos. 
+
+- Les problemàtiques a les quals haurà de donar resposta el projecte de millora estaran compreses dins el TEMARI ESPECÍFIC. 
+
+- El projecte de millora es portarà en paper el dia de celebració de les proves i s'haurà de defensar presencialment i oralment aquell mateix dia, sempre i quan es superin els dos exercicis anteriors (prova 1 i prova2) Si no es superen, l'aspirant no tindrà dret a la defensa del projecte de millora. 
+
+- El projecte de millora haurà de tenir una extensió màxima de 10 pàgines (5 per davant + 5 per darrere). Es deixa llibertat en quant al format. 
+
+- La persona aspirant disposarà d'un màxim 25 minuts per a defensar el seu projecte de millora.
+
+<!-- pàgina 11 -->
+
+11/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+- El tribunal qualificador valorarà: 
+
+- La correcció tècnica del projecte de millora. 
+
+- La creativitat alhora proposar millores i solucions. 
+
+- La comunicació verbal i escrita. 
+
+És requisit indispensable superar la prova 1 per a poder passar a formar part de la borsa. 
+
+Totes les proves es realitzaran el mateix dia, per tant es recomana als aspirants reservar-se la franja horària compresa entre les 8 i les 15 hores. 
+
+#### Base 9.- Relació d'aprovats 
+
+La qualificació final de cada aspirant s'obté sumant, a les qualificacions obtingudes en la fase d'oposició i en la fase de concurs. 
+
+Un cop atribuïdes la puntuació de la fase de concurs a cadascun dels aspirants que hagin superat la fase d'oposició, el Tribunal farà pública la puntuació i la proposta de nomenament d'acord amb l'ordre de classificació dels aspirants en la seu electrònica de l'Ajuntament, que no podrà superar el nombre de places convocades, i comunicarà l'esmentada relació en forma de proposta a l'Alcaldia per tal que efectuï el corresponent nomenament. 
+
+En cas que, finalment, hi hagi un empat en la puntuació final, la proposta de nomenament recaurà en l'aspirant que hagi obtingut major puntuació a la prova 3 de la fase d'oposició. En cas de persistir l'empat, la proposta de nomenament recaurà en l'aspirant que hagi obtingut major puntuació sumant la prova 1 i 2. En cas de continuar l'empat, la proposta de nomenament es decidirà per sorteig davant de la Secretaria de l'Ajuntament. 
+
+L'aspirant proposat presentarà a la unitat de Recursos Humans de l'Ajuntament, dins el termini de 5 dies naturals des que es faci pública la relació de persones aprovades i abans de la Resolució de nomenament, els documents originals o fotocòpies que se li requereixin. 
+
+Si dins del termini indicat, i excepte casos de força major, la persona proposada pel Tribunal no presentés la documentació, no podrà ser nomenada i quedaran anul·lades totes les seves actuacions, sens perjudici de les responsabilitats en què pogués haver incorregut per falsedat en la seva instància. Seguidament, es procediria a sol·licitar la referida documentació al següent aspirant. 
+
+La documentació que es presenti en llengua estrangera ha d'anar acompanyada de la corresponent traducció jurada. 
+
+En cas que cap dels aspirants superi, almenys 1 de les proves, el Tribunal declararà deserta la convocatòria. 
+
+#### Base 10.- Nomenament i presa de possessió 
+
+Una vegada presentada la documentació esmentada en la base anterior, l'Alcaldia emetrà el nomenament a favor de la persona proposada pel Tribunal com a personal funcionari en pràctiques durant un període de sis mesos. 
+
+L'aspirant haurà de prendre possessió del lloc en el termini de 15 dies naturals, a comptar a partir de la notificació del nomenament. L'aspirant que injustificadament no prengui possessió del lloc perdrà tots els drets derivats del procés de selecció i del subsegüent nomenament. Seguidament, es procediria a sol·licitar la referida documentació al següent aspirant. 
+
+Mentre no s'hagi produït la presa de possessió, no es generarà cap dret econòmic a favor de l'aspirant. 
+
+En compliment de la normativa d'incompatibilitats, l'aspirant, en el moment de prestar el jurament o la promesa esmentats, ha de fer una declaració de les activitats que realitza, i sol·licitar la compatibilitat, si escau, o exercir l'opció prevista a l'article 10 de la Llei 53/1984, de 26 de novembre, d'Incompatibilitats del personal al servei de les administracions públiques. 
+
+#### Base 11.- Període de prova 
+
+S'estableix un període de prova de 6 mesos per a l'aspirant seleccionat, a comptar de l'endemà de la data de
+
+<!-- pàgina 12 -->
+
+12/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+presa de possessió. Les possibles situacions d'incapacitat temporal no interrompran el còmput del període. Conclòs aquest període (o anteriorment en el cas que la persona no fos idònia per desenvolupar les funcions derivades del lloc de treball), la Secretària de la Corporació emetrà un informe respecte a la superació del procés. 
+
+En el cas que informi que la persona no és idònia el funcionari cessarà en el càrrec el primer dia hàbil següent sense cap dret a indemnització. 
+
+A continuació es procedirà a fer ús de la borsa de treball constituïda amb la resta d'aspirants que hagin superat el procés selectiu, i l'aspirant següent haurà d'aportar la documentació d'acord amb la base 9. 
+
+#### Base 12.- Funcionament de la borsa de treball 
+
+Les persones aspirants que hagin superat almenys una de les proves del procés selectiu i no hagin estat proposades per al nomenament, passaran a formar part d'una borsa de treball per a contractacions o nomenaments de naturalesa temporal amb ordre d'expectativa, segons la puntuació obtinguda en la totalitat de la fase d'oposició. La llista dels aspirants que integrarà la borsa de treball serà per ordre numèric correlatiu de la puntuació obtinguda en ordre descendent. 
+
+És obligació dels candidats que formin part de la borsa facilitar un o dos telèfons de contacte, també una adreça de correu electrònic o qualsevol altre mitjà de localització, als efectes de comunicació, i mantenir-ho permanentment actualitzat. 
+
+L'oferiment del nomenament a l'aspirant es durà a terme des de l'Àrea de Secretaria de l'Ajuntament, que efectuarà trucada telefònica al/s número/s de telèfon facilitat/s per aquest. La comunicació telefònica s'intentarà durant un mínim de 3 vegades durant la jornada laboral, entre les 8 del matí i les 3 de la tarda, amb un interval de dues hores entre cada trucada. Si després d'aquests intents, l'aspirant segueix sense estar localitzat, se li enviarà un correu electrònic amb confirmació de lectura perquè es posi en contacte amb el citat servei. Si a les 9 del matí dels dos dies següents laborables a l'enviament del correu electrònic, l'aspirant no ha contactat amb el servei, es passarà a la crida del següent aspirant per ordre de puntuació. Quan no sigui possible localitzar l'aspirant en l'oferiment d'un nomenament, aquest passarà al final de la llista de la borsa. 
+
+En el moment de fer-se l'oferta de feina, l'Ajuntament ha de facilitar la informació disponible sobre condicions de nomenament, salari, horaris o qualsevol altra que faciliti al màxim la presa de decisió a la persona interessada sobre l'acceptació o el refús de l'oferta. 
+
+Feta la proposta de nomenament, l'interessat haurà de manifestar, en el termini d'un dia laborable, la seva acceptació o renúncia al nomenament ofert. La manca de manifestació s'entendrà com a rebuig de l'oferiment. 
+
+En cas que la persona contactada refusi l'oferta de feina, es farà constar per diligència a l'expedient corresponent i, automàticament, passarà al darrer lloc de la llista en l'ordre de classificació. Seguidament, es proposarà la cobertura al següent aspirant en ordre de puntuació, i així successivament. 
+
+Quan un aspirant seleccionat finalitzi el seu nomenament interí s'incorporarà novament al lloc de la borsa que li correspon d'acord amb el seu ordre de puntuació que s'hagi aprovat al constituir la borsa. 
+
+Els aspirants proposats hauran de presentar a la Secretaria de la Corporació, prèviament al seu nomenament, els documents acreditatius de les condicions exigides a la base 9.3 que no s'haguessin aportat anteriorment i/o que calgués la seva actualització. 
+
+Els que tinguin la condició de funcionaris públics estan exempts de justificar documentalment els requisits que no requereixin actualització. Únicament hauran de presentar un certificat de l'organisme que custodiï el seu expedient personal i acreditar la seva condició i altres circumstàncies de les quals no hi hagi constància. 
+
+Si, dins del termini esmentat i tret de casos de força major, els aspirants proposats no presenten la documentació o no reuneixen els requisits exigits, no podran ser nomenats funcionaris interins i quedaran anul·lades totes les seves actuacions, sens perjudici de la responsabilitat en què puguin haver incorregut per falsedat. 
+
+#### Base 13. Incidències. Règim d'impugnacions. 
+
+El Tribunal queda facultat per resoldre els dubtes que es presentin i prendre els acords que calguin per garantir el correcte funcionament del procés selectiu. 
+
+Contra les resolucions definitives i els actes de tràmit de l'alcaldia, si aquests actes decideixen directament o
+
+<!-- pàgina 13 -->
+
+13/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+indirectament el fons de l'assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, els interessats/des podran interposar, d'acord amb l'article 123 de la Llei 39/2015, d'1 d'octubre, de procediment administratiu comú de les administracions públiques i del procediment administratiu comú, potestativament, recurs de reposició en el termini d'un mes a comptar a partir de l'endemà de la seva publicació o notificació, davant de l'òrgan competent, o bé recurs contenciós administratiu d'acord amb l'article 46 de la Llei 29/1988, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa en el termini de dos mesos, a comptar a partir de l'endemà de la seva publicació o notificació, davant el Jutjat contenciós administratiu de Girona, d'acord amb el que preveu l'article 9 de la Llei esmentada. 
+
+Contra les resolucions definitives i els actes de tràmit del Tribunal, si aquests últims decideixen directament o indirectament el fons de l'assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, els interessats podran interposar, en el termini d'un mes a comptar a partir de l'endemà de la seva publicació o notificació, recurs d'alçada davant de l'òrgan competent. Igualment, els interessats poden interposar qualsevol altre recurs que considerin convenient per a la seva defensa. 
+
+Per la simple concurrència als processos selectius, s'entén que l'aspirant accepta íntegrament aquestes bases, tret que, prèviament, hagi exercit el dret a impugnar-les. 
+
+#### Base 14. Règim jurídic 
+
+El procediment selectiu es regeix per aquestes bases, i pel Reial Decret Legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic, el Decret legislatiu 1/1997, de 31 d'octubre, pel qual s'aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública; la Llei 7/1985, de 2 d'abril, reguladora de les bases del règim local, i el Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya. 
+
+#### Base 15. Dret supletori 
+
+En tot allò no previst en les bases s'ha de procedir segons el que determini el Text Refós 5/2015 de la Llei de l'Estatut Bàsic de l'Empleat Públic, la Llei 7/1985, de 2 d'abril, reguladora de les bases de règim local, el Reial decret legislatiu 781/1986, de 18 d'abril, pel qual s'aprova el Text refós de les disposicions legals vigents en matèria de règim local, el Decret legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya, el Decret legislatiu 1/1997, de 31 d'octubre, pel qual s'aprova la refosa en un text únic dels preceptes de determinats textos legals vigents a Catalunya en matèria de funció pública, el Decret 214/1990, de 30 de juliol, pel qual s'aprova el Reglament del personal al servei de les entitats locals, el Reial decret 462/2002, de 24 de maig, d'indemnitzacions per raó del servei, i la Llei 39/2015, de 26 d'1 d'octubre, del procediment administratiu comú de les administracions públiques la resta de disposicions que en són d'aplicació. 
+
+#### Annex I: Temari 
+
+#### TEMARI GENERAL 
+
+#### CONSTITUCIONAL 
+
+1. La Constitució espanyola: estructura, contingut i principis. 
+
+2. Títol I drets i deures. 
+
+3. Títol IV del govern i l'administració. 
+
+4. Títol VIII de l'organització territorial de l'estat. 
+
+Temari: https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229 (Constitució espanyola)
+
+<!-- pàgina 14 -->
+
+14/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+#### PROCEDIMENT ADMINISTRATIU I RÈGIM JURÍDIC DEL SECTOR PÚBLIC 
+
+5. Llei 39/2015. Títol preliminar. Disposicions generals. Objecte de la llei i àmbit subjectiu. 
+
+6. Llei 39/2015. Títol primer. Interessats al procediment. Capacitat d'obrar i concepte d'interessat. Identificació i signatura. 
+
+7. Llei 39/2015. Títol segon. Activitat de les Administracions Públiques. Normes generals d'actuació. Terminis. 
+
+8. Llei 39/2015. Títol tercer. Dels actes administratius. Requisits. Eficàcia. Nul·litat i anul·labilitat. 
+
+9. Llei 39/2015. Títol quart. Disposicions sobre el procediment administratiu comú. Garanties del procés. Inici. Ordenació. Instrucció. Finalització. Tramitació simplificada. Execució dels actes administratius. 
+
+10. Llei 39/2015. Títol cinquè. Revisió dels actes en via administrativa. Revisió d'ofici. Recursos administratius. 
+
+11. Llei 39/2015. Títol sisè. Potestat per a dictar reglaments i altres disposicions. 
+
+12. Llei 40/2015. Títol preliminar. Disposicions generals, principis d'actuació i funcionament del sector públic. Òrgans de les administracions públiques. Competències. Òrgans col·legiats i DA 21. Abstenció i recusació. 
+
+13. Llei 40/2015. Títol preliminar. Potestat sancionadora. 
+
+14. Llei 40/2015. Títol preliminar. Responsabilitat patrimonial. 
+
+15. Llei 40/2015. Títol preliminar. Convenis administratius. 
+
+16. Llei 40/2015. Títol tercer. Relacions interadministratives. 
+
+#### Temari: 
+
+- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565 (Llei 39/2015) 
+
+- https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566 (Llei 40/2015) 
+
+#### RÈGIM LOCAL 
+
+17. LBRL. Disposicions generals. Títol I. 
+
+18. LBRL. El municipi. Títol II. 
+
+19. LBRL. Disposicions comuns a les entitats locals. Títol V. 
+
+20. LBRL. Béns, activitats i serveis i contractació. Títol VI. 
+
+21. LBRL. Personal al servei de les entitats locals. Títol VII. 
+
+22. LBRL. Hisendes locals. Títol VIII. 
+
+23. LBRL. Especial menció: competències de l'alcalde en matèria de personal, art. 21. 
+
+24. LBRL. Especial menció: competències del ple en matèria de personal, art. 22. 
+
+Temari: https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392 (LBRL) 
+
+#### PART ECONÒMICA I PRESSUPOSTÀRIA 
+
+25. El pressupost general de les entitats locals 
+
+26. Estructura del pressupost 
+
+27. Classificació per programes 
+
+28. Altres estructures pressupostaries 
+
+29. Definició d'aplicacions pressupostaries 
+
+30. Definició de crèdit pressupostari
+
+<!-- pàgina 15 -->
+
+15/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+#### Temari: 
+
+https://formaciooberta.eapc.gencat.cat/contingutsdelscursos/gpl/020/inici.html#estructura_del_pressupost (Temari públic de l'Escola d'Administració Pública de Catalunya: “Estructura del pressupost local. Contingut i documentació del pressupost”). 
+
+31. El cicle pressupostari 
+
+32. Planificació i aprovació del pressupost 
+
+33. Execució del pressupost 
+
+34. Execució del pressupost. Especial menció: fases de la despesa en nòmines (autorització, disposició, reconeixement i pagament). 
+
+#### Temari: 
+
+https://formaciooberta.eapc.gencat.cat/contingutsdelscursos/gpl/030/inici.html#execucio_del_pressupost (Temari públic de l'Escola d'Administració Pública de Catalunya: “ _El cicle pressupostari. Aprovació i execució del pressupost_ ”). 
+
+#### TEMARI ESPECÍFIC 
+
+#### RECURSOS HUMANS 
+
+35. Règim jurídic de la funció pública. 
+
+36. El personal al servei de les entitats locals 
+
+37. Estructura del personal al servei de les entitats locals 
+
+38. Instruments d'ordenació 
+
+39. La plantilla 
+
+40. La relació de llocs de treball 
+
+41. L'oferta pública d'ocupació 
+
+42. Els plans d'ordenació de recursos humans 
+
+43. El registre de personal 
+
+44. Selecció de personal. Principis bàsics 
+
+45. Sistemes selectius 
+
+46. Bases de la convocatòria 
+
+47. Requisits d'accés 
+
+48. Els torns restringits 
+
+49. L'òrgan de selecció 
+
+50. Procediment de selecció 
+
+51. El personal temporal 
+
+52. Provisió de llocs de treball. Principis bàsics 
+
+53. Bases de la convocatòria 
+
+54. Requisits de participació en els processos ordinaris de provisió 
+
+55. Els concursos de provisió per a llocs de treball de personal funcionari 
+
+56. La lliure designació 
+
+57. Altres sistemes de provisió
+
+<!-- pàgina 16 -->
+
+16/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+58. La carrera administrativa dels funcionaris 
+
+59. Jornada de treball. Conceptes bàsics. 
+
+60. La jornada i l'horari. 
+
+61. La interrupció en la prestació del servei. 
+
+62. La negociació col·lectiva de les condicions de treball del personal funcionari al servei de les entitats locals 
+
+63. Les situacions administratives 
+
+64. El reingrés al servei actiu 
+
+65. Retribucions. Conceptes bàsics 
+
+66. Les retribucions del personal funcionari 
+
+67. Les retribucions del personal funcionari interí 
+
+68. Les retribucions del personal eventual 
+
+69. Les retribucions del personal laboral 
+
+70. Els plans de pensions 
+
+71. Les retribucions del personal electe 
+
+72. La cotització 
+
+73. La tributació 
+
+74. Règim d'incompatibilitats. 
+
+75. Règim disciplinari. 
+
+76. Drets sindicals. Conceptes bàsics. 
+
+77. El dret a la llibertat sindical 
+
+78. La representativitat sindical en la funció pública 
+
+79. El dret de representació col·lectiva 
+
+80. El dret de reunió 
+
+81. La negociació col·lectiva en la funció pública local 
+
+82. El dret de vaga 
+
+Temari:https://formaciooberta.eapc.gencat.cat/contingutsdelscursos/rhal/inici.html (Temari públic de l'Escola d'Administració Pública de Catalunya: “Recursos humans per a l'Administració Local”) 
+
+83. Reial Decret Legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut Bàsic de l'Empleat Públic (TREBEP) 
+
+84. TREBEP. Especial menció: Dret de negociació col·lectiva, representació i participació institucional. Arts. de 31 a 46. 
+
+85. TREBEP. Especial menció: Règim disciplinari. Arts. de 93 a 98. 
+
+Temari: https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719 (TREBEP) 
+
+86. Reial Decret Legislatiu 2/2015, de 13 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut dels Treballadors (Estatut dels Treballadors) 
+
+87. Estatut dels Treballadors. Especial menció: Mobilitat funcionar, art. 39 i modificacions substancials de les condicions de treball, art. 41. 
+
+88. Estatut dels Treballadors. Especial menció: Extinció del contracte. Arts. de 49 a 56. 
+
+89. Estatut dels Treballadors. Especial menció: Drets de representació col·lectiva i de reunió. Arts. de 61 a 81.
+
+<!-- pàgina 17 -->
+
+17/17 
+
+
+CVE-DOGC-A-24333069-2024 
+
+90. Estatut dels Treballadors. Especial menció: Negociació col·lectiva i convenis col·lectius. Arts. de 82 a 92. Temari: https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430 (L'Estatut dels Treballadors) 
+
+Llagostera, 28 de novembre de 2024 
+
+Narcís Llinàs Gavilán 
+
+Alcalde 
+
+(24.333.069)
+

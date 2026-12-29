@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "EDICTE PERIODE MITJA DE PAGAMENT 2N TRIMESTRE 2020 11"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e55cc761-5b80-470e-b499-09605d2b22c8"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvezjPM1KPbuZrKk1lT3FhifNScQsr_OqEnMYIdJgXrNJOuBIHDcGLmqXrVUNfzUo2xBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmZs467UK4GlsGK-9Ssrd21XAP3TjEdttwRE2YHvROY_dmP4UiRAU27ElDiBjX5gGWxBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 121
 extraccio: "text-natiu"

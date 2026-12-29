@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43004"
 titol: "2020 - Decret 2020-0759 aprovació protocol edificis municipals"
 url: "https://alcanar.eadministracio.cat/preview-document/d1a1b1c6-f177-49de-a2d6-7d55d79cdfe4"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmvfb_kJcJxXQZB4ROEw2zKhYCpVW_o1pbqKENVoCiiYIlR-8reLSPkqG6_e3P7VUmxBcahb6P1Bdm4H3A-xDMxnjsf4m3rsc1gV7azhK3L4JupkiGci-gHmLoyuS8I-z9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkGbuezomvkbMN1gb8OjF7uzafwgO1bJj1cH0l88a37nhZ-9pp_0mx4oN51r0TUXDmxBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 8
 paraules: 2566
 extraccio: "text-natiu"

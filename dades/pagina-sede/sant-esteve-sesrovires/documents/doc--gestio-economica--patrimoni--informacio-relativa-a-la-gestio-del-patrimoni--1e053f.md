@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "Permisos de circulacion vehi. ofici."
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2770d0f9-18e1-49df-a0eb-e087eb4eae5b"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrBJzlA_Qt9bqjCphXkgyDCrB-MlW-0BuurRXy81xeEtV_Pcno1e8ITeJ0JXVSHoaWxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlkKKi2w7Rp80r_UhlWYpIaW8HHshmWcjfxSAIQJq-9jM4BP6lxKmnmnlqvBsZlPp2xBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 790
 extraccio: "ocr"

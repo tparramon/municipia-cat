@@ -1,0 +1,38 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--158dce"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08138"
+titol: "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 6/13 (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017599.pdf&4b8d415c64aa8bc70c90a2de51345f521c2f25ea85b67cd908158c45235b28d1"
+data: "2013-07-22"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017599.pdf&4b8d415c64aa8bc70c90a2de51345f521c2f25ea85b67cd908158c45235b28d1"
+fitxa: "https://cido.diba.cat/normativa_local/426113"
+pagines: 1
+paraules: 161
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Dilluns, 22 de juliol de 2013 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Moià** 
+
+## _EDICTE_ 
+
+El Ple de l'Ajuntament de Moià, en sessió ordinària celebrada en data 4 de juliol de 2013 ha aprovat inicialment l’expedient de modificació de crèdits número 6-2013 de l’Ajuntament de Moià. 
+
+De conformitat amb l'article 177.2 del RD 2/2004, pel qual s'aprova el text refós de la llei reguladora de les hisendes locals, s'exposa al públic pel termini de 15 dies hàbils comptats des de l'endemà de la publicació d'aquest edicte al Butlletí Oficial de la Província, perquè durant aquest termini els interessats puguin presentar, si escau, les reclamacions que considerin oportunes. 
+
+En el cas que no sigui presentada cap reclamació, l'acord quedarà elevat a definitiu, sense necessitat d'adoptar un nou acord. 
+
+Moià, 5 de juliol de 2013 L'alcalde, Dionís Guiteras Rubio 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002
+

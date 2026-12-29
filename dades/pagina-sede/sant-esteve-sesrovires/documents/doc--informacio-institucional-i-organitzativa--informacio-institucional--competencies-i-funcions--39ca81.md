@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Aprovació Projecte d&#039;obertura i manteniment de franges i parcel·les municipals Vallserrat_OK"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/faf9199b-b683-47e2-8e16-03d2734f70d5"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmJxTrc39fKEjtyD6QUtd3ckUFarQjn0nHLoebdVfdtIJkWl3tKhCjNPyBDd4Fin4GxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJltZKDiHn0I0o6lW8LrinyeTGOQr-GxO0nrORmk1wOsgSvUuQit6G4Y9SHGpfpGzNGxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 23
 paraules: 7647
 extraccio: "text-natiu"

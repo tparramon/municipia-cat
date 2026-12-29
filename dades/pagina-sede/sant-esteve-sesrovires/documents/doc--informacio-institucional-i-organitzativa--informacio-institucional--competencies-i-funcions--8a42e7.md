@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTPLE(JG) 24.10.2018 (2)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/31cc5c94-f2fc-40dd-9cf9-676873b01532"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrlorLiwldcAxe1ed_SQ3gdc0QQscdBVywlwtzvtT3oTBXGkdvJhxOQv8dNJEdzvSGxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuZEJ4xIQTiFssYq57b-KBLzDq6x80KpQgpLqLM-DlrVfcA2ckzBQrZpm-wnFJdbuGxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 919
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "assentament inventari béns Can Margarit _Finca 7445_ Novembre 2017"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/0a284a7b-9908-4dbc-98db-2161c7e54ddb"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtJ_Dq0V-gI8Q_U4aSBvNgwJPjev5mIeArhBghJA9Sk4B2AGTstjVnWOQuVXP0RbDmxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqV3VIzBQUxk_h6UEEUihoMwQGM_XnVR29dM0whSsRUnjou1eFVyeBeXFdRk45OeHGxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 383
 extraccio: "text-natiu"

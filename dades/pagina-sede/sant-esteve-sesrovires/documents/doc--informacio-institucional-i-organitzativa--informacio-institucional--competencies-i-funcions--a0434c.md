@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "BIOGRAFIA ANTONIO CENTENO"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/df4fece4-3295-445d-af41-8a41b6d15d0c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnRM3rM5cKn5aDzQzWFg4fRXKKFiwnzni4kc3uu8pXNCoVrJLUxF1bhcO4IBUuOzpGxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuWdyim__BqRIboY0LjZSbHfkzWtlnjAVhIKOnqsNMFYo_HfALNqWIH2rhGzVgZD7WxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 209
 extraccio: "text-natiu"

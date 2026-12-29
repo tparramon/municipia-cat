@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/lasecuita/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 670,
+  "pagines": 503,
   "publicacions": 8,
-  "publicacions_text": 8,
-  "amb_text": 8
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -38,19 +38,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPT 0)",
    "data": "2024-10-30",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241030&anyp=2024&num=09529&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241030&anyp=2024&num=09529&v=i",
-   "fitxer": "documents/OF-2024-cc3c62.md",
-   "pagines": 1,
-   "paraules": 160,
-   "sha256": "7b77a00a575d393f",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18333332",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
@@ -72,99 +72,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 12 sobre taxes, 1 sobre preus púbics, 1 sobre contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
    "data": "2024-12-24",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11701&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241224&anyp=2024&num=11701&v=i",
-   "fitxer": "documents/OF-2024-d20d7b.md",
-   "pagines": 166,
-   "paraules": 68273,
-   "sha256": "e7195dcb380f2b64",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 166,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18333332",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "CE",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-GRUA",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS",
-     "TX-AUTOTAXI",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4"
-     ],
-     "IIVTNU": [
-      "5"
-     ],
-     "CE": [
-      "6"
-     ],
-     "TX-RESIDUS": [
-      "11"
-     ],
-     "TX-CLAVEGUERAM": [
-      "12"
-     ],
-     "TX-AIGUA": [
-      "13"
-     ],
-     "TX-CEMENTIRI": [
-      "14"
-     ],
-     "TX-DOCUMENTS": [
-      "8"
-     ],
-     "TX-URBANISME": [
-      "18"
-     ],
-     "TX-GRUA": [
-      "16"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "10"
-     ],
-     "TX-ESPORTS": [
-      "15"
-     ],
-     "TX-AUTOTAXI": [
-      "9"
-     ],
-     "TX-EQUIPAMENTS": [
-      "7",
-      "17"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,

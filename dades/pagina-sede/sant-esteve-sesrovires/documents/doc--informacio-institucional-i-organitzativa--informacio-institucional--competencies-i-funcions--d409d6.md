@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "2023-39-ER MEM 01 240801_sig SMV ABA"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f40ae1a5-9b42-4574-a99d-e7f656c0c9db"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvb62aHeE_GNeJgmnbya9e-8UXRphR5_2s9ymwyOpsTjOUwuJL74gAFeH8XfgTqrNWxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvmOxpVYGRugScpEZ83P9eF3AuFRU0muKbuY1gYMYT5UI5uH2TCRnGi4C_nvABK3CmxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 235
 paraules: 56994
 extraccio: "text-natiu"

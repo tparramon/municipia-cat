@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43004"
 titol: "Anunci aprovació inicial de l’Ordenança municipal d’obres i instal·lacions de serveis en domini públic al terme municipal d’Alcanar"
 url: "https://alcanar.eadministracio.cat/preview-document/b11910e2-f120-4829-930f-0dc5eeab4f82"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhrCE3J9obLYmQZL9gd0s6s4B8DVHKE1ZcCyiH3w-BlhkjAqDVM-HmCtTRqWhWN682xBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmIXclgb_F3Yy577u2WWcEzzj1Uw2C85f49POmlJcndGJgtNfnUymq_mTGuFBLotDGxBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 323
 extraccio: "text-natiu"

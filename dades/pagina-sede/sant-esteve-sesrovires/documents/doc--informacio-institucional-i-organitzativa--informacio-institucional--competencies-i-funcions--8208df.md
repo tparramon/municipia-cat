@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "2024-2979 - MPPP Dotacionals - Aprovació inicial"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f2967cf6-4a74-4ea9-849a-e5353b6d32db"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqrED4cOZCkacHNY-JmeA5qdKc4QND5WySO0NhWCMclbnsFLvkn5oQllHeNc-zW4u2xBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmdvBm11EwQUMr2E5Gw-IgE7MwDokRyj1wIkMO2oNEf5DFXqbTQKgooyQpUPkjovYmxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 100
 paraules: 31571
 extraccio: "mixt"

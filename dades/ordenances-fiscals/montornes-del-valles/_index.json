@@ -12,9 +12,15 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/montornesdelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/montornesdelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "135",
+   "nom": "MONTORNÈS DEL VALLÈS",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2026
+  }
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 216,
-  "publicacions": 42,
-  "publicacions_text": 42,
-  "amb_text": 42
+  "pagines": 284,
+  "publicacions": 47,
+  "publicacions_text": 47,
+  "amb_text": 47
  },
  "exercicis": [
   2025,
@@ -51,6 +57,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -67,6 +74,47 @@
     "exercici": 2025,
     "fase": "inicial",
     "detall": "OF núm. 53, preu públic per la prestació del servei de recàrrega de vehicles elèctrics als punts de recàrrega de titularitat municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2024-87f08c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de dissolució — OF núm. 29, taxa per serveis especials de vigilància i altres motivats per grans transports (BOPB 0)",
+   "data": "2024-11-11",
+   "url": "http://bop.diba.cat/anunci/3695799",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695799",
+   "fitxer": "documents/OF-2024-87f08c.md",
+   "pagines": 1,
+   "paraules": 248,
+   "sha256": "3afa69cce8ead9e9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "29"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "detall": "OF núm. 29, taxa per serveis especials de vigilància i altres motivats per grans transports",
     "butlleti": {
      "nom": "BOPB",
      "num": 0
@@ -91,6 +139,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -132,6 +181,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -173,6 +223,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -214,6 +265,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -238,46 +290,6 @@
    }
   },
   {
-   "id": "OF-2024-87f08c",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de dissolució — OF núm. 29, taxa per serveis especials de vigilància i altres motivats per grans transports (BOPB 0)",
-   "data": "2024-11-11",
-   "url": "http://bop.diba.cat/anunci/3695799",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695799",
-   "fitxer": "documents/OF-2024-87f08c.md",
-   "pagines": 1,
-   "paraules": 248,
-   "sha256": "3afa69cce8ead9e9",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18383856",
-   "classificacio": {
-    "codis": [
-     "TX-ESPECTACLES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-ESPECTACLES": [
-      "29"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "inicial",
-    "detall": "OF núm. 29, taxa per serveis especials de vigilància i altres motivats per grans transports",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "OF-2024-f3a3ed",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 4, impost sobre construccions, instal·lacions i obres (ICIO) (BOPB 0)",
    "data": "2024-12-31",
@@ -295,6 +307,7 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -336,6 +349,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -377,6 +391,7 @@
    "pagines_text": 26,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -418,6 +433,7 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -459,6 +475,7 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -500,6 +517,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPECTACLES"
@@ -541,6 +559,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -582,6 +601,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -621,6 +641,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -657,6 +678,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -693,6 +715,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ESCOLA-BRESSOL"
@@ -734,6 +757,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -775,6 +799,7 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -820,6 +845,7 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -861,6 +887,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -901,6 +928,7 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18383856",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -942,6 +970,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -978,6 +1007,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ENSENYAMENT"
@@ -1019,6 +1049,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -1060,6 +1091,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -1101,6 +1133,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -1142,6 +1175,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -1183,6 +1217,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -1219,6 +1254,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ENSENYAMENT"
@@ -1260,6 +1296,7 @@
    "pagines_text": 21,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -1301,6 +1338,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -1342,6 +1380,7 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -1383,6 +1422,7 @@
    "pagines_text": 26,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -1424,6 +1464,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -1465,6 +1506,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -1506,6 +1548,7 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20592766",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -1547,6 +1590,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22466589",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -1588,6 +1632,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22466589",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IAE"
@@ -1629,6 +1674,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22466589",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -1670,6 +1716,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22466589",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -1711,6 +1758,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22466589",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -1732,6 +1780,191 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-e00611",
+   "titol": "Impost sobre bens immobles urbans — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-e00611.md",
+   "pagines": 26,
+   "paraules": 9552,
+   "sha256": "e006116ee3cd0560",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "135",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-bf4a36",
+   "titol": "Impost sobre construccions, instal.lacions i obres — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-bf4a36.md",
+   "pagines": 14,
+   "paraules": 4054,
+   "sha256": "bf4a364985cca7f6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "135",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-b451bd",
+   "titol": "Taxa per gestió de residus domèstics — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-b451bd.md",
+   "pagines": 20,
+   "paraules": 7323,
+   "sha256": "b451bd08d2ecb14b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "135",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-c4c056",
+   "titol": "Taxa per servei de clavegueram — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-c4c056.md",
+   "pagines": 4,
+   "paraules": 1411,
+   "sha256": "c4c0564ed3a2ed62",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "135",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "22"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-a0d139",
+   "titol": "Taxa prestació de serveis cementiri municipal — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-a0d139.md",
+   "pagines": 4,
+   "paraules": 983,
+   "sha256": "a0d1392d84df95de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "135",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    },
+    "exercici": 2026
    }
   }
  ]

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08208"
 titol: "i04 - Planejament vigent - ap inicial.dgn"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/324bdb3c-be98-48d0-bece-1d03ceba0377"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpvPkjUAi6sMsrgyC2Y5kPySDwiCfBIaj-Fpskngzn22q89xHfRYw30__k6NEUgxIGxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi4oAT_s5_asLbx9TTgREFNK8V6HdlbLw9N1k779ugnYaciM3GUjNCO7aZetN-gj_GxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 292
 extraccio: "ocr"

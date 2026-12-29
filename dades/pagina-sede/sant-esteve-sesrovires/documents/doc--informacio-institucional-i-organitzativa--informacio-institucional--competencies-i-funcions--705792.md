@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "JA098-2021 Aprovació projecte energetic Complex aquatic Exp 2334-2021 12 15 REFOS"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e8a0b2a3-f3f4-4ad3-8eba-328babf8a5e6"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlVgrhVPEkzdl9Om8Ek_EWMmYVZCJuAEh8A01bNBSq_93hxepriISBiR7VHqbgWU3GxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmInQbPZyjigRGYFm-KDf4xaDcrEbASnIvy1bv8gg7Bzt4BS520Qtwuig9Uy9kkapWxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 27
 paraules: 7581
 extraccio: "text-natiu"

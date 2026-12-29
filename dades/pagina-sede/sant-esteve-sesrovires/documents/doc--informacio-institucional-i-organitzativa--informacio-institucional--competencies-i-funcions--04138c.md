@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Creacio de la Comissio Informativa General"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/af6f030b-ddbf-4ad1-9cb4-be244cc30072"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr5cCzYK4G8p2Z9DW9USbaCjXov2vbaT2_MAlS22-GjRtWLzmJ5PshNipWH-PQDUE2xBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk1idrrb9LJYRiLzAaRWy-d3xZlSqT1XeD5-zNHwryC_zED48_zh8s-0GFNZxa5_bGxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 4
 paraules: 980
 extraccio: "mixt"

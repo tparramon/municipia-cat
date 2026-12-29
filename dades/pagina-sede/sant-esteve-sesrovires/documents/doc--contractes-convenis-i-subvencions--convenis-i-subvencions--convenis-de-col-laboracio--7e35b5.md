@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte serveis de neteja viaria i recollida de residus"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/3a5cffea-f527-49fe-82fb-bd9bbaac8e33"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh9sxRjuq2urltCHiX20AEExC7VlMGsxpNiZVuXedDQbV8XT9taJNZqVMxAoNATLZmxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtCigRgadJB2bjKxf-ft8uotnJgcQXZb7-wLMn-REZDKbpanL36oYZvVulc958XSBmxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 208
 paraules: 40002
 extraccio: "mixt"

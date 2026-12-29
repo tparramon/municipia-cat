@@ -1,0 +1,84 @@
+---
+id: "doc--gestio-economica--pressupost--informacio-de-les-campanyes-institucionals--b6e3d8"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+municipi: "17089"
+titol: "Llistat de publicitat institucional contractada per l'Ajuntament de Llagostera durant el 2024"
+url: "https://www.seu-e.cat/documents/27933/10250422/2024/e5ec1bb0-d20f-49cc-b936-842e931616b5"
+data: "2024"
+pdf: "https://www.seu-e.cat/documents/27933/10250422/2024/e5ec1bb0-d20f-49cc-b936-842e931616b5"
+pagines: 1
+paraules: 275
+extraccio: "xlsx"
+motor: "6"
+---
+Tercer | Data | Import | Text lliure
+
+HERMES COMUNICACIONS, S.A. | 45379 | 7816.06 | SUBSCRIPCIÓ DIARI EL PUNT AVUI I PUBLICITAT "LES CIUTATS SÓN CAPITALS" ANY 2024
+
+7816.06
+
+Tercer | Data | Import | Text lliure
+
+DIARI DE GIRONA SA | 45393 | 5929 | SERVEIS DE PULICITAT PER L'ANY 2024
+
+5929
+
+Tercer | Data | Import | Text lliure
+
+MARIA AYALA GARCIA | 45400 | 117.37 | PUBLICITAT DE LA FESTA MAJOR ANY 2024
+
+45635 | 98.31 | PUBLICITAT DE LA FIRA DEL BOLET ANY 2024
+
+215.68
+
+Tercer | Data | Import | Text lliure
+
+EDITORIAL GAVARRES | 45400 | 600 | CONTRACTAR LA SUBSCRIPCIÓ A LA REVISTA GAVARRES, ANY 2024-OFICINES GENERALS
+
+45400 | 500 | CONTRACTAR LA SUBSCRIPCIÓ A LA REVISTA GAVARRES, ANY 2024-BIBLIOTECA
+
+1100
+
+Tercer | Data | Import | Text lliure
+
+TOTOCI BUSINESS | 45566 | 290.39999999999998 | PUBLICACIÓ TOTOCI GIRONA-COSTA BRAVA | OCTUBRE 2024
+
+290.39999999999998
+
+Tercer | Data | Import | Text lliure
+
+TELEVISIÓ DE GIRONA SL | 45653 | 496.1 | FIRA DEL BOLET ANY 2024
+
+496.1
+
+Tercer | Data | Import | Text lliure
+
+SOCIETAT GENERAL D'AUTORS | 45485 | 4273.83 | GESTIÓ DELS DRETS D'AUTOR DE LES ACTIVITATS DE LA FESTA MAJOR 2023
+
+45509 | 3544.67 | GESTIÓ DELS DRETS D'AUTOR DE D'ACTIVITATS DURANT LES PROGRAMACIONS CULTURALS ANY 2023
+
+7818.5
+
+Tercer | Data | Import | Text lliure
+
+CONFEDERACIÓ D'HORTICULTURA ORNAMENTAL DE CAT | 45408 | 437.05 | QUOTA SERVEIS VILES FLORIDES, ANY 2024
+
+437.05
+
+Tercer | Data | Import | Text lliure
+
+INSDIGITAL SL | 45656 | 1395.86 | MANTENIMENT ANUALS PANTALLES DIGITALS INFORMACIÓ CIUTADANA ANY 2024
+
+1395.86
+
+Tercer | Data | Import | Text lliure
+
+LA TORNADA SCP | 45359 | 6000 | GESTIÓ I PRODUCCIÓ DEL FESTIVAL ESPURNES
+
+45518 | 363 | TAULA RODONA SOBRE LA SOSTENIBILITAT
+
+45357 | 146.38999999999999 | RÀDIO AJUNTAMENT DE CASSÀ, EMISSIÓ DE FALQUES PUBLICITÀRIES DE LA FIRA DEL BOLET
+
+6509.39

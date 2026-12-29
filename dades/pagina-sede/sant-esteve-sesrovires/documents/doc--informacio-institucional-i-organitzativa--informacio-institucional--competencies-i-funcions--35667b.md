@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Lorena Cuesta"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/bf402f26-51f8-46df-9256-2ec6c7a55050"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJufTb2RAWRF3_rNjAnsaL4b8_0XrRDY6S5q4CFaFbkO4Wt6vvD-hng1jKPmHpxjjdWxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnpwo_z9MggySKbHEUYj4jXahjd7mko-8fz8l6MLo4rIKjIAjZ-YcLVxpOlQWrj49mxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 396
 extraccio: "text-natiu"

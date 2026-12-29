@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0165 [DECRET ALCALDIA _ reestructuració regidories Polítiques de Gènere i Salut i Joventut_]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/8d8bcbb2-ab81-478b-8bd8-44eb879642ed"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmIW707bphtENrQdH8DcaLwrhxwQ0OrdFJxKheTp5Wi1f30lxAvnFiAnyD9mtaewPmxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsZ7BpCdJ7dQ2FcZjMmxVc8zFpuxmYiBLfqsvFSDxcKAue4Sr7LBJa7q3nGQNdJ6-2xBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 568
 extraccio: "text-natiu"

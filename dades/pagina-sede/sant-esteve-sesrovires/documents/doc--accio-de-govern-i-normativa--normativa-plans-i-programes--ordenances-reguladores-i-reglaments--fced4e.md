@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "MEMÒRIA JUSTIFICATIVA_Establiment servei PdC_rev"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/dcc770e6-fa63-470d-b77b-848508c89d27"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuCX9w9L-uO5TQsMwrZtWB0qVFbWTRp22gOeiPQGSX1T0uA8o1VBrb3bR7j4rdd9NmxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi_oPDxk0ljVOd4YjwXz7mA2WG8hBMnbHA7wdA2-LCtvLsVsj4GTMECFfdsaGPBAsmxBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 2046
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "ESCRIPTURA 1350 (RECTIFICACIÓ DE SUPERFÍCIE, AMPLIACIÓ D&#039;OBRA ANTIGA ACABADA, SEGREGACIÓ DE FINCA, DESCRIPCIÓ DE RESTA I CONSTITUCIÓ DE SERVITUD) FINCA JARDINS AJUNTAMENT"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2dfa719b-b930-4c99-8296-a5f3d7af4cfa"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnYunupT57-riWAInlu2bJFm-aWFXu7XpvxSvpQMklQ8tdeQgKfNabIS6EPHtSVZ-2xBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjo_O9GePHWrv4aIo_toE6Z5jy8rrw1uvy4_Ug5nSdwQKePGyVo_wNEMbHIQ_lXiOGxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 84
 paraules: 19694
 extraccio: "mixt"

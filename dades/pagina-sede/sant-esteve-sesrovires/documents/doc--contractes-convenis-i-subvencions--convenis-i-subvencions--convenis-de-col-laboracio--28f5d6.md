@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "CONTRACTE OBRES EDIFICI LES ESCOLES"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/63fa4f35-92cb-4a24-b2e5-f1f32241716e"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm3Y1fngO3WGxg7RWNeMcHPe4Zi7T4jSuomwgD3zN_361O8BN0h5S_3KGeUSzEpgX2xBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiDFvkCJuZNwZZv68IfCf07EqGnecSkjlD4S8uSoFrOqrh4j_jXrtEBxdTI33uSILWxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 38
 paraules: 15455
 extraccio: "mixt"

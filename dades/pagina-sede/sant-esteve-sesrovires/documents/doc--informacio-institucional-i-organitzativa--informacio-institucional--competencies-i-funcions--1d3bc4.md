@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;aprovació en el ple del Pla Intern d&#039;Igualtat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/01a76c68-2cbf-45b7-bc77-d564e51a1e9a"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu0gy8mV1I_Mr08tpOxX9IZ9BBEqTIKJ4HKLj-L2EaVwNJ58XhEFfceaA4jjYNvP1GxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr1M3Ko1uIu5iDSdNYnljI55-btNnPrhwX0f1zT7tHDGgVWAmeqEYJfqyzzfscC_4GxBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 703
 extraccio: "text-natiu"

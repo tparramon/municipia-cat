@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Lluís Canals"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c3549895-d4f2-4b84-a91e-9c3a5684cb55"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkacqAWWfZ5WiuLNqAFfZyLIvB_Pyolb0Go0EcE_RIS7jOV29E1NuOMwXjyu-huNp2xBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmfpQgj01-Qn-ItKg4VJN8Y5zFl_UvnRUznfdlY-4Oz5qDNWLQ68CGSVgpClHVDfzGxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 189
 extraccio: "text-natiu"

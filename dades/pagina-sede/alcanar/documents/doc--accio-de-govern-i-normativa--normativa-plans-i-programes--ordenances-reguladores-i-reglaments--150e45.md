@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43004"
 titol: "Reglament per a l&#039;ús de la llengua catalana a l&#039;Ajuntament d&#039;Alcanar."
 url: "https://alcanar.eadministracio.cat/preview-document/0e659382-b083-43bf-9385-49ee8f5638b6"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq0o4PjlNm_KAsVdt0sQbx8VT9jo46rOZr9Q2h7MnN6k1FmuwIc7Dousl2105kcTEWxBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj6zNwfdW7D7jo-5M6CMNP3oMaMfZHmYuIDoVc_LuxrdxzMMnKaHRhX33Z8_1UAcRmxBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 8
 paraules: 2713
 extraccio: "text-natiu"

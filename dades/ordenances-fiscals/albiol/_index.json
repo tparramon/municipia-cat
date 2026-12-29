@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/albiol/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 12,
+  "pagines": 6,
   "publicacions": 4,
-  "publicacions_text": 4,
-  "amb_text": 4
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2025,
@@ -36,51 +36,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 3 ordenances fiscals sobre impostos i 7 sobre taxes (BOPT 0)",
    "data": "2024-11-04",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09630&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09630&v=i",
-   "fitxer": "documents/OF-2024-b76d6e.md",
-   "pagines": 1,
-   "paraules": 253,
-   "sha256": "cec93dd5181042da",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18348169",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-CEMENTIRI",
-     "TX-URBANISME",
-     "TX-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-RESIDUS": [
-      "11"
-     ],
-     "TX-CLAVEGUERAM": [
-      "10"
-     ],
-     "TX-CEMENTIRI": [
-      "7"
-     ],
-     "TX-URBANISME": [
-      "11"
-     ],
-     "TX-EQUIPAMENTS": [
-      "16"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -96,26 +71,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i 7 sobre taxes (BOPT 0)",
    "data": "2024-12-30",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11898&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11898&v=i",
-   "fitxer": "documents/OF-2024-c40049.md",
-   "pagines": 5,
-   "paraules": 944,
-   "sha256": "8e258496fdc973d6",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 5,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18348169",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
     "versio_cataleg": 2,
     "confianca": 0.0,
-    "contingut": "annex",
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,

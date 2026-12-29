@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT CONSELL CONSULTIU MUNICIPAL"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/ab97a4ed-e14f-418d-90eb-9980c7d2af1c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvglBsBaFLGxdlnSEw5KWiyAiaODNX7NCrr5KOEa1YhAFVoCTEs0hGs8ZjS9gHAVOWxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsfVagr9ZneQ9o6LQGP_tR2s51BuUfjMZGLPNp8TuR4JxifzGrK5Ho443q5Z2Mfbv2xBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 2192
 extraccio: "text-natiu"

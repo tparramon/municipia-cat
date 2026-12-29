@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0755 [DECRET ALCALDIA (Nous nomenaments membres delimitació terme municipal)]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/039aa1a9-7513-42e4-b21b-b12484ca789f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr59Yhl_biXDTePveVCk-cHQS6giRqMaleG-JThoIFpbQugp-TshKJ9Blapg2rUpeWxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvP7fZf0MJgVzOlQ_xx-hYRCVPy3wfby7xfp8bwxr5KGltvPy--Xfv5RX8ealpYwgGxBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 573
 extraccio: "text-natiu"

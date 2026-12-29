@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTIFICAT ACORD PLE 04.07.2019 (CREACIÓ JUNTA LOCAL DE SEGURETAT)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/82d18384-8b78-4cd9-bd67-97d72670098c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsTOHtNtePSOSsuAdlFaL5fwLFRWcLpkCYs7Guc5F93KsTc0xCgNltmkWlJBsaWasmxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiZ1m8VVaxYtJ7nDQTgbhpACBTvRQYtqZ72MaZoaVqnUJGDLA5meRwc5HbGHsE2kq2xBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 1138
 extraccio: "text-natiu"

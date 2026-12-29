@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "BIOGRAFIA JAUME RIPOLLÈS"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/891991e2-e6d4-4204-a5e9-d793904ce9b2"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnadXip1QOsH-K7nuP98DxYfU8pVfKobheBFD6gkhO35CrJu4VKAKOqcDTyGBppRUWxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvNm31ZmzV_DgZcci2hgId7Ff9aIWMWBM6olP__9su3XJ5uzgqP_GL82WN-EauBKgGxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 175
 extraccio: "text-natiu"

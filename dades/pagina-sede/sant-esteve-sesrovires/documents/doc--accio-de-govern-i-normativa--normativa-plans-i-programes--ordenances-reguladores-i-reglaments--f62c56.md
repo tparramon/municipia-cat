@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT PRESTACIÓ AJUTS URGÈNCIA SOCIAL"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/24093d3c-ff6b-43cd-94da-fb8a868d1cf3"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqAc3MmGRjjyUxC5eKdLmsnFEwQen7Y5vJH3FhAcX2cVxq4-SUua1r-k0Nk76LEY7mxBcahb6P1Bdm4H3A-xDMyYzSGN8-H7zyDBtkpSJ7PNaURHwg6tOkByUuDfPqkO6y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr0ae4wPtNOfi0-2rhe8DFEFceCWIMiIfOIvCxIbQsSipbrRfhzLr9CM-n1CfbyJWmxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 44
 paraules: 18340
 extraccio: "mixt"

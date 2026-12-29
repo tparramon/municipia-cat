@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "Anunci d&#039;aprovació de la valoració de les sol·licituds i posterior autorització per a la instal·lació i explotació temporal de la barra ubicada a la Carpa Jove i Centre Cívic."
 url: "https://alcanar.eadministracio.cat/preview-document/4cd60e29-8021-40a3-b93b-8d7c9b54054c"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmHqW0y1_YOT-hKjyOou4NgXIvP9je_J9Bu0lc0PC8IHzGvT81gTwdWqlj-_SOJVgGxBcahb6P1Bdm4H3A-xDMxnjsf4m3rsc1gV7azhK3L4JupkiGci-gHmLoyuS8I-z9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqMJyM-pweYtTzAoktG_mYHoBw_nydNqjOZZCFjgKKS8Vs_yOGDoAUFoXSbGF9AVt2xBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 2243
 extraccio: "text-natiu"

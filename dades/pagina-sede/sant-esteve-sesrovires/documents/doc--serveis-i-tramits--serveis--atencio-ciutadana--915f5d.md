@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08208"
 titol: "Oferta educativa llar d&#039;infants la Ginesta curs 2026-2027"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/fd7e1cde-8fbc-43db-969d-9ba8099a6d01"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrRw3cj0b24leRXD2W-W7Cqy6hjKDKu3rZb2toJvNtOVGr1kxuY3oYzwY7HRl6qzL2xBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjB7iVVXRT8wsgA1qKZVTICKj3AXLYUKyKZ8dTZeqrYqGA-hbQuFiHeWqmMJY0k-6mxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 91
 extraccio: "text-natiu"

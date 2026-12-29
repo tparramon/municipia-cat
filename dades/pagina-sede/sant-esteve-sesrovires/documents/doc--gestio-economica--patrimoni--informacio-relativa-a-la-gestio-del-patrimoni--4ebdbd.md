@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "CÒPIA SIMPLE SEGREGACIÓ FINQUES CA N&#039;AMAT (EXPD. 815 2018)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/ed99ef7c-da13-4ee3-8f99-a6f91946021a"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjPNA7ss1DEAhhEXB4i4mMcosndZhgpN9Hf5l-dCc_AJcBJiNj9OVVUp75uN3rMExWxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiMG2hhoz8IXZHCtrfmcmmUVHq3sdcIssNuTeX1OXTcoawrPDBsFib5NkxdZTLKSB2xBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 95
 paraules: 20708
 extraccio: "mixt"

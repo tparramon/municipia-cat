@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08208"
 titol: "QR OBRES VESTIDORS CA N&#039;AMAT (EXP. 3378-2023)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/33a19e0b-e996-42dc-9cf3-352458740375"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqQxiPw_UTf47L8h8MJBEOksWF9wpTwo0ITE_X9DC6YdWnXeSISom0pr0fWrJVjx52xBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjVlE5C3deuL-jTWt1cxYX4rw2xk6ePtWw6RxEszwynEJcocgeNlbeMAMHXwnPel6GxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 666
 extraccio: "text-natiu"

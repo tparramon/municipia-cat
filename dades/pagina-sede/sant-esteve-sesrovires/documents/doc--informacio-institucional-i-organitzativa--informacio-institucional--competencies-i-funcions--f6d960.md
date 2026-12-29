@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Decret Alcaldia 2025-1464 (Nomenaments Tinents Alcalde i delegació atribucions JGL)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/ff7ce1db-cb88-450a-9719-d8e7e79c863c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqoYl1X6WGBQQj5PvFUGb1Yc3xven0VKrAXrrVjKatfEIOOM7mtCWdPhPMygLEpnUGxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl3eGbehZrrijzci6LIb1CkAw-YzJJS16efoKKvC-XU5ULOdgHYhSjtk2Z8jKAI5GWxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 939
 extraccio: "text-natiu"

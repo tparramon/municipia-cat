@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "ORDENANÇA MUNICIPAL FITXERS DADES PERSONALS"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c75350da-a954-46bf-8b43-5d637fc8f8c0"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu-E6agAGcWTOMEMkQ7VdlucjKviTcTXF6NCKrkUpP7Q1jlInSPR8jfgGxsqdU6gN2xBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtoLPTPp7TlH8LZIf_IejGPAt0nHUUlwAkWbr8vDI3No7TW0yO68v2CiUHn2aIqW_WxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 34
 paraules: 11519
 extraccio: "text-natiu"

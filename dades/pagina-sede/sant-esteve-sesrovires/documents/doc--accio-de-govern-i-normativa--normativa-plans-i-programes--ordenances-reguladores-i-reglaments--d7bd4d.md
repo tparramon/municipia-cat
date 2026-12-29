@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "DILIGENCIA I ORDENANÇA MUNICIPAL SOBRE ESTACIONAMENT REGULAT"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/56bce3d7-994a-4d37-8fb0-41d69da8a7fd"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsXQpHr38saOw27_3R8MlkkLsFOVFR10TCmMFTlgtG6yJWtpBiznX1NqTYtIJS98Z2xBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnI8p-rGzlTTETntyF5R6QkFBKO5QuDihLj53-KSpuMRZns0evMu54s0IAZz0Uh3VmxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1138
 extraccio: "text-natiu"

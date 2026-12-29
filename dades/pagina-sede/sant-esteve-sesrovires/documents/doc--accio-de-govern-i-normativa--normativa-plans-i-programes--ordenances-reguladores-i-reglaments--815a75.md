@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT DELS SERVEIS D&#039;ATENCIÓ DOMICILIÀRIA MUNICIPALS DE L&#039;AJUNTAMENT DE SANT ESTEVE SESROVIRES"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/eb40ddfd-ac47-4bc2-9e42-76d6430f7621"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJky41VBvRnhEhi3Weh7OHYvShBOaRT6lu3tyIl9TAKbELS2dvJoRm35PxVCBy5AN02xBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkqHfkZFkUEV3eW3R_pyH-MwE02MRIAZV6rKzkgy63AUwkNTjdWgZJDiNA118ilG4GxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 12
 paraules: 4427
 extraccio: "ocr"

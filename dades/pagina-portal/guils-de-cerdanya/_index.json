@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 153,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--fde7f1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "17082",
-   "titol": "Relació de decrets dictats fins el 30.06.2020",
-   "url": "https://seu-e.cat/documents/3072242/10835698/Relaci%C3%B3+de+decrets+dictats+fins+el+30.06.2020/64116ed2-440c-43c4-90ba-7692d7339094",
-   "data": "2020",
-   "pdf": "https://seu-e.cat/documents/3072242/10835698/Relaci%C3%B3+de+decrets+dictats+fins+el+30.06.2020/64116ed2-440c-43c4-90ba-7692d7339094",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1194,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "422b9d1c0a6bfbf0d1f7d93e3e86d10f0c87441da4aea7af73b6bf62309f83d9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--fde7f1.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--345880",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -2228,24 +2210,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--345880.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--fded52",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "17082",
-   "titol": "Relació de decrets dictats de 01.07.2021 a 31.12.2021",
-   "url": "https://seu-e.cat/documents/3072242/10835698/Relaci%C3%B3+de+decrets+dictats+de+01.07.2021+a+31.12.2021/d3a9825e-7fd6-44e0-a3b2-f5c08a81f082",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/3072242/10835698/Relaci%C3%B3+de+decrets+dictats+de+01.07.2021+a+31.12.2021/d3a9825e-7fd6-44e0-a3b2-f5c08a81f082",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 826,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "7b46d65f0bd01f4017b1198f274f9405a91e88c8bdf4d746980490ef90128183",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--fded52.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ccdf5a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -2262,6 +2226,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ccdf5a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--fded52",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "17082",
+   "titol": "Relació de decrets dictats de 01.07.2021 a 31.12.2021",
+   "url": "https://seu-e.cat/documents/3072242/10835698/Relaci%C3%B3+de+decrets+dictats+de+01.07.2021+a+31.12.2021/d3a9825e-7fd6-44e0-a3b2-f5c08a81f082",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/3072242/10835698/Relaci%C3%B3+de+decrets+dictats+de+01.07.2021+a+31.12.2021/d3a9825e-7fd6-44e0-a3b2-f5c08a81f082",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 826,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7b46d65f0bd01f4017b1198f274f9405a91e88c8bdf4d746980490ef90128183",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--fded52.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--3e2aa8",
@@ -2514,6 +2496,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--39031e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--fde7f1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "17082",
+   "titol": "Relació de decrets dictats fins el 30.06.2020",
+   "url": "https://seu-e.cat/documents/3072242/10835698/Relaci%C3%B3+de+decrets+dictats+fins+el+30.06.2020/64116ed2-440c-43c4-90ba-7692d7339094",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/3072242/10835698/Relaci%C3%B3+de+decrets+dictats+fins+el+30.06.2020/64116ed2-440c-43c4-90ba-7692d7339094",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1194,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "422b9d1c0a6bfbf0d1f7d93e3e86d10f0c87441da4aea7af73b6bf62309f83d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--fde7f1.md"
   }
  ],
  "pendents": 0

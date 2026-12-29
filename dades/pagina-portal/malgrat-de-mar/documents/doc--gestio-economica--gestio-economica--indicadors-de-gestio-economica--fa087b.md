@@ -1,0 +1,81 @@
+---
+id: "doc--gestio-economica--gestio-economica--indicadors-de-gestio-economica--fa087b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
+municipi: "08110"
+titol: "Indicadors financers i patrimonials 2017"
+url: "https://seu-e.cat/documents/804755/7158477/Indicadors+financers+i+patrimonials+2017/3d001d40-0cb8-415a-9813-d19d18757492"
+data: "2017"
+pdf: "https://seu-e.cat/documents/804755/7158477/Indicadors+financers+i+patrimonials+2017/3d001d40-0cb8-415a-9813-d19d18757492"
+pagines: 2
+paraules: 484
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Data obtenció 07/03/2018 
+
+Pàg. 
+
+1 
+
+# **INDICADORS FINANCERS, PATRIMONIALS I PRESSUPOSTARIS.** 
+
+# 1. INDICADORS FINANCERS I PATRIMONIALS 
+
+|A) LIQUIDITAT IMMEDIATA|||EXERCICI<br>2017|
+|---|---|---|---|
+|**FONS LÍQUIDS (1)**|**PASSIU COR**|**RENT (2)**|**LIQUIDITAT IMMEDIATA (1/2)**|
+|6.142.327,34|3.054.86|7,56|2,01|
+|B) LIQUIDITAT A CURT TERMINI||||
+|**DRETS PENDENTS DE COBRAME**|**NT (2)**<br>**FONS LÍQUIDS (1)**|**PASSIU CORRENT (3)**|**LIQUIDITAT A CURT TERMINI ((1+2**|
+|5.670.693,19|6.142.327,34|3.054.867,56|3,87|
+|C) LIQUIDITAT GENERAL||||
+|**ACTIU CORRENT (1)**|**PASSIU CORR**|**ENT (2)**|**LIQUIDITAT GENERAL (1/2)**|
+|8.868.484,39|3.054.867|,56|2,90|
+|D) ENDEUTAMENT PER HABITANT||||
+|**PASSIU CORRENT (1)**|**PASSIU NO CORRENT (2)**|**NOMBRE D´HABITANTS (3)**|**ENDEUTAMENT PER HABITANT**<br>**((1+2)/3)**|
+|3.054.867,56|1.948.334,72|18438|271,35|
+|E) ENDEUTAMENT||||
+|**PASSIU CORRENT (1)**|**PASSIU NO CORRENT (2)**|**PATRIMONI NET (3)**|**ENDEUTAMENT ((1+2)/(1+2+3))**|
+|3.054.867,56|1.948.334,72|56.164.520,63|0,08|
+|F) RELACIÓ D´ENDEUTAMENT||||
+|**PASSIU CORRENT (1)**|**PASSIU NO C**|**ORRENT (2)**|**RELACIÓ D´ENDEUTAMENT (1/2)**|
+|3.054.867,56|1.948.33|4,72|1,57|
+|G) CASH-FLOW||||
+|**PASSIU NO CORRENT (1)**|**FLUXOS NETS DE GESTIÓ (2)**|**PASSIU CORRENT (3)**|**CASH-FLOW ((1/2) + (3/2))**|
+|1.948.334,72|5.811.597,50|3.054.867,56|0,86|
+|H) PERÍODE MITJÀ DE PAGAMENT A C|REDITORS COMERCIALS|||
+|**SUMATORI DE NOMBRE DE DIES**<br>**PAGAMENT X IMPORT DE PAG**|**PERÍODE DE**<br>**AMENT (1)**<br>**SUMATORI**|**de IMPORT DE PAGAMENT**<br>**(2)**|**PERÍODE MITJÀ DE PAGAMENT A**<br>**CREDITORS COMERCIALS (1/2)**|
+|-45.057.819,74||2.864.451,35|-15,73|
+|I) PERÍODE MITJÀ DE COBRAMENT||||
+|**SUMATORI DE NOMBRE DE DIES**<br>**COBRAMENT X IMPORT DE COB**|**PERÍODE DE**<br>**RAMENT (1)**<br>**SUMATORI I**|**MPORT DE COBRAMENT (2)**|**PERÍODE MITJÀ DE COBRAMENT (1/2)**|
+|1.737.897.000,61||13.219.039,86|131,47|
+
+<!-- pàgina 2 -->
+
+Data obtenció 07/03/2018 Pàg. 2 
+
+## J) RÀTIOS DEL COMPTE DEL RESULTAT ECONÒMIC PATRIMONIAL 
+
+## 1) ESTRUCTURA DELS INGRESSOS 
+
+|**INGRESSOS DE GESTIÓ**<br>**ORDINÀRIA (1)**<br>21.192.400,45|**INGRESSOS TRIBUTARIS I**<br>**URBANÍSTICS / (1)**<br>0,62|**TRANSFERÈNCIES I**<br>**SUBVENCIONS REBUDES**<br>**/ (1)**<br>0,29|**VENDES I PRESTACIÓ**<br>**DE SERVEIS / (1)**<br>0,02|**RESTA D´INGRESSOS DE**<br>**GESTIÓ ORDINÀRIA / (1)**<br>0,07|
+|---|---|---|---|---|
+
+
+## 2) ESTRUCTURA DE LES DESPESES 
+
+|**DESPESES DE GESTIÓ**<br>**ORDINÀRIA (1)**|**DESPESES DE PERSONAL**<br>**/ (1)**|**TRANSFERÈNCIES I**<br>**SUBVENCIONS**<br>**CONCEDIDES / (1)**|**APROVISIONAMENTS /**<br>**(1)**|**RESTA DESPESES DE**<br>**GESTIÓ ORDINÀRIA / (1)**|
+|---|---|---|---|---|
+|18.369.543,25|0,44|0,03|0,00|0,52|
+
+
+## 3) COBERTURA DE LES DESPESES CORRENTS 
+
+|**DESPESES DE GESTIÓ ORDINÀRIA (**|**INGRESSOS DE GESTIÓ ORDINÀRIA (2)**|**COBERTURA DE LES DESPESES CORRENTS (1/2)**|
+|---|---|---|
+|18.369.543,25|21.192.400,45|0,87|
+

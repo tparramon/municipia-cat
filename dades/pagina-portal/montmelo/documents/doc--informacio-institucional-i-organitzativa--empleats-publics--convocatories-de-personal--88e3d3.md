@@ -1,0 +1,83 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--88e3d3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08135"
+titol: "1 plaça de Tècnic de serveis a les persones — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)"
+url: "https://tauler.seu.cat/pagDetall.do?idEdicte=528527&idens=813500000"
+data: "2024-10-29"
+pdf: "https://tauler.seu-e.cat/api/documents/65d8c490-fc9e-45cc-b3f6-1f16773ac1cd/info?ens=813500000"
+fitxa: "https://cido.diba.cat/oposicions/13681282"
+pagines: 2
+paraules: 731
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+REFERÈNCIA GENE2024001582 
+
+DOCUMENT Documento en blanco Codi Segur de Verificació: df1f14d6-db6a-4af3-b5ea-3c199b8c4bb1 Origen: Administració Identificador document original: ES_L813500000_2024_463628 Data d'impressió: 29/10/2024 10:52:35 Pàgina 1 de 2 
+
+Govern i Economia SIGNATURES 
+
+ÒRGAN 
+
+1.-  PEDRO RODRIGUEZ (R: P0813400I), 29/10/2024 09:51 
+
+
+# **A N U N C I** 
+
+Es fa públic que per Decret d’Alcaldia núm. 1253 de 24 d’octubre de 2024 s’ha aprovat la llista definitiva de persones admeses i excloses del procés selectiu pel sistema de concurs-oposició per a l’accés a una plaça de tècnic/a de serveis a les persones de la plantilla de personal laboral fixe de l’Ajuntament de Montmeló i creació d’una borsa d’aspirants. 
+
+**Primer** .- APROVAR la llista definitiva de persones aspirants admeses i excloses corresponent al procés selectiu de tècnic/a de Servei a les persones de la plantilla de personal laboral de l’Ajuntament de Montmeló. 
+
+La llista és la següent: 
+
+|DNI/NIE||Cognoms|Nom|Estat|
+|---|---|---|---|---|
+|***6404**|ISERN|SEGURA|ANNA|Admès|
+|***6787**|MARTINEZ|LOPEZ|JUDIT|Admès|
+|***2143**|NADAL|ALDRUFEU|ORIOL|Admès|
+|***9605**|ORDI|PALOMO|ALBERT CARLES|Admès|
+|***1613**|ROCAS|COCERA|RAMON|Admès|
+
+
+**Segon.-** DESIGNAR la composició del Tribunal qualificador que ha de decidir el present concurs, que estarà integrat pels membres següents: 
+
+Presidenta: Sra. Rosa March Escué, funcionària de carrera de l'Ajuntament de Montmeló, suplent Sra. Ruth González Rando, funcionària de carrera de l'Ajuntament de Montmeló. 
+
+Vocal: Sra. Meritxell Fontcuberta Ferrer, personal laboral fix de l’Ajuntament de Montmeló, suplent Sra. Isabel Maria Cayuela Hernández, personal laboral fix de l’Ajuntament de Montmeló. 
+
+Vocal: Sr. Xavier Ribalaygua Cladellas, personal laboral fix de l’Ajuntament de Montmeló, suplent Sra. Nabila Belarbi Ahajion, funcionària de carrera de l’Ajuntament de Montmeló. 
+
+Vocal: Sra. Cèlia Avila Bonastra, vocal designada per l’EAPC, suplent Sr. Antoni Tortosa Sánchez, vocal designat per l’EAPC. 
+
+Secretària: Sra. Clara Palazón Huelves, funcionària de carrera de l'Ajuntament de Montmeló, suplent Sra. Mercè Bolart Vilaró, funcionària de carrera de l'Ajuntament de Montmeló. Amb veu i sense vot. 
+
+**Tercer.-** Atès que tots els aspirants acrediten el nivell de català requerit, no es necessària la realització de la prova de català de nivell C1. 
+
+**Quart.-** CONVOCAR l’anterior tribunal i les persones aspirants per a l'inici del procés de selecció i realització de la prova teòrica i la prova pràctica el dia **20 de gener de 2025 a les 9:00 a la Sala de la Concòrdia de l’Ajuntament de Montmeló.** 
+
+**Cinquè.-** PUBLICAR les anteriors resolucions a la pàgina web de l'Ajuntament i al tauler d'anuncis de l'Ajuntament. 
+
+Contra aquesta resolució, que és definitiva en via administrativa, es podrà interposar amb caràcter potestatiu recurs de reposició davant l’òrgan que l’ha dictada, en el termini d’un mes a comptar des del dia següent a la seva publicació.
+
+<!-- pàgina 2 -->
+
+REFERÈNCIA GENE2024001582 
+
+DOCUMENT Documento en blanco Codi Segur de Verificació: df1f14d6-db6a-4af3-b5ea-3c199b8c4bb1 Origen: Administració Identificador document original: ES_L813500000_2024_463628 Data d'impressió: 29/10/2024 10:52:35 Pàgina 2 de 2 
+
+ÒRGAN Govern i Economia SIGNATURES 1.-  PEDRO RODRIGUEZ (R: P0813400I), 29/10/2024 09:51 
+
+
+Contra la desestimació expressa del recurs de reposició, en el seu cas, o bé directament contra aquesta resolució, es podrà interposar recurs contenciós administratiu davant dels jutjats contenciosos administratius de la província de Barcelona o, a elecció de l’interessat/ada, dels que tinguin competència territorial en la localitat de residència demandant, en el termini de dos mesos a comptar des del dia següent de la recepció d’aquesta notificació, d’acord amb el que preveu l’article 46 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa i l’article 123 de la Llei 39/2015, de l’1 d’octubre de procediment administratiu comú de les administracions públiques (LPAC). 
+
+En cas que la desestimació del recurs de reposició es produís per silenci administratiu-silenci que es produeix pel transcurs d’un mes a comptar des de la data de la seva interposició del recurs contenciós administratiu serà de sis mesos a comptar des de l’endemà del dia en què el referit recurs de reposició s’entengui desestimat. 
+
+Tot això, sense perjudici de poder interposar l’interessat/ada qualsevol altra reclamació que estimi procedent. 
+
+L'alcalde, Pere Rodríguez Rodríguez (signat electrònicament)
+

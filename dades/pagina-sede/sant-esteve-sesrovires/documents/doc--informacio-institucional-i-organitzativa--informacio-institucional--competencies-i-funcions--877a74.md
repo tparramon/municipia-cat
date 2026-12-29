@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTIFICAT ACORD PLE 04.07.2019 (CREACIÓ I COMPOSICIÓ JUNTA DE PORTAVEUS)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/5e61b98e-1576-4b08-89bf-5efed66de9ca"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhcFGXudwDdk9V-qL0dUeK0rF2gKr7M_xP0Jiz_qMuQdNHTQM_EkmEvUy_n6fMjkT2xBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnpv-cbY08oN_qOR8QJyy3pwGf4T-c7GLgp95K253dAOkQWHjBYaPBB7sqQM5stee2xBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 625
 extraccio: "text-natiu"

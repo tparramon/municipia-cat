@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "AUDITORIA - Anàlisi de la situació econòmia i financera de l&#039;Ajuntament a data 31 de desembre de 2014"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/740fd8c6-238a-44ac-9620-c2ab9627c291"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoFQGGuylutkEkYZr5MvZ_FtH_rYR8c_L7j4LWMNB6m0vj8cJljhITzNPxnon6mFX2xBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJurlbpWRED6r-NbKCgips_cjCthiXkryzN47MgyTZy6NTZ2reqI5GV7PSyx0SR2Lw2xBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 72
 paraules: 25962
 extraccio: "ocr"

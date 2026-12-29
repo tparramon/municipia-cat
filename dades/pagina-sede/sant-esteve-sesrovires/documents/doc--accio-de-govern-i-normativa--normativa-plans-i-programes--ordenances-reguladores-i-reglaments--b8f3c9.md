@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "Certificat d&#039;acord"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/13cc1386-6737-4852-949f-d5d03da86b72"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnn-PuB6fiTKZa3VeLWU5cN7Uw10898Rust05DTRF4wFpOzYeF3quo39eMMAnnPeXWxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr_8RDAlkxef2-EIRJCnJTIqVQA5Zt_gx3BwZwVXhC1dGTVqoA-sZOEnrWV2daB912xBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1182
 extraccio: "text-natiu"

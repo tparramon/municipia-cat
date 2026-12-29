@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord (Pròrroga autoritzacio compatibilitat - Sr. Enric Carbonell Jorba)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/71d260f2-91dd-40e4-a000-e5023c359c25"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlT4wSwFrw8-PWeGBnDWzCEHo3sHZcT98tyrSv9lNTKAm_UQjhbQzI9CXQaZesI1jWxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgMI1AQyCvN-R46KnzvWoldLcBpO7VmYCjNbP3rMAN3Wgddy1PTVD_yxgLZ95vxZO2xBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 857
 extraccio: "text-natiu"

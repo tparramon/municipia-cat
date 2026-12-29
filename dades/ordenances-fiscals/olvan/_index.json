@@ -20,17 +20,17 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 94,
+  "pagines": 93,
   "publicacions": 13,
-  "publicacions_text": 13,
-  "amb_text": 13
+  "publicacions_text": 12,
+  "amb_text": 12
  },
  "exercicis": [
   2025,
@@ -42,19 +42,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 2 ordenances sobre taxes i 1 sobre preus públics (BOPB 0)",
    "data": "2024-12-18",
    "url": "http://bop.diba.cat/anunci/3711328",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711328",
-   "fitxer": "documents/OF-2024-d2bb4a.md",
-   "pagines": 1,
-   "paraules": 339,
-   "sha256": "a9c107af0de553eb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18615926",
+   "fitxa": null,
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -89,6 +90,7 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18615926",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA",
@@ -134,6 +136,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -168,6 +171,7 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA",
@@ -217,6 +221,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ACTIVITATS"
@@ -258,6 +263,7 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS",
@@ -303,6 +309,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20608537",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"

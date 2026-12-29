@@ -1,0 +1,45 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--960e2c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+municipi: "08161"
+titol: "Esportius"
+url: "https://seu-e.cat/documents/853672/10856758/BEQUES+ESPORTIVES+2020.pdf/93b653b1-0d7a-4878-afae-244dbfe36af6"
+data: "2020"
+pdf: "https://seu-e.cat/documents/853672/10856758/BEQUES+ESPORTIVES+2020.pdf/93b653b1-0d7a-4878-afae-244dbfe36af6"
+pagines: 2
+paraules: 401
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>BEQUES ESPORTIVES ATORGADES L'ANY 2020</u>** 
+
+|**EXP.**|**DATA**<br>**Sol·licitud**|**REGISTRE**<br>**D'ENTRADA**|**PERSONA**<br>**BENEFICIÀRIA DE**<br>**LA BECA**|**DNI / NIE**|**ENTITAT ESPORTIVA**<br>**INTERESSADA**|**NIF**|**IMPORT**<br>**AJUT €**|
+|---|---|---|---|---|---|---|---|
+|3811/2020|29/07/2020|E/7303/2020|A. E.F.G.|****1896*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|315 €|
+|3811/2020|29/07/2020|E/7303/2020|O. E.F.G.|****5960*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|360 €|
+|3811/2020|29/07/2020|E/7303/2020|M.E. F.G.|****5959*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|360 €|
+|3186/2020|21/07/2020|E/7039/2020|W.E.|****0378*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|147 €|
+|3186/2020|21/07/2020|E/7039/2020|R.E.|****0379*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|147 €|
+|3238/2020|23/07/2020|E/7110/2020|C.E.S.F.|****9632*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|157,50 €|
+|3238/2020|23/07/2020|E/7110/2020|X.F.A.|****6532*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|252 €|
+|3238/2020|23/07/2020|E/7110/2020|R.S.F||HOQUEI CLUB PIERA|G****6591|283,52 €|
+|3810/2020|27/07/2020|E/7193/2020|N.M.|****4323*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|315 €|
+|3810/2020|27/07/2020|E/7193/2020|A.M.|Y***6684*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|315 €|
+|3810/2020|27/07/2020|E/7193/2020|H.M.|****4326*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|360 €|
+|3185/2020|21/07/2020|E/7038/2020|M.A.C|****3840*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|147 €|
+|3158/2020|20/07/2020|E/7010/2020|L.E.Y.B.I.|****2818*|ESPORTIU CLUB<br>PIERA BÀSQUET|G****8125|175  €|
+
+<!-- pàgina 2 -->
+
+|3812/2020|29/07/2020|E/7311/2020|L.P.N.|****5130*|CLUB PATINATGE<br>ARTÍSTIC PIERA|G***1455|156 €|
+|---|---|---|---|---|---|---|---|
+|3812/2020|27/07/2020|E/7311/2020|L.P.N.|****5131*|CLUB PATINATGE<br>ARTÍSTIC PIERA|G***1455|88,80 €|
+|3812/2020|27/07/2020|E/7311/2020|L.P.N.|****5132*|CLUB PATINATGE<br>ARTÍSTIC PIERA|G***1455|88,80 €|
+|3076/2020|13/07/2020|E/6834/2020|L.R.E.|****5125*|HOQUEI CLUB PIERA|G****6591|84 €|
+|3076/2020|13/07/2020|E/6834/2020|N.R.E.|****5127*|HOQUEI CLUB PIERA|G****6591|63 €|
+||||||**TOTAL**||**3.814, 60 €**|
+

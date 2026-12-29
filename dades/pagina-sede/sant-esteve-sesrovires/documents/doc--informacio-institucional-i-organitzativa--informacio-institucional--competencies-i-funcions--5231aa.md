@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "David Sánchez"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/81fce2db-adf9-425c-a58f-9c4bc86c9688"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoDJq7t-fy72gnanX0L7gu4t1kR2QXrwCed2CVzp73hKNpB7tS3NOgNl5kb259k8iGxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJskDQCXv9Bppiz22-6S_QlrYxhD1it2zkQKQxIQ8XvK9VeXoiPbzyHlubeSY2jdnSWxBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 170
 extraccio: "text-natiu"

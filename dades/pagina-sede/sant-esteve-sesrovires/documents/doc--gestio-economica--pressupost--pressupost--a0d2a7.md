@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "MOROSITAT 2N. TRIM. 2020 - DETALL"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/0687845c-8082-4468-b6b5-bb2da532d5ef"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvO3gcn5SdhoWfz1w9SJ_Eso2KfmTmkMm4zlPVsz23Wa2-nC1on76kGFy98D1MunV2xBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj3G3WY5_CLBqkhb6q0TDglYHIre-TSgyJLCRa9mUyhXhGpBeouts84D6qwRty86wWxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 226
 extraccio: "text-natiu"

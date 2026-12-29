@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "EDICTE PERIODES MITJANS DE PAGAMENT 2019 (13)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1af88769-baea-4adb-a8d1-af9a8bb44c74"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkPa326xxMIFqeThuMyRNOb6Rtl7BHFTUK_zZfzRKsd4swFCzuzGiVWt8juaZlT5gmxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs8qUxFOq0t5R-HdfhjN5KhlckMVtCnizXyZHfLYFyPfwjfzGITsUO3MdkoRCRWI12xBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 139
 extraccio: "text-natiu"

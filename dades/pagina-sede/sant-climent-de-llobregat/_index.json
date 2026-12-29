@@ -37,7 +37,7 @@
    }
   ]
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 16,
@@ -58,25 +58,6 @@
  },
  "documents": [
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--768761",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "08204",
-   "titol": "INFORMES SECRETARIA 2020-0028 [INFORMES SECRETARIA RDL 10-2020 serveis esencials]",
-   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/468c8d60-8be2-40d6-b6ac-726969f0d303",
-   "data": null,
-   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 840,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "42939df2830eb9a3a27c27b79972d5886e2c6f1b10b3ab2f7035ad8788d13185",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--768761.md"
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--950d69",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
@@ -96,23 +77,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--950d69.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--db12a9",
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--768761",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
    "ine": "08204",
-   "titol": "Dictàmen Comissió Especial de Comptes",
-   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/20e6d5c8-3761-476c-b704-e7fdf4ae6a6d",
+   "titol": "INFORMES SECRETARIA 2020-0028 [INFORMES SECRETARIA RDL 10-2020 serveis esencials]",
+   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/468c8d60-8be2-40d6-b6ac-726969f0d303",
    "data": null,
-   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/c8ca2108-4ded-4498-9fe7-a039c2f6d6f4/",
+   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 917,
-   "pagines": 4,
+   "paraules": 840,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "b12a8c55ddeb1335d3e7dca5a57117bd32e89f20022769736b6ea602559b9673",
+   "sha256": "42939df2830eb9a3a27c27b79972d5886e2c6f1b10b3ab2f7035ad8788d13185",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--db12a9.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--768761.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--05ac6c",
@@ -153,25 +134,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--30f24b.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--d0672e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "08204",
-   "titol": "ACTA COMISSIO ESPECIAL COMPTES 2020-0004 [Dictamen de comissió 2020 - Compte General 2020]",
-   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/8a05c8f4-54d4-4fe2-b826-76d57b8e8af7",
-   "data": null,
-   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/c8ca2108-4ded-4498-9fe7-a039c2f6d6f4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1969,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "b710e86c4a421317834172c269e117375d5165cf6b2f4b627eea847fa7c28888",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d0672e.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--d2c9b8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -189,6 +151,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d2c9b8.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--db12a9",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08204",
+   "titol": "Dictàmen Comissió Especial de Comptes",
+   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/20e6d5c8-3761-476c-b704-e7fdf4ae6a6d",
+   "data": null,
+   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/c8ca2108-4ded-4498-9fe7-a039c2f6d6f4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 917,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "b12a8c55ddeb1335d3e7dca5a57117bd32e89f20022769736b6ea602559b9673",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--db12a9.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--d0672e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08204",
+   "titol": "ACTA COMISSIO ESPECIAL COMPTES 2020-0004 [Dictamen de comissió 2020 - Compte General 2020]",
+   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/8a05c8f4-54d4-4fe2-b826-76d57b8e8af7",
+   "data": null,
+   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/c8ca2108-4ded-4498-9fe7-a039c2f6d6f4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1969,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "b710e86c4a421317834172c269e117375d5165cf6b2f4b627eea847fa7c28888",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d0672e.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--81aedb",
@@ -306,23 +306,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--6169ff.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--7aec41",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5c1c50",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
    "ine": "08204",
-   "titol": "Anunci de formalització del contracte",
-   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/5330997e-b739-48b4-8d98-4b40bf1374ec",
+   "titol": "NotificacioDecret núm. 337-2018 a NOMBER, SL.",
+   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/4382cdc5-43a3-4544-93f7-c5b6af57d97f",
    "data": null,
-   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/e86f7dc2-e32a-4a17-817c-0ce8583216c4/",
+   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/c5575ba9-2159-4460-bee8-027e3bc4ed6d/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 383,
+   "paraules": 871,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "a4c79d8d27340160629a768b57d9b08b05438373078346d7f4fda71cb9a625ec",
+   "sha256": "05d94a3090b8e4dbd20c90bee7ce78c6c6617671d32e7b31e18c0dc9e4f94e01",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--7aec41.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5c1c50.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--738ef6",
@@ -341,23 +341,23 @@
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5c1c50",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--7aec41",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
    "ine": "08204",
-   "titol": "NotificacioDecret núm. 337-2018 a NOMBER, SL.",
-   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/4382cdc5-43a3-4544-93f7-c5b6af57d97f",
+   "titol": "Anunci de formalització del contracte",
+   "url": "https://santclimentdellobregat.eadministracio.cat/preview-document/5330997e-b739-48b4-8d98-4b40bf1374ec",
    "data": null,
-   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/c5575ba9-2159-4460-bee8-027e3bc4ed6d/",
+   "dins_de": "https://santclimentdellobregat.eadministracio.cat/transparency/e86f7dc2-e32a-4a17-817c-0ce8583216c4/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 871,
+   "paraules": 383,
    "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "05d94a3090b8e4dbd20c90bee7ce78c6c6617671d32e7b31e18c0dc9e4f94e01",
+   "sha256": "a4c79d8d27340160629a768b57d9b08b05438373078346d7f4fda71cb9a625ec",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5c1c50.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--7aec41.md"
   }
  ],
  "pendents": 1

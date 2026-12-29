@@ -1,0 +1,889 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--f4a32e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "12-factures desembre 2023"
+url: "https://seu-e.cat/documents/822132/0/Relaci%C3%B3+factures+12-desembre+2023.pdf/92765f1f-543f-4518-a08d-87720a0618d3"
+data: "2023"
+pdf: "https://seu-e.cat/documents/822132/0/Relaci%C3%B3+factures+12-desembre+2023.pdf/92765f1f-543f-4518-a08d-87720a0618d3"
+pagines: 25
+paraules: 8303
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+**F/2023/31** 
+
+**1** 
+
+
+**Full:** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3086|B06978803|GAG SPORTS 2021,<br>SL|007-2023|Registrada|2023<br>20<br>430<br>22608|AD:220230010393|1.648,02||2023<br>30006|1.648,02|1.648,02|
+|10/10/2023|SERVEI ORG<br>PÀDEL INTER|ANITZACIÓ I TORNEIG<br>EMPRESES|12/07/2023|||||||||
+|F/2023/3348<br>03/11/2023|A25027145<br>COMPRA AR<br>MÒDULS NO|SERVICIOS<br>MICROINFORMATICA<br>S.A.<br>MARI RACK PER ALS<br>X|23 00019145<br>31/10/2023|Registrada|2023<br>02<br>920<br>22002||210,08||||210,08|
+|F/2023/3410|46591296N|RAMÍREZ RAMÍREZ,<br>JUAN MANUEL -<br>RENSOL|623-2023|Registrada|2023<br>18<br>342<br>21200||612,26||2023<br>20001<br>% Descuento:<br>Base Imponible:|75,90<br>506,00<br>15,00|612,26|
+|08/11/2023|AUTOMATITZ<br>+ PISCINA|ACIÓ QUADRE TURÓ|08/11/2023|||||||||
+|F/2023/3495|B58951328|IBERVALLES, SLU|A    25812|Registrada|2023<br>18<br>451<br>21400||507,60||||507,60|
+|14/11/2023|REPARACIÓ|VEHICLE ALCALDIA|10/11/2023|||||||||
+|F/2023/3504|A59555466|TÜV RHEINLAND<br>IBÉRICA INSPECTION<br>CERTIFICACTION &<br>TESTING,S.A.|NTS- 42927149|Registrada|2023<br>18<br>342<br>21200<br>2023<br>18<br>9293<br>21200||710,08<br>287,28||||1.420,16|
+||||||2023<br>18<br>430<br>21200||422,80|||||
+|14/11/2023|INSPECCIÓ P<br>TENSIÓ CAM<br>GAVARRA I E|ERIÒDICA BAIXA<br>P DE FUTBOL, CAN<br>L ROURE|14/11/2023|||||||||
+|F/2023/3547|B67561753|CENTRAL OPERATIVA<br>COMERCIAL 3000,<br>SLU|220 2330117|Registrada|2023<br>03<br>130<br>22199||148,83||||148,83|
+|21/11/2023|COMPRA BAT|ERIA 12V/22AH|16/11/2023|||||||||
+|F/2023/3549|B65629495|LIFTISA, SL|31178066|Registrada|2023<br>08<br>333<br>21500||332,75||||332,75|
+|21/11/2023|REVISIÓ ELE<br>CIVIC|VADOR DEL CENTRE|20/11/2023|||||||||
+
+<!-- pàgina 2 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3550<br>21/11/2023|G66352162<br>ACTIVITAT A|ASSOCIACION<br>DEPORTIVA,<br>EDUCATIVA Y DE<br>OCIO TEAM<br>LA BIBLIOTECA 17/11|T054/23<br>17/11/2023|Registrada|2023<br>08<br>3321<br>22609||160,00||||160,00|
+|F/2023/3553<br>21/11/2023|U66332040<br>AOC:1615480<br>COPIAS Colou<br>C777R8203  1<br>41840 Hasta:|RICOH, SISTEMAS<br>UTE<br>67 Copias - octubre-23<br>r Total N. Serie:<br>3 Contador Desde:<br>43010 Nº  Col|27775<br>20/11/2023|Registrada|2023<br>11<br>3231<br>21500||70,65||||70,65|
+|F/2023/3554<br>21/11/2023|B66810771<br>COMPRA MA|SALTOKI BARBERÀ,<br>SL<br>TERIAL BRIGADA|155633<br>18/11/2023|Registrada|2023<br>05<br>1530<br>61000<br>2018 / 2 / OBRES / 2 / 1|AD:220230013048|41,82||||41,82|
+|F/2023/3555<br>21/11/2023|B66810771<br>COMPRA MA<br>ENLLUMENAT<br>DEL TURÓ<br>COMPRA MA<br>ENLLUMENAT<br>DEL TURÓ|SALTOKI BARBERÀ,<br>SL<br>TERIAL BRIGADA<br>ZONA ESPORTIVA<br>TERIAL BRIGADA<br>ZONA ESPORTIVA|155634<br>18/11/2023|Registrada|2023<br>05<br>1530<br>61000<br>2018 / 2 / OBRES / 2 / 1|AD:220230013048|121,62||||121,62|
+|F/2023/3556|B66810771|SALTOKI BARBERÀ,<br>SL|155635|Registrada|2023<br>18<br>451<br>22199||4,03||||4,03|
+|21/11/2023|COMPRA MA<br>MANTENIMEN|TERIAL BRIGADA<br>T BADABADOC|18/11/2023|||||||||
+|F/2023/3557|B66810771|SALTOKI BARBERÀ,<br>SL|155636|Registrada|2023<br>18<br>451<br>22199||102,20||||102,20|
+|21/11/2023|COMPRA MA|TERIAL BRIGADA|18/11/2023|||||||||
+|F/2023/3558|B66810771|SALTOKI BARBERÀ,<br>SL|155637|Registrada|2023<br>05<br>1530<br>61000<br>2018 / 2 / OBRES / 2 / 1|AD:220230013048|86,87||||86,87|
+|21/11/2023|COMPRA MA<br>ENLLUMENAT<br>DEL TURÓ|TERIAL BRIGADA<br>ZONA ESPORTIVA|18/11/2023|||||||||
+
+<!-- pàgina 3 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3561<br>22/11/2023|B64060254<br>TANQUES DE<br>FIGURES DE|JORDI GIRIBETS<br>MONTAL, SLU<br>FUSTA PER LES<br>LLUM DE NADAL|2023 683<br>22/11/2023|Registrada|2023<br>18<br>451<br>22199|AD:220230013191|2.906,18||||2.906,18|
+|F/2023/3562|45463901P|ÒDENA GIMÉNEZ,<br>XAVIER|59|Registrada|2023<br>20<br>430<br>22608|AD:220230010394|375,00||2023<br>20001<br>% Descuento:<br>Base Imponible:|56,25<br>375,00<br>15,00|375,00|
+|22/11/2023|FORMACIÓ T<br>CAN GAVARR|AULES DINÀMIQUES<br>A|22/11/2023|||||||||
+|F/2023/3563|47154606Y|CAPEL SANCHEZ,<br>NOEMI|23224N|Registrada|2023<br>10<br>337<br>22602<br>2023<br>10<br>337<br>22602|AD:220230012564<br>AD:220230012565|199,65<br>187,55||||387,20|
+|22/11/2023|ADHESIUS I T<br>PRESENTACI<br>18|ARGETONS<br>Ó CAIXES PROJECTE|13/11/2023|||||||||
+|F/2023/3568<br>23/11/2023|G61884359<br>PARTICIPACI<br>LA UAB|FUNDACIÓ<br>AUTÒNOMA<br>SOLIDÀRIA<br>Ó CAMPUS ÍTACA DE|Fra.23000000 24<br>23/11/2023|Registrada|2023<br>11<br>3260<br>22610|AD:220230001090|775,00||||775,00|
+|F/2023/3582|B66113036|GETTING CONTACTS,<br>S.L.|2023 61|Registrada|2023<br>20<br>430<br>22608|AD:220230014952|3.312,38||||3.312,38|
+|23/11/2023|NETWORKIN<br>GAVARRA|G EMPRESARIAL CAN|16/11/2023|||||||||
+|F/2023/3583|54331413P|NASIR IQBAL NADEEM<br>NZIR|230003|Registrada|2023<br>18<br>451<br>22199||95,95||||95,95|
+|23/11/2023|COMPRA MA<br>MANTENIME|TERIAL BRIGADA<br>NT ESCOLA DE LA VILA|23/11/2023|||||||||
+|F/2023/3584|54331413P|NASIR IQBAL NADEEM<br>NZIR|230005|Registrada|2023<br>18<br>451<br>22199||4,24||||4,24|
+|23/11/2023|MATERIAL RE<br>BADABADOC|PARACIÓ PORTA|23/11/2023|||||||||
+
+<!-- pàgina 4 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3589|A17043753|CONFIGIRONA, SA|FV2311-000202|Registrada|2023<br>08<br>338<br>22199|AD:220230012589|3.850,00||||3.850,00|
+|23/11/2023|CARAMELS C<br>2024|ALVALCADA REIS|16/11/2023|||||||||
+|F/2023/3591|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA|1230347034|Registrada|2023<br>03<br>130<br>20400|AD:220230008792|787,75||||787,75|
+|24/11/2023|ARRENDAME<br>VEHICLE POL<br>-OCTUBRE 2|NT FINANCER<br>ICIA LOCAL<br>023-|31/10/2023|||||||||
+|F/2023/3592|B66818931|BEECUBU, S.L.<br>MOSTRARIUM|M-202311-000 436|Registrada|2023<br>09<br>9232<br>22608|AD:220230005906|1.815,00||||1.815,00|
+|24/11/2023|DISENY APP|FESTA MAJOR 2023|24/11/2023|||||||||
+|F/2023/3593|A08503930|FLUIDRA ESPAÑA,<br>S.A.U.|N- 323530|Registrada|2023<br>18<br>342<br>21200||6,78||||6,78|
+|24/11/2023|TAP FILTRAC|IÓ PISCINA MUNICIPAL|15/11/2023|||||||||
+|F/2023/3595|37771688F|GOMEZ TATO, ODILO|42|Registrada|2023<br>21<br>337<br>22611||180,00||||180,00|
+|24/11/2023|ACTUACIÓ M<br>GRAN|USIC CASAL GENT|30/10/2023|||||||||
+|F/2023/3596|45463901P|ÒDENA GIMÉNEZ,<br>XAVIER|60|Registrada|2023<br>20<br>430<br>22608|AD:220230010394|375,00||2023<br>20001<br>% Descuento:<br>Base Imponible:|56,25<br>375,00<br>15,00|375,00|
+|24/11/2023|FORMACIÓ P<br>GAVARRA|OWER BI II CAN|24/11/2023|||||||||
+|F/2023/3597|B66810771|SALTOKI BARBERÀ,<br>SL|159211|Registrada|2023<br>18<br>451<br>22199||32,59||||32,59|
+|27/11/2023|COMPRA MA|TERIAL BRIGADA|25/11/2023|||||||||
+|F/2023/3599|47153412P|COLOMER MAS,<br>MONTSERRAT|27/2023|Registrada|2023<br>10<br>337<br>22710||363,00||2023<br>20001<br>% Descuento:<br>Base Imponible:|45,00<br>300,00<br>15,00|363,00|
+|27/11/2023|CERTIFICAT<br>PISTA DEL T|SOLIDESA ESCENARI<br>URÓ HALLOWEEN 2023|01/11/2023|||||||||
+
+<!-- pàgina 5 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3600<br>27/11/2023|B63554794<br>CANÓ MANU|GIRAMÓN EDUCACIÓ<br>CULTURA I<br>ESDEVENIMENTS SLL<br>AL DE CONFETI|23-569<br>24/11/2023|Registrada|2023<br>08<br>334<br>22609||129,47||||129,47|
+|F/2023/3601|B67357418|GARRAF DE FESTES,<br>SLU|2023-0101|Registrada|2023<br>15<br>313<br>22699|D:220230013054|1.210,00||||1.210,00|
+|27/11/2023|SPEAKER I D<br>DE LES MAS|INAMITZADOR FESTA<br>COTES 2023|27/11/2023|||||||||
+|F/2023/3602|G63606370|EL GRUP DE POLINYA|2023 26|Registrada|2023<br>16<br>231<br>22709|AD:220230001009|4.979,00||||4.979,00|
+|27/11/2023|DINAMITZACI<br>-NOVEMBRE|Ó AULA TARDA<br>2023-|27/11/2023|||||||||
+|F/2023/3603|B59975953|EL CEDRE<br>JARDINERIA, SL|23 230871|Registrada|2023<br>18<br>1530<br>21000|AD:220230014969|1.438,12||||1.438,12|
+|27/11/2023|MANTENIME<br>TERRASSES<br>OCTUBRE 20|NT JARDINERES<br>RESTAURACIÓ<br>23|31/10/2023|||||||||
+|F/2023/3604|X9630046S|JIMENEZ DE PABON,<br>LUZ STELLA|7/2023|Registrada|2023<br>10<br>337<br>22609||57,00||||57,00|
+|27/11/2023|TARGETES T|-FAMILIAR|22/11/2023|||||||||
+|F/2023/3605|46579607F|BAEZA BAÑOS,<br>ALEXANDRA|Fra2023_ 16|Registrada|2023<br>17<br>241<br>22605|AD:220230008674|1.200,00||2023<br>20001<br>% Descuento:<br>Base Imponible:|180,00<br>1.200,00<br>15,00|1.200,00|
+|27/11/2023|CURS BÀSIC|OFIMÀTICA - ROURE|27/11/2023|||||||||
+|F/2023/3606|B58951328|IBERVALLES, SLU|A    25855|Registrada|2023<br>18<br>451<br>21400||302,50||||302,50|
+|27/11/2023|MANTENIME|NT VEHICLE BRIGADA|25/11/2023|||||||||
+|F/2023/3607|B58951328|IBERVALLES, SLU|A    25856|Registrada|2023<br>18<br>451<br>21400||229,90||||229,90|
+|27/11/2023|MANTENIME|NT VEHICLE BRIGADA|25/11/2023|||||||||
+
+<!-- pàgina 6 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3608<br>27/11/2023|Q2866023A<br>CURS GESTI<br>MUNICIPAL D|COSITAL (<br>SECRETARIOS,<br>INTERVENTORES Y<br>TESOREROS<br>ADM.LOCAL<br>CONSEJO GRAL.<br>Ó DEL PADRÓ<br>'HABITANTS|ON 234373<br>27/11/2023|Registrada|2023<br>02<br>221<br>16200||120,00||||120,00|
+|F/2023/3609<br>27/11/2023|47154606Y<br>ESTUDI IMAT<br>BIBLIOTECA|CAPEL SANCHEZ,<br>NOEMI<br>GE I SENYALÍTICA|23239N<br>23/11/2023|Registrada|2023<br>08<br>3321<br>62700<br>2017 / 2 / BIBLI / 1 / 1|AD:220230007258|16.825,05||||16.825,05|
+|F/2023/3610|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|230992A00543983|Registrada|2023<br>08<br>3321<br>64800<br>2023<br>08<br>3321<br>35800|AD:220230012582<br>AD:220230012582|211,45<br>30,71||||242,16|
+|28/11/2023|ARR.FINANC<br>BIBLIOTECA|ER 12 PORTATILS<br>VT. 25-11-2023|27/11/2023|||||||||
+|F/2023/3612|G65569501|ASSOCIACIÓ<br>IMPACTAT|74/23|Registrada|2023<br>14<br>231<br>22608|AD:220230013937|785,00||||785,00|
+|28/11/2023|TEATRE AL C<br>NOVEMBRE|ENTRE CIVIC 25|27/11/2023|||||||||
+|F/2023/3613|46546575A|MOLINA HIGUERAS,<br>RAMON|38|Registrada|2023<br>21<br>337<br>22611||83,93||||83,93|
+|28/11/2023|ASSORTIMEN|T CASTANYADA 2023|30/10/2023|||||||||
+|F/2023/3614|B60915279|URBE SBD,SL|1 108688|Registrada|2023<br>06<br>171<br>22709||1.469,69||||1.469,69|
+|28/11/2023|MANTENIMEN<br>SETEMBRE 2|T JOCS INFANTILS<br>023|30/09/2023|||||||||
+|F/2023/3615|B65931610|LOOPS CLOUD<br>COMPUTING, SL|1 002966|Registrada|2023<br>02<br>920<br>21900|AD:220230013930|1.082,95||||1.082,95|
+|28/11/2023|LLICÈNCIA C<br>AJUNTAMEN|ENTRALETA 3CX<br>T|28/11/2023|||||||||
+
+<!-- pàgina 7 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+**7** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3617<br>28/11/2023|37327546H<br>ARRANJAME<br>GINESTA|BARROSO<br>FERNANDEZ,<br>BALDOMERO<br>NT PORTA EBM|230110<br>28/11/2023|Registrada|2023<br>18<br>3231<br>21200||96,80||||96,80|
+|F/2023/3618|53031376T|CEREZO AVILA,<br>MARTA|55/2023|Registrada|2023<br>17<br>241<br>22606<br>2022 / 3 / OCUPA / 3 / 1|AD:220230008675|1.350,00||||1.350,00|
+|28/11/2023|DOCÈNCIA A<br>22/FOAP/621/|L ROURE -<br>0177603/007|28/11/2023|||||||||
+|F/2023/3619|53031376T|CEREZO AVILA,<br>MARTA|56/2023|Registrada|2023<br>11<br>3260<br>22610||136,00||||136,00|
+|28/11/2023|CLASSES AN<br>INSTITUT PO<br>20 i 27 NOVE|GLÈS REFORÇ<br>LINYÀ DILLUNS 6, 13,<br>MBRE 2023|28/11/2023|||||||||
+|F/2023/3620|53031376T|CEREZO AVILA,<br>MARTA|58/2023|Registrada|2023<br>11<br>3262<br>22610|AD:220230007694|478,00||||478,00|
+|28/11/2023|CLASSES AN<br>NOVEMBRE|GLÈS PPAA CFGM|28/11/2023|||||||||
+|F/2023/3621|53031376T|CEREZO AVILA,<br>MARTA|AD 2023/229 54/2024|Registrada|2023<br>11<br>3262<br>22610|AD:220230007694|1.530,00||||1.530,00|
+|28/11/2023|CLASSES AN<br>FORMACIÓ A|GLÈS NIVELL A1<br>DULTS NOVEMBRE|28/11/2023|||||||||
+|F/2023/3622|53031376T|CEREZO AVILA,<br>MARTA|312/2023 45/2023|Registrada|2023<br>21<br>337<br>22611|AD:220230012844|384,00||||384,00|
+|28/11/2023|TALLER ANG<br>GRAN - DE S<br>DESEMBRE 2|LÈS PARLAT GENT<br>ETEMBRE A<br>023|28/11/2023|||||||||
+|F/2023/3623|B59421867|GUANTES BASPIN,<br>S.L.|INV/2023/011/0110|Registrada|2023<br>11<br>3231<br>22104||1.971,17||||1.971,17|
+|28/11/2023|VESTUARI EB|M MUNCIPALS|23/11/2023|||||||||
+
+<!-- pàgina 8 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+**8** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3624|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|23/206|Registrada|2023<br>06<br>342<br>22707|AD:220230001099|15.449,86||||15.449,86|
+|28/11/2023|SERVEI MAN<br>ESPORTIVA E<br>2023|TENIMENT ZONA<br>L TURÓ - NOVEMBRE|28/11/2023|||||||||
+|F/2023/3628|A80907397|VODAFONE ESPAÑA,<br>SAU|5900288112|Registrada|2023<br>02<br>920<br>22200|A:220230000247|538,06||||1.840,33|
+||||||2023<br>04<br>150<br>22200|A:220230000247|150,65|||||
+||||||2023<br>18<br>451<br>22200|A:220230000247|194,81|||||
+||||||2023<br>20<br>430<br>22200|A:220230000247|73,81|||||
+||||||2023<br>11<br>3230<br>22200|A:220230000247|2,47|||||
+||||||2023<br>11<br>3230<br>22200|A:220230014842|93,39|||||
+||||||2023<br>12<br>9293<br>22200|A:220230000247|15,01|||||
+||||||2023<br>12<br>9293<br>22200|A:220230013143|43,07|||||
+||||||2023<br>11<br>3231<br>22200|A:220230000949|32,67|||||
+||||||2023<br>12<br>9290<br>22200|A:220230010879|445,87|||||
+||||||2023<br>21<br>337<br>22200|A:220230000247|15,73|||||
+||||||2023<br>03<br>130<br>22200|A:220230000247|182,52|||||
+||||||2023<br>13<br>342<br>22200|A:220230000247|3,92|||||
+||||||2023<br>13<br>342<br>22200|A:220230013183|11,81|||||
+||||||2023<br>07<br>170<br>22200|A:220230000247|36,54|||||
+|28/11/2023|SERVEIS MO|BILS NOVEMBRE 2023|01/11/2023|||||||||
+
+<!-- pàgina 9 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3632<br>29/11/2023|A46463949<br>REPARACIÓ<br>RECOLLIDA R|AUTOSUR DE<br>LEVANTE<br>CAIXA CANVIS CAMIÓ<br>ESIDUS|FB 02482<br>22/11/2023|Registrada|2023<br>06<br>451<br>62400<br>2022 / 2 / VEHIC / 1 / 1|AD:220230012558|8.985,82||||8.985,82|
+|F/2023/3633<br>29/11/2023|B59986497<br>COFFEE BRE<br>CAN GAVARR|META SPORTS<br>INVESTRADA, S.L.<br>AK PER 20 PERSONES<br>A|1901012736<br>28/11/2023|Registrada|2023<br>20<br>430<br>22608||132,00||||132,00|
+|F/2023/3634|Q0840005C|GENERALITAT DE<br>CATALUNYA|3964046|Registrada|2023<br>15<br>311<br>22709||164,20||||164,20|
+|29/11/2023|TAXES ACTU<br>SANITARI EX<br>SOBRE ALIM|ACIÓ CONTROL<br>TRAORDINARIA<br>ENTS EBM GINESTA|14/11/2023|||||||||
+|F/2023/3635<br>29/11/2023|B86479078<br>MANTENIMEN<br>NOVEMBRE 2|ALMAS INDUSTRIES<br>B+SAFE<br>T APARELLS DEA<br>023|IN-14-202311/13591<br>16/11/2023|Registrada|2023<br>15<br>311<br>21500|AD:220230004442|61,11||||61,11|
+|F/2023/3638|B86479078|ALMAS INDUSTRIES<br>B+SAFE|IN-14-202311/13662|Registrada|2023<br>15<br>311<br>21500|AD:220230004442|122,21||||122,21|
+|29/11/2023|SERVEI MAN<br>DESFIBRIL·L<br>NOVEMBRE 2|TENIMENT<br>ADORS DEA<br>023|16/11/2023|||||||||
+|F/2023/3642|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|230992A00549847|Registrada|2023<br>02<br>920<br>64800<br>2023<br>02<br>920<br>35800|AD:220230014610<br>AD:220230014610|90,88<br>9,67||||100,55|
+|30/11/2023|ARRENDAME<br>TERRITORI V<br>(S'HAVIA EXT|NT FINANCER 3 PC'S<br>TO 10/08/2020<br>RAVIAT)|29/11/2023|||||||||
+|F/2023/3643|B59975953|EL CEDRE<br>JARDINERIA, SL|23 230951|Registrada|2023<br>18<br>1530<br>21000|AD:220230014969|1.438,12||||1.438,12|
+|30/11/2023|MANTENIMEN<br>TERRASSES<br>NOVEMBRE 2|T JARDINERES<br>RESTAURACIÓ<br>023|30/11/2023|||||||||
+
+<!-- pàgina 10 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3644|B59975953|EL CEDRE<br>JARDINERIA, SL|23 230952|Registrada|2023<br>06<br>171<br>22716|AD:220230005311|621,27||||621,27|
+|30/11/2023|MANTENIME<br>AVINGUDA S<br>NOVEMBRE 2|NT ZONES VERDES<br>ENTMENAT<br>023|30/11/2023|||||||||
+|F/2023/3645<br>30/11/2023|G65643405<br>SERVEI DE D<br>- NOVEMBRE|TALLER D'ART,<br>CULTURA I CREACIO,<br>SL<br>INAMITZACIÓ JUVENIL<br>2023|231127<br>30/11/2023|Registrada|2023<br>10<br>337<br>22709|AD:220230000989|4.237,41||||4.237,41|
+|F/2023/3646|G65643405|TALLER D'ART,<br>CULTURA I CREACIO,<br>SL|231128|Registrada|2023<br>10<br>337<br>22707|AD:220230000990|2.328,72||||2.328,72|
+|30/11/2023|SERVEI PUN<br>JUVENIL NOV|T INFORMACIÓ<br>EMBRE 2023|30/11/2023|||||||||
+|F/2023/3647|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|23FA130431|Registrada|2023<br>15<br>311<br>22709|AD:220230002279|77,42||||77,42|
+|30/11/2023|CONTROL PL<br>GAVARRA NO|AGUES CAN<br>VEMBRE 2023|30/11/2023|||||||||
+|F/2023/3648|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|23FA130430|Registrada|2023<br>15<br>311<br>22709|AD:220230002279|1.454,01||||1.454,01|
+|30/11/2023|CONTROL PL<br>MPALS NOVE|AGUES EDIFICIS<br>MBRE 2023|30/11/2023|||||||||
+|F/2023/3649|A08362741|SERVICIOS JAF, SA|2023V0-4126|Registrada|2023<br>06<br>430<br>22700|AD:220230010396|684,82||||684,82|
+|30/11/2023|SERVEIS NET<br>VIVERS DE C<br>NOVEMBRE 2|EJA PRESTATS ALS<br>AN GAVARRA<br>023|30/11/2023|||||||||
+
+<!-- pàgina 11 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3650|SERVICIOS JAF, SA<br>A08362741|2023V0-4127|Registrada|2023<br>06<br>3321<br>22700|AD:220230001069|1.430,47||||41.078,16|
+|||||2023<br>06<br>451<br>22700|AD:220230004071|414,75|||||
+|||||2023<br>06<br>920<br>22700|AD:220230004071|4.367,45|||||
+|||||2023<br>06<br>920<br>22700|AD:220230004071|1.154,05|||||
+|||||2023<br>06<br>3231<br>22700|AD:220230004071|4.188,17|||||
+|||||2023<br>06<br>337<br>22700|AD:220230004071|1.044,79|||||
+|||||2023<br>06<br>333<br>22700|AD:220230004071|783,02|||||
+|||||2023<br>06<br>9293<br>22700|AD:220230004071|2.774,97|||||
+|||||2023<br>06<br>9290<br>22700|AD:220230004071|626,86|||||
+|||||2023<br>06<br>3230<br>22700|AD:220230004071|8.828,20|||||
+|||||2023<br>06<br>3230<br>22700|AD:220230004071|8.870,79|||||
+|||||2023<br>06<br>3231<br>22700|AD:220230004071|3.994,22|||||
+|||||2023<br>06<br>430<br>22700|AD:220230004071|1.150,95|||||
+|||||2023<br>06<br>3261<br>22700|AD:220230004072|415,04|||||
+|||||2023<br>06<br>3230<br>22700|AD:220230004072|830,07|||||
+|||||2023<br>06<br>1622<br>22700|AD:220230010377|204,36|||||
+|30/11/2023|SERVEI NETEJA DEPENDENCIES<br>MUNICIPALS - NOVEMBRE 2023|30/11/2023|||||||||
+
+<!-- pàgina 12 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3653<br>30/11/2023|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>S.A.<br>A28833218<br>MANTENIMENT JARDINERIA<br>(EX.CAN ROVIRA I AV.<br>SENTMENAT) NOVEMBRE 2023|P 2023/P/28<br>30/11/2023|Registrada|2023<br>06<br>171<br>22716|AD:220230004465|24.549,18||||24.549,18|
+|F/2023/3656|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2023/D/144|Registrada|2023<br>06<br>1621<br>22700<br>2023<br>06<br>1622<br>22700|AD:220230001067<br>AD:220230001067|38.288,00<br>3.511,60||||41.799,60|
+|30/11/2023|RECOLLIDA RESIDUS I GESTIÓ<br>DEIXALLERIA NOVEMBRE 2023|30/11/2023|||||||||
+|F/2023/3659|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2023/D/143|Registrada|2023<br>06<br>163<br>22700|AD:220230001007|38.064,28||||38.064,28|
+|30/11/2023|NETEJA VIÀRIA NOVEMBRE 2023|30/11/2023|||||||||
+|F/2023/3670|URBE SBD,SL<br>B60915279|1 108804|Registrada|2023<br>06<br>171<br>22709||1.469,69||||1.469,69|
+|30/11/2023|MANTENIMENT JOCS INFANTILS<br>NOVEMBRE 2023|30/11/2023|||||||||
+|F/2023/3675|BEXBE SERVEIS, SLU<br>B17833328|8759|Registrada|2023<br>11<br>3261<br>20800|AD:220230001066|1.102,07||||1.305,71|
+|||||2023<br>07<br>1622<br>20800|AD:220230013194|203,64|||||
+|30/11/2023|LLOGUER MÒDULS PROJECTE<br>NOX I DEIXALLERIA -NOVEMBRE<br>2023-|30/11/2023|||||||||
+|F/2023/3676|ETECNIC MOVILIDAD<br>ELECTRICA, SRL<br>B55667562|FA23-1000|Registrada|2023<br>18<br>1530<br>21300|AD:220230013916|229,90||||229,90|
+|30/11/2023|MANTENIMENT 2 PUNTS<br>RECÀRREGA VEHICLES ELÈCTRIC<br>(ONZE SET-AV.SENTMENAT) -<br>NOVEMBRE 2023|30/11/2023|||||||||
+
+<!-- pàgina 13 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3677<br>30/11/2023|B59878827<br>SERVEI VIGIL<br>NOVEMBRE 2|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>ÀNCIA CAN GAVARRA<br>023|VV/VV01 714541<br>30/11/2023|Registrada|2023<br>20<br>430<br>22701|AD:220230000993|352,45||||352,45|
+|F/2023/3678|A82018474|TELEFONICA DE<br>ESPAÑA|60KCRR009891|Registrada|2023<br>08<br>333<br>22203<br>2023<br>12<br>9293<br>22200|A:220230000247<br>A:220230013143|39,58<br>9,68||||49,26|
+|30/11/2023|CONSUM RE<br>-NOVEMBRE|STA DE DADES LOT 3<br>2023-|29/11/2023|||||||||
+|F/2023/3679|A82018474|TELEFONICA DE<br>ESPAÑA|60KCRR009890|Registrada|2023<br>02<br>920<br>22203|A:220230000247|71,73||||334,11|
+||||||2023<br>08<br>333<br>22203|A:220230000247|71,73|||||
+||||||2023<br>08<br>3321<br>22200|A:220230000959|63,53|||||
+||||||2023<br>13<br>342<br>22200|A:220230013183|32,46|||||
+||||||2023<br>13<br>342<br>22200|A:220230014851|39,27|||||
+||||||2023<br>12<br>9293<br>22200|A:220230013143|51,86|||||
+||||||2023<br>12<br>9293<br>22200|A:220230013182|3,53|||||
+|30/11/2023|CONSUM DA<br>-NOVEMBRE|DES LOT 3<br>2023-|29/11/2023|||||||||
+|F/2023/3698|B08338436|JOMAG, SL|0012-2023|Registrada|2023<br>18<br>451<br>20200|AD:220230000070|1.610,44||||1.610,44|
+|01/12/2023|LLOGUER NA<br>DESEMBRE 2|U BRIGADA<br>023|01/12/2023|||||||||
+
+<!-- pàgina 14 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3712|46693925S|ALCARAZ RUIZ,<br>GONZALO|3|Registrada|2023<br>11<br>3262<br>22610|AD:220230007695|640,00||||720,00|
+||||||2023<br>11<br>3262<br>22610|AD:220230014611|80,00|||||
+|01/12/2023|IMPARTICIÓ<br>CFA DEL RO|CURS COMPETIC 2 AL<br>URE NOVEMBRE 2023|01/12/2023|||||||||
+|F/2023/3722|A62247879|EDEN SPRINGS<br>ESPAÑA, SAU|75 75/04558794|Registrada|2023<br>18<br>451<br>22105||45,10||||644,82|
+||||||2023<br>02<br>920<br>22105||195,03|||||
+||||||2023<br>11<br>3231<br>22105||90,20|||||
+||||||2023<br>20<br>430<br>22105||288,64|||||
+||||||2023<br>12<br>9293<br>22105||18,04|||||
+||||||2023<br>08<br>3321<br>22105||7,81|||||
+|04/12/2023|SUBMINISTR<br>DEPENDENC<br>NOVEMBRE|AMENT AIGUA<br>IES MUNICIPALS<br>2023|30/11/2023|||||||||
+|F/2023/3772|B62788021|HELP-GUAU, SL|A 23382|Registrada|2023<br>15<br>313<br>22710|AD:220230012570|108,90||||108,90|
+|06/12/2023|CAPTURES N|OVEMBRE 2023|30/11/2023|||||||||
+|F/2023/3773|B62788021|HELP-GUAU, SL|A 23377|Registrada|2023<br>15<br>313<br>22710|AD:220230012570|1.741,19||||1.741,19|
+|06/12/2023|SERVEI REC<br>ANIMALS - N|OLLIDA I ESTADA<br>OVEMBRE 2023|30/11/2023|||||||||
+
+<!-- pàgina 15 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3774|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>B59549071|182320664|Registrada|2023<br>06<br>920<br>22713|AD:220230002260|140,89||||2.233,71|
+|||||2023<br>06<br>9290<br>22713|AD:220230002260|61,92|||||
+|||||2023<br>06<br>9293<br>22713|AD:220230002260|284,56|||||
+|||||2023<br>06<br>451<br>22713|AD:220230002260|10,44|||||
+|||||2023<br>06<br>920<br>22713|AD:220230002260|72,36|||||
+|||||2023<br>06<br>3231<br>22713|AD:220230002260|384,75|||||
+|||||2023<br>06<br>3230<br>22713|AD:220230002260|305,43|||||
+|||||2023<br>06<br>333<br>22713|AD:220230002260|61,92|||||
+|||||2023<br>06<br>337<br>22713|AD:220230002260|61,92|||||
+|||||2023<br>06<br>430<br>22713|AD:220230002260|258,47|||||
+|||||2023<br>06<br>342<br>22713|AD:220230002260|591,05|||||
+|07/12/2023|QUOTA MANTENIMENT CLIMA<br>EDIFICIS MUNICIPALS NOVEMBRE<br>2023|30/11/2023|||||||||
+|F/2023/3795|ADAMUZ PASTOR,<br>MONICA<br>43527421J|99|Registrada|2023<br>14<br>231<br>22706|AD:220230002336|1.198,26||2023<br>20001<br>% Descuento:<br>Base Imponible:|179,74<br>1.198,26<br>15,00|1.198,26|
+|13/12/2023|SUPORT PSICOLÒGIC DONES I<br>FILLS EN SITUACIÓ DE<br>VULNERABILITAT SOCIAL<br>NOVEMBRE 2023|30/11/2023|||||||||
+|||||**Totals . . . . . . . .**||252.021,21|||2.241,16|252.021,21|
+
+
+14 de  Desembre de 2023
+
+<!-- pàgina 16 -->
+
+**14/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/31** 
+
+**Full:** 
+
+**16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2023|02|221|16200|FORMACIO I PERFECCIONAMENT PERSONAL|1|120,00|
+|2023|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|1.082,95|
+|2023|02|920|22002|MATERIAL INFORMÀTIC NO INVENTARIABLE|1|210,08|
+|2023|02|920|22105|PRODUCTES ALIMENTARIS|1|195,03|
+|2023|02|920|22200|SERVEIS DE TELECOMUNICACIONS|1|538,06|
+|2023|02|920|22203|COMUNICACIONS INFORMÀTIQUES|1|71,73|
+|2023|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|1|9,67|
+|2023|02|920|64800|QUOTES ARRENDAMENTS FINANCERS||90,88|
+|2023|03|130|20400|LLOGUER DE MATERIAL DE TRANSPORT|1|787,75|
+|2023|03|130|22199|ALTRES SUBMINISTRAMENTS|1|148,83|
+|2023|03|130|22200|SERVEIS DE TELECOMUNICACIONS|1|182,52|
+|2023|04|150|22200|SERVEIS DE TELECOMUNICACIONS||150,65|
+|2023|05|1530|61000|INVERSIONS EN VIA PÚBLICA|3|250,31|
+|2023|06|1621|22700|RECOLLIDA DE RESIDUS|1|38.288,00|
+|2023|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|2|3.715,96|
+|2023|06|163|22700|NETEJA VIÀRIA|1|38.064,28|
+|2023|06|171|22709|MANTENIMENT JOCS INFANTILS|2|2.939,38|
+|2023|06|171|22716|MANTENIMENT JARDINERIA|2|25.170,45|
+|2023|06|3230|22700|NETEJA ESCOLES PÚBLIQUES|1|18.529,06|
+|2023|06|3230|22713|CLIMATITZACIÓ ESCOLES PÚBLIQUES|1|305,43|
+|2023|06|3231|22700|NETEJA ESCOLES BRESSOL MUNICIPALS|1|8.182,39|
+|2023|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS|1|384,75|
+|2023|06|3261|22700|NETEJA MÒDULS NOX|1|415,04|
+|2023|06|3321|22700|NETEJA BIBLIOTECA||1.430,47|
+|2023|06|333|22700|NETEJA EQUIPAMENTS CULTURA||783,02|
+|2023|06|333|22713|CLIMATITZACIÓ EQUIPAMENTS CULTURA|1|61,92|
+|2023|06|337|22700|NETEJA EQUIPAMENT ESPAI JOVE|1|1.044,79|
+|2023|06|337|22713|CLIMATITZACIÓ EQUIPAMENT ESPAI JOVE|1|61,92|
+|2023|06|342|22707|MANTENIMENT EQUIPAMENTS ESPORTIUS|1|15.449,86|
+|2023|06|342|22713|CLIMATITZACIÓ EQUIPAMENTS ESPORTIUS|1|591,05|
+|2023|06|430|22700|NETEJA CENTRE DE EMPRESES CAN GAVARRA|2|1.835,77|
+|2023|06|430|22713|CLIMATITZACIO CENTRE D'EMPRESES CAN GAVARRA|1|258,47|
+|2023|06|451|22700|NETEJA MAGATZEM BRIGADA|1|414,75|
+|2023|06|451|22713|CLIMATITZACIÓ LOCAL BRIGADA MUNICIPAL|1|10,44|
+
+<!-- pàgina 17 -->
+
+**14/12/2023** 
+
+
+**Número relació:** 
+
+**F/2023/31** 
+
+**Full:** 
+
+**17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|2023|06|451|62400|ELEMENTS DE TRANSPORTS|1|8.985,82|
+|---|---|---|---|---|---|---|
+|2023|06|920|22700|NETEJA EDIFICIS MUNICIPALS|1|5.521,50|
+|2023|06|920|22713|CLIMATITZACIÓ EDIFICIS MUNICIPALS|1|213,25|
+|2023|06|9290|22700|NETEJA LOCAL D'ÀREA ATENCIÓ A LES PERSONES|1|626,86|
+|2023|06|9290|22713|CLIMATITZACIÓ LOCAL ÀREA ATENCIÓ A LES PERSONES|1|61,92|
+|2023|06|9293|22700|NETEJA EQUIPAMENT EL ROURE|1|2.774,97|
+|2023|06|9293|22713|CLIMATITZACIÓ EQUIPAMENT EL ROURE|1|284,56|
+|2023|07|1622|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|203,64|
+|2023|07|170|22200|SERVEIS DE TELECOMUNICACIONS|1|36,54|
+|2023|08|3321|22105|PRODUCTES ALIMENTARIS|1|7,81|
+|2023|08|3321|22200|SERVEIS DE TELECOMUNICACIONS|1|63,53|
+|2023|08|3321|22609|ACTIVITATS BIBLIOTECA|1|160,00|
+|2023|08|3321|35800|INTERESSOS ARRENDAMENTS FINANCERS|1|30,71|
+|2023|08|3321|62700|PROJECTES COMPLEXOS|1|16.825,05|
+|2023|08|3321|64800|QUOTES ARRENDAMENTS FINANCERS|1|211,45|
+|2023|08|333|21500|MANTENIMENT MOBILIARI I ESTRIS|1|332,75|
+|2023|08|333|22203|COMUNICACIONS INFORMATIQUES|2|111,31|
+|2023|08|334|22609|ACTIVITATS CULTURA|1|129,47|
+|2023|08|338|22199|ALTRES SUBMINISTRAMENTS|1|3.850,00|
+|2023|09|9232|22608|MANTENIMENT PÀGINA WEB I IMATGE CORPORATIVA|1|1.815,00|
+|2023|10|337|22602|PUBLICITAT I PROPAGANDA JOVENTUT|1|387,20|
+|2023|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|1|57,00|
+|2023|10|337|22707|PUNT D'INFORMACIÓ JUVENIL|1|2.328,72|
+|2023|10|337|22709|SERVEI  DINAMITZACIÓ ESPAI JOVE|1|4.237,41|
+|2023|10|337|22710|PROGRAMA SALUT JOVE|1|363,00|
+|2023|11|3230|22200|SERVEIS DE TELECOMUNICACIONS|1|95,86|
+|2023|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|1|70,65|
+|2023|11|3231|22104|SUBMINISTRAMENT VESTUARI|1|1.971,17|
+|2023|11|3231|22105|PRODUCTES ALIMENTARIS|1|90,20|
+|2023|11|3231|22200|SERVEIS DE TELECOMUNICACIONS|1|32,67|
+|2023|11|3260|22610|PROGRAMES EDUCATIUS|2|911,00|
+|2023|11|3261|20800|LLOGUER MÒDUL|1|1.102,07|
+|2023|11|3262|22610|FORMACIÓ ADULTS|3|2.728,00|
+|2023|12|9290|22200|SERVEIS DE TELECOMUNICACIONS|1|445,87|
+|2023|12|9293|22105|PRODUCTES ALIMENTARIS|1|18,04|
+|2023|12|9293|22200|SERVEIS DE TELECOMUNICACIONS|3|123,15|
+|2023|13|342|22200|SERVEIS DE TELECOMUNICACIONS|2|87,46|
+|2023|14|231|22608|PROGRAMA DE LA DONA|1|785,00|
+|2023|14|231|22706|SERVEIS ATENCIÓ A LA DONA|1|1.198,26|
+
+<!-- pàgina 18 -->
+
+**14/12/2023** 
+
+
+**Número relació:** 
+
+**F/2023/31** 
+
+**Full:** 
+
+**18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+|||||FACTURES DECRET APROVACIÓ|||
+|---|---|---|---|---|---|---|
+|2023|15|311|21500|MANTENIMENT APARELLS DEA I SMART|2|183,32|
+|2023|15|311|22709|ACTUACIONS SALUT I CONSUM|3|1.695,63|
+|2023|15|313|22699|CAMPANYES BESNESTAR ANIMAL|1|1.210,00|
+|2023|15|313|22710|ACTUACIONS BENESTAR ANIMAL|2|1.850,09|
+|2023|16|231|22709|SERVEI D'INTERVENCIÓ SOCIOEDUCATIVA|1|4.979,00|
+|2023|17|241|22605|CURSOS FORMACIÓ|1|1.200,00|
+|2023|17|241|22606|REUNIONS, CONFERENCIES I CURSOS|1|1.350,00|
+|2023|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|2|2.876,24|
+|2023|18|1530|21300|MANTENIMENT MAQUINARIA, INSTAL.LACIONS I UTILLATGE|1|229,90|
+|2023|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS|1|96,80|
+|2023|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|3|1.329,12|
+|2023|18|430|21200|MANTENIMENT CAN GAVARRA|1|422,80|
+|2023|18|451|20200|LLOGUER NAU MAGATZEM BRIGADA|1|1.610,44|
+|2023|18|451|21400|MANTENIMENT VEHICLES|3|1.040,00|
+|2023|18|451|22105|PRODUCTES ALIMENTARIS|1|45,10|
+|2023|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|6|3.145,19|
+|2023|18|451|22200|SERVEIS DE TELECOMUNICACIONS|1|194,81|
+|2023|18|9293|21200|MANTENIMENT EDIFICI "EL ROURE"|1|287,28|
+|2023|20|430|22105|PRODUCTES ALIMENTARIS|1|288,64|
+|2023|20|430|22200|SERVEIS DE TELECOMUNICACIONS|1|73,81|
+|2023|20|430|22608|ALTRES DESPESES PROMOCIÓ ECONÒMICA|5|5.842,40|
+|2023|20|430|22701|SEGURETAT|1|352,45|
+|2023|21|337|22200|SERVEIS DE TELECOMUNICACIONS|1|15,73|
+|2023|21|337|22611|ACTIVITATS GENT GRAN|3|647,93|
+
+
+, 14 de  Desembre de 2023
+
+<!-- pàgina 19 -->
+
+**29/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/33** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+APROVACIÓ FACTURES DECRET DESEMBRE 2023 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3692|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA|1230381215|Registrada|2023<br>03<br>130<br>64800<br>2023<br>03<br>130<br>21400|AD:220230016243<br>AD:220230016243|45,39<br>21,24||||82,36|
+||||||2023<br>02<br>920<br>22400|AD:220230016243|15,73|||||
+|01/12/2023|QUOTA ARRE<br>VEHICLE POL<br>I 30 DE SETE|NDAMENT FINANCER<br>ICIAL FORD KUGA - 29<br>MBRE 2023|29/11/2023|||||||||
+|F/2023/3693|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA|1230382340|Registrada|2023<br>03<br>130<br>64800<br>2023<br>03<br>130<br>21400|AD:220230016243<br>AD:220230016243|680,52<br>318,64||||1.235,03|
+||||||2023<br>02<br>920<br>22400|AD:220230016243|235,87|||||
+|01/12/2023|QUOTA ARRE<br>VEHICLE POL<br>OCTUBRE 20|NDAMENT FINANCER<br>ICIAL FORD KUGA -<br>23|30/11/2023|||||||||
+|F/2023/3694|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA|1230381217|Registrada|2023<br>03<br>130<br>64800<br>2023<br>03<br>130<br>21400|AD:220230016243<br>AD:220230016243|680,52<br>318,64||||1.235,03|
+||||||2023<br>02<br>920<br>22400|AD:220230016243|235,87|||||
+|01/12/2023|QUOTA ARRE<br>VEHICLE POL<br>NOVEMBRE 2|NDAMENT FINANCER<br>ICIAL FORD KUGA -<br>023|29/11/2023|||||||||
+|F/2023/3720<br>04/12/2023|A28634046<br>ARRENDAME<br>EQUIPS INFO<br>DE FORMACI<br>NOVEMBRE 2|ALGORITMOS,<br>PROCESOS Y<br>DISEÑOS, S.A.<br>NT FINANCER 17<br>RMATICS PER L'AULA<br>O DE CAN GAVARRA -<br>023-|A34 34435802<br>30/11/2023|Registrada|2023<br>20<br>430<br>64800|AD:220230001097|266,38||||266,38|
+
+<!-- pàgina 20 -->
+
+**29/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/33** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+APROVACIÓ FACTURES DECRET DESEMBRE 2023 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3723|ALD AUTOMOTIVE,<br>S.A.U<br>A80292667|183 231130183002417|Registrada|2023<br>03<br>130<br>64800<br>2023<br>03<br>130<br>21400|AD:220230001050<br>AD:220230001050|789,32<br>331,92||||1.356,05|
+|||||2023<br>02<br>920<br>22400|AD:220230001050|234,81|||||
+|04/12/2023|ARRENDAMENT FINANCER<br>VEHICLE POLICIA LOCAL SEAT<br>ATECA NOVEMBRE 2023|30/11/2023|||||||||
+|F/2023/3728|COOLTRA MOTOS, SL.<br>B64146632|1- 1048240|Registrada|2023<br>03<br>130<br>64800|AD:220230001049|308,92||||672,76|
+|||||2023<br>03<br>130<br>35800|AD:220230001049|33,64|||||
+|||||2023<br>03<br>130<br>21400|AD:220230001049|61,10|||||
+|||||2023<br>02<br>920<br>22400|AD:220230001049|269,10|||||
+|04/12/2023|ARRENDAMENT FINANCER 2<br>MOTOS POLICIA LOCAL<br>NOVEMBRE 2023|14/11/2023|||||||||
+|F/2023/3736|SAMCLA-ESIC, SL<br>B62975396|872055540|Registrada|2023<br>06<br>171<br>22710|AD:220230009540|142,99||||142,99|
+|05/12/2023|MANTENIMENT XARXA REG<br>NOVEMBRE 2023|30/11/2023|||||||||
+|F/2023/3764|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>B62945365|40|Registrada|2023<br>06<br>171<br>22716|AD:220230001040|2.297,69||||2.297,69|
+|05/12/2023|MANTENIMENT ZONES VERDES<br>CAN ROVIRA NOVEMBRE 2023|30/11/2023|||||||||
+|F/2023/3765|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>B62945365|41|Registrada|2023<br>06<br>171<br>22716||200,26||||200,26|
+|05/12/2023|MANTENIMENT ZONES VERDES<br>CAN GAVARRA NOVEMBRE 2023|30/11/2023|||||||||
+
+<!-- pàgina 21 -->
+
+**29/12/2023** 
+
+**Número relació:** 
+
+
+**F/2023/33** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+APROVACIÓ FACTURES DECRET DESEMBRE 2023 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3779|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|230992A00564198|Registrada|2023<br>02<br>920<br>64800<br>2023<br>02<br>920<br>35800|AD:220230000226<br>AD:220230000226|73,19<br>4,50||||77,70|
+||||||2023<br>02<br>920<br>64800|AD:220230015615|0,01|||||
+|08/12/2023|ARRENDAME<br>WORKSTATIO<br>06/12/2023|NT FINANCER 2<br>N TERRITORI - VTO|07/12/2023|||||||||
+|F/2023/3780|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|230992A00564309|Registrada|2023<br>02<br>920<br>64800<br>2023<br>02<br>920<br>35800|AD:220230001043<br>AD:220230001043|322,99<br>30,87||||353,92|
+||||||2023<br>02<br>920<br>35800|AD:220230015616|0,06|||||
+|08/12/2023|ARRENDAME<br>EQUIPS VTO|NT FINANCER 23<br>06/12/2023|07/12/2023|||||||||
+|F/2023/3792<br>12/12/2023|B65466997<br>SERVEIS D'A|COMERCIA GLOBAL<br>PAYMENTS ENTIDAD<br>DE PAGO, S.L.<br>DQUIRENCIA 11/2023|08975MH 4580428<br>10/12/2023|Registrada|2023<br>02<br>920<br>22699||24,00||2023<br>40004|24,00|24,00|
+|F/2023/3800|B59104612|ABAST SYSTEMS, SA|23012051|Registrada|2023<br>17<br>241<br>64800|AD:220230000992|245,68||||245,68|
+|13/12/2023|D'ARRENDAM<br>ORDINADOR<br>ROURE  QUO<br>2023|ENT DE 16<br>S PER AL CFA. EL<br>TA: 27/48 DESEMBRE|13/12/2023|||||||||
+|F/2023/3809|75382544K|LISBONA MILLAN,<br>CARMEN|50|Registrada|2023<br>02<br>920<br>20200|AD:220230001086|494,68||2023<br>20001<br>% Descuento:<br>Base Imponible:|77,68<br>408,83<br>19,00|494,68|
+|13/12/2023|LLOGUER LO<br>GENER 2024|CAL JUTJAT DE PAU|13/12/2023|||||||||
+
+<!-- pàgina 22 -->
+
+**Número relació: F/2023/33** 
+
+
+**29/12/2023 Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+APROVACIÓ FACTURES DECRET DESEMBRE 2023 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3871|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|230992A00575616|Registrada|2023<br>02<br>920<br>64800<br>2023<br>02<br>920<br>35800|AD:220230001048<br>AD:220230001048|513,09<br>33,95||||547,04|
+|15/12/2023|ARRENDAME<br>EQUIPS VTO.|NT FINANCER 23<br>14-12-2023|14/12/2023|||||||||
+|F/2023/3942|E16938896|ALARTE SANZ Y CIA<br>CB|62|Registrada|2023<br>16<br>231<br>20200|AD:220230000219|720,00||||720,00|
+|20/12/2023|LLOGUER PIS|SOCIAL C/ BALMES, 7|20/12/2023|||||||||
+|F/2023/3968|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|230992A00587452|Registrada|2023<br>02<br>920<br>64800<br>2023<br>02<br>920<br>35800|AD:220230001047<br>AD:220230001047|106,44<br>10,55||||116,99|
+|22/12/2023|ARRENDAME<br>WORKSTATIO<br>21/12/2023|NT FINANCER 3<br>N + 3 MONITORS VT.|21/12/2023|||||||||
+|F/2023/3981|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|230992A00594861|Registrada|2023<br>08<br>3321<br>64800<br>2023<br>08<br>3321<br>35800|AD:220230012582<br>AD:220230012582|212,14<br>29,99||||242,16|
+||||||2023<br>08<br>3321<br>35800|AD:220230016261|0,03|||||
+|27/12/2023|ARRENDAME<br>PORTÀTILS B<br>25-12-2023|NT FINANCER 12<br>IBLIOTECA VT.|26/12/2023|||||||||
+||||||**Totals . . . . . . . .**||10.310,72|||101,68|10.310,72|
+
+
+POLINYA , 29 de  Desembre de 2023
+
+<!-- pàgina 23 -->
+
+**29/12/2023 Número relació: F/2023/33 Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+APROVACIÓ FACTURES DECRET DESEMBRE 2023 II 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2023|02|920|20200|LLOGUER LOCAL JUTJAT|1|494,68|
+|2023|02|920|22400|PRIMES ASSEGURANCES|5|991,38|
+|2023|02|920|22699|DESPESES DIVERSES|1|24,00|
+|2023|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|4|79,93|
+|2023|02|920|64800|QUOTES ARRENDAMENTS FINANCERS|4|1.015,72|
+|2023|03|130|21400|MANTENIMENT VEHICLES|5|1.051,54|
+|2023|03|130|35800|INTERESSOS ARRENDAMENTS FINANCERS||33,64|
+|2023|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|5|2.504,67|
+|2023|06|171|22710|MANTENIMENT PROGRAMA GESTIÓ XARXA DE REG|1|142,99|
+|2023|06|171|22716|MANTENIMENT JARDINERIA|2|2.497,95|
+|2023|08|3321|35800|INTERESSOS ARRENDAMENTS FINANCERS|1|30,02|
+|2023|08|3321|64800|QUOTES ARRENDAMENTS FINANCERS||212,14|
+|2023|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|1|720,00|
+|2023|17|241|64800|QUOTES ARRENDAMENT FINANCER ORDINADORS|1|245,68|
+|2023|20|430|64800|ARRENDAMENT FINANCER ORDINADORS|1|266,38|
+
+
+POLINYA , 29 de  Desembre de 2023
+
+<!-- pàgina 24 -->
+
+**14/12/2023** 
+
+
+**Número relació:** 
+
+**F/2023/32** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## CERTIFICACIÓ DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2023/3185<br>17/10/2023|CATALANA D'OBRES<br>DEL PENEDES, S.A.<br>A67503631<br>CERTIFICACIÓ 1 - MILLORA DE LA<br>ZONA ESPORTIVA DEL TURÓ A<br>POLINYÀ|1<br>11/10/2023|Estado Inicial|2023<br>05<br>1530<br>61000<br>2018 / 2 / OBRES / 2 / 1|AD:220230012651|29.394,92||||29.394,92|
+|F/2023/3784<br>01/12/2023|ESTUDIOS Y<br>CONTRATAS<br>SILVICOLAS, SL<br>B42177253<br>CERTIFICACIÓ 1 - RETIRADA<br>CANYA AMERICANA I<br>RESTAURACIÓ ECOLÒGICA RIERA<br>DE POLINYA|1<br>30/11/2023|Estado Inicial|2023<br>07<br>459<br>61000<br>2023 / 2 / MEDAM / 1 / 1|AD:220230011296|54.836,32||||54.836,32|
+|||||**Totals . . . . . . . .**||84.231,24||||84.231,24|
+
+
+POLINYA , 14 de  Desembre de 2023
+
+<!-- pàgina 25 -->
+
+**14/12/2023 Número relació: F/2023/32 Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+CERTIFICACIÓ DECRET APROVACIÓ 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Aplicación**|||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2023|1530<br>05|61000|INVERSIONS EN VIA PÚBLICA||1|29.394,92|
+|2023|459<br>07|61000|INVERSIONS EN TERRENYS||1|54.836,32|
+
+
+POLINYA , 14 de  Desembre de 2023
+

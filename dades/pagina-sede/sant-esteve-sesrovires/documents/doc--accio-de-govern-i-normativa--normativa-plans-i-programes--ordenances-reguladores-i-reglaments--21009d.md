@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT MUNICIPAL REGULADOR DE LES NORMES D&#039;ÚS DE LA BIBLIOTECA MUNICIPAL JOAN POMAR I SOLÀ"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/37b6703a-eb3a-4b45-8ec6-281cc3ba0e6f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjuESJSKUYSsDM5V5nAjkY3bfMUp8uUQmhiPf2yGj9t3sr2yXKFnX2X-E3IOHoiCwmxBcahb6P1Bdm4H3A-xDMyvMEuJAy3c2K1xcYrCGN2knK5c2RTw_ToRhGcitMkEgi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuXNPNbjdzVuJHi5QMQwqSchfts3AcGeGCQH_EcBVr_J22yYvTxTH1g_a4YcDRE3FGxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 8
 paraules: 2104
 extraccio: "ocr"

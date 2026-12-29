@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "INFORME MOROSITAT (4º TRIMESTRE 2019)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/67f28636-fb38-4693-87fc-e17a80d12609"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrEcxJS7xCUPPtuzzxru9luda3yt-6aPAQw53Y08DL2r2tcSKYvxX9NpsDaImMvxamxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqfLrpnuknsuX0gE3DSFEfdKTVXbaC4bJuGdf-hsuGJd7uEU5-hqnNzZxVRKeQYeqGxBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 182
 extraccio: "text-natiu"

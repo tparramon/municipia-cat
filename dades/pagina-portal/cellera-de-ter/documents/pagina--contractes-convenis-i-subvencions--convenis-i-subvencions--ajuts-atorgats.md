@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lacelleradeter/govern-obert-i-transparencia/contr
 data: "2024-01-17"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 192
+paraules: 476
 extraccio: "html"
 motor: "6"
 ---
@@ -36,3 +36,11 @@ Consulta a continuació els diversos ajuts que ha concedit l'Ajuntament durant l
 - [Descarrega Ajuts atorgats a persones afectades per la crisi Covid19](https://seu-e.cat/documents/2923246/11385034/Ajuts+atorgats+a+persones+afectades+per+la+crisi+Covid19/6f6e89ef-9852-44d6-937a-e69685670982)
 
 - [Descarrega Ajuts atorgats a establiments comercials afectats per la crisi Covid19](https://seu-e.cat/documents/2923246/11385034/Ajuts+atorgats+a+establiments+comercials+afectats+per+la+crisi+Covid19/1b74d4e2-0eef-4c14-92e0-92841297beb3)
+
+| TITOL | DATA_DE_CONCESSIO | IMPORT | BASES_REGULADORES | BENEFICIARI | INSTRUMENT | AJUDA_EQUIVALENT | APLICACIO_PRESSUPOSTARIA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Acord de 10 de juny de 2025 de la Junta de Govern Local per la que es convoca la subvenció nominativa a l'associació AEIG Puig d'Afrou | 2025-06-10T00:00:00 | 5500 | [enllaç](https://tauler.seu-e.cat/inici?idEns=1718990004) | G08931974 MINYONS ESCOLTES GUIES SANT JORDI DE CATALUNYA | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 5500 |  |
+| Acord de 10 de juny de 2025 de la Junta de Govern Local per la que es convoca la subvenció nominativa per Caritas Diocesana de Girona | 2025-06-10T00:00:00 | 3000 | [enllaç](https://tauler.seu-e.cat/inici?idEns=1718990004) | R1700016G CARITAS DIOCESANA DE GIRONA | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 3000 |  |
+| Acord de 25 de març de 2025 de la Junta de Govern Local per la que es convoca la subvenció nominativa per la associació Acció Cultural Cellera | 2025-03-25T00:00:00 | 1500 | [enllaç](https://tauler.seu-e.cat/inici?idEns=1718990004) | G17726704 ASSOC.PROFES.ARTISTES ESC.ART PASTERAL | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1500 |  |
+| Acord de 25 de març de 2025 de la Junta de Govern Local per la que es convoca la subvenció nominativa per al Club Canicross Girona. | 2025-03-25T00:00:00 | 450 | [enllaç](https://tauler.seu-e.cat/inici?idEns=1718990004) | G55281760 CLUB CANICROSS GIRONA | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 450 |  |
+| Acord de 25 de febrer de 2025 de la Junta de Govern Local per la que es convoca la subvenció nominativa a Idea Asociación Cultural | 2025-02-25T00:00:00 | 1500 | [enllaç](https://seu-e.cat/ca/web/lacelleradeter/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions) | G55183909 ASSOCIACIO IDEA GC | SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN | 1500 |  |

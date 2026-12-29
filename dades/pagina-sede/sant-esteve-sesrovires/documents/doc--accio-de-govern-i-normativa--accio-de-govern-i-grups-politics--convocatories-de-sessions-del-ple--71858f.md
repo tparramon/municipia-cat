@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08208"
 titol: "Convocatòria subv menjador 23-24 La Ginesta"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1049e01a-73c3-4645-b5df-608511516137"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpvKakFYurzAyJjZPRvJCJslIBMNioQn4ONYZ6WJZdJS89ZXQgHmtHdhxRB7jk5C7GxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkrhgx6obehRxjc75Ezv0ltuY_fVewDZ1f8RrVcjt2z0ldvE-EfcDN4KKVMKU07YkmxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 2040
 extraccio: "text-natiu"

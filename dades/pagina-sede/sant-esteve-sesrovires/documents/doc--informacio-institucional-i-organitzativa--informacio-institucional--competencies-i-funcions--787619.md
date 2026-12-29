@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "o01 - Proposta - ap inicial.dgn"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c3e85cc0-beb3-4384-b6aa-1be28eae0cc9"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhzU_4k40Fi-1FBQ9CHgMr82Te4O0pI12C2vTbRre2qYftO3hZZ-oIqv3RT5YlWFJWxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm0Hx32wFMpZiMLYXw74X_8qnO7AmTTen7tjfDnalwyBlF2f8rQFMs0tmOWLFxXZxmxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 61
 extraccio: "ocr"

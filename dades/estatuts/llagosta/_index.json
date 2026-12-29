@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/lallagosta/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 7,
   "amb_text": 7,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 15,
-  "ocr": 4
+  "ocr": 4,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2010-bd83f4",
@@ -43,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/320145"
+   "fitxa": "https://cido.diba.cat/normativa_local/320145",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2010-eff5b3",
@@ -62,7 +65,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/320145"
+   "fitxa": "https://cido.diba.cat/normativa_local/320145",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2010-368c99",
@@ -81,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/320145"
+   "fitxa": "https://cido.diba.cat/normativa_local/320145",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2010-0bcaff",
@@ -100,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/320145"
+   "fitxa": "https://cido.diba.cat/normativa_local/320145",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2009-8a6df0",
@@ -119,7 +125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/320145"
+   "fitxa": "https://cido.diba.cat/normativa_local/320145",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2008-e331a0",
@@ -138,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/320145"
+   "fitxa": "https://cido.diba.cat/normativa_local/320145",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2008-4488fa",
@@ -157,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/320145"
+   "fitxa": "https://cido.diba.cat/normativa_local/320145",
+   "revisat_obsolet": null
   }
  ]
 }

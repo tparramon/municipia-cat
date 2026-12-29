@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "DILIGÈNCIA I PLA ESTRATÈGIC 2017"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2296e0a0-412f-49e1-bdb8-be5982c6ebbd"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkMwcI2QFn3R2obVQByisDGnUlnUvDvwH-ffqZWXMJL2nIh4yA5MINKmRCXK07__6WxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlW0RbQ5AlcRsB9-IUD3Nqoq2dgVxXCtmF4t5x63bE8tOsk5b5RzNDUqUqVfGH4DiWxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1587
 extraccio: "text-natiu"

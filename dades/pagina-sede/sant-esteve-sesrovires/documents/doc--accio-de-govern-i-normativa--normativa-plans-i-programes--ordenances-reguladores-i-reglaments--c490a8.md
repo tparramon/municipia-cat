@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "Reglament Orgànic Municipal - ROM _proposta inicial"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/668679ec-a240-4641-b8fc-8bc53b82b85c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnTz_1OJiiVadXCDGMIytuqRnC_BFlxNQjfflRrPXXQ56u0AnIq3_oHnrmYcnAvzFmxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJur9yMOVeAl3JotSVTwzBd8RqokGMTS86biL4p_XxuIeC11UNL_QERHA9rEJaTTCTGxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 63
 paraules: 26731
 extraccio: "text-natiu"

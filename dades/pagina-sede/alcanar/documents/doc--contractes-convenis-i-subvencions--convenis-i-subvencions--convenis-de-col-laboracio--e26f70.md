@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43004"
 titol: "2004 - Acorsd JGL aprovació protocol col·laboració Fundació Mercè Pla PLA"
 url: "https://alcanar.eadministracio.cat/preview-document/c4fb3646-934c-4aa6-86b7-22432636de36"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmolNYQpuKOElXhDVa5Zw4bc36WKMIhFfikIINBJPfg7F5VRy7uSRgQ9m_QGLcgqF2xBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtU3T2PmwIF8vmAE_269bhrRm4nHh2zqe5wJa5uRv0ErRsPdlozf1xnGm_me3OagAmxBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1109
 extraccio: "ocr"

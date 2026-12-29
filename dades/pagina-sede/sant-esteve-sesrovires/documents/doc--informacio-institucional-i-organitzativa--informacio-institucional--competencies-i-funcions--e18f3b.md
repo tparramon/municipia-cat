@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Projecte de reurbanització del futur passeig Marimon de Orovio part 3"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c5f93180-99c8-4b4a-beb4-797ed7f22bff"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr8txlDVRmmEtjFJMXZS4yPKnGs9DB1jVEGmHGnRzcQ2DT9ZdVCxNigowBMtOUjTBWxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvlU0wfUxG7yv1vORuwrOCSHCMYrtVXMyheu9YGZsrxiRCVYB_f7dbdfCUB7RYVsm2xBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 306
 paraules: 279589
 extraccio: "text-natiu"

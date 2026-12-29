@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "i03 - Ortofoto - ap inicial.dgn"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/116fe685-c54e-46b3-9460-dfaa05b51d38"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlDNG79oyUbqeq5dBfHLx4N1JLmSu2A4wpfm0iP0ah83UDEYbw5pZHbX7u99_B0hJ2xBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj-8GMrntt4SerbeokGFcpxqPhEpChMMPYyOsqa-8gfRppvEwJLVO3S3rAADiR7-pWxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 61
 extraccio: "ocr"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Decret Alcaldia 2025-1465 (Creació i atorgament de regidories)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/7ef5fe0f-9869-4c48-8086-39215164d1e4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpYM7bY9rr6C1TH6THAvU1tzEFbOg8ey_3xGjonkbFASggHzUoTcPx_pO6qBvLbf12xBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoBoolK-hHJhzeRBt9kM4u5oujo9PLbbcFjHWrvccY8xEWeRmWDgok3uNLw-_xM0mmxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 20
 paraules: 4243
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "CERTIFICAT ACORD SEGREGACIÓ FINCA JARDINS (EXPD. 416 2018)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1793099e-4747-4b1f-906d-e8f8a58bd453"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn0LrnYKtnXbvAXFl2Ctb9NhyfnWqhMgBrKdHzkupT2OtHc--uxMQydeQNESknLcaWxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlkCJCgAfyhaI1jL9I-vxy0LtkrcJX-fMiDSxLj8WaKesaQuoaik82a6bBl97CcLT2xBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 2548
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0166 [DECRET ALCALDIA _delegacions a favor JGL_ _9 març 2018_]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/df1da925-e7a9-41bd-a942-f134110caae8"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuptknhk7hx0__3qDcC6QmfgK8fcA1NHwXX0RaNiehrjo_jbXm_pgztsrSLkywDLiGxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr7iDHIVXz7wcCTPdUUw00N29b7LLuVlovTlJLyOSHIrWisAHrW0hsK0Q6KkYwLTdGxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 3
 paraules: 1412
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08208"
 titol: "Pavello_PB-PE_ReforcEstructural"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2b9a5079-02eb-43ed-872d-eea88267103a"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhGa3sdoP2-LGZxqVJ7_Ag-N8cnhnlvVKZFrvsyRERe7q0tOWOTmh54Cvuho9QPzc2xBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtmWDiOEgDCSd0D8h_LsPaT4JmbXWIWUJmrOcsyooo6ySADVoIpsjWXgKog9ss5_DGxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 130
 paraules: 39108
 extraccio: "text-natiu"

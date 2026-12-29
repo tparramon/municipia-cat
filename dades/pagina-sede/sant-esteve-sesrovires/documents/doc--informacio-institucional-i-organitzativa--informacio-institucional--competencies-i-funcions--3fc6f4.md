@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord (Deixar sense efectes autorització compatibilitat - Sra. Roser Brosed Yuste)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/bc1657c7-2278-4491-bae3-8b8ba412b0c2"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuNAM59G0Eko644g7fHhFnHmTaJQijbQIAV-11Nc5zyG-QK9Spm16Wfes-wgNbKEkWxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv6X_2Zs1f--dNDW4V4jsJtKqGloW0Qb1lwZHLd-mS_vxMITheVd4RXS3KgoTuktMGxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 440
 extraccio: "text-natiu"

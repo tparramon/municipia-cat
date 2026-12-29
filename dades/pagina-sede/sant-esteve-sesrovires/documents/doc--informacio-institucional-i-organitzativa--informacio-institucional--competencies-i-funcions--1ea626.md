@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "RLT - Ajuntament Sant Esteve Sesrovires Post allegacions"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/0e0d3420-cbde-484c-bbee-50aec73d5301"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnm_Tygon8x56ik2eLHrASz71kDTT9YIOsysag7j2hE5NoXo3ndrZPYGhPmtGNGfJGxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkkhnFSYMDkY_c4nhJosi-BixPUi-v6Euct0YKSuANh5RzmL_jU0Xf5JzoP7RowDomxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 2798
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "240531_PE_Ib_Annexos memòria_signat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/6a51c150-c019-4809-90df-019925a29968"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgieIgBm-s4dNAAXBdIMZ6QOa9Jgsa5kYnzZzWaR9rVpZY3lOYHbFuJUSLwzYOv4ZGxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqKyuq-qBzPl4HtVcv7bQBoq6utALpPwmL4QcnwVY0uO_B9T9gXmfWhmbUPMh2948mxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 3055
 paraules: 991982
 extraccio: "text-natiu"

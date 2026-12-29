@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Creació i composició de la Junta de Portaveus"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/91553a17-df2c-4aac-8bf0-55c4f8993a0e"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJghKGt207DARx4ds3npWEBuYo-7-Xtw7b5qy6scpbvOG-Kr1ENz-BPty5B7N364YNWxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvGRtskuoaEnsV54jtJZTjluDBE1R9g9LwPUk9q7Hw5wkYF2MuNlxHRa6lyHyumCZ2xBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 589
 extraccio: "text-natiu"

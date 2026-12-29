@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/tortosa/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 9,
+  "total": 20,
+  "amb_text": 19,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 11,
+  "pagines": 59,
   "ocr": 0,
-  "pendents": 208
+  "pendents": 348
  },
- "pendents": 208,
+ "pendents": 348,
  "documents": [
   {
    "id": "OR-2026-df3b7c",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-419c22",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19065095"
+   "fitxa": "https://cido.diba.cat/normativa_local/19065095",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-10892f",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17832412"
+   "fitxa": "https://cido.diba.cat/normativa_local/17832412",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-fe1f7c",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7186989"
+   "fitxa": "https://cido.diba.cat/normativa_local/7186989",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-2d9692",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20907949"
+   "fitxa": "https://cido.diba.cat/normativa_local/20907949",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-aa872c",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21246924"
+   "fitxa": "https://cido.diba.cat/normativa_local/21246924",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-3f7a30",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21237061"
+   "fitxa": "https://cido.diba.cat/normativa_local/21237061",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-615d03",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21246924"
+   "fitxa": "https://cido.diba.cat/normativa_local/21246924",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-2eb353",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21237061"
+   "fitxa": "https://cido.diba.cat/normativa_local/21237061",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-6d818f",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20907949"
+   "fitxa": "https://cido.diba.cat/normativa_local/20907949",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-b03226",
+   "titol": "Reglament regulador del/de la cronista oficial de la ciutat — Aprovació inicial (BOPT 0)",
+   "data": "2026-01-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/355258",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/355258",
+   "fitxer": "documents/OR-2026-b03226.md",
+   "pagines": 1,
+   "paraules": 251,
+   "sha256": "424ee367696a12c0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20907949",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-a3a0ff",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries",
+   "data": "2025-11-11",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028950&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028950&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-a3a0ff.md",
+   "pagines": 1,
+   "paraules": 173,
+   "sha256": "127322e7e4c56c8e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8127034",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-86b6a0",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla especial urbanístic autònom d'una planta de biometà, polígon 32, parcel·la 1 (DOGC 9534)",
+   "data": "2025-11-04",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028436&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1028436&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-86b6a0.md",
+   "pagines": 3,
+   "paraules": 1222,
+   "sha256": "38d876fc7316b8d2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/7186989",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-75e5cc",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació definitiva de modificació — Serveis esportius (BOPT 0)",
+   "data": "2025-11-03",
+   "url": "https://www.dipta.cat/bopt/web/anunci/352353",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352353",
+   "fitxer": "documents/OR-2025-75e5cc.md",
+   "pagines": 12,
+   "paraules": 5008,
+   "sha256": "62630ae72a17e6f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8127034",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-f3beb4",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Anunci de referència — Serveis de transport col·lectiu urbà (DOGC 9527)",
+   "data": "2025-10-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1027654&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1027654&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-f3beb4.md",
+   "pagines": 1,
+   "paraules": 197,
+   "sha256": "806f60d0839a3e83",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8127034",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-1fc003",
+   "titol": "Pla de mesures antifrau",
+   "data": "2025-10-08",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351146",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351146",
+   "fitxer": "documents/OR-2025-1fc003.md",
+   "pagines": 23,
+   "paraules": 9712,
+   "sha256": "bf1ac86cf6093d35",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20394562",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-c5865e",
+   "titol": "Ordenança reguladora del servei de transport col·lectiu urbà",
+   "data": "2025-10-02",
+   "url": "https://www.dipta.cat/bopt/web/anunci/351025",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351025",
+   "fitxer": "documents/OR-2025-c5865e.md",
+   "pagines": 1,
+   "paraules": 479,
+   "sha256": "6335003163386f7d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19842546",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-f4c7d6",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació definitiva de modificació — Serveis d'aigua potable i clavegueram (DOGC 9509)",
+   "data": "2025-09-30",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025257&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1025257&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-f4c7d6.md",
+   "pagines": 1,
+   "paraules": 198,
+   "sha256": "61a8c2d735b70e2c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8127034",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-679ba8",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació definitiva de modificació — Serveis d'aigua potable i clavegueram (BOPT 0)",
+   "data": "2025-09-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/350557",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350557",
+   "fitxer": "documents/OR-2025-679ba8.md",
+   "pagines": 4,
+   "paraules": 1428,
+   "sha256": "873cfe03e2fae646",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8127034",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-a3c810",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació inicial de modificació — Serveis esportius (DOGC 9499)",
+   "data": "2025-09-15",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024242&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1024242&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-a3c810.md",
+   "pagines": 1,
+   "paraules": 263,
+   "sha256": "b356cc0d8f8dda83",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8127034",
+   "revisat_obsolet": null
   }
  ]
 }

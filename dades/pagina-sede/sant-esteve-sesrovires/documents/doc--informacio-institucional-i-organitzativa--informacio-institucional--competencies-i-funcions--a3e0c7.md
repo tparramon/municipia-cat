@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "240531_PE_Ia_Memòria_signat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/824ffa44-5af8-487c-85de-096ef8199576"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtJNnxiBAVUaq5rzYcUUu38fuKRdRGNSNX_GsUoq0dheMlPfwNQi68MFD9088c9Uc2xBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpOykcaHVgL7EjdszmqaBD3w9dy6Z12CGzMHLco8biqDmDRSIBXhYq8N_SghGJBCFWxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 127
 paraules: 40678
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "Anunci aprovació inicial projecte de millores a Alcanar Platja, fase1 (Urbanització l&#039;Estona)"
 url: "https://alcanar.eadministracio.cat/preview-document/a60413c0-0102-4ee6-b4d2-56db51e8653e"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiKqcasW9rgAdGYtPeKv2eCMEuKZhouGDepWDNMi85NF4OaSwaueyGIFFS9J8gSblGxBcahb6P1Bdm4H3A-xDMySyCiZrVFIhfoAZugfDyuQhRhS30EAeT0uWNWRyEwNki8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtHLywmQ6sCYprt7VxUEzRkTw5l5Yz3-XzLUxagF8KQgBL56uSeWeNcTniZBr4W_1WxBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 341
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0753 [DECRET ALCALDIA (Atorgament regidories nova regidora)]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/7891ed28-ba7d-49cb-b58f-2ecf958008f4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgJyeOaA7zZxdfrKH7J5-t8UbyL6xYbjBLuSdPasx9Ic5dyEhilUwg-1YUMwaWKjI2xBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpzraqcjU-unnpTVZxqAIVmDCUNEOOBG9rGKX_e6EyTtVAqKJukn82Sp7B-_pH3InmxBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 2
 paraules: 644
 extraccio: "text-natiu"

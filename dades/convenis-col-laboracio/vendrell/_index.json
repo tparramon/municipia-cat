@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/elvendrell/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 20,
+  "amb_text": 3,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 17,
   "errors": 0,
-  "pagines": 67,
-  "ocr": 0,
-  "pendents": 216
+  "pagines": 145,
+  "ocr": 1,
+  "pendents": 206
  },
- "pendents": 216,
+ "pendents": 206,
  "documents": [
   {
    "id": "CVL-2026-8513de",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-65a37a",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4c1f60",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-0f859e",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-00eca1",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-fa1739",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-d596f1",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b17bf9",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-fb26a2",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-51edca",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-d3ee8d",
+   "titol": "Conveni entre l'Ajuntament del Vendrell i l'Associació de Gent Gran del Vendrell per mitjà del qual es concedeix una subvenció nominativa establerta en el pressupost de la corporació de l'any 2025.",
+   "data": "2025-07-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0868/2025_11_0868_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0868/2025_11_0868_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "4d74bc20627b80e5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-c53535",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior i Seguretat Pública i l'Ajuntament del Vendrell per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (Rescat), en l'àmbit de les policies locals.",
+   "data": "2025-07-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0888/2025_5_0888_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0888/2025_5_0888_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "c59319330d00f4b3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-423b41",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament del Vendrell, relatiu al Programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0432/2025_5_0432_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0432/2025_5_0432_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "b4d8897d94cf5df6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-bda4d1",
+   "titol": "Conveni de col·laboració entre la Regidoria de Serveis Socials de l'Ajuntament del Vendrell i l'entitat Colla Castellera Nens del Vendrell per dur a terme el projecte «fem pinya» i ajudar les famílies més vulnerables del Vendrell 2025.",
+   "data": "2025-03-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0154/2025_11_0154_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0154/2025_11_0154_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "d8dc789bd83530c4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-cf4f70",
+   "titol": "Conveni de col·laboració relatiu al projecte 'El paisatge dels Genis' 2024 entre el Patronat de Turisme de la Diputació de Tarragona, l'Ajuntament d'Horta de Sant Joan, l'Ajuntament de Mont-roig del Camp, l'Agència de Promoció de Ciutat 'Reus promoció', l'Ajuntament del Vendrell i la Fundació Eurecat.",
+   "data": "2024-12-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0971/2024_5_0971_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0971/2024_5_0971_0.pdf",
+   "fitxer": "documents/CVL-2024-cf4f70.md",
+   "pagines": 14,
+   "paraules": 5645,
+   "sha256": "035b0c6d1c7e84b6",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 14 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-52f513",
+   "titol": "Conveni de col·laboració per promoure la festa gastronòmica de la xatonada popular 2024 entre l'Ajuntament del Vendrell i Bon Preu, SAU.",
+   "data": "2024-11-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2642/2024_11_2642_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2642/2024_11_2642_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "eb77d54482bb373f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-c7a6f0",
+   "titol": "Conveni de col·laboració interadministrativa entre el Departament de Drets Socials i Inclusió de la Generalitat de Catalunya i l'Ajuntament del Vendrell, que actua mitjançant el Patronat Municipal Hospital Asil del Santíssim Salvador del Vendrell, per a la prestació dels serveis de residència assistida per a gent gran Residència d'avis la Muntanyeta del Vendrell i de centre de dia per a gent gran Centre de dia Anna Serra.",
+   "data": "2024-11-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1297/2024_5_1297_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1297/2024_5_1297_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "797a2f6dd414486c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-b7bd81",
+   "titol": "Conveni de Col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament del Vendrell per a la realització de programes de formació i inserció organitzats en la modalitat pla de transició al treball (PTT), per a joves que han finalitzat l'ensenyament obligatori sense obtenir el títol de graduat/da en educació secundària.",
+   "data": "2024-10-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1079/2024_5_1079_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1079/2024_5_1079_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "3a7fae8f81493f17",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-0ab02c",
+   "titol": "Conveni entre l'Ajuntament del Vendrell i Caritas Parroquial del Vendrell per mitjà del qual es concedeix una subvenció nominativa establerta en el pressupost de la corporació de l'any 2024 per a oferir atenció a les persones i famílies del municipi que es troben en situació de necessitat i/o exclusió social.",
+   "data": "2024-09-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2608/2024_11_2608_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2608/2024_11_2608_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "60839295a2ec719e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-7bccf2",
+   "titol": "Conveni de col·laboració entre l'Ajuntament del Vendrell i la Fundació La Caixa per al desenvolupament del programa de gent gran.",
+   "data": "2024-09-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2658/2024_11_2658_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2658/2024_11_2658_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "fe0beeb92ce51fe7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

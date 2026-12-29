@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 386,
@@ -2192,20 +2192,6 @@
    "fitxer": "documents/pagina--serveis-i-tramits--tramits--suggeriments-queixes-i-propostes.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e9c7cd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08127",
-   "titol": "Exercici 2017",
-   "url": "https://seu-e.cat/documents/720124/21215611/2017.zip/a39d057e-5ee2-4c21-8ff6-7f2efcd7b554",
-   "data": "2017",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/720124/21215611/2017.zip/a39d057e-5ee2-4c21-8ff6-7f2efcd7b554 (https://seu-e.cat/documents/720124/21215611/2017.zip/a39d057e-5ee2-4c21-8ff6-7f2efcd7b554: ZIP que no sabem llegir a https://seu-e.cat/documents/720124/21215611/2017.zip/a39d057e-5ee2-4c21-8ff6-7f2efcd7b554)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5003c2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2218,6 +2204,20 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/720124/21215611/2016.zip/d1e4175c-1625-476a-b763-7f52499c3186 (https://seu-e.cat/documents/720124/21215611/2016.zip/d1e4175c-1625-476a-b763-7f52499c3186: ZIP que no sabem llegir a https://seu-e.cat/documents/720124/21215611/2016.zip/d1e4175c-1625-476a-b763-7f52499c3186)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e9c7cd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08127",
+   "titol": "Exercici 2017",
+   "url": "https://seu-e.cat/documents/720124/21215611/2017.zip/a39d057e-5ee2-4c21-8ff6-7f2efcd7b554",
+   "data": "2017",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/720124/21215611/2017.zip/a39d057e-5ee2-4c21-8ff6-7f2efcd7b554 (https://seu-e.cat/documents/720124/21215611/2017.zip/a39d057e-5ee2-4c21-8ff6-7f2efcd7b554: ZIP que no sabem llegir a https://seu-e.cat/documents/720124/21215611/2017.zip/a39d057e-5ee2-4c21-8ff6-7f2efcd7b554)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--68c09b",
@@ -3551,18 +3551,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--cdfe16.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b6e9db",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--82af02",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08127",
-   "titol": "Exercici 2020",
-   "url": "https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7",
-   "data": "2020",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7 (https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7: ZIP que no sabem llegir a https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7)"
+   "titol": "Maig",
+   "url": "https://seu-e.cat/documents/720124/16664151/export_table_2020080755+-+maig+2021.xlsx/e06b5623-ff69-4101-be50-76ecb046ef42",
+   "data": "2021",
+   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_2020080755+-+maig+2021.xlsx/e06b5623-ff69-4101-be50-76ecb046ef42",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1301,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "17b82e6a7a920326ede72ae2788301fe539d6cd511fa7b224fcbb128aae55610",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--82af02.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--88d91f",
@@ -6814,22 +6818,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--2ea0e2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--82af02",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--b6e9db",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08127",
-   "titol": "Maig",
-   "url": "https://seu-e.cat/documents/720124/16664151/export_table_2020080755+-+maig+2021.xlsx/e06b5623-ff69-4101-be50-76ecb046ef42",
-   "data": "2021",
-   "pdf": "https://seu-e.cat/documents/720124/16664151/export_table_2020080755+-+maig+2021.xlsx/e06b5623-ff69-4101-be50-76ecb046ef42",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1301,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "17b82e6a7a920326ede72ae2788301fe539d6cd511fa7b224fcbb128aae55610",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--82af02.md"
+   "titol": "Exercici 2020",
+   "url": "https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7",
+   "data": "2020",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7 (https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7: ZIP que no sabem llegir a https://seu-e.cat/documents/720124/21215611/2020.zip/b40de146-9286-42b7-97b0-a09577cf94c7)"
   }
  ],
  "pendents": 31

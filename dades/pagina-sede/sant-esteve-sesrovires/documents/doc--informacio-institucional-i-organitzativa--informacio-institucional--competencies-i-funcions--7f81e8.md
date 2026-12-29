@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord 4a modificació retribucions càrrecs electes mandat 2023-2027"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/d7084330-2e75-4dd1-bb92-b996e63ae235"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnhCuwVYleUa2vjJxI4LYDx3nO15ooW6TMIqKpHBRUfZ1yXkTCykeNoMzBW21ZZiM2xBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr5ma3-4Z4Kw96QLvGGnZXy2twDcG2_hupX_DzzKrLMCp0oLfM8KV5GzcJXZ57KHqWxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1038
 extraccio: "text-natiu"

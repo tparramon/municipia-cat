@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0996 [Decret cessament 4t tinent alcalde]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2c217ea2-8728-4dee-9ea7-019584baead9"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJolDvdIjdHp7lxHQlNUeFopLAC2T_diqpZc_ROh3tDjv3NkVPaW-rGxgh90mX7Fmp2xBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs8TtQAXwIGXQD9CS-bKUCgJfobM5CHsLtm5ie80bcAdPurGUupEnqUs_BhS8COkd2xBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 578
 extraccio: "text-natiu"

@@ -1,0 +1,474 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4f5e0b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08230"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació — Plantilla i catàleg de llocs de treball (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3547948"
+data: "2023-11-07"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3547948"
+fitxa: "https://cido.diba.cat/normativa_local/14811227"
+pagines: 10
+paraules: 3230
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+X2023003775 
+
+
+### **<u>ANUNCI</u>** 
+
+El Ple de l’Ajuntament de Premià de Dalt, en sessió ordinària celebrada el dia 18 de setembre de 2023, va aprovar inicialment la modificació número 1 de la Plantilla de personal  juntament amb la modificació 1-2023 del Catàleg retributiu de llocs de treball de la Corporació per a l’exercici 2023. Dins del termini d'exposició al públic dels acords publicats en el Butlletí Oficial de la Província de Barcelona, de data 4 d’octubre de 2023 (CVE 202310129983) no s'han presentat al·legacions, pel que l’aprovació provisional ha esdevingut definitiva en data 27 d’octubre de 2023. 
+
+En compliment del que estableix l’article 283 del Decret legislatiu 2/2003, de 28 d’abril pel qual s’aprova el Text refós de la llei municipal i de règim local de Catalunya, es transcriu íntegrament el contingut de la plantilla de personal i del catàleg de llocs de treball de la Corporació per a l’exercici 2023: 
+
+## <u>MODIFICACIÓ 1 PLANTILLA DE L’AJUNTAMENT DE PREMIÀ DE DALT 2023</u> 
+
+# <mark>FUNCIONARIS DE CARRERA</mark> 
+
+||||Situa|ció|
+|---|---|---|---|---|
+|**Estructura Professional/Denominació**|**Grup**<br>**Titulació**|**Places**|**Ocupades**|**Vacants**|
+|**1. COSSOS D'HABILITACIÓ NACIONAL**|||||
+|SECRETARIA GENERAL|A1|1|1|0|
+|INTERVENTOR DE FONS|A1|1|0|1|
+|TRESORER/A|A1|1|0|1|
+|**2. ESCALA D'ADMINISTRACIÓ GENERAL**|||||
+
+
+|**Sot Escala Tècnica**<br>**Tècnics Superiors**|||||
+|---|---|---|---|---|
+|TAG SECRETARIA|A1|1|0|1|
+|**Sot Escala administrativa**|||||
+|ADMINISTRATIUS/VES|C1|4|2|2|
+|**Sot Escala Auxiliar**|||||
+|AUXILIARS ADMINISTRATIUS/VES|C2|3|2|1|
+
+
+### **3. ESCALA D'ADMINISTRACIÓ ESPECIAL**
+
+<!-- pàgina 2 -->
+
+### **3.1 Sot Escala Tècnica** 
+
+|**Tècnics Superiors**|||||
+|---|---|---|---|---|
+|ARQUITECTE/A|A1|1|1|0|
+|TAE SECRETARIA|A1|1|1|0|
+|TAE INTERVENCIÓ|A1|1|1|0|
+|TAE URBANISME|A1|1|1|0|
+|ENGINYER/A|A1|1|1|0|
+|TÈCNIC/A DE COMUNICACIÓ|A1|1|1|0|
+|**Tècnics Grau Mig**|||||
+|ARQUITECTE/A TÈCNIC|A2|3|2|1|
+|TÈCNIC/A DE CULTURA I FESTES|A2|1|0|1|
+|TÈCNIC/A INFORMÀTIC|A2|1|0|1|
+|ENGINYER/A TÈCNIC|A2|1|0|1|
+|TÈCNIC/A DE SALUT|A2|1|0|1|
+|TÈCNIC/A SERVEIS ECONÒMICS|A2|1|0|1|
+|**Tècnics Auxiliars**|||||
+|TÈCNIC/A AUX. GESTIÓ I COORDINACIÓ|C1|1|1|0|
+|TÈCNIC/A AUXILIAR OAC|C1|1|1|0|
+
+
+### **3.2 Sot Escala de Serveis Especials** 
+
+|**Policia Local i els seus auxiliars**|||||
+|---|---|---|---|---|
+|SERGENT|C1|1|0|1|
+|CAPORALS|C1|4|3|1|
+|AGENTS|C1|14|10|4|
+|**Places de Comeses Especials**|||||
+|TÈCNIC/A AUXILIAR INFORMÀTICA|C1|1|1|0|
+|**Personal d'Oficis**|||||
+|PEONS|AP|1|1|0|
+||**TOTAL**|**48**|**30**|**18**|
+|**SUBTOTAL**<br>**48**|**Places**||||
+
+
+# <mark>PERSONAL EVENTUAL</mark> 
+
+|**Denominació**|**PLACES**|
+|---|---|
+|ASSESSOR D'ALCALDIA 1|1|
+|ASSESSOR D'ALCALDIA 2|1|
+|**TOTAL**|**2**|
+|SUBTOTAL<br>**2**<br>**Places**||
+
+<!-- pàgina 3 -->
+
+X2023003775 
+
+# <mark>PERSONAL LABORAL</mark> 
+
+||||Situa|ció|
+|---|---|---|---|---|
+|**Denominació**|**Grup**<br>**Titulació**|**Places**|**Ocupades**|**Vacants**|
+|**1. DEDICACIÓ COMPLETA**|||||
+|ARXIVER/A|A1|1|0|1|
+|TÈCNIC/A SUPERIOR D'OCUPACIÓ|A1|1|1|0|
+|TÈCNIC/A INSERCIÓ LABORAL|A2|1|1|0|
+|TREBALLADORS/ES SOCIALS|A2|3|3|0|
+|EDUCADOR/A SOCIAL|A2|2|1|1|
+|MESTRES EDUCACIÓ INFANTIL|A2|6|6|0|
+|TÈCNIC/A CULTURA|A2|1|1|0|
+|TÈCNIC/A MIG RR.HH|A2|1|1|0|
+|TÈCNIC/A MIG JOVENTUT|A2|1|1|0|
+|TÈCNIC MEDI AMBIENT|A2|1|1|0|
+|PROFESSORS/RES MÚSICA|A2|2|2|0|
+|DELINEANT|C1|1|1|0|
+|EDUCADORS/RES INFANTILS|C1|9|8|1|
+|ADMINISTRATIUS/VES|C1|5|5|0|
+|TÈCNIC/A AUXILIAR INTERVENCIÓ|C1|1|1|0|
+|TÈCNICS/QUES AUXILIARS BIBLIOTECA|C1|2|2|0|
+|TÈCNICA AUXILIAR INFORMÀTICA|C1|1|1|0|
+|AUXILIARS ADMINISTRATIUS/VES|C2|6|6|0|
+|AUXILIAR LUDOTECA|C2|1|1|0|
+|DINAMITZADOR/A|C2|1|0|1|
+|MONITOR/A ESPORTS|C2|1|1|0|
+|OFICIALS 1ª|AP|6|5|1|
+|PEONS|AP|5|5|0|
+|PEONS DE SERVEI|AP|3|2|1|
+|PEONS MANTENIMENT I NETEJA ESPORTS|AP|2|0|2|
+|CONSERGES EDIFICIS MUNICIPALS|AP|2|2|0|
+|TREBALLADOR/A FAMILIAR|AP|1|1|0|
+||**SUBTOTAL**|**67**|**59**|**8**|
+|**2. DEDICACIÓ PARCIAL**|||||
+|DIRECTOR/A TÈCNIC/A SUPERIOR MUSEU|A1|1|0|1|
+|PROFESSORS/RES MÚSICA|A2|3|3|0|
+|PROFESSOR/A DE DANSA|A2|1|0|1|
+|MESTRE/A D'ADULTS|A2|1|1|0|
+
+<!-- pàgina 4 -->
+
+|DIRECTOR/A RADIO||C1|1|1|0|
+|---|---|---|---|---|---|
+|AUXILIAR ADMINISTRA|TIU/VA|C2|1|1|0|
+|CONSERGE ESCOLES||AP|1|1|0|
+|AJUDANTS DE CUINA||AP|2|2|0|
+|||**SUBTOTAL**|**11**|**9**|**2**|
+||**SUBTOTAL**<br>**78**|**Places**||||
+||**TOTAL PLANTILLA**|**128**|**PLACES**|||
+
+<!-- pàgina 5 -->
+
+AJUNTAMENT
+
+Premià de Dalt
+
+Plaça de la Fàbrica, 1
+
+08338 Premià de Dalt - El Maresme
+T. 936 931 515 : F. 936 931 599
+vvyvvv.premiadedalt.cat
+ajuntamentepremiadedalt.cat
+
+X2023003775
+RLT: 11 - CATÀLEG 2023 EXERCICI: 2023 ORGANIGRAMA: 1 CATÀLEG DE LLOCS DE TREBALL
+Codi Denominació del Lloc ps 5 Retrib. — C.Desti — C.Esp. —AltsC. j TP J FP. la gu E air ss Nivell Estudio re Observacions
+1 1 TÈCNIC/A AUX ÀMBIT GESTIÓ I COORD 16) (TEU EE 55520 OO 1550565 El Gi
+2 3 EDUCADOR/A SOCIAL 00) 14.626.98 11.481,70 Es A2
+3 4 TREBALLADOR/A SOGIAL 00) 14.626.98 15.857,00 Es A2
+4 5 TREBALLADOR/A SOCIAL 00) 14.626,98 15.857,00 Es A2
+5 6 TREBALLADOR/A SOCIAL 00) 14.626,98 15.857,00 E A2
+El 7 TREBALLADOR/A FAMILIAR 00) 870240 14.105,72 Es AP
+T 9 ADMINISTRATIUVA GENERAL 00) 11.202,68 17.484,98 Es Gi
+8 12 ADMINISTRATIUVA ADM. GENERAL 16) 1120268 — 555240 — 11.933,03 Es Ci
+El 13 ADMINISTRATIUVA 00) 11.202,68 17.043,01 Es Gi
+10 16 ADMINISTRATIUVA ADM. GRAL 00) 11.202.68 17.484,98 Es ci
+1 18 ADMINISTRATIUVA 00) 11.202.68 17.043,01 Es ci
+12 19 TÈCNIC/A AUX BIBLIOTECA 00) 11.202.68 13.886,02 Es ci
+13 20 TÈCNIC/A AUX BIBLIOTECA 00) 11.202,68 13.885,02 El c1
+14 21 DIRECTOR/A RÀDIO 00) 10.455,51 11.168,81 Es ci Dedicació 35 h'seim
+I5 22 TÈGNIC/A DE GULTURA 00) 14.626,88 14.723,48 5 A2
+16 23 CONSERGE EDIFICIS MPALS 00) 8.702,40 10.885,62 Es AP
+17 24 AUXILIARS ADMINISTRATIUS 00). —/3.485,72 14.188,53 El 02
+IE 27 AUXILIARS ADMINISTRATIUS 00) —9.495,72 14.168,93 Es C2
+19 28 AUXILIARS ADMINISTRATIUS 00) —9.495,72 14.168,93 Es C2
+20 29 AUXILIARS ADMINISTRATIUS 00) —9.495,72 14.168,53 Es c2
+21 30 AUXILIARS ADMINISTRATIUS 00) —9.485,72 14.188,53 Es c2
+22 31 DIRECTOR/A TÈCNIC SUPERIOR MUSEU 00). 11.088,16 13.898. 15 Es Al Dedicació 25 hisetm.
+23 32 ARXIVERVA 00) 16.833,80 1431781 Es Ai
+24 34 PROFESSOR/A MÚSICA 00) 5.070,68 4.88579 Es A2 Per una dedicació de 13 h'seim.
+25 35 PROFESSOR/A MÚSICA 00). 8.871,21 8.255,13 Es A2 Per una dedicació de 23 h'seim.
+26 36 PROFESSOR/A MÚSICA 00) 14.626,98 13.460,13 Es A2
+2r 37 PROFESSOR/A MÚSICA 00) 14.626,28 13.460,13 5 A2
+JE 38 PROFESSOR/A MÚSICA 00) 1170158 10.768,57 Es A2 Per una dedicació de 30 h'seim.
+29 41 PROFESSORMA DANSA 00) 12.848,33 11.823,42 5 A2 Dedicació 32,94 h'setm
+30 43 MESTRA D'ADULTS 00) 7.215,44 8.233,92 Es A2 Dedicació 18,5 h'satm.
+31 44 CONSERGE EDIFICIS MPALS. 00) 8.702,40 10.885,62 E E
+32 45 MESTRES D'EDUCACIÓ INFANTIL 00) 14.626.98 13.716,72 Es A2
+33 45 MESTRES D'EDUCACIÓ INFANTIL 00) 14.626,98 1371672 Es A2
+34 47 MESTRES D'EDUCACIÓ INFANTIL 00) 14.626,98 13.716,72 Es A2
+
+Diputació
+Barcelona
+
+https://bop.diba.cat li)
+
+Pàg. 5-10
+
+CVE 202310143107
+
+Data /-11-2023
+
+BOPB Butlletí Oficial de la Província de Barcelona
+
+<!-- pàgina 6 -->
+
+RLT: 11 - CATÀLEG 2023 EXERCICI: 2023 ORGANIGRAMA: 1
+
+CATÀLEG DE LLOCS DE TREBALL
+
+E
+
+CEGESRSSRESSESSSeS Sa
+
+SASARCSRSSSSS SR SRA
+
+Denominació del Lloc Mel Ratrib.. — C. Destí — C.Esp. —AltresC. J TP / FP l ag ac Nivell Estudio Erenlfica Observacions
+
+48 MESTRES D'EDUCACIÓ INFANTIL 00) 136268 1371672 E AZ
+49 MESTRES D'EDUCACIÓ INFANTIL 00) 14.625,98 1371672 Es m2
+50 MESTRES D'EDUCACIÓ INFANTIL 00) 14.625,97 1371672 Es m2
+51 AJUDANT DE CUINA 00). —/6.961,94 7.634,19 El E Dedicació 30 h/setm.
+52 AJUDANT DE CUINA 00) —/6.961,94 7.634,19 El E Dedicació 30 h/setm.
+53 EDUCADOR/A INFANTIL 00). 11.202,68 13.068,74 El ct
+54 EDUCADOR/A INFANTIL 00) 11.20268 13.068,74 El ct
+55 EDUCADOR/A INFANTIL 00) 1120268 13.06874 El ct
+56 EDUCADOR/A INFANTIL 00) 1120268 13.06874 E ct
+57 EDUCADOR/A INFANTIL 00) 1120268 13.06874 E ct
+58 EDUCADOR/A INFANTIL 00) 11.20268 13.06874 Es ct
+59 EDUCADOR/A INFANTIL 00) 11.20268 13.06874 Es ct
+60 EDUCADOR/A INFANTIL 00). 1120268 13.06874 Es ct
+62 PEÓ MANTENIMENT I NETEJA ESPORTS 00) 870240 10.791,17 Es E
+63 PEÓ MANTENIMENT I NETEJA ESPORTS 00) 870240 10.791,17 Es E
+64 MONITORVA ESPORTS 00) —9.48572 15.825,41 Es c2
+65 INTERVENTOR/A 30) 16.633,90 1537060. — 38.892,97 El At
+66 TÈCNIC/A AUXILIAR INFORMÀTIC 16) 1120268 555240 — 1553565 El ct
+67 TÈCNIC/A AUXILIAR INFORMÀTIC 00) 11.202,68 16.643, 14 El ci
+70 AUXILIAR LUDOTECA 00) —/9.48572 14.167,90 E c2
+73 AUXILIAR ADMINISTRATIUVA 00) —9.49572 14.168,93 E c2
+74 ARQUITECTE 22) 1663390 8.089,48. —27.444,99 E At
+76 ARQUITECTE TÈCNIC 20) 1462598 — 6.97662.— 9.477,39 Es m2
+78 PERSONAL D'OFICIS 08) 870240  3.05816 — 9866277 — 155364) S E
+80 PEÓ LB 00) 870240 12.848,99 NS E
+81 PEÓ LB 00) 870240 10.807,11 — 155364/ 8 E
+83 PEÓLB 00) 870240 10.807,11— 1.55364J S E
+84 PEÓ DE SERVEIS 00) 870240 10.425,69 El E
+85 PEÓ DE SERVEIS 00) 870240 1023326 — 1.55364/ S E
+87 PEÓ DE SERVEIS 00) 870240 1053517. — 155364/) S E
+889 PEÓ DE SERVEIS 00) 870240 10.23326 — 155364) S E
+90 PEÓ DE SERVEIS 00) 870240 1180773 — 155364) S E
+91 OFICIALS 1a 00) 870240 18.00657.— 176136) S E
+
+Diputació
+Barcelona
+
+https://bop.diba.cat li)
+
+Pàg. 6-10
+
+CVE 202310143107
+
+Data /-11-2023
+
+BOPB Butlletí Oficial de la Província de Barcelona
+
+<!-- pàgina 7 -->
+
+Te AJUNTAMENT
+
+Premià de Dalt
+
+Plaça de la Fàbrica, 1
+
+08338 Premià de Dalt - El Maresme
+T. 936 931515 - F. 936 931 599
+vvyvvv.premiadedalt.cat
+ajuntamentepremiadedalt.cat
+
+X2023003775
+RLT: 11 - CATÀLEG 2023 EXERCICI: 2023 ORGANIGRAMA: 1 CATÀLEG DE LLOCS DE TREBALL
+Codi Denominació del Lloc .D Retrib. C. Destí C. Esp. Altres C. J TP FP GR Tos Observacions
+
+69 83 OFICIALS 1a 00/. 5/0240 16.006,57 176136). S E
+
+70) 94 OFICIALS 1a 00/. —8.702,40 16.006,57 NS E
+
+n 95 OFICIALS 1a 00). —8.702,40 15.694,28 1761,36l.— S E
+
+72 96 CONSERGE EDIFICIS MPALS. 00/ —8.354,25 10.45023 s E Dedicació 36 h/setm.
+
+73 98 TÈCNIC DE MEDI AMBIENT 00/. 21.603,67 16.277,32 El A2
+
+74 99 ENGINYER 22) 16.633.90.8.089,48 18.900,10 E) Al
+
+75 101 SERGENT 19/ 1120268 —6.620,6023.191,00 s ci mobilitat interadministrativa
+76 102 CAPORAL 17) 17.046,19 — 5.907,86 18.009,88 172700) S c2
+
+77 103 CAPORAL 17) 17.046,19 — 5.907,86 18.009,88 172700) S c2
+
+78 104 CAPORAL 17) 17.046,19 — 5.907,8618.009,88 172700). S c2
+
+79 105 CAPORAL 17) 17.046,19 — 5.907,8618.009,88 172700) S c2
+
+80) 106 AGENT 15) 16.33388. — 5.195,54 1562484 s c2
+
+81 107 AGENT 15) 16.33388. —5.195,54 14.027,16 E c2
+
+82 108 AGENT 15/ 16.33388. —5.195,54 15.62484 El c2
+
+83 109 AGENT 15) 16.33388. —5.195,54 15.62484 s c2
+
+84 110 AGENT 15) 16.333,88.— 5.195,54  15.624,84 s c2
+
+85 111 AGENT 15) 16.33388 —5.195,54 1562484 s c2
+
+86 112 AGENT 15) 16.33388. — 5.195,54 15.62484 E c2
+
+87 113 AGENT 15) 16.33388. —5.195,54 14.027,16 s c2
+
+88 114 AGENT 15) 16.333,88 —5.195,54 15.62484 s c2
+
+89) 15 AGENT 15) 16.333.88. — 5.195,54 15.62484 8 c2
+
+90 116 AGENT 15) 16.333.88. — 5.195,54 —15.624,84 s c2
+
+Es) 117 AGENT 15) 16.333.88.— 5.195,54 15.624,84 El c2
+
+92 118 AGENT 15) 16.33388. — 5.195,54 —15.62484 El c2
+
+93 119 AGENT 15) 16.333,88. — 5.195,54 15.62484 s c2
+
+94 121 TÈCNIC/A D'INSERCIÓ LABORAL 00/.14.626,98 13.611,02 E A2
+
+95 123 AUXILIAR ADMINISTRATIUVA 00/. —8.862,43 10.762,96 E c2 Dedicació 35 h/setm.
+
+96 124 TAE SECRETARIA 22) 16.633,90 8.089,48 20.569,45 El Al
+
+97 125 SECRETARVA 30) 16.633,90 15.370.60.41.661,62 E Al
+
+98 126 TRESORER/A 22) 16.63390  8.089,48 20.386,41 s At
+
+99) 128 DELINEANT 00/. 11.202,68 16.97093 $ ct
+100 142 CAP GABINET, PROTOCOL Il PREMSA 22) 1663390. 8.089,48 22.874,36 s LD Al Provisió per lliure designació
+101 158 TÈCNIC/A AUX. INTERVENCIÓ 00/ 11.20268 21.087,60 S ct
+102 167 TÈCNIC/A DE COMUNICACIÓ 20) 16.633,90 —8.089,487.94985 El Al
+
+Diputació
+Barcelona
+
+BOPB suiet Otiial de la Província de Barcelona I Data 7-11-2023 I CVE 202310143107 I Pàg. 7-10 I https://bop.diba.cat I o
+
+<!-- pàgina 8 -->
+
+RLT:11 - CATÀLEG 2023 EXERCICI: 2023 ORGANIGRAMA: 1
+
+CATÀLEG DE LLOCS DE TREBALL
+
+Codi Denominació del Lloc el Retrib. — C.Desti — C.Esp. — AltrsC. J TP l FP l'agm Tan Cos Nivell Estudio Eopecifica Observacions
+108 169 ADMINISTRATIUVA 00) TTZUEES 1704857 El ci
+104 177 ASSESSOR/A D'ALCALDIA 1 00) 16.68390 30.001,37 El A1
+105 178 ASSESSOR/A D'ALCALDIA 2 00). —/9.49572 1073080 El c2
+106 183 TÈCNIC/A MIG RRHH 00) 14.625,98 21.094,77 El m2
+107 189 TAE INTERVENCIÓ 20) 1663390 B.08948 26.036,32 El A1
+108 191 OFICIAL 11 00/ 870240 i6.00557— 176136). S AP
+109 192 EDUCADOR/A SOCIAL 00) 14.625,98 1148045 El m2
+110 198 ARQUITECTE TÈCNIC 20) 1462698 — 6.976,62 15.743,14 El m2
+11 194 AUXILIAR ADMINISTRATIUVA 10) 949572 412878 10.04232 El c2
+12 196 EDUCADOR INFANTIL 00). 1120268 1306875 El c1
+118 197 TAE URBANISME 20) 1663390 B.08948 32.824/72 El A1
+15 199 CAP SSTT I COORDINADOR PLANS ESTRATÈGIC J.— 22) 16.63390 — 8.089,4841.028,96 sl to A1 Provisió per concurs màrits
+17 207 COORDINADOR/A SS.SS 00) 14.625,98 2148255 sl 10 m2 Provisió per lliure designació
+118 208 COORDINADOR/A ENSENYAMENT 00) 14.625,98 25.70283 sl 10 m2 Provisió per lliure designació
+119 209 DIRECTOR/A E. BRESSOL 00) 14.626,98 19.14528 sl 10 m2 Provisió per lliure designació
+120 210 TÈCNIC SUPERIOR D'OCUPACIÓ 00) 16.63390 2188208 El Al
+121 211 TÈCNIC/A MIG JOVENTUT 00) 14.625,98 16.985,12 El m2
+122 213 TÈCNIC/A AUXILIAR OAC 16) 11202686 — 555240 1553521 El c1
+128 214 AUXILIAR ADMINISTRATIUVA 10) 949572 412878 10.04232 El c2
+124 215 ADMINISTRATILIVA ADM. GENERAL 16) 1120268 —5.552,40 1120804 El c1
+125 216 ADMINISTRATILIVA ADM. GENERAL 16) 1120268 —5.552,40 1120804 El c1
+126 217 ARQUITECTE TÈCNIC 20) 1462698 697662 9.477,38 El m2
+187 218 ENCARREGAT/DA BRIGADA 00) 870240 1863415 — 176136) S l LD E Provisió per lliure designació
+128 219 SUPERVISOR/A MANTENIMENT I COMPRES 00/ 870240 22.46324 — 176186). S J LD E Provisió per lliure designació
+129 290 RESPONSABLE ADMINISTRATIU/VA 00). 1120268 19.40728 sl 10 ci Provisió per lliure designació
+180 221 COORDINADOR/A E.B. SANTA ANNA 00) 1120268 14.350,08 sl 10 c1 Provisió per lliure designació
+181 222 COORDINADORA EB. CRISTÒFOL FERRER 00) 14.626,98 14.998,20 sl 10 m2 Provisió per lliure designació
+132 223 DIRECTOR/A E. MÚSICA 00) 14.625,98 1346013 — 355476) S l LD m2 Provisió per lliure designació
+183 204 CAP D'ESTUDIS 5.07068 486579 101208). S J LD Per a una dedicació de 13 h/satm
+00 m2 4 Una cec sien
+Provisió per lliure designació
+134 205 COORDINADOR/A PEDAGÒGICA co) 8STi21 8.255,13 — 505921. S J LD A2 Per a una dedicació de 23 h/setm
+Provisió per lliure designació
+185 296 DIRECTOR/A DANSA 00) 12848,33 1182342. — 505892). S J LD m2 Dedicació 32,94 h'setm Provisió lliure designació
+186 298 ADMINISTRATIUIVA ADM. GENERAL 16) 1120268 — 555240 11/20304 El C1
+
+ó
+
+Diputaci
+Barcelona
+
+https://bop.diba.cat li)
+
+Pàg. 8-10
+
+CVE 202310143107
+
+Data /-11-2023
+
+BOPB Butlletí Oficial de la Província de Barcelona
+
+<!-- pàgina 9 -->
+
+AJUNTAMENT
+Premià de Dalt
+
+Plaça de la Fàbrica, 1
+
+08338 Premià de Dalt - El Maresme
+T. 936 931515 - F. 936 931 599
+vvyvvv.premiadedalt.cat
+ajuntamentepremiadedalt.cat
+
+X2023003775
+RLT: 11 - CATÀLEG 2023 EXERCICI: 2023 ORGANIGRAMA: 1 CATÀLEG DE LLOCS DE TREBALL
+Codi Denominació del Lloc ma Retrib. — C.Destí — C.Esp. — AltresC. J TP FP l'agm Toni ces Nivell pom Observacions
+
+137 232 TAG SECRETARIA 22) 1663390 "GUB936 02056945 S AT
+
+138 233 CAP SERVEIS A LES PERSONES I RRHH 20) 16.63390 —8.089,48.—41.029,01 sl ip Al Provisió concurs mèrits obert a altres AAPP.
+139 234 DIRECTOR/A BIBLIOTECA 00). 14.626,98 21.356,47 sl ip A2 Provisió per lliure designació
+
+140 235 TÈCNIC/A DE SALUT 20) 1462698 6.976,62 —10.005,92 s AL A2
+
+141 236 AUXILIAR ADMINISTRATIUVA 12) 9449572 412678 —10.042,33 s c2
+
+142 244 TÈCNIC INFORMÀTICA 20) 14.626,98 —6.976,62 15.936,07 S A2
+
+143 240 TÈCNIC CULTURA I FESTES 20) 1462698 —6.976,62. 1151635 s A2
+
+144 241 ENGINYER TECNIC 20) 14.606,98 —6.976,62 15.718,26 S A2
+
+145 243 DINAMITZADOR/A 00). 9.49572 13.890,11 s c2
+
+146 242 CAP SERVEIS ECONOMICS 22) 16.63390.— 6.089,48.— 31.166,55 s/J m A Provisió per lliure designació
+
+147 245 OFICIAL 1a 00) —/8.702,40 16.006,58 s AP
+
+Diputació
+Barcelona
+
+BOPB suiet Otiial de la Província de Barcelona I Data 7-11-2023 I CVE 202310143107 I Pàg. 9-10 I https://bop.diba.cat I o
+
+<!-- pàgina 10 -->
+
+Premià de Dalt, 27 d’octubre de 2023 
+
+L’alcalde 
+
+### Josep Triadó Bergés
+

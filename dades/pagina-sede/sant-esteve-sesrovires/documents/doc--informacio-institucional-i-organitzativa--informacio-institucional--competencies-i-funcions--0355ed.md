@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2019-0628 [Nomenaments Tinents d&#039;Alcalde, membres JGL i delegacions funcions JGL]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/d6c3ccd5-4fbe-4718-82ac-2fbf25e3058c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhJMSx8qdoF1am73hLsZj9sPx5TRtP6KKA77-w7nKwVwaBmWJMkiFJHjFQHEf8Um12xBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuNb8pM3gt06Qu4jzi6Sko8qWuGGq_iR03M4oLdlk9v0L0vpk6OL-gqovybrjsxakWxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 1208
 extraccio: "text-natiu"

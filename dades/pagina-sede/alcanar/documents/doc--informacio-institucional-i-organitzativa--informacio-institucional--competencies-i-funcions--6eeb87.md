@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "08 - MEMORIA VALORADA - CAMÍ DE LA DEPURADORA - RTVC2 -2023 - MAIG 2024 (Diligenciada Aprovació Inicial)"
 url: "https://alcanar.eadministracio.cat/preview-document/cd334e2f-1228-4e65-a4ac-98a371dea329"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuEve58OjeFIGDFnehHGZTVe44jt5CF0nauySTnXIYOnplv8YudfRq4foVQZjNqP32xBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvUMfISIaGOCrjSKnFmagW4J96mKSpsXDSMfzwSIpKlND6CxnA3QKYZX7KR8vCtED2xBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 18
 paraules: 4836
 extraccio: "mixt"

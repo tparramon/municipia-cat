@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "CERTPLE 29.06.2021 4"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1ba3ec29-3299-4b41-a098-dc4dcd7526ba"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuWdzq_rAFfBKz1Mzv9PsPetdlwJdzJcL6ma1t6xFiQaNw7Zxy-MTaAjyf35gHLzD2xBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlvwlhzMiBEt_B38puvpQgtjPMN-V68PHl6fp-1lSWGQyHTMoQStIlnCrzWSLeKvN2xBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1396
 extraccio: "text-natiu"

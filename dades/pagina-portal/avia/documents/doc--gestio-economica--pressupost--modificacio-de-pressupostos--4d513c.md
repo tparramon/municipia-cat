@@ -1,0 +1,38 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4d513c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08011"
+titol: "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 1/13 (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023652.pdf"
+data: "2013-10-14"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023652.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/427765"
+pagines: 1
+paraules: 138
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Dilluns, 14 d'octubre de 2013 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament d'Avià** 
+
+## _EDICTE_ 
+
+L’Ajuntament d’Avià, en sessió plenària de 30 de setembre de 2013, ha aprovat inicialment l’expedient de modificació del pressupost 1/13, referent a la concessió de crèdits extraordinaris. 
+
+De conformitat amb els articles 169 i 177 del Reial decret legislatiu 2/2004, de 5 de març, pel que s’aprova el text refós de la Llei reguladora de les hisendes locals, l’expedient estarà exposat al públic pel termini de quinze dies, als efectes de la presentació de reclamacions. 
+
+De no presentar-se cap reclamació l’expedient s’entendrà aprovat de forma definitiva, sense necessitat de nou acord. 
+
+Avià, 1 d’octubre de 2013 L’alcalde, Llorenç Altozano i Sevilla 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002
+

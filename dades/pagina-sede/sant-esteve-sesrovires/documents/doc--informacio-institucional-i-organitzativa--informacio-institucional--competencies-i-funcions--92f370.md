@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "240531_PE_II_Documentació gràfica_signat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2f0ce65b-eee1-452e-97f7-e1e3617fed7d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpUBy5t1v7BWvcFcQSbLTP0i_RWL32AQVJ95M-Ixi44E4f68mET_-mqR5AiIu4MuNGxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgc761OAGwnHcpEsQ82BHmVScEOMFGMu1eY2kgo5ngUE_EtyTV7vvbFo6XQotgbZ3mxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 486
 paraules: 56419
 extraccio: "text-natiu"

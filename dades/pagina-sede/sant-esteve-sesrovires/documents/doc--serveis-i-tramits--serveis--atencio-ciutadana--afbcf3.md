@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08208"
 titol: "Proposta estructura de costos c"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/7501c1cb-86c7-425f-befd-4d538c292814"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpuLFFI1Fn6pCeSA1gSCYeGaRoWMForxSVJP8_9sEjJvD6PBHIMvP7dbIzvyr2Rnp2xBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhDk6VX55lOHokRB6jEWYmywJ5RsgvCBJ0MUZIyU87nZE0c7e8lkbpRbugD2Wq7xXGxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 18
 paraules: 5182
 extraccio: "text-natiu"

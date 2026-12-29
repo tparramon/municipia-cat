@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43004"
 titol: "Anunci aprov. inicial del Reglament dels centres educatius."
 url: "https://alcanar.eadministracio.cat/preview-document/09d6b252-c136-4a0e-bc8f-22a906c11bbc"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp60soAPSeQhkha4yr-1yCgiToVKAfDDvok5bUUxsLjBDJoLGgqJks-6D7V15elxBGxBcahb6P1Bdm4H3A-xDMySyCiZrVFIhfoAZugfDyuQhRhS30EAeT0uWNWRyEwNki8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsrdenHuE_txQoxKZ-jRdw4O0_BQXURw00ZL10cm910USKsJ0np1MJAiHc1ruTRKNmxBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 299
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "Certificat d&#039;acord"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f7988862-b8d7-4de9-b9f4-05d59b086e8d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk-FHK44kv7NESKFSCpoOaSmKAxnw5F7VV62RhCOyJkHiNlv0R7NkUi3BxkxBWFjZmxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm3Yma0p85Vv7g9La9qwHmgVNTJbvI0aAZl5xueRjcLfW7b8aIg8I8CBPF7_PhqUE2xBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 862
 extraccio: "text-natiu"

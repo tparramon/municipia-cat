@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "EDICTE PERIODE MITJA DE PAGAMENT (4r trimestre 2018) (9)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f4d81385-95f6-4af9-8fd2-4ef52cecf439"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv1M_KpVvnkRKMc0eBUNxTIewu0YHGYvSlsf2n83NGaMVEcd6_HXQ24DrUwQNR4oxWxBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoucb_dyP5eSEJEU0pupl6DT9D_tPzs52zl-nebsdsEPgJ4x2o6n-zE0DVJdsFUNT2xBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 150
 extraccio: "text-natiu"

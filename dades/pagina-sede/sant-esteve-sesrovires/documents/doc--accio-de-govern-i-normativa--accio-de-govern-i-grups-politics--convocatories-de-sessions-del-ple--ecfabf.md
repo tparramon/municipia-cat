@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08208"
 titol: "Edicte d&#039;aprovació CONVOCATÒRIA SUBV programes esportius i culturals any 2024"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1a187b22-8c6a-4656-adae-97809a524543"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrHuxGRF24xMiz3IEkFbc6RnjgmTWbI2t_IsWqoS--Zi8OdaYQaXcFniDUQLbU0BBWxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnqcUmWY9MbTCi3Eev34Sb20LirPrviZYi2XfmjUjieuWBjJDFs74mUDQ3zd8qZ1ZWxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1048
 extraccio: "text-natiu"

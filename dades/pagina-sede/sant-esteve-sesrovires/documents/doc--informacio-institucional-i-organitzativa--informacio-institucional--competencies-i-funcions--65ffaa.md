@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "i02 - Cartografia - ap inicial.dgn"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1718cb68-a81a-47ae-91cc-a2e42c8ee331"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqMKxKzlHPuWejazRj7AyaV8uvs-2GUJvzUBl9l0rX55moNjbTFvdt_U6arNMGqTOWxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgZ9aJagXVG-dGcYkMs4ICvfuWXNFaJ1-Ko0u1gDGQGoRio12-BFwFu3a4VsWyy4n2xBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 123
 extraccio: "ocr"

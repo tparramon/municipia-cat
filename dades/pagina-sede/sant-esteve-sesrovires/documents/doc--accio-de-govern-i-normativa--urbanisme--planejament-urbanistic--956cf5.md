@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08208"
 titol: "OBRES D&#039;INSTAL·LACIONS FOTOVOLTAIQUES EXP. 2283.2025"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c89bc5d5-861b-4600-9d21-074c8d25f3df"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq55MBB8qfUNrLFyAtxEaB7U5MZVYntvk7haIBKE0QHBV-Qa24j7Rn0HhBLLem39-mxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrderPfxiOSRsTl1uO0J4qqGWXZThidvvsCpvlA77xm2Y8GL3J73Ltpo4AkQjwRLxGxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 740
 extraccio: "mixt"

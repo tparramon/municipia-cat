@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "CONTRACTE AMB SOREA, SOCIEDAD REGIONAL DE ABASTECIMIENTO DE AGUAS,SAU (30.03.2017)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/9886210a-8098-4e18-b0ae-5642ef090921"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr3a9_TLq1__5FoOzfVdvmxu-2ZQ41GarTwg3kgXS1yPYVW5h8cRuH8idmmgiRyYTGxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnF0yQqUJ6tNT41bMkpsgsagZfhicszP2mvG9Y4wzVKAuxNhfGDslQxByvzUloSyT2xBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 182
 paraules: 33832
 extraccio: "mixt"

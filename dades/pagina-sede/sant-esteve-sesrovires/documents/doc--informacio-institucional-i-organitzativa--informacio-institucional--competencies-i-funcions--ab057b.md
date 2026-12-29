@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2017-0583 [Decret Delegació Presidència Consell Mpal Cultura octubre 2017]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/cd4fec82-abd2-4791-b6bb-1d2dac0800e6"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsk-1pnRJ5cogWexZDfPjYChqqVDgMxBXJuzAGIPOt5grlmnsJd3Jn28fRyqDBRIamxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqWlQFthp4nOQLwd-bvlG4ZDrvV9FWEKpZjplLfD0Qf0I3xQpsm9qmxPgJu2KRPXcWxBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 248
 extraccio: "text-natiu"

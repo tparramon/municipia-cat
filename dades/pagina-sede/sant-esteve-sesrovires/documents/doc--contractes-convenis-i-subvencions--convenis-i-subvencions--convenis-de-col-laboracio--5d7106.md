@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte relatiu a les obres de reforma parcial dels vestidors de la pista Francesc Castellet"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/081b85f4-1f72-4ed0-af0f-563811bf45c6"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJut9PiSmJlyTl2Sp7LUea9SYwvQBHEOAG5uA6_9BF2w6BmHmsBhJd0Yzyhzh-dtbN2xBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrUoZAfTNt4NlrTdZcKqiiZtazEjRyHp6MpLQQ0TqA2qtV95fER0xOlHZY6q_7EqKWxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 122
 paraules: 38794
 extraccio: "mixt"

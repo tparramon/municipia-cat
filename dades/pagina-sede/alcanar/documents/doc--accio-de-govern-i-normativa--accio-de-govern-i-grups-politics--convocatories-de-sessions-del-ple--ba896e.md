@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "43004"
 titol: "Anunci aprovació bases i convocatòria certamen treballs de recerca Alcanar 2025"
 url: "https://alcanar.eadministracio.cat/preview-document/5a715c0b-d902-4a1b-b702-46a751b61f19"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi_wO_Toi4a3R2XiSmBd5DM25pl4g4NXT9vZmBBYjpef34EplGL_QaDG_H19Nw1onWxBcahb6P1Bdm4H3A-xDMxnjsf4m3rsc1gV7azhK3L4JupkiGci-gHmLoyuS8I-z9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiAUC5lhFk6awnqidFfuJan_upuN2KF3OKjI85eetwDn7oyy9S70fNHqy-al3rbBCWxBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 8
 paraules: 3087
 extraccio: "text-natiu"

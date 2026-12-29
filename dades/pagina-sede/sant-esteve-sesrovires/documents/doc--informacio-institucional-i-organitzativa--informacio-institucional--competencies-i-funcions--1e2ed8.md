@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Declaracions regidors (2023-2027) SETEMBRE 2026"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/95e59d34-adc6-47c6-8e1c-b3e3bf72dbe2"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpsRkbd00Mu2ogRoicinkN54UepSS2tgWMV-7lLT2ET-GCsbQYw30EizIXO5DMH20GxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn3nkk8c9hrOvTo3_zoUuwG2tH4uISSOt55yzmAlKq9e2sxVmpStifjlRVCLVR0KN2xBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 855
 extraccio: "text-natiu"

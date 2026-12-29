@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Joan Galceran"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2f624e69-efa1-4d3f-bbfc-6d09e509ddf6"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrBjvGvW-Ak_jibu-XEnHoC8p3pAbAaDzfmS-Dib1qK8MXCNUfmf2-kZktAHK8o9MGxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk7-aPTC1alyT4Cw3nxJ4YA0eUPmtPjWq9zF0lSnbXGHOy4wojnhaBmUbgw4T71iGWxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 2
 paraules: 953
 extraccio: "text-natiu"

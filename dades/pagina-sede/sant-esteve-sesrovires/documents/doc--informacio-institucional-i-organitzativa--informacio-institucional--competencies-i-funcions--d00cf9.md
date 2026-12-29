@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "20220518_Projecte Modernització Complex esportiu i aquàtic municipal (censurat)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/995158f0-c366-4c8c-88af-b27eff2bc629"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg-tmQny_rW8fwFiVCyXoFgo7_7eRVnekbAIdcA1Fpu3LMuUL3N3DFszWGklPbOzPGxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq4kRcE4WmJyzBRKCWgRPtAm0j1LDf-3N5SL3-JWTxSmgiT9tGiSpgDb3JJzU5jhvmxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 402
 paraules: 139261
 extraccio: "text-natiu"

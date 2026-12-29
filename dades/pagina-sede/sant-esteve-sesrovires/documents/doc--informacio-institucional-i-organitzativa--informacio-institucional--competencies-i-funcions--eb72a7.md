@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "20261016__PAE_ Projecte actuació específica Residència canina Sant Esteve Sesrovires (3)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f68465b1-a721-47c4-8508-0c063480c474"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhB5S2xiCJKm5pXPoPJh6YcL5YYdkERaapi22OFX814wyxJZN8VhDHVnfgiMxfk_D2xBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtrtnFz-lb9VPKxUU1mTKlNvh3GaSGLf968Z5nuhoxuy7bmdXEKUIzHFGRhCZV4LZGxBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 446
 paraules: 123239
 extraccio: "text-natiu"

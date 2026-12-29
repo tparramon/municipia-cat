@@ -1,0 +1,69 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--c17532"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/ajuts-atorgats"
+municipi: "17062"
+titol: "Publicació Català"
+url: "https://seu-e.cat/documents/2475467/15229449/2023-4612--BDNS_concessio_directa_catala.pdf/ab4a47a6-5b5a-4877-913e-a823d90eb9dc"
+data: "2023"
+pdf: "https://seu-e.cat/documents/2475467/15229449/2023-4612--BDNS_concessio_directa_catala.pdf/ab4a47a6-5b5a-4877-913e-a823d90eb9dc"
+pagines: 2
+paraules: 853
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de **l’Escala** _vila marinera_ 
+
+N’Agustí García i Andrés,  Secretari de l'Ajuntament de L'Escala (Girona), 
+
+# CERTIFICO: 
+
+Que la Junta de Govern Local de data 5 de desembre de 2023, va acordar, entre d’altres, el següent acord: Exp. 2023/4612 
+
+Vista petició amb registre d’entrada núm. 13025, de data 7 de setembre de 2023, formulada p <mark>el Sr. Pedro Luis García Carrasco,</mark> amb DNI: <mark>75065635Y</mark> , mitjançant la qual presenta documentació per sol·licitar una subvenció de concessió directa corresponent al 100% de l’impost de l’IBI del 2023, com a propietari d’un immoble destinat a lloguer social durant el 2023, amb contracte amb l’Ajuntament de l’Escala. 
+
+Vist informe emès per l’àrea de serveis socials i habitatge de l’Ajuntament de l’Escala de data 7 de novembre de 2023, mitjançant el qual es vol concedir una subvenció de 309,24€, <mark>al Sr. Pedro Luis García Carrasco,</mark> corresponent al 100% del valor del rebut de l’IBI 2023, de l’immoble amb referència cadastral 1826620EG161N0025AX, situat a <mark>l’Av. Montgó, núm. 69, esc, 1, 3r, 5a.,</mark> per estar destinat a habitatge de lloguer social mitjançant contracte amb l’Ajuntament de l’Escala. 
+
+Que d’acord amb el que estableix l’art. 22.2.c) de la Llei general de subvencions es tractaria d’una subvenció de concessió directa, per motius d’interès públic i econòmic per al municipi de l’Escala. 
+
+Que aquesta línia de subvencions figura al Pla Estratègic de Subvencions de l’Escala 2022-2024 aprovat en sessió plenària de data 8 de novembre de 2021, dins l’àrea de serveis socials, per a subvencions d’IBI per habitatges de lloguer social; i és de concessió directa a partir de la signatura del contracte privat de lloguer i la presentació de la sol·licitud. 
+
+Que <mark>el Sr. Pedro Luis Garcia Carrasco</mark> , és copropietari de l’habitatge situat a <mark>l’Av. Montgó, núm. 69, esc, 1, 3r, 5a.</mark> i referència cadastral 1826620EG161N0025AX, i té un contracte amb l’Ajuntament de l’Escala, formalitzat en data 22 d’octubre de 2021, per a destina’l a lloguer social durant un període de 5 anys, el qual està vigent i efectiu durant aquest any 2023 segons figura a les bases de dades municipals; motiu pel qual reuneix els requisits necessaris per a obtenir i cobrar la subvenció sol·licitada. 
+
+Que l’import de l’IBI de l’habitatge que ens ocupa durant el 2023 és de 309,24€. 
+
+Que al pressupost municipal del 2023 figura, a la partida núm. 13.231.48900.04, consignació pressupostària suficient per concedir la subvenció de 309,24€ a favor del <mark>Sr. Pedro Luis García Carrasco.</mark> 
+
+Que es compleix amb el que figura als articles 37-42 de les Bases d’execució del pressupost municipal per al 2022 i correspon a la Junta de Govern local l’autorització i disposició de la despesa corresponent a la subvenció nominativa que ens ocupa. 
+
+Pintor Massanet, 34- 17130  l’Escala (Girona) – Tel. (+34) 972 774848 – Fax (+34) 972 774284 –www.lescala.cat  Nif P1706800H
+
+<!-- pàgina 2 -->
+
+Que s’acredita que el beneficiari està al corrent de les obligacions tributàries amb Hisenda i l’Ajuntament de l’Escala, així com al corrent de les obligacions amb la Seguretat Social d’acord amb l’art. 13 i 34 de la LGS, arts 18 i 23 del RLGS. 
+
+Que el beneficiari no ha estat objecte d’expedient de reintegrament de subvencions i, per tant, es troba la corrent en el pagament de les obligacions per aquest concepte. 
+
+Que consultada la Base de dades nacional de subvencions en data 29 de novembre de 2023, el peticionari no figura com ha inhabilitat ni sancionat; motiu pel qual pot rebre subvencions. 
+
+Vistos informes favorables emesos per la Tècnica de subvencions i la Interventora municipal, de dates 29 i 30 de novembre de 2023, respectivament. 
+
+S’ACORDA: 
+
+Primer.- Concedir una subvenció de concessió directa, per import de 309,24€, a favor de <mark>l Sr. Pedro Luis García Carrasco</mark> (DNI: <mark>75065635Y),</mark> corresponent al 100% de l’impost de l’IBI del 2023, com a propietari d’un immoble destinat a lloguer social amb contracte amb l’Ajuntament de l’Escala durant el 2023. Aquesta subvenció es regirà per la Llei 38/2003, de 17 de novembre, general de subvencions, i el seu reglament; així com qualsevol altra norma de l’ordenament jurídic. 
+
+Segon.- L’import d’aquesta subvenció s’imputarà a la partida pressupostària 2023. 13.231.48900.04. 
+
+Tercer.- Un cop aprovada la concessió de subvenció del punt Primer es podrà fer efectiu el pagament de la mateixa atès que s’ha justificat l’objecte de la concessió i s’ha aportat tota la documentació necessària. 
+
+Quart.- Notificar els precedents acords als interessats. 
+
+I  perquè consti, lliuro el present certificat amb el vist-i-plau, del Sr. Alcalde-President de la Corporació, a data de signatura electrònica. 
+
+Vist i Plau, L'ALCALDE Josep Bofill Testart 
+
+EL SECRETARI Agustí Garcia Andrés
+

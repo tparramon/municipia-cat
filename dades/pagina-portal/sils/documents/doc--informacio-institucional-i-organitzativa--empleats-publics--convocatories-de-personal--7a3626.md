@@ -1,0 +1,818 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7a3626"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17193"
+titol: "1 plaça d'Oficial de la brigada d'obres i serveis — Bases específiques. Convocatòria. Temari (BOPG 62)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2024/62/20246202358.pdf"
+data: "2024-03-27"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2024/62/20246202358.pdf"
+fitxa: "https://cido.diba.cat/oposicions/17127624"
+pagines: 31
+paraules: 10270
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Expedient núm.:** X2024000958 
+
+**Títol:** CONVOCATORIA I BASES UN LLOC OFICIAL BRIGADA D'OBRES I SERVEIS, PERSONAL LABORAL TEMPORAL, I CREACIO BORSA 
+
+## **Anunci** 
+
+Anunci de l’Ajuntament de Sils, mitjançant el qual es fa pública la convocatòria d’un lloc d’oficial de la brigada d’obres i serveis, personal laboral temporal, i la creació d’una borsa de treball mitjançant el sistema de concurs oposició lliure i les Bases que han de regir el procés de selecció, aprovades per la Junta de Govern Local de data 18 de març de 2024. 
+
+**BASES ESPECÍFIQUES DEL CONCURS OPOSICIÓ LLIURE PER A COBRIR UN LLOC DE TREBALL I LA CREACIÓ D’UNA BORSA DE TREBALL D’OFICIAL DE LA BRIGADA D’OBRES I SERVEIS, PERSONAL LABORAL TEMPORAL.** 
+
+## **_Primera.- Objecte de la convocatòria._** 
+
+L’objecte de la convocatòria és cobrir un lloc de treball, personal laboral temporal, d’oficial de la brigada d’obres i serveis i la creació mitjançant el sistema de  concurs oposició lliure d’una borsa de treball d’oficials de la brigada d’obres i serveis per a donar cobertura a possibles necessitats futures mitjançant contracte laboral temporal, d’acord amb el que estableix l’article 94 i següents del Decret 214/90, de 30 de juliol, pel qual s’aprova el Reglament del personal al servei de les entitats locals, articles 10.2 i 55 i següents de l’Estatut bàsic de l’empleat públic, aprovat per la llei 5/15, de 30 d’octubre. 
+
+## **_Segona.- Característiques i funcions principals del lloc de treball._** 
+
+Subgrup de classificació: AP Denominació del lloc de treball: oficial de la brigada d’obres i serveis Règim jurídic: personal laboral temporal Jornada: 35 hores setmanals 
+
+<u>Funcions principals del lloc de treball:</u> 
+
+- Amb el grau de responsabilitat, dificultat i complexitat del nivell de formació exigit per a la provisió de treball, realitza tasques de diversa naturalesa amb la categoria professional d’oficial. 
+
+- Organitza i supervisa les tasques que duen  a terme els operaris o peons que, si s’escau, li fossin assignats. 
+
+- Entre d’altres realitza tasques de manteniment, neteja, muntatge, trasllats, magatzematge i arranjaments. 
+
+- Duu a terme treballs de fusteria, feines de paleta, lampisteria, conducció, pintura, jardineria (incloent tasques d’alçària, poda, etc...) i obres en general.
+
+<!-- pàgina 2 -->
+
+- Prepara el material necessari per a la seva utilització i/o instal·lació posterior, essent responsable de l’ordenació i bon ús de les eines i maquinària utilitzada. 
+
+- De complir i fer complir les mesures de protecció i prevenció de riscos laborals i seguretat laboral. 
+
+- Participa en el muntatge i desmuntatge d’escenaris, carpes, etc... i en la resolució d’emergències. 
+
+- Recolza les activitats operatives d’altres departaments o unitats. 
+
+- Així com aquelles altres tasques de caràcter similar que li siguin assignades pels seus superiors. 
+
+## **_Tercera.- Publicitat de la convocatòria._** 
+
+Les bases completes es publicaran íntegrament al Butlletí Oficial de la Província de Girona i al Diari Oficial de la Generalitat de Catalunya i s’exposaran a la seu electrònica de l’Ajuntament de Sils. 
+
+Els restants i successius anuncis es publicaran a la seu electrònica de la corporació, d’acord amb el que estableix l’article 45 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques (LPACAP). 
+
+Les proves selectives es regeixen per aquestes bases, pel Reial decret legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el test refós de la Llei de l’estatut bàsic de l’empleat públic i pel Decret 214/1990, de 30 de juliol, que aprova el Reglament del personal al servei de les entitats locals. Supletòriament s’aplicarà la legislació vigent en matèria de règim local i de funció pública. 
+
+## **_Quarta.- Requisits de les persones aspirants._** 
+
+Per tal de ser admeses en aquest procediment selectiu, les persones aspirants han de reunir els requisits següents referits a la data de finalització del termini de presentació d’instàncies i s’hauran de mantenir fins al moment de la presa de possessió com a funcionari de carrera. 
+
+Les persones aspirants hauran de fer constar a la instància que reuneixen els següents requisits: 
+
+a) Estar en possessió de la titulació del Certificat d’escolaritat o equivalent, o qualsevol altre de nivell superior. 
+
+Les persones aspirants amb titulacions obtingudes a l’estranger hauran d’acreditar que estan en possessió de la corresponent convalidació o de la credencial que acrediti, en el seu cas, l’homologació. 
+
+b) Tenir nacionalitat espanyola, o la dels altres membres de la Unió Europea, o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadores i treballadors. També s’admetran el/la
+
+<!-- pàgina 3 -->
+
+cònjuge, els/les descendents i els/les descendents del/de la cònjuge, tant dels/de les espanyols/es com de les persones nacionals dels altres estats membres de la Unió Europea, qualsevol que sigui la seva nacionalitat, sempre que els o les cònjuges no estiguin separats o separades de dret i les i els  descendents siguin menors de 21 anys o majors d’aquesta edat però visquin a càrrec dels seus progenitors o de les seves progenitores. 
+
+c) Tenir complerts 16 anys d’edat i no superar l’edat establerta per a la jubilació forçosa. 
+
+d) No patir cap malaltia ni estar afectats per cap limitació física o psíquica que impedeixi l’exercici normal de les funcions pròpies del lloc de treball o disminueixi les aptituds per desenvolupar-lo de forma permanent o transitòria. 
+
+Les persones amb discapacitat seran admeses a la realització de les proves sense necessitat d’acreditar les seves condicions psíquiques, físiques i sensorials abans del seu començament, sens perjudici que, superat el procés selectiu, en presentar la documentació per ser contractades hagin d’acreditar, igual que la resta d’aspirants, la seva capacitat per desenvolupar les funcions i tasques dels llocs que es convoquen i prestar el servei públic corresponent. 
+
+e) No haver estat separat o separada mitjançant expedient disciplinari del servei de qualsevol de les administracions públiques o dels òrgans constitucionals o estatutaris de les comunitats autònomes, ni trobar-se en inhabilitació absoluta o especial per a ocupacions o càrrecs públics per resolució judicial per a l’accés al cos o escala de funcionariat, o per a exercir funcions similars a les que desenvolupa el personal laboral. En el cas de ser persona nacional d’un altre estat, no trobar-se en inhabilitació o en situació equivalent ni haver estat sotmesa o sotmès a sanció disciplinària o equivalent que impedeixi, en el seu estat, en els mateixos termes l’accés a l’ocupació pública. 
+
+f) No concórrer en cap causa d’incompatibilitat, d’acord amb el que estableix la Llei 21/1987, de 26 de novembre, d’incompatibilitats del personal al servei de l’administració de la Generalitat de Catalunya, i la Llei 53/1984, de 26 de desembre, d’incompatibilitats del personal al servei de les administracions públiques, en el moment d’iniciar la relació de serveis amb l’Administració convocant. 
+
+g) Caldrà acreditar estar en possessió del certificat de coneixements del Nivell Bàsic (A2) de català de la Direcció General de Política Lingüística o alguna de les titulacions equivalents d’acord amb el Decret 152/2001, de 29 de maig, sobre avaluació i certificació de coneixements de català i l’Ordre VCP/491/2009, de 12 de novembre, per la qual es refonen i s’actualitzen els títols, diplomes i certificats equivalents als certificats de coneixements de català de la Direcció General de Política Lingüística. Així mateix, és d’aplicació el Decret 161/2002, d’11 de juny, sobre l’acreditació del coneixement del català i l’aranès en els processos de selecció de personal i de provisió de llocs de treball de les administracions públiques de Catalunya 
+
+Les persones aspirants que no acreditin documentalment dit nivell hauran de superar la corresponent prova.
+
+<!-- pàgina 4 -->
+
+També estaran exemptes les persones aspirants que hagin superat la prova de llengua catalana, del mateix nivell o superior, en alguna convocatòria anterior, amb posterioritat a l’any 2010, per accedir a l’Ajuntament de Sils. En aquest cas, en la instància caldrà sol·licitar l'exempció de la prova de català, indicant el procés selectiu en què es va qualificar l’aptitud en la prova de coneixements de llengua catalana. 
+
+h) En el cas de persones aspirants que no tinguin la nacionalitat espanyola i no siguin originàries de països en què el castellà sigui llengua oficial, han d’acreditar un coneixement de nivell intermedi o superior o nivell B2 o C2 del castellà. 
+
+En cas que les persones aspirants no puguin acreditar documentalment la possessió d’un coneixement adequat del castellà, el procés de selecció ha de contenir una prova o l’exercici de coneixements orals i escrits de llengua castellana que han de superar. 
+
+La prova, si escau, s’ha de qualificar d’apte/a o no apte/a, sent necessari obtenir la valoració d’apte/a per passar a realitzar les proves restants de la fase d’oposició. 
+
+Restaran exemptes de la realització d’aquesta prova les persones aspirants que aportin amb la presentació de la sol·licitud d’algun dels següents documents: 
+
+- Certificat conforme s’ha cursat la primària, secundària i/o batxillerat a l’Estat espanyol. 
+
+- Diploma de nivell intermedi o superior d’espanyol que estableix el Reial decret 1137/2002, de 31 d’octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves adreçades a la seva obtenció. 
+
+- Certificat d’aptitud en espanyol per a persones estrangeres expedit per les escoles oficials d’idiomes. El requisit dels coneixements de castellà es pot complir i s'ha d'acreditar, com a màxim, fins al moment d'inici de la prova dalt esmentada. 
+
+i) Estar en possessió del permís de conduir classe B. 
+
+En el cas que es constatés, en qualsevol moment del procés selectiu, que la persona no disposa de tots els requisits en temps i forma, aquesta quedaria exclosa del procés selectiu i perdria tots els drets. 
+
+## **_Cinquena.- Drets d’examen._** 
+
+Les persones aspirants han de satisfer els drets d’examen que estableix l’ordenança fiscal número 21.01 reguladora de la taxa per a la prestació de serveis administratius, per import de 14,00 € (catorze euros). 
+
+El pagament de la taxa es podrà fer efectiu mitjançant ingrés o transferència bancària al compte corrent de Caixabank número ES56 2100 8127 0123 0002 9068, titularitat de l’Ajuntament de Sils. En el document d’ingrés caldrà que hi consti el nom de la persona aspirant.
+
+<!-- pàgina 5 -->
+
+Si no s’ha fet l’ingrés de la taxa abans de la finalització del període per a la presentació de sol·licituds serà motiu immediat d’exclusió del procés selectiu. 
+
+No es procedirà a la devolució de la citada taxa en els supòsits d’exclusió del procés selectiu per causa imputable a la persona interessada. 
+
+## **_Sisena.- Forma i termini de presentació de les sol·licituds._** 
+
+La instància sol·licitant prendre part en el procés, s’haurà d’ajustar a l’ **annex II** , i haurà d’anar acompanyada dels **annexos III i IV** , disponibles a la seu electrònica de l’Ajuntament (https://www.sils.cat/) i es podrà presentar pels mitjans següents: 
+
+- a) Preferiblement en el registre electrònic de l’Ajuntament de Sils o en el registre electrònic de les administracions públiques relacionades a l’article 2.1 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques (en endavant LPACAP). 
+
+- b) De manera presencial, a les oficines de registre de l’Ajuntament de Sils situades al passeig dels Sants Cosme i Damià, 2, en horari de dilluns a divendres de les 08:00 a les 14:00 hores. 
+
+- c) A les representacions diplomàtiques o oficines consulars d’Espanya a l’estranger. 
+
+- d) A les oficines d’assistència en matèria de registres. 
+
+El termini per a la presentació de sol·licituds serà de vint dies hàbils comptats a partir de l’endemà de la darrera publicació de l’anunci de la convocatòria al Diari Oficial de la Generalitat de Catalunya o al Butlletí Oficial de la Província de Girona. 
+
+Qui presenti  la sol·licitud mitjançant altres registres que no sigui el propi de l’Ajuntament de Sils (previstes a l’art. 16.4 de la LPACAP) hauran de comunicar-ho al correu electrònic marta@sils.cat, dins el termini de presentació sol·licituds, aportant còpia de la instància segellada per l’administració o oficina de correus corresponent. No s’acceptarà cap instància que no hagi complert aquest requisit. 
+
+Les dades corresponents al domicili, telèfon i adreça electrònica que figurin en la sol·licitud es consideraran com les úniques vàlides a efectes de notificacions i altres comunicacions d’aquest procés de selecció. 
+
+La presentació de la sol·licitud implica l’acceptació a que les notificacions o comunicacions derivades d’aquest procés de selecció que s’hagin d’efectuar a les persones aspirants es facin mitjançant correu electrònic a l’adreça electrònica indicada a la seva sol·licitud.
+
+<!-- pàgina 6 -->
+
+Les persones aspirants tindran la responsabilitat exclusiva de vetllar per l’actualització permanent de les dades del seu domicili, correu electrònic o telèfon de contacte davant de l’Ajuntament de Sils, mitjançant sol·licitud de modificació de dades personals que hauran de presentar en el Registre d’entrades d’aquesta Corporació, així com de garantir-ne la funcionalitat. 
+
+A la sol·licitud, les persones aspirants hauran de manifestar, de manera expressa i sota la seva responsabilitat, que reuneixen tots i cadascun del requisits exigits en aquestes bases, referits a la data d’acabament del termini de presentació de sol·licituds. Per la simple concurrència a aquest procés selectiu s’entén que la persona aspirant accepta íntegrament aquestes bases, tret que, prèviament, hagi exercit el seu dret a impugnar-les. 
+
+Les persones aspirants adjuntaran a la sol·licitud la documentació següent: 
+
+1. Còpia del Document Nacional d’Identitat o del passaport o del NIE. 
+
+2. Còpia de la titulació exigida per a participar en la convocatòria. 
+
+3. Informe de vida laboral, expedit per la Tresoreria General de la Seguretat Social i actualitzat al mes en què es publiqui la convocatòria. 
+
+4. Curriculum vitae. 
+
+5. Còpia del certificat de coneixement de la llengua catalana corresponent al nivell de suficiència (C1) o equivalent. 
+
+6. Còpia de la documentació acreditativa dels mèrits que hagin de sotmetre’s a valoració que hauran d’anar relacionats en la declaració responsable de l’annex IV. (Disponible a <u>https://www.sils.cat).</u> 
+
+Les persones aspirants que ja hagin aportat amb anterioritat a l’Ajuntament de Sils documentació referida als mèrits, que no requereixi actualització, no hauran d’aportar-la de nou, però sí que hauran d’indicar a la sol·licitud de manera expressa de quina documentació es tracta i en quin procediment i data es va aportar. 
+
+7. Declaració responsable de l’annex III emplenada i signada. 
+
+8. Rebut de pagament acreditatiu d’haver abonat a la Tresoreria municipal l’import dels drets d’examen. 
+
+9. Còpia del permís de conduir de classe B vigent. 
+
+10. Cal manifestar de manera expressa i sota la seva responsabilitat, que accepta que les notificacions o comunicacions derivades d’aquest procés de selecció que se li hagin d’efectuar es facin mitjançant correu electrònic a l’adreça electrònica indicada a la sol·licitud (cal aportar complimentada la declaració responsable de l’annex III). 
+
+11. Cal manifestar de manera expressa i sota la seva responsabilitat, que reuneixen tots i cadascun del requisits exigits en aquestes bases, i que les accepta íntegrament (cal aportar complimentada la declaració responsable de l’annex III). 
+
+Els mèrits relacionats es justificaran mitjançant còpies dels documents que els acreditin en format PDF. 
+
+## **_Setena.- Protecció de dades_**
+
+<!-- pàgina 7 -->
+
+En virtut de la normativa vigent en matèria de protecció de dades informem que les dades recavades durant aquest procés de selecció seran emprades exclusivament per gestionar aquest sota la base de legitimació del consentiment. En cap cas es comunicaran dades a tercers a excepció del seu nom i cognoms en el cas de ser seleccionat, en aplicació de la llei de transparència i en garantia dels principis de concurrència competitiva en l’administració pública. Les seves dades seran conservades fins que el tractament sigui legítim per la finalitat per la qual van ser recollides i segons la normativa d’arxius aplicable a la responsable. 
+
+Amb la formalització i presentació de la instància, la persona aspirant dona el seu consentiment al tractament de les dades de caràcter personal que són necessàries per a prendre part en la convocatòria i per a la resta de la tramitació del procés selectiu, així com a la publicitat d’aquestes dades d’acord amb la normativa vigent. 
+
+En qualsevol cas podrà exercir els drets d’accés, rectificació, supressió, limitació i de portabilitat de les dades mitjançant un escrit dirigit a Passeig dels Sants Cosme i Damià, 2 17410 – Sils (Girona) o posant-se en contacte amb el Delegat de Protecció de Dades a través del correu electrònic dpd@sils.cat. En tot cas, si ho considera, podrà presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades (www.apdcat.cat). 
+
+## **_Vuitena.- Admissió de les persones aspirants._** 
+
+Expirat el termini de presentació d'instàncies i fetes les comprovacions oportunes, la Junta de Govern Local aprovarà la llista provisional de persones admeses i excloses tot indicant, en aquest darrer cas, el motiu de l’exclusió. 
+
+Les persones excloses seran aquelles que no disposin i/o no acreditin les condicions i requisits per a participar a la convocatòria, o bé que hagin lliurat la sol·licitud fora de termini, o bé que no hagin abonat els drets d’examen. 
+
+Aquesta resolució, que es publicarà al tauler d’anuncis i a la Seu electrònica de l’Ajuntament de Sils, farà constar la designació nominal de les persones que constituiran el Tribunal Qualificador i el lloc, dia i hora de constitució d’aquest i d’inici del procediment selectiu. També es determinarà la llista de les persones no exemptes de la realització de la prova de coneixements de català. 
+
+La resolució també indicarà l’obertura d’un termini de 10 dies hàbils, a comptar des de l’endemà de la publicació del llistat provisional de persones admeses i excloses per a esmenar defectes, reclamar o recusar a persones del tribunal. L’esmena de defectes es farà mitjançant la presentació d’una instància dirigida a l’Ajuntament de Sils,  acompanyada de la documentació acreditativa, a través de qualsevol dels mitjans previstos a l’article 16.4 de la LPACAP.
+
+<!-- pàgina 8 -->
+
+Les al·legacions presentades seran resoltes en el termini màxim de trenta dies, a comptar des de l’endemà de la finalització del termini per a la seva presentació. Transcorregut aquest termini sense que s’hagi dictat resolució expressa, s’entendran desestimades. 
+
+En cas de no presentar-se al·legacions, o de ser desestimades, es considerarà elevada a definitiva la llista provisional de persones admeses i excloses, i no caldrà tornar-la a publicar. 
+
+En cas de presentar-se al·legacions, la Junta de Govern Local dictarà resolució tot aprovant la llista definitiva de persones admeses i excloses, amb les esmenes corresponents. Aquesta resolució contindrà els mateixos requisits que la llista provisional (lloc, data i hora del començament de la primera prova, persones aspirants que han de fer la prova de català i/o castellà, així com designació del tribunal qualificador i possibles assessors/es i/o observadors/es), i es publicarà al tauler d’anuncis i a la Seu electrònica de l’Ajuntament de Sils. 
+
+Els successius anuncis d’aquesta convocatòria es publicaran a l’e-tauler i a la plana web de l’Ajuntament de Sils. 
+
+Amb aquestes publicacions es consideraran realitzades les oportunes notificacions a les persones interessades. No obstant això, la publicació referida pot ser substituïda per una notificació personal a cadascuna de les persones aspirants, d’acord amb la legislació aplicable. 
+
+## **_Novena.- Tribunal qualificador._** 
+
+El tribunal qualificador seguirà les especificacions de l’article 60 del Reial decret legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’estatut bàsic de l’empleat públic, la Secció tercera de la LRJSP, i la seva composició vindrà determinada pel que estableix l’article 72 del Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del personal al servei dels ens locals (RPEL), i tindrà la composició següent: 
+
+- President: - El secretari de la corporació o persona en qui delegui. Vocals: - Un o una representant de l'Escola d’Administració Pública de Catalunya. 
+
+   - Dos persones funcionàries de la corporació 
+
+   - La cap de la brigada d’obres 
+
+- Secretari: - Una persona funcionària de la corporació. 
+
+La designació nominal del personal que composarà el tribunal inclourà la de les respectives persones suplents i es farà mitjançant la resolució de persones admeses i excloses indicada a la base vuitena. 
+
+El personal tècnic i el funcionari haurà de tenir la idoneïtat necessària en relació amb el tipus de places a proveir, i una titulació igual o superior a l’exigida per a cadascuna de les convocatòries.
+
+<!-- pàgina 9 -->
+
+La composició tendirà, en la mesura que sigui possible, a la paritat entre dona i home, i s’ajustarà als principis d’imparcialitat i professionalitat de les persones que la integren. 
+
+Per a la vàlida constitució de l’òrgan de selecció, als efectes de la celebració de les sessions i la presa d’acords, es requerirà l’assistència d’almenys la meitat de les persones que el composen, entre les quals la persona titular o suplent de la Presidència i de la Secretaria. Les decisions s’hauran d’adoptar per majoria. 
+
+La Presidència dirimirà els empats amb un vot de qualitat. El/la secretària donarà el suport administratiu necessari per al desenvolupament de les seves actuacions. 
+
+El personal d’elecció o designació política, el funcionariat interí, el personal laboral temporal i el personal eventual no podrà formar part dels òrgans de selecció. 
+
+La pertinença als òrgans de selecció serà sempre a títol individual i no podrà ser ostentada en representació o per compte d’altri. 
+
+L’òrgan de selecció haurà d’observar l’oportuna confidencialitat i el secret professional en tot el que fa referència a les qüestions tractades a les reunions que es duguin a terme. 
+
+Les persones del tribunal s’hauran d’abstenir d’intervenir en el procés selectiu, mitjançant notificació formal a la Presidència de la corporació, quan considerin que incorren en algunes de les causes que estableix l’article 23 i 24 de la LRJSP, i també en cas que hagin participat en la preparació prèvia d’alguna de les persones aspirants declarades admeses en els cinc anys immediatament anteriors a la convocatòria de proves selectives. 
+
+Les persones aspirants podran recusar les persones que composen el tribunal per les mateixes causes d’acord amb l’article 24 de la LRJSP, en un escrit raonat que hauran d’adreçar a la Presidència de la corporació, en el termini i amb els efectes que s’indiquen a la base vuitena. 
+
+En cap cas el tribunal no podrà aprovar ni declarar que ha superat les proves selectives un nombre d’aspirants superior al de les places convocades, excepte quan ho diguin les bases (art. 61.8 del Reial Decret Legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’estatut bàsic de l’empleat públic). 
+
+El tribunal podrà disposar la incorporació a les seves tasques en el procés selectiu de persones assessores especialistes per a aquells aspectes concrets del procés selectiu que requereixin especialització tècnica. La seva funció serà de mer assessorament, és a dir, que actuaran amb veu però sense vot, no podent participar en la presa de decisions del tribunal. Les persones assessores hauran de mantenir la confidencialitat en referència a les dades i assumptes sobre els quals tinguin coneixement a conseqüència de la seva col·laboració amb el tribunal.
+
+<!-- pàgina 10 -->
+
+Als efectes previstos en el Real Decret 462/2002, de 24 de maig, sobre indemnitzacions per raó del servei (BOE 30/05/02), el tribunal qualificador és classifica en la categoria primera. 
+
+L’òrgan de selecció està facultat per resoldre els dubtes o les discrepàncies que s’originin durant el desenvolupament del procés de selecció. 
+
+**_Desena.- Desenvolupament del procés selectiu per concurs oposició_** 
+
+Aquest procés de selecció, que té caràcter obert i ha de garantir la lliure concurrència i el dret a l'accés a l'ocupació pública d'acord amb els principis constitucionals d'igualtat, mèrit i capacitat, així com el de publicitat, es realitzarà mitjançant el sistema de concurs oposició. 
+
+La selecció pel sistema de concurs oposició consistirà en la valoració de les proves de la fase d’oposició i dels mèrits de la fase de concurs. 
+
+Les persones aspirants seran convocades per a la realització, si s’escau, de les diferents proves en crida única i hauran de presentar, a efectes d’identificació, l’original del DNI o document equivalent. La no compareixença d’un/a aspirant a qualsevol de les proves en el moment de dur-les a terme, llevat de casos de força major degudament justificats i valorats discrecionalment pel tribunal, determinarà la pèrdua del dret a participar en el mateix exercici quedant exclòs/a del procés selectiu. 
+
+En relació amb la fase d’oposició, l'ordre d'actuació de les persones aspirants per a aquelles proves que no puguin fer-se conjuntament es realitzarà per ordre ascendent de DNI. 
+
+Totes les proves de la fase d’oposició, inclòs el període de pràctiques, són obligatòries i eliminatòries, exceptuant l’entrevista personal que és obligatòria i no eliminatòria. 
+
+Les dues proves de la fase prèvia qualificaran les persones aspirants d’aptes o no aptes. Quedaran eliminades les persones aspirants qualificades com a no aptes 
+
+Les dues primeres proves de la fase d’oposició es puntuaran entre 0 i 15 punts. Quedaran eliminades les persones aspirants que obtinguin una qualificació inferior a 7,50 punts. 
+
+La tercera prova  de l’oposició es puntuarà entre 0 i 5 punts i no serà eliminatòria. 
+
+La qualificació del període de pràctiques serà d’apta o no apta. 
+
+Aquelles persones aspirants que no obtinguin una puntuació igual o superior a la mínima per superar la prova corresponent obtindran la qualificació de no aprovades i quedaran eliminades del procés selectiu, de la mateixa manera que les qualificades com a no aptes. 
+
+Conforme es vagin finalitzant, el tribunal publicarà les puntuacions de cadascuna de les proves de la fase d’oposició, amb indicació de la data, hora i lloc de celebració de la següent; la
+
+<!-- pàgina 11 -->
+
+valoració dels mèrits acreditats en la fase de concurs; i les puntuacions totals; a l’e-tauler i a la plana web de l’Ajuntament de Sils. 
+
+El compliment de les condicions i requisits exigits per poder participar en el procés selectiu s’entendrà que s’ha de produir dins del termini de presentació de sol·licituds i mantenir-se. Si el tribunal té coneixement que algun dels aspirants no reuneix íntegrament els requisits per participar en la convocatòria, en qualsevol moment del procés selectiu podrà proposar, amb audiència prèvia a la persona interessada, la seva exclusió i, si escau, es posaran en coneixement de les autoritats pertinents les inexactituds o falsedats comprovades als efectes pertinents. 
+
+El procés de selecció constarà de les següents fases: 
+
+Les persones aspirants seran convocades en crida única. Si una persona no es presenta a alguna de les proves quedarà eliminada del procés selectiu. 
+
+## **_1 Fase prèvia_** 
+
+## **_Coneixement de la llengua catalana :_** 
+
+Nivell intermedi de català (A2): Obligatòria i eliminatòria.  L’exercici serà qualificat com a apte o no apte. Les persones que obtinguin una qualificació de no apta quedaran excloses del procés selectiu. 
+
+La prova de català s’adequarà al que preveu el Decret 161/2002, d’11 de juny, sobre l’acreditació del coneixement del català i l’aranès en els processos de selecció de personal i de provisió de llocs de treball de les administracions públiques de Catalunya, en allò que l’hagi pogut modificar. 
+
+Es nomenarà una persona tècnica de normalització lingüística del Consorci per a la Normalització lingüística de la Selva com a òrgan competent per assessorar l’òrgan de selecció en la valoració de les proves. 
+
+Estaran exempts/es de les proves per valorar el coneixement del català: 
+
+a) Els/les aspirants que justifiquin amb els corresponents títols oficials que tenen el nivell exigit de català. Per determinar les equivalències dels títols oficials del Departament d’Ensenyament amb els certificats de la Junta Permanent de Català, a més del títol, i per acreditar que s’ha fet tota l’escolarització a Catalunya sense exempció de l’assignatura de llengua catalana, cal presentar un certificat expedit, a sol·licitud de la persona interessada, pel centre docent corresponent. 
+
+b) Els/les aspirants que hagin participat i obtingut plaça en processos anteriors de selecció de personal en aquest Ajuntament, en què hi hagués establerta una prova de català del mateix nivell o superior, o que hagin superat la prova esmentada.
+
+<!-- pàgina 12 -->
+
+Es podrà acreditar el nivell de català exigit en aquesta prova fins el mateix moment de la seva celebració. 
+
+## **_Coneixement de la llengua castellana:_** 
+
+Els coneixements de la llengua espanyola s’hauran d’acreditar per aquells/elles aspirants que no tinguin la nacionalitat espanyola. 
+
+De conformitat amb el que estableix el Decret 389/1996 de 2 de desembre, pel qual es regula l'accés dels ciutadans dels estats membres de la Unió Europea a la funció pública de la Generalitat, les persones aspirants admeses en el procés selectiu que no tinguin la nacionalitat espanyola han d'acreditar el coneixement de la llengua castellana, tant en expressió oral com en l'escrita. 
+
+Podran quedar exempts d'aquesta prova les persones aspirants que acreditin documentalment davant el Tribunal, estar en possessió d'un certificat conforme han cursat la primària, la secundària i el batxillerat a l'Estat Espanyol; del diploma bàsic d'espanyol com a llengua estrangera establert pel Reial Decret 862/1988 de 20 de juliol, modificat i completat pel Reial Decret 1/1992 de 10 de gener, o certificació acadèmica que acrediti totes les proves adreçades a l'obtenció d'aquest o del certificat d'aptitud en espanyol per a estrangers expedit pel les escoles oficials d'idiomes. 
+
+Aquesta prova es valorarà com a apta o no apta. Es obligatòria i eliminatòria, quedant exclosos/es del procés de selecció els/les aspirants que, no estant dintre del supòsit d’exempció degudament acreditats, no la superin. 
+
+Consistirà en una prova per valorar els coneixements de llengua castellana del nivell exigit a la convocatòria. 
+
+Els membres de l’òrgan de selecció disposaran de suport de personal tècnics per a la realització i correcció d’aquesta prova. 
+
+## **_2 Fase de l’oposició (màxim 30 punts)_** 
+
+Els exercicis de la fase d’oposició que tindran caràcter obligatori i eliminatori, seran els següents: 
+
+_<u>Primer exercici.- Exercici teòric tipus test (màxim 15 punts)</u>_ 
+
+Consisteix en respondre per escrit, en el termini d’1 hora, un qüestionari tipus test de 30 preguntes amb quatre respostes alternatives, de les quals només una és correcta, sobre el contingut de la part específica del temari de l'Annex I de les bases.
+
+<!-- pàgina 13 -->
+
+Es preveuen 2 preguntes addicionals de reserva que seran valorades en el cas que s'anul·li alguna de les 30 anteriors, per incorrecció en el seu plantejament, incorrecció de totes les respostes plantejades o correcció de més d'una. En aquests supòsits, s'inclourà, als efectes del càlcul de la qualificació resultant, una de les preguntes reserva. 
+
+Les respostes es qualificaran de la següent manera: 
+
+Resposta correcta: 0,50 punts. 
+
+Les persones aspirants que no assoleixin com a mínim 7,5 punts en aquesta prova quedaran eliminades del procés selectiu. 
+
+_<u>Segon exercici.- Exercici pràctic (màxim 15 punts)</u>_ 
+
+De caràcter obligatori i eliminatori. 
+
+Consistirà en la realització de diverses tasques pròpies del lloc de treball objecte de la convocatòria que inclouran la utilització de maquinària i eines. La durada màxima s’estableix en 1 hora. 
+
+Aquesta prova puntuarà de 0 a 15 punts. Quedaran eliminades les persones opositores que obtinguin una qualificació inferior a 5 punts 
+
+_<u>Tercer exercici.- Entrevista personal (màxim 5 punts)</u>_ 
+
+Es podrà realitzar una entrevista curricular, a criteri del Tribunal relacionada amb les funcions o tasques bàsiques i amb aspectes relacionats amb el currículum presentat. 
+
+El perfil de la persona seleccionada haurà de ser el d’una persona: 
+
+a) Amb capacitat organitzativa: tenir domini de tècniques de planificació, programació i disseny de programes i/o projectes, així com saber treballar amb un projecte ja definit de forma organitzada i seguir la pauta establerta. 
+
+b) Amb capacitat de realitzar diferents funcions. Ser multifuncional. 
+
+c) Amb capacitat social, comunicativa, relacional i personal: Ser capaç de treballar en equip i tenir coneixement de tècniques de formació d’equip i de dinàmica de grups, i ser una persona que té facilitat de relacionar-se amb les altres, amb una aptitud correcta i un llenguatge assertiu. Així com de generar vincles amb les persones. 
+
+d) Amb capacitat d’aprenentatge i desenvolupament personal. 
+
+La puntuació s’ha d’assignar d’acord amb el següent barem, per cada ítem:
+
+<!-- pàgina 14 -->
+
+||Puntuació assignada|
+|---|---|
+|S’adequaplenament alperfil assenyalat|5,00|
+|S’adequa al perfil descrit, malgrat que presenta aspectes<br>menys satisfactoris|2,50|
+|No s’adequa al perfil assenyalat i/o presenta clares<br>mancances tècniques|0,00|
+
+
+## **3** **_Fase de concurs.(màxim 10 punts)_** 
+
+Acabada la fase d’oposició, el tribunal valorarà els mèrits al·legats per les persones aspirants d’acord amb el barem següent: 
+
+## <u>a) Experiència laboral: (màxim 6,00 punts)</u> 
+
+**1** . Per serveis efectius prestats en lloc de treball de contingut tècnic i responsabilitat similars al de la plaça a cobrir (màxim 6,00 punts): 
+
+- A l’administració local: 0,10 punts per mes. 
+
+- A altres administracions públiques: 0,50 punts per any. 
+
+- A empreses privades o institucions sense ànim de lucre: 0,20 punts per any. 
+
+Per acreditar els serveis prestats al sector públic s’haurà d’aportar un certificat de serveis prestats emès per la Secretaria de l’Administració pública corresponent. Caldrà que els serveis prestats siguin en les categories pertanyents al grup AP. 
+
+D’acord amb l’article 15 del Decret 214/1990, de 30 de juliol, pel que s’aprova el Reglament del personal al servei de les entitats locals, no es valoraran com a experiència professional els serveis prestats en qualitat de personal eventual a les administracions públiques. Tampoc no computaran com a mèrit les activitats realitzades en condició de becari i voluntari, per no tractar-se d’una ocupació laboral pròpiament dita. 
+
+Els serveis prestats a l’empresa privada, s’hauran d’acreditar mitjançant el contracte de treball i /o document complementari de les tasques realitzades i el certificat de vida laboral. Enlloc del contracte de treball també podrà presentar-se un certificat emès per l’empresa on consti la categoria i les funcions del lloc de treball exercit. 
+
+Els contractes a temps parcial es computaran en funció de les hores totals treballades. 
+
+## <u>b) Mèrits acadèmics o altres mèrits (màxim 4,00 punts):</u> 
+
+**1.-** Cursos i seminaris de formació realitzats en centres oficials  directament relacionats amb les funcions a desenvolupar:  (màxim 2 punts) 
+
+`o` Per cursos de fins a 30 hores .................. 0,20 punts per curs.
+
+<!-- pàgina 15 -->
+
+`o` Per cursos d’entre 31 i 60 hores ............. 0,30 punts per curs. `o` Per cursos de més de 60 hores ............... 0,50 punts per curs. 
+
+- **2.-** Titulacions acadèmiques (màxim 1 punts): 
+
+   - ESO ..... 0,50 punts 
+
+   - Batxiller o cicle formatiu de grau mig ... 0,75 punt 
+
+   - Diplomatura.... 1 punt 
+
+En aquest apartat únicament es valora la titulació més alta 
+
+- **3.-** Altres mèrits: 
+
+- Acreditacions ACTIC (màxim 1 punt): 
+
+- Nivell bàsic: 0,25 punts 
+
+- Nivell mig: 0,75 punts 
+
+- Nivell avançat: 1,00 punt 
+
+Els justificants dels cursos de formació hauran d’especificar la seva durada en hores i si han estat o no amb aprofitament. Si el certificat no especifica la durada, es valorarà amb la puntuació mínima prevista. 
+
+La valoració dels mèrits en tot cas no poden superar un terç del valor total del punts en el total de les proves. 
+
+Les persones aspirants que ja hagin aportat amb anterioritat a l’Ajuntament de Sils documentació referida als mèrits, que no requereixi actualització, no hauran d’aportar-la de nou, però sí que hauran d’indicar a la sol·licitud de manera expressa de quina documentació es tracta i en quin procediment i data es va aportar. 
+
+## **_Onzena.- Qualificació definitiva i llista de persones aprovades_** 
+
+La qualificació de cada persona aspirant vindrà determinada per la suma de les puntuacions obtingudes en les fases d’oposició i de concurs. 
+
+En cas d’empat, l’ordre s’establirà atenent  la persona que hagi obtingut major puntuació en la fase d’oposició. I si tot i així es manté l’empat, es tindrà en compte la major puntuació en la fase de concurs. 
+
+Finalitzat el procés selectiu, el tribunal farà públics els resultats a la seu electrònica de l’ajuntament i al tauler d'edictes mitjançant una llista ordenada, per ordre de puntuació obtinguda, de major a menor.
+
+<!-- pàgina 16 -->
+
+L’òrgan de selecció efectuarà la proposta de contractació a favor de qui hagi obtingut major puntuació. En tot cas, el nombre de persones seleccionades no podrà sobrepassar el nombre de places convocades (una). 
+
+## **_Dotzena.- Presentació de documents._** 
+
+Un cop establerta la puntuació final, el Tribunal publicarà al tauler d’edictes de l’Ajuntament i a la seu electrònica la llista de persones aprovades per ordre de puntuació, tot elevant aquesta relació a l’Alcaldia com a proposta de contractació que tindrà caràcter vinculant. 
+
+A partir de l’endemà de la publicació dels resultats finals la persona aspirant proposada haurà de presentar a Recursos Humans, en un termini màxim de 10 dies naturals, la documentació original o fotocòpia compulsada acreditativa dels requisits exigits que es detallen a la base quarta, i dels mèrits al·legats i valorats en la fase de concurs, que seran els següents: 
+
+a) DNI vigent o, en cas de no tenir la nacionalitat espanyola, del document oficial acreditatiu de la nacionalitat. 
+
+b) Certificat acreditatiu de coneixements de la llengua catalana (nivell A2), i de la llengua castellana si s’escau. 
+
+c) Mèrits: certificats i diplomes acreditatius dels mèrits valorats pel tribunal. 
+
+d) Certificat mèdic que acrediti l’aptitud i la capacitat funcional per al desenvolupament de les tasques pròpies de la plaça a cobrir. En el cas de les persones aspirants amb condició de discapacitació reconeguda que hagin estat proposades, caldrà aportar un certificat mèdic de l’Institut Català d'Assistència i Serveis Socials (ICASS) on consti el grau de disminució i un certificat de la Generalitat de Catalunya segons el qual pot desenvolupar les funcions del lloc de treball. 
+
+Si alguna persona no presentés l’esmentada documentació dins del termini fixat, o no reunís els requisits exigits, no podrà incorporar-se i la seva contractació quedarà anul·lada, raó per la qual perdrà tots els drets inherents a la convocatòria. També perdrà tots els drets inherents a la convocatòria la persona aspirant que hagi incorregut en falsedat en la sol·licitud. 
+
+Qui tingui la condició d’empleat públic restarà exempt de justificar les condicions i els requisits ja acreditats i que no requereixin actualització. En aquest cas, caldrà indicar de forma expressa de quina documentació es tracta i en quin procediment es va aportar. Únicament caldrà acreditar la seva condició i altres circumstàncies de les quals la corporació no tingui constància. 
+
+En el cas de les situacions descrites en els dos apartats anteriors, així com en el cas de renúncia de la persona aspirant proposada, l’òrgan competent cridarà la següent persona de la llista proposada per l’òrgan de selecció que hagi superat les proves selectives per tal que continuï en el procés selectiu, qui haurà d'aportar la documentació abans esmentada.
+
+<!-- pàgina 17 -->
+
+## **_Tretzena.- Contractació com a personal laboral i període de prova._** 
+
+Finalitzat el període de presentació de documents, l’alcalde, a la vista de la proposta de l’òrgan de selecció i de la documentació presentada per la persona aspirant, resoldrà la contractació en el termini màxim d’un mes. 
+
+La persona proposada per la seva contractació haurà d’estar en disposició d’incorporar-se a les seves funcions el dia que se la convoqui per fer-ho, o en un termini màxim de 15 dies naturals des de la data de la resolució de la contractació, llevat de causa de força major documentada fefaentment. 
+
+Les persones proposades que injustificadament no prenguin oportunament possessió del càrrec, seran declarades cessades amb pèrdua de tots els drets derivats del procés de selecció i de la subsegüent contractació. 
+
+Els acords de contractació podran ser impugnats per les persones interessades en via contenciosa administrativa. 
+
+La contractació inclourà un període de prova de 3 mesos, que es realitzarà sota la supervisió d’un tutor/a designat per l’Alcaldia, que serà la persona responsable de supervisar el treball de la persona aspirant. Aquest període exigeix la realització efectiva d’un mínim del 90% del temps establert. En cas de no haver-se pogut completar aquest període per causes degudament justificades, mitjançant decret de l’Alcaldia es prorrogarà, fins a completar el període mínim fixat. 
+
+El període de pràctiques es valorarà per la persona tutora així com per la persona responsable del servei, mitjançant informe raonat proposant la qualificació com a apte o no apte de la persona aspirant. 
+
+Aquest informe haurà de considerar diversos factors conductuals com són: 
+
+a) La formació per al desenvolupament del lloc de treball, i la seva aplicació a les tasques a desenvolupar. 
+
+b) La competència pràctica, manifestada en la realització de les tasques del lloc de treball i la capacitat d’introduir millores en la seva organització. 
+
+c) La col·laboració en vers el treball, disposició en l’acompliment, relació integració en equips de treball, i amb la resta de treballadors. 
+
+d) La responsabilitat, i capacitat d’assumir i dur a termes les tasques encomanades i acceptació dels resultats del treball. 
+
+e) La iniciativa i capacitat de donar resposta a les exigències habituals i imprevistes en el lloc de treball. 
+
+f) L’eficàcia. Nivell de dedicació efectiva al compliment de les funcions i tasques, així com la rapidesa en la seva execució.
+
+<!-- pàgina 18 -->
+
+Si la persona aspirant no supera el període de prova establert, serà declarada no apte per resolució motivada de l’Alcaldia, i previ tràmit d’audiència, causarà baixa per no superació del període de prova. 
+
+El període de prova quedarà convalidat si la persona ja hagués cobert un lloc de treball del mateix cos, escala i amb les mateixes funcions a la corporació, durant un període mínim igual a l’establert per aquest període a les presents bases. Si el període cobert en el lloc de treball hagués estat inferior al del període de pràctiques establert a les bases, aquest es realitzaria només per la diferència. 
+
+## **_Catorzena.- Borsa de treball_** 
+
+Es constituirà la borsa de treball d’acord amb la llista de persones aprovades per cobrir temporalment les vacants i/o substitucions que es puguin originar durant el termini de dos anys des de la fi del concurs oposició, sempre que les places estiguin vacants per alguna de les circumstàncies previstes a l’article 10 del Reial decret legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el text refós de la Llei de l’estatut bàsic de l’empleat públic.  Podrà prorrogar-se expressament per Resolució de l’Alcaldia la seva vigència, per causes d’interès públic, segons necessitats de la corporació. Exhaurida la seva vigència, les persones aspirants incloses decauran en tots els seus drets derivats de la superació del procés de selecció. 
+
+L’ordre de la borsa i de crida serà d’acord amb la major puntuació obtinguda en el concursoposició. 
+
+En cas d’empat, l’ordre s’establirà atenent, en primer lloc, a la persona aspirant que hagi obtingut la puntuació més gran en la fase d’oposició i si persisteix l’empat s’establirà en primer lloc la persona que hagi obtingut major puntuació a la tercera prova teòric-pràctica de la fase d’oposició. 
+
+Si les persones integrants de la borsa de treball refusen una oferta feta per l’Ajuntament de Sils, passaran a l’últim lloc de la llista, excepte causa degudament justificada. La puntuació final i la llista de persones aprovades es publicarà a l’e-tauler i a la pàgina web de l’ajuntament, seu electrònica http://www.sils.cat/seu-electronica/tauler-danuncis/. 
+
+La persona aspirant a contractar temporalment haurà de presentar al Departament de Recursos Humans de l’Ajuntament de Sils els originals o les fotocòpies compulsades dels documents referenciats a la base dotzena en el termini de 5 dies hàbils. 
+
+La persona proposada pot quedar exempta de justificar documentalment els requisits comuns, si es donen els següents 2 supòsits: 
+
+- Que tingui la condició d’empleat públic i que els requisits que va haver de presentar en el seu dia no requereixin actualització.
+
+<!-- pàgina 19 -->
+
+Únicament haurà de presentar un certificat de l'organisme que custodiï el seu expedient personal i acreditar la seva condició d’empleat públic i les altres circumstàncies de les quals no hi hagi constància. 
+
+- Que la informació que es sol· licita ja estigui en poder de l’Ajuntament de Sils. 
+
+En aquest supòsit, la persona proposada ha d’expressar per escrit que els documents dels quals parlem siguin aportats pel mateix Ajuntament de Sils. 
+
+Ha d’indicar expressament el procés selectiu concret i l’any en què es va convocar, i en el qual va aportar la documentació o informació referida. 
+
+Si dins del termini esmentat la o l’aspirant proposat no presenta la documentació o no reuneix els requisits comuns exigits, no podrà ser contractat/da i quedaran anul·lades totes les seves actuacions, sens perjudici de la responsabilitat en què puguin haver incorregut per falsedat, anul·lació o renúncia voluntària. 
+
+En aquest cas es recorrerà a la següent persona de la llista de la borsa. 
+
+Per tal que la persona a nomenar tingui cabuda en la plaça convocada a conseqüència de l'esmentada falsedat, anul·lació o renúncia voluntària de la o de l’anterior aspirant proposat/da, haurà d'aportar la mateixa documentació abans esmentada. 
+
+Si escau, la documentació que es presenti en llengua estrangera ha d'anar acompanyada de la corresponent traducció jurada. 
+
+Exhaurit el període de presentació de documents, i en el termini d'1 mes, l’alcalde-president de l’Ajuntament de Sils contractarà temporalment la o l’aspirant de la llista de la borsa. 
+
+## **_Quinzena.- Cessament del personal._** 
+
+El cessament del personal contractat es produirà quan concorrin les causes assenyalades a la legislació vigent. 
+
+## **_Setzena.- Vinculació de les bases, recursos i incidències._** 
+
+Aquestes bases vinculen a l’Ajuntament, a l’òrgan tècnic de selecció i a les persones participants en les proves selectives. 
+
+La convocatòria, les seves bases, les actuacions del tribunal i tots els actes administratius que se’n derivin, podran ser impugnats per les persones interessades en els casos i en les formes establertes per la Llei 39/2015, d’1 d’octubre. 
+
+Els tribunals estan facultats per resoldre les reclamacions que se’ls puguin presentar contra els seus actes de tràmit no qualificats, i els dubtes o discrepàncies que s’originin durant el desenvolupament dels procediments de selecció i podran disposar la realització de proves addicionals, no previstes en aquestes bases per tal de resoldre possibles situacions d’empat en
+
+<!-- pàgina 20 -->
+
+## la qualificació definitiva dels aspirants. 
+
+Contra les resolucions i els actes de tràmit dels òrgans competents, que posin fi a la via administrativa, si aquests actes decideixen directament o indirectament els fons de l’assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, les persones interessades podran interposar, d’acord amb els articles 123 i 124 de la Llei 39/2015, d’1 d’octubre, potestativament, recurs de reposició en el termini d’un mes a comptar a partir de l’endemà de la seva publicació o notificació, davant el mateix òrgan que els hagi dictat, o bé, di rectament, recurs contenciós administratiu, d’acord amb l’article 46 de la Llei 29/1988, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa, en el termini de dos mesos a comptar a partir de l’endemà de la seva publicació o notificació, davant del Jutjat Contenciós Administratiu de Girona. 
+
+Les resolucions i els actes de tràmit qualificats del tribunal, que no posen fi a la via administrativa, si aquests últims decideixen directament o indirectament el fons de l’assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, poden ser recorreguts en alçada davant l’Alcaldia en el termini d’un mes. Els tribunals i òrgans de selecció del personal al servei de l’Ajuntament de Sils es consideren dependents de l’Alcaldia. 
+
+Contra aquestes bases, que posen fi a la via administrativa, podrà interposar-se alternativament, o recurs de reposició potestatiu, en el termini d’un mes a comptar des del el dia següent de la seva publicació o notificació, davant de la Junta de Govern Local d’aquest Ajuntament, de conformitat amb els articles 123 i 124 de la Llei 39/2015, d’1 d’octubre, o recurs contenciós administratiu, davant dels Jutjats del Contenciós Administratiu de Girona en el termini de dos mesos a comptar des del dia següent de la seva publicació o notificació, de conformitat con l’article 46 de la Llei 29/1988, de 13 de juliol. 
+
+Igualment les persones interessades poden interposar qualsevol altre recurs que cons iderin convenient per a la defensa dels seus interessos. 
+
+## **_Dissetena.-  Règim jurídic supletori._** 
+
+En tot allò que no estigui previst en aquestes bases regirà allò que determinin les normes vigents d’aplicació directa o supletòria a tots els processos selectius de l’administració local.
+
+<!-- pàgina 21 -->
+
+# **ANNEX I: TEMARI** 
+
+Tema 1. El municipi. Elements. Estructura organitzativa bàsica de l’Ajuntament de Sils. 
+
+- Tema 2. Coneixement del municipi de Sils. Xarxa viària i vies principals. 
+
+- Tema 3. Els equipaments municipals de Sils. 
+
+- Tema 4. Principals serveis i infraestructures municipals de Sils: ubicació i característiques, serveis que presta. 
+
+Tema 5. El manteniment de les vies públiques: senyalització d’abalisament per obres a la via pública, voreres, paviments, calçades, xarxes de serveis. 
+
+- Tema 6. Coneixements sobre el manteniment d’edificis, instal·lacions i via pública. 
+
+Tema 7. Coneixements d’eines i materials propis de neteja, paleta, jardineria, pintura, lampisteria, fusteria, electricitat. 
+
+Tema 8. Coneixements bàsics en jardineria: poda i manteniment de gespa, eines de jardineria. Coneixement de les espècies d’arbrat i plantes més utilitzades en jardineria al municipi. 
+
+Tema 9. Tractaments fitosanitaris: emmagatzematge de productes i senyalització d’actuacions. 
+
+Tema 10. L’aigua. Rec de les plantes. El rec segons l’època de l’any i el tipus de plantes. Sistemes de rec en les zones verdes.
+
+<!-- pàgina 22 -->
+
+Tema 11. Senyalització viària horitzontal i vertical: tipus i criteris d’implantació, tipus de pintures i sistemes d’aplicació, eines i maquinària per col·locació de senyals. Tema 12. Xarxa de clavegueram del municipi. Tasques de manteniment del clavegueram. Gestió d'un embós de la xarxa general de clavegueram, detectat a un local o habitatge. 
+
+Tema 13. Pautes generals per a la senyalització de petites obres de manteniment de la via pública. Treballs previs a l’execució de la reparació referents a la seguretat dels vianants. Criteris generals de treball i senyalització. 
+
+Tema 14. Tradicions i festes locals de Sils. Organitzacions de festes, actes. Suport a activitats culturals, cíviques, esportives i similars. 
+
+Tema 15. Muntatge i desmuntatge d’infraestructures per a la realització de festes populars i altres esdeveniments. 
+
+Tema 16. Normes de prevenció de riscos laborals i de seguretat en el treball. La Llei 31/1995, de prevenció de riscos laborals: articles 4,14,15, 17, 18, 19, 20, 22 i 29. Tema 17. Drets i deures dels/les empleats/des públics/públiques. 
+
+# **ANNEX II** 
+
+<u>SOL·LICITUD D’ADMISIÓ A CONVOCATÒRIES DE SELECCIÓ DE PERSONAL</u> 
+
+|**DADES DEL SOL·LI**|**CITANT**|||
+|---|---|---|---|
+|**NOM I COGNOMS**||**N.I.F.**||
+|**ADREÇA**|**CODI POSTAL**|**LOCALITAT**|**PROVÍNCIA**|
+|**MÒBIL**|**CORREU ELECTRÒNIC**|||
+|**DADES DE LA PER**|**SONA REPRESENTANT**|||
+|**NOM I COGNOMS**||**N.I.F.**||
+
+<!-- pàgina 23 -->
+
+|**ADREÇA**|**CODI POSTAL**|**LOCALITAT**|**PROVÍNCIA**|
+|---|---|---|---|
+|**Nº**<br>**Inscripció**<br>**REPRESENTA**<br>**MÒBIL**|**CORREU ELECTR**|**ÒNIC**||
+
+
+*Per formular sol·licituds, presentar declaracions responsables o comunicacions, interposar recursos, desistir d’accions i renunciar a drets en nom d’una altra persona, **haurà d’acreditar-se la representació,** de conformitat amb l’indicat en l’article 5 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú. Aquest Ajuntament posa la vostra disposició la plataforma **REPRESENTA** que permet realitzar l’atorgament de forma electrònica 
+
+|**DADES DE LA NOTIFICACIÓ**||
+|---|---|
+|**PERSONA A NOTIFICAR**|**MITJÀ PREFERENT DE NOTIFICACIÓ**|
+|o Sol·licitant|o Notificació postal|
+|o Representant|o Notificació electrònica|
+
+
+|**INFORMACIÓ DE LA CO**|**NVOCATÒRIA**||||
+|---|---|---|---|---|
+|**TIPUS DE CONVOCATÒRIA**||**SISTEMA DE S**|**ELECCIÓ**||
+|Oferta<br>pública<br>de<br>treball|Altres<br>processos<br>de<br>selecció|Lliure|Promoció interna|Altres|
+|**NUMERO BOP CONVOCATÒR **|**IA**<br>**DENOMINACIÓ DE LA**|**PLAÇA QUE ES**|**CONVOCA**||
+
+
+|**FORMACIÓ**|||
+|---|---|---|
+|**Títol acadèmic oficial exigit a la convocatòria**|**Centre d’expedició**|**Any**|
+
+
+|**Nivell de català: manifesto,**|
+|---|
+|Que aporto el certificat acreditatiu del nivell de català que es requereixen a les bases|
+|Que no tenint cap certificat que acrediti el nivell de català requerit, opto per realitzar la prova corresponent|
+|Que<br>en<br>data<br>he superat la prova de català del mateix nivell en la convocatòria:|
+
+
+### **Nivell de castellà: manifesto,** 
+
+Que compleixo els requisits descrits a les bases i per tant no he de realitzar la prova de coneixement de castellà Que no compleixo els requisits descrits a les bases i per tant he de realitzar la prova de coneixement de castellà 
+
+## Per tot això,
+
+<!-- pàgina 24 -->
+
+### **EXPOSO:** 
+
+Que conec i accepto les bases de la convocatòria i reuneixo totes i cadascuna de les condicions i circumstàncies per participar en el procediment selectiu i declaro que són certs cada una de les dades que consignen i que compleixo les condicions exigides per treballar a l’Administració Pública i els senyalats específicament en la convocatòria abans esmentada. 
+
+### **DEMANO:** 
+
+Se m’admeti en la convocatòria que es refereix aquesta sol·licitud. 
+
+
+<!-- Start of picture text -->
+Documentació que s’adjunta:<br>-<br>-<br>-<br>-<br>-<br>-<br><!-- End of picture text -->
+
+<!-- pàgina 25 -->
+
+En l’exercici de l’article 28.2 de la llei 39/2015 pot exercitar el seu dret d’oposició a les consultes indicades. L’Ajuntament només consultarà les dades necessàries indicades a les bases corresponents. 
+
+|**Com**|**sol·licitant identificat en aque**|**sta sol·li**|**citud m’oposo a la consulta de:**|
+|---|---|---|---|
+|-|Títols universitaris i no universitaris||MINISTERI D’EDUCACIÓ|
+|-|Permís de conduir||DIRECCIÓGENERAL DE TRÀFIC|
+|-|Certificat negatiu de delictes sexuals||REGISTRE CENTRAL DE DELINQÜENTS SEXUALS|
+|-|Certificat<br>de<br>reconeixement<br>d’un<br>discapacitat|grau de|DEPARTAMENT DE DRETS SOCIALS|
+|-|Consulta de dades d’identitat||DIRECCIÓGENERAL DE LA POLICIA|
+
+
+<!-- Start of picture text -->
+Informació sobre dades i documents<br>M’oposo a que l’administració consulti i/o obtingui dades i documents d’altres ens públics relacionats amb<br>aquesta sol·licitud<br>Documentació concreta a la que s’oposa<br>-<br>-<br>-<br>Motiu de la oposició a presentar la documentació (opcional)<br>En cas d’oposició, haurà d’aportar la documentació necessària per a que l’Ajuntament de Sils pugi conèixer que<br>concorren els requisits establerts en aquest procediment o, en el cas contrari, no es podrà estimar la seva sol·licitud<br><!-- End of picture text -->
+
+La qual cosa espera obtenir. 
+
+<u>Informació bàsica de protecció de dades personals</u> 
+
+_Responsable del tractament:_ Ajuntament de Sils. 
+
+_Finalitat_ : Facilitar el desenvolupament de la gestió de manera eficaç i eficient del personal de l’Ajuntament de Sils. 
+
+_Legitimació_ : compliment d’obligació legal. 
+
+_Destinataris_ : Altres administracions públiques per a garantir la intercomunicació i coordinació de registres. _Drets de les persones interessades:_ es poden exercir els drets d’accés, rectificació, supressió, oposició al tractament i sol·licitud de la limitació del tractament adreçant-se a l’Ajuntament de Sils. 
+
+> Trobareu informació addicional sobre protecció de dades a <u>www.sils.cat.</u> 
+
+Il·lustríssim Sr. Alcalde – President de l’Ajuntament de Sils 
+
+Signat a , en data
+
+<!-- pàgina 26 -->
+
+## **DOCUMENTACIÓ A ADJUNTAR** 
+
+1. Document Nacional d’Identitat o del passaport o del NIE. 
+
+2. Titulació exigida per a participar en la convocatòria. 
+
+3. Informe de vida laboral, expedit per la Tresoreria General de la Seguretat Social i actualitzat al mes en què es publiqui la convocatòria. 
+
+4. Curriculum vitae. 
+
+5. Certificat de coneixement de la llengua catalana corresponent al nivell de suficiència (C1) o equivalent. 
+
+6. Documentació acreditativa dels mèrits que hagin de sotmetre’s a valoració que hauran d’anar relacionats en la declaració responsable de l’annex IV. (Disponible a <u>https://www.sils.cat).</u> 
+
+7. Declaració responsable de l’annex III emplenada i signada. 
+
+8. Rebut de pagament acreditatiu d’haver abonat a la Tresoreria municipal l’import dels drets d’examen. 
+
+9. Còpia del permís de conduir de classe B vigent. 
+
+10. Cal manifestar de manera expressa i sota la seva responsabilitat, que accepta que les notificacions o comunicacions derivades d’aquest procés de selecció que se li hagin d’efectuar es facin mitjançant correu electrònic a l’adreça electrònica indicada a la sol·licitud (cal aportar complimentada la declaració responsable de l’annex III). 
+
+11. Cal manifestar de manera expressa i sota la seva responsabilitat, que reuneixen tots i cadascun del requisits exigits en aquestes bases, i que les accepta íntegrament (cal aportar complimentada la declaració responsable de l’annex III).
+
+<!-- pàgina 27 -->
+
+# **<u>ANNEX III: DECLARACIÓ RESPONSABLE</u>** 
+
+|**DADES DEL COMUNICANT**||||
+|---|---|---|---|
+|**NOM COMPLET**||**N.I.F.**||
+|**NOM SENTIT**<sup>**~~1~~**</sup>||||
+|**ADREÇA**|**CODI POSTAL**|**LOCALITAT**|**PROVÍNCIA**|
+|**DENOMINACIÓ DEL PROCÉS SELECTIU**||||
+
+
+> ~~1~~ Aquest espai s’ha emplenar en cas que la persona trans (transgènere, transexual) s’identifiqui amb el nom sentit d’acord amb la targeta sanitària expedida per CatSalut. 
+
+Per tal de donar compliment a la base QUARTA, apartats c), i d) i SISENA punts 10) i 11), sota la meva responsabilitat, **DECLARO** : 
+
+- 1- No patir cap malaltia o limitació en la meva capacitat física, psíquica o sensorial que impedeixi o sigui incompatible amb l’exercici normal de les corresponents funcions del lloc de treball d’aquest procés de selecció. 
+
+- 2- No haver estat separat/da, per resolució disciplinària ferma, del servei de qualsevol de les administracions públiques, ni trobar-me inhabilitat/da, per sentència ferma, per a l’exercici de les funcions públiques, ni haver estat acomiadat disciplinàriament a l’àmbit del sector públic. 
+
+- 3- Que accepto que les notificacions o comunicacions derivades d’aquest procés de selecció que se m’hagin d’efectuar es facin mitjançant correu electrònic a l’adreça electrònica indicada a la sol·licitud. 
+
+- 4- Que reuneixo tots i cadascun del requisits exigits en aquestes bases i que les accepto íntegrament. 
+
+<u>Informació bàsica de protecció de dades personals</u> 
+
+_Responsable del tractament:_ Ajuntament de Sils. 
+
+_Finalitat_ : Facilitar el desenvolupament de la gestió de manera eficaç i eficient del personal de l’Ajuntament de Sils. 
+
+_Legitimació_ : compliment d’obligació legal. 
+
+_Destinataris_ : Altres administracions públiques per a garantir la intercomunicació i coordinació de registres. _Drets de les persones interessades:_ es poden exercir els drets d’accés, rectificació, supressió, oposició al tractament i sol·licitud de la limitació del tractament adreçant-se a l’Ajuntament de Sils. 
+
+> Trobareu informació addicional sobre protecció de dades a <u>www.sils.cat.</u> 
+
+Il·lustríssim Sr. Alcalde – President de l’Ajuntament de Sils 
+
+Signat a , en data
+
+<!-- pàgina 28 -->
+
+# **<u>ANNEX IV: RELACIÓ DE MÈRITS</u>** 
+
+|**DADES DEL COMUNICANT**||
+|---|---|
+|**NOM**|**N.I.F.**|
+|**PROCÉS SELECTIU**|**DATA DE LA CONVOCATÒRIA**|
+|**MÒBIL**<br>**CORREU ELECTRÒNIC**||
+
+
+|**MÈRITS ACADÈMICS I AL**<br>|**TRES MÈRITS:**<br>||||
+|---|---|---|---|---|
+|**NOM DEL CURS**<br>**TOTAL PUNTS ACONSEGUITS**|**CENTRE / ESCOLA**|**DATA**|**HORES**<br>**CERTIFICADES**|**PUNTUACIÓ**|
+
+<!-- pàgina 29 -->
+
+|**EXPERIÈNCIA LABORAL**<br>|**SECTOR PÚBLIC:**||||
+|---|---|---|---|---|
+|**NOM ADMINISTRACIÓ**<br>**TOTAL PUNTS ACONSEGUITS**|**CATEGORIA I BREU**<br>**DESCRIPCIÓ DE LES**<br>**TASQUES REALITZADES**|**PERÍODE**|**TOTAL MESOS**|**PUNTUACIÓ**|
+
+<!-- pàgina 30 -->
+
+|**EXPERIÈNCIA LABORAL**|**SECTOR PRIVAT:**||||
+|---|---|---|---|---|
+|**RAÓ SOCIAL**<br>**TOTAL PUNTS ACONSEGUITS**|**CATEGORIA I BREU**<br>**DESCRIPCIÓ DE LES**<br>**TASQUES REALITZADES**|**PERÍODE**|**TOTAL MESOS**|**PUNTUACIÓ**|
+
+<!-- pàgina 31 -->
+
+<u>Informació bàsica de protecció de dades personals</u> _Responsable del tractament:_ Ajuntament de Sils. 
+
+_Finalitat_ : Deixar constància de les entrades i sortides de documents, identificació de persones remitents o destinatàries, còmput de terminis a efectes de compliment de les obligacions establertes a cada procediment i seguiment de les actuacions. _Legitimació_ : compliment d’obligació legal. 
+
+_Destinataris_ : Altres administracions públiques per a garantir la intercomunicació i coordinació de registres. _Drets de les persones interessades:_ es poden exercir els drets d’accés, rectificació, supressió, oposició al tractament i sol·licitud de la limitació del tractament adreçant-se a l’Ajuntament de Sils. 
+
+> Trobareu informació addicional sobre protecció de dades a <u>www.sils.cat.</u> 
+
+Il·lustríssim Sr. Alcalde – President de l’Ajuntament de Sils 
+
+Signat a , en data 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Eduard Colomé Ribas - DNI  (TCAT) en data 19/03/2024
+

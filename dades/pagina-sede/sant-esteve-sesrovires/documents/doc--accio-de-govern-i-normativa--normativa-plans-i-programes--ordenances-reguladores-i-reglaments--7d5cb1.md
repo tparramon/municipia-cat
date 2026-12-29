@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "ANNEX2_Informe econ"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/3b77c599-605f-441b-933d-993d93b017f4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJttfI5L_guRxYjWhHUVVStjAlCpgt9d5a10cX9mok5zZd5UC89zDCvgwakBUO14942xBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpUE8M4oO0jJBXa_keZyvJNN4K1knLnbyKtuxMHoV-cGTZDqylEFKj6HWlGoE2eU8WxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 15
 paraules: 2874
 extraccio: "text-natiu"

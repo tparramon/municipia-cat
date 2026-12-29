@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0147 [DECRET ALCALDIA (regidories)]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/6990ff28-5f57-4765-9899-59a64ba49180"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi_QUeVtAXjOV8jfQ8VjnifO4eiueGREyYcCYO2-HaeumEhrYpF737zXit_XrVjW_mxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgnw9EI13bYPiuPiOGTHbgR4ZC2dTeRnbxiD6FaxU0a_z8meaqzu8KTlS0ZhkS-VImxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 13
 paraules: 4151
 extraccio: "text-natiu"

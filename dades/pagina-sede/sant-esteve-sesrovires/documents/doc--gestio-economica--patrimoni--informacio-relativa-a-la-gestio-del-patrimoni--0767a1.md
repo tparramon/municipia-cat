@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "JI08-2018 - exp 416-2018 - Segregació Jardins Ajuntament"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/dbf9bb6d-9b8d-44dc-b1fc-2518ebfd5919"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsTQs18tj66qQp2-R7ogrft2Zrkv3HFsk3ztFohv2hwETBVmS97e7Q8PMU6cSCCxQmxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJll3vvwcCEnaZjqOTZ0DeVCvbZcWjOYTBNCLlOkt89AbsiGgS0fj-dG-eFzS71pjI2xBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 22
 paraules: 6195
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Enric Carbonell"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e692e46a-86cc-47bb-b8e0-17110e458519"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsu1bHM1-WqzJ1fg_Glqx9SEJhBZoaDP1znSUCFmcrtQDETos-OMQIL7dXZj8fY_fWxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqwiBkVA57Yt53j9LIO4OdICXAUqV8NQKgT7VL1pxBO_j6VMPPy7KKoNfqgYJ3dG-2xBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 209
 extraccio: "text-natiu"

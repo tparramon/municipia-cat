@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT_Establiment servei PdC_rev3"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/88787fd8-9f81-4061-b062-7530aee78d42"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtzTYcB4qX4ff5Ji1iqs3NQ72TtY6Y-H7sJpyPGAMwUjxaYztYAB8YHgwqLXKZcY6GxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpR1KtZGpnKi5diC_L1GGEsbhSuVreVn8PhVoQYxxXg5YJ-QbRSyfCnWd4dn3uYkQmxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 9
 paraules: 2833
 extraccio: "text-natiu"

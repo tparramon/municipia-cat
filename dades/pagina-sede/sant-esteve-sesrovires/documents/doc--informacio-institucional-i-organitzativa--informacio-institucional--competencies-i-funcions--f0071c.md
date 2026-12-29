@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "PB-PE_PistaFrancescCastellet_Visats"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/35057036-3b06-474d-b494-0c4795126368"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi_J4fVD5pa_kSV05QRpFqlo7FWCZpiio55iymbMWn7XLwmIqzyJyNdceBiRtadff2xBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiSbjlcBZvjL9RdAzIGP6wkVQAgdlPUisM44HxkUqtnIfxtgzRaIzAzuAqmIeEvMiGxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 128
 paraules: 46441
 extraccio: "text-natiu"

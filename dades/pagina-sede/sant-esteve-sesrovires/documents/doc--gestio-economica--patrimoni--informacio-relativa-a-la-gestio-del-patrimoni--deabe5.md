@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "CÒPIA SIMPLE SEGREGACIÓ FINCA JARDINS (EXPD. 416 2018)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/9b0633de-83a1-44e9-b0ab-fd92cbe4cde9"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtZUAYGVJ3IdtQqg0mr3Ua-wYDX8wTMIN6VK1J-09_2cusMQAGlqciZIgRrLX9d-UmxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjugdzM9sLxzV-WNHFnBvajTRMr2KyzhoXErhbJqqyOZXc0bVSFEi0vmS1I3PrpUDWxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 56
 paraules: 14362
 extraccio: "mixt"

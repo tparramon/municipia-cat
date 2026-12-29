@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "TRASLLAT ACORD JGL 20170519 (6.3.2 MODIFICACIÓ HORARIS ACTIVITATS EXTRAORDINÀRIES EXPD. 1664 2017)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/bdfc16c3-dc1e-4972-ab7f-7231f387eba2"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJl9wFeQh6vIkY1qZVdS-ZD1uUajO7oED7xw0NRQABQiBufhdDbApvOtrkSTccPdQiGxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJu4HD-z2smcFOH9Acrx4CwrrwPn_D7e8iCRivGnSacsbGrh85CzI1JIS0-ll52VmE2xBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1821
 extraccio: "text-natiu"

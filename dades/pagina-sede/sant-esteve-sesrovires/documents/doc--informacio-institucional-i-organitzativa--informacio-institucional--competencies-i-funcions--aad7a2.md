@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0965 [Decret revocació Ripolles delegacio]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e3f1eeeb-e913-4b69-93f3-4f724d5a1e4f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnC8XDm-ovwH09cVv_ZLPAUUGAlDnxfwjRSKcw4Jj9SK2Wj_mlEhBXtMFPieL7PAgWxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjIKNZAfCoLRyPUM_1BSaLrbxSnqxgwxurCx0z1U6NbQ8zxcVz8B8yzhs09QAdgc4WxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 726
 extraccio: "text-natiu"

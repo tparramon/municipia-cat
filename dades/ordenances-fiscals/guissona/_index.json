@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/guissona/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -1040,47 +1040,6 @@
    }
   },
   {
-   "id": "OF-2026-fdc673",
-   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 29/12/2025 (BOPL 56)",
-   "data": "2026-03-23",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602155.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602155.pdf",
-   "fitxer": "documents/OF-2026-fdc673.md",
-   "pagines": 15,
-   "paraules": 5556,
-   "sha256": "be736956307feb21",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 15,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "correccio",
-    "detall": "Anunci 29/12/2025",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 56
-    }
-   }
-  },
-  {
    "id": "OF-2026-6bed2d",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 10, taxa de prestació de serveis als cementiris municipals (BOPL 56)",
    "data": "2026-03-23",
@@ -1116,6 +1075,47 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 10, taxa de prestació de serveis als cementiris municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 56
+    }
+   }
+  },
+  {
+   "id": "OF-2026-fdc673",
+   "titol": "Ordenances fiscals per a l'any 2026 — Correcció d'errades — Anunci 29/12/2025 (BOPL 56)",
+   "data": "2026-03-23",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602155.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/56/20265602155.pdf",
+   "fitxer": "documents/OF-2026-fdc673.md",
+   "pagines": 15,
+   "paraules": 5556,
+   "sha256": "be736956307feb21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576850",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "correccio",
+    "detall": "Anunci 29/12/2025",
     "butlleti": {
      "nom": "BOPL",
      "num": 56

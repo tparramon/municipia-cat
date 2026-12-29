@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CB182-2024 Aprovacio inicial Projecte execució Fòrum fase 1 - Exp 4755-2024"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e65c30fa-7f6a-4691-9208-fb8ae089e3bb"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg5k5Duz8HDE-WWmgWi42tzhry6Y77xEEmu4tU1yaYJxptm670Fch8KQAvAd-AUwAGxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq2s9yKOQBQh_EA-thdn_T6jdKfTZjzQJcmeLWVKrs71TzUzPgdNhpGArf3gsHZ3PmxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 25
 paraules: 9387
 extraccio: "text-natiu"

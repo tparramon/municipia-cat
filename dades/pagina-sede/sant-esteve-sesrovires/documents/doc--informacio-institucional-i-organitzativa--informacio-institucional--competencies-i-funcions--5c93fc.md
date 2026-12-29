@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "RELACIÓ DE LLOCS DE TREBALL I RETRIBUCIONS 021"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/0b6ca62d-cb6b-46ae-be3b-67f812e13604"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm7y_z2cHqGq-bRFZhqChBV1XoO4DuIdOq_3r6677ipEY5QYvwiolCYkvUwsMlBVpmxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhnOOFj_zAaynE4N6EOF6N0LxK3mX17wqwYz2JTnLgYCCk5ELaeFTWukFEOxbyCGQ2xBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 1312
 extraccio: "text-natiu"

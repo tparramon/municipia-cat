@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "Anunci aprovació Bases reguladores per a l’adjudicació de la gestió de les barres populars durant la Festa Major d’Alcanar, ‘Festes de Maig"
 url: "https://alcanar.eadministracio.cat/preview-document/368d5ed9-e375-4ce6-ba9f-933809a6ff60"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoZOhgCwm9QaoBOVDhMCc7BmO6uUcyL1jR1mJzjzVf4SkwTYZPkZwddUR3IXonaxi2xBcahb6P1Bdm4H3A-xDMxnjsf4m3rsc1gV7azhK3L4JupkiGci-gHmLoyuS8I-z9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqXeleE_6KZZkR4X7xmFR7jkoPtwsoGNzQx0Zgz__KeHB4kO0a3y1DPkqB4UiZ2aZGxBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 12
 paraules: 3897
 extraccio: "text-natiu"

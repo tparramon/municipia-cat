@@ -1,0 +1,103 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--58c252"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "08068"
+titol: "ACORDS JUNTA DE GOVERN LOCAL 31-2025_01092025"
+url: "https://seu-e.cat/documents/5127589/19210737/ACORDS+JUNTA+DE+GOVERN+LOCAL+31-2025_01092025/c4cd8b41-0dae-4253-a6f0-76c5ae550a53"
+data: "2025-09-01"
+pdf: "https://seu-e.cat/documents/5127589/19210737/ACORDS+JUNTA+DE+GOVERN+LOCAL+31-2025_01092025/c4cd8b41-0dae-4253-a6f0-76c5ae550a53"
+pagines: 4
+paraules: 500
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**EXTRACTE DE L’ACTA DE LA SESSIÓ DE JUNTA DE GOVERN LOCAL DEL DIA 01/09/2025** 
+
+**Número de sessió: JGL-31-2025 Caràcter: Ordinària Data: 01/09/2025 Lloc: Sala de Govern Hora d’inici: 09:03 Hora de finalització:10:00** 
+
+**Presidenta:** 
+
+Sr./a. MONTSERRAT  CANAS  MOLDON 
+
+# **Assistents:** 
+
+Sr./a. JUAN MANUEL  SANGUINO  NEILA Sr./a. ALEJANDRO  DEPARES  GALINDO Sr./a. SILVIA  MUÑOZ  ALMIRANTE Sr./a. FERRAN  SORIANO  MARTINEZ 
+
+**Assisteixen amb veu i sense vot:** 
+
+Sr./a. JORDI  MATEO  CERDAN 
+
+**Excusen la seva assistència:** Sr./a. MELISA RUTH  WAISMAN  MARQUEZ Sr./a. MONTSERRAT  BAQUES  BRUNO Sr./a. FRANCISCO -JAVIER  SANCHEZ  PAZ 
+
+# **Secretari:** 
+
+Sr./a.JORDI  ESTEBAN  ESPAÑOL 
+
+**Desenvolupament de la sessió.** 
+
+Comprovada l’existència de quòrum per part del secretari, es passa a tractar els assumptes inclosos en l’ordre del dia **:** 
+
+# **1. APROVACIÓ DE L'ACTA DE LA SESSIÓ ANTERIOR DE JUNTA DE GOVERN LOCAL 30/2025 DE DATA 29072025** 
+
+Sotmesa a votació APROVAT PER UNANIMITAT 
+
+**2. DONAR COMPTE DE DECRETS DES DEL 25 DE JULIOL FINS EL 27 D'AGOST DE 2025** 
+
+c/ Major, 146-148  08758  Cervelló  Tel. 936600070  Fax. 936600659  a/e: ajuntament@cervello.cat www.cervello.cat
+
+<!-- pàgina 2 -->
+
+# **3. ÀREA DE SERVEIS GENERALS I BON GOVERN** 
+
+**3.1. EXPEDIENT 1362-1892/2025. DESESTIMACIÓ RECURS DE REPOSICIÓ RESPONSABILITAT PATRIMONIAL** 
+
+
+# **4. ÀREA DE TERRITORI I SOSTENIBILITAT** 
+
+**4.1. EXPEDIENT 1376-1675/2023. APROVACIÓ DE L’ANNEX AL CONVENI DE COL·LABORACIÓ PER A LA PROTECCIÓ, MILLORA I DESENVOLUPAMENT INTEGRAL DEL TERRITORI AGROFORESTAL DE LES MUNTANYES DEL BAIX, PER A L’ANY 2025** 
+
+
+**4.2. EXPEDIENT 3258-0450/2025. APROVACIÓ DEFINITIVA DELS ESTATUTS I BASES D’ACTUACIÓ DE LA JUNTA DE COMPENSACIÓ DEL SECTOR DE LA BÒBILA DE CERVELLÓ** 
+
+
+**5. ÀREA DE SERVEIS A LES PERSONES I ACTIVITAT ECONÒMICA** 
+
+**5.1. EXPEDIENT 2528-2982/2025. INSCRIPCIÓ AL REGISTRE CENSAL MUNICIPAL D’ANIMALS DE COMPANYIA DE CERVELLÓ , DEL GOS ANOMENAT “AIGUA”.**
+
+<!-- pàgina 3 -->
+
+**5.2. EXPEDIENT 2528-2945/2025. INSCRIPCIÓ AL REGISTRE CENSAL MUNICIPAL D’ANIMALS DE COMPANYIA DE CERVELLÓ , DEL GOS ANOMENAT “GUAPO”.** 
+
+Sotmesa a votació 
+
+APROVAT PER UNANIMITAT 
+
+**5.3. EXPEDIENT 2528-2893/2025. INSCRIPCIÓ AL REGISTRE CENSAL MUNICIPAL D’ANIMALS DE COMPANYIA DE CERVELLÓ , DEL GOS ANOMENAT “ZARKO”.** 
+
+Sotmesa a votació 
+
+APROVAT PER UNANIMITAT 
+
+**5.4. EXPEDIENT 2528-2891/2025. INSCRIPCIÓ AL REGISTRE CENSAL MUNICIPAL D’ANIMALS DE COMPANYIA DE CERVELLÓ , DEL GOS ANOMENAT “CHEVY”.** 
+
+Sotmesa a votació 
+
+APROVAT PER UNANIMITAT 
+
+**5.5. EXPEDIENT 2244-1573/2025. CONCESSIÓ D’UNA SUBVENCIÓ A CERVELLÓ SOLIDARI PER AL FINANÇAMENT DE LES DESPESES DERIVADES DE LES ACTIVITATS DE L’ANY 2025.** 
+
+Sotmesa a votació 
+
+APROVAT PER UNANIMITAT
+
+<!-- pàgina 4 -->
+
+**5.6. EXPEDIENT 1376-0540/2024. APROVACIÓ SEGONA ADDENDA AL CONVENI DE COL·LABORACIÓ ENTRE L'AMB I IMSS AMB L’AJUNTAMENT DE CERVELLÓ EN MATÈRIA DELS SERVEIS ASSISTENCIALS EN L’ÀMBIT DE LES EMERGÈNCIES SOCIALS (CUESB), 2025-2026** 
+
+
+I sense més assumptes a tractar, es dona per acabada la sessió, de la qual jo, secretari, aixeco acta amb el vistiplau de la Sra. Alcaldessa.
+

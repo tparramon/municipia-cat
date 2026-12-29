@@ -1,0 +1,62 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--fc10e0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08103"
+titol: "Estat d'execució 4t trimestre 2020"
+url: "https://seu-e.cat/documents/1009194/16879661/Estat+d%27execuci%C3%B3+4t+trimestre+2020/582ed384-a0f8-4f4a-ae80-1de015a5fdb2"
+data: "2020"
+pdf: "https://seu-e.cat/documents/1009194/16879661/Estat+d%27execuci%C3%B3+4t+trimestre+2020/582ed384-a0f8-4f4a-ae80-1de015a5fdb2"
+pagines: 1
+paraules: 374
+extraccio: "xlsx"
+motor: "6"
+---
+Ajuntament de Jorba
+
+PRESSUPOST D´INGRESSOS | | | | 2020 | ESTAT D´EXECUCIÓ DES DE | 1/1/2020 | FINS A | 31/12/2020 | Pàg. | 1
+
+Classificació | | DENOMINACIÓ DELS CAPÍTOLS | | | | Previsions inicials | Modificacions | Previsions definitives | Drets nets | Ingressos realitzats | Devolucions d´ingressos | Recaptació líquida | Pendent de cobr. | Estat d´execució
+
+CAPÍTOL
+
+1 | IMPOSTOS DIRECTES | 339755.9 | 339755.9 | 345877.2 | 308702.45 | 258.27999999999997 | 308444.17 | 37433.03 | 6121.3
+
+2 | IMPOSTOS INDIRECTES | 14202.98 | 14202.98 | 4679.05 | 7216.45 | 7328.36 | -111.91 | 4790.96 | -9523.93
+
+3 | TAXES, PREUS PÚBLICS I ALTRES INGRESSOS | 173946.76 | 173946.76 | 162365.60999999999 | 144331.89000000001 | 22442.07 | 121889.82 | 40475.79 | -11581.15
+
+4 | TRANSFERÈNCIES CORRENTS | 337770.14 | 60225.51 | 397995.65 | 354382.79 | 352343.1 | 12327.54 | 340015.56 | 14367.23 | -43612.86
+
+5 | INGRESSOS PATRIMONIALS | 4616.8100000000004 | 4616.8100000000004 | 4750.04 | 4750.04 | 4750.04 | 133.22999999999999
+
+7 | TRANSFERÈNCIES DE CAPITAL | 76017.08 | 257193.84 | 333210.92 | 386912.14 | 348875.98 | 348875.98 | 38036.160000000003 | 53701.22
+
+8 | ACTIUS FINANCERS | 100819.13 | 100819.13 | -100819.13
+
+Suma total ingressos | 946309.67 | 418238.48 | 1364548.15 | 1258966.83 | 1166219.9100000001 | 42356.25 | 1123863.6600000001 | 135103.16999999998 | -105581.32
+
+PRESSUPOST DE DESPESES | | | | 2020
+
+Classificació | DENOMINACIÓ DELS CAPÍTOLS | Crèdits inicials | Modificacions | Crèdits totals | Obligacions reconegudes | Pag. realitzats | Reintegr. de despeses | Pag. líquids | Pendent de pag. | Estat d´execució
+
+CAPÍTOL
+
+1 | DESPESES DE PERSONAL | 334409.53000000003 | 12927.98 | 347337.51 | 343815.26 | 344788.85 | 973.59 | 343815.26 | 3522.25
+
+2 | DESPESES CORRENTS EN BÉNS I SERVEIS | 326555.67 | 62995.48 | 389551.15 | 314618.74 | 294842.12 | 40.659999999999997 | 294801.46000000002 | 19817.28 | 74932.41
+
+3 | DESPESES FINANCERES | 2407.75 | 2407.75 | 2407.64 | 2407.64 | 2407.64 | 0.11
+
+4 | TRANSFERÈNCIES CORRENTS | 143928.95000000001 | 8315.7000000000007 | 152244.65 | 113934.67 | 107726.86 | 107726.86 | 6207.81 | 38309.980000000003
+
+5 | FONS DE CONTINGÈNCIA | 12424.7 | -9718.18 | 2706.52 | 2706.52
+
+6 | INVERSIONS REALS | 91583.07 | 343717.5 | 435300.57 | 312551.96000000002 | 259082.26 | 259082.26 | 53469.7 | 122748.61
+
+9 | PASSIUS FINANCERS | 35000 | 35000 | 35000 | 35000 | 35000
+
+Suma total despeses | 946309.66999999993 | 418238.48 | 1364548.1500000001 | 1122328.27 | 1043847.73 | 1014.25 | 1042833.48 | 79494.789999999994 | 242219.88
+
+Diferència. . . | 136638.56000000006 | 122372.18000000017 | 41342 | 81030.180000000168 | 55608.37999999999 | -347801.2

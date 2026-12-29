@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "08208"
 titol: "Certificat d&#039;acord (APROVACIÓ CONTRACTACIÓ OPERACIÓ DE CRÈDIT A LLARG TERMINI AMB BANC DE SABADELL, SA)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/65c53844-36c2-4267-a53b-f0be6a3731df"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiqI0-l2ufX6dlJeS9tNd6jWjKnexZjVMLZXmABGH3XMXjrrFX8DqJhOMxf173IQqGxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJknmhGqCUTkxus2PjsEgLJefPfU6_RsFSuv-kcUw6UCbyuBLGujDwFu3UOKkj0FoqWxBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 730
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0134 [DECRET NOUS NOMENAMENTS JGL]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/4a9a7af5-b88f-4b2d-9e73-0b2056237e16"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiaFDIFg3tx0nnPvbkOfnETwrGBA22_cLxs0WFzaXEHUAE8oY6iVY-R96o1RIRk-wmxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhKO4uJpq_dGRoU2YEh16q7h-AX9kS7VUWNqiUKv-umQtGQSPpvwWFuBk9jaDmci5mxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 2
 paraules: 798
 extraccio: "text-natiu"

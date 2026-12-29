@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte de subministrament i muntatge de fusteries d’alumini a l’Escola La Roureda de Sant Esteve Sesrovires"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c41f506e-261a-4245-a91c-318f0d0b4398"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqoCIXOezyDjWWVTpHye4f4ntNAC1DcQ-MEF2yXJHwr6MEUnN7AK2tOHVW1CkCLJLmxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvZfhrrMnN8fX8L1wHbBjjuYGJ4zqCNaCZi5nwjPSmGkYAjid0iuS04SvPM_Ss9DVWxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1190
 extraccio: "text-natiu"

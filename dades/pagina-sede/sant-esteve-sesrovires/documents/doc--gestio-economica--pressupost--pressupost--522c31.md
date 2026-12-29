@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "MOROSITAT AJUNTAMENT I SMM - 1R. TRIMESTRE 2020"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/746a80c5-7fa4-409c-bde5-f46a49499390"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsO0IIlUz36cfYEJoLDWfEHcY3xTuR4Ej24dq-ITgMZ4nkcw-MEVlHivGgxwwoUTnWxBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmcIHR6ygvWln8v4pZ8v7nk2YlVgE6MLAhFew4HrGyNNBkhF4o4mkhDFo2RL90FxrGxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 215
 extraccio: "text-natiu"

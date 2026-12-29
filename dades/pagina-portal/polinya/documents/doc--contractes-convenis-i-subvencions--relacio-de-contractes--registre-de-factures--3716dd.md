@@ -1,0 +1,284 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--3716dd"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "- 01-2 factures gener 2018"
+url: "https://seu-e.cat/documents/822132/0/01-2+Relaci%C3%B3+factures+gener+2018.pdf/44b294c4-f005-4749-8821-0071d4094df6"
+data: "2018"
+pdf: "https://seu-e.cat/documents/822132/0/01-2+Relaci%C3%B3+factures+gener+2018.pdf/44b294c4-f005-4749-8821-0071d4094df6"
+pagines: 9
+paraules: 3205
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**26/01/2018** 
+
+**Número relació:** 
+
+
+**F/2018/1** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET GENER 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/4|B65001893|DRAGCLIC, S.L.|23|Registrada|2018<br>03<br>130<br>21900|AD:220180000020|228,69||||228,69|
+|01/01/2018|PROGRAMA I<br>DEL DRAG P<br>2018|NFORMATIC GESTIÓ<br>OLICIA LOCAL GENER|01/01/2018|||||||||
+|F/2018/17<br>02/01/2018|A43066299<br>MANTENIMEN|CARLOS CASTILLA<br>INGENIEROS, S.A.<br>T EPSILON RRHH|N 000890<br>02/01/2018|Registrada|2018<br>02<br>920<br>21900|AD:220180000023|3.461,47||||3.461,47|
+|F/2018/23|J64913148|DISFRESSES<br>BARQUET SCP|2018101|Registrada|2018<br>08<br>338<br>20800|AD:220180000001|1.452,00||||1.452,00|
+|02/01/2018|LLOGUER VE<br>DE REIS 2018|STUARI CAVALCADA<br>|02/01/2018|||||||||
+|F/2018/25<br>02/01/2018|H60664133<br>MANTENIMEN<br>21/37/38 POLI<br>2018|COMUNITAT DEL<br>PARKING<br>POLINYA-CENTER<br>T PARKING  PLACES<br>NYÀ CENTER ANY|21/37/38<br>12/12/2017|Registrada|2018<br>18<br>920<br>21200||390,00||||390,00|
+|F/2018/33|F61343505|PUNT VERD SERVEIS<br>SAT CAT|7214|Registrada|2018<br>06<br>1623<br>22700|AD:220180000042|275,00||||275,00|
+|03/01/2018|M3 R. BIODE<br>BIODEGRADA|GRADABLES / M3 R.<br>BLES|31/12/2017|||||||||
+|F/2018/37<br>04/01/2018|A48265169<br>EMISSIÓ CER|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.<br>TIFICAT|180699A00005240<br>03/01/2018|Registrada|2018<br>02<br>920<br>22699||7,26||2018<br>40004|7,26|7,26|
+|F/2018/39<br>02/01/2018|B65970485<br>MISSATGERI|DIMO EXPRES, S.L. -<br>UNIPOST, SERVICIO<br>POSTAL GLOBAL<br>A DE DESEMBRE 2017|20170572<br>31/12/2017|Registrada|2018<br>02<br>920<br>22201|AD:220170000010|16,02||||16,02|
+
+<!-- pàgina 2 -->
+
+**26/01/2018** 
+
+**Número relació:** 
+
+
+**F/2018/1** 
+
+**Full:** 
+
+**2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET GENER 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/40|B78408432|MDA ARCHIVOS, SL|21710|Registrada|2018<br>04<br>150<br>22706|AD:220170013648|96,78||||2.404,57|
+||||||2018<br>04<br>150<br>22706|AD:220170004736|2.307,79|||||
+|02/01/2018|APOYO DOC<br>2017|UMENTAL DESEMBRE|26/12/2017|||||||||
+|F/2018/41<br>03/01/2018|B59878827<br>SEGURETAT<br>DESEMBRE 2|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>CAN GAVARRA<br>017|413828<br>30/12/2017|Registrada|2018<br>20<br>430<br>22701|AD:220170013604|229,90||||229,90|
+|F/2018/45<br>04/01/2018|B63211643<br>QUADERN 4x<br>17/FOAP/362/<br>LLOBET|MARCTECNIC<br>POLINYA, S. L.<br>4<br>0149639/001 LAURA|72210<br>30/12/2017|Registrada|2018<br>17<br>241<br>22606<br>2017 / 3 / PROMO / 1 / 1|AD:220170011458|84,23||||84,23|
+|F/2018/54<br>03/01/2018|A25445131<br>ALIMENTS CA|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>RITAS|YHN0139<br>28/10/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013647|686,07||||686,07|
+|F/2018/55<br>03/01/2018|A25445131<br>ALIMENTS CA|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>RITAS|YHN0183<br>23/12/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013650|508,32||||508,32|
+|F/2018/56<br>03/01/2018|A25445131<br>ALIMENTACI|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>Ó CARITAS|YHN0175<br>05/12/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013651|172,48||||172,48|
+|F/2018/58<br>03/01/2018|A25445131<br>ALIMENTS CA|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>RITAS|YHN0135<br>14/10/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013652|117,82||||117,82|
+
+<!-- pàgina 3 -->
+
+**26/01/2018** 
+
+**Número relació:** 
+
+
+**F/2018/1** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET GENER 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/59<br>03/01/2018|A25445131<br>ALIMENTS CA|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>RITAS|YHN0138<br>21/10/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013652|62,37||||62,37|
+|F/2018/60<br>03/01/2018|A25445131<br>ALIMENTS CA|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>RITAS|YHN0119<br>09/09/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013652|231,64||||231,64|
+|F/2018/61<br>03/01/2018|A25445131<br>ALIMENTS CA|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>RITAS|YHN0117<br>31/08/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013652|743,96||||743,96|
+|F/2018/62<br>03/01/2018|A25445131<br>ALIMENTS CA|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>RITAS|YHN0121<br>23/09/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013652|471,53||||471,53|
+|F/2018/64<br>03/01/2018|A25445131<br>PRODUCTES|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>SERVEIS SOCIALS|YHN0158<br>18/11/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013652|266,57||||266,57|
+|F/2018/65<br>03/01/2018|A25445131<br>PRODUCTES|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>SERV. SOCIALS|YHN0156<br>11/11/2017|Registrada|2018<br>16<br>231<br>48000|AD:220170013652|177,20||||177,20|
+|F/2018/66|A25445131|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.|YHN0159|Registrada|2018<br>16<br>231<br>48000|AD:220170013652|366,04||||366,04|
+|03/01/2018|ALIMENTS CA|RITES|21/11/2017|||||||||
+|F/2018/72<br>08/01/2018|A08171373<br>SEGURO DE<br>INNOMINADO<br>Periodo de co<br>al 30-10-2018|MGS, SEGUROS Y<br>REASEGUROS, S.A.<br>ACCIDENTES<br>S / Póliza 51339962 /<br>bertura: del 01-12-2017<br>/ 17/FOAP/362/01|38679826<br>28/11/2017|Registrada|2018<br>17<br>241<br>22606<br>2017 / 3 / PROMO / 1 / 1|AD:220170011458|114,97||||114,97|
+
+<!-- pàgina 4 -->
+
+**26/01/2018** 
+
+**Número relació:** 
+
+
+**F/2018/1** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET GENER 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/74<br>09/01/2018|B63554794<br>DECORACIÓ<br>D'ORIENT PL|GIRAMÓN EDUCACIÓ<br>CULTURA I<br>ESDEVENIMENTS SLL<br>ESCENARI REIS<br>AÇA DE LA VILA|18-011<br>08/01/2018|Registrada|2018<br>08<br>338<br>22611|AD:220180000001|1.240,25||||1.240,25|
+|F/2018/75<br>09/01/2018|Q0801175A<br>CERTIFICAT<br>FERNANDEZ|Consorci Administració<br>Oberta Cat<br>CPISR-1 C FRANCISCO<br>ORTEGA|A 13310<br>09/01/2018|Registrada|2018<br>02<br>920<br>22699||29,89||||29,89|
+|F/2018/76<br>09/01/2018|A08171373<br>SEGURO DE<br>INNOMINADO<br>Periodo de co<br>al 02-01-2019|MGS, SEGUROS Y<br>REASEGUROS, S.A.<br>ACCIDENTES<br>S / Póliza 51341178 /<br>bertura: del 02-01-2018<br>/ ASEGURADOS INN|38802743<br>29/12/2017|Registrada|2018<br>17<br>242<br>22707|AD:220170008384|385,00||||385,00|
+|F/2018/80<br>10/01/2018|B60741923<br>POL. MAPFR<br>(ACCID. COL<br>BRESOL. PER<br>COBERTURA<br>01/01/2019 )|AFIS - Corredoria<br>d'assegurances<br>E 0551480500545<br>ECT.) ( ESCOLA<br>IODE DE<br>DEL 01/01/2018 AL|180005<br>10/01/2018|Registrada|2018<br>02<br>920<br>22400|AD:220180000004|1.638,33||||1.638,33|
+|F/2018/81|38087357R|ISAAC ROBLES,<br>ENCARNACIÓN|01/18|Registrada|2018<br>08<br>338<br>22611|AD:220180000001|450,00||||450,00|
+|08/01/2018|PICOTEO I BE<br>REIS 2018|GUDES CAVALCADA|08/01/2018|||||||||
+|F/2018/82<br>10/01/2018|B12528543<br>LLOGUER SA<br>2018|VALLAS & TOILETS,<br>S.L.U.<br>NITARIS FESTA REIS|10 1018000013<br>10/01/2018|Registrada|2018<br>08<br>338<br>20800|AD:220180000001|435,60||||435,60|
+|F/2018/113|51669540V|FERNANDEZ LOPEZ,<br>MANUELA  ( IMAFER )|2018/1|Registrada|2018<br>08<br>338<br>22611|AD:220180000001|217,80||||217,80|
+|08/01/2018|SEGUIMENT<br>CAVALCADA|FOTOGRAFIC<br>DE REIS 2018|08/01/2018|||||||||
+
+<!-- pàgina 5 -->
+
+**26/01/2018** 
+
+**Número relació:** 
+
+
+**F/2018/1** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET GENER 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/114|B17575200|ARQUEOLITIC,S.L.|V-197-17|Registrada|2018<br>17<br>242<br>22707|AD:220170008384|61,00||||61,00|
+|09/01/2018|CLASSE HIST<br>TERRASSA|ORIA MUSEU|07/11/2017|||||||||
+|F/2018/119|G63092944|AMICS DE SANT<br>ANTONI|100/2018|Registrada|2018<br>08<br>338<br>22611|AD:220180000001|1.800,00||||1.800,00|
+|10/01/2018|PARTICIPACI<br>REIS 2018|Ó CAVALCADA DE|02/01/2018|||||||||
+|F/2018/127|A08716854|BASSO,S.A.|2017-176697|Registrada|2018<br>20<br>430<br>21500|AD:220170000628|196,33||||196,33|
+|11/01/2018|IMPRESSORA<br>GAVARRA DE|LASER CAN<br>SEMBRE 2017|29/12/2017|||||||||
+|F/2018/129<br>11/01/2018|B64991805<br>LLIBRES PLA|LLIBRERIA PAES, S.L.<br>FORMACIÓ|295796-1<br>29/12/2017|Registrada|2018<br>17<br>241<br>22606<br>2017 / 3 / PROMO / 1 / 1|AD:220170011458|575,56||||575,56|
+|F/2018/132|46956412A|TORRES VAZQUEZ,<br>MAITE|05/2017|Registrada|2018<br>20<br>430<br>22602|AD:220170008331|532,40|2|018<br>20001<br>% Descuento:<br>Base Imponible:|66,00<br>440,00<br>15,00|532,40|
+|12/01/2018|REPORTATG<br>INSTAL.CAN|E FOTOGRAFIC<br>GAVARRA|23/10/2017|||||||||
+|F/2018/137|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|9981|Registrada|2018<br>18<br>1530<br>21000|AD:220170001043|162,00|34,02|||196,02|
+|15/01/2018|MANTENIME<br>GAVARRA DE|NT JARDINERIA CAN<br>SEMBRE ( AD 1043/17)|31/12/2017|||||||||
+|F/2018/141|P0800000B|DIPUTACIO DE<br>BARCELONA|201802000273L|Registrada|2018<br>02<br>920<br>22603||75,00|2|018<br>40004|75,00|75,00|
+|15/01/2018|PUBLICACIÓ<br>RECOLLIDA D|LICITACIÓ SERVEI<br>'ANIMALS 12/01/18|12/01/2018|||||||||
+|F/2018/143|A43066299|CARLOS CASTILLA<br>INGENIEROS, S.A.|N 001557|Registrada|2018<br>02<br>920<br>21900|AD:220180000023|1.887,60||||1.887,60|
+|16/01/2018|RENOVACIÓ<br>RRHH ANY 20|CONTRACTE EPSILON<br>18|10/01/2018|||||||||
+
+<!-- pàgina 6 -->
+
+**26/01/2018** 
+
+**Número relació:** 
+
+
+**F/2018/1** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET GENER 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/149|F08226714|ABACUS, S.COOP.C.L.|9030224872|Registrada|2018<br>17<br>242<br>22707|AD:220170008384|192,18||||192,18|
+|16/01/2018|MATERIAL E|SCOLA D'ADULTS|30/11/2017|||||||||
+|F/2018/154|A08815516|COMERCIAL LIDER,<br>S.A.|804100019|Registrada|2018<br>03<br>130<br>22199||59,36||||59,36|
+|17/01/2018|BRIDES POLI|CIA|15/01/2018|||||||||
+|F/2018/158<br>18/01/2018|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30-09-17 AL 30-11-17|0344 P1M701N1825550<br>26/12/2017|Registrada|2018<br>18<br>165<br>22100|AD:220170013661|125,08||||125,08|
+|F/2018/159<br>18/01/2018|A81948077<br>CONSUM EL<br>DEL 28/11/17|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC AJUNTAMENT<br>AL 02/01/18|0753 P1M801N0029237<br>04/01/2018|Registrada|2018<br>18<br>920<br>22100|AD:220170013662|1.420,47||||1.420,47|
+|F/2018/160<br>18/01/2018|A81948077<br>CONSUM EL<br>POLIESPORT<br>28/12/17|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC PISTA<br>IVA DEL 27/11/17 AL|0768 P1M801N0002684<br>02/01/2018|Registrada|2018<br>18<br>342<br>22100|AD:220170013663|932,51||||932,51|
+|F/2018/161|A81948077|ENDESA<br>ENERGIA,S.A.|0409 P1M801N0048919|Registrada|2018<br>18<br>165<br>22100|AD:220170013661|685,54||||685,54|
+|18/01/2018|CONSUM EL<br>PÚBLIC DEL|ÈCTRIC ENLLUMENAT<br>30/11/17 AL 05/01/18|08/01/2018|||||||||
+|F/2018/162<br>18/01/2018|A81948077<br>CONSUM EL<br>ROSER CAP<br>30/11/17|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ESCOLA<br>DEVILA DEL 31/10/17 AL|0768 P1M701N1754726<br>13/12/2017|Registrada|2018<br>18<br>3230<br>22100|AD:220170013663|1.036,56||||1.036,56|
+|F/2018/163<br>18/01/2018|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/09/17 AL 30/11/17|0359 P1M701N1825552<br>26/12/2017|Registrada|2018<br>18<br>165<br>22100|AD:220170013661|469,54||||469,54|
+
+<!-- pàgina 7 -->
+
+**26/01/2018** 
+
+**Número relació:** 
+
+
+**F/2018/1** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET GENER 2018 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/164|A81948077|ENDESA<br>ENERGIA,S.A.|0865 P1M801N0028807|Registrada|2018<br>18<br>342<br>22100|AD:220170013662|684,06||||684,06|
+|18/01/2018|CONSUM ELÈ<br>FUTBOL DEL|CTRIC CAMP DE<br>30/11/17 AL 31/12/17|04/01/2018|||||||||
+|F/2018/166|A81948077|ENDESA<br>ENERGIA,S.A.|0734 P1M801N0029234|Registrada|2018<br>18<br>165<br>22100|AD:220170013661|1.178,30||||1.178,30|
+|18/01/2018|CONSUM ELÈ<br>PÚBLIC DEL|CTRIC ENLLUMENAT<br>28/11/17 AL 02/01/18|04/01/2018|||||||||
+|F/2018/167|B82846825|ENDESA ENERGIA<br>XXI, S.L.U.|0388 S1M801N0023956|Registrada|2018<br>18<br>165<br>22100|AD:220170013661|22,89||||22,89|
+|18/01/2018|CONSUM ELÈ<br>PÚBLIC DEL|CTRIC ENLLUMENAT<br>04/12/17 AL 03/01/18|08/01/2018|||||||||
+|F/2018/168|A81948077|ENDESA<br>ENERGIA,S.A.|0352 P1M701N1825551|Registrada|2018<br>18<br>165<br>22100|AD:220170013661|286,21||||286,21|
+|18/01/2018|CONSUM ELÈ<br>PÚBLIC DEL|CTRIC ENLLUMENAT<br>30/09/17 AL 30/11/17|26/12/2017|||||||||
+|F/2018/169|A81948077|ENDESA<br>ENERGIA,S.A.|0549 P1M801N0028570|Registrada|2018<br>18<br>430<br>22100|AD:220170013662|1.015,45|213,24|||1.228,69|
+|18/01/2018|CONSUM ELÈ<br>DEL 30/11/17|CTRIC CAN GAVARRA<br>AL 31/12/17|04/01/2018|||||||||
+|F/2018/170|A81948077|ENDESA<br>ENERGIA,S.A.|0787 P1M801N0049224|Registrada|2018<br>18<br>165<br>22100|AD:220170013661|59,94||||59,94|
+|18/01/2018|CONSUM ELÈ<br>PÚBLIC DEL|CTRIC ENLLUMENAT<br>26/11/17 AL 30/11/17|09/01/2018|||||||||
+|F/2018/212|S5800004C|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT|AB/1800111|Registrada|2018<br>02<br>920<br>22603||218,40|2|018<br>40004|218,40|218,40|
+|19/01/2018|Taxa normal D<br>EDICTE sobre<br>personal per u|OGC 18.003.044<br>contractació de<br>rgència.|18/01/2018|||||||||
+||||||**Totals . . . . . . . .**||30.541,36|247,26||366,66|30.788,62|
+
+<!-- pàgina 8 -->
+
+**26/01/2018 Número relació: F/2018/1 Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET GENER 2018 
+
+POLINYA , 26 d´Gener 
+
+de 2018
+
+<!-- pàgina 9 -->
+
+**Número relació:** 
+
+**F/2018/1** 
+
+**26/01/2018 Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET GENER 2018 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2018|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|2|5.349,07|
+|2018|02|920|22201|COMUNICACIONS POSTALS|1|16,02|
+|2018|02|920|22400|PRIMES ASSEGURANCES|1|1.638,33|
+|2018|02|920|22603|PUBLICACIÓ DIARIS OFICIALS|2|293,40|
+|2018|02|920|22699|DESPESES DIVERSES|2|37,15|
+|2018|03|130|21900|REPARAC. MANTEN. ALTRE IMMOBILIZ.MATERIAL|1|228,69|
+|2018|03|130|22199|ALTRES SUBMINISTRAMENTS|1|59,36|
+|2018|04|150|22706|ESTUDIS, PROJECTES I ALTRES TREBALLS TÈCNICS URBANISME|1|2.404,57|
+|2018|06|1623|22700|TRACTAMENT DE RESIDUS|1|275,00|
+|2018|08|338|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|2|1.887,60|
+|2018|08|338|22611|FESTES NADALENQUES|4|3.708,05|
+|2018|16|231|48000|AJUTS SOCIALS|11|3.804,00|
+|2018|17|241|22606|REUNIONS, CONFERÈNCIES I CURSOS|3|774,76|
+|2018|17|242|22707|FORMACIÓ|3|638,18|
+|2018|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|1|162,00|
+|2018|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|7|2.827,50|
+|2018|18|3230|22100|SUB. ENERGIA ELÈCTRICA ESCOLES PÚBLIQUES|1|1.036,56|
+|2018|18|342|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIP. ESPORTIUS|2|1.616,57|
+|2018|18|430|22100|SUBMINISTRAMENT ELÈCTRIC CAN GAVARRA|1|1.015,45|
+|2018|18|920|21200|MANTENIMENT EDIFICI AJUNTAMENT I ALTRES|1|390,00|
+|2018|18|920|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI AJUNTAMENT I ALTRE|1|1.420,47|
+|2018|20|430|21500|MANTENIMENT MOBILIARI I ESTRIS|1|196,33|
+|2018|20|430|22602|PUBLICITAT I PROPAGANDA|1|532,40|
+|2018|20|430|22701|TREBALLS REALITZATS PER ALTRES EMPRESES-SEGURETAT-|1|229,90|
+
+
+POLINYA , 26 d´Gener de 2018
+

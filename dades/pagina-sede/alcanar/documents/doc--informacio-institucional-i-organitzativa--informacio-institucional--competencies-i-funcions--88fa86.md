@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "Aprovació definitiva de plànol de delimitació de mesures de prevenció dels incendis forestals al terme d&#039;Alcanar."
 url: "https://alcanar.eadministracio.cat/preview-document/76459e79-de62-4b04-afac-b5bfec4665ba"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJli0SRhbjInsKTMFrLU_ZicUj0k7KJEJBEGMm8UvFLOBH4K46rBHOJDBaFm-5jseJWxBcahb6P1Bdm4H3A-xDMxnjsf4m3rsc1gV7azhK3L4JupkiGci-gHmLoyuS8I-z9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjZSYzHAwIEOBpebnTQ4SVBc7eamMLWxiKAIba2y_eC7mL0XeaXv-kaUTbdQVmrMB2xBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 36
 paraules: 25756
 extraccio: "text-natiu"

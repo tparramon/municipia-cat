@@ -1,0 +1,54 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ec6fde"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17062"
+titol: "Borsa de treball de places d'Agent de la Policia Local per al període d'estiu — Convocatòria (DOGC 8368)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=895990&type=01&language=ca_ES"
+data: "2021-03-18"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=895990&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/oposicions/11422937"
+pagines: 1
+paraules: 276
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8368 - 18.3.2021 
+
+CVE-DOGC-A-21063041-2021 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE L'ESCALA** 
+
+### **ANUNCI relatiu a la convocatòria i les bases que han de regular el procés selectiu per la constitució d’una borsa de treball d’auxiliars de Policia Local per al període d’estiu a l’Ajuntament de l’Escala.** 
+
+La Junta de govern local d'aquest Ajuntament en sessió celebrada en data 3 de març de 2021 en sessió de caràcter Ordinari va aprovar la convocatòria i les bases que han de regular el procés selectiu per la constitució d'una borsa de treball d'auxiliars de policia local pel període d'estiu. 
+
+Les sol·licituds s'adreçaran a la Secretaria de l'Ajuntament, preferentment per mitjans telemàtics o bé amb un model normalitzat que es proporcionarà a l'Oficina d'Atenció al Ciutadà o al Registre General de la Corporació - Pintor Joan Massanet, 34- en el termini de 20 dies naturals, a partir de l'endemà al de la publicació de l'anunci de la convocatòria al Diari Oficial de la Generalitat de Catalunya. 
+
+Les bases completes de la convocatòria que regiran la selecció, i també el barem de mèrits corresponent, s'han publicat íntegrament al BOP núm. 2021-49-0, i al Tauler d'edictes de la corporació i per mitjans electrònics. Els anuncis successius seran publicats exclusivament al tauler d'edictes de la Corporació. 
+
+L'Escala, 4 de març de 2021 
+
+Víctor Puga López 
+
+Alcalde 
+
+(21.063.041) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+

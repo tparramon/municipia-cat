@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "EDICTE DECRET ALCALDIA (2019-844)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/189be6cd-0085-414c-8688-df046299bfa0"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpsHtBjME8IGt761uDDdHKm7hoWgtJp2osJU9sPX2XxcTIF7k0NCApS3w7AsbGholmxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoE-dJTzOHIL0xnfqcWbgpIHdSwuZuFi0e_62kmJmY7mvXn_jg8vIyQaNecg50iVa2xBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 1006
 extraccio: "text-natiu"

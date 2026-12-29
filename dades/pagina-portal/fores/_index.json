@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 479,
@@ -2192,25 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4447ae",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43061",
-   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
-   "url": "https://www.dipta.cat/bopt/web/anunci/357130",
-   "data": "2026-03-06",
-   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/357130",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18855226",
-   "paraules": 984,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "38271e408c0f01ff66268c068d361b0c47f37b08e322da97d9b9b54bd1142bdf",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4447ae.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d13496",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2228,6 +2209,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d13496.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4447ae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43061",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
+   "url": "https://www.dipta.cat/bopt/web/anunci/357130",
+   "data": "2026-03-06",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/357130",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18855226",
+   "paraules": 984,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "38271e408c0f01ff66268c068d361b0c47f37b08e322da97d9b9b54bd1142bdf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4447ae.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e56a03",
@@ -2323,6 +2323,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f38967.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b0a657",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43061",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Correcció d'errades — Anunci 31/01/2023 (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230208&anyp=2023&num=00752&v=i",
+   "data": "2023-02-08",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230208&anyp=2023&num=00752&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/14960747",
+   "paraules": 172,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d9d25afea9f97942b99b9f94096dfb72202ecc567e52c1e005742a4f31ab6271",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b0a657.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2378bc",
@@ -3124,25 +3143,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6c6515.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b0a657",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43061",
-   "titol": "Calendari i padrons fiscals per a l'any 2023 — Correcció d'errades — Anunci 31/01/2023 (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230208&anyp=2023&num=00752&v=i",
-   "data": "2023-02-08",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230208&anyp=2023&num=00752&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/14960747",
-   "paraules": 172,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d9d25afea9f97942b99b9f94096dfb72202ecc567e52c1e005742a4f31ab6271",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b0a657.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--77be0b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
@@ -3163,25 +3163,6 @@
     "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
     "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
    ]
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--616a51",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43061",
-   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210401&anyp=2021&num=02625&v=i",
-   "data": "2021-04-01",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210401&anyp=2021&num=02625&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/11515735",
-   "paraules": 171,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f69c7223ccd8727028331f5a7c39609fffbf1fa87abcd9280d1417598d69e36d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--616a51.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff7dcc",
@@ -3220,6 +3201,25 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--616a51",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43061",
+   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210401&anyp=2021&num=02625&v=i",
+   "data": "2021-04-01",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210401&anyp=2021&num=02625&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/11515735",
+   "paraules": 171,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f69c7223ccd8727028331f5a7c39609fffbf1fa87abcd9280d1417598d69e36d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--616a51.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cb00da",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3237,6 +3237,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cb00da.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--55e32d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43061",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla especial per a la modificació de la categoria d'una zona d'equipaments (BOPT 203)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181023&anyp=2018&num=08805&v=i",
+   "data": "2018-10-23",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181023&anyp=2018&num=08805&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/8185178",
+   "paraules": 419,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6912c3d16b009f2f1c67764cff25c1234ae4336a71e5b82d52d3547393c58fd0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--55e32d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5e622b",
@@ -3429,6 +3448,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53b752.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39f06b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43061",
+   "titol": "Ordenança de creació i funcionament del registre electrònic — Aprovació definitiva (BOPT 86)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/?op=dwn&tipus=i&data=20140412&anyp=2014&num=3784&v=i",
+   "data": "2014-04-12",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/446177",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "HostBloquejat: diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a7216d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3446,21 +3480,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a7216d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39f06b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43061",
-   "titol": "Ordenança de creació i funcionament del registre electrònic — Aprovació definitiva (BOPT 86)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/?op=dwn&tipus=i&data=20140412&anyp=2014&num=3784&v=i",
-   "data": "2014-04-12",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/446177",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.diputaciodetarragona.cat/ebop/?op=dwn&tipus=i&data=20140412&anyp=2014&num=3784&v=i"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a9918",
@@ -3653,25 +3672,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d2c382.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53ff43",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43061",
-   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva (BOPT 85)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110412/BOPT_20110412_035_037.pdf&2e1311f299f0dfedc04a09a65df63abf595627f0f1bc7201028d1538855b2b58",
-   "data": "2011-04-12",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2011_04_20110412_BOPT_20110412_035_037.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/374097",
-   "paraules": 2714,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "1bb2550892e421b20344b04a1e3c03a565de5007e14b591c599f9059cb4d2337",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53ff43.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--901b44",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3689,6 +3689,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--901b44.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53ff43",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43061",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació definitiva (BOPT 85)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/04/20110412/BOPT_20110412_035_037.pdf&2e1311f299f0dfedc04a09a65df63abf595627f0f1bc7201028d1538855b2b58",
+   "data": "2011-04-12",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2011_04_20110412_BOPT_20110412_035_037.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/374097",
+   "paraules": 2714,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1bb2550892e421b20344b04a1e3c03a565de5007e14b591c599f9059cb4d2337",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53ff43.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a4ca7b",
@@ -3752,24 +3771,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--abcd44.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4642cf",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "43061",
-   "titol": "Conveni de col·laboració en matèria de promoció econòmica i desenvolupament local",
-   "url": "https://seu-e.cat/documents/1273875/4609812/Conveni+de+col%C2%B7laboraci%C3%B3+en+mat%C3%A8ria+de+promoci%C3%B3+econ%C3%B2mica+i+desenvolupament+local/1a455149-fd64-4a55-a388-5b2bc573fecd",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1273875/4609812/Conveni+de+col%C2%B7laboraci%C3%B3+en+mat%C3%A8ria+de+promoci%C3%B3+econ%C3%B2mica+i+desenvolupament+local/1a455149-fd64-4a55-a388-5b2bc573fecd",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 2741,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "d4ce8bb03237507c8ed243da6e70047e3f1a16577c33920b51a62ab98716e343",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4642cf.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--283f76",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -3786,6 +3787,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--283f76.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4642cf",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43061",
+   "titol": "Conveni de col·laboració en matèria de promoció econòmica i desenvolupament local",
+   "url": "https://seu-e.cat/documents/1273875/4609812/Conveni+de+col%C2%B7laboraci%C3%B3+en+mat%C3%A8ria+de+promoci%C3%B3+econ%C3%B2mica+i+desenvolupament+local/1a455149-fd64-4a55-a388-5b2bc573fecd",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1273875/4609812/Conveni+de+col%C2%B7laboraci%C3%B3+en+mat%C3%A8ria+de+promoci%C3%B3+econ%C3%B2mica+i+desenvolupament+local/1a455149-fd64-4a55-a388-5b2bc573fecd",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 2741,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "d4ce8bb03237507c8ed243da6e70047e3f1a16577c33920b51a62ab98716e343",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4642cf.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-proveidors-adjudicataris-i-o-contractistes--62d154",
@@ -4070,25 +4089,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--17a44f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--55e32d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43061",
-   "titol": "Planejament urbanístic — Aprovació inicial — Pla especial per a la modificació de la categoria d'una zona d'equipaments (BOPT 203)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181023&anyp=2018&num=08805&v=i",
-   "data": "2018-10-23",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20181023&anyp=2018&num=08805&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/8185178",
-   "paraules": 419,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6912c3d16b009f2f1c67764cff25c1234ae4336a71e5b82d52d3547393c58fd0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--55e32d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7948ff",
@@ -5435,6 +5435,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f21f3f.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--83fc51",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43061",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 02-2018/SC-CE (BOPT 121)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180622&anyp=2018&num=05386&v=i",
+   "data": "2018-06-22",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180622&anyp=2018&num=05386&v=i",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/7365082",
+   "paraules": 147,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d575352eac9c79763c6575290953170a74817dd42d97fad9dead2e45b29d3226",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--83fc51.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--330b60",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5483,14 +5507,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d39b8b.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--83fc51",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8a1bce",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "43061",
-   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 02-2018/SC-CE (BOPT 121)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180622&anyp=2018&num=05386&v=i",
-   "data": "2018-06-22",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180622&anyp=2018&num=05386&v=i",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació definitiva de modificació pressupostària — 03-2018/ TI (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190116&anyp=2019&num=00186&v=i",
+   "data": "2019-01-16",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190116&anyp=2019&num=00186&v=i",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5498,13 +5522,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/7365082",
-   "paraules": 147,
+   "paraules": 208,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "d575352eac9c79763c6575290953170a74817dd42d97fad9dead2e45b29d3226",
+   "sha256": "328d90e83437a47b92c67cb6ca4cf20345f15312cba032daa1b57c4c6fbe4fa8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--83fc51.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8a1bce.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--531987",
@@ -5555,30 +5579,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e42eff.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8a1bce",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43061",
-   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació definitiva de modificació pressupostària — 03-2018/ TI (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190116&anyp=2019&num=00186&v=i",
-   "data": "2019-01-16",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190116&anyp=2019&num=00186&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/7365082",
-   "paraules": 208,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "328d90e83437a47b92c67cb6ca4cf20345f15312cba032daa1b57c4c6fbe4fa8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8a1bce.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--449d44",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5601,6 +5601,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--449d44.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7a6475",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43061",
+   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial de modificació pressupostària — 1/17 (BOPT 92)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170515&anyp=2017&num=03684&v=i",
+   "data": "2017-05-15",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170515&anyp=2017&num=03684&v=i",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6729278",
+   "paraules": 147,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3e464a4957f5c6ca00303761de8e38d770e55dbb45b73ad12988b5307297b1ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7a6475.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ed51c5",
@@ -5649,30 +5673,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1475c4.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7a6475",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43061",
-   "titol": "Pressupost i plantilla per a l'any 2017 — Aprovació inicial de modificació pressupostària — 1/17 (BOPT 92)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170515&anyp=2017&num=03684&v=i",
-   "data": "2017-05-15",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20170515&anyp=2017&num=03684&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6729278",
-   "paraules": 147,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "3e464a4957f5c6ca00303761de8e38d770e55dbb45b73ad12988b5307297b1ef",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7a6475.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--877b8e",
@@ -5915,30 +5915,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--417d26.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--14f015",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "43061",
-   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPT 25)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150131&anyp=2015&num=00723&v=i",
-   "data": "2015-01-31",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150131&anyp=2015&num=00723&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/1672080",
-   "paraules": 371,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "355a388378df4fe00250df7b258d5f1fde27a9e6f894b2b9ab76937f6d70b45f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--14f015.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a80053",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5961,6 +5937,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a80053.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--14f015",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "43061",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPT 25)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150131&anyp=2015&num=00723&v=i",
+   "data": "2015-01-31",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150131&anyp=2015&num=00723&v=i",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/1672080",
+   "paraules": 371,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "355a388378df4fe00250df7b258d5f1fde27a9e6f894b2b9ab76937f6d70b45f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--14f015.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--be4e1c",
@@ -8394,6 +8394,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b748d9.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c9790d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43061",
+   "titol": "Resolució modificació bases",
+   "url": "https://seu-e.cat/documents/1273875/9173011/Resoluci%C3%B3+modificaci%C3%B3+bases/b003a8f7-9a46-459c-bc40-25d0e6de429a",
+   "data": "2019-02-11",
+   "pdf": "https://seu-e.cat/documents/1273875/9173011/Resoluci%C3%B3+modificaci%C3%B3+bases/b003a8f7-9a46-459c-bc40-25d0e6de429a",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "paraules": 1876,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "ecac504ed8481fb052455dd373c2779402cd4a3d31f3b800a72e625ea9be00e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c9790d.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ee15c0",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -8559,25 +8577,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7e678d.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--418bfb",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43061",
-   "titol": "1 plaça d'Agutzil - Peó de serveis — Bases específiques. Convocatòria. Temari (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240723&anyp=2024&num=06339&v=i",
-   "data": "2024-07-23",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240723&anyp=2024&num=06339&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/17671709",
-   "paraules": 6015,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "a95798b4d8b963e131d250f8f3349c443c1a7a9572a9474de1e1cd76329a8cd0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--418bfb.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c092ce",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -8595,6 +8594,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f3f749)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--418bfb",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43061",
+   "titol": "1 plaça d'Agutzil - Peó de serveis — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240723&anyp=2024&num=06339&v=i",
+   "data": "2024-07-23",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240723&anyp=2024&num=06339&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/17671709",
+   "paraules": 6015,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "a95798b4d8b963e131d250f8f3349c443c1a7a9572a9474de1e1cd76329a8cd0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--418bfb.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--660f79",
@@ -8692,25 +8710,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c26c77.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d612d9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43061",
-   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230505&anyp=2023&num=03591&v=i",
-   "data": "2023-05-05",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230505&anyp=2023&num=03591&v=i",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/14844188",
-   "paraules": 11604,
-   "pagines": 39,
-   "extraccio": "text-natiu",
-   "sha256": "ef1d7209a5a8469507a9841834d38ccdbcd59e52addc427e805779c9d7bcdd16",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d612d9.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--818336",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -8768,6 +8767,25 @@
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--16d6f9)."
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d612d9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43061",
+   "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230505&anyp=2023&num=03591&v=i",
+   "data": "2023-05-05",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230505&anyp=2023&num=03591&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/14844188",
+   "paraules": 11604,
+   "pagines": 39,
+   "extraccio": "text-natiu",
+   "sha256": "ef1d7209a5a8469507a9841834d38ccdbcd59e52addc427e805779c9d7bcdd16",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d612d9.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e5f0d1",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -8787,25 +8805,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e5f0d1.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75f567",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43061",
-   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=459778&idens=4306140003",
-   "data": "2023-10-27",
-   "pdf": "https://tauler.seu-e.cat/api/documents/75eb9480-1918-4c36-a080-9a41c5f6cf3a/info?ens=4306140003",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "fitxa": "https://cido.diba.cat/oposicions/14844188",
-   "paraules": 1466,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "7ef93c250a6c8b18c341a0d761415517c6ac48b40cc471e6d30242540ee5caa8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75f567.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b49828",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -8823,6 +8822,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7be189)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75f567",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43061",
+   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=459778&idens=4306140003",
+   "data": "2023-10-27",
+   "pdf": "https://tauler.seu-e.cat/api/documents/75eb9480-1918-4c36-a080-9a41c5f6cf3a/info?ens=4306140003",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "fitxa": "https://cido.diba.cat/oposicions/14844188",
+   "paraules": 1466,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7ef93c250a6c8b18c341a0d761415517c6ac48b40cc471e6d30242540ee5caa8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75f567.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f35562",
@@ -8863,6 +8881,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2c6e68.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bfd5ac",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "43061",
+   "titol": "1 plaça d'Agutzil — Convocatòria (DOGC 8823)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947563&type=01&language=ca_ES",
+   "data": "2022-12-30",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947563&type=01&language=ca_ES",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e41080",
+   "fitxa": "https://cido.diba.cat/oposicions/13445764",
+   "paraules": 298,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "62724b7061a27c870753b09b622e5e4ee924fa59274538faa0ffcf8d7b70a0d1",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e41080)."
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ea20d9",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -8882,23 +8919,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ea20d9.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bfd5ac",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1eba7f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43061",
-   "titol": "1 plaça d'Agutzil — Convocatòria (DOGC 8823)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947563&type=01&language=ca_ES",
-   "data": "2022-12-30",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=947563&type=01&language=ca_ES",
-   "dins_de": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e41080",
-   "fitxa": "https://cido.diba.cat/oposicions/13445764",
-   "paraules": 298,
+   "titol": "Borsa de treball de places de Tècnic administratiu de cultura i turisme, i serveis administratius — Convocatòria (DOGC 7818)",
+   "url": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=842442&type=01&language=ca_ES",
+   "data": "2019-02-26",
+   "pdf": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=842442&type=01&language=ca_ES",
+   "dins_de": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b748d9",
+   "fitxa": "https://cido.diba.cat/oposicions/8479897",
+   "paraules": 250,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "62724b7061a27c870753b09b622e5e4ee924fa59274538faa0ffcf8d7b70a0d1",
+   "sha256": "8247bc43e6417f3565cd2c1e75eb884f18fa93a89793aaba6f5a5b08cb770f0e",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e41080)."
+   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b748d9)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fe40b9",
@@ -8919,25 +8956,6 @@
    "avisos": "3 de 19 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fe40b9.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1eba7f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43061",
-   "titol": "Borsa de treball de places de Tècnic administratiu de cultura i turisme, i serveis administratius — Convocatòria (DOGC 7818)",
-   "url": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=842442&type=01&language=ca_ES",
-   "data": "2019-02-26",
-   "pdf": "https://portaldogc.gencat.cat//utilsEADOP/AppJava/PdfProviderServlet?documentId=842442&type=01&language=ca_ES",
-   "dins_de": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b748d9",
-   "fitxa": "https://cido.diba.cat/oposicions/8479897",
-   "paraules": 250,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8247bc43e6417f3565cd2c1e75eb884f18fa93a89793aaba6f5a5b08cb770f0e",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b748d9)."
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6fd0fc",
@@ -9312,24 +9330,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--46bb72.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c9790d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "43061",
-   "titol": "Resolució modificació bases",
-   "url": "https://seu-e.cat/documents/1273875/9173011/Resoluci%C3%B3+modificaci%C3%B3+bases/b003a8f7-9a46-459c-bc40-25d0e6de429a",
-   "data": "2019-02-11",
-   "pdf": "https://seu-e.cat/documents/1273875/9173011/Resoluci%C3%B3+modificaci%C3%B3+bases/b003a8f7-9a46-459c-bc40-25d0e6de429a",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "paraules": 1876,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "ecac504ed8481fb052455dd373c2779402cd4a3d31f3b800a72e625ea9be00e1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c9790d.md"
   }
  ],
  "pendents": 37

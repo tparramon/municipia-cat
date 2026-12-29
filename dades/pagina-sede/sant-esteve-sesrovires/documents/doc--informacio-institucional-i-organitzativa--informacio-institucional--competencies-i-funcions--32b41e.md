@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "EDICTE NOMENAMENT PER SUBSTITUCIÓ COMITÈ SEQUERA"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/05469226-f237-4940-9a94-f8e03046e770"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkqhEeGNsW5HmxkbwH0Yk4sZciDvrCSlK1TNe_thJiGvsHXHpyfXqjGK5klEdq2DW2xBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsS3HIngF69El2PenlqzjXK_OHhfNabJ96HxadrnDbn6REuN3tuQQSsfWS9vRo6nAmxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 1
 paraules: 465
 extraccio: "text-natiu"

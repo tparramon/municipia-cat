@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-
 municipi: "08208"
 titol: "DECRET 2018-0247 [DECRET ALCALDIA nova delegació JGL contractacions menor d&#039;obres, de subministrament i de serveis per import superior a 6.000 euros]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/78856334-791a-44cb-90f6-d087200c9c6c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqW3s1KiPf63zDSpvj1Ym4ubzCfUQz4q_XUKhnzIM8fI2O2aJWLlqeqXnmYwglt-ZGxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtOpe1DSWeTRfdRSQDjzMTgkP61z3CFIfckAs6_KatbbkLRvVNgi0f0LUB1rKQeLm2xBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 3
 paraules: 1112
 extraccio: "text-natiu"

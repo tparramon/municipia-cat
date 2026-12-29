@@ -1,0 +1,41 @@
+---
+id: "doc--gestio-economica--gestio-economica--endeutament--b15e4c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/gestio-economica/endeutament"
+municipi: "17062"
+titol: "Trimestre. Informe d’estabilitat pressupostària i el nivell de deute"
+url: "https://seu-e.cat/documents/2475467/10722370/4+T+2020+DEUDA+VIVA.pdf/ca1dd50f-18fc-4252-9633-c31d202d76ce"
+data: "2020"
+pdf: "https://seu-e.cat/documents/2475467/10722370/4+T+2020+DEUDA+VIVA.pdf/ca1dd50f-18fc-4252-9633-c31d202d76ce"
+pagines: 1
+paraules: 283
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 4 - Ejercicio 2020** 
+
+**Entidad Local: 09-17-062-AA-000 Escala (L')** _(14470)_ v.1.1.14- 
+
+10.34.251.71 
+
+### **F.3.4 Informe del nivel de deuda viva al final del periodo actualizado** 
+
+## **Deuda viva PDE al final del período** 
+
+|**Entidad**|**Deuda a corto**<br>**plazo**|**Emisiones de**<br>**deuda**|**Operaciones**<br>**con**<br>**Entidades de**<br>**crédito**|**Factoring sin**<br>**recurso**|**Arrendamiento**<br>**financiero**<br>**A**|**sociaciones**<br>**publico**<br>**privadas**|**Pagos**<br>**aplazados**<br>**por**<br>**operaciones**<br>**con terceros**|**Otras**<br>**operaciones**<br>**de crédito**|**Con**<br>**Administraciones**<br>**Públicas solo**<br>**FFEELL (1)**|**Total De**<br>**viva**<br>**PDE a**<br>**final d**<br>**períod**|
+|---|---|---|---|---|---|---|---|---|---|---|
+|09-17-062-AA-000 Escala<br>(L')|0,00|0,00|1.084.187,87|0,00|0,00|0,00|0,00|0,00|0,00|1.084.1|
+|**Total Corporación Local**|**0,00**|**0,00**|**1.084.187,87**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|**1.084.18**|
+||||||||Tot|al Deuda viva PDE|**1.084.187,87**||
+
+
+Observaciones y/o consideraciones al Nivel de Deuda previsto al final del periodo de la Corporación Local: 
+
+
+(1) En las deudas con las Administraciones Públicas únicamente se incluirán los préstamos con el Fondo de Financiación a Entidades Locales, que incluye el Fondo de Impulso Económico, el Fondo de Ordenación y el Fondo en liquidación para financiación de los Pagos a Proveedores de EELL, en este último tanto si se han instrumentado través de una operación de endeudamiento, como a través de la participación en los tributos del Estado (PTE). 
+
+**Situación de la entrega: Cumplida obligación**
+

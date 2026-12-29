@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTPLE(JG) 04.07.2019 (NOMENAMENT GERENT SOCIETAT)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/9c7bf215-cbfa-4513-a770-3d2b77e79354"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgtHAAsGvwg_YOBDtN3pHG_ccg2m4CUtGm21NRn74EaWnzTFnO8y-_US7BsU1-Cx0GxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiHKKLVI84kfXsg1DbHjZFTMPlxIeGf0ZyVszhTHrnlfeR2tmLJCVpa832G9j-kzRGxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 476
 extraccio: "text-natiu"

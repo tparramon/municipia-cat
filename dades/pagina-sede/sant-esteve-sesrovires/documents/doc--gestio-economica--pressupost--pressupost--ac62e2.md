@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "MOROSITAT 3R. TRIM. 20 - INFORMACIÓ"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/7bfbb811-dbc4-4309-9133-6d7825b6c2be"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkdvrAr_-FHDEvb4fYlONMQAi_L1Kq1QIfIthdefzPV22gDy3wUvZDvhwujt3izWm2xBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnrFYSDTOxPaXN28XQnZIBOFJE8ex8A2TOOGsVF8ipIF8o1bGFdEqdJvKoLNjfYjHGxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 236
 extraccio: "text-natiu"

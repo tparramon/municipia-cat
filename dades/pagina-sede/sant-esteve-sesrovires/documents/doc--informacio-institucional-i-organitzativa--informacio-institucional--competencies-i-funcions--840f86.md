@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "7-ProjExec_FV_Llar_Infants_LaGinesta_Publicació"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/dbcf2c57-de91-4405-9b30-b8a5b345ccd5"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj_uI0VGwfV-vnb9MvDzqH5EIG2fjmOIkuJWcxsm0bI0O79dawAEXcvVAd9D0LOUg2xBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv3mLhb295LlONinovLGiKAYMWIXgVKib5fWIdEqF7kq-AQfCtxiOB7-kogOe1YD_mxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 231
 paraules: 81185
 extraccio: "mixt"

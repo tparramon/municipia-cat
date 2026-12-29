@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "ROCO_EX_NO SIGN_DEF_Censurado"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/8812ed40-892a-4ea0-b8cf-b32e9681eb3a"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsOwMPvdk5erxzbDwrhuAfV_23WbgY7BJVkNWQ3HDGu_KVRnJiCZy3ZkpUOepjKwdGxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhoAxjWNang15-LKNZEnLu_-13ckGSLc5IEMG2kY95HNRCpdqWoDoiVlNRvIy34bemxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 456
 paraules: 203588
 extraccio: "text-natiu"

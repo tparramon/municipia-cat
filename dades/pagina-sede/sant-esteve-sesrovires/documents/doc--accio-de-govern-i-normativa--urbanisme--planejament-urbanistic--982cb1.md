@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08208"
 titol: "QR OBRES NOVA RAMPA ACCÉS EDIFICI EL CASINO"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/085bb861-b3e4-4335-ba44-60e8ea37f657"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhW6hAhhpENRaQdneoObaP-ItJIJXvklGhUvmTrYJD7LrDp6jQdJ0Fz2M4ZTaOh072xBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmsJr3gSiPGFSIfN1wfikeeYVCX7PtVjA-P0sXns49_wjHu9BHFrAbvmYBHsua-x2mxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 471
 extraccio: "text-natiu"

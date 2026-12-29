@@ -1,0 +1,1641 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--ef0fbe"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "- 01-factures gener 2024"
+url: "https://seu-e.cat/documents/822132/0/Factures+gener+2024.pdf/28ddd203-c315-4fdf-9538-718f1f0ae181"
+data: "2024"
+pdf: "https://seu-e.cat/documents/822132/0/Factures+gener+2024.pdf/28ddd203-c315-4fdf-9538-718f1f0ae181"
+pagines: 40
+paraules: 17721
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**29/01/2024** 
+
+**Número relació:** 
+
+
+**F/2024/1** 
+
+**Full:** 
+
+**1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/1|JOMAG, SL<br>B08338436|0006-2024|Registrada|2024<br>18<br>451<br>20200|AD:220240000075|1.610,44||||1.610,44|
+|02/01/2024|LLOGUER MAGATZEM BRIGADA<br>GENER 2024|01/01/2024|||||||||
+|F/2024/4<br>02/01/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>AMPLIACIÓ BATERIA RAFAEL<br>ALBERTI/LLUIS COMPANYS -<br>DESEMBRE 2023|D 2023/D/150<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|506,06||||506,06|
+|F/2024/5<br>02/01/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>COL·LOCACIÓ, RECOLIIDA I<br>RETIRADA DE CONTENIDORS AL<br>PAS|D 2023/D/157<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|583,24||||583,24|
+|F/2024/6<br>02/01/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS DATA 27/12/2023|D 2023/D/156<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|499,93||||499,93|
+|F/2024/7<br>02/01/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>SERVEI TRASLLAT DE CAIXES 4RT<br>TRIMESTRE 2023|D 2023/D/153<br>31/12/2023|Registrada|2024<br>06<br>1622<br>22700|AD:220240000096|1.079,58||||1.079,58|
+|F/2024/8<br>02/01/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>ACTUALITZACIÓ PREUS SERVEIS<br>NETEJA VIÀRIA OCT, NOV I DES<br>2023|D 2023/D/152<br>31/12/2023|Registrada|2024<br>06<br>163<br>22700|AD:220240000148|1.212,42||||1.212,42|
+|F/2024/9<br>02/01/2024|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>RETIRADA ABOCAMENT<br>INCONTROLAT AL C/JOAN MIRÓ,<br>DAVANT BENZINERA AVIA|D 2023/D/155<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|249,96||||249,96|
+
+<!-- pàgina 2 -->
+
+**29/01/2024** 
+
+**Número relació:** 
+
+
+**F/2024/1** 
+
+**Full:** 
+
+**2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/10|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2023/D/149|Registrada|2024<br>06<br>1621<br>22700<br>2024<br>06<br>1622<br>22700|AD:220240000095<br>AD:220240000095|38.288,00<br>3.511,60||||41.799,60|
+|02/01/2024|RECOLLIDA R<br>DEIXALLERIA|ESIDUS I GESTIÓ<br>DESEMBRE 2023|31/12/2023|||||||||
+|F/2024/11<br>02/01/2024|A39016464<br>NETEJA VIÀR|SERVICIOS SEMAT,<br>S.A.<br>IA DESEMBRE 2023|D 2023/D/148<br>31/12/2023|Registrada|2024<br>06<br>163<br>22700|AD:220240000097|38.064,28||||38.064,28|
+|F/2024/12<br>02/01/2024|A39016464<br>RECOLLIDA D<br>AMB DATA 18|SERVICIOS SEMAT,<br>S.A.<br>E VOLUMINOSOS<br>/12/2023|D 2023/D/154<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|291,62||||291,62|
+|F/2024/13|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2023/D/151|Registrada|2024<br>06<br>1621<br>22700|AD:220240000148|1.426,22||||1.426,22|
+|02/01/2024|ACTUALITZA<br>RECOLLIDA R<br>DES 2023|CIÓ PREUS SERVEIS<br>ESIDUS OCT, NOV I|31/12/2023|||||||||
+|F/2024/14<br>02/01/2024|A39016464<br>RECOLLIDA E<br>VOLUMINOS<br>27/11/2023|SERVICIOS SEMAT,<br>S.A.<br>XTRAORDINARIA<br>OS AMB DATA|D 2023/D/158<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|312,44||||312,44|
+|F/2024/15<br>02/01/2024|A39016464<br>SERVEI NETE<br>RECORREGU<br>SILVESTRE|SERVICIOS SEMAT,<br>S.A.<br>JA CURSA I<br>T CURSA SAN|D 2023/D/159<br>31/12/2023|Registrada|2024<br>13<br>341<br>22609|AD:220240000157|226,08||||226,08|
+|F/2024/16|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2023/D/160|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|208,31||||208,31|
+|02/01/2024|COL·LOCACI<br>ILLA DE CON<br>L'ESCOLA RO|Ó I RETIRADA D'UNA<br>TENIDORS A<br>SER CAPDEVILA|31/12/2023|||||||||
+
+<!-- pàgina 3 -->
+
+**29/01/2024** 
+
+**Número relació:** 
+
+
+**F/2024/1** 
+
+**Full:** 
+
+**3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/17|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2023/D/164|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|185,12||||185,12|
+|02/01/2024|BUIDAT CON<br>LA PINEDA 20|TENIDORS PARC DE<br>/12/2023|31/12/2023|||||||||
+|F/2024/18<br>02/01/2024|A39016464<br>AMPLIACIÓ S<br>DE RESIDUS<br>DESEMBRE 2|SERVICIOS SEMAT,<br>S.A.<br>ERVEI DE RECOLLIDA<br>MUNICIPALS<br>023|D 2023/D/162<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000150|4.744,94||||4.744,94|
+|F/2024/19<br>02/01/2024|A39016464<br>COL·LOCACI<br>RETIRADA DE<br>CURSA SAN|SERVICIOS SEMAT,<br>S.A.<br>Ó, RECOLLIDA I<br>CONTENIDORS<br>SILVESTRE|D 2023/D/161<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|431,21||||431,21|
+|F/2024/20<br>02/01/2024|A39016464<br>LLOGUER RE<br>CÀRREGA PO<br>2023|SERVICIOS SEMAT,<br>S.A.<br>COL·LECTOR<br>STERIOR DESEMBRE|D 2023/D/163<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000151|4.362,05||||4.362,05|
+|F/2024/21<br>02/01/2024|A28833218<br>MANTENIMEN<br>(EXCEPTE CA<br>AV.SENTEME|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>S.A.<br>T JARDINERIA<br>N ROVIRA I<br>NAT) DESEMBRE 2023|P 2023/P/30<br>31/12/2023|Registrada|2024<br>06<br>171<br>22716|AD:220240000106|24.549,18||||24.549,18|
+|F/2024/22|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2023/D/165|Registrada|2024<br>06<br>1621<br>22700|AD:220240000148|1.426,22||||1.426,22|
+|02/01/2024|ACTUALITZA<br>RECOLLIDA R<br>DES 2023|CIÓ PREUS SERVEIS<br>ESIDUS OCT, NOV I|31/12/2023|||||||||
+|F/2024/23|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2023/D/167|Registrada|2024<br>06<br>163<br>22700|AD:220240000148|1.212,42||||1.212,42|
+|02/01/2024|ACTUALITZA<br>NETEJA VIÀR<br>2023|CIÓ PREUS SERVEIS<br>IA OCT, NOV I DES|31/12/2023|||||||||
+
+<!-- pàgina 4 -->
+
+**29/01/2024** 
+
+**Número relació:** 
+
+
+**F/2024/1** 
+
+**Full:** 
+
+**4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/24<br>02/01/2024|A39016464<br>ACTUALITZA<br>RECOLLIDA R<br>DES 2023|SERVICIOS SEMAT,<br>S.A.<br>CIÓ PREUS SERVEIS<br>ESIDUS OCT, NOV I|D 2023/D/168<br>31/12/2023|Registrada|2024<br>06<br>1621<br>22700|AD:220240000148|1.426,22||||1.426,22|
+|F/2024/25<br>02/01/2024|A39016464<br>ACTUALITZA<br>NETEJA VIÀR<br>2023|SERVICIOS SEMAT,<br>S.A.<br>CIÓ PREUS SERVEIS<br>IA OCT, NOV I DES|D 2023/D/166<br>31/12/2023|Registrada|2024<br>06<br>163<br>22700|AD:220240000148|1.212,42||||1.212,42|
+|F/2024/26<br>02/01/2024|V61343505<br>PODA BIODE<br>DESEMBRE 2|PUNT VERD SERVEIS<br>S.A.T. CAT<br>GRADABLE -<br>023|1 023295<br>31/12/2023|Registrada|2024<br>06<br>1623<br>22700|AD:220240000107|379,50||||379,50|
+|F/2024/27|B98680887|ADNCANINO, SL|1 000387|Registrada|2024<br>15<br>313<br>22710|AD:220240000118|33,03||||33,03|
+|02/01/2024|ANALISI GES<br>PER ADN GO<br>EXTRACCIÓ<br>2023|TIÓ CENS GENÈTIC<br>SSOS DEL MUNICIPI -<br>SALIVA - DESEMBRE|29/12/2023|||||||||
+|F/2024/34<br>02/01/2024|B63211643<br>COMPRA MA|MARCTECNIC<br>POLINYA, S. L.<br>TERIAL CASAL JOVES|13662<br>02/01/2024|Registrada|2024<br>10<br>337<br>22199||9,96||||9,96|
+|F/2024/35|B63211643|MARCTECNIC<br>POLINYA, S. L.|13663|Registrada|2024<br>11<br>3262<br>22199||107,56||||107,56|
+|02/01/2024|COMPRA MA|TERIAL CFA|02/01/2024|||||||||
+|F/2024/36|B63211643|MARCTECNIC<br>POLINYA, S. L.|13664|Registrada|2024<br>21<br>337<br>22199||17,98||||17,98|
+|02/01/2024|COMPRA MA<br>GRAN|TERIAL CASAL GENT|02/01/2024|||||||||
+|F/2024/42<br>03/01/2024|A08662553<br>VESTUARI BR|CONFECCIONES<br>INDUSTRIALES<br>VALLS, SA<br>IGADA|Emit- 3550<br>31/12/2023|Registrada|2024<br>18<br>451<br>22104||54,87||||54,87|
+
+<!-- pàgina 5 -->
+
+**29/01/2024** 
+
+**Número relació:** 
+
+
+**F/2024/1** 
+
+**Full:** 
+
+**5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/43|A62247879|EDEN SPRINGS<br>ESPAÑA, SAU|75 75/04568108|Registrada|2024<br>02<br>920<br>22105<br>2024<br>11<br>3231<br>22105||206,91<br>144,32||||491,92|
+||||||2024<br>12<br>9290<br>22105||117,26|||||
+||||||2024<br>08<br>3321<br>22105||23,43|||||
+|03/01/2024|SUBMINISTR<br>DEPENDENC<br>DESEMBRE 2|AMENT AIGUA<br>IES MUNICIPALS<br>023|31/12/2023|||||||||
+|F/2024/44|43741155P|GÒDIA BAGUE,<br>CARME|L24/03|Registrada|2024<br>20<br>430<br>22606|AD:220240000120|2.371,60||||2.371,60|
+|03/01/2024|LLOGUER PA<br>NADAL 2023|RADES FIRA DE|03/01/2024|||||||||
+|F/2024/45<br>03/01/2024|B60861911<br>REVISIÓ MAN<br>TOYOTA|CARRETILLAS<br>BARCELONA, SL.<br>TENIMENT VEHICLE|aller T 532.302.568<br>31/12/2023|Registrada|2024<br>18<br>451<br>21300||163,50||||163,50|
+|F/2024/46|G67132720|ASSOCIACIÓ<br>CULTURAL ACTURA|2024-ASC-9|Registrada|2024<br>10<br>337<br>22609|AD:220240000124|1.800,00||||1.800,00|
+|03/01/2024|ACTUACIÓ N|ADAL ATRAPASOMNIS|02/01/2024|||||||||
+|F/2024/47|J64913148|DISFRESSES<br>BARQUET SCP|20241018|Registrada|2024<br>08<br>338<br>22611|AD:220240000005|1.479,83||||1.479,83|
+|03/01/2024|LLOGUER DI<br>CAVALCADA|SFRESSES REIS<br>2024|03/01/2024|||||||||
+|F/2024/48|38080770S|PUERTAS OCAÑA,<br>CARMEN|20231201|Registrada|2024<br>21<br>337<br>22611|AD:220240000125|309,76||||309,76|
+|03/01/2024|TALLER BALL<br>DESEMBRE 2|GENT GRAN<br>023|29/12/2023|||||||||
+|F/2024/51|B62788021|HELP-GUAU, SL|A 23421|Registrada|2024<br>15<br>313<br>22710|AD:220240000126|1.119,86||||1.119,86|
+|04/01/2024|SERVEI REC<br>ANIMALS - D|OLLIDA I ESTADA<br>ESEMBRE 2023|31/12/2023|||||||||
+
+<!-- pàgina 6 -->
+
+**29/01/2024** 
+
+**Número relació:** 
+
+
+**F/2024/1** 
+
+**Full:** 
+
+**6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/52<br>04/01/2024|B62383252<br>SUBMINISTR<br>NADAL 2023|REFORMAS LUAGA,<br>S.L.U<br>AMENT ENLLUMENAT|24/018<br>04/01/2024|Registrada|2024<br>06<br>338<br>22717|AD:220240000127|58.315,95||||58.315,95|
+|F/2024/53<br>04/01/2024|B62945365<br>MANTENIMEN<br>CAN ROVIRA|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>T ZONES VERDES<br>DESEMBRE 2023|42<br>31/12/2023|Registrada|2024<br>06<br>171<br>22716|AD:220240000128|2.297,69||||2.297,69|
+|F/2024/54<br>04/01/2024|B62945365<br>MANTENIMEN<br>CAN GAVARR|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>T ZONES VERDES<br>A DESEMBRE 2023|43<br>31/12/2023|Registrada|2024<br>06<br>171<br>22716|AD:220240000156|200,26||||200,26|
+|F/2024/56|A25027145|SERVICIOS<br>MICROINFORMATICA<br>SA|23 00023487|Registrada|2024<br>11<br>3231<br>21500||1,39||||1,39|
+|04/01/2024|CÒPIES IMPR<br>BRESSOL DE|..<br>ESSORES ESCOLES<br>SEMBRE 2023|31/12/2023|||||||||
+|F/2024/57<br>04/01/2024|B65931610<br>ACTUALITZA<br>3CX|LOOPS CLOUD<br>COMPUTING, SL<br>CIÓ DE CENTRALETA|1 003273<br>31/12/2023|Registrada|2024<br>02<br>920<br>21900||103,71||||103,71|
+|F/2024/58<br>04/01/2024|Q2866023A<br>SUBSCRIPCI<br>FUNCIONARI<br>NACIONAL|COSITAL (<br>SECRETARIOS,<br>INTERVENTORES Y<br>TESOREROS<br>ADM.LOCAL<br>CONSEJO GRAL.<br>Ó COSITAL -<br>S HABILITACIÓ|IN20240444<br>02/01/2024|Registrada|2024<br>02<br>920<br>22001||120,00||||120,00|
+|F/2024/59|B58951328|IBERVALLES, SLU|A    25912|Registrada|2024<br>18<br>451<br>21400||197,91||||197,91|
+|04/01/2024|MANTENIMEN|T VEHICLE BRIGADA|15/12/2023|||||||||
+
+<!-- pàgina 7 -->
+
+**29/01/2024** 
+
+**Número relació:** 
+
+
+**F/2024/1** 
+
+**Full:** 
+
+**7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/60|B58951328|IBERVALLES, SLU|A    25913|Registrada|2024<br>18<br>451<br>21400||196,63||||196,63|
+|04/01/2024|MANTENIMEN|T VEHICLE BRIGADA|15/12/2023|||||||||
+|F/2024/61|A08423048|SANTOS JORGE, S.A.|2023 1420|Registrada|2024<br>06<br>1623<br>22700|AD:220240000133|13,77||||13,77|
+|04/01/2024|RECOLLIDA R<br>HORTS DESE|ESTES VEGETALS<br>MBRE 2023|31/12/2023|||||||||
+|F/2024/62|39178381C|CABALLE SALAS,<br>ESTEVE|1|Registrada|2024<br>06<br>171<br>22716|AD:220240000134|302,50||||302,50|
+|04/01/2024|MANTENIMEN<br>VOLTANTS A|T JARDINERIA<br>CIDS DESEMBRE 2023|30/12/2023|||||||||
+|F/2024/63|A63232805|RAJAPACK|F23-056389|Registrada|2024<br>10<br>337<br>22609|AD:220240000135|159,60||||159,60|
+|05/01/2024|CAIXES CAR|TRÓ - PROJECTE 18|25/10/2023|||||||||
+|F/2024/64<br>05/01/2024|46060785L<br>CORONA DE<br>TREBALLADO|RUÍZ CARMONA,<br>NADIA (EL JARDINET<br>DE LES FADES)<br>FUNCIÓ<br>R|001<br>02/01/2024|Registrada|2024<br>01<br>912<br>22601||150,00||||150,00|
+|F/2024/66|A61868147|FOMENT DEL<br>RECICLATGE, S.A.|7111122394|Registrada|2024<br>06<br>1623<br>22700|AD:220240000136|8,80||||8,80|
+|05/01/2024|LLOGUER CO<br>CEMENTIRI D|NTENIDOR<br>ESEMBRE 2023|31/12/2023|||||||||
+|F/2024/67|Q0801175A|Consorci Administració<br>Oberta Cat|A 55243|Registrada|2024<br>02<br>920<br>22699||161,85||||161,85|
+|05/01/2024|CERTIFICAT|DE SEGELL|31/12/2023|||||||||
+|F/2024/68<br>07/01/2024|A83052407<br>SERVEI COR|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.<br>REUS DESEMBRE 2023|4003883784<br>31/12/2023|Registrada|2024<br>02<br>920<br>22201||576,97||||576,97|
+
+<!-- pàgina 8 -->
+
+**29/01/2024** 
+
+**Número relació:** 
+
+
+**F/2024/1** 
+
+**Full:** 
+
+**8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/69<br>07/01/2024|A83052407<br>RECOLLIDA E<br>DESEMBRE 2|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.<br>STÀNDAR CORREUS<br>023|4003883785<br>31/12/2023|Registrada|2024<br>02<br>920<br>22201||80,68||||80,68|
+|F/2024/71|B58492570|ILBA,S.L.|0100000138|Registrada|2024<br>10<br>337<br>22199||22,88||||22,88|
+|07/01/2024|ALIMENTS AC|TIVITAT JOVE|27/12/2023|||||||||
+|F/2024/72|46693925S|ALCARAZ RUIZ,<br>GONZALO|4|Registrada|2024<br>11<br>3262<br>22610|AD:220240000137|320,00||||320,00|
+|04/01/2024|IMPARTICIÓ<br>CFA DEL RO|CURS COMPETIC 2 AL<br>URE DESEMBRE 2023|04/01/2024|||||||||
+|F/2024/74|A28421170|ADENOR ENERGY,<br>S.A|CRT0021473|Registrada|2024<br>01<br>912<br>22103||83,12||||83,12|
+|08/01/2024|CARBURANT<br>PRESIDENCI|VEHICLE<br>A - 15/12/2023|31/12/2023|||||||||
+|F/2024/75|A28421170|ADENOR ENERGY,<br>S.A|CRT0021474|Registrada|2024<br>18<br>451<br>22103||41,58||||41,58|
+|08/01/2024|CARBURANT<br>04/12/2023|VEHICLE BRIGADA -|31/12/2023|||||||||
+
+<!-- pàgina 9 -->
+
+**29/01/2024** 
+
+**Número relació:** 
+
+
+**F/2024/1** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2024/76|A. EMBARBA, SA<br>A29018637|R23 232722|Registrada|2024<br>06<br>3230<br>22712|AD:220240000138|57,10||||399,71|
+|||||2024<br>06<br>920<br>22712|AD:220240000138|57,10|||||
+|||||2024<br>06<br>3231<br>22712|AD:220240000138|57,10|||||
+|||||2024<br>06<br>3230<br>22712|AD:220240000138|57,10|||||
+|||||2024<br>06<br>9293<br>22712|AD:220240000138|57,10|||||
+|||||2024<br>06<br>3321<br>22712|AD:220240000138|57,10|||||
+|||||2024<br>06<br>430<br>22712|AD:220240000138|57,11|||||
+|08/01/2024|SERVEI MANTENIMENT<br>ASCENSORS EDIFICIS MUNICIPALS<br>DESEMBRE 2023|31/12/2023|||||||||
+|F/2024/184|MARSAL SOLER<br>ANGEL I CIA, CB<br>E64745896|02-Emit- 2024|Registrada|2024<br>16<br>231<br>20200|AD:220240000154|561,00||||561,00|
+|15/01/2024|LLOGUER PIS SOCIAL C/CADÍ -<br>FEBRER 2024|15/01/2024|||||||||
+|F/2024/217|ALARTE SANZ Y CIA<br>CB<br>E16938896|65|Registrada|2024<br>16<br>231<br>20200|AD:220240000153|763,20||||763,20|
+|19/01/2024|LLOGUER PIS SOCIAL C/BALMES -<br>FEBRER 2024|19/01/2024|||||||||
+|F/2024/220|INFOBIBLIOTECAS, SL<br>B95437810|1 4628|Registrada|2024<br>08<br>3321<br>22001|AD:220240000152|5.000,00||||5.000,00|
+|22/01/2024|ADQUISICIÓ FONS BIBLIOGRÀFIC<br>BIBLIOTECA MUNICIPAL|18/01/2024|||||||||
+|F/2024/237|MARTIN LLAMAS,<br>MARIA JESUS<br>52585892A|68|Registrada|2024<br>16<br>231<br>20200|AD:220240000092|675,00||||675,00|
+|23/01/2024|LLOGUER PIS SOCIAL C/ROMANI -<br>FEBRER 2024|23/01/2024|||||||||
+|||||**Totals . . . . . . . .**||206.713,53||||206.713,53|
+
+<!-- pàgina 10 -->
+
+**29/01/2024 Número relació: F/2024/1 Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ 
+
+, 31 de  Gener 
+
+de 2024
+
+<!-- pàgina 11 -->
+
+**29/01/2024** 
+
+
+**Número relació:** 
+
+**F/2024/1** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2024|01|912|22103|COMBUSTIBLE VEHICLE PRESIDÈNCIA|1|83,12|
+|2024|01|912|22601|DESPESES DIVERSES|1|150,00|
+|2024|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|103,71|
+|2024|02|920|22001|PREMSA, REVISTES, LLIBRES I ALTRES PUBLICACIONS|1|120,00|
+|2024|02|920|22105|PRODUCTES ALIMENTARIS|1|206,91|
+|2024|02|920|22201|COMUNICACIONS POSTALS|2|657,65|
+|2024|02|920|22699|DESPESES DIVERSES|1|161,85|
+|2024|06|1621|22700|RECOLLIDA DE RESIDUS|15|54.941,54|
+|2024|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|2|4.591,18|
+|2024|06|1623|22700|TRACTAMENT DE RESIDUS|3|402,07|
+|2024|06|163|22700|NETEJA VIÀRIA|4|41.701,54|
+|2024|06|171|22716|MANTENIMENT JARDINERIA|4|27.349,63|
+|2024|06|3230|22712|MANTENIMENT ASCENSOR ESCOLES PUBLIQUES|1|114,20|
+|2024|06|3231|22712|MANTENIMENT ASCENSOR ESCOLES BRESSOLS MUNICIPALS||57,10|
+|2024|06|3321|22712|TREBALLS REALITZATS PER ALTRES EMPRESES||57,10|
+|2024|06|338|22717|ENLLUMENAT NADAL|1|58.315,95|
+|2024|06|430|22712|MANTENIMENT ASCENSOR CENTRE D'EMPRESES CAN GAVARRA|1|57,11|
+|2024|06|920|22712|MANTENIMENT ASCENSOR EDIFICI MUNICIPAL||57,10|
+|2024|06|9293|22712|MANTENIMENT ASCENSOR EQUIPAMENT EL ROURE||57,10|
+|2024|08|3321|22001|LLIBRES BIBLIOTECA|1|5.000,00|
+|2024|08|3321|22105|PRODUCTES ALIMENTARIS|1|23,43|
+|2024|08|338|22611|FESTES NADALENQUES|1|1.479,83|
+|2024|10|337|22199|ALTRES SUBMINISTRAMENTS|2|32,84|
+|2024|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|2|1.959,60|
+|2024|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|1|1,39|
+|2024|11|3231|22105|PRODUCTES ALIMENTARIS|1|144,32|
+|2024|11|3262|22199|ALTRES SUBMINISTRAMENTS|1|107,56|
+|2024|11|3262|22610|ALTRES DESPESES|1|320,00|
+|2024|12|9290|22105|PRODUCTES ALIMENTARIS|1|117,26|
+|2024|13|341|22609|ACTIVITATS DINAMITZACIÓ ESPORTIVA|1|226,08|
+|2024|15|313|22710|ACTUACIONS BENESTAR ANIMAL|2|1.152,89|
+|2024|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|3|1.999,20|
+|2024|18|451|20200|LLOGUER NAU MAGATZEM BRIGADA|1|1.610,44|
+|2024|18|451|21300|MANTENIMENT MAQUINÀRIA , INSTAL.LACIONS I UTILLATGE|1|163,50|
+
+<!-- pàgina 12 -->
+
+**29/01/2024 Número relació: F/2024/1 Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+|||||FACTURES DECRET APROVACIÓ|||
+|---|---|---|---|---|---|---|
+|2024|18|451|21400|MANTENIMENT VEHICLES|2|394,54|
+|2024|18|451|22103|SUBMINISTRAMENT COMBUSTIBLE|1|41,58|
+|2024|18|451|22104|SUBMINISTRAMENT VESTUARI|1|54,87|
+|2024|20|430|22606|DINAMITZACIÓ COMERCIAL|1|2.371,60|
+|2024|21|337|22199|ALTRES SUBMINISTRAMENTS|1|17,98|
+|2024|21|337|22611|ACTIVITATS GENT GRAN|1|309,76|
+
+
+, 31 de  Gener 
+
+de 2024
+
+<!-- pàgina 13 -->
+
+**30/01/2024 Full: 1 de 16** 
+
+**Número relació: O/2024/4** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTE**|**S -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|220240000328||47154606Y|CAPEL SANCHEZ,<br>|23227N|Transferencia<br>|2024    09|9232   22602|1.513,20||||1.513,20|
+|O<br>30/01/2024|220230008738|IMPRESSIÓ REV<br>NOVEMBRE 202|NOEMI<br>ISTA LA BOMBA -<br>3|13/11/2023|Bancaria<br>PAGO<br>DIRECTO||||||||
+|220240000329<br>O|220230001071|B64076482|QUIRON<br>PREVENCION SLU|FC 2230615283|Transferencia<br>Bancaria|2024    02|920   22706|461,24||||461,24|
+|30/01/2024||VIGILÀNCIA DE<br>2023|LA SALUT DESEMBRE|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000330<br>O<br>30/01/2024|220230016602|B64076482<br>RECONEIXEME|QUIRON<br>PREVENCION SLU<br>NTS MÈDICS|FC 2230590379<br>23/11/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    02|920   22706|906,16||||906,16|
+|220240000331<br>O<br>30/01/2024|220230016602|B64076482<br>RECONEIXEME|QUIRON<br>PREVENCION SLU<br>NTS MÈDICS|FC 2230637071<br>23/11/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    02|920   22706|1.036,76||||1.036,76|
+|220240000332<br>O|220230016602|B64076482|QUIRON<br>PREVENCION SLU|FC 2230637072|Transferencia<br>Bancaria|2024    02|920   22706|2.084,20||||2.084,20|
+|30/01/2024||RECONEIXEME|NTS MÈDICS|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000333<br>O|220230011283|40972984W|FREIRE LÓPEZ,<br>CARLOS|915|Transferencia<br>Bancaria|2024    17|241   22605|1.425,00||3 0             20001<br>Base Imponible:|213,75<br>1.425,00|1.211,25|
+|||||||||||% Descompte:|15,00||
+|30/01/2024||CURS CARRETO<br>ATURATS I ACTI|NER - FORMACIÓ<br>US|29/11/2023|PAGO<br>DIRECTO||||||||
+|220240000334||A39016464|SERVICIOS SEMAT,|D 2023/D/133|Transferencia|2024    06|1621   22700|4.704,94||||4.704,94|
+|O|220230001067||S.A.||Bancaria||||||||
+|30/01/2024||AMPLIACIÓ SER<br>RESIDUS MUNIC<br>2023|VEI DE RECOLLIDA DE<br>IPALS NOVEMBRE|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000335<br>O|220230016611|44188140B|PUIGBO<br>MARTORELL, ORIOL|240|Transferencia<br>Bancaria|2024    09|9230   22706|2.145,33||3 0             20001<br>Base Imponible:|265,95<br>1.773,00|1.879,38|
+|||||||||||% Descompte:|15,00||
+|30/01/2024||CREACIÓ IMATG<br>POPULAR MPAL|E XXXVII CURSA<br>2024|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000336<br>O|220230013934|44188140B|PUIGBO<br>MARTORELL, ORIOL|241|Transferencia<br>Bancaria|2024    14|231   22608|562,65||3 0             20001<br>Base Imponible:|69,75<br>465,00|492,90|
+|||||||||||% Descompte:|15,00||
+|30/01/2024||EDICIÓ PANCAR|TA 25 NOVEMBRE|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000337<br>O|220230013935|33895719K|NAVÓ VALERA,<br>SUSAGNA|060-23|Transferencia<br>Bancaria|2024    14|231   22608|253,00||3 0             20001|34,50|218,50|
+
+<!-- pàgina 14 -->
+
+**30/01/2024 Full: 2 de 16** 
+
+**Número relació:** 
+
+**O/2024/4** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|||||||||||Base Imponible:|230,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||CONTACONTES|25N|01/12/2023|PAGO<br>DIRECTO||||||||
+|220240000338||B08622888|AVANT GRUP<br>|N212-23|Transferencia|2024    21|337   22610|388,41||||388,41|
+|O|220230014834||BARDET, SL||Bancaria||||||||
+|30/01/2024||SORTIDA A SAN|T BOI GENT GRAN|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000339||B65976821|FOCSA CONTRA|23195|Transferencia|2024    18|920   21200|561,91||||4.840,00|
+|O|220230009482||INCENDIOS, SL||Bancaria||||||||
+|||||||2024    18<br>2024    18|3230   21200<br>451   21200|1.613,03<br>158,57|||||
+|||||||2024    18<br>2024    18|9293   21200<br>342   21200|849,72<br>518,71|||||
+|||||||2024    18|430   21200|489,75|||||
+|||||||2024    18|3231   21200|648,31|||||
+|30/01/2024||SENYALITZACIÓ<br>EMERGÈNCIA E|EVACUACIÓ<br>DIFICIS MPALS|04/09/2023|PAGO<br>DIRECTO||||||||
+|220240000340||V61343505|PUNT VERD|1 023271|Transferencia|2024    06|1623   22700|569,25||||569,25|
+|O|220230000954||SERVEIS S.A.T. CAT||Bancaria||||||||
+|30/01/2024||TRACTAMENT P<br>2023|ODA NETA NOVEMBRE|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000341||B98680887|ADNCANINO, SL|1 000352|Transferencia|2024    15|313   22710|132,13||||132,13|
+|O|220220008870||||Bancaria||||||||
+|30/01/2024||ANALISI GESTIÓ<br>ADN GOSSOS D<br>EXTRACCIÓ SAL|CENS GENÈTIC PER<br>EL MUNICIPI -<br>IVA NOVEMBRE 2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000342||B98680887|ADNCANINO, SL|1 000353|Transferencia|2024    15|313   22710|565,07||||565,07|
+|O|220220008870||||Bancaria||||||||
+|30/01/2024||ANALISI GESTIÓ<br>ADN GOSSOS D<br>EXTRACCIÓ EX<br>NOVEMBRE 202|CENS GENÈTIC PER<br>EL MUNICIPI -<br>CREMENTS -<br>3|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000343||G62356159|FUNDACIÓ PRIVADA|102|Transferencia|2024    11|3261   22707|3.040,00||||3.040,00|
+|O|220230000991||MAIN||Bancaria||||||||
+|30/01/2024||TALLER NOX NO|VEMBRE 2023|01/12/2023|PAGO<br>DIRECTO||||||||
+|220240000344||F08226714|ABACUS,|9330016089|Transferencia|2024    14|231   22608|408,05||||408,05|
+|O<br>30/01/2024|220230013936|CONTES 25 NOV|S.COOP.C.L.<br>EMBRE|30/11/2023|Bancaria<br>PAGO<br>DIRECTO||||||||
+|220240000345||B65001893|DRAGCLIC, S.L.|Factura 1829|Transferencia|2024    03|130   21900|483,87||||483,87|
+|O|220230007345||||Bancaria||||||||
+|30/01/2024||MANTENIMENT<br>LOCAL DESEMB|PROGRAMA POLICIA<br>RE 2023|02/12/2023|PAGO<br>DIRECTO||||||||
+|220240000346<br>O|220230012845|38080770S|PUERTAS OCAÑA,<br>CARMEN|20231101|Transferencia<br>Bancaria|2024    21|337   22611|658,24||||658,24|
+
+<!-- pàgina 15 -->
+
+**30/01/2024 Full: 3 de 16** 
+
+**Número relació: O/2024/4** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|30/01/2024||TALLER BALL G<br>2023|ENT GRAN NOVEMBRE|02/12/2023|PAGO<br>DIRECTO||||||||
+|220240000347||P5800007F|CONSELL<br>|6576/2023|Transferencia|2024    16|231   46500|5.800,38||||5.800,38|
+|O|220230004659||COMARCAL DEL<br>VALLES||Bancaria||||||||
+||||OCCIDENTAL||||||||||
+|30/01/2024||SERVEI SAD SE|TEMBRE 2023|28/11/2023|PAGO<br>DIRECTO||||||||
+|220240000348||B59720987|PROSEÑAL, S.L.|2023 610|Transferencia|2024    18|1530   21000|1.000,00||||4.690,08|
+|O|220230016533||||Bancaria||||||||
+|||||||2024    18|1530   21000|3.690,08|||||
+|30/01/2024||PINTAT PLACES<br>PEATONALS, ILL<br>SETEMBRE I PE|D'APARCAMENT, PAS<br>ETA ALS C/ ONZE DE<br>DRAFORCA|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000349||A29018637|A. EMBARBA, SA|R23 206307|Transferencia|2024    06|3230   22712|57,10||||399,71|
+|O|220230009916||||Bancaria||||||||
+|||||||2024    06|920   22712|57,10|||||
+|||||||2024    06|3231   22712|57,10|||||
+|||||||2024    06|430   22712|57,11|||||
+|||||||2024    06|9293   22712|57,10|||||
+|||||||2024    06|3321   22712|57,10|||||
+|||||||2024    06|3230   22712|57,10|||||
+|30/01/2024||SERVEI MANTE<br>EDIFICIS MUNIC<br>2023|NIMENT ASCENSORS<br>IPALS NOVEMBRE|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000350||47617190Z|FORNIES ANDREU,|1|Transferencia|2024    09|9232   22602|722,80||3 0             20001|104,25|618,55|
+|O|220230012590||DAVID||Bancaria|||||Base Imponible:|695,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||MAQUETACIÓ I<br>BUTLLETÍ LA BO|EDITACIÓ DEL<br>MBA Nº 212|15/11/2023|PAGO<br>DIRECTO||||||||
+|220240000351||39178381C|CABALLE SALAS,|523|Transferencia|2024    06|171   22716|302,50||||302,50|
+|O|220230004471||ESTEVE||Bancaria||||||||
+|30/01/2024||MANTENIMENT<br>VOLTANTS ACID|JARDINERIA<br>S NOVEMBRE 2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000352||B65976821|FOCSA CONTRA|23319|Transferencia|2024    18|333   21200|1.664,72||||1.664,72|
+|O|220230016617||INCENDIOS, SL||Bancaria||||||||
+|30/01/2024||PROVA DE PRE<br>CENTRE CIVIC|SSIÓ EXTINTOR|01/12/2023|PAGO<br>DIRECTO||||||||
+|220240000353||47154606Y|CAPEL SANCHEZ,|23246N|Transferencia|2024    11|3260   22610|1.246,30||||1.246,30|
+|O|220230016607||NOEMI||Bancaria||||||||
+|30/01/2024||ADAPTACIÓ DIB<br>ESCOLES EN VI|UIXOS NADAL<br>NIL|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000354||47154606Y|CAPEL SANCHEZ,|23247N|Transferencia|2024    09|9232   22602|1.513,20||||1.513,20|
+|O|220230016609||NOEMI||Bancaria||||||||
+|30/01/2024||IMPRESSIÓ REV<br>DESEMBRE 202|ISTA LA BOMBA -<br>3|30/11/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 16 -->
+
+**30/01/2024 Full: 4 de 16** 
+
+**Número relació:** 
+
+**O/2024/4** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220240000355||A08423048|SANTOS JORGE, S.A.|2023 1277|Transferencia|2024    06|1623   22700|444,62||||444,62|
+|O|220230000964||||Bancaria||||||||
+|30/01/2024||RECOLLIDA I TR<br>VEGETALS HOR|ACTAMENT RESTES<br>TS NOVEMBRE 2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000356||P0800121F|CONSORCI GESTIO<br>|2023/556|Transferencia|2024    06|1623   22700|2.943,43||||2.943,43|
+|O|220230000962||DE RESIDUS DEL<br>VALLES<br>OCCIDENTAL||Bancaria||||||||
+|30/01/2024||ENTRADES TON<br>NOVEMBRE 202|ES FORM MES DE<br>3|04/12/2023|PAGO<br>DIRECTO||||||||
+|220240000357<br>O|220230014945|B59549071|CATALANA DE CLIMA<br>I C.LLONCH,S.L.|182311070|Transferencia<br>Bancaria|2024    06|3230   22713|4.611,43||||4.611,43|
+|30/01/2024||SUBSTITUCIÓ B<br>ESCOLA DE LA V|OMBA CALEFACCIÓ<br>ILA|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000358||B59549071|CATALANA DE CLIMA|182311083|Transferencia|2024    18|430   21200|65,04||||65,04|
+|O<br>30/01/2024|220230014947|MANTENIMENT<br>GAVARRA|I C.LLONCH,S.L.<br>CORRECTIU CAN|30/11/2023|Bancaria||||||||
+|220240000359<br>O|220230014946|B59549071|CATALANA DE CLIMA<br>I C.LLONCH,S.L.|182311084|Transferencia<br>Bancaria|2024    18|342   21200|39,02||||39,02|
+|30/01/2024||MANTENIMENT<br>FUTBOL|CORRECTIU CAMP DE|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000360<br>O<br>30/01/2024|220230014946|B59549071<br>MANTENIMENT<br>FUTBOL|CATALANA DE CLIMA<br>I C.LLONCH,S.L.<br>CORRECTIU CAMP DE|182311085<br>30/11/2023|Transferencia<br>Bancaria|2024    18|342   21200|78,05||||78,05|
+|220240000361<br>O<br>30/01/2024|220230014946|B59549071<br>MANTENIMENT<br>FUTBOL|CATALANA DE CLIMA<br>I C.LLONCH,S.L.<br>CORRECTIU CAMP DE|182311086<br>30/11/2023|Transferencia<br>Bancaria|2024    18|342   21200|256,01||||256,01|
+|220240000362<br>O<br>30/01/2024|220230014946|B59549071<br>MANTENIMENT<br>FUTBOL|CATALANA DE CLIMA<br>I C.LLONCH,S.L.<br>CORRECTIU CAMP DE|182311087<br>30/11/2023|Transferencia<br>Bancaria|2024    18|342   21200|39,02||||39,02|
+|220240000363<br>O<br>30/01/2024|220230014948|B59549071<br>MANTENIMENT<br>LOCAL|CATALANA DE CLIMA<br>I C.LLONCH,S.L.<br>CORRECTIU POLICIA|182311088<br>30/11/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    18|920   21200|39,02||||39,02|
+|220240000364<br>O|220230014946|B59549071|CATALANA DE CLIMA<br>I C.LLONCH,S.L.|182311089|Transferencia<br>Bancaria|2024    18|342   21200|39,02||||39,02|
+|30/01/2024||MANTENIMENT<br>FUTBOL|CORRECTIU CAMP DE|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000365||B59549071|CATALANA DE CLIMA|182311090|Transferencia|2024    18|342   21200|26,02||||26,02|
+|O|220230014946||I C.LLONCH,S.L.||Bancaria||||||||
+|30/01/2024||MANTENIMENT<br>FUTBOL|CORRECTIU CAMP DE|30/11/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 17 -->
+
+**30/01/2024 Full: 5 de 16** 
+
+**Número relació: O/2024/4** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|220240000366||B64060254|JORDI GIRIBETS<br>|2023 700|Transferencia|2024    18|1530   22199|1.814,82||||1.814,82|
+|O<br>30/01/2024|220230016610|MATERIAL VIA P|MONTAL, SLU<br>ÚBLICA|30/11/2023|Bancaria||||||||
+|220240000367<br>O|220230005297|52392120Y|MUELAS<br>NAVARRETE,<br>RAFAEL|1 230122|Transferencia<br>Bancaria|2024    03|130   20400|423,50||||423,50|
+|30/01/2024||SERVEI GRUA N|OVEMBRE 2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000368<br>O<br>30/01/2024|220230000953|A61868147<br>LLOGUER CONT<br>NOVEMBRE 202|FOMENT DEL<br>RECICLATGE, S.A.<br>ENIDOR CEMENTIRI<br>3|7111120514<br>30/11/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    06|1623   22700|127,44||||127,44|
+|220240000369<br>O<br>30/01/2024|220230016608|B65118317<br>PILONES FLEXI|TECNOPILONAS,<br>SCP<br>BLES VIA PÚBLICA|275<br>30/11/2023|Transferencia<br>Bancaria|2024    18|1530   22199|1.343,10||||1.343,10|
+|220240000370||P0800121F|CONSORCI GESTIO|2023/586|Transferencia|2024    06|1623   22700|1.968,39||||1.968,39|
+|O|220230000962||DE RESIDUS DEL<br>VALLES<br>OCCIDENTAL||Bancaria||||||||
+|30/01/2024||ENTRADES TON<br>VOLUMINOSOS<br>INTERCOMARC<br>2023|ES FRACCIÓ<br>A LA PLANTA<br>AL MES NOVEMBRE|05/12/2023|||||||||
+|220240000371||A08135139|PUIGFEL, SAU|FA2303869|Transferencia|2024    06|1623   22700|126,78||||126,78|
+|O|220230001036||||Bancaria||||||||
+|30/01/2024||TRACTAMENT R|UNA|30/11/2023|||||||||
+|220240000372||34742924K|GIRAVENT|7|Transferencia|2024    08|334   22609|320,00||3 0             20001|48,00|272,00|
+|O|220230013187||PALLEROLA, SONIA||Bancaria|||||Base Imponible:|320,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||TALLER DIBUIX<br>2023|I PINTURA OCTUBRE|09/12/2023|PAGO<br>DIRECTO||||||||
+|220240000373<br>O|220230013187|34742924K|GIRAVENT<br>PALLEROLA, SONIA|8|Transferencia<br>Bancaria|2024    08|334   22609|256,00||3 0             20001<br>Base Imponible:|38,40<br>256,00|217,60|
+|||||||||||% Descompte:|15,00||
+|30/01/2024||TALLER DIBUIX<br>2023|I PINTURA NOVEMBRE|09/12/2023|PAGO<br>DIRECTO||||||||
+|220240000374||B64686439|SPORT AQUA|43/2023|Transferencia|2024    21|337   22611|813,12||||813,12|
+|O|220230012840||POLINYA, S.L.||Bancaria||||||||
+|30/01/2024||MONITORATGE<br>GENT GRAN NO|ACTIVITAT FISICA<br>VEMBRE 2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000375||B59975953|EL CEDRE|23 231000|Transferencia|2024    18|171   21001|1.001,75||||1.001,75|
+|O|220230016601||JARDINERIA, SL||Bancaria||||||||
+|30/01/2024||SUBM. I INST. P<br>INFINITE- CONT<br>C/AMETLLERS I|ROGRAMADOR<br>ROLADOR REGS<br>C/RAMONEDA|13/12/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 18 -->
+
+**30/01/2024 Full: 6 de 16** 
+
+**Número relació:** 
+
+**O/2024/4** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220240000376||F62011812|DOBLE VIA (SERVEIS<br>|EI 2023/EI/143|Transferencia|2024    21|337   22611|3.038,00||||3.038,00|
+|O|220230012858||SOCIOEDUCATIUS),<br>SL||Bancaria||||||||
+|30/01/2024||ACTIVITATS GE<br>SETEMBRE A DE|NT GRAN - DE<br>SEMBRE 2023|13/12/2023|PAGO<br>DIRECTO||||||||
+|220240000377||A50878842|AULOCE, S.A.|2023 202321024|Transferencia|2024    02|920   21900|0,30||||6.700,07|
+|O|220230015617||||Bancaria|2024    02|920   21900|6.699,77|||||
+|30/01/2024||SERVEIS TECNO<br>SERVEI DE MILL|LOGIA GESTIONA:<br>ORA CONTINUA|13/12/2023|PAGO<br>DIRECTO||||||||
+|220240000378||47617190Z|FORNIES ANDREU,|2|Transferencia|2024    09|9232   22602|722,80||3 0             20001|104,25|618,55|
+|O|220230012590||DAVID||Bancaria|||||Base Imponible:<br>% Descompte:|695,00<br>15,00||
+|30/01/2024||MAQUETACIÓ E<br>BUTLLETÍ LA BO|DITACIÓ DEL<br>MBA Nº 213|13/12/2023|PAGO<br>DIRECTO||||||||
+|220240000379<br>O|220230011807|35114011A|ZAMORA CASAS,<br>JUDITH|F230204|Transferencia<br>Bancaria|2024    17|241   22605|1.020,00||||1.020,00|
+|30/01/2024||CURS NETEJA P<br>ARURADES I AC|ER A PERSONES<br>TIVES - ROURE|11/12/2023|PAGO<br>DIRECTO||||||||
+|220240000380||A81948077|ENDESA|0222<br>|Transferencia|2024    18|165   22100|75,61||||75,61|
+|O|220230000235||ENERGIA,S.A.|PLR301N0502375|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>11/09/2023 A 10/|RIC ENLL.PUBLIC DEL<br>11/2023|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000381||A81948077|ENDESA|0206<br>|Transferencia|2024    18|165   22100|598,45||||598,45|
+|O|220230000235||ENERGIA,S.A.|PMR301N0641146|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>COTXES ELECT<br>POLICIA DEL 30/|RIC CARREGA<br>RICS SITUATS A LA<br>10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000382||A81948077|ENDESA|1329<br>|Transferencia|2024    18|430   22100|1.260,13||||1.260,13|
+|O|220230010869||ENERGIA,S.A.|PNR301N0537318|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>DEL 31/10/2023|RIC CAN GAVARRA<br>A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000383||A81948077|ENDESA|1301<br>|Transferencia|2024    18|165   22100|167,46||||167,46|
+|O|220230000235||ENERGIA,S.A.|PNR301N0537319|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>ESCOLA POLINY<br>30/11/2023|RIC ZONA ANTIGA<br>A DE 31/10/2023 A|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000384<br>O<br>30/01/2024|220230000235|A81948077<br>CONSUM ELECT<br>30/09/2023 A 31/|ENDESA<br>ENERGIA,S.A.<br>RIC ENLL.PUBLIC DEL<br>10/2023|0591<br>PNR301N0501505<br>13/11/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    18|165   22100|1.723,71||||1.723,71|
+|220240000385||A81948077|ENDESA|1143<br>|Transferencia|2024    18|165   22100|119,89||||119,89|
+|O|220230000235||ENERGIA,S.A.|PNR301N0538676|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>31/10/2023 A 30/|RIC ENLL.PUBLIC DEL<br>11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 19 -->
+
+**30/01/2024 Full: 7 de 16** 
+
+**Número relació: O/2024/4** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+|||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´operació**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|220240000386||A81948077<br>ENDESA<br>|1124<br>PNR301N0538701|Transferencia|2024    18|165   22100|416,12||||416,12|
+|O|220230000235|ENERGIA,S.A.||Bancaria||||||||
+|30/01/2024||CONSUM ELECTIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000387||A81948077<br>ENDESA<br>|1132<br>PNRN|Transferencia|2024    18|165   22100|67,46||||67,46|
+|O<br>30/01/2024|220230000235|ENERGIA,S.A.<br>CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|3010538677<br>07/12/2023|Bancaria<br>PAGO<br>DIRECTO||||||||
+|220240000388<br>O<br>30/01/2024|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.<br>CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023  A 30/11/2023|1124<br>PNR301N0538675<br>07/12/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    18|165   22100|26,73||||26,73|
+|220240000389<br>O|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.|1143<br>PNR301N0538679|Transferencia<br>Bancaria|2024    18|165   22100|151,45||||151,45|
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000390<br>O|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.|1139<br>PNR301N0538680|Transferencia<br>Bancaria|2024    18|165   22100|144,64||||144,64|
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000391<br>O|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.|1124<br>PNR301N0538685|Transferencia<br>Bancaria|2024    18|165   22100|37,36||||37,36|
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000392||A81948077<br>ENDESA|1143<br>|Transferencia|2024    18|165   22100|146,08||||146,08|
+|O|220230000235|ENERGIA,S.A.|PNR301N0538684|Bancaria||||||||
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000393||A81948077<br>ENDESA|1158<br>|Transferencia|2024    18|165   22100|213,18||||213,18|
+|O<br>30/01/2024|220230000235|ENERGIA,S.A.<br>CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|PNR301N0538686<br>07/12/2023|Bancaria<br>PAGO<br>DIRECTO||||||||
+|220240000394<br>O|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.|1143<br>PNR301N0538687|Transferencia<br>Bancaria|2024    18|165   22100|162,83||||162,83|
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000395||A81948077<br>ENDESA|1147<br>|Transferencia|2024    18|165   22100|167,39||||167,39|
+|O|220230000235|ENERGIA,S.A.|PNR301N0538678|Bancaria||||||||
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000396||A81948077<br>ENDESA|1552|Transferencia|2024    18|165   22100|42,73||||42,73|
+|O|220230000235|ENERGIA,S.A.|PPR301N0133390|Bancaria||||||||
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>30/09/2023 A 31/10/2023|14/11/2023|PAGO<br>DIRECTO||||||||
+|220240000397<br>O|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.|1533<br>PPR301N0133392|Transferencia<br>Bancaria|2024    18|3231   22100|644,24||||644,24|
+
+<!-- pàgina 20 -->
+
+**30/01/2024 Full: 8 de 16** 
+
+**Número relació: O/2024/4** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+|||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´operació**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|30/01/2024||CONSUM ELECTRIC EBM BADABADOC<br>DEL 30/09/2023 A 31/10/2023|14/11/2023|PAGO<br>DIRECTO||||||||
+|220240000398||A81948077<br>ENDESA<br>|0943<br>|Transferencia|2024    18|165   22100|572,61||||572,61|
+|O|220230000235|ENERGIA,S.A.|PPR301N0136829|Bancaria||||||||
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>03/09/2023 A 04/11/2023|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000399<br>O<br>30/01/2024|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.<br>CONSUM ELECTRIC ENLL.PUBLIC DEL<br>05/09/2023 A 05/11/2023|0827<br>PPR301N0136843<br>23/11/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    18|165   22100|401,65||||401,65|
+|220240000400<br>O|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.|0808<br>PPR301N0136813|Transferencia<br>Bancaria|2024    18|165   22100|343,82||||343,82|
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>03/09/2023 A 03/11/2023|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000401<br>O<br>30/01/2024|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.<br>CONSUM ELECTRIC ENLL.PUBLIC DEL<br>03/09/2023 A 02/11/2023|0808<br>PPR301N0136784<br>23/11/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    18|165   22100|307,15||||307,15|
+|220240000402||A81948077<br>ENDESA|0808<br>|Transferencia|2024    18|165   22100|351,89||||351,89|
+|O<br>30/01/2024|220230000235|ENERGIA,S.A.<br>CONSUM ELECTRIC ENLL.PUBLIC DEL<br>03/09/2023 A 04/11/2023|PPR301N0136828<br>23/11/2023|Bancaria<br>PAGO<br>DIRECTO||||||||
+|220240000403||A81948077<br>ENDESA|1514<br>|Transferencia|2024    18|165   22100|311,15||||311,15|
+|O|220230000235|ENERGIA,S.A.|PPR301N0140505|Bancaria||||||||
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000404||A81948077<br>ENDESA|1611<br>|Transferencia|2024    18|165   22100|334,72||||334,72|
+|O|220230000235|ENERGIA,S.A.|PPR301N0140503|Bancaria||||||||
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000405||A81948077<br>ENDESA|1645<br>|Transferencia|2024    18|165   22100|459,74||||459,74|
+|O|220230000235|ENERGIA,S.A.|PPR301N0140501|Bancaria||||||||
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000406<br>O|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.|1552<br>PPR301N0140500|Transferencia<br>Bancaria|2024    18|165   22100|739,32||||739,32|
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000407<br>O|220230000235|A81948077<br>ENDESA<br>ENERGIA,S.A.|1571<br>PPR301N0141482|Transferencia<br>Bancaria|2024    18|165   22100|207,88||||207,88|
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000408||A81948077<br>ENDESA|1575<br>|Transferencia|2024    18|165   22100|445,55||||445,55|
+|O|220230000235|ENERGIA,S.A.|PPR301N0141483|Bancaria||||||||
+|30/01/2024||CONSUM ELECTRIC ENLL.PUBLIC DEL<br>31/10/2023 A 30/11/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 21 -->
+
+**30/01/2024 Full: 9 de 16** 
+
+**Número relació: O/2024/4** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|220240000409||A81948077|ENDESA<br>|1529<br>PPR301N0141484|Transferencia|2024    18|165   22100|198,08||||198,08|
+|O|220230000235||ENERGIA,S.A.||Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>31/10/2023 A 30/1|RIC ENLL.PUBLIC DEL<br>1/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000410<br>O<br>30/01/2024|220230000235|A81948077<br>CONSUM ELECT<br>03/09/2023 A 04/1|ENDESA<br>ENERGIA,S.A.<br>RIC DEIXALLERIA DEL<br>1/2023|0739<br>PNR301N0519405<br>23/11/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    18|1622   22100|88,23||||88,23|
+|220240000411<br>O<br>30/01/2024|220230000235|A81948077<br>CONSUM ELECT<br>02/09/2023 A 03/1|ENDESA<br>ENERGIA,S.A.<br>RIC BIBLIOTECA DEL<br>1/2023|0665<br>PNR301N0519338<br>23/11/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    18|3321   22100|27,96||||27,96|
+|220240000412<br>O|220230000235|A81948077|ENDESA<br>ENERGIA,S.A.|0699<br>PNR301N0519408|Transferencia<br>Bancaria|2024    18|165   22100|377,70||||377,70|
+|30/01/2024||CONSUM ELECT<br>04/09/2023 A 04/1|RIC ENLL.PUBLIC DEL<br>1/2023|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000413||A81948077|ENDESA|0699<br>|Transferencia|2024    18|165   22100|376,13||||376,13|
+|O|220230000235||ENERGIA,S.A.|PNR301N0519407|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>03/09/2023 A 04/1|RIC ENLL.PUBLIC DEL<br>1/2023|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000414||A81948077|ENDESA|0739<br>|Transferencia|2024    18|165   22100|180,20||||180,20|
+|O|220230000235||ENERGIA,S.A.|PNR301N0519517|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>03/09/2023 A 05/1|RIC ENLL.PUBLIC DE<br>1/2023|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000415||A65232357|ADAMO TELECOM|6605093407|Transferencia|2024    20|430   22203|157,30||||157,30|
+|O|220230001727||IBERIA, SA||Bancaria||||||||
+|30/01/2024||SERVEI INTERN<br>GAVARRA NOVE|ET I IPO CAN<br>MBRE 2023|04/12/2023|PAGO<br>DIRECTO||||||||
+|220240000416<br>O|220230000962|P0800121F|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES<br>OCCIDENTAL|2023/618|Transferencia<br>Bancaria|2024    06|1623   22700|985,27||||985,27|
+|30/01/2024||ENTRADES TON<br>VOLUMINOSOS<br>INTERCOMARCA|ES FRACCIÓ<br>A LA PLANTA<br>L DESEMBRE 2023|14/12/2023|PAGO<br>DIRECTO||||||||
+|220240000417||A81948077|ENDESA|1162<br>|Transferencia|2024    18|165   22100|33,31||||33,31|
+|O|220230000235||ENERGIA,S.A.|PNR301N0538682|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>31/10/2023 A 30/1|RIC ENLL.PUBLIC DEL<br>1/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000418||A81948077|ENDESA|0608<br>|Transferencia|2024    18|165   22100|1.489,03||||1.489,03|
+|O<br>30/01/2024|220230000235|CONSUM ELECT<br>31/10/2023 A 30/1|ENERGIA,S.A.<br>RIC ENLL.PUBLIC DEL<br>1/2023|PNR301N0541815<br>11/12/2023|Bancaria<br>PAGO<br>DIRECTO||||||||
+|220240000419||A81948077|ENDESA|1493<br>|Transferencia|2024    18|165   22100|456,80||||456,80|
+|O|220230000235||ENERGIA,S.A.|PPR301N0133393|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>30/09/2023 A 31/1|RIC ENLL.PUBLIC DEL<br>0/2023|14/11/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 22 -->
+
+**30/01/2024** 
+
+**Número relació:** 
+
+**O/2024/4** 
+
+**Full: 10 de 16** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220240000420||A81948077|ENDESA<br>|1514<br>PPR301N0134593|Transferencia|2024    18|165   22100|273,97||||273,97|
+|O<br>30/01/2024|220230000235|CONSUM ELECT<br>30/09/2023 A 31/1|ENERGIA,S.A.<br>RIC ENLL.PUBLIC DEL<br>0/2023|15/11/2023|Bancaria<br>PAGO<br>DIRECTO||||||||
+|220240000421||A81948077|ENDESA<br>|1529<br>|Transferencia|2024    18|337   22100|253,19||||253,19|
+|O<br>30/01/2024|220230000235|CONSUM ELECT<br>DEL 30/09/2023 A|ENERGIA,S.A.<br>RIC CASAL DE JOVES<br>31/10/2023|PPR301N0136048<br>22/11/2023|Bancaria<br>PAGO<br>DIRECTO||||||||
+|220240000422||A81948077|ENDESA<br>|1322<br>|Transferencia|2024    18|451   22100|217,53||||217,53|
+|O|220230000235||ENERGIA,S.A.|PNR301N0507328|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>DEL 30/09/2023 A|RIC NAU BRIGADA<br>31/10/2023|14/11/2023|PAGO<br>DIRECTO||||||||
+|220240000423||A81948077|ENDESA|0812<br>|Transferencia|2024    18|165   22100|648,04||||648,04|
+|O|220230000235||ENERGIA,S.A.|PPR301N0136830|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>02/09/2023 A 04/1|RIC ENLL.PUBLIC DEL<br>1/2023|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000424||A81948077|ENDESA|1514<br>|Transferencia|2024    18|165   22100|198,10||||198,10|
+|O|220230000235||ENERGIA,S.A.|PPR301N0141485|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>31/10/2023 A 30/1|RIC ENLL.PUBLIC DEL<br>1/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000425||A81948077|ENDESA|1514<br>|Transferencia|2024    18|165   22100|278,36||||278,36|
+|O|220230000235||ENERGIA,S.A.|PPR301N0141481|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>31/10/2023 A 30/1|RIC ENLL.PUBLIC DEL<br>1/2023|07/12/2023|PAGO<br>DIRECTO||||||||
+|220240000426||A81948077|ENDESA|0705<br>|Transferencia|2024    18|165   22100|402,33||||402,33|
+|O|220230000235||ENERGIA,S.A.|PNR301N0519337|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>02/09/2023 A 03/1|RIC ENLL.PUBLIC DEL<br>1/2023|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000427||A81948077|ENDESA|1111<br>|Transferencia|2024    18|165   22100|54,37||||54,37|
+|O|220230000235||ENERGIA,S.A.|PNR301N0519406|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>02/09/2023 A 04/1|RIC ENLL.PUBLIC DEL<br>1/2023|23/11/2023|PAGO<br>DIRECTO||||||||
+|220240000428||A81948077|ENDESA|1139<br>|Transferencia|2024    18|165   22100|126,25||||126,25|
+|O|220230000235||ENERGIA,S.A.|PNR301N0510026|Bancaria||||||||
+|30/01/2024||CONSUM ELECT<br>30/09/2023 A 31/1|RIC ENLL.PUBLIC DEL<br>0/2023|15/11/2023|PAGO<br>DIRECTO||||||||
+|220240000429||A82850611|ANTICIMEX 3D|23FA132821|Transferencia|2024    15|311   22709|77,42||||77,42|
+|O|220230002279||SANIDAD<br>AMBIENTAL SA||Bancaria||||||||
+|30/01/2024||CONTROL PLAG<br>DESEMBRE 2023|,<br>UES CAN GAVARRA<br>|05/12/2023|PAGO<br>DIRECTO||||||||
+|220240000430<br>O|220230002279|A82850611|ANTICIMEX 3D<br>SANIDAD<br>AMBIENTAL, SA|23FA132820|Transferencia<br>Bancaria|2024    15|311   22709|1.454,01||||1.454,01|
+|30/01/2024||CONTROL PLAG<br>DESEMBRE 2023|UES EDIFICIS MPALS<br>|05/12/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 23 -->
+
+**30/01/2024** 
+
+**Número relació:** 
+
+**O/2024/4** 
+
+**Full: 11 de 16** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220240000431||P0800121F|CONSORCI GESTIO|2023/631|Transferencia|2024    06|1623   22700|2.192,23||||2.192,23|
+|O|220230000962||DE RESIDUS DEL<br>VALLES<br>OCCIDENTAL||Bancaria||||||||
+|30/01/2024||ENTRADES TON<br>DESEMBRE 2023|ES FORM MES<br>|15/12/2023|PAGO<br>DIRECTO||||||||
+|220240000432<br>O|220230011407|35074814K|LAPORTE I<br>ROSELLO, ORIOL|2023 - 038|Transferencia<br>Bancaria|2024    20|430   22608|1.452,00||3 0             20001<br>Base Imponible:<br>% Descompte:|180,00<br>1.200,00<br>15,00|1.272,00|
+|30/01/2024||COMSULTORIA<br>- CAN GAVARRA|FORMACIÓ LOGÍSTICA<br>|15/12/2023|PAGO<br>DIRECTO||||||||
+|220240000433||33887778S|ORTEGA ROBLES,|2020000671|Transferencia|2024    14|231   22608|54,45||||54,45|
+|O|220230013938||FRANCESC  XAVIER||Bancaria||||||||
+|30/01/2024||CARTELLERIA I|DISFUSIÓ 25N|17/12/2023|PAGO<br>DIRECTO||||||||
+|220240000434<br>O|220230012563|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2020000675|Transferencia<br>Bancaria|2024    10|337   22609|317,02||||317,02|
+|30/01/2024||REPARTIMENT C|AIXES PROJECTE 18|17/12/2023|||||||||
+|220240000435||P5800007F|CONSELL|85487/2023|Transferencia|2024    16|231   46500|5.714,77||||5.714,77|
+|O|220230004659||COMARCAL DEL<br>VALLES<br>OCCIDENTAL||Bancaria||||||||
+|30/01/2024||SERVEI SAD OC|TUBRE 2023|14/12/2023|PAGO<br>DIRECTO||||||||
+|220240000436||B86479078|ALMAS INDUSTRIES|C<br>|Transferencia|2024    15|311   21500|122,21||||122,21|
+|O|220230004441||B+SAFE|IN-14-202312/149<br>37|Bancaria||||||||
+|30/01/2024||SERVEI MANTEN<br>DESFIBRIL·LADO<br>2023|IMENT<br>RS DEA DESEMBRE|12/12/2023|PAGO<br>DIRECTO||||||||
+|220240000437||B86479078|ALMAS INDUSTRIES|C<br>|Transferencia|2024    15|311   21500|0,05||||61,11|
+|O|220230016536||B+SAFE|IN-14-202312/148<br>76|Bancaria|2024    15|311   21500|61,06|||||
+|30/01/2024||MANTENIMENT<br>DESEMBRE 2023|APARELLLS DEA<br>|12/12/2023|PAGO<br>DIRECTO||||||||
+|220240000438||45964636X|PORCEL DE|2023/1077|Transferencia|2024    21|337   22611|302,50||||302,50|
+|O|220230005915||PERALTA<br>BAUDRACCO,<br>ULISES DAMIAN||Bancaria||||||||
+|30/01/2024||ACTUACIÓ MUSI<br>JORNADES GEN|<br>CAL CLOENDA<br>T GRAN|04/05/2023|PAGO<br>DIRECTO||||||||
+|220240000439||A58840638|DARRERA, S.A.|A 2023/A/36567|Transferencia|2024    07|170   21300|1.204,86||||1.204,86|
+|O|220230016603||||Bancaria||||||||
+|30/01/2024||REPARACIÓ EST<br>METEOROLÒGIC|ACIÓ<br>A|18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000440<br>O|220230010157|A58840638|DARRERA, S.A.|A 2023/A/36566|Transferencia<br>Bancaria|2024    07|170   21300|2.765,58||||2.765,58|
+
+<!-- pàgina 24 -->
+
+**30/01/2024** 
+
+**Número relació: O/2024/4** 
+
+**Full: 12 de 16** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|30/01/2024||REPARACIÓ EST<br>METEOROLÒGIC|ACIÓ<br>A|18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000441<br>O|220230010927|B65187569|NASCOR<br>FORMACION , SLU|2303001823|Transferencia<br>Bancaria|2024    17|241   22605|1.116,00||||1.116,00|
+|30/01/2024||CURS PREVENC<br>SECTOR METAL|IÓ RISCOS LABORALS<br>L - ROURE|18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000442||P5800007F|CONSELL<br>|86664/2023|Transferencia|2024    16|231   46500|6.973,29||||6.973,29|
+|O|220230004659||COMARCAL DEL<br>VALLES<br>OCCIDENTAL||Bancaria||||||||
+|30/01/2024||SERVEI SAD NO|VEMBRE 2023|18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000443||B62975396|SAMCLA-ESIC, SL|872055920|Transferencia|2024    06|171   22710|142,99||||142,99|
+|O|220230009540||||Bancaria||||||||
+|30/01/2024||MANTENIMENT<br>DESEMBRE 2023|XARXA REG<br>|15/12/2023|PAGO<br>DIRECTO||||||||
+|220240000444<br>O|220230014155|B64654478|SO I LLUM JOAN<br>CARLES, SLU|23 645|Transferencia<br>Bancaria|2024    20|430   22606|1.790,80||||1.790,80|
+|30/01/2024||LLOGUER MATE<br>DE NADAL 2023|RIAL ZAMBOMBÀ FIRA|19/12/2023|PAGO<br>DIRECTO||||||||
+|220240000445||33923876A|CANO DE ARRIBAS,<br>|45/23|Transferencia|2024    09|9232   22706|1.028,50||3 0             20001|127,50|901,00|
+|O|220230015651||JOSEP||Bancaria|||||Base Imponible:|850,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||MODIFICACIÓ C<br>FOTOGRAFIA AC<br>DESEMBRE 2023|ONTRACTE SERVEI<br>TES NOVEMBRE I<br>|19/12/2023|PAGO<br>DIRECTO||||||||
+|220240000446||B65022816|SHOW FACTORY|23/004128|Transferencia|2024    20|430   22606|1.149,50||||1.149,50|
+|O|220230014157||PRODUCCIONS, SL||Bancaria||||||||
+|30/01/2024||ANIMACIÓ FIRA|DE NADAL 2023|19/12/2023|PAGO<br>DIRECTO||||||||
+|220240000447||B64816838|COL·LECTIU|905|Transferencia|2024    15|311   22711|5.299,80||||5.299,80|
+|O|220230009288||D'ANALISTES<br>SOCIALS||Bancaria||||||||
+|30/01/2024||SSUPORT TÈCN<br>D'ACCIÓ DE SAL|IC ELABORACIÓ PLA<br>UT DE POLINYÀ|18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000448<br>O|220230016549|43687896V|VERGE BERICAT,<br>EDUARD|CE_33_23|Transferencia<br>Bancaria|2024    21<br>2024    21|337   22611<br>337   22611|31,35<br>1.153,85||3 0             20001<br>Base Imponible:<br>% Descompte:|146,93<br>979,50<br>15,00|1.038,27|
+|30/01/2024||TALLER D'ENTR<br>MEMÒRIA GENT|ENAMENT DE LA<br>GRAN|20/12/2023|PAGO<br>DIRECTO||||||||
+|220240000449||43687896V|VERGE BERICAT,|CE_34_23|Transferencia|2024    21|337   22611|6,41||3 0             20001|142,55|1.007,31|
+|O|220230016548||EDUARD||Bancaria|||||Base Imponible:<br>% Descompte:|950,30<br>15,00||
+
+<!-- pàgina 25 -->
+
+**30/01/2024** 
+
+**Número relació:** 
+
+**O/2024/4** 
+
+
+**Full: 13 de 16** 
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|30/01/2024||TALLER DE QUA<br>AUTOESTIMA G|LITAT DE VIDA I<br>ENT GRAN|20/12/2023|PAGO<br>DIRECTO|2024    21|337   22611|1.143,45|||||
+|220240000450<br>O|220230014119|B17763467|TANATORI DE<br>MASCOTES 2021,<br>S.L.|2305777|Transferencia<br>Bancaria|2024    06|1623   22700|12,65||||12,65|
+|30/01/2024||INCINERACIÓ C<br><3KG NOVEMBR|OL·LECTIVA ANIMALS<br>E 2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000451||B63768550|HAPPYLUDIC|20231850|Transferencia|2024    18|1530   22199|809,49||||809,49|
+|O|220230016616||PLAYGROUND AND<br>URBAN EQUIPMENT,<br>SL||Bancaria||||||||
+|30/01/2024||COMPRA PAPER<br>PUBLICA|..<br>ES CIRCULARS VIA|20/12/2023|PAGO<br>DIRECTO||||||||
+|220240000452<br>O|220230014156|B63699342|ACTUA<br>PRODUCCIONS<br>ARTISTIQUES, S.L.|69|Transferencia<br>Bancaria|2024    20|430   22606|2.964,50||||2.964,50|
+|30/01/2024||RECOLLIDA CAR<br>FIRA NADAL 202|TES PATGE REIAL<br>3|16/12/2023|PAGO<br>DIRECTO||||||||
+|220240000453<br>O<br>30/01/2024|220230008402|B66255076<br>SERVEI ACTUAL<br>NOUS CONTING<br>GAVARRA|VACUNE GLOBAL<br>EBUSSINES, SL<br>ITZACIÓ I ADAPTACIÓ<br>UTS PÀGINA WEB CAN|1<br>20/12/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    20|430   22608|4.210,80||||4.210,80|
+|220240000454||53031376T|CEREZO AVILA,|62/2023|Transferencia|2024    11|3262   22610|20,00||||341,00|
+|O|220230016557||MARTA||Bancaria|2024    11|3262   22610|321,00|||||
+|30/01/2024||CURS ANGLÈS P<br>DESEMBRE 2023|PAA CFGM<br>|20/12/2023|PAGO<br>DIRECTO||||||||
+|220240000455<br>O|220230008101|B66553678|ASSISTANCE<br>BUSINESS<br>CONSULTING, SL|23-A 172|Transferencia<br>Bancaria|2024    06|9292   22700|2.190,10||||2.190,10|
+|30/01/2024||ASSISTÈNCIA TÈ<br>SERVEI NETEJA|CNICA LICITACIÓ|20/12/2023|PAGO<br>DIRECTO||||||||
+|220240000456||B10687861|ECITYCLIC|23C1 00001809|Transferencia|2024    02|920   21900|268,12||||290,40|
+|O|220230016547||SOLUTIONS, SL||Bancaria||||||||
+|||||||2024    02|920   21900|22,28|||||
+|30/01/2024||MANTENIMENT<br>VIDEO-ACTES D|SISTEMA<br>ESEMBRE 2023|21/12/2023|PAGO<br>DIRECTO||||||||
+|220240000457||46604299C|RUIZ PALMA,|373|Transferencia|2024    11|3262   22610|900,00||||900,00|
+|O|220230007696||RAFAEL MARIA||Bancaria||||||||
+|30/01/2024||CURS FOTOGRA<br>TRIMESTRE CUR|FIA 2 CFA 1R<br>S 2023-2024|05/12/2023|PAGO<br>DIRECTO||||||||
+|220240000458||46604299C|RUIZ PALMA,|372|Transferencia|2024    11|3262   22610|900,00||||900,00|
+|O<br>30/01/2024|220230007696|CURS FOTOGRA<br>TRIMESTRE CUR|RAFAEL MARIA<br>FIA 2 CFA 1R<br>S 2023-2024|05/12/2023|Bancaria<br>PAGO<br>DIRECTO||||||||
+|220240000459<br>O|220230007694|53031376T|CEREZO AVILA,<br>MARTA|AD 2023/229<br>63/2023|Transferencia<br>Bancaria|2024    11|3262   22610|782,00||||782,00|
+
+<!-- pàgina 26 -->
+
+**30/01/2024** 
+
+**Número relació:** 
+
+**O/2024/4** 
+
+**Full: 14 de 16** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|30/01/2024||CLASSES ANGL<br>FORMACIÓ ADU|ÈS NIVELL A1<br>LTS DESEMBRE|20/12/2023|PAGO<br>DIRECTO||||||||
+|220240000460<br>O|220230009483|Q2866001G|CREU ROJA -<br>ASSAMBLEA LOCAL<br>DE SENTMENAT|08267-2023-12-3-<br>N|Transferencia<br>Bancaria|2024    15|311   22709|1.149,38||||1.149,38|
+|30/01/2024||SERVEI PREVEN<br>TERROR I FEST<br>31-10-2023|TIU PASSATGE DEL<br>A HALLOWEEN. DATA:|21/12/2023|PAGO<br>DIRECTO||||||||
+|220240000461||47154606Y|CAPEL SANCHEZ,<br>|23263N|Transferencia|2024    09|9230   22706|1.270,50||||1.270,50|
+|O|220230016614||NOEMI||Bancaria||||||||
+|30/01/2024||CARTES REIS||18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000462||G62356159|FUNDACIÓ PRIVADA|112|Transferencia|2024    11|3261   22707|3.040,00||||3.040,00|
+|O|220230000991||MAIN||Bancaria||||||||
+|30/01/2024||TALLER NOX DE|SEMBRE 2023|21/12/2023|||||||||
+|220240000463||G63606370|EL GRUP DE|2023 27|Transferencia|2024    16|231   22709|4.979,00||||4.979,00|
+|O|220230001009||POLINYA||Bancaria||||||||
+|30/01/2024||DINAMITZACIÓ A<br>-DESEMBRE 202|ULA TARDA<br>3-|21/12/2023|PAGO<br>DIRECTO||||||||
+|220240000464||34754441S|VIDAL GARCIA, IVAN|1052|Transferencia|2024    21|337   22608|642,60||||642,60|
+|O|220230005387||||Bancaria||||||||
+|30/01/2024||SERVEI PODOLO<br>DESEMBRE 2023|GIA D'OCTUBRE A<br>|21/12/2023|PAGO<br>DIRECTO||||||||
+|220240000465||34742924K|GIRAVENT<br>|9|Transferencia|2024    08|334   22609|192,00||3 0             20001|28,80|163,20|
+|O|220230013187||PALLEROLA, SONIA||Bancaria|||||Base Imponible:|192,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||TALLER DIBUIX I<br>2023|PINTURA DESEMBRE|22/12/2023|||||||||
+|220240000466||45964636X|PORCEL DE<br>|2023/1154|Transferencia|2024    21|337   22612|302,50||||302,50|
+|O|220230012867||PERALTA<br>BAUDRACCO,<br>||Bancaria||||||||
+||||ULISES DAMIAN||||||||||
+|30/01/2024||ORQUESTRA NA|DAL GENT GRAN|20/12/2023|PAGO<br>DIRECTO||||||||
+|220240000467||B59975953|EL CEDRE|23 231013|Transferencia|2024    06|171   22716|621,27||||621,27|
+|O|220230005311||JARDINERIA, SL||Bancaria||||||||
+|30/01/2024||MANTENIMENT Z<br>AVINGUDA SENT<br>2023|ONES VERDES<br>MENAT DESEMBRE|27/12/2023|PAGO<br>DIRECTO||||||||
+|220240000468||B20935532|EDATALIA DATA|FV/2023/0703|Transferencia|2024    02|920   21900|3.484,80||||3.484,80|
+|O<br>30/01/2024|220230014840|LLICENCIA SIGN|SOLUTIONS, SL<br>ATURA BIOMETRICA|27/12/2023|Bancaria||||||||
+|220240000469||47154606Y|CAPEL SANCHEZ,|23270N|Transferencia|2024    09|9232   22602|1.513,20||||1.513,20|
+|O|220230016609||NOEMI||Bancaria||||||||
+|30/01/2024||IMPRESSIÓ REV<br>GENER 2024|ISTA LA BOMBA -|27/12/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 27 -->
+
+**30/01/2024** 
+
+**Número relació:** 
+
+**O/2024/4** 
+
+**Full: 15 de 16** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|220240000470||B25221953|XIP XAP, S.L.|20923|Transferencia|2024    10|337   22609|1.784,75||||1.784,75|
+|O|220230013923||||Bancaria||||||||
+|30/01/2024||ACTUACIÓ 07/0<br>ESTIU 2023|7/2023 FESTA MAJOR|28/12/2023|PAGO<br>DIRECTO||||||||
+|220240000471<br>O|220230000989|G65643405|TALLER D'ART,<br>CULTURA I<br>CREACIO, SL|231175|Transferencia<br>Bancaria|2024    10|337   22709|4.237,41||||4.237,41|
+|30/01/2024||SERVEI DE DIN<br>POLINYÀ - DESE|<br>AMITZACIÓ JUVENIL DE<br>MBRE 2023|28/12/2023|||||||||
+|220240000472<br>O|220230000990|G65643405|TALLER D'ART,<br>CULTURA I<br>CREACIO, SL|231176|Transferencia<br>Bancaria|2024    10|337   22707|2.328,72||||2.328,72|
+|30/01/2024||SERVEI PUNT D<br>- DESEMBRE 20|'INFORMACIÓ JUVENIL<br>23|28/12/2023|PAGO<br>DIRECTO||||||||
+|220240000473||43527421J|ADAMUZ PASTOR,<br>|101|Transferencia|2024    14|231   22706|1.199,26||3 0             20001|179,89|1.019,37|
+|O|220230002336||MONICA||Bancaria|||||Base Imponible:|1.199,26||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||SUPORT PSICO<br>EN SITUACIÓ D<br>SOCIAL DESEM|LÒGIC DONES I FILLS<br>E VULNERABILITAT<br>BRE 2023|28/12/2023|PAGO<br>DIRECTO||||||||
+|220240000474||47617190Z|FORNIES ANDREU,|3|Transferencia|2024    09|9232   22602|722,80||3 0             20001|104,25|618,55|
+|O|220230012590||DAVID||Bancaria|||||Base Imponible:|695,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||MAQUETACIÓ I<br>BOMBA Nº214 D|EDICIÓ BUTLLETI LA<br>ESEMBRE|28/12/2023|PAGO<br>DIRECTO||||||||
+|220240000475||A82850611|ANTICIMEX 3D|23FA140729|Transferencia|2024    15|311   22709|580,80||||580,80|
+|O|220230002279||SANIDAD<br>AMBIENTAL, SA||Bancaria||||||||
+|30/01/2024||ACTUACIÓ PUN|TUAL DE VESPES|28/12/2023|PAGO<br>DIRECTO||||||||
+|220240000476<br>O|220230009483|Q2866001G|CREU ROJA -<br>ASSAMBLEA LOCAL<br>DE SENTMENAT|08267-2023-12-5-<br>N|Transferencia<br>Bancaria|2024    15|311   22709|306,61||||306,61|
+|30/01/2024||SERVEI PREVE<br>MASCOTES. DA|NTIU FESTA DE LES<br>TA 12/11/2023|28/12/2023|||||||||
+|220240000477||A08362741|SERVICIOS JAF, SA|2023V0-4540|Transferencia|2024    06|430   22700|356,55||||684,82|
+|O|220230016621||||Bancaria||||||||
+|||||||2024    06|430   22700|328,27|||||
+|30/01/2024||SERVEIS NETEJ<br>VIVERS DE CAN<br>2023|A PRESTATS ALS<br>GAVARRA DESEMBRE|29/12/2023|PAGO<br>DIRECTO||||||||
+|220240000478||A08362741|SERVICIOS JAF, SA|2023V0-4545|Transferencia|2024    06|430   22700|25,42||||152,61|
+|O|220230016619||||Bancaria||||||||
+|||||||2024    06|430   22700|127,19|||||
+|30/01/2024||5% SERVEI NET<br>GAVARRA OCT-|EJA VIVERS CAN<br>NOV-DES 2023|29/12/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 28 -->
+
+**30/01/2024** 
+
+**Número relació:** 
+
+**O/2024/4** 
+
+**Full: 16 de 16** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMD AD INCORPORADA) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTE**|**S -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220240000479||B64692916|PORTACABOT, SL|2023224|Transferencia|2024    04|1521   22703|3.593,70||||3.593,70|
+|O|220230013981||||Bancaria||||||||
+|30/01/2024||SERVEI GESTIÓ<br>REHABILITACIÓ|OFICINA TÈCNICA<br>HABITATGES|29/12/2023|PAGO<br>DIRECTO||||||||
+|220240000480||77961563G|SOLER PELÁEZ,|54/23|Transferencia|2024    10|337   22609|1.270,50||3 0             20001|157,50|1.113,00|
+|O|220230013924||CARLES||Bancaria|||||Base Imponible:|1.050,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||ACTUACIÓ KAR<br>THURSTON - NA|LUS GRAND<br>DAL JOVE|30/12/2023|PAGO<br>DIRECTO||||||||
+|220240000481||B17833328|BEXBE SERVEIS,|8801|Transferencia|2024    07|1622   20800|203,64||||1.305,71|
+|O|220230016760||SLU||Bancaria|2024    11|3261   20800|1.102,07|||||
+|30/01/2024||LLOGUER MÒD<br>DEIXALLERIA -D|ULS PROJECTE NOX I<br>ESEMBRE 2023-|31/12/2023|PAGO<br>DIRECTO||||||||
+|220240000482<br>O|220230016596|B65553679|RECREA<br>GASTRONOMIA, SL|2023 24888|Formalización|FORMAL99999<br>2024    11|3231   22703|6.006,00|600,60|3 0             30011<br>3 0             30011|6.226,85<br>379,75||
+|30/01/2024||SERVEI MENJA<br>BRESSOL - MEN|DOR ESCOLES<br>ÚS SETEMBRE 2023|23/11/2023|PAGO<br>DIRECTO|ES.96.999999991<br>1CAMBIARLA|||||||
+|220240000483||B59975953|EL CEDRE|23 231012|Transferencia|2024    18|1530   21000|1.438,12||||1.438,12|
+|O|220230016613||JARDINERIA, SL||Bancaria||||||||
+|30/01/2024||MANTENIMENT<br>JARDINERES TE<br>RESTAURACIÓ<br>DESEMBRE 202|PLANTACIONS<br>RRASSES<br>DURANT EL MES DE<br>3|27/12/2023|||||||||
+|||||||**Totals . . . . .**|**. . .**|**179.998,83**|**600,60**||**8.552,87**|**172.046,56**|
+
+
+Importa aquesta relació d´obligacions reconegudes i propostes de manament de pagament la quantitat bruta de  179.998,83 EUROS (Import líquid: 172.046,56 EUROS) 
+
+Import Brut:  CENT SETANTA-NOU MIL NOU-CENTS NORANTA-VUIT EUROS AMB VUITANTA-TRES CÈNTIMS . 
+
+(Import líquid: CENT SETANTA-DOS MIL QUARANTA-SIS EUROS AMB CINQUANTA-SIS CÈNTIMS .) 
+
+POLINYA 30 d´Gener de 2024 
+
+Assentat al llibre de diari de comptabilitat pressupostària amb __/__/____
+
+<!-- pàgina 29 -->
+
+**30/01/2024 Full: 1 de 5** 
+
+**Número relació: O/2024/3** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMB AD SENSE INCORPORAR) 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o r**|**aó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´opera**|**ció**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220240000304||A39016464|SERVICIOS SEMAT,<br>|D 2023/D/147|Transferencia<br>|2024    06|1621   22700|124,98||||124,98|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||RECOLLIDA EXTRA<br>VOLUMINOSOS PL|ORDINARIA<br>AÇA DE LA VILA|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000305||A39016464|SERVICIOS SEMAT,<br>|D 2023/D/142|Transferencia|2024    06|1621   22700|249,96||||249,96|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||RECOLLIDA EXTRA<br>VOLUMINOSOS 20/|ORDINARIA<br>11/2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000306||A39016464|SERVICIOS SEMAT,<br>|D 2023/D/139|Transferencia|2024    06|1621   22700|249,96||||249,96|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||RECOLLIDA EXTRA<br>VOLUMINOSOS 06/|ORDINARIA<br>11/2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000307||A39016464|SERVICIOS SEMAT,<br>|D 2023/D/135|Transferencia|2024    06|1621   22700|226,08||||226,08|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||NETEJA DE LA PLA<br>CARRERS DELS V<br>LES MASCOTES|ÇA DE LA VILA I<br>OLTANTS FESTA DE|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000308||A39016464|SERVICIOS SEMAT,|D 2023/D/141|Transferencia|2024    06|1621   22700|291,62||||291,62|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||RECOLLIDA I TRAN<br>PLANTA DE GESTI<br>MATALASSOS|SPORT A LA<br>Ó D'ABOCAMENT DE|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000309||A39016464|SERVICIOS SEMAT,<br>|D 2023/D/146|Transferencia|2024    06|1621   22700|249,96||||249,96|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||RETIRADA I TRANS<br>DE L'EBM BADABA|PORT DE RESIDUS<br>DOC|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000310||A39016464|SERVICIOS SEMAT,<br>|D 2023/D/132|Transferencia|2024    06|1621   22700|506,06||||506,06|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||AMPLIACIÓ BATER<br>ALBERTI/LLUIS CO<br>NOVEMBRE 2023|IA RAFAEL<br>MPANYS -|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000311||A39016464|SERVICIOS SEMAT,|D 2023/D/138|Transferencia|2024    06|1621   22700|124,98||||124,98|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||COL·LOCACIÓ, RE<br>RETIRADA D'UN C<br>PER L'ACTIVITAT D|COLLIDA I<br>UBELL DE REBUIG<br>E LA RUTA DEL XAI|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000312||A39016464|SERVICIOS SEMAT,|D 2023/D/145|Transferencia|2024    06|1621   22700|291,62||||291,62|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||RECOLLIDA EXTRA<br>VOLUMINOSOS 27/|ORDINARIA<br>11/2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000313||A39016464|SERVICIOS SEMAT,|D 2023/D/140|Transferencia|2024    06|1621   22700|208,31||||208,31|
+|ADO|||S.A.||Bancaria||||||||
+|30/01/2024||RECOLLIDA EXTRA<br>VOLUMINOSOS 13/|ORDINARIA<br>11/2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000314<br>ADO||A39016464|SERVICIOS SEMAT,<br>S.A.|D 2023/D/136|Transferencia<br>Bancaria|2024    06|1621   22700|249,96||||249,96|
+
+<!-- pàgina 30 -->
+
+**30/01/2024 Full: 2 de 5** 
+
+**Número relació: O/2024/3** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMB AD SENSE INCORPORAR) 
+
+N. expedient: 
+
+|||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´operació**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|30/01/2024||RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS 30/10/2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000315||A39016464<br>SERVICIOS SEMAT,|D 2023/D/137|Transferencia|2024    06|1621   22700|208,31||||208,31|
+|ADO||S.A.||Bancaria||||||||
+|30/01/2024||COL·LOCACIÓ, RECOLLIDA I<br>RETIRADA DE 6 CUBELLS DE REBUIG<br>A LA PISTA DEL TURÓ|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000316||B55667562<br>ETECNIC MOVILIDAD<br>|FA23-1168|Transferencia|2024    18|1530   21300|229,90||||229,90|
+|ADO||ELECTRICA, SRL||Bancaria||||||||
+|30/01/2024||MANTENIMENT 2 PUNTS RECÀRREGA<br>VEHICLES ELÈCTRICS (ONZE<br>SET-AV.SENTMENAT) - DESEMBRE<br>2023|27/12/2023|PAGO<br>DIRECTO||||||||
+|220240000317||B65101149<br>OBJETIVO TARSYS,|23C 989|Transferencia|2024    02|920   22706|10.890,00||||10.890,00|
+|ADO||S.L.||Bancaria||||||||
+|30/01/2024||ADAPTACIÓ A L'ENS I SUPORT EN<br>L'APLICACIÓ DE RGPD DURANT 1 ANY|27/11/2023|PAGO<br>DIRECTO||||||||
+|220240000318||B62383252<br>REFORMAS LUAGA,<br>|23/332|Transferencia|2024    06|338   21500|7.725,85||||7.725,85|
+|ADO||S.L.U||Bancaria||||||||
+|30/01/2024||MODIFICACIÓ ESTAT ACTUAL<br>ENLLUMNAT ARBRE DE NADAL|11/12/2023|PAGO<br>DIRECTO||||||||
+|220240000319||B17767583<br>ANNCON LLEURE I|A 5438|Transferencia|2024    11|3231   22610|13.000,23||||13.000,23|
+|ADO||OCI, SL||Bancaria||||||||
+|30/01/2024||MONITORATGE ESCOLES BRESSOL<br>NOVEMBRE 2023|27/11/2023|PAGO<br>DIRECTO||||||||
+|220240000320||B67585539<br>OPTIMPEOPLE, SL|202356|Transferencia|2024    20|430   22707|8.457,90||||8.457,90|
+|ADO||||Bancaria||||||||
+|30/01/2024||PLA ESTRATÈGIC CAN GAVARRA<br>(IMPORT SUBVENCIONAT PER LA<br>DIPUTACIÓ DE BARCELONA)|14/12/2023|PAGO<br>DIRECTO||||||||
+|220240000321||A80907397<br>VODAFONE ESPAÑA,|5900288792|Transferencia|2024    02|920   22200|182,97||||2.694,25|
+|ADO||SAU||Bancaria||||||||
+||||||2024    20|430   22203|96,80|||||
+||||||2024    08|3321   22200|120,98|||||
+||||||2024    10|337   22203|217,80|||||
+||||||2024    11|3230   22200|103,28|||||
+||||||2024    11|3231   22200|135,10|||||
+||||||2024    12|9290   22200|194,23|||||
+||||||2024    12|9293   22200|65,28|||||
+||||||2024    13|342   22200|108,78|||||
+||||||2024    13|342   22203|48,40|||||
+||||||2024    18|1622   22200|105,79|||||
+||||||2024    18|451   22203|96,80|||||
+||||||2024    20|430   22200|0,48|||||
+||||||2024    02|920   22203|1.217,56|||||
+|30/01/2024||CONSUM FIXOS + DADES NOVEMBRE<br>2023|01/11/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 31 -->
+
+**30/01/2024 Full: 3 de 5** 
+
+**Número relació: O/2024/3** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMB AD SENSE INCORPORAR) 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220240000322||A80907397|VODAFONE ESPAÑA,|5900293121|Transferencia|2024    03|130   22200|42,43||||2.699,57|
+|ADO|||SAU||Bancaria||||||||
+|||||||2024    11|3230   22200|127,41|||||
+|||||||2024    18|1622   22200|105,36|||||
+|||||||2024    12|9290   22200|194,09|||||
+|||||||2024    13|342   22200|108,78|||||
+|||||||2024    08|3321   22200|121,10|||||
+|||||||2024    11|3231   22200|135,64|||||
+|||||||2024    12|9293   22200|49,99|||||
+|||||||2024    18|451   22203|96,80|||||
+|||||||2024    20|430   22200|0,48|||||
+|||||||2024    20|430   22203|96,80|||||
+|||||||2024    10|337   22203|217,85|||||
+|||||||2024    02|920   22200|136,88|||||
+|||||||2024    02|920   22203|1.217,56|||||
+|||||||2024    13|342   22203|48,40|||||
+|30/01/2024||CONSUM FIXOS<br>2023|+ DADES DESEMBRE|01/12/2023|PAGO<br>DIRECTO||||||||
+|220240000323||A80907397|VODAFONE ESPAÑA,|5900292565|Transferencia|2024    02|920   22200|935,41||||1.806,71|
+|ADO|||SAU||Bancaria||||||||
+|||||||2024    03|130   22200|210,21|||||
+|||||||2024    04|150   22200|149,56|||||
+|||||||2024    07|170   22200|36,54|||||
+|||||||2024    18|451   22200|184,65|||||
+|||||||2024    21|337   22200|15,73|||||
+|||||||2024    12|9293   22200|58,27|||||
+|||||||2024    11|3230   22200|94,13|||||
+|||||||2024    13|342   22200|15,73|||||
+|||||||2024    11|3231   22200|32,67|||||
+|||||||2024    20|430   22203|73,81|||||
+|30/01/2024||CONSUMS MOB|ILS DESEMBRE 2023|01/12/2023|PAGO<br>DIRECTO||||||||
+|220240000324||B65700734|SPORTISE CREATIVE|23/236|Transferencia|2024    06|342   22707|15.449,86||||15.449,86|
+|ADO|||SOLUTIONS, SL||Bancaria||||||||
+|30/01/2024||SERVEI MANTE<br>ESPORTIVA EL|NIMENT ZONA<br>TURÓ - DESEMBRE|29/12/2023|PAGO<br>DIRECTO||||||||
+|||2023|||||||||||
+|220240000485||A08362741|SERVICIOS JAF, SA|2023V0-4541|Transferencia|2024    06|3261   22700|415,04||||41.078,16|
+|ADO|||||Bancaria||||||||
+|||||||2024    06|3321   22700|949,70|||||
+|||||||2024    06|3321   22700|480,79|||||
+|||||||2024    06|451   22700|414,75|||||
+|||||||2024    06|3231   22700|4.188,17|||||
+|||||||2024    06|337   22700|1.044,79|||||
+|||||||2024    06|333   22700|783,02|||||
+|||||||2024    06|9293   22700|2.774,97|||||
+|||||||2024    06|9290   22700|626,86|||||
+
+<!-- pàgina 32 -->
+
+**30/01/2024 Full: 4 de 5** 
+
+**Número relació:** 
+
+**O/2024/3** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMB AD SENSE INCORPORAR) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|||||||2024    06|3230   22700|8.828,20|||||
+|||||||2024    06|3230   22700|8.870,79|||||
+|||||||2024    06|3231   22700|3.994,17|||||
+|||||||2024    06|920   22700|5.521,35|||||
+|||||||2024    06|430   22700|1.150,96|||||
+|||||||2024    06|3230   22700|830,07|||||
+|||||||2024    06|1622   22700|204,53|||||
+|30/01/2024||SERVEI DEPEND<br>DESEMBRE 2023|ENCIES MUNICIPALS -<br>|29/12/2023|PAGO<br>DIRECTO||||||||
+|220240000486||A08362741|SERVICIOS JAF, SA|2023V0-4542|Transferencia|2024    06|3261   22700|65,52||||6.463,05|
+|ADO|||||Bancaria||||||||
+|||||||2024    06|451   22700|65,49|||||
+|||||||2024    06|920   22700|595,65|||||
+|||||||2024    06|3231   22700|661,28|||||
+|||||||2024    06|337   22700|164,98|||||
+|||||||2024    06|333   22700|123,64|||||
+|||||||2024    06|9293   22700|438,14|||||
+|||||||2024    06|9290   22700|98,99|||||
+|||||||2024    06|430   22700|181,72|||||
+|||||||2024    06|3230   22700|1.393,92|||||
+|||||||2024    06|3230   22700|1.531,71|||||
+|||||||2024    06|3231   22700|630,68|||||
+|||||||2024    06|920   22700|276,13|||||
+|||||||2024    06|1622   22700|32,27|||||
+|||||||2024    06|3321   22700|202,93|||||
+|30/01/2024||5% SERVEI NETE<br>OCT-NOV-DES -|JA EDIFICIS MPALS<br>2023|29/12/2023|PAGO<br>DIRECTO||||||||
+|220240000487||A82018474|TELEFONICA DE|60LCRR011015|Transferencia|2024    08|333   22203|71,73||||334,11|
+|ADO|||ESPAÑA||Bancaria||||||||
+|||||||2024    02|920   22203|71,73|||||
+|||||||2024    08|3321   22200|63,53|||||
+|||||||2024    12|9293   22200|55,39|||||
+|||||||2024    13|342   22203|71,73|||||
+|30/01/2024||CONSUM DADES<br>2023-|LOT 3 -DESEMBRE|29/12/2023|PAGO<br>DIRECTO||||||||
+|220240000484||A82018474|TELEFONICA DE|60LCRR011016|Transferencia|2024    12|9293   22200|9,68||||49,26|
+|ADO|||ESPAÑA||Bancaria||||||||
+|||||||2024    08|333   22203|39,58|||||
+|30/01/2024||CONSUM RESTA<br>-DESEMBRE 202|DE DADES LOT 3<br>3-|29/12/2023|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 33 -->
+
+**30/01/2024 Número relació: O/2024/3 Full: 5 de 5** 
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR 2023 (AMB AD SENSE INCORPORAR) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**|**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´operació**|**Data doc.**|**Tipus de pag.**|**Núm. compte**|**Projecte**|||||||
+|||||||**Totals . . . . .**|**. . .**|**113.860,65**||||**113.860,65**|
+
+
+Importa aquesta relació d´obligacions reconegudes i propostes de manament de pagament la quantitat bruta de  113.860,65 EUROS (Import líquid: 113.860,65 EUROS) 
+
+Import Brut:  CENT TRETZE MIL VUIT-CENTS SEIXANTA EUROS AMB SEIXANTA-CINC CÈNTIMS . 
+
+(Import líquid: CENT TRETZE MIL VUIT-CENTS SEIXANTA EUROS AMB SEIXANTA-CINC CÈNTIMS .) 
+
+POLINYA 30 d´Gener de 2024 
+
+Assentat al llibre de diari de comptabilitat pressupostària amb __/__/____
+
+<!-- pàgina 34 -->
+
+**30/01/2024 Full: 1 de 2** 
+
+**Número relació: O/2024/2** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR AMB PROJECTE (AMB AD INCORPORADA) N. expedient: 
+
+|||||||**- APLICACIÓ -**|||**- DESCOMPTE**|**S -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**<br>**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**<br>**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**||||||
+|220240000293||38820453H|MOYA DOMINGUEZ,<br>|11|Transferencia|241   22606<br>2024    17|1.050,00||||1.050,00|
+|O|220230008676||LIDIA||Bancaria|2022 / 3 / OCUPA / 3 / 1||||||
+|30/01/2024||DOCÈNCIA ANG<br>22/FOAP/621/017|LÉS N2 AL ROURE<br>7603/007|04/12/2023|PAGO<br>DIRECTO|||||||
+|220240000294||53031376T|CEREZO AVILA,<br>|D: 2023/8675<br>|Transferencia|241   22606<br>2024    17|300,00||||300,00|
+|O|220230008675||MARTA|59/2023|Bancaria|2022 / 3 / OCUPA / 3 / 1||||||
+|30/01/2024||DOCÈNCIA ANG<br>FOAP 2022|LÈS N2 AL ROURE -|11/12/2023|PAGO<br>DIRECTO|||||||
+|220240000295||G63891519|UNIÓ DE POLÍGONS|80-23|Transferencia|430   22707<br>2024    20|3.017,44||||3.017,44|
+|O|220230013043||INDUSTRIALS DE<br>CATALUNYA||Bancaria|2023 / 3 / PROMO / 2 / 1||||||
+|30/01/2024||DINAMITZACIÓ I<br>ASSOCIACIÓ EM<br>PAE DE POLINY|CREACIÓ D'UNA<br>PRESARIAL PER ALS<br>À|30/11/2023|PAGO<br>DIRECTO|||||||
+|220240000296||52429793M|FERRER AMELL,|AP23 001|Transferencia|459   61000<br>2024    07|1.802,90||3 0             20001|223,50|1.579,40|
+|O|220230011140||JOAN||Bancaria|2023 / 2 / MEDAM / 1 / 1|||Base Imponible:|1.490,00||
+||||||||||% Descompte:|15,00||
+|30/01/2024||DIRECCIÓ EXEC<br>SALUT PROJEC<br>RIERA ALÇADA<br>FUSTER|. I COORD. SEG. I<br>TE EXECUTIU MILLORA<br>PASSEIG JOAN|12/12/2023|PAGO<br>DIRECTO|||||||
+|220240000297||38820453H|MOYA DOMINGUEZ,|14|Transferencia|241   22606<br>2024    17|600,00||||600,00|
+|O|220230008676||LIDIA||Bancaria|2022 / 3 / OCUPA / 3 / 1||||||
+|30/01/2024||DOCÈNCIA ANG<br>DESEMBRE 22/F|LÈS N2 AL ROURE<br>OAP/621/017|15/12/2023|PAGO<br>DIRECTO|||||||
+|220240000298||52339602C|GIL GONZALEZ,<br>|23 44|Transferencia|241   22606<br>2024    17|1.320,00||3 0             20001|198,00|1.122,00|
+|O|220230008678||SILVIA||Bancaria|2022 / 3 / OCUPA / 3 / 1|||Base Imponible:|1.320,00||
+||||||||||% Descompte:|15,00||
+|30/01/2024||COMUNICACIÓ L<br>EXTRANGERES<br>22/FOAP/621/017|LENGUES<br>ANGLES N2,<br>7603/007|18/12/2023|PAGO<br>DIRECTO|||||||
+|220240000299||Q0818002H|UNIVERSITAT|0000009479|Transferencia|241   22606<br>2024    17|1.576,00||||1.576,00|
+|O|220230008682||AUTONOMA DE<br>BARCELONA||Bancaria|2022 / 3 / OCUPA / 3 / 1||||||
+|30/01/2024||AVALUACIÓ I AC<br>FOAP 2022|REDITACIÓ NIVELLS -|18/12/2023|PAGO<br>DIRECTO|||||||
+|220240000300||A28017895|EL CORTE INGLES|0095679917|Transferencia|3231   62501<br>2024    11|79,00||||79,00|
+|O|220230015652||||Bancaria|2023 / 2 / EDUC / 3 / 1||||||
+|30/01/2024||MICROONES EB|M GINESTA|19/12/2023|PAGO<br>DIRECTO|||||||
+|220240000301||A28017895|EL CORTE INGLES|0095679916|Transferencia|3231   62501<br>2024    11|389,00||||389,00|
+|O|220230011396||||Bancaria|2023 / 2 / EDUC / 3 / 1||||||
+|30/01/2024||RENTADORA EB|M GINESTA|19/12/2023|PAGO<br>DIRECTO|||||||
+
+<!-- pàgina 35 -->
+
+**30/01/2024 Número relació: O/2024/2 Full: 2 de 2** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR AMB PROJECTE (AMB AD INCORPORADA) 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTE**|**S -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´o**|**peració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220240000302||A25027145|SERVICIOS|23C1 00044425|Transferencia|2024    02|920   62601|2.148,38||||2.148,38|
+|O<br>30/01/2024|220230015595|BARRA VIDEOC<br>DE PLENS I SAL|MICROINFORMATICA<br>S.A.<br>ONFERENCIES SALA<br>A ANNEXA|19/12/2023|Bancaria<br>PAGO<br>DIRECTO|2022 / 2 / IN|FOR / 1 / 1||||||
+|220240000303||43440213K|SÁNCHEZ VERDES,<br>|F2023_32|Transferencia|2024    17|241   22606|405,00||3 0             20001|60,75|344,25|
+|O|220230008677||MÒNICA||Bancaria|2022 / 3 / OC|UPA / 3 / 1|||Base Imponible:|405,00||
+|30/01/2024||DOCÈNCIA MÒ<br>LABORAL - 22/F|DUL INSERCIÓ<br>OAP/621/0177603/007|20/12/2023|PAGO<br>DIRECTO|||||% Descompte:|15,00||
+|||||||**Totals . . . . .**|**. . .**|**12.687,72**|||**482,25**|**12.205,47**|
+
+
+Importa aquesta relació d´obligacions reconegudes i propostes de manament de pagament la quantitat bruta de  12.687,72 EUROS (Import líquid: 12.205,47 EUROS) 
+
+Import Brut:  DOTZE MIL SIS-CENTS VUITANTA-SET EUROS AMB SETANTA-DOS CÈNTIMS . (Import líquid: DOTZE MIL DOS-CENTS CINC EUROS AMB QUARANTA-SET CÈNTIMS .) 
+
+
+<!-- Start of picture text -->
+POLINYA  30 d´Gener de 2024<br><!-- End of picture text -->
+
+Assentat al llibre de diari de comptabilitat pressupostària amb __/__/____
+
+<!-- pàgina 36 -->
+
+**30/01/2024 Full: 1 de 5** 
+
+**Número relació: O/2024/1** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR AL 2023 (SENSE AD) 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|220240000250||B62175575|SERVEIS VIALS DEL<br>|2023//233080|Transferencia|2024    18|451   22199|814,91||||814,91|
+|ADO|||VALLES, S.L.U.||Bancaria||||||||
+|30/01/2024||COMPRA SENYA<br>BRIGADA|LS D'ALUMINI|28/11/2023|PAGO<br>DIRECTO||||||||
+|220240000251<br>ADO||U67273987|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ,<br>SA|S 2023/S/8577|Transferencia<br>Bancaria|2024    02|920   21500|0,63||||0,63|
+|30/01/2024||CÒPIES IMPRES<br>NOVEMBRE|SORA JUTJAT DE PAU|29/11/2023|PAGO<br>DIRECTO||||||||
+|220240000252<br>ADO||U67273987|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ,<br>SA|S 2023/S/8584|Transferencia<br>Bancaria|2024    10|337   20500|35,53||||35,53|
+|30/01/2024||LLOGUER FOTO<br>JOVE NOVEMBR|COPIADORA ESPAI<br>E 2023|29/11/2023|PAGO<br>DIRECTO||||||||
+|220240000253<br>ADO||B17207945|IMPREMTA PAGES,<br>SL|436455|Transferencia<br>Bancaria|2024    09|9230   22706|586,85||||586,85|
+|30/01/2024||DESPLEGABLES|FEM NADAL|29/11/2023|PAGO<br>DIRECTO||||||||
+|220240000254<br>ADO||A28833218|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>S.A.|P 2023/P/29|Transferencia<br>Bancaria|2024    18|1530   21000|545,73||||545,73|
+|30/01/2024||TUTORS MANTE<br>SECTOR C|NIMENT ROURES|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000255||A08503930|FLUIDRA ESPAÑA,|N- 325299|Transferencia|2024    18|342   21200|228,09||||228,09|
+|ADO|||S.A.U.||Bancaria||||||||
+|30/01/2024||CANVI VÀLVULA|PISCINA MUNICIPAL|25/11/2023|PAGO<br>DIRECTO||||||||
+|220240000256||46960888V|SANZ PERAMARCH,|133|Transferencia|2024    09|9230   22706|605,00||3 0             20001|75,00|530,00|
+|ADO|||NICOLAS||Bancaria|||||Base Imponible:|500,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||DISSENY, MAQU<br>DE QUADRIPTIC<br>NADAL 2023|ETACIÓ I IMPRESSIÓ<br>PROGRAMACIÓ|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000257||47154606Y|CAPEL SANCHEZ,|23250N|Transferencia|2024    13|342   22707|82,28||||82,28|
+|ADO|||NOEMI||Bancaria||||||||
+|30/01/2024||CARTELLS PAP<br>CURSA POPULA|ER A3 ESTUCAT<br>R|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000258<br>ADO||A83052407|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.|4003855515|Transferencia<br>Bancaria|2024    02|920   22201|688,37||||688,37|
+|30/01/2024||SERVEI CORRE|US NOVEMBRE 2023|30/11/2023|PAGO<br>DIRECTO||||||||
+|220240000259<br>ADO||A83052407|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.|4003855517|Transferencia<br>Bancaria|2024    02|920   22201|80,68||||80,68|
+
+<!-- pàgina 37 -->
+
+**30/01/2024 Full: 2 de 5** 
+
+**Número relació: O/2024/1** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR AL 2023 (SENSE AD) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|30/01/2024||RECOLLIDA EST<br>NOVEMBRE 2023|ÀNDAR CORREUS<br>|30/11/2023|||||||||
+|220240000260||B62788021|HELP-GUAU, SL|A 23394|Transferencia|2024    15|313   22710|242,00||||242,00|
+|ADO|||||Bancaria||||||||
+|30/01/2024||HORES DE VETE|RINARIA|11/12/2023|PAGO<br>DIRECTO||||||||
+|220240000261<br>ADO||44188140B|PUIGBO<br>MARTORELL, ORIOL|243|Transferencia<br>Bancaria|2024    13|341   22609|181,50||3 0             20001<br>Base Imponible:|22,50<br>150,00|159,00|
+|||||||||||% Descompte:|15,00||
+|30/01/2024||DISSENY SAMAR<br>POPULAR POLIN|RETES CURSA<br>YÀ|14/12/2023|PAGO<br>DIRECTO||||||||
+|220240000262||B58492570|ILBA,S.L.|0100000133|Transferencia|2024    11|3260   22199|130,33||||130,33|
+|ADO|||||Bancaria||||||||
+|30/01/2024||ALIMENTS ACTIV|ITAT EDUCACIÓ|14/12/2023|PAGO<br>DIRECTO||||||||
+|220240000263||B60327434|CAMPIO ASSOCIATS,<br>|1- 231878|Transferencia|2024    21|337   22611|220,04||||220,04|
+|ADO|||SL||Bancaria||||||||
+|30/01/2024||GRAVACIÓ PLAQ<br>GENT GRAN|UES ACTIVITATS|14/12/2023|PAGO<br>DIRECTO||||||||
+|220240000264||U66332040|RICOH, SISTEMAS|27800|Transferencia|2024    11|3231   21500|59,17||||59,17|
+|ADO|||UTE||Bancaria||||||||
+|30/01/2024||CÒPIES OCTUBR<br>ESCOLES BRESS|E IMPRESSORES<br>OL|18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000265||U66332040|RICOH, SISTEMAS|27815|Transferencia|2024    03|130   21500|182,23||||182,23|
+|ADO|||UTE||Bancaria||||||||
+|30/01/2024||COPIES FOTOCO<br>LOCAL NOVEMB|PIADORA POLICIA<br>RE 2023|18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000266<br>ADO||U66332040|RICOH, SISTEMAS<br>UTE|27821|Transferencia<br>Bancaria|2024    02|920   21500|111,01||||111,01|
+|30/01/2024||COPIES FOTOCO<br>NOVEMBRE 2023|PIADORA RECEPCIÓ<br>|18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000267||U66332040|RICOH, SISTEMAS|27829|Transferencia|2024    11|3231   21500|34,03||||34,03|
+|ADO|||UTE||Bancaria||||||||
+|30/01/2024||CÒPIES NOVEMB<br>ESCOLES BRESS|RE IMPRESSORES<br>OL|18/12/2023|PAGO<br>DIRECTO||||||||
+|220240000268<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT JUVE|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NIL|2023-10-23<br>YHN0308<br>23/10/2023|Transferencia<br>Bancaria|2024    10|337   22609|39,75||||39,75|
+|220240000269<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT JUVE|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NIL|2023-10-30<br>YHN0314<br>30/10/2023|Transferencia<br>Bancaria|2024    10|337   22609|33,02||||33,02|
+|220240000270<br>ADO||A25445131|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.|2023-11-30<br>YHN0338|Transferencia<br>Bancaria|2024    10|337   22609|16,50||||16,50|
+
+<!-- pàgina 38 -->
+
+**30/01/2024 Full: 3 de 5** 
+
+**Número relació: O/2024/1** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR AL 2023 (SENSE AD) N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|30/01/2024||ACTIVITAT JUVE|NIL|30/11/2023|||||||||
+|220240000271<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT JUVE|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NIL|2023-11-02<br>YHN0324<br>02/11/2023|Transferencia<br>Bancaria|2024    10|337   22609|16,12||||16,12|
+|220240000272<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT JUVE|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NIL|2023-10-26<br>YHN0311<br>26/10/2023|Transferencia<br>Bancaria|2024    10|337   22609|40,51||||40,51|
+|220240000273<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT JUVE|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NIL|2023-12-01<br>YHN0350<br>01/12/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    10|337   22609|21,37||||21,37|
+|220240000274<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT GENT|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>GRAN|2023-10-30<br>YHN0312<br>30/10/2023|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2024    21|337   22611|403,85||||403,85|
+|220240000275<br>ADO||A25445131|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.|2023-10-25<br>YHN0310|Transferencia<br>Bancaria|2024    10|337   22609|7,44||||7,44|
+|30/01/2024||ACTIVITAT JOVE|<br>NTUT|25/10/2023|PAGO<br>DIRECTO||||||||
+|220240000276<br>ADO||A25445131|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.|2023-12-11<br>YHN0355|Transferencia<br>Bancaria|2024    10|337   22609|21,14||||21,14|
+|30/01/2024||ACTIVITAT JOVE|<br>NTUT|11/12/2023|PAGO<br>DIRECTO||||||||
+|220240000277<br>ADO||B64293848|NUPIK<br>INTERNACIONAL,<br>S.L.|9012305820|Transferencia<br>Bancaria|2024    02|920   22199|355,74||||355,74|
+|30/01/2024||SUBMINISTRAME|NT GOTS D'AIGUA|31/05/2023|PAGO<br>DIRECTO||||||||
+|220240000278<br>ADO||53031376T|CEREZO AVILA,<br>MARTA|61/2023|Transferencia<br>Bancaria|2024    11|3260   22610|102,00||||102,00|
+|30/01/2024||CLASSES ANGLÈ<br>DE POLINYÀ|S REFORÇ INSTITUT|20/12/2023|PAGO<br>DIRECTO||||||||
+|220240000279<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT GENT|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>GRAN|2023-10-30<br>YHN0313<br>30/10/2023|Transferencia<br>Bancaria|2024    21|337   22611|247,62||||247,62|
+|220240000280<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT JUVE|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NIL|2023-12-18<br>YHN0360<br>18/12/2023|Transferencia<br>Bancaria|2024    10|337   22609|18,64||||18,64|
+|220240000281<br>ADO||A25445131|CORPORACION<br>ALIMENTARIA<br>GUISSONA SA|2023-12-11<br>YHN0356|Transferencia<br>Bancaria|2024    10|337   22609|11,77||||11,77|
+|30/01/2024||ACTIVITAT JUVE|, ..<br>NIL|11/12/2023|||||||||
+
+<!-- pàgina 39 -->
+
+**30/01/2024 Full: 4 de 5** 
+
+**Número relació: O/2024/1** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR AL 2023 (SENSE AD) 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|220240000282<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT JUVE|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NIL|2023-11-13<br>YHN0330<br>13/11/2023|Transferencia<br>Bancaria|2024    10|337   22609|13,08||||13,08|
+|220240000283<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT JUVE|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NIL|2023-11-06<br>YHN0328<br>06/11/2023|Transferencia<br>Bancaria|2024    10|337   22609|12,58||||12,58|
+|220240000284<br>ADO<br>30/01/2024||A25445131<br>ACTIVITAT JUVE|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NIL|2023-12-04<br>YHN0353<br>04/12/2023|Transferencia<br>Bancaria|2024    10|337   22609|18,07||||18,07|
+|220240000285<br>ADO<br>30/01/2024||A25445131<br>ACTIVITATS JUV|CORPORACION<br>ALIMENTARIA<br>GUISSONA, S.A.<br>ENILS|2023-11-20<br>YHN0333<br>20/11/2023|Transferencia<br>Bancaria|2024    10|337   22609|16,04||||16,04|
+|220240000286||46331880J|NONA UMBERT SOLÀ|F-2656|Transferencia|2024    11|3231   22610|495,00||3 0             20001|67,50|427,50|
+|ADO|||||Bancaria|||||Base Imponible:|450,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||ESPECTACLE A<br>BADABADOC|L CÍVIC PER L'EBM|22/12/2023|||||||||
+|220240000287<br>ADO||U67273987|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ,<br>SA|S 2023/S/9353|Transferencia<br>Bancaria|2024    10|337   20500|53,94||||53,94|
+|30/01/2024||LLOGUER FOTO<br>JOVE DESEMBR|COPIADORA ESPAI<br>E 2023|27/12/2023|||||||||
+|220240000288||34753774S|GARCIA VILA, LUIS|4|Transferencia|2024    08|338   22612|450,00||||450,00|
+|ADO|||||Bancaria||||||||
+|30/01/2024||BOSSES NADAL|CULTURA|27/12/2023|PAGO<br>DIRECTO||||||||
+|220240000289||B66767831|HICOVEP H.J., S.L.|16515|Transferencia|2024    21|337   22199|60,38||||60,38|
+|ADO|||||Bancaria||||||||
+|30/01/2024||COMPRA COPE|S GENT GRAN|28/12/2023|PAGO<br>DIRECTO||||||||
+|220240000290<br>ADO<br>30/01/2024||B59878827<br>REVISIÓ ALARM<br>CAUSA DEL SPL|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>A - SALTA L'ALARMA A<br>IT|VD/AVE1 7001895<br>28/12/2023|Transferencia<br>Bancaria|2024    20|430   22701|65,04||||65,04|
+|220240000291<br>ADO||S5800004C|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT|A/20230013070|Formalización|FORMAL99999<br>2024    02|920   22603|227,25||3 0             40004|227,25||
+|30/01/2024||TAXA PUBLICAC<br>PLA PLURIANUA<br>OCUPACIÓ ANY|IÓ ANUNCI SOBRE EL<br>L I OFERTA PUBLICA<br>2023|28/12/2023|PAGO<br>DIRECTO|ES.96.999999991<br>1CAMBIARLA|||||||
+
+<!-- pàgina 40 -->
+
+**30/01/2024 Full: 5 de 5** 
+
+**Número relació:** 
+
+**O/2024/1** 
+
+
+## **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+APLICACIÓ OPERACIONS PENDENTS D'APLICAR AL 2023 (SENSE AD) 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTE**|**S -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220240000292<br>ADO||46623186R|MIÑARRO BELZUZ<br>ESTER|168|Transferencia<br>Bancaria|2024    11|3231   22610|245,00||3 0             20001|36,75|208,25|
+|||||||||||Base Imponible:|245,00||
+|||||||||||% Descompte:|15,00||
+|30/01/2024||SESSIÓ DE CON<br>GINESTA|TES A L' EBM|22/12/2023|PAGO<br>DIRECTO||||||||
+|||||||**Totals . . . . .**|**. . .**|**7.820,23**|||**429,00**|**7.391,23**|
+
+
+Importa aquesta relació d´obligacions reconegudes i propostes de manament de pagament la quantitat bruta de  7.820,23 EUROS (Import líquid: 7.391,23 EUROS) 
+
+Import Brut:  SET MIL VUIT-CENTS VINT EUROS AMB VINT-I-TRES CÈNTIMS . 
+
+(Import líquid: SET MIL TRES-CENTS NORANTA-UN EUROS AMB VINT-I-TRES CÈNTIMS .) 
+
+POLINYA 30 d´Gener de 2024 
+
+Assentat al llibre de diari de comptabilitat pressupostària amb __/__/____
+

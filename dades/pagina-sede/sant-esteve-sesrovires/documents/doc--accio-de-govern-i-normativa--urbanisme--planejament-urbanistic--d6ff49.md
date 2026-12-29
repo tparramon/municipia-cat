@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
 municipi: "08208"
 titol: "i05 - Transcripció planejament - ap inicial.dgn"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/fd7b1d6b-cc9c-4a6c-8cb1-b08bd2c7eca4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuljyu0YTitZaTujAveWgjIYEs0EbyDqywqVZbXm2c8--HfExmNX8KewFKsD3eYpTmxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs2Pk3224GMvOcPus3Fc8mrVcmBi4EYuAB1x4vUWx8gF3eL7rAFgP5Ih3zrjExvo3WxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 1
 paraules: 78
 extraccio: "ocr"

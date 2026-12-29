@@ -1,0 +1,100 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--07fd46"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08120"
+titol: "Llibre E: Els cedits a altres adm. o particulars però reve"
+url: "https://seu-e.cat/documents/1686281/11530299/Llibre+E+Els+cedits+a+altres+adm+o+particulars+per%C3%B2+reve/aa49577b-474f-4982-94a8-8e21875a84a0"
+pdf: "https://seu-e.cat/documents/1686281/11530299/Llibre+E+Els+cedits+a+altres+adm+o+particulars+per%C3%B2+reve/aa49577b-474f-4982-94a8-8e21875a84a0"
+pagines: 7
+paraules: 2569
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|2:18||**F.A.**<br>**V.C.**|0|1.050.929,77|0<br>1.351.415,42|0|1.147.317,64<br>390.990,35<br>1.221.048,54|0|0|0<br>0|0|0|0|381.457,43|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|1<br>1<br>14/05/2020<br>||**V.B.C.**<br>**DOT. AMORT**|1.050.929,77|0|1.351.415,42<br>0|1.147.317,64|0<br>1.612.038,89<br>32.239,88|0|0|0<br>0|0|0|381.457,43|0|
+|Pàg.<br>Data obtenció||**PLANTA**<br>**ESPAI**|||<br>||||||||||
+|||**CENTRE**<br>**UBICACIÓ**|0 00||0 00<br>|0 00|0 00|0 00||0 00|0 00||0 00||
+||**ARS PERÒ REVE**|**COST ADQUI.**<br>**D- ALTA**|0|20/02/1986|0<br>20/02/1986|899.335,24|08/10/2002<br>32 239 88<br>0<br>10/08/2007|<br>0|08/02/2010|<br>0<br>12/12/2013|<br>0|31/05/2010|0|10/08/2007|
+||**ALTRES ADM . O PARTICUL**|**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|EXPROPIACIÓ|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|INSPECCIÓ FÍSICA O<br>INVENTARI||INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA||
+||**LLIBRE E : ELS CEDITS A**|**QUANT.**<br>**DESCRIPCIÓ**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**||TERRENY ESCOLA GINESTA - MAS<br>SOT I|TERRENY AMPLIACIÓ ESCOLA<br>GINESTA (EDUCACIÓ INFANTIL) - MAS||TERRENY CEIP JOAN TORREDEMER -<br>C/ SANT IGNASI 20 - VERGE DE<br>35<br>ESOLA BRESSOL "RALET RALET"<br>(PORCIÓ DE LA PARCEL·LA 3) - CAN||APARCAMENT CASAL DE CULTURA|BAR CASAL DE CULTURA||BAR CASAL DE LA GENT GRAN||TERRENY ESOLA BRESSOL "RALET<br>RALET" (PORCIÓ DE LA PARCEL·LA 3)|
+||**E**|**N. BÉ**<br>**C**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|345||347|396|390 990<br>445|451||452|453||1472||
+||**LLIBRE**|**CLASSIFICA**<br>|100101||100101|100101|110101|110101||110101|110101||100101||
+
+<!-- pàgina 2 -->
+
+|18||**F.A.**|**V.C.**||941,29|332,39<br>801,18<br>47.937,62|||31.307,77<br>37.478,24<br>29.439,99<br>34.396,95|30.579,93<br>35.387,27|
+|---|---|---|---|---|---|---|---|---|---|---|
+|2:|||||||||||
+|1<br>2<br>14/05/2020<br>Pàg.<br>Data obtenció|**LARS PERÒ REVE**|**V.B.C.**<br>**COST ADQUI.**<br>**CENTRE**<br>**PLANTA**|**DOT. AMORT**<br>**D- ALTA**<br>**UBICACIÓ**<br>**ESPAI**|**32.239,88**<br>**5.543.159,15**<br>C. Adq.:<br>**899.335,24**<br>Dot.:<br>V.B.C.:|**5.152.168,80**<br>**390.990,35**<br>F.A.:<br>V.C.<br>24 13<br>0 00<br>1.273,68<br>1.273,68|24,13<br>12/05/2010<br>801 18<br>0 00<br>48.738,80<br>48.738,80<br>801,18<br>13/08/2019|**48.270,01**<br>**1.742,47**<br>**825,31**<br>**50.012,48**<br>C. Adq.:<br>**50.012,48**<br>Dot.:<br>V.B.C.:<br>F.A.:<br>V.C.|C. Adq.:<br>**949.347,72**<br>Dot.:<br>**33.065,19**<br>V.B.C.:<br>**5.593.171,63**<br>F.A.:<br>**392.732,82**<br>V.C.<br>**5.200.438,81**|1 375 71<br>0 00<br>68.786,01<br>0<br>1.375,71<br>30/03/1993<br>1 276 70<br>0 00<br>63.836,94<br>0<br>1.276,70<br>30/03/1993|1 319 30<br>0 00<br>65.967,20<br>0<br>1.319,30<br>30/03/1993|
+||**A ALTRES ADM . O PARTICU**|**C. GESTO**<br>**T. ADQUISICIÓ**|**C. COST**||COMPRA|COMPRA|||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|
+||**LLIBRE E : ELS CEDITS**|**QUANT.**<br>**I.2**<br>**SERVEI PÚBLIC**<br>**I.2.A**<br>**IMMOBLES**|**DESCRIPCIÓ**|**I.2.A**<br>**IMMOBLES**||TAULA DE SO<br> <br>VEHICLE ISUZU DMAX PREVENCIÓ<br>INCENDIS   0571KXX|**I.2.C**<br>**MOBLES**|**I.2**<br>**SERVEI PÚBLIC**|<br>HABITATGE DEL MAS SOT Nº1<br>(INCLOU APARCAMENT Nº 1) - AV.<br> <br>HABITATGE DEL MAS SOT Nº3<br>(INCLOU APARCAMENT Nº 3) - AV.|<br>HABITATGE DEL MAS SOT Nº4<br>(INCLOU APARCAMENT Nº 4) - AV.|
+||**E**<br>**LLIBRE**|**N. BÉ**<br>**CLASSIFICAC**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**||**TOTAL Subepígraf:**|941 29<br>340101<br>859|801 18<br>310101<br>1640|**TOTAL Subepígraf:**|**TOTAL Epígraf:**|31 307 77<br>110101<br>409<br>29 439 99<br>110101<br>410|30 579 93<br>110101<br>411|
+
+<!-- pàgina 3 -->
+
+|||**F.A.**|**V.C.**|31.144,37|40.479,09|31.396,87|38.650,43|29.620,60|34.663,58|31.948,98|41.905,59|28.453,24<br>33.124,35|35.598,54<br>70.302,30|28.859,10|32.522,92|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|||**V.B.C.**|**DOT. AMORT**|71.623,46|1.432,43|70.047,30|1.400,90|64.284,18|1.271,52|73.854,57|1.477,04|61.577,59<br>1.231,51|105.900,84<br>2.117,97|61.382,02|1.227,59|
+|**LARS PERÒ REVE**||**COST ADQUI.**<br>**CENTRE**<br>**PLANTA**|**D- ALTA**<br>**UBICACIÓ**<br>**ESPAI**|0|30/03/1993<br> <br>|1 400 90<br>0 00<br>0|30/03/1993<br> <br>|1 271 52<br>0 00<br>0|30/03/1993|1 477 04<br>0 00<br>0|30/03/1993<br> <br>|1 231 51<br>0 00<br>0<br>30/03/1993|2 117 97<br>0 00<br>0<br>30/03/1993|1 227 59<br>0 00<br>0|30/03/1993|
+|**LLIBRE E : ELS CEDITS A ALTRES ADM . O PARTICU**<br>**III.1**<br>**IMMOBLES**||**QUANT.**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**DESCRIPCIÓ**<br>**C. COST**|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|HABITATGE DEL MAS SOT Nº5<br>(INCLOU APARCAMENT Nº 5) - AV.<br>|87<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|HABITATGE DEL MAS SOT Nº6<br>(INCLOU APARCAMENT Nº 6) - AV.<br>|60<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|HABITATGE DEL MAS SOT Nº10<br>(INCLOU APARCAMENT Nº 10) - AV.|98<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|HABITATGE DEL MAS SOT Nº13<br>(INCLOU APARCAMENT Nº 13) - AV.<br>|24<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA<br>HABITATGE DEL MAS SOT Nº14<br>(INCLOU APARCAMENT Nº 14) - AV.|54<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA<br>HABITATGE DEL MAS SOT Nº20<br>(INCLOU APARCAMENT Nº 20) - AV.|10<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|HABITATGE DEL MAS SOT Nº21<br>(INCLOU APARCAMENT Nº 21) - AV.|
+|**E**<br>**EPÍGRAF:**|**SUBEPÍGRAF:**|**N. BÉ**<br>**C**||412||31 396<br>413||29 620<br>414||31 948<br>415||28 453<br>416|35 598<br>417|28 859<br>418||
+|**LLIBRE**||**CLASSIFICA**||110101||110101||110101||110101||110101|110101|110101||
+
+<!-- pàgina 4 -->
+
+|||**F.A.**|**V.C.**|29.350,33|33.302,16|29.544,35<br>33.028,63<br>32.875,57<br>35.922,08<br>29.152,53<br>32.412,50|28.503,70<br>32.124,79|30.224,22<br>47.528,84|29.473,41|
+|---|---|---|---|---|---|---|---|---|---|
+|||**V.B.C.**|**DOT. AMORT**|62.652,49|1.253,01|62.572,98<br>1.251,42<br>68.797,65<br>1.375,91<br>61.565,03<br>1.224,83|60.628,49<br>1.212,53|77.753,06<br>1.554,97|66.126,35|
+|||**CENTRE**<br>**PLANTA**|**UBICACIÓ**<br>**ESPAI**|0 00||0 00<br>0 00<br>0 00|0 00<br>|0 00<br>|0 00|
+|**LARS PERÒ REVE**||**COST ADQUI.**|**D- ALTA**|1 253 01<br>0|30/03/1993|1 251 42<br>0<br>30/03/1993<br>1 375 91<br>0<br>30/03/1993<br>1 224 83<br>0<br>30/03/1993|1 212 53<br>0<br>30/03/1993<br>|1 554 97<br>0<br>30/03/1993<br>|1 322 46<br>0|
+|**LLIBRE E : ELS CEDITS A ALTRES ADM . O PARTICU**<br>**III.1**<br>**IMMOBLES**||**QUANT.**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|**DESCRIPCIÓ**<br>**C. COST**|33<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|HABITATGE DEL MAS SOT Nº22<br>(INCLOU APARCAMENT Nº 22) - AV.|35<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA<br>HABITATGE DEL MAS SOT Nº28<br>(INCLOU APARCAMENT Nº 28) - AV.<br>57<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA<br>HABITATGE DEL MAS SOT Nº30<br>(INCLOU APARCAMENT Nº 30) - AV.<br>53<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA<br>HABITATGE DEL MAS SOT Nº32<br>(INCLOU APARCAMENT Nº 32) - AV.|70<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA<br>HABITATGE DEL MAS SOT Nº33<br>(INCLOU APARCAMENT Nº 33) - AV.<br>|22<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA<br>HABITATGE DEL MAS SOT Nº37<br>(INCLOU APARCAMENT Nº 37) - AV.<br>|41<br>CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|
+|**E**<br>**EPÍGRAF:**|**SUBEPÍGRAF:**|**N. BÉ**<br>**AC**||29 350<br>419||29 544<br>421<br>32 875<br>422<br>29 152<br>423|28 503<br>424<br>|30 224<br>425<br>|29 473<br>426|
+|**LLIBRE**||**CLASSIFIC**||110101||110101<br>110101<br>110101|110101|110101|110101|
+
+<!-- pàgina 5 -->
+
+|2:18||**F.A.**<br>**V.C.**|36.652,94|30.238,06|37.328,40|29.085,71|32.630,48|30.295,81|36.576,84|29.983,72<br>33.337,83|29.381,36<br>36.099,17|22.484,64<br>28.971,13|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|1<br>5<br>14/05/2020<br>Pàg.<br>Data obtenció||**V.B.C.**<br>**DOT. AMORT**<br>**PLANTA**<br>**ESPAI**|1.322,46|<br>67.566,46|1.351,28|<br>61.716,19|1.234,28|<br>66.872,65|1.337,43|<br>63.321,55<br>1.266,41|<br>65.480,53<br>1.309,57|<br>51.455,77<br>1.029,06|
+|||**CENTRE**<br>**UBICACIÓ**||0 00||0 00||0 00||0 00|0 00|0 00|
+||**LARS PERÒ REVE**|**COST ADQUI.**<br>**D- ALTA**|30/03/1993|1 351 28<br>0|30/03/1993|1 234 28<br>0|30/03/1993|1 337 43<br>0|30/03/1993|1 266 41<br>0<br>30/03/1993|1 309 57<br>0<br>30/03/1993|1 029 06<br>0<br>30/03/1993|
+||**A ALTRES ADM . O PARTICU**|**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|
+||**LLIBRE E : ELS CEDITS**|**QUANT.**<br>**DESCRIPCIÓ**<br>**III.1**<br>**IMMOBLES**|HABITATGE DEL MAS SOT Nº38<br>(INCLOU APARCAMENT Nº 38) - AV.|06|HABITATGE DEL MAS SOT Nº39<br>(INCLOU APARCAMENT Nº 39) - AV.|71|HABITATGE DEL MAS SOT Nº41<br>(INCLOU APARCAMENT Nº 41) - AV.|81|HABITATGE DEL MAS SOT Nº42<br>(INCLOU APARCAMENT Nº 42) - AV.|72<br>HABITATGE DEL MAS SOT Nº43<br>(INCLOU APARCAMENT Nº 43) - AV.|36<br>HABITATGE DEL MAS SOT Nº44<br>(INCLOU APARCAMENT Nº 44) - AV.|64<br>HABITATGE DEL MAS SOT Nº46<br>(INCLOU APARCAMENT Nº 46) - AV.|
+||**E**|**N. BÉ**<br>**C**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**||30 238<br>427||29 085<br>428||30 295<br>429||29 983<br>430|29 381<br>431|22 484<br>432|
+||**LLIBRE**|**CLASSIFICA**<br>||110101||110101||110101||110101|110101|110101|
+
+<!-- pàgina 6 -->
+
+||**F.A.**<br>**V.C.**|28.906,69<br>32.474,92|28.628,13|32.233,13|29.152,11<br>35.743,95|29.151,00<br>37.142,69|250.296,21<br>240.096,62<br>0<br>0|202,65|1.823,27|0|
+|---|---|---|---|---|---|---|---|---|---|---|
+|6|**V.B.C.**<br>**DOT. AMORT**|61.381,61<br>1.227,59|60.861,26|1.217,18|64.896,06<br>1.297,88|66.293,69<br>1.325,81|490.392,83<br>9.807,79<br>0<br>0|2.025,92|40,51|1.490.688,27|
+|Pàg.|**PLANTA**<br>**ESPAI**||||||<br>||||
+||**CENTRE**<br>**UBICACIÓ**||0 00||0 00|0 00|0 00<br>0 00|0 00||0 00|
+|**ARS PERÒ REVE**|**COST ADQUI.**<br>**D- ALTA**|0<br>30/03/1993<br>|1 217 18<br>0|30/03/1993|1 297 88<br>0<br>30/03/1993|1 325 81<br>0<br>30/03/1993|9 807 79<br>0<br>19/12/1991<br> <br>0<br>31/12/2014|40 51<br> <br>0|31/12/2014|0|
+|**A ALTRES ADM . O PARTICUL**|**C. COST**<br>**C. GESTO**<br>**T. ADQUISICIÓ**|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA<br>INSPECCIÓ FÍSICA O<br>INVENTARI|INSPECCIÓ FÍSICA O<br>INVENTARI||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|
+|**LLIBRE E : ELS CEDITS**|**QUANT.**<br>**DESCRIPCIÓ**<br>**III.1**<br>**IMMOBLES**|HABITATGE DEL MAS SOT Nº47<br>(INCLOU APARCAMENT Nº 47) - AV.<br>|13|HABITATGE DEL MAS SOT Nº48<br>(INCLOU APARCAMENT Nº 48) - AV.|11<br>HABITATGE DEL MAS SOT Nº49<br>(INCLOU APARCAMENT Nº 49) - AV.|00<br>HABITATGE DEL MAS SOT Nº53<br>(INCLOU APARCAMENT Nº 53) - AV.|21<br>MASIA "CAN VINYERS" - CLUB<br>SOCIAL, CAMP DEL GOLF MUNICIPAL<br>LOCAL ANTIC CAP|65|LOCAL ORGT DEL SERVEIS TÈCNICS||
+|**E**|**N. BÉ**<br>**C**<br>**EPÍGRAF:**<br>**SUBEPÍGRAF:**|433<br>|28 628<br>434||29 152<br>435|29 151<br>436|250 296<br>441<br>454|202<br>455||1470|
+|**LLIBRE**|**CLASSIFICA**<br>|110101|110101||110101|110101|110101<br>110101|110101||100101|
+
+<!-- pàgina 7 -->
+
+|12:18||||**F.A.**|**V.C.**|1.490.688,27<br>0<br>379.614,52|||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|7<br>14/05/2020<br>ció||||**V.B.C.**|**DOT. AMORT**|0<br>379.614,52<br>0|**4.159.923,47**|**3.104.643,88**|**4.159.923,47**|**3.104.643,88**|**9.753.095,10**|**8.305.082,69**|
+|Pàg.<br>Data obten|||||||V.B.C.:|V.C.|V.B.C.:|V.C.|V.B.C.:|V.C.|
+|||||**PLANTA**|**ESPAI**|00|**45.770,59**|**1.055.279,59**|**45.770,59**|**1.055.279,59**|**78.835,78**|**1.448.012,41**|
+|||||**CENTRE**|**UBICACIÓ**|0|Dot.:|F.A.:|Dot.:|F.A.:|Dot.:|F.A.:|
+||**LARS PERÒ REVE**|||**COST ADQUI.**|**D- ALTA**|30/03/1993<br>0<br>19/12/1991|C. Adq.:<br>**0**||C. Adq.:<br>**0**||C. Adq.:<br>**949.347,72**||
+||**ADM . O PARTICU**|||**T. ADQUISICIÓ**||CESSIÓ<br>URBANÍSTICA<br>OBLIGATÒRIA|||||**. O PARTICULARS**||
+||**A ALTRES**|||**C. GESTO**|**C. COST**||||||**ALTRES ADM**||
+||**LLIBRE E : ELS CEDITS**|**IMMOBLES**|||**CIÓ**|Y HABITATGES DEL MAS SOT<br>PART.) - AV. MAS SOT, 3-9 -<br>Y MASIA "CAN VINYERS" -<br>CIAL, CAMP DEL GOLF|||**IMMOBLES**||**LLIBRE E : ELS CEDITS A**||
+|||**III.1**||**QUANT.**|**DESCRIP**|TERREN<br>(S/COEF.<br>TERREN<br>CLUB SO|||**III.1**||**E**||
+||**E**<br>**E**|**EPÍGRAF:**|**SUBEPÍGRAF:**|**N. BÉ**<br>**IFICAC**||1471|**L Subepígraf:**||**Epígraf:**||**LLIBRE:**||
+||**BR**|||**SS**||01|**A**||**AL**||**AL**||
+||**LLI**|||**CLA**||1001|**TOT**||**TOT**||**TOT**||
+

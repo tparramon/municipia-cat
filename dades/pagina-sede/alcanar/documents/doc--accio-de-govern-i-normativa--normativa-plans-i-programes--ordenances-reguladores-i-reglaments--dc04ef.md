@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43004"
 titol: "Anunci aprovació inicial per a l&#039;ús de la Llengua Catalana a l&#039;Ajuntament d&#039;Alcanar"
 url: "https://alcanar.eadministracio.cat/preview-document/f7fa7f70-ff76-4d50-9d62-3d35d2093a8c"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnhU9xxDh_GEJAds60EQviqIOomFrQI6t3zLChkcwl33WPCWk0rlzVg7KbnMLWvZtWxBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlAZl7TzKpg96_ccBMNwoo8Y-kzHVNUFaLccgLgHfvMIRhhxA_nDdt5DubLsi3voqWxBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 317
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte de subministrament i instal·lació de lluminàries tipus LED per substituir les actualment existents a l’Ajuntament, l’escola La Roureda i el teatre el Casino de Sant Esteve Sesrovires"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/6f0336ee-8c1e-4063-9886-bc7c7a7cad65"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpDQ4IqhyTVh9HV9ulNgZsHLXGplj7k6f6pfW6HMLdBwnciOLLZF4y8wLs9zHK4Q82xBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpo2ZSMp7I07he8x5VKiGHIxz8bJRPVADH-4pgMxIqCw2jtFN4Kp1YQfIOCV8qIgrGxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1203
 extraccio: "text-natiu"

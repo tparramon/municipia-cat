@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "INVENTARI"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/b43b913f-fdae-45e3-8c97-8a7bc81193db"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq1RkUrdFajBRTtIhvYEuVWBA-C_-vSnhxZIu1D6TSEuZPxqHJQ3klXbgALwiUloW2xBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkqv3I5WvnZYDp_1kCdn4c6NPU-Lb-BdvxHdKHGSkBgHZBZgp6MLukmXcyo-tajLg2xBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 61
 paraules: 14920
 extraccio: "ocr"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT DEL CONSELL MUNICIPAL DE LA GENT GRAN 2012"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f4332965-d470-438f-b665-dac34cf908b3"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm33jUPAFlVm3Osy4EUnQ8rckzf4UblFX95ujfOt8A6j6jjno5uLRnjMd0dwOOpWB2xBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnE8os9H_R778vulfcFvx9e8yLFsvPwvPKH8vU_ZtLuiN8T8Q7vrbYGYSX0aO8f9q2xBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 2049
 extraccio: "text-natiu"

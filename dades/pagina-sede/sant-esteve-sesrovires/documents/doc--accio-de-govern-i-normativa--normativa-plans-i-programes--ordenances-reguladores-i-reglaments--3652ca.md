@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "INFORME ECONÒMIC FINANCER PER A ESTABLIMENT DE SERVEI DEL CASAL SOCIAL VALLSERRAT"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/18daa613-dfd5-43a2-a20b-c4e23b559af4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmiU6UR0apQv0fdCvSFdq2Q8L94-DlWIqmufp1Yb0SnyvP_At3sgkl-LlsRioYM6jmxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnDom3LL5gVcP0K_-WYhjgE-Xg72XJGPTSu1XJjTV_q0NqYyTIa6yLEEaqlC4rdd3mxBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 12
 paraules: 2697
 extraccio: "text-natiu"

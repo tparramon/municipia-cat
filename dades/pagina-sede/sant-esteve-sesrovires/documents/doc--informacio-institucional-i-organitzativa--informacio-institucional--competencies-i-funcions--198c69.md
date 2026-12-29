@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTIFICAT ACORD PLE 04.07.2019 (ORGANITZACIÓ, FUNCIONAMENT I RÈGIM JURÍDIC ÒRGANS AJUNTAMENT)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1e27358d-1fef-4ac9-a1bf-c17a4324a1e5"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv4tXFQgYeE8LGQ1T8bVpMQQ5az2nHkuvrfm5NdDkYpf8QH66Q1giEfM2_mTjyiu3GxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJitz7O-dLI0f2kKnEuuQuV1YbOzSV4KHpsp8m9cnUuNqhEcQfJ0L3ggW0BydCKU8uGxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 1530
 extraccio: "mixt"

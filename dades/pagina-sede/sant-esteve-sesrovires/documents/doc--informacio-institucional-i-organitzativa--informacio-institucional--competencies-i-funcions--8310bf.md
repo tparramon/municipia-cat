@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTPLE(JG) 04.07.2019 (FIXACIÓ SESSIONS ORDINÀRIES PLENS JUNTA GENERAL)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/59dd4312-c92e-4b17-847d-5298383bafa5"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr7R0oC6GIFs2R4WygGT5SAfzkxs3UTB6PoRrF0V4R8mW_P-gPkA4EzEHxhfN9-Ni2xBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiCzW1Nd686-gR915S3KYigjdQGmJdiKE48jefbyIfDF1BOWBWUl-Aoen2rPCEnum2xBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 684
 extraccio: "text-natiu"

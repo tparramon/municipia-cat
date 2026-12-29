@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "3-ProjExec_FV_Casal_gent_gran_Publicació"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/17e528a5-5508-4367-b4e9-354eecb69f6f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJllt75mUFc5a8pRZj15fhasbtamTWGMxt0KizeTjhtAuLxkhH0a6AMZp44xX2DT9x2xBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJllXid07DbQ_FRZsp2ASji26DR6-EfA1_B_yGDFzhOtathjX543Dj2RbnSH3fwSX1WxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 228
 paraules: 77448
 extraccio: "mixt"

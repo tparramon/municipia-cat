@@ -1,0 +1,908 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--98b6d9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "01-factures gener 2025"
+url: "https://seu-e.cat/documents/822132/0/2025-1-GENER.pdf/864fb358-6210-4ba4-8176-6fe93579d686"
+data: "2025"
+pdf: "https://seu-e.cat/documents/822132/0/2025-1-GENER.pdf/864fb358-6210-4ba4-8176-6fe93579d686"
+pagines: 25
+paraules: 8709
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**23/01/2025** 
+
+**Full: 1** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|||||**- A**|**PLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/1|SUBMINISTRES<br>ROVIRA,SL<br>B58715863|124005007|Registrada|2025<br>18<br>451<br>22199||124,63||||124,63|
+|01/01/2025|COMPRA MATERIAL BRIGADA|31/12/2024|||||||||
+|F/2025/2|EL CEDRE<br>JARDINERIA, SL<br>B59975953|24 241025|Registrada|2025<br>06<br>171<br>22716||621,27||||621,27|
+|02/01/2025|MANTENIMENT ZONES VERDES<br>AVINGUDA SENTMENAT -<br>DESEMBRE 2024|31/12/2024|||||||||
+|F/2025/4|PLANA FABREGA<br>SABADELL, SL<br>B58094632|FPSAB2403637|Registrada|2025<br>18<br>231<br>21200||156,54||||156,54|
+|02/01/2025|MANTENIMENT ALARMA INTRUSIÓ<br>PIS SOCIAL|30/10/2024|||||||||
+|F/2025/5|PLANA FABREGA<br>SABADELL, SL<br>B58094632|FPSAB2404062|Registrada|2025<br>18<br>342<br>21200||209,26||||209,26|
+|02/01/2025|MANTENIMENT ALARMA INTRUSIÓ<br>ZONA ESPORTIVA DEL TURÓ|29/11/2024|||||||||
+|F/2025/6|RUIZ PALMA, RAFAEL<br>MARIA<br>46604299C|444|Registrada|2025<br>11<br>3262<br>22707|AD:220250000085|1.170,00||||1.170,00|
+|02/01/2025|CURS INICIACIÓ FOTOGRAFIA<br>DIGITAL I POSTPRODUCCIÓ BÀSIC|17/12/2024|||||||||
+|F/2025/7|RUIZ PALMA, RAFAEL<br>MARIA<br>46604299C|443|Registrada|2025<br>11<br>3262<br>22707|AD:220250000085|1.170,00||||1.170,00|
+|02/01/2025|CURS INICIACIÓ FOTOGRAFIA<br>DIGITAL I POSTPRODUCCIÓ II|17/12/2024|||||||||
+|F/2025/8|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.<br>B61917316|258473|Registrada|2025<br>18<br>451<br>22199||29,40||||29,40|
+|02/01/2025|COMPRA MATERIAL CONSERGE<br>MANTENIMENT CAMP DE FUTBOL|31/12/2024|||||||||
+|F/2025/9|CREU ROJA -<br>ASSAMBLEA LOCAL<br>DE SENTMENAT<br>Q2866001G|08267-2024-12-6-N|Registrada|2025<br>15<br>311<br>22709|AD:220250000087|229,88||||229,88|
+|02/01/2025|SERVEI PREVENTIU PEDALADA<br>POPULAR. DATA: 21-01-2024|31/12/2024|||||||||
+
+<!-- pàgina 2 -->
+
+**23/01/2025** 
+
+**Número relació: F/2025/1** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/10|ASCENSORS<br>CAMPRUBI, SA<br>A58132135|251197|Registrada|2025<br>18<br>333<br>21200||187,13||||187,13|
+|02/01/2025|MANTENIMENT 1RT TRIMESTRE<br>2025|01/01/2025|||||||||
+|F/2025/11|ASCENSORS<br>CAMPRUBI, SA<br>A58132135|251923|Registrada|2025<br>18<br>333<br>21200||35,55||||35,55|
+|02/01/2025|LLOGUER LINIA TELEFONICA 1RT<br>TRIMESTRE 2025|01/01/2025|||||||||
+|F/2025/12|JOMAG, SL<br>B08338436|2025-0005|Registrada|2025<br>18<br>451<br>20200|AD:220250000055|1.610,44||||1.610,44|
+|02/01/2025|LLOGUER NAU BRIGADA GENER<br>2025|01/01/2025|||||||||
+|F/2025/14|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA<br>A91001438|1240423619<br>|Registrada|2025<br>03<br>130<br>64800<br>2025<br>03<br>130<br>21400|AD:220250000097<br>AD:220250000097|638,39<br>337,42||||1.215,97|
+|||||2025<br>02<br>920<br>22400|AD:220250000097|240,16|||||
+|02/01/2025|ARR.FINANCER CITROEN E C-4<br>POLICIA LOCAL - QUOTA 1/48 -<br>DESEMBRE 2024|31/12/2024|||||||||
+|F/2025/15|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA<br>A91001438|1240423620<br>|Registrada|2025<br>03<br>130<br>64800<br>2025<br>03<br>130<br>21400|AD:220250000098<br>AD:220250000098|680,52<br>318,64||||1.235,03|
+|||||2025<br>02<br>920<br>22400|AD:220250000098|235,87|||||
+|02/01/2025|ARRENDAMENT FINANCER<br>VEHICLE POLICIAL FORD KUGA -<br>DESEMBRE 2024 15/48|31/12/2024|||||||||
+|F/2025/16|PUNT VERD SERVEIS<br>S.A.T. CAT<br>V61343505|1 024281|Registrada|2025<br>06<br>1623<br>22700||379,50||||379,50|
+|03/01/2025|TRACTAMENT PODA NETA -<br>DESEMBRE 2024|31/12/2024|||||||||
+
+<!-- pàgina 3 -->
+
+**23/01/2025** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+||||||**- AP**|**LICACIÓ -**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i n**<br>**Text explicat**|**om o raó social**<br>**iu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/18<br>03/01/2025|Q2866023A<br>SUBSCRIPC<br>FUNCIONAR<br>NACIONAL -|COSITAL (<br>SECRETARIOS,<br>INTERVENTORES Y<br>TESOREROS<br>ADM.LOCAL<br>CONSEJO GRAL.<br>IÓ COSITAL -<br>IS HABILITAT<br>SECRETARI|IN20250444<br>02/01/2025|Registrada|2025<br>02<br>920<br>22001||120,00||||120,00|
+|F/2025/19|A58035031|ECO-EQUIP, S.A.|TN 3956|Registrada|2025<br>06<br>1623<br>22700||22,66||||22,66|
+|03/01/2025|TRANSFERE<br>DESEMBRE|NCIA ENVASOS -<br>2024|31/12/2024|||||||||
+|F/2025/22|A08135139|PUIGFEL, SAU|FA2404250|Registrada|2025<br>06<br>1623<br>22700||417,38||||417,38|
+|03/01/2025|TRACTAME<br>2024|NT RUNA - DESEMBRE|31/12/2024|||||||||
+|F/2025/23|Q0801175A|Consorci Administració<br>Oberta Cat|A 63182|Registrada|2025<br>02<br>920<br>22699||89,71||||89,71|
+|03/01/2025|PROGRAMA|RI T-CAT - B.V.M / V.L.V|31/12/2024|||||||||
+|F/2025/24|Q0801175A|Consorci Administració<br>Oberta Cat|A 63396|Registrada|2025<br>02<br>920<br>22699||65,51||||65,51|
+|03/01/2025|PROGRAMA<br>A.A.M|RI T-CAT - J.J.P.D /|31/12/2024|||||||||
+|F/2025/25<br>04/01/2025|A83052407<br>RECOLLIDA<br>DESEMBRE|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.<br>ESTÀNDAR CORREUS<br>2024|4004201588<br>31/12/2024|Registrada|2025<br>02<br>920<br>22201||83,90||||83,90|
+|F/2025/26<br>04/01/2025|A83052407<br>SERVEI CO|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELEGRAFOS,S.A.<br>RREUS DESEMBRE 2024|4004201587<br>31/12/2024<br>|Registrada|2025<br>02<br>920<br>22201||528,57||||528,57|
+
+<!-- pàgina 4 -->
+
+**23/01/2025** 
+
+**Número relació: F/2025/1** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/28|PUBLILINEA,S.A.<br>A08721474|1|Registrada|2025<br>02<br>920<br>22602||411,40||||411,40|
+|06/01/2025|ANUNCI EL MUNDO|06/01/2025|||||||||
+|F/2025/29<br>07/01/2025|ALGORITMOS,<br>PROCESOS Y<br>DISEÑOS, S.A.<br>A28634046<br>ARRENDAMENT 17 EQUIPS<br>PORTÀTILS FORMACIO DE CAN<br>GAVARRA - DESEMBRE 2024 - 29/48|A34 34442794<br>31/12/2024<br>|Registrada|2025<br>20<br>430<br>64800|AD:220250000099|266,38||||266,38|
+|F/2025/30|IBERVALLES, SLU<br>B58951328|A       10|Registrada|2025<br>18<br>451<br>21400||18,15||||18,15|
+|07/01/2025|MANTENIMENT VEHICLE BRIGADA|05/01/2025|||||||||
+|F/2025/31|IBERVALLES, SLU<br>B58951328|A       11|Registrada|2025<br>16<br>231<br>21400||18,15||||18,15|
+|07/01/2025|MANTENIMENT VEHICLE SERVEIS<br>SOCIALS|05/01/2025|||||||||
+|F/2025/32|ADENOR ENERGY,<br>S.A<br>A28421170|CRT0033044|Registrada|2025<br>18<br>451<br>22103||147,39||||147,39|
+|07/01/2025|CARBURANT VEHICLE BRIGADA -<br>03/12/24 - 12/12/2024|31/12/2024|||||||||
+|F/2025/33|ADENOR ENERGY,<br>S.A<br>A28421170|CRT0033043|Registrada|2025<br>16<br>231<br>22103||104,10||||104,10|
+|07/01/2025|CARBURANT VEHICLE SERVEIS<br>SOCIALS - 30/12/24|31/12/2024|||||||||
+|F/2025/34|ADENOR ENERGY,<br>S.A<br>A28421170|CRT0033042|Registrada|2025<br>03<br>130<br>22103||124,00||||124,00|
+|07/01/2025|CARBURANT VEHICLES POLICIA<br>LOCAL - 05/12/2024 - 24/12/2024|31/12/2024|||||||||
+|F/2025/35|ADAMO TELECOM<br>IBERIA, SA<br>A65232357|6607640165|Registrada|2025<br>20<br>430<br>22203||157,30||||157,30|
+|07/01/2025|SERVEI INTERNET I IPO CAN<br>GAVARRA DESEMBRE 2024|02/01/2025|||||||||
+
+<!-- pàgina 5 -->
+
+**23/01/2025** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/36|MUELAS NAVARRETE,<br>RAFAEL<br>52392120Y|1 240154<br>|Registrada|2025<br>03<br>130<br>20400|AD:220250000066|1.953,55||||1.953,55|
+|07/01/2025|SERVEI GRUA DESEMBRE 2024|31/12/2024|||||||||
+|F/2025/37|A. EMBARBA, SA<br>A29018637|R24 237723|Registrada|2025<br>06<br>920<br>22712|AD:220250000067|57,10||||399,71|
+|||||2025<br>06<br>430<br>22712|AD:220250000067|57,10|||||
+|||||2025<br>06<br>9211<br>22712|AD:220250000067|57,10|||||
+|||||2025<br>06<br>3231<br>22712|AD:220250000067|57,10|||||
+|||||2025<br>06<br>3230<br>22712|AD:220250000067|57,10|||||
+|||||2025<br>06<br>3230<br>22712|AD:220250000067|57,10|||||
+|||||2025<br>06<br>3321<br>22712|AD:220250000067|57,11|||||
+|07/01/2025|MANTENIMENT ASCENSOR<br>EDIFICIS MPALS - DESEMBRE 2024|31/12/2024|||||||||
+|F/2025/38|NASIR IQBAL NADEEM<br>NZIR<br>54331413P|240092<br>|Registrada|2025<br>18<br>451<br>22199||13,32||||13,32|
+|07/01/2025|COMPRA MATERIAL CONSERGE<br>MANTENIMENT ESCOLA ROSER<br>CAPDEVILA|07/01/2025|||||||||
+|F/2025/39|NASIR IQBAL NADEEM<br>NZIR<br>54331413P|240093<br>|Registrada|2025<br>18<br>451<br>22199||45,15||||45,15|
+|07/01/2025|COMPRA MATERIAL BRIGADA<br>MANTENIMENT LOCAL<br>INFORMATICA|07/01/2025|||||||||
+|F/2025/40|NASIR IQBAL NADEEM<br>NZIR<br>54331413P|240094<br>|Registrada|2025<br>18<br>451<br>22199||97,32||||97,32|
+|07/01/2025|COMPRA MATERIAL MATENIMENT<br>POLICIA LOCAL|07/01/2025|||||||||
+
+<!-- pàgina 6 -->
+
+**23/01/2025** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/41|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.<br>A48265169|250992A00010503|Registrada|2025<br>02<br>920<br>64800<br>2025<br>02<br>920<br>35800|AD:220250000129<br>AD:220250000129|335,70<br>18,22||||353,92|
+|08/01/2025|ARRENDAMENT 15 PORTÀTILS + 15<br>MONITORS VT. 06-01-2025|07/01/2025<br>|||||||||
+|F/2025/43|EXCATRANS<br>MARTINEZ, SL<br>B63700884|1355|Registrada|2025<br>18<br>1530<br>21000||580,80||||580,80|
+|08/01/2025|ARRANJAMENT CAMÍ TORRE<br>MARTI|03/01/2025|||||||||
+|F/2025/44|EXCATRANS<br>MARTINEZ, SL<br>B63700884|1356|Registrada|2025<br>18<br>1530<br>21000||834,90||||834,90|
+|08/01/2025|ARRANJAMENT ENTRADA<br>CEMENTIRI|07/01/2025|||||||||
+|F/2025/45|EXCATRANS<br>MARTINEZ, SL<br>B63700884|1357|Registrada|2025<br>18<br>1530<br>21000||580,80||||580,80|
+|08/01/2025|ARRANJAMENT FORATS BOSC DE<br>CAN CAROD|03/01/2025|||||||||
+|F/2025/46<br>08/01/2025|CONSELL COMARCAL<br>DEL VALLES<br>OCCIDENTAL<br>P5800007F<br>APORTACIÓ ACTIVITAT FOMENT<br>DEL TURISME 2025|S/9510/2024<br> <br>19/12/2024|Registrada|2025<br>20<br>942<br>46500||2.017,60||||2.017,60|
+|F/2025/47|SABICO SEGURIDAD<br>A20202487|FVBTCRA 24FBR3122|8<br>Registrada|2025<br>18<br>3230<br>21200||536,64||||536,64|
+|08/01/2025|CONEXIÓ ALARMA ENTRE MODULS<br>DE L' ESCOLA DE LA VILA|31/12/2024<br>|||||||||
+|F/2025/48|SANTOS JORGE, S.A.<br>A08423048|2024 1508|Registrada|2025<br>06<br>1623<br>22700||14,32||||14,32|
+|08/01/2025|SERVEI MENSUAL CONTENIDORS<br>DE 7M3 PER LA RECOLLIDA DE<br>RESTES VEGETALS - DESEMBRE<br>2024|31/12/2024|||||||||
+
+<!-- pàgina 7 -->
+
+**23/01/2025** 
+
+**Full: 7** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+||||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTE**|**S-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i n**<br>**Text explicati**|**om o raó social**<br>**u**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/49|B58951328|IBERVALLES, SLU|A       17|Registrada|2025<br>18<br>451<br>21400||198,46||||198,46|
+|08/01/2025|MANTENIME|NT VEHICLE BRIGADA|05/01/2025|||||||||
+|F/2025/50<br>08/01/2025|B61045555<br>SERVEI VIGI<br>REIAL 2024|SERVICIOS<br>ESPECIALES XXI, S.L.<br>LÀNCIA CAMPAMENT|12<br>08/01/2025|Registrada|2025<br>10<br>337<br>22609|AD:220250000088|4.287,12||||4.287,12|
+|F/2025/51<br>08/01/2025|B66339292<br>SERVEI CON<br>CAMPAMEN|SERVICIOS<br>AUXILIARES DE<br>CONTROL<br>INTEGRADOS XXI, SL<br>TROL D'ACCÉS<br>T REIAL 2024|1<br>08/01/2025|Registrada|2025<br>10<br>337<br>22609||317,63||||317,63|
+|F/2025/52|B61220075|OXI-COLORS<br>EXPORT, SLU|A 1807|Registrada|2025<br>18<br>1530<br>22199||227,42||||227,42|
+|08/01/2025|COMPRA MA<br>MANTENIME|TERIAL BRIGADA<br>NT VIA PUBLICA|31/12/2024|||||||||
+|F/2025/53|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2024-30563|Registrada|2025<br>20<br>430<br>21500||31,13||||31,13|
+|08/01/2025|CÒPIES IMP<br>GAVARRA D<br>30/12/2024|RESSORA CAN<br>E 28/11/2024 A|30/12/2024|||||||||
+|F/2025/55|B66545963|MAC UNIFORMES, SL|FV25/25006|Registrada|2025<br>03<br>130<br>22104||7.362,27||||7.362,27|
+|08/01/2025|COMPRA UN<br>LOCAL|IFORMITAT POLICIA|08/01/2025|||||||||
+|F/2025/56|47156309F|RUBI FAUS, BERTA|146/2024|Registrada|2025<br>08<br>3321<br>22609||220,00||2025<br>20001<br>% Descuento:<br>Base Imponible:|30,00<br>200,00<br>15,00|220,00|
+|09/01/2025|ESPECTACL<br>CONTES D'H<br>MPAL|E DE NARRACIÓ ORAL:<br>IVERN BIBLIOTECA|31/12/2024<br>|||||||||
+
+<!-- pàgina 8 -->
+
+**23/01/2025** 
+
+**Full: 8** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/57|PEREZ REMESAL,<br>MARIA DEL CARMEN<br>52144423L|2822|Registrada|2025<br>08<br>338<br>20800||1.143,45||||1.143,45|
+|09/01/2025|LLOGUER TANQUES NADAL 2024|07/01/2025|||||||||
+|F/2025/58|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>B62945365|39|Registrada|2025<br>06<br>171<br>22716||2.297,69||||2.297,69|
+|09/01/2025|MANTENIMENT ZONES VERDES<br>CAN ROVIRA - DESEMBRE 2024|31/12/2024|||||||||
+|F/2025/59|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>B62945365|40|Registrada|2025<br>06<br>171<br>22716||200,26||||200,26|
+|09/01/2025|MANTENIMENT ZONES VERDES<br>CAN GAVARRA - DESEMBRE 2024|31/12/2024|||||||||
+|F/2025/60<br>09/01/2025|ACTUA<br>PRODUCCIONS<br>ARTISTIQUES, S.L.<br>B63699342<br>SERVEI CAMPAMENT REIAL NADAL<br>2025|4<br>05/01/2025<br>|Registrada|2025<br>08<br>338<br>22611|AD:220250000105|30.250,00||||30.250,00|
+|F/2025/61<br>09/01/2025|ACTUA<br>PRODUCCIONS<br>ARTISTIQUES, S.L.<br>B63699342<br>SERVEI DE CAVALCADA REIS 2025|6<br>05/01/2025|Registrada|2025<br>08<br>338<br>22611|AD:220250000104|44.165,00||||44.165,00|
+|F/2025/62|SPORT AQUA<br>POLINYA, S.L.<br>B64686439|57/2024|Registrada|2025<br>21<br>337<br>22611|AD:220250000130|619,52||||619,52|
+|09/01/2025|TALLER MONITORATGE ACTIVITAT<br>FÍSICA GENT GRAN DESEMBRE<br>2024|31/12/2024|||||||||
+|F/2025/64|DENA SEGURIDAD, SL<br>B67183970|A25/82<br>|Registrada|2025<br>18<br>1622<br>21200||120,27||||120,27|
+|09/01/2025|MANTENIMENT ALARMA<br>DEIXALLERIA|09/01/2025|||||||||
+|F/2025/65|EL GRUP DE POLINYA<br>G63606370|2024 28|Registrada|2025<br>08<br>338<br>22610|AD:220250000075|790,00||||790,00|
+|09/01/2025|JAM SESSION FESTA MAJOR<br>HIVERN 2025|23/12/2024|||||||||
+
+<!-- pàgina 9 -->
+
+**23/01/2025** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTE**|**S-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/66<br>09/01/2025|FIATC MUTUA DE<br>SEGUROS Y<br>REASEGUROS<br>G08171407<br>ASSEGURANÇA VEHÍCLE<br>MATRÍCULA 0737MLV DEL<br>09-01-2025 A 09-01-2026|APS 000040711<br>09/01/2025|Registrada|2025<br>02<br>920<br>22400||420,00||||420,00|
+|F/2025/67|FOMENT DEL<br>RECICLATGE, S.A.<br>A61868147|7111155695|Registrada|2025<br>06<br>1623<br>22700||8,80||||8,80|
+|09/01/2025|TRACTAMENT RESTES<br>CONTENIDOR CEMENTIRI -<br>DESEMBRE 2024|31/12/2024|||||||||
+|F/2025/70|USIS GUIRAO, S.L.<br>B61515474|F25 250009|Registrada|2025<br>03<br>130<br>22104||167,38||||167,38|
+|10/01/2025|COMPRA BOTES PER UNIFORME<br>POLICIA LOCAL|02/01/2025|||||||||
+|F/2025/72|LOCALRET<br>P5800043A|Q2025/262|Registrada|2025<br>02<br>942<br>46600||992,39||||992,39|
+|10/01/2025|QUOTA 2025|08/01/2025|||||||||
+|F/2025/73|PUIGBO MARTORELL,<br>ORIOL<br>44188140B|278<br>|Registrada|2025<br>13<br>341<br>22609|AD:220250000131|1.276,55||2025<br>20001<br>% Descuento:<br>Base Imponible:|158,25<br>1.055,00<br>15,00|1.276,55|
+|13/01/2025|DISSENY CARTELL I PHOTOCALL<br>38A CURSA POPULAR|13/01/2025|||||||||
+|F/2025/77|GARCIA VILARDELL,<br>GEMMA<br>77675912J|250005|Registrada|2025<br>08<br>3321<br>22609||165,00||2025<br>20001<br>% Descuento:<br>Base Imponible:|22,50<br>150,00<br>15,00|165,00|
+|14/01/2025|DINAMITZACIÓ CLUB DE LA<br>LECTURA BIBLIOTECA MPAL|10/01/2025|||||||||
+|F/2025/78<br>14/01/2025|SERHS DISTRIBUCIO I<br>LOGISTICA, SL<br>B08485005<br>BEGUDA CURSA POPULAR|FV825/002851<br> <br>13/01/2025|Registrada|2025<br>13<br>341<br>22609|AD:220250000079|375,96||||375,96|
+
+<!-- pàgina 10 -->
+
+**23/01/2025** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTE**|**S-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registr**|**a**<br>**e**<br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/81<br>14/01/2025|ESPAIS<br>CARDIOPROTEGITS<br>CATALUNYA<br>B66071143<br>MANTEMIMENT APARELLS DEA<br>POLICIA LOCAL|1 1250719<br>13/01/2025|Registrada|2025<br>03<br>130<br>21500|AD:220250000132|484,54||||484,54|
+|F/2025/83<br>15/01/2025|COSITAL (<br>SECRETARIOS,<br>INTERVENTORES Y<br>TESOREROS<br>ADM.LOCAL<br>CONSEJO GRAL.<br>Q2866023A<br>CURS CONTROL INTERN I<br>ESTABILITAT DE L'IA|PJ20250096<br>14/01/2025|Registrada|2025<br>02<br>920<br>22001||60,00||||60,00|
+|F/2025/85|DARRERA, S.A.<br>A58840638|A   250063|Registrada|2025<br>07<br>170<br>21300||2.823,66||||2.823,66|
+|15/01/2025|MANTENIMENT ANUAL ESTACIÓ<br>METEOROLÒGICA ACCÈS A LA<br>PLATAFORMA WEATHERCLOUD<br>MUNICIPAL|13/01/2025|||||||||
+|F/2025/86|IBERVALLES, SLU<br>B58951328|A       37|Registrada|2025<br>16<br>231<br>21400||296,39||||296,39|
+|15/01/2025|MANTENIMENT VEHICLE SERVEIS<br>SOCIALS|15/01/2025|||||||||
+|F/2025/87<br>15/01/2025|COMERCIA GLOBAL<br>PAYMENTS ENTIDAD<br>DE PAGO, S.L.<br>B65466997<br>SERVEIS D'ADQUIRENCIA 12/2024|08975MH 9808282<br>10/01/2025|Registrada|2025<br>02<br>920<br>22699||24,00||2025<br>40004|24,00|24,00|
+|F/2025/101|MARSAL SOLER<br>ANGEL I CIA, CB<br>E64745896|02-Emit- 2025|Registrada|2025<br>16<br>231<br>20200|AD:220250000134|577,83||||577,83|
+|17/01/2025|LLOGUER PIS SOCIAL C/CADÍ -<br>FEBRER 2025|17/01/2025|||||||||
+|F/2025/106|GRUPO DOSERRES<br>B61535779|2890|Registrada|2025<br>11<br>3260<br>22199||1.295,81||||1.295,81|
+|17/01/2025|COMPRA MATERIAL EDUCACIÓ|31/12/2024|||||||||
+
+<!-- pàgina 11 -->
+
+**23/01/2025** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTE**|**S-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/107|ALARTE SANZ Y CIA<br>CB<br>E16938896|101|Registrada|2025<br>16<br>231<br>20200|AD:220250000005|783,12||||783,12|
+|17/01/2025|LLOGUER PIS SOCIAL C/BALMES<br>FEBRER 2025|17/01/2025|||||||||
+|F/2025/109<br>19/01/2025|PALOMINO<br>FERNANDEZ, JAVIER<br>52177433R<br>SUBSTITUCIÓ DE VIDRE TRENCAT<br>A L'ESCOLA DE LA VILA|2025-04<br>16/01/2025|Registrada|2025<br>18<br>3230<br>21200||217,80||||217,80|
+|F/2025/110<br>19/01/2025|PALOMINO<br>FERNANDEZ, JAVIER<br>52177433R<br>ARRANJAMENT MAMPARA DUTXA<br>CAN GAVARRA|2025-05<br>16/01/2025|Registrada|2025<br>18<br>430<br>21200||1.113,20||||1.113,20|
+|F/2025/111<br>19/01/2025|PALOMINO<br>FERNANDEZ, JAVIER<br>52177433R<br>SUBSTITUCIÓ MANETA ESCOLA DE<br>LA VILA|2025-06<br>16/01/2025<br>|Registrada|2025<br>18<br>3230<br>21200||72,60||||72,60|
+|F/2025/113|MANUBENS VIDAL,<br>JOANA<br>33907332L|2025001|Registrada|2025<br>16<br>231<br>20200|AD:220250000135|500,00||||500,00|
+|20/01/2025|LLOGUER PIS SOCIAL C/CADÍ, 12 -<br>FEBRER 2025|20/01/2025|||||||||
+|F/2025/117|PEREZ REMESAL,<br>MARIA DEL CARMEN<br>52144423L|2831|Registrada|2025<br>13<br>341<br>22609|AD:220250000076|544,50||||544,50|
+|20/01/2025|TANQUES CURSA POPULAR|20/01/2025|||||||||
+|F/2025/122|CAIXABANK, S.A.<br>A08663619|CBK25 000926302|Registrada|2025<br>02<br>920<br>22699||2,41||2025<br>40004|2,41|2,41|
+|21/01/2025|COMISSIÓ EMISIÓ CERTIFICAT|20/01/2025|||||||||
+|F/2025/123|ALARCON ANAYA,<br>RAFAEL<br>44982082Q|2025-0004|Registrada|2025<br>18<br>3230<br>21200||90,75||||90,75|
+|20/01/2025|ARRANJAMENT PORTA ESCALA<br>D'EMERGENCIA ESCOLA ROSER<br>CAPDEVILA|20/01/2025|||||||||
+
+<!-- pàgina 12 -->
+
+**23/01/2025** NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1 Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+||||||**- A**|**PLICACIÓ -**||**IVA**|**- DESCOMPTE**|**S-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrad**<br>**Data registre**|**a**<br> <br>**Cognoms i n**<br>**Text explicati**|**om o raó social**<br>**u**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog. Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2025/131|52585892A|MARTIN LLAMAS,<br>MARIA JESUS|80|Registrada|2025<br>16<br>231<br>20200|AD:220250000136|695,00||||695,00|
+|21/01/2025|LLOGUER P<br>FEBRER 202|IS SOCIAL C/ROMANI 2 -<br>5|21/01/2025<br>|||||||||
+|F/2025/139|75382544K|LISBONA MILLAN,<br>CARMEN|76|Registrada|2025<br>02<br>920<br>20200|AD:220250000137|503,59||2025<br>20001<br>% Descuento:<br>Base Imponible:|79,08<br>416,19<br>19,00|503,59|
+|22/01/2025|LLOGUER L<br>FEBRER 202|OCAT JUTJAT DE PAU -<br>5|21/01/2025|||||||||
+||||||**Totals . . . . . . . .**||124.098,73|||316,24|124.098,73|
+
+
+POLINYA , 23 d´Gener de 2025
+
+<!-- pàgina 13 -->
+
+**23/01/2025** 
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 
+
+**Número relació:** 
+
+**13** 
+
+
+**F/2025/1** 
+
+**Full:** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ GENER I 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2025|02|920|20200|LLOGUER LOCAL JUTJAT|1|503,59|
+|2025|02|920|22001|PREMSA, REVISTES, LLIBRES I ALTRES PUBLICACIONS|2|180,00|
+|2025|02|920|22201|COMUNICACIONS POSTALS|2|612,47|
+|2025|02|920|22400|PRIMES ASSEGURANCES|3|896,03|
+|2025|02|920|22602|PUBLICITAT I PROPAGANDA|1|411,40|
+|2025|02|920|22699|DESPESES DIVERSES|4|181,63|
+|2025|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|1|18,22|
+|2025|02|920|64800|QUOTES ARRENDAMENTS FINANCERS||335,70|
+|2025|02|942|46600|A ALTRES AGRUPACIONS DE MUNICIPIS|1|992,39|
+|2025|03|130|20400|LLOGUER DE MATERIAL DE TRANSPORT|1|1.953,55|
+|2025|03|130|21400|MANTENIMENT VEHICLES|2|656,06|
+|2025|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|1|484,54|
+|2025|03|130|22103|SUBMINISTRAMENT  COMBUSTIBLE|1|124,00|
+|2025|03|130|22104|SUBMINISTRAMENT  VESTUARI|2|7.529,65|
+|2025|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|2|1.318,91|
+|2025|06|1623|22700|TRACTAMENT DE RESIDUS|5|842,66|
+|2025|06|171|22716|MANTENIMENT JARDINERIA|3|3.119,22|
+|2025|06|3230|22712|MANTENIMENT ASCENSOR ESCOLES PUBLIQUES|1|114,20|
+|2025|06|3231|22712|MANTENIMENT ASCENSOR ESCOLES BRESSOLS MUNICIPALS||57,10|
+|2025|06|3321|22712|TREBALLS REALITZATS PER ALTRES EMPRESES||57,11|
+|2025|06|430|22712|MANTENIMENT ASCENSOR CENTRE D'EMPRESES CAN GAVARRA||57,10|
+|2025|06|920|22712|MANTENIMENT ASCENSOR EDIFICI MUNICIPAL||57,10|
+|2025|06|9211|22712|MANTENIMENT ASCENSOR EQUIPAMENT EL ROURE||57,10|
+|2025|07|170|21300|MANTENIMENT ESTACIÓ METEOROLÒGICA|1|2.823,66|
+|2025|08|3321|22609|ACTIVITATS BIBLIOTECA|2|385,00|
+|2025|08|338|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|1.143,45|
+|2025|08|338|22610|FESTA MAJOR D'HIVERN|1|790,00|
+|2025|08|338|22611|FESTES NADALENQUES|2|74.415,00|
+|2025|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|2|4.604,75|
+|2025|11|3260|22199|ALTRES SUBMINISTRAMENTS EDUCACIÓ|1|1.295,81|
+|2025|11|3262|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|2|2.340,00|
+|2025|13|341|22609|ACTIVITATS DINAMITZACIÓ ESPORTIVA|3|2.197,01|
+|2025|15|311|22709|ACTUACIONS SALUT I CONSUM|1|229,88|
+|2025|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|4|2.555,95|
+
+<!-- pàgina 14 -->
+
+**23/01/2025** 
+
+**Full: 14** 
+
+
+NIF - P0816600A Tlf.    937 130 264 Fax – 937 130 248 **Número relació: F/2025/1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## FACTURES DECRET APROVACIÓ GENER I 
+
+|2025|16|231|21400|MANTENIMENT VEHICLES|2|314,54|
+|---|---|---|---|---|---|---|
+|2025|16|231|22103|SUBMINISTRAMENT COMBUSTIBLE|1|104,10|
+|2025|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|3|1.996,50|
+|2025|18|1530|22199|ALTRES SUBMINISTRAMENTS|1|227,42|
+|2025|18|1622|21200|MANTENIMENT EDIFICIS SERV.MUNICIPALS DEIXALLERIA|1|120,27|
+|2025|18|231|21200|MANTENIMENT DEPENDÈNCIES SERVEIS SOCIALS|1|156,54|
+|2025|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|4|917,79|
+|2025|18|333|21200|MANTENIMENT EQUIPAMENTS CULTURALS|2|222,68|
+|2025|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|1|209,26|
+|2025|18|430|21200|MANTENIMENT CAN GAVARRA|1|1.113,20|
+|2025|18|451|20200|LLOGUER NAU MAGATZEM BRIGADA|1|1.610,44|
+|2025|18|451|21400|MANTENIMENT VEHICLES|2|216,61|
+|2025|18|451|22103|SUBMINISTRAMENT COMBUSTIBLE|1|147,39|
+|2025|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|5|309,82|
+|2025|20|430|21500|MANTENIMENT MOBILIARI I ESTRIS|1|31,13|
+|2025|20|430|22203|COMUNICACIONS INFORMATIQUES|1|157,30|
+|2025|20|430|64800|ARRENDAMENT FINANCER ORDINADORS|1|266,38|
+|2025|20|942|46500|CONVENI COL.LABORACIO CONSELL COMARCAL V.OC.|1|2.017,60|
+|2025|21|337|22611|ACTIVITATS GENT GRAN|1|619,52|
+
+
+POLINYA 
+
+, 23 d´Gener de 2025
+
+<!-- pàgina 15 -->
+
+**23/01/2025 Full: 1 de 7** 
+
+**Número relació: O/2025/1** 
+
+
+### **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+OPERACIONS PENDENT D'APLICACIÓ 2024 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTE**|**S -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220250000140||75382544K|LISBONA MILLAN,<br>|74|Formalización|FORMAL99999<br>2025    02|920   20200|503,59||3 0             20001|79,08||
+|O|220250000106||CARMEN|||||||Base Imponible:<br>% Descompte:<br>3 0             40003|416,19<br>19,00<br>424,51||
+|23/01/2025||LLOGUER LOCA<br>GENER 2025|L JUTJAT DE PAU -|17/12/2024|PAGO<br>DIRECTO|ES.96.999999991<br>1CAMBIARLA|||||||
+|220250000141||B61917316|CECOPI DROGUERIA|252608|Transferencia|2025    18|451   22199|144,64||||144,64|
+|ADO|||INDUSTRIAL, S.L.U.||Bancaria||||||||
+|23/01/2025||COMPRA MATE|RIAL BRIGADA|15/09/2024|PAGO<br>DIRECTO||||||||
+|220250000142||B62395058|DROPEL XXI, SL|434/24|Transferencia|2025    09|9232   22602|359,99||||359,99|
+|O<br>23/01/2025|220250000107|SERVEI DE REP<br>BOMBA Nº 224 D|ARTIMENT REVISTA LA<br>ESEMBRE 2024|20/12/2024|Bancaria||||||||
+|220250000143||W0264006H|AMAZON BUSINESS|ES416G5AABEI|Transferencia|2025    02|920   22199|42,99||||42,99|
+|ADO|||EU||Bancaria||||||||
+|23/01/2025||COMPRA CALEF<br>ARXIU|ACTOR TAURUS|16/12/2024|PAGO<br>DIRECTO||||||||
+|220250000144||U66332040|RICOH, SISTEMAS|28422|Transferencia|2025    02|920   21500|107,48||||107,48|
+|ADO|||UTE||Bancaria||||||||
+|23/01/2025||COPIES FOROC<br>NOVEMBRE 202|OPIADORA RECEPCIÓ<br>4|24/12/2024|PAGO<br>DIRECTO||||||||
+|220250000146||47617190Z|FORNIES ANDREU,|14/2024|Transferencia|2025    09|9232   22602|722,80||3 0             20001|104,25|618,55|
+|ADO|||DAVID||Bancaria|||||Base Imponible:|695,00||
+|||||||||||% Descompte:|15,00||
+|23/01/2025||MAQUETACIÓ I<br>225|EDICIÓ BUTLLETÍ NÚM.|27/12/2024|PAGO<br>DIRECTO||||||||
+|220250000147||P5800007F|CONSELL|734/2024|Transferencia|2025    16|231   46500|6.569,38||||6.569,38|
+|O|220250000108||COMARCAL DEL<br>VALLES<br>||Bancaria||||||||
+||||OCCIDENTAL||||||||||
+|23/01/2025||SERVEI SAD NO|VEMBRE 2024|21/12/2024|PAGO<br>DIRECTO||||||||
+|220250000148||34743252G|VILAPLANA DE JUAN,|26/4T|Transferencia|2025    22|313   22710|1.051,21||3 0             20001|131,74|919,47|
+|ADO|||SUSANNA||Bancaria|||||Base Imponible:|878,25||
+|||||||||||% Descompte:|15,00||
+|23/01/2025||BENESTAR GAT|S|29/12/2024|PAGO<br>DIRECTO||||||||
+|220250000149||B65553679|RECREA|2024 25485|Transferencia|2025    11|3231   22703|11.115,06||3 0             30011|9.788,81|1.326,25|
+|O|220250000109||GASTRONOMIA, SL||Bancaria||||||||
+|23/01/2025||SERVEI MENJAD<br>BRESSOL - MEN|OR ESCOLES<br>US OCTUBRE 2024|31/10/2024|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 16 -->
+
+**23/01/2025 Full: 2 de 7** 
+
+**Número relació: O/2025/1** 
+
+
+### **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+OPERACIONS PENDENT D'APLICACIÓ 2024 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o**|**raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Data comptabl**<br>**Fase**|**Núm. Op. Ant.**|**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**<br>**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|220250000150<br>ADO<br>23/01/2025||B65553679<br>REPARACIÓ RE<br>29/11/2024|RECREA<br>GASTRONOMIA, SL<br>NTAVAIXELLES|2024 27436<br>29/11/2024|Transferencia<br>Bancaria<br>PAGO<br>DIRECTO|2025    11|3231   21500|213,44||||213,44|
+|220250000151<br>O|220250000110|B08622888|AVANT GRUP<br>BARDET, SLU|D156-24|Transferencia<br>Bancaria|2025    21|337   22610|475,20||||475,20|
+|23/01/2025||SERVEI AUTOCA<br>POLINYA / ESPA|R GENT GRAN -<br>RRAGUERA|27/12/2024|PAGO<br>DIRECTO||||||||
+|220250000152<br>O<br>23/01/2025|220250000111|B55667562<br>MANTENIMENT<br>VEHICLES ELEC<br>SETEMBRE- AV<br>DESEMBRE 2024|ETECNIC MOVILIDAD<br>ELECTRICA, SRL<br>2 PUNTS RECÀRREGA<br>TRÒNICS (ONZE DE<br>SENTMENAT)<br>|FA24-1481<br>30/12/2024|Transferencia<br>Bancaria|2025    18|1530   21300|229,90||||229,90|
+|220250000153||B55667562|ETECNIC MOVILIDAD|FA24-1515|Transferencia|2025    18|1530   21300|368,45||||368,45|
+|O|220250000112||ELECTRICA, SRL||Bancaria||||||||
+|23/01/2025||MANTENIMENT I<br>RECÀRREGA RÀ|GESTIÓ PUNT DE<br>PID DESEMBRE 2024|30/12/2024|PAGO<br>DIRECTO||||||||
+|220250000154<br>O|220250000113|B59878827|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL|VV/VV01 214948|Transferencia<br>Bancaria|2025    20|430   22701|357,95||||357,95|
+|23/01/2025||SERVEI VIGILAN<br>DESEMBRE 2024|CIA CAN GAVARRA -<br>|30/12/2024|PAGO<br>DIRECTO||||||||
+|220250000157<br>O|220250000116|F62011812|DOBLE VIA (SERVEIS<br>SOCIOEDUCATIUS),<br>SL|EI 2024/EI/217|Transferencia<br>Bancaria|2025    14|231   22608|1.171,00||||1.171,00|
+|23/01/2025||SERVEI PUNT LI<br>2024|LA NIT DE CAP D'ANY|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000158<br>O|220250000117|A82850611|ANTICIMEX 3D<br>SANIDAD<br>AMBIENTAL, SA|24FA168912|Transferencia<br>Bancaria|2025    15|311   22709|77,42||||77,42|
+|23/01/2025||DESINFECCTAC<br>CAN GAVARRA|IÓ, DESRATITZACIÓ<br>DESEMBRE 2024|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000159<br>O|220250000117|A82850611|ANTICIMEX 3D<br>SANIDAD<br>AMBIENTAL SA|24FA168990|Transferencia<br>Bancaria|2025    15|311   22709|1.036,92||||1.036,92|
+|23/01/2025||DESINSECTACIÓ<br>CONTROL DE PL<br>2024|,<br>, DESRATITZACIÓ I<br>AGUES DESEMBRE|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000160||39178381C|CABALLE SALAS,|240470|Transferencia|2025    06|171   22716|302,50||||302,50|
+|ADO|||ESTEVE||Bancaria||||||||
+|23/01/2025||MANTENIMENT<br>VOLTANTS ACID|DE JARDINERIA<br>S DESEMBRE 2024|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000161||A39016464|SERVICIOS SEMAT,|D 2024/D/160|Transferencia|2025    06|163   22700|39.276,70||||39.276,70|
+|O|220250000118||S.A.||Bancaria||||||||
+|23/01/2025||NETEJA VIÀRIA -|DESEMBRE 2024|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000162<br>O|220250000119|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2024/D/162|Transferencia<br>Bancaria|2025    06|1621   22700|506,06||||506,06|
+
+<!-- pàgina 17 -->
+
+**23/01/2025 Full: 3 de 7** 
+
+**Número relació: O/2025/1** 
+
+
+### **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+OPERACIONS PENDENT D'APLICACIÓ 2024 
+
+N. expedient: 
+
+|||||||**- APLICACIÓ -**|||**- DESCOMPTES -**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**|||||
+|**Fase**|**Núm. Op. Ant.**||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**<br>**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´operació**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**||||||
+|23/01/2025||AMPLIACIÓ BATERIA RAFAEL<br>ALBERTI/LLUIS COMPANYS -<br>DESEMBRE 2024|31/12/2024|PAGO<br>DIRECTO|||||||
+|220250000164<br>O|220250000119|A39016464<br>SERVICIOS SEMAT,<br>S.A.|D 2024/D/164|Transferencia<br>Bancaria|2025    06|1621   22700|4.511,66|||4.511,66|
+|23/01/2025||AMPLIACIÓ SERVEI DE RECOLLIDA DE<br>RESIDUS MUNICIPALS DESEMBRE<br>2024|31/12/2024|PAGO<br>DIRECTO|||||||
+|220250000165||A39016464<br>SERVICIOS SEMAT,|D 2024/D/165|Transferencia|2025    06|1621   22700|250,09|||250,09|
+|O|220250000119|S.A.||Bancaria|||||||
+|23/01/2025||NETEJA FIRA DE NADAL 01-12-2024|31/12/2024||||||||
+|220250000166||A39016464<br>SERVICIOS SEMAT,|D 2024/D/166|Transferencia|2025    06|1621   22700|608,31|||608,31|
+|O|220250000119|S.A.||Bancaria|||||||
+|23/01/2025||COL·LOCACIÓ, RECOLLIDA I<br>RETIRADA CONTENIDORS FESTA CAP<br>D'ANY 30-12-2024|31/12/2024|PAGO<br>DIRECTO|||||||
+|220250000167||A39016464<br>SERVICIOS SEMAT,|D 2024/D/167|Transferencia|2025    06|1621   22700|347,60|||347,60|
+|O|220250000119|S.A.||Bancaria|||||||
+|23/01/2025||RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS 02-12-2024|31/12/2024|PAGO<br>DIRECTO|||||||
+|220250000168||A39016464<br>SERVICIOS SEMAT,|D 2024/D/168|Transferencia|2025    06|1621   22700|434,51|||434,51|
+|O|220250000119|S.A.||Bancaria|||||||
+|23/01/2025||RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS 09-12-2024|31/12/2024||||||||
+|220250000169||A39016464<br>SERVICIOS SEMAT,|D 2024/D/169|Transferencia|2025    06|1621   22700|260,70|||260,70|
+|O|220250000119|S.A.||Bancaria|||||||
+|23/01/2025||RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS 16-12-2024|31/12/2024||||||||
+|220250000170||A39016464<br>SERVICIOS SEMAT,|D 2024/D/170|Transferencia|2025    06|1621   22700|185,12|||185,12|
+|O|220250000119|S.A.||Bancaria|||||||
+|23/01/2025||BUIDAR CONTENIDORS PARC DE LA<br>PINEDA 18/12/2024|31/12/2024|PAGO<br>DIRECTO|||||||
+|220250000171||A39016464<br>SERVICIOS SEMAT,|D 2024/D/171|Transferencia|2025    06|1621   22700|217,25|||217,25|
+|O|220250000119|S.A.||Bancaria|||||||
+|23/01/2025||RECOLLIDA EXTRAORDINARIA<br>VOLUMINOSOS 23-12-2024|31/12/2024|PAGO<br>DIRECTO|||||||
+|220250000172<br>O|220250000120|B62788021<br>HELP-GUAU, SL|A 24439|Transferencia<br>Bancaria|2025    22|313   22710|435,00|||435,00|
+|23/01/2025||CAPTURES I DESPLAÇAMENTS GATS -<br>DESEMBRE 2024|31/12/2024|PAGO<br>DIRECTO|||||||
+|220250000173||B62788021<br>HELP-GUAU, SL|A 24438|Transferencia|2025    22|313   22710|1.047,86|||1.047,86|
+|O|220250000120|||Bancaria|||||||
+|23/01/2025||ESTADA I TRACTAMENTS GATS<br>DESEMBRE 2024|31/12/2024|PAGO<br>DIRECTO|||||||
+|220250000174||Q2866001G<br>CREU ROJA -<br>|08267-2024-12-5-<br>N|Transferencia<br>|2025    15|311   22709|137,93|||137,93|
+|O|220250000121|ASSAMBLEA LOCAL<br>DE SENTMENAT||Bancaria|||||||
+
+<!-- pàgina 18 -->
+
+**23/01/2025 Full: 4 de 7** 
+
+**Número relació: O/2025/1** 
+
+
+### **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+#### OPERACIONS PENDENT D'APLICACIÓ 2024 
+
+N. expedient: 
+
+|||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´operació**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|23/01/2025||SERVEI PREVENTIU 3ª CURSA DE<br>SANT SILVESTRE 2024. DATA:<br>29-12-2024|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000175||A08362741<br>SERVICIOS JAF, SA|2024V0-4458|Transferencia<br>|2025    06|430   22700|725,10||||725,10|
+|O|220250000122|||Bancaria||||||||
+|23/01/2025||SERVEI NETEJA PRESTAT ALS VIVERS<br>DE CAN GAVARRA DESEBMRE 2024|31/12/2024|||||||||
+|220250000176||A08362741<br>SERVICIOS JAF, SA|2024V0-4459|Transferencia|2025    06|430   22700|156,84||||156,84|
+|O|220250000123|||Bancaria||||||||
+|23/01/2025||5% SERVEI NETEJA VIVERS DE CAN<br>GAVARRA D'OCTUBRE A DESEMBRE|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000177||A08362741<br>SERVICIOS JAF, SA|2024V0-4461|Transferencia|2025    06|451   22700|65,49||||6.485,98|
+|O|220250000124|||Bancaria||||||||
+||||||2025    06|3321   22700|225,86|||||
+||||||2025    06|3231   22700|661,28|||||
+||||||2025    06|337   22700|164,98|||||
+||||||2025    06|333   22700|123,64|||||
+||||||2025    06<br>|9211   22700<br>|438,14<br>|||||
+||||||2025    06|9210   22700|98,99|||||
+||||||2025    06|920   22700|276,13|||||
+||||||2025    06|430   22700|181,72|||||
+||||||2025    06|3230   22700|1.393,92|||||
+||||||2025    06|3230   22700|1.400,63|||||
+||||||2025    06|3231   22700|630,68|||||
+||||||2025    06|920   22700|33,25|||||
+||||||2025    06|920   22700|33,25|||||
+||||||2025    06|3261   22700|65,52|||||
+||||||2025    06|3230   22700|131,08|||||
+||||||2025    06|1622   22700|32,27|||||
+||||||2025    06|920   22700|529,15|||||
+|23/01/2025||5% NETEJA EQUIPAMENTS|31/12/2024|PAGO||||||||
+|||MUNICIPALS D'OCTUBRE A<br>DESEMBRE 2024||DIRECTO||||||||
+|220250000178||B62395058<br>DROPEL XXI, SL|456/24|Transferencia|2025    09|9232   22602|359,99||||359,99|
+|ADO||||Bancaria||||||||
+|23/01/2025||SERVEI REPARTIMENT REVISTA LA|31/12/2024|PAGO||||||||
+|||BOMBA Nº 225 DESEMBRE 2024||DIRECTO||||||||
+|220250000179||B63211643<br>MARCTECNIC|15614|Transferencia|2025    11|3262   22199|112,00||||112,00|
+|ADO||POLINYA, S. L.||Bancaria||||||||
+|23/01/2025||COMPRA MATERIAL FORMACIÓ<br>ADULTS|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000180||B63211643<br>MARCTECNIC|15615|Transferencia|2025    02|920   22000|29,19||||29,19|
+|ADO||POLINYA, S. L.||Bancaria||||||||
+|23/01/2025||COMPRA MATERIAL OFICINA POLICIA|31/12/2024|PAGO||||||||
+|||LOCAL||DIRECTO||||||||
+|220250000181<br>ADO||B63211643<br>MARCTECNIC<br>POLINYA, S. L.|15616|Transferencia<br>Bancaria|2025    02|920   22000|49,31||||49,31|
+
+<!-- pàgina 19 -->
+
+**23/01/2025 Full: 5 de 7** 
+
+**Número relació: O/2025/1** 
+
+
+### **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+OPERACIONS PENDENT D'APLICACIÓ 2024 N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPTE**|**S -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|23/01/2025||COMPRA SEGE|LL OAC|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000182||B63211643|MARCTECNIC<br>|15617|Transferencia|2025    11|3262   22199|22,16||||22,16|
+|ADO|||POLINYA, S. L.||Bancaria||||||||
+|23/01/2025||COMPRA MATE<br>ADULTS|RIAL FORMACIÓ|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000183||B63211643|MARCTECNIC|15618|Transferencia|2025    03|130   22199|15,32||||15,32|
+|ADO|||POLINYA, S. L.||Bancaria||||||||
+|23/01/2025||COMPRA MATE|RIAL POLICIA LOCAL|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000184||B63211643|MARCTECNIC|15619|Transferencia|2025    03|130   22199|24,68||||24,68|
+|ADO|||POLINYA, S. L.||Bancaria||||||||
+|23/01/2025||COMPRA MATE|RIAL POLICIA LOCAL|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000185<br>O|220250000127|G58410846|EL SAFAREIG, GRUP<br>DE DONES<br>FEMINISTES DE<br>CERDANYOLA|090/2024||2025    14|231   22706|2.632,96||||2.632,96|
+|23/01/2025||SERVEI SUPOR<br>INFÀNCIA I JOV|T PSICOLÒGIC DONES,<br>ES|18/12/2024|PAGO<br>DIRECTO||||||||
+|220250000187||A82018474|TELEFONICA DE<br>|60LDRR010004|Transferencia|2025    02|920   22200|71,73||||270,58|
+|ADO|||ESPAÑA||Bancaria||||||||
+|||||||2025    13|342   22203|71,73|||||
+|||||||2025    12|9211   22200|55,39|||||
+|||||||2025    08|333   22203|71,73|||||
+|23/01/2025||CONSUM DE DA<br>DESEMBRE 202|DES LOT.3 -<br>4|19/12/2024|PAGO<br>DIRECTO||||||||
+|220250000188||A82018474|TELEFONICA DE<br>|60LDRR010005|Transferencia|2025    08|333   22203|39,58||||49,26|
+|ADO|||ESPAÑA||Bancaria||||||||
+|||||||2025    12|9211   22200|9,68|||||
+|23/01/2025||CONSUM REST<br>DESEMBRE 202|A DE DADES LOT.3 -<br>4|19/12/2024|PAGO<br>DIRECTO||||||||
+|220250000190||A08435356|SALICRU|245004724|Transferencia|2025    02|920   21600|159,12||||159,12|
+|ADO|||||Bancaria||||||||
+|23/01/2025||MANTENIMENT<br>RT2|SAI SLC-6000-TWIN|18/12/2024|PAGO<br>DIRECTO||||||||
+|220250000138||34743252G|VILAPLANA DE JUAN,|25/4T|Transferencia|2025    22|313   22699|424,98||3 0             20001|52,68|372,30|
+|ADO|||SUSANNA||Bancaria|||||Base Imponible:|351,22||
+|||||||||||% Descompte:|15,00||
+|23/01/2025||MICROXIPS CAM|PAÑA|29/12/2024|PAGO<br>DIRECTO||||||||
+|220250000139||77614973R|REIXACH PIÑAR, EVA|041224|Transferencia|2025    22|313   22699|387,50||||387,50|
+|ADO|||||Bancaria||||||||
+|23/01/2025||DOCUMENTACI|Ó MICROXIP|30/12/2024|PAGO<br>DIRECTO||||||||
+
+<!-- pàgina 20 -->
+
+**23/01/2025 Full: 6 de 7** 
+
+**Número relació: O/2025/1** 
+
+
+### **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+OPERACIONS PENDENT D'APLICACIÓ 2024 
+
+N. expedient: 
+
+||||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom**|**o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**|||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´op**|**eració**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+|220250000198||A08171373|MGS, SEGUROS Y|48393144|Transferencia|2025    17|241   22606|114,39||||114,39|
+|O|220250000012||REASEGUROS, S.A.||Bancaria|2025 / 3 / OC|UPA / 1 / 1||||||
+|23/01/2025||ASSEGURANÇA<br>01-01-2025 A 31-|CURS SOCIOSANITARI<br>07-2025|30/12/2024|PAGO<br>DIRECTO||||||||
+|220250000203||A50878842|AULOCE, S.A.|2024 202423321|Transferencia|2025    02|920   21900|1.642,28||||1.642,28|
+|O|220250000202||||Bancaria||||||||
+|23/01/2025||SERVEIS TECNO<br>SERVEIS DE MIL|LOGIA GESTIONA:<br>LORA CONTINUA|27/12/2024|PAGO<br>DIRECTO||||||||
+|220250000207||B63582738|EMPATIF HEALTH<br>|MB2024/5045|Transferencia|2025    17|241   22605|1.125,00||||1.125,00|
+|O|220250000114||AND SAFETY, SL||Bancaria||||||||
+|23/01/2025||LOT 4. CURS PR<br>LABORALS - FO<br>OCUPACIONAL -<br>2024/9074)|EVENCIÓ RISCOS<br>RMACIÓ<br>ROURE (AD|30/10/2024|PAGO<br>DIRECTO||||||||
+|220250000205||A46138921|ELECTRONIC|24-13236|Transferencia|2025    06|165   22715|6.194,27||||6.194,27|
+|O|220250000115||TRAFIC, SA||Bancaria||||||||
+|23/01/2025||MANTENIMENT<br>DESEMBRE 202|ENLLUMENAT PÚBLIC<br>4 (AD 2024/17764)|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000216||A39016464|SERVICIOS SEMAT,<br>|D 2024/D/163|Transferencia|2025    06|1621   22700|4.362,05||||4.362,05|
+|O|220250000214||S.A.||Bancaria||||||||
+|23/01/2025||LLOGUER RECO<br>POSTERIOR NO|L·LECTOR CÀRREGA<br>VEMBRE 2024|31/12/2024|PAGO<br>DIRECTO||||||||
+|220250000220||A80907397|VODAFONE ESPAÑA,|9420037846|Transferencia|2025    08|3321   22200|135,42||||2.768,24|
+|O|220250000218||SAU||Bancaria||||||||
+|||||||2025    12|9210   22200|194,08|||||
+|||||||2025    12|9211   22200|0,72|||||
+|||||||2025    13|342   22200|96,80|||||
+|||||||2025    20|430   22200|0,36|||||
+|||||||2025    18|1622   22200|96,80|||||
+|||||||2025    03|130   22200|20,16|||||
+|||||||2025    11|3231   22200|236,03|||||
+|||||||2025    02|920   22200|217,65|||||
+|||||||2025    02|920   22203|1.217,56|||||
+|||||||2025    18|451   22203|96,80|||||
+|||||||2025    10|337   22203|226,35|||||
+|||||||2025    20|430   22203|96,80|||||
+|||||||2025    13|342   22203|48,40|||||
+|||||||2025    11|3230   22200|84,31|||||
+|23/01/2025||CONSUM FIXES|+ DADES DESEMBRE|01/12/2024|PAGO||||||||
+|||<br>2024|||<br>DIRECTO||||||||
+|220250000223||A80907397|VODAFONE ESPAÑA,|9420039078|Transferencia|2025    07|170   22200|36,54||||1.683,80|
+|O|220250000221||SAU||Bancaria||||||||
+|||||||2025    11|3230   22200|32,84|||||
+|||||||2025    20|430   22200|31,46|||||
+|||||||2025    21|337   22200|15,73|||||
+|||||||2025    18|451   22200|194,81|||||
+|||||||2025    02|920   22200|920,82|||||
+
+<!-- pàgina 21 -->
+
+**23/01/2025 Full: 7 de 7** 
+
+**Número relació: O/2025/1** 
+
+
+### **RELACIÓ COMPTABLE D´OBLIGACIONS I PROPOSTES DE MANAMENTS DE PAG.** 
+
+OPERACIONS PENDENT D'APLICACIÓ 2024 
+
+N. expedient: 
+
+|||||||**- APLICACIÓ -**|||**- DESCOMPT**|**ES -**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. operac.**|**Núm. op. prèvia**|**Cognoms i nom o raó social**|**Núm. doc.**|**Forma de pag.**|**C/B pagador**<br>**Any**<br>**Org.**|**Prog.**<br>**Econ.**||||||
+|**Fase**|**Núm. Op. Ant.**||||**Àrea Nat.**|**Concepte**|**Imports**|**IVA deduïble**|**Conceptes descompte**|**Imports**|**Import líquid**|
+|**Data comptabl**||**Concepte de l´operació**|**Data doc.**|**Tipus de pag.**|**Núm. compte**<br>**Projecte**|||||||
+||||||2025    04|150   22200|220,22|||||
+||||||2025    11|3231   22200|7,51|||||
+||||||2025    03|130   22200|223,87|||||
+|23/01/2025||SERVEIS MOVILS DESEMBRE 2024|01/12/2024|PAGO<br>DIRECTO||||||||
+|220250000210||B60915279<br>URBE SBD,SL|1 109663|Transferencia|2025    06|171   22709|1.469,69||||1.469,69|
+|O|220250000208|||Bancaria||||||||
+|23/01/2025||MANTENIMENT JOCS INFANTILS<br>DESEMBRE 2024|30/12/2024|PAGO<br>DIRECTO||||||||
+|220250000213||B64409386<br>ITIK CONSULTORIA|82/2024|Transferencia|2025    13|342   22707|8.470,00||||8.470,00|
+|O|220250000212|DE L'ESPORT I EL<br>LLEURE, S.L.||Bancaria||||||||
+|23/01/2025||PROJECTE GESTIÓ INTEGRAL I<br>REDACCIÓ PLECS INST. ESPORTIVES<br>PAS I ZET (AD 2024/1373)|31/12/2024|PAGO<br>DIRECTO||||||||
+||||||**Totals . . . . .**|**. . .**|**112.803,40**|||**10.581,07**|**102.222,33**|
+
+
+Importa aquesta relació d´obligacions reconegudes i propostes de manament de pagament la quantitat bruta de  112.803,40 EUROS (Import líquid: 102.222,33 EUROS) 
+
+Import Brut:  CENT DOTZE MIL VUIT-CENTS TRES EUROS AMB QUARANTA CÈNTIMS . 
+
+(Import líquid: CENT DOS MIL DOS-CENTS VINT-I-DOS EUROS AMB TRENTA-TRES CÈNTIMS .) 
+
+POLINYA 23 d´Gener 
+
+de 2025 
+
+Assentat al llibre de diari de comptabilitat pressupostària amb __/__/____
+
+<!-- pàgina 22 -->
+
+**13/01/2025** 
+
+
+**Número relació: J/2025/2** 
+
+**Full: 1** 
+
+## **RELACIÓ COMPTABLE DE FACTURES** 
+
+### BESTRETA INFORMATICA DESEMBRE 
+
+|||||**- AP**<br><br><br>|**LICACIÓ-**||**IVA**<br>|**- DESCOMPTES**|**-**<br>||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|J/2025/11<br>13/01/2025|NOMINALIA<br>INTERNET, SL<br>B61553327<br>RENOVACIO DOMINI<br>ESGLESIAROMANICADEPOLINYA.C<br>AT / POLINYAJOVE.CAT -<br>BESTRETA INFORMATICA|7223202261<br>19/11/2024|Registrada|2025<br>02<br>920<br>21900||257,79||||257,79|
+|J/2025/12<br>13/01/2025|NOMINALIA<br>INTERNET, SL<br>B61553327<br>RENOVACIO DOMINI<br>PATRIMONIPOLINYA.CAT /<br>EIXLOGISTIC.CAT - BESTRETA<br>INFORMATICA|7223208289<br>12/12/2024|Registrada|2025<br>02<br>920<br>21900||90,75||||90,75|
+|||||**Totals . . . . . . . .**||348,54||||348,54|
+
+
+POLINYA , 13 d´Gener de 2025
+
+<!-- pàgina 23 -->
+
+**13/01/2025 Número relació: J/2025/2 Full: 2** 
+
+## **RELACIÓ COMPTABLE DE FACTURES** 
+
+BESTRETA INFORMATICA DESEMBRE 
+
+### **RESUMEN DE LA APLICACIÓN** 
+
+|**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|
+|2025<br>21900<br>920<br>02|MANTENIMENT PROGRAMES INFORMÀTICS||2|348,54|
+
+
+POLINYA 
+
+d´Gener 
+
+de 2025 
+
+13
+
+<!-- pàgina 24 -->
+
+**13/01/2025 Número relació: J/2025/1 Full: 1** 
+
+## **RELACIÓ COMPTABLE DE FACTURES** 
+
+### BESTRETA CAN GAVARRA DESEMBRE 2024 
+
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**- AP**<br>**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**LICACIÓ-**<br>**RC,A,D**|**Euros**<br>**Imports**|**IVA**<br>**deduïble**<br>**Euros**|**- DESCOMPTES**<br>**Conceptes descompte**|**-**<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|---|---|---|---|---|---|---|---|---|---|---|
+|J/2025/1|MERCADONA<br>A46103834|A-V2024-00005784455|Registrada|2025<br>20<br>430<br>22199||16,26||||16,26|
+|13/01/2025|PREMIS INNOVA POLINYA -<br>BESTRETA CAN GAVARRA|02/12/2024|||||||||
+|||||**Totals . . . . . . . .**||16,26||||16,26|
+
+
+POLINYA , 13 d´Gener 
+
+de 2025
+
+<!-- pàgina 25 -->
+
+**13/01/2025 Número relació: J/2025/1 Full: 2** 
+
+## **RELACIÓ COMPTABLE DE FACTURES** 
+
+BESTRETA CAN GAVARRA DESEMBRE 2024 
+
+### **RESUMEN DE LA APLICACIÓN** 
+
+|**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|
+|2025<br>22199<br>430<br>20|ALTRES SUBMINISTRAMENTS||1|16,26|
+
+
+POLINYA 
+
+d´Gener 
+
+de 
+
+13 
+
+2025
+

@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "JI36-2017 - exp 815-2018 - Informe situació superficial i repartiment Local ca n&#039;Amat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c55a7cf9-f764-4fdb-9611-4773c105cb72"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtLoUK0n1Ceg9FCCQrL-MfMIp_fKCCOT9Pllehr9CHYuNDIHwaAZMVPSoM6VcHayuWxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiRONgRisroJcAxxrI7NQHBgexOnolFXPyuFE4BfywE-W9Yw-x8wA9kDNBEROz5_PGxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 59
 paraules: 12438
 extraccio: "mixt"

@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 146,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--b93cf3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "25101",
+   "titol": "ES_NOV_ORD",
+   "url": "https://seu-e.cat/documents/923837/0/ES_NOV_ORD/c8cdf84b-0ab6-4353-9b71-0c83e8dd56d8",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/923837/0/ES_NOV_ORD/c8cdf84b-0ab6-4353-9b71-0c83e8dd56d8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 1645,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3058949689933416e1f761fd37cd99b80cac41a3e01846c501ac544969de792a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--b93cf3.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--1bff35",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
@@ -2228,42 +2246,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--87c219.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--078034",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "25101",
-   "titol": "Audiència de l'esborrany",
-   "url": "https://seu-e.cat/documents/923837/0/Audi%C3%A8ncia+de+l%27esborrany/05226566-3e36-43d8-b52e-6795e7a38c57",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/923837/0/Audi%C3%A8ncia+de+l%27esborrany/05226566-3e36-43d8-b52e-6795e7a38c57",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 125,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e1f8466367199bd9a38d64c893045a6f6b426e264509345bfdccadf76cf9dd09",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--078034.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--b93cf3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "25101",
-   "titol": "ES_NOV_ORD",
-   "url": "https://seu-e.cat/documents/923837/0/ES_NOV_ORD/c8cdf84b-0ab6-4353-9b71-0c83e8dd56d8",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/923837/0/ES_NOV_ORD/c8cdf84b-0ab6-4353-9b71-0c83e8dd56d8",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 1645,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "3058949689933416e1f761fd37cd99b80cac41a3e01846c501ac544969de792a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--b93cf3.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--4212eb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
@@ -2280,6 +2262,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--4212eb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--078034",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "25101",
+   "titol": "Audiència de l'esborrany",
+   "url": "https://seu-e.cat/documents/923837/0/Audi%C3%A8ncia+de+l%27esborrany/05226566-3e36-43d8-b52e-6795e7a38c57",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/923837/0/Audi%C3%A8ncia+de+l%27esborrany/05226566-3e36-43d8-b52e-6795e7a38c57",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 125,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e1f8466367199bd9a38d64c893045a6f6b426e264509345bfdccadf76cf9dd09",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--078034.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--618cbc",
@@ -2355,25 +2355,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--0f524c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c4776b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25101",
-   "titol": "Planl suspensió llicències",
-   "url": "https://seu-e.cat/documents/923837/0/Planl+suspensi%C3%B3+llic%C3%A8ncies/41437c5c-b8b0-4a18-8682-af969314c834",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/923837/0/Planl+suspensi%C3%B3+llic%C3%A8ncies/41437c5c-b8b0-4a18-8682-af969314c834",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "paraules": 165,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "6a0fba4934a70571a0b567650531b3ec6303714d7dfb954f2369dfe815f7f1d9",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c4776b.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--de649a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2391,6 +2372,25 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--de649a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c4776b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25101",
+   "titol": "Planl suspensió llicències",
+   "url": "https://seu-e.cat/documents/923837/0/Planl+suspensi%C3%B3+llic%C3%A8ncies/41437c5c-b8b0-4a18-8682-af969314c834",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/923837/0/Planl+suspensi%C3%B3+llic%C3%A8ncies/41437c5c-b8b0-4a18-8682-af969314c834",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "paraules": 165,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "6a0fba4934a70571a0b567650531b3ec6303714d7dfb954f2369dfe815f7f1d9",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--c4776b.md"
   }
  ],
  "pendents": 0

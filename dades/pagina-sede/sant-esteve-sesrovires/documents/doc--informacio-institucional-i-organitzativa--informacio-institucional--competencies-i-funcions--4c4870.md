@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTPLE(JG) 04.07.2019 (NOMENAMENT MEMBRES CONSELL ADMINISTRACIÓ)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/0acf0b46-dfb7-4eba-855d-785cc748fbfb"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmNOKdun_Ds3HnrxbssZbywMEDeGDcCUYKtotPN9wVlngFoxnU_vgM9WyNbdAttYfWxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJscW9uZnw-aqL-G2LydTa4TdMdqa_UX1lsU0NIXhbf-P6YuL6zKFkdmeX2pfygv6ZGxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 962
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Laura Haba"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/8c5ee6a7-95a8-4146-805f-177018a6dfef"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk3EcLVNmIjQzpuKeGWgTEb0ohVS4vBG7JHoaAIjTxTQ5u-ElpVYFYUT2yZ62L8z_GxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs1uKzubWMFGbVVPP4e5o0EJlw7v1mkSiuv6v9x3I3HkhKAAfq4dPqCj0l3PATOrY2xBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 315
 extraccio: "text-natiu"

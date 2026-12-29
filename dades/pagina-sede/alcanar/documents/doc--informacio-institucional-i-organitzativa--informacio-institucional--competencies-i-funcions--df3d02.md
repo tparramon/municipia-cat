@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "Anunci d&#039;aprovació inicial estudi viabilitat servei públic d’abastament d’aigua potable i clavegueram d’Alcanar"
 url: "https://alcanar.eadministracio.cat/preview-document/1bfaffbf-bb60-4533-8d76-377021efeb16"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqfmw5rbG8nM_emg5vAzOFFprFEGc4FsHH_mnM1o7PxbVJXk9xsYS8AEnWM0kfT9TGxBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs0jT7vvtxkRTQxgCzEks98fiwb2mLZjiQNQNzQIt4iPdYL3-BaLc73DlB5_l03-t2xBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 77
 paraules: 24180
 extraccio: "text-natiu"

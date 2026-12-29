@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Roser Brosed"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e325c368-9f6a-4b5f-ab77-b8984e905938"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkQijnLllFlCHdQC3fI0BiK38arGpL_O6QXol0nmxFqVilfc5KnLfviXMBNpRAffpmxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlU_JSMmuIYwgu-t3YVeaM8vpuS3xFSiXWUfjBJ4d0fg8N7ybOW9DfLWipjSFj8-p2xBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 482
 extraccio: "text-natiu"

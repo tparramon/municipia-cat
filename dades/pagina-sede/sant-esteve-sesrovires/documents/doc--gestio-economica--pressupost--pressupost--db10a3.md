@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "EDICTE PERIODE MITJA DE PAGAMENT 1R TRIMESTRE 2021 12"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2a2ee2ef-f07c-4232-b265-6e8e1ca949ba"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoi_Vf-6m6y-nDrbCsnDT6MqdwnP0M1MeAT1uL2kcAKi4azUaCQVwUUryhgTNxBo72xBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk7lk0RRLml6Nl_OS1NelXIhVZo4aIlvF1KQGduEJO6x5NsYjMMQ7pqj_BfRRJtjimxBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 121
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "RESUM VALORACIONS"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/040b5425-019f-4dd8-81be-ad20133e5817"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJscutllDmkr3OtAqnkuvgHERw2dRALfx9-0tVupT7e7My6JTjLs0H3I9JuM3BFyFWmxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsYS5C7-PWc6WZ_HKv_im3jSyjbotbrJ4Tfw8NzQZbz59q7grSMLgN_QPQ0e73sYOmxBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 93
 extraccio: "text-natiu"

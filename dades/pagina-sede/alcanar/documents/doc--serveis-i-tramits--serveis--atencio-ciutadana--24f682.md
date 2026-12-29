@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "43004"
 titol: "Anunci aprovació Pla Local de Joventut Alcanar 2025-2028"
 url: "https://alcanar.eadministracio.cat/preview-document/c4c7c08f-f685-4a21-b604-7da1189bb579"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtr3pvefunR9xJOCbx4WKFhQEjZyBkX8KuCAoQtwmYPoomu49YXemqBrBIbGsq-YnWxBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv7vt30uWxievBqE0AbyAPRdbCJxBf6TcUxFcbQkMeXDlWfkwlJ-bpKd9yf0ugVru2xBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 310
 extraccio: "text-natiu"

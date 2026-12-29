@@ -1,0 +1,62 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--114c87"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08103"
+titol: "Estat d'execució 4t trimestre 2021"
+url: "https://seu-e.cat/documents/1009194/16879661/Estat+d%27execuci%C3%B3+4t+trimestre+2021/f6807347-569b-4d44-ad11-d0e7379ceb61"
+data: "2021"
+pdf: "https://seu-e.cat/documents/1009194/16879661/Estat+d%27execuci%C3%B3+4t+trimestre+2021/f6807347-569b-4d44-ad11-d0e7379ceb61"
+pagines: 1
+paraules: 359
+extraccio: "xlsx"
+motor: "6"
+---
+Ajuntament de Jorba
+
+PRESSUPOST D´INGRESSOS | | | | 2021 | ESTAT D´EXECUCIÓ DES DE | 1/1/2021 | FINS A | 31/12/2021 | Pàg. | 1
+
+Classificació | DENOMINACIÓ DELS CAPÍTOLS | Previsions inicials | Modificacions | Previsions definitives | Drets nets | Ingressos realitzats | Devolucions d´ingressos | Recaptació líquida | Pendent de cobr. | Estat d´execució
+
+CAPÍTOL
+
+1 | IMPOSTOS DIRECTES | 342828.26 | 342828.26 | 350300.36 | 329810.49 | 1589.99 | 328220.5 | 22079.86 | 7472.1
+
+2 | IMPOSTOS INDIRECTES | 23000 | 23000 | 32387.279999999999 | 32387.279999999999 | 32387.279999999999 | 9387.2800000000007
+
+3 | TAXES, PREUS PÚBLICS I ALTRES INGRESSOS | 164652.18 | 10402.61 | 175054.79 | 201315.35 | 183467.5 | 8042.2 | 175425.3 | 25890.05 | 26260.560000000001
+
+4 | TRANSFERÈNCIES CORRENTS | 347017.94 | 40253.050000000003 | 387270.99 | 394863.92 | 399839.33 | 7380.37 | 392458.96 | 2404.96 | 7592.93
+
+5 | INGRESSOS PATRIMONIALS | 5622.98 | 5622.98 | 5367.83 | 5367.83 | 5367.83 | -255.15
+
+7 | TRANSFERÈNCIES DE CAPITAL | 35710 | 420514.16 | 456224.16 | 311892.21000000002 | 311892.21000000002 | 311892.21000000002 | -144331.95000000001
+
+8 | ACTIUS FINANCERS | 272265.27 | 272265.27 | -272265.27
+
+Suma total ingressos | 918831.35999999987 | 743435.09 | 1662266.45 | 1296126.95 | 1262764.6400000001 | 17012.560000000001 | 1245752.08 | 50374.87 | -366139.5
+
+PRESSUPOST DE DESPESES | 2021
+
+Classificació | DENOMINACIÓ DELS CAPÍTOLS | Crèdits inicials | Modificacions | Crèdits totals | Obligacions reconegudes | Pag. realitzats | Reintegr. de despeses | Pag. líquids | Pendent de pag. | Estat d´execució
+
+CAPÍTOL
+
+1 | DESPESES DE PERSONAL | 338655.19 | 18755.22 | 357410.41 | 350680.3 | 350680.3 | 350680.3 | 6730.11
+
+2 | DESPESES CORRENTS EN BÉNS I SERVEIS | 353853.11 | 87589.55 | 441442.66 | 348933.82 | 348928.07 | 348928.07 | 5.75 | 92508.84
+
+3 | DESPESES FINANCERES | 4808.74 | 2300 | 7108.74 | 6778.6 | 6778.6 | 6778.6 | 330.14
+
+4 | TRANSFERÈNCIES CORRENTS | 147714.71 | 17653.400000000001 | 165368.10999999999 | 143846.95000000001 | 136386.87 | 136386.87 | 7460.08 | 21521.16
+
+5 | FONS DE CONTINGÈNCIA | 2089.61 | 2089.61 | 2089.61
+
+6 | INVERSIONS REALS | 36710 | 617136.92000000004 | 653846.92000000004 | 481380.29 | 481380.29 | 481380.29 | 172466.63
+
+9 | PASSIUS FINANCERS | 35000 | 35000 | 35000 | 35000 | 35000
+
+Suma total despeses | 918831.36 | 743435.09000000008 | 1662266.45 | 1366619.96 | 1359154.13 | 0 | 1359154.13 | 7465.83 | 295646.49
+
+Diferència. . . | -70493.010000000009 | -96389.489999999758 | 17012.560000000001 | -113402.04999999981 | 42909.04 | -661785.99

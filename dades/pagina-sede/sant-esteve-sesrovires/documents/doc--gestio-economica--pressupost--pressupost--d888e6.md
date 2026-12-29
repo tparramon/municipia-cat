@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "INFORME MOROSITAT (3r TRIMESTRE 2020)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/4a0c8a3a-bcad-4516-af89-54e5c624e43e"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrsB6cddYG6O9B1KWMzb8D6MODIdEUolhXHggPhPbA8-IzkF8BY6YgNZhP48WfTqAWxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiztcGzPm2xNS4VGKeD5-DEsrbSBPvjEgHr72qGE4hHTx_fITKnsTC8tFmtwzhw72GxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 182
 extraccio: "text-natiu"

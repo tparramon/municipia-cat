@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "Anunci aprovació inicial memòria valorada de l&#039;arranjament del del Camí del Virol d&#039;Alcanar."
 url: "https://alcanar.eadministracio.cat/preview-document/49346481-7c4a-4f05-a06f-4b1d1efceece"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvlXUTplgmpPBSUnXgokKDIFOWx27VVqaP1jSfYUqQ4qnj2HYbylPmXorxss5ehv6WxBcahb6P1Bdm4H3A-xDMxnjsf4m3rsc1gV7azhK3L4JupkiGci-gHmLoyuS8I-z9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk0_tyOcJrlWTm5_GYE4WPwC3peq-joZDIt8rBIQm4Pa84QU_NHgdZyQBuS4_C_-BWxBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 321
 extraccio: "text-natiu"

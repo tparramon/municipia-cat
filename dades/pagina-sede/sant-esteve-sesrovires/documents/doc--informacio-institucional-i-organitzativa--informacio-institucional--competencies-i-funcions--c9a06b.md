@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Projecte executiu Can Serra"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/bfea14c0-f10c-47f0-93dd-42948f5e075d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvDSTedfe-l22sr1QvSDYfNg7aNQEe0YE-G6Fu_fJslS1uDeJdMXJCTHEOrsrIMjPmxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvm46M-YYMaI0J8G6woK8-QFD_vmpC2YiCzNbWLrzzofZ6pdXycn3RHSiH568WDaFWxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 257
 paraules: 139115
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "MOROSITAT AJUNTAMENT I SMM 3R. TRIM. 2019 - INFORMACIÓ"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/0fdfc672-edef-420e-b2f1-58afdfa1ab7e"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgleIORdkBOAN0M3BDEeufWjeWVmviKHoWl-e1ZIQYgB_xxE49maF9oQFPRinOASSWxBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtdX2ItnVkt9kU8AzaF8OEpNs1UbOiIsDxYeqSTkYJ9a8v-4yLy2_4Y5E1uxr8nLGWxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 223
 extraccio: "text-natiu"

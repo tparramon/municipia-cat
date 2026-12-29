@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT CONSELL ESCOLAR MUNICIPAL"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/df1f9065-dc50-4470-8d40-798434799fa3"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj4Tt1oGQMpZ7h37pdKHyRU41AS0Y9oZS9OLikRrtTlqtG0ZmN_dS38JRmgfY6l65WxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq_HBrG_jmacfNdNwrSj8ySwT61tMyS7nZFYC4iRE5oNbMr_OZXFPszD2jLjdmH6CGxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 8
 paraules: 2690
 extraccio: "text-natiu"

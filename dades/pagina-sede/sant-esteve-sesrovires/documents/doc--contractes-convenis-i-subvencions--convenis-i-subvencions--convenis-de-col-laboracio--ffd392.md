@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte relatiu als serveis de poda de l&#039;arbrat municipal de Sant Esteve Sesrovires"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/3b29105a-867f-460d-ad97-e31a64ba3049"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsa8L05SNuED3-syaJTmk3H5lm7LImZvQf_ubp9Dy2VernNwjehM2ZRu7nSN8wDSSmxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpCYdvt0coHE5N-aVPwfRhlYfg4K-eRGSKMe9UDOTV4JNmJ2lW-k8KaxvUQP4H2TFmxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 76
 paraules: 28213
 extraccio: "ocr"

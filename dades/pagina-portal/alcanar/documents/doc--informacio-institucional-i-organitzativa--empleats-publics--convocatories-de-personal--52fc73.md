@@ -1,0 +1,59 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--52fc73"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "43004"
+titol: "ANUNCI PUNTUACIO CURRICULUM I ENTREVISTES PROFESSORAT EMMA"
+url: "https://seu-e.cat/documents/28920/5696989/ANUNCI+PUNTUACIO+CURRICULUM+I+ENTREVISTES+PROFESSORAT+EMMA/208fccef-4d4c-491f-85bd-fe6d7a55319a"
+pdf: "https://seu-e.cat/documents/28920/5696989/ANUNCI+PUNTUACIO+CURRICULUM+I+ENTREVISTES+PROFESSORAT+EMMA/208fccef-4d4c-491f-85bd-fe6d7a55319a"
+pagines: 1
+paraules: 288
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE LA CIUTAT D'ALCANAR
+Montsià (Tarragona)
+Codi Postal 43530 - C.L.F. - P 4300400 A - Registre Entitats: 4300430008
+
+ANUNCI
+
+PUNTUACIÓ MÈRITS l ENTREVISTA PER A LA SELECCIÓ DE PERSONAL
+PROFESSORAT DE MUSICA PER A L'ESCOLA MUNICIPAL DE MUSICA (EMMA)I
+CREACIÓ DE DIVERSES BORSES DE TREBALL
+
+ASPIRANT PUNTUACIÓ 0l PUNTUACIÓ 7 PUNTUACIÓ
+MÈRITS ENTREVISTA J TOTAL
+J.M.L. — 18991364B 11,25 2,00 13,25
+J.M.V. — 40931374E 11,75 1,00 12,75
+M.B.C. — 73390344N 11,50 2,00 13,50
+A.X.R.J. — 78582613P 5,05 1,00 6,05
+V.R.C. — 478573118 6,35 1,00 7,35
+F.S.L. —47617577X 7,85 1,50 9,35
+D.G.M. — 40929973R 6,20 1,00 7,20
+M.C.G.B. — 38867181X 9,45 1,50 10,95
+F.S.F. — 52601652P 7,95 1,00 8,95
+M.C.S.G. — 18978076V 10,8 1,25 12,05
+R.S.G. — 47624938B 7,15 2,00 9,15
+J.R.R. — 47628327L 10,45 1,50 11,95
+N.O.M. — 78582615X 12,00 2,00 14,00
+G.F.G. — 47773018V 3,00 1,50 4,50
+A.G.C.- 39919095L 4,90 1,50 6,40
+E.H.N. — 47821041Q 7,90 2,00 9,90
+O.N.V. — 47620217M 10,35 2,00 12,35
+J.J. V.G. — 18949564VV 11,50 2,00 13,50
+G.R.C. — 39676498A 11,50 1,25 12,75
+A.G.G. — 20816661M 11,50 1,50 13,00
+
+Alcanar, 15 de setembre de 2016
+
+EL PRESIDENT DEL TRIBUNAL, LA SECRETÀRIA DEL TRIBUNAL
+
+aa Es
+
+7
+
+Luís Martín Montull Carmina Aguiló Bort
+

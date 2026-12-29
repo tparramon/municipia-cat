@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/premiademar/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 20,
+  "amb_text": 8,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 12,
   "errors": 0,
-  "pagines": 75,
+  "pagines": 125,
   "ocr": 0,
-  "pendents": 168
+  "pendents": 158
  },
- "pendents": 168,
+ "pendents": 158,
  "documents": [
   {
    "id": "CVL-2026-b33469",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-4559c9",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-a3b280",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-375cc4",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-67dc21",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-14017f",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-71222f",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-ab61b3",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-7cba69",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-16bb2e",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-2d5c3c",
+   "titol": "Conveni de Caixa de crèdit entre la Diputació de Barcelona i l'Ajuntament de Premià de Mar. Actuació: 2025/2/7002/1 Millores escoles.",
+   "data": "2025-07-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0696/2025_11_0696_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0696/2025_11_0696_0.pdf",
+   "fitxer": "documents/CVL-2025-2d5c3c.md",
+   "pagines": 3,
+   "paraules": 945,
+   "sha256": "f13c0e77958e76cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-ef7abb",
+   "titol": "Conveni tipus regulador de les subvencions concedides amb càrrec al Programa de crèdit local destinades a subsidiar el tipus d'interès dels préstecs contractats pels ajuntaments i EMD de la província per al finançament d'inversió en obres i serveis públics, entre la Diputació de Barcelona i l'Ajuntament de Premià de Mar.",
+   "data": "2025-07-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0647/2025_11_0647_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0647/2025_11_0647_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 4,
+   "sha256": "2019f8070329ecb9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-675343",
+   "titol": "Pròrroga del conveni d'adhesió a la Xarxa de Museus Locals (XML), formalitzat en data 23 de juny de 2021 per la Diputació de Barcelona i l'Ajuntament de Premià de Mar, per prorrogar la seva vigència fins el 30 de juny de 2026.",
+   "data": "2025-05-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0452/2025_11_0452_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0452/2025_11_0452_0.pdf",
+   "fitxer": "documents/CVL-2025-675343.md",
+   "pagines": 3,
+   "paraules": 769,
+   "sha256": "4b3f5569aa0cbc21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-2168c3",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya mitjançant el Departament de Territori, Habitatge i Transició Ecològica, l'Autoritat del Transport Metropolità, l'Ajuntament de Premià de Dalt, l'Ajuntament de Premià de Mar i la societat Empresa Casas, SAU per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera entre Premià de Dalt i Premià de Mar.",
+   "data": "2025-04-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0162/2025_5_0162_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0162/2025_5_0162_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "cb6593d3a615133b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-1f707a",
+   "titol": "Conveni tipus regulador de les subvencions concedides amb càrrec al Programa de crèdit local destinades a subsidiar el tipus d'interès dels préstecs contractats pels ajuntaments i EMD de la província per al finançament d'inversió en obres i serveis públics, entre la Diputació de Barcelona i l'Ajuntament de Premià de Mar.",
+   "data": "2024-10-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1096/2024_11_1096_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1096/2024_11_1096_0.pdf",
+   "fitxer": "documents/CVL-2024-1f707a.md",
+   "pagines": 4,
+   "paraules": 864,
+   "sha256": "8ddf333a51d81552",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-25f0d5",
+   "titol": "Conveni tipus d'adhesió al Programa anem al teatre, de l'Ajuntament de Premià de Mar, organitzat per la Diputació de Barcelona en col·laboració amb els ajuntaments, per als cursos 2024-25, 2025-26, 2026-27, 2027-28 a les comarques de l'Alt Penedès, l'Anoia, el Bages, el Berguedà, el Garraf, el Lluçanès, el Maresme, el Moianès i Osona.",
+   "data": "2024-07-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0918/2024_11_0918_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0918/2024_11_0918_0.pdf",
+   "fitxer": null,
+   "pagines": 14,
+   "paraules": 1256,
+   "sha256": "51f662dc38e6250f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 13 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-d8b179",
+   "titol": "Conveni de Caixa de crèdit entre la Diputació de Barcelona i l'Ajuntament de Premià de Mar. Actuació: 2024-2-7002-1 Construcció nou edifici mar nova.",
+   "data": "2024-07-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0748/2024_11_0748_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0748/2024_11_0748_0.pdf",
+   "fitxer": "documents/CVL-2024-d8b179.md",
+   "pagines": 3,
+   "paraules": 915,
+   "sha256": "a2dcd543d74e43a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-ef3c84",
+   "titol": "Conveni col·laboració finançament transport escola no obligatori entre el Consell Comarcal del Maresme i l'Ajuntament de Premià de Mar amb alumnes usuaris del servei per al curs escolar 2023-2024.",
+   "data": "2024-04-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3219/2024_11_3219_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3219/2024_11_3219_0.pdf",
+   "fitxer": "documents/CVL-2024-ef3c84.md",
+   "pagines": 6,
+   "paraules": 1997,
+   "sha256": "9f1d18a5556b14ab",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-15fbf3",
+   "titol": "Conveni entre l'Ajuntament de Premià de Mar i l'entitat Parròquia Sant Cristòfol de Premià de Mar-Esplai Parroquial per a l'acte Mediëvals 2024.",
+   "data": "2024-04-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3208/2024_11_3208_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3208/2024_11_3208_0.pdf",
+   "fitxer": "documents/CVL-2024-15fbf3.md",
+   "pagines": 4,
+   "paraules": 1570,
+   "sha256": "5f9c20e2c8efd96d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-8d49e5",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Premià de Mar i l'Associació Educativa i Formativa TBCLASS.",
+   "data": "2024-04-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3170/2024_11_3170_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3170/2024_11_3170_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "a331401fd545828e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

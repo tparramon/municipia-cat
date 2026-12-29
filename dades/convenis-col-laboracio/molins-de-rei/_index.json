@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/molinsderei/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 5,
+  "total": 20,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 5,
+  "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 50,
+  "pagines": 124,
   "ocr": 0,
-  "pendents": 97
+  "pendents": 87
  },
- "pendents": 97,
+ "pendents": 87,
  "documents": [
   {
    "id": "CVL-2026-85c094",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-0d33f2",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-d6254d",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f0cb2f",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f8cdfd",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-a27613",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-950471",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-58d07d",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-cb9121",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-62d32f",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-0e0026",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Molins de Rei, relatiu al Programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-07-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0468/2025_5_0468_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0468/2025_5_0468_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "4415b1b62320566f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-05a057",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Molins de Rei i l'Àrea Metropolitana de Barcelona per al finançament del projecte de la connexió de la xarxa d'aigua regenerada de l'EDAR de Sant Feliu de Llobregat a l'aiguamoll de Molins de Rei. Programa d'actuacions de millora del paisatge natural i urbà (PSG) 2020-2023.",
+   "data": "2025-06-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1519/2025_11_1519_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1519/2025_11_1519_0.pdf",
+   "fitxer": "documents/CVL-2025-05a057.md",
+   "pagines": 6,
+   "paraules": 1032,
+   "sha256": "d473f0440e960493",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-20e16b",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Molins de Rei i l'Associació de Voluntaris de Protecció Civil de Molins de Rei.",
+   "data": "2025-04-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0517/2025_11_0517_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0517/2025_11_0517_0.pdf",
+   "fitxer": "documents/CVL-2025-20e16b.md",
+   "pagines": 11,
+   "paraules": 4321,
+   "sha256": "0397874ae6ade751",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-1cdbc5",
+   "titol": "Conveni de col·laboració entre l'Àrea Metropolitana de Barcelona i l'Ajuntament de Molins de Rei per seguir impulsant la recollida selectiva en els municipis que segueixen el model residu mínim. Exp. 904245/24.",
+   "data": "2025-03-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2169/2025_11_2169_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2169/2025_11_2169_0.pdf",
+   "fitxer": "documents/CVL-2025-1cdbc5.md",
+   "pagines": 7,
+   "paraules": 2486,
+   "sha256": "4d53d0d717631889",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-8c4b3c",
+   "titol": "Conveni  entre l'Administració de la Generalitat de Catalunya, mitjançant la Secretaria de Territori, Urbanisme i Agenda Urbana del Departament de Territori, Habitatge i Transició Ecològica, l'Ajuntament de Molins de Rei i l'Institut Català del Sòl (ICS), per a les obres de millora de l'avinguda de Caldes, fase 1, al terme municipal de Molins de Rei, en aplicació del protocol de l'1,5% cultural.",
+   "data": "2025-03-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0127/2025_5_0127_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0127/2025_5_0127_0.pdf",
+   "fitxer": "documents/CVL-2025-8c4b3c.md",
+   "pagines": 9,
+   "paraules": 4693,
+   "sha256": "404c04ac7f7f3242",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-8c1819",
+   "titol": "Conveni de col·laboració entre el Consorci de Turisme del Baix Llobregat, el Consell Comarcal del Baix Llobregat i l'Ajuntament de Molins de Rei per a la creació d'un fons comarcal per a la realització d'un pla estratègic turístic comarcal.",
+   "data": "2025-01-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0794/2025_11_0794_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0794/2025_11_0794_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 2802,
+   "sha256": "7fc8feda1a6977ad",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-dff9fd",
+   "titol": "Conveni tipus regulador de les subvencions concedides amb càrrec al Programa de crèdit local destinades a subsidiar el tipus d'interès dels préstecs contractats pels ajuntaments i EMD de la província per al finançament d'inversió en obres i serveis públics, entre la Diputació de Barcelona i l'Ajuntament de Molins de Rei.",
+   "data": "2024-11-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1270/2024_11_1270_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1270/2024_11_1270_0.pdf",
+   "fitxer": "documents/CVL-2024-dff9fd.md",
+   "pagines": 4,
+   "paraules": 881,
+   "sha256": "227205f420a38312",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-d8106d",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Molins de Rei i l'Associació Venedors del Mercat Municipal de Molins de Rei per a l'execució del Pla de dinamització comercial del mercat municipal de Molins de Rei, per a l'exercici 2024.",
+   "data": "2024-11-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1397/2024_11_1397_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1397/2024_11_1397_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "385e9b5f9197f4d4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-76e5e3",
+   "titol": "Conveni de Caixa de crèdit entre la Diputació de Barcelona i l'Ajuntament de Molins de Rei. Actuació: Reurbanització del CA/Ponent i C/ Boters.",
+   "data": "2024-10-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1119/2024_11_1119_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1119/2024_11_1119_0.pdf",
+   "fitxer": "documents/CVL-2024-76e5e3.md",
+   "pagines": 3,
+   "paraules": 928,
+   "sha256": "64530ca51c67e2fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-c68855",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Molins de Rei relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-07-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0480/2024_5_0480_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0480/2024_5_0480_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "6bbdd6d3954b6247",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

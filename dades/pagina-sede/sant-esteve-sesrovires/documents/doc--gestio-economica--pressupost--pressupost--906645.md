@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "PMP 4R. TRIM. 2022 - INFORMACIÓ"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/6eeafdfc-6711-49e9-98aa-6e12bdfd524e"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr_3gt_a59Kv4iX5SPwXt-Vu1x3xdaQJhTZCSeWKhmVcPrKZ7OHNI-o65Z2bqlgc22xBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtcKkqJbmlnbKrNl-Gig9fBKh1eOrFdKU2t3omohyf4oBaX356_PUCrnGare-b08vmxBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 78
 extraccio: "text-natiu"

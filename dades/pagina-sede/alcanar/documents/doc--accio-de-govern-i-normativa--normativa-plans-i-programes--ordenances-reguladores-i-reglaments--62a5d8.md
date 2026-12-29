@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43004"
 titol: "REGLAMENT D’ÚS SOCIAL DELS EDIFICIS I LES INSTAL·LACIONS DELS CENTRES PÚBLICS D’EDUCACIÓ INFANTIL I PRIMÀRIA I DELS CENTRES MUNICIPALS QUE DEPENEN DE LA REGIDORIA D’EDUCACIÓ"
 url: "https://alcanar.eadministracio.cat/preview-document/3ea4211c-d942-49a5-b73d-060c1c55cf45"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhvg6thFzARGHTEzr_zWk71jW_LzfKVOFBnWcapJ4bZ2uMLNmY2FpxQX7QB_CfkL7mxBcahb6P1Bdm4H3A-xDMySyCiZrVFIhfoAZugfDyuQhRhS30EAeT0uWNWRyEwNki8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtzfI_cmWKdqZoZFkNMakIZVqIILvBp-JtNi-PcPY4ouOmurw-6a6s3n4tDVhcqLA2xBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 14
 paraules: 4625
 extraccio: "text-natiu"

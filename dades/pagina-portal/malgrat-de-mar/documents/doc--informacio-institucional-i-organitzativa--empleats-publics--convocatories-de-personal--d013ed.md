@@ -1,0 +1,132 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d013ed"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08110"
+titol: "1 plaça de Tècnic en formació i ocupació — Correcció d'errades. Ampliació de termini — Anunci 18/03/2022 (TA 0)"
+url: "https://tauler.seu.cat/pagDetall.do?idEdicte=811080001_508&idens=811080001"
+data: "2022-03-21"
+pdf: "https://tauler.seu-e.cat/api/documents/e1cb78b0-35e0-4ae2-b9a2-0226d2529dc4/info?ens=811080001"
+fitxa: "https://cido.diba.cat/oposicions/13071676"
+pagines: 3
+paraules: 1116
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **BASES ESPECÍFIQUES REGULADORES DEL PROCES DE SELECCIÓ D’UN/A TÈCNIC/A D’OCUPACIÓ, FORMACIÓ I EMPRESA (Programa específic de resiliència local de la Diputació de Barcelona)** 
+
+## **<u>PRIMERA: OBJECTE DE LA CONVOCATÒRIA</u>** 
+
+La selecció d’un/a tècnic/a d’ocupació, formació i empresa amb una categoria laboral A2, que realitzarà les tasques de: 
+
+- <mark>Informar, assessorar i orientar a persones, a nivell formatiu i laboral.</mark> 
+
+- <mark>Gestionar ofertes de treball, intermediant entre les necessitats de les empreses i les persones en recerca de feina.</mark> 
+
+- <mark>Implementació, seguiment i avaluació d’accions formatives adreçades a les persones en recerca de feina.</mark> 
+
+- <mark>Implementació, seguiment i avaluació d’accions formatives i d’assessorament adreçades al teixit empresarial local.</mark> 
+
+**Jornada** : la jornada laboral serà del 100%, 35 hores setmanals. 
+
+**Durada** : 9 mesos 
+
+## **<u>SEGONA: REQUISITS IMPRESCINDIBLES DE PARTICIPACIÓ</u>** 
+
+Els i les aspirants hauran de reunir els següents requisits imprescindibles: 
+
+- Acreditar estar en possessió de Diplomatura, Llicenciatura o Grau universitari en Educació Social, Treball Social, Pedagogia, Psicologia, Sociologia, Relacions Laborals, o similar. 
+
+- Acreditar estar en possessió del nivell C de català o superior. 
+
+- Acreditar 6 mesos d’experiència com a tècnic/a d’ocupació, formació i empresa o similar. 
+
+- Disposar de la capacitat funcional necessària per al desenvolupament de les tasques del lloc de treball i no patir cap malaltia, ni tenir cap limitació física o psíquica incompatible amb l’exercici de les funcions pròpies del lloc de treball. 
+
+## **<u>TERCERA: SISTEMA DE SELECCIÓ</u>** 
+
+El procés de selecció constarà de les següents parts: 
+
+- **3.1. PROVA PRÀCTICA** (prova eliminatòria): màxima puntuació 3 punts. Els i les aspirants hauran de resoldre una prova pràctica per acreditar els coneixements necessaris per dur a terme les funcions com a Tècnic/a en formació i ocupació. 
+
+- **3.2. VALORACIÓ DE MÈRITS AL·LEGATS:** acreditats documentalment i de conformitat amb l’escalat següent:
+
+<!-- pàgina 2 -->
+
+## **3.3.1. FORMACIÓ** : puntuació màxima 2,5 punts. 
+
+- Acreditar estar en possessió d’una Llicenciatura, Diplomatura o Grau Universitari relacionat amb el lloc de treball..................................................................................................... 0,75 punts 
+
+- Acreditar estar en possessió d’un Master o Postgrau relacionat amb el lloc de treball.. 0,5 punts 
+
+- Haver participat en cursos relacionats amb el lloc de treball, d’acord amb la distribució següent: 
+
+   - Fins a 25 hores...................................................................................................... 0,10 punts 
+
+   - De 26 a 50 hores................................................................................................... 0,20 punts  De 51 a 100 hores................................................................................................. 0,30 punts  De més de 101 hores............................................................................................ 0,40 punts 
+
+<u>Mitjans d’acreditació: Els i les aspirants hauran d'acreditar documentalment la durada en</u> hores i el contingut dels cursos al·legats, amb el títol o certificat de realització de la formació. Altrament, seran computats com cursos de fins a 25 hores, si escau. El Tribunal Qualificador valorarà la idoneïtat de la formació al·legada amb el lloc de treball a cobrir. I per tal de poder valorar aquells mèrits concrets que no estiguin en català o castellà, caldrà que estiguin acompanyats per una traducció feta mitjançant personal titulat habilitat a l'efecte. 
+
+- **3.3.2. EXPERIÈNCIA** : puntuació màxima 2,5 punts. 
+
+   - Acreditar experiència professional fent tasques d’orientació laboral i formativa, intermediació laboral, prospecció d’empreses i gestió de formació en una Administració pública. Per cada mes 0,1 punts. 
+
+   - Acreditar experiència professional fent tasques d’orientació laboral i formativa, intermediació laboral, prospecció d’empreses i gestió de formació en una empresa privada o entitat. Per cada mes 0,05 punts. 
+
+<u>Mitjans d'Acreditació: caldrà obligatòriament que de la documentació presentada es</u> desprengui: data de l'alta i de baixa, tipus de tasques realitzades i categoria professional. Per tant, és recomanable presentar un informe de vida laboral, expedit per la Tresoreria General de la Seguretat Social, juntament amb el contracte/ nòmines, i certificat/informe on s’acrediti el temps treballat i les tasques realitzades. 
+
+- **3.3. ENTREVISTA:** puntuació màxima 2 punts **.** L’entrevista serà realitzada pels membres del Tribunal Qualificador i consistirà en mantenir un diàleg amb les persones aspirants, per tal d’avaluar la seva idoneïtat respecte de les funcions del lloc a cobrir, valorar les seves competències professionals, iniciativa, idoneïtat i motivació per l’oferta de treball. 
+
+## **<u>QUARTA: TRIBUNAL QUALIFICADOR:</u>** 
+
+El Tribunal Qualificador d’aquest procediment de selecció estarà format per el i les següents membres de l’Ajuntament de Malgrat de Mar: 
+
+- Tècnic de RRHH. 
+
+- Tècnica en Inserció Laboral. 
+
+- Tècnic de Serveis Generals/Contractació 
+
+(Es preveu la presència d’un membre del comitè d’empresa, amb veu però sense vot).
+
+<!-- pàgina 3 -->
+
+## **<u>CINQUENA.  PRESENTACIÓ DE CANDIDATURES:</u>** 
+
+L’Ajuntament de Malgrat de Mar fa pública aquestes bases específiques reguladores del procés de selecció d’un/a Tècnic/a d’ocupació, formació i empresa, trobant-se a disposició a la web municipal (www.ajmalgrat.cat). 
+
+Les persones que desitgin prendre part d’aquest procés de selecció hauran d’adreçar una sol·licitud genèrica al registre telemàtic de l’Ajuntament de Malgrat de Mar, mostrant el seu interès per participar d’aquest procés de selecció, on adjuntaran: 
+
+- Currículum actualitzat 
+
+- Vida laboral actualitzada 
+
+- Diplomatura, Llicenciatura o Grau universitari en Educació Social, Treball Social, Pedagogia, Psicologia, Sociologia, Relacions Laborals, o similar. 
+
+- Certificat de la Junta Permanent de Català de nivell C o superior 
+
+- Contractes/nòmines i certificats/informes on s’acrediti el temps treballat i les tasques realitzades. 
+
+- Títol/certificat de realització de formació, amb la seva durada i contingut 
+
+El termini de presentació d’instàncies restarà obert 10 dies naturals  des de l’endemà de la publicació de les bases a la Web municipal, entre els dies 18 a 28/03/2022, ambdós inclosos. 
+
+## **<u>SISENA: ADMISSIÓ DELS i DE LES ASPIRANTS I PROCÉS DE SELECCIÓ</u>** 
+
+Finalitzat el termini de presentació d'instàncies, s’iniciarà el procés de selecció, publicant-se a la web de l'Ajuntament de Malgrat de Mar, la relació de persones aspirants admeses i la data i l’hora establerta per la celebració de les proves. 
+
+## **<u>SETENA.  RESULTAT DEL PROCÉS DE SELECCIÓ</u>** 
+
+Acabada la totalitat del procés selectiu, el Tribunal Qualificador confeccionarà l’acta del procés, proposant la contractació a favor de l’aspirant amb major puntuació obtinguda. 
+
+## **<u>VUITENA. CONTRACTACIÓ</u>** 
+
+L’aspirant proposat/da pel Tribunal de Selecció, serà contractat/da per la Presidenta de la Corporació. Malgrat això, la Corporació podrà deixar sense efecte el contracte, si durant el període de prova de dos mesos des de l’inici de la prestació de serveis, es produeix una manca de idoneïtat de la persona contractada per al desenvolupament de les funcions pròpies del lloc; sent considerat el període de prova part integrant del procés selectiu. 
+
+Malgrat de Mar, a la data de la signatura 
+
+Sònia Viñolas Mollfulleda Alcaldessa
+

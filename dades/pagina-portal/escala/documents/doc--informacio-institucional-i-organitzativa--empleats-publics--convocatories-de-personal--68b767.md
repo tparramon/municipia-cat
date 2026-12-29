@@ -1,0 +1,127 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--68b767"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17062"
+titol: "1 plaça de Treballador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)"
+url: "https://tauler.seu.cat/pagDetall.do?idEdicte=483285&idens=1706220002"
+data: "2024-03-01"
+pdf: "https://tauler.seu-e.cat/api/documents/07c7d6e5-56b0-424e-9634-25a5ef3e0ffe/info?ens=1706220002"
+fitxa: "https://cido.diba.cat/oposicions/16535166"
+pagines: 3
+paraules: 809
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# Ajuntament de **l’Escala** 
+
+_vila marinera_ 
+
+## **DECRET D’ALCALDIA 29** 
+
+**UT: UT-Recursos Humans EXP: 2024/197 PROP:PRP2024/496** 
+
+**Decret definitiu de persones admeses i excloses, òrgan de selecció i calendari de proves, cobertura definitiva d’una plaça de treballador/a social, en règim de funcionari de carrera i la constitució d’una borsa de treball.** 
+
+Josep Bofill i Testart, Alcalde President d'aquest Ajuntament, de conformitat amb allò que disposa l'art. 23.3 de la Llei  7/1985  Reguladora  de  les  Bases  de  Règim Local,  de 2 d'abril,  i per l'art. 55 del Decret Legislatiu 2/2003, de 28 d'abril, que aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya. 
+
+D’acord amb el que es disposa en les bases aprovades per Junta de Govern Local de data 17 de gener de 2024, 
+
+## **RESOL:** 
+
+**1.** Aprovar la llista definitiva de persones admeses i excloses per participar en el procés selectiu, annex 1 i 2 d’aquesta resolució 
+
+**2.** Nomenar a les següents persones com a membres de l’òrgan de selecció:  Presidenta. Sra. Olga Campalans Moreno. Funcionari de carrera de l’Ajuntament de l’Escala 
+
+   - Suplent. Sra. Carme Formatjé Rodellas. Personal laboral fix de l’Ajuntament de l’Escala. 
+
+   - Vocal 1. Sra. Mariona Galceran Ros. Personal laboral fix de l’Ajuntament de de Torroella de Montgrí i personal expert en funcions similars a les de les vacants objecte de la convocatòria. 
+
+      - Suplent Sra. Montse Sánchez Bernal. Funcionària de carrera del Consell Comarcal de l’Alt Empordà i personal expert en funcions similars a les de les vacants objecte de la convocatòria. 
+
+   - Vocal 2. Sra. Sabina Moreno Toribio. Funcionària de carrera del Consell Comarcal de l’Alt Empordà i personal expert en funcions similars a les de les vacants objecte de la convocatòria 
+
+      - Suplent Sra. Paula Aguirre Ferreira. Funcionària de carrera del Consell Comarcal de l’Alt Empordà i personal expert en funcions similars a les de les vacants objecte de la convocatòria 
+
+JOSEP AGUSTI BOFILL GARCIA TESTART - ANDRES - DNI DNIPintor Massanet, 34- 17130  l’Escala (Girona) – Tel. (+34) 972 774848 – Fax (+34) 972 774284 –www.lescala.cat  Nif P1706800H 40595925M 22705802H (TCAT) (TCAT)
+
+<!-- pàgina 2 -->
+
+- Vocal 3. Sra. Carmen Ortega Paradeda. Designació a proposta de l’Escola d’Administració Pública de Catalunya. Suplent. Sra. Maria Carme Illamola Carós. Designació a proposta de l’Escola d’Administració Pública de Catalunya. 
+
+   - Secretària Sra. Ruth Roman Serra. Funcionària de carrera de l’Ajuntament de l’Escala. 
+
+      - Suplent. Neus Puig Artigas. Funcionària de carrera de l’Ajuntament de l’Escala. 
+
+**3.** Convocar els òrgans de selecció per a la seva constitució, el proper 4 de març, a les 08:30 hores a les dependències de l’Ajuntament de l’Escala, C/ Pintor Joan Massanet 34, 17130 l’Escala (Girona). 
+
+**4.** Convocar a les persones aspirants a les següents proves, d’acord amb el calendari que segueix. 
+
+Per poder accedir a la realització de les proves, les persones convocades hauran d’acreditar la seva identitat mitjançant la presentació d’un dels documents originals següents: DNI, Passaport o Carnet de Conduir. 
+
+|**PROVES**|**DATA**|**HORA**|**LLOC**|
+|---|---|---|---|
+|Prova teòrica|04/03/2024|9:00 hores|Ajuntament de l’Escala<br>Carrer Pintor Joan Massanet, 34|
+|Prova pràctica|04/03/2024|11:00 hores|Ajuntament de l’Escala<br>Carrer Pintor Joan Massanet, 34|
+
+
+La resta d’informació sobre la realització de les proves es farà pública, un cop iniciat el procés, a les actes de sessió de l’òrgan de selecció que convoqui a les persones candidates, si s’escau. 
+
+**5.** Publicar la present resolució a la pàgina web municipal i a la resta de mitjans habituals de difusió, per a general coneixement. 
+
+La qual cosa es fa pública per a general coneixement. 
+
+## **ANNEX 1.** 
+
+## **PERSONES ADMESES** 
+
+|**CODI**|**COGNOMS, NOM INTERESSATS**|**PROVA**<br>**DE**<br>**CATALÀ**|
+|---|---|---|
+|1|ALADID ALADID, MARTA|Exempt/a|
+|2|AYATS TORRO, MARIA ANGELS|Exempt/a|
+|3|CASTRO SALAS, MARGARITA|Exempt/a|
+
+<!-- pàgina 3 -->
+
+# Ajuntament de **l’Escala** 
+
+_vila marinera_ 
+
+|4|COSTA FRIGOLA, CRISTINA|Exempt/a|
+|---|---|---|
+|5|ETTEHADI-ABARI BELLO, SARA|Exempt/a|
+|6|GARRIGA GALLARDO, AMANDINE|Exempt/a|
+|7|GUERRERO I CALVO, JORDI|Exempt/a|
+|8|JIMENEZ LOMBARTE, EVA MARIA|Exempt/a|
+|9|LUENGO SARRIA, MIRIAM|Exempt/a|
+|10|MARIN I GALEAS, MARIA DEL MAR|Exempt/a|
+|11|MOLINA MORENO, SANDRA|Exempt/a|
+|12|PEDREGOSA LOPEZ, LORENA|Exempt/a|
+|13|PINTIADO LORCA, BERTA<br>|Exempt/a|
+|14|RAMOS REÑÉ, JÚLIA|Exempt/a|
+|15|TOSCANO MARTINEZ, ANDREA|Exempt/a|
+
+
+## **ANNEX 2.** 
+
+## **PERSONES EXCLOSES** 
+
+||**PROVA**|**MOTIU EXCLUSIÓ**|
+|---|---|---|
+|**COGNOMS, NOM INTERESSATS**|**DE**<br>**CATALÀ**||
+|TUNKARA JAKAMA,MARIA|Exempt/a|Exclòs/aper nopagament de taxes|
+
+
+L’Escala, a data de signatura electrònica 
+
+L’ALCALDE 
+
+Josep Bofill i Testart 
+
+Davant meu, Agustí Garcia i Andrés 
+
+Pintor Massanet, 34- 17130  l’Escala (Girona) – Tel. (+34) 972 774848 – Fax (+34) 972 774284 –www.lescala.cat  Nif P1706800H
+

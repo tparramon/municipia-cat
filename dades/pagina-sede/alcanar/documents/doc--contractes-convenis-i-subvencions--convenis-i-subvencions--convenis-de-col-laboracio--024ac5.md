@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "43004"
 titol: "2022 - Certificat d&#039;acords Ple adhesió al protocol comarcal d&#039;actuació davant les violències sexuals en espais públics d&#039;oci (Consell Comarcal del Montsià)"
 url: "https://alcanar.eadministracio.cat/preview-document/da9dff31-2979-4c32-905e-fb580d56a3d3"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpxy443LIVvX5UCI-u3i2cSmU86r9m-rqnE3uvMRdKU3WgHcqLVFAegBYGGIFbLQ6GxBcahb6P1Bdm4H3A-xDMxnjsf4m3rsc1gV7azhK3L4JupkiGci-gHmLoyuS8I-z9h17ddfua6U6mEBIh4woEM.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgh_Fm2x5n6E5Jnvn8XyaqMiecCXeK2Y2dEDM0CD45Bnyl_facv3KmTtfHKBD79w42xBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1538
 extraccio: "text-natiu"

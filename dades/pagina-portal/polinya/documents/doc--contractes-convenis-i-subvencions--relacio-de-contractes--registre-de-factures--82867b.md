@@ -1,0 +1,3226 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--82867b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "- 05 factures desembre 2021"
+url: "https://seu-e.cat/documents/822132/0/12-factures+desembre+2021-totes.pdf/61fa95c1-5e30-4f98-9baa-72b0eb29e9d8"
+data: "2021"
+pdf: "https://seu-e.cat/documents/822132/0/12-factures+desembre+2021-totes.pdf/61fa95c1-5e30-4f98-9baa-72b0eb29e9d8"
+pagines: 98
+paraules: 36518
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/2909|B63597389|GEOVINCLES|F 285|Registrada|2021<br>04<br>150<br>22706||1.210,00||||1.210,00|
+|19/10/2021|ASS.TÈCNIC<br>MANTENIME<br>WEB 2021|A PEL SERVEI DE<br>NT I ALLOTJAMENT|19/10/2021|||||||||
+|F/2021/2933<br>22/10/2021|A08522955<br>SUBMISTRAM<br>ESCENARIS|ETRA BONAL, S.A.<br>ENT PROJECTORS<br>FM POLINYÀ 2021|21-00961<br>31/07/2021|Registrada|2021<br>06<br>1530<br>62501<br>2020 / 2 / VIAPU / 1 / 1<br>2021<br>06<br>1530<br>62501<br>2021 / 2 / SERMU / 1 / 1||775,13<br>3.519,63||||4.294,76|
+|F/2021/2949<br>25/10/2021|A25027145<br>MATERIAL IN|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>FORMÀTIC|21C1 038738<br>22/10/2021|Registrada|2021<br>02<br>920<br>22002||65,29||||65,29|
+|F/2021/2950|B66810771|SALTOKI BARBERÀ,<br>SL|105063|Registrada|2021<br>18<br>451<br>22199||827,69||||827,69|
+|25/10/2021|MATERIAL M<br>BADABADOC|ANTENIMENT EBM|23/10/2021|||||||||
+|F/2021/2965<br>27/10/2021|Q2866001G<br>GIMCANA DE<br>MANEJABILID<br>D'OCTUBRE|CREU ROJA -<br>Assemblea local de<br>Sentmenat<br>CAVALLS I<br>AD -16, 17<br>DE 2021-|08267-2021-10-5-N<br>27/10/2021|Registrada|2021<br>15<br>311<br>22709|AD:220210000585|551,70||||551,70|
+|F/2021/2966<br>27/10/2021|Q2866001G<br>ACTES FM D<br>POLINYÀ -1 A<br>2021-|CREU ROJA -<br>Assemblea local de<br>Sentmenat<br>E TARDOR DE<br>L 11 D'OCTUBRE DE|08267-2021-10-4-N<br>27/10/2021|Registrada|2021<br>15<br>311<br>22709|AD:220210000585|2.459,68||||2.459,68|
+
+<!-- pàgina 2 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/2969|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|210992A00478995|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210001918<br>AD:220210006559|477,02<br>43,47||||520,49|
+|28/10/2021|ARRENDAME<br>-OCTUBRE 2|NT FINANCER 19 PC'S<br>021-|27/10/2021|||||||||
+|F/2021/2970<br>28/10/2021|B63752851<br>LLOGUER I T<br>FM POLINYA|DIMAS ( EMPRESA<br>D'INSERCIÓ SOCIAL,<br>S.L.)<br>RANSPORT CADIRES<br>2021|2021 000380<br>14/10/2021|Registrada|2021<br>08<br>338<br>20800||1.797,13||||1.797,13|
+|F/2021/2984|B64161250|PUNT INFORMÀTIC I<br>CREATIU, SL|G- 2103596|Registrada|2021<br>02<br>920<br>22203||198,44||||198,44|
+|29/10/2021|CONFIGURA|CIÓ WIRELESS LAN|29/10/2021|||||||||
+|F/2021/2994<br>01/11/2021|B65700734<br>SERVEI CON<br>ESPORTIVA<br>2021-|SPORTISE CREATIVE<br>SOLUTIONS, SL<br>D. I MANT. ZONA<br>DEL TURO -OCTUBRE|21/129<br>31/10/2021|Registrada|2021<br>06<br>342<br>22707|AD:220210004465|15.449,86||||15.449,86|
+|F/2021/2999<br>02/11/2021|34743252G<br>SERVEI ANIM|VILAPLANA DE JUAN,<br>SUSANNA - CENTRE<br>VETERINARI<br>SANLLEHY<br>ALS|11/4T<br>01/11/2021|Registrada|2021<br>15<br>313<br>22710||471,57||2021<br>20001<br>% Descuento:<br>Base Imponible:|58,68<br>391,17<br>15,00|471,57|
+|F/2021/3026|A08362741|SERVICIOS JAF, SA|2021V0-3445|Registrada|2021<br>18<br>430<br>21200|AD:220210001897|172,16||||172,16|
+|02/11/2021|AMPLIACIÓ N<br>OCTUBRE 20|ETEJA CAN GAVARRA<br>21|31/10/2021|||||||||
+|F/2021/3027|A08362741|SERVICIOS JAF, SA|2021V0-3446|Registrada|2021<br>18<br>430<br>21200|AD:220210001897|560,69|117,74|||678,43|
+|02/11/2021|SERVEI NETE<br>GAVARRA OC|JA VIVERS CAN<br>TUBRE 2021|31/10/2021|||||||||
+
+<!-- pàgina 3 -->
+
+**15/12/2021** 
+
+
+**Número relació:** 
+
+**F/2021/22** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|<br>**deduïble**<br>**Euros**|<br>**Conceptes descompte**|<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3028|SERVICIOS JAF, SA<br>A08362741|2021V0-3447|Registrada|2021<br>06<br>920<br>22700|AD:220210006622|215,20||||215,20|
+|02/11/2021|SERVEI NETEJA LOCAL<br>INFORMATIC OCTUBRE 2021|31/10/2021|||||||||
+|F/2021/3029|SERVICIOS JAF, SA<br>A08362741|2021V0-3448|Registrada|2021<br>06<br>920<br>22700|AD:220210006622|215,20||||215,20|
+|02/11/2021|SERVEI NETEJA JUTJAT DE PAU<br>OCTUBRE 2021|31/10/2021|||||||||
+|F/2021/3030|SERVICIOS JAF, SA<br>A08362741|2021V0-3449|Registrada|2021<br>06<br>3230<br>22700|AD:220210002767|5.081,38||||5.081,38|
+|02/11/2021|SERVEI DE NETEJA EXTRA COVID<br>ESCOLES MUNICIPALS -OCTUBRE<br>2021-|31/10/2021|||||||||
+
+<!-- pàgina 4 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3031|SERVICIOS JAF, SA<br>A08362741|2021V0-3450|Registrada|2021<br>06<br>451<br>22700|AD:220210001907|414,75||||41.324,55|
+|||||2021<br>06<br>920<br>22700|AD:220210001907|3.351,20|||||
+|||||2021<br>06<br>3231<br>22700|AD:220210001907|4.188,17|||||
+|||||2021<br>06<br>3321<br>22700|AD:220210001907|792,49|||||
+|||||2021<br>06<br>337<br>22700|AD:220210001907|1.044,79|||||
+|||||2021<br>06<br>333<br>22700|AD:220210001907|783,01|||||
+|||||2021<br>06<br>9293<br>22700|AD:220210001907|2.774,96|||||
+|||||2021<br>06<br>9290<br>22700|AD:220210001907|626,86|||||
+|||||2021<br>06<br>920<br>22700|AD:220210001907|709,19|||||
+|||||2021<br>06<br>430<br>22700|AD:220210001907|987,40|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|8.828,20|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|8.870,79|||||
+|||||2021<br>06<br>3231<br>22700|AD:220210001907|3.994,22|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|3.958,52|||||
+|02/11/2021|SERVEI NETEJA<br>DEPEND.MUNICIPALS -OCTUBRE<br>2021-|31/10/2021|||||||||
+|F/2021/3036|SOLUCIONES<br>INFORMATICAS ISGO<br>J64670375|210513|Registrada|2021<br>02<br>920<br>21900||130,23||||130,23|
+|02/11/2021|INCREMENT AVG ANTIVIRUS<br>BUSINES FINS AL 13/02/2022|30/10/2021|||||||||
+|F/2021/3037<br>02/11/2021|SAYTEL Servicios<br>Informáticos, SA<br>A61172219<br>17 TABLETS SURFACE GO2|1202108565<br>29/10/2021|Registrada|2021<br>02<br>920<br>62601<br>2021 / 2 / SERGE / 1 / 1|AD:220210011645|20.364,30||||20.364,30|
+
+<!-- pàgina 5 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3038<br>02/11/2021|G08546665<br>MANTENIME<br>BANCO BEDE|INSTITUT DE<br>TECNOLOGIA DE LA<br>CONSTRUCCIÓ DE<br>CATALUNYA-ITEC<br>NT PRESSUPOSTOS /<br>C (ANUAL)|202104810<br>02/11/2021|Registrada|2021<br>04<br>150<br>21900|AD:220210000001|659,45||||659,45|
+|F/2021/3039|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|21C1 039452|Registrada|2021<br>02<br>920<br>22002||30,13||||30,13|
+|02/11/2021|MATERIAL IN|FORMATIC|27/10/2021|||||||||
+|F/2021/3040|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>SA|21C1 039468|Registrada|2021<br>02<br>920<br>22002||327,52||||327,52|
+|02/11/2021|MATERIAL IN|..<br>FORMÀTIC|27/10/2021|||||||||
+|F/2021/3041|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>SA|21C1 039698|Registrada|2021<br>02<br>920<br>62601||417,00||||417,00|
+|02/11/2021|ESCÀNER BR|..<br>OTHER OAC|28/10/2021|||||||||
+|F/2021/3069<br>04/11/2021|Q2866001G<br>MUNTATGE T<br>DESFIBRIL-L|CREU ROJA -<br>Assemblea local de<br>Sentmenat<br>OTEM PER APARELL<br>ADOR|08999-2021-11-7-N<br>03/11/2021|Registrada|2021<br>15<br>311<br>22709|AD:220210000585|548,86||||548,86|
+|F/2021/3081<br>05/11/2021|B84840685<br>ESTUDI GEO<br>REFORMA ED|TPF GETINSA<br>EUROESTUDIOS, S.L.<br>TECNIC AMPLIACIÓ I<br>IFICI AJUNTAMENT|Emit 21710261<br>31/10/2021|Registrada|2021<br>02<br>920<br>63200<br>2020 / 2 / SERGE / 2 / 1|AD:220210010968|2.855,72||||2.855,72|
+|F/2021/3082|B17207945|IMPREMTA PAGÈS, SL|414928|Registrada|2021<br>09<br>9232<br>22602|AD:220210001152|1.040,00||||1.040,00|
+|05/11/2021|LICITACIO / B<br>No 190 OCTU|UTLLETI DE POLINYA<br>BRE|02/11/2021|||||||||
+
+<!-- pàgina 6 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3096|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|210992A00498273|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210013388<br>AD:220210013388|67,48<br>10,22||||77,70|
+|09/11/2021|ARRENDAME<br>WORKSTATI<br>06-11-2021|NT FINANCER 2<br>ON TERRITORI VTO.|08/11/2021|||||||||
+|F/2021/3099<br>09/11/2021|33887778S<br>REPARTIMEN<br>190-OCTUBR|ORTEGA ROBLES,<br>FRANCESC  XAVIER<br>T BULLETÍ<br>E|2020000272<br>05/11/2021|Registrada|2021<br>09<br>9232<br>22602|AD:220210001767|319,44||||319,44|
+|F/2021/3100|33923876A|CANO DE ARRIBAS,<br>JOSEP|37/2021|Registrada|2021<br>09<br>9232<br>22706|AD:220210000948|302,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|09/11/2021|FOTOGRAFIE<br>MASCOTES 0|S FESTA DE LES<br>7/11/2021|07/11/2021|||||||||
+|F/2021/3111|B66810771|SALTOKI BARBERÀ,<br>SL|108072|Registrada|2021<br>18<br>1530<br>22199||695,57||||695,57|
+|09/11/2021|PROTECCIO<br>REARMABLE<br>SENSIBLES A<br>D'ENLLUMEN|NS AUTOMÀTIQUES<br>S PER ZONES<br>APAGADES<br>AT|31/10/2021|||||||||
+|F/2021/3115|B66810771|SALTOKI BARBERÀ,<br>SL|110847|Registrada|2021<br>18<br>451<br>22199||1.832,42||||1.832,42|
+|09/11/2021|MATERIAL M<br>BADABADOC|ANTENIMENT EBM|06/11/2021|||||||||
+|F/2021/3121|44188140B|PUIGBÓ MARTORELL,<br>ORIOL - ESTUDI DAW|177|Registrada|2021<br>07<br>1722<br>22610<br>2021<br>07<br>1722<br>22610|AD:220210010249<br>AD:220210015339|774,40<br>181,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|118,50<br>790,00<br>15,00|955,90|
+|10/11/2021|ACTUACIONS<br>RESIDUS -CA<br>DEL RECICLA<br>09/11/2021|PREVENCIÓ DE<br>MPANYA FOMENT<br>TGE- DEL 10/08/21 AL|10/11/2021|||||||||
+
+<!-- pàgina 7 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3133|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|210992A00502445|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210001924<br>AD:220210001924|94,88<br>5,67||||100,55|
+|10/11/2021|ARRENDAME<br>TERRITORI -|NT FINANCER 3 PC'S<br>NOVEMBRE 2021-|10/11/2021|||||||||
+|F/2021/3149<br>12/11/2021|A60930344<br>EXECUCIÓ R<br>VELOCITAT A<br>BARONA|ASFALTOS DEL<br>VALLÈS, SA<br>EDUCTORS DE<br>L CAMÍ DE SERRA|AV20210279<br>31/10/2021|Registrada|2021<br>05<br>1530<br>61000<br>2020 / 2 / OBRES / 1 / 1|AD:220210005788|14.428,52||||14.428,52|
+|F/2021/3151|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182120446|Registrada|2021<br>06<br>9293<br>22713<br>2021<br>06<br>9290<br>22713|AD:220210015598<br>AD:220210015598|133,79<br>24,44||||471,92|
+||||||2021<br>06<br>342<br>22713|AD:220210015598|242,90|||||
+||||||2021<br>06<br>3231<br>22713|AD:220210015598|70,79|||||
+|12/11/2021|MANTENIME<br>AAPP, GINES<br>FUTBOL) OC|NT CLIMA (EL ROURE,<br>TA I CAMP DE<br>TUBRE 2021|29/10/2021|||||||||
+|F/2021/3152<br>12/11/2021|B82080177<br>ARRENDAME<br>-NOVEMBRE|RICOH ESPAÑA,<br>S.L.U.<br>NT FINANCER 10 PC'S<br>2021-|843627282<br>06/11/2021|Registrada|2021<br>02<br>920<br>64800|AD:220210001917|326,26||||326,26|
+|F/2021/3155|A81948077|ENDESA<br>ENERGIA,S.A.|0789 PMR101N0374349|Registrada|2021<br>18<br>3231<br>22102|D:220210006325|50,22||||50,22|
+|12/11/2021|CONSUM GA<br>GINESTA DE<br>06-10-2021|S ESCOLA BRESSOL<br>30-09-2021 A|26/10/2021|||||||||
+|F/2021/3156|A81948077|ENDESA<br>ENERGIA,S.A.|0785 PMR101N0374350|Registrada|2021<br>18<br>342<br>22102|D:220210006325|54,16||||54,16|
+|12/11/2021|CONSUM GA<br>DE 30-09-202|S CAMP DE FUTBOL<br>1 DE 06-10-2021|26/10/2021|||||||||
+
+<!-- pàgina 8 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3157|A81948077|ENDESA<br>ENERGIA,S.A.|0859 PMR101N0375754|Registrada|2021<br>18<br>3230<br>22102|AD:220210010033|30,48||||30,48|
+|12/11/2021|CONSUM GA<br>30-09-2021 A|S PERE CALDERS DE<br>05-10-2021|27/10/2021|||||||||
+|F/2021/3158<br>12/11/2021|A81948077<br>CONSUM GA<br>LA GINESTA<br>30-09-2021|ENDESA<br>ENERGIA,S.A.<br>S ESCOLA BRESSOL<br>DE 02-09-2021 A|0774 PMR108N0063257<br>18/10/2021|Registrada|2021<br>18<br>3231<br>22102|D:220210006325|253,12||||253,12|
+|F/2021/3159<br>12/11/2021|A81948077<br>CONSUM GA<br>28-07-2021 A|ENDESA<br>ENERGIA,S.A.<br>S CENTRE CIVIC DE<br>30-09-2021|0451 PMR108N0062858<br>14/10/2021|Registrada|2021<br>18<br>333<br>22102|D:220210006325|497,21||||497,21|
+|F/2021/3160|A81948077|ENDESA<br>ENERGIA,S.A.|0770 PMR108N0063259|Registrada|2021<br>18<br>342<br>22102|D:220210006325|271,46||||271,46|
+|12/11/2021|CONSUM GA<br>DE 02-09-202|S CAMP DE FUTBOL<br>1 A 30-09-2021|18/10/2021|||||||||
+|F/2021/3161|A81948077|ENDESA<br>ENERGIA,S.A.|0802 PNR101N0270689|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|233,21||||233,21|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL. PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+|F/2021/3162<br>12/11/2021|A81948077<br>CONSUM EL<br>DE 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>1 A 30-09-2021|0821 PNR101N0270673<br>14/10/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|160,81||||160,81|
+|F/2021/3163|A81948077|ENDESA<br>ENERGIA,S.A.|0836 PNR101N0270675|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|30,42||||30,42|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL. PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+|F/2021/3164|A81948077|ENDESA<br>ENERGIA,S.A.|0844 PMR108N0063258|Registrada|2021<br>18<br>3230<br>22102|AD:220210010033|110,78||||110,78|
+|12/11/2021|CONSUM GA<br>CALDES DE 0|S ESCOLA PERE<br>6-09-2021 A 30-09-2021|18/10/2021|||||||||
+
+<!-- pàgina 9 -->
+
+**15/12/2021** 
+
+**Número relació: F/2021/22** 
+
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3165|A81948077|ENDESA<br>ENERGIA,S.A.|0810 PNR101N0270671|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|54,65||||54,65|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL. PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+|F/2021/3166<br>12/11/2021|A81948077<br>CONSUM EL<br>DE 30-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC DEIXALLERIA<br>1 A 28-10-2021|0553 PNR101N0297281<br>05/11/2021|Registrada|2021<br>18<br>1622<br>22100|AD:220210010961|75,16||||75,16|
+|F/2021/3167|A81948077|ENDESA<br>ENERGIA,S.A.|0553 PNR101N0270881|Registrada|2021<br>18<br>920<br>22100|AD:220210006549|186,15||||186,15|
+|12/11/2021|CONSUM EL<br>C/PIRINEUS<br>04-10-2021|ECTRIC LOCAL<br>DE 02-08-2021 A|14/10/2021|||||||||
+|F/2021/3168|A81948077|ENDESA<br>ENERGIA,S.A.|0825 PNR101N0293514|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|37,64||||37,64|
+|12/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL. PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+|F/2021/3169|A81948077|ENDESA<br>ENERGIA,S.A.|0836 PNR101N0270677|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|154,22||||154,22|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL. PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+|F/2021/3170<br>12/11/2021|A81948077<br>CONSUM EL<br>DE 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>1 A 30-09-2021|0817 PNR101N0277948<br>19/10/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|97,66||||97,66|
+|F/2021/3171|A81948077|ENDESA<br>ENERGIA,S.A.|0825 PNR101N0270672|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|27,17||||27,17|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENNL. PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+|F/2021/3172|A81948077|ENDESA<br>ENERGIA,S.A.|0821 PNR101N0270678|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|150,94||||150,94|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL. PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+
+<!-- pàgina 10 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3173<br>12/11/2021|A81948077<br>CONSUM ELE<br>DE 31-08-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>1 A 30-09-2021|1191 PPR101N0115110<br>14/10/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|227,35||||227,35|
+|F/2021/3174|A81948077|ENDESA<br>ENERGIA,S.A.|1191 PPR101N0115113|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|123,06||||123,06|
+|12/11/2021|CONSUM ELE<br>DE 31-08-202|CTRIC ENLL.PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+|F/2021/3175|A81948077|ENDESA<br>ENERGIA,S.A.|0802 PNR101N0270669|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|18,54||||18,54|
+|12/11/2021|CONSUM ELE<br>DE 31-08-202|CTRIC ENLL. PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+|F/2021/3176|A81948077|ENDESA<br>ENERGIA,S.A.|0534 PNR101N0298052|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|308,62||||308,62|
+|12/11/2021|CONSUM ELE<br>DE 31-08-202|CTRIC ENLL. PUBLIC<br>1 A 02-11-2021|05/11/2021|||||||||
+|F/2021/3177|A81948077|ENDESA<br>ENERGIA,S.A.|0840 PNR101N0293519|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|19,86||||19,86|
+|12/11/2021|CONSUM ELE<br>DE 30-09-202|CTRIC ENLL. PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+|F/2021/3178|A81948077|ENDESA<br>ENERGIA,S.A.|0549 PNR101N0298050|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|367,07||||367,07|
+|12/11/2021|CONSUM ELE<br>DE 01-09-202|CTRIC ENLL.PUBLIC<br>1 A 02-11-2021|05/11/2021|||||||||
+|F/2021/3179|A81948077|ENDESA<br>ENERGIA,S.A.|0549 PNR101N0286116|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|263,33||||263,33|
+|12/11/2021|CONSUM ELE<br>DE 30-06-202|CTRIC ENLL.PUBLIC<br>1 A 27-08-2021|29/10/2021|||||||||
+|F/2021/3180|A81948077|ENDESA<br>ENERGIA,S.A.|0553 PNR101N0297999|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|268,79||||268,79|
+|12/11/2021|CONSUM ELE<br>DE 27-08-202|CTRIC ENLL.PUBLIC<br>1 A 01-11-2021|05/11/2021|||||||||
+
+<!-- pàgina 11 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3181<br>12/11/2021|A81948077<br>CONSUM EL<br>DE 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>1 A 30-09-2021|0802 PNR101N0277950<br>19/10/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|64,63||||64,63|
+|F/2021/3182|A81948077|ENDESA<br>ENERGIA,S.A.|0266 PNR101N0290194|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|541,09||||541,09|
+|12/11/2021|CONSUM EL<br>DE 30-06-202|ECTRIC ENLL. PUBLIC<br>1 A 31-07-2021|04/11/2021|||||||||
+|F/2021/3183|A81948077|ENDESA<br>ENERGIA,S.A.|0933 PNR101N0270835|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|44,97||||44,97|
+|12/11/2021|CONSUM EL<br>DE 02-08-202|ECTRIC ENLL.PUBLIC<br>1 A 03-10-2021|14/10/2021|||||||||
+|F/2021/3184|A81948077|ENDESA<br>ENERGIA,S.A.|1208 PPR101N0124501|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|201,47||||201,47|
+|12/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+|F/2021/3185<br>12/11/2021|A81948077<br>CONSUM EL<br>30-09-2021 A|ENDESA<br>ENERGIA,S.A.<br>ECTRIC EL ROURE DE<br>31-10-2021|0817 PNR101N0293522<br>04/11/2021|Registrada|2021<br>18<br>9293<br>22100|AD:220210006549|31,59||||31,59|
+|F/2021/3186|A81948077|ENDESA<br>ENERGIA,S.A.|1324 PPR101N0123386|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|316,74||||316,74|
+|12/11/2021|CONSUM EL<br>DE 30-06-202|ECTRIC ENLL.PUBLIC<br>1 A 31-07-2021|04/11/2021|||||||||
+|F/2021/3187|A81948077|ENDESA<br>ENERGIA,S.A.|0247 PNR108N0052379|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|658,49||||658,49|
+|12/11/2021|CONSUM EL<br>DE 30-04-202|ECTRIC ENLL.PUBLIC<br>1 A 31-05-2021|27/10/2021|||||||||
+|F/2021/3188|A81948077|ENDESA<br>ENERGIA,S.A.|0270 PNR101N0294235|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|497,72||||497,72|
+|12/11/2021|CONSUM EL<br>DE 31-07-202|ECTRIC ENLL.PUBLIC<br>1 A 31-08-2021|05/11/2021|||||||||
+
+<!-- pàgina 12 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3189<br>12/11/2021|A81948077<br>CONSUM EL<br>DE 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>1 A 30-09-2021|0285 PNR101N0298482<br>08/11/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|462,50||||462,50|
+|F/2021/3190|A81948077|ENDESA<br>ENERGIA,S.A.|0836 PNR101N0293516|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|122,82||||122,82|
+|12/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+|F/2021/3191|A81948077|ENDESA<br>ENERGIA,S.A.|0817 PNR101N0293513|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|16,69||||16,69|
+|12/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+|F/2021/3192|A81948077|ENDESA<br>ENERGIA,S.A.|0821 PNR101N0270670|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|81,68||||81,68|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL.PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+|F/2021/3193|A81948077|ENDESA<br>ENERGIA,S.A.|1254 PPR101N0122821|Registrada|2021<br>18<br>9293<br>22100|AD:220210006549|1.166,23||||1.166,23|
+|12/11/2021|CONSUM EL<br>30-09-2021 A|ECTRIC EL ROURE DE<br>31-10-2021|03/11/2021|||||||||
+|F/2021/3194|A81948077|ENDESA<br>ENERGIA,S.A.|0251 PNR108N0053762|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|472,98||||472,98|
+|12/11/2021|CONSUM EL<br>DE 31-05-202|ECTRIC ENLL.PUBLIC<br>1 A 30-06-2021|03/11/2021|||||||||
+|F/2021/3195|A81948077|ENDESA<br>ENERGIA,S.A.|0291 PNR101N0302257|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|442,70||||442,70|
+|12/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL. PUBLIC<br>1 A 31-10-2021|09/11/2021|||||||||
+|F/2021/3196|A81948077|ENDESA<br>ENERGIA,S.A.|1339 PPR101N0125121|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|311,66||||311,66|
+|12/11/2021|CONSUM EL<br>DE 31-07-202|ECTRIC ENLL.PUBLIC<br>1 A 31-08-2021|05/11/2021|||||||||
+
+<!-- pàgina 13 -->
+
+**15/12/2021** 
+
+**Número relació: F/2021/22** 
+
+
+**Full: 13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3197<br>12/11/2021|A81948077<br>CONSUM EL<br>DE 30-09-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|1265 PPR101N0124502<br>04/11/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|243,26||||243,26|
+|F/2021/3198|A81948077|ENDESA<br>ENERGIA,S.A.|1246 PPR101N0126204|Registrada|2021<br>18<br>342<br>22100|AD:220210006549|350,90||||350,90|
+|12/11/2021|CONSUM EL<br>FUTBOL DE 3|ECTRIC CAMP DE<br>0-09-2021 A 31-10-2021|05/11/2021|||||||||
+|F/2021/3199<br>12/11/2021|A81948077<br>CONSUM EL<br>DE 30-09-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|1208 PPR101N0124505<br>04/11/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|108,65||||108,65|
+|F/2021/3200|A81948077|ENDESA<br>ENERGIA,S.A.|0836 PNR101N0293524|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|108,75||||108,75|
+|12/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+|F/2021/3201|A81948077|ENDESA<br>ENERGIA,S.A.|1227 PPR101N0126200|Registrada|2021<br>18<br>337<br>22100|AD:220210006549|154,23||||154,23|
+|12/11/2021|CONSUM EL<br>JOVES DE 30|ECTRIC CASAL DE<br>-09-2021 A 31-10-2021|05/11/2021|||||||||
+|F/2021/3202|A81948077|ENDESA<br>ENERGIA,S.A.|1250 PPR101N0117529|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|415,27||||415,27|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL.PUBLIC<br>1 A 30-09-2021|19/10/2021|||||||||
+|F/2021/3203|A81948077|ENDESA<br>ENERGIA,S.A.|1339 PPR101N0126199|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|328,15||||328,15|
+|12/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|05/11/2021|||||||||
+|F/2021/3204|A81948077|ENDESA<br>ENERGIA,S.A.|1212 PPR101N0120056|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|522,90||||522,90|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL.PUBLIC<br>1 A 30-09-2021|26/10/2021|||||||||
+
+<!-- pàgina 14 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3205|A81948077|ENDESA<br>ENERGIA,S.A.|0641 PPR101N0128165|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|274,04||||274,04|
+|12/11/2021|CONSUM ELE<br>DE 01-09-202|CTRIC ENLL. PUBLIC<br>1 A 02-11-2021|08/11/2021|||||||||
+|F/2021/3206<br>12/11/2021|A81948077<br>CONSUM ELE<br>DE 31-08-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC BIBLIOTECA<br>1 A 01-11-2021|0549 PNR101N0297998<br>05/11/2021|Registrada|2021<br>18<br>3321<br>22100|AD:220210007369|29,05||||29,05|
+|F/2021/3207<br>12/11/2021|A81948077<br>CONSUM ELE<br>DE 30-09-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC CENTRE CIVIC<br>1 A 31-10-2021|1505 PPR101N0126750<br>05/11/2021|Registrada|2021<br>18<br>333<br>22100|AD:220210006549|128,11||||128,11|
+|F/2021/3208|A81948077|ENDESA<br>ENERGIA,S.A.|1250 PPR101N0123915|Registrada|2021<br>18<br>3231<br>22100|AD:220210006549|327,21||||327,21|
+|12/11/2021|CONSUM ELE<br>BRESSOL GI<br>A 31-10-2021|CTRIC ESCOLA<br>NESTA DE 30-09-2021|04/11/2021|||||||||
+|F/2021/3209|A81948077|ENDESA<br>ENERGIA,S.A.|1208 PPR101N0126205|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|281,59||||281,59|
+|12/11/2021|CONSUM ELE<br>DE 30-09-202|CTRIC ENLL.PUBLIC<br>1 A 31-10-2021|05/11/2021|||||||||
+|F/2021/3210<br>12/11/2021|A81948077<br>CONSUM ELE<br>DE 30-09-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>1 A 31-10-2021|1227 PPR101N0127808<br>08/11/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|669,13||||669,13|
+|F/2021/3211<br>12/11/2021|A81948077<br>CONSUM ELE<br>DE 30-09-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC BIBLIOTECA<br>1 A 31-10-2021|1265 PPR101N0126202<br>05/11/2021|Registrada|2021<br>18<br>3321<br>22100|AD:220210007369|118,52||||118,52|
+|F/2021/3212|A81948077|ENDESA<br>ENERGIA,S.A.|1208 PPR101N0115112|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|198,05||||198,05|
+|12/11/2021|CONSUM ELE<br>DE 31-08-202|CTRIC ENLL.PUBLIC<br>1 A 30-09-2021|14/10/2021|||||||||
+
+<!-- pàgina 15 -->
+
+**15/12/2021** 
+
+**Número relació: F/2021/22** 
+
+
+**Full: 15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3213|A81948077|ENDESA<br>ENERGIA,S.A.|0521 P8Z108Y0003541|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|133,33||||133,33|
+|12/11/2021|CONSUM EL<br>DE 31-05-202|ECTRIC ENLL.PUBLIC<br>1 A 30-06-2021|26/10/2021|||||||||
+|F/2021/3214|A81948077|ENDESA<br>ENERGIA,S.A.|1208 PIZ101Y0000742|Registrada|2021<br>18<br>337<br>22100|AD:220210006549|204,73||||204,73|
+|12/11/2021|CONSUM EL<br>DE 31-07-202|ECTRIC ESPAI JOVE<br>1 A 31-08-2021|26/10/2021|||||||||
+|F/2021/3215<br>12/11/2021|A81948077<br>CONSUM EL<br>DE 05-09-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>1 A 06-11-2021|0656 PPR101N0129262<br>09/11/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|524,28||||524,28|
+|F/2021/3216|A81948077|ENDESA<br>ENERGIA,S.A.|1212 PPR101N0129382|Registrada|2021<br>18<br>3231<br>22100|AD:220210006549|263,96||||263,96|
+|12/11/2021|CONSUM EL<br>BRESSOL BA<br>31-07-2021 A|ECTRIC ESCOLA<br>DABADOC DE<br>31-08-2021|10/11/2021|||||||||
+|F/2021/3217|A81948077|ENDESA<br>ENERGIA,S.A.|1191 PIZ101Y0000719|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|631,35||||631,35|
+|12/11/2021|CONSUM EL<br>DE 31-07-202|ECTRIC ENLL.PUBLIC<br>1 A 31-08-2021|25/10/2021|||||||||
+|F/2021/3218|A81948077|ENDESA<br>ENERGIA,S.A.|1187 PPR108N0023566|Registrada|2021<br>18<br>3231<br>22100|AD:220210006549|241,02||||241,02|
+|12/11/2021|CONSUM EL<br>BRESSOL BA<br>30-04-2021 A|ECTRIC ESCOLA<br>DABADOC DE<br>31-05-2021|29/10/2021|||||||||
+|F/2021/3219|A81948077|ENDESA<br>ENERGIA,S.A.|0665 PNR101N0275738|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|378,62||||378,62|
+|12/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL.PUBLIC<br>1 A 30-09-2021|18/10/2021|||||||||
+
+<!-- pàgina 16 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3220|A81948077|ENDESA<br>ENERGIA,S.A.|1235 PPR101N0127809|Registrada|2021<br>18<br>9290<br>22100|AD:220210006549|142,37||||142,37|
+|12/11/2021|CONSUM EL<br>ALTENCIÓ A<br>30-09-2021 A|ECTRIC LOCAL<br>LES PERSONES DE<br>31-10-2021|08/11/2021|||||||||
+|F/2021/3221|A81948077|ENDESA<br>ENERGIA,S.A.|1311 PPR108N0023990|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|283,42||||283,42|
+|12/11/2021|CONSUM EL<br>DE 31-05-202|ECTRIC ENLL.PUBLIC<br>1 A 30-06-2021|03/11/2021|||||||||
+|F/2021/3222|A81948077|ENDESA<br>ENERGIA,S.A.|1191 PPR108N0023751|Registrada|2021<br>18<br>3231<br>22100|AD:220210006549|634,72||||634,72|
+|12/11/2021|CONSUM EL<br>BRESSOL BA<br>31-05-2021 A|ECTRIC ESCOLA<br>DABADOC DE<br>30-06-2021|02/11/2021|||||||||
+|F/2021/3223|A81948077|ENDESA<br>ENERGIA,S.A.|0787 PPR101N0127238|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|420,04||||420,04|
+|12/11/2021|CONSUM EL<br>DE 01-09-202|ECTRIC ENLL.PUBLIC<br>1 A 02-11-2021|05/11/2021|||||||||
+|F/2021/3224|A81948077|ENDESA<br>ENERGIA,S.A.|0534 PNR101N0286132|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|359,99||||359,99|
+|12/11/2021|CONSUM EL<br>DE 30-06-202|ECTRIC ENLL.PUBLIC<br>1 A 01-09-2021|29/10/2021|||||||||
+|F/2021/3225|A81948077|ENDESA<br>ENERGIA,S.A.|0831 PNR101N0293515|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|116,41||||116,41|
+|12/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+|F/2021/3226|A81948077|ENDESA<br>ENERGIA,S.A.|0534 PNR101N0298051|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|271,78||||271,78|
+|12/11/2021|CONSUM EL<br>DE 01-09-202|ECTRIC ENLL.PUBLIC<br>1 A 02-11-2021|05/11/2021|||||||||
+
+<!-- pàgina 17 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3227<br>12/11/2021|A81948077<br>CONSUM EL<br>CALDERS DE<br>31-10-2021|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ESCOLA PERE<br>30-09-2021 A|1194 PPR101N0122869<br>03/11/2021|Registrada|2021<br>18<br>3230<br>22100|AD:220210006549|723,10||||723,10|
+|F/2021/3228<br>12/11/2021|A81948077<br>CONSUM EL<br>POLINYÀ DE<br>31-10-2021|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ESCOLA<br>30-09-2021 A|1012 PNR101N0292930<br>04/11/2021|Registrada|2021<br>18<br>3230<br>22100|AD:220210006549|449,43||||449,43|
+|F/2021/3229<br>12/11/2021|A81948077<br>CONSUM EL<br>DE 31-07-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CENTRE CIVIC<br>1 A 31-08-2021|1471 PKZ101Y0001709<br>02/11/2021|Registrada|2021<br>18<br>333<br>22100|AD:220210006549|176,79||||176,79|
+|F/2021/3230<br>12/11/2021|A81948077<br>CONSUM EL<br>BRESSOL BA<br>30-06-2021 A|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ESCOLA<br>DABADOC DE<br>31-07-2021|1208 PPR101N0122187<br>03/11/2021|Registrada|2021<br>18<br>3231<br>22100|AD:220210006549|916,62||||916,62|
+|F/2021/3231|A81948077|ENDESA<br>ENERGIA,S.A.|0840 PNR101N0293523|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|177,55||||177,55|
+|12/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL. PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+|F/2021/3232<br>12/11/2021|A81948077<br>CONSUM EL<br>FUTBOL DE 3|ENDESA<br>ENERGIA,S.A.<br>ECTRIC  CAMP DE<br>0-09-2021 A 31-10-2021|1339 PPR101N0123896<br>04/11/2021|Registrada|2021<br>18<br>342<br>22100|AD:220210006549|407,73||||407,73|
+|F/2021/3233|A81948077|ENDESA<br>ENERGIA,S.A.|1227 PPR101N0126201|Registrada|2021<br>18<br>920<br>22100|AD:220210006549|563,30||||563,30|
+|12/11/2021|CONSUM EL<br>AJUNTAMEN<br>31-10-2021|ECTRIC EDIFIC<br>T DE 30-09-2021 A|05/11/2021|||||||||
+
+<!-- pàgina 18 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3244<br>13/11/2021|A81948077<br>CONSUM ELE<br>DE 30-09-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>1 A 31-10-2021|0817 PNR101N0293540<br>04/11/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|239,07||||239,07|
+|F/2021/3245|A81948077|ENDESA<br>ENERGIA,S.A.|0836 PNR101N0297930|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|71,21||||71,21|
+|13/11/2021|CONSUM ELE<br>DE 30-09-202|CTRIC ENLL.PUBLIC<br>1 A 31-10-2021|05/11/2021|||||||||
+|F/2021/3246|A81948077|ENDESA<br>ENERGIA,S.A.|1343 PPR101N0127514|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|285,95||||285,95|
+|13/11/2021|CONSUM ELE<br>DE 31-08-202|CTRIC ENLL.PUBLIC<br>1 A 30-09-2021|08/11/2021|||||||||
+|F/2021/3247|A81948077|ENDESA<br>ENERGIA,S.A.|0656 PPR101N0127239|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|564,36||||564,36|
+|13/11/2021|CONSUM ELE<br>DE 31-08-202|CTRIC ENLL.PUBLIC<br>1 A 02-11-2021|05/11/2021|||||||||
+|F/2021/3248|A81948077|ENDESA<br>ENERGIA,S.A.|0836 PNR101N0293521|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|109,41||||109,41|
+|13/11/2021|CONSUM ELE<br>DE 30-09-202|CTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+|F/2021/3249|A81948077|ENDESA<br>ENERGIA,S.A.|0066 PMR101N0372792|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|70,06||||70,06|
+|13/11/2021|CONSUM ELE<br>DE 17-08-202|CTRIC ENLL.PUBLIC<br>1 A 20-10-2021|25/10/2021|||||||||
+|F/2021/3250|A81948077|ENDESA<br>ENERGIA,S.A.|1212 PPR101N0121074|Registrada|2021<br>18<br>337<br>22100|AD:220210006549|206,38||||206,38|
+|13/11/2021|CONSUM ELE<br>DE 31-08-202|CTRIC ESPAI JOVE<br>1 A 30-09-2021|28/10/2021|||||||||
+|F/2021/3251|A81948077|ENDESA<br>ENERGIA,S.A.|0646 PNR101N0293512|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|165,79||||165,79|
+|13/11/2021|CONSUM ELE<br>DE 31-08-202|CTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+
+<!-- pàgina 19 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 19** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3252|A81948077|ENDESA<br>ENERGIA,S.A.|1001 PNR101N0296882|Registrada|2021<br>18<br>451<br>22100|AD:220210006549|102,75||||102,75|
+|13/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC NAU BRIGADA<br>1 A 31-10-2021|05/11/2021|||||||||
+|F/2021/3253<br>13/11/2021|A81948077<br>CONSUM EL<br>DE 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>1 A 30-09-2021|1254 PPR101N0115111<br>14/10/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|326,76||||326,76|
+|F/2021/3254<br>13/11/2021|A81948077<br>CONSUM EL<br>DE 30-04-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>1 A 31-05-2021|1305 PPR108N0023351<br>27/10/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|384,97||||384,97|
+|F/2021/3255|A81948077|ENDESA<br>ENERGIA,S.A.|0043 PPR108N0022508|Registrada|2021<br>18<br>231<br>22102||21,63||||21,63|
+|13/11/2021|CONSUM GA<br>29-07-2021 A|S PIS SOCIAL DEL<br>30-09-2021|19/10/2021|||||||||
+|F/2021/3256|A81948077|ENDESA<br>ENERGIA,S.A.|1358 PPR101N0128893|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|272,93||||272,93|
+|13/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|09/11/2021|||||||||
+|F/2021/3257<br>13/11/2021|A81948077<br>CONSUM EL<br>POLIESPORT<br>31-05-2021|ENDESA<br>ENERGIA,S.A.<br>ECTRIC PISTA<br>IU DE 30-04-2021 A|1191 PPR108N0023567<br>29/10/2021|Registrada|2021<br>18<br>342<br>22100|AD:220210006549|115,52||||115,52|
+|F/2021/3258|A81948077|ENDESA<br>ENERGIA,S.A.|0821 PNR101N0277949|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|198,73||||198,73|
+|13/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL.PUBLIC<br>1 A 30-09-2021|19/10/2021|||||||||
+|F/2021/3259|A81948077|ENDESA<br>ENERGIA,S.A.|1269 PPR101N0124503|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|299,29||||299,29|
+|13/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021|||||||||
+
+<!-- pàgina 20 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 20** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3260|A81948077|ENDESA<br>ENERGIA,S.A.|0641 PPR101N0126959|Registrada|2021|18<br>165<br>22100|AD:220210006549|299,27||||299,27|
+|13/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL.PUBLIC<br>1 A 30-10-2021|05/11/2021||||||||||
+|F/2021/3261|A81948077|ENDESA<br>ENERGIA,S.A.|1212 PPR101N0124504|Registrada|2021|18<br>165<br>22100|AD:220210006549|199,34||||199,34|
+|13/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021||||||||||
+|F/2021/3262|A81948077|ENDESA<br>ENERGIA,S.A.|1265 PPR101N0126198|Registrada|2021|18<br>3230<br>22100|AD:220210006549|665,05||||665,05|
+|13/11/2021|CONSUM EL<br>CAPDEVILA<br>31-10-2021|ECTRIC ROSER<br>DE 30-09-2021 A|05/11/2021||||||||||
+|F/2021/3263|A81948077|ENDESA<br>ENERGIA,S.A.|1499 PPR101N0122340|Registrada|2021|18<br>333<br>22100|AD:220210006549|284,79||||284,79|
+|13/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC CENTRE CIVIC<br>1 A 30-09-2021|03/11/2021||||||||||
+|F/2021/3264|A81948077|ENDESA<br>ENERGIA,S.A.|0665 PNR101N0293525|Registrada|2021|18<br>165<br>22100|AD:220210006549|263,10||||263,10|
+|13/11/2021|CONSUM EL<br>DE 31-08-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021||||||||||
+|F/2021/3265|A81948077|ENDESA<br>ENERGIA,S.A.|0641 PPR101N0127225|Registrada|2021|18<br>165<br>22100|AD:220210006549|315,48||||315,48|
+|13/11/2021|CONSUM EL<br>DE 01-09-202|ECTRIC ENLL.PUBLIC<br>1 A 01-11-2021|05/11/2021||||||||||
+|F/2021/3266|A81948077|ENDESA<br>ENERGIA,S.A.|0821 PNR101N0293517|Registrada|2021|18<br>165<br>22100|AD:220210006549|77,72||||77,72|
+|13/11/2021|CONSUM EL<br>DE 30-09-202|ECTRIC ENLL.PUBLIC<br>1 A 31-10-2021|04/11/2021||||||||||
+
+<!-- pàgina 21 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full:** 
+
+**21** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3272|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|210992A00508840|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210005894<br>AD:220210005894|452,10<br>77,43||||547,04|
+||||||2021<br>02<br>920<br>35800|AD:220210016114|17,51|||||
+|16/11/2021|ARRENDAME<br>VENCIMENT<br>2021-|NT FINANCER 20 PC'S<br>14/11/21 -OCTUBRE|15/11/2021|||||||||
+|F/2021/3276|B61862454|TRANSPORTS ENRIC<br>RIFE, S.L.|11965|Registrada|2021<br>18<br>459<br>22199|AD:220210016196|229,90||||229,90|
+|16/11/2021|TRANSPORT<br>MUNICIPALS|COMPOST HORTS|31/10/2021|||||||||
+|F/2021/3284|B66810771|SALTOKI BARBERÀ,<br>SL|112819|Registrada|2021<br>18<br>451<br>22199||222,94||||222,94|
+|16/11/2021|MATERIAL M<br>BADABADOC|ANTENIMENT EBM|13/11/2021|||||||||
+|F/2021/3286<br>16/11/2021|A08662553<br>VESTUARI HI|CONFECCIONES<br>INDUSTRIALES<br>VALLS, SA<br>VERN BRIGADA|Emit- 2068<br>15/11/2021|Registrada|2021<br>18<br>451<br>22104|AD:220210007445|1.675,45||||1.675,45|
+|F/2021/3287<br>16/11/2021|A08662553<br>CANVI PANTA<br>HIVERN BRIG|CONFECCIONES<br>INDUSTRIALES<br>VALLS, SA<br>LÓ VESTUARI<br>ADA|Emit- 2069<br>15/11/2021|Registrada|2021<br>18<br>451<br>22104||11,74||||11,74|
+|F/2021/3292|B64215031|ECOCLIMA VALLÈS,<br>SL|PI-53|Registrada|2021<br>18<br>920<br>21200||2.159,85||||2.159,85|
+|17/11/2021|SUBSTITUCIÓ<br>CLIMATITZAC<br>SERVIDORS|D'UN EQUIP DE<br>IÓ A LA SALA DE|17/11/2021|||||||||
+|F/2021/3302<br>18/11/2021|44985198G<br>COPIES CLA|CANALS BOLAÑOS,<br>ALICIA - FERRALI<br>US PERE CALDERS|210349<br>30/10/2021|Registrada|2021<br>18<br>451<br>22199||12,45||||12,45|
+
+<!-- pàgina 22 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 22** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3312|B58715863|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA|121003587|Registrada|2021<br>18<br>451<br>22199||260,15||||260,15|
+|20/11/2021|MATERIAL BR|IGADA|19/11/2021|||||||||
+|F/2021/3314<br>20/11/2021|B58715863<br>EPIS PERSO|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>NAL BRIGADA|121003585<br>19/11/2021|Registrada|2021<br>18<br>451<br>22106||362,76||||362,76|
+|F/2021/3315|B98197916|NOVATILU, SLU|0110002065|Registrada|2021<br>06<br>1530<br>62501<br>2021 / 2 / SERMU / 1 / 1|AD:220210012566|3.668,90||||3.668,90|
+|20/11/2021|15 BANCS NE<br>PUBLICA|OBARCINO VIA|10/11/2021|||||||||
+|F/2021/3317<br>20/11/2021|46600660S<br>MATERIALS P<br>MASCOTES|RUBIO COMINO,<br>MONTSERRAT -<br>TRONCHETA MONTSE<br>ER LA FESTA DE LES|21-1105<br>05/11/2021|Registrada|2021<br>15<br>313<br>22710||484,00||||484,00|
+|F/2021/3321<br>23/11/2021|B59975953<br>PLANTACIÓ A<br>JARDINERES<br>SENTMENAT|EL CEDRE<br>JARDINERIA, SL<br>RBUSTIVA<br>RAMBLA I AVDA|21 210867<br>22/11/2021|Registrada|2021<br>06<br>1530<br>62501<br>2021 / 2 / SERMU / 1 / 1|AD:220210010205|5.230,43||||5.230,43|
+|F/2021/3323|B59986497|META SPORTS<br>INVESTRADA, S.L.|1901012020|Registrada|2021<br>20<br>430<br>22709<br>2020 / 3 / PROMO / 7 / 1||143,00||||143,00|
+|23/11/2021|SERVEI DE C<br>PERSONES|ATERING PER 35|18/11/2021|||||||||
+|F/2021/3329|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>SA|21C1 043101|Registrada|2021<br>02<br>920<br>21900|AD:220210003339|558,52||||558,52|
+|23/11/2021|MANTENIME<br>VIDEOACTES<br>18/11/2021 A|..<br>NT SISTEMA<br>I NUVOL DE<br>17/12/2021|18/11/2021|||||||||
+
+<!-- pàgina 23 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 23** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3330|LLOBET VILANOVA,<br>BIBIANA<br>77676137P|1/2021|Registrada|2021<br>21<br>337<br>22611||400,00||2021<br>20001<br>% Descuento:<br>Base Imponible:|49,59<br>330,58<br>15,00|400,00|
+|23/11/2021|SERVEI DE PERRUQUERIA EL<br>ROURE ANY 2021|01/10/2021|||||||||
+|F/2021/3331<br>23/11/2021|RASDAL DXT, SL<br>B62826946<br>6 BANCS PISTA DEL PAS|571<br>23/11/2021|Registrada|2021<br>13<br>342<br>62501<br>2020 / 2 / ESPOR / 1 / 1|AD:220210014383|1.415,36||||1.415,36|
+|F/2021/3337|INTEROAD, S.L.<br>B58441585|AC 2021/AC/310905|Registrada|2021<br>18<br>1530<br>22199|AD:220210014881|1.849,79||||1.849,79|
+|26/11/2021|PINTURA SENYALITZACIÓ VIA<br>PÚBLICA|25/11/2021|||||||||
+|F/2021/3339<br>26/11/2021|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>S5800004C<br>PUBLICACIÓ TAXA 21.322.054 -<br>ANUNCI PLAÇA ARQUITECTE<br>TÈCNIC|A/20210012925<br>25/11/2021|Registrada|2021<br>02<br>920<br>22603||218,40||2021<br>40004|218,40|218,40|
+|F/2021/3341|GETTING CONTACTS,<br>S.L.<br>B66113036|2021 047|Registrada|2021<br>20<br>430<br>22608|AD:220210014261|3.025,00||||3.025,00|
+|26/11/2021|JORNADA NETWORKING DE<br>LOGISITCA INTEGRAL LOGINCAT A<br>CAN GAVARRA|22/11/2021|||||||||
+|F/2021/3342|ETECNIC Movilidad<br>Eléctrica SRL<br>B55667562|FA21-1466.|Registrada|2021<br>05<br>1530<br>63300|AD:220210014415|5.445,00||||5.445,00|
+|26/11/2021|MEMÒRIA TÈCNICA I<br>ASSESSORAMENT<br>CONVOCATÒRIA SUBVENCIONS 6<br>EQUIPS DE RECÀRREGA VEHICLES|16/11/2021|||||||||
+|F/2021/3343|BASSO,S.A.<br>A08716854|2021-215293|Registrada|2021<br>20<br>430<br>21500||23,99||||23,99|
+|27/11/2021|CÒPIES I FOTOCOPIES CAN<br>GAVARRA DEL 26/10/21 AL<br>23/11/2021|25/11/2021|||||||||
+
+<!-- pàgina 24 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 24** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3344|B08325482|QUIBAC, S.L.|11 2021/11/150|Registrada|2021<br>18<br>3230<br>21200||279,74||||699,38|
+||||||2021<br>13<br>342<br>21200||139,88|||||
+||||||2021<br>02<br>920<br>21500||139,88|||||
+||||||2021<br>20<br>430<br>21500||139,88|||||
+|27/11/2021|VERIFICACIÓ<br>-ROSER CAP<br>FUTBOL-AJU<br>GAVARRA|PARALLAMPS<br>DEVILA-CAMP<br>NTAMENT-CAN|05/11/2021|||||||||
+|F/2021/3345|B64309313|MIRADA LOCAL, SL|1745|Registrada|2021<br>09<br>9232<br>22602|AD:220210001151|936,00||||936,00|
+|27/11/2021|REDACCIÓ I<br>REVISTA D'IN<br>MUNICIPAL P<br>2021-|DISSENY GRÀFIC<br>FORMACIÓ<br>OLINYÀ -NOVEMBRE|25/11/2021|||||||||
+|F/2021/3346|G63240998|TEATRE DEL BUIT|146|Registrada|2021<br>14<br>231<br>22608|AD:220210014404|920,00||||1.130,00|
+||||||2021<br>14<br>231<br>22608|AD:220210014405|210,00|||||
+|27/11/2021|ACTUACIONS|TEATRALS 25N 2021|26/11/2021|||||||||
+|F/2021/3347|B58715863|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA|121003594|Registrada|2021<br>18<br>451<br>22199||474,77||||474,77|
+|27/11/2021|MATERIALS B|RIGADA|27/11/2021|||||||||
+|F/2021/3348|B58715863|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA|121003595|Registrada|2021<br>18<br>451<br>22199||167,25||||167,25|
+|27/11/2021|MATERIALS B|RIGADA|27/11/2021|||||||||
+|F/2021/3349<br>28/11/2021|B61917316<br>MATERIALS V|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.<br>ARIS CULTURA|203230<br>15/11/2021|Registrada|2021<br>08<br>333<br>22199||165,39||||165,39|
+
+<!-- pàgina 25 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 25** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3350<br>28/11/2021|B61917316<br>MATERIALS<br>VIA PUBLICA|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.<br>MANTENIMENT TRAFIC|203229<br>15/11/2021|Registrada|2021<br>18<br>1530<br>22199||82,07||||82,07|
+|F/2021/3351|33923876A|CANO DE ARRIBAS,<br>JOSEP|39/2021|Registrada|2021<br>09<br>9232<br>22706|AD:220210000948|302,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|28/11/2021|FOTOGRAFIE<br>EUROPEA PR<br>RESIDUS 25/|S SETMANA<br>EVENCIÓ DE<br>11/21|28/11/2021|||||||||
+|F/2021/3352|33923876A|CANO DE ARRIBAS,<br>JOSEP|41/2021|Registrada|2021<br>09<br>9232<br>22706|AD:220210016098|302,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|28/11/2021|FOTOGRAFIE<br>JOVES- DIA I<br>VIOLÈNCIA D|S 25/11/21 -CASAL DE<br>NTERN.CONTRA LA<br>E GÈNERE|28/11/2021|||||||||
+|F/2021/3354<br>29/11/2021|U67273987<br>LLOGUER I C<br>CASAL DE JO|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ, SA<br>OPIES IMPRESORA<br>VES NOVEMBRE 2021|S 2021/S/4567<br>28/11/2021|Registrada|2021<br>10<br>337<br>20500|AD:220210001732|34,53||||34,53|
+|F/2021/3355<br>30/11/2021|P5800007F<br>SAD -SETEM|CONSELL COMARCAL<br>DEL VALLES<br>OCCIDENTAL<br>BRE 2021-|Resol n. 392/2021<br>24/11/2021|Registrada|2021<br>16<br>231<br>46500|AD:220210001420|5.293,11||||5.293,11|
+|F/2021/3356<br>30/11/2021|B65947046<br>AUDITORIA D<br>SERVEI DE N<br>ESPORTIVA|INSTITUTO SR PARA<br>LA GESTION,<br>FORMACION Y<br>CONSULTORIA, .S.L.<br>E QUALITAT DEL<br>ETEJA ZONA<br>EL TURÓ|21- 158<br>29/11/2021|Registrada|2021<br>18<br>342<br>21200|AD:220210012530|272,25||||272,25|
+
+<!-- pàgina 26 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 26** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3359<br>30/11/2021|B59975953<br>MANTENIME<br>AVINGUDA S<br>NOVEMBRE 2|EL CEDRE<br>JARDINERIA, SL<br>NT ZONES VERDES<br>ENTMENAT<br>021|21 210907<br>30/11/2021|Registrada|2021<br>18<br>171<br>21001|AD:220210014355|578,99||||578,99|
+|F/2021/3362<br>30/11/2021|A65232357<br>SERVEI INTE<br>DESEMBRE 2|ADAMO TELECOM<br>IBERIA, SA<br>RNET CAN GAVARRA<br>021|2096857<br>21/11/2021|Registrada|2021<br>20<br>430<br>22203|AD:220210003311|157,30||||157,30|
+|F/2021/3363<br>30/11/2021|A82850611<br>DESINFECCI<br>ROURE|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA<br>ON AMBIENTAL AL|21FA116779<br>30/11/2021|Registrada|2021<br>15<br>311<br>22709||181,50||||181,50|
+|F/2021/3375|B60915279|URBE SBD,SL|1 107361|Registrada|2021<br>06<br>171<br>22709|AD:220210001710|1.469,69||||1.469,69|
+|01/12/2021|MANTENIME<br>-NOVEMBRE|NT JOCS INFANTILS<br>2021-|30/11/2021|||||||||
+|F/2021/3376|B59823039|CREALFA,S.L.|AA 21005506|Registrada|2021<br>15<br>313<br>22710|AD:220210016210|36,30||||36,30|
+|01/12/2021|MATERIALS V<br>MASCOTES|ARIS FESTA DE LES|29/11/2021|||||||||
+|F/2021/3377|B59823039|CREALFA,S.L.|AA 21005490|Registrada|2021<br>15<br>313<br>22710|AD:220210013550|741,12||||777,42|
+||||||2021<br>15<br>313<br>22710|AD:220210016210|36,30|||||
+|01/12/2021|OBSEQUI PA<br>LES MASCOT|RAIGÜES FESTA DE<br>ES 2021|18/11/2021|||||||||
+|F/2021/3380<br>01/12/2021|53129205X<br>CURS FOTOG|GARCÍA SÁNCHEZ,<br>SERGIO<br>RAFÍA|P081660A 12/2021<br>01/12/2021|Registrada|2021<br>11<br>3262<br>22707|AD:220210009967|525,14||||525,14|
+
+<!-- pàgina 27 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 27** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3381|A80907397|VODAFONE ESPAÑA,<br>SAU|5900205063|Registrada|2021<br>03<br>130<br>22200|A:220210006337|91,86||||1.710,40|
+||||||2021<br>13<br>342<br>22200|A:220210006337|15,73|||||
+||||||2021<br>18<br>451<br>22200|A:220210006337|166,98|||||
+||||||2021<br>20<br>430<br>22200|A:220210006337|89,54|||||
+||||||2021<br>21<br>337<br>22200|A:220210006337|15,73|||||
+||||||2021<br>11<br>3231<br>22200|A:220210011622|32,67|||||
+||||||2021<br>11<br>3230<br>22200|A:220210012548|33,80|||||
+||||||2021<br>04<br>150<br>22200|A:220210012548|161,74|||||
+||||||2021<br>20<br>430<br>22203|A:220210012549|9,60|||||
+||||||2021<br>20<br>430<br>22203|A:220210014354|34,81|||||
+||||||2021<br>02<br>920<br>22200|A:220210014354|635,47|||||
+||||||2021<br>07<br>170<br>22200|A:220210014354|35,42|||||
+||||||2021<br>12<br>9290<br>22200|A:220210015051|313,24|||||
+||||||2021<br>12<br>9293<br>22200|A:220210015052|73,81|||||
+|01/12/2021|SERVEIS MO|BILS NOVEMBRE 2021|01/11/2021|||||||||
+
+<!-- pàgina 28 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 28** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3382|A80907397|VODAFONE ESPAÑA,<br>SAU|5900205335|Registrada|2021<br>03<br>130<br>22200|A:220210006337|48,67||||2.478,83|
+||||||2021<br>10<br>337<br>22200|A:220210006337|217,83|||||
+||||||2021<br>13<br>342<br>22200|A:220210006337|145,20|||||
+||||||2021<br>18<br>1622<br>22200|A:220210006337|120,88|||||
+||||||2021<br>20<br>430<br>22200|A:220210006337|93,02|||||
+||||||2021<br>11<br>3231<br>22200|A:220210011622|47,60|||||
+||||||2021<br>11<br>3230<br>22200|A:220210012548|107,03|||||
+||||||2021<br>02<br>920<br>22200|A:220210014354|1.526,69|||||
+||||||2021<br>20<br>430<br>22200|A:220210014354|4,26|||||
+||||||2021<br>13<br>342<br>22203|A:220210014354|11,98|||||
+||||||2021<br>08<br>3321<br>22203|A:220210014354|23,96|||||
+||||||2021<br>12<br>9290<br>22200|A:220210015051|0,48|||||
+||||||2021<br>12<br>9293<br>22200|A:220210015052|131,23|||||
+|01/12/2021|CONSUM FIX<br>NOVEMBRE 2|ES VEU + DADES<br>021|01/11/2021|||||||||
+|F/2021/3383|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,|21FA117178|Registrada|2021<br>15<br>311<br>22709|AD:220210009533|259,88||||1.531,42|
+|||<br>SA|||2021<br>15<br>311<br>22709|AD:220210013386|1.271,54|||||
+|01/12/2021|DESINSECTA<br>CONTROL PL<br>2021|CIÓ, DESRATITZACIÓ I<br>AGUES NOVEMBRE|30/11/2021|||||||||
+
+<!-- pàgina 29 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 29** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3384<br>01/12/2021|A82850611<br>DESINFECTA<br>CAN GAVARR|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA<br>CIÓ, DESRATITZACIÓ<br>A NOVEMBRE 2021|21FA117179<br>30/11/2021|Registrada|2021<br>15<br>311<br>22709|AD:220210009533|63,98|13,44|||77,42|
+|F/2021/3385|B08622888|AVANT GRUP<br>BARDET, SL|N230-21|Registrada|2021<br>11<br>3261<br>22300|AD:220210011643|523,78||||523,78|
+|01/12/2021|SORTIDA ALU<br>LLONCH|MNES A VAPOR|30/11/2021|||||||||
+|F/2021/3386|B08622888|AVANT GRUP<br>BARDET, SL|N231-21|Registrada|2021<br>11<br>3261<br>22300<br>2021<br>11<br>3261<br>22300|AD:220210011643<br>AD:220210013280|261,89<br>420,11||||682,00|
+|01/12/2021|SERVEI MAIN|TERRASSA|30/11/2021|||||||||
+|F/2021/3387<br>01/12/2021|B59878827<br>SERVEI DE V<br>CAN GAVARR|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>IGILÀNCIA I ALARMA<br>A -NOVEMBRE 2021-|VV/VV01 313905<br>30/11/2021|Registrada|2021<br>20<br>430<br>22701|AD:220210012561|258,75|54,34|||313,09|
+|F/2021/3388<br>01/12/2021|B61402855<br>CÒPIES IMPR<br>EL 29/09/2021|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>ESSORA TERRITORI<br>AL 24/11/2021|2021-11504<br>30/11/2021|Registrada|2021<br>02<br>920<br>21500|AD:220210013326|17,87||||17,87|
+|F/2021/3389|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2021-11503|Registrada|2021<br>02<br>920<br>21500|AD:220210013326|327,50||||327,50|
+|01/12/2021|COPIES FOT<br>GENERALS D<br>18/11/2021|OC. I IMP. SERVEIS<br>EL 20/09/2021 AL|30/11/2021|||||||||
+|F/2021/3390|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2021-11502|Registrada|2021<br>02<br>920<br>21500|AD:220210013326|17,68||||17,68|
+|01/12/2021|CÒPIES IMPR<br>AJUNTAMEN<br>24/11/2021|ESSORA RECEPCIÓ<br>T DEL 29/09/2021 AL|30/11/2021|||||||||
+
+<!-- pàgina 30 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 30** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3392<br>01/12/2021|B61402855<br>CÒPIES IMPR<br>DEL 29/09/21|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>ESSORA RECEPCIÓ<br>AL 24/11/21|2021-11500<br>30/11/2021|Registrada|2021<br>02<br>920<br>21500|AD:220210013326|9,39||||9,39|
+|F/2021/3393<br>01/12/2021|B61402855<br>COPIES FOT<br>20/09/21 AL 1|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>OC.I IMP. EL ROURE<br>7/11/21|2021-11499<br>30/11/2021|Registrada|2021<br>17<br>241<br>21500|AD:220210001148|475,64||||475,64|
+|F/2021/3394|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2021-11498|Registrada|2021<br>12<br>9290<br>21500<br>2021<br>12<br>9290<br>21500|AD:220210001148<br>AD:220210016117|38,24<br>308,41||||346,65|
+|01/12/2021|COPIES IMPR<br>LES PERSON<br>17/11/21|ESSORA SERVEIS A<br>ES DEL 19/09/21 AL|30/11/2021|||||||||
+|F/2021/3395|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2021-11497|Registrada|2021<br>02<br>920<br>21500<br>2021<br>02<br>920<br>21500|AD:220210013326<br>AD:220210016118|125,81<br>108,94||||234,75|
+|01/12/2021|COPIES IMPR<br>DEL 20/09/21|ESSORA TERRITORI<br>AL 18/11/21|30/11/2021|||||||||
+|F/2021/3396|49092977Y|MUÑOZ NAVARRO,<br>ANTONIO JOSE|2021/978|Registrada|2021<br>02<br>920<br>22699||5,46||2021<br>20001<br>% Descuento:<br>Base Imponible:|0,68<br>4,51<br>15,00|5,46|
+|01/12/2021|HONORARIS|REGITRE PROPIETAT|30/11/2021|||||||||
+|F/2021/3401|B61235107|MACOPOL|2100217|Registrada|2021<br>18<br>451<br>22199||178,78||||178,78|
+|01/12/2021|MATERIAL B|RIGADA|30/11/2021|||||||||
+|F/2021/3403|A28833218|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>|P 2021/P/23|Registrada|2021<br>06<br>171<br>22716|AD:220210001709|24.549,18||||24.549,18|
+|01/12/2021|MANT.ZONES<br>2021|S.A.<br>VERDES NOVEMBRE|30/11/2021|||||||||
+
+<!-- pàgina 31 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 31** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3405<br>01/12/2021|A39016464<br>RECOLLIDA E|SERVICIOS SEMAT,<br>S.A.<br>XTRA DILLUNS|D 2021/D/102<br>30/11/2021|Registrada|2021<br>06<br>1621<br>22700|AD:220210000030|149,00||||149,00|
+|F/2021/3407|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2021/D/97|Registrada|2021<br>06<br>163<br>22700|AD:220210000029|32.409,21||||32.409,21|
+|01/12/2021|NETEJA VIÀR|IA NOVEMBRE 2021|30/11/2021|||||||||
+|F/2021/3408<br>01/12/2021|A39016464<br>RECOLLIDA E|SERVICIOS SEMAT,<br>S.A.<br>XTRA DILLUNS|D 2021/D/101<br>30/11/2021|Registrada|2021<br>06<br>1621<br>22700|AD:220210000030|111,75||||111,75|
+|F/2021/3409|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2021/D/100|Registrada|2021<br>06<br>1621<br>22700|AD:220210000030|446,97||||446,97|
+|01/12/2021|RECOLLIDA E|XTRA VOLUMINOSOS|30/11/2021|||||||||
+|F/2021/3410|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2021/D/99|Registrada|2021<br>06<br>1621<br>22700|AD:220210000030|111,75||||111,75|
+|01/12/2021|RECOLLIDA E|XTRA DILLUNS|30/11/2021|||||||||
+|F/2021/3411|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2021/D/98|Registrada|2021<br>06<br>1621<br>22700|AD:220210000030|149,00||||149,00|
+|01/12/2021|RECOLLIDA E|XTRA DILLUNS|30/11/2021|||||||||
+|F/2021/3413|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|204084|Registrada|2021<br>18<br>451<br>22199||26,02||||26,02|
+|01/12/2021|MATERIAL PE<br>CALDERS|RSIANA PERE|30/11/2021|||||||||
+|F/2021/3414|G65643405|TALLER D'ART,<br>CULTURA I CREACIÓ,<br>SL|4102|Registrada|2021<br>10<br>337<br>22609|AD:220210005319|2.328,72||||2.328,72|
+|01/12/2021|SERVEI D'INF<br>NOVEMBRE 2|ORMACIÓ JUVENIL<br>021|01/12/2021|||||||||
+|F/2021/3415|G65643405|TALLER D'ART,<br>CULTURA I CREACIÓ,<br>SL|4105|Registrada|2021<br>10<br>337<br>22709|AD:220210013494|4.237,41||||4.237,41|
+|01/12/2021|SERVEI DE D<br>NOVEMBRE 2|INAMITZACIÓ JUVENIL<br>021|01/12/2021|||||||||
+
+<!-- pàgina 32 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full:** 
+
+**32** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3416|39178381C|CABALLE SALAS,<br>ESTEVE - VERD ART<br>AMB FLOR|5190|Registrada|2021<br>18<br>171<br>21001<br>2021<br>18<br>171<br>21001|AD:220210010970<br>AD:220210014356|104,19<br>198,31||||302,50|
+|01/12/2021|MANTENIME<br>NOVEMBRE 2|NT JARDINERIA<br>021|30/11/2021|||||||||
+|F/2021/3417|43527421J|ADAMUZ PASTOR,<br>MONICA|116|Registrada|2021<br>14<br>231<br>22706|AD:220210000554|1.084,14||2021<br>20001<br>% Descuento:<br>Base Imponible:|162,62<br>1.084,14<br>15,00|1.084,14|
+|01/12/2021|SERVEI PSIC<br>FILLS VULNE<br>2021|OLOGIC A LA DONA I<br>RABILITAT NOVEMBRE|30/11/2021|||||||||
+|F/2021/3418|B08338436|JOMAG, SL|0012-2021|Registrada|2021<br>18<br>451<br>20200|AD:220210000072|1.610,44||||1.610,44|
+|01/12/2021|LLOGUER NA<br>MUNICIPAL D|U BRIGADA<br>ESEMBRE 2021|01/12/2021|||||||||
+|F/2021/3419|B58492570|ILBA,S.L.|0400002048|Registrada|2021<br>16<br>231<br>22199||8,65||||8,65|
+|01/12/2021|AJUT SOCIAL|ALIMENTACIÓ|18/11/2021|||||||||
+|F/2021/3420|B58492570|ILBA,S.L.|0400002058|Registrada|2021<br>16<br>231<br>22199|A:220210011519|708,14||||708,14|
+|01/12/2021|AJUT ALIMEN|TS|30/11/2021|||||||||
+|F/2021/3424<br>01/12/2021|B63768550<br>10 PAPERER|HAPPYLUDIC<br>PLAYGROUND AND<br>URBAN EQUIPMENT,<br>S.L.<br>ES VIA PÚBLICA|20212051<br>01/12/2021|Registrada|2021<br>18<br>1530<br>22199|AD:220210014880|1.064,80||||1.064,80|
+|F/2021/3426<br>01/12/2021|B65970485<br>SERVEI DE C<br>-NOVEMBRE|DIMO EXPRES, S.L. -<br>UNIPOST, SERVICIO<br>POSTAL GLOBAL<br>ORRESPONDENCIA<br>2021-|94<br>01/12/2021|Registrada|2021<br>02<br>920<br>22201|AD:220210001769|9,68||||9,68|
+
+<!-- pàgina 33 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 33** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3427<br>01/12/2021|Q0801175A<br>RENOVACIÓ|Consorci Administració<br>Oberta Cat<br>TARGETES IDCAT|A 38258<br>01/12/2021|Registrada|2021<br>02<br>920<br>22699||140,97||||140,97|
+|F/2021/3428|38839333S|ROIG RAIG, LAURA|401200012|Registrada|2021<br>11<br>3262<br>22707|AD:220210009968|437,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|65,63<br>437,50<br>15,00|437,50|
+|01/12/2021|ORIENTACIÓ<br>SESIONS NO|I ASSESORAMENT TIC<br>VEMBRE 2021|01/12/2021|||||||||
+|F/2021/3429<br>02/12/2021|P5800007F<br>SAD OCTUBR|CONSELL COMARCAL<br>DEL VALLES<br>OCCIDENTAL<br>E 2021|409/2021<br>01/12/2021|Registrada|2021<br>16<br>231<br>46500|AD:220210001420|5.370,34||||5.370,34|
+|F/2021/3432|V61343505|PUNT VERD SERVEIS<br>S.A.T. CAT|1 021276|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|536,25||||536,25|
+|02/12/2021|BIODEGRADA|BLES (PODA NETA)|30/11/2021|||||||||
+|F/2021/3434|B59581827|NEUMATICOS<br>POLINYA, S.L.|A21 2853|Registrada|2021<br>18<br>451<br>21400||15,00||||15,00|
+|02/12/2021|VEHICLE BRI|GADA|30/11/2021|||||||||
+|F/2021/3435|B59581827|NEUMATICOS<br>POLINYA, S.L.|A21 2854|Registrada|2021<br>18<br>451<br>21400||18,00||||18,00|
+|02/12/2021|VEHICLE BRI|GADA|30/11/2021|||||||||
+|F/2021/3436|B59581827|NEUMATICOS<br>POLINYA, S.L.|A21 2855|Registrada|2021<br>16<br>231<br>21400||142,79||||142,79|
+|02/12/2021|REPARACIÓ<br>SOCIALS|VEHICLE SERVEIS|30/11/2021|||||||||
+|F/2021/3437<br>02/12/2021|B63954333<br>HONORARIS<br>FASE DELS S<br>CONSULTOR<br>TALENT, TEC|CLUSTER<br>DEVELOPMENT, SL<br>50% FINALITZACIÓ 1R<br>ERVEIS DE<br>IA DEL PROGRAMA<br>N. I TREBALL|2021-35<br>29/11/2021|Registrada|2021<br>20<br>241<br>22707<br>2021 / 3 / PROMO / 1 / 1|AD:220210011529|21.780,00||||21.780,00|
+
+<!-- pàgina 34 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 34** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3439|AFIA 2005, SL<br>B66406695|FV.2021-245|Registrada|2021<br>15<br>311<br>22709|AD:220210011646|5.287,70||||5.287,70|
+|02/12/2021|INSPECCIÓ ESTABLIMENTS<br>ALIMENTARIS|28/11/2021|||||||||
+|F/2021/3441<br>02/12/2021|DIPUTACIO DE<br>BARCELONA<br>P0800000B<br>LIQUIDACIÓ SERVEI LOCAL<br>TELEASSISTÈNCIA MAIG-AGOST<br>2021|202108426<br>22/10/2021|Registrada|2021<br>16<br>231<br>46100|AD:220210016048|4.679,61||||4.679,61|
+|F/2021/3446|SANTOS JORGE, S.A.<br>A08423048|2021 1206|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|11,37||||11,37|
+|02/12/2021|SERVEI MENSUAL CONTENIDORS<br>DE 7M3 PER LA RECOLLIDA DE<br>RESTES VEGETALS|30/11/2021|||||||||
+|F/2021/3447|IMPREMTA PAGÈS, SL<br>B17207945|415554|Registrada|2021<br>09<br>9230<br>22706|AD:220210014352|1.289,86||||1.289,86|
+|02/12/2021|IMPRESSIÓ PROGRAMES<br>ACTIVITATS DE NADAL I CARTES<br>ALS REIS|30/11/2021|||||||||
+|F/2021/3448|CANALS BOLAÑOS,<br>ALICIA - FERRALI<br>44985198G|210357|Registrada|2021<br>18<br>451<br>22199||307,55||||307,55|
+|02/12/2021|MATERIAL MANTENIMENT CENTRE<br>CIVIC|30/11/2021|||||||||
+|F/2021/3451|CANALS BOLAÑOS,<br>ALICIA - FERRALI<br>44985198G|210401|Registrada|2021<br>18<br>451<br>22199||36,77||||36,77|
+|02/12/2021|MATERIAL MANTENIMENT ESCOLA<br>PERE CALDERS|30/11/2021|||||||||
+|F/2021/3452|CANALS BOLAÑOS,<br>ALICIA - FERRALI<br>44985198G|210402|Registrada|2021<br>18<br>451<br>22199||52,02||||52,02|
+|02/12/2021|MATERIAL MANTENIMENT CAN<br>GAVARRA|30/11/2021|||||||||
+|F/2021/3455<br>02/12/2021|CANALS BOLAÑOS,<br>ALICIA - FERRALI<br>44985198G<br>MATERIAL EDIFICI AJUNTAMENT|210405<br>30/11/2021|Registrada|2021<br>18<br>451<br>22199||5,05||||5,05|
+
+<!-- pàgina 35 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 35** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3460<br>02/12/2021|Q0801175A<br>CERTIFICAT|Consorci Administració<br>Oberta Cat<br>DE SEGELL GESTIONA|A 38431<br>02/12/2021|Registrada|2021<br>02<br>920<br>22699||180,68||||180,68|
+|F/2021/3463<br>03/12/2021|A83052407<br>SERVEI COR|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELÉGRAFOS,S.A.<br>REU NOVEMBRE 2021|4003261115<br>30/11/2021|Registrada|2021<br>02<br>920<br>22201|AD:220210007625|1.042,24||||1.042,24|
+|F/2021/3464<br>03/12/2021|A83052407<br>SERVEI DE C<br>2021|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELÉGRAFOS,S.A.<br>ORREU NOVEMBRE|4003261116<br>30/11/2021|Registrada|2021<br>02<br>920<br>22201|AD:220210007625|38,42||||38,42|
+|F/2021/3467|79276397C|FLO ESTEVE, ANNA<br>Mª|(20) AJ-PL 02/2021|Registrada|2021<br>17<br>241<br>22707<br>2020 / 3 / PROMO / 3 / 1|AD:220210012199|480,00||2021<br>20001<br>% Descuento:<br>Base Imponible:|72,00<br>480,00<br>15,00|480,00|
+|03/12/2021|DOCÈNCIA D<br>-SEL·LECCIÓ|EL TALLER<br>PERSONAL EN GRUP-|02/12/2021|||||||||
+|F/2021/3469|B63211643|MARCTECNIC<br>POLINYA, S. L.|09534|Registrada|2021<br>02<br>920<br>22000||9,55||||9,55|
+|03/12/2021|MATERIAL O|FICINA|02/12/2021|||||||||
+|F/2021/3472|B63211643|MARCTECNIC<br>POLINYA, S. L.|09538|Registrada|2021<br>15<br>313<br>22710||26,60||||26,60|
+|03/12/2021|MATERIAL FE<br>MASCOTES|STA DE LES|02/12/2021|||||||||
+|F/2021/3473|B63211643|MARCTECNIC<br>POLINYA, S. L.|09539|Registrada|2021<br>02<br>920<br>62501||494,16||||494,16|
+|03/12/2021|TAULA I CAL|AIXERA DPT COMPRES|02/12/2021|||||||||
+|F/2021/3475|B60741923|AFIS - Corredoria<br>d'assegurances|20210068|Registrada|2021<br>02<br>920<br>22400|AD:220210007388|1.150,00||||1.150,00|
+|03/12/2021|SERVEI ASS<br>ASSEG. DEL<br>10/03/2021|ESOR I MEDIACIÓ<br>10/12/2021 AL|01/12/2021|||||||||
+
+<!-- pàgina 36 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 36** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3476|B60741923|AFIS - Corredoria<br>d'assegurances|20210066|Registrada|2021<br>20<br>430<br>22606|AD:220210015971|459,64||||459,64|
+|03/12/2021|SUSPENSIÓ<br>MERCAT DE|D'ESPECTACLES)<br>NADAL 2021|29/11/2021|||||||||
+|F/2021/3479|B63211643|MARCTECNIC<br>POLINYA, S. L.|09535|Registrada|2021<br>21<br>337<br>22199||35,17||||35,17|
+|03/12/2021|MATERIAL E<br>GRAN|DIFICI ROURE - GENT|02/12/2021|||||||||
+|F/2021/3480|B63211643|MARCTECNIC<br>POLINYA, S. L.|09536|Registrada|2021<br>02<br>920<br>22000||45,51||||45,51|
+|03/12/2021|COMPRA MA|TERIAL OFICINA|02/12/2021|||||||||
+|F/2021/3481<br>03/12/2021|G08171407<br>ASSEG. VEHI<br>DE 17-11-202|FIATC MUTUA DE<br>SEGUROS Y<br>REASEGUROS<br>CLE BANC ALIMENTS<br>1 FINS 17-11-2022|APS 000028686<br>03/12/2021|Registrada|2021<br>02<br>920<br>22400|AD:220210001872|420,00||||420,00|
+|F/2021/3490|A62247879|EDEN SPRINGS<br>ESPAÑA, SAU|75 75/04339617|Registrada|2021<br>02<br>920<br>22105|AD:220210014384|176,63||||396,00|
+||||||2021<br>02<br>920<br>22105|AD:220210016127|9,16|||||
+||||||2021<br>12<br>9290<br>22105|AD:220210016124|48,05|||||
+||||||2021<br>17<br>241<br>22105|AD:220210001751|18,91|||||
+||||||2021<br>17<br>241<br>22105|AD:220210016123|5,11|||||
+||||||2021<br>20<br>430<br>22105|AD:220210014385|72,07|||||
+||||||2021<br>11<br>3231<br>22105|AD:220210014382|66,07|||||
+|07/12/2021|SUBMINISTR<br>2021-|E AIGUA -NOVEMBRE|30/11/2021|||||||||
+
+<!-- pàgina 37 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 37** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3491|A08510364|MARCIL, SA|12105501|Registrada|2021<br>01<br>912<br>22601|AD:220210015085|5.863,26||||6.044,28|
+||||||2021<br>01<br>912<br>22601|AD:220210016122|181,02|||||
+|07/12/2021|LOTS DE NA|DAL ANY 2021|07/12/2021|||||||||
+|F/2021/3492|B84070937|DISA PENINSULA,<br>S.L.U.|EUROSHELL 840397517|<br>Registrada|2021<br>16<br>231<br>22103||91,92||||91,92|
+|08/12/2021|BENZINA VE<br>SOCIALS NO|HICLE SERVEIS<br>VEMBRE 2021|30/11/2021|||||||||
+|F/2021/3496<br>08/12/2021|34743252G<br>SERVEI ANIM|VILAPLANA DE JUAN,<br>SUSANNA - CENTRE<br>VETERINARI<br>SANLLEHY<br>ALS|17/4T<br>07/12/2021|Registrada|2021<br>15<br>313<br>22710||549,46||2021<br>20001<br>% Descuento:<br>Base Imponible:|68,75<br>458,35<br>15,00|549,46|
+|F/2021/3498|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>SA|21 015937|Registrada|2021<br>11<br>3231<br>21500||2,73||||2,73|
+|08/12/2021|CÒPIES IMPR<br>BRESSOL NO|..<br>ESSORES ESCOLES<br>VEMBRE 2021|30/11/2021|||||||||
+|F/2021/3499|36569709P|ALONSO REPRESA,<br>JOSE|FR/037|Registrada|2021<br>17<br>241<br>22707<br>2020 / 3 / PROMO / 3 / 1|AD:220210012198|560,00||2021<br>20001<br>% Descuento:<br>Base Imponible:|84,00<br>560,00<br>15,00|560,00|
+|09/12/2021|INTRODUCCI|Ó A LINKEDIN 22/11/21|09/11/2021|||||||||
+|F/2021/3504<br>09/12/2021|Q0801485D<br>CARNET JOV<br>JOVENTUT  P|AGENCIA CATALANA<br>DE LA JOVENTUT<br>-GENERALITAT DE<br>CATALUNYA-<br>E GENERALITAT<br>ROJECTE 18|80/186<br>03/12/2021|Registrada|2021<br>10<br>337<br>22609|AD:220210014418|847,70||||847,70|
+|F/2021/3505<br>10/12/2021|A25027145<br>TONER HP M|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>FP M479DW|21C1 042294<br>15/11/2021|Registrada|2021<br>02<br>920<br>22002||398,94||||398,94|
+
+<!-- pàgina 38 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full:** 
+
+**38** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3510|HELP-GUAU<br>B62788021|A 21380|Registrada|2021<br>15<br>313<br>22710|AD:220210013481|1.629,23||||1.641,61|
+|||||2021<br>15<br>313<br>22710|AD:220210016186|12,38|||||
+|10/12/2021|RECOLLIDA I ESTADA ANIMALS<br>NOVEMBRE 2021|30/11/2021|||||||||
+|F/2021/3516|CEIB<br>B65252074|21-2344|Registrada|2021<br>02<br>221<br>16200|AD:220210009038|800,00||||800,00|
+|10/12/2021|FORMACIÓ AULES<br>MULTISENSORIAL PERSONAL<br>ESCOLES BRESSOL|30/09/2021|||||||||
+|F/2021/3517<br>10/12/2021|DIPUTACIO DE<br>BARCELONA<br>P0800000B<br>LIQUIDACIÓ SERVEI LOCAL<br>TELASSISTÈNCIA<br>SETEMBRE-DESEMBRE 2021|202109489<br>07/12/2021|Registrada|2021<br>16<br>231<br>46100|AD:220210016048|4.958,48||||4.958,48|
+|F/2021/3518|ABAST SYSTEMS, SA<br>B59104612|21010238|Registrada|2021<br>17<br>241<br>64800|AD:220210005827|245,68||||245,68|
+|10/12/2021|ARRENDAMENT 16 ORDINADORS<br>PER AL CFA. EL ROURE QUOTA<br>3/48 -DESEMBRE 2021-|10/12/2021|||||||||
+|F/2021/3519<br>10/12/2021|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA<br>A82850611<br>DESINSECTACIÓ, DESRATITZACIÓ I<br>CONTROL PLAGUES DESEMBRE<br>2021|21FA118769<br>10/12/2021|Registrada|2021<br>15<br>311<br>22709|AD:220210013386|1.531,42||||1.531,42|
+|F/2021/3520|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA<br>A82850611|21FA118770|Registrada|2021<br>15<br>311<br>22709|AD:220210013386|63,98|13,44|||77,42|
+|10/12/2021|DESINSECTACIÓ, DESRATITZACIÓ<br>CAN GAVARRA DESEMBRE 2021|10/12/2021|||||||||
+|F/2021/3522|PUIGFEL, SAU<br>A08135139|14361A FA2105073|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|153,57||||153,57|
+|10/12/2021|TRACTAMENT RUNA NETA<br>DEIXALLERIA|30/11/2021|||||||||
+
+<!-- pàgina 39 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 39** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3523|B17763467|TANATORI DE<br>MASCOTES 2021, S.L.|4862|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|4,40||||4,40|
+|10/12/2021|INCINERACIÓ|COL·LECTIVA CONILL|30/11/2021|||||||||
+|F/2021/3524<br>10/12/2021|S5800004C<br>TAXA PUBLIC<br>BASES SUBV<br>ADAPTAT|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ACIÓ ANUNCI SOBRE<br>ENCIÓ TRANSPORT|A/20210013525<br>09/12/2021|Registrada|2021<br>02<br>920<br>22603||218,40||2021<br>40004|218,40|218,40|
+|F/2021/3588<br>13/12/2021|B65466997<br>SERVEIS D'A|COMERCIA GLOBAL<br>PAYMENTS ENTIDAD<br>DE PAGO, S.L.<br>DQUIRENCIA 11/2021|08975MD 4700853<br>10/12/2021|Registrada|2021<br>02<br>920<br>22699||38,04||2021<br>40004|38,04|38,04|
+|F/2021/3590|B12528543|VALLAS & TOILETS<br>SLU|10 1021003718|Registrada|2021<br>21<br>337<br>22611|AD:220210016087|260,15||||260,15|
+|13/12/2021|LLOGUER W<br>ZAMBOMBÀ|C'S PORTÀTILS XI<br>NADAL GENT GRAN|13/12/2021|||||||||
+|F/2021/3594|44188140B|PUIGBÓ MARTORELL,<br>ORIOL - ESTUDI DAW|190|Registrada|2021<br>10<br>337<br>22602|AD:220210015960|574,75||2021<br>20001<br>% Descuento:<br>Base Imponible:|71,25<br>475,00<br>15,00|574,75|
+|13/12/2021|DISSENY DÍP<br>DE NADAL JO|TIC PROGRAMACIÓ<br>VE 2021|13/12/2021|||||||||
+|F/2021/3607|U66332040|RICOH, SISTEMAS<br>UTE|24636|Registrada|2021<br>02<br>920<br>64800|AD:220210014931|115,11||||131,96|
+||||||2021<br>02<br>920<br>35800|AD:220210014932|16,85|||||
+|13/12/2021|ARRENDAME<br>FOTOCOPIAD<br>DESEMBRE 2|NT FINANCER<br>ORA RECEPCIÓ AJ.<br>021|13/12/2021|||||||||
+|F/2021/3610|A50878842|AULOCE, S.A. (<br>ESPUBLICO )|2021 202118803|Registrada|2021<br>02<br>920<br>21900|AD:220210004367|5.445,00||||5.445,00|
+|13/12/2021|SERVEIS TEC<br>SERVEI DE M<br>2021|NOLOGIA GESTIONA:<br>ILLORA CONTINUA|09/12/2021|||||||||
+
+<!-- pàgina 40 -->
+
+**15/12/2021 Número relació: F/2021/22 Full: 40** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+|337.775,95<br>**Totals . . . . . . . .**|198,96|1.339,04|337.974,91|
+|---|---|---|---|
+
+
+POLINYA , 
+
+15 de  Desembre de 2021
+
+<!-- pàgina 41 -->
+
+**15/12/2021 Número relació: F/2021/22 Full: 41** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2021|01|912|22601|DESPESES DIVERSES|1|6.044,28|
+|2021|02|221|16200|FORMACIO I PERFECCIONAMENT PERSONAL|1|800,00|
+|2021|02|920|21500|MANTENIMENT MOBILIARI I ESTRIS|6|747,07|
+|2021|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|3|6.133,75|
+|2021|02|920|22000|MATERIAL D'OFICINA|2|55,06|
+|2021|02|920|22002|MATERIAL INFORMÀTIC NO INVENTARIABLE|4|821,88|
+|2021|02|920|22105|PRODUCTES ALIMENTARIS|1|185,79|
+|2021|02|920|22200|SERVEIS DE TELECOMUNICACIONS|2|2.162,16|
+|2021|02|920|22201|COMUNICACIONS POSTALS|3|1.090,34|
+|2021|02|920|22203|COMUNICACIONS INFORMÀTIQUES|1|198,44|
+|2021|02|920|22400|PRIMES ASSEGURANCES|2|1.570,00|
+|2021|02|920|22603|PUBLICACIÓ DIARIS OFICIALS|2|436,80|
+|2021|02|920|22699|DESPESES DIVERSES|4|365,15|
+|2021|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|5|171,15|
+|2021|02|920|62501|MOBILIARI I ESTRIS|1|494,16|
+|2021|02|920|62601|EQUIPS PER A PROCESSOS D'INFORMACIO|2|20.781,30|
+|2021|02|920|63200|EDIFICIS I ALTRES CONSTRUCCIONS -EDIFICI AJUNTAMENT-|1|2.855,72|
+|2021|02|920|64800|QUOTES ARRENDAMENTS FINANCERS|6|1.532,85|
+|2021|03|130|22200|SERVEIS DE TELECOMUNICACIONS|2|140,53|
+|2021|04|150|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|659,45|
+|2021|04|150|22200|SERVEIS DE TELECOMUNICACIONS|1|161,74|
+|2021|04|150|22706|ESTUDIS, PROJECTES I ALTRES TREBALLS TÈCNICS URBANISME|1|1.210,00|
+|2021|05|1530|61000|INVERSIONS EN VIA PÚBLICA|1|14.428,52|
+|2021|05|1530|63300|MAQUINARIA, INSTAL.LACIONS I ESTRIS|1|5.445,00|
+|2021|06|1530|62501|MOBILIARI I ESTRIS|3|13.194,09|
+|2021|06|1621|22700|RECOLLIDA DE RESIDUS|5|968,47|
+|2021|06|1623|22700|TRACTAMENT DE RESIDUS|4|705,59|
+|2021|06|163|22700|NETEJA VIÀRIA|1|32.409,21|
+|2021|06|171|22709|MANTENIMENT JOCS INFANTILS|1|1.469,69|
+|2021|06|171|22716|MANTENIMENT JARDINERIA|1|24.549,18|
+|2021|06|3230|22700|NETEJA ESCOLES PÚBLIQUES|2|26.738,89|
+|2021|06|3231|22700|NETEJA ESCOLES BRESSOL MUNICIPALS||8.182,39|
+|2021|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS|1|70,79|
+|2021|06|3321|22700|NETEJA BIBLIOTECA|1|792,49|
+
+<!-- pàgina 42 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 42** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+|2021|06|333|22700|NETEJA EQUIPAMENTS CULTURA||783,01|
+|---|---|---|---|---|---|---|
+|2021|06|337|22700|NETEJA CASAL DE JOVES||1.044,79|
+|2021|06|342|22707|MANTENIMENT ZONA ESPORTIVA|1|15.449,86|
+|2021|06|342|22713|CLIMATITZACIÓ EQUIPAMENTS ESPORTIUS|1|242,90|
+|2021|06|430|22700|NETEJA CENTRE DE EMPRESES CAN GAVARRA|1|987,40|
+|2021|06|451|22700|NETEJA MAGATZEM BRIGADA||414,75|
+|2021|06|920|22700|NETEJA EDIFICIS MUNICIPALS|3|4.490,79|
+|2021|06|9290|22700|NETEJA LOCAL D'ÀREA ATENCIÓ A LES PERSONES||626,86|
+|2021|06|9290|22713|CLIMATITZACIÓ LOCAL ÀREA ATENCIÓ A LES PERSONES|1|24,44|
+|2021|06|9293|22700|NETEJA EQUIPAMENT EL ROURE|1|2.774,96|
+|2021|06|9293|22713|CLIMATITZACIÓ EQUIPAMENT EL ROURE|1|133,79|
+|2021|07|170|22200|SERVEIS DE TELECOMUNICACIONS|1|35,42|
+|2021|07|1722|22610|ACTUACIONS PREVENCIÓ DE RESIDUS|1|955,90|
+|2021|08|3321|22203|Informàtiques.|1|23,96|
+|2021|08|333|22199|ALTRES SUBMINISTRAMENTS|1|165,39|
+|2021|08|338|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|1.797,13|
+|2021|09|9230|22706|CAMPANYES DE COMUNICACIÓ|1|1.289,86|
+|2021|09|9232|22602|BUTLLETÍ, AGENDA I ALTRES PUBLIC MUNICIPALS -TRANSPARÈNCIA-|3|2.295,44|
+|2021|09|9232|22706|TREBALLS REALITZATS PER ALTRES EMPRESES -Fotògraf-|3|907,50|
+|2021|10|337|20500|LLOGUER DE MOBILIARI I ESTRIS|1|34,53|
+|2021|10|337|22200|SERVEIS DE TELECOMUNICACIONS|1|217,83|
+|2021|10|337|22602|DESPESES DIVERSES|1|574,75|
+|2021|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|2|3.176,42|
+|2021|10|337|22709|SERVEI  DINAMITZACIÓ ESPAI JOVE|1|4.237,41|
+|2021|11|3230|22200|SERVEIS DE TELECOMUNICACIONS|2|140,83|
+|2021|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|1|2,73|
+|2021|11|3231|22105|PRODUCTES ALIMENTARIS|1|66,07|
+|2021|11|3231|22200|SERVEIS DE TELECOMUNICACIONS|2|80,27|
+|2021|11|3261|22300|TRANSPORT BÒBILA|2|1.205,78|
+|2021|11|3262|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|2|962,64|
+|2021|12|9290|21500|MANTENIMENT MOBILIARI I ESTRIS|1|346,65|
+|2021|12|9290|22105|PRODUCTES ALIMENTARIS|1|48,05|
+|2021|12|9290|22200|SERVEIS DE TELECOMUNICACIONS|2|313,72|
+|2021|12|9293|22200|SERVEIS DE TELECOMUNICACIONS|2|205,04|
+|2021|13|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|1|139,88|
+|2021|13|342|22200|SERVEIS DE TELECOMUNICACIONS|2|160,93|
+|2021|13|342|22203|COMUNICACIONS INFORMÀTIQUES EQUIPAMENTS ESPORTIUS||11,98|
+|2021|13|342|62501|MOBILIARI I ESTRIS ESPORTS|1|1.415,36|
+|2021|14|231|22608|PROGRAMA DE LA DONA|1|1.130,00|
+
+<!-- pàgina 43 -->
+
+**15/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/22** 
+
+**Full: 43** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021 
+
+|2021|14|231|22706|SERVEIS ATENCIÓ A LA DONA|1|1.084,14|
+|---|---|---|---|---|---|---|
+|2021|15|311|22709|ACTUACIONS SALUT I CONSUM|9|12.220,24|
+|2021|15|313|22710|ACTUACIONS BENESTAR ANIMAL|7|3.986,96|
+|2021|16|231|21400|MANTENIMENT VEHICLES|1|142,79|
+|2021|16|231|22103|SUBMINISTRAMENT COMBUSTIBLE|1|91,92|
+|2021|16|231|22199|ALTRES SUBMINISTRAMENTS|2|716,79|
+|2021|16|231|46100|A DIPUTACIONS, CONSELLS O CABILDOS INSULARS (teleassistència|2|9.638,09|
+|2021|16|231|46500|TRANSFERENCIES A COMARQUES (AT.DOMICILIÀRIA I EAIA)|2|10.663,45|
+|2021|17|241|21500|MANTENIMENT MOBILIARI I ESTRIS|1|475,64|
+|2021|17|241|22105|Productes alimentosos.|1|24,02|
+|2021|17|241|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|2|1.040,00|
+|2021|17|241|64800|QUOTES ARRENDAMENT FINANCER ORDINADORS|1|245,68|
+|2021|18|1530|22199|ALTRES SUBMINISTRAMENTS|4|3.692,23|
+|2021|18|1622|22100|SUMINISTRAMENT ENERGIA ELÈCTRICA DEIXALLERIA|1|75,16|
+|2021|18|1622|22200|SERVEIS DE TELECOMUNICACIONS DEIXALLERIA|1|120,88|
+|2021|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|68|17.369,48|
+|2021|18|171|21001|MANTENIMENT ZONES VERDES|2|881,49|
+|2021|18|231|22102|Gas.|1|21,63|
+|2021|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|1|279,74|
+|2021|18|3230|22100|SUB. ENERGIA ELÈCTRICA ESCOLES PÚBLIQUES|3|1.837,58|
+|2021|18|3230|22102|SUB. GAS ESCOLES PÚBLIQUES|2|141,26|
+|2021|18|3231|22100|SUB. ENERGIA ELÈCTRICA ESCOLES BRESSOL MUNICIPALS|5|2.383,53|
+|2021|18|3231|22102|SUB. GAS ESCOLES BRESSOL MUNICIPALS|2|303,34|
+|2021|18|3321|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA BIBLIOTECA|2|147,57|
+|2021|18|333|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENTS CULTURALS|3|589,69|
+|2021|18|333|22102|SUBMINISTRAMENT GAS EQUIPAMENTS CULTURALS|1|497,21|
+|2021|18|337|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA CASAL DE JOVES|3|565,34|
+|2021|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|1|272,25|
+|2021|18|342|22100|SUMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAM,ENTS ESPORTIUS|3|874,15|
+|2021|18|342|22102|SUBMINISTRAMENT GAS EQUIPAMENTS ESPORTIUS|2|325,62|
+|2021|18|430|21200|MANTENIMENT CAN GAVARRA|2|732,85|
+|2021|18|451|20200|LLOGUER D'EDIFICIS I ALTRES CONSTRUCCIONS|1|1.610,44|
+|2021|18|451|21400|MANTENIMENT VEHICLES|2|33,00|
+|2021|18|451|22100|SUBMINISTRAMENT ELECTRIC MAGATZEM BRIGADA|1|102,75|
+|2021|18|451|22104|SUBMINISTRAMENT VESTUARI|2|1.687,19|
+|2021|18|451|22106|PRODUCTES FARMACEUTICS I MATERIAL SANITARI|1|362,76|
+|2021|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|13|4.403,86|
+|2021|18|451|22200|SERVEIS DE TELECOMUNICACIONS|1|166,98|
+|2021|18|459|22199|ALTRES SUBMINISTRAMENTS|1|229,90|
+
+<!-- pàgina 44 -->
+
+**15/12/2021** 
+
+
+**Número relació: F/2021/22** 
+
+**Full: 44** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+|||||FACTURES APROVACIÓ FACTURES DECRET DESEMBRE 2021|||
+|---|---|---|---|---|---|---|
+|2021|18|920|21200|MANTENIMENT EDIFICI AJUNTAMENT I ALTRES|1|2.159,85|
+|2021|18|920|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI AJUNTAMENT I ALTRE|2|749,45|
+|2021|18|9290|22100|SUBMIN.ENERGIA ELÈCTRICA LOCAL SERVEIS A LES PERSONES|1|142,37|
+|2021|18|9293|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI "EL ROURE"|2|1.197,82|
+|2021|20|241|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|21.780,00|
+|2021|20|430|21500|MANTENIMENT MOBILIARI I ESTRIS|2|163,87|
+|2021|20|430|22105|PRODUCTES ALIMENTARIS|1|72,07|
+|2021|20|430|22200|SERVEIS DE TELECOMUNICACIONS|2|186,82|
+|2021|20|430|22203|COMUNICACIONS INFORMATIQUES|2|201,71|
+|2021|20|430|22606|DINAMITZACIÓ COMERCIAL|1|459,64|
+|2021|20|430|22608|ALTRES DESPESES PROMOCIÓ ECONÒMICA|1|3.025,00|
+|2021|20|430|22701|SEGURETAT|1|258,75|
+|2021|20|430|22709|PROJECTES AMERC|1|143,00|
+|2021|21|337|22199|ALTRES SUBMINISTRAMENTS|1|35,17|
+|2021|21|337|22200|SERVEIS DE TELECOMUNICACIONS|1|15,73|
+|2021|21|337|22611|ACTIVITATS GENT GRAN|2|660,15|
+
+
+POLINYA , 15 de  Desembre de 2021
+
+<!-- pàgina 45 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3135<br>11/11/2021|B59549071<br>REPARACIÓ<br>LOCAL ACCI<br>SOCIALS|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>AIRE CONDICIONAT<br>Ó CIUTADANA I DRETS|182110167<br>11/10/2021|Registrada|2021<br>18<br>9290<br>21200||108,34||||108,34|
+|F/2021/3136<br>11/11/2021|B59549071<br>REPARACIÓ<br>SERVEIS A L|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>AIRE CONDICIONAT<br>ES PERSONES|182110168<br>11/10/2021|Registrada|2021<br>18<br>9290<br>21200||30,95||||30,95|
+|F/2021/3147<br>12/11/2021|B64076482<br>PREVENCIÓ<br>2021|QUIRÓN<br>PREVENCIÓN SLU<br>TÈCNICA NOVEMBRE|0121352019<br>01/11/2021|Registrada|2021<br>02<br>920<br>22706|AD:220210001419|399,97||||399,97|
+|F/2021/3279|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|273-DB|Registrada|2021<br>18<br>3230<br>21200||912,82||||912,82|
+|16/11/2021|FEINES DE J<br>L'ESCOLA RO|ARDINERIA EN<br>SER CAPDEVILA|31/10/2021|||||||||
+|F/2021/3280|B63700884|EXCATRANS<br>MARTINEZ, SL|1091|Registrada|2021<br>18<br>1530<br>21000||261,36||||261,36|
+|16/11/2021|HORES BOB<br>ARROSEGAM<br>PER PLUGES|CAT C.TRAMUNTANA /<br>ENTS DE TERRES<br>|30/10/2021|||||||||
+|F/2021/3296|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|21C1 042614|Registrada|2021<br>17<br>241<br>21900<br>2021<br>20<br>430<br>21900|AD:220210014259<br>AD:220210014259|892,98<br>496,10||||1.389,08|
+|18/11/2021|LLICÈNCIES<br>EQUIPS DE F<br>I CAN GAVAR|DEEP FREEZE PELS<br>ORMACIÓ DEL ROURE<br>RA|16/11/2021|||||||||
+|F/2021/3300<br>18/11/2021|44985198G<br>MATERIAL C|CANALS BOLAÑOS,<br>ALICIA - FERRALI<br>ASAL GENT GRAN|210347<br>30/10/2021|Registrada|2021<br>21<br>337<br>22199||31,68||||31,68|
+
+<!-- pàgina 46 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3306|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210353|Registrada|2021<br>18<br>451<br>22199||61,20||||61,20|
+|18/11/2021|MATERIAL M<br>AJ.|ANTENIMENT EDIFICI|30/10/2021|||||||||
+|F/2021/3307|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210354|Registrada|2021<br>13<br>342<br>22199||3,19||||3,19|
+|18/11/2021|MATERIAL ES|PORTS|30/10/2021|||||||||
+|F/2021/3309|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210356|Registrada|2021<br>18<br>451<br>22199||3,74||||3,74|
+|19/11/2021|MATERIAL M<br>AJ.|ANTENIMENT EDIFICI|30/10/2021|||||||||
+|F/2021/3313<br>20/11/2021|B58715863<br>MATERIAL C|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>ULTURA|121003586<br>19/11/2021|Registrada|2021<br>08<br>333<br>22199||292,65||||292,65|
+|F/2021/3316<br>20/11/2021|G66436064<br>MATRÍCULA<br>AJUNTAMEN<br>VI EDICIÓ|ASSOCIACIO<br>CATALANA DE<br>MUNICIPIS I<br>COMARQUES<br>FORMACIÓ PERSONAL<br>T - CONTRACTACIÓ -|P 2021/P/93<br>19/11/2021|Registrada|2021<br>02<br>221<br>16200||800,00||||800,00|
+|F/2021/3327|A28791069|KONE<br>ELEVADORES,S.A.|0960362553|Registrada|2021<br>18<br>3230<br>21200||169,40||||169,40|
+|23/11/2021|INSPECCIÓ P<br>ESCOLA ROS|ERIÒDICA ACENSOR<br>ER CAPDEVILA|22/11/2021|||||||||
+|F/2021/3328|A28791069|KONE<br>ELEVADORES,S.A.|0960362554|Registrada|2021<br>18<br>3231<br>21200||169,40||||169,40|
+|23/11/2021|GESTIÓ DE C<br>ESCOLA MUN|ONTRACTACIÓ<br>ICIPAL|22/11/2021|||||||||
+|F/2021/3332|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 548|Registrada|2021<br>18<br>231<br>21200||72,60||||72,60|
+|23/11/2021|RESETEJAR<br>CADI|TECLAT ALARMA PIS|23/11/2021|||||||||
+
+<!-- pàgina 47 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3333|A08526345|TEMPEL, S.A.|202111 211100135|Registrada|2021<br>18<br>337<br>21300|AD:220200009338|1.790,15||||1.879,08|
+||||||2021<br>18<br>337<br>21300|AD:220210017135|88,93|||||
+|23/11/2021|SUBSTITUCIÓ<br>JOVE|ENLLUMENAT ESPAI|03/11/2021|||||||||
+|F/2021/3335|B64215031|ECOCLIMA VALLÈS,<br>SL|PI-54|Registrada|2021<br>18<br>333<br>21200||471,90||||471,90|
+|25/11/2021|DESMUNTAT<br>SPLIT AL MA<br>CIVIC|GE I REINSTAL·LACIÓ<br>GATZEM CENTRE|24/11/2021|||||||||
+|F/2021/3336|B64215031|ECOCLIMA VALLÈS,<br>SL|PI-55|Registrada|2021<br>18<br>920<br>21200|AD:220210012571|3.430,02||||3.430,02|
+|25/11/2021|CORTINA D'A<br>AJUNTAMEN|IRE HALL ENTRADA<br>T|24/11/2021|||||||||
+|F/2021/3338<br>26/11/2021|Q0801494F<br>MICROCURS<br>AFRONTAR L<br>LGBTI|INSTITUT DE<br>SEGURETAT PÚBLICA<br>DE CATALUNYA<br>SOBRE COM<br>A DISCRIMINACIÓ|1792021 90000000504<br>25/11/2021|Registrada|2021<br>02<br>221<br>16200||84,00||||84,00|
+|F/2021/3340|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|21C1 044359|Registrada|2021<br>02<br>920<br>22002||141,19||||141,19|
+|26/11/2021|MATERIAL IN|FORMATIC|25/11/2021|||||||||
+|F/2021/3353|B61721643|PERES SPORT, SL|Emit- 210574|Registrada|2021<br>03<br>130<br>62501<br>2021 / 2 / POLIC / 1 / 1|AD:220210014949|986,15||||986,15|
+|29/11/2021|CÀMERA SEE<br>ACTIVITAT P|K TÉRMICA<br>OLICIAL|26/11/2021|||||||||
+|F/2021/3360|A08522955|ETRA BONAL, S.A.|21-01542|Registrada|2021<br>18<br>338<br>22717||4.021,66||||4.021,66|
+|30/11/2021|TREBALLS E<br>MAJOR 2021|NLLUMENAT FESTA<br>.|29/11/2021|||||||||
+
+<!-- pàgina 48 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3361|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|210992A00527958|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210001918<br>AD:220210006559|479,34<br>35,46||||520,49|
+||||||2021<br>02<br>920<br>35800|AD:220210017303|5,69|||||
+|30/11/2021|ARRENDAME<br>-NOVEMBRE|NT FINANCER 19 PC'S<br>2021-|29/11/2021|||||||||
+|F/2021/3364|33882885K|MAS TORTAJADA,<br>MARIA CARMEN|e403|Registrada|2021<br>11<br>3231<br>22610||440,00||2021<br>20001<br>% Descuento:<br>Base Imponible:|60,00<br>400,00<br>15,00|440,00|
+|30/11/2021|ACTUACIÓ 18<br>BADABADOC|/11/21 A L'EBM|30/11/2021|||||||||
+|F/2021/3365|A08362741|SERVICIOS JAF, SA|2021V0-3830|Registrada|2021<br>06<br>430<br>22700|AD:220210001904|172,16||||172,16|
+|30/11/2021|AMPLIACIÓ N<br>NOVEMBRE 2|ETEJA CAN GAVARRA<br>021|30/11/2021|||||||||
+|F/2021/3366|A08362741|SERVICIOS JAF, SA|2021V0-3831|Registrada|2021<br>18<br>430<br>21200|AD:220210001897|560,69|117,74|||678,43|
+|30/11/2021|SERVEI NETE<br>GAVARRA NO|JA VIVERS CAN<br>VEMBRE 2021|30/11/2021|||||||||
+|F/2021/3367|A08362741|SERVICIOS JAF, SA|2021V0-3832|Registrada|2021<br>06<br>920<br>22700|AD:220210001902|215,20||||215,20|
+|30/11/2021|SERVEI NETE<br>INFORMATIC|JA LOCAL<br>S -NOVEMBRE 2021-|30/11/2021|||||||||
+|F/2021/3368|A08362741|SERVICIOS JAF, SA|2021V0-3833|Registrada|2021<br>06<br>920<br>22700|AD:220210006622|215,20||||215,20|
+|30/11/2021|SERVEI NETE<br>NOVEMBRE 2|JA JUTJAT DE PAU<br>021|30/11/2021|||||||||
+
+<!-- pàgina 49 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3369|SERVICIOS JAF, SA<br>A08362741|2021V0-3834|Registrada|2021<br>06<br>451<br>22700|AD:220210001907|414,75||||41.324,55|
+|||||2021<br>06<br>920<br>22700|AD:220210001907|3.351,20|||||
+|||||2021<br>06<br>3231<br>22700|AD:220210001907|4.188,17|||||
+|||||2021<br>06<br>3321<br>22700|AD:220210001907|792,49|||||
+|||||2021<br>06<br>337<br>22700|AD:220210001907|1.044,79|||||
+|||||2021<br>06<br>333<br>22700|AD:220210001907|783,01|||||
+|||||2021<br>06<br>9293<br>22700|AD:220210001907|2.774,96|||||
+|||||2021<br>06<br>9290<br>22700|AD:220210001907|626,86|||||
+|||||2021<br>06<br>920<br>22700|AD:220210001907|709,19|||||
+|||||2021<br>06<br>430<br>22700|AD:220210001907|987,40|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|8.828,20|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|8.870,79|||||
+|||||2021<br>06<br>3231<br>22700|AD:220210001907|3.994,22|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|3.958,52|||||
+|30/11/2021|SERVEI NETEJA EDIF. MUNICIPALS<br>-NOVEMBRE 2021-|30/11/2021|||||||||
+|F/2021/3370|SERVICIOS JAF, SA<br>A08362741|2021V0-3835|Registrada|2021<br>06<br>3230<br>22700|AD:220210002767|2.880,53||||5.081,38|
+|||||2021<br>06<br>3230<br>22700|AD:220210002767|2.200,85|||||
+|30/11/2021|SERVEI DE NETEJA EXTRA COVID<br>ESCOLES MUNICIPALS<br>-NOVEMBRE 2021-|30/11/2021|||||||||
+
+<!-- pàgina 50 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3371|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|21C1 044626|Registrada|2021<br>02<br>920<br>22002||277,70||||277,70|
+|30/11/2021|MATERIAL IN|FORMATIC|26/11/2021|||||||||
+|F/2021/3372|B66810771|SALTOKI BARBERÀ,<br>SL|117597|Registrada|2021<br>18<br>451<br>62501|AD:220210012971|968,00||||968,00|
+|30/11/2021|MEDIDOR RE<br>AÏLLAMENT I<br>MEDIDOR RE|SISTÈNCIA<br>CONTINUITAT +<br>SISTÈNCIA TERRA|27/11/2021|||||||||
+|F/2021/3373|B66810771|SALTOKI BARBERÀ,<br>SL|117598|Registrada|2021<br>18<br>451<br>22199||112,34||||112,34|
+|30/11/2021|MATERIAL M<br>ROSER CAPD|ANTENIMENT ESCOLA<br>EVILA|27/11/2021|||||||||
+|F/2021/3374|B66810771|SALTOKI BARBERÀ,<br>SL|117599|Registrada|2021<br>18<br>451<br>22199||136,23||||136,23|
+|30/11/2021|MATERIAL M<br>BADABADOC|ANTENIMENT EBM|27/11/2021|||||||||
+|F/2021/3378|A08123010|DROGUES I PINTURA<br>LA MODERNA, SA|211012638|Registrada|2021<br>18<br>451<br>22199||153,72||||153,72|
+|01/12/2021|MATERIALS B|RIGADA POLICIA|30/11/2021|||||||||
+|F/2021/3379|A80292667|ALD AUTOMOTIVE,<br>S.A.U|183 211130183000288|Registrada|2021<br>03<br>130<br>64800<br>2021<br>03<br>130<br>21400|AD:220210002708<br>AD:220210002708|789,32<br>331,92||||1.356,05|
+||||||2021<br>02<br>920<br>22400|AD:220210002708|234,81|||||
+|01/12/2021|ARRENDAME<br>ATECA NOVE|NT FINANCER SEAT<br>MBRE 2021|30/11/2021|||||||||
+|F/2021/3391<br>01/12/2021|B61402855<br>COPIES POLI|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>CIA LOCAL|2021-11501<br>30/11/2021|Registrada|2021<br>03<br>130<br>21500|AD:220210001148|0,02||||0,02|
+
+<!-- pàgina 51 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3397<br>01/12/2021|PUNT INFORMÀTIC I<br>CREATIU, SL<br>B64161250<br>BORSA 25 HORES ACTUACIONS<br>SOBRE EQUIPS DE<br>COMUNICACIONS I SEGURETAT|G- 2103968<br>30/11/2021|Registrada|2021<br>02<br>920<br>22707|AD:220210010692|1.966,25||||1.966,25|
+|F/2021/3398|MACOPOL<br>B61235107|2100219|Registrada|2021<br>18<br>1532<br>22199|AD:220210014413|1.439,17||||2.721,90|
+|||||2021<br>18<br>1532<br>22199|AD:220210014948|726,00|||||
+|||||2021<br>18<br>1532<br>22199|AD:220210016240|556,73|||||
+|01/12/2021|MATERIAL REPARACIÓ VORERES|30/11/2021|||||||||
+|F/2021/3399|MACOPOL<br>B61235107|2100218|Registrada|2021<br>18<br>451<br>22199||93,47||||93,47|
+|01/12/2021|MATERIAL MANTENIMENT EBM<br>BADABADOC|30/11/2021|||||||||
+|F/2021/3402|COOLTRA MOTOS, SL.<br>B64146632|Emit- 11037054|Registrada|2021<br>03<br>130<br>64800|AD:220210001919|308,92||||672,76|
+|||||2021<br>03<br>130<br>35800|AD:220210001919|33,64|||||
+|||||2021<br>03<br>130<br>21400|AD:220210001919|269,10|||||
+|||||2021<br>02<br>920<br>22400|AD:220210001919|61,10|||||
+|01/12/2021|ARRENDAMENT FINANCER 2<br>MOTOS POLICIA LOCAL<br>-NOVEMBRE 2021- 14/11/2021 A<br>13/12/2021|12/11/2021|||||||||
+|F/2021/3404|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2021/D/95|Registrada|2021<br>06<br>1621<br>22700|AD:220210000030|506,06||||506,06|
+|01/12/2021|AMPLIACIÓ BATERIA RAFAEL<br>ALBERTI/LLUIS COMPANYS<br>-NOVEMBRE 2021-|30/11/2021|||||||||
+
+<!-- pàgina 52 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3406<br>01/12/2021|A39016464<br>RECOLLIDA<br>NOVEMBRE 2|SERVICIOS SEMAT,<br>S.A.<br>DE RESIDUS<br>021|D 2021/D/96<br>30/11/2021|Registrada|2021<br>06<br>1621<br>22700|AD:220210000030|34.560,50||||34.560,50|
+|F/2021/3412|B58779786|CALSI, S.L.|104007209|Registrada|2021<br>08<br>330<br>22199||65,07||||65,07|
+|01/12/2021|MATERIAL C|ULTURA|30/11/2021|||||||||
+|F/2021/3421<br>01/12/2021|B61855789<br>LLOGUER NO<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>VEMBRE MÒDUL<br>T DEIXALLERIA|2607/21<br>30/11/2021|Registrada|2021<br>11<br>3261<br>20800|AD:220210009374|157,30||||157,30|
+|F/2021/3422<br>01/12/2021|B61855789<br>LLOGUER MÒ<br>ESCOLA POL|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>DULS PREFABRICATS<br>INYÀ NOVEMBRE 2021|2606/21<br>30/11/2021|Registrada|2021<br>11<br>3230<br>20800|AD:220210002719|355,74||||355,74|
+|F/2021/3423<br>01/12/2021|B61855789<br>LLOGUER MÒ<br>C/ ESCOLES,|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>DULS PREFABRICATS<br>2 NOVEMBRE 2021|2605/21<br>30/11/2021|Registrada|2021<br>08<br>333<br>20800|AD:220210002718|375,10||||375,10|
+|F/2021/3425<br>01/12/2021|B65700734<br>SERVEI CON<br>ESPORTIVA<br>2021-|SPORTISE CREATIVE<br>SOLUTIONS, SL<br>D. I MANT. ZONA<br>EL TURÓ -NOVEMBRE|21/141<br>30/11/2021|Registrada|2021<br>06<br>342<br>22707|AD:220210004465|15.449,86||||15.449,86|
+|F/2021/3430|B61235107|MACOPOL|2100216|Registrada|2021<br>18<br>459<br>22199||151,25||||151,25|
+|02/12/2021|MATERIAL M<br>MPALS|ANTENIMENT HORTS|30/11/2021|||||||||
+|F/2021/3431<br>02/12/2021|Q0801494F<br>CURS D'ATE|INSTITUT DE<br>SEGURETAT PÚBLICA<br>DE CATALUNYA<br>NCIÓ AL MENOR|1792021 90000000639<br>30/11/2021|Registrada|2021<br>02<br>221<br>16200||300,00||||300,00|
+
+<!-- pàgina 53 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3438<br>02/12/2021|B65505414<br>SERVEI DE D<br>PLACE RIERA|FÈNIX TRANSPORT<br>ISTRIBUCIÓ MARKET<br>DE CALDES|184208<br>30/11/2021|Registrada|2021<br>20<br>430<br>22709<br>2021 / 3 / PROMO / 4 / 1|AD:220210009544|1.263,35||||1.263,35|
+|F/2021/3440|B65001893|DRAGCLIC, S.L.|Factura 1674|Registrada|2021<br>03<br>130<br>21900|AD:220210000075|228,69||||228,69|
+|02/12/2021|MANTENIME<br>GESTIÓ POLI<br>2021|NT INFORMÀRIC DE<br>CIA DRAG DESEMBRE|02/12/2021|||||||||
+|F/2021/3443<br>02/12/2021|A08662553<br>VESTUARI S<br>BRIGADA|CONFECCIONES<br>INDUSTRIALES<br>VALLS, SA<br>UBMINISTRAT|Emit- 2073<br>30/11/2021|Registrada|2021<br>18<br>451<br>22104||478,70||||478,70|
+|F/2021/3444<br>02/12/2021|A08662553<br>CANVI PANT<br>HIVERN BRIG|CONFECCIONES<br>INDUSTRIALES<br>VALLS, SA<br>ALÓ VESTUARI<br>ADA|Emit- 2074<br>30/11/2021|Registrada|2021<br>18<br>451<br>22104||11,74||||11,74|
+|F/2021/3445<br>02/12/2021|A08662553<br>CANVI PANT<br>HIVERN BRIG|CONFECCIONES<br>INDUSTRIALES<br>VALLS, SA<br>ALÓ VESTUARI<br>ADA|Emit- 2075<br>30/11/2021|Registrada|2021<br>18<br>451<br>22104||11,74||||11,74|
+|F/2021/3450|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210400|Registrada|2021<br>18<br>451<br>22199||36,00||||36,00|
+|02/12/2021|MATERIAL M|ANTENIMENT ROURE|30/11/2021|||||||||
+|F/2021/3453|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210403|Registrada|2021<br>18<br>451<br>22199||62,29||||62,29|
+|02/12/2021|MATERIAL M<br>ROSER CAPD|ANTENIMENT ESCOLA<br>EVILA|30/11/2021|||||||||
+
+<!-- pàgina 54 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3454|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210404|Registrada|2021|18<br>451<br>22199||89,07||||89,07|
+|02/12/2021|MATERIAL BR<br>POLINYÀ|IGADA ESCOLA|30/11/2021||||||||||
+|F/2021/3456|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210406|Registrada|2021|18<br>451<br>22199||9,52||||9,52|
+|02/12/2021|MATERIAL BR|IGADA D'OBRES|30/11/2021||||||||||
+|F/2021/3457|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210407|Registrada|2021|10<br>337<br>22199||44,32||||44,32|
+|02/12/2021|MATERIAL C|ASAL DE JOVES|30/11/2021||||||||||
+|F/2021/3458|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210408|Registrada|2021|18<br>451<br>22199||17,04||||17,04|
+|02/12/2021|MATERIAL M<br>RECEPCIÓ A|ANTENIMENT<br>JUNTAMENT|30/11/2021||||||||||
+|F/2021/3459|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|210398|Registrada|2021|18<br>451<br>22199||307,55||||307,55|
+|02/12/2021|MATERIAL M<br>CÍVIC|ANTENIMENT CENTRE|30/11/2021||||||||||
+|F/2021/3461|B66810771|SALTOKI BARBERÀ,<br>SL|119978|Registrada|2021|18<br>451<br>22199||64,31||||64,31|
+|02/12/2021|MATERIAL M<br>BADABADOC|ANTENIMENT EBM|30/11/2021||||||||||
+|F/2021/3462|B66810771|SALTOKI BARBERÀ,<br>SL|119979|Registrada|2021|18<br>451<br>22199||432,84||||432,84|
+|02/12/2021|MATERIAL M<br>BADABADOC|ANTENIMENT EBM|30/11/2021||||||||||
+
+<!-- pàgina 55 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3465|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA|1210314777|Registrada|2021<br>03<br>130<br>64800<br>2021<br>03<br>130<br>21400|AD:220210001920<br>AD:220210001920|433,05<br>197,23||||787,75|
+||||||2021<br>02<br>920<br>22400|AD:220210001920|157,47|||||
+|03/12/2021|ARRENDAME<br>VEHICLE POL<br>-DESEMBRE|NT FINANCER<br>ICIA LOCAL<br>2021-|01/12/2021|||||||||
+|F/2021/3466|33923876A|CANO DE ARRIBAS,<br>JOSEP|42/2021|Registrada|2021<br>09<br>9232<br>22706|AD:220210016098|302,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|03/12/2021|FOTOGRAFIE<br>NADAL 02/12/|S ENCESA LLUMS DE<br>21|03/12/2021|||||||||
+|F/2021/3468|A08721474|PUBLILINEA,S.A.|11|Registrada|2021<br>02<br>920<br>22602||308,55||||308,55|
+|03/12/2021|ANUNCI EL M<br>CATALUNYA|UNDO EDICIO<br>02/12/2021|02/12/2021|||||||||
+|F/2021/3474|G08918773|CLUB DE TIR DE<br>PRECISIÓ TERRASSA|21/23|Registrada|2021<br>03<br>130<br>22699||302,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|47,50<br>250,00<br>19,00|302,50|
+|03/12/2021|CESSIÓ ÚS I<br>TIR 01-12-202|NSTAL·LACIONS DE<br>1 POLICIA LOCAL|02/12/2021|||||||||
+|F/2021/3482|B62175575|SERVEIS VIALS DEL<br>VALLÈS, S.L.U.|2021//213186|Registrada|2021<br>18<br>1530<br>22199||1.572,24||||1.572,24|
+|04/12/2021|SUBMINISTR<br>ABRAÇADOR|AMENT PALS I<br>ES VIA PUBLICA|30/11/2021|||||||||
+|F/2021/3483|B66315235|IROLIA WORLD, S.L.|106001171|Registrada|2021<br>18<br>451<br>22199||215,95||||215,95|
+|04/12/2021|MATERIAL M<br>DEIXALLERIA|ANTENIMENT<br>|30/11/2021|||||||||
+
+<!-- pàgina 56 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3484|B66315235|IROLIA WORLD, S.L.|106001170|Registrada|2021<br>18<br>451<br>22199||60,28||||60,28|
+|04/12/2021|MATERIAL M<br>BADABADOC|ANTENIMENT EBM|30/11/2021|||||||||
+|F/2021/3485<br>04/12/2021|A50040013<br>MANTENIME<br>AJUNTAMEN|INDUSTRIAL DE<br>ELEVACION,S.A.<br>-INELSA-<br>NT ASCENSOR<br>T DESEMBRE 2021|Emit- 21105392<br>01/12/2021|Registrada|2021<br>18<br>920<br>21200|AD:220210009586|108,90||||108,90|
+|F/2021/3487|B65118317|TECNOPILONAS, SCP|TP2101491|Registrada|2021<br>18<br>1530<br>22199||84,94||||84,94|
+|04/12/2021|SUBMINISTR|E DE CLAUS|30/11/2021|||||||||
+|F/2021/3488|39432320Q|LLORENS<br>VANDER-PUT,<br>CARLES ENRIC|2021/632|Registrada|2021<br>05<br>1530<br>61000<br>2018 / 2 / OBRES / 2 / 1|AD:220210006552|2.595,75||2021<br>20001<br>% Descuento:<br>Base Imponible:|321,79<br>2.145,25<br>15,00|2.595,75|
+|04/12/2021|ESTUDI TOP<br>ESPORTIVA|OGRÀFIC ZONA|04/12/2021|||||||||
+|F/2021/3489|47154606Y|CAPEL SANCHEZ,<br>NOEMI|21219N|Registrada|2021<br>10<br>337<br>22602<br>2021<br>10<br>337<br>22602|AD:220210014423<br>AD:220210014424|118,58<br>145,20||||263,78|
+|06/12/2021|100 ADHESIU<br>SALUTACIÓ A<br>PROJECTE 1|S I TARGETONS<br>LCALDE CAIXES<br>8|30/11/2021|||||||||
+|F/2021/3493|B84070937|DISA PENINSULA,<br>S.L.U.|EUROSHELL 840398611|Registrada|2021<br>03<br>130<br>22103|AD:220210001724|413,86||||413,86|
+|08/12/2021|CARBURANT<br>LOCAL NOVE|VEHICLES POLICIA<br>MBRE|30/11/2021|||||||||
+|F/2021/3494|B84070937|DISA PENINSULA,<br>S.L.U.|EUROSHELL 840398636|Registrada|2021<br>18<br>451<br>22103|AD:220210015060|383,33||||383,33|
+|08/12/2021|CARBURANT<br>MPAL|VEHICLES BRIGADA|30/11/2021|||||||||
+
+<!-- pàgina 57 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3495|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|210992A00546802|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210013388<br>AD:220210013388|67,69<br>10,01||||77,70|
+|08/12/2021|ARRENDAME<br>WORKSTATI<br>06/12/2021|NT FINANCER 2<br>ON TERRITORI VTO.|07/12/2021|||||||||
+|F/2021/3497<br>08/12/2021|B59878827<br>INSTAL·LACI|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>Ó DE PANY NOU|VD/AVE1 3001728<br>30/11/2021|Registrada|2021<br>20<br>430<br>22701||220,70||||220,70|
+|F/2021/3500|F62011812|DOBLE VIA (Serveis<br>socioeducatius), SL|EI 2021/EI/88|Registrada|2021<br>21<br>337<br>22611|AD:220210009964|1.323,67||||1.323,67|
+|09/12/2021|ACTIVITATS<br>ROURE|GENT GRAN AL|30/11/2021|||||||||
+|F/2021/3501|B64076482|QUIRÓN<br>PREVENCIÓN SLU|0121370265|Registrada|2021<br>02<br>920<br>22706|AD:220210001419|399,97||||399,97|
+|09/12/2021|PREVENCIÓ<br>2021|TÈCNICA DESEMBRE|01/12/2021|||||||||
+|F/2021/3502|B62975396|SAMCLA-ESIC, SL|872043930|Registrada|2021<br>06<br>171<br>22710|AD:220210001858|142,99||||142,99|
+|09/12/2021|SERVEI MAN<br>-NOVEMBRE|T.XARXA REG<br>2021-|30/11/2021|||||||||
+|F/2021/3503|B65135410|ZENON DIGITAL<br>RADIO, SL.|mit-2154110629 1822|Registrada|2021<br>03<br>130<br>64800<br>2021<br>03<br>130<br>35800|AD:220210001921<br>AD:220210016526|111,59<br>7,94||||125,32|
+||||||2021<br>03<br>130<br>21500|AD:220210016530|4,80|||||
+||||||2021<br>02<br>920<br>22400|AD:220210001921|0,99|||||
+|09/12/2021|ARRENDAME<br>EQUIPS POLI<br>12-12-2021 A|NT FINANCER 6<br>CIA LOCAL DE<br>11-01-2022|06/12/2021|||||||||
+
+<!-- pàgina 58 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3506<br>10/12/2021|52392120Y<br>SERVEI DE G<br>-NOVEMBRE|MUELAS NAVARRETE,<br>RAFAEL - GRUAS<br>SANTA COLOMA<br>RUA POLICIA LOCAL<br>2021-|1 210110<br>30/11/2021|Registrada|2021<br>03<br>130<br>20400|AD:220210000551|568,70||||568,70|
+|F/2021/3507<br>10/12/2021|B62175575<br>SUBMINISTR<br>CÀRREGA I D|SERVEIS VIALS DEL<br>VALLÈS, S.L.U.<br>E DE PLAQUES DE<br>ESCÀRREGA|2021//213195<br>09/12/2021|Registrada|2021<br>18<br>1530<br>22199||604,19||||604,19|
+|F/2021/3508|B64161250|PUNT INFORMÀTIC I<br>CREATIU, SL|G- 2104022|Registrada|2021<br>02<br>920<br>22203||183,92||||183,92|
+|10/12/2021|WIRELESS L|AN|09/12/2021|||||||||
+|F/2021/3509|B17207945|IMPREMTA PAGÈS, SL|415615|Registrada|2021<br>09<br>9232<br>22602|AD:220210001152|1.040,00||||1.040,00|
+|10/12/2021|IMPRESSIÓ R<br>NOVEMBRE|EVISTA MUNICIPAL<br>2021|07/12/2021|||||||||
+|F/2021/3512<br>10/12/2021|39033390K<br>REPARACIÓ<br>PETANCA|MOLINER LÓPEZ,<br>FERRAN - FUSTERIA<br>FERRAN<br>FUSTERÍA LOCAL|21/23<br>02/12/2021|Registrada|2021<br>18<br>342<br>21200|AD:220210014887|1.064,80||||1.064,80|
+|F/2021/3513|A61868147|FOMENT DEL<br>RECICLATGE, S.A.|7111051159|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|120,73||||120,73|
+|10/12/2021|RECICLATGE||30/11/2021|||||||||
+|F/2021/3514|B61644415|SERVEIS ELÈCTRICS<br>DIDA, SL|21157|Registrada|2021<br>18<br>1530<br>22199|AD:220210014951|1.185,80||||1.185,80|
+|10/12/2021|PASSACABL<br>PUBLICA|ES CONNEXIONS VIA|30/11/2021|||||||||
+|F/2021/3515|B64686439|SPORT AQUA<br>POLINYA, S.L.|25/2021|Registrada|2021<br>21<br>337<br>22611|AD:220210009962|1.819,84||||1.819,84|
+|10/12/2021|TALLER ACTI<br>GRAN NOVE|VITAT FÍSICA GENT<br>MBRE 2021|30/11/2021|||||||||
+
+<!-- pàgina 59 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3521<br>10/12/2021|53031376T<br>CLASSES SP<br>GRAN DIMAR|CEREZO AVILA,<br>MARTA - ACADÈMIA<br>WELCOME<br>EAKING CASAL GENT<br>TS|24/2021<br>30/11/2021|Registrada|2021<br>21<br>337<br>22611|AD:220210009963|160,00||||160,00|
+|F/2021/3525<br>10/12/2021|G08546665<br>MANTENIME<br>/BANC BEDE|INSTITUT DE<br>TECNOLOGIA DE LA<br>CONSTRUCCIÓ DE<br>CATALUNYA-ITEC<br>NT PRESSUPOSTOS<br>C (ANUAL)|202105243<br>10/12/2021|Registrada|2021<br>04<br>150<br>21900||671,55||||671,55|
+|F/2021/3526|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|210992A00550987|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210001924<br>AD:220210001924|95,15<br>5,40||||100,55|
+|11/12/2021|ARRENDAME<br>TERRITORI -|NTFINNCER 3 PC'S<br>NOVEMBRE 2021-|10/12/2021|||||||||
+|F/2021/3527|A82018474|TELEFONICA DE<br>ESPAÑA|60LARR001635|Registrada|2021<br>08<br>333<br>22203<br>2021<br>10<br>337<br>22203|A:220210014354<br>A:220210014354|9,68<br>19,63||||47,01|
+||||||2021<br>02<br>920<br>22203|A:220210015056|17,70|||||
+|11/12/2021|CONSUM RE<br>-NOVEMBRE|STA DE DADES LOT 3<br>2021-|10/12/2021|||||||||
+|F/2021/3528|A81948077|ENDESA<br>ENERGIA,S.A.|0791 PMR101N0421356|Registrada|2021<br>18<br>342<br>22102|D:220210006325|468,31||||468,31|
+|12/12/2021|CONSUM GA<br>DEL 06-10-20|S CAMP DE FUTBOL<br>21 AL 05-11-2021|26/11/2021|||||||||
+|F/2021/3529|A81948077|ENDESA<br>ENERGIA,S.A.|0793 PMR101N0421354|Registrada|2021<br>18<br>3231<br>22102|D:220210006325|600,37||||600,37|
+|12/12/2021|CONSUM GA<br>DEL 06-10-20|S EBM LA GINESTA<br>21 AL 05-11-2021|26/11/2021|||||||||
+
+<!-- pàgina 60 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3530<br>12/12/2021|A81948077<br>CONSUM GA<br>05-10-2021 A|ENDESA<br>ENERGIA,S.A.<br>S PERE CALDERS DEL<br>L 05-11-2021|0863 PMR101N0421355<br>26/11/2021|Registrada|2021<br>18<br>3230<br>22102|AD:220210010033|379,69||||379,69|
+|F/2021/3531|A81948077|ENDESA<br>ENERGIA,S.A.|0430 PMR101N0421966|Registrada|2021<br>18<br>9293<br>22102|D:220210006325|19,88||||19,88|
+|12/12/2021|CONSUM GA<br>30-09-2021 A|S EL ROURE DE<br>L 24-11-2021|29/11/2021|||||||||
+|F/2021/3532|A81948077|ENDESA<br>ENERGIA,S.A.|0021 PMR101N0428413|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|30,06||||30,06|
+|12/12/2021|CONSUM EN<br>30-0-2021 AL|LL.PÚBLIC DEL<br>29-11-2021|02/12/2021|||||||||
+|F/2021/3533|A81948077|ENDESA<br>ENERGIA,S.A.|0601 PMR101N0434413|Registrada|2021<br>18<br>3231<br>22102|D:220210006325|148,95||||148,95|
+|12/12/2021|CONSUM GA<br>DEL 30-09-20|S EBM BADABADOC<br>21 AL 26-11-2021|03/12/2021|||||||||
+|F/2021/3534|A81948077|ENDESA<br>ENERGIA,S.A.|0464 PMR101N0449226|Registrada|2021<br>18<br>333<br>22102|D:220210006325|46,46||||46,46|
+|12/12/2021|CONSUM GA<br>30-09-2021 A|S CENTRE CIVIC DEL<br>L 01-12-2021|10/12/2021|||||||||
+|F/2021/3535|A81948077|ENDESA<br>ENERGIA,S.A.|0595 PMR108N0072154|Registrada|2021<br>18<br>3231<br>22102|D:220210006325|4,59||||4,59|
+|12/12/2021|CONSUM GA<br>DEL 28-09-20|S EBM BADABADOC<br>21 AL 30-09-2021|02/12/2021|||||||||
+|F/2021/3536|A81948077|ENDESA<br>ENERGIA,S.A.|0426 PMR108N0071615|Registrada|2021<br>18<br>9293<br>22102|D:220210006325|13,37||||13,37|
+|12/12/2021|CONSUM GA<br>23-09-2021 A|S EL ROURE DE<br>L 30-09-2021|26/11/2021|||||||||
+|F/2021/3537|A81948077|ENDESA<br>ENERGIA,S.A.|0986 PNR101N0315759|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|1.019,57||||1.019,57|
+|12/12/2021|CONSUM EN<br>31-07-2021 A|LL.PÚBLIC DEL<br>L 31-08-2021|25/11/2021|||||||||
+
+<!-- pàgina 61 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3538<br>12/12/2021|A81948077<br>CONSUM EN<br>31-08-2021 A|ENDESA<br>ENERGIA,S.A.<br>LL.PUBLIC DEL<br>L 30-09-2021|0990 PNR101N0318704<br>30/11/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|838,82||||838,82|
+|F/2021/3539|A81948077|ENDESA<br>ENERGIA,S.A.|1008 PNR101N0319908|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|551,58||||551,58|
+|12/12/2021|CONSUM EN<br>30-09-2021 A|LL. PÚBLIC DEL<br>L 31-10-2021|01/12/2021|||||||||
+|F/2021/3540|A81948077|ENDESA<br>ENERGIA,S.A.|1016 PNR101N0326365|Registrada|2021<br>18<br>451<br>22100|AD:220210006549|157,19||||157,19|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL. NAU BRIGADA DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3541|A81948077|ENDESA<br>ENERGIA,S.A.|0840 PNR101N0327463|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|75,71||||75,71|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3542|A81948077|ENDESA<br>ENERGIA,S.A.|0844 PNR101N0327465|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|90,37||||90,37|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3543|A81948077|ENDESA<br>ENERGIA,S.A.|0821 PNR101N0327469|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|33,44||||33,44|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3544|A81948077|ENDESA<br>ENERGIA,S.A.|0855 PNR101N0327467|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|21,00||||21,00|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3545|A81948077|ENDESA<br>ENERGIA,S.A.|0855 PNR101N0327470|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|122,22||||122,22|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+
+<!-- pàgina 62 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3546<br>12/12/2021|A81948077<br>CONSUM EN<br>DEL 31-10-20|ENDESA<br>ENERGIA,S.A.<br>LL. ESCOLA POLINYÀ<br>21 AL 30-11-2021|1027 PNR101N0326366<br>03/12/2021|Registrada|2021<br>18<br>3230<br>22100|AD:220210006549|1.059,06||||1.059,06|
+|F/2021/3547|A81948077|ENDESA<br>ENERGIA,S.A.|0831 PNR101N0327464|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|40,06||||40,06|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3548|A81948077|ENDESA<br>ENERGIA,S.A.|0840 PNR101N0327466|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|89,44||||89,44|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3549|A81948077|ENDESA<br>ENERGIA,S.A.|0671 PNR101N0327472|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|340,04||||340,04|
+|12/12/2021|CONSUM EN<br>30-09-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3550|A81948077|ENDESA<br>ENERGIA,S.A.|0840 PNR101N0327471|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|77,96||||77,96|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3551|A81948077|ENDESA<br>ENERGIA,S.A.|0821 PNR101N0332650|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|229,69||||229,69|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|07/12/2021|||||||||
+|F/2021/3552|A81948077|ENDESA<br>ENERGIA,S.A.|0306 PNR101N0331417|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|424,24||||424,24|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|07/12/2021|||||||||
+|F/2021/3553|A81948077|ENDESA<br>ENERGIA,S.A.|0840 PNR101N0332638|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|80,25||||80,25|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|07/12/2021|||||||||
+
+<!-- pàgina 63 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 19** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3554|A81948077|ENDESA<br>ENERGIA,S.A.|0821 PNR101N0332633|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|16,49||||16,49|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|07/12/2021|||||||||
+|F/2021/3555<br>12/12/2021|A81948077<br>CONSUM EN<br>31-10-2021 A|ENDESA<br>ENERGIA,S.A.<br>LL.PBLIC DEL<br>L 30-11-2021|0836 PNR101N0332636<br>07/12/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|82,67||||82,67|
+|F/2021/3556|A81948077|ENDESA<br>ENERGIA,S.A.|0568 PNR101N0337862|Registrada|2021<br>18<br>920<br>22100|AD:220210006549|229,36||||229,36|
+|12/12/2021|CONSUM EN<br>DEL 04-10-20|LL. LOCAL C/PIRINEOS<br>21 AL 05-12-2021|10/12/2021|||||||||
+|F/2021/3557|A81948077|ENDESA<br>ENERGIA,S.A.|0948 PNR101N0337612|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|35,96||||35,96|
+|12/12/2021|CONSUM EN<br>03-10-2021 A|LL.PUBLIC DEL<br>L 02-12-2021|10/12/2021|||||||||
+|F/2021/3558|A81948077|ENDESA<br>ENERGIA,S.A.|1200 PPR101N0136337|Registrada|2021<br>18<br>3230<br>22100|AD:220210006549|905,77||||905,77|
+|12/12/2021|CONSUM ELE<br>CALDERS DE<br>30-11-2021|CTRIC PERE<br>L 31-10-2021 AL|02/12/2021|||||||||
+|F/2021/3559|A81948077|ENDESA<br>ENERGIA,S.A.|1231 PPR101N0130772|Registrada|2021<br>18<br>3231<br>22100|AD:220210006549|367,51||||367,51|
+|12/12/2021|CONSUM ELE<br>BADABADOC<br>31-10-2021|CTRIC EBM<br>DEL 30-09-2021 AL|15/11/2021|||||||||
+|F/2021/3560|A81948077|ENDESA<br>ENERGIA,S.A.|1227 PPR101N0130170|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|516,80||||516,80|
+|12/12/2021|CONSUM ELE<br>AL 30-09-202|CTRIC DEL 31-08-2021<br>1|12/11/2021|||||||||
+|F/2021/3561|A81948077|ENDESA<br>ENERGIA,S.A.|1271 PPR101N0137703|Registrada|2021<br>18<br>3321<br>22100|AD:220210007369|113,50||||113,50|
+|12/12/2021|CONSUM ELE<br>DEL 31-10-20|CTRIC BLIBLIOTECA<br>21 AL 30-11-2021|03/12/2021|||||||||
+
+<!-- pàgina 64 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 20** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3562<br>12/12/2021|A81948077<br>CONSUM EN<br>31-10-2021 A|ENDESA<br>ENERGIA,S.A.<br>LL.PUBLIC DEL<br>L 30-11-2021|1343 PPR101N0140170<br>07/12/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|300,76||||300,76|
+|F/2021/3563<br>12/12/2021|A81948077<br>CONSUM ELE<br>FUTBOL DEL<br>30-11-2021|ENDESA<br>ENERGIA,S.A.<br>CTRIC CAMP DE<br>31-10-2021 AL|1250 PPR101N0137706<br>03/12/2021|Registrada|2021<br>18<br>342<br>22100|AD:220210006549|377,12||||377,12|
+|F/2021/3564<br>12/12/2021|A81948077<br>CONSUM ELE<br>FUTBOL DEL<br>30-11-2021|ENDESA<br>ENERGIA,S.A.<br>CTRIC CAMP DE<br>31-10-2021 AL|1343 PPR101N0137673<br>03/12/2021|Registrada|2021<br>18<br>342<br>22100|AD:220210006549|586,37||||586,37|
+|F/2021/3565<br>12/12/2021|A81948077<br>CONSUM EN<br>31-10-2021 A|ENDESA<br>ENERGIA,S.A.<br>LL.PUBLIC DEL<br>L 30-11-2021|1212 PPR101N0140175<br>07/12/2021|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|231,12||||231,12|
+|F/2021/3566|A81948077|ENDESA<br>ENERGIA,S.A.|1212 PPR101N0138626|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|139,77||||139,77|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3567|A81948077|ENDESA<br>ENERGIA,S.A.|1273 PPR101N0138627|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|228,77||||228,77|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|03/12/2021|||||||||
+|F/2021/3568|A81948077|ENDESA<br>ENERGIA,S.A.|1246 PPR101N0140174|Registrada|2021<br>18<br>3231<br>22100|AD:220210006549|441,76||||441,76|
+|12/12/2021|CONSUM ELE<br>BADABADOC<br>30-11-2021|CTRIC EBM<br>DEL 31-10-2021 AL|07/12/2021|||||||||
+
+<!-- pàgina 65 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 21** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3569<br>12/12/2021|A81948077<br>CONSUM EL<br>DEL 31-10-20|ENDESA<br>ENERGIA,S.A.<br>ECTRIC EBM GINESTA<br>21 AL 30-11-2021|1265 PPR101N0137704<br>03/12/2021|Registrada|2021<br>18<br>3231<br>22100|AD:220210006549|370,68||||370,68|
+|F/2021/3570<br>12/12/2021|A81948077<br>CONSUM EL<br>AJUNTAMEN<br>30-11-2021|ENDESA<br>ENERGIA,S.A.<br>ECTRIC EDIFICI<br>T DEL 31-10-2021 AL|1231 PPR101N0140172<br>07/12/2021|Registrada|2021<br>18<br>920<br>22100|AD:220210006549|891,98||||891,98|
+|F/2021/3571<br>12/12/2021|A81948077<br>CONSUM EL<br>JOVES DEL 3<br>30-11-2021|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CASAL DE<br>1-10-2021 AL|1231 PPR101N0140171<br>07/12/2021|Registrada|2021<br>18<br>337<br>22100|AD:220210006549|180,21||||180,21|
+|F/2021/3572|A81948077|ENDESA<br>ENERGIA,S.A.|1271 PPR101N0140169|Registrada|2021<br>18<br>3230<br>22100|AD:220210006549|868,02||||868,02|
+|12/12/2021|CONSUM EL<br>CAPDEVILA D<br>30-11-2021|ECTRIC ROSER<br>EL 31-10-2021 AL|07/12/2021|||||||||
+|F/2021/3573|A81948077|ENDESA<br>ENERGIA,S.A.|1227 PPR101N0141276|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|163,08||||163,08|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|07/12/2021|||||||||
+|F/2021/3574|A81948077|ENDESA<br>ENERGIA,S.A.|1362 PPR101N0140173|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|237,72||||237,72|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|07/12/2021|||||||||
+|F/2021/3575|A81948077|ENDESA<br>ENERGIA,S.A.|1271 PPR101N0141275|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|194,04||||194,04|
+|12/12/2021|CONSUM EN<br>31-10-2021 A|LL.PUBLIC DEL<br>L 30-11-2021|07/12/2021|||||||||
+
+<!-- pàgina 66 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 22** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3576<br>12/12/2021|A81948077<br>CONSUM GA<br>30-09-2021 AL|ENDESA<br>ENERGIA,S.A.<br>S PIS SOCIAL DEL<br>01-12-2021|0058 PPR101N0141947<br>09/12/2021|Registrada|2021<br>18<br>231<br>22102||29,28||||29,28|
+|F/2021/3577|A81948077|ENDESA<br>ENERGIA,S.A.|1212 PPR101N0141277|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|103,67||||103,67|
+|12/12/2021|CONSUM EN<br>31-10-2021 AL|LL.PUBLIC DEL<br>30-11-2021|07/12/2021|||||||||
+|F/2021/3578|A81948077|ENDESA<br>ENERGIA,S.A.|0616 P0Z101Y0432066|Registrada|2021<br>18<br>3231<br>22102|D:220210006325|135,56||||135,56|
+|12/12/2021|CONSUM GA<br>DEL 28/05/20|S EBM BADABADOC<br>21 AL 26/07/2021|10/12/2021|||||||||
+|F/2021/3579|A81948077|ENDESA<br>ENERGIA,S.A.|0635 P0Z101Y0432087|Registrada|2021<br>18<br>3231<br>22102|D:220210006325|147,02||||147,02|
+|12/12/2021|CONSUM GA<br>DEL 26-07-20|S EBM BADABADOC<br>21 AL 28-09-2021|10/12/2021|||||||||
+|F/2021/3580|A81948077|ENDESA<br>ENERGIA,S.A.|0066 PLR101N0435655|Registrada|2021<br>18<br>165<br>22100|AD:220210006549|24,82||||24,82|
+|12/12/2021|CONSUM EN<br>07-09-2021 AL|LL.PUBLIC DEL<br>08-11-2021|12/11/2021|||||||||
+|F/2021/3581|A81948077|ENDESA<br>ENERGIA,S.A.|1511 PPR101N0140775|Registrada|2021<br>18<br>333<br>22100|AD:220210006549|244,53||||244,53|
+|12/12/2021|CONSUM ELE<br>DEL 31-10-20|CTRIC CENTRE CIVIC<br>21 AL 30-11-2021|07/12/2021|||||||||
+|F/2021/3582|B66810771|SALTOKI BARBERÀ,<br>SL|122633|Registrada|2021<br>18<br>451<br>22199||187,27||||187,27|
+|12/12/2021|MATERIAL M<br>BADABADOC|ANTENIMENT EBM|11/12/2021|||||||||
+|F/2021/3583|B66810771|SALTOKI BARBERÀ,<br>SL|122634|Registrada|2021<br>18<br>451<br>22199||25,65||||25,65|
+|12/12/2021|MATERIAL M<br>BADABADOC|ANTENIMENT EBM|11/12/2021|||||||||
+
+<!-- pàgina 67 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 23** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3584|B66810771|SALTOKI BARBERÀ,<br>SL|122635|Registrada|2021<br>18<br>451<br>22199||251,81||||251,81|
+|12/12/2021|MATERIAL M<br>RECEPCIÓ A|ANTENIMENT<br>JUNTAMENT|11/12/2021|||||||||
+|F/2021/3585|B66810771|SALTOKI BARBERÀ,<br>SL|122636|Registrada|2021<br>18<br>451<br>22199||35,59||||35,59|
+|12/12/2021|MATERIAL M<br>GINESTA|ANTENIMENT EBM|11/12/2021|||||||||
+|F/2021/3586|B66810771|SALTOKI BARBERÀ,<br>SL|122637|Registrada|2021<br>18<br>451<br>22199||91,04||||91,04|
+|12/12/2021|MATERIAL M<br>AJUNTAMEN|ANTENIMENT<br>T|11/12/2021|||||||||
+|F/2021/3587|B66810771|SALTOKI BARBERÀ,<br>SL|122638|Registrada|2021<br>18<br>338<br>22199|AD:220210017168|384,72||||384,72|
+|12/12/2021|MATERIAL EL<br>LLÚCIA|ÈCTRIC FIRA SANTA|11/12/2021|||||||||
+|F/2021/3589|E64745896|MARSAL SOLER<br>ANGEL I CIA, CB|01 355|Registrada|2021<br>16<br>231<br>20200|AD:220210017355|649,00||||649,00|
+|13/12/2021|LLOGUER PIS<br>CADÍ, 10, 3º1ª<br>-GENER 2022|SOCIAL CARRER<br>+ TAXA RESIDUS<br>-|13/12/2021|||||||||
+|F/2021/3591<br>13/12/2021|B62175575<br>SUBMINISTR<br>VIA PUBLICA|SERVEIS VIALS DEL<br>VALLÈS, S.L.U.<br>AMENT DE MIRALLS|2021//213226<br>13/12/2021|Registrada|2021<br>18<br>1530<br>22199||282,16||||282,16|
+|F/2021/3592<br>13/12/2021|B66790759<br>DISSENY 3 L|EXTEND YOUR<br>BRAND<br>ONES 25N|21/0241<br>09/12/2021|Registrada|2021<br>09<br>9230<br>22706|AD:220210014350|1.183,38||||1.183,38|
+
+<!-- pàgina 68 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**24** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3593|44188140B|PUIGBÓ MARTORELL,<br>ORIOL - ESTUDI DAW|189|Registrada|2021<br>09<br>9230<br>22706|AD:220210014351|840,95||2021<br>20001<br>% Descuento:<br>Base Imponible:|104,25<br>695,00<br>15,00|840,95|
+|13/12/2021|CREACIÓ PR<br>SOBRE I CAR<br>POLINYÀ|OGRAMA DE NADAL,<br>TA DE REIS DE|13/12/2021|||||||||
+|F/2021/3595|A08362741|SERVICIOS JAF, SA|2021V0-4169|Registrada|2021<br>06<br>430<br>22700|AD:220210001904|172,16||||172,16|
+|13/12/2021|AMPLIACIÓ N<br>DESEMBRE 2|ETEJA CAN GAVARRA<br>021|13/12/2021|||||||||
+|F/2021/3596|A08362741|SERVICIOS JAF, SA|2021V0-4170|Registrada|2021<br>18<br>430<br>21200|AD:220210017309|560,69|117,74|||678,43|
+|13/12/2021|SERVEI NETE<br>GAVARRA DE|JA VIVERS CAN<br>SEMBRE 2021|13/12/2021|||||||||
+|F/2021/3597|A08362741|SERVICIOS JAF, SA|2021V0-4171|Registrada|2021<br>06<br>920<br>22700|AD:220210001902|215,20||||215,20|
+|13/12/2021|SERVEI NETE<br>INFORMATIC|JA LOCAL SERVEIS<br>S DESEMBRE 2021|13/12/2021|||||||||
+|F/2021/3598|A08362741|SERVICIOS JAF, SA|2021V0-4172|Registrada|2021<br>06<br>920<br>22700|AD:220210001902|215,20||||215,20|
+|13/12/2021|SERVEI NETE<br>PAU DESEMB|JA LOCAL JUTJAT DE<br>RE 2021|13/12/2021|||||||||
+|F/2021/3599|A08362741|SERVICIOS JAF, SA|2021V0-4173|Registrada|2021<br>06<br>3230<br>22700|AD:220210002767|5.081,38||||5.081,38|
+|13/12/2021|SERVEI DE N<br>MUNICIPALS|ETEJA ESCOLES<br>DESEMBRE 2021|13/12/2021|||||||||
+
+<!-- pàgina 69 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 25** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3600|SERVICIOS JAF, SA<br>A08362741|2021V0-4174|Registrada|2021<br>06<br>451<br>22700|AD:220210001907|414,75||||41.324,55|
+|||||2021<br>06<br>920<br>22700|AD:220210001907|3.351,20|||||
+|||||2021<br>06<br>3231<br>22700|AD:220210001907|4.188,17|||||
+|||||2021<br>06<br>3321<br>22700|AD:220210001907|792,49|||||
+|||||2021<br>06<br>337<br>22700|AD:220210001907|1.044,79|||||
+|||||2021<br>06<br>333<br>22700|AD:220210001907|783,01|||||
+|||||2021<br>06<br>9293<br>22700|AD:220210001907|2.774,96|||||
+|||||2021<br>06<br>9290<br>22700|AD:220210001907|626,86|||||
+|||||2021<br>06<br>920<br>22700|AD:220210001907|709,19|||||
+|||||2021<br>06<br>430<br>22700|AD:220210001907|987,40|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|8.828,20|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|127,77|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|8.743,02|||||
+|||||2021<br>06<br>3231<br>22700|AD:220210001907|3.994,22|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|3.004,77|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210001907|953,75|||||
+|13/12/2021|SERVEI NETEJA EDIF. MUNICIPALS<br>-DESEMBRE 2021-|13/12/2021|||||||||
+
+<!-- pàgina 70 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 26** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3601|SERVICIOS JAF, SA<br>A08362741|2021V0-4175|Registrada|2021<br>06<br>451<br>22700|AD:220210002737|65,49||||6.524,93|
+|||||2021<br>06<br>920<br>22700|AD:220210002737|529,15|||||
+|||||2021<br>06<br>3231<br>22700|AD:220210002737|661,28|||||
+|||||2021<br>06<br>3321<br>22700|AD:220210002737|125,13|||||
+|||||2021<br>06<br>337<br>22700|AD:220210002737|164,98|||||
+|||||2021<br>06<br>333<br>22700|AD:220210002737|123,64|||||
+|||||2021<br>06<br>9293<br>22700|AD:220210002737|438,14|||||
+|||||2021<br>06<br>9290<br>22700|AD:220210002737|98,99|||||
+|||||2021<br>06<br>920<br>22700|AD:220210002737|111,99|||||
+|||||2021<br>06<br>430<br>22700|AD:220210002737|155,91|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210002737|1.393,92|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210002737|1.400,63|||||
+|||||2021<br>06<br>3231<br>22700|AD:220210002737|630,68|||||
+|||||2021<br>06<br>3230<br>22700|AD:220210002737|625,00|||||
+|13/12/2021|5% SERVEI NETEJA<br>EDIF.MUNICIPALS -DESEMBRE<br>2021-|13/12/2021|||||||||
+|F/2021/3602|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>B62945365|279-DB|Registrada|2021<br>18<br>171<br>21001|AD:220210013047|165,50|34,76|||200,26|
+|13/12/2021|MANTENIMENT ZONES VERDES<br>CAN GAVARRA NOVEMBRE 2021|30/11/2021|||||||||
+
+<!-- pàgina 71 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 27** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3603<br>13/12/2021|B62945365<br>MANTENIME<br>CAN ROVIRA|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>NT ZONES VERDES<br>NOVEMBRE 2021|280-DB<br>30/11/2021|Registrada|2021<br>06<br>171<br>22716|AD:220210012534|2.297,69||||2.297,69|
+|F/2021/3604|U66332040|RICOH, SISTEMAS<br>UTE|24591|Registrada|2021<br>11<br>3231<br>21500||27,77||||27,77|
+|13/12/2021|CÒPIES IMPR<br>BADABADOC|ESSORA EBM<br>NOVEMBRE 2021|13/12/2021|||||||||
+|F/2021/3605|U66332040|RICOH, SISTEMAS<br>UTE|24601|Registrada|2021<br>03<br>130<br>21500||82,52||||82,52|
+|13/12/2021|CÒPIES IMPR<br>LOCAL NOVE|ESSORA POLICIA<br>MBRE 2021|13/12/2021|||||||||
+|F/2021/3606|U66332040|RICOH, SISTEMAS<br>UTE|24635|Registrada|2021<br>11<br>3231<br>64800|AD:220210017223|66,20||||76,12|
+||||||2021<br>11<br>3231<br>64800|AD:220210017224|0,20|||||
+||||||2021<br>11<br>3231<br>35800|AD:220210014928|9,72|||||
+|13/12/2021|ARRENDAME<br>FOTOCOPIAD<br>DESEMBRE 2|NT FINANCER<br>ORA BADABADOC<br>021|13/12/2021|||||||||
+|F/2021/3608|U66332040|RICOH, SISTEMAS<br>UTE|24637|Registrada|2021<br>11<br>3231<br>64800<br>2021<br>11<br>3231<br>35800|AD:220210015061<br>AD:220210014929|66,40<br>9,72||||76,12|
+|13/12/2021|ARRENDAME<br>FOTOCOPIAD<br>DESEMBRE 2|NT FINANCER<br>ORA GINESTA<br>021|13/12/2021|||||||||
+
+<!-- pàgina 72 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**28** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3609|U66332040|RICOH, SISTEMAS<br>UTE|24638|Registrada|2021|03<br>130<br>64800|AD:220210014935|37,99||||43,55|
+||||||2021|03<br>130<br>35800|AD:220210015059|5,55|||||
+||||||2021|03<br>130<br>35800|AD:220210017161|0,01|||||
+|13/12/2021|ARRENDAME<br>FOTOCOPIAD<br>DESEMBRE 2|NT FINANCER<br>ORA POLICIA<br>021|13/12/2021||||||||||
+|F/2021/3611|A82018474|TELEFONICA DE<br>ESPAÑA|60LARR002064|Registrada|2021|08<br>333<br>22203|A:220210014354|63,25||||334,11|
+||||||2021|10<br>337<br>22203|A:220210014354|55,39|||||
+||||||2021|03<br>130<br>22203|A:220210014360|57,48|||||
+||||||2021|02<br>920<br>22203|A:220210015056|57,63|||||
+||||||2021|13<br>342<br>22203|A:220210012555|42,76|||||
+||||||2021|18<br>451<br>22203|A:220210014354|57,60|||||
+|13/12/2021|CONSUM DA<br>-NOVEMBRE|DES LOT 3<br>2021-|13/12/2021||||||||||
+|F/2021/3612<br>10/12/2021|53031376T<br>CLASSES AN<br>NOVEMBRE|CEREZO AVILA,<br>MARTA - ACADÈMIA<br>WELCOME<br>GLÉS MES DE<br>CFA ROURE|23/2021<br>30/11/2021|Registrada|2021|11<br>3262<br>22707|AD:220210009966|1.290,00||||1.290,00|
+|F/2021/3613|38080770S|PUERTAS OCAÑA,<br>CARMEN - BAILALO<br>STUDIO|20211001|Registrada|2021|21<br>337<br>22611|AD:220210009965|508,20||||508,20|
+|03/12/2021|CLASSES DE<br>OCTUBRE 20|BALL AL ROURE<br>21|31/10/2021||||||||||
+
+<!-- pàgina 73 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**29** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3614<br>03/12/2021|38080770S<br>CLASSES DE<br>NOVEMBRE 2|PUERTAS OCAÑA,<br>CARMEN - BAILALO<br>STUDIO<br>BALL AL ROURE<br>021|20211101<br>30/11/2021|Registrada|2021<br>21<br>337<br>22611|AD:220210009965|617,10||||617,10|
+|F/2021/3615|33923876A|CANO DE ARRIBAS,<br>JOSEP|43/2021|Registrada|2021<br>09<br>9232<br>22706|AD:220210016098|302,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|14/12/2021|FOTOGRAFIE<br>12/12/2021|S FIRA DE NADAL|14/12/2021|||||||||
+|F/2021/3616|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182120607|Registrada|2021<br>06<br>9293<br>22713<br>2021<br>06<br>9290<br>22713|AD:220210015598<br>AD:220210015598|133,79<br>24,44||||471,92|
+||||||2021<br>06<br>342<br>22713|AD:220210015598|242,90|||||
+||||||2021<br>06<br>3231<br>22713|AD:220210015598|70,79|||||
+|14/12/2021|MANTENIME<br>AAPP, GINES<br>FUTBOL) NO|NT CLIMA (EL ROURE,<br>TA Y CAMP DE<br>VEMBRE 2021|30/11/2021|||||||||
+|F/2021/3617|B64654478|SO I LLUM JOAN<br>CARLES, SLU|Emit- 3423|Registrada|2021<br>21<br>337<br>22611|AD:220210016084|1.573,00||||1.573,00|
+|14/12/2021|LLOGUER MA<br>ZAMBOMBÀ|TERIAL DE SO<br>GENT GRAN|14/12/2021|||||||||
+|F/2021/3618<br>14/12/2021|52585892A<br>LLOGUER PI<br>4º1ª -GENER|MARTIN LLAMAS,<br>MARIA JESUS<br>S SOCIAL C/ROMANÍ, 2,<br>2022-|44<br>14/12/2021|Registrada|2021<br>16<br>231<br>20200|AD:220210017356|650,00||||650,00|
+|F/2021/3619|75382544K|LISBONA MILLAN,<br>CARMEN|14|Registrada|2021<br>02<br>920<br>20200|AD:220210017354|445,28||2021<br>20001<br>% Descuento:<br>Base Imponible:|69,92<br>368,00<br>19,00|445,28|
+|14/12/2021|LLOGUER LO<br>-GENER 2022|CAL JUTJAT DE PAU<br>-|14/12/2021|||||||||
+
+<!-- pàgina 74 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 30** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3620<br>15/12/2021|B58715863<br>MATERIAL VI|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>A PUBLICA|121003945<br>15/12/2021|Registrada|2021<br>18<br>1530<br>22199||629,20||||629,20|
+|F/2021/3621<br>15/12/2021|B58715863<br>MATERIAL UR|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>BÀ VIA PÚBLICA|121003946<br>15/12/2021|Registrada|2021<br>18<br>1530<br>22199||45,98||||45,98|
+|F/2021/3622<br>15/12/2021|F67128397<br>PUNT LILA DI<br>MUNICIPAL D|CÚRCUMA SCCL:<br>Acció, Diversitati<br>Transformació amb<br>perspectiva de gènere<br>ÜRN AL MERCAT<br>ELS DILLUNS|2021 109<br>15/12/2021|Registrada|2021<br>14<br>231<br>22608|AD:220210014403|405,00||||405,00|
+|F/2021/3623|A35081785|EMICELA, S.A.|FV 1205174|Registrada|2021<br>08<br>338<br>22611|AD:220210016077|2.067,29||||2.067,29|
+|15/12/2021|CARAMELS C|AVALCADA REIS|30/11/2021|||||||||
+|F/2021/3624|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|210992A00557419|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210005895<br>AD:220210017310|452,10<br>94,94||||547,04|
+|15/12/2021|ARRENDAME<br>VENCIMENT<br>2021-|NT FINANCER 20 PC'S<br>14/12/21 -NOVEMBRE|14/12/2021|||||||||
+|F/2021/3625<br>15/12/2021|B60566627<br>REDACCIÓ D<br>EXECUTIU D<br>SENTMENAT-|GESTIÓ<br>D'ENGINYERIA<br>SERVEIS I<br>ARQUITECTURA, SL<br>GESA, SL<br>EL PROJECTE<br>E MILLORA DE L'AV.<br>C/ALPS I RAMONEDA|2M21124<br>11/11/2021|Registrada|2021<br>05<br>1530<br>61000<br>2016 / 2 / OBRES / 1 / 1|AD:220200008155|6.624,75||||6.624,75|
+
+<!-- pàgina 75 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 31** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3626|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-72|Registrada|2021<br>06<br>920<br>22713|AD:220210015065|189,75||||899,27|
+||||||2021<br>06<br>920<br>22713|AD:220210015065|65,20|||||
+||||||2021<br>06<br>3231<br>22713|AD:220210015065|148,83|||||
+||||||2021<br>06<br>3230<br>22713|AD:220210015065|148,83|||||
+||||||2021<br>06<br>3230<br>22713|AD:220210015065|227,07|||||
+||||||2021<br>06<br>3321<br>22713|AD:220210015065|8,99|||||
+||||||2021<br>06<br>337<br>22713|AD:220210015065|14,84|||||
+||||||2021<br>06<br>333<br>22713|AD:220210015065|95,76|||||
+|15/12/2021|MANTENIME<br>MUNICIPALS|NT CLIMA EDIFICIS<br>DESEMBRE 2021|15/12/2021|||||||||
+|F/2021/3627|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-73|Registrada|2021<br>06<br>430<br>22713|AD:220210015062|297,50|62,48|||359,98|
+|15/12/2021|MANTENIME<br>GAVARRA DE|NT CLIMA CAN<br>SEMBRE 2021|15/12/2021|||||||||
+|F/2021/3628|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-74|Registrada|2021<br>18<br>333<br>21200|AD:220210001771|250,86||||250,87|
+||||||2021<br>18<br>333<br>21200|AD:220210017169|0,01|||||
+|15/12/2021|MANTENIME<br>CÍVIC DESEM|NT CLIMA CENTRE<br>BRE 2021|15/12/2021|||||||||
+|F/2021/3629|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|204410|Registrada|2021<br>18<br>451<br>22199||24,19||||24,19|
+|15/12/2021|MATERIAL PI|NTURA AJUNTAMENT|15/12/2021|||||||||
+|F/2021/3630<br>15/12/2021|B61917316<br>MATERIAL P|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.<br>OLICA LOCAL|204411<br>15/12/2021|Registrada|2021<br>03<br>130<br>22199||44,29||||44,29|
+
+<!-- pàgina 76 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**32** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3631|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|204412|Registrada|2021<br>18<br>451<br>22199||128,47||||128,47|
+|15/12/2021|MATERIAL M<br>PETANCA|ANTENIMENT PISTA|15/12/2021|||||||||
+|F/2021/3632<br>15/12/2021|B82080177<br>ARRENDAME<br>-DESEMBRE|RICOH ESPAÑA,<br>S.L.U.<br>NT FINANCER 10 PC'S<br>2021-|843662465<br>08/12/2021|Registrada|2021<br>02<br>920<br>64800|AD:220210017256|326,26||||326,26|
+|F/2021/3633|B65700734|SPORTISE CREATIVE<br>SOLUTIONS, SL|21/161|Registrada|2021<br>06<br>342<br>22707<br>2021<br>06<br>342<br>22707|AD:220210004465<br>AD:220210017260|15.409,08<br>40,78||||15.449,86|
+|15/12/2021|SERVEI CON<br>ESPORTIVA<br>DESEMBRE 2|D. I MANT. ZONA<br>DEL TURÓ -<br>021-|15/12/2021|||||||||
+|F/2021/3634<br>15/12/2021|B66071143<br>RESSUSITAD|ESPAIS<br>CARDIOPROTEGITS<br>CATALUNYA<br>OR MANUAL ADULT|1 217646<br>15/12/2021|Registrada|2021<br>03<br>130<br>22106||241,52||||241,52|
+|F/2021/3635|34742924K|GIRAVENT<br>PALLEROLA, SONIA|1/2021|Registrada|2021<br>08<br>334<br>22609|AD:220210014269|315,00||2021<br>20001<br>% Descuento:<br>Base Imponible:|47,25<br>315,00<br>15,00|315,00|
+|16/12/2021|TALLER DE D<br>NOVEMBRE 2|IBUIX I PINTURA<br>021|14/12/2021|||||||||
+|F/2021/3636|B62305248|PHILAE - Enginyeria de<br>Projectes|Emit- 21082|Registrada|2021<br>05<br>1530<br>61000<br>2020 / 2 / OBRES / 1 / 1|AD:220210005786|6.534,00||||6.534,00|
+|16/12/2021|AVANTPROJ<br>EXECUTIU R<br>PLAÇA BARC|ECTE BÀSIC I<br>EFORMA I MILLORA<br>ELONA 50%|15/12/2021|||||||||
+|F/2021/3637<br>16/12/2021|B63394043<br>TALLERS AL|VAPOR LLONCH -<br>PROMOCIÓ<br>ECONÒMICA DE<br>SABADELL, SL<br>UMNES INSTITUT|C 21000003<br>16/12/2021|Registrada|2021<br>11<br>3261<br>22707<br>2021<br>11<br>3261<br>22707|AD:220210011644<br>AD:220210017124|2.521,39<br>1,99||||2.523,38|
+
+<!-- pàgina 77 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**33** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3638|A08522955|ETRA BONAL, S.A.|21-01673|Registrada|2021<br>06<br>165<br>22715|AD:220210000583|7.073,44||||7.073,44|
+|16/12/2021|MANTENIME<br>PÚBLIC NOV|NT ENLLUMENAT<br>EMBRE 2021|16/12/2021|||||||||
+|F/2021/3640|33923876A|CANO DE ARRIBAS,<br>JOSEP|45/2021|Registrada|2021<br>09<br>9232<br>22706|AD:220210016098|302,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|16/12/2021|FOTOGRAFÍE<br>15/12/21|S CAMPAMENT REIAL|16/12/2021|||||||||
+|F/2021/3641|38839333S|ROIG RAIG, LAURA|401200013|Registrada|2021<br>11<br>3262<br>22707|AD:220210009968|360,00||2021<br>20001<br>% Descuento:<br>Base Imponible:|54,00<br>360,00<br>15,00|360,00|
+|16/12/2021|CURS EXCEL|FORMACIÓ ADULTS|16/12/2021|||||||||
+|F/2021/3642|B61898367|GRAFIQUES MOGENT,<br>SL|2017825|Registrada|2021<br>02<br>920<br>22000|AD:220210013582|598,95||||598,95|
+|16/12/2021|CARPETES E|XPEDIENTS|30/11/2021|||||||||
+|F/2021/3643|B61898367|GRAFIQUES MOGENT,<br>SL|2017826|Registrada|2021<br>02<br>920<br>22000|AD:220210013582|686,07||||686,07|
+|16/12/2021|SOBRES||30/11/2021|||||||||
+|F/2021/3644<br>16/12/2021|B64643224<br>PROJECCIÓ<br>ESCOLAR NA|BLOCK<br>AUDIOVISUALS, SLU<br>DIBUIXOS CONCURS<br>DAL 2021|FV21-0234<br>16/12/2021|Registrada|2021<br>11<br>3260<br>22610|AD:220210013279|4.241,59||||4.241,59|
+|F/2021/3645|U66332040|RICOH, SISTEMAS<br>UTE|24674|Registrada|2021<br>11<br>3231<br>64800<br>2021<br>11<br>3231<br>35800|AD:220210006556<br>AD:220210014928|66,20<br>9,92||||76,12|
+|16/12/2021|ARRENDAME<br>FOTOCOPIAD<br>NOVEMBRE 2|NT FINANCER<br>ORA BADABADOC<br>021|13/12/2021|||||||||
+
+<!-- pàgina 78 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**34** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3646|U66332040|RICOH, SISTEMAS<br>UTE|24675|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210014931<br>AD:220210014932|114,77<br>17,19||||131,96|
+|16/12/2021|ARRENDAME<br>FOTOCOPIAD<br>NOVEMBRE 2|NT FINANCER<br>ORA RECEPCIÓ AJ.<br>021|13/12/2021|||||||||
+|F/2021/3647|U66332040|RICOH, SISTEMAS<br>UTE|24686|Registrada|2021<br>11<br>3231<br>64800<br>2021<br>11<br>3231<br>35800|AD:220210015061<br>AD:220210014929|66,20<br>9,92||||76,12|
+|16/12/2021|ARRENDAME<br>FOTOCOPIAD<br>NOVEMBRE 2|NT FINANCER<br>ORA GINESTA<br>021|13/12/2021|||||||||
+|F/2021/3648|U66332040|RICOH, SISTEMAS<br>UTE|24689|Registrada|2021<br>03<br>130<br>64800<br>2021<br>03<br>130<br>35800|AD:220210014935<br>AD:220210015059|37,87<br>5,68||||43,55|
+|16/12/2021|ARRENDAME<br>FOTOCOPIAD<br>NOVEMBRE 2|NT FINANCER<br>ORA POLICIA<br>021|13/12/2021|||||||||
+|F/2021/3649|U66332040|RICOH, SISTEMAS<br>UTE|24781|Registrada|2021<br>03<br>130<br>21500||129,03||||129,03|
+|16/12/2021|CÒPIES IMPR<br>LOCAL OCTU|ESSORA POLICIA<br>BRE 2021|14/12/2021|||||||||
+|F/2021/3650|U66332040|RICOH, SISTEMAS<br>UTE|24782|Registrada|2021<br>12<br>9290<br>21500||60,75||||60,75|
+|16/12/2021|CÒPIES IMPR<br>AT.PERSONE|ESSORA RECEPCIÓ<br>S OCTUBRE 2021|14/12/2021|||||||||
+|F/2021/3651|U66332040|RICOH, SISTEMAS<br>UTE|24793|Registrada|2021<br>11<br>3231<br>21500||17,05||||17,05|
+|16/12/2021|CÒPIES IMPR<br>BADABADOC|ESSORA EBM<br>OCTUBRE 2021|14/12/2021|||||||||
+
+<!-- pàgina 79 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 35** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3652|U66332040|RICOH, SISTEMAS<br>UTE|24904|Registrada|2021<br>11<br>3231<br>21500||37,47||||37,47|
+|16/12/2021|CÒPIES IMPR<br>BRESSOL OC|ESSORES ESCOLES<br>TUBRE 2021|15/12/2021|||||||||
+|F/2021/3653|U66332040|RICOH, SISTEMAS<br>UTE|24920|Registrada|2021<br>12<br>9290<br>21500||114,44||||114,44|
+|16/12/2021|CÒPIES IMPR<br>AT.PERSONE|ESSORA RECEPCIÓ<br>S NOVEMBRE 2021|15/12/2021|||||||||
+|F/2021/3654|F08226714|ABACUS, S.COOP.C.L.|9030333232|Registrada|2021<br>08<br>3321<br>22001|AD:220210017142|1.132,56||||1.132,56|
+|16/12/2021|LLIBRES BIBL|IOTECA|15/12/2021|||||||||
+|F/2021/3655|F08226714|ABACUS, S.COOP.C.L.|9030333231|Registrada|2021<br>16<br>231<br>48003|A:220210016100|984,93||||984,93|
+|16/12/2021|ADQUISICIÓ<br>SOLIDÀRIES|JOGUINES|15/12/2021|||||||||
+|F/2021/3656<br>16/12/2021|P0800121F<br>ENTRADES T<br>RESTA CTR-V<br>NOVEMBRE 2|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>ALLÈS DEL MES DE<br>021|2021/566<br>16/12/2021|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|17.011,13||||17.011,13|
+|F/2021/3657<br>16/12/2021|P0800121F<br>ENTRADES T<br>VOLUMINOS<br>INTERCOMA<br>NOVEMBRE 2|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>OS A LA PLANTA<br>RCAL DEL MES DE<br>021|2021/582<br>16/12/2021|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|1.969,30||||1.969,30|
+|F/2021/3658<br>16/12/2021|P0800121F<br>ENTRADES T<br>MES DE NOV<br>caracterització<br>20,68%|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ FORM<br>EMBRE 2021 %Impropis<br>4t trimestre 2021|2021/596<br>16/12/2021|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|5.780,63||||5.780,63|
+
+<!-- pàgina 80 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 36** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3659<br>17/12/2021|B61579348<br>CANVI UBICA<br>CASAL D'AVI|MANUSA DOOR<br>SYSTEMS, S.L.<br>CIÓ PORTA ENTRADA<br>S|CTURAD<br>FVN21D120272<br>17/12/2021|Registrada|2021<br>21<br>337<br>63200|AD:220210008291|4.063,79||||4.063,79|
+|F/2021/3660<br>17/12/2021|B59549071<br>REPARACIÓ<br>DE FUTBOL|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>FUITA D'AIGUA CAMP|2109074<br>15/09/2021|Registrada|2021<br>06<br>342<br>22713||174,13||||174,13|
+|F/2021/3661<br>17/12/2021|B59549071<br>REPARACIÓ<br>LOCAL SERV|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>AIRE CONDICIONAT<br>EI A LES PERSONES|182112016<br>10/12/2021|Registrada|2021<br>18<br>9290<br>21200|AD:220210014267|2.900,03||||2.900,03|
+|F/2021/3662|F08226714|ABACUS, S.COOP.C.L.|9030333230|Registrada|2021<br>08<br>3321<br>22001|AD:220210015951|2.375,30||||2.375,30|
+|17/12/2021|LLIBRES BIB|LIOTECA|15/12/2021|||||||||
+|F/2021/3663<br>17/12/2021|P0800121F<br>ENTRADES A<br>TONES FRAC<br>CTR-VALLÈS<br>DESEMBRE 2|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>COMPTE DE LES<br>CIÓ RESTA AL<br>DEL MES DE<br>021|2021/614<br>17/12/2021|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|8.768,08||||8.768,08|
+|F/2021/3664<br>17/12/2021|P0800121F<br>ENTRADES A<br>TONES FRAC<br>LA PLANTA I<br>MES DE DES|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>COMPTE DE LES<br>CIÓ VOLUMINOSOS A<br>NTERCOMARCAL DEL<br>EMBRE 2021|2021/630<br>17/12/2021|Registrada|2021<br>06<br>1623<br>22700|RC:22021003956|1.063,82||||1.063,82|
+|F/2021/3665|40443151C|JOAN DE BOER|55NO/21|Registrada|2021<br>08<br>3321<br>22609||160,00||2021<br>20001<br>% Descuento:<br>Base Imponible:|21,82<br>145,45<br>15,00|160,00|
+|18/12/2021|SESSIÓ CON|TES INFANTILS|18/12/2021|||||||||
+
+<!-- pàgina 81 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 37** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3666|USIS GUIRAO, S.L.<br>B61515474|F21 211446|Registrada|2021<br>03<br>130<br>22104||471,90||||471,90|
+|18/12/2021|ARMILLA ANTIBALES FEMENINA|16/12/2021|||||||||
+|F/2021/3667|USIS GUIRAO, S.L.<br>B61515474|F21 211445|Registrada|2021<br>03<br>130<br>22104||776,14||||776,14|
+|18/12/2021|ARMILLA I MATERIAL NOU AGENT|16/12/2021|||||||||
+|F/2021/3668|USIS GUIRAO, S.L.<br>B61515474|F21 211444|Registrada|2021<br>03<br>130<br>22104||213,51||||213,51|
+|18/12/2021|VESTUARI POLICIA LOCAL|16/12/2021|||||||||
+|F/2021/3669|USIS GUIRAO, S.L.<br>B61515474|F21 211443|Registrada|2021<br>03<br>130<br>22199||12,10||||12,10|
+|18/12/2021|TARGETA IDENTITAT<br>PROFESSIONAL POLICIA LOCAL|16/12/2021|||||||||
+|F/2021/3670|USIS GUIRAO, S.L.<br>B61515474|F21 211442|Registrada|2021<br>03<br>130<br>22104||93,44||||93,44|
+|18/12/2021|VESTUARI POLICIA LOCAL|16/12/2021|||||||||
+|F/2021/3671|USIS GUIRAO, S.L.<br>B61515474|F21 211441|Registrada|2021<br>03<br>130<br>22104||45,56||||45,56|
+|18/12/2021|VESTUARI POLICIA LOCAL|16/12/2021|||||||||
+|F/2021/3673<br>20/12/2021|TIENDANIMAL COM.<br>ELECTROC. DE ART.<br>PARA MASCOTAS<br>SLU<br>B93087138<br>PINSO GATS|T210806 2130353047.<br>23/11/2021|Registrada|2021<br>15<br>313<br>22199||439,01||||439,01|
+|F/2021/3675|ADD WEB SERVICES,<br>SL<br>B66468901|A2021 339|Registrada|2021<br>20<br>430<br>22709<br>2021 / 3 / PROMO / 7 / 1||6.001,60||||6.001,60|
+|20/12/2021|MILLORES BACKOFFICE EINA<br>COMPRAPROP|20/12/2021|||||||||
+
+<!-- pàgina 82 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**38** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3676<br>20/12/2021|53031376T<br>CLASSES SP<br>GRAN DIMAR|CEREZO AVILA,<br>MARTA - ACADÈMIA<br>WELCOME<br>EAKING CASAL GENT<br>TS DE 12 A 13 HORES|26/2021<br>20/12/2021|Registrada|2021<br>21<br>337<br>22611|AD:220210009963|96,00||||96,00|
+|F/2021/3677|53031376T|CEREZO AVILA,<br>MARTA - ACADÈMIA<br>WELCOME|27/2021|Registrada|2021<br>11<br>3262<br>22707<br>2021<br>11<br>3262<br>22707|AD:220210009966<br>AD:220210017200|270,00<br>270,00||||540,00|
+|20/12/2021|CLASSES AN<br>NIVELL A2 - F<br>DESEMBRE|GLÈS NIVELL A1 I<br>ORMACIÓ ADULTS|20/12/2021|||||||||
+|F/2021/3678<br>20/12/2021|B64929532<br>SERVEI D'EN<br>VALORACIÓ<br>ENLLUMENA|TRENCHS<br>ENGINYERIA I<br>ARQUITECTURA, SL<br>GINYERIA PER LA<br>DE SUBSTITUCIÓ<br>T PÚBLIC A LED|369<br>20/12/2021|Registrada|2021<br>05<br>1530<br>63300<br>2021 / 2 / OBRES / 4 / 1|AD:220210006321|1.380,90||||1.380,90|
+|F/2021/3679|B66810771|SALTOKI BARBERÀ,<br>SL|125138|Registrada|2021<br>18<br>451<br>22199||97,62||||97,62|
+|20/12/2021|MATERIAL E<br>RECEPCIÓ A|NLLUMENAT<br>JUNTAMENT|18/12/2021|||||||||
+|F/2021/3680|B66810771|SALTOKI BARBERÀ,<br>SL|125139|Registrada|2021<br>18<br>451<br>22199||233,35||||233,35|
+|20/12/2021|MATERIAL E<br>RECEPCIÓ A|NLLUMENAT<br>JUNTAMENT|18/12/2021|||||||||
+|F/2021/3681|B66810771|SALTOKI BARBERÀ,<br>SL|125140|Registrada|2021<br>18<br>338<br>22199||839,96||||839,96|
+|20/12/2021|MATERIAL EL<br>CARPES REI|ÈCTRIC MUNTATGE<br>S ALS PLATANERS|18/12/2021|||||||||
+|F/2021/3682|B66810771|SALTOKI BARBERÀ,<br>SL|125141|Registrada|2021<br>18<br>338<br>22199||151,29||||151,29|
+|20/12/2021|MATERIAL EL<br>CARPES REI|ÈCTRIC MUNTATGE<br>S ALS PLATANERS|18/12/2021|||||||||
+
+<!-- pàgina 83 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 39** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3683<br>21/12/2021|Q0801200G<br>APORTACIÓ<br>PARCEL·LES|CONSORCI DEL<br>BAGES PER A LA<br>GESTIÓ DE RESIDUS<br>COMPOST<br>HORTS|A 20210A001277<br>17/12/2021|Registrada|2021<br>18<br>459<br>22199|AD:220210000062|270,93||||270,93|
+|F/2021/3685|G08628695|ORFEÓ DE SABADELL|1|Registrada|2021<br>08<br>338<br>22611||400,00||||400,00|
+|21/12/2021|CONCERT DE<br>18/12 A L'ESG<br>SALVADOR D|NADAL CELEBRAT EL<br>LÉSIA DE ST.<br>E POLINYÀ|20/12/2021|||||||||
+|F/2021/3687<br>21/12/2021|46060785L<br>RAM FLORS|RUÍZ CARMONA,<br>NADIA (EL JARDINET<br>DE LES FADES)|036<br>16/12/2021|Registrada|2021<br>01<br>912<br>22601||140,01||||140,01|
+|F/2021/3689<br>22/12/2021|39033390K<br>SUBMINISTR<br>COL·LOCACI<br>CLAU LOCAL|MOLINER LÓPEZ,<br>FERRAN - FUSTERIA<br>FERRAN<br>AMENT I<br>ÇO DE PANY DE COP I<br>PETANCA|21/25<br>14/12/2021|Registrada|2021<br>18<br>342<br>21200||157,30||||157,30|
+|F/2021/3690<br>22/12/2021|B66273848<br>ACTIVITATS<br>PROGRAMAC<br>2021|QDOS SOLUCIONES<br>INFORMATICAS, SL<br>ARCADE<br>IÓ DE NADAL JOVE|4<br>21/12/2021|Registrada|2021<br>10<br>337<br>22609|AD:220210015955|574,75||||574,75|
+|F/2021/3691<br>23/12/2021|B65947046<br>AUDITORIA D<br>SERVEI DE N<br>ESPORTIVA|INSTITUTO SR PARA<br>LA GESTION,<br>FORMACION Y<br>CONSULTORIA, .S.L.<br>E QUALITAT DEL<br>ETEJA DE LA ZONA<br>EL TURÓ|21- 178<br>22/12/2021|Registrada|2021<br>18<br>342<br>21200|AD:220210012530|272,25||||272,25|
+
+<!-- pàgina 84 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 40** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3692|A20202487|SABICO SEGURIDAD|FVB+ 2021B12004|Registrada|2021<br>18<br>3230<br>21200||191,47||||191,47|
+|23/12/2021|MANTENIME<br>INTRUSSIÓ E<br>CALDERS|NT SISTEMA<br>SCOLA PERE|20/12/2021|||||||||
+|F/2021/3693|B61994489|NAGRANTES, SL|221 043|Registrada|2021<br>07<br>1722<br>22610|AD:220210014882|665,50||||665,50|
+|23/12/2021|MATERIAL D<br>AMBIENT|E SO- TALLERS MEDI|22/12/2021|||||||||
+|F/2021/3694|B61994489|NAGRANTES, SL|221 044|Registrada|2021<br>07<br>1722<br>22610|AD:220210014882|121,00||||121,00|
+|23/12/2021|AUXILIAR TA<br>MEDI AMBIEN|SQUES TALLERS-<br>T|22/12/2021|||||||||
+|F/2021/3695<br>23/12/2021|U67273987<br>LLOGUER I C<br>CASAL DE JO|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ, SA<br>ÒPIES IMPRESSORA<br>VES DESEMBRE 2021|S 2021/S/5130<br>22/12/2021|Registrada|2021<br>10<br>337<br>20500|AD:220210001732|34,93||||34,93|
+|F/2021/3696<br>23/12/2021|A25027145<br>MANTENIME<br>NUVOL 18/12|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>NT VIDEO ACTES I<br>/2021 AL 17/01/2022|21C1 048010<br>20/12/2021|Registrada|2021<br>02<br>920<br>21900|AD:220210003339|558,52||||558,52|
+|F/2021/3697<br>23/12/2021|A25027145<br>EQUIP INFOR<br>ESPAI JOVE|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>MÀTIC PORTÀTIL|21C1 048561<br>22/12/2021|Registrada|2021<br>10<br>337<br>62601<br>2021 / 2 / JOVEN / 1 / 1|AD:220210014716|814,62||||814,62|
+|F/2021/3699|B08622888|AVANT GRUP<br>BARDET, SL|D133-21|Registrada|2021<br>21<br>337<br>22611|AD:220210017302|253,00||||253,00|
+|23/12/2021|TRASLLAT A<br>BOI DE LLOB|NADA I TORNADA A ST<br>REGAT|23/12/2021|||||||||
+
+<!-- pàgina 85 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 41** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3700|B08622888|AVANT GRUP<br>BARDET, SL|D134-21|Registrada|2021<br>11<br>3261<br>22300|AD:220210013280|261,89||||261,89|
+|23/12/2021|TRANSPORT<br>ALS TALLERS|ALUMNES INSTITUT<br>DEL VAPOR LLONCH|23/12/2021|||||||||
+|F/2021/3701<br>23/12/2021|B08622888<br>TRANSPORT<br>ALS TALLERS|AVANT GRUP<br>BARDET, SL<br>ALUMNES INSTITUT<br>DEL VAPOR LLONCH|D135-21<br>23/12/2021|Registrada|2021<br>11<br>3261<br>22300|AD:220210013280|511,50||||511,50|
+|F/2021/3702<br>23/12/2021|B62175575<br>SUBMINISTR<br>D'ALUMINI|SERVEIS VIALS DEL<br>VALLÈS, S.L.U.<br>AMENT DE SENYAL|2021//213383<br>23/12/2021|Registrada|2021<br>18<br>1530<br>22199||334,23||||334,23|
+|F/2021/3703<br>23/12/2021|37327546H<br>REPARACIÓ<br>C/CADÍ|BARROSO<br>FERNÁNDEZ,<br>BALDOMERO - BALDO<br>TANCAMENTS<br>PERSIANA PIS SOCIAL|21138<br>23/12/2021|Registrada|2021<br>18<br>231<br>21200||78,65||||78,65|
+|F/2021/3704<br>23/12/2021|B62889688<br>PROGRAMAC<br>PATRIMONI M|MADEBY4W<br>PROYECTOS<br>DIGITALES, SL<br>IÓ I DISSENY WEB<br>PAL|2021FC_1698<br>22/12/2021|Registrada|2021<br>09<br>9232<br>22608|AD:220200014798|3.242,80||||3.242,80|
+|F/2021/3705|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2020000287|Registrada|2021<br>14<br>231<br>22608||108,90||||108,90|
+|24/12/2021|ENGANXADA<br>PINDOLES FE|DE CARTELLS<br>MINISTES|24/12/2021|||||||||
+|F/2021/3706|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2020000288|Registrada|2021<br>21<br>337<br>22611|AD:220210016090|736,89||||736,89|
+|24/12/2021|REPARTIMEN<br>ASSEMBLEA|T CARTES<br>2021. (GENT GRAN)|24/12/2021|||||||||
+
+<!-- pàgina 86 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 42** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3707<br>24/12/2021|33887778S<br>REPARTIMEN<br>NADAL A POL|ORTEGA ROBLES,<br>FRANCESC  XAVIER<br>T PROGRAMA EL TEU<br>INYÀ|2020000289<br>24/12/2021|Registrada|2021<br>09<br>9230<br>22706||264,39||||264,39|
+|F/2021/3708<br>24/12/2021|33887778S<br>REPARTIMEN<br>191-NOVEMB|ORTEGA ROBLES,<br>FRANCESC  XAVIER<br>T BULLETÍ<br>RE 2021|2020000290<br>24/12/2021|Registrada|2021<br>09<br>9232<br>22602|AD:220210001767|319,44||||319,44|
+|F/2021/3709<br>24/12/2021|33887778S<br>REPARTIMEN<br>ORDINARIES<br>FELICITACIÓ<br>GRAN|ORTEGA ROBLES,<br>FRANCESC  XAVIER<br>T CARTES<br>DOMICILIADES<br>NADALENCA -GENT|2020000291<br>24/12/2021|Registrada|2021<br>21<br>337<br>22611|AD:220210016091|467,04||||467,04|
+|F/2021/3710<br>24/12/2021|B66207135<br>SERVEI DE C<br>DONAMITZAC<br>CAN GAVARR|V3RTICE<br>MARQUETING, S.L.<br>OMUNICACIÓ I<br>IÓ XARXES SOCIALS<br>A|374<br>15/12/2021|Registrada|2021<br>20<br>430<br>22608|AD:220210013383|3.388,00||||3.388,00|
+|F/2021/3711|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2020000292|Registrada|2021<br>10<br>337<br>22609|AD:220210014420|237,16||||237,16|
+|25/12/2021|SERVEI DE M<br>JOVENTUD P|ISSATGERIA<br>ROJECTE 18|24/12/2021|||||||||
+|F/2021/3712|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2020000293|Registrada|2021<br>08<br>338<br>22611|AD:220210017160|600,18||||600,18|
+|25/12/2021|REPARTIMEN<br>DOMICILIADE|T CARTES<br>S REIS MAGS 2022|24/12/2021|||||||||
+|F/2021/3713|46144363S|ALBERICH<br>CASTELLANOS,<br>SÍLVIA|2021 16|Registrada|2021<br>14<br>231<br>22707|AD:220200012755|4.864,20||2021<br>20001<br>% Descuento:<br>Base Imponible:|603,00<br>4.020,00<br>15,00|4.864,20|
+|25/12/2021|ELABORACIÓ<br>D'IGUALTAT|PLA INTERN<br>DE GÈNERE|24/12/2021|||||||||
+
+<!-- pàgina 87 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**43** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3714|CARDEDEU LEGAL<br>ADVOCATS,S.L.<br>B66047853|20210879|Registrada|2021<br>18<br>1530<br>22717<br>2021<br>08<br>338<br>22611|AD:220210009554<br>AD:220210011619|3.448,50<br>786,50||||4.235,00|
+|25/12/2021|CONFECCIÓ DE PLECS PER<br>CONTRACTACIÓ DEL LLOGUER E<br>INSTAL·LACIÓ ENLLUMENAT DE<br>NADAL|24/12/2021|||||||||
+|F/2021/3715<br>27/12/2021|PUERTAS OCAÑA,<br>CARMEN - BAILALO<br>STUDIO<br>38080770S<br>CLASSES DE BALL AL ROURE<br>DESEMBRE 2021|20211201<br>27/12/2021|Registrada|2021<br>21<br>337<br>22611|AD:220210009965|290,40||||290,40|
+|F/2021/3716|SAMCLA-ESIC, SL<br>B62975396|872044260|Registrada|2021<br>06<br>171<br>22710|AD:220210001858|142,95||||142,97|
+|||||2021<br>06<br>171<br>22710|AD:220210017265|0,02|||||
+|28/12/2021|SERVEI MANT. XARXA REG<br>-DESEMBRE 2021-|22/12/2021|||||||||
+|F/2021/3717|EL CEDRE<br>JARDINERIA, SL<br>B59975953|21 210953|Registrada|2021<br>18<br>1530<br>21000|AD:220210014425|704,22||||704,22|
+|28/12/2021|MANTENIMENT PLANTACIONS<br>JARDINERES TERRASSES<br>RESTAURACIÓ|27/12/2021|||||||||
+|F/2021/3718|VIATGES PLUS, S.A.<br>A58996448|0721CT0004|Registrada|2021<br>10<br>337<br>22609|AD:220210015953|3.990,00||||3.990,00|
+|28/12/2021|ESQUIADA JOVE PROGRAMACIÓ<br>NADAL JOVE 2021|23/12/2021|||||||||
+|F/2021/3719|TRIAJOCK, S L<br>B65447088|30 2022|Registrada|2021<br>10<br>337<br>22609|AD:220210015954|665,50||||665,50|
+|28/12/2021|FUTBOLÍ HUMÀ PROGRAMACIÓ DE<br>NADAL JOVE 21|27/12/2021|||||||||
+
+<!-- pàgina 88 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**44** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3720|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|210992A00576449|Registrada|2021<br>02<br>920<br>64800<br>2021<br>02<br>920<br>35800|AD:220210001918<br>AD:220210017303|481,66<br>38,83||||520,49|
+|28/12/2021|ARRENDAME<br>-DESEMBRE|NT FINANCER 19 PC'S<br>2021-|27/12/2021|||||||||
+|F/2021/3724|33923876A|CANO DE ARRIBAS,<br>JOSEP|46/2021|Registrada|2021<br>09<br>9232<br>22706|AD:220210016098|302,50||2021<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|28/12/2021|FOTOGRAFIE<br>INFANTIL|S PARC DE NADAL|28/12/2021|||||||||
+|F/2021/3725<br>28/12/2021|39033390K<br>SUBMINISTR<br>PRESTATGE<br>EMB GINEST|MOLINER LÓPEZ,<br>FERRAN - FUSTERIA<br>FERRAN<br>AMENT I COL·LOCACIÓ<br>S ARMARIS AULES<br>A|21/27<br>27/12/2021|Registrada|2021<br>18<br>3231<br>21200|AD:220210014885|756,25||||756,25|
+|F/2021/3726|B66810771|SALTOKI BARBERÀ,<br>SL|127497|Registrada|2021<br>18<br>451<br>22199||294,78||||294,78|
+|28/12/2021|MATERIAL B<br>NADAL|RIGADA LLUMS DE|25/12/2021|||||||||
+|F/2021/3727|B66810771|SALTOKI BARBERÀ,<br>SL|127498|Registrada|2021<br>18<br>338<br>22199|AD:220210017168|327,63||||327,63|
+|28/12/2021|MATERIALS F|ÀBRICA DE JOGUINES|25/12/2021|||||||||
+|F/2021/3728|B66810771|SALTOKI BARBERÀ,<br>SL|127499|Registrada|2021<br>18<br>338<br>22199|AD:220210017168|33,46||||33,46|
+|28/12/2021|MATERIALS F|ÀBRICA DE JOGUINES|25/12/2021|||||||||
+|F/2021/3729|B66810771|SALTOKI BARBERÀ,<br>SL|127500|Registrada|2021<br>18<br>338<br>22199|AD:220210017168|233,30||||233,30|
+|28/12/2021|MATERIAL FÀ|BRICA DE JOGUINES|25/12/2021|||||||||
+
+<!-- pàgina 89 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 45** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3730|SALTOKI BARBERÀ,<br>SL<br>B66810771|127501|Registrada|2021<br>18<br>451<br>22199||36,60||||36,60|
+|28/12/2021|MATERIAL BRIGADA LLUMS DE<br>NADAL|25/12/2021|||||||||
+|F/2021/3731|SALTOKI BARBERÀ,<br>SL<br>B66810771|127502|Registrada|2021<br>18<br>338<br>22199|AD:220210017168|97,33||||97,33|
+|28/12/2021|MATERIAL FÀBRICA DE JOGUINES|25/12/2021|||||||||
+|F/2021/3732|SALTOKI BARBERÀ,<br>SL<br>B66810771|127503|Registrada|2021<br>18<br>451<br>22199||12,20||||12,20|
+|28/12/2021|MATERIAL BRIGADA LLUMS DE<br>NADAL|25/12/2021|||||||||
+|F/2021/3733|DOUBLET IBÉRICA,<br>SA<br>A58890682|107075|Registrada|2021<br>10<br>337<br>62501<br>2021 / 2 / JOVEN / 1 / 1|AD:220210014710|2.379,45||||2.379,45|
+|28/12/2021|5 TAULES ABATIBLES CASAL DE<br>JOVES|27/12/2021|||||||||
+|F/2021/3734<br>28/12/2021|CEFINER, SL<br>B65993834<br>CONSULTORIA DIAGNOSIS<br>ENERGÈTIQUES A EMPRESES<br>DELS POLÍGONS DE RIERA DE<br>CALDES|21233<br>27/12/2021|Registrada|2021<br>20<br>430<br>22709<br>2020 / 3 / PROMO / 8 / 1|AD:220210016063|4.446,75||||4.446,75|
+|F/2021/3735|EL GRUP DE POLINYA<br>G63606370|2021 41|Registrada|2021<br>16<br>231<br>22709|AD:220210000550|4.410,67||||4.410,67|
+|28/12/2021|DINAMITZ AULA DE TARDA<br>DESEMBRE 2021|28/12/2021|||||||||
+|F/2021/3736|BASSO,S.A.<br>A08716854|2021-215830|Registrada|2021<br>20<br>430<br>21500||34,09||||34,09|
+|29/12/2021|CÒPIES MULTIFUNCIÓ CAN<br>GAVARRA|28/12/2021|||||||||
+|F/2021/3737|IMPREMTA PAGÈS, SL<br>B17207945|416165|Registrada|2021<br>13<br>341<br>22609|AD:220210017220|325,49||||325,49|
+|29/12/2021|CÒPIES FLYERS I CARTELLS 35A<br>CURSA POPULAR|27/12/2021|||||||||
+
+<!-- pàgina 90 -->
+
+**30/12/2021** 
+
+**Número relació: F/2021/25** 
+
+
+**Full: 46** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|<br>**Conceptes descompte**|<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3738<br>29/12/2021|B65848889<br>LLOGUER LL|XIMENEZ<br>CATALUNYA, S.L.U.<br>UMS DE NADAL|EMIT- 625<br>15/12/2021|Registrada|2021<br>18<br>1530<br>22717|AD:220210014268|9.870,19||||9.870,19|
+|F/2021/3739|44188140B|PUIGBÓ MARTORELL,<br>ORIOL - ESTUDI DAW|196|Registrada|2021<br>09<br>924<br>22706|AD:220210005380|471,90|2|021<br>20001<br>% Descuento:<br>Base Imponible:|58,50<br>390,00<br>15,00|471,90|
+|29/12/2021|DISSENY I M<br>PARTICIPATI<br>POLINYÀ|AQUETACIÓ PROCÉS<br>U TRANSFORMEM|29/12/2021|||||||||
+|F/2021/3740|P5800014B|CONSORCI DEFENSA<br>CONCA DEL BESOS|WAZGW-QQDWN-HYW<br>NP|Registrada|2021<br>07<br>942<br>46700||102,05||||102,05|
+|30/12/2021|QUOTA 2021||21/12/2021|||||||||
+|F/2021/3743|B67431593|MASHUP<br>COMUNICACIÓ, SL|MSHP-2021-4T-32-AJP|Registrada|2021<br>20<br>430<br>22709<br>2021 / 3 / PROMO / 7 / 1|AD:220210017133|11.384,89||||11.384,89|
+|30/12/2021|DIFUSIÓ CAM<br>COMPRAPRO|PANYA NADAL<br>P|29/12/2021|||||||||
+||||||**Totals . . . . . . . .**||402.074,67|332,72||1.538,03|402.407,39|
+
+
+POLINYA , 
+
+30 de  Desembre de 2021
+
+<!-- pàgina 91 -->
+
+**30/12/2021 Número relació: F/2021/25 Full: 47** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2021|01|912|22601|DESPESES DIVERSES|1|140,01|
+|2021|02|221|16200|FORMACIO I PERFECCIONAMENT PERSONAL|3|1.184,00|
+|2021|02|920|20200|LLOGUER LOCAL JUTJAT|1|445,28|
+|2021|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|558,52|
+|2021|02|920|22000|MATERIAL D'OFICINA|2|1.285,02|
+|2021|02|920|22002|MATERIAL INFORMÀTIC NO INVENTARIABLE|2|418,89|
+|2021|02|920|22203|COMUNICACIONS INFORMÀTIQUES|3|259,25|
+|2021|02|920|22400|PRIMES ASSEGURANCES|4|454,37|
+|2021|02|920|22602|PUBLICITAT I PROPAGANDA|1|308,55|
+|2021|02|920|22706|TREBALLS TECNICS REALITZATS ALTRES EMPRESES|2|799,94|
+|2021|02|920|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|1.966,25|
+|2021|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|6|207,52|
+|2021|02|920|64800|QUOTES ARRENDAMENTS FINANCERS|7|2.016,97|
+|2021|03|130|20400|LLOGUER DE MATERIAL DE TRANSPORT|1|568,70|
+|2021|03|130|21400|MANTENIMENT VEHICLES|3|798,25|
+|2021|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|4|216,37|
+|2021|03|130|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|228,69|
+|2021|03|130|22103|SUBMINISTRAMENT  COMBUSTIBLE|1|413,86|
+|2021|03|130|22104|SUBMINISTRAMENT  VESTUARI|5|1.600,55|
+|2021|03|130|22106|PRODUCTES FARMACEUTICS I MATERIAL SANITARI|1|241,52|
+|2021|03|130|22199|ALTRES SUBMINISTRAMENTS|2|56,39|
+|2021|03|130|22203|Informàtiques.|1|57,48|
+|2021|03|130|22699|DESPESES DIVERSES|1|302,50|
+|2021|03|130|35800|INTERESSOS ARRENDAMENTS FINANCERS|4|52,82|
+|2021|03|130|62501|MOBILIARI I ESTRIS|1|986,15|
+|2021|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|6|1.718,74|
+|2021|04|150|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|671,55|
+|2021|05|1530|61000|INVERSIONS EN VIA PÚBLICA|3|15.754,50|
+|2021|05|1530|63300|MAQUINARIA, INSTAL.LACIONS I ESTRIS|1|1.380,90|
+|2021|06|1621|22700|RECOLLIDA DE RESIDUS|2|35.066,56|
+|2021|06|1623|22700|TRACTAMENT DE RESIDUS|6|34.713,69|
+|2021|06|165|22715|MANTENIMENT ENLLUMENAT PÚBLIC|1|7.073,44|
+|2021|06|171|22710|TREBALLS REALITZATS PER ALTRES EMPRESES|2|285,96|
+|2021|06|171|22716|MANTENIMENT JARDINERIA|1|2.297,69|
+
+<!-- pàgina 92 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full:** 
+
+**48** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|2021|06|3230|22700|NETEJA ESCOLES PÚBLIQUES|5|56.897,33|
+|---|---|---|---|---|---|---|
+|2021|06|3230|22713|CLIMATITZACIÓ ESCOLES PÚBLIQUES|1|375,90|
+|2021|06|3231|22700|NETEJA ESCOLES BRESSOL MUNICIPALS|3|17.656,74|
+|2021|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS|2|219,62|
+|2021|06|3321|22700|NETEJA BIBLIOTECA|3|1.710,11|
+|2021|06|3321|22713|CLIMATITZACIÓ BIBLIOTECA|1|8,99|
+|2021|06|333|22700|NETEJA EQUIPAMENTS CULTURA|3|1.689,66|
+|2021|06|333|22713|CLIMATITZACIÓ EQUIPAMENTS CULTURA|1|95,76|
+|2021|06|337|22700|NETEJA CASAL DE JOVES|3|2.254,56|
+|2021|06|337|22713|CLIMATITZACIÓ CASAL DE JOVES|1|14,84|
+|2021|06|342|22707|MANTENIMENT ZONA ESPORTIVA|2|30.899,72|
+|2021|06|342|22713|CLIMATITZACIÓ EQUIPAMENTS ESPORTIUS|2|417,03|
+|2021|06|430|22700|NETEJA CENTRE DE EMPRESES CAN GAVARRA|5|2.475,03|
+|2021|06|430|22713|CLIMATITZACIO CENTRE D'EMPRESES CAN GAVARRA|1|297,50|
+|2021|06|451|22700|NETEJA MAGATZEM BRIGADA|3|894,99|
+|2021|06|920|22700|NETEJA EDIFICIS MUNICIPALS|7|9.622,72|
+|2021|06|920|22713|CLIMATITZACIÓ EDIFICIS MUNICIPALS|1|254,95|
+|2021|06|9290|22700|NETEJA LOCAL D'ÀREA ATENCIÓ A LES PERSONES|3|1.352,71|
+|2021|06|9290|22713|CLIMATITZACIÓ LOCAL ÀREA ATENCIÓ A LES PERSONES|1|24,44|
+|2021|06|9293|22700|NETEJA EQUIPAMENT EL ROURE|3|5.988,06|
+|2021|06|9293|22713|CLIMATITZACIÓ EQUIPAMENT EL ROURE|1|133,79|
+|2021|07|1722|22610|ACTUACIONS PREVENCIÓ DE RESIDUS|2|786,50|
+|2021|07|942|46700|A CONSORCIS|1|102,05|
+|2021|08|330|22199|ALTRES SUBMINISTRAMENTS|1|65,07|
+|2021|08|3321|22001|LLIBRES BIBLIOTECA|2|3.507,86|
+|2021|08|3321|22609|ACTIVITATS BIBLIOTECA|1|160,00|
+|2021|08|333|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|375,10|
+|2021|08|333|22199|ALTRES SUBMINISTRAMENTS|1|292,65|
+|2021|08|333|22203|Informàtiques.|2|72,93|
+|2021|08|334|22609|ACTIVITATS CULTURA|1|315,00|
+|2021|08|338|22611|FESTES NADALENQUES|4|3.853,97|
+|2021|09|9230|22706|CAMPANYES DE COMUNICACIÓ|3|2.288,72|
+|2021|09|9232|22602|BUTLLETÍ, AGENDA I ALTRES PUBLIC MUNICIPALS -TRANSPARÈNCIA-|2|1.359,44|
+|2021|09|9232|22608|MANTENIMENT PÀGINA WEB I IMATGE CORPORATIVA|1|3.242,80|
+|2021|09|9232|22706|TREBALLS REALITZATS PER ALTRES EMPRESES -Fotògraf-|4|1.210,00|
+|2021|09|924|22706|PARTICIPACIÓ CIUTADADA|1|471,90|
+|2021|10|337|20500|LLOGUER DE MOBILIARI I ESTRIS|1|34,93|
+|2021|10|337|22199|ALTRES SUBMINISTRAMENTS|1|44,32|
+|2021|10|337|22203|Informàtiques.|2|75,02|
+
+<!-- pàgina 93 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 49** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+FACTURES DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|2021|10|337|22602|DESPESES DIVERSES|1|263,78|
+|---|---|---|---|---|---|---|
+|2021|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|4|5.467,41|
+|2021|10|337|62501|MOBILIARI I ESTRIS JOVENTUT|1|2.379,45|
+|2021|10|337|62601|EQUIPS PER A PROCESSOS D'INFORMACIO|1|814,62|
+|2021|11|3230|20800|LLOGUER D'ALTRE INMOBILITZAT MATERIAL|1|355,74|
+|2021|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|3|82,29|
+|2021|11|3231|22610|ALTRES DESPESES|1|440,00|
+|2021|11|3231|35800|INTERESSOS PER OPERACIONS D'ARRENDAMENTS|4|39,28|
+|2021|11|3231|64800|QUOTES ARRENDAMENT FINANCER FOTOCOPIADORA|4|265,20|
+|2021|11|3260|22610|PROGRAMES EDUCATIUS|1|4.241,59|
+|2021|11|3261|20800|LLOGUER MÒDUL|1|157,30|
+|2021|11|3261|22300|TRANSPORT BÒBILA|2|773,39|
+|2021|11|3261|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|2.523,38|
+|2021|11|3262|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|3|2.190,00|
+|2021|12|9290|21500|MANTENIMENT MOBILIARI I ESTRIS|2|175,19|
+|2021|13|341|22609|ACTIVITATS DINAMITZACIÓ ESPORTIVA|1|325,49|
+|2021|13|342|22199|ALTRES SUBMINISTRAMENTS|1|3,19|
+|2021|13|342|22203|COMUNICACIONS INFORMÀTIQUES EQUIPAMENTS ESPORTIUS|1|42,76|
+|2021|14|231|22608|PROGRAMA DE LA DONA|2|513,90|
+|2021|14|231|22707|PLA D'IGUALTAT|1|4.864,20|
+|2021|15|313|22199|ALTRES SUBMINISTRAMENTS|1|439,01|
+|2021|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|2|1.299,00|
+|2021|16|231|22709|AULA DE TARDA|1|4.410,67|
+|2021|16|231|48003|AJUTS INFÀNCIA|1|984,93|
+|2021|17|241|21900|REPARAC. MANTEN. ALTRE IMMOBILIZ.MATERIAL|1|892,98|
+|2021|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|2|965,58|
+|2021|18|1530|22199|ALTRES SUBMINISTRAMENTS|8|4.738,74|
+|2021|18|1530|22717|TREBALLS EXTERNALITZATS VIA PÚBLICA (LLUMS NADAL)|2|13.318,69|
+|2021|18|1532|22199|ALTRES SUBMINISTRAMENTS|1|2.721,90|
+|2021|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|29|6.340,12|
+|2021|18|171|21001|MANTENIMENT ZONES VERDES|1|165,50|
+|2021|18|231|21200|MANTENIMENT DEPENDÈNCIES SERVEIS SOCIALS|2|151,25|
+|2021|18|231|22102|Gas.|1|29,28|
+|2021|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|3|1.273,69|
+|2021|18|3230|22100|SUB. ENERGIA ELÈCTRICA ESCOLES PÚBLIQUES|3|2.832,85|
+|2021|18|3230|22102|SUB. GAS ESCOLES PÚBLIQUES|1|379,69|
+|2021|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS|2|925,65|
+|2021|18|3231|22100|SUB. ENERGIA ELÈCTRICA ESCOLES BRESSOL MUNICIPALS|3|1.179,95|
+|2021|18|3231|22102|SUB. GAS ESCOLES BRESSOL MUNICIPALS|5|1.036,49|
+
+<!-- pàgina 94 -->
+
+**30/12/2021** 
+
+**Número relació:** 
+
+
+**F/2021/25** 
+
+**Full: 50** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+|||||FACTURES DECRET APROVACIÓ DESEMBRE 2021 II|||
+|---|---|---|---|---|---|---|
+|2021|18|3321|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA BIBLIOTECA|1|113,50|
+|2021|18|333|21200|MANTENIMENT EQUIPAMENTS CULTURALS|2|722,77|
+|2021|18|333|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENTS CULTURALS|1|244,53|
+|2021|18|333|22102|SUBMINISTRAMENT GAS EQUIPAMENTS CULTURALS|1|46,46|
+|2021|18|337|21300|REPARAC., MANTENIM. I CONSERV. MAQUINÀRIA, INSTAL. I UTILL.|1|1.879,08|
+|2021|18|337|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA CASAL DE JOVES|1|180,21|
+|2021|18|338|22199|ALTRES SUBMINISTRAMENTS|7|2.067,69|
+|2021|18|338|22717|TREBALLS REALITZATS PER ALTRES EMPRESES I PROFESSIONALS|1|4.021,66|
+|2021|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|3|1.494,35|
+|2021|18|342|22100|SUMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAM,ENTS ESPORTIUS|2|963,49|
+|2021|18|342|22102|SUBMINISTRAMENT GAS EQUIPAMENTS ESPORTIUS|1|468,31|
+|2021|18|430|21200|MANTENIMENT CAN GAVARRA|2|1.121,38|
+|2021|18|451|22100|SUBMINISTRAMENT ELECTRIC MAGATZEM BRIGADA|1|157,19|
+|2021|18|451|22103|SUBMINISTRAMENT COMBUSTIBLE|1|383,33|
+|2021|18|451|22104|SUBMINISTRAMENT VESTUARI|3|502,18|
+|2021|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|28|3.274,12|
+|2021|18|451|22203|Informàtiques.|1|57,60|
+|2021|18|451|62501|MOBILIARI I ESTRIS|1|968,00|
+|2021|18|459|22199|ALTRES SUBMINISTRAMENTS|2|422,18|
+|2021|18|920|21200|MANTENIMENT EDIFICI AJUNTAMENT I ALTRES|2|3.538,92|
+|2021|18|920|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI AJUNTAMENT I ALTRE|2|1.121,34|
+|2021|18|9290|21200|MANTENIMENT LOCAL SERVEIS A LES PERSONES|3|3.039,32|
+|2021|18|9293|22102|SUBMINISTRAMENT GAS "EL ROURE"|2|33,25|
+|2021|20|430|21500|MANTENIMENT MOBILIARI I ESTRIS|1|34,09|
+|2021|20|430|21900|MANTENIMENT PROGRAMES INFORMÀTICS CAN GAVARRA|1|496,10|
+|2021|20|430|22608|ALTRES DESPESES PROMOCIÓ ECONÒMICA|1|3.388,00|
+|2021|20|430|22701|SEGURETAT|1|220,70|
+|2021|20|430|22709|PROJECTES AMERC|4|23.096,59|
+|2021|21|337|22199|ALTRES SUBMINISTRAMENTS|1|31,68|
+|2021|21|337|22611|ACTIVITATS GENT GRAN|11|7.845,14|
+|2021|21|337|63200|INVERSIÓ REPOSSICIÓ ASSOCIADA EDIFICIS I CONSTRUCCIONS|1|4.063,79|
+
+
+POLINYA , 30 de  Desembre de 2021
+
+<!-- pàgina 95 -->
+
+|||**15/12/2021**|
+|---|---|---|
+|**Número relació:**|**F/2021/23**|**1**<br>**Full:**|
+
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+CERTIFICACIONS DECRET APROVACIÓ DESEMBRE 2021 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3068|UTE EFICIENCIA<br>ENERGETICA 2019<br>U67441154|3|Estado Inicial|2021<br>05<br>1530<br>63300<br>2021 / 2 / OBRES / 4 / 1|AD:220210007988|171.890,39||||171.890,39|
+|04/11/2021|CERTIFICACIÓ 3 OBRA MILLORA<br>EFICIÈNCIA ENLLUMENAT PÚBLIC<br>POLINYÀ|30/10/2021|||||||||
+|||||**Totals . . . . . . . .**||171.890,39||||171.890,39|
+
+
+POLINYA , 15 de  Desembre de 2021
+
+<!-- pàgina 96 -->
+
+**15/12/2021 Número relació: F/2021/23 Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+CERTIFICACIONS DECRET APROVACIÓ DESEMBRE 2021 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+|**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|
+|2021<br>63300<br>1530<br>05|MAQUINARIA, INSTAL.LACIONS I ESTRIS||1|171.890,39|
+
+
+POLINYA , 15 de  Desembre 
+
+de 2021
+
+<!-- pàgina 97 -->
+
+|||**30/12/2021**|
+|---|---|---|
+|**Número relació:**|**F/2021/24**|**1**<br>**Full:**|
+
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ CERTIFICACIONS DECRET APROVACIÓ DESEMBRE 2021 II 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2021/3698|UTE EFICIENCIA<br>ENERGETICA 2019<br>U67441154|4|Estado Inicial|2021<br>05<br>1530<br>63300<br>2021 / 2 / OBRES / 4 / 1|AD:220210007988|105.031,17||||105.031,17|
+|22/12/2021|CERTIFICACIÓ 4 OBRA MILLORA<br>EFICIÈNCIA ENLLUMENAT PÚBLIC<br>POLINYÀ|30/11/2021|||||||||
+|||||**Totals . . . . . . . .**||105.031,17||||105.031,17|
+
+
+POLINYA , 30 de  Desembre de 2021
+
+<!-- pàgina 98 -->
+
+**30/12/2021 Número relació: F/2021/24 Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+RELACIÓ CERTIFICACIONS DECRET APROVACIÓ DESEMBRE 2021 II 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+|**Aplicación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|
+|2021<br>63300<br>1530<br>05|MAQUINARIA, INSTAL.LACIONS I ESTRIS||1|105.031,17|
+
+
+POLINYA , 30 de  Desembre 
+
+de 2021
+

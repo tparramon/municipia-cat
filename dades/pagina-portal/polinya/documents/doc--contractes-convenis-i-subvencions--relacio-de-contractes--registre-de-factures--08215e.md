@@ -1,0 +1,508 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--08215e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "09-1 factures setembre 2019"
+url: "https://seu-e.cat/documents/822132/0/09-1+relaci%C3%B3+de+factures+setembre+2019.pdf/862808cb-e125-42a3-a537-02e9bb327bd3"
+data: "2019"
+pdf: "https://seu-e.cat/documents/822132/0/09-1+relaci%C3%B3+de+factures+setembre+2019.pdf/862808cb-e125-42a3-a537-02e9bb327bd3"
+pagines: 14
+paraules: 5234
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full:** 
+
+**1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2120<br>19/07/2019|B64821432<br>TRASLLAT G<br>D'ABRIL|RIPOLLET<br>AUTOCARS, SL<br>ENT GRAN FIRA|RAU2019A05-0113<br>19/07/2019|Registrada|2019<br>21<br>337<br>22611|RC:22019001750|792,00||||792,00|
+|F/2019/2122<br>19/07/2019|B64821432<br>TRASLLAT S|RIPOLLET<br>AUTOCARS, SL<br>ORTIDA GENT GRAN|RAU2019A06-0026<br>19/07/2019|Registrada|2019<br>21<br>337<br>22611|RC:22019001750|319,00||||319,00|
+|F/2019/2140<br>22/07/2019|46060785L<br>RAM DE FLO<br>GRAN|RUÍZ CARMONA,<br>NADIA (EL JARDINET<br>DE LES FADES)<br>RS JORNADES GENT|27<br>26/06/2019|Registrada|2019<br>21<br>337<br>22611|AD:220190005366|60,00||||60,00|
+|F/2019/2180<br>25/07/2019|P0800121F<br>PREU PÚBLIC<br>D'OLI DOMES<br>CORRESPON<br>SEMESTRE 2|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>SERVEI RECOLLIDA<br>TIC USAT<br>ENT AL PRIMER<br>019|2019/272<br>25/07/2019|Registrada|2019<br>06<br>1622<br>22700||242,09||||242,09|
+|F/2019/2183<br>26/07/2019|A50878842<br>QUOTA ANUA|AULOCE, S.A. (<br>ESPUBLICO )<br>L ESFIRMA|2019 201910786<br>26/07/2019|Registrada|2019<br>02<br>920<br>21900||867,29||||867,29|
+|F/2019/2200|B08622888|AVANT GRUP<br>BARDET, SL|X170-19|Registrada|2019<br>11<br>3231<br>22610|AD:220190005266|572,46||||572,46|
+|29/07/2019|SORTIDA ES<br>GRANJA DE C|COLES BRESSOL A LA<br>AN MAS 23/05/2019|31/05/2019|||||||||
+|F/2019/2219|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2019/D/58|Registrada|2019<br>13<br>341<br>22609||204,71||||204,71|
+|31/07/2019|NETEJA RAM<br>CASANOVAS|BLA RAFAEL<br>( ESPORTS)|31/07/2019|||||||||
+|F/2019/2220|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2019/D/59|Registrada|2019<br>06<br>163<br>22700||204,71||||204,71|
+|31/07/2019|NETEJA PLAÇ<br>DE L'ESCUMA|A DE LA VILA, FESTA<br>|31/07/2019|||||||||
+
+<!-- pàgina 2 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full:** 
+
+**2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2229|34754441S|VIDAL GARCIA, IVAN|1035|Registrada|2019<br>21<br>337<br>22611||925,00||2019<br>20001<br>% Descuento:<br>Base Imponible:|138,75<br>925,00<br>15,00|925,00|
+|31/07/2019|SERVEI POD<br>D'ABRIL A JU|OLOGIA GENT GRAN<br>LIOL 19|30/07/2019|||||||||
+|F/2019/2233<br>31/07/2019|A25445131<br>APERITIUS C|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>ASAL GENT GRAN|VH845<br>21/06/2019|Registrada|2019<br>21<br>337<br>22611|AD:220190005359|43,04||||43,04|
+|F/2019/2235|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2019/D/62|Registrada|2019<br>06<br>163<br>22700|AD:220190002525|33.028,99||||33.028,99|
+|31/07/2019|NETEJA VIÀR|IA JULIOL 2019|31/07/2019|||||||||
+|F/2019/2243|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2019-05811|Registrada|2019<br>03<br>130<br>21500||12,71||||12,71|
+|31/07/2019|CÒPIES MÀQ<br>ML3710-ML-3<br>LOCAL DEL 2|UINA<br>710ND- 4826 POLICIA<br>9/05/19 - 23/07/19|30/07/2019|||||||||
+|F/2019/2245|B66545963|MAC UNIFORMES, SL|FV19/19287|Registrada|2019<br>03<br>130<br>22104|AD:220190007248|215,38||||215,38|
+|31/07/2019|VESTUARI ES|TIU POLICIA LOCAL|31/07/2019|||||||||
+|F/2019/2248<br>01/08/2019|52392120Y<br>SERVEI GRÚ|MUELAS NAVARRETE,<br>RAFAEL - GRUAS<br>SANTA COLOMA<br>A JULIOL 2019|1 190068<br>31/07/2019|Registrada|2019<br>03<br>130<br>20400|AD:220190000646|1.621,40||||1.621,40|
+|F/2019/2252|B65001893|DRAGCLIC, S.L.|817|Registrada|2019<br>03<br>130<br>21900|AD:220190000761|228,69||||228,69|
+|01/08/2019|MANTENIME<br>INFORMÀTIC<br>AGOST 2019|NT PROGRAMA<br>POLICIA LOCAL|01/08/2019|||||||||
+|F/2019/2253|B61235107|MACOPOL|19186|Registrada|2019<br>18<br>1530<br>22199||861,05||||861,05|
+|01/08/2019|MATERIAL M<br>PÚBLICA|ANTENIMENT VIA|31/07/2019|||||||||
+
+<!-- pàgina 3 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2254|MACOPOL<br>B61235107|19185|Registrada|2019<br>18<br>1530<br>22199||2.041,35||||2.041,35|
+|01/08/2019|MATERIAL MANTENIMENT VIA<br>PÚBLICA|31/07/2019|||||||||
+|F/2019/2255|MACOPOL<br>B61235107|19184|Registrada|2019<br>18<br>451<br>22199||17,61||||17,61|
+|01/08/2019|MATERIAL MANTENIMENT HORTS<br>MPALS|31/07/2019|||||||||
+|F/2019/2268|COMPUTER BAGES,<br>SL<br>B63607071|M/2190045|Registrada|2019<br>02<br>920<br>22707||2.178,97||||2.178,97|
+|01/08/2019|MATENIMENT INFORMÀTIC AGOST<br>2019|01/08/2019|||||||||
+|F/2019/2271|TRANSMARQUES,<br>S.A.<br>A08958019|181266|Registrada|2019<br>16<br>231<br>48000||435,60||||435,60|
+|02/08/2019|TRANSPORT ALIMENTS 22/5/2019 -<br>23/7/2019 - 16/7/2019|31/07/2019|||||||||
+|F/2019/2278<br>03/08/2019|TRANSPORTES<br>EUGENIO ZAFRA, SL<br>B64385412<br>LLOGUER CONSTRUCCIÓ<br>MODULAR DEIXALLERIA PROJECTE<br>BÒBILA JULIOL 2019|190078<br>31/07/2019|Registrada|2019<br>07<br>1722<br>20800|AD:220190000472|1.028,50||||1.028,50|
+|F/2019/2279|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA<br>A82850611|19FA050686.|Registrada|2019<br>15<br>311<br>22709|AD:220190001503|628,48||||628,48|
+|05/08/2019|SERVEI CONTROL DE PLAGUES<br>JULIOL 2019|31/07/2019|||||||||
+|F/2019/2280|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA<br>A82850611|19FA050687.|Registrada|2019<br>15<br>311<br>22709|AD:220190001503|28,52|4,56|||33,08|
+|05/08/2019|SERVEI CONTROL DE PLAGUES<br>CAN GAVARRA JULIOL 2019|31/07/2019|||||||||
+|F/2019/2282<br>05/08/2019|MARCTECNIC<br>POLINYA, S. L.<br>B63211643<br>ARMARI ROURE|4268<br>05/08/2019|Registrada|2019<br>08<br>330<br>62501<br>2017 / 2 / MOBI / 1 / 1|AD:220190006026|578,89||||578,89|
+
+<!-- pàgina 4 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2285|MAC UNIFORMES, SL<br>B66545963|FV19/19309|Registrada|2019<br>03<br>130<br>22104|AD:220190007248|428,34||||428,34|
+|05/08/2019|VESTUARI ESTIU POLICIA|05/08/2019|||||||||
+|F/2019/2287|ALFREDO MESALLES,<br>S.A.<br>A58029620|FV076774|Registrada|2019<br>06<br>1623<br>22700||574,58||||574,58|
+|06/08/2019|TRACTAMENT NEUMÀTICS JULIOL<br>2019|30/07/2019|||||||||
+|F/2019/2291|SANTOS JORGE, S.A.<br>A08423048|2019 756|Registrada|2019<br>06<br>1623<br>22700||480,23||||480,23|
+|06/08/2019|RECOLLIDA I ELIMINACIÓ RESTES<br>VEGETALS JULIOL 2019|31/07/2019|||||||||
+|F/2019/2292|CALSI, S.L.<br>B58779786|904005131|Registrada|2019<br>18<br>451<br>22199||33,52||||33,52|
+|06/08/2019|MATERIAL MANTENIMENT ROURE|31/07/2019|||||||||
+|F/2019/2293|ECO-EQUIP, S.A.<br>A58035031|TN 3259|Registrada|2019<br>06<br>1623<br>22700||93,39||||93,39|
+|06/08/2019|TRACTAMENT ENVASOS JULIOL<br>2019|31/07/2019|||||||||
+|F/2019/2294|FOMENT DEL<br>RECICLATGE, S.A.<br>A61868147|FR/19-541942|Registrada|2019<br>06<br>1621<br>22700||8,80||||8,80|
+|06/08/2019|RECOLLIDA CONTENIDOR<br>CEMENTIRI|31/07/2019|||||||||
+|F/2019/2299|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>A25027145|19 007448|Registrada|2019<br>11<br>3231<br>21500||4,59||||4,59|
+|07/08/2019|COPIES IMPRESSORES ESCOLES<br>BRESSOLS|31/07/2019|||||||||
+|F/2019/2300<br>07/08/2019|Consorci Administració<br>Oberta Cat<br>Q0801175A<br>EMISSIÓ CERTIFICAT DIGITAL|A 23047<br>06/08/2019|Registrada|2019<br>02<br>920<br>22699||29,89||||29,89|
+
+<!-- pàgina 5 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2302<br>08/08/2019|B58165945<br>PARC D'ESBA|COPAVI Obres i<br>Serveis, S.L.<br>RJO GOSSOS|Emit- 836<br>31/07/2019|Registrada|2019<br>05<br>171<br>61000<br>2018 / 2 / PARCS / 1 / 1||1.582,68||||1.582,68|
+|F/2019/2304|B59581827|NEUMATICOS<br>POLINYA, S.L.|A19/1988|Registrada|2019<br>16<br>231<br>21400||67,53||||67,53|
+|08/08/2019|REPARACIÓ<br>D'ALIMENTS|FURGONETA BANC|31/07/2019|||||||||
+|F/2019/2305|B59581827|NEUMATICOS<br>POLINYA, S.L.|A19/1987|Registrada|2019<br>18<br>451<br>21400||147,95||||147,95|
+|08/08/2019|PRE ITV VEHI|CLE BRIGADA|31/07/2019|||||||||
+|F/2019/2306|B59581827|NEUMATICOS<br>POLINYA, S.L.|A19/1989|Registrada|2019<br>18<br>451<br>21400||107,23||||107,23|
+|08/08/2019|CANVI BATER<br>BRIGADES|IA VEHICLE|31/07/2019|||||||||
+|F/2019/2307|B59581827|NEUMATICOS<br>POLINYA, S.L.|A19/1990|Registrada|2019<br>18<br>451<br>21400||277,50||||277,50|
+|08/08/2019|MANTENIMEN|T VEHICLE BRIGADA|31/07/2019|||||||||
+|F/2019/2308|B64654478|SO I LLUM JOAN<br>CARLES, SLU|Emit- 2779|Registrada|2019<br>08<br>338<br>20800||2.662,00||||2.662,00|
+|08/08/2019|LLOGUER EQ<br>FESTA MAJO|UIP DE SO ACTES<br>R ESTIU 13/07/19|15/07/2019|||||||||
+|F/2019/2309|B64654478|SO I LLUM JOAN<br>CARLES, SLU|Emit- 2780|Registrada|2019<br>08<br>338<br>20800||605,00||||605,00|
+|08/08/2019|AMPLIACIÓ L<br>ACTES FEST<br>Edgar 13/07/2|LOGUER MATERIAL<br>A MAJOR ESTIU - Mag<br>019|08/08/2019|||||||||
+|F/2019/2311|B64686439|SPORT AQUA<br>POLINYA, S.L.|32/2019|Registrada|2019<br>21<br>337<br>22611|AD:220190001242|851,84||||851,84|
+|08/08/2019|SERVEI MON<br>FISICA GENT|ITORATGE ACTIVITAT<br>GRAN JULIOL 2019|31/07/2019|||||||||
+
+<!-- pàgina 6 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full:** 
+
+**6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2314|A08135139|PUIGFEL, SAU|14361A FA1903365|Registrada|2019<br>06<br>1623<br>22700||52,44||||52,44|
+|08/08/2019|TRACTAMEN|T RUNA|31/07/2019|||||||||
+|F/2019/2315<br>08/08/2019|B61415576<br>TOBOGANS D<br>ESTIU|FESTES INFANTILS<br>MÒBILPARC,S.L.<br>'AIGUA FESTA MAJOR|331<br>27/07/2019|Registrada|2019<br>08<br>338<br>22614|AD:220190008136|4.936,80||||4.936,80|
+|F/2019/2318|B61685913|INNOVET-98,S.L.  -<br>MASCAROL|53203|Registrada|2019<br>06<br>1623<br>22700||0,77||||0,77|
+|09/08/2019|INCINERACIÓ<br>JULIOL 2019|RESTES ANIMALS|31/07/2019|||||||||
+|F/2019/2319|B84070937|DISA PENINSULA,<br>S.L.U.|8400168411|Registrada|2019<br>03<br>130<br>22103||502,98||2019<br>40004|502,98|502,98|
+|09/08/2019|BENZINA POL<br>2019|ICIA LOCAL JULIOL|31/07/2019|||||||||
+|F/2019/2320|B84070937|DISA PENINSULA,<br>S.L.U.|8400168481|Registrada|2019<br>04<br>150<br>22103<br>2019<br>18<br>451<br>22103||58,19<br>301,20||2019<br>40004|359,39|359,39|
+|09/08/2019|BENZINA BRI|GADA JULIOL 2019|31/07/2019|||||||||
+|F/2019/2322|A80907397|VODAFONE ESPAÑA,<br>SAU|CI0914918813|Registrada|2019<br>03<br>130<br>22200||44,19||||44,19|
+|09/08/2019|CONSUM LIN<br>LOCAL|IA MOBIL POLICIA|01/08/2019|||||||||
+|F/2019/2323|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|181907145|Registrada|2019<br>18<br>9293<br>21200||90,41||||90,41|
+|12/08/2019|REVISIÓ MÀQ|UINA AC ROURE|31/07/2019|||||||||
+|F/2019/2324|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|181907146|Registrada|2019<br>18<br>9290<br>21200||45,21||||45,21|
+|12/08/2019|REVISIÓ APA<br>A LES PERSO|RELL LOCAL SERVEIS<br>NES|31/07/2019|||||||||
+
+<!-- pàgina 7 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2327<br>13/08/2019|B65466997<br>SERVEIS D'A|COMERCIA GLOBAL<br>PAYMENTS ENTIDAD<br>DE PAGO, S.L.<br>DQUIRENCIA 07/2019|08975ME 6505561<br>10/08/2019|Registrada|2019<br>02<br>934<br>35900||36,31||2019<br>40004|36,31|36,31|
+|F/2019/2328<br>13/08/2019|A81948077<br>CONSUM GA<br>30/05/19 AL 3|ENDESA<br>ENERGIA,S.A.<br>S CENTRE CÍVIC DEL<br>0/07/19|0301 PMR901N0257558<br>02/08/2019|Registrada|2019<br>18<br>333<br>22102||210,24||||210,24|
+|F/2019/2329<br>13/08/2019|A81948077<br>CONSUM GA<br>28/06/19 AL 3|ENDESA<br>ENERGIA,S.A.<br>S EBM GINESTA DEL<br>1/07/19|0512 PMR901N0257457<br>02/08/2019|Registrada|2019<br>18<br>3231<br>22102||355,57||||355,57|
+|F/2019/2330|A81948077|ENDESA<br>ENERGIA,S.A.|0274 PMR901N0257557|Registrada|2019<br>18<br>3231<br>22102||148,19||||148,19|
+|13/08/2019|CONSUM GA<br>DEL 28/05/19|S EBM BADABADOC<br>AL 30/07/19|02/08/2019|||||||||
+|F/2019/2331|A81948077|ENDESA<br>ENERGIA,S.A.|0519 PMR901N0257458|Registrada|2019<br>18<br>342<br>22102||400,92||||400,92|
+|13/08/2019|CONSUM GA<br>DEL 28/06/19|S CAMP DE FUTBOL<br>AL 30/07/19|02/08/2019|||||||||
+|F/2019/2332|A81948077|ENDESA<br>ENERGIA,S.A.|0261 PMR901N0250204|Registrada|2019<br>18<br>9293<br>22102||67,81||||67,81|
+|13/08/2019|CONSUM GA<br>AL 26/07/19|S ROURE DEL 27/05/19|30/07/2019|||||||||
+|F/2019/2333|A81948077|ENDESA<br>ENERGIA,S.A.|0538 PMR901N0274077|Registrada|2019<br>18<br>3230<br>22102||127,87||||127,87|
+|13/08/2019|CONSUM GA<br>CAPDEVILA D<br>06/08/19|S ESCOLA ROSER<br>EL 05/07/19 AL|08/08/2019|||||||||
+|F/2019/2334|A81948077|ENDESA<br>ENERGIA,S.A.|0580 PMR901N0274076|Registrada|2019<br>18<br>3230<br>22102||115,20||||115,20|
+|13/08/2019|CONSUM GA<br>CALDERS DE|S ESCOLA PERE<br>L 05/07/19 AL 06/08/19|08/08/2019|||||||||
+
+<!-- pàgina 8 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2397<br>20/08/2019|A25027145<br>MANTENIME<br>ACTES SALA|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>NT PROGRAMA VIDEO<br>DE PLENS|19C1 034334<br>19/08/2019|Registrada|2019<br>02<br>920<br>21900|AD:220190004020|558,52||||558,52|
+|F/2019/2412|B61734083|J COPLASTIC IBERICA<br>2000 S.L.|1/E/1900070|Registrada|2019<br>06<br>1530<br>62501|AD:220190007090|8.566,80||||8.566,80|
+|27/08/2019|40 CONTENID<br>AMB PEDAL|ORS 1000 LT VERDS|26/08/2019|||||||||
+|F/2019/2414|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 362|Registrada|2019<br>18<br>342<br>21200|AD:220190008717|286,44||||286,44|
+|27/08/2019|REPARACIÓ<br>MUNICIPAL S<br>DETECTORS|ALARMA PISCINA<br>UBSITUCIÓ DE 3|26/08/2019|||||||||
+|F/2019/2415|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 363|Registrada|2019<br>18<br>3230<br>21200|AD:220190008717|289,12||||289,12|
+|27/08/2019|REPARACIÓ<br>ROSER CAPD<br>DETECTOR+|ALARMA ESCOLA<br>EVILA SUBSTITUCIÓ<br>TECLAT|26/08/2019|||||||||
+|F/2019/2429|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-75|Registrada|2019<br>18<br>430<br>21200|AD:220190003088|297,50|62,48|||359,98|
+|29/08/2019|MANTENIME<br>GAVARRA AG|NT CLIMA CAN<br>OST 2019|29/08/2019|||||||||
+
+<!-- pàgina 9 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full:** 
+
+**9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2430|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-76|Registrada|2019<br>06<br>3230<br>22713|AD:220190003310|227,07||||899,27|
+||||||2019<br>06<br>3321<br>22713|AD:220190003310|8,99|||||
+||||||2019<br>06<br>337<br>22713|AD:220190003310|14,84|||||
+||||||2019<br>06<br>333<br>22713|AD:220190003310|95,76|||||
+||||||2019<br>06<br>920<br>22713|AD:220190003310|189,75|||||
+||||||2019<br>06<br>231<br>22713|AD:220190003310|65,20|||||
+||||||2019<br>06<br>3231<br>22713|AD:220190003310|148,83|||||
+||||||2019<br>06<br>3230<br>22713|AD:220190003310|148,83|||||
+|29/08/2019|MANTENIMEN<br>MPALS AGOS|T CLIMA EDIFICIS<br>T 2019|29/08/2019|||||||||
+|F/2019/2433|A59202861|CESPA GESTIÓN DE<br>RESIDUOS, S.A.|19J9PZ000135|Registrada|2019<br>06<br>1623<br>22700||5.286,64||||5.286,64|
+|30/08/2019|TRACTAMEN<br>01/07/2019 AL|T FORM DEL<br>31/07/2019|30/08/2019|||||||||
+|F/2019/2434<br>31/08/2019|B58715863<br>MATERIAL PI<br>PÚBLICA|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>NTAT BANCS VIA|273955<br>31/08/2019|Registrada|2019<br>18<br>451<br>22199||49,62||||49,62|
+|F/2019/2439|B65001893|DRAGCLIC, S.L.|930|Registrada|2019<br>03<br>130<br>21900|AD:220190000761|228,69||||228,69|
+|01/09/2019|MANTENIMEN<br>INFORMÀTIC<br>SETEMBRE 2|T PROGRAMA<br>POLICIA LOCAL<br>019|01/09/2019|||||||||
+|F/2019/2441|A08815516|COMERCIAL LIDER,<br>S.A.|904002149|Registrada|2019<br>18<br>451<br>62401<br>2019 / 2 / BRIG / 1 / 1|AD:220190008779|393,25||||393,25|
+|02/09/2019|PORTA-PAQU<br>VEHICLE BRI|ETS + SUPORT<br>GADA|30/08/2019|||||||||
+
+<!-- pàgina 10 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full:** 
+
+**10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2442|A08815516|COMERCIAL LIDER,<br>S.A.|904002156|Registrada|2019<br>03<br>130<br>22199||9,04||||9,04|
+|02/09/2019|BRIDES POLI|CIA LOCAL|30/08/2019|||||||||
+|F/2019/2443|A08815516|COMERCIAL LIDER,<br>S.A.|904002214|Registrada|2019<br>18<br>451<br>22199||21,08||||21,08|
+|02/09/2019|MATERIAL M<br>BRIGADA|ANTENIMENTS|30/08/2019|||||||||
+|F/2019/2445|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2019/D/64|Registrada|2019<br>06<br>1622<br>22700<br>2019<br>06<br>1621<br>22700|AD:220190001626<br>AD:220190000663|3.077,10<br>30.886,42||||33.963,52|
+|02/09/2019|RECOLLIDA R<br>DEIXALLERIA|ESIDUS I GESTIÓ<br>AGOST 2019|31/08/2019|||||||||
+|F/2019/2451<br>03/09/2019|A48265169<br>COMISSIÓ D<br>ELECTRÒNIC|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.<br>EL SERVEI SMS BANCA<br>A|190504A00349985<br>02/09/2019|Registrada|2019<br>02<br>934<br>35900||0,36||2019<br>40004|0,36|0,36|
+|F/2019/2452|B61235107|MACOPOL|19201|Registrada|2019<br>18<br>451<br>22199||120,15||||120,15|
+|03/09/2019|MATERIAL M<br>PÚBLICA|ANTENIMENT VIA|31/08/2019|||||||||
+|F/2019/2460<br>04/09/2019|A83052407<br>SERVEI COR|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELÉGRAFOS,S.A.<br>REUS AGOST 2019|4002659091<br>31/08/2019|Registrada|2019<br>02<br>920<br>22201|AD:220190000644|270,10||||270,10|
+|F/2019/2466|F61343505|PUNT VERD SERVEIS<br>SAT CAT|1 009175|Registrada|2019<br>06<br>1623<br>22700||385,00||||385,00|
+|04/09/2019|TRACTAMEN<br>AGOST 2019|T BIODEGRADABLES|31/08/2019|||||||||
+|F/2019/2469<br>05/09/2019|52392120Y<br>SERVEI GRÚ|MUELAS NAVARRETE,<br>RAFAEL - GRUAS<br>SANTA COLOMA<br>A AGOST 2019|1 190079<br>31/08/2019|Registrada|2019<br>03<br>130<br>20400|AD:220190000646|641,30||||641,30|
+
+<!-- pàgina 11 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full:** 
+
+**11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2019/2470<br>05/09/2019|B58094632<br>REPARACIÓ<br>POLINYÀ|PLANA FÀBREGA<br>SABADELL, SL<br>ALARMA ESCOLA|Emit- 367<br>30/08/2019|Registrada|2019<br>18<br>3230<br>21200||117,98||||117,98|
+|F/2019/2477<br>05/09/2019|P0800121F<br>TRACTAMEN<br>RESTA DEL M|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>T TONES FRACCIÓ<br>ES DE JULIOL 2019|2019/293<br>05/09/2019|Registrada|2019<br>06<br>1623<br>22700|AD:220190001505|15.686,14||||15.686,14|
+|F/2019/2479<br>05/09/2019|P0800121F<br>TRACTAMEN<br>VOLUMINOS<br>FINS AL 16 D|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>T TONES FRACCIÓ<br>OS DE L'1 DE JULIOL<br>E JULIOL|2019/309<br>05/09/2019|Registrada|2019<br>06<br>1623<br>22700|AD:220190001505|1.457,42||||1.457,42|
+|F/2019/2480|B84070937|DISA PENINSULA,<br>S.L.U.|8400177238|Registrada|2019<br>18<br>451<br>22103||146,96||2019<br>40004|146,96|146,96|
+|05/09/2019|CARBURANT|VEHICLES BRIGADA|31/08/2019|||||||||
+|F/2019/2481|B84070937|DISA PENINSULA,<br>S.L.U.|8400177179|Registrada|2019<br>03<br>130<br>22103||429,09||2019<br>40004|429,09|429,09|
+|05/09/2019|CARBURANT<br>AGOST 2019|VEHICLES POLICIALS|31/08/2019|||||||||
+
+<!-- pàgina 12 -->
+
+**16/09/2019** 
+
+**Número relació:** 
+
+
+**F/2019/17** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2018/3641|A80907397|VODAFONE ESPAÑA,<br>SAU|IR-2018-000127803|Registrada|2019<br>02<br>920<br>22200|AD:220180015577|54,47||||337,72|
+||||||2019<br>03<br>130<br>22200|AD:220180015577|16,00|||||
+||||||2019<br>12<br>9293<br>22200|AD:220180015577|40,05|||||
+||||||2019<br>13<br>342<br>22200|AD:220180015577|15,89|||||
+||||||2019<br>08<br>3321<br>22200|AD:220180015577|28,50|||||
+||||||2019<br>11<br>3231<br>22200|AD:220180015577|48,17|||||
+||||||2019<br>11<br>3230<br>22200|AD:220180015577|134,64|||||
+|28/12/2018|CONSUMS LI<br>DESEMBRE 2|NIES FIXES<br>018|21/12/2018|||||||||
+|F/2019/2297<br>06/08/2019|B61855789<br>LLOGUER JU<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>LIOL MÒDULS<br>TS PISTA PATINATGE|1724/19<br>30/07/2019|Registrada|2019<br>13<br>342<br>20800||183,92||||183,92|
+|F/2019/2317|A08305872|HPSA<br>CONSTRUCCIONES Y<br>SERVICIOS<br>MEDIOAMBIENTALES,<br>SA|1|Estado Inicial|2019<br>05<br>1530<br>61000<br>2018 / 2 / OBRES / 1 / 1|AD:220190000658|43.705,29||||43.705,29|
+|09/08/2019|1º CERTIFICA<br>VORERES 6<br>SUD-EST i CA|CIÓ D'OBRA MILLORA<br>CARRERS POL. IND.<br>N HUMET|28/07/2019|||||||||
+||||||**Totals . . . . . . . .**||176.916,73|67,04||1.613,84|176.983,77|
+
+
+POLINYA , 
+
+16 de  Setembre de 2019
+
+<!-- pàgina 13 -->
+
+**16/09/2019 Número relació: F/2019/17 Full: 13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2019|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|2|1.425,81|
+|2019|02|920|22200|SERVEIS DE TELECOMUNICACIONS|1|54,47|
+|2019|02|920|22201|COMUNICACIONS POSTALS|1|270,10|
+|2019|02|920|22699|DESPESES DIVERSES|1|29,89|
+|2019|02|920|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|2.178,97|
+|2019|02|934|35900|ALTRES DESPESES FINANCERES|2|36,67|
+|2019|03|130|20400|LLOGUER DE MATERIAL DE TRANSPORT|2|2.262,70|
+|2019|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|1|12,71|
+|2019|03|130|21900|REPARAC. MANTEN. ALTRE IMMOBILIZ.MATERIAL|2|457,38|
+|2019|03|130|22103|SUBMINISTRAMENT  COMBUSTIBLE|2|932,07|
+|2019|03|130|22104|SUBMINISTRAMENT  VESTUARI|2|643,72|
+|2019|03|130|22199|ALTRES SUBMINISTRAMENTS|1|9,04|
+|2019|03|130|22200|SERVEIS DE TELECOMUNICACIONS|2|60,19|
+|2019|04|150|22103|SUBMINISTRAMENT COMBUSTIBLE|1|58,19|
+|2019|05|1530|61000|INVERSIONS EN VIA PÚBLICA|1|43.705,29|
+|2019|05|171|61000|INVERSIONS PARCS|1|1.582,68|
+|2019|06|1530|62501|MOBILIARI I ESTRIS|1|8.566,80|
+|2019|06|1621|22700|RECOLLIDA DE RESIDUS|2|30.895,22|
+|2019|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|2|3.319,19|
+|2019|06|1623|22700|TRACTAMENT DE RESIDUS|9|24.016,61|
+|2019|06|163|22700|NETEJA VIÀRIA|2|33.233,70|
+|2019|06|231|22713|CLIMATITZACIÓ DEPENDÈNCIES SERVEIS SOCIALS|1|65,20|
+|2019|06|3230|22713|CLIMATITZACIÓ ESCOLES PÚBLIQUES||375,90|
+|2019|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS||148,83|
+|2019|06|3321|22713|CLIMATITZACIÓ BIBLIOTECA||8,99|
+|2019|06|333|22713|CLIMATITZACIÓ EQUIPAMENTS CULTURA||95,76|
+|2019|06|337|22713|CLIMATITZACIÓ CASAL DE JOVES||14,84|
+|2019|06|920|22713|CLIMATITZACIÓ EDIFICIS MUNICIPALS||189,75|
+|2019|07|1722|20800|Lloguers d'altre immobilitzat material|1|1.028,50|
+|2019|08|330|62501|MOBILIARI I ESTRIS|1|578,89|
+|2019|08|3321|22200|SERVEIS DE TELECOMUNICACIONS|1|28,50|
+|2019|08|338|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|2|3.267,00|
+|2019|08|338|22614|FESTA MAJOR D'ESTIU|1|4.936,80|
+|2019|11|3230|22200|SERVEIS DE TELECOMUNICACIONS|1|134,64|
+
+<!-- pàgina 14 -->
+
+**16/09/2019** 
+
+
+**Número relació:** 
+
+**F/2019/17** 
+
+**Full:** 
+
+**14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+|||||1º DECRET D'APROVACIÓ DE FACTURES SETEMBRE 2019||
+|---|---|---|---|---|---|
+|2019|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|4,59<br>1|
+|2019|11|3231|22200|SERVEIS DE TELECOMUNICACIONS|48,17<br>1|
+|2019|11|3231|22610|ALTRES DESPESES|572,46<br>1|
+|2019|12|9293|22200|SERVEIS DE TELECOMUNICACIONS|40,05<br>1|
+|2019|13|341|22609|ACTIVITATS DINAMITZACIÓ ESPORTIVA|204,71<br>1|
+|2019|13|342|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|183,92<br>1|
+|2019|13|342|22200|SERVEIS DE TELECOMUNICACIONS|15,89<br>1|
+|2019|15|311|22709|ACTUACIONS SALUT I CONSUM|657,00<br>2|
+|2019|16|231|21400|MANTENIMENT VEHICLES|67,53<br>1|
+|2019|16|231|48000|AJUTS SOCIALS|435,60<br>1|
+|2019|18|1530|22199|ALTRES SUBMINISTRAMENTS|2.902,40<br>2|
+|2019|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|407,10<br>2|
+|2019|18|3230|22102|SUB. GAS ESCOLES PÚBLIQUES|243,07<br>2|
+|2019|18|3231|22102|SUB. GAS ESCOLES BRESSOL MUNICIPALS|503,76<br>2|
+|2019|18|333|22102|SUBMINISTRAMENT GAS EQUIPAMENTS CULTURALS|210,24<br>1|
+|2019|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|286,44<br>1|
+|2019|18|342|22102|SUBMINISTRAMENT GAS EQUIPAMENTS ESPORTIUS|400,92<br>1|
+|2019|18|430|21200|MANTENIMENT CAN GAVARRA|297,50<br>1|
+|2019|18|451|21400|MANTENIMENT VEHICLES|532,68<br>3|
+|2019|18|451|22103|SUBMINISTRAMENT COMBUSTIBLE|448,16<br>2|
+|2019|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|241,98<br>5|
+|2019|18|451|62401|ELEMENTS DE TRANSPORT|393,25<br>1|
+|2019|18|9290|21200|MANTENIMENT LOCAL SERVEIS A LES PERSONES|45,21<br>1|
+|2019|18|9293|21200|MANTENIMENT EDIFICI "EL ROURE"|90,41<br>1|
+|2019|18|9293|22102|SUBMINISTRAMENT GAS "EL ROURE"|67,81<br>1|
+|2019|21|337|22611|ACTIVITATS GENT GRAN|2.990,88<br>6|
+
+
+POLINYA , 16 de  Setembre de 2019
+

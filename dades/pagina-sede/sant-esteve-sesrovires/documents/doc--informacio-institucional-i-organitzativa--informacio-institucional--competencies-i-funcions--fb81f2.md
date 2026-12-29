@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Nomenament de Presidència i Vocalia del Consell d&#039;Administració de la Societat Unipersonal de Responsabilitat Limitada &quot;Serveis Municipals de Sant Esteve Sesrovires, SL&quot;"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/bd73bb64-a353-4e75-800e-74d069ab756f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkKvCg4zGguyhUwmJ0x9kBIMBIliNIqBdo1FinNkKv8Hu1JGu-SOMytnTKsZlCuu02xBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgKvJPVLWahX7odgyuAbADDIlwSfAgl2njO2VmPyHTPuf6ccOVT8GRBuPzdg98EMwWxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 785
 extraccio: "text-natiu"

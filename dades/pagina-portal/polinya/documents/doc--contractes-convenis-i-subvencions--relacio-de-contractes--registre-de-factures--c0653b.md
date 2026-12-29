@@ -1,0 +1,4208 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--c0653b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures"
+municipi: "08167"
+titol: "- 05 factures setembre, octubre i novembre 2020"
+url: "https://seu-e.cat/documents/822132/0/Factures+setembre+octubre+i+novembre+2020.pdf/f9575474-025d-45e7-98cb-25e1847e6545"
+data: "2020"
+pdf: "https://seu-e.cat/documents/822132/0/Factures+setembre+octubre+i+novembre+2020.pdf/f9575474-025d-45e7-98cb-25e1847e6545"
+pagines: 126
+paraules: 47050
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/1960<br>22/07/2020|B63768550<br>22 DISPENSA<br>LA VIA PÚBLI|HAPPYLUDIC<br>PLAYGROUND AND<br>URBAN EQUIPMENT,<br>S.L.<br>NDORS DE GEL PER A<br>CA|20200797<br>22/07/2020|Registrada|2020<br>18<br>9292<br>63201<br>2020 / 2 / COVID / 1 / 1|AD:220200007235|4.525,40||||4.525,40|
+|F/2020/1961<br>22/07/2020|B66071143<br>MANTENIMEN<br>LOCAL|ESPAIS<br>CARDIOPROTEGITS<br>CATALUNYA<br>T 2 DESFIBR. POLICIA|199726<br>22/07/2020|Registrada|2020<br>03<br>130<br>21500|AD:220200009740|1.132,56||||1.132,56|
+|F/2020/1967<br>23/07/2020|IE9692928F<br>PUBLICACIO|FACEBOOK IRELAND<br>LIMITED<br>NS FACEBOOK|9L8VEVNHX2<br>09/05/2020|Registrada|2020<br>02<br>920<br>22602||48,40||2020<br>40004|48,40|48,40|
+|F/2020/1973|53129205X|GARCÍA SÁNCHEZ,<br>SERGIO|012-2020|Registrada|2020<br>17<br>242<br>22707|AD:220200005776|75,02||||75,02|
+|23/07/2020|CURS FOTOG|RAFIA AL ROURE|16/07/2020|||||||||
+|F/2020/1979|B62505524|ONEDIRECT<br>COMUNICACIONES SL|FB20015326|Registrada|2020<br>20<br>430<br>22199||199,77||||199,77|
+|24/07/2020|AURICULARs<br>GAVARRA|/ DESCOLGADOR CAN|23/07/2020|||||||||
+|F/2020/1995|B66221078|COBREZINC<br>ARQUITECTURA, S.L.|20200156|Registrada|2020<br>13<br>342<br>63201<br>2019 / 2 / ESPOR / 1 / 1|AD:220200008660|4.895,66||||4.895,66|
+|28/07/2020|REPARACIÓ|COBERTA PAS|28/07/2020|||||||||
+|F/2020/2003|U66332040|RICOH, SISTEMAS<br>UTE|18537|Registrada|2020<br>11<br>3231<br>21500||25,37||||25,37|
+|28/07/2020|COPIES JULI<br>GINESTA Seri|OL ESCOLA BRESSOL<br>e: C777R820306|28/07/2020|||||||||
+|F/2020/2008|B64963853|TROFEOS<br>BARCELONA, SL|i00200089|Registrada|2020<br>21<br>337<br>22611||108,84||||108,84|
+|29/07/2020|PLACAS CAS<br>LORENZO MO|AL EL ROURE (Sr.<br>LINA|29/07/2020|||||||||
+
+<!-- pàgina 2 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2012<br>30/07/2020|Q2866001G<br>SERVEI PRE<br>D'ESTIU - TH<br>CONCURS)|CREU ROJA -<br>Assemblea local de<br>Sentmenat<br>VENTIU ESPECTACLES<br>E MAGIC SHOW (FORA|08267-2020-07-3-N<br>29/07/2020|Registrada|2020<br>15<br>311<br>22709|AD:220200002689|389,41||||389,41|
+|F/2020/2013<br>30/07/2020|Q2866001G<br>SERVEI PRE<br>D'ESTIU - TE<br>(FORA CONC|CREU ROJA -<br>Assemblea local de<br>Sentmenat<br>VENTIU ESPECTACLES<br>ATRE IMPROVISAT<br>URS)|08267-2020-07-4-N<br>29/07/2020|Registrada|2020<br>15<br>311<br>22709|AD:220200002689|389,41||||389,41|
+|F/2020/2014<br>30/07/2020|Q2866001G<br>SERVEI PRE<br>D'ESTIU - MO<br>CONCURS)|CREU ROJA -<br>Assemblea local de<br>Sentmenat<br>VENTIU ESPECTACLES<br>NÒLEGS (FORA|08267-2020-07-2-N<br>29/07/2020|Registrada|2020<br>15<br>311<br>22709|AD:220200002689|278,15||||278,15|
+|F/2020/2023|77614973R|REIXACH PIÑAR, EVA|020620|Registrada|2020<br>15<br>311<br>22709||74,80||||74,80|
+|30/07/2020|ATENCIO ANI|MALS|30/06/2020|||||||||
+|F/2020/2027|A08716854|BASSO,S.A.|2020-203280|Registrada|2020<br>20<br>430<br>62501<br>2020 / 2 / PROMO / 1 / 1|AD:220200001726|1.578,82||||1.578,82|
+|30/07/2020|IMPRESSOR<br>EPSON Work<br>WF-C869RDT|A MULTIFUNCION<br>Force Pro<br>WFC  CAN GAVARRA|30/07/2020|||||||||
+|F/2020/2035|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/59|Registrada|2020<br>06<br>1622<br>22700<br>2020<br>06<br>1621<br>22700|AD:220200000052<br>AD:220200001428|3.077,10<br>31.100,81||||34.177,91|
+|31/07/2020|RECOLLIDA<br>DEIXALLERIA|RESIDUS I<br>JULIOL 2020|31/07/2020|||||||||
+|F/2020/2036<br>31/07/2020|A39016464<br>NETEJA VIÀR|SERVICIOS SEMAT,<br>S.A.<br>IA JULIOL 2020|D 2020/D/58<br>31/07/2020|Registrada|2020<br>06<br>163<br>22700|AD:220200001427|33.028,99||||33.028,99|
+
+<!-- pàgina 3 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2037<br>31/07/2020|A39016464<br>RECOLLIDA E|SERVICIOS SEMAT,<br>S.A.<br>XTRA DIA 14/07/2020|D 2020/D/56<br>31/07/2020|Registrada|2020<br>06<br>1621<br>22700||517,10||||517,10|
+|F/2020/2038|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/57|Registrada|2020<br>06<br>1621<br>22700||369,36||||369,36|
+|31/07/2020|RECOLLIDA E|XTRA|31/07/2020|||||||||
+|F/2020/2039|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/60|Registrada|2020<br>06<br>1621<br>22700||295,48||||295,48|
+|31/07/2020|RECOLLIDA E|XTRA VOLUMINOSOS|31/07/2020|||||||||
+|F/2020/2040|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/62|Registrada|2020<br>06<br>1621<br>22700||221,62||||221,62|
+|31/07/2020|RECOLLIDA E|XTRA|31/07/2020|||||||||
+|F/2020/2041|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/54|Registrada|2020<br>06<br>1621<br>22700||107,21||||107,21|
+|31/07/2020|AMPLIACIO B<br>ALBERTI (del|ATERIA RAFAEL<br>01/07/20 al 31/07/20 )|31/07/2020|||||||||
+|F/2020/2042|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/55|Registrada|2020<br>06<br>1621<br>22700||95,57||||95,57|
+|31/07/2020|RECOLLIDA E|XTRA 14/7/20|31/07/2020|||||||||
+|F/2020/2043|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/61|Registrada|2020<br>06<br>1621<br>22700||221,62||||221,62|
+|31/07/2020|RETIRADA RE<br>BRESSOL BA|SIDUS ESCOLA<br>DABADOC|31/07/2020|||||||||
+|F/2020/2085|F08226714|ABACUS, S.COOP.C.L.|9030304497|Registrada|2020<br>17<br>242<br>22199||286,60||||286,60|
+|03/08/2020|MATERIAL OC|UPACIÓ|31/07/2020|||||||||
+|F/2020/2086|F61343505|PUNT VERD SERVEIS<br>SAT CAT|1 020143|Registrada|2020<br>06<br>1623<br>22700||330,00||||330,00|
+|03/08/2020|M3 R. BIODE<br>AMB IMPROP|GRADABLES  (PODA<br>IS)  troncs|31/07/2020|||||||||
+
+<!-- pàgina 4 -->
+
+**15/09/2020** 
+
+
+**Número relació:** 
+
+**F/2020/21** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2089|B62788021|HELP-GUAU|A 20227|Registrada|2020|15<br>311<br>22709|AD:220200008710|1.614,50||||1.614,50|
+|03/08/2020|RECOLLIDA A|NIMALS JULIOL 2020|31/07/2020||||||||||
+|F/2020/2097|G61096368|FUNDACIÓ CATALANA<br>DE L'ESPLAI|1465|Registrada|2020|10<br>337<br>22613|AD:220200006458|20.048,70||2020<br>31500|9.642,00|20.048,70|
+|04/08/2020|CASAL ESTIU|INFANTIL JULIOL 2020|31/07/2020||||||||||
+|F/2020/2100|A08522955|ETRA BONAL, S.A.|20-00971|Registrada|2020|06<br>165<br>22715|AD:220200007234|1.155,50||||1.155,50|
+|04/08/2020|REPARACIO||31/07/2020||||||||||
+|F/2020/2101|A08522955|ETRA BONAL, S.A.|20-00972|Registrada|2020|06<br>165<br>22715|AD:220200001729|7.073,44||||7.073,44|
+|04/08/2020|MANTENIMEN<br>PUBLIC JULIO|T ENLLUMENAT<br>L 2020|31/07/2020||||||||||
+|F/2020/2103|B66315235|IROLIA VALLES|006000312|Registrada|2020|18<br>451<br>22199||372,24||||372,24|
+|05/08/2020|MATERIAL M|ANTENIMENT|30/06/2020||||||||||
+|F/2020/2104|B66315235|IROLIA VALLES|006000350|Registrada|2020|18<br>451<br>22199||1.841,70||||1.841,70|
+|05/08/2020|MATERIAL M<br>MUNICIPALS|ANTENIMENT EDIFICIS|15/07/2020||||||||||
+|F/2020/2105|B66315235|IROLIA VALLES|006000429|Registrada|2020|18<br>451<br>22199||78,95||||78,95|
+|05/08/2020|EINA BRIGAD|A MPAL|31/07/2020||||||||||
+
+<!-- pàgina 5 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2107|A62247879|EDEN SPRINGS<br>ESPAÑA, SAU|75/04109967|Registrada|2020<br>11<br>3231<br>22105<br>2020<br>12<br>9293<br>22105||33,99<br>5,66||||270,27|
+||||||2020<br>11<br>3231<br>22105||28,33|||||
+||||||2020<br>20<br>430<br>22105||67,98|||||
+||||||2020<br>02<br>920<br>22105||134,31|||||
+|05/08/2020|AIGUA DEPE<br>JULIOL 2020|ND.MUNICIPALS|31/07/2020|||||||||
+|F/2020/2111<br>05/08/2020|B63768550<br>REPARACIÓ<br>MARGARIDA<br>CASANOVAS|HAPPYLUDIC<br>PLAYGROUND AND<br>URBAN EQUIPMENT,<br>S.L.<br>BIBLIONIUS PARCS<br>XIRGÚ I RAFAEL|20200888<br>05/08/2020|Registrada|2020<br>18<br>1530<br>21500|AD:220200003517|199,65||||199,65|
+|F/2020/2112<br>05/08/2020|S5800004C<br>PUBLICACIO<br>20.210.080 - A|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>TAXA  DOGC<br>NUNCI ORDENANCES|A/20200006376<br>04/08/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+|F/2020/2113<br>05/08/2020|B63768550<br>BOSSES BIO<br>ESBARJO GO|HAPPYLUDIC<br>PLAYGROUND AND<br>URBAN EQUIPMENT,<br>S.L.<br>DEGRADABLES PARC<br>SSOS|20200915<br>05/08/2020|Registrada|2020<br>18<br>1530<br>22199||121,00||||121,00|
+|F/2020/2122|B08898116|CONSTRUIMA, S.L.|A/2000177|Registrada|2020<br>18<br>1530<br>21000<br>2020 / 3 / SUBSI / 1 / 1<br>2020<br>18<br>1530<br>21000<br>2020 / 3 / SUBSI / 1 / 1|AD:220200004471<br>AD:220200009642|13.975,30<br>0,20||||13.975,50|
+|06/08/2020|EXECUCIÓ S<br>GUIFRÉ EL PI|UBSIDIÀRIA GUALS<br>LÓS|06/08/2020|||||||||
+
+<!-- pàgina 6 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2123<br>06/08/2020|B61855789<br>LLOGUER JU<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>LIOL CONSTRUCCIÓ<br>DA C/ ESCOLES, 2|1534/20<br>30/07/2020|Registrada|2020<br>08<br>333<br>20800||375,10||||375,10|
+|F/2020/2124<br>06/08/2020|B61855789<br>LLOGUER CO<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>NSTRUCCIÓ<br>DA ESCOLA POLINYÀ|1535/20<br>30/07/2020|Registrada|2020<br>11<br>3230<br>20800||355,74||||355,74|
+|F/2020/2125<br>06/08/2020|B61855789<br>LLOGUER JU<br>PREFABRICA<br>I.E.S. POLINY|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>LIOL CONSTRUCCIÓ<br>DA DEIXALLERIA -<br>À|1536/20<br>30/07/2020|Registrada|2020<br>11<br>3261<br>20800|AD:220200008707|1.028,50||||1.028,50|
+|F/2020/2127|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|189-DB|Registrada|2020<br>18<br>1530<br>21000|AD:220200002053|162,00|34,02|||196,02|
+|06/08/2020|MANTENIME<br>CAN GAVARR|NT ZONES VERDES<br>A JULIOL 2020|31/07/2020|||||||||
+|F/2020/2128|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|190-DB|Registrada|2020<br>06<br>171<br>22716|AD:220200002052|2.297,69||||2.297,69|
+|06/08/2020|MANTENIME<br>CAN ROVIRA|NT ZONES VERDES<br>JULIOL 2020|31/07/2020|||||||||
+|F/2020/2129|Q0801175A|Consorci Administració<br>Oberta Cat|A 29426|Registrada|2020<br>02<br>920<br>22699||63,40||||63,40|
+|06/08/2020|RENOVACIO|NS T-CATS|05/08/2020|||||||||
+|F/2020/2150|A81948077|ENDESA<br>ENERGIA,S.A.|0665 PNR001N0264166|Registrada|2020<br>18<br>165<br>22100||195,56||||195,56|
+|11/08/2020|CONSUM ELÈ<br>PÚBLIC DEL|CTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|06/08/2020|||||||||
+|F/2020/2151|A81948077|ENDESA<br>ENERGIA,S.A.|0671 PNR001N0264169|Registrada|2020<br>18<br>165<br>22100||70,16||||70,16|
+|11/08/2020|CONSUM ELÈ<br>PÚBLIC DEL|CTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|06/08/2020|||||||||
+
+<!-- pàgina 7 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2152<br>11/08/2020|A81948077<br>CONSUM EL<br>MPAL DEL 30|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC NAU BRIGADA<br>/06/20 AL 31/07/20|0859 PNR001N0263476<br>06/08/2020|Registrada|2020<br>18<br>451<br>22100||198,97||||198,97|
+|F/2020/2153<br>11/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|0669 PNR001N0264164<br>06/08/2020|Registrada|2020<br>18<br>165<br>22100||106,08||||106,08|
+|F/2020/2154|A81948077|ENDESA<br>ENERGIA,S.A.|0671 PNR001N0264171|Registrada|2020<br>18<br>165<br>22100||180,23||||180,23|
+|11/08/2020|CONSUM EL<br>PÚBLIC DEL|ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|06/08/2020|||||||||
+|F/2020/2155|A81948077|ENDESA<br>ENERGIA,S.A.|0650 PNR001N0264162|Registrada|2020<br>18<br>165<br>22100||26,57||||26,57|
+|11/08/2020|CONSUM EL<br>PÚBLIC DEL|ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|06/08/2020|||||||||
+|F/2020/2156<br>11/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|0665 PNR001N0264173<br>06/08/2020|Registrada|2020<br>18<br>165<br>22100||197,23||||197,23|
+|F/2020/2157|A81948077|ENDESA<br>ENERGIA,S.A.|0669 PNR001N0264165|Registrada|2020<br>18<br>165<br>22100||60,12||||60,12|
+|11/08/2020|CONSUM EL<br>PÚBLIC DEL|ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|06/08/2020|||||||||
+|F/2020/2158|A81948077|ENDESA<br>ENERGIA,S.A.|1060 PPR001N0105863|Registrada|2020<br>18<br>165<br>22100||772,03||||772,03|
+|11/08/2020|CONSUM EL<br>PÚBLIC DEL|ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|05/08/2020|||||||||
+|F/2020/2159|A81948077|ENDESA<br>ENERGIA,S.A.|0650 PNR001N0264172|Registrada|2020<br>18<br>165<br>22100||88,16||||88,16|
+|11/08/2020|CONSUM EL<br>PÚBLIC DEL|ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|06/08/2020|||||||||
+
+<!-- pàgina 8 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2160<br>11/08/2020|A81948077<br>CONSUM EL<br>CALDERS DE|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ESCOLA PERE<br>L 30/06/20 AL 31/07/20|1044 PPR001N0103783<br>03/08/2020|Registrada|2020<br>18<br>3230<br>22100||822,28||||822,28|
+|F/2020/2161<br>11/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|0650 PNR001N0264167<br>06/08/2020|Registrada|2020<br>18<br>165<br>22100||88,18||||88,18|
+|F/2020/2162<br>11/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|0671 PNR001N0264163<br>06/08/2020|Registrada|2020<br>18<br>165<br>22100||220,52||||220,52|
+|F/2020/2163<br>11/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|1191 PPR001N0105864<br>05/08/2020|Registrada|2020<br>18<br>165<br>22100||613,71||||613,71|
+|F/2020/2164<br>11/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|1208 PPR001N0105866<br>05/08/2020|Registrada|2020<br>18<br>165<br>22100||350,84||||350,84|
+|F/2020/2165<br>11/08/2020|A81948077<br>CONSUM EL<br>DEL 30/06/20|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC EBM GINESTA<br>AL 31/07/20|1094 PPR001N0104356<br>04/08/2020|Registrada|2020<br>18<br>3231<br>22100||521,12||||521,12|
+|F/2020/2166<br>11/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|1060 PPR001N0105868<br>05/08/2020|Registrada|2020<br>18<br>165<br>22100||464,94||||464,94|
+|F/2020/2167|A81948077|ENDESA<br>ENERGIA,S.A.|1100 PPR001N0108413|Registrada|2020<br>18<br>3230<br>22100||840,26||||840,26|
+|11/08/2020|CONSUM EL<br>ROSER CAPD<br>L'01/08/20|ÈCTRIC ESCOLA<br>EVILA DEL 30/06/20 A|06/08/2020|||||||||
+
+<!-- pàgina 9 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2168<br>11/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|1094 PPR001N0106744<br>05/08/2020|Registrada|2020<br>18<br>165<br>22100||346,14||||346,14|
+|F/2020/2169<br>11/08/2020|A81948077<br>CONSUM GA<br>AL 27/07/20|ENDESA<br>ENERGIA,S.A.<br>S ROURE DEL 21/05/20|0348 PMR001N0319406<br>31/07/2020|Registrada|2020<br>18<br>9293<br>22102||56,25||||56,25|
+|F/2020/2170|A81948077|ENDESA<br>ENERGIA,S.A.|1115 PPR001N0107758|Registrada|2020<br>18<br>3321<br>22100||267,25||||267,25|
+|11/08/2020|CONSUM EL<br>DEL 30/06/20|ÈCTRIC BIBLIOTECA<br>AL 31/07/20|06/08/2020|||||||||
+|F/2020/2171|A81948077|ENDESA<br>ENERGIA,S.A.|1037 PPR001N0108621|Registrada|2020<br>18<br>165<br>22100||151,48||||151,48|
+|11/08/2020|CONSUM EL<br>PÚBLIC DEL|ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|06/08/2020|||||||||
+|F/2020/2172<br>11/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|1098 PPR001N0106745<br>05/08/2020|Registrada|2020<br>18<br>165<br>22100||378,91||||378,91|
+|F/2020/2173|A81948077|ENDESA<br>ENERGIA,S.A.|1041 PPR001N0108619|Registrada|2020<br>18<br>165<br>22100||252,91||||252,91|
+|11/08/2020|CONSUM EL<br>PÚBLIC DEL|ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|06/08/2020|||||||||
+|F/2020/2174|A81948077|ENDESA<br>ENERGIA,S.A.|0639 PMR001N0324768|Registrada|2020<br>18<br>3231<br>22102||273,29||||273,29|
+|11/08/2020|CONSUM GA<br>30/6/20 A L'01|S EBM GINESTA DEL<br>/08/20|04/08/2020|||||||||
+|F/2020/2175|A81948077|ENDESA<br>ENERGIA,S.A.|0635 PMR001N0324769|Registrada|2020<br>18<br>342<br>22102||208,08||||208,08|
+|11/08/2020|CONSUM GA<br>DEL 30/06/20|S CAMP DE FÚTBOL<br>A L'01/08/20|04/08/2020|||||||||
+
+<!-- pàgina 10 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2176<br>12/08/2020|A81948077<br>CONSUM GA<br>DEL 27/05/20|ENDESA<br>ENERGIA,S.A.<br>S EBM BADABADOC<br>AL 28/07/20|0333 PMR001N0319424<br>31/07/2020|Registrada|2020<br>18<br>3231<br>22102||145,50||||145,50|
+|F/2020/2177<br>12/08/2020|A81948077<br>CONSUM GA<br>28/05/20 AL 2|ENDESA<br>ENERGIA,S.A.<br>S CENTRE CÍVIC DEL<br>9/07/20|0386 PMR001N0324821<br>04/08/2020|Registrada|2020<br>18<br>333<br>22102||574,99||||574,99|
+|F/2020/2178<br>12/08/2020|A81948077<br>CONSUM EN<br>DEL 30/06/20|ENDESA<br>ENERGIA,S.A.<br>LLUMENAT PÚBLIC<br>AL 31/07/20|1041 PPR001N0108620<br>06/08/2020|Registrada|2020<br>18<br>165<br>22100||258,49||||258,49|
+|F/2020/2179|A81948077|ENDESA<br>ENERGIA,S.A.|0673 PMR001N0344973|Registrada|2020<br>18<br>3230<br>22102||123,63||||123,63|
+|12/08/2020|CONSUM GA<br>CAPDEVILA D<br>06/08/20|S ESCOLA ROSER<br>EL 06/07/20 AL|10/08/2020|||||||||
+|F/2020/2180<br>12/08/2020|A81948077<br>CONSUM GA<br>CALDERS DE|ENDESA<br>ENERGIA,S.A.<br>S ESCOLA PERE<br>L 06/07/20 AL 06/08/20|0709 PMR001N0344972<br>10/08/2020|Registrada|2020<br>18<br>3230<br>22102||111,34||||111,34|
+|F/2020/2181<br>12/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|0840 PNR001N0255106<br>04/08/2020|Registrada|2020<br>18<br>165<br>22100||1.280,65||||1.280,65|
+|F/2020/2182<br>12/08/2020|A81948077<br>CONSUM EL<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|0650 PNR001N0260010<br>05/08/2020|Registrada|2020<br>18<br>165<br>22100||265,06||||265,06|
+|F/2020/2183|A81948077|ENDESA<br>ENERGIA,S.A.|0141 PNR001N0259742|Registrada|2020<br>18<br>165<br>22100||470,17||||470,17|
+|12/08/2020|CONSUM EL<br>PÚBLIC DEL|ÈCTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|05/08/2020|||||||||
+
+<!-- pàgina 11 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2184<br>12/08/2020|A81948077<br>CONSUM ELÈ<br>PÚBLIC DEL|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLLUMENAT<br>30/06/20 AL 31/07/20|0671 PNR001N0260006<br>05/08/2020|Registrada|2020<br>18<br>165<br>22100||366,69||||366,69|
+|F/2020/2185|A81948077|ENDESA<br>ENERGIA,S.A.|0840 PNR001N0254706|Registrada|2020<br>18<br>3230<br>22100||189,06||||189,06|
+|12/08/2020|CONSUM ELÈ<br>POLINYÀ DEL|CTRIC ESCOLA<br>30/06/20 AL 13/07/20|04/08/2020|||||||||
+|F/2020/2186|A81948077|ENDESA<br>ENERGIA,S.A.|1094 PPR001N0105869|Registrada|2020<br>18<br>342<br>22100||588,64||||588,64|
+|12/08/2020|CONSUM ELÈ<br>POLIESPORT<br>30/06/20 AL 3|CTRIC PISTA<br>IVA DEL TURÓ DEL<br>1/07/20|05/08/2020|||||||||
+|F/2020/2188<br>12/08/2020|A81948077<br>CONSUM ELÈ<br>FÚTBOL DEL|ENDESA<br>ENERGIA,S.A.<br>CTRIC CAMP DE<br>30/06/20 AL 31/07/20|1172 PPR001N0104353<br>04/08/2020|Registrada|2020<br>18<br>342<br>22100||467,07||||467,07|
+|F/2020/2189<br>12/08/2020|A81948077<br>CONSUM ELÈ<br>LES PERSON<br>31/07/20|ENDESA<br>ENERGIA,S.A.<br>CTRIC ATENCIÓ A<br>ES DEL 30/06/20 AL|1083 PPR001N0109514<br>07/08/2020|Registrada|2020<br>18<br>9290<br>22100||305,28||||305,28|
+|F/2020/2190<br>12/08/2020|A81948077<br>CONSUM ELÈ<br>30/06/20 AL 3|ENDESA<br>ENERGIA,S.A.<br>CTRIC ROURE DEL<br>1/07/20|1104 PPR001N0103690<br>03/08/2020|Registrada|2020<br>18<br>9293<br>22100||2.401,23||||2.401,23|
+|F/2020/2191|A81948077|ENDESA<br>ENERGIA,S.A.|0544 PPR001N0098133|Registrada|2020<br>18<br>165<br>22100||122,50||||122,50|
+|12/08/2020|CONSUM ELÈ<br>PÚBLIC DEL|CTRIC ENLLUMENAT<br>06/05/20 AL 09/07/20|13/07/2020|||||||||
+|F/2020/2192|A81948077|ENDESA<br>ENERGIA,S.A.|1334 PPR001N0108286|Registrada|2020<br>18<br>333<br>22100||358,28||||358,28|
+|12/08/2020|CONSUM ELÈ<br>DEL 30/06/20|CTRIC CENTRE CÍVIC<br>AL 31/07/20|06/08/2020|||||||||
+
+<!-- pàgina 12 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full:** 
+
+**12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2193<br>12/08/2020|B82846825<br>CONSUM ELÈ<br>PÚBLIC DEL|ENDESA ENERGIA<br>XXI, S.L.U.<br>CTRIC ENLLUMENAT<br>02/07/20 AL 03/08/20|0694 SPR001N0293333<br>07/08/2020|Registrada|2020<br>18<br>165<br>22100||24,36||||24,36|
+|F/2020/2197<br>13/08/2020|A48265169<br>CERTIFICATS|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.<br>/CÒPIA DOCUMENTS|200699A01490074<br>12/08/2020|Registrada|2020<br>02<br>934<br>35900||3,63||2020<br>40004|3,63|3,63|
+|F/2020/2198<br>13/08/2020|B65466997<br>SERVEIS D'A|COMERCIA GLOBAL<br>PAYMENTS ENTIDAD<br>DE PAGO, S.L.<br>DQUIRENCIA 07/2020|08975ME 9808420<br>10/08/2020|Registrada|2020<br>02<br>934<br>35900||7,34||2020<br>40004|7,34|7,34|
+|F/2020/2201<br>14/08/2020|B61098638<br>SERVEI DE N<br>DEL TURÓ D<br>DILLUNS A DI<br>/ MES DE JUL|INTEGRACION<br>SOCIAL DE<br>MINUSVALIDOS, SL<br>ETEJA DE LA PISTA<br>E POLINYA DE<br>SSABTES DE 6H A 10H<br>IOL|200439<br>31/07/2020|Registrada|2020<br>18<br>342<br>21200|AD:220200005780|1.761,76||||1.761,76|
+|F/2020/2211|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200207|Registrada|2020<br>18<br>451<br>22199||175,70||||175,70|
+|20/08/2020|CÒPIES CLA|US ROURE.|30/07/2020|||||||||
+|F/2020/2213|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200209|Registrada|2020<br>20<br>430<br>22199||17,73||||17,73|
+|20/08/2020|MATERIAL M<br>GAVARRA|ANTENIMENT CAN|30/07/2020|||||||||
+|F/2020/2217|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200213|Registrada|2020<br>02<br>920<br>22199||5,41||||5,41|
+|20/08/2020|MATERIAL||30/07/2020|||||||||
+|F/2020/2221|B65931610|LOOPS CLOUD<br>COMPUTING, SL|1 000948|Registrada|2020<br>02<br>920<br>62601|AD:220200007899|536,41||||536,41|
+|20/08/2020|SWITCH CISC<br>INTERCONNE<br>MUNICIPALS|O PER LA<br>XIÓ D'EDIFICIS|28/07/2020|||||||||
+
+<!-- pàgina 13 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full:** 
+
+**13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2229<br>25/08/2020|G61861233<br>FORMACIÓ A<br>COVID-19 (DI<br>SUBMINISTR|FUNDACIÓ ICIL<br>EMPRESES IMPACTE<br>SSENY CADENES DE<br>AMENT SOSTENIBLES)|F 20091<br>29/07/2020|Registrada|2020<br>20<br>430<br>22605<br>2018 / 3 / PROMO / 4 / 1|AD:220200007491|1.000,00||||1.000,00|
+|F/2020/2230<br>25/08/2020|G61861233<br>FORMACIÓ A<br>COVID-19 (EI|FUNDACIÓ ICIL<br>EMPRESES IMPACTE<br>NES DE SIMULACIÓ)|F 20092<br>29/07/2020|Registrada|2020<br>20<br>430<br>22605<br>2018 / 3 / PROMO / 4 / 1|AD:220200007492|1.000,00||||1.000,00|
+|F/2020/2231<br>26/08/2020|B58094632<br>REPARACIÓ<br>GINESTA|PLANA FÀBREGA<br>SABADELL, SL<br>ALARMA EBM|Emit- 467<br>26/08/2020|Registrada|2020<br>18<br>3231<br>21200||154,88||||154,88|
+|F/2020/2232|B86858073|VPS ITEC ESPAÑA,<br>SLU|Emit- 100870966|Registrada|2020<br>16<br>231<br>20500||96,80||||96,80|
+|26/08/2020|LLOGUER PO<br>C/ CADÍ JULI|RTA ANTIOCUPA PIS<br>OL 2020|26/08/2020|||||||||
+|F/2020/2233<br>26/08/2020|B65569444<br>CURS EN LÍN<br>ALIMENTARIA<br>D'ALIMENTS|ALBA INSTITUTO<br>TECNICO DE<br>FORMACION, S.L.<br>IA D'HIGIENE<br>I MANIPULACIÓ|252/20001/21572<br>04/07/2020|Registrada|2020<br>17<br>241<br>22605|AD:220200006178|375,00||||375,00|
+|F/2020/2234<br>26/08/2020|B65569444<br>CURS VIRTU<br>CARRETONS<br>FRONTAL I R|ALBA INSTITUTO<br>TECNICO DE<br>FORMACION, S.L.<br>AL OPERARI DE<br>ELEVADORS:<br>ETRÀCTIL|252/20002/21573<br>04/07/2020|Registrada|2020<br>17<br>241<br>22605|AD:220200006177|1.360,00||||1.360,00|
+|F/2020/2236|B84070937|DISA PENINSULA,<br>S.L.U.|EUROSHELL 840269301|<br>Registrada|2020<br>18<br>451<br>22103||433,30||||433,30|
+|26/08/2020|CARBURANT<br>MAQUINÀRIA|VEHICLES I<br>BRIGADA|31/07/2020|||||||||
+
+<!-- pàgina 14 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full:** 
+
+**14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2237<br>26/08/2020|B63768550<br>POT LÍQUID D<br>AJUNTAMEN|HAPPYLUDIC<br>PLAYGROUND AND<br>URBAN EQUIPMENT,<br>S.L.<br>ISPENSADOR<br>T|20200948<br>26/08/2020|Registrada|2020<br>18<br>920<br>22199||20,57||||20,57|
+|F/2020/2238<br>27/08/2020|B65467458<br>PINTAT ESCO|GERMI<br>REVESTIMIENTOS, SL<br>LES BRESSOL|30<br>26/08/2020|Registrada|2020<br>11<br>3231<br>63201<br>2020 / 2 / EDUC / 4 / 1|AD:220200008166|47.056,90||||47.056,90|
+|F/2020/2242|B60915279|URBE SBD,SL|1 106517|Registrada|2020<br>06<br>171<br>22709|AD:220200001727|1.469,69||||1.469,69|
+|28/08/2020|MANTENIME<br>AGOST 2020|NT JOCS INFANTILS|28/08/2020|||||||||
+|F/2020/2244|A65232357|ADAMO TELECOM<br>IBERIA, SA|2079299|Registrada|2020<br>20<br>430<br>22203|AD:220200001872|157,30||||157,30|
+|28/08/2020|INTERNET CA<br>SETEMBRE 2|N GAVARRA<br>020|26/08/2020|||||||||
+|F/2020/2245|A65232357|ADAMO TELECOM<br>IBERIA, SA|2078093|Registrada|2020<br>20<br>430<br>22203|AD:220200001872|157,30||||157,30|
+|28/08/2020|INTERNET CA<br>2020|N GAVARRA AGOST|21/07/2020|||||||||
+|F/2020/2257|A08362741|SERVICIOS JAF, SA|2020V0-2440|Registrada|2020<br>18<br>430<br>21200|AD:220200002033|525,65|110,39|||636,04|
+|31/08/2020|NETEJA VIVE<br>AGOST 2020|RS CAN GAVARRA|31/08/2020|||||||||
+
+<!-- pàgina 15 -->
+
+**15/09/2020** 
+
+
+**Número relació:** 
+
+**F/2020/21** 
+
+**Full: 15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2258|SERVICIOS JAF, SA<br>A08362741|2020V0-2441|Registrada|2020<br>06<br>451<br>22700|AD:220200001733|414,75||||41.324,55|
+|||||2020<br>06<br>920<br>22700|AD:220200001733|3.351,20|||||
+|||||2020<br>06<br>3231<br>22700|AD:220200001733|4.188,17|||||
+|||||2020<br>06<br>3321<br>22700|AD:220200001733|792,49|||||
+|||||2020<br>06<br>337<br>22700|AD:220200001733|1.044,79|||||
+|||||2020<br>06<br>333<br>22700|AD:220200001733|783,01|||||
+|||||2020<br>06<br>9293<br>22700|AD:220200001733|2.774,96|||||
+|||||2020<br>06<br>9290<br>22700|AD:220200001733|626,86|||||
+|||||2020<br>06<br>920<br>22700|AD:220200001733|709,19|||||
+|||||2020<br>06<br>430<br>22700|AD:220200001733|987,40|||||
+|||||2020<br>06<br>3230<br>22700|AD:220200001733|8.828,20|||||
+|||||2020<br>06<br>3230<br>22700|AD:220200001733|8.870,79|||||
+|||||2020<br>06<br>3231<br>22700|AD:220200001733|3.994,22|||||
+|||||2020<br>06<br>3230<br>22700|AD:220200001733|3.958,52|||||
+|31/08/2020|SERVEI NETEJA EDIFICIS<br>MUNICIPALS AGOST 2020|31/08/2020|||||||||
+|F/2020/2277|JOMAG, SL<br>B08338436|0009-2020|Registrada|2020<br>18<br>451<br>20300|AD:220200000053|1.610,44||||1.610,44|
+|01/09/2020|LLOGUER NAU BRIGADA<br>SETEMBRE 2020|01/09/2020|||||||||
+|F/2020/2278|CAMACHO JIMÉNEZ,<br>ANTONIO<br>34731355K|1 2059|Registrada|2020<br>18<br>333<br>21200|AD:220200008165|1.645,60||||1.645,60|
+|01/09/2020|REPARACIÓ PORTA MÒDUL<br>ENTITATS|19/08/2020|||||||||
+
+<!-- pàgina 16 -->
+
+**15/09/2020 Número relació: F/2020/21 Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2283<br>02/09/2020|B59878827<br>SERVEI VIGIL<br>GAVARRA, 2|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>ANCIA D' AGOST  CAN|VV/VV01 109716<br>30/08/2020|Registrada|2020<br>20<br>430<br>22701||190,00|39,90|||229,90|
+|F/2020/2293<br>03/09/2020|A83052407<br>SERVEI COR|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELÉGRAFOS,S.A.<br>REOS AGOST 2020|4002919961<br>31/08/2020|Registrada|2020<br>02<br>920<br>22201||443,94||||443,94|
+|F/2020/2272|E64745896|MARSAL SOLER<br>ANGEL I CIA, CB|Emit- 9 350|Registrada|2020<br>16<br>231<br>20200|AD:220200006764|550,00||||550,00|
+|01/09/2020|LLOGUER PI<br>2020|S SOCIAL SETEMBRE|01/09/2020|||||||||
+|F/2020/2307|B65447088|TRIAJOCK, S L|23 2020|Registrada|2020<br>10<br>337<br>22613|AD:220200006460|10.254,29||2020<br>31500|1.150,00|10.254,29|
+|04/09/2020|CASAL ESTIU|JOVES 2020|07/08/2020|||||||||
+||||||**Totals . . . . . . . .**||262.763,75|184,31||11.069,77|262.948,06|
+
+
+POLINYA , 15 de  Setembre de 2020
+
+<!-- pàgina 17 -->
+
+**15/09/2020 Número relació: F/2020/21 Full: 17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2020|02|920|22105|PRODUCTES ALIMENTARIS|1|134,31|
+|2020|02|920|22199|ALTRES SUBMINISTRAMENTS|1|5,41|
+|2020|02|920|22201|COMUNICACIONS POSTALS|1|443,94|
+|2020|02|920|22602|PUBLICITAT I PROPAGANDA|1|48,40|
+|2020|02|920|22603|PUBLICACIÓ DIARIS OFICIALS|1|218,40|
+|2020|02|920|22699|DESPESES DIVERSES|1|63,40|
+|2020|02|920|62601|EQUIPS PER A PROCESSOS D'INFORMACIO|1|536,41|
+|2020|02|934|35900|ALTRES DESPESES FINANCERES|2|10,97|
+|2020|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|1|1.132,56|
+|2020|06|1621|22700|RECOLLIDA DE RESIDUS|8|32.928,77|
+|2020|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|1|3.077,10|
+|2020|06|1623|22700|TRACTAMENT DE RESIDUS|1|330,00|
+|2020|06|163|22700|NETEJA VIÀRIA|1|33.028,99|
+|2020|06|165|22715|MANTENIMENT ENLLUMENAT PÚBLIC|2|8.228,94|
+|2020|06|171|22709|MANTENIMENT JOCS INFANTILS|1|1.469,69|
+|2020|06|171|22716|MANTENIMENT JARDINERIA|1|2.297,69|
+|2020|06|3230|22700|NETEJA ESCOLES PÚBLIQUES|1|21.657,51|
+|2020|06|3231|22700|NETEJA ESCOLES BRESSOL MUNICIPALS||8.182,39|
+|2020|06|3321|22700|NETEJA BIBLIOTECA||792,49|
+|2020|06|333|22700|NETEJA EQUIPAMENTS CULTURA||783,01|
+|2020|06|337|22700|NETEJA CASAL DE JOVES||1.044,79|
+|2020|06|430|22700|NETEJA CENTRE DE EMPRESES CAN GAVARRA||987,40|
+|2020|06|451|22700|NETEJA MAGATZEM BRIGADA||414,75|
+|2020|06|920|22700|NETEJA EDIFICIS MUNICIPALS||4.060,39|
+|2020|06|9290|22700|NETEJA LOCAL D'ÀREA ATENCIÓ A LES PERSONES||626,86|
+|2020|06|9293|22700|NETEJA EQUIPAMENT EL ROURE||2.774,96|
+|2020|08|333|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|375,10|
+|2020|10|337|22613|CASAL D'ESTIU|2|30.302,99|
+|2020|11|3230|20800|LLOGUERS D'ALTRE INMOBILITZAT MATERIAL|1|355,74|
+|2020|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|1|25,37|
+|2020|11|3231|22105|PRODUCTES ALIMENTARIS|1|62,32|
+|2020|11|3231|63201|EDIFICIS I ALTRES CONSTRUCCIONS|1|47.056,90|
+|2020|11|3261|20800|LLOGUER MÒDUL|1|1.028,50|
+|2020|12|9293|22105|PRODUCTES ALIMENTARIS|1|5,66|
+
+<!-- pàgina 18 -->
+
+**15/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/21** 
+
+**Full:** 
+
+**18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020 
+
+|2020|13|342|63201|EDIFICIS I ALTRES CONSTRUCCIONS|1|4.895,66|
+|---|---|---|---|---|---|---|
+|2020|15|311|22709|ACTUACIONS SALUT I CONSUM|5|2.746,27|
+|2020|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|1|550,00|
+|2020|16|231|20500|LLOGUER DE MOBILIARI I ESTRIS|1|96,80|
+|2020|17|241|22605|CURSOS FORMACIÓ|2|1.735,00|
+|2020|17|242|22199|ALTRES SUBMINISTRAMENTS|1|286,60|
+|2020|17|242|22707|FORMACIÓ|1|75,02|
+|2020|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|2|14.137,50|
+|2020|18|1530|21500|MANTENIMENT MOBILIARI I ESTRIS|1|199,65|
+|2020|18|1530|22199|ALTRES SUBMINISTRAMENTS|1|121,00|
+|2020|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|25|7.351,69|
+|2020|18|3230|22100|SUB. ENERGIA ELÈCTRICA ESCOLES PÚBLIQUES|3|1.851,60|
+|2020|18|3230|22102|SUB. GAS ESCOLES PÚBLIQUES|2|234,97|
+|2020|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS|1|154,88|
+|2020|18|3231|22100|SUB. ENERGIA ELÈCTRICA ESCOLES BRESSOL MUNICIPALS|1|521,12|
+|2020|18|3231|22102|SUB. GAS ESCOLES BRESSOL MUNICIPALS|2|418,79|
+|2020|18|3321|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA BIBLIOTECA|1|267,25|
+|2020|18|333|21200|MANTENIMENT EQUIPAMENTS CULTURALS|1|1.645,60|
+|2020|18|333|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENTS CULTURALS|1|358,28|
+|2020|18|333|22102|SUBMINISTRAMENT GAS EQUIPAMENTS CULTURALS|1|574,99|
+|2020|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|1|1.761,76|
+|2020|18|342|22100|Energia elèctrica.|2|1.055,71|
+|2020|18|342|22102|SUBMINISTRAMENT GAS EQUIPAMENTS ESPORTIUS|1|208,08|
+|2020|18|430|21200|MANTENIMENT CAN GAVARRA|1|525,65|
+|2020|18|451|20300|LLOGUER DE MAQUINARIA INSTAL.LACIONS I UTILLATGE|1|1.610,44|
+|2020|18|451|22100|SUBMINISTRAMENT ELECTRIC MAGATZEM BRIGADA|1|198,97|
+|2020|18|451|22103|SUBMINISTRAMENT COMBUSTIBLE|1|433,30|
+|2020|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|4|2.468,59|
+|2020|18|920|22199|ALTRES SUBMINISTRAMENTS|1|20,57|
+|2020|18|9290|22100|SUBMIN.ENERGIA ELÈCTRICA LOCAL SERVEIS A LES PERSONES|1|305,28|
+|2020|18|9292|63201|Edificis i altres construccions.|1|4.525,40|
+|2020|18|9293|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI "EL ROURE"|1|2.401,23|
+|2020|18|9293|22102|SUBMINISTRAMENT GAS "EL ROURE"|1|56,25|
+|2020|20|430|22105|PRODUCTES ALIMENTARIS|1|67,98|
+|2020|20|430|22199|ALTRES SUBMINISTRAMENTS|2|217,50|
+|2020|20|430|22203|INFORMÀTIQUES|2|314,60|
+|2020|20|430|22605|Altres despeses|2|2.000,00|
+|2020|20|430|22701|SEGURETAT|1|190,00|
+|2020|20|430|62501|MOBILIARI I ESTRIS PROMOCIÓ ECONÒMICA|1|1.578,82|
+
+<!-- pàgina 19 -->
+
+||||||||**15/09/2020**|
+|---|---|---|---|---|---|---|---|
+|||||**RELACIÓ COMPTABLE DE FACTURES**|**Número relació:**|**F/2020/21**|**19**<br>**Full:**|
+|||||1er DECRET D'APROVACIÓ DE FACTURES SETEMBRE DE 2020||||
+|2020<br>21|337|22611|ACTIVITATS GENT GRAN|||1|108,84|
+
+
+POLINYA 15 de  Setembre 
+
+de 2020
+
+<!-- pàgina 20 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2024|VIDAL GARCIA, IVAN<br>34754441S|1038|Registrada|2020<br>21<br>337<br>22611||405,00||2020<br>20001<br>% Descuento:<br>Base Imponible:|60,75<br>405,00<br>15,00|405,00|
+|10/08/2020|SERVEI PODOLOGIA CASAL GENT<br>GRAN GENER A MARÇ 20|21/07/2020|||||||||
+|F/2020/2114<br>06/08/2020|KONE<br>ELEVADORES,S.A.<br>A28791069<br>INCIDENCIA ASCENSOR DEL<br>ROURE AGOST 2020|0960335765<br>05/08/2020|Registrada|2020<br>18<br>9293<br>21200||169,40||||169,40|
+|F/2020/2115<br>06/08/2020|KONE<br>ELEVADORES,S.A.<br>A28791069<br>INSPECCIO REGLAMENTARIA<br>ASCENSOR ESCOLA PERE<br>CALDERS AGOST 2020|0960335769<br>05/08/2020|Registrada|2020<br>18<br>3230<br>21200||169,40||||169,40|
+|F/2020/2116|SANTOS JORGE, S.A.<br>A08423048|2020 711|Registrada|2020<br>06<br>1623<br>22700||465,74||||465,74|
+|06/08/2020|SERVEI MENSUAL CONTENIDORS<br>DE 7M3 PER LA RECOLLIDA DE<br>RESTES VEGETALS JULIOL 2020|31/07/2020|||||||||
+|F/2020/2117|IMPREMTA PAGÈS, SL<br>B17207945|402583|Registrada|2020<br>09<br>9232<br>22602|AD:220200001717|1.040,00||||1.040,00|
+|06/08/2020|BUTLLETI DE POLINYA No 177<br>JULIOL|03/08/2020|||||||||
+|F/2020/2118|PRODER,S.A.<br>A08939720|1 00214431|Registrada|2020<br>15<br>311<br>22106||133,51||||133,51|
+|06/08/2020|MATERIAL SANITARI COVID|31/07/2020|||||||||
+|F/2020/2119|PRODER,S.A.<br>A08939720|1 00214430|Registrada|2020<br>15<br>311<br>22106||133,51||||133,51|
+|06/08/2020|MATERIAL SANITARI|31/07/2020|||||||||
+|F/2020/2120<br>06/08/2020|FOMENT DEL<br>RECICLATGE, S.A.<br>A61868147<br>LLOGUER CARREGA FRONTAL|7111005776<br>09/06/2020|Registrada|2020<br>06<br>1621<br>22700||8,80||||8,80|
+
+<!-- pàgina 21 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2121<br>06/08/2020|FOMENT DEL<br>RECICLATGE, S.A.<br>A61868147<br>LLOGUER CARREGA FRONTAL|7111010700<br>31/07/2020|Registrada|2020<br>06<br>1621<br>22700||8,80||||8,80|
+|F/2020/2130<br>06/08/2020|PACTE IND.REGIO<br>METROPOLITANA<br>BARCELONA<br>G61524070<br>APORTACIÓ ANY 2020|PACTE ANY 2020<br>24/07/2020|Registrada|2020<br>20<br>942<br>46700||201,44||||201,44|
+|F/2020/2132|ECO-EQUIP, S.A.<br>A58035031|TN 3438|Registrada|2020<br>06<br>1623<br>22700||90,64||||90,64|
+|06/08/2020|POLINYA - TRANSF. ENV POLINYA|31/07/2020|||||||||
+|F/2020/2134<br>07/08/2020|INDUSTRIAL DE<br>ELEVACION,S.A.<br>-INELSA-<br>A50040013<br>TREBALLS I SUMINISTRES<br>REALITZ.ASCENSOR AJUNTAMENT|Emit- 21103668<br>04/08/2020|Registrada|2020<br>18<br>920<br>21200|AD:220200007214|960,14||||960,14|
+|F/2020/2136<br>07/08/2020|URBE SBD,SL<br>B60915279<br>INSTAL.LACIÓ CONJUNT JOCS<br>INFANTILS PARC RAMBLA RAFAEL<br>CASANOVA|1 106501<br>07/08/2020|Registrada|2020<br>05<br>171<br>62501<br>2018 / 2 / PARCS / 1 / 1|AD:220200001728|16.495,45||||16.495,45|
+|F/2020/2137|SABICO SEGURIDAD<br>A20202487|VB+RECEP 2020B30595|Registrada|2020<br>18<br>920<br>21200||454,94||||454,94|
+|07/08/2020|PREVENTIU SISTEMA INTRUSIÓ /<br>ROBO Periodo 01/01/2020 -<br>31/12/2020 - AJUNTAMENT|31/07/2020|||||||||
+|F/2020/2138|ABAST SYSTEMS, SA<br>B59104612|20005813|Registrada|2020<br>02<br>920<br>64800|AD:220200007378|387,20||||387,20|
+|07/08/2020|ARRENDAMENT FINANCER 20 PC'S<br>PERIODE 01/08/20-31/08/20.|07/08/2020|||||||||
+|F/2020/2139<br>07/08/2020|INDUSTRIAL DE<br>ELEVACION,S.A.<br>-INELSA-<br>A50040013<br>CONSERVACIÓ MES D' AGOST DE<br>2020 - AJUNTAMENT|Emit- 21103564<br>01/08/2020|Registrada|2020<br>18<br>920<br>21200|AD:220200006284|108,90||||108,90|
+
+<!-- pàgina 22 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2143|38083628K|GUILLAMON<br>VILLALBA, ELISEU|013|Registrada|2020<br>05<br>171<br>61000<br>2018 / 2 / PARCS / 1 / 1<br>2020<br>05<br>171<br>61000<br>2018 / 2 / PARCS / 1 / 1|AD:220190000765<br>AD:220200010096|8.125,75<br>0,01||2020<br>20001<br>% Descuento:<br>Base Imponible:|1.007,33<br>6.715,50<br>15,00|8.125,76|
+|10/08/2020|CATALEG AR<br>POLINYA 2º P|BRES I ARBREDES<br>AGAMENT|10/08/2020|||||||||
+|F/2020/2145|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/63|Registrada|2020<br>06<br>1621<br>22700|AD:220200008662|11.114,44||||19.882,52|
+||||||2020<br>06<br>1622<br>22700|AD:220200008662|400,56|||||
+||||||2020<br>06<br>1623<br>22700|AD:220200008662|8.367,50|||||
+||||||2020<br>06<br>1621<br>22700|AD:220200010237|0,02|||||
+|10/08/2020|ENDARRERI<br>GESTIO SER<br>RESIDUS|MENTS CONTRACTE<br>VEI RECOLLIDA|10/08/2020|||||||||
+|F/2020/2146|B82080177|RICOH ESPAÑA,<br>S.L.U.|843070711|Registrada|2020<br>02<br>920<br>64800|AD:220200003739|326,26||||326,26|
+|10/08/2020|ARRENDAME<br>del: 01-08-202|NT FINANCER. Periodo<br>0 al 31-08-2020.|06/08/2020|||||||||
+|F/2020/2147|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|200992A00343794|Registrada|2020<br>02<br>920<br>64800<br>2020<br>02<br>920<br>35800|AD:220200003737<br>AD:220200003737|90,62<br>9,93||||100,55|
+|11/08/2020|ARRENDAME<br>CORRESPON<br>VTO.10-08-20|NT FINANCER  CUOTA<br>DIENTE JULIOL  AL<br>20|10/08/2020|||||||||
+|F/2020/2199|A08135139|PUIGFEL, SAU|14361A FA2003043|Registrada|2020<br>06<br>1623<br>22700||90,27||||90,27|
+|13/08/2020|TRACTAMEN|T RUNA|31/07/2020|||||||||
+
+<!-- pàgina 23 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2203|B61098638|INTEGRACION<br>SOCIAL DE|200441|Registrada|2020<br>06<br>342<br>22707||1.438,03||||2.232,96|
+|||MINUSVALIDOS, SL|||2020<br>13<br>342<br>22707||794,93|||||
+|14/08/2020|SERVEI DE C<br>RECINTE DE<br>MUNICIPAL. /|OND. I MANT.DEL<br>L CAMP DE FUTBOL<br>MES DE JULIOL|31/07/2020|||||||||
+|F/2020/2204|B61098638|INTEGRACION<br>SOCIAL DE<br>MINUSVALIDOS, SL|200442|Registrada|2020<br>06<br>342<br>22707<br>2020<br>13<br>342<br>22707||1.402,63<br>775,37||||2.178,00|
+|14/08/2020|SERVEI DE C<br>29/6/20 AL 31<br>CAMP FUTBO|ONSERGERIA DES DE<br>/7/20 - TECNIFICACIÓ<br>L|31/07/2020|||||||||
+|F/2020/2205|F08226714|ABACUS, S.COOP.C.L.|4050010578|Registrada|2020<br>08<br>338<br>22612|AD:220200004435|300,00||||300,00|
+|14/08/2020|VALS REGAL|S SANT JORDI 2020|14/08/2020|||||||||
+|F/2020/2206<br>15/08/2020|Q0801494F<br>AVALUACIÓ<br>ACCES AGEN|INSTITUT DE<br>SEGURETAT PÚBLICA<br>DE CATALUNYA<br>PSICOLOGICA PROVES<br>TS|2020-00169<br>06/08/2020|Registrada|2020<br>02<br>221<br>16200||156,00||||156,00|
+|F/2020/2209|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|20C1 026757|Registrada|2020<br>02<br>920<br>21900|AD:220200001736|558,52||||558,52|
+|19/08/2020|MANT. VIDEO<br>17/9/20|CAMARES I NUVOL|18/08/2020|||||||||
+|F/2020/2210|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200206|Registrada|2020<br>08<br>330<br>22199||10,81||||10,81|
+|20/08/2020|MATERIAL||30/07/2020|||||||||
+|F/2020/2216<br>20/08/2020|44985198G<br>MICROONDA|CANALS BOLAÑOS,<br>ALICIA - FERRALI<br>S GINESTA|200212<br>30/07/2020|Registrada|2020<br>11<br>3231<br>22199||74,79||||74,79|
+
+<!-- pàgina 24 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2218|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200214|Registrada|2020<br>13<br>342<br>22199||3,61||||3,61|
+|20/08/2020|MATERIAL||30/07/2020|||||||||
+|F/2020/2219|B64686439|SPORT AQUA<br>POLINYA, S.L.|09/2020|Registrada|2020<br>21<br>337<br>22611|AD:220200000794|464,64||||464,64|
+|20/08/2020|SERVEI MON<br>MARÇ 2020|ITORATGE ACT.FISICA|31/07/2020|||||||||
+|F/2020/2220|B64686439|SPORT AQUA<br>POLINYA, S.L.|10/2020|Registrada|2020<br>13<br>341<br>22609||2.129,60||||2.129,60|
+|20/08/2020|SERVEI MON<br>MOV. FUNCIO|ITORATGE TALLER<br>NAL  1r semestre 2020|31/07/2020|||||||||
+|F/2020/2225|A80907397|VODAFONE ESPAÑA,<br>SAU|5900165133|Registrada|2020<br>02<br>920<br>22200||269,23||||1.463,04|
+||||||2020<br>03<br>130<br>22200||144,61|||||
+||||||2020<br>04<br>150<br>22200||25,69|||||
+||||||2020<br>20<br>430<br>22200||75,02|||||
+||||||2020<br>04<br>150<br>22200||157,74|||||
+||||||2020<br>02<br>920<br>22200||167,19|||||
+||||||2020<br>07<br>170<br>22200||109,45|||||
+||||||2020<br>12<br>9290<br>22200||130,35|||||
+||||||2020<br>12<br>9293<br>22200||10,89|||||
+||||||2020<br>13<br>342<br>22200||15,73|||||
+||||||2020<br>18<br>451<br>22200||154,00|||||
+||||||2020<br>02<br>920<br>22200||203,14|||||
+|22/08/2020|CONSUM MO|BILS AGOST 2020|01/07/2020|||||||||
+
+<!-- pàgina 25 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2226|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-67|Registrada|2020<br>06<br>920<br>22713|AD:220200001699|189,75||||899,27|
+||||||2020<br>06<br>231<br>22713|AD:220200001699|65,20|||||
+||||||2020<br>06<br>3231<br>22713|AD:220200001699|148,83|||||
+||||||2020<br>06<br>3230<br>22713|AD:220200001699|148,83|||||
+||||||2020<br>06<br>3230<br>22713|AD:220200001699|227,07|||||
+||||||2020<br>06<br>3321<br>22713|AD:220200001699|8,99|||||
+||||||2020<br>06<br>337<br>22713|AD:220200001699|14,84|||||
+||||||2020<br>06<br>333<br>22713|AD:220200001699|95,76|||||
+|24/08/2020|MANTENIMEN|T CLIMA AGOST 2020|24/08/2020|||||||||
+|F/2020/2227|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-68|Registrada|2020<br>06<br>430<br>22713|AD:220200001700|297,50|62,48|||359,98|
+|24/08/2020|MANTENIMEN<br>GAVARRA AG|T CLIMA CAN<br>OST 2020|24/08/2020|||||||||
+|F/2020/2228|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-69|Registrada|2020<br>18<br>333<br>21200||250,87||||250,87|
+|24/08/2020|MANT. CLIMA<br>AGOST 2020|CENTRE CIVIC|24/08/2020|||||||||
+|F/2020/2240|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|200992A00366398|Registrada|2020<br>02<br>920<br>64800<br>2020<br>02<br>920<br>35800|AD:220200003738<br>AD:220200003738|445,78<br>74,71||||520,49|
+|28/08/2020|ARRENDAME<br>AJUNT. AGOS|NT FINANCER 19 PC'S<br>T 2020|27/08/2020|||||||||
+
+<!-- pàgina 26 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+|||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2241|A82018474|TELEFONICA DE<br>ESPAÑA|60-H098-011383|Registrada|2020<br>2020|02<br>920<br>22200<br>08<br>333<br>22200||3,00<br>1,74||||69,14|
+||||||2020|10<br>337<br>22200||28,20|||||
+||||||2020|13<br>342<br>22200||35,00|||||
+||||||2020|18<br>1622<br>22200||1,20|||||
+|28/08/2020|FACTURACIO<br>VARIABLE M<br>DADES JULIO|CONCERTADA<br>ODALIDAD: CONCURS<br>L 20|28/08/2020||||||||||
+|F/2020/2243<br>28/08/2020|A25445131<br>AJUTS SOCIA|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>L ALIMENTACIÓ|2020-08-26 YHN0105<br>26/08/2020|Registrada|2020|16<br>231<br>48000||271,30||||271,30|
+|F/2020/2247|U66332040|RICOH, SISTEMAS<br>UTE|18809|Registrada|2020|11<br>3231<br>64800|AD:220200003766|72,95||||76,12|
+||||||2020|11<br>3231<br>35800|AD:220200003766|3,17|||||
+|28/08/2020|ARRENDAME<br>FOTOCOP. E<br>01/07/2020 31|NT FINANCER<br>BM GINESTA<br>/07/2020|27/08/2020||||||||||
+|F/2020/2248|U66332040|RICOH, SISTEMAS<br>UTE|18817|Registrada|2020<br>2020|11<br>3231<br>64800<br>11<br>3231<br>35800|AD:220200003767<br>AD:220200003767|72,95<br>3,17||||76,12|
+|28/08/2020|ARRENDAME<br>FOTOCOP. B<br>31/07/2020|NT FINANCER<br>ADABADOC 01/07/2020|27/08/2020||||||||||
+
+<!-- pàgina 27 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2250|U66332040|RICOH, SISTEMAS<br>UTE|18819|Registrada|2020<br>02<br>920<br>64800|AD:220200003769|126,46||||131,96|
+||||||2020<br>02<br>920<br>35800|AD:220200003769|5,50|||||
+|28/08/2020|ARRENDAME<br>MULTIFUNCI<br>01/07/2020 31|NT FINANCER<br>Ó RECEPCIÓ AJUNT.<br>/07/2020|27/08/2020|||||||||
+|F/2020/2251|U66332040|RICOH, SISTEMAS<br>UTE|18855|Registrada|2020<br>02<br>920<br>21500||63,20||||63,20|
+|28/08/2020|CÒPIES FOT<br>RECEPCIÓ JU|OCOPIADORA<br>LIOL 2020|27/08/2020|||||||||
+|F/2020/2253|U66332040|RICOH, SISTEMAS<br>UTE|18891|Registrada|2020<br>11<br>3231<br>21500||50,41||||50,41|
+|28/08/2020|CÒPIES FOT<br>BADABADOC|OCOPIADORA EBM<br>JULIOL 2020|27/08/2020|||||||||
+|F/2020/2254|U66332040|RICOH, SISTEMAS<br>UTE|18949|Registrada|2020<br>11<br>3231<br>21500||36,05||||36,05|
+|28/08/2020|CÒPIES FOT<br>GINESTA JUL|OCOPIADORA EBM<br>IOL 2020|27/08/2020|||||||||
+|F/2020/2256|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|20FA154115|Registrada|2020<br>15<br>311<br>22709||326,70||||326,70|
+|31/08/2020|ALCANTARIL<br>PUNTUAL DE<br>ACTUACIONS|LAT - POLINYA SERVEI<br>SRATITZACIO 2<br>|31/08/2020|||||||||
+|F/2020/2259|A08362741|SERVICIOS JAF, SA|2020V0-2442|Registrada|2020<br>15<br>311<br>22709||290,40||||290,40|
+|31/08/2020|NETEJA I DE<br>CARRER BAL|SINFECCIO COVID 19<br>MES, 3|31/08/2020|||||||||
+|F/2020/2261<br>31/08/2020|A25027145<br>2 TABLETS A|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>PPLE IPAD 128 - 10.2|20C1 027519<br>28/08/2020|Registrada|2020<br>17<br>241<br>62601|AD:220200008704|920,06||||920,06|
+
+<!-- pàgina 28 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|<br>**deduïble**<br>**Euros**|<br>**Conceptes descompte**|<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2262|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/64|Registrada|2020<br>06<br>1621<br>22700||107,21||||107,21|
+|31/08/2020|AMPLIACIÓ B<br>ALBERTI  del|ATERIA RAFAEL<br>01/08/20 al 31/08/20|31/08/2020|||||||||
+|F/2020/2263|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/65|Registrada|2020<br>06<br>1621<br>22700||347,67||||347,67|
+|31/08/2020|RECOLLIDA E|XTRA VOLUMINOSOS|31/08/2020|||||||||
+|F/2020/2264|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/66|Registrada|2020<br>06<br>1621<br>22700||184,69||||184,69|
+|31/08/2020|RECOLLIDA E|XTRA IES POLINYA|31/08/2020|||||||||
+|F/2020/2266|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/68|Registrada|2020<br>06<br>1622<br>22700|AD:220200000052|3.077,10||||34.959,32|
+||||||2020<br>06<br>1621<br>22700|AD:220200001428|31.100,81|||||
+||||||2020<br>06<br>1621<br>22700|AD:220200010372|781,41|||||
+|31/08/2020|RECOLLIDA<br>DEIXALLERIA|DE RESIDUS I<br>AGOST 2020|31/08/2020|||||||||
+
+<!-- pàgina 29 -->
+
+**28/09/2020** 
+
+
+**Número relació:** 
+
+**F/2020/22** 
+
+**Full:** 
+
+**10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2270|A82018474|TELEFONICA DE<br>ESPAÑA|60H0RR006791|Registrada|2020<br>02<br>920<br>22200||984,16||||1.648,55|
+||||||2020<br>03<br>130<br>22200||74,11|||||
+||||||2020<br>20<br>430<br>22200||73,66|||||
+||||||2020<br>08<br>333<br>22200||63,25|||||
+||||||2020<br>10<br>337<br>22200||120,09|||||
+||||||2020<br>12<br>9293<br>22200||57,63|||||
+||||||2020<br>13<br>342<br>22200||110,28|||||
+||||||2020<br>08<br>3321<br>22200||63,53|||||
+||||||2020<br>18<br>1622<br>22200||44,24|||||
+||||||2020<br>18<br>451<br>22200||57,60|||||
+|01/09/2020|CONSUM  FA<br>Agost 2020|CT. DADES LOT 3 -|31/08/2020|||||||||
+|F/2020/2271|A82018474|TELEFONICA DE<br>ESPAÑA|60H0RR006792|Registrada|2020<br>08<br>333<br>22200||9,68||||74,66|
+||||||2020<br>10<br>337<br>22200||25,15|||||
+||||||2020<br>03<br>130<br>22200||9,68|||||
+||||||2020<br>02<br>920<br>22200||30,15|||||
+|01/09/2020|CONSUM LIN<br>SERVEIS -  A|IES RESTA DE<br>gost 2020|31/08/2020|||||||||
+|F/2020/2273|B61235107|MACOPOL|200145|Registrada|2020<br>18<br>451<br>22199||1.525,56||||1.525,56|
+|01/09/2020|MATERIALS||31/08/2020|||||||||
+
+<!-- pàgina 30 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2274|B61235107|MACOPOL|200144|Registrada|2020<br>18<br>451<br>22199||172,36||||172,36|
+|01/09/2020|MATERIALS B|RIGADA|31/08/2020|||||||||
+|F/2020/2275<br>01/09/2020|39033390K<br>MOBLE BIBO<br>BADABADOC|MOLINER LÓPEZ,<br>FERRAN - FUSTERIA<br>FERRAN<br>NERIA  EBM|20/20<br>28/08/2020|Registrada|2020<br>11<br>3231<br>21500|AD:220200008370|393,25||||393,25|
+|F/2020/2276|A08398505|T. SANTI-ENRIQUE<br>(NISSAN)|T6020710|Registrada|2020<br>18<br>451<br>21400||1.398,00||||1.398,00|
+|01/09/2020|REPARACIO<br>URGENT|CAMIO BRIGADES|09/03/2020|||||||||
+|F/2020/2279|43527421J|ADAMUZ PASTOR,<br>MONICA|51|Registrada|2020<br>14<br>231<br>22706|AD:220200001424|1.540,62||2020<br>20001<br>% Descuento:<br>Base Imponible:|231,09<br>1.540,62<br>15,00|1.540,62|
+|01/09/2020|SUPORT PSC<br>SITUACIO VU<br>2020|IOLOGIC DONES<br>LNERABILITAT AGOST|31/08/2020|||||||||
+|F/2020/2280<br>01/09/2020|J64670375<br>SERVEI MAN<br>AGOST 2020)|SOLUCIONES<br>INFORMATICAS ISGO<br>TENIMIENT MENSUAL (<br>|200344<br>31/08/2020|Registrada|2020<br>02<br>920<br>21600||193,60||||193,60|
+|F/2020/2281|F61343505|PUNT VERD SERVEIS<br>SAT CAT|1 020172|Registrada|2020<br>06<br>1623<br>22700||178,75||||178,75|
+|02/09/2020|M3 R. BIODE<br>NETA) 2620 K|GRADABLES (PODA<br>G|31/08/2020|||||||||
+|F/2020/2282<br>02/09/2020|A08123010<br>MATERIAL B|DROGUES I PINTURA<br>LA MODERNA, SA<br>RIGADA|201007662<br>31/08/2020|Registrada|2020<br>18<br>451<br>22199||188,07||||188,07|
+|F/2020/2285<br>02/09/2020|A82850611<br>ACTUACIÓ P|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA<br>UNTUAL ABELLES PAS|20FA156133<br>02/09/2020|Registrada|2020<br>15<br>311<br>22709||423,50||||423,50|
+
+<!-- pàgina 31 -->
+
+**28/09/2020** 
+
+
+**Número relació:** 
+
+**F/2020/22** 
+
+**Full:** 
+
+**12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2291<br>03/09/2020|B61917316<br>MATERIALS B|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.<br>RIGADA|180839<br>31/08/2020|Registrada|2020<br>18<br>451<br>22199||48,52||||48,52|
+|F/2020/2292<br>03/09/2020|B61917316<br>MATERIALS B|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.<br>RIGADA|180838<br>31/08/2020|Registrada|2020<br>18<br>451<br>22199||86,03||||86,03|
+|F/2020/2295<br>03/09/2020|A25445131<br>AJUTS SOCIA|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>L ALIMENTACIO|2020-08-08 YHN0102<br>08/08/2020|Registrada|2020<br>16<br>231<br>48000||94,60||||94,60|
+|F/2020/2297<br>03/09/2020|U67273987<br>COPIES FOT<br>DE JOVES|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ, SA<br>OCOPIADORA CASAL|S 2020/S/1413<br>31/08/2020|Registrada|2020<br>10<br>337<br>21500||25,26||||25,26|
+|F/2020/2298|A08423048|SANTOS JORGE, S.A.|2020 829|Registrada|2020<br>06<br>1623<br>22700||11,37||||11,37|
+|03/09/2020|SERVEI MEN<br>DE 7M3 PER<br>RESTES VEG|SUAL CONTENIDORS<br>LA RECOLLIDA DE<br>ETALS|31/08/2020|||||||||
+|F/2020/2301|B62788021|HELP-GUAU|A 20263|Registrada|2020<br>15<br>311<br>22709|AD:220200008710|1.153,37||||1.153,37|
+|03/09/2020|RECOLLIDA A<br>AGOST 2020|NIMALS I ESTADA|31/08/2020|||||||||
+|F/2020/2302|U66332040|RICOH, SISTEMAS<br>UTE|18250|Registrada|2020<br>11<br>3231<br>64800<br>2020<br>11<br>3231<br>35800|AD:220200003767<br>AD:220200003767|72,72<br>3,40||||76,12|
+|03/09/2020|ARRENDAME<br>FOTOCOPIAD<br>BADABADOC|NT FINANCER<br>ORA  ESCOLA<br>JUNY|13/07/2020|||||||||
+
+<!-- pàgina 32 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2304|U66332040|RICOH, SISTEMAS<br>UTE|18252|Registrada|2020<br>02<br>920<br>64800|AD:220200003769|126,07||||131,96|
+||||||2020<br>02<br>920<br>35800|AD:220200003769|5,89|||||
+|03/09/2020|ARRENDAME<br>FOTOCOPIAD<br>(01/06/2020 3|NT FINANCER<br>ORA RECEPCIÓN<br>0/06/2020)|13/07/2020|||||||||
+|F/2020/2308|52036210K|ARANDIA GONZALEZ,<br>ÓSCAR LUIS -<br>AUTOSPRINT|2020-000031|Registrada|2020<br>18<br>451<br>21400<br>2020<br>18<br>451<br>21400|AD:220200006258<br>AD:220200010366|508,20<br>110,05||||618,25|
+|04/09/2020|REPARACIÓ|VEHICLE BRIGADA|11/06/2020|||||||||
+|F/2020/2310|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2020000031|Registrada|2020<br>17<br>242<br>22707|AD:220200008376|179,69||||179,69|
+|06/09/2020|REPARTIMEN<br>FORMACIO A|T TRIPTICS<br>DULTS|06/09/2020|||||||||
+|F/2020/2315|A08522955|ETRA BONAL, S.A.|20-01147|Registrada|2020<br>06<br>165<br>22715|AD:220200001729|7.073,44||||7.073,44|
+|07/09/2020|MANTENIMEN<br>PUBLIC AGO|T ENLLUMENAT<br>ST 2020|31/08/2020|||||||||
+|F/2020/2316|A08135139|PUIGFEL, SAU|14361A FA2003593|Registrada|2020<br>06<br>1623<br>22700||238,85||||238,85|
+|07/09/2020|TRACTAMEN|T DE RUNA|31/08/2020|||||||||
+|F/2020/2318|B59581827|NEUMATICOS<br>POLINYA, S.L.|A20/1995|Registrada|2020<br>04<br>150<br>21400||504,45||||504,45|
+|07/09/2020|REPARACIÓ|VEHICLE URBANISME|28/08/2020|||||||||
+|F/2020/2319|B64076482|QUIRÓN<br>PREVENCIÓN SLU|0120289672|Registrada|2020<br>02<br>920<br>22706||399,97||||399,97|
+|08/09/2020|PREVENCIA T<br>1-9-20 AL 30-|ECNICA I VIG. SALUT<br>9-20|01/09/2020|||||||||
+|F/2020/2320|A58035031|ECO-EQUIP, S.A.|TN 3824|Registrada|2020<br>06<br>1623<br>22700||90,31||||90,31|
+|08/09/2020|TRANSF ENV|POLINYÀ / POLINYA -|31/08/2020|||||||||
+
+<!-- pàgina 33 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2321<br>08/09/2020|B61855789<br>LLOGUER AG<br>MODULAR C/|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>OST CONSTRUCCIÓ<br>ESCOLES, 2|1803/20<br>30/08/2020|Registrada|2020<br>08<br>333<br>20800||375,10||||375,10|
+|F/2020/2322<br>08/09/2020|B61855789<br>LLOGUER AG<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>OST CONSTRUCCIÓ<br>DA ESCOLA POLINYÀ|1804/20<br>30/08/2020|Registrada|2020<br>11<br>3230<br>20800||355,74||||355,74|
+|F/2020/2323<br>08/09/2020|B61855789<br>LLOGUER AG<br>PREFABRICA<br>POLINYA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>OST CONSTRUCCIÓ<br>DA DEIXALLERIA - IES|1805/20<br>30/08/2020|Registrada|2020<br>11<br>3261<br>20800|AD:220200008707|1.028,50||||1.028,50|
+|F/2020/2324<br>08/09/2020|B66335456<br>HOME STUDI<br>JOVE|EMPRESA DE<br>GESTIÓN COMERCIAL<br>MUSICAL, S.L. (IMSA)<br>O AULA MUSICA ESPAI|002046<br>08/09/2020|Registrada|2020<br>10<br>337<br>62501|AD:220200008699|2.198,98||||2.198,98|
+|F/2020/2325<br>08/09/2020|B80925977<br>SERVEI TELE<br>2020|TELEVIDA SERVICIO<br>SOCIOSANITARIO,<br>S.L.<br>ASSISTENCIA AGOST|FC-036171<br>31/08/2020|Registrada|2020<br>16<br>231<br>22707|AD:220200006763|999,36||||999,36|
+|F/2020/2328<br>09/09/2020|37327546H<br>SUBMINISTR<br>PERSIANA ES<br>CALDERS|BARROSO<br>FERNÁNDEZ,<br>BALDOMERO - BALDO<br>TANCAMENTS<br>AMENT TORNO 80KG<br>COLA PERE|20079<br>09/09/2020|Registrada|2020<br>18<br>3230<br>21200||193,60||||193,60|
+|F/2020/2332|B17427618|DIBOSCH, SL|FVS2009-0054|Registrada|2020<br>13<br>342<br>22199||99,26||||99,26|
+|10/09/2020|FREGADORA<br>POLIESPORT|INNOVA PISTA<br>IVA DEL TURO -|07/09/2020|||||||||
+
+<!-- pàgina 34 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2333<br>10/09/2020|B84070937<br>BENZINA BAN|DISA PENINSULA,<br>S.L.U.<br>C ALIMENTS|EUROSHELL 840276020<br>31/08/2020|Registrada|2020<br>16<br>231<br>22103||72,45||||72,45|
+|F/2020/2335|B84070937|DISA PENINSULA,<br>S.L.U.|EUROSHELL 840277376|Registrada|2020<br>18<br>451<br>22103||116,67||||116,67|
+|10/09/2020|BENZINA BRI|GADA|31/08/2020|||||||||
+|F/2020/2340<br>11/09/2020|Q0866007H<br>INSCRIPCIÓ<br>TRESORER 3|COL·LEGI DE<br>SECRETARIS,<br>INTERVENTORS I<br>TRESORERS DE<br>L'ADM. LOCAL DE<br>BARCELONA<br>JORNADA ONLINE<br>0/10/20|200154<br>10/09/2020|Registrada|2020<br>02<br>221<br>16200||160,00||||160,00|
+|F/2020/2426|B58715863|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA|120002817|Registrada|2020<br>18<br>451<br>22199||50,99||||50,99|
+|14/09/2020|MATERIALS B|RIGADA|14/09/2020|||||||||
+|F/2020/2427<br>14/09/2020|B58715863<br>MATERIAL BR|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>IGADES|120002818<br>14/09/2020|Registrada|2020<br>18<br>451<br>22199||58,83||||58,83|
+|F/2020/2433|B62451240|MARSAL<br>EXCAVACIONS, S.L.|20208|Registrada|2020<br>18<br>3230<br>21200<br>2020<br>18<br>3231<br>21200|AD:220200008708<br>AD:220200008708|2.290,53<br>540,87||||2.831,40|
+|16/09/2020|ARRANJAME<br>BRESSOL I E|NTS PATIS ESCOLES<br>SCOLES PRIMARIES|15/09/2020|||||||||
+|F/2020/2445|B58779786|CALSI, S.L.|004003980|Registrada|2020<br>18<br>451<br>22199||273,35||||273,35|
+|18/09/2020|MATERIALS A|JUNTAMENT|15/07/2020|||||||||
+
+<!-- pàgina 35 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2450|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200237|Registrada|2020<br>18<br>451<br>22199||65,12||||65,12|
+|18/09/2020|MATERIAL||31/08/2020|||||||||
+|F/2020/2451|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200238|Registrada|2020<br>12<br>9290<br>22199||23,51||||23,51|
+|18/09/2020|MATERIALS|AT. PERSONES|31/08/2020|||||||||
+|F/2020/2453|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200240|Registrada|2020<br>18<br>451<br>22199||115,48||||115,48|
+|18/09/2020|MATERIALS|BRIGADA|31/08/2020|||||||||
+|F/2020/2454|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200241|Registrada|2020<br>18<br>451<br>22199||3,73||||3,73|
+|18/09/2020|MATERIALS|BRIGADA|31/08/2020|||||||||
+|F/2020/2457|52585892A|MARTIN LLAMAS,<br>MARIA JESUS|29|Registrada|2020<br>16<br>231<br>20200|AD:220200006762|550,00||||550,00|
+|18/09/2020|LLOGUER PI<br>OCTUBRE 20|S SOCIAL MES<br>20|17/09/2020|||||||||
+|F/2020/2458|B58492570|ILBA,S.L.|0400001944|Registrada|2020<br>16<br>231<br>48000||832,97||||832,97|
+|18/09/2020|AJUTS SOCIA|LS ALIMENTACIO|14/09/2020|||||||||
+|F/2020/2488|U66332040|RICOH, SISTEMAS<br>UTE|19402|Registrada|2020<br>11<br>3231<br>21500||19,21||||19,21|
+|22/09/2020|COPIES FOT<br>BADABADOC|OCOPIADORA ESCOLA<br>AGOST 2020|22/09/2020|||||||||
+|F/2020/2489|71345307C|ABAL AUSTRI, LIDIA<br>ÁNGELA - MAGNOLIA<br>AROMA|1/2020|Registrada|2020<br>08<br>338<br>22614||257,60||||257,60|
+|23/09/2020|BERENAR FE<br>DIVENDRES|STA CULTURAL<br>JULIOL|03/07/2020|||||||||
+
+<!-- pàgina 36 -->
+
+**Número relació: F/2020/22** 
+
+**28/09/2020 Full: 17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2490<br>23/09/2020|71345307C<br>BERENAR FE<br>DIVENDRES|ABAL AUSTRI, LIDIA<br>ÁNGELA - MAGNOLIA<br>AROMA<br>STA CULTURAL<br>10/07/20|2/2020<br>10/07/2020|Registrada|2020<br>08<br>338<br>22614||153,00||||153,00|
+|F/2020/2491<br>23/09/2020|71345307C<br>BERENAR FE<br>DIVENDRES|ABAL AUSTRI, LIDIA<br>ÁNGELA - MAGNOLIA<br>AROMA<br>STA CULTURAL<br>17/07/20|3/2020<br>17/07/2020|Registrada|2020<br>08<br>338<br>22614||144,55||||144,55|
+|F/2020/2492<br>23/09/2020|71345307C<br>BERENAR FE<br>DIVENDRES|ABAL AUSTRI, LIDIA<br>ÁNGELA - MAGNOLIA<br>AROMA<br>STA CULTURAL<br>24/07/20|4/2020<br>24/07/2020|Registrada|2020<br>08<br>338<br>22614||140,25||||140,25|
+||||||**Totals . . . . . . . .**||128.797,44|62,48||1.299,17|128.859,92|
+
+
+POLINYA , 28 de  Setembre de 2020
+
+<!-- pàgina 37 -->
+
+**28/09/2020 Número relació: F/2020/22 Full: 18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2020|02|221|16200|FORMACIO I PERFECCIONAMENT PERSONAL|2|316,00|
+|2020|02|920|21500|MANTENIMENT MOBILIARI I ESTRIS|1|63,20|
+|2020|02|920|21600|MANTENIMENT EQUIPS INFORMÀTICS|1|193,60|
+|2020|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|558,52|
+|2020|02|920|22200|SERVEIS DE TELECOMUNICACIONS|4|1.656,87|
+|2020|02|920|22706|TREBALLS TECNICS REALITZATS ALTRES EMPRESES|1|399,97|
+|2020|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|4|96,03|
+|2020|02|920|64800|QUOTES ARRENDAMENTS FINANCERS|6|1.502,39|
+|2020|03|130|22200|SERVEIS DE TELECOMUNICACIONS|3|228,40|
+|2020|04|150|21400|MANTENIMENT VEHICLES|1|504,45|
+|2020|04|150|22200|SERVEIS DE TELECOMUNICACIONS|1|183,43|
+|2020|05|171|61000|INVERSIONS PARCS|1|8.125,76|
+|2020|05|171|62501|MOBILIARI I ESTRIS|1|16.495,45|
+|2020|06|1621|22700|RECOLLIDA DE RESIDUS|7|43.653,85|
+|2020|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|2|3.477,66|
+|2020|06|1623|22700|TRACTAMENT DE RESIDUS|8|9.533,43|
+|2020|06|165|22715|MANTENIMENT ENLLUMENAT PÚBLIC|1|7.073,44|
+|2020|06|231|22713|CLIMATITZACIÓ DEPENDÈNCIES SERVEIS SOCIALS|1|65,20|
+|2020|06|3230|22713|CLIMATITZACIÓ ESCOLES PÚBLIQUES||375,90|
+|2020|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS||148,83|
+|2020|06|3321|22713|CLIMATITZACIÓ BIBLIOTECA||8,99|
+|2020|06|333|22713|CLIMATITZACIÓ EQUIPAMENTS CULTURA||95,76|
+|2020|06|337|22713|CLIMATITZACIÓ CASAL DE JOVES||14,84|
+|2020|06|342|22707|MANTENIMENT ZONA ESPORTIVA|2|2.840,66|
+|2020|06|430|22713|CLIMATITZACIO CENTRE D'EMPRESES CAN GAVARRA|1|297,50|
+|2020|06|920|22713|CLIMATITZACIÓ EDIFICIS MUNICIPALS|1|189,75|
+|2020|07|170|22200|SERVEIS DE TELECOMUNICACIONS|1|109,45|
+|2020|08|330|22199|ALTRES SUBMINISTRAMENTS|1|10,81|
+|2020|08|3321|22200|SERVEIS DE TELECOMUNICACIONS|1|63,53|
+|2020|08|333|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|375,10|
+|2020|08|333|22200|SERVEIS DE TELECOMUNICACIONS|3|74,67|
+|2020|08|338|22612|ALTRES FESTES POPULARS|1|300,00|
+|2020|08|338|22614|FESTA MAJOR D'ESTIU|4|695,40|
+|2020|09|9232|22602|BUTLLETÍ, AGENDA I ALTRES PUBLIC MUNICIPALS -TRANSPARÈNCIA-|1|1.040,00|
+
+<!-- pàgina 38 -->
+
+**28/09/2020** 
+
+**Número relació:** 
+
+
+**F/2020/22** 
+
+**Full:** 
+
+**19** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+|2020|10|337|21500|MANTENIMENT MOBILIARI I ESTRIS|1|25,26|
+|---|---|---|---|---|---|---|
+|2020|10|337|22200|SERVEIS DE TELECOMUNICACIONS|3|173,44|
+|2020|10|337|62501|MOBILIARI I ESTRIS JOVENTUT|1|2.198,98|
+|2020|11|3230|20800|LLOGUERS D'ALTRE INMOBILITZAT MATERIAL|1|355,74|
+|2020|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|4|498,92|
+|2020|11|3231|22199|ALTRES SUBMINISTRAMENTS|1|74,79|
+|2020|11|3231|35800|INTERESSOS PER OPERACIONS D'ARRENDAMENTS|3|9,74|
+|2020|11|3231|64800|QUOTES ARRENDAMENT FINANCER FOTOCOPIADORA|3|218,62|
+|2020|11|3261|20800|LLOGUER MÒDUL|1|1.028,50|
+|2020|12|9290|22199|ALTRES SUBMINISTRAMENTS AAPP|1|23,51|
+|2020|12|9290|22200|SERVEIS DE TELECOMUNICACIONS|1|130,35|
+|2020|12|9293|22200|SERVEIS DE TELECOMUNICACIONS|1|68,52|
+|2020|13|341|22609|ACTIVITATS DINAMITZACIÓ ESPORTIVA|1|2.129,60|
+|2020|13|342|22199|ALTRES SUBMINISTRAMENTS|2|102,87|
+|2020|13|342|22200|SERVEIS DE TELECOMUNICACIONS|3|161,01|
+|2020|13|342|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|2|1.570,30|
+|2020|14|231|22706|SERVEIS ATENCIÓ A LA DONA|1|1.540,62|
+|2020|15|311|22106|Productes farmacèutics i material sanitari.|2|267,02|
+|2020|15|311|22709|ACTUACIONS SALUT I CONSUM|4|2.193,97|
+|2020|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|1|550,00|
+|2020|16|231|22103|SUBMINISTRAMENT COMBUSTIBLE|1|72,45|
+|2020|16|231|22707|Treballs realitzats per altres empreses|1|999,36|
+|2020|16|231|48000|AJUTS SOCIALS|3|1.198,87|
+|2020|17|241|62601|EQUIPS PER A PROCESSOS D'INFORMACIO|1|920,06|
+|2020|17|242|22707|FORMACIÓ|1|179,69|
+|2020|18|1622|22200|SERVEIS DE TELECOMUNICACIONS DEIXALLERIA|2|45,44|
+|2020|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|3|2.653,53|
+|2020|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS||540,87|
+|2020|18|333|21200|MANTENIMENT EQUIPAMENTS CULTURALS|1|250,87|
+|2020|18|451|21400|MANTENIMENT VEHICLES|2|2.016,25|
+|2020|18|451|22103|SUBMINISTRAMENT COMBUSTIBLE|1|116,67|
+|2020|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|11|2.588,04|
+|2020|18|451|22200|SERVEIS DE TELECOMUNICACIONS|2|211,60|
+|2020|18|920|21200|MANTENIMENT EDIFICI AJUNTAMENT I ALTRES|3|1.523,98|
+|2020|18|9293|21200|MANTENIMENT EDIFICI "EL ROURE"|1|169,40|
+|2020|20|430|22200|SERVEIS DE TELECOMUNICACIONS|2|148,68|
+|2020|20|942|46700|A CONSORCIS|1|201,44|
+|2020|21|337|22611|ACTIVITATS GENT GRAN|2|869,64|
+
+<!-- pàgina 39 -->
+
+**28/09/2020** 
+
+
+**Número relació: F/2020/22 Full: 20** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+2º DECRET D'APROVACIO DE FACTURES SETEMBRE 2020 
+
+POLINYA , 28 de  Setembre de 2020
+
+<!-- pàgina 40 -->
+
+**14/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/23** 
+
+**Full:** 
+
+**1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2235<br>26/08/2020|B84070937<br>BENZINA POL<br>2020|DISA PENINSULA,<br>S.L.U.<br>ICIA LOCAL JULIOL|EUROSHELL 840269268<br>31/07/2020|<br>Registrada|2020<br>03<br>130<br>22103||296,89||||296,89|
+|F/2020/2239<br>27/08/2020|A08554602<br>AOC:8674013<br>2020|ALMACENES<br>GENERALES DEL<br>VALLES, SA<br>6 ALMACENAJE JULIO|5<br>27/08/2020|Registrada|2020<br>08<br>3321<br>63201<br>2017 / 2 / BIBLI / 1 / 1|D:220200006445|210,09||||210,09|
+|F/2020/2249|U66332040|RICOH, SISTEMAS<br>UTE|18818|Registrada|2020<br>03<br>130<br>64800<br>2020<br>03<br>130<br>35800|AD:220200003768<br>AD:220200003768|41,73<br>1,82||||43,55|
+|28/08/2020|ARRENDAME<br>MULTIFUNCI<br>01/07/2020 31|NT FINANCER<br>Ó POLICIA LOCAL<br>/07/2020|27/08/2020|||||||||
+|F/2020/2252|U66332040|RICOH, SISTEMAS<br>UTE|18875|Registrada|2020<br>03<br>130<br>21500||89,67||||89,67|
+|28/08/2020|CÒIES FOTO<br>LOCAL JULIO|COPIADORA POLICIA<br>L 2020|27/08/2020|||||||||
+|F/2020/2255<br>31/08/2020|B64780448<br>MANTENIMEN<br>AV.SENTMEN|MANTENIMIENTOS<br>INTEGRALES 311, SL<br>T ZONES VERDES<br>AT AGOST 2020|20 2013<br>30/08/2020|Registrada|2020<br>18<br>171<br>21001||429,55||||429,55|
+|F/2020/2265|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/67|Registrada|2020<br>06<br>163<br>22700|AD:220200001427|33.731,25||||33.731,25|
+|31/08/2020|NETEJA VIAR|IA D'AGOST 2020|31/08/2020|||||||||
+|F/2020/2268|J26381897|ARMERÍA MARCOS,<br>S.C.|Emit- 66|Registrada|2020<br>03<br>130<br>62501|AD:220200008169|662,50||||662,50|
+|31/08/2020|ARMA POLICI|A LOCAL|30/08/2020|||||||||
+
+<!-- pàgina 41 -->
+
+**14/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/23** 
+
+**Full:** 
+
+**2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2287<br>02/09/2020|B62945365<br>MANTENIME<br>GAVARRA AG|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>NT JARDINERIA CAN<br>OST 2020|192-DB<br>31/08/2020|Registrada|2020<br>18<br>1530<br>21000|AD:220200002053|162,00|34,02|||196,02|
+|F/2020/2288<br>02/09/2020|B62945365<br>MANTENIME<br>CAN ROVIRA|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>NT ZONES VERDES<br>AGOST 2020|193-DB<br>31/08/2020|Registrada|2020<br>06<br>171<br>22716|AD:220200002052|2.297,69||||2.297,69|
+|F/2020/2296|F20023065|ULMA C y E, S.Coop.|20212499|Registrada|2020<br>18<br>342<br>20300|AD:220200009700|1.153,74||||1.153,74|
+|03/09/2020|LLOGUER BA<br>FUTBOL|STIDA CAMP DE|27/08/2020|||||||||
+|F/2020/2299|B67152173|CROUS EXPERT, SL|0 200684|Registrada|2020<br>18<br>1530<br>22199|AD:220200008159|2.510,75||||2.510,75|
+|03/09/2020|TANQUES GR|OGUES D'OBRA|31/08/2020|||||||||
+|F/2020/2300|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,|02000288926|Registrada|2020<br>03<br>130<br>64800|AD:220200003761|433,05||||787,75|
+|||SA|||2020<br>03<br>130<br>21400|AD:220200003761|197,23|||||
+||||||2020<br>02<br>920<br>22400|AD:220200003761|157,47|||||
+|03/09/2020|ARRENDAME<br>VEHICLE POL<br>SETEMBRE 2|NT FINANCER<br>ICIA LOCAL<br>020|01/09/2020|||||||||
+|F/2020/2303|U66332040|RICOH, SISTEMAS<br>UTE|18251|Registrada|2020<br>03<br>130<br>64800<br>2020<br>03<br>130<br>35800|AD:220200003768<br>AD:220200003768|41,60<br>1,95||||43,55|
+|03/09/2020|ARRENDAME<br>FOTOCOPIAD<br>01/06/2020 30|NT FINANCER<br>ORA POLICIA<br>/06/2020|13/07/2020|||||||||
+|F/2020/2317<br>07/09/2020|B08216202<br>MATERIAL VI|INDUST. CEMENTO<br>AGLOMERADO, SL<br>A PUBLICA|20G01336<br>01/09/2020|Registrada|2020<br>18<br>1530<br>22199||3.092,81||||3.092,81|
+
+<!-- pàgina 42 -->
+
+**14/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/23** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2326<br>09/09/2020|A25027145<br>11 AURICULA|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>RS AMB MICRO|20C1 028452<br>08/09/2020|Registrada|2020<br>02<br>920<br>22002||299,21||||299,21|
+|F/2020/2327<br>09/09/2020|37327546H<br>REPARACIO<br>CUINA PERE|BARROSO<br>FERNÁNDEZ,<br>BALDOMERO - BALDO<br>TANCAMENTS<br>PORTA ENTRADA<br>CALDERS|20078<br>09/09/2020|Registrada|2020<br>18<br>3230<br>21200||1.046,65||||1.046,65|
+|F/2020/2334<br>10/09/2020|B84070937<br>BENZINA PO<br>2020|DISA PENINSULA,<br>S.L.U.<br>LICIA LOCAL AGOST|EUROSHELL 840277342<br>31/08/2020|Registrada|2020<br>03<br>130<br>22103||296,89||||296,89|
+|F/2020/2339<br>11/09/2020|A61868147<br>LLOGUER CA|FOMENT DEL<br>RECICLATGE, S.A.<br>RREGA FRONTAL|7111012529<br>31/08/2020|Registrada|2020<br>06<br>1621<br>22700||8,80||||8,80|
+|F/2020/2341|A81948077|ENDESA<br>ENERGIA,S.A.|0688 PMR001N0390097|Registrada|2020<br>18<br>3230<br>22102||1.868,14||||1.868,14|
+|12/09/2020|CONSUM GA<br>CAPDEVILA D<br>02-09-2020|S ESCOLA ROSER<br>e 06-08-2020 a|10/09/2020|||||||||
+|F/2020/2342<br>12/09/2020|A81948077<br>CONSUM GA<br>GINESTA De<br>02-09-2020|ENDESA<br>ENERGIA,S.A.<br>S ESCOLA BRESSOL<br>01-08-2020 a|0643 PMR001N0388637<br>09/09/2020|Registrada|2020<br>18<br>3231<br>22102||252,03||||252,03|
+|F/2020/2343<br>12/09/2020|A81948077<br>CONSUM ELE<br>De 31-03-201|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL. PUBLIC<br>7 a 01-05-2017|0781 P0Z001Y0203074<br>01/09/2020|Registrada|2020<br>18<br>165<br>22100||34,29||||34,29|
+
+<!-- pàgina 43 -->
+
+**14/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/23** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2344<br>12/09/2020|A81948077<br>CONSUM ELE<br>POLINYA De<br>11-08-2020|ENDESA<br>ENERGIA,S.A.<br>CTRIC ESCOLA<br>13-07-2020 a|0855 PNR001N0274685<br>13/08/2020|Registrada|2020<br>18<br>3230<br>22100||388,16||||388,16|
+|F/2020/2346<br>12/09/2020|A81948077<br>CONSUM ELE<br>13-01-2020 a|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC e<br>04-03-2020|0796 P0Z002N0044512<br>01/09/2020|Registrada|2020<br>18<br>165<br>22100||13,84||||13,84|
+|F/2020/2347<br>12/09/2020|A81948077<br>CONSUM ELE<br>De 31-07-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>0 a 31-08-2020|0154 PNR001N0292834<br>03/09/2020|Registrada|2020<br>18<br>165<br>22100||469,84||||469,84|
+|F/2020/2348<br>12/09/2020|A81948077<br>CONSUM ELE<br>De 04-03-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>0 a 06-03-2020|0802 P0Z002N0044513<br>01/09/2020|Registrada|2020<br>18<br>165<br>22100||1,78||||1,78|
+|F/2020/2349<br>12/09/2020|A81948077<br>CONSUM ELE<br>POLINYA De<br>31-08-2020|ENDESA<br>ENERGIA,S.A.<br>CTRIC ESCOLA<br>11-08-2020 a|0861 PNR001N0288766<br>02/09/2020|Registrada|2020<br>18<br>3230<br>22100||261,74||||261,74|
+|F/2020/2350<br>12/09/2020|A81948077<br>CONSUM ELE<br>De 30-06-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL. PUBLIC<br>0 a 31-08-2020|0572 PNR001N0293152<br>03/09/2020|Registrada|2020<br>18<br>165<br>22100||489,74||||489,74|
+|F/2020/2351<br>12/09/2020|A81948077<br>CONSUM ELE<br>30-06-2020 a|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL. PUB. De<br>31-08-2020|0587 PNR001N0293151<br>03/09/2020|Registrada|2020<br>18<br>165<br>22100||645,47||||645,47|
+|F/2020/2352|A81948077|ENDESA<br>ENERGIA,S.A.|0855 PNR001N0288765|Registrada|2020<br>18<br>430<br>22100||926,59||||926,59|
+|12/09/2020|CONSUM ELE<br>De 31-07-202|CTRIC CAN GAVARRA<br>0 a 31-08-2020|02/09/2020|||||||||
+
+<!-- pàgina 44 -->
+
+**14/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/23** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2353<br>12/09/2020|A81948077<br>CONSUM ELE<br>06-03-2020 a|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC e<br>10-03-2020|0817 PNR001N0288949<br>02/09/2020|Registrada|2020<br>18<br>165<br>22100||4,05||||4,05|
+|F/2020/2354<br>12/09/2020|A81948077<br>CONSUM ELE<br>De 31-07-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL.PUBLIC<br>0 a 31-08-2020|0684 PNR001N0293148<br>03/09/2020|Registrada|2020<br>18<br>165<br>22100||243,11||||243,11|
+|F/2020/2355|A81948077|ENDESA<br>ENERGIA,S.A.|0665 PNR001N0293158|Registrada|2020<br>18<br>165<br>22100||302,49||||302,49|
+|12/09/2020|CONSUM ELE<br>De 31-07-202|CTRIC ENLL.PUBLIC<br>0 a 31-08-2020|03/09/2020|||||||||
+|F/2020/2356|A81948077|ENDESA<br>ENERGIA,S.A.|0684 PNR001N0297773|Registrada|2020<br>18<br>165<br>22100||74,17||||74,17|
+|12/09/2020|CONSUM ELE<br>De 31-07-202|CTRIC ENLL.PUBLIC<br>0 a 31-08-2020|04/09/2020|||||||||
+|F/2020/2357|A81948077|ENDESA<br>ENERGIA,S.A.|0836 PNR001N0297431|Registrada|2020<br>18<br>165<br>22100||65,06||||65,06|
+|12/09/2020|CONSUM ELE<br>De 03-05-202|CTRIC ENLL. PUBLIC<br>0 a 02-07-2020|04/09/2020|||||||||
+|F/2020/2358|A81948077|ENDESA<br>ENERGIA,S.A.|0665 PNR001N0297768|Registrada|2020<br>18<br>165<br>22100||26,57||||26,57|
+|12/09/2020|CONSUM ELE<br>De 31-07-202|CTRIC ENLL.PUBLIC<br>0 a 31-08-2020|04/09/2020|||||||||
+|F/2020/2359|A81948077|ENDESA<br>ENERGIA,S.A.|0671 PNR001N0293149|Registrada|2020<br>18<br>165<br>22100||224,62||||224,62|
+|12/09/2020|CONSUM ELE<br>De 31-07-202|CTRIC ENLL.PUBLIC<br>0 a 31-08-2020|03/09/2020|||||||||
+|F/2020/2360|A81948077|ENDESA<br>ENERGIA,S.A.|0821 PNR001N0293031|Registrada|2020<br>18<br>165<br>22100||57,72||||57,72|
+|12/09/2020|CONSUM ELE<br>De 10-03-202|CTRIC ENLL.PUBLIC<br>0 a 03-05-2020|03/09/2020|||||||||
+
+<!-- pàgina 45 -->
+
+**14/10/2020** 
+
+
+**Número relació:** 
+
+**F/2020/23** 
+
+**Full:** 
+
+**6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2361|ENDESA<br>ENERGIA,S.A.<br>A81948077|0684 PNR001N0297775|Registrada|2020|18<br>165<br>22100||202,11||||202,11|
+|12/09/2020|CONSUM ELECTRIC ENLL. PUBLIC<br>De 31-07-2020 a 31-08-2020|04/09/2020||||||||||
+|F/2020/2362|ENDESA<br>ENERGIA,S.A.<br>A81948077|0456 PNR001N0298129|Registrada|2020|18<br>165<br>22100||843,30||||843,30|
+|12/09/2020|CONSUM ELECTRIC ENLL. PUBLIC<br>De 02-07-2020 a 01-09-2020|04/09/2020||||||||||
+|F/2020/2424<br>13/09/2020|MUELAS NAVARRETE,<br>RAFAEL - GRUAS<br>SANTA COLOMA<br>52392120Y<br>SERVEI GRUA POLICIA LOCAL<br>AGOST 2020|1 200075<br>31/08/2020|Registrada|2020|03<br>130<br>20400|AD:220200002054|786,50||||786,50|
+
+<!-- pàgina 46 -->
+
+**14/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/23** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2446|A80907397|VODAFONE ESPAÑA,<br>SAU|5900166335|Registrada|2020<br>02<br>920<br>22200||269,23||||1.499,34|
+||||||2020<br>03<br>130<br>22200||144,85|||||
+||||||2020<br>04<br>150<br>22200||25,69|||||
+||||||2020<br>20<br>430<br>22200||71,85|||||
+||||||2020<br>18<br>451<br>22200||75,02|||||
+||||||2020<br>02<br>920<br>22200||157,74|||||
+||||||2020<br>04<br>150<br>22200||25,52|||||
+||||||2020<br>12<br>9290<br>22200||278,50|||||
+||||||2020<br>02<br>920<br>22200||156,06|||||
+||||||2020<br>07<br>170<br>22200||110,74|||||
+||||||2020<br>02<br>920<br>22200||15,73|||||
+||||||2020<br>12<br>9290<br>22200||115,61|||||
+||||||2020<br>12<br>9293<br>22200||10,89|||||
+||||||2020<br>13<br>342<br>22200||15,73|||||
+||||||2020<br>18<br>451<br>22200||26,18|||||
+|18/09/2020|CONSUM MO|BILS JULIOL 2020|01/08/2020|||||||||
+|F/2020/2455|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200242|Registrada|2020<br>18<br>451<br>22199||3,61||||3,61|
+|18/09/2020|MATERIALS B|RIGADA|31/08/2020|||||||||
+
+<!-- pàgina 47 -->
+
+**14/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/23** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2456<br>18/09/2020|47154606Y<br>2 MAMPARES<br>SUPORTS + 2<br>60X60CM|CAPEL SANCHEZ,<br>NOEMI<br>5mm 120X60CM 2<br>MAMPARES 5mm|20184N<br>08/09/2020|Registrada|2020<br>12<br>9290<br>22199|AD:220200010090|635,25||||635,25|
+|F/2020/2463<br>18/09/2020|B61644415<br>REPARACIO<br>ESCOLA ROS|SERVEIS ELÈCTRICS<br>DIDA, SL<br>URGENT FUITA GAS<br>ER CAPDEVILA|10259<br>17/09/2020|Registrada|2020<br>18<br>3230<br>21200||913,55||||913,55|
+|F/2020/2464<br>18/09/2020|B62451240<br>ARRANJAME<br>FORESTALS|MARSAL<br>EXCAVACIONS, S.L.<br>NT CAMINS|20211<br>15/09/2020|Registrada|2020<br>07<br>454<br>22706|AD:220200010032|9.500,00||||9.500,00|
+|F/2020/2465<br>18/09/2020|P0800121F<br>ENTRADES T<br>RESTA AL CT<br>JULIOL 2020|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>R-VALLÈS DEL MES|2020/385<br>16/09/2020|Registrada|2020<br>06<br>1623<br>22700|AD:220200002293|18.236,63||||18.236,63|
+|F/2020/2466<br>18/09/2020|P0800121F<br>ENTRADES T<br>VOLUMINOS<br>INTERC.MES|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>OS A LA PLANTA<br>DE JULIOL 2020|2020/401<br>16/09/2020|Registrada|2020<br>06<br>1623<br>22700|AD:220200002293|1.846,76||||1.846,76|
+|F/2020/2467<br>18/09/2020|P0800121F<br>ENTRADES T<br>DEL MES DE|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ FORM<br>JULIOL 2020|2020/416<br>18/09/2020|Registrada|2020<br>06<br>1623<br>22700|AD:220200002293|4.411,99||||4.411,99|
+|F/2020/2474<br>18/09/2020|A58029620<br>TRACTAMEN|ALFREDO MESALLES,<br>S.A.<br>T DE RESIDUS|FV079909<br>17/09/2020|Registrada|2020<br>06<br>1623<br>22700||661,48||||661,48|
+
+<!-- pàgina 48 -->
+
+**14/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/23** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2477<br>20/09/2020|B63700884<br>ACTUACIO VI|EXCATRANS<br>MARTINEZ, SL<br>A PUBLICA|1026<br>30/08/2020|Registrada|2020<br>18<br>1530<br>21000||279,51||||279,51|
+|F/2020/2493|36956711N|ALTURO I PERUCHO,<br>JESÚS|3/2020|Registrada|2020<br>08<br>334<br>22606|AD:220200000040|400,00||2020<br>20001<br>% Descuento:<br>Base Imponible:|60,00<br>400,00<br>15,00|400,00|
+|23/09/2020|CONFERENC<br>ARTISTICA  A|IA TRADICIO<br>POLINYA|19/09/2020|||||||||
+|F/2020/2506|34754441S|VIDAL GARCIA, IVAN|1039|Registrada|2020<br>21<br>337<br>22611||315,00||2020<br>20001<br>% Descuento:<br>Base Imponible:|47,25<br>315,00<br>15,00|315,00|
+|25/09/2020|SERVEI POD<br>JULIOL 2020|OLOGIA DE MAIG A|25/09/2020|||||||||
+|F/2020/2520|B65392615|7 D'AVENTURA S.L.|2020/ E23|Registrada|2020<br>10<br>337<br>22707|AD:220200000031|2.071,74||||2.071,74|
+|29/09/2020|SERVEI PUN<br>SETEMBRE 2|T INF. JUVENIL<br>020|28/09/2020|||||||||
+|F/2020/2527<br>30/09/2020|A28833218<br>SERVEI JARD<br>2020|PROCEDIMIENTO DE<br>ASEO URBANO PAU,<br>S.A.<br>INERIA SETEMBRE|P 2020/P/24<br>30/09/2020|Registrada|2020<br>06<br>171<br>22716|AD:220200001723|24.549,18||||24.549,18|
+|F/2020/2530|46407018X|COLOME OLIVE,<br>FIDEL|7|Registrada|2020<br>11<br>326<br>22700|AD:220200010209|1.290,00||2020<br>20001<br>% Descuento:<br>Base Imponible:|193,50<br>1.290,00<br>15,00|1.290,00|
+|30/09/2020|AOC:8825592<br>alumnes instit|8 classes practiques<br>ut polinya 3r ESO|30/09/2020|||||||||
+|F/2020/2565|E64745896|MARSAL SOLER<br>ANGEL I CIA, CB|Emit- 10 350|Registrada|2020<br>16<br>231<br>20200|AD:220200006764|550,00||||550,00|
+|01/10/2020|LLOGUER PI<br>2020|S SOCIAL OCTUBRE|01/10/2020|||||||||
+
+<!-- pàgina 49 -->
+
+**14/10/2020** 
+
+
+**Número relació:** 
+
+**F/2020/23** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|<br>**deduïble**<br>**Euros**|<br>**Conceptes descompte**|<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2590|43527421J|ADAMUZ PASTOR,<br>MONICA|68|Registrada|2020<br>14<br>231<br>22706|AD:220200001424|1.540,62|2|020<br>20001<br>% Descuento:<br>Base Imponible:|231,09<br>1.540,62<br>15,00|1.540,62|
+|05/10/2020|SUPORT A D<br>SITUACIO VU<br>SETEMBRE 2|ONES I  FILLS<br>LNERABLE<br>0|30/09/2020|||||||||
+|F/2020/2598<br>05/10/2020|A25445131<br>AJUT SOCIAL|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>S|2020-09-09 YHN0114<br>09/09/2020|Registrada|2020<br>16<br>231<br>48000||1.272,41||||1.272,41|
+|F/2020/2599<br>05/10/2020|A25445131<br>AJUT SOCIAL|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>S|2020-09-23 YHN0119<br>23/09/2020|Registrada|2020<br>16<br>231<br>48000||274,98||||274,98|
+|F/2020/2517|B64965759|ISEOVA SL|1|Estado Inicial|2020<br>05<br>1530<br>61000<br>2018 / 2 / OBRES / 2 / 1|D:220200000734|21.008,55||||21.008,55|
+|28/09/2020|1º CERTIFICA<br>DIPOSITS SO<br>FUTBOL|CIO D'OBRES 2<br>TERRATS CAMP|03/09/2020|||||||||
+||||||**Totals . . . . . . . .**||146.605,26|34,02||531,84|146.639,28|
+
+
+POLINYA , 14 
+
+d´Octubre de 2020
+
+<!-- pàgina 50 -->
+
+**14/10/2020 Número relació: F/2020/23 Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2020|02|920|22002|MATERIAL INFORMÀTIC NO INVENTARIABLE|1|299,21|
+|2020|02|920|22200|SERVEIS DE TELECOMUNICACIONS|1|598,76|
+|2020|02|920|22400|PRIMES ASSEGURANCES|1|157,47|
+|2020|03|130|20400|LLOGUER DE MATERIAL DE TRANSPORT|1|786,50|
+|2020|03|130|21400|MANTENIMENT VEHICLES|1|197,23|
+|2020|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|1|89,67|
+|2020|03|130|22103|SUBMINISTRAMENT  COMBUSTIBLE|2|593,78|
+|2020|03|130|22200|SERVEIS DE TELECOMUNICACIONS|1|144,85|
+|2020|03|130|35800|INTERESSOS ARRENDAMENTS FINANCERS|2|3,77|
+|2020|03|130|62501|MOBILIARI I ESTRIS|1|662,50|
+|2020|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|3|516,38|
+|2020|04|150|22200|SERVEIS DE TELECOMUNICACIONS|1|51,21|
+|2020|05|1530|61000|INVERSIONS EN VIA PÚBLICA|1|21.008,55|
+|2020|06|1621|22700|RECOLLIDA DE RESIDUS|1|8,80|
+|2020|06|1623|22700|TRACTAMENT DE RESIDUS|4|25.156,86|
+|2020|06|163|22700|NETEJA VIÀRIA|1|33.731,25|
+|2020|06|171|22716|MANTENIMENT JARDINERIA|2|26.846,87|
+|2020|07|170|22200|SERVEIS DE TELECOMUNICACIONS|1|110,74|
+|2020|07|454|22706|ACTUACIONS CAMINS FORESTALS|1|9.500,00|
+|2020|08|3321|63201|AMPLIACIÓ BIBLIOTECA|1|210,09|
+|2020|08|334|22606|EXPOSICIÓ MEMÒRIA HISTÒRICA|1|400,00|
+|2020|10|337|22707|PUNT D'INFORMACIÓ JUVENIL|1|2.071,74|
+|2020|11|326|22700|TREBALLS REALITZATS PER ALT. EMPRES.(DINAMITZACIÓ C.ESCOLAR)|1|1.290,00|
+|2020|12|9290|22199|ALTRES SUBMINISTRAMENTS AAPP|1|635,25|
+|2020|12|9290|22200|SERVEIS DE TELECOMUNICACIONS|1|394,11|
+|2020|12|9293|22200|SERVEIS DE TELECOMUNICACIONS||10,89|
+|2020|13|342|22200|SERVEIS DE TELECOMUNICACIONS||15,73|
+|2020|14|231|22706|SERVEIS ATENCIÓ A LA DONA|1|1.540,62|
+|2020|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|1|550,00|
+|2020|16|231|48000|AJUTS SOCIALS|2|1.547,39|
+|2020|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|2|441,51|
+|2020|18|1530|22199|ALTRES SUBMINISTRAMENTS|2|5.603,56|
+|2020|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|16|3.698,16|
+|2020|18|171|21001|MANTENIMENT ZONES VERDES|1|429,55|
+
+<!-- pàgina 51 -->
+
+**14/10/2020 Número relació: F/2020/23 Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+|||||1er DECRET D'APROVACIÓ DE FACTURES D'OCTUBRE 2020|||
+|---|---|---|---|---|---|---|
+|2020|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|2|1.960,20|
+|2020|18|3230|22100|SUB. ENERGIA ELÈCTRICA ESCOLES PÚBLIQUES|2|649,90|
+|2020|18|3230|22102|SUB. GAS ESCOLES PÚBLIQUES|1|1.868,14|
+|2020|18|3231|22102|SUB. GAS ESCOLES BRESSOL MUNICIPALS|1|252,03|
+|2020|18|342|20300|LLOGUER DE MAQUINARIA INSTAL.LACIONS I UTILLATGE|1|1.153,74|
+|2020|18|430|22100|SUBMINISTRAMENT ELÈCTRIC CAN GAVARRA|1|926,59|
+|2020|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|1|3,61|
+|2020|18|451|22200|SERVEIS DE TELECOMUNICACIONS|1|101,20|
+|2020|20|430|22200|SERVEIS DE TELECOMUNICACIONS||71,85|
+|2020|21|337|22611|ACTIVITATS GENT GRAN|1|315,00|
+
+
+POLINYA , 14 d´Octubre de 2020
+
+<!-- pàgina 52 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2306|GESTIÓ D'OBRES I<br>SERVEIS<br>SOSTENIBLES, S.L.<br>B66355900|200709|Registrada|2020<br>18<br>337<br>21200<br>2020<br>18<br>337<br>21200|AD:220190007835<br>AD:220200011380|3.190,82<br>3.014,86||||6.205,68|
+|04/09/2020|EXECUCIÓ DE SUBSTITUCIÓ DE<br>PAVIMENT TÈCNIC DE LA<br>BIBILIOTECA SEGONS VALORACIÓ.|14/07/2020|||||||||
+|F/2020/2309|ORTEGA ROBLES,<br>FRANCESC  XAVIER<br>33887778S|2020000030|Registrada|2020<br>08<br>338<br>22612||6,53||||6,53|
+|06/09/2020|REPART.CARTELLS DIADA DE<br>SANT JORDI,|06/09/2020|||||||||
+|F/2020/2311<br>06/09/2020|ORTEGA ROBLES,<br>FRANCESC  XAVIER<br>33887778S<br>REPART. BUTLLETI  Nº 177- JULIOL<br>I AGOST|2020000032<br>06/09/2020|Registrada|2020<br>09<br>9232<br>22602||319,44||||319,44|
+|F/2020/2312|ORTEGA ROBLES,<br>FRANCESC  XAVIER<br>33887778S|2020000033|Registrada|2020<br>08<br>338<br>22612||16,34||||16,34|
+|06/09/2020|ENGANXADA CARTELLS DIADA<br>NACIONAL DE CATALUNYA,|06/09/2020|||||||||
+|F/2020/2313|ORTEGA ROBLES,<br>FRANCESC  XAVIER<br>33887778S|2020000034|Registrada|2020<br>08<br>338<br>22612||16,34||||16,34|
+|06/09/2020|ENGANXADA CARTELLS  DIADA<br>NACIONAL DE<br>CATALUNYA-RECTIFICATS.|06/09/2020|||||||||
+|F/2020/2314|ABAST SYSTEMS, SA<br>B59104612|20006392|Registrada|2020<br>02<br>920<br>64800|AD:220200007378|387,20||||387,20|
+|07/09/2020|ARREND. FINANCER 20 PC'S<br>PERIODE 01.09.20-30.09.20.|07/09/2020|||||||||
+|F/2020/2329|TEAMPARTNERS, SL<br>B62289616|PO000274|Registrada|2020<br>13<br>342<br>22710|AD:220200007897|5.809,34||||5.809,34|
+|09/09/2020|2ª PART DE LES DESPESES<br>EXTRAORD. COVID-19 PISCINA<br>MUNICIPAL 2020|09/09/2020|||||||||
+
+<!-- pàgina 53 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2330|B65294159|PLASTIC VINTAGE S.L|14|Registrada|2020<br>15<br>311<br>22199||834,70||||834,70|
+|09/09/2020|SUBMINISTR|E ALIMENTS ANIMALS|09/09/2020|||||||||
+|F/2020/2331|B82080177|RICOH ESPAÑA,<br>S.L.U.|843108145|Registrada|2020<br>02<br>920<br>64800<br>2020<br>02<br>920<br>35800|AD:220200003740<br>AD:220200003740|733,50<br>76,18||||809,68|
+|10/09/2020|ARRENDAME<br>AGOST 2020|NT FINANCER 25 PC'S|06/09/2020|||||||||
+|F/2020/2336|B82080177|RICOH ESPAÑA,<br>S.L.U.|843126063|Registrada|2020<br>02<br>920<br>64800|AD:220200003739|326,26||||326,26|
+|10/09/2020|ARRENDAME<br>SETEMBRE 2|NT FINANCER 10 PC'S<br>020|06/09/2020|||||||||
+|F/2020/2337|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|200992A00389141|Registrada|2020<br>02<br>920<br>64800<br>2020<br>02<br>920<br>35800|AD:220200003737<br>AD:220200003737|90,88<br>9,67||||100,55|
+|11/09/2020|ARRENDAME<br>PC'S TERRIT|NT FINANCER DE 3<br>ORI VTO.10-09-20|10/09/2020|||||||||
+|F/2020/2363|A81948077|ENDESA<br>ENERGIA,S.A.|0673 PNR001N0297770|Registrada|2020<br>18<br>165<br>22100||100,59||||100,59|
+|12/09/2020|CONSUM ELE<br>De 31-07-202|CTRIC ENLL. PUBLIC<br>0 a 31-08-2020|04/09/2020|||||||||
+|F/2020/2364|A81948077|ENDESA<br>ENERGIA,S.A.|0665 PNR001N0297771|Registrada|2020<br>18<br>165<br>22100||93,63||||93,63|
+|12/09/2020|CONSUM ELE<br>De 31-07-202|CTRIC ENLL. PUBLIC<br>0 a 31-08-2020|04/09/2020|||||||||
+|F/2020/2365|A81948077|ENDESA<br>ENERGIA,S.A.|0460 PNR001N0298127|Registrada|2020<br>18<br>165<br>22100||465,10||||465,10|
+|12/09/2020|CONSUM ELE<br>De 02-07-202|CTRIC ENLL. PUBL.<br>0 a 01-09-2020|04/09/2020|||||||||
+
+<!-- pàgina 54 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2366<br>12/09/2020|A81948077<br>CONSUM EL<br>De 31-07-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 31-08-2020|0665 PNR001N0297776<br>04/09/2020|Registrada|2020<br>18<br>165<br>22100||98,69||||98,69|
+|F/2020/2367|A81948077|ENDESA<br>ENERGIA,S.A.|0460 PNR001N0298282|Registrada|2020<br>18<br>1622<br>22100||123,57||||123,57|
+|12/09/2020|CONSUM EL<br>De 01-07-202|ECTRIC DEIXALLERIA<br>0 a 02-09-2020|04/09/2020|||||||||
+|F/2020/2368<br>12/09/2020|A81948077<br>CONSUM EL<br>De 30-06-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 01-09-2020|0553 PNR001N0298126<br>04/09/2020|Registrada|2020<br>18<br>165<br>22100||268,67||||268,67|
+|F/2020/2369|A81948077|ENDESA<br>ENERGIA,S.A.|0684 PNR001N0297777|Registrada|2020<br>18<br>165<br>22100||311,19||||311,19|
+|12/09/2020|CONSUM EL<br>31-07-2020 a|ECTRIC ENLL. PUB. De<br>31-08-2020|04/09/2020|||||||||
+|F/2020/2370|A81948077|ENDESA<br>ENERGIA,S.A.|0460 PNR001N0298128|Registrada|2020<br>18<br>920<br>22100||66,01||||66,01|
+|12/09/2020|CONSUM EL<br>SENTMENAT|ECTRIC CTRA.<br>70 LOCAL 3|04/09/2020|||||||||
+|F/2020/2371|A81948077|ENDESA<br>ENERGIA,S.A.|0863 PNR001N0296702|Registrada|2020<br>18<br>451<br>22100||181,29||||181,29|
+|12/09/2020|CONSUM EL<br>De 31-07-202|ECTRIC NAU BRIGADA<br>0 a 31-08-2020|04/09/2020|||||||||
+|F/2020/2372|A81948077|ENDESA<br>ENERGIA,S.A.|0456 PNR001N0304178|Registrada|2020<br>18<br>165<br>22100||421,91||||421,91|
+|12/09/2020|CONSUM EL<br>De 01-07-202|ECTRIC ENLL.PUBLIC<br>0 a 02-09-2020|08/09/2020|||||||||
+|F/2020/2373|A81948077|ENDESA<br>ENERGIA,S.A.|0456 PNR001N0298284|Registrada|2020<br>18<br>165<br>22100||814,79||||814,79|
+|12/09/2020|CONSUM EL<br>De 01-07-202|ECTRIC ENLL.PUBLIC<br>0 a 02-09-2020|04/09/2020|||||||||
+
+<!-- pàgina 55 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2374<br>12/09/2020|A81948077<br>CONSUM ELE<br>BRESSOL GI<br>31-08-2020|ENDESA<br>ENERGIA,S.A.<br>CTRIC ESCOLA<br>NESTA De 31-07-2020 a|1100 PPR001N0118006<br>02/09/2020|Registrada|2020<br>18<br>3231<br>22100||416,45||||416,45|
+|F/2020/2375<br>12/09/2020|A81948077<br>CONSUM ELE<br>JOVES De 30|ENDESA<br>ENERGIA,S.A.<br>CTRIC CASAL DE<br>-06-2020 a 26-08-2020|1075 PPR001N0117090<br>01/09/2020|Registrada|2020<br>18<br>337<br>22100||568,91||||568,91|
+|F/2020/2377<br>12/09/2020|A81948077<br>CONSUM ELE<br>De 31-07-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL. PUBLIC<br>0 a 31-08-2020|1056 PPR001N0122691<br>04/09/2020|Registrada|2020<br>18<br>165<br>22100||264,05||||264,05|
+|F/2020/2378<br>12/09/2020|A81948077<br>CONSUM ELE<br>De 30-06-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC AJUNTAMENT<br>0 a 01-08-2020|1081 PPR001N0116575<br>28/08/2020|Registrada|2020<br>18<br>920<br>22100||1.230,10||||1.230,10|
+|F/2020/2379<br>12/09/2020|A81948077<br>CONSUM ELE<br>De 31-07-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL. PUBLIC<br>0 a 31-08-2020|1208 PPR001N0119878<br>03/09/2020|Registrada|2020<br>18<br>165<br>22100||647,04||||647,04|
+|F/2020/2380<br>12/09/2020|A81948077<br>CONSUM EEL<br>De 31-07-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL. PUBLIC<br>0 a 31-08-2020|1056 PPR001N0120679<br>03/09/2020|Registrada|2020<br>18<br>165<br>22100||281,40||||281,40|
+|F/2020/2381<br>12/09/2020|A81948077<br>CONSUM ELE<br>PERSONES D<br>31-08-2020|ENDESA<br>ENERGIA,S.A.<br>CTRIC LOCAL AT.<br>e 31-07-2020 a|1098 PPR001N0119880<br>03/09/2020|Registrada|2020<br>18<br>9290<br>22100||264,63||||264,63|
+|F/2020/2382|A81948077|ENDESA<br>ENERGIA,S.A.|1100 PPR001N0120807|Registrada|2020<br>18<br>165<br>22100||407,30||||407,30|
+|12/09/2020|CONSUM ELE<br>De 31-07-202|CTRIC ENLL.PUBLIC<br>0 a 01-09-2020|03/09/2020|||||||||
+
+<!-- pàgina 56 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2383<br>12/09/2020|A81948077<br>CONSUM EE<br>De 01-07-202|ENDESA<br>ENERGIA,S.A.<br>LCTRIC ENLL. PUBLIC<br>0 a 01-09-2020|0563 PPR001N0123152<br>04/09/2020|Registrada|2020<br>18<br>165<br>22100||559,63||||559,63|
+|F/2020/2384<br>12/09/2020|A81948077<br>CONSUM ELE<br>De 31-07-202|ENDESA<br>ENERGIA,S.A.<br>CTRIC CENTRE CIVIC<br>0 a 31-08-2020|1212 PPR001N0119879<br>03/09/2020|Registrada|2020<br>18<br>333<br>22100||374,65||||374,65|
+|F/2020/2385|A81948077|ENDESA<br>ENERGIA,S.A.|1115 PPR001N0125115|Registrada|2020<br>18<br>3230<br>22100||579,67||||579,67|
+|12/09/2020|CONSUM ELE<br>CAPDEVILA D<br>31-08-2020|CTRIC ROSER<br>e 01-08-2020 a|08/09/2020|||||||||
+|F/2020/2386<br>12/09/2020|A81948077<br>CONSUM ELE<br>31-07-2020 a|ENDESA<br>ENERGIA,S.A.<br>CTRIC EL ROURE De<br>31-08-2020|1119 PPR001N0118005<br>02/09/2020|Registrada|2020<br>18<br>9293<br>22100||2.265,75||||2.265,75|
+|F/2020/2387|A81948077|ENDESA<br>ENERGIA,S.A.|1094 PPR001N0117091|Registrada|2020<br>18<br>3231<br>22100||1.144,25||||1.144,25|
+|12/09/2020|CONSUM ELE<br>BADABADOC<br>26-08-2020|CTRIC ESCOLA<br>De 30-06-2020 a|01/09/2020|||||||||
+|F/2020/2388|A81948077|ENDESA<br>ENERGIA,S.A.|0563 PPR001N0125748|Registrada|2020<br>18<br>165<br>22100||836,40||||836,40|
+|12/09/2020|CONSUM ELE<br>De 05-07-202|CTRIC ENLL. PUBLIC<br>0 a 06-09-2020|08/09/2020|||||||||
+|F/2020/2389|A81948077|ENDESA<br>ENERGIA,S.A.|0700 PPR001N0123272|Registrada|2020<br>18<br>165<br>22100||740,67||||740,67|
+|12/09/2020|CONSUM ELE<br>De 02-07-202|CTRIC ENLL. PUBLIC<br>0 a 02-09-2020|04/09/2020|||||||||
+|F/2020/2391|A81948077|ENDESA<br>ENERGIA,S.A.|1121 PPR001N0121812|Registrada|2020<br>18<br>3321<br>22100||256,31||||256,31|
+|12/09/2020|CONSUM ELE<br>De 31-07-202|CTRIC BIBLIOTECA<br>0 a 31-08-2020|04/09/2020|||||||||
+
+<!-- pàgina 57 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2392<br>12/09/2020|A81948077<br>CONSUM ELE<br>POU CAN CO|ENDESA<br>ENERGIA,S.A.<br>CTRIC ENLL. PUBLIC<br>LL|0572 P8Z001Y0007922<br>27/08/2020|Registrada|2020<br>18<br>165<br>22100||59,90||||59,90|
+|F/2020/2393|A81948077|ENDESA<br>ENERGIA,S.A.|0481 P8Z001Y0007913|Registrada|2020<br>18<br>165<br>22100||54,28||||54,28|
+|12/09/2020|CONSUM ELE<br>COLL  De 01-|CTRIC POU CAN<br>01-2018 a 28-02-2018|27/08/2020|||||||||
+|F/2020/2394|A81948077|ENDESA<br>ENERGIA,S.A.|0534 P8Z001Y0007918|Registrada|2020<br>18<br>165<br>22100||58,96||||58,96|
+|12/09/2020|CONSUM ELE<br>COLL De 31-1|CTRIC POU CAN<br>0-2018 a 02-01-2019|27/08/2020|||||||||
+|F/2020/2395|A81948077|ENDESA<br>ENERGIA,S.A.|0515 P8Z001Y0007916|Registrada|2020<br>18<br>165<br>22100||62,70||||62,70|
+|12/09/2020|CONSUM EE<br>COLLDe 27-0|LCTRIC POU CAN<br>6-2018 a 02-09-2018|27/08/2020|||||||||
+|F/2020/2396|A81948077|ENDESA<br>ENERGIA,S.A.|0563 PPR001N0123271|Registrada|2020<br>18<br>165<br>22100||652,01||||652,01|
+|12/09/2020|CONSUM ELE<br>De 02-07-202|CTRIC ENLL. PUBLIC<br>0 a 02-09-2020|04/09/2020|||||||||
+|F/2020/2397|A81948077|ENDESA<br>ENERGIA,S.A.|0549 P8Z001Y0007919|Registrada|2020<br>18<br>165<br>22100||57,09||||57,09|
+|12/09/2020|CONSUM ELE<br>COLL De 02-0|CTRIC POU CAN<br>1-2019 a 04-03-2019|27/08/2020|||||||||
+|F/2020/2398|A81948077|ENDESA<br>ENERGIA,S.A.|0568 P8Z001Y0007921|Registrada|2020<br>18<br>165<br>22100||54,28||||54,28|
+|12/09/2020|CONSUM ELE<br>COLL De 05-0|CTRIC POU CAN<br>5-2019 a 02-07-2019|27/08/2020|||||||||
+|F/2020/2399|A81948077|ENDESA<br>ENERGIA,S.A.|0460 P8Z001Y0007911|Registrada|2020<br>18<br>165<br>22100||58,02||||58,02|
+|12/09/2020|CONSUM ELE<br>COLL De 31-0|CTRIC POU CAN<br>8-2017 a 01-11-2017|27/08/2020|||||||||
+
+<!-- pàgina 58 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2400|A81948077|ENDESA<br>ENERGIA,S.A.|0500 P8Z001Y0007915|Registrada|2020<br>18<br>165<br>22100||53,34||||53,34|
+|12/09/2020|CONSUM EE<br>COLL De 01-0|LCTRIC PPOU CAN<br>5-2018 a 27-06-2018|27/08/2020|||||||||
+|F/2020/2401<br>12/09/2020|A81948077<br>CONSUM EL<br>De 31-07-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 31-08-2020|1041 PPR001N0122692<br>04/09/2020|Registrada|2020<br>18<br>165<br>22100||168,49||||168,49|
+|F/2020/2402<br>12/09/2020|A81948077<br>CONSUM EL<br>COLL De 01-0|ENDESA<br>ENERGIA,S.A.<br>ECTRIC POU CAN<br>5-2017 a 30-06-2017|0441 P8Z001Y0007909<br>27/08/2020|Registrada|2020<br>18<br>165<br>22100||56,14||||56,14|
+|F/2020/2403|A81948077|ENDESA<br>ENERGIA,S.A.|1104 PPR001N0120678|Registrada|2020<br>18<br>165<br>22100||393,18||||393,18|
+|12/09/2020|CONSUM EL<br>De 31-07-202|ECTRIC ENLL. PUBLIC<br>0 a 31-08-2020|03/09/2020|||||||||
+|F/2020/2404|A81948077|ENDESA<br>ENERGIA,S.A.|0563 PPR001N0123151|Registrada|2020<br>18<br>165<br>22100||657,56||||657,56|
+|12/09/2020|CONSUM EL<br>De 02-07-202|ECTRIC ENLL. PUBLIC<br>0 a 01-09-2020|04/09/2020|||||||||
+|F/2020/2405<br>12/09/2020|A81948077<br>CONSUM EL<br>CALDERS  D<br>31-08-2020|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ESCOLA PERE<br>e 31-07-2020 a|1059 PPR001N0118105<br>02/09/2020|Registrada|2020<br>18<br>3230<br>22100||709,07||||709,07|
+|F/2020/2406<br>12/09/2020|A81948077<br>CONSUM EL<br>De 09-07-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBNLIC<br>0 a 02-09-2020|0559 PPR001N0124324<br>07/09/2020|Registrada|2020<br>18<br>165<br>22100||105,28||||105,28|
+|F/2020/2407|A81948077|ENDESA<br>ENERGIA,S.A.|0591 P8Z001Y0007924|Registrada|2020<br>18<br>165<br>22100||64,54||||64,54|
+|12/09/2020|CONSUM EL<br>De 09-07-202|ECTRIC ENLL. PUBLIC<br>0 a 02-09-2020|27/08/2020|||||||||
+
+<!-- pàgina 59 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2408|A81948077|ENDESA<br>ENERGIA,S.A.|0553 P8Z001Y0007920|Registrada|2020<br>18<br>165<br>22100||58,02||||58,02|
+|12/09/2020|CONSUM EL<br>De 04-03-201|ECTRIC ENLL. PUBLÑIC<br>9 a 05-05-2019|27/08/2020|||||||||
+|F/2020/2409<br>12/09/2020|A81948077<br>CONSUM EL<br>De 02-09-201|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>8 a 31-10-2018|0521 P8Z001Y0007917<br>27/08/2020|Registrada|2020<br>18<br>165<br>22100||55,22||||55,22|
+|F/2020/2410|A81948077|ENDESA<br>ENERGIA,S.A.|0673 PNR001N0297769|Registrada|2020<br>18<br>165<br>22100||114,57||||114,57|
+|12/09/2020|CONSUM EL<br>De 31-07-202|ECTRIC ENLL. PUBLIC<br>0 a 31-08-2020|04/09/2020|||||||||
+|F/2020/2411|A81948077|ENDESA<br>ENERGIA,S.A.|0587 P8Z001Y0007923|Registrada|2020<br>18<br>165<br>22100||58,41||||58,41|
+|12/09/2020|CONSUM EL<br>De 04-09-201|ECTRIC ENLL. PUBLIC<br>9 a 05-11-2019|27/08/2020|||||||||
+|F/2020/2412<br>12/09/2020|A81948077<br>CONSUM EL|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC|1075 PPR001N0119882<br>03/09/2020|Registrada|2020<br>18<br>165<br>22100||506,70||||506,70|
+|F/2020/2413<br>12/09/2020|A81948077<br>CONSUM EL<br>De 02-07-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 02-09-2020|0840 PNR001N0300755<br>07/09/2020|Registrada|2020<br>18<br>165<br>22100||63,48||||63,48|
+|F/2020/2414|A81948077|ENDESA<br>ENERGIA,S.A.|0671 PNR001N0293150|Registrada|2020<br>18<br>165<br>22100||223,75||||223,75|
+|12/09/2020|CONSUM EL<br>De 31-07-202|ECTRIC ENLL. PUBLIC<br>0 a 31-08-2020|03/09/2020|||||||||
+|F/2020/2415|A81948077|ENDESA<br>ENERGIA,S.A.|0494 P8Z001Y0007914|Registrada|2020<br>18<br>165<br>22100||58,02||||58,02|
+|12/09/2020|CONSUM EL<br>De 28-02-201|ECTRIC ENLL. PUBLIC<br>8 a 01-05-2018|27/08/2020|||||||||
+
+<!-- pàgina 60 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2416<br>12/09/2020|A81948077<br>CONSUM EL<br>PIRINEUS 8<br>03-09-2020|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CARRER<br>De 05-07-2020 a|0460 PNR001N0300879<br>07/09/2020|Registrada|2020<br>18<br>920<br>22100||227,07||||227,07|
+|F/2020/2417<br>12/09/2020|A81948077<br>CONSUM EL<br>COLL De 30-0|ENDESA<br>ENERGIA,S.A.<br>ECTRIC POU CAN<br>6-2017 a 31-08-2017|0456 P8Z001Y0007910<br>27/08/2020|Registrada|2020<br>18<br>165<br>22100||58,02||||58,02|
+|F/2020/2418<br>12/09/2020|A81948077<br>CONSUM EL<br>COLL De 01-1|ENDESA<br>ENERGIA,S.A.<br>ECTRIC POU CAN<br>1-2017 a 01-01-2018|0475 P8Z001Y0007912<br>27/08/2020|Registrada|2020<br>18<br>165<br>22100||57,09||||57,09|
+|F/2020/2419|A81948077|ENDESA<br>ENERGIA,S.A.|1075 PPR001N0119877|Registrada|2020<br>18<br>165<br>22100||790,03||||790,03|
+|12/09/2020|CONSUM EL<br>De 31-07-202|ECTIC ENLL. PUBLIC<br>0 a 31-08-2020|03/09/2020|||||||||
+|F/2020/2420|A81948077|ENDESA<br>ENERGIA,S.A.|0563 PPR001N0123273|Registrada|2020<br>18<br>165<br>22100||1.140,03||||1.140,03|
+|12/09/2020|CONSUM EL<br>De 02-07-202|ECTRIC ENLL. PUBNLIC<br>0 a 02-09-2020|04/09/2020|||||||||
+|F/2020/2422|A81948077|ENDESA<br>ENERGIA,S.A.|1349 PPR001N0122281|Registrada|2020<br>18<br>333<br>22100||234,45||||234,45|
+|12/09/2020|CONSUM EL<br>De 31-07-202|ECTRIC CENTRE CIVIC<br>0 a 31-08-2020|04/09/2020|||||||||
+|F/2020/2423|B82846825|ENDESA ENERGIA<br>XXI, S.L.U.|0700 SPR001N0336217|Registrada|2020<br>18<br>165<br>22100||22,06||||22,06|
+|12/09/2020|CONSUM EL<br>De 03-08-202|ECTRIC ENLL. PUBLIC<br>0 a 01-09-2020|08/09/2020|||||||||
+|F/2020/2425<br>13/09/2020|B63491260<br>RECOLLIDA|VERDMON GESTIÓ<br>AMBIENTAL, S.L.<br>DE RESIDUS|1 009314<br>13/09/2020|Registrada|2020<br>06<br>1623<br>22700||780,45||||780,45|
+
+<!-- pàgina 61 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full:** 
+
+**10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2428|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182020216|Registrada|2020<br>06<br>9293<br>22713<br>2020<br>06<br>9290<br>22713|AD:220200002055<br>AD:220200002055|133,79<br>24,44||||471,92|
+||||||2020<br>06<br>342<br>22713|AD:220200002055|242,90|||||
+||||||2020<br>06<br>3231<br>22713|AD:220200002055|70,79|||||
+|14/09/2020|MANTENIME<br>AAPP, CAMP<br>2020|NT CLIMA (ROURE,<br>F. I GINESTA) JULIOL|31/08/2020|||||||||
+|F/2020/2429|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182020233|Registrada|2020<br>06<br>9293<br>22713<br>2020<br>06<br>9290<br>22713|AD:220200002055<br>AD:220200002055|133,79<br>24,44||||471,92|
+||||||2020<br>06<br>342<br>22713|AD:220200002055|242,90|||||
+||||||2020<br>06<br>3231<br>22713|AD:220200002055|70,79|||||
+|14/09/2020|MANTENIME<br>AAPP, CAMP<br>2020|NT CLIMA ( EL ROURE,<br>F. I GINESTA) AGOST|31/08/2020|||||||||
+|F/2020/2430|B67222497|HOBBY DRONES SBD<br>SL|1-000188|Registrada|2020<br>10<br>337<br>62501|AD:220200008697|957,99||||957,99|
+|14/09/2020|DRONE  (SN:<br>CASAL JOVE|1WGSH7Q5125GRH)<br>S|14/09/2020|||||||||
+|F/2020/2431<br>15/09/2020|B65466997<br>SERVEIS D'A|COMERCIA GLOBAL<br>PAYMENTS ENTIDAD<br>DE PAGO, S.L.<br>DQUIRENCIA 08/2020|08975MD 0100814<br>10/09/2020|Registrada|2020<br>02<br>934<br>35900||52,80||2020<br>40004|52,80|52,80|
+|F/2020/2432|A50040013|INDUSTRIAL DE<br>ELEVACION,S.A.<br>-INELSA-|Emit- 21103840|Registrada|2020<br>18<br>920<br>21200|AD:220200006284|108,90||||108,90|
+|15/09/2020|CONSERVAC<br>AJUNTAMEN|IÓ ASCENSOR<br>T SEPTEMBRE DE 2020|01/09/2020|||||||||
+
+<!-- pàgina 62 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full:** 
+
+**11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2434|B65135410|ZENON DIGITAL<br>RADIO, SL.|Emit-208734A 1503|Registrada|2020<br>03<br>130<br>64800<br>2020<br>03<br>130<br>35800|AD:220200003741<br>AD:220200003741|111,60<br>7,93||||125,32|
+||||||2020<br>03<br>130<br>21500|AD:220200003741|4,80|||||
+||||||2020<br>02<br>920<br>22400|AD:220200003741|0,99|||||
+|17/09/2020|ARRENDAME<br>TERMINALS<br>LOCAL De 12|NT FINANCER 6<br>PORTATILS POLICIA<br>-09-2020 a 11-10-2020|16/09/2020|||||||||
+|F/2020/2436|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182008014|Registrada|2020<br>18<br>9293<br>21200||90,41||||90,41|
+|18/09/2020|REPARACIÓ|CLIMA EL ROURE|24/08/2020|||||||||
+|F/2020/2437|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182008015|Registrada|2020<br>18<br>3231<br>21200||90,41||||90,41|
+|18/09/2020|REPARACIÓ<br>BRESSOL GI|CLIMA ESCOLA<br>NESTA|24/08/2020|||||||||
+|F/2020/2438<br>18/09/2020|B59549071<br>REPARACIÓ<br>BRESSOL GI|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>CLIMA  ESCOLA<br>NESTA|182008016<br>24/08/2020|Registrada|2020<br>18<br>3231<br>21200||112,43||||112,43|
+|F/2020/2439|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182008017|Registrada|2020<br>18<br>9290<br>21200||30,13||||30,13|
+|18/09/2020|REPARACIÓ<br>PERSONES|AVERIA LOCAL AT.|24/08/2020|||||||||
+|F/2020/2440|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182008018|Registrada|2020<br>18<br>9290<br>21200||60,28||||60,28|
+|18/09/2020|REPARACIÓ<br>PERSONES|CLIMA LOCAL AT.|24/08/2020|||||||||
+|F/2020/2441|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182008093|Registrada|2020<br>18<br>9293<br>21500|AD:220200008700|1.254,81||||1.254,81|
+|18/09/2020|REPARACIÓ<br>ROURE|CLIMA RECEPCIÓ DEL|31/08/2020|||||||||
+
+<!-- pàgina 63 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2442<br>18/09/2020|B59549071<br>REPARACIÓ<br>BRESSOL GI|CATALANA DE CLIMA I<br>C.LLONCH,S.L.<br>CLIMA ESCOLA<br>NESTA|182008094<br>31/08/2020|Registrada|2020<br>18<br>3231<br>21200|AD:220200008654|533,61||||533,61|
+|F/2020/2447|33923876A|CANO DE ARRIBAS,<br>JOSEP|29/2020|Registrada|2020<br>09<br>9232<br>22706||302,50||2020<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|18/09/2020|FOTOS 11 SE|TEMBRE 2020|17/09/2020|||||||||
+|F/2020/2448|33923876A|CANO DE ARRIBAS,<br>JOSEP|30/2020|Registrada|2020<br>09<br>9232<br>22706||302,50||2020<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|18/09/2020|FOTOS  INIC<br>PERE CALDE|I CURS 2020-21: CEIP<br>RS|17/09/2020|||||||||
+|F/2020/2449|33923876A|CANO DE ARRIBAS,<br>JOSEP|32/2020|Registrada|2020<br>09<br>9232<br>22706||302,50||2020<br>20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|18/09/2020|FOTOS JUNT|A SEG. LOCAL,15/9/20|17/09/2020|||||||||
+|F/2020/2452<br>18/09/2020|44985198G<br>MATERIAL|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200239<br>31/08/2020|Registrada|2020<br>03<br>130<br>22199||23,10||||23,10|
+|F/2020/2459|B60786282|COLOMBA CONTROL,<br>S.L.|20/118|Registrada|2020<br>15<br>311<br>22709|AD:220200002294|1.185,80||||1.185,80|
+|18/09/2020|CONTROL D|E COLOMS DE SALUT|18/09/2020|||||||||
+|F/2020/2460|B60786282|COLOMBA CONTROL,<br>S.L.|20/119|Registrada|2020<br>15<br>311<br>22709|AD:220200007482|266,20||||266,20|
+|18/09/2020|AMPLIACIÓ S|ERVEI COLOMS|18/09/2020|||||||||
+
+<!-- pàgina 64 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full:** 
+
+**13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2462|B61098638|INTEGRACION<br>SOCIAL DE<br>MINUSVALIDOS, SL|200539|Registrada|2020<br>06<br>342<br>22707<br>2020<br>13<br>342<br>22707||1.438,03<br>794,93||||2.232,96|
+|18/09/2020|SERVEI DE C<br>CAMP DE FU<br>MES D'AGOS|ON. I MANT. DEL<br>TBOL MUNICIPAL. /<br>T|31/08/2020|||||||||
+|F/2020/2468<br>18/09/2020|A25027145<br>PORTATIL I C<br>JOVES|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>AMERA FOTOS CASAL|20C1 029274<br>16/09/2020|Registrada|2020<br>10<br>337<br>62501|AD:220200008698|1.731,76||||1.731,76|
+|F/2020/2472|B58779786|CALSI, S.L.|004004924|Registrada|2020<br>18<br>451<br>22199||50,25||||50,25|
+|18/09/2020|MATERIALS E|LECTRICS|31/08/2020|||||||||
+|F/2020/2473|B58779786|CALSI, S.L.|004005174|Registrada|2020<br>18<br>451<br>22199||659,83||||659,83|
+|18/09/2020|MATERIALS E|LECTRICS|15/09/2020|||||||||
+|F/2020/2475|B58715863|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA|120002833|Registrada|2020<br>18<br>451<br>22199||67,93||||67,93|
+|19/09/2020|MATERIALS B|RIGADA|18/09/2020|||||||||
+|F/2020/2478|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|20C1 029291|Registrada|2020<br>16<br>231<br>22199||72,36||||72,36|
+|21/09/2020|TONERS SER|VEIS SOCIALS|16/09/2020|||||||||
+|F/2020/2479|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|20C1 029654|Registrada|2020<br>02<br>920<br>21900|AD:220200001736|558,52||||558,52|
+|21/09/2020|MANT. VIDEO<br>17/09 AL 16/1|CAMNARES I NUVOL<br>0/20|18/09/2020|||||||||
+
+<!-- pàgina 65 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full:** 
+
+**14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Projec**|**Org. Prog.**<br>**Econ.**<br>**te**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2480|SALTOKI BARBERÀ,<br>SL<br>B66810771|74140|Registrada|2020|18<br>451<br>22199|AD:220200010068|1.361,96||||1.423,65|
+|||||2020|18<br>451<br>22199|AD:220200011356|61,69|||||
+|22/09/2020|REPACIÓ CABLAJAT CAMP FUTBOL|12/09/2020||||||||||
+|F/2020/2482|RICOH, SISTEMAS<br>UTE<br>U66332040|19330|Registrada|2020<br>2020|11<br>3231<br>64800<br>11<br>3231<br>35800|AD:220200003766<br>AD:220200003766|73,17<br>2,95||||76,12|
+|22/09/2020|ARREND. FINANCER<br>FOTOCOPIADORA GINESTA  -<br>01/08/2020 31/08/2020|22/09/2020||||||||||
+|F/2020/2483|RICOH, SISTEMAS<br>UTE<br>U66332040|19338|Registrada|2020<br>2020|03<br>130<br>64800<br>03<br>130<br>35800|AD:220200003768<br>AD:220200003768|41,86<br>1,69||||43,55|
+|22/09/2020|ARREND. FINANCER<br>FOTOCOPIADORA POLICIA LOCAL -<br>01/08/2020 31/08/2020|22/09/2020||||||||||
+|F/2020/2484|RICOH, SISTEMAS<br>UTE<br>U66332040|19337|Registrada|2020<br>2020|11<br>3231<br>64800<br>11<br>3231<br>35800|AD:220200003767<br>AD:220200003767|73,17<br>2,95||||76,12|
+|22/09/2020|ARRENDAMENT FINANCER<br>FOTOCOP. BADABADOC -<br>01/08/2020 31/08/2020|22/09/2020||||||||||
+|F/2020/2485|RICOH, SISTEMAS<br>UTE<br>U66332040|19339|Registrada|2020<br>2020|02<br>920<br>64800<br>02<br>920<br>35800|AD:220200003769<br>AD:220200003769|126,85<br>5,11||||131,96|
+|22/09/2020|ARREND. FINANCER FOTOCOP.<br>RECEPCIO AJUNT. -  01/08/2020<br>31/08/2020|22/09/2020||||||||||
+
+<!-- pàgina 66 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full:** 
+
+**15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2486|U66332040|RICOH, SISTEMAS<br>UTE|19366|Registrada|2020<br>02<br>920<br>21500||25,48||||25,48|
+|22/09/2020|COPIES FOT<br>RECEPCIO|OCOPIADORA|22/09/2020|||||||||
+|F/2020/2494|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-70|Registrada|2020<br>06<br>920<br>22713|AD:220200001699|189,75||||899,27|
+||||||2020<br>06<br>231<br>22713|AD:220200001699|65,20|||||
+||||||2020<br>06<br>3231<br>22713|AD:220200001699|148,83|||||
+||||||2020<br>06<br>3230<br>22713|AD:220200001699|148,83|||||
+||||||2020<br>06<br>3230<br>22713|AD:220200001699|227,07|||||
+||||||2020<br>06<br>3321<br>22713|AD:220200001699|8,99|||||
+||||||2020<br>06<br>337<br>22713|AD:220200001699|14,84|||||
+||||||2020<br>06<br>333<br>22713|AD:220200001699|95,76|||||
+|23/09/2020|MANTENIME<br>MUNICIPALS|NT CLIMA EDIF.<br>SETEMBRE 2020|23/09/2020|||||||||
+|F/2020/2495|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-71|Registrada|2020<br>06<br>430<br>22713|AD:220200001700|297,50|62,48|||359,98|
+|23/09/2020|MANT. CLIMA<br>SETEMBRE 2|CAN GAVARRA<br>020|23/09/2020|||||||||
+|F/2020/2496|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-72|Registrada|2020<br>18<br>333<br>21200||250,87||||250,87|
+|23/09/2020|MANTENIME<br>CIVIC SETEM|NT CLIMA CENTRE<br>BRE 2020|23/09/2020|||||||||
+|F/2020/2500|B64780448|MANTENIMIENTOS<br>INTEGRALES 311, SL|20 2016|Registrada|2020<br>18<br>171<br>21000||429,55||||429,55|
+|25/09/2020|MANT. ZONE<br>SENTMENAT|S VERDES AV.<br>SETEMBRE 2020|25/09/2020|||||||||
+
+<!-- pàgina 67 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2501|37295298Q|SERRA MARTÍNEZ,<br>MARGARITA|5029|Registrada|2020<br>01<br>912<br>22601||48,04||||48,04|
+|25/09/2020|PLACA VIDRE<br>BLANC / ENV|AMB CAIXA I GRAVAT<br>IAMENT|25/09/2020|||||||||
+|F/2020/2502|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200253|Registrada|2020<br>18<br>451<br>22199||98,84||||98,84|
+|25/09/2020|MATERIALS B|RIGADA|25/09/2020|||||||||
+|F/2020/2505|G63606370|EL GRUP DE POLINYA|2020 18|Registrada|2020<br>16<br>231<br>22709|AD:220200000791|4.410,67||||4.410,67|
+|25/09/2020|DINAMITZACI<br>SETEMBRE 2|Ó AULA DE TARDA<br>020|25/09/2020|||||||||
+|F/2020/2507<br>25/09/2020|44188203M<br>MANTENIME<br>CAPDEVILA|LORENTE URRUTIA,<br>MIGUEL ÁNGEL -<br>PINTURAS LORENTE<br>NT ESCOLA ROSER|Rect-Emit- 6<br>16/09/2020|Registrada|2020<br>18<br>3230<br>21200|AD:220200010092|3.032,26||||3.032,26|
+|F/2020/2509|B59581827|NEUMATICOS<br>POLINYA, S.L.|A20/1380|Registrada|2020<br>18<br>451<br>21400||129,71||||129,71|
+|25/09/2020|REPARACIÓ|VEHICLE BRIGADA|30/06/2020|||||||||
+|F/2020/2510|B59581827|NEUMATICOS<br>POLINYA, S.L.|A20/1379|Registrada|2020<br>18<br>451<br>21400||138,19||||138,19|
+|25/09/2020|REPARACION|I ITV BRIGADA|30/06/2020|||||||||
+|F/2020/2511|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|181478|Registrada|2020<br>15<br>311<br>22106|AD:220200010392|2.758,80||||2.758,80|
+|26/09/2020|MASCARILLA<br>HOMOLOLGA|QUIRURGICA<br>DA 50U  COVID|15/09/2020|||||||||
+|F/2020/2512<br>26/09/2020|B61917316<br>GUANTS COV|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.<br>ID|181479<br>15/09/2020|Registrada|2020<br>15<br>311<br>22106|AD:220200011390|904,48||||904,48|
+
+<!-- pàgina 68 -->
+
+**28/10/2020** 
+
+
+**Número relació:** 
+
+**F/2020/24** 
+
+**Full:** 
+
+**17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|<br>**deduïble**<br>**Euros**|<br>**Conceptes descompte**|<br>**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2515|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2020000049|Registrada|2020<br>17<br>241<br>22602||32,67||||32,67|
+|27/09/2020|ENGANXADA<br>D'INFORMATI|CARTELLS  TALLERS<br>CA DE NIVELL INICIAL.|27/09/2020|||||||||
+|F/2020/2516|A82018474|TELEFONICA DE<br>ESPAÑA|60-I098-011308|Registrada|2020<br>02<br>920<br>22200<br>2020<br>08<br>333<br>22200||1,00<br>1,15||||13,69|
+||||||2020<br>10<br>337<br>22200||11,35|||||
+||||||2020<br>13<br>342<br>22200||0,19|||||
+|28/09/2020|CONSUM DA|DES AGOST 2020|28/09/2020|||||||||
+|F/2020/2522|A08554602|ALMACENES<br>GENERALES DEL<br>VALLES, SA|6|Registrada|2020<br>08<br>3321<br>63201<br>2017 / 2 / BIBLI / 1 / 1|D:220200006445|283,42||||283,42|
+|29/09/2020|ENMAGATZE|MATGE  AGOST 2020|14/09/2020|||||||||
+
+<!-- pàgina 69 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2532|SERVICIOS JAF, SA<br>A08362741|2020V0-2862|Registrada|2020<br>06<br>451<br>22700|AD:220200001733|414,75||||41.324,55|
+|||||2020<br>06<br>920<br>22700|AD:220200001733|3.351,20|||||
+|||||2020<br>06<br>3231<br>22700|AD:220200001733|4.188,17|||||
+|||||2020<br>06<br>3321<br>22700|AD:220200001733|792,49|||||
+|||||2020<br>06<br>337<br>22700|AD:220200001733|1.044,79|||||
+|||||2020<br>06<br>333<br>22700|AD:220200001733|783,01|||||
+|||||2020<br>06<br>9293<br>22700|AD:220200001733|2.774,96|||||
+|||||2020<br>06<br>9290<br>22700|AD:220200001733|626,86|||||
+|||||2020<br>06<br>920<br>22700|AD:220200001733|709,19|||||
+|||||2020<br>06<br>430<br>22700|AD:220200001733|987,40|||||
+|||||2020<br>06<br>3230<br>22700|AD:220200001733|8.828,20|||||
+|||||2020<br>06<br>3230<br>22700|AD:220200001733|8.870,79|||||
+|||||2020<br>06<br>3231<br>22700|AD:220200001733|3.994,22|||||
+|||||2020<br>06<br>3230<br>22700|AD:220200001733|3.958,52|||||
+|30/09/2020|NETEJA EDIFICIS MUNICIPALS<br>SETEMBRE 2020|30/09/2020|||||||||
+
+<!-- pàgina 70 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full: 19** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2533|SERVICIOS JAF, SA<br>A08362741|2020V0-2863|Registrada|2020<br>06<br>451<br>22700|AD:220200010827|65,49||||6.524,93|
+|||||2020<br>06<br>920<br>22700|AD:220200010827|529,15|||||
+|||||2020<br>06<br>3231<br>22700|AD:220200010827|661,28|||||
+|||||2020<br>06<br>3321<br>22700|AD:220200010827|125,13|||||
+|||||2020<br>06<br>337<br>22700|AD:220200010827|164,98|||||
+|||||2020<br>06<br>333<br>22700|AD:220200010827|123,64|||||
+|||||2020<br>06<br>9293<br>22700|AD:220200010827|438,14|||||
+|||||2020<br>06<br>9290<br>22700|AD:220200010827|98,99|||||
+|||||2020<br>06<br>920<br>22700|AD:220200010827|111,99|||||
+|||||2020<br>06<br>430<br>22700|AD:220200010827|155,91|||||
+|||||2020<br>06<br>3230<br>22700|AD:220200010827|1.393,92|||||
+|||||2020<br>06<br>3230<br>22700|AD:220200010827|1.400,63|||||
+|||||2020<br>06<br>3231<br>22700|AD:220200010827|630,68|||||
+|||||2020<br>06<br>3230<br>22700|AD:220200010827|625,00|||||
+|30/09/2020|5% NETEJA EDIFICIS MUNICIPALS<br>3ER TRIMESTRE 2020|30/09/2020|||||||||
+|F/2020/2538|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2020/D/69|Registrada|2020<br>06<br>1621<br>22700||107,21||||107,21|
+|01/10/2020|AMPLIACIÓ BATERIA RAFAEL<br>ALBERTI SETEMBRE 2020|30/09/2020|||||||||
+|F/2020/2539<br>01/10/2020|SERVICIOS SEMAT,<br>S.A.<br>A39016464<br>NETEJA VIARIA SETEMBRE 2020|D 2020/D/70<br>30/09/2020|Registrada|2020<br>06<br>163<br>22700|AD:220200001427|33.731,25||||33.731,25|
+
+<!-- pàgina 71 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full:** 
+
+**20** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2542<br>01/10/2020|A39016464<br>RETIRADA VO<br>INSTITUT|SERVICIOS SEMAT,<br>S.A.<br>LUMINOSOS|D 2020/D/73<br>30/09/2020|Registrada|2020<br>06<br>1621<br>22700||260,73||||260,73|
+|F/2020/2543<br>01/10/2020|A39016464<br>RECOLLIDA E<br>ROSER CAPD|SERVICIOS SEMAT,<br>S.A.<br>XTRA ESCOLA<br>EVILA|D 2020/D/74<br>30/09/2020|Registrada|2020<br>06<br>1621<br>22700||192,02||||192,02|
+|F/2020/2545<br>01/10/2020|A39016464<br>RECOLLIDA E|SERVICIOS SEMAT,<br>S.A.<br>XTRES|D 2020/D/76<br>30/09/2020|Registrada|2020<br>06<br>1621<br>22700||454,85||||454,85|
+|F/2020/2546|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/77|Registrada|2020<br>06<br>1621<br>22700||223,49||||223,49|
+|01/10/2020|RECOLLIDA E|XTRES|30/09/2020|||||||||
+|F/2020/2547|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/78|Registrada|2020<br>06<br>1621<br>22700||228,95||||228,95|
+|01/10/2020|RECOLLIDA E|XTRES|30/09/2020|||||||||
+|F/2020/2548|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/79|Registrada|2020<br>06<br>1621<br>22700||199,91||||199,91|
+|01/10/2020|RECOLLIDA E|XTRES|30/09/2020|||||||||
+|F/2020/2549|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/80|Registrada|2020<br>06<br>1621<br>22700||221,62||||221,62|
+|01/10/2020|RECOLLIDA E|XTRES|30/09/2020|||||||||
+|F/2020/2550|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/81|Registrada|2020<br>06<br>1621<br>22700||208,12||||208,12|
+|01/10/2020|RECOLLIDA E|XTRES|30/09/2020|||||||||
+|F/2020/2551<br>01/10/2020|A39016464<br>RECOLLIDA E|SERVICIOS SEMAT,<br>S.A.<br>XTRES|D 2020/D/82<br>30/09/2020|Registrada|2020<br>06<br>1621<br>22700||350,59||||350,59|
+
+<!-- pàgina 72 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full:** 
+
+**21** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2552<br>01/10/2020|A39016464<br>CAIXES JULI<br>SETEMBRE 2|SERVICIOS SEMAT,<br>S.A.<br>OL, AGOST I<br>020|D 2020/D/83<br>30/09/2020|Registrada|2020<br>06<br>1621<br>22700||3.238,77||||3.238,77|
+|F/2020/2569|B08338436|JOMAG, SL|0010-2020|Registrada|2020<br>18<br>451<br>20200|AD:220200011313|1.610,44||||1.610,44|
+|01/10/2020|LLOGUER NA<br>2020|U BRIGADA OCTUBRE|01/10/2020|||||||||
+|F/2020/2620<br>06/10/2020|A25445131<br>AJUTS ALIME|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NTS|2020-09-28 YHN0121<br>28/09/2020|Registrada|2020<br>16<br>231<br>48000||318,90||||318,90|
+|F/2020/2621<br>06/10/2020|A25445131<br>AJUTS ALIME|CORPORACIÓN<br>ALIMENTARIA<br>GUISSONA, S.A.<br>NTARIS|2020-09-16 YHN0117<br>16/09/2020|Registrada|2020<br>16<br>231<br>48000||704,18||||704,18|
+|F/2020/2632|B62788021|HELP-GUAU|A 20299|Registrada|2020<br>15<br>311<br>22710|AD:220200011227|1.116,23||||1.116,23|
+|07/10/2020|SERVEI ACO<br>PERDURS I A<br>2020|LLIDA ANIMALS<br>BAND. SETEMBRE|30/09/2020|||||||||
+|F/2020/2741<br>16/10/2020|A28141935<br>ASSEGURAN<br>URBANISME|MAPFRE FAMILIAR<br>COMPAÑIA DE<br>SEGUROS Y<br>REASEGUROS, SA<br>ÇA VEHICLE|5202019900020008007<br>16/10/2020|Registrada|2020<br>02<br>920<br>22400||340,22||||340,22|
+|F/2020/2780|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|20C1 033502|Registrada|2020<br>02<br>920<br>62601|AD:220200008770|2.811,44||||2.811,44|
+|19/10/2020|15 PORTATIL<br>AJUNTAMEN|S + RATOLINS<br>T|14/10/2020|||||||||
+
+<!-- pàgina 73 -->
+
+**28/10/2020** 
+
+
+**Número relació: F/2020/24** 
+
+**Full: 22** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**||**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Concept**|**es descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2802|ECOCLIMA VALLÈS,<br>SL<br>B64215031|MT-89|Registrada|2020<br>06<br>430<br>22713|AD:220200001700|297,50|62,48||||359,98|
+|22/10/2020|MANTENIMENT CLIMA CAN<br>GAVARRA OCTUBRE 2020|22/10/2020||||||||||
+|F/2020/383<br>25/01/2020|GESTIÓ D'OBRES I<br>SERVEIS<br>SOSTENIBLES, S.L.<br>B66355900<br>CERTIFICACIÓ I LIQUIDACIO Nº. 6<br>REFORMA VESTIDORS PISTA DEL<br>TURO|6<br>31/12/2019|Estado Inicial|2020<br>13<br>342<br>63200<br>2016 / 2 / ESPOR / 2 / 1||15.564,24|2|020|40003|15.564,24|15.564,24|
+|F/2020/675<br>23/02/2020|WATT ENERGIA, SL<br>B25727322<br>CERTIFICACIÓ 5 I LIQUIDACIÓ<br>INSTAL·LACIÓ CENTRALITZADA<br>CALDERA BIOMASSA ZONA<br>ESPORTIVA DEL TURÓ|5 I LIQUIDACIÓ<br>05/12/2019|Estado Inicial|2020<br>13<br>933<br>63200<br>2016 / 2 / ESPOR / 2 / 1||7.177,49|2|020|40003|7.177,49|7.177,49|
+|||||**Totals . . . . . . . .**||181.156,53|124,96|||22.907,03|181.281,49|
+
+
+POLINYA , 28 d´Octubre de 2020
+
+<!-- pàgina 74 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full:** 
+
+**23** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2020|01|912|22601|DESPESES DIVERSES|1|48,04|
+|2020|02|920|21500|MANTENIMENT MOBILIARI I ESTRIS|1|25,48|
+|2020|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|558,52|
+|2020|02|920|22200|SERVEIS DE TELECOMUNICACIONS|1|1,00|
+|2020|02|920|22400|PRIMES ASSEGURANCES|2|341,21|
+|2020|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|3|90,96|
+|2020|02|920|62601|EQUIPS PER A PROCESSOS D'INFORMACIO|1|2.811,44|
+|2020|02|920|64800|QUOTES ARRENDAMENTS FINANCERS|5|1.664,69|
+|2020|02|934|35900|ALTRES DESPESES FINANCERES|1|52,80|
+|2020|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|1|4,80|
+|2020|03|130|22199|ALTRES SUBMINISTRAMENTS|1|23,10|
+|2020|03|130|35800|INTERESSOS ARRENDAMENTS FINANCERS|2|9,62|
+|2020|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|2|153,46|
+|2020|06|1621|22700|RECOLLIDA DE RESIDUS|11|5.686,26|
+|2020|06|1623|22700|TRACTAMENT DE RESIDUS|1|780,45|
+|2020|06|163|22700|NETEJA VIÀRIA|1|33.731,25|
+|2020|06|231|22713|CLIMATITZACIÓ DEPENDÈNCIES SERVEIS SOCIALS|1|65,20|
+|2020|06|3230|22700|NETEJA ESCOLES PÚBLIQUES|2|25.077,06|
+|2020|06|3230|22713|CLIMATITZACIÓ ESCOLES PÚBLIQUES|1|375,90|
+|2020|06|3231|22700|NETEJA ESCOLES BRESSOL MUNICIPALS|2|9.474,35|
+|2020|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS|3|290,41|
+|2020|06|3321|22700|NETEJA BIBLIOTECA|2|917,62|
+|2020|06|3321|22713|CLIMATITZACIÓ BIBLIOTECA|1|8,99|
+|2020|06|333|22700|NETEJA EQUIPAMENTS CULTURA|2|906,65|
+|2020|06|333|22713|CLIMATITZACIÓ EQUIPAMENTS CULTURA|1|95,76|
+|2020|06|337|22700|NETEJA CASAL DE JOVES|2|1.209,77|
+|2020|06|337|22713|CLIMATITZACIÓ CASAL DE JOVES|1|14,84|
+|2020|06|342|22707|MANTENIMENT ZONA ESPORTIVA|1|1.438,03|
+|2020|06|342|22713|CLIMATITZACIÓ EQUIPAMENTS ESPORTIUS|2|485,80|
+|2020|06|430|22700|NETEJA CENTRE DE EMPRESES CAN GAVARRA|2|1.143,31|
+|2020|06|430|22713|CLIMATITZACIO CENTRE D'EMPRESES CAN GAVARRA|2|595,00|
+|2020|06|451|22700|NETEJA MAGATZEM BRIGADA|2|480,24|
+|2020|06|920|22700|NETEJA EDIFICIS MUNICIPALS|2|4.701,53|
+|2020|06|920|22713|CLIMATITZACIÓ EDIFICIS MUNICIPALS|1|189,75|
+
+<!-- pàgina 75 -->
+
+**28/10/2020** 
+
+**Número relació:** 
+
+
+**F/2020/24** 
+
+**Full:** 
+
+**24** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020. 
+
+|2020|06|9290|22700|NETEJA LOCAL D'ÀREA ATENCIÓ A LES PERSONES|2|725,85|
+|---|---|---|---|---|---|---|
+|2020|06|9290|22713|CLIMATITZACIÓ LOCAL ÀREA ATENCIÓ A LES PERSONES|2|48,88|
+|2020|06|9293|22700|NETEJA EQUIPAMENT EL ROURE|2|3.213,10|
+|2020|06|9293|22713|CLIMATITZACIÓ EQUIPAMENT EL ROURE|2|267,58|
+|2020|08|3321|63201|AMPLIACIÓ BIBLIOTECA|1|283,42|
+|2020|08|333|22200|SERVEIS DE TELECOMUNICACIONS|1|1,15|
+|2020|08|338|22612|ALTRES FESTES POPULARS|3|39,21|
+|2020|09|9232|22602|BUTLLETÍ, AGENDA I ALTRES PUBLIC MUNICIPALS -TRANSPARÈNCIA-|1|319,44|
+|2020|09|9232|22706|TREBALLS REALITZATS PER ALTRES EMPRESES -Fotògraf-|3|907,50|
+|2020|10|337|22200|SERVEIS DE TELECOMUNICACIONS|1|11,35|
+|2020|10|337|62501|MOBILIARI I ESTRIS JOVENTUT|2|2.689,75|
+|2020|11|3231|35800|INTERESSOS PER OPERACIONS D'ARRENDAMENTS|2|5,90|
+|2020|11|3231|64800|QUOTES ARRENDAMENT FINANCER FOTOCOPIADORA|2|146,34|
+|2020|13|342|22200|SERVEIS DE TELECOMUNICACIONS|1|0,19|
+|2020|13|342|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|794,93|
+|2020|13|342|22710|GESTIÓ PISCINA DESCOBERTA|1|5.809,34|
+|2020|13|342|63200|EDIFICIS I ALTRES CONSTRUCCIONS -ESPORTS-|1|15.564,24|
+|2020|13|933|63200|INV. REP. ASS. EDIFICIS I CONSTRUCCIONS|1|7.177,49|
+|2020|15|311|22106|Productes farmacèutics i material sanitari.|2|3.663,28|
+|2020|15|311|22199|ALTRES SUBMINISTRAMENTS|1|834,70|
+|2020|15|311|22709|ACTUACIONS SALUT I CONSUM|2|1.452,00|
+|2020|15|311|22710|ACTUACIONS BENESTAR ANIMAL|1|1.116,23|
+|2020|16|231|22199|ALTRES SUBMINISTRAMENTS|1|72,36|
+|2020|16|231|22709|AULA DE TARDA|1|4.410,67|
+|2020|16|231|48000|AJUTS SOCIALS|2|1.023,08|
+|2020|17|241|22602|PUBLICITAT I PROPAGANDA|1|32,67|
+|2020|18|1622|22100|SUMINISTRAMENT ENERGIA ELÈCTRICA DEIXALLERIA|1|123,57|
+|2020|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|43|12.072,23|
+|2020|18|171|21000|MANTENIMENT PARCS INFANTILS|1|429,55|
+|2020|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|1|3.032,26|
+|2020|18|3230|22100|SUB. ENERGIA ELÈCTRICA ESCOLES PÚBLIQUES|2|1.288,74|
+|2020|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS|3|736,45|
+|2020|18|3231|22100|SUB. ENERGIA ELÈCTRICA ESCOLES BRESSOL MUNICIPALS|2|1.560,70|
+|2020|18|3321|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA BIBLIOTECA|1|256,31|
+|2020|18|333|21200|MANTENIMENT EQUIPAMENTS CULTURALS|1|250,87|
+|2020|18|333|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENTS CULTURALS|2|609,10|
+|2020|18|337|21200|MANTENIMENT CASAL CULTURA I JOVENTUT|1|6.205,68|
+|2020|18|337|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA CASAL DE JOVES|1|568,91|
+|2020|18|451|20200|LLOGUER D'EDIFICIS I ALTRES CONSTRUCCIONS|1|1.610,44|
+
+<!-- pàgina 76 -->
+
+**28/10/2020 Número relació: F/2020/24 Full: 25** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+|||||2º DECRET D'APROVACIÓ DE FACTURES OCTUBRE 2020.|||
+|---|---|---|---|---|---|---|
+|2020|18|451|21400|MANTENIMENT VEHICLES|2|267,90|
+|2020|18|451|22100|SUBMINISTRAMENT ELECTRIC MAGATZEM BRIGADA|1|181,29|
+|2020|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|5|2.300,50|
+|2020|18|920|21200|MANTENIMENT EDIFICI AJUNTAMENT I ALTRES|1|108,90|
+|2020|18|920|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI AJUNTAMENT I ALTRE|3|1.523,18|
+|2020|18|9290|21200|MANTENIMENT LOCAL SERVEIS A LES PERSONES|2|90,41|
+|2020|18|9290|22100|SUBMIN.ENERGIA ELÈCTRICA LOCAL SERVEIS A LES PERSONES|1|264,63|
+|2020|18|9293|21200|MANTENIMENT EDIFICI "EL ROURE"|1|90,41|
+|2020|18|9293|21500|MANTENIMENT MOBILIARI I ESTRIS "EL ROURE"|1|1.254,81|
+|2020|18|9293|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI "EL ROURE"|1|2.265,75|
+
+
+POLINYA , 28 d´Octubre de 2020
+
+<!-- pàgina 77 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2481|B64146632|COOLTRA MOTOS,<br>SL.|Emit- 11005555|Registrada|2020<br>03<br>130<br>20400||634,04||||634,04|
+|22/09/2020|LLOGUER MO<br>CULTURALS|TOS ACTIVITATS<br>POLICIA LOCAL|22/09/2020|||||||||
+|F/2020/2487|U66332040|RICOH, SISTEMAS<br>UTE|19373|Registrada|2020<br>03<br>130<br>21500||96,67||||96,67|
+|22/09/2020|COPIES FOT<br>LOCAL|OCOPIADORA POLICIA|22/09/2020|||||||||
+|F/2020/2499|B66315235|IROLIA VALLES|006000546|Registrada|2020<br>03<br>130<br>22699||21,50||||21,50|
+|23/09/2020|MATERIAL||15/09/2020|||||||||
+|F/2020/2503|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200254|Registrada|2020<br>02<br>920<br>62501<br>2020<br>03<br>130<br>62501||634,27<br>219,52||||2.902,50|
+||||||2020<br>11<br>3231<br>62501<br>2020 / 2 / EDUC / 2 / 1<br>2020<br>11<br>3230<br>62501<br>2019 / 2 / EDUC / 1 / 1<br>2020<br>10<br>337<br>62501<br>2020 / 2 / JOVEN / 1 / 1<br>2020<br>08<br>330<br>62501<br>2020 / 2 / CULTU / 2 / 1<br>2020<br>12<br>9290<br>62501||317,18<br>1.063,14<br>158,59<br>290,28<br>219,52|||||
+|25/09/2020|ARMARIS DE<br>MUNICIPALS|CLAUS DIF. EDIFICIS|25/09/2020|||||||||
+|F/2020/2508|B59581827|NEUMATICOS<br>POLINYA, S.L.|AP20/78|Registrada|2020<br>03<br>130<br>21400||94,62||||94,62|
+|25/09/2020|REPARACIO<br>LOCAL|VEHICLE POLICIA|30/06/2020|||||||||
+
+<!-- pàgina 78 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2518|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|200992A00411900|Registrada|2020<br>02<br>920<br>64800<br>2020<br>02<br>920<br>35800|AD:220200003738<br>AD:220200003738|474,72<br>45,77||||520,49|
+|29/09/2020|ARRENDAME<br>FECHA 27-09|NT FINANCER 19 PC's<br>-2020|28/09/2020|||||||||
+|F/2020/2519|A08721474|PUBLILINEA,S.A.|10|Registrada|2020<br>02<br>920<br>22602||435,60||||435,60|
+|29/09/2020|EL MUNDO E|D.CATALUNYA|28/09/2020|||||||||
+|F/2020/2521<br>29/09/2020|G61096368<br>CASAL ESTIU<br>EXTRES COV<br>**Endossatari:**|FUNDACIÓ CATALANA<br>DE L'ESPLAI<br>POLINYA 2020 -<br>ID<br>DOMÍNGUEZ<br>PENELAS, MIGUEL<br>ÁNGEL|1466<br>31/07/2020|Registrada|2020<br>10<br>337<br>22613|AD:220200011077|4.744,20||||4.744,20|
+|F/2020/2524|B63926489|TECOLOGIC<br>SYSTEMS, S.L.|3599-dup|Registrada|2020<br>15<br>311<br>22106|AD:220200011391|363,00||||363,00|
+|29/09/2020|CATIFES DES<br>67X150 / LOC|INFECTANTS EASY<br>IONS 500 ML.|18/09/2020|||||||||
+|F/2020/2525|B60801248|FUNEFLOR, S.L.|EMIT - 2291|Registrada|2020<br>01<br>912<br>22601||140,00||||140,00|
+|29/09/2020|CENTRE DE<br>BLANQUES|FLORS  VARIADES|09/09/2020|||||||||
+|F/2020/2526|A65232357|ADAMO TELECOM<br>IBERIA, SA|2080489|Registrada|2020<br>20<br>430<br>22203|AD:220200001872|157,30||||157,30|
+|29/09/2020|INTERNET C<br>OCTUBRE 20|AN GAVARRA<br>20|23/09/2020|||||||||
+|F/2020/2528|B60741923|AFIS - Corredoria<br>d'assegurances|2020054|Registrada|2020<br>02<br>920<br>22400|AD:220200006468|1.150,00||||1.150,00|
+|30/09/2020|SERVEI ASSE<br>ASSEG. (2º Tr<br>10/12/20|SSOR I MEDIACIÓ<br>imestre) 10/09/20 AL|30/09/2020|||||||||
+
+<!-- pàgina 79 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2531|SERVICIOS JAF, SA<br>A08362741|2020V0-2861|Registrada|2020<br>18<br>430<br>21200|AD:220200002033|490,61|103,03|||593,64|
+|30/09/2020|SERVEI NETEJA VIVER 5 CAN<br>GAVARRA SETEMBRE 2020|30/09/2020|||||||||
+|F/2020/2534|TRANSMARQUES, S.A.<br>A08958019|101 18917|Registrada|2020<br>16<br>231<br>48000||145,20||||145,20|
+|30/09/2020|SERVEI BANC ALIMENTS|30/09/2020|||||||||
+|F/2020/2535|DERMO<br>A58302969|1 202284|Registrada|2020<br>18<br>920<br>22199|AD:220200007225|1.717,60||||1.717,60|
+|30/09/2020|PAPELERA PEDAL 25 LITROS|15/09/2020|||||||||
+|F/2020/2536<br>30/09/2020|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>B59878827<br>SERVEI  VIGILANCIA DISCONTINUA<br>CAN GAVARRA  SEPTIEMBRE|VV/VV01 111011<br>30/09/2020|Registrada|2020<br>20<br>430<br>22701||190,00|39,90|||229,90|
+|F/2020/2537|MIRADA LOCAL, SL<br>B64309313|1450|Registrada|2020<br>09<br>9232<br>22602|AD:220200011434|936,00||||936,00|
+|30/09/2020|REDACCIÓ I DISSENY GRAFIC<br>REVISTA SETEMBRE 2020|30/09/2020|||||||||
+|F/2020/2540|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2020/D/71|Registrada|2020<br>06<br>1622<br>22700<br>2020<br>06<br>1621<br>22700|AD:220200000052<br>AD:220200001428|3.077,10<br>31.100,81||||34.959,32|
+|||||2020<br>06<br>1621<br>22700|AD:220200012053|781,41|||||
+|01/10/2020|RECOLLIDA RESIDUS I<br>DEIXALLERIA SETEMBRE 2020|30/09/2020|||||||||
+|F/2020/2541|SERVICIOS SEMAT,<br>S.A.<br>A39016464|D 2020/D/72|Registrada|2020<br>06<br>1621<br>22700||185,12||||185,12|
+|01/10/2020|BUIDAT CONTENIDORS PARC<br>PINEDA 06/09/2020 /   24/08/2020 /|30/09/2020|||||||||
+|F/2020/2554<br>01/10/2020|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>B58715863<br>MATERIAL BRIGADA|120002845<br>30/09/2020|Registrada|2020<br>18<br>451<br>22199||15,81||||15,81|
+
+<!-- pàgina 80 -->
+
+**13/11/2020** 
+
+
+**Número relació:** 
+
+**F/2020/25** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2555<br>01/10/2020|B58715863<br>MATERIAL BR|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>IGADA|120002844<br>30/09/2020|Registrada|2020<br>18<br>451<br>22199||259,13||||259,13|
+|F/2020/2556|B58715863|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA|120002843|Registrada|2020<br>18<br>451<br>22199||99,00||||99,00|
+|01/10/2020|MATERIAL BR|IGADA|30/09/2020|||||||||
+|F/2020/2557|B58715863|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA|120002842|Registrada|2020<br>18<br>451<br>22199||192,03||||192,03|
+|01/10/2020|MATERIAL BR|IGADA|30/09/2020|||||||||
+|F/2020/2558|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|181796|Registrada|2020<br>11<br>326<br>22199|RC:22020004776|20,05||||369,26|
+||||||2020<br>11<br>326<br>22199|RC:22020000279|349,21|||||
+|01/10/2020|MATERIALS B|OBILA|30/09/2020|||||||||
+|F/2020/2560|B61235107|MACOPOL|200159|Registrada|2020<br>18<br>451<br>22199|AD:220200010111|3.046,39||||3.097,20|
+||||||2020<br>18<br>451<br>22199|AD:220200011960|50,81|||||
+|01/10/2020|MATERIALS C<br>OFICINES|AMP DE FUTBOL|30/09/2020|||||||||
+|F/2020/2561|B61235107|MACOPOL|200158|Registrada|2020<br>18<br>451<br>22199||456,16||||456,16|
+|01/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2562|B61235107|MACOPOL|200160|Registrada|2020<br>18<br>451<br>22199||168,98||||168,98|
+|01/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2563|B61235107|MACOPOL|200161|Registrada|2020<br>18<br>451<br>22199||23,20||||23,20|
+|01/10/2020|MATERIALS||30/09/2020|||||||||
+
+<!-- pàgina 81 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2564|B61235107|MACOPOL|200162|Registrada|2020<br>18<br>451<br>22199||6,29||||6,29|
+|01/10/2020|MATERIALS||30/09/2020|||||||||
+|F/2020/2566|B60915279|URBE SBD,SL|1 106581|Registrada|2020<br>06<br>171<br>22709|AD:220200001727|1.469,69||||1.469,69|
+|01/10/2020|SERVEI MAN<br>INFANTILS S|TENIMENT JOCS<br>ETEMBRE 2020|30/09/2020|||||||||
+|F/2020/2567|A08123010|DROGUES I PINTURA<br>LA MODERNA, SA|201008598|Registrada|2020<br>18<br>451<br>22199||167,14||||167,14|
+|01/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2568|G65643405|TALLER D'ART,<br>CULTURA I CREACIÓ,<br>SL|3627|Registrada|2020<br>10<br>337<br>22609|AD:220200000032|5.127,27||||5.127,27|
+|01/10/2020|SERVEI DE D<br>DE POLINYÀ|INAMITZACIÓ JUVENIL<br>SETEMBRE 2020|01/10/2020|||||||||
+|F/2020/2570<br>01/10/2020|B59809962<br>ENROLLABLE|SUMINISTROS<br>GENERALES DE<br>INTERIORISMO, S.L.<br>FIT A CADENA|182<br>01/10/2020|Registrada|2020<br>20<br>430<br>22199||143,02||||143,02|
+|F/2020/2571|B63211643|MARCTECNIC<br>POLINYA, S. L.|07174|Registrada|2020<br>18<br>451<br>22199||57,46||||57,46|
+|01/10/2020|MATERIAL||01/10/2020|||||||||
+|F/2020/2572|B64686439|SPORT AQUA<br>POLINYA, S.L.|R11/2020|Registrada|2020<br>21<br>337<br>22611||215,38||||215,38|
+|01/10/2020|ACCESS GEN|T GRAN PISCINA PAS|30/09/2020|||||||||
+|F/2020/2573|B60741923|AFIS - Corredoria<br>d'assegurances|2020056|Registrada|2020<br>02<br>920<br>22400||696,24||||696,24|
+|01/10/2020|POL. MAPFR<br>NISSAN ATLE<br>24/09/21|E AUTOS 5479549318<br>ON 2.3D. (24/09/20 AL|01/10/2020|||||||||
+
+<!-- pàgina 82 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2574<br>01/10/2020|B60741923<br>FACTURA- R<br>AUTOS 13306<br>TERRANO II 2|AFIS - Corredoria<br>d'assegurances<br>ECIBO POL. MAPFRE<br>00034 NISSAN<br>.7 TD.|2020055<br>01/10/2020|Registrada|2020<br>02<br>920<br>22400||340,22||||340,22|
+|F/2020/2576|B65001893|DRAGCLIC, S.L.|Factura 1266|Registrada|2020<br>03<br>130<br>21900|AD:220200000787|228,69||||228,69|
+|02/10/2020|MANTENIME<br>INFORMATIC|NT PROGRAMA<br>OCTUBRE 2020|02/10/2020|||||||||
+|F/2020/2578|B58779786|CALSI, S.L.|004005495|Registrada|2020<br>18<br>451<br>22199||300,47||||300,47|
+|02/10/2020|MATERIAL C|ONSERGES|30/09/2020|||||||||
+|F/2020/2579|Q0801175A|Consorci Administració<br>Oberta Cat|A 30284|Registrada|2020<br>02<br>920<br>22699||118,34||||118,34|
+|02/10/2020|T-CATS||02/10/2020|||||||||
+|F/2020/2580|F61343505|PUNT VERD SERVEIS<br>SAT CAT|1 020192|Registrada|2020<br>06<br>1623<br>22700||508,75||||508,75|
+|03/10/2020|M3 R. BIODE<br>NETA) 3.200k|GRADABLES (PODA<br>g|30/09/2020|||||||||
+|F/2020/2581<br>03/10/2020|A83052407<br>SERVEI COR|SOCIEDAD ESTATAL<br>CORREOS Y<br>TELÉGRAFOS,S.A.<br>REOS SETEMBRE 2020|4002942124<br>30/09/2020|Registrada|2020<br>02<br>920<br>22201||819,77||||819,77|
+|F/2020/2582|A08542029|BUTSA, SA|A0085237|Registrada|2020<br>11<br>3231<br>62501<br>2017 / 2 / EDUC / 2 / 1|AD:220200007347|724,00||||724,00|
+|03/10/2020|ASSECADOR<br>WTR87641ES|A BOSCH MOD<br>|01/10/2020|||||||||
+|F/2020/2583|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|202-DB|Registrada|2020<br>18<br>1530<br>21000|AD:220200002053|162,00|34,02|||196,02|
+|03/10/2020|MANTENIME<br>GAVARRA SE|NT JARDINERIA CAN<br>TEMBRE 2020|30/09/2020|||||||||
+
+<!-- pàgina 83 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+|||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i nom o raó social**<br>**Text explicatiu**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2584|JORDI L'ESPIGOL<br>JARDINER, S.L.<br>B62945365|203-DB|Registrada|2020<br>06<br>171<br>22716|AD:220200002052|2.297,69||||2.297,69|
+|03/10/2020|MANTENIMENT ZONES VERDES<br>CAN ROVIRA SETEMBRE 2020|30/09/2020|||||||||
+|F/2020/2585|MADARIAGA<br>ASSESSORS, S.L.<br>B66168188|1114|Registrada|2020<br>02<br>920<br>22706||1.573,00||||1.573,00|
+|03/10/2020|INFORME JURIDIC CONV, LLIURE<br>DESIGNACIO|23/09/2020|||||||||
+|F/2020/2586|GRÖN STÖD, SL<br>B67586651|FÖ FO012|Registrada|2020<br>08<br>333<br>63201<br>2017 / 2 / CULTU / 1 / 1|AD:220200008514|6.993,80||||6.993,80|
+|03/10/2020|FOTOVOLTAICA CENTRE CIVIC|24/09/2020|||||||||
+|F/2020/2587|SOLUCIONES<br>INFORMATICAS ISGO<br>J64670375|200390|Registrada|2020<br>02<br>920<br>21600||193,60||||193,60|
+|03/10/2020|SERVEI MANTENIMENT MENSUAL (<br>SETEMBRE 2020)|30/09/2020|||||||||
+|F/2020/2588|TELEFONICA DE<br>ESPAÑA<br>A82018474|60J0RR000114|Registrada|2020<br>03<br>130<br>22200||74,11||||1.648,55|
+|||||2020<br>02<br>920<br>22200||984,16|||||
+|||||2020<br>20<br>430<br>22200||73,66|||||
+|||||2020<br>08<br>333<br>22200||63,25|||||
+|||||2020<br>10<br>337<br>22200||120,09|||||
+|||||2020<br>12<br>9293<br>22200||57,63|||||
+|||||2020<br>13<br>342<br>22200||110,28|||||
+|||||2020<br>08<br>3321<br>22200||63,53|||||
+|||||2020<br>18<br>1622<br>22200||47,84|||||
+|||||2020<br>18<br>451<br>22200||54,00|||||
+|03/10/2020|CONSUM DADES LOT 3 -<br>SETEMBRE  2020|01/10/2020|||||||||
+
+<!-- pàgina 84 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2589|A82018474|TELEFONICA DE<br>ESPAÑA|60J0RR000222|Registrada|2020<br>02<br>920<br>22200||30,15||||74,66|
+||||||2020<br>03<br>130<br>22200||9,68|||||
+||||||2020<br>08<br>333<br>22200||9,68|||||
+||||||2020<br>10<br>337<br>22200||25,15|||||
+|03/10/2020|CONSUM RE<br>SETEMBRE|STA DE SERVEIS -<br>2020|01/10/2020|||||||||
+|F/2020/2591|B66810771|SALTOKI BARBERÀ,<br>SL|80870|Registrada|2020<br>18<br>451<br>22199||46,90||||46,90|
+|05/10/2020|MATERIAL B|RIGADA|30/09/2020|||||||||
+|F/2020/2592|A58035031|ECO-EQUIP, S.A.|TN 4365|Registrada|2020<br>06<br>1623<br>22700||78,65||||78,65|
+|05/10/2020|TRANSF. ENV<br>2020|. POLINYA SETEMBRE|30/09/2020|||||||||
+|F/2020/2597|A62247879|EDEN SPRINGS<br>ESPAÑA, SAU|75/04141099|Registrada|2020<br>02<br>920<br>22105||15,75||||15,75|
+|05/10/2020|AIGUA EDIFI|CIS MUNICIPALS|30/09/2020|||||||||
+|F/2020/2600|B08622888|AVANT GRUP<br>BARDET, SL|RS3-20|Registrada|2020<br>11<br>3261<br>22610|AD:220200010876|231,00||||231,00|
+|05/10/2020|TRASPORT I<br>PROJECTE B<br>a 30-09-2020|ES / DEIXALLERIA -<br>ÒBIOLA De 25-09-2020|30/09/2020|||||||||
+|F/2020/2601|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2020-07171|Registrada|2020<br>12<br>9290<br>21500||156,54||||156,54|
+|05/10/2020|COPIES FOT<br>LES PERSON|OCOPIADORA AT. A<br>ES|30/09/2020|||||||||
+|F/2020/2602|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2020-07170|Registrada|2020<br>02<br>920<br>21500||145,72||||145,72|
+|05/10/2020|COPIES FOT<br>GENERALS D<br>15-09-2020|OCOPIADORA SERVEIS<br>e 16-07-2020 a|30/09/2020|||||||||
+
+<!-- pàgina 85 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2603<br>05/10/2020|B61402855<br>COPIES FOT<br>FORMACIO E<br>16-07-2020 a|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>OCOPIADORA<br>L ROURE De<br>15-09-2020|2020-07169<br>30/09/2020|Registrada|2020<br>17<br>241<br>21500||53,30||||53,30|
+|F/2020/2604<br>05/10/2020|B61402855<br>COPIES FOT<br>TERRITORI D<br>15-09-2020|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>OCOPIADORA<br>e 16-07-2020 a|2020-07168<br>30/09/2020|Registrada|2020<br>02<br>920<br>21500||3,33||||3,33|
+|F/2020/2606<br>05/10/2020|B61402855<br>COPIES FOT<br>ROURE De 16|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>OCOPIADORA EL<br>-07-2020 a 15-09-2020|2020-07164<br>30/09/2020|Registrada|2020<br>17<br>241<br>21500||2,84||||2,84|
+|F/2020/2607<br>05/10/2020|B61402855<br>COPIES FOT<br>GENERALS D<br>15-09-2020|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>OCOPIADORA SERVEIS<br>e 16-07-2020 a|2020-07163<br>30/09/2020|Registrada|2020<br>02<br>920<br>21500||11,30||||11,30|
+|F/2020/2608<br>05/10/2020|B61855789<br>LLOGUER SE<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>TEMBRE MÒDULS<br>TS C/ ESCOLES, 2|2004/20<br>30/09/2020|Registrada|2020<br>08<br>333<br>20800||375,10||||375,10|
+|F/2020/2609<br>05/10/2020|B61855789<br>LLOGUER SE<br>PREFABRICA|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>TEMBRE MÒDULS<br>TS ESCOLA POLINYÀ|2005/20<br>30/09/2020|Registrada|2020<br>11<br>3230<br>20800||355,74||||355,74|
+|F/2020/2610<br>05/10/2020|B61855789<br>LLOGUER SE<br>PREFABRICA<br>POLINYÀ|SUMINISTRES<br>INDUSTRIALS SM, S.L.<br>( K2)<br>TEMBRE MÒDULS<br>TS DEIXALLERIA I.E.S.|2006/20<br>30/09/2020|Registrada|2020<br>11<br>3261<br>20800|AD:220200008707|1.028,50||||1.028,50|
+
+<!-- pàgina 86 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2611<br>05/10/2020|S5800004C<br>PUBLICACIO<br>NORMAL 202|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ANUNCI TAXA<br>72.105 -|A/20200008205<br>05/10/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+|F/2020/2612<br>05/10/2020|U67273987<br>FOTOCOPIES|GIROCOPI, SL -<br>SISTEMES<br>D'ORGANITZACIÓ, SA<br>CASAL DE JOVES|S 2020/S/1660<br>30/09/2020|Registrada|2020<br>10<br>337<br>21500||27,71||||27,71|
+|F/2020/2616<br>06/10/2020|P5800007F<br>SAD MAIG 20|CONSELL COMARCAL<br>DEL VALLES<br>OCCIDENTAL<br>20|UCIÓ núm.180 / 2020<br>29/07/2020|Registrada|2020<br>16<br>231<br>46500|AD:220200001731|8.523,63||||8.523,63|
+|F/2020/2617|P0800000B|DIPUTACIO DE<br>BARCELONA|202002002634L|Registrada|2020<br>02<br>920<br>22603||75,00||2020<br>40004|75,00|75,00|
+|06/10/2020|PUBLICACIO|LLICENCIA AMBIENTAL|05/10/2020|||||||||
+|F/2020/2618|A08423048|SANTOS JORGE, S.A.|2020 946|Registrada|2020<br>06<br>1623<br>22700||188,54||||188,54|
+|06/10/2020|SERVEI MEN<br>DE 7M3 PER<br>RESTES VEG|SUAL CONTENIDORS<br>LA RECOLLIDA DE<br>ETALS|30/09/2020|||||||||
+|F/2020/2619|B86858073|VPS ITEC ESPAÑA,<br>SLU|Emit- 100874245|Registrada|2020<br>16<br>231<br>20500||96,80||||96,80|
+|06/10/2020|LLOGUER ME<br>ANTIOCUPA|S SETEMBRE PPORTA<br>CARRER CADI|06/10/2020|||||||||
+|F/2020/2622|B64076482|QUIRÓN PREVENCIÓN<br>SLU|0120320668|Registrada|2020<br>02<br>920<br>22706||399,97||||399,97|
+|06/10/2020|PREVENCIO<br>DEL  01-10-20|TECNICA I VIG. SALUT<br>20 al 31-10-2020.|01/10/2020|||||||||
+|F/2020/2623<br>07/10/2020|39178381C<br>MANTENIMEN<br>PERSONES|CABALLE SALAS,<br>ESTEVE - VERD ART<br>AMB FLOR<br>T ZONES VERDES AT.<br>SETEMBRE 2020|4682<br>30/09/2020|Registrada|2020<br>18<br>171<br>21001||302,50||||302,50|
+
+<!-- pàgina 87 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2624<br>07/10/2020|B80925977<br>SERVEI TELE<br>SETEMBRE 2|TELEVIDA SERVICIO<br>SOCIOSANITARIO,<br>S.L.<br>ASSISTENCIA<br>020|FC-036479<br>30/09/2020|Registrada|2020<br>16<br>231<br>22707|AD:220200006763|1.086,30||||1.086,30|
+|F/2020/2625<br>07/10/2020|A25027145<br>COPIES IMPR<br>2020|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>ESSORA SETEMBRE|20 011853<br>30/09/2020|Registrada|2020<br>11<br>3231<br>21500||11,71||||11,71|
+|F/2020/2627|B17207945|IMPREMTA PAGÈS, SL|403299|Registrada|2020<br>09<br>9232<br>22602|AD:220200001717|1.040,00||||1.040,00|
+|07/10/2020|BUTLLETI DE<br>SETEMBRE|POLINYA No 178<br>2020|05/10/2020|||||||||
+|F/2020/2628|B59104612|ABAST SYSTEMS, SA|20007242|Registrada|2020<br>02<br>920<br>64800|AD:220200007378|387,20||||387,20|
+|07/10/2020|ARRENDAME<br>01.10.20-31.1|NT FINANCER 20 PC'S<br>0.20.|07/10/2020|||||||||
+|F/2020/2629<br>07/10/2020|B58094632<br>REPARACIÓ<br>ESCOLA GIN|PLANA FÀBREGA<br>SABADELL, SL<br>VIDEO PORTER<br>ESTA|Emit- 474<br>07/10/2020|Registrada|2020<br>18<br>3231<br>21200||139,67||||139,67|
+|F/2020/2630<br>07/10/2020|A50040013<br>CONSERVAC<br>AJUNTAMEN<br>2020.|INDUSTRIAL DE<br>ELEVACION,S.A.<br>-INELSA-<br>IÓ ASCENSOR<br>T MES D' OCTUBRE DE|Emit- 21104621<br>01/10/2020|Registrada|2020<br>18<br>920<br>21200|AD:220200006284|108,90||||108,90|
+|F/2020/2631|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA|02000334533|Registrada|2020<br>03<br>130<br>64800<br>2020<br>03<br>130<br>21400|AD:220200003761<br>AD:220200003761|433,05<br>197,23||||787,75|
+||||||2020<br>02<br>920<br>22400|AD:220200003761|157,47|||||
+|07/10/2020|ARRENDAME<br>VEHICLE POL|NT FINANCER<br>ICIAL OCTUBRE 2020|01/10/2020|||||||||
+
+<!-- pàgina 88 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2633|A08522955|ETRA BONAL, S.A.|20-01290|Registrada|2020<br>06<br>165<br>22715|AD:220200001729|7.073,44||||7.073,44|
+|07/10/2020|MANTENIME<br>PUBLIC  SET|NT ENLLUMENAT<br>EMBRE 2020|30/09/2020|||||||||
+|F/2020/2634|B61098638|INTEGRACION SOCIAL<br>DE MINUSVALIDOS, SL|200440|Registrada|2020<br>06<br>342<br>22707<br>2020<br>13<br>342<br>22707||32,73<br>18,09||||50,82|
+|08/10/2020|SERVEI DE C<br>18/7/2020 DE<br>FUTBOL|ONSERGERIA DIA<br>7:30h A 11h -CAMP|31/07/2020|||||||||
+|F/2020/2636|B65294159|PLASTIC VINTAGE S.L|15|Registrada|2020<br>15<br>311<br>22710||408,45||||408,45|
+|08/10/2020|ALIMENTS AN|IMALS|08/10/2020|||||||||
+|F/2020/2637<br>09/10/2020|Q2866023A<br>SUBSCRIPCI<br>2020.|COSITAL (<br>SECRETARIOS,<br>INTERVENTORES Y<br>TESOREROS<br>ADM.LOCAL<br>CONSEJO GRAL.<br>O  COSITALNETWORK|PE2020 2631<br>08/10/2020|Registrada|2020<br>02<br>920<br>22001||120,00||||120,00|
+|F/2020/2638|B61685913|INNOVET-98,S.L.  -<br>MASCAROL|55896|Registrada|2020<br>06<br>1623<br>22700||1,54||||1,54|
+|09/10/2020|INCINERACIO||31/07/2020|||||||||
+|F/2020/2639|B61685913|INNOVET-98,S.L.  -<br>MASCAROL|56120|Registrada|2020<br>06<br>1623<br>22700||2,31||||2,31|
+|09/10/2020|INCINERACIO||31/08/2020|||||||||
+|F/2020/2640<br>09/10/2020|B61685913<br>INCINERACIO|INNOVET-98,S.L.  -<br>MASCAROL<br>|56336<br>30/09/2020|Registrada|2020<br>06<br>1623<br>22700||18,45||||18,45|
+
+<!-- pàgina 89 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2642|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182020252|Registrada|2020<br>06<br>9293<br>22713|AD:220200002055|133,79||||471,92|
+||||||2020<br>06<br>9290<br>22713|AD:220200002055|24,44|||||
+||||||2020<br>06<br>342<br>22713|AD:220200002055|242,90|||||
+||||||2020<br>06<br>3231<br>22713|AD:220200002055|70,79|||||
+|09/10/2020|MANTENIME<br>AAPP, CAMP<br>SETEMBRE 2|NT CLIMA ( EL ROURE,<br>FUTBOL I GINESTA)<br>020|30/09/2020|||||||||
+|F/2020/2643|B82080177|RICOH ESPAÑA, S.L.U.|843142688|Registrada|2020<br>02<br>920<br>64800|AD:220200003740|738,69||||809,68|
+||||||2020<br>02<br>920<br>35800|AD:220200003740|70,99|||||
+|09/10/2020|ARRENDAME<br>01-09-2020 al|NT FINANCER PC's<br>30-09-20|07/10/2020|||||||||
+|F/2020/2644|B82080177|RICOH ESPAÑA, S.L.U.|843163169|Registrada|2020<br>02<br>920<br>64800|AD:220200003739|326,26||||326,26|
+|09/10/2020|ARRENDAME<br>OCTUBRE 20|NT FINANCER 10 P'C's<br>20|07/10/2020|||||||||
+|F/2020/2645|B58513490|CARPINTERIA HNOS.<br>GALAMBA, SL|A 3|Registrada|2020<br>18<br>3230<br>21200||8.167,50||||8.167,50|
+|09/10/2020|REPARACIÓ<br>PERE CALDE|D'URGENCIA ESCOLA<br>RS|09/10/2020|||||||||
+|F/2020/2646|B64686439|SPORT AQUA<br>POLINYA, S.L.|12/2020|Registrada|2020<br>21<br>337<br>22611|AD:220200000794|774,40||||774,40|
+|09/10/2020|SERVEI MON<br>GRAN ACT.FI<br>30-09-2020|ITORATGE GENT<br>SICA De 14-09-2020 a|30/09/2020|||||||||
+|F/2020/2647<br>09/10/2020|A61868147<br>LLOGUER CA|FOMENT DEL<br>RECICLATGE, S.A.<br>RREGA FRONTAL|7111016112<br>30/09/2020|Registrada|2020<br>06<br>1621<br>22700||8,80||||8,80|
+
+<!-- pàgina 90 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2652|B17421819|HIPER ESCOLA<br>GIRONA, S.L.|3787|Registrada|2020<br>11<br>3231<br>22199|AD:220200008145|967,92||||967,92|
+|12/10/2020|MATERIAL ES|COLA BRESSOL|30/09/2020|||||||||
+|F/2020/2663|A03835543|SIMARRO<br>SOFTWARE, S.A.|34225|Registrada|2020<br>04<br>150<br>22699||169,99||||169,99|
+|13/10/2020|SOFTWARE|URBANISME|10/10/2020|||||||||
+|F/2020/2664|A08135139|PUIGFEL, SAU|14361A FA2004093|Registrada|2020<br>06<br>1623<br>22700||230,38||||230,38|
+|13/10/2020|TRACTAMEN|T RUNA|30/09/2020|||||||||
+|F/2020/2666|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>SA|20C1 032684|Registrada|2020<br>20<br>430<br>22002|AD:220200001404|450,35||||450,35|
+|13/10/2020|TONNERS|..|08/10/2020|||||||||
+|F/2020/2667|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|200992A00435222|Registrada|2020<br>02<br>920<br>64800<br>2020<br>02<br>920<br>35800|AD:220200003737<br>AD:220200003737|91,14<br>9,41||||100,55|
+|14/10/2020|ARRENDAME<br>TERRITORI V|NT FINANCER 3 PC'S<br>ENCIMENT 10-10-2020|13/10/2020|||||||||
+|F/2020/2671|44982082Q|ALARCÓN ANAYA,<br>RAFAEL -<br>CERRAJERIA ANAYA|2020-0048|Registrada|2020<br>18<br>3230<br>21200<br>2020<br>18<br>3230<br>21200|AD:220200010091<br>AD:220200012056|1.669,80<br>127,05||||1.796,85|
+|14/10/2020|AUTOMATISM<br>CORREDERA|E PORTA<br>|17/09/2020|||||||||
+|F/2020/2672<br>14/10/2020|44982082Q<br>SUBM. I COL<br>CAMP FUTBO|ALARCÓN ANAYA,<br>RAFAEL -<br>CERRAJERIA ANAYA<br>OCACIO PORTA RF60<br>L|2020-0047<br>17/09/2020|Registrada|2020<br>13<br>342<br>63201<br>2019 / 2 / ESPOR / 1 / 1|AD:220200011966|822,80||||822,80|
+|F/2020/2673<br>14/10/2020|P0800000B<br>PUBLICACIO|DIPUTACIO DE<br>BARCELONA<br>SERVEI EXPRES|202002002712L<br>09/10/2020|Registrada|2020<br>02<br>920<br>22603||250,00|2|020<br>40004|250,00|250,00|
+
+<!-- pàgina 91 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2674<br>14/10/2020|P0800000B<br>PUBLICACIO<br>PROV.DIREC|DIPUTACIO DE<br>BARCELONA<br>BASES<br>TOR TERRITORI|202002002711L<br>09/10/2020|Registrada|2020<br>02<br>920<br>22603||250,00||2020<br>40004|250,00|250,00|
+|F/2020/2675<br>14/10/2020|P0800000B<br>PUBLICACIO<br>PLANS D'OC|DIPUTACIO DE<br>BARCELONA<br>CONVOCATORIA<br>UPACIO|202002002713L<br>09/10/2020|Registrada|2020<br>02<br>920<br>22603||250,00||||250,00|
+|F/2020/2677<br>14/10/2020|P0800000B<br>PUBLICACIO|DIPUTACIO DE<br>BARCELONA<br>MERCAT SETMANAL|202002002710L<br>09/10/2020|Registrada|2020<br>02<br>920<br>22603||75,00||2020<br>40004|75,00|75,00|
+|F/2020/2678<br>14/10/2020|34743252G<br>GATS|VILAPLANA DE JUAN,<br>SUSANNA - CENTRE<br>VETERINARI<br>SANLLEHY|2/4T<br>13/10/2020|Registrada|2020<br>15<br>311<br>22710||393,54||2020<br>20001<br>% Descuento:<br>Base Imponible:|48,79<br>325,24<br>15,00|393,54|
+|F/2020/2725|A08171373|MGS, SEGUROS Y<br>REASEGUROS, S.A.|42514418|Registrada|2020<br>17<br>242<br>22707|AD:220200008374|74,95||||74,95|
+|15/10/2020|ASSEGURAN<br>ADULTS|ÇA FORMACIO|14/10/2020|||||||||
+|F/2020/2726<br>15/10/2020|P0800121F<br>ENTRADES T<br>RESTA AL CT<br>D'AGOST 202|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>R-VALLÈS DEL MES<br>0|2020/432<br>15/10/2020|Registrada|2020<br>06<br>1623<br>22700|AD:220200002293|15.828,64||||15.828,64|
+|F/2020/2727<br>15/10/2020|P0800121F<br>ENTRADES T<br>VOLUMINOS<br>INTERCOMA|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIÓ<br>OSPLANTA<br>RCAL D'AGOST 2020|2020/448<br>15/10/2020|Registrada|2020<br>06<br>1623<br>22700|AD:220200002293|2.135,18||||2.135,18|
+
+<!-- pàgina 92 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Con**<br>**Euros**|**ceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2728<br>15/10/2020|P0800121F<br>ENTRADES T<br>MES AGOST|CONSORCI GESTIO<br>DE RESIDUS DEL<br>VALLES OCCIDENTAL<br>ONES FRACCIO FORM|2020/462<br>15/10/2020|Registrada|2020<br>06<br>1623<br>22700|AD:220200002293|5.077,51||||5.077,51|
+|F/2020/2729<br>16/10/2020|A28141935<br>ASSEGURAN<br>PÓLIZA":0005|MAPFRE FAMILIAR<br>COMPAÑIA DE<br>SEGUROS Y<br>REASEGUROS, SA<br>ÇA<br>479549318 BRIGADA|5202019900020007976<br>16/10/2020|Registrada|2020<br>02<br>920<br>22400||696,24||||696,24|
+|F/2020/2730|37286102C|BORDELL SARRO, Mª<br>FRANCISCA|94/2020|Registrada|2020<br>02<br>920<br>22604||242,00|2020<br>2020|10002<br>20001<br>% Descuento:<br>Base Imponible:|200,00<br>30,00<br>200,00<br>15,00|242,00|
+|16/10/2020|CONTENCIO|S ADM. T.URBANISTIC|14/10/2020|||||||||
+|F/2020/2731|37286102C|BORDELL SARRO, Mª<br>FRANCISCA|93/2020|Registrada|2020<br>02<br>920<br>22604||242,00|2020<br>2020|10002<br>20001<br>% Descuento:<br>Base Imponible:|200,00<br>30,00<br>200,00<br>15,00|242,00|
+|16/10/2020|CONTENCIO|S ADM EXP. A-20200163|14/10/2020|||||||||
+|F/2020/2732|37286102C|BORDELL SARRO, Mª<br>FRANCISCA|95/2020|Registrada|2020<br>02<br>920<br>22604||242,00|2020<br>2020|10002<br>20001<br>% Descuento:<br>Base Imponible:|200,00<br>30,00<br>200,00<br>15,00|242,00|
+|16/10/2020|CONTENCIO<br>VEGANARCE|S ADM.<br>A,S.L.|14/10/2020|||||||||
+|F/2020/2733|37286102C|BORDELL SARRO, Mª<br>FRANCISCA|97/2020|Registrada|2020<br>02<br>920<br>22604||145,20|2020<br>2020|10002<br>20001<br>% Descuento:<br>Base Imponible:|120,00<br>18,00<br>120,00<br>15,00|145,20|
+|16/10/2020|CONTENCIO<br>HOSPITALET|S ADM ANFORA<br>SA|14/10/2020|||||||||
+
+<!-- pàgina 93 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Conc**<br>**Euros**|**eptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2734|37286102C|BORDELL SARRO, Mª<br>FRANCISCA|96/2020|Registrada|2020<br>02<br>920<br>22604||242,00|2020<br>2020|10002<br>20001<br>% Descuento:<br>Base Imponible:|200,00<br>30,00<br>200,00<br>15,00|242,00|
+|16/10/2020|CONTENCIO|S ADM ONCISA, S.A.|14/10/2020|||||||||
+|F/2020/2735|37286102C|BORDELL SARRO, Mª<br>FRANCISCA|98/2020|Registrada|2020<br>02<br>920<br>22604||302,50|2020|20001<br>% Descuento:<br>Base Imponible:|37,50<br>250,00<br>15,00|302,50|
+|16/10/2020|CONTENCIO|S ADM. T.URBANISME|14/10/2020|||||2020|10002|250,00||
+|F/2020/2736|37286102C|BORDELL SARRO, Mª<br>FRANCISCA|99/2020|Registrada|2020<br>02<br>920<br>22604||302,50|2020<br>2020|10002<br>20001<br>% Descuento:<br>Base Imponible:|250,00<br>37,50<br>250,00<br>15,00|302,50|
+|16/10/2020|CONTENCIO<br>SA|S ADM. PINT.HEMPEL,|14/10/2020|||||||||
+|F/2020/2737|37286102C|BORDELL SARRO, Mª<br>FRANCISCA|140/2020|Registrada|2020<br>02<br>920<br>22604||242,00|2020|20001<br>% Descuento:<br>Base Imponible:|30,00<br>200,00<br>15,00|242,00|
+|16/10/2020|CONTENCIO|S ADM A20130339|14/10/2020|||||2020|10002|200,00||
+|F/2020/2738|50807649M|BRUALLA GOMEZ DE<br>LA TORRE, VICTORIA|F00016/20|Registrada|2020<br>02<br>920<br>22604||520,04|2020<br>2020|10002<br>20001<br>% Descuento:<br>Base Imponible:|350,00<br>57,65<br>384,33<br>15,00|520,04|
+|16/10/2020|RECURS CAS<br>HEMPEL|SACIÓ PINTURAS|15/10/2020|||||||||
+|F/2020/2739|50807649M|BRUALLA GOMEZ DE<br>LA TORRE, VICTORIA|F00017/20|Registrada|2020<br>02<br>920<br>22604||421,64|2020|20001<br>% Descuento:<br>Base Imponible:|45,45<br>303,01<br>15,00|421,64|
+|16/10/2020|RECURS CAS<br>HEMPEL 706/|SACIÓ PINTUAS<br>17|15/10/2020|||||2020|10002|350,00||
+
+<!-- pàgina 94 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2742<br>16/10/2020|A08554602<br>ENMAGATZE<br>2020|ALMACENES<br>GENERALES DEL<br>VALLES, SA<br>MATGE  SETEMBRE|7<br>14/10/2020|Registrada|2020<br>08<br>3321<br>63201<br>2017 / 2 / BIBLI / 1 / 1|D:220200006445|235,85||||235,85|
+|F/2020/2743<br>16/10/2020|B62451240<br>REPARACIO<br>BOMBA AIGU|MARSAL<br>EXCAVACIONS, S.L.<br>VORERA ROTONDA<br>A|20242<br>15/10/2020|Registrada|2020<br>18<br>1530<br>21000|AD:220200008162|925,65||||925,65|
+|F/2020/2744<br>16/10/2020|B63768550<br>REPARACIO|HAPPYLUDIC<br>PLAYGROUND AND<br>URBAN EQUIPMENT,<br>S.L.<br>PORTA BIBLIOTECA|20201267<br>15/10/2020|Registrada|2020<br>18<br>1530<br>21000||99,83||||99,83|
+|F/2020/2746<br>16/10/2020|S5800004C<br>PUBLICACIO<br>NORMAL  20.<br>BASES SUBV|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ANUNCI TAXA<br>283.080 - MODIF.|A/20200008745<br>16/10/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+|F/2020/2747<br>16/10/2020|S5800004C<br>PUBLICACIO<br>NORMAL 20.2<br>BASES|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ANUNCI TAXA<br>83.085 - MODIF.|A/20200008749<br>16/10/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+|F/2020/2748<br>16/10/2020|S5800004C<br>PUBLICACIO<br>NORMAL 20.2|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ANUNCI TAXA<br>83.087 - BASES|A/20200008751<br>16/10/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+
+<!-- pàgina 95 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 19** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2749<br>16/10/2020|S5800004C<br>PUBLICACIO<br>NORMAL 20.2<br>DIRECT. ARE|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ANUNCI TAXA<br>83.091 -2 PLACES<br>A|A/20200008752<br>16/10/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+|F/2020/2750<br>16/10/2020|S5800004C<br>PUBLICACIO<br>NORMAL 20.2<br>CONSERGE|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ANUNCI TAXA<br>83.100 - 3 PLACES|A/20200008756<br>16/10/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+|F/2020/2752|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200258|Registrada|2020<br>18<br>451<br>22199||15,50||||15,50|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2753<br>16/10/2020|44985198G<br>MATERIALS|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200259<br>30/09/2020|Registrada|2020<br>18<br>451<br>22199||21,85||||21,85|
+|F/2020/2756|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200263|Registrada|2020<br>12<br>9290<br>22199||54,80||||54,80|
+|16/10/2020|MATERIALS A|T.PERSONES|30/09/2020|||||||||
+|F/2020/2825|U66332040|RICOH, SISTEMAS<br>UTE|19899|Registrada|||||||76,12|
+|27/10/2020|AOC:8969131<br>septiembre-20<br>POLINYA  C7<br>30/09/2020|6 Alquiler - ALQUILER<br>AJUNTAMENT DE<br>77R820313 01/09/2020|26/10/2020|||||||||
+|F/2020/2922|77738356N|GINKGO BILOBA<br>GESTIÓ ( RODRIGUEZ<br>TARRASON, NURIA )|2017/03|Registrada|2020<br>11<br>326<br>22700|AD:220200010210|990,00||2020<br>20001<br>% Descuento:<br>Base Imponible:|148,50<br>990,00<br>15,00|990,00|
+|04/11/2020|AOC:8949609|7 Hores Setembre|30/09/2020|||||||||
+
+<!-- pàgina 96 -->
+
+**13/11/2020 Número relació: F/2020/25 Full: 20** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2923|77738356N|GINKGO BILOBA<br>GESTIÓ ( RODRIGUEZ<br>TARRASON, NURIA )|2020/10|Registrada|2020<br>11<br>326<br>22700|AD:220200010210|2.070,00|2|020<br>20001<br>% Descuento:<br>Base Imponible:|310,50<br>2.070,00<br>15,00|2.070,00|
+|04/11/2020|HORES DOC<br>OCTUBRE 20|ENCIA BOBILA<br>20|31/10/2020|||||||||
+|F/2020/2670<br>14/10/2020|B64965759<br>2º CERTIFICA<br>DIPOSITS SO<br>FUTBOL|ISEOVA SL<br>CIÓ OBRA DE DOS<br>TERRATS CAMP DE|2<br>07/10/2020|Estado Inicial|2020<br>05<br>1530<br>61000<br>2018 / 2 / OBRES / 2 / 1|D:220200000734|22.459,66||||22.459,66|
+|F/2020/2887<br>02/11/2020|A64966179<br>3a CERTIFIC<br>DEL TORREN|TRATAMIENTO<br>ACONDICIONAMIENT<br>O DE LADERAS Y<br>OBRAS, S.A. (TALYO)<br>ACIÓ D'OBRA MILLORA<br>T DE CAN ROVIRA|3<br>26/10/2020|Estado Inicial|2020<br>05<br>1530<br>61000<br>2015 / 2 / OBRES / 2 / 1|AD:220190014168|25.197,65||||25.197,65|
+||||||**Totals . . . . . . . .**||198.197,46|176,95||5.134,29|198.450,53|
+
+
+, 13 de  Novembre de 2020
+
+<!-- pàgina 97 -->
+
+**13/11/2020** 
+
+
+**Número relació:** 
+
+**F/2020/25** 
+
+**Full: 21** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2020|01|912|22601|DESPESES DIVERSES|1|140,00|
+|2020|02|920|21500|MANTENIMENT MOBILIARI I ESTRIS|3|160,35|
+|2020|02|920|21600|MANTENIMENT EQUIPS INFORMÀTICS|1|193,60|
+|2020|02|920|22001|PREMSA, REVISTES, LLIBRES I ALTRES PUBLICACIONS|1|120,00|
+|2020|02|920|22105|PRODUCTES ALIMENTARIS|1|15,75|
+|2020|02|920|22200|SERVEIS DE TELECOMUNICACIONS|2|1.014,31|
+|2020|02|920|22201|COMUNICACIONS POSTALS|1|819,77|
+|2020|02|920|22400|PRIMES ASSEGURANCES|5|3.040,17|
+|2020|02|920|22602|PUBLICITAT I PROPAGANDA|1|435,60|
+|2020|02|920|22603|PUBLICACIÓ DIARIS OFICIALS|11|2.210,40|
+|2020|02|920|22604|DESPESES JURIDIQUES|10|2.901,88|
+|2020|02|920|22699|DESPESES DIVERSES|1|118,34|
+|2020|02|920|22706|TREBALLS TECNICS REALITZATS ALTRES EMPRESES|2|1.972,97|
+|2020|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|3|126,17|
+|2020|02|920|62501|MOBILIARI I ESTRIS|1|634,27|
+|2020|02|920|64800|QUOTES ARRENDAMENTS FINANCERS|5|2.018,01|
+|2020|03|130|20400|LLOGUER DE MATERIAL DE TRANSPORT|1|634,04|
+|2020|03|130|21400|MANTENIMENT VEHICLES|2|291,85|
+|2020|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|1|96,67|
+|2020|03|130|21900|REPARAC. MANTEN. ALTRE IMMOBILIZ.MATERIAL|1|228,69|
+|2020|03|130|22200|SERVEIS DE TELECOMUNICACIONS|2|83,79|
+|2020|03|130|22699|DESPESES DIVERSES|1|21,50|
+|2020|03|130|62501|MOBILIARI I ESTRIS|1|219,52|
+|2020|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|1|433,05|
+|2020|04|150|22699|ALTRES DESPESES DIVERSES|1|169,99|
+|2020|05|1530|61000|INVERSIONS EN VIA PÚBLICA|2|47.657,31|
+|2020|06|1621|22700|RECOLLIDA DE RESIDUS|3|32.076,14|
+|2020|06|1622|22700|GESTIÓ DE RESIDUS SÒLIDS URBANS|1|3.077,10|
+|2020|06|1623|22700|TRACTAMENT DE RESIDUS|10|24.069,95|
+|2020|06|165|22715|MANTENIMENT ENLLUMENAT PÚBLIC|1|7.073,44|
+|2020|06|171|22709|MANTENIMENT JOCS INFANTILS|1|1.469,69|
+|2020|06|171|22716|MANTENIMENT JARDINERIA|1|2.297,69|
+|2020|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS|1|70,79|
+|2020|06|342|22707|MANTENIMENT ZONA ESPORTIVA|1|32,73|
+|2020|06|342|22713|CLIMATITZACIÓ EQUIPAMENTS ESPORTIUS|1|242,90|
+
+<!-- pàgina 98 -->
+
+**13/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/25** 
+
+**Full: 22** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+|2020|06|9290|22713|CLIMATITZACIÓ LOCAL ÀREA ATENCIÓ A LES PERSONES||24,44|
+|---|---|---|---|---|---|---|
+|2020|06|9293|22713|CLIMATITZACIÓ EQUIPAMENT EL ROURE||133,79|
+|2020|08|330|62501|MOBILIARI I ESTRIS CULTURA|1|290,28|
+|2020|08|3321|22200|SERVEIS DE TELECOMUNICACIONS|1|63,53|
+|2020|08|3321|63201|AMPLIACIÓ BIBLIOTECA|1|235,85|
+|2020|08|333|20800|LLOGUER D'ALTRE IMMOBILITZAT MATERIAL|1|375,10|
+|2020|08|333|22200|SERVEIS DE TELECOMUNICACIONS|2|72,93|
+|2020|08|333|63201|EDIFICIS I ALTRES CONSTRUCCIONS|1|6.993,80|
+|2020|09|9232|22602|BUTLLETÍ, AGENDA I ALTRES PUBLIC MUNICIPALS -TRANSPARÈNCIA-|2|1.976,00|
+|2020|10|337|21500|MANTENIMENT MOBILIARI I ESTRIS|1|27,71|
+|2020|10|337|22200|SERVEIS DE TELECOMUNICACIONS|2|145,24|
+|2020|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|1|5.127,27|
+|2020|10|337|22613|CASAL D'ESTIU|1|4.744,20|
+|2020|10|337|62501|MOBILIARI I ESTRIS JOVENTUT|1|158,59|
+|2020|11|3230|20800|LLOGUER D'ALTRE INMOBILITZAT MATERIAL|1|355,74|
+|2020|11|3230|62501|MOBILIARI I ESTRIS|1|1.063,14|
+|2020|11|3231|21500|MANTENIMENT MOBILIARI I ESTRIS|1|11,71|
+|2020|11|3231|22199|ALTRES SUBMINISTRAMENTS|1|967,92|
+|2020|11|3231|62501|MOBILIARI I ESTRIS ESCOLES BRESSOL|2|1.041,18|
+|2020|11|3261|20800|LLOGUER MÒDUL|1|1.028,50|
+|2020|11|3261|22610|ALTRES DESPESES|1|231,00|
+|2020|11|326|22199|ALTRES SUBMINISTRAMENTS|1|369,26|
+|2020|11|326|22700|TREBALLS REALITZATS PER ALT. EMPRES.(DINAMITZACIÓ C.ESCOLAR)|2|3.060,00|
+|2020|12|9290|21500|MANTENIMENT MOBILIARI I ESTRIS|1|156,54|
+|2020|12|9290|22199|ALTRES SUBMINISTRAMENTS AAPP|1|54,80|
+|2020|12|9290|62501|MOBILIARI I ESTRIS|1|219,52|
+|2020|12|9293|22200|SERVEIS DE TELECOMUNICACIONS|1|57,63|
+|2020|13|342|22200|SERVEIS DE TELECOMUNICACIONS||110,28|
+|2020|13|342|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|18,09|
+|2020|13|342|63201|EDIFICIS I ALTRES CONSTRUCCIONS|1|822,80|
+|2020|15|311|22106|PRODUCTES FARMACEUTICS I MATERIAL SANITARI|1|363,00|
+|2020|15|311|22710|ACTUACIONS BENESTAR ANIMAL|2|801,99|
+|2020|16|231|20500|LLOGUER DE MOBILIARI I ESTRIS|1|96,80|
+|2020|16|231|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|1.086,30|
+|2020|16|231|46500|TRANSFERENCIES A COMARQUES (AT.DOMICILIÀRIA I EAIA)|1|8.523,63|
+|2020|16|231|48000|AJUTS SOCIALS|1|145,20|
+|2020|17|241|21500|MANTENIMENT MOBILIARI I ESTRIS|2|56,14|
+|2020|17|242|22707|FORMACIÓ|1|74,95|
+|2020|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|3|1.187,48|
+|2020|18|1622|22200|SERVEIS DE TELECOMUNICACIONS DEIXALLERIA|1|47,84|
+
+<!-- pàgina 99 -->
+
+**13/11/2020** 
+
+
+**Número relació: F/2020/25 Full: 23** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 1er DECRET D'APROVACIO DE FACTURES NOVEMBRE  2020 
+
+|2020|18|171|21001|MANTENIMENT ZONES VERDES|1|302,50|
+|---|---|---|---|---|---|---|
+|2020|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|2|9.964,35|
+|2020|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS|1|139,67|
+|2020|18|430|21200|MANTENIMENT CAN GAVARRA|1|490,61|
+|2020|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|15|4.927,12|
+|2020|18|451|22200|SERVEIS DE TELECOMUNICACIONS|1|54,00|
+|2020|18|920|21200|MANTENIMENT EDIFICI AJUNTAMENT I ALTRES|1|108,90|
+|2020|18|920|22199|ALTRES SUBMINISTRAMENTS|1|1.717,60|
+|2020|20|430|22002|MATERIAL INFORMÀTIC NO INVENTARIABLE|1|450,35|
+|2020|20|430|22199|ALTRES SUBMINISTRAMENTS|1|143,02|
+|2020|20|430|22200|SERVEIS DE TELECOMUNICACIONS|1|73,66|
+|2020|20|430|22203|INFORMATIQUES|1|157,30|
+|2020|20|430|22701|SEGURETAT|1|190,00|
+|2020|21|337|22611|ACTIVITATS GENT GRAN|2|989,78|
+
+
+, 13 de  Novembre de 2020
+
+<!-- pàgina 100 -->
+
+**30/11/2020** 
+
+
+**Número relació:** 
+
+**F/2020/26** 
+
+**Full: 1** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2187|A81948077|ENDESA<br>ENERGIA,S.A.|1081 PPR001N0105867|Registrada|2020<br>18<br>342<br>22100||1.157,35||2020<br>40003|1.157,35|1.157,35|
+|12/08/2020|CONSUM EL<br>DEL 30/06/20|ÈCTRIC PISCINA MPAL<br>AL 31/07/20|05/08/2020|||||||||
+|F/2020/2376<br>12/09/2020|A81948077<br>CONSUM EL<br>De 31-07-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CAMP FUTBOL<br>0 a 31-08-2020|1187 PPR001N0117968<br>02/09/2020|Registrada|2020<br>18<br>342<br>22100||396,14||2020<br>40003|396,14|396,14|
+|F/2020/2390|A81948077|ENDESA<br>ENERGIA,S.A.|1100 PPR001N0121813|Registrada|2020<br>18<br>342<br>22100||288,63||2020<br>40003|288,63|288,63|
+|12/09/2020|CONSUM EL<br>POOLIESPOR<br>31-08-2020|ECTRIC PISTA<br>TIVA De 31-07-2020 a|04/09/2020|||||||||
+|F/2020/2421|A81948077|ENDESA<br>ENERGIA,S.A.|1094 PPR001N0119881|Registrada|2020<br>18<br>342<br>22100||1.146,21||2020<br>40003|1.146,21|1.146,21|
+|12/09/2020|CONSUM EL<br>31-07-2020 a|ECTRIC PISCINA De<br>31-08-2020|03/09/2020|||||||||
+|F/2020/2580|F61343505|PUNT VERD SERVEIS<br>SAT CAT|1 020192|Registrada|2020<br>06<br>1623<br>22700||508,75||||508,75|
+|03/10/2020|M3 R. BIODE<br>NETA) 3.200k|GRADABLES (PODA<br>g|30/09/2020|||||||||
+|F/2020/2593|52392120Y|MUELAS NAVARRETE,<br>RAFAEL - GRUAS<br>SANTA COLOMA|1 200087|Registrada|2020<br>03<br>130<br>20400<br>2020<br>03<br>130<br>20400|AD:220200002054<br>AD:220200012685|377,00<br>300,60||||677,60|
+|05/10/2020|SERVEI GRU|A SETEMBRE 2020|30/09/2020|||||||||
+|F/2020/2595<br>05/10/2020|B84070937<br>BENZINA PO|DISA PENINSULA,<br>S.L.U.<br>LICIA LOCAL|UROSHELL  840285533<br>30/09/2020|Registrada|2020<br>03<br>130<br>22103||320,25||||320,25|
+
+<!-- pàgina 101 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 2** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2596|B84070937|DISA PENINSULA,<br>S.L.U.|UROSHELL  840285564|Registrada|2020<br>04<br>150<br>22103<br>2020<br>18<br>451<br>22103||63,39<br>246,35||||309,74|
+|05/10/2020|BENZINA BRI<br>SETEMBRE 2|GADA I URBANISME<br>020|30/09/2020|||||||||
+|F/2020/2605<br>05/10/2020|B61402855<br>COPIES FOT<br>LOCAL|EQUIPS D'OFICINA<br>SALVANS, S.L.<br>OCOPIADORA POLICIA|2020-07165<br>30/09/2020|Registrada|2020<br>03<br>130<br>21500||7,18||||7,18|
+|F/2020/2613|B66810771|SALTOKI BARBERÀ,<br>SL|82705|Registrada|2020<br>18<br>451<br>22199||172,67||||172,67|
+|06/10/2020|MATERIALS B|RIGADA|03/10/2020|||||||||
+|F/2020/2614|IE9692928F|FACEBOOK IRELAND<br>LIMITED|69767154|Registrada|2020<br>02<br>920<br>22602||28,93||2020<br>40004|28,93|28,93|
+|06/10/2020|PUBLICACIO|NS JULIOL 2020|01/08/2020|||||||||
+|F/2020/2615<br>06/10/2020|IE9692928F<br>PUBLICACIO|FACEBOOK IRELAND<br>LIMITED<br>30/06/20|DEYG3UAHX2<br>01/07/2020|Registrada|2020<br>02<br>920<br>22602||1,32||2020<br>40004|1,32|1,32|
+|F/2020/2626<br>07/10/2020|A08662553<br>VESTUARI B|CONFECCIONES<br>INDUSTRIALES<br>VALLS, SA<br>RIGADA|Emit- 1452<br>30/09/2020|Registrada|2020<br>18<br>451<br>22104||96,80||||96,80|
+|F/2020/2641|B65135410|ZENON DIGITAL<br>RADIO, SL.|Emit-208789A 1525|Registrada|2020<br>03<br>130<br>64800|AD:220200003741|111,60||||125,32|
+||||||2020<br>03<br>130<br>35800|AD:220200003741|7,93|||||
+||||||2020<br>02<br>920<br>22400|AD:220200003741|0,99|||||
+||||||2020<br>03<br>130<br>21500|AD:220200003741|4,80|||||
+|09/10/2020|ARRENDAME<br>TERMINALS<br>AL 11/11/20|NT FINANCER 6<br>POLICIA LOCAL 12/10|09/10/2020|||||||||
+
+<!-- pàgina 102 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 3** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2648<br>10/10/2020|B58715863<br>MATERIALS B|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>RIGADA|120003174<br>10/10/2020|Registrada|2020<br>18<br>451<br>22199||48,29||||48,29|
+|F/2020/2649<br>10/10/2020|B58715863<br>MATERIALS B|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>RIGADA|120003175<br>10/10/2020|Registrada|2020<br>18<br>451<br>22199||92,01||||92,01|
+|F/2020/2650<br>10/10/2020|B58715863<br>MATERIALS B|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>RIGADA|120003176<br>10/10/2020|Registrada|2020<br>18<br>451<br>22199||119,80||||119,80|
+|F/2020/2651|B61515474|USIS GUIRAO, S.L.|F20 200887|Registrada|2020<br>03<br>130<br>22199||228,47||||228,47|
+|12/10/2020|TARGETA ID<br>POLICIA LOC|ENTITAT PROF.<br>AL|01/10/2020|||||||||
+|F/2020/2653|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 475|Registrada|2020<br>18<br>333<br>21200||454,66||||454,66|
+|13/10/2020|PRORROGA<br>CENTRE CIVI<br>10-2020 a 9-2|CONTRACTE ALARMA<br>C nº 093F Període<br>021 ( CE|07/10/2020|||||||||
+|F/2020/2654|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 476|Registrada|2020<br>18<br>342<br>21200||450,65||||450,65|
+|13/10/2020|PRORROGA<br>CAMP FUTBO<br>10-2020 a 9-2|CONTRACTE ALARMA<br>L nº 311C període<br>021 ( CAM|07/10/2020|||||||||
+|F/2020/2655|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 477|Registrada|2020<br>18<br>9293<br>21200||617,34||||617,34|
+|13/10/2020|PRORROGA<br>ROURE  nºC9|CONTRACTE EL<br>11 10/20 AL 09/2021|07/10/2020|||||||||
+
+<!-- pàgina 103 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 4** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2656<br>13/10/2020|B58094632<br>PRORROGA<br>PIS SOCIAL C<br>Període 10-20|PLANA FÀBREGA<br>SABADELL, SL<br>CONTRACTE ALARMA<br>ARRER CADI, 8<br>20 a 9-202|Emit- 478<br>07/10/2020|Registrada|2020<br>18<br>231<br>21200||449,77||||449,77|
+|F/2020/2658|B58094632|PLANA FÀBREGA<br>SABADELL, SL|Emit- 480|Registrada|2020<br>18<br>333<br>21200||148,18||||148,18|
+|13/10/2020|PRORROGA<br>INTRUSIO  C<br>1-10 AL 01/10|CONTRACTE<br>ENTRE CIVIC  Període<br>/21|07/10/2020|||||||||
+|F/2020/2659<br>13/10/2020|B58094632<br>PRORROGA<br>INTRUSIO  R<br>1-10-2020 a 1|PLANA FÀBREGA<br>SABADELL, SL<br>CONTRACTE<br>OURE Període<br>-10-2021 ( B|Emit- 481<br>07/10/2020|Registrada|2020<br>18<br>9293<br>21200||376,04||||376,04|
+|F/2020/2661<br>13/10/2020|52036210K<br>REPARACIÓ|ARANDIA GONZALEZ,<br>ÓSCAR LUIS -<br>AUTOSPRINT<br>VEHICLE BRIGADA|2020-000053<br>23/09/2020|Registrada|2020<br>18<br>451<br>21400||266,18||||266,18|
+|F/2020/2662<br>13/10/2020|52036210K<br>REPARACIÓ|ARANDIA GONZALEZ,<br>ÓSCAR LUIS -<br>AUTOSPRINT<br>VEHICLE BRIGADA|2020-000055<br>13/10/2020|Registrada|2020<br>18<br>451<br>21400||412,43||||412,43|
+|F/2020/2664|A08135139|PUIGFEL, SAU|14361A FA2004093|Registrada|2020<br>06<br>1623<br>22700||230,38||||230,38|
+|13/10/2020|TRACTAMEN|T RUNA|30/09/2020|||||||||
+|F/2020/2669|B62945365|JORDI L'ESPIGOL<br>JARDINER, S.L.|205-DB|Registrada|2020<br>18<br>3230<br>21200||869,39||||869,39|
+|14/10/2020|JARDINERIA<br>CAPDEVILA,|ESCOLA ROSER|06/10/2020|||||||||
+|F/2020/2676<br>14/10/2020|46060785L<br>CENTRE DIA|RUÍZ CARMONA,<br>NADIA (EL JARDINET<br>DE LES FADES)<br>DA|013<br>13/09/2020|Registrada|2020<br>08<br>338<br>22612||265,73||||265,73|
+
+<!-- pàgina 104 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 5** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2679<br>15/10/2020|A81948077<br>CONSUM EL<br>De 28-07-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 28-09-2020|0348 PMR001N0419208<br>05/10/2020|Registrada|2020<br>18<br>165<br>22100||145,47||||145,47|
+|F/2020/2680<br>15/10/2020|A81948077<br>CONSUM GA<br>CAPDEVILA D<br>30-09-2020|ENDESA<br>ENERGIA,S.A.<br>S ESCOLA ROSER<br>e 02-09-2020 a|0692 PMR001N0426953<br>07/10/2020|Registrada|2020<br>18<br>3230<br>22102||1.917,20||||1.917,20|
+|F/2020/2681<br>15/10/2020|A81948077<br>CONSUM GA<br>CALDERS De<br>01-10-2020|ENDESA<br>ENERGIA,S.A.<br>S ESCOLA PERE<br>02-09-2020 a|0658 PMR001N0436918<br>13/10/2020|Registrada|2020<br>18<br>3230<br>22102||258,54||||258,54|
+|F/2020/2682<br>15/10/2020|A81948077<br>CONSUM GA<br>29-07-2020 a|ENDESA<br>ENERGIA,S.A.<br>S CENTRE CIVIC De<br>01-10-2020|0390 PMR001N0437287<br>13/10/2020|Registrada|2020<br>18<br>333<br>22102||237,78||||237,78|
+|F/2020/2683<br>15/10/2020|A81948077<br>CONSUM GA<br>02-09-2020 a|ENDESA<br>ENERGIA,S.A.<br>S CAMP FUTBOL De<br>30-09-2020|0654 PMR001N0426954<br>07/10/2020|Registrada|2020<br>18<br>342<br>22102||270,74||||270,74|
+|F/2020/2684<br>15/10/2020|A81948077<br>CONSUM GA<br>27-07-2020 a|ENDESA<br>ENERGIA,S.A.<br>S EL ROURE De<br>25-09-2020|0352 PMR001N0419180<br>05/10/2020|Registrada|2020<br>18<br>9293<br>22102||46,08||||46,08|
+|F/2020/2685|A81948077|ENDESA<br>ENERGIA,S.A.|0874 PNR001N0324418|Registrada|2020<br>18<br>3230<br>22100||740,51||||740,51|
+|15/10/2020|CONSUM EL<br>POLINYA De<br>30-09-2020|ECTRIC ESCOLA<br>31-08-2020 a|02/10/2020|||||||||
+
+<!-- pàgina 105 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 6** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2686<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CAN GAVARRA<br>0 a 30-09-2020|0861 PNR001N0324417<br>02/10/2020|Registrada|2020<br>18<br>430<br>22100||804,42|168,93|||973,35|
+|F/2020/2687<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|0699 PNR001N0330253<br>06/10/2020|Registrada|2020<br>18<br>165<br>22100||271,17||||271,17|
+|F/2020/2688<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL.PUBLIC<br>0 a 30-09-2020|0699 PNR001N0330255<br>06/10/2020|Registrada|2020<br>18<br>165<br>22100||259,44||||259,44|
+|F/2020/2689<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 01-10-2020|0671 PNR001N0330286<br>06/10/2020|Registrada|2020<br>18<br>165<br>22100||331,12||||331,12|
+|F/2020/2690|A81948077|ENDESA<br>ENERGIA,S.A.|0684 PNR001N0330256|Registrada|2020<br>18<br>165<br>22100||244,65||||244,65|
+|15/10/2020|CONSUM EL<br>De 31-08-202|ECTRIC ENLL. PUBLIC<br>0 a 01-10-2020|06/10/2020|||||||||
+|F/2020/2691|A81948077|ENDESA<br>ENERGIA,S.A.|0688 PNR001N0336243|Registrada|2020<br>18<br>165<br>22100||33,70||||33,70|
+|15/10/2020|CONSUM EL<br>De 31-08-202|ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|08/10/2020|||||||||
+|F/2020/2692|A81948077|ENDESA<br>ENERGIA,S.A.|0671 PNR001N0333150|Registrada|2020<br>18<br>165<br>22100||109,94||||109,94|
+|15/10/2020|CONSUM EL<br>De 31-08-202|ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|07/10/2020|||||||||
+|F/2020/2693|A81948077|ENDESA<br>ENERGIA,S.A.|0699 PNR001N0333148|Registrada|2020<br>18<br>165<br>22100||190,15||||190,15|
+|15/10/2020|CONSUM EL<br>De 31-08-202|ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|07/10/2020|||||||||
+
+<!-- pàgina 106 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 7** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2694<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|0671 PNR001N0333143<br>07/10/2020|Registrada|2020<br>18<br>165<br>22100||107,30||||107,30|
+|F/2020/2695<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|0671 PNR001N0336242<br>08/10/2020|Registrada|2020<br>18<br>165<br>22100||25,62||||25,62|
+|F/2020/2696<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|0169 PNR001N0335223<br>08/10/2020|Registrada|2020<br>18<br>165<br>22100||552,95||||552,95|
+|F/2020/2697<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|0699 PNR001N0333145<br>07/10/2020|Registrada|2020<br>18<br>165<br>22100||81,97||||81,97|
+|F/2020/2698|A81948077|ENDESA<br>ENERGIA,S.A.|0878 PNR001N0332746|Registrada|2020<br>18<br>451<br>22100||183,68||||183,68|
+|15/10/2020|CONSUM EL<br>De 31-08-202|ECTRIC NAU BRIGADA<br>0 a 30-09-2020|07/10/2020|||||||||
+|F/2020/2699|A81948077|ENDESA<br>ENERGIA,S.A.|0688 PNR001N0333210|Registrada|2020<br>18<br>165<br>22100||153,49||||153,49|
+|15/10/2020|CONSUM EL<br>De 31-08-202|ECTRIC ENLL. PUBLIC<br>0 a 02-10-2020|07/10/2020|||||||||
+|F/2020/2700|A81948077|ENDESA<br>ENERGIA,S.A.|1115 PPR001N0134505|Registrada|2020<br>18<br>165<br>22100||527,15||||527,15|
+|15/10/2020|CONSUM EL<br>De 31-08-202|ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|02/10/2020|||||||||
+|F/2020/2701|A81948077|ENDESA<br>ENERGIA,S.A.|1191 PPR001N0134461|Registrada|2020<br>18<br>342<br>22100||572,71||||572,71|
+|15/10/2020|CONSUM EL<br>De 31-08-202|ECTRIC CAMP FUTBOL<br>0 a 30-09-2020|02/10/2020|||||||||
+
+<!-- pàgina 107 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 8** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2702<br>15/10/2020|A81948077<br>CONSUM EL<br>CALDERS De<br>30-09-2020|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ESCOLA PERE<br>31-08-2020 a|1063 PPR001N0134601<br>02/10/2020|Registrada|2020<br>18<br>3230<br>22100||1.135,29||||1.135,29|
+|F/2020/2703<br>15/10/2020|A81948077<br>CONSUM EL<br>31-08-2020 a|ENDESA<br>ENERGIA,S.A.<br>ECTRIC EL ROURE De<br>30-09-2020|1123 PPR001N0134504<br>02/10/2020|Registrada|2020<br>18<br>9293<br>22100||1.939,84||||1.939,84|
+|F/2020/2704<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|1081 PPR001N0136085<br>05/10/2020|Registrada|2020<br>18<br>165<br>22100||850,25||||850,25|
+|F/2020/2705|A81948077|ENDESA<br>ENERGIA,S.A.|1100 PPR001N0136087|Registrada|2020<br>18<br>3231<br>22100||932,75||||932,75|
+|15/10/2020|CONSUM EL<br>BRESSOL BA<br>26-08-2020 a|ECTRIC ESCOLA<br>DABADOC De<br>30-09-2020|05/10/2020|||||||||
+|F/2020/2706<br>15/10/2020|A81948077<br>CONSUM EL<br>31-08-2020 a|ENDESA<br>ENERGIA,S.A.<br>ECTRIC PISCINA De<br>30-09-2020|1100 PPR001N0136088<br>05/10/2020|Registrada|2020<br>18<br>342<br>22100||996,29||||996,29|
+|F/2020/2707<br>15/10/2020|A81948077<br>CONSUM EL<br>CIUTADA De<br>30-09-2020|ENDESA<br>ENERGIA,S.A.<br>ECTRIC LOCAL AT.<br>31-08-2020 a|1104 PPR001N0137488<br>06/10/2020|Registrada|2020<br>18<br>9290<br>22100||233,07||||233,07|
+|F/2020/2708|A81948077|ENDESA<br>ENERGIA,S.A.|1060 PPR001N0138113|Registrada|2020<br>18<br>165<br>22100||308,36||||308,36|
+|15/10/2020|CONSUM EL<br>De 31-08-202|ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|06/10/2020|||||||||
+
+<!-- pàgina 108 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 9** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2709<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|1081 PPR001N0136089<br>05/10/2020|Registrada|2020<br>18<br>165<br>22100||547,92||||547,92|
+|F/2020/2710<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|1060 PPR001N0138110<br>06/10/2020|Registrada|2020<br>18<br>165<br>22100||329,85||||329,85|
+|F/2020/2711<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC ENLL. PUBLIC<br>0 a 30-09-2020|1212 PPR001N0136086<br>05/10/2020|Registrada|2020<br>18<br>165<br>22100||699,39||||699,39|
+|F/2020/2714<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CENTRE CIVIC<br>0 a 30-09-2020|1353 PPR001N0139315<br>07/10/2020|Registrada|2020<br>18<br>333<br>22100||247,18||||247,18|
+|F/2020/2716<br>15/10/2020|A81948077<br>CONSUM EL<br>De 31-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC BIBLIOTECA<br>0 a 30-09-2020|1134 PPR001N0140276<br>08/10/2020|Registrada|2020<br>18<br>3321<br>22100||249,54||||249,54|
+|F/2020/2717<br>15/10/2020|A81948077<br>CONSUM EL<br>De 26-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC CASAL JOVES<br>0 a 01-10-2020|1081 PPR001N0142113<br>09/10/2020|Registrada|2020<br>18<br>337<br>22100||346,92||||346,92|
+|F/2020/2719<br>15/10/2020|A81948077<br>CONSUM EL<br>De 01-08-202|ENDESA<br>ENERGIA,S.A.<br>ECTRIC AJUNTAMENT<br>0 a 30-09-2020|1094 PPR001N0140275<br>08/10/2020|Registrada|2020<br>18<br>920<br>22100||2.072,15||||2.072,15|
+|F/2020/2722|A81948077|ENDESA<br>ENERGIA,S.A.|1115 PPR001N0136090|Registrada|2020<br>18<br>342<br>22100||505,50||||505,50|
+|15/10/2020|CONSUM EL<br>POLIESPORT<br>30-09-2020|ECTRIC PISTA<br>VA De 31-08-2020 a|05/10/2020|||||||||
+
+<!-- pàgina 109 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full:** 
+
+**10** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2723<br>15/10/2020|A81948077<br>CONSUM ELE<br>CALDERS De<br>30-09-2020|ENDESA<br>ENERGIA,S.A.<br>CTRIC ESCOLA PERE<br>02-09-2020 a|0728 PMR001N0426952<br>07/10/2020|Registrada|2020<br>18<br>3230<br>22100||124,81||||124,81|
+|F/2020/2740|B66315235|IROLIA VALLES|006000656|Registrada|2020<br>18<br>451<br>22199||29,27||||29,27|
+|16/10/2020|MATERIALS B|RIGADA|15/10/2020|||||||||
+|F/2020/2745|B64215031|ECOCLIMA VALLÈS,<br>SL|PI-38|Registrada|2020<br>18<br>430<br>21200|AD:220200012759|13.264,36||||13.264,36|
+|16/10/2020|REPARACIO<br>GAVARRA|CLIMA EDIFICI CAN|16/10/2020|||||||||
+|F/2020/2751|B65057218|MAS VALIENTE<br>ARQUITECTOS, SLP|2020 51|Registrada|2020<br>02<br>920<br>22706|AD:220200005582|665,50||||665,50|
+|16/10/2020|SUPORT FIN<br>DIF.OBRES|ANCER INTERVENCIO|16/10/2020|||||||||
+|F/2020/2754|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200260|Registrada|2020<br>18<br>451<br>22199||111,27||||111,27|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2755|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200262|Registrada|2020<br>18<br>451<br>22199||196,69||||196,69|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2757|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200264|Registrada|2020<br>03<br>130<br>22199||11,04||||11,04|
+|16/10/2020|MATERIALS||30/09/2020|||||||||
+|F/2020/2758|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200265|Registrada|2020<br>18<br>451<br>22199||114,33||||114,33|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2759<br>16/10/2020|44985198G<br>MATERIALS B|CANALS BOLAÑOS,<br>ALICIA - FERRALI<br>RIGADA|200266<br>30/09/2020|Registrada|2020<br>18<br>451<br>22199||205,94||||205,94|
+
+<!-- pàgina 110 -->
+
+**30/11/2020** 
+
+
+**Número relació:** 
+
+**F/2020/26** 
+
+**Full: 11** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2760|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200267|Registrada|2020<br>18<br>451<br>22199||50,74||||50,74|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2761|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200269|Registrada|2020<br>18<br>451<br>22199||27,01||||27,01|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2762|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200268|Registrada|2020<br>18<br>451<br>22199||6,21||||6,21|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2763|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200270|Registrada|2020<br>18<br>451<br>22199||7,80||||7,80|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2764|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200271|Registrada|2020<br>18<br>451<br>22199||24,61||||24,61|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2765|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200272|Registrada|2020<br>18<br>451<br>22199||11,41||||11,41|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2766|44985198G|CANALS BOLAÑOS,<br>ALICIA - FERRALI|200273|Registrada|2020<br>18<br>451<br>22199||23,87||||23,87|
+|16/10/2020|MATERIALS B|RIGADA|30/09/2020|||||||||
+|F/2020/2767|B61917316|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|182975|Registrada|2020<br>11<br>326<br>22199||98,18||||98,18|
+|17/10/2020|MATERIALS B|OBILA|15/10/2020|||||||||
+|F/2020/2768<br>17/10/2020|B61917316<br>MATERIALS|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.|182976<br>15/10/2020|Registrada|2020<br>18<br>451<br>22199||26,93||||26,93|
+
+<!-- pàgina 111 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 12** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**- AP**|**LICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2769<br>17/10/2020|B61917316<br>MATERIALS P|CECOPI DROGUERIA<br>INDUSTRIAL, S.L.U.<br>OLICIA LOCAL|182977<br>15/10/2020|Registrada|2020<br>03<br>130<br>22199||17,94||||17,94|
+|F/2020/2770|B61515474|USIS GUIRAO, S.L.|F20 200941|Registrada|2020<br>03<br>130<br>22199||60,50||||60,50|
+|18/10/2020|MATERIAL PO|LICIA LOCAL|08/10/2020|||||||||
+|F/2020/2771|44188140B|PUIGBÓ MARTORELL,<br>ORIOL - ESTUDI DAW|104|Registrada|2020<br>10<br>337<br>22706||284,35||2020<br>20001<br>% Descuento:<br>Base Imponible:|35,25<br>235,00<br>15,00|284,35|
+|19/10/2020|DISSENY IMA<br>START JOVE|TGE CAMPANYA|19/10/2020|||||||||
+|F/2020/2772|B59581827|NEUMATICOS<br>POLINYA, S.L.|A20 A20/1697|Registrada|2020<br>18<br>451<br>21400||172,82||||172,82|
+|19/10/2020|MANTENIMEN<br>BRIGADA|T ITV CAMIO|31/07/2020|||||||||
+|F/2020/2773|B59581827|NEUMATICOS<br>POLINYA, S.L.|A20 A20/1699|Registrada|2020<br>18<br>451<br>21400||268,63||||268,63|
+|19/10/2020|MANTENIMEN|T VEHICLE BRIGADA|31/07/2020|||||||||
+|F/2020/2775|B59581827|NEUMATICOS<br>POLINYA, S.L.|A20 2285|Registrada|2020<br>03<br>130<br>22699||15,00||||15,00|
+|19/10/2020|ARREGLAR R|ODA POLICIA LOCAL|30/09/2020|||||||||
+|F/2020/2777|B59581827|NEUMATICOS<br>POLINYA, S.L.|A20 2286|Registrada|2020<br>18<br>451<br>21400||305,25||||305,25|
+|19/10/2020|MANTENIMEN|T VEHICLE BRIGADA|30/09/2020|||||||||
+|F/2020/2778|B59581827|NEUMATICOS<br>POLINYA, S.L.|A20 2287|Registrada|2020<br>04<br>150<br>21400||264,55||||264,55|
+|19/10/2020|MANTENIMEN<br>TERRITORI|T VEHICLE|30/09/2020|||||||||
+
+<!-- pàgina 112 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full:** 
+
+**13** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2779|G86361862|FUNDACIÓN<br>CIUDADANA CIVIO|2020/23|Registrada|2020<br>09<br>9232<br>22608|AD:220200011370|3.993,00||||3.993,00|
+|19/10/2020|MANT. PROG<br>PRESSUP.|RAMA INFORMATICO|19/10/2020|||||||||
+|F/2020/2781<br>19/10/2020|A25027145<br>15 ORDINAD|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.<br>ORS INTEL-CORE i5|20R1 000484<br>14/10/2020|Registrada|2020<br>02<br>920<br>62601|AD:220200008770|11.819,25||||11.819,25|
+|F/2020/2782|B59720987|PROSEÑAL, S.L.|2020 507|Registrada|2020<br>18<br>1530<br>22199|AD:220200012713|370,26||||370,26|
+|20/10/2020|MATERIALS|PLAQUES|16/10/2020|||||||||
+|F/2020/2784|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2020-07167|Registrada|2020<br>02<br>920<br>21500||96,64||||96,64|
+|20/10/2020|COPIES TER|RITORI|30/09/2020|||||||||
+|F/2020/2785|B63700884|EXCATRANS<br>MARTINEZ, SL|1031|Registrada|2020<br>18<br>1530<br>21000<br>2020<br>18<br>1530<br>21000|AD:220200008513<br>AD:220200012719|990,00<br>207,90||||1.197,90|
+|20/10/2020|REPARACIÓ<br>CIVIC|PARKING CENTRE|10/10/2020|||||||||
+|F/2020/2786|B17421819|HIPER ESCOLA<br>GIRONA, S.L.|3822|Registrada|2020<br>11<br>3231<br>22199||5,12||||5,12|
+|21/10/2020|MATERIALS|ESCOLES|15/10/2020|||||||||
+|F/2020/2787|B17421819|HIPER ESCOLA<br>GIRONA, S.L.|3823|Registrada|2020<br>11<br>3231<br>22199||491,59||||491,59|
+|21/10/2020|MATERIALS|ESCOLES|15/10/2020|||||||||
+
+<!-- pàgina 113 -->
+
+**30/11/2020** 
+
+
+**Número relació:** 
+
+**F/2020/26** 
+
+**Full: 14** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2788|B64146632|COOLTRA MOTOS, SL.|Emit- 11018207|Registrada|2020<br>03<br>130<br>64800<br>2020<br>03<br>130<br>35800|AD:220200012094<br>AD:220200012094|308,91<br>33,64||||672,76|
+||||||2020<br>02<br>920<br>22400|AD:220200012094|61,11|||||
+||||||2020<br>03<br>130<br>21400|AD:220200012094|269,10|||||
+|21/10/2020|ARRENDAME<br>MOTOS POLI<br>14-09-2020 a|NT FINANCER 2<br>CIA LOCAL De<br>13-10-2020|14/09/2020|||||||||
+|F/2020/2789<br>21/10/2020|B66386657<br>DEMOLICIÓ P<br>MAJOR 3-5-7|SEMMA SM Savall<br>2014 SL<br>ARCEL.LES PASATGE|Emit- 110<br>21/10/2020|Registrada|2020<br>05<br>151<br>22699<br>2019 / 3 / SUBSI / 1 / 1|AD:220200008652|35.999,92||||35.999,92|
+|F/2020/2791|45463901P|ÒDENA GIMÉNEZ,<br>XAVIER|ID 30|Registrada|2020<br>20<br>430<br>22608<br>2020 / 3 / PROMO / 1 / 1|AD:220200011075|300,00||2020<br>20001<br>% Descuento:<br>Base Imponible:|45,00<br>300,00<br>15,00|300,00|
+|21/10/2020|CURS ESTRA<br>OCTUBRE|TEGIA POSTCOVID|20/10/2020|||||||||
+|F/2020/2793<br>21/10/2020|B58715863<br>MATERIALS|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA|120003192<br>21/10/2020|Registrada|2020<br>18<br>451<br>22199||28,62||||28,62|
+|F/2020/2794<br>21/10/2020|B58715863<br>AOC:8945677<br>CERAMO 125<br>POLIFAN DRO<br>CARGOL ROS<br>10*130 / ARA|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>0 DISC DIAMANT<br>MM. EIX / DISC<br>NCO GAZ 115 G-80 /<br>CA LLIMA DIN 571|120003193<br>21/10/2020|Registrada|2020<br>18<br>451<br>22199||96,84||||96,84|
+|F/2020/2795<br>21/10/2020|A63232805<br>PROJECTE 18|RAJAPACK<br>|F20-030452<br>10/06/2020|Registrada|2020<br>10<br>337<br>22609|AD:220200011083|70,06||||70,06|
+
+<!-- pàgina 114 -->
+
+**30/11/2020** 
+
+**Número relació: F/2020/26** 
+
+
+**Full: 15** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2796|B08917023|CESVA<br>INSTRUMENTS, S.L.U.|2018814|Registrada|2020<br>04<br>150<br>62501|AD:220200008702|4.912,42||||4.912,42|
+|21/10/2020|SONOMETRE|CESVA SC420|21/10/2020|||||||||
+|F/2020/2797<br>21/10/2020|B62400262<br>CONNEXIÓ FI<br>LOCAL CREU|MANTENIMENT I<br>OPERACIONS<br>D'INFRASTRUCTURES<br>, S.L. (MODI)<br>BRA OPTICA EDIFICI<br>ROJA AMB AJUNT.|2020 375<br>16/10/2020|Registrada|2020<br>02<br>920<br>22203|AD:220200007898|1.028,10||||1.028,10|
+|F/2020/2798<br>21/10/2020|B62400262<br>REACK COMU<br>LOCAL ORGT|MANTENIMENT I<br>OPERACIONS<br>D'INFRASTRUCTURES<br>, S.L. (MODI)<br>NICACIONS ANTIC<br>|2020 376<br>16/10/2020|Registrada|2020<br>02<br>920<br>21600|AD:220200009739|460,21||||460,21|
+|F/2020/2799<br>21/10/2020|B63962831<br>AOC:8868315<br>VERDE DE 2.<br>200x55x5.00 M<br>HERCULES V<br>60x40 MM / B|HIERROS TOUS, SLU<br>7 MALLA HERCULES<br>50 x 2.00 M.<br>M / POSTE MALLA<br>ERDE DE 2.55 M.<br>O|2020-1302<br>02/10/2020|Registrada|2020<br>07<br>459<br>61000<br>2020 / 2 / MEDAM / 2 / 1|AD:220200008170|10.232,40||||10.232,40|
+|F/2020/2800<br>22/10/2020|P5800007F<br>SAD JUNY 20|CONSELL COMARCAL<br>DEL VALLES<br>OCCIDENTAL<br>20|UCIÓ núm.224 / 2020<br>08/10/2020|Registrada|2020<br>16<br>231<br>46500|AD:220200001731|9.040,16||||9.040,16|
+
+<!-- pàgina 115 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 16** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2801|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-88|Registrada|2020<br>06<br>920<br>22713|AD:220200001699|189,75||||899,27|
+||||||2020<br>06<br>231<br>22713|AD:220200001699|65,20|||||
+||||||2020<br>06<br>3231<br>22713|AD:220200001699|148,83|||||
+||||||2020<br>06<br>3230<br>22713|AD:220200001699|148,83|||||
+||||||2020<br>06<br>3230<br>22713|AD:220200001699|227,07|||||
+||||||2020<br>06<br>3321<br>22713|AD:220200001699|8,99|||||
+||||||2020<br>06<br>337<br>22713|AD:220200001699|14,84|||||
+||||||2020<br>06<br>333<br>22713|AD:220200001699|95,76|||||
+|22/10/2020|MANTENIME<br>MUNICIPALS|NT CLIMA EDIF.<br>OCTUBRE 2020|22/10/2020|||||||||
+|F/2020/2803|B64215031|ECOCLIMA VALLÈS,<br>SL|MT-90|Registrada|2020<br>18<br>333<br>21200||250,87||||250,87|
+|22/10/2020|MANTENIME<br>CIVIC OCTUB|NT EXTRA CENTRE<br>RE 2020|22/10/2020|||||||||
+|F/2020/2804|A25027145|SERVICIOS<br>MICROINFORMÁTICA<br>S.A.|20C1 034252|Registrada|2020<br>02<br>920<br>21900|AD:220200001736|558,52||||558,52|
+|22/10/2020|MANT. VIDEO<br>17/10 AL 16/1|CAMERES I NUVOL<br>1/20|19/10/2020|||||||||
+|F/2020/2805|44982082Q|ALARCÓN ANAYA,<br>RAFAEL -<br>CERRAJERIA ANAYA|2020-0052|Registrada|2020<br>18<br>920<br>21200<br>2020<br>18<br>920<br>21200|AD:220200010884<br>AD:220200012732|1.545,05<br>84,70||||1.629,75|
+|23/10/2020|SUBMINISTR<br>PERSIANES L|E I COL.LOC. MOTORS<br>OCAL INFORMATICS|13/10/2020|||||||||
+|F/2020/2806|77614973R|REIXACH PIÑAR, EVA|030920|Registrada|2020<br>15<br>311<br>22710||88,33||||88,33|
+|23/10/2020|VISITES GAT|S|17/09/2020|||||||||
+
+<!-- pàgina 116 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 17** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2807|77614973R|REIXACH PIÑAR, EVA|020920|Registrada|2020<br>15<br>311<br>22710||88,33||||88,33|
+|23/10/2020|VISITES GAT|S|14/09/2020|||||||||
+|F/2020/2808|77614973R|REIXACH PIÑAR, EVA|040920|Registrada|2020<br>15<br>311<br>22710||13,31||||13,31|
+|23/10/2020|ANIMALS||24/09/2020|||||||||
+|F/2020/2809|G63606370|EL GRUP DE POLINYA|2020 21|Registrada|2020<br>16<br>231<br>22709|AD:220200000791|4.410,67||||4.410,67|
+|23/10/2020|DINAMITZACI<br>OCTUBRE 20|Ó AULA DE TARDA<br>20|23/10/2020|||||||||
+|F/2020/2810|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,|02000147296|Registrada|2020<br>03<br>130<br>64800|AD:220200003761|433,05||||787,75|
+|||SA|||2020<br>03<br>130<br>21400|AD:220200003761|197,23|||||
+||||||2020<br>02<br>920<br>22400|AD:220200003761|157,47|||||
+|23/10/2020|ARRENDAME<br>VEHICLE POL|NT FINANCER<br>ICIAL MAIG 2020|01/05/2020|||||||||
+|F/2020/2811|A91001438|ALPHABET ESPANYA<br>FLEET MANAGEMENT,<br>SA|02000185465|Registrada|2020<br>03<br>130<br>64800<br>2020<br>03<br>130<br>21400|AD:220200003761<br>AD:220200003761|433,05<br>197,23||||787,75|
+||||||2020<br>02<br>920<br>22400|AD:220200003761|157,47|||||
+|23/10/2020|ARRENDAME<br>VEHICLE POL|NT FINANCER<br>ICIAL JUNY 2020|01/06/2020|||||||||
+|F/2020/2814|B59549071|CATALANA DE CLIMA I<br>C.LLONCH,S.L.|182010031|Registrada|2020<br>18<br>3231<br>21200||45,21||||45,21|
+|26/10/2020|REPARACIO|ESCOLA|05/10/2020|||||||||
+|F/2020/2815|B64780448|MANTENIMIENTOS<br>INTEGRALES 311, SL|20 2019|Registrada|2020<br>18<br>171<br>21000||429,55||||429,55|
+|26/10/2020|MANT. ZONE<br>SENTMENAT|S VERDES AV.<br>OCTUBRE 2020|26/10/2020|||||||||
+
+<!-- pàgina 117 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full:** 
+
+**18** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2818<br>26/10/2020|S5800004C<br>PUBLICACIÓ<br>20.293.066 - C|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>ANUNCI TAXAl<br>AP D'OCUPACIO|A/20200009033<br>26/10/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+|F/2020/2819|B61098638|INTEGRACION<br>SOCIAL DE<br>MINUSVALIDOS, SL|200616|Registrada|2020<br>18<br>342<br>21200<br>2020<br>18<br>342<br>21200|AD:220200005780<br>AD:220200012765|1.221,13<br>540,63||||1.761,76|
+|27/10/2020|SERVEI DE N<br>TURÓ DE DIL<br>DE 6H A 10H|ETEJA  PISTA DEL<br>LUNS A DISSABTES<br>/ MES DDE SETEMBRE|30/09/2020|||||||||
+|F/2020/2822|B61098638|INTEGRACION<br>SOCIAL DE<br>MINUSVALIDOS, SL|200619|Registrada|2020<br>06<br>342<br>22707<br>2020<br>13<br>342<br>22707||1.438,03<br>794,93||||2.232,96|
+|27/10/2020|SERVEI CON<br>FUTBOL SET|D.I MANT. CAMP<br>EMBRE 2020|30/09/2020|||||||||
+|F/2020/2823|B65392615|7 D'AVENTURA S.L.|2020/ E24|Registrada|2020<br>10<br>337<br>22707|AD:220200000031|2.071,74||||2.071,74|
+|27/10/2020|SERVEI PIJ .|OCTUBRE  2020.|27/10/2020|||||||||
+|F/2020/2824|U66332040|RICOH, SISTEMAS<br>UTE|19892|Registrada|2020<br>11<br>3231<br>64800|AD:220200003766|73,41||||76,12|
+||||||2020<br>11<br>3231<br>35800|AD:220200003766|2,71|||||
+|27/10/2020|ARRENDAME<br>ESCOLA GIN<br>30/09/2020|NT FOTOCOPIADORA<br>ESTA  01/09/2020|26/10/2020|||||||||
+|F/2020/2827|U66332040|RICOH, SISTEMAS<br>UTE|19901|Registrada|2020<br>02<br>920<br>64800<br>2020<br>02<br>920<br>35800|AD:220200003769<br>AD:220200003769|127,26<br>4,70||||131,96|
+|27/10/2020|ARREND. FIN<br>RECEPCIO 0|ANCER FOTOCOP.<br>1/09/2020 30/09/2020|26/10/2020|||||||||
+
+<!-- pàgina 118 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 19** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2830|B61402855|EQUIPS D'OFICINA<br>SALVANS, S.L.|2020-07166|Registrada|2020<br>02<br>920<br>21500||8,46||||8,46|
+|27/10/2020|COPIES  REC|EPCIÓ|30/09/2020|||||||||
+|F/2020/2832|A48265169|BANCO BILBAO<br>VIZCAYA<br>ARGENTARIA,S.A.|200992A00457930|Registrada|2020<br>02<br>920<br>64800<br>2020<br>02<br>920<br>35800|AD:220200003738<br>AD:220200003738|477,02<br>43,47||||520,49|
+|28/10/2020|ARRENDAME<br>VTO. DE FEC|NT FINANCER 19 PC'S<br>HA 27-10-2020|27/10/2020|||||||||
+|F/2020/2833|A82018474|TELEFONICA DE<br>ESPAÑA|60-J098-011333|Registrada|2020<br>10<br>337<br>22200||4,32||||4,32|
+|28/10/2020|CONSUM DA<br>SETEMBRE 2|DES CASAL JOVES<br>020|28/10/2020|||||||||
+|F/2020/2836<br>28/10/2020|P5890049I<br>VENDA T-CA|AUTORITAT DELS<br>TRANSPORT<br>METROPOLITÀ<br>SUAL 2 ZONES.|EU102010028<br>27/10/2020|Registrada|2020<br>10<br>337<br>22609|AD:220200011081|2.105,60||||2.105,60|
+|F/2020/2837|46407018X|COLOME OLIVE,<br>FIDEL|8|Registrada|2020<br>11<br>326<br>22700|AD:220200010209|2.070,00||2020<br>20001<br>% Descuento:<br>Base Imponible:|310,50<br>2.070,00<br>15,00|2.070,00|
+|28/10/2020|CLASSES PR<br>BOBILA|ACTIQUES 3er ESO|28/10/2020|||||||||
+|F/2020/2838|B62826946|RASDAL DXT, SL|364|Registrada|2020<br>13<br>342<br>22199|AD:220200010885|540,29||||540,29|
+|28/10/2020|JOCS XARXE|S FUTBOL SALA|27/10/2020|||||||||
+|F/2020/2839|B64263494|ANTENES I SERVEIS<br>BARCELONA, SL|20001119|Registrada|2020<br>18<br>3230<br>21300<br>2020<br>18<br>3230<br>21300|AD:220200010889<br>AD:220200012769|1.848,70<br>121,00||||1.969,70|
+|28/10/2020|VIDEOPORTE|R ESCOLA POLINYA|28/10/2020|||||||||
+
+<!-- pàgina 119 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 20** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2840|B64263494|ANTENES I SERVEIS<br>BARCELONA, SL|20001118|Registrada|2020<br>18<br>3230<br>21300|AD:220200010782|501,29||||501,29|
+|28/10/2020|SUBSTITUCI<br>PERE CALDE|O CAMARA ESCOLA<br>RS|28/10/2020|||||||||
+|F/2020/2841|A28017895|EL CORTE INGLES|0095583747|Registrada|2020<br>17<br>242<br>22199||198,00||||198,00|
+|29/10/2020|APPLE PENC|IL|28/10/2020|||||||||
+|F/2020/2843|B64161250|PUNT INFORMÀTIC I<br>CREATIU, SL|G- 3080|Registrada|2020<br>02<br>920<br>22002||181,50||||181,50|
+|29/10/2020|MATERIAL IN|FORMATIC|28/10/2020|||||||||
+|F/2020/2844|46704798D|PASAN LLOP,<br>EDUARDO|1 2000114|Registrada|2020<br>18<br>342<br>21300|AD:220200008705|1.494,35||||1.494,35|
+|29/10/2020|ADEQUACIÓ<br>LES PISCINE|REFRIGERACIO BAR<br>S|28/10/2020|||||||||
+|F/2020/2845<br>29/10/2020|A58295858<br>LLIBRES PRO|AFERS DE<br>COMUNICACIÓ<br>VISUAL, SA<br>JECTE 18|20700139<br>27/10/2020|Registrada|2020<br>10<br>337<br>22609|AD:220200011079|442,03||||442,03|
+|F/2020/2847<br>29/10/2020|B63768550<br>3.000 BOSSE|HAPPYLUDIC<br>PLAYGROUND AND<br>URBAN EQUIPMENT,<br>S.L.<br>S|20201327<br>28/10/2020|Registrada|2020<br>18<br>1530<br>22199||121,00||||121,00|
+|F/2020/2850<br>30/10/2020|B58715863<br>MATERIALS B|SUBMINISTRES<br>ROVIRA,SL<br>-FERRETERIA ROVIRA<br>RIGADA|120003201<br>29/10/2020|Registrada|2020<br>18<br>451<br>22199||58,54||||58,54|
+
+<!-- pàgina 120 -->
+
+**30/11/2020** 
+
+
+**Número relació:** 
+
+**F/2020/26** 
+
+**Full: 21** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2852<br>30/10/2020|Q2866023A<br>CURS INTER<br>FINANCER|COSITAL (<br>SECRETARIOS,<br>INTERVENTORES Y<br>TESOREROS<br>ADM.LOCAL<br>CONSEJO GRAL.<br>VENCIO CONTROL|ON 202693<br>29/10/2020|Registrada|2020<br>02<br>221<br>16200||120,00||||120,00|
+|F/2020/2853|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2020000071|Registrada|2020<br>17<br>242<br>22707||32,67||||32,67|
+|30/10/2020|CARTELLS C<br>PROVES D'A<br>FORMATIUS|URS DE PREPARACIÓ<br>CCÉS A CICLES<br>DE GRA|29/10/2020|||||||||
+|F/2020/2855|33887778S|ORTEGA ROBLES,<br>FRANCESC  XAVIER|2020000073|Registrada|2020<br>21<br>337<br>22602|AD:220200012625|943,22||||943,22|
+|30/10/2020|REPARTIMEN<br>GRAN-NURIA|T CARTES  (GENT<br>EXPOSITO GIL)|29/10/2020|||||||||
+|F/2020/2856|52585892A|MARTIN LLAMAS,<br>MARIA JESUS|12|Registrada|2020<br>16<br>231<br>20200|AD:220200006762|550,00||||550,00|
+|30/10/2020|LLOGUER PIS<br>2020|SOCIAL NOVEMBRE|29/10/2020|||||||||
+|F/2020/2857<br>30/10/2020|B59878827<br>SERVEI VIGIL<br>GAVARRA OC|CONGOST -<br>VIGILANCIA Y<br>SEGURIDAD, SL<br>ANCIA  CAN<br>TUBRE 2020|VV/VV01 112303<br>30/10/2020|Registrada|2020<br>20<br>430<br>22701||229,90||||229,90|
+
+<!-- pàgina 121 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 22** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2859|A80907397|VODAFONE ESPAÑA,<br>SAU|5900169409|Registrada|2020<br>02<br>920<br>22200||457,99||||1.461,81|
+||||||2020<br>03<br>130<br>22200||144,61|||||
+||||||2020<br>04<br>150<br>22200||25,69|||||
+||||||2020<br>20<br>430<br>22200||71,85|||||
+||||||2020<br>18<br>451<br>22200||75,02|||||
+||||||2020<br>04<br>150<br>22200||25,52|||||
+||||||2020<br>12<br>9290<br>22200||258,12|||||
+||||||2020<br>02<br>920<br>22200||141,67|||||
+||||||2020<br>07<br>170<br>22200||108,22|||||
+||||||2020<br>12<br>9290<br>22200||115,61|||||
+||||||2020<br>12<br>9293<br>22200||10,89|||||
+||||||2020<br>13<br>342<br>22200||15,73|||||
+||||||2020<br>18<br>451<br>22200||10,89|||||
+|30/10/2020|CONSUM MO|BILS SETEMBRE 2020|01/09/2020|||||||||
+|F/2020/2860|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>SA|20FA205456|Registrada|2020<br>15<br>311<br>22709|AD:220200001730|778,86||||778,86|
+|30/10/2020|ALCANTARIL<br>DESRARTITZ|LAT - DESINSECTACIO,<br>ACIO OCTUBRE 2020|30/10/2020|||||||||
+|F/2020/2861|A82850611|ANTICIMEX 3D<br>SANIDAD AMBIENTAL,<br>|20FA205459|Registrada|2020<br>15<br>311<br>22709|AD:220200001730|29,09|4,65|||33,74|
+|||SA||||||||||
+|30/10/2020|DESINSECTA<br>CAN GAVARR|CIO, DESRATITZACIO<br>A OCTUBRE 2020|30/10/2020|||||||||
+
+<!-- pàgina 122 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full:** 
+
+**23** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**<br>|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2871<br>02/11/2020|E64745896<br>LLOGUER PI<br>2020|MARSAL SOLER<br>ANGEL I CIA, CB<br>S SOCIAL NOVEMBRE|Emit- 11 350<br>01/11/2020|Registrada|2020<br>16<br>231<br>20200|AD:220200006764|550,00||||550,00|
+|F/2020/2872<br>02/11/2020|A39016464<br>AMPLIACIÓ B<br>ALBERTI OCT|SERVICIOS SEMAT,<br>S.A.<br>ATERIA RAFAEL<br>UBRE 2020|D 2020/D/85<br>31/10/2020|Registrada|2020<br>06<br>1621<br>22700||107,21||||107,21|
+|F/2020/2876|A39016464|SERVICIOS SEMAT,<br>S.A.|D 2020/D/89|Registrada|2020<br>06<br>1621<br>22700||52,61||||52,61|
+|02/11/2020|RETIRADA T|ONERS|31/10/2020|||||||||
+|F/2020/2899|B08338436|JOMAG, SL|0011-2020|Registrada|2020<br>18<br>451<br>20200|AD:220200011313|1.610,44||||1.610,44|
+|02/11/2020|LLOGUER NA<br>NOVEMBRE 2|U BRIGADA<br>020|01/11/2020|||||||||
+|F/2020/2904|43511359M|SANCHIZ BOSCH,<br>JAVIER|63/2020|Registrada|2020<br>20<br>430<br>22608<br>2020 / 3 / PROMO / 1 / 1||338,80||2020<br>20001<br>% Descuento:<br>Base Imponible:|19,60<br>280,00<br>7,00|338,80|
+|03/11/2020|CONFERENC<br>COTITZACIO|IA ONLINE<br>AUTONOMS|03/11/2020|||||||||
+|F/2020/2991<br>11/11/2020|Q0866007H<br>JORNADA ON<br>CONTRACTA<br>RECONEIX.E|COL·LEGI DE<br>SECRETARIS,<br>INTERVENTORS I<br>TRESORERS DE<br>L'ADM. LOCAL DE<br>BARCELONA<br>LINE ANALISIS<br>CIO I<br>XTRAJUDICIAL|200315<br>11/11/2020|Registrada|2020<br>02<br>221<br>16200||160,00||||160,00|
+|F/2020/2995<br>11/11/2020|S5800004C<br>PUBLICACIO|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>TAXA 20.308.083 -|A/20200009733<br>10/11/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+
+<!-- pàgina 123 -->
+
+**30/11/2020** 
+
+
+**Número relació: F/2020/26** 
+
+**Full: 24** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+||||||**-  **|**APLICACIÓ-**||**IVA**|**- DESCOMPTES**|**-**||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|**Núm. Entrada**<br>**Data registre**|**Cognoms i no**<br>**Text explicatiu**|**m o raó social**|**Núm. doc.**<br>**Data doc.**|**Situació**<br>**Grup Factura**|**Any**<br>**Org. Prog.**<br>**Econ.**<br>**Projecte**|**RC,A,D**|**Euros**<br>**Imports**|**deduïble**<br>**Euros**|**Conceptes descompte**|**Imports**<br>**Euros**|**Import fac.**<br>**Euros**|
+|F/2020/2996<br>11/11/2020|S5800004C<br>PUBLICACIO<br>FITXA CAP O|ENTITAT AUTONOMA<br>DEL DIARI OFICIAL I<br>PUBL. DE LA<br>GENERALITAT<br>TAXA 20.308.086 -<br>CUPACIO|A/20200009734<br>10/11/2020|Registrada|2020<br>02<br>920<br>22603||218,40||2020<br>40004|218,40|218,40|
+|F/2020/3109|P5800014B|CONSORCI DEFENSA<br>CONCA DEL BESOS|93RD9-1964W-MI1LD|Registrada|2020<br>07<br>942<br>46700||101,75||||101,75|
+|20/10/2020|QUOTA 2020||01/10/2020|||||||||
+|F/2020/3124<br>25/11/2020|46328600E<br>REFORMAS D<br>CARRER CAD|SORIA JIMENEZ,<br>ANGEL (<br>CONSTRUCCIONS<br>SORIA )<br>HABITATGE SOCIAL<br>I Nº 8  2º 2ª|A 21<br>10/11/2020|Registrada|2020<br>04<br>1521<br>68201<br>2018 / 2 / URBAN / 2 / 1|AD:220200008659|28.106,12||||28.106,12|
+|F/2020/2195|B43133750|COVAN OBRES<br>PÚBLIQUES, SL|3 i LIQUIDACIO|Estado Inicial|2020<br>05<br>171<br>61000<br>2018 / 2 / PARCS / 1 / 1<br>2020<br>05<br>171<br>61000<br>2018 / 2 / PARCS / 1 / 1|AD:220190011601<br>AD:220200012746|2.770,23<br>33.671,33||2020<br>40003|36.441,56|36.441,56|
+|12/08/2020|CERTIFICACI<br>RENOVACIÓ<br>INFANTIL RA<br>CASANOVA|O Nº. 3 I LIQUIDACIÓ<br>PAVIMENT PARC<br>MBLA RAFAEL|11/08/2020|||||||||
+||||||**Totals . . . . . . . .**||225.679,21|173,5|8|40.525,69|225.852,79|
+
+
+POLINYA , 30 de  Novembre de 2020
+
+<!-- pàgina 124 -->
+
+**30/11/2020 Número relació: F/2020/26 Full: 25** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+## **RESUMEN DE LA APLICACIÓN** 
+
+||**Ap**|**licación**||**Descripción**|**Nº Facturas**|**Importe Total**|
+|---|---|---|---|---|---|---|
+|2020|02|221|16200|FORMACIO I PERFECCIONAMENT PERSONAL|2|280,00|
+|2020|02|920|21500|MANTENIMENT MOBILIARI I ESTRIS|2|105,10|
+|2020|02|920|21600|MANTENIMENT EQUIPS INFORMÀTICS|1|460,21|
+|2020|02|920|21900|MANTENIMENT PROGRAMES INFORMÀTICS|1|558,52|
+|2020|02|920|22002|MATERIAL INFORMÀTIC NO INVENTARIABLE|1|181,50|
+|2020|02|920|22200|SERVEIS DE TELECOMUNICACIONS|1|599,66|
+|2020|02|920|22203|INFORMATIQUES|1|1.028,10|
+|2020|02|920|22400|PRIMES ASSEGURANCES|4|377,04|
+|2020|02|920|22602|PUBLICITAT I PROPAGANDA|2|30,25|
+|2020|02|920|22603|PUBLICACIÓ DIARIS OFICIALS|3|655,20|
+|2020|02|920|22706|TREBALLS TECNICS REALITZATS ALTRES EMPRESES|1|665,50|
+|2020|02|920|35800|INTERESSOS ARRENDAMENTS FINANCERS|2|48,17|
+|2020|02|920|62601|EQUIPS PER A PROCESSOS D'INFORMACIO|1|11.819,25|
+|2020|02|920|64800|QUOTES ARRENDAMENTS FINANCERS|2|604,28|
+|2020|03|130|20400|LLOGUER DE MATERIAL DE TRANSPORT|1|677,60|
+|2020|03|130|21400|MANTENIMENT VEHICLES|3|663,56|
+|2020|03|130|21500|MANTENIMENT MOBILIARI I ESTRIS|2|11,98|
+|2020|03|130|22103|SUBMINISTRAMENT  COMBUSTIBLE|1|320,25|
+|2020|03|130|22199|ALTRES SUBMINISTRAMENTS|4|317,95|
+|2020|03|130|22200|SERVEIS DE TELECOMUNICACIONS|1|144,61|
+|2020|03|130|22699|DESPESES DIVERSES|1|15,00|
+|2020|03|130|35800|INTERESSOS ARRENDAMENTS FINANCERS|2|41,57|
+|2020|03|130|64800|QUOTES ARRENDAMENT FINANCER VEHICLES I EQUIPS DE TRANSMISSIÓ|4|1.286,61|
+|2020|04|150|21400|MANTENIMENT VEHICLES|1|264,55|
+|2020|04|150|22103|SUBMINISTRAMENT COMBUSTIBLE|1|63,39|
+|2020|04|150|22200|SERVEIS DE TELECOMUNICACIONS|1|51,21|
+|2020|04|150|62501|MOBILIARI I ESTRIS|1|4.912,42|
+|2020|04|1521|68201|HABITATGE|1|28.106,12|
+|2020|05|151|22699|ALTRES DESPESES DIVERSES|1|35.999,92|
+|2020|05|171|61000|INVERSIONS PARCS|1|36.441,56|
+|2020|06|1621|22700|RECOLLIDA DE RESIDUS|2|159,82|
+|2020|06|1623|22700|TRACTAMENT DE RESIDUS|2|739,13|
+|2020|06|231|22713|CLIMATITZACIÓ DEPENDÈNCIES SERVEIS SOCIALS|1|65,20|
+|2020|06|3230|22713|CLIMATITZACIÓ ESCOLES PÚBLIQUES||375,90|
+
+<!-- pàgina 125 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full:** 
+
+**26** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+## 2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020 
+
+|2020|06|3231|22713|CLIMATITZACIÓ ESCOLES BRESSOL MUNICIPALS||148,83|
+|---|---|---|---|---|---|---|
+|2020|06|3321|22713|CLIMATITZACIÓ BIBLIOTECA||8,99|
+|2020|06|333|22713|CLIMATITZACIÓ EQUIPAMENTS CULTURA||95,76|
+|2020|06|337|22713|CLIMATITZACIÓ CASAL DE JOVES||14,84|
+|2020|06|342|22707|MANTENIMENT ZONA ESPORTIVA|1|1.438,03|
+|2020|06|920|22713|CLIMATITZACIÓ EDIFICIS MUNICIPALS|1|189,75|
+|2020|07|170|22200|SERVEIS DE TELECOMUNICACIONS|1|108,22|
+|2020|07|459|61000|INVERSIONS EN TERRENYS|1|10.232,40|
+|2020|07|942|46700|A CONSORCIS|1|101,75|
+|2020|08|338|22612|ALTRES FESTES POPULARS|1|265,73|
+|2020|09|9232|22608|MANTENIMENT PÀGINA WEB I IMATGE CORPORATIVA|1|3.993,00|
+|2020|10|337|22200|SERVEIS DE TELECOMUNICACIONS|1|4,32|
+|2020|10|337|22609|ACTIVITATS INFANTILS I JUVENILS|3|2.617,69|
+|2020|10|337|22706|ESTUDI I DISSENY PLA LOCAL DE JOVENTUT|1|284,35|
+|2020|10|337|22707|PUNT D'INFORMACIÓ JUVENIL|1|2.071,74|
+|2020|11|3231|22199|ALTRES SUBMINISTRAMENTS|2|496,71|
+|2020|11|3231|35800|INTERESSOS PER OPERACIONS D'ARRENDAMENTS|1|2,71|
+|2020|11|3231|64800|QUOTES ARRENDAMENT FINANCER FOTOCOPIADORA||73,41|
+|2020|11|326|22199|ALTRES SUBMINISTRAMENTS|1|98,18|
+|2020|11|326|22700|TREBALLS REALITZATS PER ALT. EMPRES.(DINAMITZACIÓ C.ESCOLAR)|1|2.070,00|
+|2020|12|9290|22200|SERVEIS DE TELECOMUNICACIONS|1|373,73|
+|2020|12|9293|22200|SERVEIS DE TELECOMUNICACIONS||10,89|
+|2020|13|342|22199|ALTRES SUBMINISTRAMENTS|1|540,29|
+|2020|13|342|22200|SERVEIS DE TELECOMUNICACIONS|1|15,73|
+|2020|13|342|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|1|794,93|
+|2020|15|311|22709|ACTUACIONS SALUT I CONSUM|2|807,95|
+|2020|15|311|22710|ACTUACIONS BENESTAR ANIMAL|3|189,97|
+|2020|16|231|20200|LLOGUER EDIFICIS I ALTRES CONSTRUCCIONS|2|1.100,00|
+|2020|16|231|22709|AULA DE TARDA|1|4.410,67|
+|2020|16|231|46500|TRANSFERENCIES A COMARQUES (AT.DOMICILIÀRIA I EAIA)|1|9.040,16|
+|2020|17|242|22199|ALTRES SUBMINISTRAMENTS|1|198,00|
+|2020|17|242|22707|FORMACIÓ|1|32,67|
+|2020|18|1530|21000|ACTUACIONS EN VIES PÚBLIQUES|1|1.197,90|
+|2020|18|1530|22199|ALTRES SUBMINISTRAMENTS|2|491,26|
+|2020|18|165|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA ENLLUMENAT PÚBLIC|19|5.769,89|
+|2020|18|171|21000|MANTENIMENT PARCS INFANTILS|1|429,55|
+|2020|18|231|21200|MANTENIMENT DEPENDÈNCIES SERVEIS SOCIALS|1|449,77|
+|2020|18|3230|21200|MANTENIMENT ESCOLES PÚBLIQUES|1|869,39|
+|2020|18|3230|21300|REPARAC., MANTENIM. I CONSERVACIÓ MAQUIIN., INSTAL· I UTILL.|2|2.470,99|
+
+<!-- pàgina 126 -->
+
+**30/11/2020** 
+
+**Número relació:** 
+
+
+**F/2020/26** 
+
+**Full: 27** 
+
+# **RELACIÓ COMPTABLE DE FACTURES** 
+
+|||||2º DECRET D'APROVACIO DE FACTURES DE NOVEMBRE 2020<br>|||
+|---|---|---|---|---|---|---|
+|2020|18|3230|22100|SUB. ENERGIA ELÈCTRICA ESCOLES PÚBLIQUES|3|2.000,61|
+|2020|18|3230|22102|SUB. GAS ESCOLES PÚBLIQUES|2|2.175,74|
+|2020|18|3231|21200|MANTENIMENT ESCOLES BRESSOL MUNICIPALS|1|45,21|
+|2020|18|3231|22100|SUB. ENERGIA ELÈCTRICA ESCOLES BRESSOL MUNICIPALS<br>|1|932,75|
+|2020|18|3321|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA BIBLIOTECA|1|249,54|
+|2020|18|333|21200|MANTENIMENT EQUIPAMENTS CULTURALS|3|853,71|
+|2020|18|333|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EQUIPAMENTS CULTURALS|1|247,18|
+|2020|18|333|22102|SUBMINISTRAMENT GAS EQUIPAMENTS CULTURALS|1|237,78|
+|2020|18|337|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA CASAL DE JOVES|1|346,92|
+|2020|18|342|21200|MANTENIMENT EQUIPAMENTS ESPORTIUS|2|2.212,41|
+|2020|18|342|21300|MANTENIMENT MAQUINÀRIA, INSTAL.LACIONS I UTILLATGE|1|1.494,35|
+|2020|18|342|22100|ENERGIA ELECTRICA|7|5.062,83|
+|2020|18|342|22102|SUBMINISTRAMENT GAS EQUIPAMENTS ESPORTIUS|1|270,74|
+|2020|18|430|21200|MANTENIMENT CAN GAVARRA|1|13.264,36|
+|2020|18|430|22100|SUBMINISTRAMENT ELÈCTRIC CAN GAVARRA|1|804,42|
+|2020|18|451|20200|LLOGUER D'EDIFICIS I ALTRES CONSTRUCCIONS|1|1.610,44|
+|2020|18|451|21400|MANTENIMENT VEHICLES|5|1.425,31|
+|2020|18|451|22100|SUBMINISTRAMENT ELECTRIC MAGATZEM BRIGADA|1|183,68|
+|2020|18|451|22103|SUBMINISTRAMENT COMBUSTIBLE|1|246,35|
+|2020|18|451|22104|SUBMINISTRAMENT VESTUARI|1|96,80|
+|2020|18|451|22199|ALTRES SUBMINISTRAMENTS -MATERIAL BRIGADA-|20|1.452,85|
+|2020|18|451|22200|SERVEIS DE TELECOMUNICACIONS|1|85,91|
+|2020|18|920|21200|MANTENIMENT EDIFICI AJUNTAMENT I ALTRES|1|1.629,75|
+|2020|18|920|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI AJUNTAMENT I ALTRE|1|2.072,15|
+|2020|18|9290|22100|SUBMIN.ENERGIA ELÈCTRICA LOCAL SERVEIS A LES PERSONES|1|233,07|
+|2020|18|9293|21200|MANTENIMENT EDIFICI "EL ROURE"|2|993,38|
+|2020|18|9293|22100|SUBMINISTRAMENT ENERGIA ELÈCTRICA EDIFICI "EL ROURE"|1|1.939,84|
+|2020|18|9293|22102|SUBMINISTRAMENT GAS "EL ROURE"|1|46,08|
+|2020|20|430|22200|SERVEIS DE TELECOMUNICACIONS|1|71,85|
+|2020|20|430|22608|ALTRES DESPESES PROMOCIÓ ECONÒMICA|2|638,80|
+|2020|20|430|22701|SEGURETAT|1|229,90|
+|2020|21|337|22602|PUBLICITAT I PROPAGANDA|1|943,22|
+
+
+POLINYA , 30 de  Novembre de 2020
+

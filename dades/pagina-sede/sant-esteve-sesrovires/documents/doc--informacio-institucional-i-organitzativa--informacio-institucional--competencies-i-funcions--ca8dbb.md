@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "4-ProjExec_FV_Roureda_Publicació"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/b7527735-7d7b-4e7f-a15e-a6fd3e7423bb"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpGDvdWc_G1_sOgZd9lk90ri4WvpS5I5pz523etAcbzN8M0zW4LGgjqD72Dx8d9lh2xBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo8xTClWOAE0v7ojlXvhn_Zfz7_UTF9txYmk0JCDjAQvVQzsPQEpIxRHhhEnRwvbFGxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 235
 paraules: 82460
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Nomenament membres Consell d&#039;Administració Societat Unipersonal de responsabilitat limitada &quot;Serveis Municipals de Sant Esteve Sesrovires, SL&quot;"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/43fcfbed-dc4c-46b1-a0c7-91b73c0ecbf8"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtIwmpH01Vxb3pb4kdlXL-EyInhS4R9uJ1lWWh8PBcJZ_E4_qMttZvJsaHoL2eDs2mxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn5RxWHy3A-2-Ad06beTD6KurQ50n2x9gyL7mJGXaOtyfBKvb1TeIbZhexPU7UglLmxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 633
 extraccio: "text-natiu"

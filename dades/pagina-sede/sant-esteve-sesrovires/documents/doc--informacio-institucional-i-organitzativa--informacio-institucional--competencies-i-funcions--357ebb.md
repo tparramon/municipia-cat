@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Creacio Junta Local de Seguretat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/da3137bb-4afb-438e-bd29-284ebce8b7ac"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrKh85hB_uZObWd2rTzXOQ8p59Tcpc3Eol4f2qW4nZJtetS6zj4NO7kI8383r6W-RWxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr5QeT_c7EcueOSpjA6nKQ4A2R0Pn0slOGx3i4LfwHNdC3VcKbQPETXwlwYlOXdsg2xBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 1088
 extraccio: "text-natiu"

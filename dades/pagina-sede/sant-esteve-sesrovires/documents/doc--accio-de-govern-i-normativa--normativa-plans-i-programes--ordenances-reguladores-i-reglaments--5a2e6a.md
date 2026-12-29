@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "ORDENANÇA MUNICIPAL REGULADORA D&#039;ACTIVITATS I INSTAL·LACIONS DE RADIOCOMUNICACIÓ"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/4926c41f-d751-4340-883c-5d5cf8ba8878"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhNVkbFhx6NgE4siqDjXJpWXG7BToBd70GFNfzizI1IRKAfJLoLYg-IPG8kmQoO7BGxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm6zJD8l1gRUmxaV1XgUuWCk2UjQFpyieIpOvdQef8pPHANDrt2OyKbJZO2W_XBioWxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 39
 paraules: 15532
 extraccio: "ocr"

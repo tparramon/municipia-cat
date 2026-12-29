@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Ple 20.12.2023E"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c3e20cf0-9a38-4046-870e-2b1a1f64d4fb"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJg0fTn367-GzTMNaXABVVC4Cvb3RONBAxQtx0Gr_6dC5sTvLFA0xtnwc2ENkB-UlcGxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpEcNazXS7u-4RDrFG4FYYiEC8XqzRe5ps-7DZxvsdJXDwCs87ogi_XmueeV1V8BDmxBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 550
 extraccio: "text-natiu"

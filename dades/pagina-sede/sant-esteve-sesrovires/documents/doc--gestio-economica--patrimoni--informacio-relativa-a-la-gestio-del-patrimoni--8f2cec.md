@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "VEHICLE 4019 GNT"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/5a5e0793-efc2-4eeb-a1cf-a58785c8d78c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJs0E0zO2jfctx1SJhjbgemY8nrO5EQRpqUn_Umjzz9FevRrV3ZEQk9-uCF7zhzb662xBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtfXt8dV4GblqJOctxWZ7P23cIVNPBRN3ohAasQHKjwi_G2xwMM9j8lqoM51lRCCi2xBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 480
 extraccio: "ocr"

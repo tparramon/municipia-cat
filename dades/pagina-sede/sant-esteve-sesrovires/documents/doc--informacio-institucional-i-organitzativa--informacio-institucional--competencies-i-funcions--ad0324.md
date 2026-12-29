@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord (Autorització compatibilitat - Sra. Roser Brosed Yuste)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1652aae2-37d1-4d3c-8c49-0229c78a6c28"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn1sJmIpGLxlxE5pSsXCZJ1JqwDHNiGtnweAl2iToaC8TEG_irGWLCtS-oFpChG5W2xBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo6j8lhZEFgCARntuVXGT9y8z0iVZuHuwKnqpTNnO84xH2zBTr8MUAlW7mbpkY4Pa2xBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 739
 extraccio: "text-natiu"

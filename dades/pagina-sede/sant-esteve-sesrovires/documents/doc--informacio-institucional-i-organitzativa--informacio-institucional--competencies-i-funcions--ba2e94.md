@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Aprovació fixació sessions ordinàries del Ple actuant en funcions de Junta General de la Societat Unipersonal de Responsabilitat Limitada &quot;Serveis Municipals de Sant Esteve Sesrovires, SL&quot;"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/31e9c077-61cc-4cdb-b091-abde8146bd4f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhDu2h8GHe4gmjaYPn19uSRfzYkUQ811xDTqKVbJjMEZHG9k7JfnxG1kgOY0OR_6XmxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoSReWLzVKslwEtASM0T6J5oFh_HaIGEhcYducmnT7-MQjn4nLAkrox6OHG0YMQUMGxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 680
 extraccio: "text-natiu"

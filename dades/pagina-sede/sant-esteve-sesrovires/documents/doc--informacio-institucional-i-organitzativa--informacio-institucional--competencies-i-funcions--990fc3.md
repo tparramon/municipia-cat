@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord (Autorització compatibilitat - Sra. Lorena Cuesta Pozo)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/4d59a133-ceb0-41a6-95da-7a5c5bf9809a"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuODz3Z1rhnW1EYMAHpv8ZPDzPU5KbsxJX0TRkSH7uNe8-sLXHva94A3k9MeA5GhTmxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtqJDHI-Xbc8_gOldZYfjKsQYPYqfUuyvcwdtfUsZR-JlBys8WNeqotIksyC6MViaGxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 725
 extraccio: "text-natiu"

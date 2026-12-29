@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte de subministrament i instal·lació de lluminàries tipus LED per substituir les existents al Pavelló poliesportiu municipal de Sant Esteve Sesrovires"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/7644fc6b-6878-4dde-a74c-7138fd1d643c"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJr_C8vRqYy95Vi_y3yhd13X2Rbg8ezFth_xPBtGFB6TC7NBXcMs2ki_Ya1KVJi-HgGxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJizHFuqRbHEAGQZuQxIlVAa3NxNcNCiTJ3-UhjukcjwPe_8KWfQvmRbI-siERDLm-2xBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 2282
 extraccio: "text-natiu"

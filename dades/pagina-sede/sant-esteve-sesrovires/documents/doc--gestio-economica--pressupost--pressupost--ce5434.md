@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "EDICTE PERIODE MITJA DE PAGAMENT 4t TRIMESTRE 2020 14"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/7ea0b34c-4664-4fc5-9493-207c7bb3f413"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuBfoQiNyADUEMC3HgoqZ4P1Ijz-xG7DW4ZksgH7OADlsT0g0-ANI6p-nInpOkUYU2xBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrdf9n73C1yuqLNMxIoPiZbNvxTqt3O8gyaFzYlnHbmDSJ1PKnm-M-tBS-LX1spN5WxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 121
 extraccio: "text-natiu"

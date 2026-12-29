@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte de les obres de reparació puntual de calçades i voreres en sòl urba del municipi de Sant Esteve de Sesrovires"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/af4d0ae4-019b-4f31-9b6e-b2c7abad0f6a"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo9jDs7Enzuiq5NvKl_zHC4LMk1dg4ZbT0tM1GAhBMhUSdr7UsoGmeeyyqIeE657QmxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp8oU6pljY-e6M7OVZtHlMzichA9CR0G6KQyhXjGhLb-N4X6wtu5juPAkC0QhcjRsmxBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 112
 paraules: 42839
 extraccio: "mixt"

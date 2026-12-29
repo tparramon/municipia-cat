@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "REGLAMENT DEL REGISTRE MUNICIPAL D&#039;ENTITATS, ASSOCIACIONS I COL·LECTIUS LOCALS"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/90088dc2-40e3-4b4e-8e31-da2dd50be071"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmikX2xbJ1kNV7pa44t0YkOZAve24uCdoc77u1KxE1mD-lbLJgs5jt2b9yswBp6YDGxBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt6C9mt_vjOi3kqpUeIDg4W8r-j0f1JYOB9TkPzJUGrANKyTJl_LushfWFZXqsDAA2xBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 14
 paraules: 4206
 extraccio: "mixt"

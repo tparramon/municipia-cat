@@ -1,0 +1,52 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5afaee"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08086"
+titol: "Resum patrimonial per epígrafs i classificacions"
+url: "https://seu-e.cat/documents/2663179/20458944/PE+-+Resum+patrimonial+per+ep%C3%ADgrafs+i+classificacions.pdf/cecfac7a-6888-4361-8d6f-4d2cfe7a59c6"
+pdf: "https://seu-e.cat/documents/2663179/20458944/PE+-+Resum+patrimonial+per+ep%C3%ADgrafs+i+classificacions.pdf/cecfac7a-6888-4361-8d6f-4d2cfe7a59c6"
+pagines: 1
+paraules: 611
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**PATRONAT MUNICIPAL D'ESPORTS 31/12/2024** 
+
+# **RESUM PATRIMONIAL PER EPÍGRAF** 
+
+||**Núm. Béns**|**Import**<br>|**Brut comptable total**|**Base total**|**Dot. amort. total exercici**|**Fons amort. total**|**Deteriorament**|**Valor Contable Total**|
+|---|---|---|---|---|---|---|---|---|
+|A I.1 ÚS PÚBLIC I.1.D|2|153.541,00|153.541,00|100.000,00|6.666,66|98.763,16|0|54.777,84|
+|A I.2 SERVEI PÚBLIC I.2.B|46|13.962.056,56|13.962.056,56|12.224.747,81|294.877,78|2.703.949,38|0|11.258.107,18|
+|A I.2 SERVEI PÚBLIC I.2.C|131|752.242,39|752.242,39|752.242,39|53.711,38|254.742,42|0|497.499,97|
+|A I.2 SERVEI PÚBLIC I.2.D|3|8.657,11|8.657,11|8.657,11|2.040,65|6.268,42|0|2.388,69|
+|TOTAL|182|14.876.497,06|14.876.497,06|13.085.647,31|357.296,47|3.063.723,38|0|11.812.773,68|
+
+
+# **RESUM PATRIMONIAL PER CLASSIFICACIONS** 
+
+|**Núm**|**. Béns**<br>|**Import**<br>**Brut**|**comptable total**<br>|**Base total**|**Dot. amort. total exercici**|**Fons amort. total**|**Deteriorament**<br>**Va**|**lor Contable Total**|
+|---|---|---|---|---|---|---|---|---|
+|100101-TERRENYS URBANS|9|1.737.308,75|1.737.308,75|0|0|0|0|1.737.308,75|
+|110101-EDIFICIS|3|6.712.318,32|6.712.318,32|6.712.318,32|134.180,98|1.333.139,98|0|5.379.178,34|
+|110103-INSTAL·LACIONS ESP|18|4.206.058,33|4.206.058,33|4.206.058,33|138.619,73|1.181.645,44|0|3.024.412,89|
+|110105-PETITES CONSTRUCC|4|1.296.759,85|1.296.759,85|1.296.759,85|21.228,37|179.555,22|0|1.117.204,63|
+|120101-TERRENYS D'ÚS PÚB|2|153541|153541|100000|6.666,66|98.763,16|0|54.777,84|
+|300104-EQUIPS DE PROCÉS|4|7.342,02|7.342,02|7.342,02|1.379,72|4.536,24|0|2.805,78|
+|310101-VEHICLES|2|20.864,35|20.864,35|20.864,35|898,87|6.907,50|0|13.956,85|
+|320101-MAQUINÀRIA GENE|2|253,42|253,42|253,42|21,11|147,82|0|105,60|
+|320103-ELEMENTS DE SEGU|3|8371|8371|8371|20,50|22,82|0|8.348,18|
+|330102-MOBILIARI GENERA|11|30.225,27|30.225,27|30.225,27|2.722,46|16.442,16|0|13.783,11|
+|330105-MOBILIARI ESPORTI|45|557.020,51|557.020,51|557.020,51|44.388,52|223.697,82|0|333.322,69|
+|330108-MOBILIARI URBÀ (IN|1|2.843,50|2.843,50|2.843,50|355,43|356,40|0|2.487,10|
+|330202-ELECTRODOMÈSTIC|48|50.292,03|50.292,03|50.292,03|2.482,77|8.193,43|0|42.098,60|
+|340101-EQUIP DE TRACTAM|14|43.194,27|43.194,27|43.194,27|447,92|1.732,93|0|41.461,34|
+|340102-EQUIPAMENT SUPO|2|9.182,99|9.182,99|9.182,99|1.686,17|1.704,20|0|7.478,79|
+|340201-EQUIPS I APARELLS|11|32.264,34|32.264,34|32.264,34|156,61|609,84|0|31.654,50|
+|600201-PROGRAMARI (SOFT|3|8.657,11|8.657,11|8.657,11|2.040,65|6.268,42|0|2.388,69|
+|TOTAL|182|14.876.497,06|14.876.497,06|13.085.647,31|357.296,47|3.063.723,38|0|11.812.773,68|
+

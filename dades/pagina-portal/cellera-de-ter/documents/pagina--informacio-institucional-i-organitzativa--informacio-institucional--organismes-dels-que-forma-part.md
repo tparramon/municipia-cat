@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "17189"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/lacelleradeter/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
-data: "2026-11-17"
+data: "2026-12-18"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
-paraules: 46
+paraules: 170
 extraccio: "html"
 motor: "6"
 ---
@@ -22,3 +22,9 @@ Consulteu a continuació les webs dels organismes dels que forma part l'Ajuntame
 - [Consorci del Ter](https://www.consorcidelter.cat/)
 
 - [Consorci Localret](https://www.localret.cat/)
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 1718990004 | Ajuntament de la Cellera de Ter |
+| Consorci de les Vies Verdes de Girona | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9821730008 | 1718990004 | Ajuntament de la Cellera de Ter |
+| Consorci del Ter | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9814030008 | 1718990004 | Ajuntament de la Cellera de Ter |

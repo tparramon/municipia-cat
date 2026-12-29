@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2018-0115 [DECRET DEIXAR SENSE EFECTE DELEGACIONS]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/b984eeaf-5624-43ba-b1b4-88859ecc5399"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgHhwvVcMk2IeFjVNqx2T-b9Rf0UaFWxStA_7bPKsvRSRWwnC2kEKf_ckW-rtxVrsmxBcahb6P1Bdm4H3A-xDMyvdDymit4VTkCgNDPdNIVrUZkp38v0ZssdnXila0INHS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh-gklK03r9qdUD5jJE_IWZYdQJLB5xMYXw3aaYfPz-vj-W2OR3C2MM_ZQeJCTy2D2xBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 3
 paraules: 948
 extraccio: "text-natiu"

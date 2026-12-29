@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTPLE 19.02.2020 (NOVA FIXACIO HORARI JUNTA DE PORTAVEUS)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/3574f027-712c-495b-94a5-414c1f123c78"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvQwKxd3VU7o8VLdIMqMajyFWXmTK6OK8LYFtfPN0jTxfcuU8fpC9iTFcU14WvWhGGxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpe7IdIZJVXqZGeWHec_2s9dD0mHa2aT-Z-6m29vKRFvEJS7oau8wOoMAMOJswZ8ymxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 552
 extraccio: "text-natiu"

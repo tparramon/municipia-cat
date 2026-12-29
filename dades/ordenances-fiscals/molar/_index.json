@@ -14,16 +14,16 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elmolar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 1,
   "exercicis": [
    2025
   ],
-  "pagines": 8,
+  "pagines": 0,
   "publicacions": 2,
-  "publicacions_text": 2,
-  "amb_text": 2
+  "publicacions_text": 0,
+  "amb_text": 0
  },
  "exercicis": [
   2025
@@ -34,19 +34,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT 0)",
    "data": "2024-11-06",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09762&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241106&anyp=2024&num=09762&v=i",
-   "fitxer": "documents/OF-2024-3be193.md",
-   "pagines": 1,
-   "paraules": 307,
-   "sha256": "a755a910a4873549",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18365426",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -75,19 +75,19 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT 0)",
    "data": "2024-12-27",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11818&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11818&v=i",
-   "fitxer": "documents/OF-2024-b87f1e.md",
-   "pagines": 7,
-   "paraules": 3104,
-   "sha256": "31d2cac53a84d2bb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 7,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18365426",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -96,7 +96,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "annex",
+    "contingut": "anunci",
     "numeros": {
      "TX-RESIDUS": [
       "1"

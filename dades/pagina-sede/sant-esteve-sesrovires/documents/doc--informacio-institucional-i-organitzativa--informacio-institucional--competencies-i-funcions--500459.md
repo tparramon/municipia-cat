@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CB017-2025 Aprovacio inicial Projecte reforç estructural coberta Pista Francesc Castellet - Exp 2241-2024"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f5886663-e281-4a5c-8b3a-d555efd296f8"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvwZ3Tn5kC8SuI13tVGoWVoFBDVQ7TRvilnzKZOit0NZTSKyqQfh6Fc0YrvHc-PV7WxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk29f8PITNaFaQb7XoBaoPo3VzUC1B7eeO9EVYmFWD8Ox4FejHU1d9blwY2BM8ZpcmxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 16
 paraules: 6098
 extraccio: "text-natiu"

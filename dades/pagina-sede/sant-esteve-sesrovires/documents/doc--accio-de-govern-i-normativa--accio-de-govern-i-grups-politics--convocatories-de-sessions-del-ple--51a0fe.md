@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08208"
 titol: "Edicte convocatòria"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/9dfa2be3-eedd-47ba-8feb-fc8fbca0d73b"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmZThL0zi95Y-BMpVOQflhNnvJVwguhf11zJFD7QHhAKM-RJpziAU70cPWoAavVQamxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJk-ptQo5afI_M3NV2Aphog3r_kJFaGwKh56uj1cp7HhautbwKLq2w7PeJpvyA-baLWxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 6
 paraules: 2010
 extraccio: "text-natiu"

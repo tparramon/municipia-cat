@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "Reglament Casal Social de Vallserrat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e5b3c321-4e5c-492b-ac6a-5e9d542378ce"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpZmauDbcehboDmY3y5P64qvOcc00udpF1-HoNwPg_tmjYKmXSMQXtvJDCaaa1CVsmxBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtBmYvc9f1jJPTsmue_pCF92YVOwV4Grw1FqHo0J13eZhL1lk0sMx7nY_RvqojKZHWxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 18
 paraules: 4240
 extraccio: "text-natiu"

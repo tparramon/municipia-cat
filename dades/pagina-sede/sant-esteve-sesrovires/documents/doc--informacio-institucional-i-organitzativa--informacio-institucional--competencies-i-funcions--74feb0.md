@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTIFICAT ACORD JGL"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/6bdc201a-d90e-4a3b-b190-93ea37c35245"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmWxvg5_Te8mOuJhawpfKpu8YnXLlomowkGm2KK3cWZHjgk427D0dYB0FbjBnClh5mxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv5iiGc_7_etwdnuWHV2T2M9U7fQ3YgpnxE2ygROokEEfd6UBjiDOSl0zSdKInOlb2xBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 19
 paraules: 5911
 extraccio: "text-natiu"

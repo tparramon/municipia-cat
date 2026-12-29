@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "EDICTE PERIODE MITJA DE PAGAMENT _2n i 3r TRIMESTRE 2017_"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/0e515712-58ce-4938-9ff3-332979573dd4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlFGcf952p1MZrT4zFJcRO3FY_RecJa8xx0bdAarqIgGDX2SwB72V2bPgSTzb-NuZmxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtq7RFa8II8qE6PnuOoZbq0Bd4jYiy7to3DEzAqXd_s2YfY_7y8NFo766D1Pxh4znGxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 185
 extraccio: "text-natiu"

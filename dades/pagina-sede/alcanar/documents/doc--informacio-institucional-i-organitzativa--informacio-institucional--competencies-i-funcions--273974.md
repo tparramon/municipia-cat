@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "09 - MEMORIA VALORADA - CAMÍ BANDOLERS -20323 - MAYO 2024 (Dilgenciada Aprovació Inicial)"
 url: "https://alcanar.eadministracio.cat/preview-document/80639435-a468-4898-9a7b-02d134011360"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmzkeTeq_dIGKcKINdT-Z28B5qWM7KMsiq2weSVx3NMNIlN6lEdcM_8zWtjnWE-cGmxBcahb6P1Bdm4H3A-xDMxZUy179hYprtRzLxzFS_EIKmtpFB6MSY_lRQU14rNazFhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpPwjRzJKcQ5uQpGCD3xBNFJg2cBRpBo2T2DZoO_flxpFkyyDR139hrseQwOlbC3tGxBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 18
 paraules: 4871
 extraccio: "mixt"

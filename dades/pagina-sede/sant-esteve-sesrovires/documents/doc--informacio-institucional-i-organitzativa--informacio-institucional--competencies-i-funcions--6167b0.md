@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Informe Reforma Aules La Roureda_C"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f2b0c685-a5a5-4725-b52e-c6a3858ce820"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt2UKsnWx9cPH3233n9lFREPjJg02gitINE_d2369X78nMhOd8MBYawlmWfYtX9-_GxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsWbujSc-rAj_d2L6gAkCZfuEhzF6csEnMmUD1auKnXLe7kueaz3rK0WbYqVgw8PbmxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 13
 paraules: 4206
 extraccio: "ocr"

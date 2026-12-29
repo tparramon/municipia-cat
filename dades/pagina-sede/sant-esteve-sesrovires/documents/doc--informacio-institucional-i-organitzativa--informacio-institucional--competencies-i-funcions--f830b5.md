@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Creació i composició de la Comissió per la transició del canvi de model de recollida i reciclatge de residus"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1fe24e8b-57af-49da-b45b-759ac5165e8b"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJidBnHkrJi2apdClCNQmMQh1JsIjU_bm1nHCUkS2x1gom12P9f13g4th9xwXyfEGsmxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJswuebgg0xkVm3FP08b0Kl20PCz6klF22zaXvMsH6RUWeWNvH0ohcSlsCYKj8xWwLmxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 812
 extraccio: "text-natiu"

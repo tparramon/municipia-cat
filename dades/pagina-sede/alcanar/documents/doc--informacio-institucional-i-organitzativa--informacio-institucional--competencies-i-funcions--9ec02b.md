@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "43004"
 titol: "Anunci aprovacio inicial Pla de prevenció dels incendis forestals del municipi d&#039;Alcanar."
 url: "https://alcanar.eadministracio.cat/preview-document/4545ec03-3ee8-48ba-9434-3f774af17b94"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgC2yiDHN2AJTYC9aWb1fmNyIpAGb14n17rm5AlILShjXsYsctPmGnmuwZmXlgJ3hWxBcahb6P1Bdm4H3A-xDMwMidp1DJXFsqtrGbtHM3lHJ3YUBObrUAo-7Eoz2i3MdTyNrX-KGTqRjFIlPmKZ0WM.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJubKsDEvctYJ65eRsmG6FNCm8eWJW-e5mYLNRn2S3DTshZ4XdjywHaMKlcugZMMfSGxBcahb6P1Bdm4H3A-xDMzqwSMbnU0_nUyvAqbsKXGE_wlihVDP5BkEr-iuW4KzIy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 203
 paraules: 64847
 extraccio: "mixt"

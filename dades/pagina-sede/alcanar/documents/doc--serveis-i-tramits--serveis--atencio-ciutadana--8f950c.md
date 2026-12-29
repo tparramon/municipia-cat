@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "43004"
 titol: "Pla local de Joventut d&#039;Alcanar 2025-2028"
 url: "https://alcanar.eadministracio.cat/preview-document/fd5107ce-0f01-44bf-b98f-882e075bea31"
-pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuVpwcxo2pHS3KWturuxDWnI5DIR3Qfi1rb81r87MaANPqGn5dww2c40k2NT6GI0emxBcahb6P1Bdm4H3A-xDMySyCiZrVFIhfoAZugfDyuQhRhS30EAeT0uWNWRyEwNki8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJunE6pW6DcxVXUSawVsd8A5zBT23gh77-vxIAIr3iffb6HEoDuI1tMAKX34_f-YDMWxBcahb6P1Bdm4H3A-xDMyagUqySC63OtzqBNJ2kKnpf1y3gBcYCXrLtVksrAvb9S8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 61
 paraules: 21612
 extraccio: "mixt"

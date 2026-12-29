@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTIFICAT ACORD PLE 04.07.2019 (CREACIÓ COMISSIÓ INFORMATIVA GENERAL)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/67d236f0-57d4-4bc3-8bf1-69c2331b8ae7"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt1wHWy80WsYWWMjwyuuoAsyK6_8XVLPYHe54grwbXQ-Vt9yFGie6_WkPDdzBStieGxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsKVpJ9w3_XBc9UjvRjpcBsPjhaaRDNd61AGENkk1jCVKEwP7pi60i1Drrm0IshaWmxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 3
 paraules: 1095
 extraccio: "mixt"

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CB018-2025 Aprovacio inicial Projecte reforma adequació activitat Casa Consistorial - Exp 2474-2023"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/cfd9d7b9-670f-49c2-9098-abb4f48de6ed"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkiO1jgRjZ6gPjJ_Hdr98O9sZFKuFLVjEUZ1JhBjU9M6BHtVSd7HwBoWvt8zYnKPMmxBcahb6P1Bdm4H3A-xDMzeWebUrQl4p63eraTtCzE-3e0vSk3iq3ysUkM29Jg1-lhTucjXb2TZPDB4xI_gfNQ.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhIVLCB44IXOCYUo-ACnyFuuh98jGQC9s7xy07uUZOPnnowDNFDRYCCzXPr9wAYLn2xBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 16
 paraules: 5665
 extraccio: "text-natiu"

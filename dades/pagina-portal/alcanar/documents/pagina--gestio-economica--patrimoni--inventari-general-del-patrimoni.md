@@ -1,0 +1,43 @@
+---
+id: "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni"
+tipus: "pagina-portal"
+classe: "pagina"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "43004"
+titol: "Inventari general del patrimoni"
+url: "https://seu-e.cat/ca/web/alcanar/govern-obert-i-transparencia/gestio-economica/patrimoni/inventari-general-del-patrimoni"
+data: "2016-08-31"
+pagines: 1
+paraules: 811
+extraccio: "html"
+motor: "6"
+---
+| Data | Descripció | Enllaç | Documents | Més informació |
+| --- | --- | --- | --- | --- |
+|  | BIBLIOTECA PÚBLICA DE LES CASES D'ALCANAR |  | [PLANOL BIBLIOTECA LES CASES D'ALCANAR](https://seu-e.cat/documents/28920/5689825/PLANOL+BIBLIOTECA+LES+CASES+D%27ALCANAR/c2f4258f-9550-42ac-97bf-1961c0373be4) | Ubicació: C/ Barcelona, 2 Les Cases d'Alcanar Superfície: 98,86 m2 Valor reposició: 101.330 euros |
+|  | ANTIC EDIFICI CREU ROJA CN-340 |  | [PLANOL BIBLIOTECA LES CASES D'ALCANAR](https://seu-e.cat/documents/28920/5689825/PLANOL+BIBLIOTECA+LES+CASES+D%27ALCANAR/c2f4258f-9550-42ac-97bf-1961c0373be4) | Ubicació: CN-340 (C/ Hernán Cortés) Les Cases d'Alcanar Superfície: 92 m2 Valor reposició: 87.400 euros |
+|  | PISTES POLIESPORTIVES DE LES CASES D'ALCANAR |  | [PLANOL PISTES POLIESPORTIVES LCA](https://seu-e.cat/documents/28920/5689825/PLANOL+PISTES+POLIESPORTIVES+LCA/0e10abb9-e2b0-47dd-a023-b2ab32ff2697) | Ubicació: Camí de Virol, Les Cases d'Alcanar Superfície: 1.111,90 m2 Valor reposició: 391.500 euros |
+|  | LLAR DE PENSIONISTES I JUBILATS DE LES CASES D'ALCANAR |  | [PLANOL LLAR JUBILATS I PENSIONISTES LCA](https://seu-e.cat/documents/28920/5689825/PLANOL+LLAR+JUBILATS+I+PENSIONISTES+LCA/c0b1932e-f412-4f1a-a00f-b034dc074bfc) | Ubicació: C/ Alguer, 2 Les Cases d'Alcanar Superfície: 445,60 m2 Valor reposició: 490.160 euros |
+|  | ALBERG DELS JOSEPETS, DE LES CASES D'ALCANAR (ANTIC CONVENT) |  | [PLANOL ALBERG DELS JOSEPETS LCA](https://seu-e.cat/documents/28920/5689825/PLANOL+ALBERG+DELS+JOSEPETS+LCA/6610913e-9b5f-47a7-a224-e6bff114f385) | Ubicació: C/ Magallanes, s/núm Les Cases Alcanar Superfície: 1.106,80 m2 Valor reposició: 1.710.010 euros |
+|  | OFICINA DELEGADA DE LES CASES D'ALCANAR |  | [PLANOL OFICINA DELEGADA AJUNTAMENT D'ALCANAR LCA](https://seu-e.cat/documents/28920/5689825/PLANOL+OFICINA+DELEGADA+AJUNTAMENT+D%27ALCANAR+LCA/e38d9526-f873-44aa-8456-3916139f1709) | Ubicació: C/ Joan Miró, 9 les Cases d'Alcanar Superfície: 206 m2 Valor reposició: 187.460 euros |
+|  | CAMP D'ESPORTS LA FANECADA |  | [PLANOL CAMP D'ESPORTS FANECADA](https://seu-e.cat/documents/28920/5689825/PLANOL+CAMP+D%27ESPORTS+FANECADA/28abd365-bacf-4dcd-8d22-612108bb7062) | Ubicació: C/ Alcalde Sanmartí, s/núm Alcanar Superfície: 1.378,67 m2 Valor reposició: 1.779.110 euros |
+|  | HOTEL D'ENTITATS (CASAL JOVE) 2n DRETA |  | [PLANOL HOTEL D'ENTITATS-CASAL JOVE (2a DRETA)](https://seu-e.cat/documents/28920/5689825/PLANOL+HOTEL+D%27ENTITATS-CASAL+JOVE+%282a+DRETA%29/968a6977-bc7f-4f5a-b453-2cdc0f07f333) | Ubicació: Ronda del Remei, 70 Alcanar Superfície: 48,70 m2 Valor reposició: 58.440 euros |
+|  | HOTEL D'ENTITATS (CASAL JOVE) 1r ESQUERRA |  | [PLANOL HOTEL D'ENTITATS-CASAL JOVE (1a.-ESQ.)](https://seu-e.cat/documents/28920/5689825/PLANOL+HOTEL+D%27ENTITATS-CASAL+JOVE+%281a.-ESQ.%29/7cebc064-0e35-4107-8f04-baea3eb68696) | Ubicació: Ronda del Remei, 70 Alcanar Superfície: 48,70 m2 Valor reposició: 58.440 euros |
+|  | HOTEL D'ENTITATS (CASAL JOVE) 1r DRETA |  | [PLANOL HOTEL D'ENTITATS-CASAL JOVE (1r-DRETA)](https://seu-e.cat/documents/28920/5689825/PLANOL+HOTEL+D%27ENTITATS-CASAL+JOVE+%281r-DRETA%29/db720e0e-a354-43af-8dab-d4779f7b1f61) | Ubicació: Ronda del Remei, 70 Alcanar Superfície: 48,70 m2 Valor reposició: 58.440 euros |
+|  | HOTEL D'ENTITATS (CASAL JOVE) BAIXOS ESQUERRA |  | [PLANOL HOTEL D'ENTITATS-CASAL JOVE (BAIXOS-ESQ.)](https://seu-e.cat/documents/28920/5689825/PLANOL+HOTEL+D%27ENTITATS-CASAL+JOVE+%28BAIXOS-ESQ.%29/90a89b06-d685-43ac-a46b-cd85d9b3ceeb) | Ubicació: Ronda del Remei, 70 Alcanar Superfície: 48,70 m2 Valor reposició: 58.440 euros |
+|  | HOTEL D'ENTITATS (CASAL JOVE) BAIXOS DRETA |  | [PLANOL HOTEL D'ENTITATS-CASAL JOVE (BAIXOS-DRETA)](https://seu-e.cat/documents/28920/5689825/PLANOL+HOTEL+D%27ENTITATS-CASAL+JOVE+%28BAIXOS-DRETA%29/31713ffd-06be-4d1c-8359-56ba7e8baa67) | Ubicació: Ronda del Remei, 70 Alcanar Superfície: 48,70 m2 Valor reposició: 58.440 euros |
+|  | PIS BLOC 1 RONDA DEL REMEI |  | [PLANOL PIS RONDA DEL REMEI](https://seu-e.cat/documents/28920/5689825/PLANOL+PIS+RONDA+DEL+REMEI/9270d0fe-9c32-4adf-9cfe-6f2bdecd17cb) | Ubicació: Ronda Verge del Remei, 72 (1r-dreta) Alcanar Superfície: 48,70 m2 Valor reposició: 46.270 euros |
+|  | PAVELLÓ MUNICIPAL D'ESPORTS |  | [PLANOL CAMP D'ESPORTS LA FANECADA](https://seu-e.cat/documents/28920/5689825/PLANOL+CAMP+D%27ESPORTS+LA+FANECADA/27aa56ec-59a9-439f-9078-daa984490aaf) | Ubicació: Pl. Lluís Companys, s/núm Alcanar Superfície: 2.233,98 m2 Valor reposició: 2.368.020 euros |
+|  | ACADÈMIA BANDA MUNICIPAL DE MÚSICA D'ALCANAR |  | [PLANOL ACADÈMIA BANDA MUNICIPAL DE MUSICA D'ALCANAR](https://seu-e.cat/documents/28920/5689825/PLANOL+ACAD%C3%88MIA+BANDA+MUNICIPAL+DE+MUSICA+D%27ALCANAR/ec994077-081f-40b8-aa73-6920762551b2) | Ubicació: C/ Sant Miquel, 27 Alcanar Superfície: 177,15 m2 Valor reposició: 162.980 euros |
+|  | EDIFICI ANTIC ESCORXADOR |  | [PLANOL EDIFICI ANTIC ESCORXADOR](https://seu-e.cat/documents/28920/5689825/PLANOL+EDIFICI+ANTIC+ESCORXADOR/10b7ba58-4501-4d5a-bb97-e430a8627246) | Ubicació: Sant Ramon, 109 Alcanar Superfície: 519,98 m2 Valor reposició: 246.990 euros |
+|  | BIBLIOTECA PÚBLICA "TRINITARI FABREGAT" |  | [PLANOL BIBLIOTECA PUBLICA ALCANAR](https://seu-e.cat/documents/28920/5689825/PLANOL+BIBLIOTECA+PUBLICA+ALCANAR/f27c8e54-9a1b-4c20-80d5-b7e3173e362a) | Ubicació: C/ Loreto, 19 Alcanar Superfície: 1.030,49 m2 Valor reposició: 1.154.150 euros |
+|  | CENTRE D'INTERPRETACIÓ IBERS-CASA O'CONNOR |  | [PLANOL EDIFICI CASA O'CONNOR](https://seu-e.cat/documents/28920/5689825/PLANOL+EDIFICI+CASA+O%27CONNOR/80e8ae50-235f-4da0-a38d-e71a9c88dc35) | Ubicació: C/ Generalitat, 14 Alcanar Superfície: 532,42 m2 Valor reposició: 958.360 euros |
+|  | TORRE DEL C/ NOU |  | [PLANOL EDFICI TORRE CARRER NOU](https://seu-e.cat/documents/28920/5689825/PLANOL+EDFICI+TORRE+CARRER+NOU/a3671561-a9ef-40bf-975c-6c431050154b) | Ubicació: C/ Nou, 33 Alcanar Superfície: 79 m2 Valor reposició: 101.520 euros |
+|  | CASA DE LA VILA (EDIFICI AJUNTAMENT) |  | [PLANOL EDIFICI CASA DE LA VILA](https://seu-e.cat/documents/28920/5689825/PLANOL+EDIFICI+CASA+DE+LA+VILA/5fdbce75-77b1-49da-ab06-18c7d8ef0af1) | Ubicació: C/ Generalitat, 10 Alcanar Superfície: 1.783,90 m2 Valor reposició: 2.301.230 euros |
+|  | RESIDÈNCIA-CENTRE DE DIA L'ONADA |  | [PLANOL RESIDÈNCIA-CENTRE DE DIA](https://seu-e.cat/documents/28920/5689825/PLANOL+RESID%C3%88NCIA-CENTRE+DE+DIA/d107b803-8122-42a6-9583-69af9daf836d) | Ubicació: C/ Càlig, 75 Alcanar Superfície: 2.764 m2 Valor reposició: 3.731.400 euros |
+|  | CENTRE CIVIC |  | [PLANOL CENTRE CIVIC](https://seu-e.cat/documents/28920/5689825/PLANOL+CENTRE+CIVIC/988a191d-d805-4665-be28-1e75d197c5e1) | Ubicació: C/ Ramon i Cajal, 45-47 Alcanar Superfície: 1.594 m2 Valor reposició: 972.340 euros |
+|  | ESCOLA MUNICIPAL DE MÚSICA D'ALCANAR (EMMA) |  | [PLANOL ESCOLA MUNICIPAL DE MUSICA D'ALCANAR](https://seu-e.cat/documents/28920/5689825/PLANOL+ESCOLA+MUNICIPAL+DE+MUSICA+D%27ALCANAR/b82238e8-1845-4204-9b4d-3fca62edf007) | Ubicació: C/ Onze de Setembre, 25 Alcanar Superfície: 496,92 m2 Valor reposició: 372.690 euros |
+|  | EDIFICI DE SERVEIS AGRARIS "JOAN GIL" |  | [PLANOL EDIFICI SERVEIS AGRARIS JOAN GIL](https://seu-e.cat/documents/28920/5689825/PLANOL+EDIFICI+SERVEIS+AGRARIS+JOAN+GIL/4b3bf154-24c6-47dd-8d4f-20f961ed4276) | Ubicació: Av. Catalunya, 64 Superfície: 561,44 m2 Valor reposició: 581.090 euros |
+|  | EDIFICI SERVEIS SOCIALS |  | [PLANOL EDIFICI DE SERVEIS SOCIALS](https://seu-e.cat/documents/28920/5689825/PLANOL+EDIFICI+DE+SERVEIS+SOCIALS/9da67d06-b2a6-4cb8-b09c-dc5483750b91) | Ubicació: Entresol C/ Miquel Figueres, 12 Alcanar Superfície: 242,50 m2 Valor reposició: 238.860 euros |
+|  | MERCAT MUNICIPAL |  | [PLANOL MERCAT MUNICIPAL](https://seu-e.cat/documents/28920/5689825/PLANOL+MERCAT+MUNICIPAL/158a09f6-aea3-4870-b8e3-1d50a94dcfce) | Ubicació: C/ Miquel Figueres, 7 Alcanar Superfície: 315 m2 Valor reposició: 141.750 euros |
+|  | CINEMA-TEATRE-AUDITORI JOSÉ A. VALLS |  | [PLANOL CINEMA-TEATRE-AUDITORI JOSE A. VALLS](https://seu-e.cat/documents/28920/5689825/PLANOL+CINEMA-TEATRE-AUDITORI+JOSE+A.+VALLS/a8b19f19-fd7a-4f1d-8b01-4edf708b473f) | Ubicació: Av. Catalunya, 78 Alcanar Superfície: 500 m2 Valor reposició: 275.000,00 euros |

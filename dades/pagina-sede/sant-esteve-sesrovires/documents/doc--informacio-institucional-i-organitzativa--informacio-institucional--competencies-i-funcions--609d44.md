@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord Nomenament gerent Consell Administració SMM"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/4c8abd51-a0d6-4603-b4c9-bbb89f72f1f7"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgMgdwsIsHv85xwpLP-hmfGvrnQgHjZaIyhkbyF-b3TZd-IqB946PJc5ioEEVvIE3mxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjnEMU0xBBkkcTyvqa851nVHcTxk6z_Z59I3RIXQMJpPqV9BBoWef7Ejt2e5dPLaQGxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 453
 extraccio: "text-natiu"

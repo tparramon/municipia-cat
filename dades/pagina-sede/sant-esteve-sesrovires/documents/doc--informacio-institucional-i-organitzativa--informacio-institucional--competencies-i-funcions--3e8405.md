@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2020-0526 [Decret Alcaldia nous nomenaments Tinents d&#039;Alcalde i membres JGL juny 2020]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/709af3e9-5370-4834-a3fe-8f4fe07ae3a9"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgBGmg9hvfUJjrhujxWC5olcUa13Fa122jgc-r4r7Lk95GKbfiqB9pfNTH-BkSL9w2xBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhGlsCLJHpdnwAUZsI8TiPBlUCRRiiWhL-_naKRC4dgFZHbaTJelGke_vRJdSZIkgGxBcahb6P1Bdm4H3A-xDMxsH3nS22hkEi_JnKfduNIYIEd8VWyYPuLVZR8C89QqO3DX-C5z9-dkC62TAOcqUD8.pdf"
 pagines: 2
 paraules: 794
 extraccio: "text-natiu"

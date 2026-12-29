@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Certificat d&#039;acord PPU Vallserrat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2e383a65-efb6-4c03-84de-11721c61c760"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkGrNyS0GqJ0D7sJdOiAYl6qwF5MQqTEzX7euGg60oa1zxCWYUXm3M9ZCVyh6eDRemxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJot4o1NqzWzInF7daLX-LyOW3A4Tts8CDrpgecePQSTOfqiCLyOB-PHou-2OQ5t2SWxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 26
 paraules: 8586
 extraccio: "text-natiu"

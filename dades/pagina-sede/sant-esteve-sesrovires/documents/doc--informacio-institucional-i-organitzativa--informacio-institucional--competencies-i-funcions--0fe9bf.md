@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Adrià Companys"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/7cc4b088-baca-4be5-ba6d-532bd66aabe0"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJseuz09IvFc9GheNzTuD5NvUXarLp3i7VGVZX6FZ6wGywu5jS0cbzsFp5nJYs-YvNGxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlcZ8c6K-PJfDPRStgs6Mh57aAngNuTzY3PyA9ilP8aURsYs1NjihYcxBSoUVrZoqGxBcahb6P1Bdm4H3A-xDMzAjCzvVrYNdPGE-WUOl3smcncVR5I1-33yjKAMk38uUkI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 1
 paraules: 352
 extraccio: "text-natiu"

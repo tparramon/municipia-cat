@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Decret Alcaldia 2025-1466 (Delegació atribucions Tinent Alcalde)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/7435478f-6ec5-4697-92ff-58fe0813a742"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJoYxAss6eRCkYYlgPKB4xe74NRY6sL_KppxTft9BT1RSW3tA_Iwx8euocPVEPeOyPWxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJslXePd7EpeuOyOVB2ux3_aEqyx3TodoixMTE22oEIQNlERrdhAC6_rkTRDATpVWKmxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 778
 extraccio: "text-natiu"

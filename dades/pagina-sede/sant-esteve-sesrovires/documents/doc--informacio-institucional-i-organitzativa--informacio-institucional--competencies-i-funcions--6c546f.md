@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2020-0528 [Decret Alcaldia reestructuració regidories juny 2020]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/70571371-4be7-48f3-94c0-010c80d5367b"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgSQWM_jkmTEgk9StOdIQEdMHKvA3EHztTlbbqWwP6x29sxr7W-qc-JUK_aw2TQccWxBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnpjAoLeOPNBZDT1ITXYKVwF51i44By33jf3K-ZPMHHfEoON_LLa9n0IOdAnum3klWxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 853
 extraccio: "text-natiu"

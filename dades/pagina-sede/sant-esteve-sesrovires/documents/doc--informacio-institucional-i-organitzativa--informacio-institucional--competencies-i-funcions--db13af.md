@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Aprovació inicial Projectes Executius d&#039;instal·lacions fotovoltaïques"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/1d53583e-05e0-45c5-8ad2-f0025fdc91c9"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgMHaxOHUmsx98Z0hV--s-Y_CKmOa8-jYWqVsl2_vgpUurPyRppNQU0V0qPLdCEGtWxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqANr4Drwp8kbhbL7IU74oIt9asws50sqqpvcWEfL9Am5zbiA6VlvhGb08KM8aWxBmxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 21
 paraules: 6140
 extraccio: "text-natiu"

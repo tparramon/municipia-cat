@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Memoria PPU Vallserrat censurat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/320be4b8-604b-4463-8762-15c453564bfe"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJo0G6GeBfgKF5v839UovuRK9JV_V6nXmKByh_Su4mSEU1aj2erMnsaNnstU8dFYvfWxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqfQ_kMuEOYJfAbi6lQ9DbE7ZdnTjL78XHKx15noazADocugknCTUQPMfDd5zRrGtWxBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 44
 paraules: 12720
 extraccio: "mixt"

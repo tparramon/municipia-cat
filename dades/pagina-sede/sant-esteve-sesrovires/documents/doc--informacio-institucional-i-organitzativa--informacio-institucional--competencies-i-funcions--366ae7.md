@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "JI24-24 - Exp 2979-2024 - Aprovació inicial MPPP allotjament dotacional"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/d768f681-72a7-4b5d-a643-f53defbbe63d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiOqgD-Myz_z9-5egmTJhAlQdX-W6EelxX6A3Jd_g2lx8wQ7vmWtH7KT1n0InBXstmxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrhS_pj9oIDX9WOnr1RGWSmd-WtVfnsLQZ8Lbm3tJbbYPGCbs3OZ9Y41rEMjfut3_GxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 6
 paraules: 2445
 extraccio: "text-natiu"

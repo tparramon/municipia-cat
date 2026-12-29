@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "ORDENANÇA DEL CIVISME, LA CONVIVÈNCIA I DE L&#039;ÚS DE L&#039;ESPAI PÚBLIC DE 25 DE FEBRER DE 2011"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/46e856e1-1408-4b9b-b130-fc5e12d43c48"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhJoWnckyXsO21BXrEZ7HRW7aD40DpGrb9n4O05C2e5z-bPm3WUN_E5j5GknEeHhuWxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrLII4twT9NMjanPUcg2OusizZtwvXjmZPM01O9IytH1CewJh1-zSK7vfmhpKDzOe2xBcahb6P1Bdm4H3A-xDMwiqK2YNt3R8-47_SqgTTzCIdifYQ7qNvnae50vemN6WC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 86
 paraules: 38980
 extraccio: "mixt"

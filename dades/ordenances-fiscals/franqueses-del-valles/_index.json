@@ -12,9 +12,15 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/lesfranquesesdelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/lesfranquesesdelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "085",
+   "nom": "LES FRANQUESES DEL VALLÈS",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2026
+  }
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 675,
-  "publicacions": 14,
-  "publicacions_text": 14,
-  "amb_text": 14
+  "pagines": 774,
+  "publicacions": 23,
+  "publicacions_text": 23,
+  "amb_text": 23
  },
  "exercicis": [
   2025,
@@ -51,8 +57,10 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
+     "OGGIR",
      "TX-PUBLICITAT",
      "TX-SERVEIS-SOCIALS"
     ],
@@ -61,6 +69,9 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
+     "OGGIR": [
+      "17"
+     ],
      "TX-PUBLICITAT": [
       "33"
      ],
@@ -96,6 +107,7 @@
    "pagines_text": 281,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -107,7 +119,6 @@
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-URBANISME",
-     "TX-ACTIVITATS",
      "TX-RASES",
      "TX-PUBLICITAT",
      "TX-AUTOTAXI",
@@ -134,6 +145,9 @@
      "CE": [
       "5"
      ],
+     "OGGIR": [
+      "17"
+     ],
      "TX-CEMENTIRI": [
       "11"
      ],
@@ -142,9 +156,6 @@
      ],
      "TX-URBANISME": [
       "9"
-     ],
-     "TX-ACTIVITATS": [
-      "10"
      ],
      "TX-PUBLICITAT": [
       "33"
@@ -187,6 +198,7 @@
    "pagines_text": 23,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -227,6 +239,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -268,6 +281,7 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -309,10 +323,14 @@
    "pagines_text": 39,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18350131",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
+     "IIVTNU",
      "OGGIR",
+     "TX-DOCUMENTS",
      "TX-GUALS",
      "TX-CASAMENTS",
      "TX-SERVEIS-SOCIALS",
@@ -324,11 +342,20 @@
     "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
+     "IBI": [
+      "1"
+     ],
      "IAE": [
       "2"
      ],
+     "IIVTNU": [
+      "4"
+     ],
      "OGGIR": [
       "17"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
      ],
      "TX-CASAMENTS": [
       "7"
@@ -368,8 +395,10 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
+     "OGGIR",
      "TX-RESIDUS",
      "TX-RASES",
      "TX-PUBLICITAT",
@@ -380,12 +409,14 @@
     "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
+     "OGGIR": [
+      "17"
+     ],
      "TX-RESIDUS": [
       "12"
      ],
      "TX-PUBLICITAT": [
       "27",
-      "28",
       "29"
      ],
      "TX-SERVEIS-SOCIALS": [
@@ -420,6 +451,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -461,17 +493,18 @@
    "pagines_text": 258,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
      "IAE",
      "IIVTNU",
      "CE",
+     "OGGIR",
      "TX-RESIDUS",
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
      "TX-URBANISME",
-     "TX-ACTIVITATS",
      "TX-PARADES",
      "TX-RASES",
      "TX-PUBLICITAT",
@@ -493,6 +526,9 @@
      "IIVTNU": [
       "4"
      ],
+     "OGGIR": [
+      "17"
+     ],
      "TX-RESIDUS": [
       "12"
      ],
@@ -504,9 +540,6 @@
      ],
      "TX-URBANISME": [
       "9"
-     ],
-     "TX-ACTIVITATS": [
-      "10"
      ],
      "TX-PARADES": [
       "26"
@@ -552,6 +585,7 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -592,6 +626,7 @@
    "pagines_text": 21,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -633,6 +668,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "OGGIR",
@@ -675,10 +711,13 @@
    "pagines_text": 24,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20558102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
+     "IBI",
      "IAE",
      "OGGIR",
+     "TX-DOCUMENTS",
      "TX-GUALS",
      "TX-CASAMENTS",
      "TX-SERVEIS-SOCIALS",
@@ -689,11 +728,17 @@
     "confianca": 1.0,
     "contingut": "annex",
     "numeros": {
+     "IBI": [
+      "1"
+     ],
      "IAE": [
       "2"
      ],
      "OGGIR": [
       "17"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
      ],
      "TX-CASAMENTS": [
       "7"
@@ -734,6 +779,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22345995",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "CE",
@@ -748,6 +794,9 @@
     "numeros": {
      "CE": [
       "5"
+     ],
+     "OGGIR": [
+      "17"
      ],
      "TX-PUBLICITAT": [
       "29",
@@ -765,6 +814,346 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-2d0fb7",
+   "titol": "Impost sobre bens immobles urbans — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-2d0fb7.md",
+   "pagines": 22,
+   "paraules": 10238,
+   "sha256": "2d0fb770826f69e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "085",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-dc1cd7",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-dc1cd7.md",
+   "pagines": 9,
+   "paraules": 3980,
+   "sha256": "dc1cd74ec07bdc4f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "085",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-20d796",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-20d796.md",
+   "pagines": 14,
+   "paraules": 6943,
+   "sha256": "20d796fa1680fe2d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "085",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-8089f8",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-8089f8.md",
+   "pagines": 21,
+   "paraules": 6929,
+   "sha256": "8089f8d1416b63a8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "085",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-0d3641",
+   "titol": "Taxa del servei de gestió de residus municipals domèstics — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-0d3641.md",
+   "pagines": 8,
+   "paraules": 3851,
+   "sha256": "0d3641c58828291e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "085",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-2dd854",
+   "titol": "Taxa del servei de gestió de residus municipals comercials — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-2dd854.md",
+   "pagines": 8,
+   "paraules": 3851,
+   "sha256": "2dd8546fdad387fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "085",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-68e4b9",
+   "titol": "Taxa per manteniment de cementiri municipal — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-68e4b9.md",
+   "pagines": 4,
+   "paraules": 1356,
+   "sha256": "68e4b94231681019",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "085",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-01fed3",
+   "titol": "Taxa per entrada de vehicles-guals — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-01fed3.md",
+   "pagines": 7,
+   "paraules": 2937,
+   "sha256": "01fed3ca22298376",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "085",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "23"
+     ],
+     "TX-TAULES": [
+      "24"
+     ]
+    },
+    "exercici": 2026
+   }
+  },
+  {
+   "id": "OF-ORGT-2026-fbf228",
+   "titol": "Taxa mercat municipal — Ordenances fiscals 2026",
+   "data": "2026-01-01",
+   "any": 2026,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2026-fbf228.md",
+   "pagines": 6,
+   "paraules": 2445,
+   "sha256": "fbf22876ee6d94c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "085",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "26"
+     ]
+    },
+    "exercici": 2026
    }
   }
  ]

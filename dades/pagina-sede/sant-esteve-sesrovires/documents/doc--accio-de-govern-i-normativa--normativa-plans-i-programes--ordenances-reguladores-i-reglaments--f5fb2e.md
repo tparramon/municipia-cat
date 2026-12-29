@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "DILIGENCIA I PLA D&#039;INFANCIA I ADOLESCENCIA 2026-2030 DE SANT ESTEVE SESROVIRES"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/2f534856-f06b-4db3-8e22-c2ad8a5a24c3"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJm9lGsSf7u1TaB09DHGg8WZCM0oQyBS0LlFK94kOdnt-QVqAoP0FYgvwOdpWGZ3Fs2xBcahb6P1Bdm4H3A-xDMzfjn5Ja7uCDZLfHszr2UWzZTZliz3kwKwbgPq9-EuEr0I6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh2uMvffYIXjWS9IR1AccsWbZR76Q--EXqX38EuewmI9XsW5jgg7o3z4eSErJskUPGxBcahb6P1Bdm4H3A-xDMzR2fcBE9C7WEZZq-dKGj38vRCrdQJ8a7DerWkLCL6msS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 59
 paraules: 13752
 extraccio: "mixt"

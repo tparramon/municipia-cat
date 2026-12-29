@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "EDICTE PLE 02.10.2024 5"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/b1d45c6b-4a21-4825-8a97-7906b41784b5"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiLQ2DPR7-nkbvyTZOTv3gzyoTBNt_w6fbV3Kwe-D94XQ1fRqtu-w3orkOUkjz1Wy2xBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsX1WNy6KunWgbW6BhEzqwatDpTlyTnyKLXPj0wTLY6iFYuugIQF1biOy54EL6mWcGxBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 539
 extraccio: "text-natiu"

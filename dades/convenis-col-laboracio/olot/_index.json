@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/olot/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 4,
+  "total": 20,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 6,
+  "pendent_ocr": 13,
   "errors": 0,
-  "pagines": 70,
+  "pagines": 127,
   "ocr": 0,
-  "pendents": 118
+  "pendents": 108
  },
- "pendents": 118,
+ "pendents": 108,
  "documents": [
   {
    "id": "CVL-2025-a665f7",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-0970c7",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-604cc5",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-e74ca2",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-6a409f",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4222c8",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-77ea3b",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-537156",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-ca8c39",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-1242c4",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-1b3c09",
+   "titol": "Conveni relatiu a l'atorgament de subvenció del Consell Comarcal de la Garrotxa a favor de l'Ajuntament d'Olot per dur a terme actuacions en matèria de millora dels centres educatius del municipi.",
+   "data": "2024-07-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3420/2024_11_3420_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3420/2024_11_3420_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 14,
+   "sha256": "c5dcaa3bd4716af5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-de35d5",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament d'Olot per a l'execució de les obres de construcció de vestidors i espais per cicles formatius de l'Institut la Garrotxa d'aquest municipi.",
+   "data": "2024-07-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0403/2024_5_0403_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0403/2024_5_0403_0.pdf",
+   "fitxer": "documents/CVL-2024-de35d5.md",
+   "pagines": 5,
+   "paraules": 305,
+   "sha256": "1766f0a46d943c9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-8ee757",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament d'Olot, en relació amb els ajuts destinats a les actuacions d'urbanització, reurbanització o millora de l'entorn físic complementàries al desenvolupament de les actuacions de millora de l'eficiència energètica en els edificis residencials i al funcionament de l'oficina de rehabilitació de l?entorn residencial de rehabilitació programada (ERRP), en el marc del programa d'actuacions de rehabilitació a nivell de barri del pla de recuperació, transformació i resiliència.",
+   "data": "2024-06-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0333/2024_5_0333_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0333/2024_5_0333_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "b3528115f5cdc5b6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-6dd4fb",
+   "titol": "Conveni entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament d'Olot per a la cessió de la gestió de l'ús de 7 habitatges de titularitat publica administrats per l'Agència.",
+   "data": "2024-06-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0680/2024_5_0680_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0680/2024_5_0680_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "f971d524ad7e2252",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-74140e",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura, el Consell Comarcal de la Garrotxa i l'Ajuntament d'Olot per a la gestió de l'Arxiu Comarcal de la Garrotxa.",
+   "data": "2024-05-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0820/2024_5_0820_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0820/2024_5_0820_0.pdf",
+   "fitxer": "documents/CVL-2024-74140e.md",
+   "pagines": 4,
+   "paraules": 1773,
+   "sha256": "8f3e650399cb7aaa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-30a4d7",
+   "titol": "Conveni entre el Consell Comarcal de la Garrotxa i l'Ajuntament d'Olot per regular l'encàrrec de gestió referent a la Resolució EMT/3145/2023, de 8 de setembre, per la qual s'obre la convocatòria per a l'any 2023 en relació amb les actuacions del Programa Treball i Formació Joves Tutelats i Extutelats (Ref. BDNS 716557).",
+   "data": "2024-05-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3405/2024_11_3405_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3405/2024_11_3405_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "940518dfc5abbb64",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-5f7aac",
+   "titol": "Conveni de col·laboració i d'encàrrec de gestió entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament d'Olot relatiu a l'Oficina local d'habitatge situada en aquest/a municipi/comarca, pels anys 2024-2027.",
+   "data": "2024-05-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0233/2024_5_0233_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0233/2024_5_0233_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "eb128bd05c8cae97",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-a750f0",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal de la Garrotxa i l'Ajuntament d'Olot (Àera d'Esports) pel transport dels alumnes de l'Escola Joan XXIII per a l'any 2024.",
+   "data": "2024-03-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3195/2024_11_3195_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3195/2024_11_3195_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 8,
+   "sha256": "717b784ec7ff7e5c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-9ea676",
+   "titol": "Conveni entre el Consorci per a la Normalització Lingüística (CPNL) i l'Ajuntament d'Olot per a desplegar actuacions d'acolliment lingüístic al municipi.",
+   "data": "2024-03-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0256/2024_5_0256_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0256/2024_5_0256_0.pdf",
+   "fitxer": "documents/CVL-2024-9ea676.md",
+   "pagines": 5,
+   "paraules": 2597,
+   "sha256": "029d36b8d3ceff68",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-f7cde6",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament d'Olot relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0526/2024_5_0526_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0526/2024_5_0526_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "c38bb2d3a8b78511",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

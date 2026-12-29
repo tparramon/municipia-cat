@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "240531_PE_MA 5. Annex de mesures de seguretat contra incendis_signat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/3aa3b143-b4ab-4d67-99fa-c0422f021cf4"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi_UfxKvzULrAafJAB5EaXdTxFw5TFgNGdADlmY6oXQ7J8QZOj3dhR-riu3zNWbwQmxBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkXUNirCMhDWUPxcoCTy1y1LTHXYFw44esQpxWGkPMABXayDCwZ06_NXw6nL9A-FOWxBcahb6P1Bdm4H3A-xDMwXUroWsSzdkak9ie0BXrCbuSC0vJ1_3EZ-hWTNxD6aUUI6zoUbMeHXrEpPf3Q9w9U.pdf"
 pagines: 239
 paraules: 40277
 extraccio: "text-natiu"

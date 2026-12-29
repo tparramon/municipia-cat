@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "Carme Rallo"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/c2367dd3-3121-4c4f-a5f7-cb3b40564829"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJj21Y9hBD6-FGhGWiWxJiQ9dFn0xZmZS4d_aOAXUr1z7vdWOXV3x4Zia0B8x0bXvBmxBcahb6P1Bdm4H3A-xDMw0WV3_Acc56AK8DW3nxYmbCxEEszgcGH8eSQ53Gq1rdi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtKpkGryv6SG-yDzXHgWeGe3xOfX7iBHAtRvKjhNDTFr_vDnVG4tZVq8q8fCM3wkW2xBcahb6P1Bdm4H3A-xDMw1qP_02_gaI025zwduKhruTUcsFVEWJrwZNKfcMFNjyzlGFD4yCwBXVUrkUfVfpUM.pdf"
 pagines: 1
 paraules: 342
 extraccio: "text-natiu"

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "PLA D&#039;ACCIÓ_PLIA_SANT ESTEVE SESROVIRES"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/cdb9bf8f-213d-4462-9c42-e5593ca021b2"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsP2ch6HKe0GKFDoz_pwPetQ17ASCBwVC5aQrO-Z-DOfpKBw-PayU6srz7xUbGrMIGxBcahb6P1Bdm4H3A-xDMwZDcwqz228NTpmHXdFup6RAiIPwf4bq9d9ZtzfZnw0GS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt4708zCqYWUbUs3OXKTdER4QmD4HmIGeDMmXcn448qSZFH0nE0JufYWsDS1Y27VL2xBcahb6P1Bdm4H3A-xDMwhlWeJuKOAVSn_5qNvToqgO8gzJ7YVEvtDn4ggnJPQSS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 58
 paraules: 13575
 extraccio: "mixt"

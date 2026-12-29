@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "NOVA FITXA - AL10-Fitxa Assessor Tècnic d&#039;Alcaldia"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/fd87a65a-7eee-4495-9416-fa6cd596fc79"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsHFVx7GJueZkPN_L-pa2gwGHTRuz3Dyq1TfRQhT-IK43nKO0ebdu5UgA6cCHn1ru2xBcahb6P1Bdm4H3A-xDMwreXBYLEVbPrCaXuGt3ZiesCkCWm0xGlTp9MhF_jb6lC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJthff1fX5gIw5GY28UPmL1uoJZ1YH3rsJcB871NJgP4rG1AR1rZKF1Zhqkbf7RFtUmxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 857
 extraccio: "text-natiu"

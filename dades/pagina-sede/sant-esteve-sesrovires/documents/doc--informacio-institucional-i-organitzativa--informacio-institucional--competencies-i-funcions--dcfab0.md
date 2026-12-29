@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "DECRET 2020-0119 [Decret Alcaldia Nomenament Tinent d&#039;Alcalde Delegat]"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/dc1a29ca-d14b-412a-bcc6-9ea218224dfe"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt4ukM-dse-EUKJJtnbQxzFAVVECxtNbyp_9EBEYzZEzpZjuHwePyVAfdvxoyty1H2xBcahb6P1Bdm4H3A-xDMysK89vW_HCoD_oPq-BWFTqkU5EULSdojyIPnW4gbce5C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpUlaL7e4gAe9hHb8JAK6vIBtf5-PS3P8ZLfC3xNHQ-02dpsvfwoRxV3M6Q-jE2Rs2xBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 753
 extraccio: "text-natiu"

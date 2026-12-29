@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "CONTRACTE AMB BBVA Autorenting,SA (Vehicle policia local) (22.03.2017)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/f6814912-66cf-4053-aa39-df924b0d47d9"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJviAMVyEo8n821GZTOaaMvq92OuHWENljkqpgwCdP9Eqzi1Lu6qefA49DZRYJBJcw2xBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjgQa-VPDIpFpUPEomEDuahGr7gDUFWAU7v0X5Ew1-RNO-3W-650A9vJwcsoNlT-wGxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 3
 paraules: 1007
 extraccio: "ocr"

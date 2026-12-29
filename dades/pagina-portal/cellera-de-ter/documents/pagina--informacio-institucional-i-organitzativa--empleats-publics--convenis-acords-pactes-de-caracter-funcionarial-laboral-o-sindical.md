@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acor
 municipi: "17189"
 titol: "Convenis, acords, pactes de caràcter funcionarial, laboral o sindical"
 url: "https://seu-e.cat/ca/web/lacelleradeter/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
-data: "2026-12-15"
+data: "2026-12-28"
 font_ens: "https://treball.gencat.cat"
 pagines: 1
-paraules: 190
+paraules: 224
 extraccio: "html"
 motor: "6"
 ---
@@ -24,3 +24,7 @@ A més, el personal al servei de l'Ajuntament compta amb dos mecanismes que els 
 - [Descarrega Acord comu empleats publics](https://seu-e.cat/documents/2923246/0/Acord+comu+empleats+publics/eb648652-8bcd-4ff6-b4c4-9bf1317d7782)
 
 - [Descarrega Annex al conveni dels treballadors de la Cellera de Ter](https://seu-e.cat/documents/2923246/10092578/Annex+al+conveni+dels+treballadors+de+la+Cellera+de+Ter/688a5067-c04e-46fe-8809-48f2d9b61f74)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ajuntament de la Cellera de Ter, empleats públics | 2018-06-26T00:00:00 | [enllaç](https://cido.diba.cat/convenis_collectius/7920159) | True |

@@ -6,7 +6,7 @@ seccio: "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimon
 municipi: "08208"
 titol: "CERTIFICAT ACORD SEGREGACIÓ FINQUES CA N&#039;AMAT (EXPD. 815 2018)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/64d7c6b3-9dde-41f1-a6dc-cc1cef2bd80f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjTRp9WXlKz69Nke5KLp6pG5ZfUAc0iAkjKKnz2_6Goyzr4740zWn96U9rCSTcIb8mxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp75hFGp4-qkxelPeIYzL_Y0y7NzoX10NHPu8V_NYdkuCzZPNwvtEOiNc1TTN4tN6GxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 5
 paraules: 2278
 extraccio: "text-natiu"

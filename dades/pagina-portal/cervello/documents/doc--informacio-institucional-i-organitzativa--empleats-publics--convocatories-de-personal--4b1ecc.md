@@ -1,0 +1,533 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4b1ecc"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08068"
+titol: "1 plaça de Dinamitzador per a la gent gran — Bases específiques. Convocatòria. Temari (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3196191"
+data: "2022-02-25"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3196191"
+fitxa: "https://cido.diba.cat/oposicions/8618587"
+pagines: 13
+paraules: 7878
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_E D I C T E de l’Ajuntament de Cervelló sobre aprovació de les Bases i de la convocatòria que han de regir la selecció,  mitjançant concurs oposició lliure, per cobrir, en règim de funcionari/a de carrera, de l’Escala de serveis especials, subescala comeses especials, dinamitzador/a Gent Gran i per la creació d’una borsa de treball per la cobertura provisional de vacants, substitucions o altres situacions temporals._ 
+
+Es fa públic que per Decret de la regidora delegada de Recursos Humans 332/2022 de 23 de febrer, s’ha aprovat  la convocatòria i les Bases que han de regir el procés de selecció, mitjançant concurs oposició lliure, per cobrir, en règim de funcionari/a de carrera, de l’Escala de serveis especials, subescala comeses especials, dinamitzador/a Gent Gran i per la creació d’una borsa de treball per la cobertura provisional de vacants, substitucions o altres situacions temporals, el contingut de les quals és el següent: 
+
+# **<u>PRIMERA.-OBJECTE DE LA CONVOCATÒRIA</u>** 
+
+Aquestes bases tenen per objecte regular el procediment de selecció per cobrir, en règim de funcionari de carrera, una plaça de l’escala de serveis especials, comeses especials, dinamitzador/a Gent Gran, vacant a la Plantilla del personal funcionari de l’Ajuntament de Cervelló i inclosa a la Oferta Pública d’Ocupació de l’any 2019. 
+
+Alhora amb les persones que superin el procés de selecció es constituirà una borsa de treball per la cobertura provisional de vacants, substitucions o altres situacions temporals que posin de manifest la necessitat justificada de contractar o nomenar personal temporal i en el marc del que, en cada moment, permeti la normativa aplicable. 
+
+# **<u>SEGONA. CARACTERÍSTIQUES I FUNCIONS DEL LLOC DE TREBALL</u>** 
+
+- Àrea: Serveis a les Persones 
+
+- Departament: Gent Gran 
+
+- Plaça: Dinamitzador/a Gent Gran 
+
+- Règim: funcionari de carrera 
+
+- Grup de classificació: C1 
+
+- Complement destí: 18 
+
+- Complement específic anual: 6.539,67 EUR 
+
+- Jornada: completa 
+
+- Nombre de places: 1 
+
+Les funcions del lloc de treball son d’acord amb la seva fitxa descriptiva: 
+
+- Impulsar l’autonomia de les persones grans en la participació d'activitats. 
+
+-  Fomentar la participació en les activitats realitzades i augmentar la participació del màxim possible d’usuaris en les activitats organitzades per l’Ajuntament. 
+
+- Treballar per incorporar noves propostes plantejades per la gent gran assistent al Casal d’Avis municipal. 
+
+- Detectar interessos i demandes per generar activitat i grup de relació al voltant d’una temàtica determinada 
+
+- Realitzar tasques de control i actualització de les dades dels usuaris del casal, així com de les diferents activitats que es realitzen. 
+
+-  Realitzar les inscripcions de les activitats programades, així com comprar el material necessari per a la seva realització. 
+
+- Dur a terme la gestió administrativa del Casal d’Avis municipal. 
+
+-  Informar als usuaris del Casal de les activitats i/o tallers que es realitzen  Atendre les trucades telefòniques realitzades al Casal d’Avis municipal.  Obrir i tancar el Casal d’Avis municipal.  Vetllar per correcte funcionament dels diferents serveis generals, com ara els d’administració, manteniment i neteja. Seguiment de les incidències del manteniment de les instal·lacions. 
+
+- Tenir cura de l’adequació dels espais 
+
+-  Treballar en coordinació amb els serveis socials bàsics per detectar possibles situacions de necessitat especial entre el col·lectiu de la gent gran (dependència, promoció de l’autonomia..) 
+
+-  Coordinar-se amb altres departaments de l’Ajuntament. 
+
+-  Treballar accions formatives, culturals, esportives i de lleure com a eina de desenvolupament personal i de socialització. 
+
+-  Realitzar propostes d'activitats i fer propostes pel corresponent pressupost.  Promoure l'envelliment actiu i activitats socioeducatives per la gent gran. 
+
+-  I, en general, qualsevol altra tasca afina a la categoria del lloc i semblants a les anteriorment descrites, que li siguin encomanades pels seus superiors jeràrquics i resultin necessàries per raons del servei.
+
+<!-- pàgina 2 -->
+
+# **<u>TERCERA.- REQUISITS DELS ASPIRANTS</u>** 
+
+Per prendre part en aquesta convocatòria i ser admès, les persones aspirants hauran de complir els requisits: 
+
+- a) Tenir la nacionalitat espanyola, o de qualsevol estat membre de la Unió Europea o la de qualsevol dels estats als quals, en virtut de tractats internacionals signats per la Unió Europea i ratificat per Espanya, els sigui d’aplicació la lliure circulació de treballadors/es en els termes en què s’hagi definit en el tractat constitutiu de la Unió Europea. O bé, tenir la condició de cònjuge de qui tingui la nacionalitat espanyola o la dels altres estats membres de la Unió Europea, sempre que no estiguin separats de dret, o la condició de descendents de qualsevol dels cònjuges, menors de 21 anys o majors d’aquesta edat que visquin al seu càrrec. O bé, en la resta de casos en què no es tingui la nacionalitat espanyola, estar en possessió de la residencia legal en Espanya. 
+
+- b) Haver complert 16 anys i no superar l'edat establerta per a la jubilació forçosa. 
+
+- c) Estar en possessió del títol de Batxiller, Tècnic Especialista (Cicle Formatiu de grau superior, FPII) o titulació equivalent. En cas de titulacions obtingudes a l’estranger hauran d’acompanyar-se de l’ordre ministerial de reconeixement de títol expedit, de conformitat amb la normativa reguladora de l’homologació i consolidació de títols i estudis estrangers. 
+
+- d) Disposar del coneixement adequat, oral i escrit, de la llengua catalana, i en concret, amb el nivell de suficiència (nivell C1). 
+
+Les persones candidates que no acreditin documentalment els coneixements de llengua catalana hauran de superar una prova específica de coneixements de llengua catalana del nivell esmentat amb caràcter obligatori i eliminatori, la qual es qualificarà d’apta o no apta. 
+
+Estan exemptes de fer la prova de català les persones candidates que hagin participat en processos anteriors de selecció de personal per accedir a l’Ajuntament de Cervelló, en què hi hagués establerta una prova de català del mateix nivell o superior i hagin estat declarades aptes. 
+
+- e) Tenir coneixements de llengua castellana, per a aquelles persones aspirants que no tinguin la nacionalitat espanyola. Als efectes de l'exempció, els aspirants hauran d'acreditar documentalment una de les tres opcions següents: 
+
+   - a) Haver cursat la primària, la secundària i el batxillerat, si s'escau, a Espanya. 
+
+   - b)  Diploma d'espanyol (nivell superior) que estableix el Reial decret 1137/2002, de 31 d'octubre, o equivalent, o certificació acadèmica que acrediti haver superat totes les proves dirigides a l'obtenció d'aquest. 
+
+   - c) Certificat d'aptitud en espanyol per a estrangers expedit per les escoles oficials d'idiomes. 
+
+Els aspirants que no comptin amb el certificat o títols esmentats, hauran de realitzar una prova de llengua castellana de caràcter obligatori i eliminatori, la qual es qualificarà d'apte/a o no apte/a. Aquesta prova consistirà en un exercici de comprensió oral i un altre de caràcter escrit equivalent al nivell requerit. 
+
+- f) No patir cap malaltia ni estar afectat per cap limitació física o psíquica que impedeixi l'exercici normal de les funcions pròpies de la plaça i del lloc de treball o disminueixi les aptituds per desenvolupar-lo de forma permanent o transitòria. 
+
+- g) No haver estat separat/ada mitjançant expedient disciplinari del servei de cap administració pública o dels òrgans constitucionals o estatutaris de les comunitats autònomes, ni trobar-se en inhabilitació absoluta o especial per a ocupacions o càrrecs públics per resolució judicial, per a l’accés al cos o escala de funcionari, o per exercir funcions similars a les que desenvolupaven en el cas del personal laboral, en el que hagués estat separat o inhabilitat. 
+
+# **<u>QUARTA.- SOL·LICITUDS</u>** 
+
+Les persones que desitgin prendre part en el procés de selecció hauran de presentar una instància **<u>segons model normalitzat</u>** que estarà disponible a la pàgina web de l’Ajuntament a través dels mitjans descrits a l’article 16.4 de la Llei 39/2015, essent els següents: 
+
+- a) En el registre electrònic de l’Ajuntament o en el registre electrònic de les administracions públiques relacionades a l’article 2.1 de la Llei 39/2015.
+
+<!-- pàgina 3 -->
+
+- b) De manera presencial, a les oficines de registre de l’Ajuntament de Cervelló, al carrer Major, 146148 (Oficina d’Atenció al Ciutadà), en horari de 8 a 14 hores de dilluns a divendres i els dijous de 17 a 20 hores (consultar horaris en dies especials) 
+
+- c) A les oficines de Correus. 
+
+- d) A les representacions diplomàtiques o oficines consulars d’Espanya a l’estranger. 
+
+- e) A les oficines d’assistència en matèria de registres. 
+
+En el cas que s’opti per presentar la sol·licitud en altres registres públics habilitats diferents al propi de l’Ajuntament de Cervelló o a les oficines de Correus, s’haurà de trametre via correu electrònic a l’adreça <u>crvl.rrhh@cervello.cat</u> el mateix dia, còpia de la sol·licitud degudament registrada o segellada. 
+
+Les dades corresponents al domicili, telèfon i adreça electrònica que figurin en la sol·licitud es consideraran com les úniques vàlides a efectes de notificacions i serà responsabilitat exclusiva de les persones aspirants els errors en la seva consignació i la comunicació a l’Ajuntament de Cervelló de qualsevol canvi en les mateixes. 
+
+En cas que les persones amb discapacitat necessitin adaptacions per la realització de les proves hauran d’indicar-ho en la sol·licitud a part d’aportar el corresponent certificat tal i com s’indica a l’apartat següent. 
+
+**<u>Juntament amb la sol·licitud</u>** caldrà presentar la següent documentació: 
+
+- a) Fotocòpia de DNI, NIE o passaport en vigor 
+
+- b) Fotocòpia o certificat de la titulació requerida 
+
+- c) Certificat acreditatiu dels coneixements de català i en el cas de persones aspirants que no tinguin nacionalitat espanyola, de la certificació de coneixements de castellà, establerts per a cada convocatòria. 
+
+- d) Currículum vitae, **<u>d’acord amb el model normalitzat</u>** <u>, amb la informació mínima següent:</u> 
+
+   - Dades personals i de contacte 
+
+   - Formació acadèmica reglada 
+
+   - Formació complementària, amb indicació del nombre d’hores lectives de cada curs o seminari 
+
+   - Experiència laboral, amb indicació dels diversos llocs desenvolupats, temps durant el qual es varen ocupar i detall de les funcions realitzades. 
+
+   - Coneixements i certificats lingüístics 
+
+<u>La documentació dels mèrits al·legats en el currículum només haurà de ser presentada pels candidats que superin las fase d’oposició.</u> 
+
+- e) Document acreditatiu del pagament de la taxa per drets d'examen per import de divuit euros (18,00 EUR). El pagament de la taxa es pot realitzar de la següent manera: 
+
+   - Mitjançant ingrés en efectiu o amb targeta bancària a la Caixa municipal. 
+
+   - Mitjançant transferència o ingrés a un dels comptes titularitat de l'Ajuntament de Cervelló amb els següents núm. IBAN: 
+
+      - ES49 2100 0422 4602 0007 5022 (Caixabank) 
+
+      - ES59 0182 6035 4900 1800 0034 (BBVA) 
+
+Cal especifica el NIF, el nom del subjecte passiu i el concepte. 
+
+**Advertència:** L’ingrés es considera efectuat a la data valor en que ha tingut entrada l’import al compte bancari de l’Ajuntament, i no en la data d’emissió de l’ordre de transferència. (RD 939/2005, de 29 de juliol, Reglament General de Recaptació - Art.37 “Pagament mitjançant transferència bancària”) 
+
+D’acord amb que el que estableix la Ordenança Fiscal, no procedirà la devolució del pagament de la taxa pels drets d’examen en el supòsits d’exclusió de les proves selectives per causa imputable a l’interessat. Per tant, en el supòsit de desistiment o d’exclusió per no complir els requisits o no aportar els documents exigits a la convocatòria no donarà lloc a la devolució dels drets d’examen.
+
+<!-- pàgina 4 -->
+
+Amb la formalització i presentació de la sol·licitud les persones aspirants donen el seu consentiment al tractament de les dades de caràcter personal que són necessàries per prendre part en la convocatòria i per a la resta de la tramitació del procés selectiu, d'acord amb la normativa vigent. 
+
+El termini de presentació de sol·licituds serà de vint dies hàbils comptadors a partir de l’endemà de la publicació de la convocatòria al Butlletí Oficial de l’Estat. Les bases i la convocatòria es publicaran íntegrament en el Butlletí Oficial de la Província i en extracte en el Diari Oficial de la Generalitat de Catalunya i en el Butlletí Oficial de l’Estat, on hi constarà el número i la data del Butlletí Oficial de la Província en el qual apareixen íntegrament publicades les bases de la convocatòria. Els restants i successius anuncis de cada convocatòria es faran públics únicament en el tauler d’anuncis de la corporació i a la seu electrònica. 
+
+# **<u>CINQUENA.- LLISTA D’ASPIRANTS</u>** 
+
+Finalitzat el període de presentació d'instàncies es dictarà resolució, mitjançant decret, en el termini màxim d'un mes que es publicarà en la seu electrònica municipal i en el Diari Oficial de la Generalitat en la que es declararà aprovada provisionalment la llista dels aspirants admesos/es i exclosos/es. En l'esmentada resolució s'indicarà les persones exemptes de realitzar les proves de coneixement de les llengües catalana i castellana, la composició del Tribunal de selecció, els llocs en què es troben exposades al públic les llistes completes certificades de els/les aspirants admesos/es i exclosos/es i els motius d'exclusió. En la mateixa resolució es determinarà la data, l'hora i el lloc de realització dels dos primers exercicis de la fase d’oposició. 
+
+La resta de resolucions del procés selectiu es publicaran en la seu electrònica de l’Ajuntament. 
+
+Les persones aspirants disposaran d'un termini de deu dies hàbils a partir de l'endemà de la publicació de la resolució indicada al Diari Oficial de la Generalitat, per formular davant de la Presidència de la corporació, les reclamacions o rectificacions que creguin oportunes, i/o aportar la documentació requerida a la convocatòria, d'acord amb el que disposa l'article 68 de la Llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions publiques, adreçades a esmenar els defectes que hagin causat la seva exclusió o els que s'hagin pogut produir per omissió o error. Si en el termini de deu dies hàbils no s'ha produït cap reclamació, al·legació o esmena, la llista passarà a ser automàticament definitiva, sense necessitat de nova publicació. 
+
+Les reclamacions, al·legacions o esmenes presentades es resoldran en els trenta dies naturals següents a l'acabament del termini previst per a la seva presentació. La Presidència de la corporació o autoritat en qui hagi delegat estimarà o desestimarà les reclamacions formulades i notificarà la seva resolució a les persones interessades. Si s'escau, dictarà la corresponent resolució de rectificació del llistat d'admesos i exclosos, i s'anunciarà en el tauler d'anuncis de la corporació. No obstant això, la publicació referida podrà ser substituïda per una notificació personal a cadascun dels aspirants, d'acord amb l'article 40 de la Llei 39/2015, d’1 octubre, del procediment administratiu comú de les administracions publiques. 
+
+Transcorregut aquest període sense que s'hagi dictat resolució, les reclamacions, les al·legacions o esmenes s'entendran desestimades. 
+
+Es consideraran elevades a definitives les llistes provisionals de persones participants admeses i excloses, i no s’aprovaran ni és publicaran noves llistes, en el supòsit que no es presentin al·legacions o bé si se’n presenten aquestes no modifiquen la llista provisional. 
+
+El fet de figurar en la llista definitiva de candidatures admeses i excloses no implica el reconeixement de la possessió de tots els requisits exigits per a la contractació, el compliment íntegre dels quals sota la seva responsabilitat, hauran d’acreditar les persones aspirants d’acord amb la base 7a abans del nomenament com a funcionari. Qualsevol incompliment dels requisits establerts per aquestes bases i per la resta de normativa d’aplicació donarà lloc a la impossibilitat del nomenament corresponent, essent declarades les persones afectades excloses del procés selectiu. 
+
+Els errors materials, de fet i aritmètics en la publicació de les resolucions i anuncis es poden esmenar en qualsevol moment del procés. 
+
+# **<u>SISENA.- TRIBUNAL QUALIFICADOR</u>** 
+
+El tribunal qualificador estarà format per funcionaris/àries de carrera o personal laboral fix, serà presidit per un dels seus membres, i tindrà la composició següent: 
+
+- Un terç a proposta de l'Escola d'Administració Pública de Catalunya. 
+
+- Un terç entre empleats/des de la Corporació que reuneixi els requisits d'imparcialitat i professionalitat requerits legalment. 
+
+- Un terç de personal tècnic en la matèria que pot ser o no personal de la mateixa entitat local.
+
+<!-- pàgina 5 -->
+
+Sempre que sigui possible la secretaria del tribunal recaurà en un membre del mateix. En el cas que sigui així tindrà dret a veu i a vot. 
+
+La designació nominal dels membres del tribunal inclourà la dels respectius suplents. En la composició del tribunal es vetllarà que es compleixi el principi d'especialitat, de manera que la meitat més un dels membres tinguin una titulació adequada als diversos coneixements que s'exigeixen en les proves i perquè tots aquests membres tinguin un nivell acadèmic igual o superior al que s'exigeix a la convocatòria. També es vetllarà pel compliment dels principis d'imparcialitat i professionalitat, i es tendirà a la paritat entre dona i home. 
+
+La pertinença al tribunal qualificador serà sempre a títol individual, no es pot ostentar en representació o per compte de ningú. 
+
+El tribunal no pot constituir-se ni actuar sense l'assistència de la majoria absoluta dels seus membres, siguin titulars o suplents, i serà necessària la presència del/ de la president/a i del secretari/a. El tribunal acordarà la forma en què s'adoptaran les decisions. 
+
+El tribunal pot disposar la incorporació a les seves tasques d'assessors/es especialistes, per a totes o algunes de les proves, amb veu però sense vot. 
+
+D’acord amb el que preveuen les Bases generals, podrà assistir al tribunal un membre de la Junta de Personal, prèvia decisió del mateix, que podrà estar present en el procés de selecció, amb veu però sense vot. 
+
+L'abstenció i recusació dels membres del tribunal s'ha d'ajustar al que preveuen els articles 23 i 24 de la Llei 40/2015, d'1 d'octubre, del règim jurídic del sector públic. 
+
+Els membres del tribunal i, si s'escau, els assessors/es especialistes meritaran les indemnitzacions i assistències que mereixin per raó del servei d'acord amb el RD 462/2002, de 24 de maig, sobre indemnitzacions per raó de servei. 
+
+El tribunal està facultat per resoldre tots els dubtes o les discrepàncies que es produeixin durant el desenvolupament del procés de selecció. 
+
+# **<u>SETENA.- PROCÉS DE SELECCIÓ</u>** 
+
+El procediment de selecció serà el de concurs oposició. 
+
+# **7.1 Fase d’oposició. MAXIM 30 PUNTS** 
+
+# **<u>Primera prova. Exercici teòric.</u>** 
+
+De caràcter obligatori i eliminatori. 
+
+Consistirà a respondre, en un temps màxim de 45 minuts, un qüestionari tipus test de 20 preguntes relacionades amb el contingut del temari general establert a l’annex I d’aquestes Bases. 
+
+Cada pregunta tindrà quatre alternatives de resposta de les quals només una serà correcta. 
+
+Totes les respostes correctes tindran el mateix valor. Les respostes errònies descomptaran una quarta part del valor d'una resposta correcta i les respostes en blanc no restaran puntuació. 
+
+Es puntuarà entre 0 i 10 punts i quedaran eliminades les persones aspirants que obtinguin una qualificació inferior a 5 punts. 
+
+# **<u>Segona prova: prova de coneixements pràctics</u>** 
+
+Consistirà a resoldre per escrit, en el termini màxim que determini el Tribunal, un o varis supòsits pràctics relacionats amb les funcions pròpies de la plaça a cobrir i que tinguin relació amb el temari especial relacionat a l’annex II. Després, es podrà demanar a la persona aspirant que llegeixi la resolució de l’exercici davant l’òrgan de selecció, el qual li podrà formular les preguntes que consideri adients. 
+
+La puntuació d’aquest exercici serà d’un màxim de 20 punts i per superar-la s’haurà d’obtenir una puntuació mínima de 10 punts. 
+
+# **<u>Tercera prova. Prova de català</u>**
+
+<!-- pàgina 6 -->
+
+De caràcter obligatori i eliminatori. 
+
+Consistent en valorar els coneixement de català del nivell C de la Junta Permanent de Català. Aquesta prova es qualificarà com a apte/a o no apte/a, i en cas d’estar en possessió del nivell C, s’estarà exempt/a de realitzar-la. 
+
+# **<u>Quarta prova. Prova de castellà</u>** 
+
+De caràcter obligatori i eliminatori. 
+
+Els/les aspirants que no tinguin la nacionalitat espanyola hauran de realitzar un exercici obligatori i eliminatori. La qualificació dels/de les aspirants serà la d’apte/a o no apte/a. Restaran exempts/exemptes de realitzar aquest exercici els/les aspirants que d’acord al que s’estableix a les bases generals acreditin el nivell corresponent. 
+
+# **7.2 Fase de concurs. MAXIM 11 PUNTS** 
+
+Aquesta fase és aplicable únicament als aspirants que hagin superat la fase d’oposició, de manera que aquests disposaran de deu dies hàbils per a acreditar documentalment els mèrits al·legats en el currículum mitjançant documentació original o bé fotocòpia per realitzar la seva compulsa. En aquest cas i d’acord amb el que disposen les ordenances fiscals, els aspirants hauran d’abonar 0,15 cèntims per compulsa. 
+
+Els mèrits es computaran amb referència a la data de finalització del termini de presentació de sol·licituds (no es computaran el mèrits obtinguts després d’aquesta data). 
+
+El tribunal desestimarà les fotocòpies sense compulsar, les simples declaracions i els altres justificants que deixin lloc a dubtes sobre l'autenticitat dels mèrits o sobre la seva equivalència o prevalença respecte dels requerits, així com els documents que no continguin informació suficient per valorar adequadament aquests mèrits. 
+
+El tribunal podrà demanar formalment a els/les interessats/des els aclariments o, si s'escau, la documentació addicional que consideri necessària per a la comprovació dels mèrits al·legats. 
+
+El barem és el següent: 
+
+# **7.2.1.- Experiència professional. Màxim 6 punts** 
+
+- Per serveis prestats en administracions públiques o entitats públiques en llocs de treballs assimilables al lloc de treball objecte de la convocatòria: 0,20 punts per mes (sense que es computin les fraccions) fins a un màxim de 4 punts. 
+
+- Per serveis prestats en el sector privat per compte aliena en llocs de treballs assimilables al lloc de treball objecte de la convocatòria: 0,10 punts mes (sense que es computin les fraccions)  fins a un màxim de 2 punts. 
+
+L’experiència s’acredita amb l’informe de vida laboral actualitzat, i a més: 
+
+- La del sector públic: mitjançant certificació de l’òrgan competent amb indicació expressa de l’escala i subescala o categoria professional desenvolupada, funcions i treballs realitzats, període de temps, règim de dedicació i experiència adquirida. 
+
+- La de l’empresa privada per compte aliena: mitjançant el contracte de treball, informe de l’empresa que indiqui la categoria professional, les funcions desenvolupades i els treballs realitzats, el període de temps i el règim de dedicació, fulls de nòmina o qualsevol altre mitjà que acrediti la naturalesa dels serveis prestats. 
+
+En cas de dedicació parcial, la puntuació obtinguda pel temps treballat amb aquesta dedicació es puntuarà proporcionalment. En cas de superposar-se temporalment situacions d'exercici professional previstes en més d'un supòsit dels que consten en els apartats anteriors, només es valorarà la que representi una puntuació superior per a la persona aspirant. 
+
+# **7.2.2.- Formació professional. Màxim 3 punts** 
+
+Cursos de formació, perfeccionament, especialització o actualització relacionats amb les tasques i funcions pròpies de la plaça a cobrir. 
+
+- Curs de 25 a 45 hores: 0,20 punts 
+
+- Curs de 46 a 70 hores 0,30 punts
+
+<!-- pàgina 7 -->
+
+- Curs de 71 a 100 hores 0,40 punts 
+
+- Curs a partir de 100 hores: 0,50 punts 
+
+Altres titulacions que puguin ser rellevants en relació amb les funcions de la plaça i que no siguin les necessàries per l’accés a la plaça objecte de la convocatòria. 
+
+- Titulació universitària (grau, diplomatura o llicenciatura) : 1 punt 
+
+- Màster: 0,5 punts 
+
+- Postgrau: 0,25 punts 
+
+En el cas dels cursos inferiors a 25 hores, només es valoraran si venen acompanyats de la constància del seu aprofitament. 
+
+S’acrediten amb una certificació del curs que especifiqui l’entitat organitzadora, la denominació del curs i la seva durada en hores o en crèdits. En el supòsit que no s’especifiqui la durada, quedarà a criteri del tribunal la valoració o no del mèrit; i, en cas que es valori, es farà aplicant la puntuació mínima establerta en aquestes Bases. 
+
+No es tindran en compte cursos equivalents o de contingut coincident o aquells que el Tribunal consideri que han perdut vigència pet fet que versi sobre matèries que han estat objecte d’actualització normativa. 
+
+# **7.2.3- Entrevista. Màxim 2 punts** 
+
+Finalitzada la valoració dels mèrits, el Tribunal mantindrà una entrevista personal amb els aspirants per aprofundir sobre els mèrits acreditats, per tal de valorar l’adaptació del seu perfil formatiu i professional als requeriments del lloc convocat. 
+
+# **<u>VUITENA.- LLISTA DE PERSONES APROVADES I PRESENTACIÓ DE DOCUMENTS</u>** 
+
+La puntuació final que determinarà la persona seleccionada així com l'ordre de prelació a la borsa de treball, s'obtindrà de la suma de les puntuacions assolides a la prova d'oposició (sempre que aquesta superi la puntuació mínima en cada cas) i a la fase de concurs. 
+
+En cas d’empat en la puntuació final, l’ordre s’establirà a favor de l’aspirant que hagi obtingut la puntuació més alta en la fase d’oposició. Si persisteix l’empat, es resoldrà a favor de l’aspirant que hagi obtingut la puntuació més alta en la prova o exercici de caràcter pràctic. 
+
+Acabat el procés selectiu, el tribunal publicarà els resultats globals al tauler d'edictes de la corporació i a la seu electrònica ordenant els/les aspirants per ordre de la puntuació obtinguda, de major a menor, i efectuarà la proposta de nomenament en favor de l'aspirant, segons correspongui, que hagi obtingut la major puntuació. 
+
+En el termini que sigui requerit a partir de la publicació dels resultats del procés selectiu que no serà superior a 15 dies hàbils, l'aspirant que hagi resultat seleccionat en primer lloc i proposat per la provisió de la plaça haurà de presentar davant del Departament de Recursos Humans els documents que acreditin que compleixen les condicions exigides a la base tercera, que són els següents: 
+
+- a) Fotocòpia confrontada del document nacional d’identitat 
+
+- b) Fotocòpia confrontada de la documentació que acrediti la seva nacionalitat en el cas que els aspirants no tinguin la nacionalitat espanyola. 
+
+Els aspirants que no tinguin la nacionalitat espanyola ni la dels altres estats membres de la Unió Europea ni la dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors, i es trobin inclosos en algun dels supòsits previstos a la Base tercera han de presentar la corresponent documentació expedida per les autoritats competents que acrediti: 
+
+- El vincle de parentiu amb el nacional d’un estat membre de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors. 
+
+- Pel que fa als descendents majors de vint-i-un anys, el fet de viure a càrrec del nacional d’un estat membre de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors.
+
+<!-- pàgina 8 -->
+
+A més, han de presentar una declaració jurada o promesa efectuada pel nacional de l’estat membre de la Unió Europea o dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui aplicable la lliure circulació de treballadors, en la qual manifesti fefaentment que no està separat de dret del seu cònjuge. 
+
+Tota la documentació que es presenti en llengua estrangera ha d’anar acompanyada de la corresponent traducció jurada. 
+
+- c) Fotocòpia confrontada del títol exigit per a l’ingrés en el grup o escala i subescala o certificació acadèmica original o, en tot cas, fotocòpia confrontada acreditativa d’haver realitzat tots els estudis necessaris per a la seva expedició, amb indicació de la convocatòria en què es van acabar. En el cas de presentar la certificació acadèmica dels estudis realitzats, s’haurà d’adjuntar la corresponent homologació o bé la credencial de reconeixement de la titulació per a l’exercici de la professió corresponent. Si el títol ha estat obtingut a l’estranger, caldrà adjuntar-hi la corresponent homologació del Ministeri competent. 
+
+- d) Certificat mèdic oficial acreditatiu de no patir cap malaltia ni defecte físic o psíquic que impossibiliti el desenvolupament de les tasques pròpies dels llocs a cobrir, expedit dins els tres mesos anteriors a la seva presentació. 
+
+   - Els aspirants que tinguin reconeguda la condició legal de disminuït, dictamen expedit per l’equip multiprofessional competent, o per l’òrgan tècnic competent, en els termes previstos al Decret 66/1999, de 9 de març, sobre l’accés a la funció pública de les persones amb discapacitat i dels equips de valoració multiprofessional. 
+
+- e) Declaració jurada o promesa de no estar inhabilitat/ada per a l’exercici de les funcions públiques ni haver estat separat/ada, mitjançant expedient disciplinari, del servei de cap Administració pública. Així mateix, l’aspirant que no posseeixi la nacionalitat espanyola haurà de presentar declaració jurada o promesa de no estar sotmès a sanció disciplinària o condemna penal que impossibiliti l’accés a la funció pública en el seu estat d’origen. 
+
+- f) Declaració de no estar inclòs en cap dels supòsits d’incompatibilitat previstos a la legislació vigent o declaració que se sol·licitarà l’autorització de compatibilitat, o que s’exercirà l’opció que preveu l’article 10 de la Llei 21/1987, de 26 de novembre, d’incompatibilitats del personal al servei de l’Administració de la Generalitat de Catalunya. 
+
+No es podrà efectuar el nomenament de l'aspirant proposat si aquest, dins del termini indicat i, llevat de casos de força major, no presenta la documentació exigida, o si del seu examen se'n dedueix que hi manca un o més requisits essencials. Si això esdevé, quedaran anul·lades totes les seves actuacions, sense perjudici de la responsabilitat en què hagi pogut incórrer l'aspirant per falsedat en la sol·licitud presentada per prendre part en el procés selectiu. Si un/a de els/les aspirants proposats/ades fos declarat/ada exclòs del procés selectiu, el tribunal formularà una nova proposta, incloent, si escau, el següent aspirant que hagi superat el procés selectiu amb la puntuació més alta. 
+
+# **<u>NOVENA- NOMENAMENT I PERIODE DE PRÀCTIQUES</u>** 
+
+Exhaurit el període de presentació de documents, i en el termini d'un mes, el president de la corporació o autoritat delegada nomenarà funcionari/a en pràctiques a l’aspirant proposat/ada pel tribunal. Aquest nomenament serà notificat a la persona interessada i publicat al Butlletí Oficial de la Província. 
+
+La durada del període de pràctiques serà de 2 mesos i es realitzarà sota la tutoria d’un funcionari de carrera de la Corporació que serà  designat a aquests efectes. 
+
+En aquest supòsit i mentre duri aquest període la persona nomenada funcionària en pràctiques exercirà la seva tasca normalment i amb dret a percebre les retribucions d’acord amb les previsions establertes als vigents instruments de negociació col·lectiva. El període de pràctiques es realitzarà al mateix Ajuntament. 
+
+Durant aquest període la persona sota la dependència immediata de la qual estigui el/la funcionari/ària en pràctiques tindrà cura que aquest/a adquireixi la formació pràctica que demana el lloc de treball i que assumeixi progressivament les funcions que li han de correspondre. 
+
+Una vegada finalitzat aquest període, el/la tutor/a emetrà el seu informe, en el qual haurà de fer constar expressament si la persona ha superat el període de pràctiques el qual es donarà a conèixer a la persona interessada, que hi podrà fer les al·legacions que consideri oportunes. Tota aquesta documentació s'inclourà en el seu expedient personal. 
+
+Si a judici del tutor/a, motivat en els seus informes, l’aspirant no supera amb aprofitament el període de prova o de pràctiques, perdrà tots els seus drets per resolució de l’Alcaldia o de l’autoritat delegada igualment
+
+<!-- pàgina 9 -->
+
+motivada, amb tràmit d’audiència previ, que donarà lloc a la revocació del nomenament i a la pèrdua de qualsevol dret que li pugui correspondre en virtut del procés selectiu. 
+
+L’aspirant que ja hagués prestat serveis a la Corporació en places de les mateixes característiques, nivell i funcions que les convocades podran ser eximits/des en tot o en part de la realització de les pràctiques. L’òrgan de govern competent podrà adoptar aquesta resolució previ informe del cap del servei de la plaça convocada 
+
+El nomenament com a funcionari/ària de carrera serà publicat al Butlletí Oficial de la Província. Caldrà fer el jurament o promesa a què fa referència el l’article 62 del  Reial decret legislatiu 5/2015, de 30 d’octubre, pel qual s’aprova el Text Refós de l’Estatut bàsic de l’empleat públic, abans de prendre possessió com a funcionari/ària de carrera. 
+
+# **<u>DESENA- FUNCIONAMENT BORSA DE TREBALL</u>** 
+
+Totes les persones aspirants que hagin superat el procés selectiu i que no hagin obtingut plaça, formaran part d’una borsa de reposició per rigorós ordre de puntuació per cobrir necessitats temporals per suplències derivades de baixes per incapacitat temporal, maternitat, vacances,  suspensions de contractes, cobertures de vacants de forma temporal, eventualitats per acumulació de tasques i altres situacions que posin de manifest la necessitat justificada de contractar o nomenar personal temporal i en el marc del que, en cada moment, permeti la normativa aplicable. 
+
+La borsa quedarà constituïda mitjançant la resolució corresponent que serà notificada als seus integrants i publicada a l’e-tauler i a la pàgina web de l’Ajuntament (http://www.cervello.cat/ajuntament/oferta-publica- <u>docupacio/).</u> 
+
+Els integrants de la borsa de treball únicament seran titulars d’una expectativa de dret a ser contractats o nomenats temporalment, per ordre de puntuació. 
+
+Correspon a les persones que integren la obligació de facilitar i actualitzar en tot moment les dades de contacte (adreça de correu electrònic i telèfons de contacte). 
+
+Per efectuar l’oferta de treball a la persona aspirant que correspongui, des del Departament de Recursos Humans s’efectuarà trucada telefònica al número que la persona aspirant hagi indicat en la sol·licitud. La comunicació telefònica s’intentarà durant un màxim de dos cops en diferent franja horària, amb un interval de dues hores entre cada trucada. 
+
+Si després d’aquests intents, la persona aspirant segueix sense estar localitzada, se li enviarà un correu electrònic amb confirmació de lectura perquè es posi en contacte amb el Departament de Recursos Humans. Si a les 9 hores del següent dia laborable a l’enviament del correu electrònic la persona aspirant no ha contactat amb el Departament de Recursos Humans, es passarà a la crida a la següent persona aspirant per ordre de puntuació. 
+
+La persona interessada haurà de manifestar en el termini màxim d’un dia laborable la seva acceptació o renúncia.  La manca de manifestació s’entendrà com a rebuig de la oferta. 
+
+No obstant això, quan l’Ajuntament tingui un cas d’urgència motivada que impedeixi seguir el previst a l’apartat anterior es podrà fer un únic intent de contacte mitjançant trucada telefònica i si la persona no contesta es podrà saltar al següent candidat/a. En aquests casos les persones contactades hauran de respondre al moment sobre la seva disponibilitat. Quan s’apliqui aquest mecanisme d’urgència els candidats/es no seran penalitzats/es per declinar l’oferta. 
+
+La persona que accepti la oferta haurà d’aportar la documentació que el Departament de Recursos Humans li requereixi per tal de ser nomenada en el termini que se li indiqui. 
+
+Les persones aspirants que en el moment de produir-se la crida rebutgin l’oferta per alguna de les causes que s’enumeren a continuació se les considerarà en situació de “no disponibles”, mantenint-se en la borsa en el mateix ordre: 
+
+- Trobar-se en situació laboral activa de durada superior a la que s'ofereix. El mateix supòsit es considerarà si la oferta és per una contractació de durada indeterminada per substitució de personal que es troba en situació de baixa mèdica. 
+
+- Trobar-se en situació de permís de maternitat o paternitat, adopció o acolliment. 
+
+Les dones embarassades també poden demanar la suspensió de la llista entre el període comprès entre el setè mes de l’embaràs i el moment del part.
+
+<!-- pàgina 10 -->
+
+- Intervenció quirúrgica o hospitalització. 
+
+- Incapacitat temporal. 
+
+- Exercici de càrrec públic representatiu 
+
+- Situació greu d’un familiar fins al primer grau de consanguinitat o d’afinitat i que necessita la cura de 
+
+- l’aspirant. 
+
+- Tenir vigent un nomenament interí o contracte temporal amb l’Ajuntament de Cervelló 
+
+La causa de no disponibilitat s’haurà de justificar documentalment en el termini màxim de dos dies comptadors a partir d’aquell en el qual es va produir la crida (excepte si es tracta del supòsit enumerat en el darrer apartat). Es deixarà d’estar en situació de situació de no disponibilitat quan finalitzada la causa que va donar origen a la mateixa la persona aspirant posi aquest fet en coneixement del Departament de Recursos Humans. 
+
+La primera renúncia a l’oferta de treball sense motiu justificat comportarà la pèrdua de posició en la borsa, i la persona aspirant passarà a ocupar l’últim lloc. També passarà a ocupar el darrer lloc de la borsa el/la treballador/a que causi baixa voluntària a la Corporació. La segona renúncia a una oferta de treball sense motiu justificat comportarà l’exclusió directa de la borsa. També comportarà l’exclusió de la borsa de treball no haver superat el període de prova que es fixa en dos mesos. 
+
+Si una persona aspirant es troba en situació activa a la Corporació i sorgeix una oferta de treball en el mateix Consistori amb condicions laborals més beneficioses se li donarà opció a escollir entre les dues ofertes de treball abans de cridar a la persona aspirant següent de la llista. Tanmateix sempre es donarà prioritat a cridar a la persona que ocupi la posició més alta a la borsa. S’entén que son condicions laborals més beneficioses únicament la major durada de nomenament. 
+
+En el cas que hi hagi més d'una persona aspirant en situació d'actiu a la Corporació, tindrà preferència a escollir la persona aspirant que es trobi en la posició més alta, i si aquesta renuncia a la nova oferta restarà en la mateixa posició, i se li oferirà a la persona aspirant següent en actiu, i així successivament. En el cas que la persona aspirant en actiu li sigui d'interès el nou lloc de treball ofert, causarà baixa voluntària del lloc on es trobi en actiu, si bé aquesta baixa voluntària no suposarà moure-la a l'última posició de la llista, sinó que romandrà en la mateixa posició en la qual es trobava inicialment. 
+
+Quan un/a treballador/a temporal finalitzi el seu nomenament s’incorporarà novament al lloc de borsa que li correspon d’acord amb el seu ordre de puntuació. 
+
+No s'efectuarà la crida si del nou nomenament se superessin els períodes màxims d'acumulació de nomenaments de personal funcionari interí previstos a la legislació vigent. 
+
+La durada d'aquesta borsa serà de dos anys i es podrà prorrogar en el cas que no s'hagi procedit a la constitució d'una de nova, per un període màxim de 6 mesos 
+
+# **<u>ONZENA- PROTECCIÓ DE DADES</u>** 
+
+Pel que respecta a les dades personals recollides i tractades, i d'acord a la "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales", s’informa del següent:
+
+<!-- pàgina 11 -->
+
+|**Informació **|**bàsica**|**Informació addicional**|
+|---|---|---|
+|**Responsa**<br>**ble**|Ajuntament de<br>Cervelló.|Dades de contacte del responsable:<br>-<br>Ajuntament de Cervelló.<br>-<br>Carrer Major 146-148, 08758, Cervelló.<br>-<br>Telèfon 936600070.<br>-<br>Correu electrònic ajuntament@cervello.cat|
+|||Dades de contacte del Delegat de Protecció de Dades (DPD):<br>-<br>Nom/Departament: Delegat de Protecció de Dades.<br>-<br>Carrer Major 146-148, 08758, Cervelló.<br>-<br>Telèfon 936600070.<br>-<br>Correu electrònic crvl.dpd@cervello.cat|
+|**Finalitat**||Gestió i tramitació els contractes del sector públic|
+|**Legitimac**<br>**ió**|Tractament<br>necessari per al<br>compliment d’una<br>obligació legal per<br>part del<br>Responsable.|Base jurídica del tractament:<br>-<br>Art. 6.1.c del Reglament (UE) 2016/679 del Parlament i del Consell, de 27 d'abril de 2016,<br>relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals<br>i a la lliure circulació d'aquestes dades i pel qual es deroga la Directiva 95/46/CE (RGPD).<br>-<br>Art. 8.1 de la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i<br>garantia dels drets digitals.<br>-<br>Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les Administracions<br>públiques.<br>-<br>Llei 26/2010, del 3 d'agost, de règim jurídic i de procediment de les administracions<br>públiques de Catalunya.<br>Obligació o no de facilitar les dades i conseqüències de no fer-ho: les dades personals<br>recollides són necessàries per a la finalitat del tractament, per tant si no es faciliten no es<br>podrà tramitar la sol·licitud.|
+|**Destinata**<br>**ris**|Cessions de dades:<br>no es preveuen.|Cessions de dades: no es preveuen més enllà de les previstes per la Llei.<br>Encarregat de tractament: Ajuntament de Cervelló.|
+||Transferències<br>internacionals: no es<br>preveuen.|Transferències internacionals: no es preveuen.|
+|**Drets**|Accés, rectificació,<br>supressió, oposició i<br>limitació.|Pot exercir els drets següents sobre les seves dades personals:<br>-<br>Accés: dret a obtenir del responsable del tractament confirmació sobre si s’estan tractant<br>o no les dades personals que us afecten.<br>-<br>Rectificació: dret a obtenir del responsable del tractament la rectificació de les dades<br>personals inexactes que us afecten.<br>-<br>Supressió: dret a obtenir del responsable del tractament la supressió de les dades<br>personals que us afecten.<br>-<br>Oposició: dret a oposar-se que les dades personals que us afecten siguin objecte d'un<br>tractament basat en allò que disposen els arts. 6.1.e i 6.1.f del RGPD, inclosa l'elaboració<br>de perfils.<br>-<br>Limitació:  dret a obtenir del responsable del tractament la limitació del tractament de les<br>dades, si es compleix alguna de les condicions de l’art. 18 del RGPD.<br>Com pot exercir els seus drets:<br>-<br>Per mitjans electrònicshttps://www.seu-e.cat/web/cervello<br>-<br>Mitjançant una sol·licitud escrita i signada dirigida al Delegat de Protecció de Dades,<br>Ajuntament de Cervelló, Carrer Major 146-148, 08758, Cervelló.<br>Teniu dret a reclamar davant l’Autoritat Catalana de Protecció de Dades(https://seu.apd.cat).|
+
+
+# **<u>DISPOSICIÓ ADDICIONAL</u>** 
+
+Aquest procés es regirà per les presents bases específiques i per allò que disposen les Bases generals reguladores dels processos selectius per a places vacants de personal funcionari de carrera i laboral fix de l’Ajuntament de Cervelló, aprovades per Decret de la regidora delegada de  Recursos Humans 217/2020 de 3 de febrer. Per a tot el que no hi estigui previst es procedirà segons el que determina la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local, l’Estatut bàsic de l’empleat públic, el Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del personal al servei de les entitats locals i la resta de normativa aplicable. 
+
+# **<u>ANNEX I : TEMARI GENERAL</u>** 
+
+Tema 1. La Constitució espanyola de 1978: estructura, contingut i principis. El títol preliminar principis generals. Els drets fonamentals i les llibertats públiques.
+
+<!-- pàgina 12 -->
+
+Tema 2. L'Estatut d'autonomia de Catalunya: estructura, contingut essencial i principis fonamentals. 
+
+Tema 3. El municipi. Concepte i elements. El Terme Municipal. La població municipal. El padró d’habitants. 
+
+Tema 4. La organització municipal. Concepte. Òrgans necessaris i Òrgans complementaris. 
+
+Tema 5. Els ciutadans. Els seus drets davant l’Administració. 
+
+Tema 6. El procediment administratiu. Marc jurídic i fases del procediment. 
+
+Tema 7. El personal al servei de les entitats locals (I): concepte i classes. 
+
+Tema 8: El personal al servei de les entitats locals (II): Drets, deures i incompatibilitats. 
+
+Tema 9.- Les hisendes locals (I): el pressupost. 
+
+Tema 10.- Les hisendes locals (II): Els tributs 
+
+# **<u>ANNEX II : TEMARI ESPECIAL</u>** 
+
+Tema 1. La Llei 12/2007, d’11 d’octubre de serveis socials, de Catalunya. 
+
+Tema 2. Llei 22/2000, de 29 de desembre, d'acolliment per a persones grans 
+
+Tema 3. Llei 11/2001, de 13 de juliol, d'acolliment familiar per a persones grans 
+
+Tema 4. Carta dels Drets i Deures de la Gent Gran a Catalunya 
+
+Tema 5. Gent gran i dependència. Conceptes bàsics: Autonomia, Dependència i Activitats bàsiques de la vida diària. Graus de Dependència 
+
+Tema 6. Serveis d’atenció domiciliària a Catalunya. 
+
+Tema 7. El Servei d’Atenció domiciliària a Cervelló. 
+
+Tema 8. Consell de la Gent Gran a Catalunya 
+
+Tema 9. L’Imserso. Diferents programes per la Gent Gran. 
+
+Tema 10. Gestió i organització dels Casals de Gent Gran. Objectius. 
+
+Tema 11. El Casal de la Gent Gran de Cervelló. 
+
+Tema 12. Animació i dinàmica de grups. 
+
+Tema 13. Tècniques d’animació i d’estimulació per a la Gent Gran 
+
+Tema 14. Feines de l’animador d’equipaments de temps lliure, d’equipaments socials, de grups de dificultat social, i per sectors d’edat. 
+
+Tema 15. Programes per el desenvolupament d'habilitats d'autonomia personal en la vida diària. 
+
+Tema 16. Problemàtiques de salut relacionades amb l'aïllament social de la gent gran. 
+
+Tema 17. L’atenció a persones grans que pateixen maltractament: senyals d’alerta en l’àmbit familiar; principis bàsics de la intervenció, accions cap a la persona. 
+
+Tema 18. Prevenció d’accidents. Primers auxilis. 
+
+Tema 19.- El municipi de Cervelló I: Característiques físiques i demogràfiques. Principals aspectes de la seva història, cultura i festivitats. 
+
+Tema 20.- El municipi de Cervelló II: Principals aspectes urbanístics: carrers, places, característiques i ubicació dels equipaments i instal·lacions municipals.
+
+<!-- pàgina 13 -->
+
+Contra la convocatòria i les seves bases, d'acord amb la LPAC i disposicions concordants, podrà interposar-se recurs contenciós administratiu en el termini de dos mesos a partir de la data de la seva publicació, davant del Jutjat Contenciós Administratiu. Alternativament i de manera potestativa, es pot interposar un recurs de reposició davant la presidència de la corporació o de l'autoritat en qui hagi delegat, en el termini d'un mes a comptar del dia hàbil següent al de la publicació. 
+
+Cervelló, 24 de febrer de 2022 
+
+La regidora de Recursos Humans, Cristina Martínez Rodríguez 
+
+El secretari general acctal, Fernando Rivas Martínez
+

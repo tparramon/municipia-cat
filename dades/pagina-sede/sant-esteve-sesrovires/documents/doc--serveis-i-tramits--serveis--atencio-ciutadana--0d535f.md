@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08208"
 titol: "ANUNCI Oferta Educativa Llar Infants La Ginesta curs 2022-23"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/5b958cb4-e05b-4948-a582-d20e977c31c2"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJn6UKFpHMopHmRLj7H5dTXpx_KtvkAKmdWJZgu1k2xNxLkhFqLUqRLPhoSsj_KSx2WxBcahb6P1Bdm4H3A-xDMwgDbvAd5mhcdFufgxNTLR3xt_4s0JvV46_3ot2L6810y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt2N9OfBmDaetlFdsvanEuMDBmsUsv70JM3l_SSWpWTgKUx1PDA2A48R_Kxm80kqzGxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 1
 paraules: 91
 extraccio: "text-natiu"

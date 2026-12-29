@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/compe
 municipi: "08208"
 titol: "CERTPLE 04.07.2019 (NOMENAMENTS MEMBRES DELIMITACIO TERME MUNICIPAL)"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/3bdcd1c4-79df-496e-9731-152f74f7214b"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmUo7X12Kss7lCmssahil4F-oQulB2aF_apzUp2356K6UbJhEsd5HdXsslIo5RvRnGxBcahb6P1Bdm4H3A-xDMyLqwjL_p2uo0-hMZrtoNkmEK9FLm-Ix3D9n6MQOW0MVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJna6KZrQfIlzNl7i0o3NVlnjODjDnyD5ZdhzUTasNmyQVfrd5Aid1hBpQ4NeMX2snGxBcahb6P1Bdm4H3A-xDMzHIjsu12sJQkxY_Kbhkxl2sp8gyMvVqWUWNPXZJ9-miC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 2
 paraules: 624
 extraccio: "text-natiu"

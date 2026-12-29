@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 98,
+  "pagines": 99,
   "publicacions": 16,
-  "publicacions_text": 14,
-  "amb_text": 14
+  "publicacions_text": 15,
+  "amb_text": 15
  },
  "exercicis": [
   2025,
@@ -57,6 +57,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM",
@@ -114,6 +115,7 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM",
@@ -154,19 +156,20 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 41, taxa per la prestació del servei de recollida d'animals (BOPB 0)",
    "data": "2025-01-02",
    "url": "https://bop.diba.cat/anunci/3714163/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3714163",
+   "fitxer": "documents/OF-2025-f4e61b.md",
+   "pagines": 1,
+   "paraules": 126,
+   "sha256": "12adab540ba869a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ANIMALS"
@@ -208,6 +211,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ANIMALS"
@@ -249,6 +253,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA",
@@ -294,6 +299,7 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288205",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA",
@@ -339,6 +345,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20573198",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -388,6 +395,7 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20573198",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -438,6 +446,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22297166",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM",
@@ -487,6 +496,7 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22297166",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM",

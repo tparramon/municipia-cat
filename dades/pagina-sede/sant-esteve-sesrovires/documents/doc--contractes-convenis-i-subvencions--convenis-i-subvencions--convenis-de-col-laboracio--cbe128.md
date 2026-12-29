@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-co
 municipi: "08208"
 titol: "Contracte relati al subministrament de vestuari i EPI&#039;s per al personal de Serveis Exteriors i manteniment d&#039;instal·lalcions esportives de l&#039;Ajuntament de Sant Esteve Sesrovires"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/e6bbb29a-e811-4e7e-84ad-b3fa1a30116f"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJh8JKx0klxvQS4aj7NK96gTrDW-IzHt2lsmzHRERwakcLDvn5p6YICVArWdpj0AtaWxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJumH_oRjxeTzpuTCIIS1ZPnKiStlAGa1G_zCo7LYhu5YKHHS0T2MQK-i8zhowliNq2xBcahb6P1Bdm4H3A-xDMxpJ3U_aDfc5SPnzcCwJXUny6OR1rlkcSYeI5oDoMxnUi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 4
 paraules: 1484
 extraccio: "mixt"

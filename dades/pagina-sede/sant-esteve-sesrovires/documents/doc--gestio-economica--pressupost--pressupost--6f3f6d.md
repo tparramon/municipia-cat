@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08208"
 titol: "240531_PE_IV_Pressupost_signat"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/da4749a0-8a61-48f1-88fd-5da351cf0349"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpXggowmLdMokKbHeMLtUZIsacl3zHBIBfDg51SfCBqpazILhBdUdqNG0GE_AiMT62xBcahb6P1Bdm4H3A-xDMxY_WgYB2NnCtDlCTZGvCFmbKK6WZrA7Elq36a4XDL_PS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgtsn8NJyyh55s99I6x4q6XwIvJP501q0CNoK8zCBRZT1SIhKoAEz5gXR5kmy_Bjr2xBcahb6P1Bdm4H3A-xDMwXH8muhREqJ96SVhJmCERtRcNG8-LLA7nTUHzQ9EVSjB2sOiJZWnJbQwU5479MFC4.pdf"
 pagines: 961
 paraules: 619696
 extraccio: "text-natiu"

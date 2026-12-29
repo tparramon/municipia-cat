@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocator
 municipi: "08208"
 titol: "Edicte aprovació definitiva"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/84dc89a0-d2cf-4f8b-8ffb-f9339344251d"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsVO9kwYIho2rxxSGvQUpPF11lvoyQ4DZGpDiieRG4n1j1DCfjHTyOmcSdoV4YOnVmxBcahb6P1Bdm4H3A-xDMycOS5wII3iVGuPxG8yU86pHSznagEK7MQP9v9rQjFUlC8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjtnAF-lHG8bj2tpi5YMm_4jwhJ1hBQ1_zbJQpe2d0Ffun6Isl9NNwR7A3An2DObwGxBcahb6P1Bdm4H3A-xDMwHm0r2GGLyYHE-MKeHyyczZuLVwSkLBGj43knXl__BWy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 7
 paraules: 2382
 extraccio: "text-natiu"

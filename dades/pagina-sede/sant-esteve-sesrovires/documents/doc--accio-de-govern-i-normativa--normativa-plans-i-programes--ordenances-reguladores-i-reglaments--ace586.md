@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "DILIGÈNCIA I ORDENANÇA ADMINISTRACIÓ ELECTRÒNICA"
 url: "https://santestevesesrovires.eadministracio.cat/preview-document/0c4ee08f-7650-42eb-b2c7-e61cf2406fef"
-pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlvP-R4UjU1tNPFmn3zQskpDllxAfL__ymHsS93T_rFLCGQCp4GimH0o8_jCmRqB1mxBcahb6P1Bdm4H3A-xDMw5vOiSejSp7OLUQy246XllelzxhvkL5WZAPkUhl-YsZEI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJobisjRww2CN5cWTTatmU9wGUJSZ2C3a7_keJr21x1R6WdmNU1ExE7AoM3lXdd7oVmxBcahb6P1Bdm4H3A-xDMxbKPzpOnCF93shWnz53bLCZNzKpYhCsjzAEhZlOXisyS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 26
 paraules: 11239
 extraccio: "text-natiu"
