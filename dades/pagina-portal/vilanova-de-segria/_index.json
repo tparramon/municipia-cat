@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 152,
@@ -2206,20 +2206,6 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors.2N+TRIM+2022xls.xls/8f4fda64-fdb3-4865-a5e6-7f4808436630"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--dd88f2",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "25251",
-   "titol": "carrega_contractes_menors_import_reduit. 2N TRIM 2022",
-   "url": "https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+2N+TRIM+2022.xls/f1e7d1a4-a367-471b-9bba-99696bfc95c8",
-   "data": "2022",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+2N+TRIM+2022.xls/f1e7d1a4-a367-471b-9bba-99696bfc95c8"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--925565",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -2232,6 +2218,20 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+3R+TRIM+2022.xls/94c7bab4-972e-418d-826c-eb0993ccf8d3"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--dd88f2",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "25251",
+   "titol": "carrega_contractes_menors_import_reduit. 2N TRIM 2022",
+   "url": "https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+2N+TRIM+2022.xls/f1e7d1a4-a367-471b-9bba-99696bfc95c8",
+   "data": "2022",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+2N+TRIM+2022.xls/f1e7d1a4-a367-471b-9bba-99696bfc95c8"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--873c53",

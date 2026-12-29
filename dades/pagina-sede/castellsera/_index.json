@@ -45,7 +45,7 @@
    }
   ]
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 11,
@@ -104,25 +104,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0bfa61.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dbfd1c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "ine": "25070",
-   "titol": "Anunci de la convocatòria",
-   "url": "https://castellsera.eadministracio.cat/preview-document/09c69f3d-ef97-4783-a73a-e2f70d10cb5e",
-   "data": null,
-   "dins_de": "https://castellsera.eadministracio.cat/transparency/07129961-717e-45a9-a01f-6eda2f40da48/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 188,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "a3bb460edc9a725116a7036139fc7e5a3f428badeaee79c98b8df71bbd7f2dd5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dbfd1c.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--c57c46",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -142,23 +123,42 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c57c46.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--7590ae",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dbfd1c",
    "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
    "ine": "25070",
-   "titol": "20251022_Publicació_Anunci_publicació padrons aigua i clavegueram",
-   "url": "https://castellsera.eadministracio.cat/preview-document/59cb8be3-26fb-4b15-ab43-9d94b2487111",
+   "titol": "Anunci de la convocatòria",
+   "url": "https://castellsera.eadministracio.cat/preview-document/09c69f3d-ef97-4783-a73a-e2f70d10cb5e",
    "data": null,
-   "dins_de": "https://castellsera.eadministracio.cat/transparency/75661cfe-2e15-4213-8850-3cf6cae66631/",
+   "dins_de": "https://castellsera.eadministracio.cat/transparency/07129961-717e-45a9-a01f-6eda2f40da48/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 507,
-   "pagines": 1,
+   "paraules": 188,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "e17912de2e714c93d66f889a75e9e785244ba920632270058d035e72530d3338",
+   "sha256": "a3bb460edc9a725116a7036139fc7e5a3f428badeaee79c98b8df71bbd7f2dd5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--7590ae.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dbfd1c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--0c4603",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25070",
+   "titol": "Anunci aprovació inicial compte general 2025",
+   "url": "https://castellsera.eadministracio.cat/preview-document/71982022-6bfc-47e5-980d-ba2408aa0cb0",
+   "data": null,
+   "dins_de": "https://castellsera.eadministracio.cat/transparency/636757ff-a8e0-428c-85bd-aae9066d18fd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 183,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "17102e811a4360923cc6d671758b3936a81e45cb45aad0855f58296cc382333f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0c4603.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--70bc2f",
@@ -178,6 +178,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--70bc2f.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--7590ae",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25070",
+   "titol": "20251022_Publicació_Anunci_publicació padrons aigua i clavegueram",
+   "url": "https://castellsera.eadministracio.cat/preview-document/59cb8be3-26fb-4b15-ab43-9d94b2487111",
+   "data": null,
+   "dins_de": "https://castellsera.eadministracio.cat/transparency/75661cfe-2e15-4213-8850-3cf6cae66631/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 507,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e17912de2e714c93d66f889a75e9e785244ba920632270058d035e72530d3338",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--7590ae.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--de2592",
@@ -254,25 +273,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--45fe60.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--0c4603",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25070",
-   "titol": "Anunci aprovació inicial compte general 2025",
-   "url": "https://castellsera.eadministracio.cat/preview-document/71982022-6bfc-47e5-980d-ba2408aa0cb0",
-   "data": null,
-   "dins_de": "https://castellsera.eadministracio.cat/transparency/636757ff-a8e0-428c-85bd-aae9066d18fd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 183,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "17102e811a4360923cc6d671758b3936a81e45cb45aad0855f58296cc382333f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0c4603.md"
   }
  ],
  "pendents": 0

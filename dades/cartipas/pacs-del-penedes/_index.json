@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
   "portal": "https://seu-e.cat/ca/web/pacsdelpenedes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
  },
- "revisat": "2026-12-27",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 19,
-  "amb_text": 17,
-  "sense_document": 2,
+  "amb_text": 19,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 36,
+  "pagines": 39,
   "ocr": 0,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15729904"
+   "fitxa": "https://cido.diba.cat/normativa_local/15729904",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2023-3b15ae",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15729904"
+   "fitxa": "https://cido.diba.cat/normativa_local/15729904",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2023-c1cd87",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15729904"
+   "fitxa": "https://cido.diba.cat/normativa_local/15729904",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2023-a5a411",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15729904"
+   "fitxa": "https://cido.diba.cat/normativa_local/15729904",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2023-b7a041",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15729904"
+   "fitxa": "https://cido.diba.cat/normativa_local/15729904",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2022-acb344",
@@ -140,45 +145,48 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9032033"
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2022-4d42e0",
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPB 0)",
    "data": "2022-10-04",
    "url": "https://bop.diba.cat/anunci/3311677/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3311677",
+   "fitxer": "documents/CT-2022-4d42e0.md",
+   "pagines": 1,
+   "paraules": 254,
+   "sha256": "f1253cb99be54652",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2022-914bc2",
    "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Delegació en una Regidoria (BOPB 0)",
    "data": "2022-10-04",
    "url": "https://bop.diba.cat/anunci/3311184/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3311184",
+   "fitxer": "documents/CT-2022-914bc2.md",
+   "pagines": 2,
+   "paraules": 383,
+   "sha256": "19416d16285771b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2022-21988c",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9032033"
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2020-4c1cc4",
@@ -216,7 +225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9032033"
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2019-1b7bb4",
@@ -235,7 +245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9032033"
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2019-a24f18",
@@ -254,7 +265,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9032033"
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2019-70a7dd",
@@ -273,7 +285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9032033"
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2019-5fc210",
@@ -292,7 +305,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9032033"
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2019-aec9a9",
@@ -311,7 +325,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9032033"
+   "fitxa": "https://cido.diba.cat/normativa_local/9032033",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2018-ae4b44",
@@ -330,7 +345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6764571"
+   "fitxa": "https://cido.diba.cat/normativa_local/6764571",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2018-ec365f",
@@ -349,7 +365,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6764571"
+   "fitxa": "https://cido.diba.cat/normativa_local/6764571",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2018-a6f8ad",
@@ -368,7 +385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6764571"
+   "fitxa": "https://cido.diba.cat/normativa_local/6764571",
+   "revisat_obsolet": null
   },
   {
    "id": "CT-2017-34ac37",
@@ -387,7 +405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6764571"
+   "fitxa": "https://cido.diba.cat/normativa_local/6764571",
+   "revisat_obsolet": null
   }
  ]
 }

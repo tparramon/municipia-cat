@@ -117,7 +117,7 @@
    }
   ]
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 62,
@@ -217,6 +217,26 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b17b83.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ff78ee",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25096",
+   "titol": "Plànol de delimitació forestal del municipi de La Fuliola",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/cd65733d-99fc-4220-8a5b-4812b77898b1",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/be0bb054-6995-4b29-8ae4-b6ea0540f7c7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6033,
+   "pagines": 56,
+   "extraccio": "mixt",
+   "sha256": "f1ce7e34266c6f5a659a3b42113813c12cf3cd1d9224432c849262b1236f12ec",
+   "format": "pdf",
+   "avisos": "44 de 56 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ff78ee.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--3efb5f",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -234,25 +254,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3efb5f.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--e5b389",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "25096",
-   "titol": "Model sol·licitud comunicació prèvia",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/d7fc0f12-775e-4f3b-82c4-3a7d491e1eac",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/0300ccd9-4adf-4ef5-a503-5648d5f2b2cd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2831,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "2f411139665a65c441dc7bf1b6e3e2aaf3d51137f440e4517211ae0997d2176e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--e5b389.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--839414",
@@ -312,23 +313,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a8fb08.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0ac00",
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--e5b389",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
    "ine": "25096",
-   "titol": "cartipas consell cultura",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/578bf6f9-bc18-4c67-85a8-fc0329be0b16",
+   "titol": "Model sol·licitud comunicació prèvia",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/d7fc0f12-775e-4f3b-82c4-3a7d491e1eac",
    "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/c2cc4eba-ef6a-4e0a-900b-9c11bf5634e9/",
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/0300ccd9-4adf-4ef5-a503-5648d5f2b2cd/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 293,
-   "pagines": 1,
+   "paraules": 2831,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "ae3ca8c31946a9915235e330afeea03a601faf9b03506244211d5bac298332bc",
+   "sha256": "2f411139665a65c441dc7bf1b6e3e2aaf3d51137f440e4517211ae0997d2176e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0ac00.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--e5b389.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fb4172",
@@ -348,6 +349,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0ac00)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0ac00",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25096",
+   "titol": "cartipas consell cultura",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/578bf6f9-bc18-4c67-85a8-fc0329be0b16",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/c2cc4eba-ef6a-4e0a-900b-9c11bf5634e9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 293,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ae3ca8c31946a9915235e330afeea03a601faf9b03506244211d5bac298332bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a0ac00.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--6ed28a",
@@ -407,26 +427,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--78c894.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "25096",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/0a5dcccd-ff38-4b74-955a-cf45d93254b6",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/0c2d4892-cfdf-4ca4-b2cb-ed15c86f1c84/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 16789,
-   "pagines": 56,
-   "extraccio": "mixt",
-   "sha256": "cb0c950a123b5bdd11f15d152bd384735322799a015b7b5ded2de0c178388e9d",
-   "format": "pdf",
-   "avisos": "1 de 56 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--47a6a3",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -445,6 +445,26 @@
    "avisos": "1 de 56 pagines sense capa de text, llegides amb OCR.",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25096",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/0a5dcccd-ff38-4b74-955a-cf45d93254b6",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/0c2d4892-cfdf-4ca4-b2cb-ed15c86f1c84/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 16789,
+   "pagines": 56,
+   "extraccio": "mixt",
+   "sha256": "cb0c950a123b5bdd11f15d152bd384735322799a015b7b5ded2de0c178388e9d",
+   "format": "pdf",
+   "avisos": "1 de 56 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--6de716.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b5e0a",
@@ -813,40 +833,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6f58f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25096",
-   "titol": "OF 7 taxa de clavegueram",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/cc8f53f9-960f-47e6-95c6-6bed716e09ef",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1304,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f513f0f3554d1a655ad43d37c7ce06d2c517635d94f0805cfdea3a679bc6bbe3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6f58f.md",
-   "classificacio": {
-    "codis": [
-     "TX-CLAVEGUERAM"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-CLAVEGUERAM": [
-      "7"
-     ]
-    },
-    "detall": "OF 7 taxa de clavegueram"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4871d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -878,6 +864,40 @@
      ]
     },
     "detall": "OF 8 Taxa pel subministrament domiciliari d'aigua potable"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6f58f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25096",
+   "titol": "OF 7 taxa de clavegueram",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/cc8f53f9-960f-47e6-95c6-6bed716e09ef",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1304,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f513f0f3554d1a655ad43d37c7ce06d2c517635d94f0805cfdea3a679bc6bbe3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d6f58f.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "7"
+     ]
+    },
+    "detall": "OF 7 taxa de clavegueram"
    }
   },
   {
@@ -983,40 +1003,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3cbbf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25096",
-   "titol": "OF 12 Aprofitament especial del domini públic local a favor d&#039;empreses explotadores de subministraments",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/b35ac5c7-8c0a-4e12-93ad-930261cb0c1a",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2054,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "3dc25eeb0ed6a5a16da19be4f08fab295ef23151ff58f9decc35f3c50fd4351a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3cbbf.md",
-   "classificacio": {
-    "codis": [
-     "TX-SUBMINISTRAMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-SUBMINISTRAMENTS": [
-      "12"
-     ]
-    },
-    "detall": "OF 12 Aprofitament especial del domini públic local a favor d'empreses explotadores de subministraments"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--807ab8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1056,37 +1042,37 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ec4f3",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3cbbf",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25096",
-   "titol": "OF 13 Utilització privativa o l&#039;aprofitament especial del domini públic local",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/39a16865-94b8-42b4-8e33-3f56b7e625e2",
+   "titol": "OF 12 Aprofitament especial del domini públic local a favor d&#039;empreses explotadores de subministraments",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/b35ac5c7-8c0a-4e12-93ad-930261cb0c1a",
    "data": null,
    "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2144,
+   "paraules": 2054,
    "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "39e3ef26e394265bee57b4065a6ceeba837b1d2898fcbb6b2292c4272568f251",
+   "sha256": "3dc25eeb0ed6a5a16da19be4f08fab295ef23151ff58f9decc35f3c50fd4351a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ec4f3.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e3cbbf.md",
    "classificacio": {
     "codis": [
-     "TX-EQUIPAMENTS"
+     "TX-SUBMINISTRAMENTS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-EQUIPAMENTS": [
-      "13"
+     "TX-SUBMINISTRAMENTS": [
+      "12"
      ]
     },
-    "detall": "OF 13 Utilització privativa o l'aprofitament especial del domini públic local"
+    "detall": "OF 12 Aprofitament especial del domini públic local a favor d'empreses explotadores de subministraments"
    }
   },
   {
@@ -1121,6 +1107,40 @@
      ]
     },
     "detall": "OF 14 mod. prestacio del servei de veu publica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ec4f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25096",
+   "titol": "OF 13 Utilització privativa o l&#039;aprofitament especial del domini públic local",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/39a16865-94b8-42b4-8e33-3f56b7e625e2",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2144,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "39e3ef26e394265bee57b4065a6ceeba837b1d2898fcbb6b2292c4272568f251",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ec4f3.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "13"
+     ]
+    },
+    "detall": "OF 13 Utilització privativa o l'aprofitament especial del domini públic local"
    }
   },
   {
@@ -1159,6 +1179,40 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7cc689",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25096",
+   "titol": "OF 16 Ordenança fiscal reguladora de la taxa per la prestació del servei de la llar d&#039;infants municipal",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/c26045c5-2c09-49dc-80a1-da455e58bb44",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2078,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "5e81f9b940972ca0cf220a2e3362afec2521078d36421f75bb92d5f22500ad29",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7cc689.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ]
+    },
+    "detall": "OF 16 Ordenança fiscal reguladora de la taxa per la prestació del servei de la llar d'infants municipal"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2aab90",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1194,40 +1248,6 @@
      ]
     },
     "detall": "OF 15 Taxa de piscines i instal·lacions analogues"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7cc689",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25096",
-   "titol": "OF 16 Ordenança fiscal reguladora de la taxa per la prestació del servei de la llar d&#039;infants municipal",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/c26045c5-2c09-49dc-80a1-da455e58bb44",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/f605219a-27c1-47e0-a0df-82eeac362b59/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2078,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "5e81f9b940972ca0cf220a2e3362afec2521078d36421f75bb92d5f22500ad29",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7cc689.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESCOLA-BRESSOL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-ESCOLA-BRESSOL": [
-      "16"
-     ]
-    },
-    "detall": "OF 16 Ordenança fiscal reguladora de la taxa per la prestació del servei de la llar d'infants municipal"
    }
   },
   {
@@ -1307,25 +1327,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3ce4ac.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba5cb1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25096",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/e94f3ec9-5521-4845-b717-cf7fa8de3044",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/28bdcedb-461a-4541-8263-8f17d06a83b7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 25929,
-   "pagines": 62,
-   "extraccio": "text-natiu",
-   "sha256": "4e4b243c52962d9192301e23e311a2df685732f0d6bf9fff83ba284b2dfbe1d2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba5cb1.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--647a35",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1343,6 +1344,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bef153)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba5cb1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25096",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/e94f3ec9-5521-4845-b717-cf7fa8de3044",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/28bdcedb-461a-4541-8263-8f17d06a83b7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 25929,
+   "pagines": 62,
+   "extraccio": "text-natiu",
+   "sha256": "4e4b243c52962d9192301e23e311a2df685732f0d6bf9fff83ba284b2dfbe1d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba5cb1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21dfdf",
@@ -1459,25 +1479,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--f6e134.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--29092b",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25096",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/7a7fbc5c-665b-4158-8f8c-e992a4133aa0",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/abd580c5-9483-499b-875f-f853f5a7c625/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2840,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "97eeee261c39148414867460f600826335e995ce7f1260a49cfab6d1b7f4ec55",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--29092b.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9db43f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1495,6 +1496,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a8fb08)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--29092b",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25096",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/7a7fbc5c-665b-4158-8f8c-e992a4133aa0",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/abd580c5-9483-499b-875f-f853f5a7c625/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2840,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "97eeee261c39148414867460f600826335e995ce7f1260a49cfab6d1b7f4ec55",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--29092b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d0859e",
@@ -1535,25 +1555,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1ee254.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--6cf609",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25096",
-   "titol": "modificacio de credit de 2021",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/b3c62120-0522-4d1b-b0f0-e7666b53d084",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/93552ab8-10a2-4076-886c-de799dbd3b65/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 364,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e7b7a291c5bbb221ba92be432b40cba4fef5bcab75993dad84160f7259ec4d4f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6cf609.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--12853c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1571,6 +1572,25 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9b5e0a)."
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--6cf609",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25096",
+   "titol": "modificacio de credit de 2021",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/b3c62120-0522-4d1b-b0f0-e7666b53d084",
+   "data": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/93552ab8-10a2-4076-886c-de799dbd3b65/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 364,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e7b7a291c5bbb221ba92be432b40cba4fef5bcab75993dad84160f7259ec4d4f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6cf609.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--05c984",
@@ -1592,6 +1612,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--05c984.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c22535",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25096",
+   "titol": "CODI DE CONDUCTA DE ALTS CÀRRECS FULIOLA",
+   "url": "https://lafuliola.eadministracio.cat/preview-document/db1d2aa5-e215-4b94-a7df-8ac45b2ef520",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://lafuliola.eadministracio.cat/transparency/48640fa0-fe8a-413c-a235-54a1ce493d11/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--c266c6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1609,42 +1645,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c266c6.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c22535",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25096",
-   "titol": "CODI DE CONDUCTA DE ALTS CÀRRECS FULIOLA",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/db1d2aa5-e215-4b94-a7df-8ac45b2ef520",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/48640fa0-fe8a-413c-a235-54a1ce493d11/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ff78ee",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25096",
-   "titol": "Plànol de delimitació forestal del municipi de La Fuliola",
-   "url": "https://lafuliola.eadministracio.cat/preview-document/cd65733d-99fc-4220-8a5b-4812b77898b1",
-   "data": null,
-   "dins_de": "https://lafuliola.eadministracio.cat/transparency/be0bb054-6995-4b29-8ae4-b6ea0540f7c7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 6033,
-   "pagines": 56,
-   "extraccio": "mixt",
-   "sha256": "f1ce7e34266c6f5a659a3b42113813c12cf3cd1d9224432c849262b1236f12ec",
-   "format": "pdf",
-   "avisos": "44 de 56 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ff78ee.md"
   }
  ],
  "pendents": 1

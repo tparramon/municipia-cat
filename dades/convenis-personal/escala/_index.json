@@ -1,0 +1,112 @@
+{
+ "municipi": {
+  "ine": "17062",
+  "nom": "Escala",
+  "comarca": "Alt Empordà",
+  "provincia": "Girona",
+  "web": "http://www.lescala.cat",
+  "slug_portal": "escala"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/escala/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-29",
+ "resum": {
+  "total": 4,
+  "amb_text": 4,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 112,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2025-19d46f",
+   "titol": "Ajuntament de l'Escala, empleats públics",
+   "data": "2025-11-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/228/2025228010671.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/228/2025228010671.pdf",
+   "fitxer": "documents/CV-2025-19d46f.md",
+   "pagines": 4,
+   "paraules": 2000,
+   "sha256": "4f6f0fa06b61f510",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18042",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2025-77946c",
+   "titol": "Ajuntament de l'Escala, empleats públics — Acord o pacte — 2025 - 2028 (BOPG 26)",
+   "data": "2025-02-07",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/26/2025260827.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/26/2025260827.pdf",
+   "fitxer": "documents/CV-2025-77946c.md",
+   "pagines": 43,
+   "paraules": 22778,
+   "sha256": "94bc991147f26c94",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 43,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18042",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2018-dd84d4",
+   "titol": "Ajuntament de l'Escala, empleats públics — Acord o pacte — 18/09/2017 - 01/01/2020 (BOPG 36)",
+   "data": "2018-02-20",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/36/20183601372.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/36/20183601372.pdf",
+   "fitxer": "documents/CV-2018-dd84d4.md",
+   "pagines": 36,
+   "paraules": 28108,
+   "sha256": "8b918d73067bbe37",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 36,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18042",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2013-5295cf",
+   "titol": "Ajuntament de l'Escala, empleats públics — Acord o pacte — 31/12/2015 (BOPG 45)",
+   "data": "2013-03-05",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2013/45/20134502329.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2013/45/20134502329.pdf",
+   "fitxer": "documents/CV-2013-5295cf.md",
+   "pagines": 29,
+   "paraules": 20290,
+   "sha256": "e327400a62509a9f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18042",
+   "revisat_obsolet": null
+  }
+ ]
+}
