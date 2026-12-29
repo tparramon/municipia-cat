@@ -1,0 +1,126 @@
+---
+id: "CS-2024-fc3bca"
+tipus: "convocatories-subvencions"
+municipi: "17193"
+titol: "Ajuts individuals per a formació de joves del municipi consistents en la matrícula de l'alumnat als cursos oficials d'educació en el lleure, any 2024 — Aprovació inicial (BOPG 33)"
+data: "2024-02-15"
+font:
+  url: "https://ssl4.ddgi.cat/bopV1/pdf/2024/33/20243301233.pdf"
+  pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2024/33/20243301233.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 3
+  pagines: 3
+  sha256: "e0c302a3e729dd79"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/subvencions/16895383"
+---
+
+<!-- pàgina 1 -->
+
+# **Expedient núm.:** X2024000202 **Títol:** CONVOCATORIA AJUTS FORMACIO JOVES MUNICIPI, CURSOS EDUCACIO EN EL LLEURE **Edicte** 
+
+# **E D I C T E** 
+
+Per acord de la junta de govern local de data 5 de febrer de 2024 es van aprovar les _Bases reguladores dels ajuts individuals per formació de joves del municipi, matrícula alumnat cursos oficials educació en el lleure._ 
+
+L’acord esmentat, juntament amb l’expedient corresponent, se sotmeten a tràmit d’informació pública pel termini de vint dies en compliment del que es disposa a l’article 124 del Reglament d’obres, activitats i serveis dels ens locals aprovat pel Decret 179/1955, de 13/6/1995. Si durant aquest termini no es presentessin reclamacions ni al·legacions, l’acord esdevindrà definitivament adoptat. Simultàniament, es publiquen en annex les Bases aprovades. 
+
+## **BASES AJUTS INDIVIDUALS FORMACIÓ JOVES MUNICIPI, MATRÍCULA ALUMNAT CURSOS OFICIALS EDUCACIÓ EN EL LLEURE** 
+
+## **Primera.- Objecte** 
+
+L’objecte d’aquestes bases és regular la concessió de subvencions que atorga l’Ajuntament de Si l s per al pagament d'una part de la matrícula dels cursos de monitor/a o director/a de lleure per obtenir les titulacions expedides per la Generalitat de Catalunya i fixar els criteris i el procediment. 
+
+## **Segona.- Principis informadors del procediment de concessió** 
+
+El procediment per a la concessió de les subvencions objecte de regulació en aquestes bases es regeix pels principis de publicitat, transparència, lliure concurrència, objectivitat, igualtat, no discriminació, eficàcia i eficiència. 
+
+## **Tercera.- Beneficiaris i requisits** 
+
+Podran acollir-se a aquests ajuts totes aquelles persones que compleixin els següents requisits: 
+
+1. Ser resident empadronat a Sils amb una antelació de sis mesos 
+
+2. Tenir entre 18 i 29 anys (ambdós inclosos). 
+
+3. Complir els criteris que determinen els cursos que poden ser subvencionables. 
+
+4. Compromís formal de realitzar les pràctiques no remunerades incloses dins aquestes formacions en activitats de lleure educatiu que es realitzin al municipi de Sils. 
+
+## **Quarta.- Conceptes que poden ser subvencionats** 
+
+És subvencionarà el pagament d'una part de la matrícula dels cursos. 
+
+## **Cinquena.- Procediment de sol·licitud** 
+
+Les sol·licituds per participar en cada convocatòria es presentaran a les Oficines Municipals de l’Ajuntament de Sils, en persona o per qualsevol dels mitjans establerts a l’article 16 de la Llei 39/2015. La presentació de la sol·licitud d’ajut implicarà l’autorització a l’òrgan competent per consultar els
+
+<!-- pàgina 2 -->
+
+documents o fitxers necessaris en ordre a la determinació i comprovació de la veracitat de les dades declarades. 
+
+## **Sisena.- Sol·licituds i documentació annexa** 
+
+Les sol·licituds s’hauran de presentar d’acord amb el que preveu l’art. 23 de l a Llei 38/2003, General de Subvencions (BOE núm. 276, de 18 de novembre de 2003). 
+
+La sol·licitud, en tot cas, ha d’incorporar la següent informació: 
+
+- a) Identificació de la persona que signa la sol·licitud. 
+
+- b) Domicili del sol·licitant a efectes de notificacions. 
+
+- c) Curs de formació pel qual es sol·licita la subvenció. 
+
+- d) Data i lloc de la sol·licitud. 
+
+Les sol·licituds aniran acompanyades de la següent documentació complementària: 
+
+- a) Fotocòpia del Document Nacional d’Identitat. 
+
+- b) Fotocòpia de qualsevol document bancari que inclogui les dades identificatives del compte (entitat, oficina, dígit de control o codi de compte client) que manifesti el beneficiari, com a titular o cotitular de la mateixa, per a la percepció, mitjançant transferència de l’import de l’ajuda, en el cas de resultar beneficiari de la mateixa, o en el seu defecte model normalitzat de declaració de dades bancàries. 
+
+## **Setena.- Termini de sol·licituds** 
+
+El termini de presentació de sol·licituds s’establirà a la convocatòria que s’aprovarà per Junta de Govern Local, que establirà el número màxim de sol·licituds que es podran admetre. 
+
+## **Vuitena.- Procediment de concessió** 
+
+En el cas que la documentació presentada no estigui complerta o necessiti d’esmena o millora, es requerirà al peticionari l’esmena i millora de la documentació presentada atorgant un termini de 10 di es per a la seva esmena o presentació, d’acord amb el que disposa l’article 68 de la Llei 39/2015 de Procediment Administratiu Comú de les Administracions Públiques. 
+
+La resolució dels ajuts serà resolta per Junta de Govern Local. I s’atorgaran per estricte ordre d’entrada de sol·licitud i es notificarà a tots els sol·licitants. 
+
+## **Novena.- Quantia** 
+
+Es concediran ajuts sobre la despesa assumida individualment per a cada sol·l icitant, amb un màxi m del **50% de l’import de matriculació** i com a  màxim **85€ per anualitat i per persona;** en cap cas, superarà la quantia que disposi el pressupost municipal. 
+
+## **Desena.- Gestió, justificació i pagament de les subvencions** 
+
+Per tal de percebre les subvencions atorgades, caldrà presentar a l’Ajuntament la documentació que certifiqui haver realitzat satisfactòriament els estudis previstos. 
+
+En el cas que el beneficiari no hagi obtingut el títol cursat o no hagi realitzat les pràctiques del curs en una activitat de lleure realitzada a Sils, l’Ajuntament de Sils podrà revocar l’ajut concedit. 
+
+## **Onzena.- Altres subvencions** 
+
+Aquest ajut és compatible amb altres ajuts que pugui sol·licitar l’interessat. 
+
+Per tant, l’obtenció de subvencions atorgades amb la mateixa finalitat, per altres administracions públiques, és compatible amb l’atorgament de les exposades en aquestes bases. Això no obstant, els sol·licitants hauran de declarar l’existència d’altres subvencions o ajudes, sol·licitades a qualsevol
+
+<!-- pàgina 3 -->
+
+administració i/o entitat pública o privada, nacionals o internacionals per a l ’activitat subvenci onable, amb indicació de la quantia sol·licitada, el percentatge que suposen del cost total de les activitats, de si es troben en fase de sol·licitud o concessió i amb càrrec a quina entitat pública o privada s’han sol·licitat o atorgat. La suma de les subvencions obtingudes per una mateixa activitats no pot superar en cap cas el <u>cost total de l’activitat.</u> 
+
+## **Dotzena.- Acceptació de les bases** 
+
+El fet de participar en la convocatòria presentant una sol·licitud per optar a la concessió de la s ubvenci ó suposa la plena acceptació d’aquestes bases. 
+
+## **Tretzena.- Interpretació de les bases** 
+
+L’òrgan competent per a la concessió es reserva la facultat per resoldre qualsevol dubte o aspecte no previst en les bases o en la seva aplicació. 
+
+L’alcalde-president. 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Eduard Colomé Ribas - DNI  (TCAT) en data 09/02/2024
