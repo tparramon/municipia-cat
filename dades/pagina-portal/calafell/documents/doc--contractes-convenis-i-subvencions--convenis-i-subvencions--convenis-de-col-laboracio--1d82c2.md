@@ -1,0 +1,288 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1d82c2"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "43037"
+titol: "2019 - 2024 Registre de Convenis"
+url: "https://www.seu-e.cat/documents/3017083/17458059/2019+-+2024+Convenis.xlsx/8a1214ac-0376-4215-9db4-a603e9d33f8d"
+data: "2019"
+pdf: "https://www.seu-e.cat/documents/3017083/17458059/2019+-+2024+Convenis.xlsx/8a1214ac-0376-4215-9db4-a603e9d33f8d"
+pagines: 1
+paraules: 3940
+extraccio: "xlsx"
+motor: "6"
+---
+DATA_DE_REGISTRE | TITOL | BASES_REGULADORES
+
+2024-04-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL I AMPA EL CASTELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/755964
+
+2024-04-22T00:00:00 | CONVENIO ENTRE AYUNTAMIENTO CALAFELL Y AMPA INS. LA TALAIA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/755965
+
+2024-04-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y IES CAMÍ DE MAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/755967
+
+2024-04-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y ESCUELA LA GINESTA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/756182
+
+2024-04-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y AMPA MN CINTO VERDAGUER | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/756181
+
+2024-04-11T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ESCUELA EL CASTELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/754193
+
+2024-04-11T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ESCUELA VILAMAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/754194
+
+2024-04-11T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL AFA SANTA CREU | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/754195
+
+2024-04-11T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ESCUELA SANTA CREU | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/754196
+
+2024-04-09T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y ESCUELA MN CINTO VERDAGUER | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/753652
+
+2024-03-26T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN DE COMERCIANTES SEGUR DE CALAFELL EN MATERIA DE PROMOCIÓN ECONÓMICA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/751320
+
+2024-03-26T00:00:00 | CONVENIO DE COLABORACION ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN DE COMERCIANTES FORUM CALAFELL EN MATERIA DE PROMOCIÓN ECONÓMICA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/751321
+
+2023-12-13T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA CAMBRA DE COMERÇ INDUSTRIA I NAVEGACIÓ DE TARRAGONA. BONS CALAFELL 2023. | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/732392
+
+2023-12-13T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACÓN CEPS | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/732394
+
+2023-11-07T00:00:00 | CONVENIO SUBVENCIÓN NOMINATIVA ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL INSTITUTO LA TALAIA 2023 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/725390
+
+2023-10-19T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN DE COMERCIANTS DE SEGUR DE CALAFELL. AÑO 2023 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/722174
+
+2023-10-19T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y CRUZ ROJA PARA LA PREPARACIÓN Y DISTRIBUCIÓN DE LOTES DE PRODUCTOS DE ALIMENTACIÓN Y PRIMERA NECESIDAD ASÍ COMO LA GESTIÓN DEL VOLUNTARIADO | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/722175
+
+2023-10-19T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN DE COMERCIANTES FÒRUM CALAFELL, AÑO 2023 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/722324
+
+2023-10-16T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA REAL FEDERACIÓN ESPAÑOLA DE PATINAJE 2023 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/721381
+
+2023-09-22T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I L`ASSOCIACIO DE GENT GRAN DE LA PLATJA DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/717894
+
+2023-09-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMINETO DE CALAFELL Y LA LLAR DEL PESCADOR JUBILAT DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/717895
+
+2023-09-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACION DE GENT GRAN DE SEGUR DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/717896
+
+2023-09-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASSOCIACION DE FIBROMIALGIA SPLAF DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/717897
+
+2023-09-21T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA FUNDACIÓN SANTA TERESA POR LA COMPRA DE ALIMENTOS Y PRODUCTOS DE PRIMERA NECESIDAD | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/717562
+
+2023-08-25T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL I LA ASOCIACIÓN DE VECINOS DE CALAFELL PARK | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/713839
+
+2023-08-25T00:00:00 | CONVENIO ENTRE EL AJUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN DE VECINOS DE VALLDEMAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/713840
+
+2023-08-25T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN DE VECINOS DE LA MONTAÑA DE MAS ROMEU | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/713841
+
+2023-08-25T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN CULTURAL LA XARXA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/713842
+
+2023-08-08T00:00:00 | CONVENIO FUNDACION SANTA TERESA DEL VENDRELL Y EL AYUNTAMIENTO DE CALAFELL RELATIVO AL PROYECTO CALAFELL CREA 12 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/712119
+
+2023-08-04T00:00:00 | CONVENIÓ SUBVENCIÓN ENTRE EL AYUTAMIENTO CALAFELL Y EL DEPORTISTA ERIC RUZ | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/711498
+
+2023-06-28T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL CLUB PATÍ CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/705732
+
+2023-06-27T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y ALEX TOLEDO | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/705427
+
+2023-01-25T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y AFA ESCUELAS SANTA CREU DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/672263
+
+2023-01-18T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL AMPA ESCUELA VILAMAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/671113
+
+2022-12-29T00:00:00 | ENTRE EL AYUNTAMIENTO DE CALAFELL Y AMPA INSTITUT LA TALAIA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/667539
+
+2022-12-29T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ESCUELA DE FUTBOL BASE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/667541
+
+2022-12-27T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y AMPA CASTELL DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/666574
+
+2022-12-21T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA REAL FEDERACIÓN ESPAÑOLA DE PATINAJE | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/665298
+
+2022-12-13T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y AFA ESCOLA SANTA CREU DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/663421
+
+2022-12-13T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL AMPA MOSSEN JACINT VERDAGUER | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/663422
+
+2022-12-13T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y L`ASSOCIACIÓ D`ESTUDIS I PROJECTES SOCIALS (CEPS) | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/663423
+
+2022-12-13T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y AMPA INS CAMÍ DE MAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/663424
+
+2022-12-12T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASSOCIACIÓN DE COMERCIANTES FÒRUM CALAFELL ÉS MÀGIC | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/663224
+
+2022-11-30T00:00:00 | CONVENIO ENTRE LA FUNDACIÓN PRIVADA SANTA TERESA DEL VENDRELL Y L`AJUNTAMENT DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/661891
+
+2022-11-24T00:00:00 | CONVENIO ENTRE LA UNIVERSITAT DE BARCELONA Y L`AJUNTAMENT DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/660762
+
+2022-11-18T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I L`AMPA E L`ESCOLA LA GINESTA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/659650
+
+2022-11-16T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I L`INSTITUT CAMÍ DE MAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/659338
+
+2022-11-16T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I L`ESCOLA MOSSÈN JACINT VERDAGUER | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/659339
+
+2022-11-16T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I L`ESCOLA EL CASTELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/659340
+
+2022-11-16T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I L`ESCOLA SANTA CREU DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/659341
+
+2022-11-07T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN CULTURAL GRUPO DE ANIMACIÓN PIROTECNICA DIABLOS GUAITE`LS DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/657454
+
+2022-11-07T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN DEL PATÍ CATALÀ DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/657521
+
+2022-10-21T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN COMERCIANTES SEGUR DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/654905
+
+2022-10-13T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ESCUELA VILAMAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/653403
+
+2022-10-13T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ESCUELA LA GINESTA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/653404
+
+2022-10-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL INSTITUTO LA TALAIA 2022 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/652928
+
+2022-09-26T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA LLAR DELS PESCADORS JUBILATS DE CALAFELL. | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/650412
+
+2022-09-26T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASSOCIACION DE GENT GRAN DE LA PLATJA DE CALAFELL. | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/650413
+
+2022-09-26T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASSOCIACIÓ DE GENT GRAN DE SEGUR DE CALAFELL. | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/650414
+
+2022-09-26T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASSOCIACIÓN DE FIBROMIÀLGIA SPLAF | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/650415
+
+2022-09-19T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL DEPORTISTA ERIC RUZ | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/649148
+
+2022-09-13T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA UNIÓ ESPORTIVA SEGUR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/647974
+
+2022-09-05T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I ALEX TOLEDO | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/646927
+
+2022-08-12T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN DE COMERCIANTES FÒRUM CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/644021
+
+2022-08-02T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y CRUZ ROJA RELATIVO AL SERVICIO MUNICIPAL DE ADQUISICIÓN Y DISTRIBUCIÓN GRATUITA DE ALIMENTOS Y PRODUCTOS DE PRIMERA NECESIDAD | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/642271
+
+2022-07-18T00:00:00 | CONVOCATORIA CONCESIONS SUBVENCIONES DEPORTIVAS 2022 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/639726
+
+2022-07-08T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN DE VECINOS DE CALAFELL PARK | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/638286
+
+2022-06-30T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ENTIDAD CULTURAL LA XARXA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/636763
+
+2022-06-28T00:00:00 | CONVENI ENTRE L`AJUNTAMENT I L`ASSOCIACIÓ DE VEÃ?NS DE LA MUNTANYA DE MAS ROMEU | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/636103
+
+2022-06-08T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I EL CLUB PATÍ CALAFELL EXERCICI 2022 SUBVENCIÓ NOMINATIVA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/632321
+
+2022-01-28T00:00:00 | CONVENIO AYUNTAMIENTO DE CALAFELL I CEPS | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/608199
+
+2022-01-28T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ESCUELA STA CREU DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/608200
+
+2022-01-14T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA CÁMARA DE COMERCIO DE TARRAGONA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/605965
+
+2021-12-29T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÒN DE COMERCIANTES Y EMPRESARIOS FORUM CAMPAÑA BLACKDAYS | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/603588
+
+2021-12-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN ESPURNA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/602037
+
+2021-12-21T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL AMPA INST. LA TALAIA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/601664
+
+2021-12-21T00:00:00 | CONVENIO AYUNTAMIENTO DE CALAFELL Y EL AMPA INS. CAMÍ DE MAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/601665
+
+2021-12-21T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I L`INS. LA TALAIA (EXTRA) | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/601666
+
+2021-11-24T00:00:00 | CONVENI AJUNTAMENT DE CALAFELL I AMPA EL CASTELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/596686
+
+2021-11-24T00:00:00 | CONVENI AJUNTAMENT DE CALAFELL I L`AMPA MN. CINTO VERDAGUER | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/596687
+
+2021-11-23T00:00:00 | CONVENIO SUBVENCIÓ ENTRE EL AYUNTAMENTO DE CALAFELL Y EL AMPA LA GINESTA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/596477
+
+2021-11-23T00:00:00 | CONVENIO AYUNTAMIENTO DE CALAFELL Y ESCOLA VILAMAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/596478
+
+2021-11-23T00:00:00 | CONVENIO AYUNTAMIENTO DE CALAFELL Y INSTITUTO CAMÍ DE MAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/596479
+
+2021-11-09T00:00:00 | CONVENI AJUNTAMENT DE CALAFELL I AMPA ESCOLA STA. CREU | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/594079
+
+2021-11-09T00:00:00 | CONVENI AJUNTAMENT DE CALAFELL I ESCOLA MN. JACINT VERDAGUER | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/594080
+
+2021-11-09T00:00:00 | CONVENIO AYUNTAMIENTO DE CALAFELL Y ESCOLA LA GINESTA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/594081
+
+2021-09-15T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN FIBROMIALGIA SPLAF | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/583714
+
+2021-09-08T00:00:00 | CONVENI AJUNTAMENT DE CALAFELL I ESCOLA EL CASTELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/582793
+
+2021-08-26T00:00:00 | CONVOCATORIA AYUDAS A LA EDUCACION INDIVIDUAL PRIMER TRIMESTRE CURSO 2021-2022 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/581156
+
+2021-08-19T00:00:00 | CONVOCATORIA SUBVENCIONES ASOCIACIÓN DE VECINOS DEL MUNICIPIO DE CALAFELL 2021 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/580311
+
+2021-08-19T00:00:00 | CONVOCATORIA SUBVENCIONES PARA LAS ENTIDADES CULTURALES DEL MUNICIPIO DE CALAFELL 2021 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/580315
+
+2021-07-21T00:00:00 | Convenio entre la Fundación Santa Teresa del Vendrell y el Ayuntamiento de Calafell relativo al proyecto Calafell Crea 10. | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/576158
+
+2021-06-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL I ERIC RUZ | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/571210
+
+2021-05-06T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN COMERCIAL CALAFELL PUEBLO EN MATERIA DE PROMOCIÓN ECONÓMICA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/562387
+
+2021-05-06T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE AYUNTAMIENTO DE CALAFELL Y ASOCIACIÓN DE COMERCIANTES FÒRUM CALAFELL EN MATERIA DE PROMOCIÓN ECONÓMICA Y DEJAR SIN EFECTO EL ANTERIOR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/562388
+
+2021-05-06T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE AYUNTAMIENTO DE CALAFELL Y ASOCIACIÓN DE COMERCIANTES SEGUR PLAYA EN MATERIA DE PROMOCIÓN ECONÓMICA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/562389
+
+2021-04-29T00:00:00 | CONVENI ENTRE L`AJUNTAMENT DE CALAFELL I L`INS LA TALAIA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/560525
+
+2021-03-08T00:00:00 | CONVENI ENTRE ALEX TOLEDO ROMERO I L`AJUNTAMENT DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/552287
+
+2021-02-23T00:00:00 | CONVENI ENTRE EL CLUB PATÍ CALAFELL I L`AJUNTAMENT DE CALAFELL 2021 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/550322
+
+2020-12-23T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA CÁMARA DE COMERCIO DE TARRAGONA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/541404
+
+2020-12-22T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL I EL CLUB BASQUET CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/541007
+
+2020-11-23T00:00:00 | SEGUNDA CONVOCATORIA SUBVENCIONES A EMPRESAS AFECTADAS COVID 19 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/534966
+
+2020-11-12T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA AMPA DEL INSTITUTO LA TALAIA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/533027
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL CENTRO EDUCATIVO LA GINESTA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532459
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL CENTRO EDUCATIVO MOSSÈN CINTO VERDAGUER | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532460
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL CENTRO EDUCATIVO VILAMAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532461
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL CENTRO EDUCATIVO SANTA CREU | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532462
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL CENTRO EDUCATIVO EL CASTILLO | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532463
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL INSTITUTO LA TALAIA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532464
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA AMPA DEL CENTRO EDUCATIVO MOSSÈN CINTO VERDAGUER | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532465
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA AMPA DEL INSTITUTO CAMÍ DE MAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532466
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA AMPA DEL CENTRO EDUCATIVO VILAMAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532467
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA AMPA DEL CENTRO EDUCATIVO EL CASTILLO | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532468
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA AMPA DEL CENTRO EDUCATIVO LA GINESTA | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532469
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA AMPA DEL CENTRO EDUCATIVO SANTA CREU | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532470
+
+2020-11-10T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y EL INSTITUTO CAMÍ DE MAR | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/532472
+
+2020-10-14T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASSOCIACIÓN FIBROMIALGIA SPLAF | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/528194
+
+2020-10-14T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA LLAR DEL PESCADOR JUBILAT | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/528195
+
+2020-10-13T00:00:00 | CONVOCATÒRIA PER LA CONCESSIÓ DE SUBVENCIONS PER LA REHABILITACIÓ D`INMOBLES PLA DE BARRIS | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/527913
+
+2020-09-25T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA LLAR DE JUBILATS DE CALAFELL POBLE | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/525452
+
+2020-09-23T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y ASSOCIACIÓN DE GENT GRAN DE SEGUR DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/524846
+
+2020-09-22T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y ASSOCIACIÓN DE GENT GRAN DE LA PLATJA DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/524730
+
+2020-09-09T00:00:00 | Convenio entre el Ayuntamiento de Calafell y Creu Roja Calafell para productos primera necesidad | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/523122
+
+2020-09-04T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y CARITAS SEGUR DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/522669
+
+2020-09-04T00:00:00 | ACUERDO ENTRE EL AYUNTAMIENTO DE CALAFELL Y CARITAS CALAFELL PUEBLO | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/522670
+
+2020-07-27T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AYUNTAMIENTO DE CALAFELL Y LA ASOCIACIÓN PARA LA CREACIÓN DE ESTUDIOS Y PROYECTOS SOCIALES (CEPS) | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/517488
+
+2020-07-21T00:00:00 | CONVOCATORIA SUBVENCIONES A EMPRESAS AFECTADAS COVID19 | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/516525
+
+2020-05-29T00:00:00 | CONVENIO ENTRE EL AYUNTAMIENTO DE CALAFELL Y ALEX TOLEDO | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/508113
+
+2020-05-14T00:00:00 | CONVOCATORIA CONCESSIÓ DE SUBVENCIONS PER LA CONSTRUCCIÓ I/O ADAPTACIÓ ACCÉS DE VEHICLES (GUALS) | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/505996
+
+2020-03-05T00:00:00 | CONVENIO CLUB PATÍ CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/498895
+
+2020-01-31T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AJUNTAMIENTO Y LA ASOCIACIÓn PARA LA CREACIÓN DE ESTUDIOS Y PROYECTOS SOCIALES (CEPS) | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/494206
+
+2020-01-30T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AJUNTAMIENTO Y LA ASSOCIACIÓ PER LA CREACIÓ D`ESTUDIS I PROJECTES SOCIALS (CEPS) | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/494193
+
+2019-12-12T00:00:00 | CONVENIO DE COLABORACIÓN ENTRE EL AJUNTAMIENTO Y LA ESCUELA STA CREU DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/486234
+
+2019-11-25T00:00:00 | CONVENI DE COL·LABORACIÓ ENTRE L`OAM FUNDACIÓ CASTELL DE CALAFELL I L`INSTITUT D`ESTUDIS PENEDESENCS | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/483485
+
+2019-08-05T00:00:00 | Convenio nominativo entre SPLAF y Ayuntamiento de Calafell | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/469460
+
+2019-05-27T00:00:00 | CONVENIO ESCUELA DE FUTBOL BASE DE CALAFELL | https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/457822

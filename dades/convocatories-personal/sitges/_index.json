@@ -14,20 +14,60 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/sitges/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 9,
-  "sense_document": 1,
+  "total": 20,
+  "amb_text": 11,
+  "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 55,
+  "pagines": 67,
   "ocr": 0,
-  "pendents": 327
+  "pendents": 800
  },
- "pendents": 327,
+ "pendents": 800,
  "documents": [
+  {
+   "id": "CP-2026-f3fec0",
+   "titol": "1 plaça de Tècnic d'administració especial - Enginyer — Llista d'admesos i exclosos — Definitiva (TA 0)",
+   "data": "2026-12-23",
+   "url": "https://sitges.convoca.online/processDetail.html?id=48abb8ce-c647-4f41-38d6-08df29e32aa4&type=0#a8c5e24425b80ddc83b381481ee9de3e",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-601836",
+   "titol": "Borsa de treball de places de Tècnic mitjà - Enginyer — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-12-21",
+   "url": "https://sitges.convoca.online/processDetail.html?id=04c32a45-650a-4d1b-c6ce-08df3a5668b8&type=1#eeaa8deda0f542f58c0b4e40b942d883",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
   {
    "id": "CP-2026-af1b8a",
    "titol": "1 plaça de Conductor de grua",
@@ -45,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21716269"
+   "fitxa": "https://cido.diba.cat/oposicions/21716269",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-449aea",
@@ -64,7 +105,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21716269"
+   "fitxa": "https://cido.diba.cat/oposicions/21716269",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-2597ef",
@@ -83,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22094740"
+   "fitxa": "https://cido.diba.cat/oposicions/22094740",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-d2449e",
@@ -102,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-3797eb",
@@ -121,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21716275"
+   "fitxa": "https://cido.diba.cat/oposicions/21716275",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-f8e704",
@@ -140,7 +185,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22094740"
+   "fitxa": "https://cido.diba.cat/oposicions/22094740",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-ee22aa",
@@ -159,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22094744"
+   "fitxa": "https://cido.diba.cat/oposicions/22094744",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-fac594",
@@ -178,7 +225,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21716275"
+   "fitxa": "https://cido.diba.cat/oposicions/21716275",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-0e0d00",
@@ -197,7 +245,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22094744"
+   "fitxa": "https://cido.diba.cat/oposicions/22094744",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-55ba2f",
@@ -216,7 +265,168 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22428414"
+   "fitxa": "https://cido.diba.cat/oposicions/22428414",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-c6ab80",
+   "titol": "1 plaça de Tècnic mitjà de turisme",
+   "data": "2026-11-05",
+   "url": "https://sitges.convoca.online/processDetail.html?id=25d82146-889c-47d0-904b-08dedb59648a&type=0#eed68665eb83a0bd70f739fff5c21ddd",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-b70edc",
+   "titol": "Borsa de treball de places de Tècnic mitjà - Enginyer — Bases específiques. Convocatòria (BOPB 0)",
+   "data": "2026-11-03",
+   "url": "http://bop.diba.cat/anunci/4007701",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4007701",
+   "fitxer": "documents/CP-2026-b70edc.md",
+   "pagines": 11,
+   "paraules": 5876,
+   "sha256": "5d70c10b3b88a82d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22428414",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-8e5845",
+   "titol": "Borsa de treball de places d'Oficial inspector-disciplina",
+   "data": "2026-10-30",
+   "url": "https://sitges.convoca.online/processDetail.html?id=6ad90d69-eb73-4ac5-1343-08debc8847d7&type=1#90f55b63426a39c1ab21321f425f0a75",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-e8da1b",
+   "titol": "Borsa de treball de places de Psicòleg",
+   "data": "2026-10-28",
+   "url": "https://sitges.convoca.online/processDetail.html?id=e85d87ea-7645-4ed8-1344-08debc8847d7&type=1#f84c184e09afab97955cf8a8c76ecd15",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-aaa27b",
+   "titol": "1 plaça de C.D. Ensenyament, infància i joventut",
+   "data": "2026-10-22",
+   "url": "https://sitges.convoca.online/processDetail.html?id=0798c922-4ed1-4d69-cf8b-08df13e22068&type=2#f91bc724c12a3afd21126cd0dc5b0801",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-03041b",
+   "titol": "1 plaça de Tècnic d'administració especial - Enginyer — Convocatòria (DOGC 9777)",
+   "data": "2026-10-21",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1057357&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1057357&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-03041b.md",
+   "pagines": 1,
+   "paraules": 392,
+   "sha256": "6174413fc3acd3f5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22306919",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-fbe49f",
+   "titol": "1 plaça de Tècnic jurídic",
+   "data": "2026-10-19",
+   "url": "https://seu.sitges.cat/documentPublic/download/4457",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-666c73",
+   "titol": "Borsa de treball de places de Tècnic d'Administració Especial (Enginyer)",
+   "data": "2026-10-17",
+   "url": "https://sitges.convoca.online/processDetail.html?id=7dfeff54-cc90-4b0a-9bf1-08dea6b24852&type=1#7cf7c1be80e9d556773efb2cd9d14028",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
