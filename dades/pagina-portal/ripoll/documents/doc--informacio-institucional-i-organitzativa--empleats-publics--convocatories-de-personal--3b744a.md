@@ -1,0 +1,769 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3b744a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17147"
+titol: "1 plaça d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPG 24)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2020/24/2020240815.pdf"
+data: "2020-02-05"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2020/24/2020240815.pdf"
+fitxa: "https://cido.diba.cat/oposicions/9730615"
+pagines: 19
+paraules: 9130
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE RIPOLL 
+
+# **AJUNTAMENT DE RIPOLL** 
+
+**Anunci de convocatòria de concurs d’oposició per cobrir una plaça d’agent de la Policia Local** 
+
+**Àrea:** Administració General 
+
+**Expedient:** 03.02.1461 3/2019 Selecció de personal Selecció de personal per concurs oposició 
+
+# **Anunci de convocatòria per l’accés, mitjançant concurs oposició lliure d’una plaça d’agent de la Policia Local** 
+
+La Junta de Govern Local ha aprovat les bases i la convocatòria del procediment selectiu per a la provisió d’una plaça d’agent de la policia local mitjançant el sistema de concurs oposició lliure, d’acord amb l’oferta d’ocupació publicada en el BOP 20 de març de 2019. 
+
+En compliment del que estableix l’article 5.1 del Decret 233/2002, de 25 de setembre, pel qual s’aprova el Reglament d’accés, promoció i mobilitat de les policies locals, es publica el text íntegre de les bases aprovades. 
+
+# **BASES PER A COBRIR UNA PLAÇA D'AGENT DE LA POLICIA LOCAL DE RIPOLL I CONSTITUCIÓ D'UNA BORSA D'INTERINS** 
+
+# **PRIMERA. OBJECTE DE LA CONVOCATÒRIA** 
+
+Aquestes bases tenen per objecte  la regulació del procediment per a l’accés, pel sistema de concurs oposició lliure d'una plaça d'agent de la Policia Local de Ripoll, enquadrada en l'escala d'administració especial, subescala de serveis especials, escala bàsica, grup de titulació C-2, dotades amb les retribucions que corresponguin d'acord amb la legislació vigent, inclosa dins de l’Oferta Pública 2019. 
+
+Si durant el procés selectiu concorren les circumstàncies legals que ho possibilitin per restar deserts altres processos selectius del cos en tràmit, o ampliació de l'oferta pública d'ocupació, es podrà ampliar el nombre de places ofertes, sempre abans de la fase de valoració de mèrits, amb la publictat que s'escaigui i prèvia comunicació i acceptació del Tribunal de Selecció. 
+
+Les funcions a desenvolupar són les que els puguin ser encomanades d’acord amb la Llei 16/1991, de 19 de juliol, de les policies locals, i en la descripció dels llocs de treball que aprovi l'Ajuntament de Ripoll. 
+
+# **SEGONA. REQUISITS DELS ASPIRANTS** 
+
+Per prendre part en aquesta convocatòria, els aspirants han de complir els requisits següents: 
+
+- a) Tenir ciutadania espanyola, d'acord amb la legislació vigent. 
+
+- b) Estar en possessió del títol de graduat o graduada en educació secundària (ESO), graduat o graduada escolar (EGB), batxillerat elemental, formació professional de primer grau (LGE), tècnic de formació professional (LOE I LOgse), tècnic o tècnica corresponent a cicles formatius de grau mitjà, tècnic o tècnica auxiliar corresponent a formació professional de primer grau o un altre d’equivalents, d’acord amb el què preveu l’ordre EDU/1603/2009, de 10 de juny. 
+
+- c) Haver complert 18 anys i no excedir de l’edat màxima de 50 anys.
+
+<!-- pàgina 2 -->
+
+- d) Complir les condicions exigides per exercir les funcions que els puguin ser encomanades, d’acord amb el què determina la Llei 16/1991, de 19 de juliol, de les Policies Locals, i les disposicions que la despleguin. 
+
+- e) No haver estat condemnat per cap delicte. No estar inhabilitat per a l'exercici de les funcions públiques ni estar separat mitjançant expedient disciplinari del servei de cap administració pública. Serà aplicable, tanmateix, el benefici de la rehabilitació, sempre que l'aspirant ho acrediti mitjançant el corresponent document oficial. 
+
+- f) Declaració de no haver estat separat, mitjançant expedient disciplinari, del servei de qualsevol de les administracions públiques o dels òrgans constitucionals o estatutaris de les comunitats autònomes. 
+
+- g) Posseir capacitat funcional per al desenvolupament de les tasques. No patir cap malaltia ni estar afectat per cap impediment físic o psíquic que impossibiliti el normal exercici de les funcions pròpies de la categoria. 
+
+- h) Tenir una alçada mínima de 1,60 m les dones i 1,65 m els homes, la qual cosa serà comprovada abans de l’inici de les proves mèdiques. 
+
+- i) Estar en possessió dels permisos de conduir de les classes A2 i B. j) Declaració jurada o promesa per la qual es pren el compromís de mantenir vigent el permís de conduir, mentre es mantingui la relació funcionarial amb la policia de Ripoll. 
+
+- k) Compromís de portar armes, que es prendrà mitjançant declaració jurada. l) Estar en possessió del certificat del nivell B2 de català de la Secretaria de Política Lingüística de la Generalitat de Catalunya, o equivalent, o superar la prova prevista en aquestes baes. En el supòsit que la persona aspirant hagi superat una prova del mateix nivell o superior per tal d’accedir a  una plaça d’administració pública, certificat emès per la instància corresponent on consti de manera clara i expressa el nom de la persona, el rpocés de selecció en el qual va participar, el nivell de coneixements de la llengua catalana requerit a la convocatòria i l’especificació que es va superar la prova. En cas de no presentar-se l’acreditació documental corresponent, caldrà realitzar la prova de coneixements de llengua catalana prevista en aquestes bases. 
+
+- m) Haver satisfet la taxa d’inscripció per la categoria corresopnent d’acord amb el què estableixen aquestes bases i les excepcions que es contemplen. 
+
+- n) Compromís de romandre un mínim de tres anys prestant serveis a l’Ajuntament de Ripoll des de la presa de possessió del càrrec d’agent. 
+
+Tots els requisits s'han de complir el darrer dia de presentació de sol·licituds, en tots els casos aquests requisits s’han de mantenir fins a la presa de posssessió com a funcionaris/àries de carrera de les persones aspirants, llevat de l’autorització de conduir tipus A2, que s’ha de presentar abans de la finalització del curs selectiu. 
+
+# **TERCERA. PUBLICACIÓ DE LES BASES I SOL·LICITUDS** 
+
+Les bases i la convocatòria es publicaran íntegrament a la seu electrònica de la corporació, al Butlletí Oficial de la Província de Girona (BOPG), i un extracte de les bases i de la convocatòria al Diari Oficial de la Generalitat de Catalunya (DOGC). Podran presentar sol·licitud les persones que compleixin els requisits de la convocatòria previstos en aquestes bases. 
+
+Les sol·licituds per prendre part en el procés de selecció s'han de presentar a la seu electrònica de l’Ajuntament de Ripoll (Tràmits – Tràmits on line – Instància Genèrica), sense detriment de qualsevol dels sistemes previstos a l’article 16.4 de la Llei 39/2015, d’1 d’octubre, de Procediment Administratiu Comú de les Administracions Públiques, dins del termini improrrogable de 20 dies naturals a comptar des de l’endemà dela publicació de l’anunci en el Butlletí Oficial de la Província de Girona. 
+
+Per poder utilitzar aquest mitjà cal disposar de certificat digital personal o Idecat mòbil.
+
+<!-- pàgina 3 -->
+
+En el cas de presentar la sol·licitud de forma presencial o mitjançant les altres formes previstes a l’article 16.4 de la Llei 39/2015, d’1 d’octubre, s’haurà de presentar instància de sol·licitud de participació en la convocatòria, amb indicació expressa de la convocatòria i manifesti, si s’escau, el compliment de tots els requisits de participació. En cas d’utilitzar el sistema previst de correu postal, cal adreçar un correu electrònic a l’adreça <u>ripoll@ajripoll.cat, dincs del termini de</u> presentació de les sol·licituds (20 dies naturals a comptar de de l’endemà de la publicació de l’anunci en el Butlletí Oficial de la Província de Girona), indicant que s’ha fet tramesa per correu postal i còpia del comprovant. 
+
+En qualsevol cas, els aspirants han de manifestar en aquesta sol·licitud que reuneixen tots i cadascun dels  requisits exigits en la base segona, i que prenen el compromís de portar armes de foc, d'acord amb les condicions establertes a la legislació vigent. 
+
+La presentació de sol·licituds fora de termini comporta l’exclusió de l’aspirant. 
+
+Per participar en el procés caldrà presentar la documentació següent: 
+
+- a) Instància / sol·licitud 
+
+- b) Titulació acadèmica requerida per participar en el procés. La presentació per part de la persona interessada d’un títol diferent al previst explícitament a la base corresponent, però que es consideri equivalent, s’ha d’acompanya de la corresponent justificació de l’equivalència. Si es tracta d’un títol obtingut a l’estranger, cal que estigui homologat per part de l’Administració General de l’Estat o l’Administració Autonòmica competent i, si és necessari, que se’n presenti la corresponent traducció jurada. 
+
+- c) Acreditació del nivell de català, si s’escau. En el supòsit que la persona aspirant hagi superat una prova del mateix nivell o superior per tal d’accedir a una plaça de l’administració pública, certificat emès per la instància corresponent on consti de manera clara i expressa el nom de la persona, el procés de selecció en el qual va participar, el nivell de coneixement de la llengua catalana requerit a la convocatòria i l’especificació que es va superar la prova. 
+
+- d) Acreditació del pagament de la taxa o de la seva exempció, establerta en aquestes bases e) Documentació acreditativa dels mèrits. 
+
+Amb la presentació de la sol·licitud les persones aspirants 
+
+- Prenen el compromís de portar armes de foc. 
+
+- Accepten mantenir vigent els carnets de conduir exigits en aquest procés de selecció, d’acord amb les condicions establertes a la legislació vigent. 
+
+- Donen el seu consentiment a la recollida i tractament de les dades de caràcter personal que són necessàries per a prendre part en aquesta convocatòria i per a la tramitació del procés selectiu d’acord amb la normativa vigent. 
+
+   - Així mateix s’informa de la possibilitat d’exercir els seus drets d’accés, rectificació, supressió, oposició, portabilitat i limitació de les dades mitjançant la remissió d’un escrit dirigit a l’Ajuntament de Ripoll, Oficina d’Atenció Ciutadana – Finestreta Única, indicant “Ref. Protecció de dades”, o bé exercir el seu dret a través de la seu electrònica. 
+
+- Atortguen autorització expressa per tal que des de l’Ajuntament de Ripoll, es demani, respecte a la persona interessada, els antecedents que en puguin constar al registre Central de Penals i Rebels. 
+
+La taxa per drets d’examen d’aquesta convocatòria serà de 30 euros i ha de ser satisfeta prèviament pels aspirants segons el detall següents:
+
+<!-- pàgina 4 -->
+
+Número de compte: La Caixa ES46 0182 5595 4902 0377 4843 Cal indicar: “Oposició Agent Policia Local 2/2019”. Nom i NIF de l’aspirant 
+
+No serà procedent la devolució de la taxa en els supòsits d’exclusió de les proves selectives per una causa imputable a la persona interessada. 
+
+Resten exemptes de pagament les persones aspirants que es trobin en sitaució de desocupació i que no percebin cap prestació econòmica, segons certificat expedit per l’Oficina del Servei d’ocupació corresponent, i aquelles que disposin d’un informe d’incapacitat de pagament emès pels serveis socials. 
+
+Des del Servei de Recursos Humans es podrà demanar a la persona seleccionada la documentació original en finalitzar el procés. En cas que la documentació presentada no coincideixi amb l’original, la persona aspirant quedarà exclosa del procés selectiu. 
+
+# **QUARTA. ADMISSIÓ DE LES PERSONES ASPIRANTS** 
+
+Un cop finalitzat el termini de presentació de sol·licituds, la presidència de la corporació, o autoritat delegada, en el termini màxim de 10 dies, dictarà resolució aprovant les llistes d'aspirants admesos i exclosos. En l’esmentada resolució s’han d’indicar el lloc on es troben exposades al públic les llistes completes certificades d’aspirants admesos i exclosos. 
+
+L’esmentada resolució també concedirà un termini de deu dies per a esmenes o reclamacions possibles. 
+
+Les errades materials de fet es podran esmenar, en qualsevol moment, d’ofici o a petició dels interessats. Les al·legacions presentades seran resoltes en el termini màxim de quinze dies a comptar des del finiment del termini per a presentar les al·legacions, transcorregut el qual, sense que s'hagi dictat resolució, les al·legacions s'entendran desestimades i es considerarà elevada a definitiva la llista d’aspirants admesos i exclosos i no caldrà tornar a publicar-la. 
+
+Els llistats d’admesos i exclosos ja siguin provisionals i/o definitius es podran consultar a la pàgina web de l’Ajuntament de Ripoll, essent suficient publicitat per considerar-se per notificats els interessats. 
+
+Una vegada iniciat el procés selectiu, els anuncis de la realització de les proves restants es publicaran a la pàgina web municipal, amb el registre d’entrada i quatre números del DNI/NIE de les persones aspirants i s’hi mantindran fins a la finalització del procés. 
+
+En compliment del que disposa l'article 23.1 de la Llei 11/2014, del 10 d'octubre, per a garantir els drets de lesbianes, gais, bisexuals, transgèneres i intersexuals i per a erradicar l'homofòbia, la bifòbia i la transfòbia, en cas que les dades relacionades amb el gènere de la persona participant contingudes al document identificatiu (DNI/NIE) no es corresponguin amb el gènere sentit, la persona participant haurà d'adreçar al tribunal qualificador, en el moment de presentar la sol·licitud de participació, un escrit amb indicació d'aquestes circumstàncies. En qualsevol cas, aquest tractament no afectarà a prova física, establerta en aquestes bases, la qual es realitzarà d'acord amb el gènere contingut al document identificatiu. 
+
+Advertir al personal participant del procés selectiu que, d’acord amb allò establert en l’article 9.1.e) de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública I bon govern, seran objecte de publicitat els noms i cognoms del personal aspirant que superi les proves, en
+
+<!-- pàgina 5 -->
+
+tractar-se de procediments de concurrència competitiva. La sol·licitud de participació del personal aspirant en aquest procés de selecció implica que coneix, accepta i assumeix el tractament i la publicitat de les dades personals esmentades. 
+
+# **CINQUENA. TRIBUNAL QUALIFICADOR** 
+
+El Tribunal Qualificador del concurs oposició estarà constituït d’acord amb el què estableix l’article 60 del Reial Decret Legislaitu 5/2015, de 30 d’octubre, que aprova el Text Refós de la Llei de l’Estatut Bàsic de l’Empleat Públic, i en relació al què disposa l’article 32.1 de la Llei 16/1991, de Policies Locals, i l’article 8 del Decret 233/2002, de 25 de setembre, pel qual s'aprova el Reglament d'accés, promoció i mobilitat de les policies locals. 
+
+El Tribunal estarà format pels membres següents: 
+
+Presidència: 
+
+- Un/a que n’exercirà la presidència i que disposarà de les facultats previstes per l’article 19 de la Llei 40/2015, d’1 d’octubre, de Règim Jurídic del Sector Públic. 
+
+Vocalies: 
+
+- Un funcionari/ària de carrera de l’Ajuntament de Ripoll 
+
+- Dues peresones designades pel Departament d’Interior, una d’elles a proposta de la Direcció General d’Administració i Seguretat, i una altra a proposta de l’Institut de Seguretat Pública de Catalunya 
+
+- Un funcionari de carrera com a mínim amb la categoria d’agent de la Policia Local d’una altra administració municipal. 
+
+En cas que el secretari no sigui membre del Tribunal, actua am veu però sense vot. 
+
+El Tribunal ha d’estar integrat, a més, pels seus membres suplents respectius que han de ser designats conjuntament amb els titulars. 
+
+La designació del tribunal s’ha de fer pública al tauler d’anuncis de la pàgina web municipal, com a minim 15 dies abans de les proves. 
+
+La designació nominals dels membres, que inclourà els respectius suplents, es publicarà a la seu electrònica municipal juntment amb la llista d’admesos i exclosos. L’abstenció i recusacio dels membres del tribunal s’ha d’ajustar al què preveuen els articles 23 i 24 de la Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic. El Tribunal no pot constituir-se ni actuar sense l’assistència de la majoria absoluta dels seus membres, siguin titulars o suplents. 
+
+La persona que presideixi el tribunal qualificador i tots els vocals, així com els seus suplents, hauran de posseir un nivell de titulació equivalent o superior a l’exigit per participar en la convocatòria i, en el supòsit que pertanyin a cossos policials, hauran de tenir una categoria igual o superior a la de la plaça de convocatòria. 
+
+El Tribunal qualificador no podrà constituir ni actuar sense la presència de la majoria dels seus membres, siguin titulars o suplents i, en tot cas, del president o presidenta i del secretari o secretària o de les persones que les substitueixin. 
+
+El Tribunal qualificador podrà disposar, si així ho creu convenient, de personal tècnic que col·labori en l’execució de les proves. En cas que alguna prova participi personal tècnic especialista, serà necessària només la presència d’almenys un membre del tribunal qualificador, designats previament, per assegurar-ne una realització correcta i traslladar al tribunal els resultats de la prova
+
+<!-- pàgina 6 -->
+
+o proves. El personal tècnic especialista podrà emetre els informes que correspongui i disposarà de veu davant del tribunal, però no de vot. 
+
+De totes les sessions del tribunal se n’estendrà l’acta corresponent. 
+
+El funcionament del tribunal es regirà per la normativa general sobre funció pública aplicable a les corporacions locals. 
+
+Als efectes previstos en el Reial Decret 462/2002, de 24 de maig, sobre indemnitzacions per raó de servei, el tribunal qualificador es classifica en la categoria tercera. 
+
+# **SISENA. PROCÉS DE SELECCIÓ. INICI I DESENVOLUPAMENT DE LES PROVES** 
+
+El procediment de selecció, d’acord amb l’article 6.1 del Reglament d’accés, promoció i mobilitat de les policies locals, aprovat per Decret 233/2002, de 25 de setembre, serà per concurs oposició. 
+
+La selecció pel sistema de concurs oposició consisteix en la valoració de determinades condicions de formació, mèrits o nivell d’experiència relacionats amb la tasca policial a exercir i en la superació de les proves corresponents, inclosos el curs selectiu i el període de pràctiques. La puntuació obtinguda en la fase de concurs no podrà aplicar-se per superar els exercicis de la fase d’oposició. 
+
+El dia, l'hora i el lloc d'inici de la primera prova es publicarà al tauler d’anuncis, com a mínim, amb 10 dies naturals d’antelació. 
+
+La data, l’hora i el lloc de realització de la segona prova i següents seran determinats pel tribunal i se’n donarà publicitat juntament amb els resultats de la prova anterior, i per qualsevol altre mitjà, si així ho creu necessari, per tal de facilitar-ne la màxima divulgació. Amb aquesta publicació es considerarà realitzada l’oportuna notificació als interessats. 
+
+L'ordre d'actuació dels i de les aspirants per a aquells exercicis que no puguin fer-se conjuntament s'establirà per ordre de presentació de les sol·licituds. 
+
+Per cadascuna de les proves es realitzarà una única crida. Els aspirants que no compareguin en el lloc, la data i l'hora assenyalats, fins hi tot per raons de força major, seran definitivament exclosos del procés selectiu. 
+
+Si el tribunal té coneixement que algun dels aspirants no reuneix íntegrament els requisits per participar en la convocatòria, en qualsevol moment del procés selectiu podrà proposar, amb audiència prèvia de l'interessat, la seva exclusió i, si escau, es posaran en coneixement de les autoritats pertinents les inexactituds o falsedats comprovades als efectes pertinents. 
+
+En qualsevol moment de la convocatòria i amb caràcter previ al nomenament de funcionari, les persones participants podran ser sotmeses a totes les proves mèdiques o psicotècniques que siguin necessàries per tal de comprovar l'adequació al quadre d'exclusions mèdiques de l'annex 3. Si de les proves practicades o de les aportades per la persona participant s'acredita que incorre en alguna de les causes d'exclusió mèdica, el tribunal qualificador proposarà al secretari general l'exclusió de la persona participant de la convocatòria. 
+
+# **SETENA. DESENVOLUPAMENT DE LA FASE DE CONCURS** 
+
+El tribunal valorarà els mèrits al·legats i acreditats documentalment pels aspirants, mitjançant fotocòpies compulsades, d'acord amb el barem següent :
+
+<!-- pàgina 7 -->
+
+# A) _Antiguitat (màxim 5  punts)_ 
+
+A.1. Per haver exercit com agent de la policia local a l'ajuntament convocant, per cada mes complert: 0,35 punts, fins a un màxim de 4. 
+
+A.2. Antiguitat en altres cossos policials, per cada mes complert: 0,20 punts, fins a un màxim de 1. 
+
+# B) _Experiència en treballs similars (màxim 1 punt)_ 
+
+Per l’experiència adquirida en l’exercici de funcions de vigilant,  segons l’article 1.2 i 13 de la Llei 16/1991, de 10 de juliol, de les policies locals: per cada any complet: 0,5 punts, fins a un màxim d’1 punts. 
+
+C) _Titulacions acadèmiques (màxim 1 punt)_ 
+
+C.1 Batxillerat superior o equivalent: 0,5 punts. 
+
+C.2 Diplomatura universitària o equivalent: 0,75 punts. 
+
+C.3 Llicenciatura universitària: 1 punt. 
+
+En aquest apartat només podrà puntuar una titulació. 
+
+# D) _Formació professional: (màxim 4 punts)_ 
+
+D1.-  Per cursos organitzats o homologats per l’Institut de Seguretat Pública de Catalunya, realitzats amb aprofitament i durant els últims 5 anys, sense que pugui compatbilitzar-se el curs de formació bàsica fins a un màxim de 3 punts. 
+
+- Per cursos de durada igual o inferior a 25 hores: 0,20 punts per curs. 
+
+- Per cursos de 26 a 40 hores: 0,40 punts per curs. 
+
+- Per cursos de 41 a 100 hores: 0,60 punt per curs. 
+
+- Per cursos de més de 100 hores: 1 punts per curs. 
+
+D2.-  Per altres cursos relacionats amb la professió organitzats o homologats per altres institucions públiques o privades realitzats amb aprofitament, fins a un màxim d’1 punt. 
+
+- Per cursos de durada igual o inferior a 25 hores: 0,05 punts per curs. 
+
+- Per cursos de 26 a 40 hores: 0,10 punts per curs. 
+
+- Per cursos de 41 a 100 hores: 0,15 punts per curs. 
+
+- Per cursos de més de 100 hores: 0,20 punts per curs. 
+
+La puntuació total d'aquest apartat no podrà ser superior a 4 punts. 
+
+Els aspirants han d'acreditar documentalment la durada, en hores, dels cursos al·legats. Si no ho fan així és computaran com cursos de durada fins a 25 hores. 
+
+E) _Nivell de coneixement de la llengua catalana (màxim 0,5 punts)_ 
+
+Es valoraran els certificats superiors al nivell intermedi de català (B2) de la Direcció General de Política Lingüística del Departament de Cultura, o altres equivalents: Nivell de suficiència C1: 0,25 punts Nivell superior, C2: 0,50 punts 
+
+En aquest apartat només podrà puntuar una titulació. 
+
+F)  Recompenses i distincions (màxim 0,5 punts) 
+
+Es valoraran les recompenses i distincions pròpies dels cossos de policia local o de la resta de forces i cossos de seguretat quan siguin rellevants en relació amb les funcions de la categoria d’agent. Fins a un màxim d’1 punt. 
+
+La puntuació total de la fase de concurs no pot ser, en cap cas, superior als 12 punts.
+
+<!-- pàgina 8 -->
+
+# **VUITENA. EXERCICIS DE LA FASE D’OPOSICIÓ** 
+
+# **1r Exercici. Coneixement de la llengua catalana** 
+
+Aquest exercici consistirà en l’acreditació de coneixements de la llengua catalana equivalents al nivell intermedi de català (certificat B2) de la Secretaria de Política Lingüística de la Generalitat de Catalunya. 
+
+Queden exempts de realitzar aquesta els i les aspirants que acreditin documentalment, dins el termini de presentació de les sol·licituds, posseir el certificat de nivell intermedi de català (B2) o equivalent al marc europeu comú de referència per a les llengües. 
+
+Poden restar igualment exempts de realitzar aquesta prova els i les aspirants que, hagin participat i obtingut plaça en algun procés de selecció per a l’accés a la condició de funcionari públic, hagin superat una prova o un exercici de coneixements de llengua catalana del mateix nivell o superior al que es demana, sempre i quan aportin la documentació que acrediti aquesta circumstància. 
+
+Per realitzar aquestes proves, el tribunal ha de comptar amb l’assessorament de persones tècniques especialitzades en normalització lingüística. 
+
+Aquesta prova és de caràcter obligatori i eliminatori i el resultat d’aquesta prova serà d’apte o no apte. 
+
+# **2n. Exercici. Aptitud física** 
+
+Aquest exercici té per objecte comprovar a través de quatre proves, les condicions de força, agilitat, rapidesa i resistència de l’aspirant. Consta de les proves que s’especifiquen en l’annex I d’aquestes bases. 
+
+Per a la realització d’aquest exercici els i les aspirants han de lliurar al tribunal un certificat mèdic oficial en el qual es faci constar que reuneixen les condicions físiques necessàries per a portar-les a terme. La no presentació d’aquest certificat comporta l’exclusió automàtica de l’aspirant del procés selectiu. 
+
+Per realitzar les proves descrites en l’annex I d’aquestes bases, el tribunal ha de comptar amb l’assessorament de persones tècniques especialitzades en educació física. 
+
+Aquest exercici és de caràcter obligatori i eliminatori i la puntuació de cada prova serà amb un màxim de 10 punts, essent necessari puntuar per a cada una d’elles i  obtenir una puntuació total de les proves realitzades com a mínim de vint punts per tal de ser considerat apte de la prova. 
+
+L’ordre de realització de les diferents proves vindrà determinat per ordre alfabètic, iniciant per la lletra que Tribunal determini arrel d’un sorteig previ. 
+
+No es podrà provar cap element o material abans de la realització d’una prova física 
+
+La qualificació final de l’exercici serà d’apte o no apte. Les persones que siguin declarades no aptes quedaran eliminades del procés de selecció. 
+
+És obligatori potar roba i calçat esportiu. 
+
+Les aspirants que acreditin estar embarassades o que no hagin complert les 16 setmanes del fill/a, poden realitzar la prova, prèvia presentació el dia de la seva execució d’un certificat mèdic oficial on consti expressament que la realització de les proves d’aptitud física recollides en l’annex I no
+
+<!-- pàgina 9 -->
+
+representen cap perill per al seu estat físic i/o de gestació. Aquest certificat serà obligatori I haurà d’estar emès com a màxim fins a 7 dies abans de la realització de les proves d’aptitud física. 
+
+# **3r. Exercici. Cultura general** 
+
+Consisteix en contestar, en un període màxim d'una hora, un qüestionari de 50 preguntes tipus test, que seran proposades pel tribunal i en la proporció següent: 40% de preguntes  relatives a coneixements de cultura general a un nivell concordant amb el títol acadèmic requerit a la base segona, i el 60% restant relatives a coneixements sobre l’actualitat política, social i cultural  de Ripoll. 
+
+Les preguntes contestades vàlidament comptaran 0,20 punts, les contestades malament descomptaran 0,05 punts i les no contestades no descomptaran. 
+
+Aquesta prova és de caràcter obligatori i eliminatori i la puntuació de la prova serà amb un màxim de 10 punts, essent necessari per a superar la mateixa obtenir la puntuació de 5 punts. 
+
+# **4t. Exercici. Prova teòrica** 
+
+Consisteix en contestar, en un període màxim de 60 minuts, un qüestionari de 50 preguntes  tipus test relacionades amb els temes que figuren a l'annex 2. El tribunal podrà disposar que els aspirants llegeixin les respostes davant seu i els podrà sol·licitar els aclariments que consideri oportuns. 
+
+Les preguntes contestades vàlidament comptaran 0,20 punts, les contestades malament descomptaran 0,05 punts i les no contestades no descomptaran. 
+
+Aquesta prova és de caràcter obligatori i eliminatori i la puntuació de la prova serà amb un màxim de 10 punts, essent necessari per a superar la mateixa obtenir la puntuació de 5 punts. 
+
+# **5è. Exercici. Prova pràctica** 
+
+El tribunal proposa als opositors un o més casos pràctics que han de resoldre per escrit en el temps màxim de 90 minuts. El tribunal pot disposar que cada aspirant llegeixi el seu exercici i li pot demanar els aclariments que consideri oportuns. 
+
+La puntuació serà de com a màxim 10 punts, essent 5 punts la puntuació mínima a obtenir. Aquest exercici és obligatori i eliminatori. 
+
+# **6è Exercici. Entrevista** 
+
+Els aspirants que hagin superat les proves fins ara esmentades, seran entrevistats per l’òrgan de selecció, qui podrà formular preguntes de caire professional per constatar la motivació pel lloc, l’experiència i els coneixements professionals. 
+
+Aquesta serà qualificada com a màxim amb 5 punts. 
+
+# **7è. Exercici. Psicotècnic** 
+
+Consisteix en una bateria de tests objectius que compleixin els requisits de validesa i fiabilitat i hagin estat baremats, estandarditzats i tipificats en una àmplia mostra de població que permeti garantir la confiança en els resultats obtinguts. 
+
+Aquest exercici ha de contenir, com a mínim, proves aptitudinals i proves de personalitat adequades al perfil requerit per a l’exercici de les funcions policials.
+
+<!-- pàgina 10 -->
+
+A criteri del tribunal, es podrà complementar aquest exercici amb una entrevista personal dels aspirants, a fi d’integrar tots els elements explorats anteriorment. En aquest cas, a les entrevistes hi ha d’estar present, com a mínim, un membre del tribunal. 
+
+Per realitzar aquestes proves, el tribunal ha de comptar amb l’assessorament de persones tècniques especialitzades en proves psicotècniques. 
+
+La falsedat demostrada en les respostes comportarà l'eliminació de l'aspirant. 
+
+Aquesta prova és de caràcter obligatori i eliminatori i el resultat d’aquesta prova serà d’apte o no apte. 
+
+# **8è Exercici. Reconeixement mèdic** 
+
+Consisteix en un reconeixement mèdic, realitzat per metges o metgesses col·legiats, per comprovar que no es detecta en els o les aspirants l’existència de cap de les exclusions mèdiques establertes en l’annex 3 d’aquesta convocatòria. En el cos no és permet que els seus agents es realitzin tatuatges. 
+
+# **NOVENA. QUALIFICACIONS DELS I LES ASPIRANTS I PROPOSTA DE NOMENAMENT** 
+
+9.1 No es podrà declarar superat en el procés selectiu un nombre d’aspirants superior al de les places convocades. 
+
+9.2 La qualificació final de cada aspirant s'obté sumant, a les qualificacions obtingudes a la fase d'oposició, les obtingudes a la fase de concurs. 
+
+9.3 Els aspirants que hagin superat els exercicis seran proposats a l’alcaldia pel seu nomenament en pràctiques. El nombre d’aspirants proposats no podrà ser superior al de les places convocades. La resta d’aspirants passaran a formar part d’una borsa per tal de cobrir necessitats ja sigui de suplències per vacances, incapacitats temporals, ... etc. 
+
+9.4 Els aspirants proposats hauran de presentar a la secretaria de la corporació, en el termini màxim de vint dies, els documents acreditatius de les condicions exigides a la base segona 
+
+Els qui tinguin la condició de funcionaris públics estan exemptes de justificar documentalment els requisits que no requereixin actualització. Únicament hauran de presentar un certificat de l'organisme que custodiï el seu expedient personal i acreditar la seva condició i les altres circumstàncies de les quals no hi hagi constància. 
+
+Si dins del termini esmentat, i tret dels casos de força major, els aspirants proposats no presenten la documentació o no reuneixen els requisits exigits, no podran ser nomenats funcionaris en pràctiques i quedaran anul·lades totes les seves actuacions, sens perjudici de la responsabilitat en què puguin haver incorregut per falsedat. 
+
+# **DESENA. CURS ESPECÍFIC I PERÍODE DE PRÀCTIQUES Curs selectiu.** 
+
+Consisteix en la superació del Curs de Formació Bàsica que organitza l’Institut de Seguretat Pública de Catalunya. Queden exempts de fer-lo els i les aspirants que aportin la certificació d'haver-lo superat amb anterioritat. 
+
+Durant la seva estada a l’Institut de Seguretat Pública de Catalunya l’alumnat resta sotmès al Decret 95/2010, de 20 de juliol, pel qual s’aprova el Reglament de Règim Interior de l’Institut de Seguretat
+
+<!-- pàgina 11 -->
+
+Pública de Catalunya, sense perjudici de la normativa que els sigui aplicable pel que fa a la seva vinculació administrativa. 
+
+La qualificació del Curs de Formació Bàsica serà d’apte o no apte. Els o les aspirants declarats no aptes queden exclosos del procés selectiu. 
+
+_Durant el curs selectiu a l’Institut de Seguretat Pública de Catalunya, les persones aspirants perdcebran una retribució equivalent al sou base I pagues extraordinàries correspoetns al grup C, subgrup C2, I es trobaran en sitaució d’alta en el Règim de la Seguretat Social._ 
+
+_No obstant, les persones aspirants que tinguin una vinculació prèvia com a funcionaris de carrera o interí, personal laboral fix o temporal amb l’Ajuntament de Ripooll, abans de l’inici del curs selectiu, tindran la facultat d’optar per percebre les retribucions previstes al punt anterior més triennis que tinguin reconeguts o bé percebre les retribucions corresponents al lloc que estiguessin desenvolupant fins el moment del seu nomenament com a funcionaris en pràctiquejs, llevat els conceptes retributius que meritin per la seva efectiva realització I no siguin propis del lloc de treball, amb càrrec a l’adinistració d’orígen._ 
+
+# **Període de pràctiques** 
+
+Un cop superat el Curs de Formació  Bàsica, els i les aspirants han de realitzar un període de pràctiques de dotze mesos al municipi. 
+
+El període de pràctiques és obligatori i eliminatori, i la qualificació final serà d’apte o no apte. Els i les aspirants que obtinguin la qualificació de no apte quedaran exclosos del procés selectiu. Per a la qualificació dels o les aspirants el tribunal comptarà amb l’assessorament de, com a mínim, dues persones avaluadores que presentaran una proposta de valoració basada en ítems conductuals predeterminats, bàsicament: els coneixements del treball, les habilitats socials i de comunicació, el compliment de les ordres i la disciplina, la disposició personal vers el treball, la responsabilitat, l'adaptació a l'organització, la iniciativa, la confiança en si mateix, el judici pràctic i l'autocontrol. 
+
+Durant la realització del Curs de Formació Bàsica a l’Institut de Seguretat Pública de Catalunya o el període de pràctiques al municipi, o en acabar aquest període, els i les aspirants poden ser sotmesos a totes les proves mèdiques que siguin necessàries per comprovar la seva adequació al quadre d’exclusions mèdiques establert en l’annex III de la convocatòria. Si de les proves practicades es dedueix l’existència d’alguna causa d’exclusió, l’òrgan responsable ha de proposar, d’acord amb la gravetat de la malaltia o el defecte físic, l’exclusió del o la aspirant del procés selectiu i, en aquest cas, correspon a l’òrgan competent per efectuar els nomenaments d’adoptar la resolució procedent, que en cap cas no donarà dret a indemnització. 
+
+Durant el curs selectiu i el període de pràctiques, els i les aspirants són nomenats funcionaris en pràctiques i han de percebre les retribucions que per a aquest personal funcionari estableix la normativa vigent. 
+
+Els aspirants que hagin superat el període de pràctiques seran proposats a l'alcaldia per a ser nomenats funcionaris de carrera. 
+
+# **ONZENA. FUNCIONAMENT DE LA BORSA D’INTERINS** 
+
+El Tribunal remetrà una còpia de l’acta a l’alcaldia/Regioria delegada amb els noms de les persones aspirants que passaran a formar part de la borsa de treball per a cobrir substitucions i/o baixes vacants, per rigorós ordre de puntuació, contra la qual es podrà formular recurs d’alçada en el termini d’un mes.
+
+<!-- pàgina 12 -->
+
+Les relacions laborals o administratives d’iniciaran com la necessitat ho requereixi, seguint l’ordre de puntuació obtinguda. Ara bé, tot i que es respectarà l’ordre de puntuació de major a menor dels candidats/ates, per al seu nomenament i/o contractació el factor de disponibilitat immediata operarà sempre com a primer criteri selectiu quant les persones amb major puntuació no es puguin incorporar amb la immediatesa requerida. 
+
+La crida dels/ de les candidats/tes és realitzarà per telèfon o qualsevol altre mitjà assenyalat pel candidat/a a la seva sol·licitud que permeti el contacte ràpid per comunicar la proposta de treball i la seva voluntat d’acceptació. Si no es pogués comunicar amb el candidat/a es reiterarà la trucada l’endemà en horari diferent i de no trobar-se s’enviarà un correu electrònic on s’indicarà l’oferta de treball i un termini màxim de 24 hores per posar-se en contacte amb la corporació per comunicar la seva voluntat. Un cop transcorregut el termini assenyalat sense tenir notícies de la persona aspirant es passarà a contactar amb la següent de la llista. 
+
+En aquest cas la persona aspirant no contactada romandrà a la llista però situada en el següent lloc, si aquest mateix fet es repeteix una segona vegada, s’entendrà que l’aspirant renúncia a formar part de la borsa de treball. 
+
+En casos de màxima urgència en què sigui impossible seguir els criteris de crida establerts al paràgraf anterior, la crida es farà mitjançant el telèfon indicat pel candidat/a, i si no es trobés la persona es reintentarà una vegada més el dia següent.  Si la comunicació és impossible es passarà al següent candidat/a de la llista. En aquests cas la persona aspirant no contactada romandrà a la llista però situada al següent lloc, si aquest mateix fet es repeteix una segona vegada, s’entendrà ue l’aspirant renuncia a formar part de la borsa de treball. 
+
+Si la persona que ha estat contactada refusa l’oferiment justificant-ho degudament mantindrà el seu lloc dins la borsa. 
+
+Les persones candidates que siguin cridades no es puguin incorporar perquè estiguin prestant serveis en una altra empresa o administració , seran donades de baixa de la borsa. En cas que vulguin reincorporar-se un cop finalitzada la seva relació de treball, hauran de sol·licitar-ho a l’Àrea de Recursos Humans de l’Ajuntament de Ripoll mitjançant sol·licitud al Registre d’Entrada de documents de l’Ajuntament de Ripoll. La reincorporació es farà amb la mateixa puntuació que teníen en el moment de donar-se de baixa. 
+
+En el moment que sorgeixi uns substitució s’oferirà a les persones aspirants sempre per ordre de puntuació dins la borsa I s’oferirà també a les persones aspirants que en aquell moment estiguin treballant per l’Ajuntament de Ripoll si això suposa una millora de les seves condicions. La persona que hagi conclòs el període de substitució es reincorporarà a la llista en el lloc que originalment li va correspondre en el procés selectiu. 
+
+En tot cas la persona interessada podrà renunciar, presentant una instància davant el Registre de documents de l’Ajuntament de Ripoll, en quasevol moment a formar part de la borsa de manera definitiva o durant un període limitat si  ho justifica degudament inicant la data de baixa I de nova incorporació a la borsa. En aquest cas quan es torni a incorporar a la llista ocuparà el darrer lloc sempre que aquesta encara estigui vigent. 
+
+Les persones integrants de la borsa de treball únicament seran titulars d’una expectativa de dret a ser nomenats/contractats temporalment, per ordre de puntuació, per a casos de substitucions, reforç o de vacants que ho necessitin i mentre no es dugui a terme un altre procés selectiu per cobrir l’esmentat lloc de treball., d’acord amb les limitacions per a nomenaments i contractacions temporals que es preveuen a l’article 10 del TREBEP I l’article 15 del TRET.
+
+<!-- pàgina 13 -->
+
+Per tant, a les persones integrants de la borsa se les podrà tornar a cridar sempre que la nova contractació o nomenament interí que se’n derivi no impliqui la superació del període legal màxim establert per als nomenaments interins per programes o per esdevenir en una relació de personal laboral indefinit no fix. En aquests supòsits, es cridarà al següent aspirant de la borsa, respectant l’ordre de puntuació, sense que això afecti a l’ordre de la persona que no ha pogut ser cridada. 
+
+La vigència de la borsa de treball serà de 3 anys comptadors des de l’endemà de la publicació de l’acta del Tribunal qualificador del procés selectiu on constin els aspirants que han superat les proves, o bé quan es convoqui un nou procés selectiu per cobrir una vacant amb caràcter definitiu o una nova borsa de treball. 
+
+No obstant, quedarà sense efecte en el moment que ja no es disposi de persones candidates o es dugui a terme una nova convocatòria. 
+
+# **Criteris d’exclusió de la borsa** 
+
+La no superació del període de prova 
+
+Ser separat del servei actiu per inhabilitació absoluta o especial per a desenvolupar càrrec públic de caràcter ferm. 
+
+# **DOTZENA. INCIDÈNCIES** 
+
+El tribunal queda facultat per resoldre els dubtes que es presentin i per prendre els acords que calguin per garantir el funcionament correcte del procés selectiu, inclòs el canvi de l’ordre de les proves. 
+
+# **TRETZENA. RECURSOS** 
+
+Contra les resolucions definitives i els actes de tràmit de l’alcalde, si aquests actes decideixen directament o indirectament els fons de l’assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, els interessats podran interposar, d’acord amb l’article 123 de la Llei 39/2015, d’1 d’octubre, de procediment administratiu comú de les administracions públiques, potestativament, recurs de reposició en el termini d’un mes a comptar a partir de l’endemà de la seva publicació o notificació, davant de l’alcalde, o bé recurs contenciós administratiu d’acord amb l’article 46 de la Llei 29/1988, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa, en el termini de dos mesos a comptar a partir de l’endemà de la seva publicació o notificació, davant la Sala Contenciosa Administrativa del Tribunal Superior de Justícia de Catalunya, d’acord amb el que preveu l’article 10 de la Llei esmentada. 
+
+Contra les resolucions definitives i els actes de tràmit del tribunal, si aquests últims decideixen directament o indirectament el fons de l’assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, els interessats podran interposar en el termini d’un mes a comptar a partir de l’endemà de la seva publicació o notificació, recurs d’alçada davant de l’alcalde. 
+
+Igualment els interessats poden interposar qualsevol altre recurs que considerin convenient per a la defensa dels seus interessos. 
+
+Jordi Munell i Garcia Alcalde 
+
+# **ANNEX 1 Proves físiques**
+
+<!-- pàgina 14 -->
+
+**PRIMERA PROVA FÍSICA: Llançament de pilota medicinal:** L’objectiu d’aquest exercici és mesurar la potència dels principals músculs superiors. 
+
+- Descripció. 
+
+- Posició inicial: S’agafa la pilota medicinal de tres quilos amb les dues mans, situats darrera de la línia amb els peus junts i simètrics. 
+
+- Es llança la pilota des de darrera al clatell cap endavant per sobre el cap, sense aixecar els talons ni les puntes dels peus ni traspassar la línia. 
+
+   - Normes. 
+
+- Es permeten dos intents, puntuant el que s’hagi obtingut major distància i per tant puntuació. 
+
+- Si s’aixequen els talons, o les puntes dels peus o es traspassa la línia serà nul i es perdrà l’intent. 
+
+- Valoració. 
+
+   - Es valorarà el valorarà el llançament que s’hagi obtingut una major puntuació. 
+
+**SEGONA PROVA FÍSICA. Salt de longitud sense carrera.** L’objectiu principal d’aquest exercici és mesurar la potència dels principals músculs extensors de les cames. 
+
+   - Descripció. 
+
+- Situar-se darrera d’una línia prèviament fixada amb els peus junts i simètrics. 
+
+- − Saltar per damunt de la línia a fi d’aconseguir la major distància possible respecte de la línia marcada a terra. 
+
+- Normes. 
+
+   - Es permeten dos intents. 
+
+   - La línia no pot ser trepitjada. 
+
+   - No es permeten balancejos, ni aixecar els talons del terra durant la fase de la flexió. 
+
+   - Valoració 
+
+- Per a mesurar la distància es tindrà en compte la línia prèviament fixada i la darrera part del suport del cos, la qual ha de ser superior al què estableixen les taules. 
+
+**TERCERA PROVA FÍSICA. Velocitat.** L’objectiu principal és mesurar la velocitat de translació corporal. 
+
+- Descripció 
+
+- Consisteix en recórrer una distància de 50 metres en una instal·lació esportiva. 
+
+- Normes 
+
+- Només es podrà fer un intent. 
+
+- Valoració 
+
+   - Es tindrà en compte el temps realitzat i es puntuarà d’acord amb allò establert en els barems. 
+
+**QUARTA PROVA FÍSICA. Resistència.** Consisteix en recórrer la distància de 1000 metres 
+
+# **Barem d’aptitud física homes** 
+
+|Punts Resistència|Llançament de<br>pilotamedicinal|Salt de longitud|Velocitat Punts|
+|---|---|---|---|
+
+<!-- pàgina 15 -->
+
+|10|Fins a 3’45’’|12|+2,50 m.|6"7|10|
+|---|---|---|---|---|---|
+|9|3’46’’a 3’50’’|11|2,46 a 2,49 m.|6"9|9|
+|8|3’51’’a 3’55’’|10,5|2,36 a2,45m.|7"1|8|
+|7|3’56’’a 4’00’’|10|2,26 a 2,35 m.|7"4|7|
+|6|4’01’’a4’05’’|9|2,16 a2,25m.|7"8|6|
+|5|4’06’’a 4’10’’|8|2,06 a 2,15 m.|8"4|5|
+|4|4’11’’a4’15’’|7,5|1,91a2,05m.|8"8|4|
+|3|4’16’’a 4’20’’|7|1,76 a 1,90 m.|9"1|3|
+|2|4’21’’a 4’25’’|6,5|1,67 a 1,75 m.|9"3|2|
+|1|4’26’’a4’30’’|6|1,61a1,66m.|9"6|1|
+
+
+# **Barem d'aptitud física dones** 
+
+|Punts|Resistència|Llançament de<br>pilota medicinal|Salt de longitud|Velocitat|Punts|
+|---|---|---|---|---|---|
+|10|Fins a 3’55’’|10|+ 2,35m.|6"9|10|
+|9|3’56’’a 4’00’’|9|2,26 a 2,35 m.|7"1|9|
+|8|4’01’’a 4’05’’|8|2,16 a 2,25 m.|7"4|8|
+|7|4’06’’a 4’10’’|7|2,06 a 2,15 m.|7"8|7|
+|6|4’11’’a 4’15’’|6|1,91 a 2,05 m.|8"4|6|
+|5|4’16’’ a 4’20’’|5.5|1,76 a 1,90 m.|8"8|5|
+|4|4’21’’a 4’25’’|5|1,67 a 1,75 m.|9"1|4|
+|3|4’26’’a 4’30’’|4.5|1,61 a 1,66 m.|9"3|3|
+|2|4’31’’a 4’35’’|4|1,55 a 1,60 m.|9"6|2|
+|1|4’36’’a4’40’’|3.5|1,51a1,54 m.|9”9|1|
+
+
+A les qualificacions de cada una de les proves s'aplicarà una correcció a les puntuacions motivada per raons d'edat. El barem que s'aplicarà és el següent: 
+
+Menors de 28 anys: 0 punts Entre 28 i fins 35 anys: 1 punts Més de 36 anys: 1,5 punts. 
+
+# **ANNEX 2** 
+
+# **TEMARI** 
+
+# **Temaris prova teòrica i pràctica** 
+
+1. La Constitució Espanyola de 1978. Títol preliminar. Els drets i llibertats públiques. Protecció, garanties i suspensió de drets i llibertats. 
+
+2. L’organització territorial de l’Estat. L’administració central. Les Comunitats Autònomes. L’Estatut d’Autonomia de Catalunya. La Carta Europea de l’autonomia Local. 
+
+3. L’acte administratiu i el procediment administratiu comú. 
+
+4. La Llei d’Hisendes Locals: ingressos municipals. 
+
+5. El municipi. Territori, població i organització. Alcalde, Ple, Junta de Govern Local, Comissions Informatives, Ordenances, decrets i bans. 
+
+6. La Llei Orgànica 2/1986, de 13 de març, de Forces i Cossos de Seguretat. 
+
+7. La Policia Local. La Llei 16/1991, de 10 d juliol, de les policies locals de Catalunya i normativa de desplegament. 
+
+8. La Llei 4/2003, de 7 d’abril, d’Ordenació del sistema de seguretat de Catalunya. 
+
+9. Protecció Civil. Concepte i aplicacions per a la policia local.
+
+<!-- pàgina 16 -->
+
+10. Potestat sancionadora dels municipis. Procediment sancionador. 
+
+11. Delictes i faltes contra les persones: Homicidi, assassinat i avortament; les lesions; les tortures i d’altres delictes contra la integritat moral. 
+
+12. Delictes i faltes contra el patrimoni: furt, robatori i extorsió; el robatori i el furt d’ús de vehicles; els danys. Delictes contra el medi ambient i la seguretat col•lectiva: estralls i incendis. Delictes contra la salut pública. Delictes contra la seguretat del trànsit. 
+
+13. Delictes contra l’ordre públic: Atemptat, resistència i desobediència. Els desordres públics. 
+
+14. Seguretat Ciutadana. Identificacions en via pública. Consum i tinença de drogues. Tinença d’armes. Baralles i alteracions de l’ordre. Reunions i manifestacions. Actes esportius i culturals. Els controls policíacs. 
+
+15. Competències de les Policies Locals. L’atestat judicial. les diligències. La detenció: la forma; els drets del detingut; l’”habeas corpus”. L’escorcoll a persones, vehicles, domicilis i locals. 
+
+16. Ocupacions de via pública. Venda ambulant. Vehicles abandonats i residus sòlids urbans. Contaminació ambiental: abocaments, fums i sorolls. Normativa aplicable en matèria d’animals. 17. Condicions dels locals. Horaris. Aforaments. Dret d’admissió. Sorolls. Consum i menors. Consum de drogues en establiments. Alteracions de l’ordre en establiments. 
+
+18. Policia de trànsit. Competències dels municipis. Llei de Seguretat Viària, Reglament General de Circulació, Reglament General de Conductors, Reglament General de Vehicles, Ordenança Municipal de Circulació. Les denúncies i el procediment sancionador en matèria de trànsit. 
+
+19. Actuació en els accidents de trànsit. L’atestat en els accidents: les diligències. L’educació viària. Campanyes preventives i informatives. 
+
+20. La intervenció en els conflictes privats a requeriment. Funcions d’auxili i ajuda. Toxicomanies. Actuació amb menors. Els maltractaments. La indigència. L’absentisme escolar. La violència de gènere. La gent gran. Els malalts mentals. 
+
+# **ANNEX 3** 
+
+# **QUADRE D’EXCLUSIONS MÈDIQUES** 
+
+# **I. ANTROPOMETRIA:** 
+
+—1  La dinamometria, amb l’estenòmetre de Blok, inferior a les 30 divisions en la mà dominant i a les 25 divisions en la mà no dominant, pel que fa als homes; i inferior a les 25 i 20 divisions, respectivament, en les mans dominant i no dominant, pel que fa a les dones. 
+
+—2  La capacitat vital, obtinguda amb l’espiròmetre, inferior als 3,5,  litres en els homes, i als 3 litres en les dones. 
+
+# **II. MALALTIES, LESIONS I DEFECTES FÍSICS:** 
+
+# **1  Aparell circulatori** 
+
+1.1  Insuficiència cardíaca en totes les seves possibles manifestacions, independentment de la seva causa. 
+
+- 1.2  Malformacions de cor o de grans vasos. 
+
+- 1.3  Lesions adquirides de cor o de grans vasos. 
+
+- 1.4  Trastorns de la conducció i del ritme cardíac. 
+
+- 1.5  Insuficiència coronària. 
+
+- 1.6  Pericarditis activa o residual. 
+
+- 1.7  Insuficiència arterial perifèrica. 
+
+- 1.8  Insuficiència venosa perifèrica.
+
+<!-- pàgina 17 -->
+
+- 1.9  Malformacions arteriovenoses. Shunt i aneurismes arterials. Linfedema. 
+
+- 1.10  Hipertensió arterial. Hipotensió simptomàtica. 
+
+# **2  Aparell respiratori** 
+
+2.1  Malalties respiratòries amb repercussió permanent o ocasional en la funció respiratòria. 
+
+2.2  Malformacions o lesions de les vies respiratòries altes o baixes, parènquima, pulmó, pleures o tòrax. 
+
+# **3  Aparell genitourinari** 
+
+- 3.1  Malformacions o lesions del tracte genitourinari. 
+
+- 3.2  Disfuncions urogenitals cròniques. 
+
+- 3.3  Nefropaties de qualsevol etiologia. Insuficiència renal. Hidronefrosi. 
+
+- 3.4  Litiasi del tracte urinari crònica. 
+
+- 3.5,  Prolapse genital femení. Endometriosi. 
+
+# **4  Aparell digestiu** 
+
+- 4.1  Malformacions o lesions de l’aparell digestiu, inclosos el fetge, les vies biliars, el pàncrees exocrí i les glàndules salivals. 
+
+- 4.2  Disfuncions que comprometin la masticació, la deglució, la digestió o l’excreció. 
+
+- 4.3  Hèrnies i eventracions no tractades o recidivants. 
+
+- 4.4  Úlcera gastroduodenal. 
+
+- 4.5,  Hepatopaties (inclouen alteracions metabòliques). 
+
+- 4.6  Malaltia inflamatòria crònica intestinal i síndrome de mala absorció. 
+
+- 4.7  Pancreopaties cròniques o recidivants. 
+
+- **5  Sistema hematopàtic** : hemopaties que a judici del tribunal limitin l’exercici de la funció policial. 
+
+# **6  Aparell locomotor** 
+
+- 6.1  Malformacions o lesions que incapacitin, limitin o comprometin el lliure moviment de qualsevol articulació o que puguin disminuir la força i l’agilitat de les extremitats, el tronc o el coll, o la seva repercussió estàtica. 
+
+6.2  Qualsevol altre procés de l’aparell locomotor que a judici del tribunal dificulti l’exercici de les funcions policials. 
+
+# **7  Trastorns psiquiàtrics i sistema nerviós** 
+
+- 7.1  Qualsevol tipus de psicosi o trastorn afectiu, neuròtic o de personalitat que afecti un adequat comportament social i laboral. 
+
+- 7.2  Retard mental, trastorn del desenvolupament psicològic o trastorn mental orgànic que incapaciti per a les funcions pròpies del lloc al qual aspira. 
+
+- 7.3  Trastorns mentals i del comportament causats per consum de substàncies psicotròpiques. 
+
+- 7.4  Símptomes i/o signes clínics biològics indicadors d’intoxicació exògena (detecció de metabòlits de drogues d’abús en l’orina). 
+
+- 7.5  Epilèpsia i/o antecedents seus. Convulsions sense filiar. 
+
+- 7.6  Malformacions o lesions del sistema nerviós central o perifèric. 
+
+- 7.7  Síndromes vertiginoses de qualsevol etiologia. 
+
+- 7.8  Tremolor. Tics o espasmes. 
+
+- 7.9  Trastorns de la son.
+
+<!-- pàgina 18 -->
+
+# **8  Glàndules endocrines** 
+
+8.1  Malformacions o disfuncions de les glàndules endocrines o mixtes. 
+
+8.2  Diabetis mellitus. 
+
+# **9  Infeccions: qualsevol malaltia infectocontagiosa (vírica, bacteriana, micòtica o parasitària).** 
+
+# **10  Òrgans dels sentits** 
+
+10.1  Lesions que puguin donar trastorns de la sensibilitat epicrítica o protopàtica o del funcionalisme neuromotor. 
+
+10.2  Agudesa visual monocular sense correcció inferior a 4/10. 
+
+10.3  Queratotomia radial. 
+
+10.4  Despreniment de retina. 
+
+10.5  Estrabisme manifest i no corregit. 
+
+10.6  Hemianòpsies o reduccions manifestes del camp visual. 
+
+10.7  Discromatòpsies. 
+
+10.8  Glaucoma. 
+
+10.9  Qualsevol altre procés patològic que, segons el parer dels facultatius que realitzin la prova, dificulti de manera important l’agudesa visual. 
+
+10.10  Agudesa auditiva que suposi una pèrdua entre 1.000 i 3.000 Hz a 35  dB o de 4.000 Hz a 45 dB. 
+
+10.11  Malformacions o lesions de l’oïda interna, mitjana o externa, que en comprometin el bon funcionament o en determinin afeccions cròniques. 
+
+10.12  Malformacions o lesions dels òrgans de la fonació (llavis, paladar, boca, cordes vocals, etc.) que comprometin la funció fonatòria normal. 
+
+10.13  Trastorns en la parla. Quequesa. 
+
+# **11  Pell, fàneres i glàndules exocrines** 
+
+11.1  Malformacions, tumoracions i lesions de la pell i les fàneres que puguin comprometre la funció policial. 
+
+11.2  Cicatrius que per la seva extensió, profunditat o estètica puguin comprometre la funció policial o facilitar la identificació. 
+
+11.3  Disfuncions de les glàndules exocrines que comportin compromís per a la funció policial. 
+
+11.4  Dermatosis generalitzades. Èczemes o psoriasis. 
+
+11.5  Tatuatges que siguin visibles amb la uniformitat reglamentària, en una proporció de: Els situats als braços i mans amb la camisa de màniga curta, de la uniformitat reglamentària, la seva part visible no pot ser superior, en el seu conjunt, a una àrea de 40 cm2 Estan prohibits els situats al cap, el coll o el clatell 
+
+Els que tinguin un contingut contrari  als principis, valors i competències establertes en el Codi d’Ètica de la Policia de Catalunya (acord GOV/25/2015 de 24 de febrer) 
+
+11.6  Altres alteracions dermatològiques que a judici del tribunal limitin o dificultin l’exercici de la funció policial. 
+
+# **12 Altres** 
+
+12.1 Processos neoplàsics. 
+
+12.2 Processos hereditaris amb repercussió permanent sobre funcions orgàniques 
+
+12.3 Malalties autoimmunes. 
+
+12.4 Diàtesi al·lèrgica. 
+
+12.5 Qualsevol afecció, lesió o disfunció que segons el criteri facultatiu pugui comprometre la funció policial.
+
+<!-- pàgina 19 -->
+
+Ripoll a la data de la signatura electrònica Jordi Munell i Garcia Alcalde 
+
+
+Signat per: Diputació de Girona Data: 03/02/2020 13:33:53 
+
+Document signat per JORDI MUNELL GARCIA - DNI  (AUT) en data 03/02/2020
+

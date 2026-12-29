@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/canetdemar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 352,
+  "pagines": 372,
   "ocr": 0,
-  "pendents": 377
+  "pendents": 368
  },
- "pendents": 377,
+ "pendents": 368,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 334,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22664036"
+   "fitxa": "https://cido.diba.cat/normativa_local/22664036",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-62b5e7",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20908827"
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-6df09d",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20908827"
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-af1e01",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20908827"
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-797327",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20908827"
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-483a49",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20908827"
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-8f4096",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20908827"
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-cf860b",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20908827"
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-15328a",
@@ -197,7 +205,48 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20908827"
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-9ba331",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró del cànon del mòdul fix del Passeig Marítim, 4a fracció (BOPB 0)",
+   "data": "2026-10-09",
+   "url": "http://bop.diba.cat/anunci/3999186",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3999186",
+   "fitxer": "documents/CF-2026-9ba331.md",
+   "pagines": 2,
+   "paraules": 923,
+   "sha256": "6006ee2adf9b9a1d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-dcfc72",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per la prestació de serveis en edificis municipals derivats de concessions administratives, 4a fracció (BOPB 0)",
+   "data": "2026-10-09",
+   "url": "http://bop.diba.cat/anunci/3999197",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3999197",
+   "fitxer": "documents/CF-2026-dcfc72.md",
+   "pagines": 2,
+   "paraules": 908,
+   "sha256": "da1e1b492a9d517f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-b1b2d5",
@@ -216,7 +265,168 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20908827"
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-642453",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró del cànon del mòdul fix del Passeig Marítim, 3a fracció (BOPB 0)",
+   "data": "2026-09-10",
+   "url": "http://bop.diba.cat/anunci/3986936",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3986936",
+   "fitxer": "documents/CF-2026-642453.md",
+   "pagines": 2,
+   "paraules": 922,
+   "sha256": "6af12a779a5aed50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-ae08c9",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per la prestació de serveis en edificis municipals derivats de concessions administratives, 3a fracció (BOPB 0)",
+   "data": "2026-09-10",
+   "url": "http://bop.diba.cat/anunci/3986738",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3986738",
+   "fitxer": "documents/CF-2026-ae08c9.md",
+   "pagines": 2,
+   "paraules": 914,
+   "sha256": "3070ebaff03dcb59",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-a9004b",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa d'abonament mensual a l'aparcament soterrani de la Riera Gavarra, setembre (BOPB 0)",
+   "data": "2026-09-10",
+   "url": "http://bop.diba.cat/anunci/3986940",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3986940",
+   "fitxer": "documents/CF-2026-a9004b.md",
+   "pagines": 2,
+   "paraules": 916,
+   "sha256": "e9b3f2cb35da3842",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-76321f",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per les parades del mercat ambulant, 2a fracció (BOPB 0)",
+   "data": "2026-08-19",
+   "url": "http://bop.diba.cat/anunci/3981438",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3981438",
+   "fitxer": "documents/CF-2026-76321f.md",
+   "pagines": 2,
+   "paraules": 971,
+   "sha256": "2276b2fcda4bf724",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-a77989",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per l'exposició de mostres, figurins i bústies de correus (BOPB 0)",
+   "data": "2026-08-19",
+   "url": "http://bop.diba.cat/anunci/3964877",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3964877",
+   "fitxer": "documents/CF-2026-a77989.md",
+   "pagines": 2,
+   "paraules": 701,
+   "sha256": "a947f638c4db45ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-7472df",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per la prestació de serveis en edificis municipals derivats de concessions administratives, 2a fracció (BOPB 0)",
+   "data": "2026-08-12",
+   "url": "http://bop.diba.cat/anunci/3981478",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3981478",
+   "fitxer": "documents/CF-2026-7472df.md",
+   "pagines": 2,
+   "paraules": 910,
+   "sha256": "bc882fe794803b99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-45855f",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per l'ocupació a la via pública de taules i cadires amb finalitat lucrativa, 3r trimestre (BOPB 0)",
+   "data": "2026-08-12",
+   "url": "http://bop.diba.cat/anunci/3970884",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3970884",
+   "fitxer": "documents/CF-2026-45855f.md",
+   "pagines": 2,
+   "paraules": 982,
+   "sha256": "628a8c53be8bae63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-d00448",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa del mercat municipal, 3r trimestre (BOPB 0)",
+   "data": "2026-08-12",
+   "url": "http://bop.diba.cat/anunci/3969899",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3969899",
+   "fitxer": "documents/CF-2026-d00448.md",
+   "pagines": 2,
+   "paraules": 969,
+   "sha256": "2ef4c311de523a1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20908827",
+   "revisat_obsolet": null
   }
  ]
 }

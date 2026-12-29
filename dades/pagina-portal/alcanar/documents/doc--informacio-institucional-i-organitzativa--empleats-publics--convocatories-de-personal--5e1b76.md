@@ -1,0 +1,81 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5e1b76"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "43004"
+titol: "03.09.2018 - RESULTATS PROVISIONALS VALORACIONS PROFESSORAT ESCOLA MUSICA I BORSES TREBALL"
+url: "https://seu-e.cat/documents/28920/8625175/03.09.2018+-+RESULTATS+PROVISIONALS+VALORACIONS+PROFESSORAT+ESCOLA+MUSICA+I+BORSES+TREBALL/935adf63-4f4e-4fb8-b7e5-b64aa20d77ab"
+data: "2018"
+pdf: "https://seu-e.cat/documents/28920/8625175/03.09.2018+-+RESULTATS+PROVISIONALS+VALORACIONS+PROFESSORAT+ESCOLA+MUSICA+I+BORSES+TREBALL/935adf63-4f4e-4fb8-b7e5-b64aa20d77ab"
+pagines: 2
+paraules: 197
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+RESULTATS PROVISIONALS VALORACIONS
+PROFESSORAT ESCOLA MUNICIPAL DE MÚSICA D'ALCANAR
+DIVERSES BORSES DE TREBALL (3/09/201 8)
+
+e FLAUTA TRAVESSERA
+ORDRE / PUNTUACIÓ PROFESSOR/A
+1 7,40 JUAN BARRERA ROSA
+
+ORDRE 1 PUNTUACIÓ PROFESSOR/A
+1 8,60 MOSCARDÓ NAVARRO AGNÉS
+2 6,85 BARBERÀ MANRIQUE JÚLIA
+el:felz D
+ORDRE / PUNTUACIÓ PROFESSOR/A
+1 13,50 BORRÀS CASTELL MARC
+2 10,50 QUEROL REVERTÉ ANABEL
+
+No hi ha candidats
+
+e TROMPETA
+
+ORDRE / PUNTUACIÓ PROFESSOR/A
+1 8,80 ZARAGOZÀ ARNAU ERIC
+2 5,25 MARQUEZ GASULLA MANUEL
+
+e TROMBÓITUBA/BOMBARDÍ
+
+No hi ha candidats
+
+e TROMPA
+
+No hi ha candidats
+
+e PERCUSSIÓ
+
+No hi ha candidats
+
+ORDRE J PUNTUACIÓ PROFESSORI/A
+1 13,20 FALCÓ SÀEZ ANA
+2 2,90 FRANCH BONET JUDIT
+
+<!-- pàgina 2 -->
+
+e CONTRABAIX
+
+No hi ha candidats
+
+No hi ha candidats
+
+ORDRE Í PUNTUACIÓ PROFESSOR/A
+1 10,70 GIRALT MARTÍNEZ ORIOL
+2 5,65 ÀVILA PORRAS VÍCTOR
+
+No hi ha candidats
+
+ORDRE J PUNTUACIÓ PROFESSORI/A
+1 8,60 MOSCARDÓ NAVARRO AGNÉS
+
+S'obre un termini de 5 dies hàbils per a posibles reclamacions.
+Alcúnar, 4 de setembre de 2018
+
+PRESIDENT DEL TRIBUNAL, LA SECRETÀRIA DEL TRIBUNAL,
+
+ES
+

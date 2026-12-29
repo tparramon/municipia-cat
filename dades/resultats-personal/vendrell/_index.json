@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/elvendrell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
-  "sense_document": 3,
+  "total": 20,
+  "amb_text": 15,
+  "sense_document": 5,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 23,
+  "pagines": 60,
   "ocr": 0,
-  "pendents": 172
+  "pendents": 329
  },
- "pendents": 172,
+ "pendents": 329,
  "documents": [
   {
    "id": "RP-2026-f31035",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22112379"
+   "fitxa": "https://cido.diba.cat/oposicions/22112379",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-19db87",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-d933ac",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-4e5b4f",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22112379"
+   "fitxa": "https://cido.diba.cat/oposicions/22112379",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-e5c3bb",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16758521"
+   "fitxa": "https://cido.diba.cat/oposicions/16758521",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-f48fe5",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22112379"
+   "fitxa": "https://cido.diba.cat/oposicions/22112379",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-e501dc",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22112379"
+   "fitxa": "https://cido.diba.cat/oposicions/22112379",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-0ad25d",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20888965"
+   "fitxa": "https://cido.diba.cat/oposicions/20888965",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-381917",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20888965"
+   "fitxa": "https://cido.diba.cat/oposicions/20888965",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-c8fe3e",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-fd9c08",
+   "titol": "1 plaça d'Aparellador — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-06-01",
+   "url": "https://elvendrell.convoca.online/processDetail.html?id=a78f4b56-9c37-4216-1fe1-08de327332c3&type=0#ba7650b6f3b41939b1d811cc494c38a6",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-e29676",
+   "titol": "1 plaça de Tècnic d'ocupació",
+   "data": "2026-05-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360226",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360226",
+   "fitxer": "documents/RP-2026-e29676.md",
+   "pagines": 1,
+   "paraules": 210,
+   "sha256": "4bb1c531d6234761",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16759171",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-829272",
+   "titol": "1 plaça d'Arquitecte",
+   "data": "2026-05-22",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360225",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360225",
+   "fitxer": "documents/RP-2026-829272.md",
+   "pagines": 1,
+   "paraules": 206,
+   "sha256": "e71720b229bec7fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16759155",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-a90b26",
+   "titol": "1 plaça d'Aparellador — Llista d'admesos i exclosos. Tribunal (BOPT 0)",
+   "data": "2026-05-14",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359845",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359845",
+   "fitxer": "documents/RP-2026-a90b26.md",
+   "pagines": 2,
+   "paraules": 779,
+   "sha256": "202c6b123dc8f50d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20888965",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-85ed2a",
+   "titol": "3 places d'Educador social — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-04-08",
+   "url": "https://elvendrell.convoca.online/processDetail.html?id=42ae0461-3803-42c2-1b98-08de3294a91b&type=0#44d854a67382cca04c86f12a9f543922",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-33f91e",
+   "titol": "1 plaça d'Aparellador — Convocatòria (DOGC 9624)",
+   "data": "2026-03-13",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1039376&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1039376&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2026-33f91e.md",
+   "pagines": 1,
+   "paraules": 277,
+   "sha256": "9a6faed130964269",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20888965",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-6abdf1",
+   "titol": "1 plaça d'Aparellador — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2026-03-10",
+   "url": "https://www.dipta.cat/bopt/web/anunci/357411",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/357411",
+   "fitxer": "documents/RP-2026-6abdf1.md",
+   "pagines": 23,
+   "paraules": 11134,
+   "sha256": "f37dd44e8d23a1b0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20888965",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-78fa8c",
+   "titol": "5 places de Tècnic Mitjà en Treball Social — Llista d'admesos i exclosos. Tribunal — Provisional (BOPT 0)",
+   "data": "2026-02-26",
+   "url": "https://www.dipta.cat/bopt/web/anunci/356925",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/356925",
+   "fitxer": "documents/RP-2026-78fa8c.md",
+   "pagines": 4,
+   "paraules": 1275,
+   "sha256": "c42436811b35eadd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16615935",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-eb8bd1",
+   "titol": "3 places d'Educador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPT 0)",
+   "data": "2026-02-26",
+   "url": "https://www.dipta.cat/bopt/web/anunci/356906",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/356906",
+   "fitxer": "documents/RP-2026-eb8bd1.md",
+   "pagines": 3,
+   "paraules": 1293,
+   "sha256": "0183c1fe4deb4754",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16759167",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-150864",
+   "titol": "1 plaça de Tècnic per al Projecte E -RRHH: Eficiència i Rendiment Sostenible",
+   "data": "2026-02-11",
+   "url": "https://elvendrell.net/images/stories/Ajuntament/recursos_humans/2025/EDICTE_Concurs-Oposici%C3%B3_convocat%C3%B2ria_T%C3%A8cnic-a_A1_Programa_E-RRHH_10.02.2026.pdf",
+   "pdf": "https://elvendrell.net/images/stories/Ajuntament/recursos_humans/2025/EDICTE_Concurs-Oposici%C3%B3_convocat%C3%B2ria_T%C3%A8cnic-a_A1_Programa_E-RRHH_10.02.2026.pdf",
+   "fitxer": "documents/RP-2026-150864.md",
+   "pagines": 2,
+   "paraules": 451,
+   "sha256": "dc1a118c1974210e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20826550",
+   "revisat_obsolet": null
   }
  ]
 }

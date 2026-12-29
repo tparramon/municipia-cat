@@ -14,20 +14,40 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/elvendrell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 8,
-  "sense_document": 2,
+  "total": 19,
+  "amb_text": 16,
+  "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 67,
+  "pagines": 110,
   "ocr": 0,
-  "pendents": 335
+  "pendents": 522
  },
- "pendents": 335,
+ "pendents": 522,
  "documents": [
+  {
+   "id": "CP-2026-ebceec",
+   "titol": "1 plaça de Psicòleg — Convocatòria (BOE 314)",
+   "data": "2026-12-19",
+   "url": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26612.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26612.pdf",
+   "fitxer": "documents/CP-2026-ebceec.md",
+   "pagines": 1,
+   "paraules": 188,
+   "sha256": "701235cc5e2c9c30",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/16759159",
+   "revisat_obsolet": null
+  },
   {
    "id": "CP-2026-49dbc5",
    "titol": "1 plaça de Professor de guitarra — Bases específiques. Convocatòria. Temari (BOPT 0)",
@@ -45,7 +65,8 @@
    "finestra": null,
    "pagines_text": 29,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16758593"
+   "fitxa": "https://cido.diba.cat/oposicions/16758593",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-f25f0f",
@@ -64,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16758593"
+   "fitxa": "https://cido.diba.cat/oposicions/16758593",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-1a3efa",
@@ -83,7 +105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20888930"
+   "fitxa": "https://cido.diba.cat/oposicions/20888930",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-b42d09",
@@ -102,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20888930"
+   "fitxa": "https://cido.diba.cat/oposicions/20888930",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-a77332",
@@ -121,7 +145,8 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16759159"
+   "fitxa": "https://cido.diba.cat/oposicions/16759159",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-e76813",
@@ -140,26 +165,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16759159"
+   "fitxa": "https://cido.diba.cat/oposicions/16759159",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-e7694c",
    "titol": "2 places de Tècnic superior en Dret — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
    "data": "2026-12-09",
    "url": "https://tauler.seu-e.cat/detall?idEns=4316340003&idEdicte=663372",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/c4f488c9-624b-4f5d-b3ea-daa5266a5790/info?ens=4316340003",
+   "fitxer": "documents/CP-2026-e7694c.md",
+   "pagines": 3,
+   "paraules": 975,
+   "sha256": "0f62805f78e6972d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/20888930",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-7701f3",
@@ -178,7 +205,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20888930"
+   "fitxa": "https://cido.diba.cat/oposicions/20888930",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-f31035",
@@ -197,7 +225,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22112379"
+   "fitxa": "https://cido.diba.cat/oposicions/22112379",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-19db87",
@@ -216,7 +245,168 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-c5fa55",
+   "titol": "Borsa de treball de places de Tècnic superior professor, especialitat contrabaix a l'Escola Municipal de Música Pau Casals",
+   "data": "2026-10-30",
+   "url": "https://elvendrell.net/images/stories/Ajuntament/recursos_humans/EMMPAC/EDICTE_borsa_tecnic_superior_profe_CONTRABAIX.pdf",
+   "pdf": "https://elvendrell.net/images/stories/Ajuntament/recursos_humans/EMMPAC/EDICTE_borsa_tecnic_superior_profe_CONTRABAIX.pdf",
+   "fitxer": "documents/CP-2026-c5fa55.md",
+   "pagines": 2,
+   "paraules": 481,
+   "sha256": "02616f299b83593f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/17988011",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-d933ac",
+   "titol": "3 places d'Educador social",
+   "data": "2026-10-30",
+   "url": "https://elvendrell.convoca.online/processDetail.html?id=42ae0461-3803-42c2-1b98-08de3294a91b&type=0#873f5109e72d532242c2e3902b3ae56c",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-010e3c",
+   "titol": "5 places de Conserge",
+   "data": "2026-10-23",
+   "url": "https://elvendrell.convoca.online/processDetail.html?id=08fdfa46-73df-44f0-177b-08decac65c5f&type=0#3ea1359221a7653bcdc23e8db7bc9315",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-fe761f",
+   "titol": "7 places d'Agent de la Policia local",
+   "data": "2026-10-20",
+   "url": "https://www.boe.es/boe/dias/2026/10/20/pdfs/BOE-A-2026-21827.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2026/10/20/pdfs/BOE-A-2026-21827.pdf",
+   "fitxer": "documents/CP-2026-fe761f.md",
+   "pagines": 1,
+   "paraules": 222,
+   "sha256": "99498f687b5f0d71",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19868609",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-fc18ac",
+   "titol": "2 places de Tècnic superior en Dret — Convocatòria (BOE 259)",
+   "data": "2026-10-19",
+   "url": "https://www.boe.es/boe/dias/2026/10/19/pdfs/BOE-A-2026-21715.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2026/10/19/pdfs/BOE-A-2026-21715.pdf",
+   "fitxer": "documents/CP-2026-fc18ac.md",
+   "pagines": 1,
+   "paraules": 223,
+   "sha256": "5a483986ca8319bd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20888930",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-174901",
+   "titol": "2 places de Tècnic superior en Dret — Ampliació de termini (DOGC 9772)",
+   "data": "2026-10-14",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056758&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056758&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-174901.md",
+   "pagines": 1,
+   "paraules": 506,
+   "sha256": "034b7a1e25461aa0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20888930",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-fd1d0d",
+   "titol": "7 places d'Agent de la Policia local — Convocatòria (DOGC 9770)",
+   "data": "2026-10-09",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056494&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056494&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-fd1d0d.md",
+   "pagines": 1,
+   "paraules": 281,
+   "sha256": "d23f48c68f6fe4dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19868609",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-008a90",
+   "titol": "7 places d'Agent de la Policia local — Bases específiques. Convocatòria. Temari (BOPT 0)",
+   "data": "2026-10-07",
+   "url": "https://www.dipta.cat/bopt/web/anunci/365106",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365106",
+   "fitxer": "documents/CP-2026-008a90.md",
+   "pagines": 33,
+   "paraules": 15537,
+   "sha256": "c6c47026ff2c2cd4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 33,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19868609",
+   "revisat_obsolet": null
   }
  ]
 }

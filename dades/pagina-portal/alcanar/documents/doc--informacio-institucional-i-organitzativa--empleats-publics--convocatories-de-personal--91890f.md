@@ -1,0 +1,69 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--91890f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "43004"
+titol: "26-09-2016 - ANUNCI RESULTATS DEFINITIUS VALORACIONS PROFESSORAT EMMA"
+url: "https://seu-e.cat/documents/28920/5696989/26-09-2016+-+ANUNCI+RESULTATS+DEFINITIUS+VALORACIONS+PROFESSORAT+EMMA/e95fd0dc-4358-4910-b602-6703589a05eb"
+data: "2016-09-26"
+pdf: "https://seu-e.cat/documents/28920/5696989/26-09-2016+-+ANUNCI+RESULTATS+DEFINITIUS+VALORACIONS+PROFESSORAT+EMMA/e95fd0dc-4358-4910-b602-6703589a05eb"
+pagines: 1
+paraules: 197
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE LA CIUTAT D'ALCANAR
+Montsià (Tarragona)
+Codi Postal 43530 - C.L.F. - P 4300400 A - Registre Entitats: 4300430008
+
+ANUNCI
+
+RESULTATS DEFINITIUS VALORACIONS
+PROFESSORAT ESCOLA MUNICIPAL DE MÚSICA D'ALCANAR
+
+ORDRE / PUNTUACIÓ PROFESSOR/A
+1 14,00 N.O.M. 78582615X
+
+2 13,50 M.B.C. 73390344N
+3 13,50 J.J.V.G. 18949564VV
+4 13,25 J.M... 18991364B
+
+5 13,00 A.G.G. 20816661M
+6
+
+7
+
+8
+
+12,75 G.R.C. 39676498A
+12,75 J.M.V. 40931374E
+12,35 O.N.V. 47620217M
+
+9 12,05 M.C.S.G. 18978076V
+10 11,95 J.R.R. 47628327L
+
+11 11,90 E.H.N. 47821041Q
+12 10,95 M.C.G.B. 38867181X
+13 9,35 F.S.L. 47617577X
+14 9,15 R.S.G. 47624938B
+15 8,95 F.S.F. 52601652P
+
+16 1,35 V.R.C. 478573115
+17 1,20 D.G.M. 40929973R
+18 6,40 A.G.C. 39919095L
+19 6,05 A.X.R.J. 78582613P
+20 4,50 G.F.G. 47773018V
+
+Ncofar 26 de setembre de 2016
+
+LA SECRETÀRIA DEL TRIBUNAL
+
+EE
+
+Carmina Aguiló Bort
+
+Luís Martín Montull
+

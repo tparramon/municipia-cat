@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/figueres/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 0,
+  "total": 20,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 10,
-  "pagines": 0,
+  "errors": 11,
+  "pagines": 47,
   "ocr": 0,
-  "pendents": 245
+  "pendents": 657
  },
- "pendents": 245,
+ "pendents": 657,
  "documents": [
   {
    "id": "RP-2026-049c40",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-c20e9f",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-819786",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-dd3840",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-32cf9a",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-eed885",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-8ef9ee",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-a1f9e5",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-97e2b3",
@@ -197,7 +205,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-779267",
+   "titol": "Borsa de treball de places d'Educador social",
+   "data": "2026-10-26",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1706690004&idEdicte=1706690004_1513",
+   "pdf": "https://tauler.seu-e.cat/api/documents/ad23772f-640f-47bd-abb0-d4a44b6f75d8/info?ens=1706690004",
+   "fitxer": "documents/RP-2026-779267.md",
+   "pagines": 1,
+   "paraules": 318,
+   "sha256": "6fb6d516658f7ec7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21799579",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-79cf9e",
@@ -216,7 +245,188 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-ed62a1",
+   "titol": "1 plaça d'Enginyer tècnic",
+   "data": "2026-10-26",
+   "url": "https://www.figueres.cat/ajuntament/personal/seleccio/convocatories/prse2026000011/resultats-enginyer-tecnic-rs.pdf",
+   "pdf": "https://www.figueres.cat/ajuntament/personal/seleccio/convocatories/prse2026000011/resultats-enginyer-tecnic-rs.pdf",
+   "fitxer": "documents/RP-2026-ed62a1.md",
+   "pagines": 2,
+   "paraules": 409,
+   "sha256": "7890fdc181b9c52e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18905049",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-d8d2a0",
+   "titol": "3 places de Tècnic mitjà en activitats culturals",
+   "data": "2026-10-24",
+   "url": "https://www.figueres.cat/ajuntament/personal/seleccio/convocatories/prse2026000019/5606375_f8651330_c_resum8455130227678573295.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://www.figueres.cat/ajuntament/personal/seleccio/convocatories/prse2026000019/5606375_f8651330_c_resum8455130227678573295.pdf (https://www.figueres.cat/ajuntament/personal/seleccio/convocatories/prse2026000019/5606375_f8651330_c_resum8455130227678573295.pdf: HTTP Error 404:",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-b3f122",
+   "titol": "Borsa de treball de places de Tècnic en activitats econòmiques — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-10-09",
+   "url": "https://www.figueres.cat/ajuntament/personal/seleccio/convocatories/tecnic-a-en-activitats-economiques/prse2026000033-34-adm-i-excl-prov-tae-i-ol.pdf",
+   "pdf": "https://www.figueres.cat/ajuntament/personal/seleccio/convocatories/tecnic-a-en-activitats-economiques/prse2026000033-34-adm-i-excl-prov-tae-i-ol.pdf",
+   "fitxer": "documents/RP-2026-b3f122.md",
+   "pagines": 5,
+   "paraules": 1562,
+   "sha256": "cbc4b92db1ab04e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22173523",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-fb7d03",
+   "titol": "Borsa de treball de places d'Orientador laboral — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-10-09",
+   "url": "https://www.figueres.cat/ajuntament/personal/seleccio/convocatories/orientador-a-laboral-1/prse2026000033-34-adm-i-excl-prov-tae-i-ol.pdf",
+   "pdf": "https://www.figueres.cat/ajuntament/personal/seleccio/convocatories/orientador-a-laboral-1/prse2026000033-34-adm-i-excl-prov-tae-i-ol.pdf",
+   "fitxer": "documents/RP-2026-fb7d03.md",
+   "pagines": 5,
+   "paraules": 1562,
+   "sha256": "cbc4b92db1ab04e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22173538",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-d8a2ca",
+   "titol": "5 places de Subaltern",
+   "data": "2026-10-09",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1706690004&idEdicte=1706690004_1502",
+   "pdf": "https://tauler.seu-e.cat/api/documents/3647683e-1864-4f4f-907a-ee7015b1e216/info?ens=1706690004",
+   "fitxer": "documents/RP-2026-d8a2ca.md",
+   "pagines": 4,
+   "paraules": 949,
+   "sha256": "c99785611b523e51",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18904933",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-1ba1e5",
+   "titol": "1 plaça de Suport auxiliar i recepció a promoció econòmica. Programa Treball i Formació TRANS 2026",
+   "data": "2026-10-08",
+   "url": "https://tauler.seu-e.cat/detall?idEns=1706690004&idEdicte=1706690004_1497",
+   "pdf": "https://tauler.seu-e.cat/api/documents/2dcd4425-1f55-4269-b933-2b5e4cdceaf3/info?ens=1706690004",
+   "fitxer": "documents/RP-2026-1ba1e5.md",
+   "pagines": 1,
+   "paraules": 154,
+   "sha256": "f1a0093e9cc483c2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22173762",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-1f0b82",
+   "titol": "1 plaça de Tècnic mitjà de gestió pel servei de recaptació — Bases específiques. Convocatòria. Temari (DOGC 9768)",
+   "data": "2026-10-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056177&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1056177&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2026-1f0b82.md",
+   "pagines": 10,
+   "paraules": 6680,
+   "sha256": "6db8daf4f764a158",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22284932",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-ec4f38",
+   "titol": "1 plaça de Tècnic mitjà de gestió pel servei de recaptació — Bases específiques. Convocatòria. Temari (BOPG 192)",
+   "data": "2026-10-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/192/202619208620.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/192/202619208620.pdf",
+   "fitxer": "documents/RP-2026-ec4f38.md",
+   "pagines": 17,
+   "paraules": 6971,
+   "sha256": "3a17babe31ce90df",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22284932",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-6ff4e4",
+   "titol": "1 plaça de Director de projectes estratègics — Llista d'admesos i exclosos — Definitiva (BOPG 192)",
+   "data": "2026-10-06",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/192/202619208619.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/192/202619208619.pdf",
+   "fitxer": "documents/RP-2026-6ff4e4.md",
+   "pagines": 2,
+   "paraules": 438,
+   "sha256": "aedc8e5589433fc3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22043970",
+   "revisat_obsolet": null
   }
  ]
 }
