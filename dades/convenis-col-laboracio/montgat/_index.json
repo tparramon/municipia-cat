@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/montgat/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 20,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 16,
   "errors": 0,
-  "pagines": 49,
-  "ocr": 0,
-  "pendents": 150
+  "pagines": 105,
+  "ocr": 1,
+  "pendents": 140
  },
- "pendents": 150,
+ "pendents": 140,
  "documents": [
   {
    "id": "CVL-2025-6898af",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f28993",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-5f70be",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-74b5c8",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f646ef",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-963598",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-54fef9",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f3aac6",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-df015e",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-6610e1",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-ed1da6",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Montgat i Creu Roja Espanyola a Montgat, regulador de la concessió d'una subvenció nominativa al pressupost de l'Ajuntament de Montgat de l'exercici 2025, per  ajuda humanitària a la població afectada per la Dana a la Comunitat Valenciana.",
+   "data": "2025-10-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2529/2025_11_2529_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2529/2025_11_2529_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "196d9db0eff01678",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-1e2bea",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Montgat i la Unió Esportiva Montgat per a l'ús de les instal·lacions esportives municipals durant la temporada 2025-2026.",
+   "data": "2025-10-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2199/2025_11_2199_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2199/2025_11_2199_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "d3dc482a28519cf6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-29f5a4",
+   "titol": "Addenda al conveni de col·laboració entre l'Àrea Metropolitana de Barcelona (AMB) i l'Ajuntament de Montgat per al manteniment i gestió de les platges del seu terme municipal. Exp. 901338/21.",
+   "data": "2025-09-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1809/2025_11_1809_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1809/2025_11_1809_0.pdf",
+   "fitxer": "documents/CVL-2025-29f5a4.md",
+   "pagines": 3,
+   "paraules": 510,
+   "sha256": "09714daca1db1e6f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-c3bdd2",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior i Seguretat Pública i l'Ajuntament de Montgat per a la instrucció d'expedients d'informació reservada o expedients disciplinaris en l'àmbit de la policia local.",
+   "data": "2025-07-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0907/2025_5_0907_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0907/2025_5_0907_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "3d8d9308d310bab6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-77f552",
+   "titol": "Conveni de col·laboració entre l'Ajuntament del Masnou, l'Ajuntament de Martorell, l'Ajuntament de Montgat, l'Ajuntament de Premià de Dalt i l'Ajuntament de Vilassar de Mar per a l'execució d'actuacions en el marc del Programa Treball, Talent, i Tecnologia 2024-2026 de la Diputació de Barcelona.",
+   "data": "2025-07-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2256/2025_11_2256_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2256/2025_11_2256_0.pdf",
+   "fitxer": "documents/CVL-2025-77f552.md",
+   "pagines": 7,
+   "paraules": 3276,
+   "sha256": "365771f4b1f19b99",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-d157b5",
+   "titol": "Addenda modificació conveni signat entre l'Ajuntament de Montgat i l'Associació de voluntaris/àries de protecció civil de Montgat en data 14/06/2023 amb l'entitat associació de voluntaris de protecció civil, aprovat en sessió plenària de data 25/03/2023 per un període de 4 anys. Actualització dades representant de l'entitat, modificació punts 2, 4 i 5 de la clàusula 7 i punt 2 de la clàusula 8na, per a l'any 2025.",
+   "data": "2025-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2264/2025_11_2264_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2264/2025_11_2264_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 288,
+   "sha256": "766242c79fb998a4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-328de2",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Montgat i l'Associació de col·laboradors voluntaris de l'escola Timó-Vol, per a la realització d'activitats educatives de l'entitat a l'escola d'adults TIMO i per a la ciutadania de Montgat en general, exercici 2025.",
+   "data": "2025-06-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2263/2025_11_2263_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_2263/2025_11_2263_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "a73d046e6d2a9598",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-00b8b8",
+   "titol": "Conveni regulador de la concessió de la subvenció nominativa al pressupost de l'Ajuntament de Montgat per a l'Associació de Comerços de Montgat Centre de l'exercici 2025.",
+   "data": "2025-05-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1288/2025_11_1288_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1288/2025_11_1288_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "d6eeb804fbc104b5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-802986",
+   "titol": "Conveni tipus d'adhesió al programa Anem al teatre, de l'Ajuntament de Montgat, organitzat per la Diputació de Barcelona en col·laboració amb els ajuntaments, per als cursos 2024-25, 2025-26, 2026-27, 2027-28 a les comarques de l'Alt Penedès, l'Anoia, el Bages, el Berguedà, el Garraf, el Lluçanès, el Maresme, el Moianès i Osona.",
+   "data": "2025-05-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0465/2025_11_0465_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0465/2025_11_0465_0.pdf",
+   "fitxer": "documents/CVL-2025-802986.md",
+   "pagines": 14,
+   "paraules": 4303,
+   "sha256": "524d9e9bfeca709c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-43eaac",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Montgat, per al foment de la conservació,  manteniment i rehabilitació dels edificis d'habitatges mitjançant la inspecció tècnica.",
+   "data": "2025-03-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0124/2025_5_0124_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0124/2025_5_0124_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "41ca94627d8a9967",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
