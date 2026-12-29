@@ -93,8 +93,8 @@ const plans = [
       <div class="cap-seccio">
         <h2 id="model-titol" class="subtitular">Com funciona</h2>
         <p class="nota-dades">
-          La consulta bàsica no ha de tenir fricció: qui vol saber com està el
-          seu ajuntament hi ha de poder arribar directament. El seguiment i les
+          La consulta bàsica ha de ser directa: qui vol saber com està el seu
+          ajuntament hi ha de poder arribar sense passar per cap porta. El seguiment i les
           eines de treball són el que justifica un compte.
         </p>
       </div>

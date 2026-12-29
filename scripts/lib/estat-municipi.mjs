@@ -155,6 +155,10 @@ export function construeixLectura(totsDocs) {
     } else if (estat === 'sense-document') {
       senseDocument += 1
     } else if (estat === 'error') {
+      // Un enllaç trencat (404/410) o un edicte retirat no és un error de
+      // lectura nostre: el document ja no és enlloc i no el tornarem a
+      // demanar. Va a la seva pròpia comptabilitat (`construeixEnllacos`).
+      if (estatEnllac(doc)) continue
       const host = hostDe(doc.url ?? doc.pdf ?? doc.fitxa) ?? 'altres'
       const motiu = motiuError(doc.motiu)
       const clau = `${host}|${motiu}`
@@ -191,6 +195,73 @@ function motiuError(motiu) {
   if (!text) return 'Error de lectura'
   if (/no s'ha pogut llegir/i.test(text)) return "No s'ha pogut llegir"
   return text.slice(0, 80)
+}
+
+// ---- Enllaços trencats ----
+//
+// Un document que l'ajuntament enllaça i que el servidor ja no serveix (404 o
+// 410) no és un error de lectura nostre: és un enllaç publicat que apunta a un
+// fitxer que ja no hi és. Es compta a part perquè diu com es manté la web de
+// l'ajuntament, i el motor ja l'exclou dels reintents (és permanent).
+//
+// El tauler electrònic és un cas a banda: quan acaba el termini d'un edicte el
+// tauler el retira i deixa de servir-lo (403, «no és visible»). No és un
+// enllaç trencat, és un edicte retirat, i es compta sol.
+const ENLLAC_TRENCAT = /HTTP Error (404|410)\b/i
+const ENLLAC_RETIRAT = /ja no és visible al tauler \(retirat\)/i
+
+export function estatEnllac(doc) {
+  if (!doc || doc.estat !== 'error') return null
+  const text = String(doc.error ?? doc.motiu ?? '')
+  if (ENLLAC_RETIRAT.test(text)) return 'retirat'
+  if (ENLLAC_TRENCAT.test(text)) return 'trencat'
+  return null
+}
+
+export function construeixEnllacos(unics, { avui = null, limit = 60 } = {}) {
+  const llista = []
+  const hosts = new Map()
+  const perTipus = new Map()
+  let retirats = 0
+  for (const { doc, tipus } of unics.values()) {
+    if (doc.classe === 'pagina') continue
+    const estat = estatEnllac(doc)
+    if (!estat) continue
+    if (estat === 'retirat') {
+      retirats += 1
+      continue
+    }
+    const url = doc.url ?? doc.pdf ?? doc.fitxa ?? null
+    const host = hostDe(url) ?? 'altres'
+    hosts.set(host, (hosts.get(host) ?? 0) + 1)
+    perTipus.set(tipus, (perTipus.get(tipus) ?? 0) + 1)
+    llista.push({
+      id: doc.id ?? null,
+      tipus,
+      titol: doc.titol ?? null,
+      data: doc.data ?? null,
+      url,
+      host,
+    })
+  }
+  llista.sort(
+    (a, b) =>
+      String(b.data ?? '').localeCompare(String(a.data ?? '')) ||
+      String(a.titol ?? '').localeCompare(String(b.titol ?? ''), 'ca')
+  )
+  const compta = (mapa) =>
+    [...mapa.entries()]
+      .sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])))
+      .slice(0, 6)
+  return {
+    esquema: 1,
+    generat: avui,
+    trencats: llista.length,
+    retirats,
+    hosts: compta(hosts).map(([host, n]) => ({ host, n })),
+    per_tipus: compta(perTipus).map(([tipus, n]) => ({ tipus, n })),
+    enllacos: llista.slice(0, limit),
+  }
 }
 
 // Els documents més recents amb una data que ens podem creure: ISO, no futura,
@@ -329,7 +400,9 @@ export function construeixFonts({
       if (doc.classe === 'pagina') continue
       if (doc.seccio) seccions.add(doc.seccio)
       if (doc.estat === 'extret' || doc.estat === 'publicada') ambText += 1
-      if (doc.estat === 'error') errors += 1
+      // Els enllaços trencats (404/410) no són errors de lectura nostres: van
+      // a la comptabilitat d'enllaços i no a la de fonts.
+      if (doc.estat === 'error' && !estatEnllac(doc)) errors += 1
     }
     return {
       documents: docs.filter((d) => d.classe !== 'pagina').length,
@@ -445,7 +518,7 @@ export function construeixFonts({
     }
     entrada.documents += 1
     if (doc.estat === 'extret' || doc.estat === 'publicada') entrada.amb_text += 1
-    if (doc.estat === 'error') entrada.errors += 1
+    if (doc.estat === 'error' && !estatEnllac(doc)) entrada.errors += 1
     if (doc.seccio) entrada.seccions.add(doc.seccio)
     butlletins.set(b.id, entrada)
   }
@@ -609,6 +682,7 @@ export function construeixEstat({
   població,
   revisat,
   avui,
+  enllacos = null,
 }) {
   const total = seccions.length
   const cobertura = {
@@ -722,6 +796,15 @@ export function construeixEstat({
         },
         seccions: frescorSeccions,
         resum: frescorResum,
+      },
+      // Els enllaços que l'ajuntament publica i que ja no porten enlloc. Les
+      // xifres viatgen amb l'estat perquè la fitxa les ensenyi a dalt de tot;
+      // la llista sencera va a `enllacos.json` i es demana després.
+      enllacos: {
+        trencats: enllacos?.trencats ?? 0,
+        retirats: enllacos?.retirats ?? 0,
+        hosts: enllacos?.hosts ?? [],
+        per_tipus: enllacos?.per_tipus ?? [],
       },
     },
     municipia: {
