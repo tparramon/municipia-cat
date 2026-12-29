@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/lesfranquesesdelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 7,
   "amb_text": 7,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 13,
-  "ocr": 4
+  "ocr": 4,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "ET-2020-7966a6",
@@ -43,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10522921"
+   "fitxa": "https://cido.diba.cat/normativa_local/10522921",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2020-627410",
@@ -62,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10522921"
+   "fitxa": "https://cido.diba.cat/normativa_local/10522921",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2020-34baae",
@@ -81,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10522921"
+   "fitxa": "https://cido.diba.cat/normativa_local/10522921",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2020-deec54",
@@ -100,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10522921"
+   "fitxa": "https://cido.diba.cat/normativa_local/10522921",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2004-b4479f",
@@ -119,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4876"
+   "fitxa": "https://cido.diba.cat/normativa_local/4876",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-b142ec",
@@ -138,7 +145,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4876"
+   "fitxa": "https://cido.diba.cat/normativa_local/4876",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-1f6e3f",
@@ -157,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4876"
+   "fitxa": "https://cido.diba.cat/normativa_local/4876",
+   "revisat_obsolet": null
   }
  ]
 }
