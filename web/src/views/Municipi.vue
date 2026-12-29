@@ -688,7 +688,7 @@ watch(() => props.ine, carrega)
                 tabindex="0"
                 aria-label="Comparació amb municipis semblants"
               >
-                <table class="taula-dades" aria-describedby="comparacio-nota">
+                <table class="taula-dades taula-comparacio" aria-describedby="comparacio-nota">
                   <thead>
                     <tr>
                       <th scope="col">Municipi</th>
@@ -974,6 +974,11 @@ watch(() => props.ine, carrega)
 
 .detalls .taula-dades th[scope="row"] {
   font-weight: 400;
+}
+
+/* El nom del municipi, en una línia: la taula ja es desplaça de costat. */
+.taula-comparacio th[scope="row"] {
+  white-space: nowrap;
 }
 
 .detalls .taula-dades .propi > * {
