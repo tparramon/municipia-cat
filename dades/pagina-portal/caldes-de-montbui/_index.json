@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 680,
+  "total": 682,
   "pagines": 135,
   "pagines_text": 82,
-  "documents": 545,
-  "documents_text": 541,
+  "documents": 547,
+  "documents_text": 543,
   "sense_text": 53,
   "errors": 3,
-  "paraules": 12083422,
+  "paraules": 12146710,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 78,
   "seccions_antigues": 3,
   "actualitzat_propi": "2026-12-18",
   "seccions_propies_amb_data": 35,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 27947
+  "pagines_pdf": 28086
  },
  "documents": [
   {
@@ -11760,8 +11760,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--47e2ac.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f16bf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08033",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/803330008/2020/9b0593ad-53d6-43df-98f1-455ca206fe29/3.%20ACTA%20PLE%20EXT.%2030-04-2020,%20AS.pdf",
+   "data": "2020-04-30",
+   "pdf": "https://media.seu-e.cat/acteca/803330008/2020/9b0593ad-53d6-43df-98f1-455ca206fe29/3.%20ACTA%20PLE%20EXT.%2030-04-2020,%20AS.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 36063,
+   "pagines": 84,
+   "extraccio": "text-natiu",
+   "sha256": "72e2379beb17d1b378368b76976dcf80d91e5cdba1658d2d7f0fa7ee0fa3db74",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f16bf.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0d2c29",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08033",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/803330008/2020/523895a5-ec22-4af4-9c99-d8fc8448e656/1.%20ACTA%20PLE%2030-01-2020,%20AS.pdf",
+   "data": "2020-01-30",
+   "pdf": "https://media.seu-e.cat/acteca/803330008/2020/523895a5-ec22-4af4-9c99-d8fc8448e656/1.%20ACTA%20PLE%2030-01-2020,%20AS.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 27225,
+   "pagines": 55,
+   "extraccio": "text-natiu",
+   "sha256": "6dfa990dff01b67a88482d8334a3029bbe54762a6acf601081b07fcd7fd5088b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0d2c29.md"
   }
  ],
- "pendents": 2856,
+ "pendents": 2854,
  "en_curs": true
 }

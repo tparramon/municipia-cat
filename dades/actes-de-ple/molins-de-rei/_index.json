@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/molinsderei/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 12,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 791,
+  "pagines": 943,
   "ocr": 0,
-  "pendents": 259
+  "pendents": 257
  },
- "pendents": 259,
+ "pendents": 257,
  "documents": [
   {
    "id": "AP-2026-90b7fa",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 110,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-64a3dd",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 30,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-af174e",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 129,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-1c21f6",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-77c98c",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 98,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-49bd5b",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 109,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-08a996",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 63,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-d22f8c",
@@ -178,7 +185,28 @@
    "finestra": null,
    "pagines_text": 91,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-75c30b",
+   "titol": "Acta del Ple ordinària del 26 de març de 2026",
+   "data": "2026-03-26",
+   "url": "https://media.seu-e.cat/acteca/812340003/2026/cab30996-515f-4a1b-863b-177b68513e16/ACTA_PLE_4_2026%20(SIGNADA).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/812340003/2026/cab30996-515f-4a1b-863b-177b68513e16/ACTA_PLE_4_2026%20(SIGNADA).pdf",
+   "fitxer": "documents/AP-2026-75c30b.md",
+   "pagines": 74,
+   "paraules": 33692,
+   "sha256": "e28f5f535e7d6909",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 74,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-25bfc0",
@@ -197,7 +225,8 @@
    "finestra": null,
    "pagines_text": 74,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-de2831",
@@ -216,7 +245,28 @@
    "finestra": null,
    "pagines_text": 74,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-9b2019",
+   "titol": "Acta del Ple ordinària del 26 de febrer de 2026",
+   "data": "2026-02-26",
+   "url": "https://media.seu-e.cat/acteca/812340003/2026/44e642b4-cc74-4be6-a766-f3199ce10e15/Acta_ple_3_2026%20(SIGNADA).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/812340003/2026/44e642b4-cc74-4be6-a766-f3199ce10e15/Acta_ple_3_2026%20(SIGNADA).pdf",
+   "fitxer": "documents/AP-2026-9b2019.md",
+   "pagines": 78,
+   "paraules": 36914,
+   "sha256": "d4fe4685d2fa150e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 78,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/olesademontserrat/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 4,
+  "total": 20,
+  "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 6,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 63,
+  "pagines": 137,
   "ocr": 0,
-  "pendents": 116
+  "pendents": 106
  },
- "pendents": 116,
+ "pendents": 106,
  "documents": [
   {
    "id": "CVL-2026-f63345",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-d60567",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-13c46e",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-44bb87",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-9e6f33",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-bdf607",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b48232",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b15115",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-1e186c",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-80ddc1",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-fd9b43",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament d'Olesa de Montserrat, relatiu al Programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0286/2025_5_0286_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0286/2025_5_0286_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "a4893514aff228c2",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-4a53e4",
+   "titol": "Conveni de col·laboració entre el Consorci de Turisme del Baix Llobregat, el Consell Comarcal del Baix Llobregat i l'Ajuntament d'Olesa de Montserrat per a la implementació del projecte Desenvolupament econòmic i turístic de la zona nord del Baix Llobregat.",
+   "data": "2025-05-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0795/2025_11_0795_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0795/2025_11_0795_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 12,
+   "sha256": "66f3baf7062a1b60",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-d86492",
+   "titol": "Conveni per a la cessió d'us i utilització d'equipaments municipals i el seu material entre l'Ajuntament d'Olesa de Montserrat i l'Ajuntament d'Esparreguera.",
+   "data": "2025-02-07",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0308/2025_11_0308_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0308/2025_11_0308_0.pdf",
+   "fitxer": "documents/CVL-2025-d86492.md",
+   "pagines": 6,
+   "paraules": 2747,
+   "sha256": "3d3fd63aba6a7a7f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-32331a",
+   "titol": "Conveni de Caixa de crèdit entre la Diputació de Barcelona i l'Ajuntament d'Olesa de Montserrat. Actuació: Reforma i implementació instal·lacions de l'antic escorxador d'Olesa de Montserrat.",
+   "data": "2024-12-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1521/2024_11_1521_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1521/2024_11_1521_0.pdf",
+   "fitxer": "documents/CVL-2024-32331a.md",
+   "pagines": 3,
+   "paraules": 931,
+   "sha256": "12be71d381c22435",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-6eb835",
+   "titol": "Conveni entre la Diputació de Barcelona i l'Ajuntament d'Olesa de Montserrat relatiu a les obres de la memòria valorada Pas de vianants semaforitzat a la crta. BV-1201 PK0+900. Residència Sant Agustí. TM Olesa de Montserrat.",
+   "data": "2024-09-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0932/2024_11_0932_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0932/2024_11_0932_0.pdf",
+   "fitxer": "documents/CVL-2024-6eb835.md",
+   "pagines": 7,
+   "paraules": 2072,
+   "sha256": "f6a8d375d1ce97c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-428e04",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya mitjançant el Departament de Territori, l'Autoritat del Transport Metropolità (ATM), l'Ajuntament d'Olesa de Montserrat i l'empresa Transports Generals d'Olesa, SAU per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera a Olesa de Montserrat.",
+   "data": "2024-08-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0623/2024_5_0623_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0623/2024_5_0623_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "787ec185380ba5ee",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-69b9af",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament d'Olesa de Montserrat, en relació amb els ajuts destinats a les actuacions d'urbanització, reurbanització o millora de l'entorn físic complementàries al desenvolupament de les actuacions de millora de l'eficiència energètica en els edificis residencials i al funcionament de l'oficina de rehabilitació de l'entorn residencial de rehabilitació programada (ERRP), en el marc del programa d'actuacions de rehabilitació a nivell de barri del pla de recuperació, transformació i resiliència.",
+   "data": "2024-07-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0698/2024_5_0698_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0698/2024_5_0698_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "19002b252d394028",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-dd6d3e",
+   "titol": "Conveni de l'Ajuntament d'Olesa de Montserrat per a la realització del casal d'estiu organitzat per AFA Escola Josep Ferrà i Esteva.",
+   "data": "2024-06-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2399/2024_11_2399_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2399/2024_11_2399_0.pdf",
+   "fitxer": "documents/CVL-2024-dd6d3e.md",
+   "pagines": 9,
+   "paraules": 3662,
+   "sha256": "cff42e0b650f8bb2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-253681",
+   "titol": "Conveni de l'Ajuntament d'Olesa de Montserrat per a la realització del Casal d'estiu organitzat per l'AFA Escola Puigventós.",
+   "data": "2024-06-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2400/2024_11_2400_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2400/2024_11_2400_0.pdf",
+   "fitxer": "documents/CVL-2024-253681.md",
+   "pagines": 9,
+   "paraules": 3569,
+   "sha256": "f72be62ce0c01ff1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-8cbd24",
+   "titol": "Conveni de l'Ajuntament d'Olesa de Montserrat per a la realització del Casal d'estiu organitzat per l'AFA Escola Mare de Déu de Montserrat.",
+   "data": "2024-06-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2402/2024_11_2402_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2402/2024_11_2402_0.pdf",
+   "fitxer": "documents/CVL-2024-8cbd24.md",
+   "pagines": 9,
+   "paraules": 3614,
+   "sha256": "ea8de9286ede5170",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

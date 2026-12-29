@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/castellardelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 9,
-  "sense_document": 1,
+  "total": 19,
+  "amb_text": 19,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 27,
+  "pagines": 90,
   "ocr": 0,
-  "pendents": 309
+  "pendents": 813
  },
- "pendents": 309,
+ "pendents": 813,
  "documents": [
   {
    "id": "CP-2026-25db29",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21903288"
+   "fitxa": "https://cido.diba.cat/oposicions/21903288",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-974a85",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18546102"
+   "fitxa": "https://cido.diba.cat/oposicions/18546102",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-8f0836",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18819876"
+   "fitxa": "https://cido.diba.cat/oposicions/18819876",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-0d1287",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18819876"
+   "fitxa": "https://cido.diba.cat/oposicions/18819876",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-d5a273",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20667531"
+   "fitxa": "https://cido.diba.cat/oposicions/20667531",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-d25e68",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20667531"
+   "fitxa": "https://cido.diba.cat/oposicions/20667531",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-ca0adf",
@@ -159,26 +165,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18546102"
+   "fitxa": "https://cido.diba.cat/oposicions/18546102",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-fb4490",
    "titol": "Borsa de treball de places de Tècnic mitjà de biblioteca — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
    "data": "2026-10-02",
    "url": "https://tauler.seu-e.cat/detall?idEns=805170005&idEdicte=650102",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/9d9c3823-e99b-4027-9df0-f3e4d77f4bc2/info?ens=805170005",
+   "fitxer": "documents/CP-2026-fb4490.md",
+   "pagines": 3,
+   "paraules": 924,
+   "sha256": "fdc98bdb2fa33a05",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/21903288",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-36068a",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18819876"
+   "fitxa": "https://cido.diba.cat/oposicions/18819876",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-c30538",
@@ -216,7 +225,188 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18819888"
+   "fitxa": "https://cido.diba.cat/oposicions/18819888",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-a07025",
+   "titol": "1 plaça de Tècnic mitjà de recursos humans — Anul·lació — Deixa sense efectes les bases i convocatòria (BOPB 0)",
+   "data": "2026-09-07",
+   "url": "http://bop.diba.cat/anunci/3986457",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3986457",
+   "fitxer": "documents/CP-2026-a07025.md",
+   "pagines": 1,
+   "paraules": 416,
+   "sha256": "e450e2a8441b70b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21903430",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-caa056",
+   "titol": "1 plaça de Tècnic mitjà de recursos humans",
+   "data": "2026-09-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1053766&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1053766&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-caa056.md",
+   "pagines": 1,
+   "paraules": 397,
+   "sha256": "8eb313996a9aa7de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21903430",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-325fcc",
+   "titol": "4 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-08-28",
+   "url": "https://seu.castellarvalles.cat/arxius/document/10647/arxiu/relacio_definitiva_de_persones_admeses_i_excloses.pdf",
+   "pdf": "https://seu.castellarvalles.cat/arxius/document/10647/arxiu/relacio_definitiva_de_persones_admeses_i_excloses.pdf",
+   "fitxer": "documents/CP-2026-325fcc.md",
+   "pagines": 6,
+   "paraules": 1879,
+   "sha256": "cd0e5273aa92143c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20667531",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-ce1425",
+   "titol": "1 plaça de Professor de l'escola d'adults (llengua catalana) — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "data": "2026-08-27",
+   "url": "https://seu.castellarvalles.cat/arxius/document/10646/arxiu/relacio_definitiva_persones_admeses_i_excloses_professor_a_escola_dadults.pdf",
+   "pdf": "https://seu.castellarvalles.cat/arxius/document/10646/arxiu/relacio_definitiva_persones_admeses_i_excloses_professor_a_escola_dadults.pdf",
+   "fitxer": "documents/CP-2026-ce1425.md",
+   "pagines": 3,
+   "paraules": 805,
+   "sha256": "8b42598b1a439d95",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18819888",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-e1305c",
+   "titol": "1 plaça de Tècnic auxiliar de premsa — Bases específiques. Convocatòria. Temari (DOGC 9725)",
+   "data": "2026-08-07",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1052180&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1052180&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-e1305c.md",
+   "pagines": 12,
+   "paraules": 7033,
+   "sha256": "8d2e83a954eaa8e8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18546102",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-e573af",
+   "titol": "1 plaça de Tècnic auxiliar de premsa — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2026-08-07",
+   "url": "http://bop.diba.cat/anunci/3979095",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3979095",
+   "fitxer": "documents/CP-2026-e573af.md",
+   "pagines": 17,
+   "paraules": 8296,
+   "sha256": "4d8edf5b72f6aa9b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18546102",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-bb4a40",
+   "titol": "1 plaça de Professor de l'escola d'adults (llengua catalana) — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-08-05",
+   "url": "https://seu.castellarvalles.cat/arxius/document/10632/arxiu/llistat_provisional_admesos_i_exclosos_professor_escola_adults.pdf",
+   "pdf": "https://seu.castellarvalles.cat/arxius/document/10632/arxiu/llistat_provisional_admesos_i_exclosos_professor_escola_adults.pdf",
+   "fitxer": "documents/CP-2026-bb4a40.md",
+   "pagines": 3,
+   "paraules": 848,
+   "sha256": "aa272125e4ca5aea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18819888",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-07d024",
+   "titol": "2 places d'Auxiliar administratiu - Informador — Anunci de referència — Anunci 30/07/2026. Deixa sense efectes (BOPB 0)",
+   "data": "2026-07-31",
+   "url": "http://bop.diba.cat/anunci/3978309",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3978309",
+   "fitxer": "documents/CP-2026-07d024.md",
+   "pagines": 1,
+   "paraules": 174,
+   "sha256": "99b51d83bd8cde23",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18819876",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-5c1070",
+   "titol": "2 places d'Auxiliar administratiu - Informador — Bases específiques. Convocatòria. Temari — Tornen a publicar les bases. Sense efectes (BOPB 0)",
+   "data": "2026-07-30",
+   "url": "http://bop.diba.cat/anunci/3977378",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3977378",
+   "fitxer": "documents/CP-2026-5c1070.md",
+   "pagines": 16,
+   "paraules": 7603,
+   "sha256": "c4f4de82a89cd166",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 16,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18819876",
+   "revisat_obsolet": null
   }
  ]
 }
