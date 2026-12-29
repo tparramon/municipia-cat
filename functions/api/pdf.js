@@ -16,7 +16,7 @@ export async function onRequestGet({ request }) {
     return new Response('Falta el parametre url', { status: 400 })
   }
   if (!permes(url)) {
-    return new Response('Aquest origen no esta permès', { status: 403 })
+    return new Response('Aquest origen no està permès', { status: 403 })
   }
 
   // El tauler electrònic desa a l'índex la URL estable del seu API

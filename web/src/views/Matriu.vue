@@ -192,12 +192,12 @@ const filesFiltrades = computed(() => {
 <style scoped>
 .engrunes {
   margin: 2.5rem 0 0;
-  font-size: 0.75rem;
+  font-size: var(--t-xs);
   color: var(--ink-faint);
 }
 
 .cap-pagina .titular {
-  font-size: clamp(1.9rem, 3vw, 2.75rem);
+  font-size: clamp(1.625rem, 2.2vw, 2.125rem);
   margin: 0;
 }
 
@@ -247,7 +247,7 @@ const filesFiltrades = computed(() => {
   background: var(--paper);
   z-index: 1;
   font-weight: 500;
-  font-size: 0.62rem;
+  font-size: var(--t-2xs);
   color: var(--ink-soft);
   text-align: center;
 }
@@ -273,14 +273,14 @@ const filesFiltrades = computed(() => {
 .col-municipi .comarca {
   display: block;
   color: var(--ink-faint);
-  font-size: 0.62rem;
+  font-size: var(--t-2xs);
   font-family: var(--mono);
 }
 
 .cel·la {
   text-align: center;
   color: var(--ink-faint);
-  font-size: 0.7rem;
+  font-size: var(--t-2xs);
 }
 
 .cel·la.te {

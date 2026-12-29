@@ -93,8 +93,8 @@ const plans = [
       <div class="cap-seccio">
         <h2 id="model-titol" class="subtitular">Com funciona</h2>
         <p class="nota-dades">
-          La consulta bàsica no ha de tenir fricció: qui vol saber com està el
-          seu ajuntament hi ha de poder arribar directament. El seguiment i les
+          La consulta bàsica ha de ser directa: qui vol saber com està el seu
+          ajuntament hi ha de poder arribar sense passar per cap porta. El seguiment i les
           eines de treball són el que justifica un compte.
         </p>
       </div>
@@ -154,20 +154,20 @@ const plans = [
 }
 
 .plans {
-  padding: var(--e-7) 0 0;
+  padding: var(--e-6) 0 0;
 }
 
 .plans-graella {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--e-5);
+  gap: var(--e-4);
 }
 
 .pla {
   display: flex;
   flex-direction: column;
-  gap: var(--e-5);
-  padding: var(--e-6) var(--e-5);
+  gap: var(--e-4);
+  padding: var(--e-5) var(--e-4);
   position: relative;
 }
 
@@ -230,17 +230,17 @@ const plans = [
 }
 
 .bloc-plans {
-  padding: var(--e-8) 0 0;
+  padding: var(--e-7) 0 0;
 }
 
 .principis {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
-  gap: var(--e-5);
+  gap: var(--e-4);
 }
 
 .principi {
-  padding: var(--e-6);
+  padding: var(--e-5) var(--e-4);
 }
 
 .principi h3 {
