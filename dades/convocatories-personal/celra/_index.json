@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 398,
+  "total": 399,
   "amb_text": 370,
   "sense_document": 9,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 19,
+  "errors": 20,
   "pagines": 1548,
   "ocr": 1,
-  "pendents": 9
+  "pendents": 8
  },
- "pendents": 9,
+ "pendents": 8,
  "documents": [
   {
    "id": "CP-2026-7733ce",
@@ -7866,6 +7866,26 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6387397",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2016-18cc05",
+   "titol": "1 plaça de Tècnic auxiliar de cultura — Correcció d'errades — Anunci 11/05/2016 (TA)",
+   "data": "2016-05-24",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=70651&idens=1704990004",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "HTTP Error 404: Not Found",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   },
   {
