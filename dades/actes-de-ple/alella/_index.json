@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 90,
-  "amb_text": 88,
+  "total": 91,
+  "amb_text": 89,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 1897,
+  "pagines": 1946,
   "ocr": 0,
-  "pendents": 144
+  "pendents": 143
  },
- "pendents": 144,
+ "pendents": 143,
  "documents": [
   {
    "id": "AP-2026-23474c",
@@ -1824,6 +1824,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 31,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2020-897c1c",
+   "titol": "Acta del Ple ordinària del 24 de setembre de 2020",
+   "data": "2020-09-24",
+   "url": "https://media.seu-e.cat/acteca/800390004/2020/54d6ed1e-f650-48ef-afa1-d76e3da7f717/200924.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/800390004/2020/54d6ed1e-f650-48ef-afa1-d76e3da7f717/200924.pdf",
+   "fitxer": "documents/AP-2020-897c1c.md",
+   "pagines": 49,
+   "paraules": 28164,
+   "sha256": "7099be8120161c43",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 49,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
