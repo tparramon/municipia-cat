@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/santperederibes/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 11,
+  "amb_text": 11,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 66,
+  "pagines": 108,
   "ocr": 0,
-  "pendents": 231
+  "pendents": 230
  },
- "pendents": 231,
+ "pendents": 230,
  "documents": [
   {
    "id": "AP-2026-8b4c1b",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-f4b506",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-0438a5",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-180bcd",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-65ab59",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-c57553",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-feaed5",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-5236f8",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-3c1c29",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-ea1148",
@@ -216,7 +225,28 @@
    "finestra": null,
    "pagines_text": 66,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-9e2025",
+   "titol": "Acta del Ple urgent del 29 de desembre de 2025",
+   "data": "2025-12-29",
+   "url": "https://media.seu-e.cat/acteca/823100000/2025/79784cf5-dda3-455d-9261-cf7acee7c466/01.02.%20Acta%20Ple251229%20extr.%20i%20urg..pdf",
+   "pdf": "https://media.seu-e.cat/acteca/823100000/2025/79784cf5-dda3-455d-9261-cf7acee7c466/01.02.%20Acta%20Ple251229%20extr.%20i%20urg..pdf",
+   "fitxer": "documents/AP-2025-9e2025.md",
+   "pagines": 42,
+   "paraules": 17488,
+   "sha256": "24bdafbe01fb3bf7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 42,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

@@ -1,0 +1,71 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f98a1c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17089"
+titol: "1 plaça d'Educador infantil — Resultats (TA 0)"
+url: "https://www.seu-e.cat/documents/27933/16079005/Final+edu+infantil+6+octubre/e8413328-4c24-4849-a3fd-89e51e670617"
+data: "2023-10-09"
+pdf: "https://www.seu-e.cat/documents/27933/16079005/Final+edu+infantil+6+octubre/e8413328-4c24-4849-a3fd-89e51e670617"
+fitxa: "https://cido.diba.cat/oposicions/13631214"
+pagines: 1
+paraules: 477
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **RESULTATS DEFINITIUS DEL PROCÉS SELECTIU PER A L'ESTABILITZACIÓ DE DUES PLACES D'EDUCADOR/A INFANTIL** 
+
+|||||**FASE C**|**ONCURS**||
+|---|---|---|---|---|---|---|
+|**COGNOMS, NOM**|**NIF**|**PROVA DE**<br>**CATALÀ**|**EXPERIENCIA**<br>**PROF.**|**FORMACIÓ**|**TITULACIÓ**|**TOTAL FASE**<br>**CONCURS**|
+|LOPERA JIMENEZ,FRANCISCA|***3379**|EXEMPTA|60|28,5|0|**88,5**|
+|ROMERO PADROSA,M. TERESA|***1719**|EXEMPTA|60|28,5|0|**88,5**|
+|PADILLA SOLIGUER,JUDIT|***2974**|EXEMPTA|60|27,5|0|**87,5**|
+|TURON BOADELLA,ISABEL|***1740**|EXEMPTA|60|23,5|0|**83,5**|
+|CHAVES NAVARRO,SHEYLA|***7438**|EXEMPTA|53,4|24|0|**77,40**|
+|FUENTES PICAZO,TANIA|***4169**|EXEMPTA|45,6|27,5|0|**73,10**|
+|CHINCHILLA MOYANO,MARTA|***3983**|EXEMPTA|32,4|30|0|**62,40**|
+|RUANO MATAS,NURIA|***7077**|EXEMPTA|32,55|9,5|0|**42,05**|
+|SERRANO ORTIZ,MELODY|***3157**|EXEMPTA|31,55|2,5|0|**34,05**|
+|ROS COSTA,MONICA|***3718**|EXEMPTA|19,8|14|0|**33,80**|
+|CASTILLO RODRIGUEZ,SARA|***2626**|EXEMPTA|22,8|9,5|0|**32,30**|
+|ROCA LOPEZ,INGRID|***6588**|EXEMPTA|0,6|24|0|**24,60**|
+|CARDONA CAMACHO,SILVIA|***3933**|EXEMPTA|14,4|9,5|0|**23,90**|
+|BRUSSOSA ARNAU,LAURA|***8219**|EXEMPTA|12|9,5|0|**21,50**|
+|CARRERAS COLINA,NURIA|***0731**|EXEMPTA|18,6|2,5|0|**21,10**|
+|FERRE ESCALE,ESTEFANIA|***7780**|EXEMPTA|0|17,5|0|**17,50**|
+|MARTINEZ FONTDEVILA,SARA|***8287**|EXEMPTA|0|16,5|0|**16,50**|
+|AYUSO CARRERAS,NURIA|***6937**|EXEMPTA|4,2|10,5|0|**14,70**|
+|HERNANDEZ RAMIREZ,ALBA|***3411**|EXEMPTA|8,4|5,5|0|**13,90**|
+|BOSCH COSTA,NEUS|***7940**|EXEMPTA|1,7|12|0|**13,70**|
+|ANGUITA ROMAGOS,IMMACULADA|***2399**|EXEMPTA|10,2|3|0|**13,20**|
+|AGUILAR DELGADO,SONIA|***6081**|EXEMPTA|0|13|0|**13,00**|
+|MARTI SAN ANDRES,ELISABET|***6128**|EXEMPTA|8,4|4,5|0|**12,90**|
+|LAMOLDA PACHON,ALBA|***2836**|EXEMPTA|3,4|9|0|**12,40**|
+|ESCODA CORCUERA,ARIADNA|***2674**|EXEMPTA|0|10,5|0|**10,50**|
+|SANCHEZ SANCHEZ,TAMARA|***2771**|EXEMPTA|5,4|4,5|0|**9,90**|
+|PALOMO LOPEZ,SILVIA|***3964**|EXEMPTA|7,65|1,5|0|**9,15**|
+|GIMENEZ PEÑA,ANA|***1249**|EXEMPTA|0|8|0|**8,00**|
+|DOLZ IZQUIERDO,MERCE|***3586**|EXEMPTA|0|4|0|**4,00**|
+|CABARROCAS PUIG,JUDIT|***2516**|EXEMPTA|0|2|0|**2,00**|
+|VARGAS GIL,ANNA|***7837**|EXEMPTA|0|2|0|**2,00**|
+|DEVIA DOMINGUEZ,CLAUDIA|***4357**|EXEMPTA|0|0,5|0|**0,50**|
+|MATEU CORDONET,MIREIA|***3314**|EXEMPTA|0|0,5|0|**0,50**|
+|ESPINAR TORAN,CRISTINA|***4847**|EXEMPTA|0|0|0|**0**|
+|GARCIA PONSATI,IVON|***2898**|EXEMPTA|0|0|0|**0**|
+|LAZARO BELLOSO,ANNA|***3622**|EXEMPTA|0|0|0|**0**|
+|LOZANO SURINA,ARIADNA|***2644**|EXEMPTA|0|0|0|**0**|
+|MARTINEZ SEGURA,SANDRA|***3027**|EXEMPTA|0|0|0|**0**|
+
+
+La secretària del Tribunal, 
+
+Llagostera, a la data de la signatura electrònica. 
+
+Data: 2023.10.06 13:58:50 +02'00' 
+
+Clara Benítez Varo
+

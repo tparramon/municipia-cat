@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/sitges/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
+  "total": 15,
   "amb_text": 0,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 10,
+  "pendent_ocr": 15,
   "errors": 0,
-  "pagines": 778,
+  "pagines": 1170,
   "ocr": 0,
-  "pendents": 230
+  "pendents": 225
  },
- "pendents": 230,
+ "pendents": 225,
  "documents": [
   {
    "id": "AP-2026-978b91",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 128,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-f45370",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-d551cc",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 61,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-adc044",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 90,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-d19731",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 130,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-9460a5",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 174,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-893b9a",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 74,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-cd6ac1",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-51f93f",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 28,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-82450f",
@@ -216,7 +225,108 @@
    "finestra": null,
    "pagines_text": 87,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-bc9f63",
+   "titol": "Acta del Ple ordinària del 1 de febrer de 2026",
+   "data": "2026-02-01",
+   "url": "https://media.seu-e.cat/acteca/827040003/2026/1481b172-0470-4e4f-b076-e992a9621730/ACTA%202%20PLE%20ORDINARI%2025022026.docx.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/827040003/2026/1481b172-0470-4e4f-b076-e992a9621730/ACTA%202%20PLE%20ORDINARI%2025022026.docx.pdf",
+   "fitxer": null,
+   "pagines": 87,
+   "paraules": 49402,
+   "sha256": "6b1906e71c8fc74c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 87,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2026-1b05a0",
+   "titol": "Acta del Ple ordinària del 28 de gener de 2026",
+   "data": "2026-01-28",
+   "url": "https://media.seu-e.cat/acteca/827040003/2026/459d0a71-36d6-4eae-81dd-c83fc413c825/ACTA1PLEORDINARI280120261771577541632.docx.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/827040003/2026/459d0a71-36d6-4eae-81dd-c83fc413c825/ACTA1PLEORDINARI280120261771577541632.docx.pdf",
+   "fitxer": null,
+   "pagines": 59,
+   "paraules": 39134,
+   "sha256": "bd5758cc55c72cba",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 59,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-b2d23a",
+   "titol": "Acta del Ple ordinària del 19 de desembre de 2025",
+   "data": "2025-12-19",
+   "url": "https://media.seu-e.cat/acteca/827040003/2025/c570c284-5f79-4db8-b8ed-a8c1372d940f/ACTA%2015%20PLE%20OEDINARI%2019122025.docx.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/827040003/2025/c570c284-5f79-4db8-b8ed-a8c1372d940f/ACTA%2015%20PLE%20OEDINARI%2019122025.docx.pdf",
+   "fitxer": null,
+   "pagines": 139,
+   "paraules": 81231,
+   "sha256": "890fdc771f94f5b8",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 139,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-446693",
+   "titol": "Acta del Ple extraordinària del 10 de desembre de 2025",
+   "data": "2025-12-10",
+   "url": "https://media.seu-e.cat/acteca/827040003/2025/da2dc924-3cb3-4aab-a576-ea1a032a89f4/ACTA%2014%20PLE%20EXTRAORDINARI%2010122025.docx.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/827040003/2025/da2dc924-3cb3-4aab-a576-ea1a032a89f4/ACTA%2014%20PLE%20EXTRAORDINARI%2010122025.docx.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 2583,
+   "sha256": "988f98e62f548587",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-d16204",
+   "titol": "Acta del Ple ordinària del 26 de novembre de 2025",
+   "data": "2025-11-26",
+   "url": "https://media.seu-e.cat/acteca/827040003/2025/b7c98585-4a0f-4a0b-80e4-3977e2fde163/ACTA%2013%20PLE%20ORDINARI%2026112025.docx.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/827040003/2025/b7c98585-4a0f-4a0b-80e4-3977e2fde163/ACTA%2013%20PLE%20ORDINARI%2026112025.docx.pdf",
+   "fitxer": null,
+   "pagines": 101,
+   "paraules": 54213,
+   "sha256": "b0e9cbc1bc9629fb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 101,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
