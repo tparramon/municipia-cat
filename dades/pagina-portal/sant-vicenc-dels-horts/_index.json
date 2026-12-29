@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 349,
+  "total": 351,
   "pagines": 135,
   "pagines_text": 66,
-  "documents": 214,
-  "documents_text": 206,
+  "documents": 216,
+  "documents_text": 208,
   "sense_text": 69,
   "errors": 7,
-  "paraules": 3498535,
+  "paraules": 3566625,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 63,
   "seccions_antigues": 7,
   "actualitzat_propi": "2026-07-16",
   "seccions_propies_amb_data": 25,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 7801
+  "pagines_pdf": 7955
  },
  "documents": [
   {
@@ -5666,8 +5666,46 @@
    "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--912198.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2f471a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08263",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/826340003/2012/8270e3c4-4d64-4010-b507-65ecafe7927d/10Ple200912.pdf",
+   "data": "2012",
+   "pdf": "https://media.seu-e.cat/acteca/826340003/2012/8270e3c4-4d64-4010-b507-65ecafe7927d/10Ple200912.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 34925,
+   "pagines": 80,
+   "extraccio": "mixt",
+   "sha256": "22386212fe7dc0e135e499c48fb53ba994cbb71071175b2acd7064ceb52b5b04",
+   "format": "pdf",
+   "avisos": "79 de 80 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2f471a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--82aa13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08263",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/826340003/2012/9382cc44-76a5-4e89-a28e-f85c6e575e16/08Ple240712v2.pdf",
+   "data": "2012",
+   "pdf": "https://media.seu-e.cat/acteca/826340003/2012/9382cc44-76a5-4e89-a28e-f85c6e575e16/08Ple240712v2.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 33165,
+   "pagines": 74,
+   "extraccio": "ocr",
+   "sha256": "219c5ed82c2d225894c0eb5d72f4bb81e707dfe8a9b8a7aafed1f49ac9a1ae37",
+   "format": "pdf",
+   "avisos": "74 de 74 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--82aa13.md"
   }
  ],
- "pendents": 2648,
+ "pendents": 2646,
  "en_curs": true
 }

@@ -1,0 +1,57 @@
+---
+id: "CP-2017-acdd8a"
+tipus: "convocatories-personal"
+municipi: "08046"
+titol: "1 plaça de Tècnic auxiliar de biblioteca — Convocatòria (DOGC 7353)"
+data: "2017-04-20"
+font:
+  url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=783842&type=01&language=ca_ES"
+  pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=783842&type=01&language=ca_ES"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "6ad0358a2993e3bd"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/6946808"
+---
+
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 7353 - 20.4.2017 
+
+CVE-DOGC-A-17100072-2017 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE CARDEDEU** 
+
+**EDICTE sobre aprovació de la convocatòria i les bases que han de regir el procés selectiu per cobrir amb caràcter laboral un/a tècnic/a auxiliar de biblioteca (grup C-1) per atendre un servei determinat.** 
+
+Per Acord de Junta de Govern Local de data 23 de març de 2017 s'ha aprovat la convocatòria i les bases que han de regir el procés selectiu per cobrir amb caràcter laboral d'un/a Tècnic/a Auxiliar de Biblioteca (Grup C-1) per atendre un servei determinat. 
+
+Les bases han estat publicades al BOPB de data 5 d'abril de 2017. 
+
+El termini per a la presentació d'instàncies serà de 10 dies naturals següents a la data de publicació d'aquest anunci al DOGC. 
+
+Els anuncis successius d'aquesta convocatòria es publicaran únicament en el tauler d'anuncis d'aquest Ajuntament i/o pàgina web municipal. 
+
+Cardedeu, 6 d'abril de 2017 
+
+Enric Olivé Manté 
+
+Alcalde 
+
+(17.100.072) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+http://www.gencat.cat/dogc
