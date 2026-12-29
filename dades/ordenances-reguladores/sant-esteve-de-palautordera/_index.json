@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/santestevedepalautordera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 86,
   "amb_text": 86,
@@ -23,8 +23,10 @@
   "pendent_ocr": 0,
   "errors": 0,
   "pagines": 352,
-  "ocr": 13
+  "ocr": 13,
+  "pendents": 0
  },
+ "pendents": 0,
  "documents": [
   {
    "id": "OR-2026-460bcb",
@@ -43,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22548115"
+   "fitxa": "https://cido.diba.cat/normativa_local/22548115",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-6c0b67",
@@ -62,34 +65,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22548115"
+   "fitxa": "https://cido.diba.cat/normativa_local/22548115",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2026-fe9f68",
-   "titol": "Reglament de règim intern de l'espai jove — Aprovació inicial (BOPB 0)",
-   "data": "2026-11-24",
-   "url": "http://bop.diba.cat/anunci/4017454",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4017454",
-   "fitxer": "documents/OR-2026-fe9f68.md",
-   "pagines": 1,
-   "paraules": 148,
-   "sha256": "39329e4efdae69f1",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18733690"
-  },
-  {
-   "id": "OR-2026-1c96a5",
-   "titol": "Reglament de règim intern de l'espai jove",
+   "id": "OR-2026-8a1fca",
+   "titol": "Reglament de règim intern de l'espai jove — Aprovació inicial (DOGC 9801)",
    "data": "2026-11-24",
    "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1059970&type=01&language=ca_ES",
    "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1059970&type=01&language=ca_ES",
-   "fitxer": "documents/OR-2026-1c96a5.md",
+   "fitxer": "documents/OR-2026-8a1fca.md",
    "pagines": 1,
    "paraules": 196,
    "sha256": "f101d5f2ce32f269",
@@ -100,7 +85,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18733690"
+   "fitxa": "https://cido.diba.cat/normativa_local/18733690",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-d01ee5",
+   "titol": "Reglament de règim intern de l'espai jove",
+   "data": "2026-11-24",
+   "url": "http://bop.diba.cat/anunci/4017454",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4017454",
+   "fitxer": "documents/OR-2026-d01ee5.md",
+   "pagines": 1,
+   "paraules": 148,
+   "sha256": "39329e4efdae69f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18733690",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-1287a9",
@@ -119,7 +125,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21380155"
+   "fitxa": "https://cido.diba.cat/normativa_local/21380155",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-34c116",
@@ -138,15 +145,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21380155"
+   "fitxa": "https://cido.diba.cat/normativa_local/21380155",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2026-409b8d",
-   "titol": "Reglament del Consell d'educació municipal — Aprovació inicial (BOPB 0)",
+   "id": "OR-2026-ee90c2",
+   "titol": "Reglament del Consell d'educació municipal — Aprovació inicial (BOPB)",
    "data": "2026-04-08",
    "url": "http://bop.diba.cat/anunci/3921987",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3921987",
-   "fitxer": "documents/OR-2026-409b8d.md",
+   "fitxer": "documents/OR-2026-ee90c2.md",
    "pagines": 1,
    "paraules": 158,
    "sha256": "8c47d6d73ce521a8",
@@ -157,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21380155"
+   "fitxa": "https://cido.diba.cat/normativa_local/21380155",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-50b07f",
@@ -176,7 +185,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-c63d61",
@@ -195,15 +205,16 @@
    "finestra": null,
    "pagines_text": 26,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14006353"
+   "fitxa": "https://cido.diba.cat/normativa_local/14006353",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2025-bbd8ee",
-   "titol": "Ordenança general de subvencions — Aprovació definitiva (BOPB 0)",
+   "id": "OR-2025-3929f3",
+   "titol": "Ordenança general de subvencions — Aprovació definitiva (BOPB)",
    "data": "2025-12-02",
    "url": "http://bop.diba.cat/anunci/3866049",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3866049",
-   "fitxer": "documents/OR-2025-bbd8ee.md",
+   "fitxer": "documents/OR-2025-3929f3.md",
    "pagines": 29,
    "paraules": 15396,
    "sha256": "c4b33c4b21912f40",
@@ -214,15 +225,16 @@
    "finestra": null,
    "pagines_text": 29,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14006353"
+   "fitxa": "https://cido.diba.cat/normativa_local/14006353",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2025-9be2d7",
-   "titol": "Ordenança de circulació i seguretat viària — Aprovació definitiva de modificació — Inclou quadre de sancions (BOPB 0)",
+   "id": "OR-2025-15aac4",
+   "titol": "Ordenança de circulació i seguretat viària — Aprovació definitiva de modificació — Inclou quadre de sancions (BOPB)",
    "data": "2025-12-02",
    "url": "http://bop.diba.cat/anunci/3865569",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3865569",
-   "fitxer": "documents/OR-2025-9be2d7.md",
+   "fitxer": "documents/OR-2025-15aac4.md",
    "pagines": 19,
    "paraules": 10524,
    "sha256": "fa4dcb7d0db23904",
@@ -233,7 +245,8 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-fa1a3e",
@@ -252,7 +265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19965167"
+   "fitxa": "https://cido.diba.cat/normativa_local/19965167",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-438cbb",
@@ -271,7 +285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19965167"
+   "fitxa": "https://cido.diba.cat/normativa_local/19965167",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-415a5e",
@@ -290,7 +305,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17978398"
+   "fitxa": "https://cido.diba.cat/normativa_local/17978398",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-966a0f",
@@ -309,15 +325,16 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/441049"
+   "fitxa": "https://cido.diba.cat/normativa_local/441049",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2025-ea8441",
-   "titol": "Ordenança municipal reguladora de la Fira de Prop — Aprovació inicial de modificació (BOPB 0)",
+   "id": "OR-2025-df5fae",
+   "titol": "Ordenança municipal reguladora de la Fira de Prop — Aprovació inicial de modificació (BOPB)",
    "data": "2025-07-04",
    "url": "http://bop.diba.cat/anunci/3784390",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3784390",
-   "fitxer": "documents/OR-2025-ea8441.md",
+   "fitxer": "documents/OR-2025-df5fae.md",
    "pagines": 1,
    "paraules": 170,
    "sha256": "115bb9c5824e8245",
@@ -328,15 +345,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17978398"
+   "fitxa": "https://cido.diba.cat/normativa_local/17978398",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2025-db524a",
-   "titol": "Reglament d'ús dels horts municipals — Aprovació definitiva de modificació (BOPB 0)",
+   "id": "OR-2025-7be2fc",
+   "titol": "Reglament d'ús dels horts municipals — Aprovació definitiva de modificació (BOPB)",
    "data": "2025-06-18",
    "url": "http://bop.diba.cat/anunci/3781196",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3781196",
-   "fitxer": "documents/OR-2025-db524a.md",
+   "fitxer": "documents/OR-2025-7be2fc.md",
    "pagines": 1,
    "paraules": 106,
    "sha256": "9ae50c26fc2540ce",
@@ -347,7 +365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/441049"
+   "fitxa": "https://cido.diba.cat/normativa_local/441049",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-8c5c7f",
@@ -366,15 +385,16 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/441049"
+   "fitxa": "https://cido.diba.cat/normativa_local/441049",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2025-475f3d",
-   "titol": "Reglament d'ús dels horts municipals — Aprovació inicial de modificació (BOPB 0)",
+   "id": "OR-2025-6c14ef",
+   "titol": "Reglament d'ús dels horts municipals — Aprovació inicial de modificació (BOPB)",
    "data": "2025-03-11",
    "url": "http://bop.diba.cat/anunci/3740820",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3740820",
-   "fitxer": "documents/OR-2025-475f3d.md",
+   "fitxer": "documents/OR-2025-6c14ef.md",
    "pagines": 2,
    "paraules": 494,
    "sha256": "60e754c65b282724",
@@ -385,7 +405,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/441049"
+   "fitxa": "https://cido.diba.cat/normativa_local/441049",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2025-e1920d",
@@ -404,15 +425,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18733690"
+   "fitxa": "https://cido.diba.cat/normativa_local/18733690",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2025-19adcf",
-   "titol": "Reglament de règim intern de l'espai jove — Aprovació inicial (BOPB 0)",
+   "id": "OR-2025-3e3f83",
+   "titol": "Reglament de règim intern de l'espai jove — Aprovació inicial (BOPB)",
    "data": "2025-01-14",
    "url": "http://bop.diba.cat/anunci/3719433",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3719433",
-   "fitxer": "documents/OR-2025-19adcf.md",
+   "fitxer": "documents/OR-2025-3e3f83.md",
    "pagines": 1,
    "paraules": 113,
    "sha256": "c158e97a9225fe21",
@@ -423,15 +445,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18733690"
+   "fitxa": "https://cido.diba.cat/normativa_local/18733690",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2024-ce97bc",
-   "titol": "Ordenança municipal reguladora de la Fira de Prop — Aprovació definitiva de modificació (BOPB 0)",
+   "id": "OR-2024-e15801",
+   "titol": "Ordenança municipal reguladora de la Fira de Prop — Aprovació definitiva de modificació (BOPB)",
    "data": "2024-10-03",
    "url": "http://bop.diba.cat/anunci/3678810",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3678810",
-   "fitxer": "documents/OR-2024-ce97bc.md",
+   "fitxer": "documents/OR-2024-e15801.md",
    "pagines": 5,
    "paraules": 1938,
    "sha256": "054fa2e7eff683d7",
@@ -442,7 +465,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17978398"
+   "fitxa": "https://cido.diba.cat/normativa_local/17978398",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-77ff78",
@@ -461,15 +485,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2024-5564ab",
-   "titol": "Ordenança municipal reguladora de la Fira de Prop — Aprovació inicial de modificació (BOPB 0)",
+   "id": "OR-2024-1ed7f4",
+   "titol": "Ordenança municipal reguladora de la Fira de Prop — Aprovació inicial de modificació (BOPB)",
    "data": "2024-08-05",
    "url": "http://bop.diba.cat/anunci/3662885",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3662885",
-   "fitxer": "documents/OR-2024-5564ab.md",
+   "fitxer": "documents/OR-2024-1ed7f4.md",
    "pagines": 1,
    "paraules": 170,
    "sha256": "96cc310ae8b948c5",
@@ -480,7 +505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17978398"
+   "fitxa": "https://cido.diba.cat/normativa_local/17978398",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2024-f27270",
@@ -499,15 +525,16 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16625574"
+   "fitxa": "https://cido.diba.cat/normativa_local/16625574",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2024-5a1278",
-   "titol": "Ordenança de circulació i seguretat viària — Aprovació inicial de modificació (BOPB 0)",
+   "id": "OR-2024-8c04ac",
+   "titol": "Ordenança de circulació i seguretat viària — Aprovació inicial de modificació (BOPB)",
    "data": "2024-01-11",
    "url": "http://bop.diba.cat/anunci/3572888",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3572888",
-   "fitxer": "documents/OR-2024-5a1278.md",
+   "fitxer": "documents/OR-2024-8c04ac.md",
    "pagines": 1,
    "paraules": 177,
    "sha256": "01427ae7d0646624",
@@ -518,15 +545,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2023-2f130a",
-   "titol": "Ordenança reguladora de l'estalvi de l'aigua — Aprovació inicial (BOPB 0)",
+   "id": "OR-2023-16dd9f",
+   "titol": "Ordenança reguladora de l'estalvi de l'aigua — Aprovació inicial (BOPB)",
    "data": "2023-12-29",
    "url": "http://bop.diba.cat/anunci/3567433",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3567433",
-   "fitxer": "documents/OR-2023-2f130a.md",
+   "fitxer": "documents/OR-2023-16dd9f.md",
    "pagines": 1,
    "paraules": 126,
    "sha256": "d734c139eb6fa9ae",
@@ -537,7 +565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16625574"
+   "fitxa": "https://cido.diba.cat/normativa_local/16625574",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-dcf789",
@@ -556,7 +585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2023-03a934",
@@ -575,15 +605,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15057428"
+   "fitxa": "https://cido.diba.cat/normativa_local/15057428",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2023-56f525",
-   "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals — Aprovació inicial (BOPB 0)",
+   "id": "OR-2023-112a3e",
+   "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals — Aprovació inicial (BOPB)",
    "data": "2023-03-09",
    "url": "http://bop.diba.cat/anunci/3404042",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3404042",
-   "fitxer": "documents/OR-2023-56f525.md",
+   "fitxer": "documents/OR-2023-112a3e.md",
    "pagines": 1,
    "paraules": 134,
    "sha256": "a1a61e70b3174dab",
@@ -594,15 +625,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/15057428"
+   "fitxa": "https://cido.diba.cat/normativa_local/15057428",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2022-888628",
-   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla especial del catàleg de masies i cases rurals per a la modificació de la fitxa de la masia del Molí de Can Moix (BOPB 0)",
+   "id": "OR-2022-c85a4a",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla especial del catàleg de masies i cases rurals per a la modificació de la fitxa de la masia del Molí de Can Moix (BOPB)",
    "data": "2022-10-11",
    "url": "http://bop.diba.cat/anunci/3317523",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3317523",
-   "fitxer": "documents/OR-2022-888628.md",
+   "fitxer": "documents/OR-2022-c85a4a.md",
    "pagines": 1,
    "paraules": 166,
    "sha256": "1804647748eec844",
@@ -613,7 +645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-b0ad9d",
@@ -632,7 +665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14006353"
+   "fitxa": "https://cido.diba.cat/normativa_local/14006353",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-f3175a",
@@ -651,7 +685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/13453042"
+   "fitxa": "https://cido.diba.cat/normativa_local/13453042",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-173982",
@@ -670,15 +705,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2022-a6f844",
-   "titol": "Planejament urbanístic — Aprovació inicial — Pla d'ordenació urbanística municipal (BOPB 0)",
+   "id": "OR-2022-0963b9",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla d'ordenació urbanística municipal (BOPB)",
    "data": "2022-02-15",
    "url": "http://bop.diba.cat/anunci/3189039",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3189039",
-   "fitxer": "documents/OR-2022-a6f844.md",
+   "fitxer": "documents/OR-2022-0963b9.md",
    "pagines": 1,
    "paraules": 158,
    "sha256": "6eb62450f396e2a4",
@@ -689,7 +725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-988b35",
@@ -708,7 +745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12793161"
+   "fitxa": "https://cido.diba.cat/normativa_local/12793161",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2022-9182c6",
@@ -727,7 +765,8 @@
    "finestra": "1–5, 37–81",
    "pagines_text": 50,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337624"
+   "fitxa": "https://cido.diba.cat/normativa_local/337624",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-48ce83",
@@ -746,15 +785,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337624"
+   "fitxa": "https://cido.diba.cat/normativa_local/337624",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2021-9f76f0",
-   "titol": "Ordenança de civisme — Aprovació inicial de modificació — Article 15G (BOPB 0)",
+   "id": "OR-2021-e09eb2",
+   "titol": "Ordenança de civisme — Aprovació inicial de modificació — Article 15G (BOPB)",
    "data": "2021-11-15",
    "url": "http://bop.diba.cat/anunci/3149327",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3149327",
-   "fitxer": "documents/OR-2021-9f76f0.md",
+   "fitxer": "documents/OR-2021-e09eb2.md",
    "pagines": 1,
    "paraules": 156,
    "sha256": "ae63b37a7479ac1b",
@@ -765,7 +805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337624"
+   "fitxa": "https://cido.diba.cat/normativa_local/337624",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-334ca7",
@@ -784,15 +825,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2021-1df36f",
-   "titol": "Ordenança de circulació i seguretat viària — Aprovació inicial de modificació (BOPB 0)",
+   "id": "OR-2021-79112e",
+   "titol": "Ordenança de circulació i seguretat viària — Aprovació inicial de modificació (BOPB)",
    "data": "2021-10-11",
    "url": "http://bop.diba.cat/anunci/3132143",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3132143",
-   "fitxer": "documents/OR-2021-1df36f.md",
+   "fitxer": "documents/OR-2021-79112e.md",
    "pagines": 18,
    "paraules": 9037,
    "sha256": "bcd7ef0117bd9521",
@@ -803,15 +845,16 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2021-4ffc59",
-   "titol": "Ordenança de civisme — Aprovació definitiva de modificació (BOPB 0)",
+   "id": "OR-2021-3c7538",
+   "titol": "Ordenança de civisme — Aprovació definitiva de modificació (BOPB)",
    "data": "2021-09-20",
    "url": "http://bop.diba.cat/anunci/3122592",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3122592",
-   "fitxer": "documents/OR-2021-4ffc59.md",
+   "fitxer": "documents/OR-2021-3c7538.md",
    "pagines": 78,
    "paraules": 5492,
    "sha256": "5c252ad45d5a9a09",
@@ -822,7 +865,8 @@
    "finestra": "1–5, 7–10, 37–38, 76–78",
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337624"
+   "fitxa": "https://cido.diba.cat/normativa_local/337624",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-110311",
@@ -841,7 +885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11871571"
+   "fitxa": "https://cido.diba.cat/normativa_local/11871571",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-6db1ab",
@@ -860,15 +905,16 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337624"
+   "fitxa": "https://cido.diba.cat/normativa_local/337624",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2021-02a452",
-   "titol": "Ordenança de civisme — Aprovació inicial de modificació — Article 15G (BOPB 0)",
+   "id": "OR-2021-133788",
+   "titol": "Ordenança de civisme — Aprovació inicial de modificació — Article 15G (BOPB)",
    "data": "2021-07-08",
    "url": "http://bop.diba.cat/anunci/3095957",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3095957",
-   "fitxer": "documents/OR-2021-02a452.md",
+   "fitxer": "documents/OR-2021-133788.md",
    "pagines": 4,
    "paraules": 2015,
    "sha256": "81e5be479da10c23",
@@ -879,7 +925,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337624"
+   "fitxa": "https://cido.diba.cat/normativa_local/337624",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-a1f10d",
@@ -898,7 +945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/11871571"
+   "fitxa": "https://cido.diba.cat/normativa_local/11871571",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2021-906809",
@@ -917,15 +965,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2021-9cc63f",
-   "titol": "Planejament urbanístic — Aprovació inicial — Pla d'ordenació urbanística municipal (BOPB 0)",
+   "id": "OR-2021-5e4f42",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla d'ordenació urbanística municipal (BOPB)",
    "data": "2021-05-05",
    "url": "http://bop.diba.cat/anunci/3056527",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3056527",
-   "fitxer": "documents/OR-2021-9cc63f.md",
+   "fitxer": "documents/OR-2021-5e4f42.md",
    "pagines": 1,
    "paraules": 157,
    "sha256": "951b3bb939dc7211",
@@ -936,7 +985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-32c85a",
@@ -955,7 +1005,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-80d002",
@@ -974,15 +1025,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9671124"
+   "fitxa": "https://cido.diba.cat/normativa_local/9671124",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2020-dcaed7",
-   "titol": "Ordenança municipal per a la promoció de les instal·lacions d'autoconsum amb energia fotovoltaica — Aprovació inicial (BOPB 0)",
+   "id": "OR-2020-81b3da",
+   "titol": "Ordenança municipal per a la promoció de les instal·lacions d'autoconsum amb energia fotovoltaica — Aprovació inicial (BOPB)",
    "data": "2020-01-21",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000646.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000646.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/OR-2020-dcaed7.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000646.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000646.pdf&1",
+   "fitxer": "documents/OR-2020-81b3da.md",
    "pagines": 10,
    "paraules": 3691,
    "sha256": "441988a0bd8bbf45",
@@ -993,7 +1045,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9671124"
+   "fitxa": "https://cido.diba.cat/normativa_local/9671124",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2020-6c61ba",
@@ -1012,15 +1065,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2020-f7a7f4",
-   "titol": "Planejament urbanístic — Aprovació inicial — Pla d'ordenació urbanística municipal (BOPB 0)",
+   "id": "OR-2020-fd549c",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla d'ordenació urbanística municipal (BOPB)",
    "data": "2020-01-15",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000262.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000262.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/OR-2020-f7a7f4.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000262.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000262.pdf&1",
+   "fitxer": "documents/OR-2020-fd549c.md",
    "pagines": 1,
    "paraules": 124,
    "sha256": "cbd6200ca43a8c81",
@@ -1031,15 +1085,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2019-9a1183",
-   "titol": "Ordenança de circulació i seguretat viària — Aprovació definitiva de modificació — Tarifes del quadre de sancions que figuren al Quadre de multes (BOPB 0)",
+   "id": "OR-2019-3dc8dd",
+   "titol": "Ordenança de circulació i seguretat viària — Aprovació definitiva de modificació — Tarifes del quadre de sancions que figuren al Quadre de multes (BOPB)",
    "data": "2019-10-10",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017593.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017593.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/OR-2019-9a1183.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017593.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019017593.pdf&1",
+   "fitxer": "documents/OR-2019-3dc8dd.md",
    "pagines": 1,
    "paraules": 248,
    "sha256": "3863a2a32bdea6b9",
@@ -1050,15 +1105,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2019-9c0a09",
-   "titol": "Ordenança de circulació i seguretat viària — Aprovació inicial de modificació — Tarifes del quadre de sancions que figuren al Quadre de multes (BOPB 0)",
+   "id": "OR-2019-43787f",
+   "titol": "Ordenança de circulació i seguretat viària — Aprovació inicial de modificació — Tarifes del quadre de sancions que figuren al Quadre de multes (BOPB)",
    "data": "2019-07-05",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012162.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012162.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/OR-2019-9c0a09.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012162.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012162.pdf&1",
+   "fitxer": "documents/OR-2019-43787f.md",
    "pagines": 1,
    "paraules": 247,
    "sha256": "f8b97cfcc713e18e",
@@ -1069,15 +1125,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2019-7ce514",
-   "titol": "Ordenança de circulació i seguretat viària — Aprovació inicial de modificació (BOPB 0)",
+   "id": "OR-2019-81f2dc",
+   "titol": "Ordenança de circulació i seguretat viària — Aprovació inicial de modificació (BOPB)",
    "data": "2019-04-18",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019006870.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019006870.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/OR-2019-7ce514.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019006870.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019006870.pdf&1",
+   "fitxer": "documents/OR-2019-81f2dc.md",
    "pagines": 1,
    "paraules": 252,
    "sha256": "60db9405c6585608",
@@ -1088,7 +1145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-40a42e",
@@ -1107,15 +1165,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2018-c4a432",
-   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla especial del catàleg de masies cases rurals, incorporació de la fitxa C-069 de la masia de Can Nadal (BOPB 0)",
+   "id": "OR-2018-1e6dc7",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla especial del catàleg de masies cases rurals, incorporació de la fitxa C-069 de la masia de Can Nadal (BOPB)",
    "data": "2018-10-17",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020092.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020092.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/OR-2018-c4a432.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020092.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020092.pdf&1",
+   "fitxer": "documents/OR-2018-1e6dc7.md",
    "pagines": 1,
    "paraules": 109,
    "sha256": "73bc5c7ae12d6f91",
@@ -1126,7 +1185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-6ace17",
@@ -1145,7 +1205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-0a262f",
@@ -1164,7 +1225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7762523"
+   "fitxa": "https://cido.diba.cat/normativa_local/7762523",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2018-63a01b",
@@ -1183,7 +1245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7762558"
+   "fitxa": "https://cido.diba.cat/normativa_local/7762558",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-7e6c35",
@@ -1202,7 +1265,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2017-add5d8",
@@ -1221,15 +1285,16 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2016-8d23f3",
-   "titol": "Ordenança de civisme — Aprovació inicial de modificació (BOPB 0)",
+   "id": "OR-2016-36a358",
+   "titol": "Ordenança de civisme — Aprovació inicial de modificació (BOPB)",
    "data": "2016-11-21",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016019923.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016019923.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/OR-2016-8d23f3.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016019923.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016019923.pdf&1",
+   "fitxer": "documents/OR-2016-36a358.md",
    "pagines": 1,
    "paraules": 161,
    "sha256": "38f04f6531cd04bb",
@@ -1240,7 +1305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337624"
+   "fitxa": "https://cido.diba.cat/normativa_local/337624",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-6084fc",
@@ -1259,7 +1325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6626739"
+   "fitxa": "https://cido.diba.cat/normativa_local/6626739",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2016-581180",
@@ -1278,15 +1345,16 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/163442"
+   "fitxa": "https://cido.diba.cat/normativa_local/163442",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2016-c91cb3",
-   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial — Ordenança (BOPB 0)",
+   "id": "OR-2016-b5c482",
+   "titol": "Dades de caràcter personal: reglamentació i fitxers — Aprovació inicial — Ordenança (BOPB)",
    "data": "2016-01-25",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000586.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000586.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "fitxer": "documents/OR-2016-c91cb3.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000586.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000586.pdf&1",
+   "fitxer": "documents/OR-2016-b5c482.md",
    "pagines": 1,
    "paraules": 137,
    "sha256": "31079b4bdf23a6e2",
@@ -1297,15 +1365,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/163442"
+   "fitxa": "https://cido.diba.cat/normativa_local/163442",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2013-1e4765",
-   "titol": "Reglament d'ús dels horts municipals — Aprovació inicial (BOPB 0)",
+   "id": "OR-2013-e8bbd9",
+   "titol": "Reglament d'ús dels horts municipals — Aprovació inicial (BOPB)",
    "data": "2013-10-14",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023676.pdf&bcc5a857669511c5858b635fcb59eb97abb5096e675f25bc0e1a0100a93d9bfb",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023676.pdf&bcc5a857669511c5858b635fcb59eb97abb5096e675f25bc0e1a0100a93d9bfb",
-   "fitxer": "documents/OR-2013-1e4765.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023676.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023676.pdf",
+   "fitxer": "documents/OR-2013-e8bbd9.md",
    "pagines": 1,
    "paraules": 154,
    "sha256": "05d6422f6bc78872",
@@ -1316,7 +1385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/441049"
+   "fitxa": "https://cido.diba.cat/normativa_local/441049",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2013-f5e61b",
@@ -1335,15 +1405,16 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/432153"
+   "fitxa": "https://cido.diba.cat/normativa_local/432153",
+   "revisat_obsolet": null
   },
   {
-   "id": "OR-2013-be0b41",
-   "titol": "Normes tècniques i de gestió per a les autoritzacions d'ocupació de la via pública o terrenys d'ús públic amb activitats firals recreatives — Aprovació inicial (BOPB 0)",
+   "id": "OR-2013-42fe99",
+   "titol": "Normes tècniques i de gestió per a les autoritzacions d'ocupació de la via pública o terrenys d'ús públic amb activitats firals recreatives — Aprovació inicial (BOPB)",
    "data": "2013-05-13",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011596.pdf&3cf17bed5af72d73e333005018b0f67accdf76234873df9f5fd863ebc2579696",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011596.pdf&3cf17bed5af72d73e333005018b0f67accdf76234873df9f5fd863ebc2579696",
-   "fitxer": "documents/OR-2013-be0b41.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011596.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011596.pdf",
+   "fitxer": "documents/OR-2013-42fe99.md",
    "pagines": 1,
    "paraules": 123,
    "sha256": "d0ba3b3258e1a712",
@@ -1354,7 +1425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/432153"
+   "fitxa": "https://cido.diba.cat/normativa_local/432153",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-55c100",
@@ -1373,7 +1445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/384661"
+   "fitxa": "https://cido.diba.cat/normativa_local/384661",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2011-f8da64",
@@ -1392,7 +1465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/376445"
+   "fitxa": "https://cido.diba.cat/normativa_local/376445",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-234fbe",
@@ -1411,7 +1485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/337624"
+   "fitxa": "https://cido.diba.cat/normativa_local/337624",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2009-8086d9",
@@ -1430,7 +1505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2008-d3249e",
@@ -1449,7 +1525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/293679"
+   "fitxa": "https://cido.diba.cat/normativa_local/293679",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-19fac2",
@@ -1468,7 +1545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/163442"
+   "fitxa": "https://cido.diba.cat/normativa_local/163442",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2005-c6bd27",
@@ -1487,7 +1565,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/163442"
+   "fitxa": "https://cido.diba.cat/normativa_local/163442",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2003-66469c",
@@ -1506,7 +1585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73828"
+   "fitxa": "https://cido.diba.cat/normativa_local/73828",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-da6fb4",
@@ -1525,7 +1605,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/31624"
+   "fitxa": "https://cido.diba.cat/normativa_local/31624",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2002-59bf1c",
@@ -1544,7 +1625,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/27670"
+   "fitxa": "https://cido.diba.cat/normativa_local/27670",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2001-52ea4b",
@@ -1563,7 +1645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/2711"
+   "fitxa": "https://cido.diba.cat/normativa_local/2711",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2000-1d4ade",
@@ -1582,7 +1665,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2000-a3e596",
@@ -1601,7 +1685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3797"
+   "fitxa": "https://cido.diba.cat/normativa_local/3797",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2000-a113ee",
@@ -1620,7 +1705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/3773"
+   "fitxa": "https://cido.diba.cat/normativa_local/3773",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-1998-cb814f",
@@ -1639,7 +1725,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73828"
+   "fitxa": "https://cido.diba.cat/normativa_local/73828",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-1998-fbfd66",
@@ -1658,7 +1745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73799"
+   "fitxa": "https://cido.diba.cat/normativa_local/73799",
+   "revisat_obsolet": null
   }
  ]
 }
