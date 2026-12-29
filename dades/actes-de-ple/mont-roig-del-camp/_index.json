@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 60,
-  "amb_text": 56,
+  "total": 61,
+  "amb_text": 57,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 2377,
+  "pagines": 2390,
   "ocr": 0,
-  "pendents": 176
+  "pendents": 175
  },
- "pendents": 176,
+ "pendents": 175,
  "documents": [
   {
    "id": "AP-2026-ab0f30",
@@ -1224,6 +1224,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 231,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2023-4dd84f",
+   "titol": "Acta del Ple ordinària del 11 de octubre de 2023",
+   "data": "2023-10-11",
+   "url": "https://media.seu-e.cat/acteca/4309230008/2023/3657dbfe-7555-4d59-ab49-eef4d1a037d7/16_2023%20Acta%20Ple%20ordinari%2011%20d%20octubre%20de%202023].pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4309230008/2023/3657dbfe-7555-4d59-ab49-eef4d1a037d7/16_2023%20Acta%20Ple%20ordinari%2011%20d%20octubre%20de%202023].pdf",
+   "fitxer": "documents/AP-2023-4dd84f.md",
+   "pagines": 13,
+   "paraules": 4880,
+   "sha256": "ea4540f3278e3079",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

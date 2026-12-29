@@ -1,0 +1,52 @@
+{
+ "municipi": {
+  "ine": "08159",
+  "nom": "Parets del Vallès",
+  "comarca": "Vallès Oriental",
+  "provincia": "Barcelona",
+  "web": "https://www.parets.cat",
+  "slug_portal": "paretsdelvalles"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/paretsdelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-29",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2014-f24dad",
+   "titol": "Estatuts d'Habitaparets, SL",
+   "data": "2014-05-19",
+   "url": "https://cido.diba.cat/normativa_local/153161",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014007522.pdf&1&4313d68dc0e837afa1854da38e4b94591cd2412041c2823721b303d25ecb4fcb",
+   "fitxer": "documents/ET-2014-f24dad.md",
+   "pagines": 1,
+   "paraules": 205,
+   "sha256": "59db1091db640975",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  }
+ ]
+}
