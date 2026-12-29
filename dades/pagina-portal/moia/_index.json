@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 1455,
   "pagines": 135,
   "pagines_text": 48,
   "documents": 1320,
-  "documents_text": 1003,
+  "documents_text": 1098,
   "sense_text": 111,
-  "errors": 280,
-  "paraules": 5045607,
+  "errors": 185,
+  "paraules": 5150925,
   "actualitzat": "2026-12-25",
   "seccions_amb_data": 43,
   "seccions_antigues": 6,
   "actualitzat_propi": "2026-11-16",
   "seccions_propies_amb_data": 10,
   "actualitzat_extern": "2026-12-25",
-  "pagines_pdf": 8137
+  "pagines_pdf": 8421
  },
  "documents": [
   {
@@ -24682,7 +24682,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva de modificació pressupostària — 5/16 i 1/16 - Museu Municipal (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012214.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-07-18",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012214.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24690,9 +24690,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6299944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012214.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012214.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 295,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6316ed17faba9f113b729c01204601e248683ff43156081742ee06491a11f6a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--58eb19.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a570a0",
@@ -24702,7 +24706,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva de modificació pressupostària — 6/16 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012818.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-07-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012818.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24710,9 +24714,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6299944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012818.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012818.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 217,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6dac34708d846f9421824043be7f33aaac6a18dae0cec2bd785818bd7ff3024d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a570a0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ea5ee5",
@@ -24722,7 +24730,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial de modificació pressupostària — 9/16 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013285.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-08-01",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013285.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24730,9 +24738,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6299944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013285.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013285.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dcecd8ecabde8decee0f8551a49d92926dcf75ec803619547cca029d751ccdd9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ea5ee5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c5726b",
@@ -24742,7 +24754,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial de modificació — Plantilla i catàleg de llocs de treball (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016014952.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-08-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016014952.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24750,9 +24762,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6299944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016014952.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016014952.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 244,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4df0db74269b35ba4dc3b553b557975d8a3ca6951d4d461d3b484e637822eb54",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c5726b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e24dd",
@@ -24762,7 +24778,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva de modificació pressupostària — 9/16 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015297.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-09-08",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015297.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24770,9 +24786,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6299944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015297.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015297.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 225,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4520bd76e85f688f65efb885ce75393d7391b8e5be224774d28f296863386ab8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e24dd.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ee3e28",
@@ -24782,7 +24802,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial de modificació pressupostària — 11/16 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016016594.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-10-03",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016016594.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24790,9 +24810,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6299944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016016594.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016016594.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f8f902b0c2da792270b1e7f2d4cc7d490aa81748117e8a14ff6c1b5d17e41f24",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ee3e28.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2afbc4",
@@ -24802,7 +24826,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial de modificació pressupostària — 13/16 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016018593.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-11-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016018593.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24810,9 +24834,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6299944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016018593.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016018593.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "853f9eaf2d0c4e3f05c30f9e2c7fc47ea24d571f7b080b9a274f2708b4e2ed5c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2afbc4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8672b2",
@@ -24822,7 +24850,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial de modificació pressupostària — 15/16 i 2/16 - Museu Municipal (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016020314.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-11-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016020314.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24830,9 +24858,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6299944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016020314.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016020314.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 170,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eebf8c14739323ee9e6d8096bd62653d32f6729976c8d3bb7015770c62997ca9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8672b2.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5baaf3",
@@ -24842,7 +24874,7 @@
    "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva de modificació pressupostària — 15/16 i 2/16 - Museu Municipal (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022917.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2017-01-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022917.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24850,9 +24882,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6299944",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022917.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016022917.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 302,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b29fb2e5a8b5236aa2d8aca0d8926630c18651a6251e04b4bb27e4fc166b7539",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5baaf3.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--14dec9",
@@ -24862,7 +24898,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015009288.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2015-04-09",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015009288.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24870,9 +24906,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6038998",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015009288.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015009288.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 241,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f720a1fe5e165ee469da4e7641a8fd2e43acba0e855f498d028ad6134c28dec0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--14dec9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2a485b",
@@ -24882,7 +24922,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&05/022015012648.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2015-05-14",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&05/022015012648.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24890,9 +24930,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6038998",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&05/022015012648.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&05/022015012648.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2784,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "12c6ed4d21165bfb432b10cd68992e19a96bbd5ead5a9bf7c015bf8c61acc73b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2a485b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--61109e",
@@ -24902,7 +24946,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària — 5 i 11/15 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015022104.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2015-10-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015022104.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24910,9 +24954,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6038998",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015022104.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&10/022015022104.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 172,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f8a88e0e3e59c3e784afa38f19a80fe5bd98e587218ff67f88cc84f15172fe88",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--61109e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--22917e",
@@ -24922,7 +24970,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva de modificació pressupostària — 5 i 11/15 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024508.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2015-11-12",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024508.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24930,9 +24978,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6038998",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024508.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024508.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 324,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fb3ea0b9d142ff322647c203d2803de4a1f2fcbb77555206adb77b1454ab3f9c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--22917e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--67ee91",
@@ -24942,7 +24994,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària — 12/15 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024759.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2015-11-16",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024759.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24950,9 +25002,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6038998",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024759.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024759.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 160,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "413aedc26b60409064bc836a242578732c7f4fb9b786a57b1b6390dea69dc2db",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--67ee91.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e7af7",
@@ -24962,7 +25018,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària — 15/15 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026534.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2015-12-14",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026534.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24970,9 +25026,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6038998",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026534.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026534.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 160,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eaee9f561060f567ffcd3f2cf94a31b99cffa9055ef0e1288d65d810825de8ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e7af7.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--756b11",
@@ -24982,7 +25042,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva de modificació pressupostària — 12/15 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026863.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2015-12-18",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026863.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -24990,9 +25050,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6038998",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026863.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015026863.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 233,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bea37032471f08810b2569e11afca7d55e3b4deeb0f3104aeab03d55083e3ab0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--756b11.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--284858",
@@ -25002,7 +25066,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva de modificació pressupostària — 15/15 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003313.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-03-09",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003313.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25010,9 +25074,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6038998",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003313.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003313.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 192,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e63c0f4bb4a57d04f54fe533084cbc85e7c78e4c74c49192a2573a2b6c11dbda",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--284858.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--dad172",
@@ -25022,7 +25090,7 @@
    "titol": "Pressupost i plantilla per a l'any 2015 — Informació pública del compte general (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&06/022017011831.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2017-06-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&06/022017011831.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25030,9 +25098,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6038998",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&06/022017011831.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&06/022017011831.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 136,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "23b6826c96d467d8df00be67f9add764d263cb37240674390e5b2fdffc51bd8e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--dad172.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--411310",
@@ -25042,7 +25114,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001850.pdf&eb3ab0d62ff2444be6e9243f2185cb529fd253545ecc5a53d05a03c05809496a",
    "data": "2014-02-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001850.pdf&eb3ab0d62ff2444be6e9243f2185cb529fd253545ecc5a53d05a03c05809496a",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25050,9 +25122,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001850.pdf&eb3ab0d62ff2444be6e9243f2185cb529fd253545ecc5a53d05a03c05809496a (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001850.pdf&eb3ab0d62ff2444be6e9243f2185cb529fd253545ecc5a53d05a03c05809496a: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 241,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "832b62a1c2ddd1d5cb60ea0ae5c2a2870e7d086441a067dbedb639957bc2cfe8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--411310.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f7dd60",
@@ -25062,7 +25138,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014005164.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-03-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014005164.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25070,9 +25146,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014005164.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014005164.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 2472,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "77d1940f3923527a00f107767b6a3cbbea9de16d5bf12d9ba089c88e02f17fff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f7dd60.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d2fc34",
@@ -25082,7 +25162,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 4/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011170.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-05-12",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011170.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25090,9 +25170,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011170.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&05/022014011170.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 160,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4aecf62b9654d1f303a4a7efa77b84a828d865bfd1baf1517f708dc03d67134f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d2fc34.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8abfe6",
@@ -25102,7 +25186,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva de modificació pressupostària — 4/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014014397.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-06-12",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014014397.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25110,9 +25194,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014014397.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&06/022014014397.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 219,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "63e98490cf0ef7303137cfeddc6ec0a3a4ad1aa653564fa1fae39a7263a41e82",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8abfe6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1577e6",
@@ -25122,7 +25210,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 8/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014017119.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-07-07",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014017119.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25130,9 +25218,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014017119.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014017119.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 160,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ca64f8add97d4deaf1e287997e180547515a536461a09610f3bf0eb29027c548",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1577e6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b74a4d",
@@ -25142,7 +25234,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 10/14 i 12/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020964.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-08-11",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020964.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25150,9 +25242,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020964.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020964.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 164,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7abe4a704304607e258ec59b7ead51adaa819ef57cd3cb7dc3604976be6bf8df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b74a4d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d3535a",
@@ -25162,7 +25258,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva de modificació pressupostària — 8/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020965.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-08-11",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020965.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25170,9 +25266,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020965.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020965.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 215,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b82b3a74126e673923d4766ec2c499bbe98478f588ffc6ff57d17816d0d9a737",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d3535a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--21f329",
@@ -25182,7 +25282,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació — Plantilla i catàleg de llocs de treball (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014021134.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-08-11",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014021134.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25190,9 +25290,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014021134.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014021134.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 180,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bb11c38a4e50e8afd643dbbc69e3043adb1bcc23eade500179644c1f936447ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--21f329.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d1102",
@@ -25202,7 +25306,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva de modificació pressupostària — 10/14 i 12/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014023275.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-09-19",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014023275.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25210,9 +25314,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014023275.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014023275.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 277,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "aa6c7fe1c0b231665b1d6216e9a3bf83377fa78198e04e2c4a4132f0a40eed40",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5d1102.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1e18df",
@@ -25222,7 +25330,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva de modificació — Plantilla i catàleg de llocs de treball (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025139.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-10-09",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025139.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25230,9 +25338,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025139.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&10/022014025139.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 147,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c80c32fde2e4b6210ba4079ee4727d481f420d2cdcd67f9ba9b17676292fc7e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1e18df.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--06ca68",
@@ -25242,7 +25354,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 16/14 i 17/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014028182.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-11-06",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014028182.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25250,9 +25362,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014028182.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014028182.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 164,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dfecae2926d1ff620281db316ddaf8fb452b90d6dd813a41391d74cd0651f8c1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--06ca68.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--740ad1",
@@ -25262,7 +25378,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 20/14 - Ajuntament i 4/14 - Museu Municipal (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014031547.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-12-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014031547.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25270,9 +25386,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014031547.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014031547.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 168,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "22151a41a86ce8614ea43aa58ac509878b4a630e1bafac7637418234b19e47aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--740ad1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9cdb9",
@@ -25282,7 +25402,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva de modificació pressupostària — 16/14 i 17/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014031670.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-12-09",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014031670.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25290,9 +25410,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014031670.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014031670.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 300,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a8dad36abfbb6480694d5e5ef63a839becfae9cc9fd72a4dbcd01d9da134c85f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9cdb9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1b4a82",
@@ -25302,7 +25426,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial de modificació pressupostària — 22/14 i 24/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034422.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-12-31",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034422.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25310,9 +25434,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034422.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034422.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 164,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "16cd63a7aa13a5813ab68d8100646a93e3557efba6aee3fd9f2946b5e8bf3c6b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1b4a82.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--61827c",
@@ -25322,7 +25450,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva de modificació pressupostària — 20/14 - Ajuntament i 4/14 - Museu Municipal (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035323.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2015-01-08",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035323.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25330,9 +25458,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035323.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022014035323.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 287,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e1a33f0f017ea543285fdf4911002e12ccf111c4d7537c26ee7a10d0325dfc0b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--61827c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d11163",
@@ -25342,7 +25474,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació definitiva de modificació pressupostària — 22/14 i 24/14 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015002872.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2015-02-11",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015002872.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25350,9 +25482,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015002872.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015002872.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 294,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c07b7ded9ff645ac1338c97a927f319c52a7ff877efd59125784e601016dde7c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d11163.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0e64a0",
@@ -25362,7 +25498,7 @@
    "titol": "Pressupost i plantilla per a l'any 2014 — Informació pública del compte general (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028163.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2016-01-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028163.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25370,9 +25506,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/449942",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028163.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028163.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 136,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d696bd0a663e2ec955e0020f64c8c6b42467abd649c4f6c60c55a59bddb818f7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0e64a0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c828ff",
@@ -25382,7 +25522,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&02/022013002020.pdf&e9d7e592903d267381b6a6a68c523b06447fbf52dbb05645caa410d1cbfe9502",
    "data": "2013-02-06",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&02/022013002020.pdf&e9d7e592903d267381b6a6a68c523b06447fbf52dbb05645caa410d1cbfe9502",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25390,9 +25530,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&02/022013002020.pdf&e9d7e592903d267381b6a6a68c523b06447fbf52dbb05645caa410d1cbfe9502 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&02/022013002020.pdf&e9d7e592903d267381b6a6a68c523b06447fbf52dbb05645caa410d1cbfe9502: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 235,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5ae73315d27ddc75596c4197bfa6927ed2407f745952405bbc3cc11ef388e1f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c828ff.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--44a244",
@@ -25402,7 +25546,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial — Relació de llocs de treball (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013005146.pdf&915e27413f9689a07d99be8a5933b0ac6e7d6bdb95d17b9307dbc7498b24c795",
    "data": "2013-03-12",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013005146.pdf&915e27413f9689a07d99be8a5933b0ac6e7d6bdb95d17b9307dbc7498b24c795",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25410,9 +25554,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013005146.pdf&915e27413f9689a07d99be8a5933b0ac6e7d6bdb95d17b9307dbc7498b24c795 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013005146.pdf&915e27413f9689a07d99be8a5933b0ac6e7d6bdb95d17b9307dbc7498b24c795: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 105,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0e51dd2af1b5517e86d5042e67558493c24561bde08d34fd6bd422ac92512bbf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--44a244.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f26633",
@@ -25422,7 +25570,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013005145.pdf&21f00cf84a3bffab7d5e8683bcb32cc0fe19e79e87880e5d22ecd8644a8da4de",
    "data": "2013-03-12",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013005145.pdf&21f00cf84a3bffab7d5e8683bcb32cc0fe19e79e87880e5d22ecd8644a8da4de",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25430,9 +25578,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013005145.pdf&21f00cf84a3bffab7d5e8683bcb32cc0fe19e79e87880e5d22ecd8644a8da4de (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013005145.pdf&21f00cf84a3bffab7d5e8683bcb32cc0fe19e79e87880e5d22ecd8644a8da4de: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 930,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "084ada41064b180319430e7629627a0a380f648e06119b03c836f81846cca5bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f26633.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--23a4d2",
@@ -25442,7 +25594,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 2/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&04/022013008650.pdf&d1ca6c8f4b0211afcff54a32b3c2919f22dea883415f5027c746961ac7ea5787",
    "data": "2013-04-22",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&04/022013008650.pdf&d1ca6c8f4b0211afcff54a32b3c2919f22dea883415f5027c746961ac7ea5787",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25450,9 +25602,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&04/022013008650.pdf&d1ca6c8f4b0211afcff54a32b3c2919f22dea883415f5027c746961ac7ea5787 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&04/022013008650.pdf&d1ca6c8f4b0211afcff54a32b3c2919f22dea883415f5027c746961ac7ea5787: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 163,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "edce7b6664227678609efc86bf973ae0dd045d37f4293d2b6f6e868e8a4ec0bf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--23a4d2.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--546660",
@@ -25462,7 +25618,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 5/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011461.pdf&187b7387c1437154cc83a56a5366c9340321427f0f60d979ece38e364c552009",
    "data": "2013-05-21",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011461.pdf&187b7387c1437154cc83a56a5366c9340321427f0f60d979ece38e364c552009",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25470,9 +25626,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011461.pdf&187b7387c1437154cc83a56a5366c9340321427f0f60d979ece38e364c552009 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011461.pdf&187b7387c1437154cc83a56a5366c9340321427f0f60d979ece38e364c552009: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 161,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1af835d025a4b0582fc095e9f82a2d6d8b48cf00a92ab8f0243b5a294c32e83b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--546660.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0d2d54",
@@ -25482,7 +25642,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 2/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011930.pdf&1338dc1381d77d9f4c3fe87138d98cc24e8a141c613082a2663a77bf1eeb3a3b",
    "data": "2013-05-27",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011930.pdf&1338dc1381d77d9f4c3fe87138d98cc24e8a141c613082a2663a77bf1eeb3a3b",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25490,9 +25650,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011930.pdf&1338dc1381d77d9f4c3fe87138d98cc24e8a141c613082a2663a77bf1eeb3a3b (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/022013011930.pdf&1338dc1381d77d9f4c3fe87138d98cc24e8a141c613082a2663a77bf1eeb3a3b: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 221,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ff233d24615b385b375bf6b2b402d4f1ee69ff17a035a5562c9f167eb4c82be1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0d2d54.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9175b4",
@@ -25502,7 +25666,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva — Relació de llocs de treball (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013013175.pdf&7035a27292f8ed7a73d04f8e68f2c7c212c137255ca5f97b7c6dba0d9b0f4ff9",
    "data": "2013-06-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013013175.pdf&7035a27292f8ed7a73d04f8e68f2c7c212c137255ca5f97b7c6dba0d9b0f4ff9",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25510,9 +25674,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013013175.pdf&7035a27292f8ed7a73d04f8e68f2c7c212c137255ca5f97b7c6dba0d9b0f4ff9 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013013175.pdf&7035a27292f8ed7a73d04f8e68f2c7c212c137255ca5f97b7c6dba0d9b0f4ff9: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 1566,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5dded765b866bc98c4380e423fc66190e77dff021cea322b836e26d4114d50cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9175b4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e2ac8",
@@ -25522,7 +25690,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 5/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013014942.pdf&7fa9fc4447f05981fd519dbeaf4c12595e00e38853fca71ce88a5b3be4b14d1a",
    "data": "2013-06-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013014942.pdf&7fa9fc4447f05981fd519dbeaf4c12595e00e38853fca71ce88a5b3be4b14d1a",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25530,9 +25698,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013014942.pdf&7fa9fc4447f05981fd519dbeaf4c12595e00e38853fca71ce88a5b3be4b14d1a (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&06/022013014942.pdf&7fa9fc4447f05981fd519dbeaf4c12595e00e38853fca71ce88a5b3be4b14d1a: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 215,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "47f88b6070c717bf1861e688f3fb7e7b0742c8d3abfb75e725a77eeb45339b4d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e2ac8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--158dce",
@@ -25542,7 +25714,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 6/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017599.pdf&4b8d415c64aa8bc70c90a2de51345f521c2f25ea85b67cd908158c45235b28d1",
    "data": "2013-07-22",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017599.pdf&4b8d415c64aa8bc70c90a2de51345f521c2f25ea85b67cd908158c45235b28d1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25550,9 +25722,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017599.pdf&4b8d415c64aa8bc70c90a2de51345f521c2f25ea85b67cd908158c45235b28d1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&07/022013017599.pdf&4b8d415c64aa8bc70c90a2de51345f521c2f25ea85b67cd908158c45235b28d1: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 161,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fcc714f7fd6a478eed63ce0bbbf48e96ecbb323ef02065722cf2a9e40e395fdc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--158dce.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--730eef",
@@ -25562,7 +25738,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 6/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&08/022013020611.pdf&8c05a8c48f315a8c90ce1851fefb3731280b994e316c7c6b45ebc7ea1ecadd87",
    "data": "2013-08-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&08/022013020611.pdf&8c05a8c48f315a8c90ce1851fefb3731280b994e316c7c6b45ebc7ea1ecadd87",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25570,9 +25746,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&08/022013020611.pdf&8c05a8c48f315a8c90ce1851fefb3731280b994e316c7c6b45ebc7ea1ecadd87 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&08/022013020611.pdf&8c05a8c48f315a8c90ce1851fefb3731280b994e316c7c6b45ebc7ea1ecadd87: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 241,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c8ff34334cc8705e166b80cceeeed6533963d3c214e0c792901eefb25582aa3f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--730eef.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--09986f",
@@ -25582,7 +25762,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 11/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013026794.pdf&949b82fdb2dccaad85096b18e946ef9b0440d3cb43c32ca9e841888f48dca0e5",
    "data": "2013-11-13",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013026794.pdf&949b82fdb2dccaad85096b18e946ef9b0440d3cb43c32ca9e841888f48dca0e5",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25590,9 +25770,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013026794.pdf&949b82fdb2dccaad85096b18e946ef9b0440d3cb43c32ca9e841888f48dca0e5 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013026794.pdf&949b82fdb2dccaad85096b18e946ef9b0440d3cb43c32ca9e841888f48dca0e5: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 160,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fb4fb90a309667f39111368797ee28da2035b9c6f37d7fb81fb3cf501376e45f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--09986f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a27abe",
@@ -25602,7 +25786,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 11/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030404.pdf&ca993df3cbcc792e381c0389520c74e656396f467eb48eea8c56dcbfd95274e4",
    "data": "2013-12-18",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030404.pdf&ca993df3cbcc792e381c0389520c74e656396f467eb48eea8c56dcbfd95274e4",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25610,9 +25794,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030404.pdf&ca993df3cbcc792e381c0389520c74e656396f467eb48eea8c56dcbfd95274e4 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030404.pdf&ca993df3cbcc792e381c0389520c74e656396f467eb48eea8c56dcbfd95274e4: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 218,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9f5d20eab616dc4660d7e12e6ed57ad6139a84875d820e81e93445f9d609acfe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a27abe.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9ae5ec",
@@ -25622,7 +25810,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 14/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030405.pdf&03852f77f25547c293ae4f174e19f96b08f79ce120467389c6bff35b34496c1f",
    "data": "2013-12-18",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030405.pdf&03852f77f25547c293ae4f174e19f96b08f79ce120467389c6bff35b34496c1f",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25630,9 +25818,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030405.pdf&03852f77f25547c293ae4f174e19f96b08f79ce120467389c6bff35b34496c1f (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013030405.pdf&03852f77f25547c293ae4f174e19f96b08f79ce120467389c6bff35b34496c1f: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 160,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3e882f0bf9ebd6fb8cc2e6ad9c4209782177106f5e600e2d73061f59fce9c08c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9ae5ec.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0297e4",
@@ -25642,7 +25834,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 16/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022013032500.pdf&8bd8b8744e8362596048ddf8f7faa46e4c6d37def9090b0af79267c6e460c4e1",
    "data": "2014-01-07",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022013032500.pdf&8bd8b8744e8362596048ddf8f7faa46e4c6d37def9090b0af79267c6e460c4e1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25650,9 +25842,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022013032500.pdf&8bd8b8744e8362596048ddf8f7faa46e4c6d37def9090b0af79267c6e460c4e1 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022013032500.pdf&8bd8b8744e8362596048ddf8f7faa46e4c6d37def9090b0af79267c6e460c4e1: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 160,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a22a7e76f5c702a66fa7a2d55e46ffc62cd874d52c4f1d7fc2a3deb71c45f43a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0297e4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e7ce18",
@@ -25662,7 +25858,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 14/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022014001181.pdf&c5c787b7340ab0a2a8c274cf1154c36576eeb9d7a61f512785a9c53b39eadeb8",
    "data": "2014-01-30",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022014001181.pdf&c5c787b7340ab0a2a8c274cf1154c36576eeb9d7a61f512785a9c53b39eadeb8",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25670,9 +25866,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022014001181.pdf&c5c787b7340ab0a2a8c274cf1154c36576eeb9d7a61f512785a9c53b39eadeb8 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022014001181.pdf&c5c787b7340ab0a2a8c274cf1154c36576eeb9d7a61f512785a9c53b39eadeb8: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 220,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8f687cac105a1fa954f153d15322b3c9fd63a00e5c6e7a02321f31e744463a11",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e7ce18.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aff973",
@@ -25682,7 +25882,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Aprovació definitiva de modificació pressupostària — 16/13 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001848.pdf&f43de560ad8c7ad401b303888e517e1c96651fbcc4c66e6cea6186b83d0a3e52",
    "data": "2014-02-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001848.pdf&f43de560ad8c7ad401b303888e517e1c96651fbcc4c66e6cea6186b83d0a3e52",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25690,9 +25890,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001848.pdf&f43de560ad8c7ad401b303888e517e1c96651fbcc4c66e6cea6186b83d0a3e52 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001848.pdf&f43de560ad8c7ad401b303888e517e1c96651fbcc4c66e6cea6186b83d0a3e52: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 208,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f4a37c5afce0bbdced754d7e009a8207060ab22b90a6a035c43ad52e342421f1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--aff973.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--37ba75",
@@ -25702,7 +25906,7 @@
    "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014019766.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "data": "2014-07-31",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014019766.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25710,9 +25914,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/426113",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014019766.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014019766.pdf&1&009aab0a1476c675cedef7d978bce55185b56c40a900346213d4a4a717d58229: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 136,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9bd755db227fb2a1c4c7db48342b5dbb2b38e943c1f109d14c1d2a5c0fc66f5f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--37ba75.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3165f6",
@@ -25722,7 +25930,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012011441.pdf&0bd26bc61cdcaea7aeb4090abb2899c3fac740e1c1c670b2e8116ee44f3cbf05",
    "data": "2012-05-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012011441.pdf&0bd26bc61cdcaea7aeb4090abb2899c3fac740e1c1c670b2e8116ee44f3cbf05",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25730,9 +25938,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012011441.pdf&0bd26bc61cdcaea7aeb4090abb2899c3fac740e1c1c670b2e8116ee44f3cbf05 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012011441.pdf&0bd26bc61cdcaea7aeb4090abb2899c3fac740e1c1c670b2e8116ee44f3cbf05: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 175,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f650f2e2d866195f7ff3cfed82c0418a042048167df854eec2bd16e3271640f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3165f6.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2126cd",
@@ -25742,7 +25954,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&06/022012014308.pdf&37bdc8a00cc478b72ea0c39ce2ddf871ca403870b3140dc572687849a542e881",
    "data": "2012-06-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&06/022012014308.pdf&37bdc8a00cc478b72ea0c39ce2ddf871ca403870b3140dc572687849a542e881",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25750,9 +25962,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&06/022012014308.pdf&37bdc8a00cc478b72ea0c39ce2ddf871ca403870b3140dc572687849a542e881 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&06/022012014308.pdf&37bdc8a00cc478b72ea0c39ce2ddf871ca403870b3140dc572687849a542e881: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 378,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2e92268408dd80e53a8f7caf1ea588ad496e31bbc4407b22bb53d2eb6f06d4c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2126cd.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f82297",
@@ -25762,7 +25978,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 1 i 2/12 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012015677.pdf&851b260a4d898e20064f250e8fae8a3f8f44718975ed6fc540eb961e0e2b7415",
    "data": "2012-07-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012015677.pdf&851b260a4d898e20064f250e8fae8a3f8f44718975ed6fc540eb961e0e2b7415",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25770,9 +25986,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012015677.pdf&851b260a4d898e20064f250e8fae8a3f8f44718975ed6fc540eb961e0e2b7415 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012015677.pdf&851b260a4d898e20064f250e8fae8a3f8f44718975ed6fc540eb961e0e2b7415: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9b1ff4b0942547ea827cc4d2ec618119a519269cc0633e265c2360265e39e0ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f82297.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1a23fd",
@@ -25782,7 +26002,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 1 i 2/12 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012019394.pdf&c66e7ab1c15f480e26d72b24371a4c1957379ba57c6f50d67e5f8441ea772db9",
    "data": "2012-08-16",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012019394.pdf&c66e7ab1c15f480e26d72b24371a4c1957379ba57c6f50d67e5f8441ea772db9",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25790,9 +26010,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012019394.pdf&c66e7ab1c15f480e26d72b24371a4c1957379ba57c6f50d67e5f8441ea772db9 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012019394.pdf&c66e7ab1c15f480e26d72b24371a4c1957379ba57c6f50d67e5f8441ea772db9: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 319,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ca2b30bcbc425e00801b58a2041e998cd790dad1cd81e611db27cbe7545c9f42",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1a23fd.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--133651",
@@ -25802,7 +26026,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 3 i 4/12 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012021636.pdf&aa3172c526bce99530b74cf4cc02039ead08841bacbe9a633453813cd21d81d0",
    "data": "2012-10-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012021636.pdf&aa3172c526bce99530b74cf4cc02039ead08841bacbe9a633453813cd21d81d0",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25810,9 +26034,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012021636.pdf&aa3172c526bce99530b74cf4cc02039ead08841bacbe9a633453813cd21d81d0 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&10/022012021636.pdf&aa3172c526bce99530b74cf4cc02039ead08841bacbe9a633453813cd21d81d0: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e1a6456e1da272c12a5ccd0f4618795598f8e62336592146d4045b28546c36fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--133651.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5b27d1",
@@ -25822,7 +26050,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 5/12 i 1/12 - Museu Municipal de Moià (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025992.pdf&748724c291ed8df12fa77bbc3e24633e4f57fea22ef68ddc9f4b6c9a1a775cd7",
    "data": "2012-11-21",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025992.pdf&748724c291ed8df12fa77bbc3e24633e4f57fea22ef68ddc9f4b6c9a1a775cd7",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25830,9 +26058,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025992.pdf&748724c291ed8df12fa77bbc3e24633e4f57fea22ef68ddc9f4b6c9a1a775cd7 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025992.pdf&748724c291ed8df12fa77bbc3e24633e4f57fea22ef68ddc9f4b6c9a1a775cd7: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 167,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2c4eb4345a6135bae813970a72f0f3a4f9e51b3c408e264727b42b0a51a07d53",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5b27d1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f5947",
@@ -25842,7 +26074,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 3 i 4/12 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025994.pdf&c72cd1d790650c05dd220860bba784adec4868d64bf0565838478047a928a408",
    "data": "2012-11-21",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025994.pdf&c72cd1d790650c05dd220860bba784adec4868d64bf0565838478047a928a408",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25850,9 +26082,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025994.pdf&c72cd1d790650c05dd220860bba784adec4868d64bf0565838478047a928a408 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012025994.pdf&c72cd1d790650c05dd220860bba784adec4868d64bf0565838478047a928a408: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 268,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ca20eb86f265dfa8af7197ed06400b478ee65d6ab42738f1035b17de8b98d3e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f5947.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--511b79",
@@ -25862,7 +26098,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028163.pdf&502b93ec553572adb24fabce5dae40e04a48f4fdb7ac44423654c7cdd5958129",
    "data": "2012-12-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028163.pdf&502b93ec553572adb24fabce5dae40e04a48f4fdb7ac44423654c7cdd5958129",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25870,9 +26106,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028163.pdf&502b93ec553572adb24fabce5dae40e04a48f4fdb7ac44423654c7cdd5958129 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028163.pdf&502b93ec553572adb24fabce5dae40e04a48f4fdb7ac44423654c7cdd5958129: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 183,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ffc140100430737dda503190361f4b9b2dbc54d4c711788566e058e7bd7c001f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--511b79.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--336ce1",
@@ -25882,7 +26122,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 5/12 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027556.pdf&0c77885f9a3b95dd36661557df71133410820454629747e5ddb7227027771f4a",
    "data": "2012-12-13",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027556.pdf&0c77885f9a3b95dd36661557df71133410820454629747e5ddb7227027771f4a",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25890,9 +26130,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027556.pdf&0c77885f9a3b95dd36661557df71133410820454629747e5ddb7227027771f4a (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012027556.pdf&0c77885f9a3b95dd36661557df71133410820454629747e5ddb7227027771f4a: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 502,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "dccf29a76604ef1fac6a78c89fb4d00a963c25c915fe454b5ced472cca1cf4e8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--336ce1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--da1465",
@@ -25902,7 +26146,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial de modificació pressupostària — 8/12 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022012030505.pdf&f6fc7e580556dad020bca139595bf9171b9329727d4afe6fe5f13c1f05e4314c",
    "data": "2013-01-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022012030505.pdf&f6fc7e580556dad020bca139595bf9171b9329727d4afe6fe5f13c1f05e4314c",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25910,9 +26154,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022012030505.pdf&f6fc7e580556dad020bca139595bf9171b9329727d4afe6fe5f13c1f05e4314c (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022012030505.pdf&f6fc7e580556dad020bca139595bf9171b9329727d4afe6fe5f13c1f05e4314c: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 164,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cdfa593191acf62e45c6383ca9932ef99216d80ab455232dd7dab880efdce14c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--da1465.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--98e471",
@@ -25922,7 +26170,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació definitiva de modificació pressupostària — 8/12 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013006048.pdf&c70148f8ef31063a85f72c64764b1c3505bac29e9f293f49b02a2fb46237e8dc",
    "data": "2013-03-22",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013006048.pdf&c70148f8ef31063a85f72c64764b1c3505bac29e9f293f49b02a2fb46237e8dc",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25930,9 +26178,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013006048.pdf&c70148f8ef31063a85f72c64764b1c3505bac29e9f293f49b02a2fb46237e8dc (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&03/022013006048.pdf&c70148f8ef31063a85f72c64764b1c3505bac29e9f293f49b02a2fb46237e8dc: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 335,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "59512a8b1d87af3ff56e876adb010aed52ace0bdcb4c4e2849e6005dcff72c24",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--98e471.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--422326",
@@ -25942,7 +26194,7 @@
    "titol": "Pressupost i plantilla per a l'any 2012 — Informació pública del compte general (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&08/022013019161.pdf&9e8b28c95ba56a95e45489af6abca4b2964a79cb80f212ac56e5c48c01de6613",
    "data": "2013-08-07",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&08/022013019161.pdf&9e8b28c95ba56a95e45489af6abca4b2964a79cb80f212ac56e5c48c01de6613",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25950,9 +26202,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/408005",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&08/022013019161.pdf&9e8b28c95ba56a95e45489af6abca4b2964a79cb80f212ac56e5c48c01de6613 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&08/022013019161.pdf&9e8b28c95ba56a95e45489af6abca4b2964a79cb80f212ac56e5c48c01de6613: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 136,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "55de3c1e6704c3b6fc6f4235cc874dbfe5db6ae9fded99a70dce04906fc7eb2c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--422326.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--09a0fc",
@@ -26062,7 +26318,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 1, 6 i 7/10 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010030999.pdf&cd26340420db899d444a3ee17e07e3051a83fcf92063390d31d61f09469290e5",
    "data": "2010-11-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010030999.pdf&cd26340420db899d444a3ee17e07e3051a83fcf92063390d31d61f09469290e5",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26070,9 +26326,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010030999.pdf&cd26340420db899d444a3ee17e07e3051a83fcf92063390d31d61f09469290e5 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010030999.pdf&cd26340420db899d444a3ee17e07e3051a83fcf92063390d31d61f09469290e5: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 182,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ca12e0f58bbbe63681d69c9bc2ef7b9e61a156d18f8aeda39a8785c77cbce99a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bf6668.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c7dd22",
@@ -26082,7 +26342,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva de modificació pressupostària — 2, 3, 4 i 5/10 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032587.pdf&e3257c4b75cb18667d5ecbf4c725a100f0cb26fe0dd662e96e8d825d544af808",
    "data": "2010-11-17",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032587.pdf&e3257c4b75cb18667d5ecbf4c725a100f0cb26fe0dd662e96e8d825d544af808",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26090,9 +26350,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032587.pdf&e3257c4b75cb18667d5ecbf4c725a100f0cb26fe0dd662e96e8d825d544af808 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032587.pdf&e3257c4b75cb18667d5ecbf4c725a100f0cb26fe0dd662e96e8d825d544af808: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 341,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "19d636771f3f7123be270866e4ff174f9b8a780df6d52db944caea964bbf8039",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c7dd22.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--38ed27",
@@ -26102,7 +26366,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 8, 10, 12 i 13/10 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035155.pdf&9bdbc8341c81ed2ea8b3fcf6a91f6aa661139a964c1fa879e6de0822bbe1ec83",
    "data": "2010-12-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035155.pdf&9bdbc8341c81ed2ea8b3fcf6a91f6aa661139a964c1fa879e6de0822bbe1ec83",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26110,9 +26374,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035155.pdf&9bdbc8341c81ed2ea8b3fcf6a91f6aa661139a964c1fa879e6de0822bbe1ec83 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035155.pdf&9bdbc8341c81ed2ea8b3fcf6a91f6aa661139a964c1fa879e6de0822bbe1ec83: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 164,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "96d4c633938c60d75f48e5e5ec6135ce0bd14edc118d9119ab058367e7532506",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--38ed27.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ab24bc",
@@ -26122,7 +26390,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 1 i 2/10 - Museu Municipal (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035158.pdf&f34e1329128b2ed7cebb64aaa1033966e125358cf1adb6cfc1a0dc23fbcd7ed5",
    "data": "2010-12-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035158.pdf&f34e1329128b2ed7cebb64aaa1033966e125358cf1adb6cfc1a0dc23fbcd7ed5",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26130,9 +26398,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035158.pdf&f34e1329128b2ed7cebb64aaa1033966e125358cf1adb6cfc1a0dc23fbcd7ed5 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010035158.pdf&f34e1329128b2ed7cebb64aaa1033966e125358cf1adb6cfc1a0dc23fbcd7ed5: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 165,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "bd6adb72832cf4cdc80c462240ae86ec0ba7dba345f548530a6058a2d1da7cfa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ab24bc.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d93bde",
@@ -26142,7 +26414,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 3/10 - Museu Municipal (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&01/022010038197.pdf&72e6ab827f16c80f0cb2eea91a966546e0ab3d243e136e381cd0b2df41a0124a",
    "data": "2011-01-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&01/022010038197.pdf&72e6ab827f16c80f0cb2eea91a966546e0ab3d243e136e381cd0b2df41a0124a",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26150,9 +26422,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&01/022010038197.pdf&72e6ab827f16c80f0cb2eea91a966546e0ab3d243e136e381cd0b2df41a0124a (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&01/022010038197.pdf&72e6ab827f16c80f0cb2eea91a966546e0ab3d243e136e381cd0b2df41a0124a: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 193,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "8c3fb2a9843627e454d1b62dd2071ddada2ce690ec7cec8dded6c2d3f6bbe148",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d93bde.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2ece74",
@@ -26162,7 +26438,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació de plantilla (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011010497.pdf&84e2e4967f7443995211baab94b17917e06c66fabfdd215e0cf3fffd8bea27b6",
    "data": "2011-05-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011010497.pdf&84e2e4967f7443995211baab94b17917e06c66fabfdd215e0cf3fffd8bea27b6",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26170,9 +26446,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011010497.pdf&84e2e4967f7443995211baab94b17917e06c66fabfdd215e0cf3fffd8bea27b6 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011010497.pdf&84e2e4967f7443995211baab94b17917e06c66fabfdd215e0cf3fffd8bea27b6: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 264,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eb7226a35cb66a8f74386e0e93d1d94dd7de40a7677171f32cba13b869e667f1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2ece74.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a6f59f",
@@ -26182,7 +26462,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva de modificació de plantilla (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011015410.pdf&0635b2a48fd795329645acc9ba8fd61b0d4c8ab76d1913a685471d26ea6a0e26",
    "data": "2011-06-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011015410.pdf&0635b2a48fd795329645acc9ba8fd61b0d4c8ab76d1913a685471d26ea6a0e26",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26190,9 +26470,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011015410.pdf&0635b2a48fd795329645acc9ba8fd61b0d4c8ab76d1913a685471d26ea6a0e26 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011015410.pdf&0635b2a48fd795329645acc9ba8fd61b0d4c8ab76d1913a685471d26ea6a0e26: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 189,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2346f1da312492ee6129736d4e7f3deaa3e8915462380a2e9e5f6af94e395125",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a6f59f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--db72ed",
@@ -26202,7 +26486,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva de modificació pressupostària — 1, 2 i 3/10 - Museu Municipal (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025679.pdf&a587d92ad9f815d01baf82a19d2be6e47a2ed0bde5994e3c9adb9ba1f38afadc",
    "data": "2011-11-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025679.pdf&a587d92ad9f815d01baf82a19d2be6e47a2ed0bde5994e3c9adb9ba1f38afadc",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26210,9 +26494,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025679.pdf&a587d92ad9f815d01baf82a19d2be6e47a2ed0bde5994e3c9adb9ba1f38afadc (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025679.pdf&a587d92ad9f815d01baf82a19d2be6e47a2ed0bde5994e3c9adb9ba1f38afadc: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 382,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0657e1436e0f03368ee45fac6038a7a5925171ee79e84eb821ab5bb7d215acdd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--db72ed.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--99c948",
@@ -26222,7 +26510,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació definitiva de modificació pressupostària — 1, 6, 7, 8, 9, 10, 11, 12, 13, 14 i 15/10 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025912.pdf&ea605e1b3ffd407bce7cfe561686b9d817d4cae1fae9f69e5be738f38b6fd9cb",
    "data": "2011-11-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025912.pdf&ea605e1b3ffd407bce7cfe561686b9d817d4cae1fae9f69e5be738f38b6fd9cb",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26230,9 +26518,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025912.pdf&ea605e1b3ffd407bce7cfe561686b9d817d4cae1fae9f69e5be738f38b6fd9cb (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011025912.pdf&ea605e1b3ffd407bce7cfe561686b9d817d4cae1fae9f69e5be738f38b6fd9cb: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 495,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7294a8a536b950546f38950ffa3bb2d5b40de0cd7da1d336af37d576d4a67474",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--99c948.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d3ce8b",
@@ -26242,7 +26534,7 @@
    "titol": "Pressupost i plantilla per a l'any 2010 — Informació pública del compte general (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012026435.pdf&bd9b214ce42a6f0683c87b6ce966a75dd461b89bfa576706b6ab15d0052234ac",
    "data": "2012-11-21",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012026435.pdf&bd9b214ce42a6f0683c87b6ce966a75dd461b89bfa576706b6ab15d0052234ac",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26250,9 +26542,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/344867",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012026435.pdf&bd9b214ce42a6f0683c87b6ce966a75dd461b89bfa576706b6ab15d0052234ac (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&11/022012026435.pdf&bd9b214ce42a6f0683c87b6ce966a75dd461b89bfa576706b6ab15d0052234ac: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 137,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "50bafd16f2a17cffc21646050811b755143f9e0bf64a277a414ef46f92ef9532",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d3ce8b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b0c01",
@@ -26262,7 +26558,7 @@
    "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial de modificació pressupostària — 1,2, 3, 4, 5 i 6/2011 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&01/022011031967.pdf&05314ea3bb26d35f01867641581379c25c5377c40edc219b768a535708a49572",
    "data": "2012-01-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&01/022011031967.pdf&05314ea3bb26d35f01867641581379c25c5377c40edc219b768a535708a49572",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26270,9 +26566,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/397472",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&01/022011031967.pdf&05314ea3bb26d35f01867641581379c25c5377c40edc219b768a535708a49572 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&01/022011031967.pdf&05314ea3bb26d35f01867641581379c25c5377c40edc219b768a535708a49572: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 184,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fb76c2574a1564274739f3c3cec9d57aa047220e23a0fefad1f22a911b2f91f8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b0c01.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--25a945",
@@ -26422,7 +26722,7 @@
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial de modificació — 6, 7, 8 i 9/09 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010027677.pdf&3741b5afd2c6913bfe1e2cb8205bbeeef7fd79c732fd5387b0893eea4a2315ca",
    "data": "2010-09-30",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010027677.pdf&3741b5afd2c6913bfe1e2cb8205bbeeef7fd79c732fd5387b0893eea4a2315ca",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26430,9 +26730,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/320623",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010027677.pdf&3741b5afd2c6913bfe1e2cb8205bbeeef7fd79c732fd5387b0893eea4a2315ca (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010027677.pdf&3741b5afd2c6913bfe1e2cb8205bbeeef7fd79c732fd5387b0893eea4a2315ca: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 180,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9659471e6c31bd228ee10f1f9c9360dd12927e389aa2eff8c06e5deeee6a279a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--439aaa.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--424d77",
@@ -26442,7 +26746,7 @@
    "titol": "Pressupost i plantilla per a l'any 2009 — Informació pública del compte general (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031009.pdf&1c83c7e6c04a26227327ec41136576bb120480fd8e857d2fb88257c23eb95958",
    "data": "2010-11-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031009.pdf&1c83c7e6c04a26227327ec41136576bb120480fd8e857d2fb88257c23eb95958",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26450,9 +26754,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/320623",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031009.pdf&1c83c7e6c04a26227327ec41136576bb120480fd8e857d2fb88257c23eb95958 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031009.pdf&1c83c7e6c04a26227327ec41136576bb120480fd8e857d2fb88257c23eb95958: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 136,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4320a606e587e7a8be4d6f4d24d66fd8461733a2b4ea4297324cae84c53a6d15",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--424d77.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2d95a",
@@ -26462,7 +26770,7 @@
    "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació definitiva de modificació — 4 i 5/09 (BOPB 0)",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032584.pdf&f8ab66ab39faa352053ce2fc487b76b9775fd052a302d6f5d52a9e6b538cd4f4",
    "data": "2010-11-17",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032584.pdf&f8ab66ab39faa352053ce2fc487b76b9775fd052a302d6f5d52a9e6b538cd4f4",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -26470,9 +26778,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/320623",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032584.pdf&f8ab66ab39faa352053ce2fc487b76b9775fd052a302d6f5d52a9e6b538cd4f4 (https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010032584.pdf&f8ab66ab39faa352053ce2fc487b76b9775fd052a302d6f5d52a9e6b538cd4f4: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca)"
+   "paraules": 342,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "74fda7bf5bc00c2aa30b69ba288e3a2aab626fa61ca78a0393b4571605348ebe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2d95a.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fe6e9f",
@@ -27202,16 +27514,20 @@
    "titol": "1 plaça d'Agent de la Policia Local — Oferta pública (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/4032401",
    "data": "2026-12-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032401",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/22705430",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 369,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "12d58951d6258a151aa83d629eb82ff88fb57b107779a55ec0b641e863bc9e43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3ba99f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3f77cf",
@@ -27221,16 +27537,20 @@
    "titol": "1 plaça de Tècnic auxiliar de biblioteca al Servei a les Persones, Cultura, Esports i Joventut — Oferta pública (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3742826",
    "data": "2025-03-12",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3742826",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19735646",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 539,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5f664fa4f443d06cade65a79264b89cac428c4d9bca9d55758ca0dd4a5bd748b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3f77cf.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b00414",
@@ -27240,16 +27560,20 @@
    "titol": "1 plaça de Tècnic auxiliar de biblioteca al Servei a les Persones, Cultura, Esports i Joventut — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3983272",
    "data": "2026-08-19",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3983272",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19735646",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9408,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "b11896169c23afaf7263af4f84bb15b3798e4ebe0ace8881f13912d4556859e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b00414.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d29492",
@@ -27259,16 +27583,20 @@
    "titol": "2 places de Tècnic mitjà - Museu Municipal i Parc Prehistòric de les Coves del Toll — Oferta pública (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3909122",
    "data": "2026-03-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3909122",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21222678",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 375,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "65ae2bdaba10e5282919736cbd006d473002bff2ab4d312974ba0e1ee5adc211",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d29492.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ef8c5c",
@@ -27278,16 +27606,20 @@
    "titol": "2 places de Tècnic mitjà - Museu Municipal i Parc Prehistòric de les Coves del Toll — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3957579",
    "data": "2026-06-17",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3957579",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21222678",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 10418,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "c6168cfb4d9b9817a0750851df7e1b47c68c0cdd4e46e55ce9d5aaeb6778e562",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ef8c5c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d7953c",
@@ -27297,16 +27629,20 @@
    "titol": "Borsa de treball de places de Peó polivalent (Cuidadors d'animals CAADM) — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3948349",
    "data": "2026-05-27",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3948349",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21644940",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 6623,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "a44b6b94366aa243cd47125182a2170d0b7bd46f177ca003ff64e3b87a37ec37",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d7953c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d4b8da",
@@ -27335,16 +27671,20 @@
    "titol": "1 plaça d'Operari d'oficis diversos - Peó de brigada — Oferta pública (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3961844",
    "data": "2026-06-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3961844",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21823594",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 275,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eedee03729606abe053dd49b7f5850d603c35d5aa4febaed5b97f629f04fec1f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--03488c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a83cc7",
@@ -27354,16 +27694,20 @@
    "titol": "2 places d'Operari oficis diversos - Peó brigada — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3930511",
    "data": "2026-04-21",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3930511",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21222709",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7703,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "bdd37aa90d33b5d55fa480ae27ca0a9ceed5b9b2fae86d78ee7b41ab94868e9d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a83cc7.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6587e2",
@@ -27373,16 +27717,20 @@
    "titol": "1 plaça d'Enginyer tècnic — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3911961",
    "data": "2026-03-18",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3911961",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21222674",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9621,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "50f1e3f009677e8a17ab185e2c17c65865445a11400b0c7e6655c31346249bb1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6587e2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e86eca",
@@ -27392,16 +27740,20 @@
    "titol": "1 plaça de Tècnic mitjà arquitecte o enginyer — Oferta pública (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3447436",
    "data": "2023-05-22",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3447436",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/15459604",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 305,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5e240c28789d48bf1aa7a07967fa89646e280127ff2daf2064432abaa6a37306",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e86eca.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d3aa89",
@@ -27411,16 +27763,20 @@
    "titol": "1 plaça de Tècnic mitjà arquitecte o enginyer — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3875691",
    "data": "2025-12-18",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3875691",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/15459604",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8473,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "dc66f23c64881b7100bdd9c739327847de1119d46478e37a4dacb17c673d0864",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d3aa89.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25a339",
@@ -27430,16 +27786,20 @@
    "titol": "1 plaça d'Arquitecte per al programa Impuls Territorial i Habitatge — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3901509",
    "data": "2026-02-20",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3901509",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21121996",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 5530,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "add08652bdf5384c207a7d03fca7d88a9ad86233beb84893a78c046dd4ab086e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25a339.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--47f9dc",
@@ -27449,16 +27809,20 @@
    "titol": "1 plaça d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3836737",
    "data": "2025-10-20",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3836737",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/20457820",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 6364,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "efdf2acd3a76e2c5c8b84db3a3d3f91ca8155e39e25792014b14669aabc523f1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--47f9dc.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4813af",
@@ -27468,16 +27832,20 @@
    "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3790072",
    "data": "2025-07-03",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3790072",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19082422",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8060,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "7bb089968b0d51155961c440cd32cb852251d8873abafebc9674648bb91578e3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4813af.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6526e2",
@@ -27487,16 +27855,20 @@
    "titol": "Borsa de treball de places d'Educador d'Ensenyament a l'Escola Bressol — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3813001",
    "data": "2025-09-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3813001",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/20032722",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 6885,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "1f600cbbba4ad52ff844d4e7df9452c7b65ab630548978f287c6e251cdc650e6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6526e2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--97a81f",
@@ -27525,16 +27897,20 @@
    "titol": "2 places d'Agent de la Policia Local — Modificació — Base 2, 5 i 8 (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3203518",
    "data": "2022-03-14",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3203518",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12903535",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 533,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e3417dc11ac0b758e6c878c4031994a425c78df91e11b4048b4b1f71e7e2c195",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2de97a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--af1533",
@@ -27601,16 +27977,20 @@
    "titol": "2 places d'Agent de la Policia Local — Resolució de la convocatòria — Nomenament (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3815110",
    "data": "2025-09-15",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3815110",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/12903535",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 13 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 183,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a236836deb4d6264dcc295b7787277908cf40984e3a707f673a4a55619f7fe36",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b01ea6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--226e12",
@@ -30007,5 +30387,6 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.moia.cat/wp-content/uploads/2017/04/DECRET-MUSEU-2017-0014-2017.04.25-DECRET-LLISTA-ADMESOS-I-EXCLOSOS-CONST-TRIBUNAL-I-PROVES-PROC%C3%89S-SELECTIU-BORSA-DE-TREBALL-MUSEU-1.pdf (http://www.moia.cat/web: Format desconegut a http://www.moia.cat/web)"
   }
  ],
- "pendents": 280
+ "pendents": 127,
+ "en_curs": true
 }
