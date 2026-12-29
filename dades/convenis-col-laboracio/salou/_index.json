@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/salou/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 6,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 68,
+  "pagines": 150,
   "ocr": 0,
-  "pendents": 34
+  "pendents": 24
  },
- "pendents": 34,
+ "pendents": 24,
  "documents": [
   {
    "id": "CVL-2026-22e2b7",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-848868",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-d9dcff",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-740bbd",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-372b1b",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-6828a3",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-8a6176",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-e4fe0a",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-9126fd",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-a3cffc",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-f2b806",
+   "titol": "Conveni de col·laboració de l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Salou per a la realització de programes de formació i inserció organitzats en la modalitat Pla de transició al treball (PTT), per a joves que han finalitzat l'ensenyament obligatori sense obtenir el títol de graduat/da en educació secundària obligatòria.",
+   "data": "2024-02-06",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0405/2024_5_0405_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0405/2024_5_0405_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "5c521a18a189bcc7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-fcca06",
+   "titol": "Modificació del Conveni interadministratiu de col·laboració entre la Generalitat de Catalunya, mitjançant el Departament d'Igualtat i Feminismes (IFE) i l'Ajuntament de Salou per a l'impuls de les polítiques de promoció de la igualtat i els feminismes pel període 2022-2025.",
+   "data": "2023-11-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1466/2023_5_1466_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1466/2023_5_1466_1.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "f8629dd4655f9820",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-ad2fe3",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Salou per a la realització d'accions formatives de primera fase de noves oportunitats de l'Educació Secundària Obligatòria, adreçades a l'alumnat amb necessitats específiques de suport educatiu, en unitats d'escolarització compartida (UEC), durant el curs 2023-2024.",
+   "data": "2023-09-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0625/2023_5_0625_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0625/2023_5_0625_0.pdf",
+   "fitxer": "documents/CVL-2023-ad2fe3.md",
+   "pagines": 10,
+   "paraules": 5006,
+   "sha256": "e97af9547af36ca6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-ebf11d",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Salou per al Pla educatiu d'entorn.",
+   "data": "2023-09-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1463/2023_5_1463_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1463/2023_5_1463_0.pdf",
+   "fitxer": "documents/CVL-2023-ebf11d.md",
+   "pagines": 8,
+   "paraules": 4045,
+   "sha256": "8e807207352971db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-0975b2",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Salou per al desenvolupament del Projecte singular aula oberta Institut Marta Mata, per als cursos del 2023-2024 al 2026-2027.",
+   "data": "2023-09-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1732/2023_5_1732_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1732/2023_5_1732_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "ec58d0fea63c4ff2",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-a0478e",
+   "titol": "Setena addenda al Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Salou per a les actuacions del Pla educatiu d'entorn, per al curs acadèmic 2022-2023.",
+   "data": "2023-08-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0554/2023_5_0554_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0554/2023_5_0554_0.pdf",
+   "fitxer": "documents/CVL-2023-a0478e.md",
+   "pagines": 12,
+   "paraules": 6081,
+   "sha256": "c5618663f1d47d5f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-95097c",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Tarragonès i l'Ajuntament de Salou, en matèria de serveis socials i altres programes relatius al benestar social i polítiques d'igualtat i feminismes pels anys 2022- 2025, per a contribuir al finançament de les despeses del servei de transport adaptat, i borsa de traductors.",
+   "data": "2023-03-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3551/2023_11_3551_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3551/2023_11_3551_0.pdf",
+   "fitxer": "documents/CVL-2023-95097c.md",
+   "pagines": 7,
+   "paraules": 1693,
+   "sha256": "a9e7d7d197db6c4f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-5672b5",
+   "titol": "Sisena addenda al Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Salou per a les actuacions del Pla educatiu d'entorn, per al curs acadèmic 2022-2023.",
+   "data": "2022-12-29",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0908/2022_5_0908_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_0908/2022_5_0908_0.pdf",
+   "fitxer": "documents/CVL-2022-5672b5.md",
+   "pagines": 11,
+   "paraules": 5918,
+   "sha256": "d421c93b753d8eba",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-2a5436",
+   "titol": "Conveni de col·laboració entre la Generalitat de Catalunya mitjançant el Departament d'Igualtat i Feminismes i l'Ajuntament de Salou per a l'impuls de les polítiques de promoció de la igualtat i els feminismes pel període 2022-2025.",
+   "data": "2022-11-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1140/2022_5_1140_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1140/2022_5_1140_1.pdf",
+   "fitxer": "documents/CVL-2022-2a5436.md",
+   "pagines": 7,
+   "paraules": 3967,
+   "sha256": "b2c41f89bd6fdb4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-c21432",
+   "titol": "Addenda al conveni de col·laboració per la promoció turística de les comarques tarragonines com a destí turístic i en especial de l'aeroport de Reus entre el Patronat de Turisme de la Diputació de Tarragona, l'Agència Catalana de Turisme, Aeroports Públics de Catalunya, SLU, l'Ajuntament de Reus, l'Ajuntament de Tarragona, l'Ajuntament de Vila-seca, l'Ajuntament de Salou, l'Ajuntament de Cambrils, la Cambra de Comerç, Indústria i Navegació de Reus, la Cambra de Comerç, Indústria i Navegació de Tarragona i la Cambra de Comerç, Indústria i Navegació de Valls.",
+   "data": "2022-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1387/2022_5_1387_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1387/2022_5_1387_0.pdf",
+   "fitxer": "documents/CVL-2022-c21432.md",
+   "pagines": 5,
+   "paraules": 1555,
+   "sha256": "099e9a7f587629ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

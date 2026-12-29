@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/salt/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 3,
+  "total": 20,
+  "amb_text": 5,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 7,
+  "pendent_ocr": 15,
   "errors": 0,
-  "pagines": 71,
-  "ocr": 0,
-  "pendents": 60
+  "pagines": 156,
+  "ocr": 1,
+  "pendents": 50
  },
- "pendents": 60,
+ "pendents": 50,
  "documents": [
   {
    "id": "CVL-2026-968e66",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-7fa567",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-33bc1a",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-9dd4a4",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-2267c9",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-88c587",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-98de7a",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-6c7040",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-ec7473",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-f8cc03",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-e373bd",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Salt per al desenvolupament del Projecte singular Tast d'Oficis, per als cursos del 2024-2025 al 2026-2027.",
+   "data": "2024-09-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1148/2024_5_1148_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1148/2024_5_1148_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "10a18445ad40f09d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-7d84dd",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament de Territori, l'Ajuntament de Salt, l'Ajuntament de Vilablareix i l'Ajuntament de Girona en relació amb  l'execució de les obres de modificació del nus de l'Eix de la C-65, la reposició a l'Ajuntament de Girona dels accessos afectats per les mateixes, i el canvi de titularitat a favor de l'Administració de la Generalitat del tram de l'Eix de la C-65 comprès entre l'enllaç amb l'AP-7 i l'antiga carretera N-II.",
+   "data": "2024-05-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1106/2024_5_1106_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1106/2024_5_1106_0.pdf",
+   "fitxer": "documents/CVL-2024-7d84dd.md",
+   "pagines": 12,
+   "paraules": 6917,
+   "sha256": "7a93e5a80053849b",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "12 de 12 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-e5d729",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Salt, en relació amb els ajuts destinats a les actuacions d'urbanització, reurbanització o millora de l'entorn físic complementàries al desenvolupament de les actuacions de millora de l'eficiència energètica en els edificis residencials i al funcionament de l'oficina de rehabilitació de l'entorn residencial de rehabilitació programada (ERRP), en el marc del programa d'actuacions de rehabilitació a nivell de barri del pla de recuperació, transformació i resiliència.",
+   "data": "2024-04-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0326/2024_5_0326_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0326/2024_5_0326_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "d99635233702f478",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-36b92e",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Salt i el Consorci del Transport Públic de l'Àrea de Girona, Autoritat Territorial de Mobilitat (ATMG) per a la venda, recàrrega i bonificació de títols de transport integrats.",
+   "data": "2024-03-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1027/2024_5_1027_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1027/2024_5_1027_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 1021,
+   "sha256": "dacb89c3d6e306fa",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-18e293",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Salt relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0531/2024_5_0531_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0531/2024_5_0531_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "7181c854c693f2d6",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-d227ba",
+   "titol": "Conveni de col·laboració i d'encàrrec de gestió entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Salt relatiu a l'Oficina local d'habitatge situada en aquest/a municipi/comarca, per als anys 2024-2027.",
+   "data": "2024-02-20",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0081/2024_5_0081_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0081/2024_5_0081_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "561ad6883bbf597b",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-7aef27",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Salt, relatiu al finançament del Projecte pel seguiment d'habitatge social adjudicat i prevenció de conflictes amb la comunitat i entitats administradores 2023.",
+   "data": "2024-01-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0366/2024_5_0366_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0366/2024_5_0366_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "ce0a5a902c0089b4",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-835912",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Salt, la Gestora Urbanística NouSalt SLU i el Consorci de Benestar Social Gironès-Salt per a la cessió d'ús d'habitatges pel reallotjament temporal de famílies vulnerables. Exercicis 2024-2025",
+   "data": "2023-12-19",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3428/2023_11_3428_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3428/2023_11_3428_0.pdf",
+   "fitxer": "documents/CVL-2023-835912.md",
+   "pagines": 3,
+   "paraules": 596,
+   "sha256": "39105a8a93cd16ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-3ea17f",
+   "titol": "Conveni de Col·laboració de l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i Ajuntament de Salt per a la realització de programes de formació i inserció organitzats en la modalitat Pla de transició al treball (PTT), per a joves que han finalitzat l'ensenyament obligatori sense obtenir el títol de graduat/da en Educació Secundària Obligatòria.",
+   "data": "2023-12-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1291/2023_5_1291_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1291/2023_5_1291_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "0cf22739f460bc60",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-72674d",
+   "titol": "Modificació del Conveni interadministratiu de col·laboració entre la Generalitat de Catalunya, mitjançant el Departament d'Igualtat i Feminismes (IFE) i l'Ajuntament de Salt per a l'impuls de les polítiques de promoció de la igualtat i els feminismes pel període 2022-2025.",
+   "data": "2023-11-25",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1409/2023_5_1409_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1409/2023_5_1409_1.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "58b85b5601351caa",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
