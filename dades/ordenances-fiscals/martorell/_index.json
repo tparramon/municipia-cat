@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 112,
-  "publicacions": 17,
-  "publicacions_text": 15,
-  "amb_text": 15
+  "pagines": 117,
+  "publicacions": 18,
+  "publicacions_text": 16,
+  "amb_text": 16
  },
  "exercicis": [
   2025,
@@ -57,6 +57,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -134,6 +135,7 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -211,6 +213,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -252,6 +255,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -292,6 +296,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18288258",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IVTM"
@@ -330,6 +335,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20482483",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -407,6 +413,7 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20482483",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -484,6 +491,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22367264",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -523,6 +531,72 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2c3dfe",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 3 sobre taxes (BOPB 0)",
+   "data": "2026-12-24",
+   "url": "http://bop.diba.cat/anunci/4032084",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032084",
+   "fitxer": "documents/OF-2026-2c3dfe.md",
+   "pagines": 5,
+   "paraules": 1886,
+   "sha256": "ba07c92be5c551a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22367264",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "4 ordenances fiscals sobre impostos i 3 sobre taxes",
     "butlleti": {
