@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/santamargaridademontbui/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 24,
+  "pagines": 58,
   "ocr": 0,
-  "pendents": 136
+  "pendents": 208
  },
- "pendents": 136,
+ "pendents": 208,
  "documents": [
   {
    "id": "OR-2026-ec5023",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/155479"
+   "fitxa": "https://cido.diba.cat/normativa_local/155479",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-109f01",
@@ -64,7 +65,8 @@
    "finestra": "1, 4–6, 12–13, 31–35",
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/155479"
+   "fitxa": "https://cido.diba.cat/normativa_local/155479",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-c24d9d",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/155479"
+   "fitxa": "https://cido.diba.cat/normativa_local/155479",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-73fad5",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/155479"
+   "fitxa": "https://cido.diba.cat/normativa_local/155479",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-5077cf",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20763587"
+   "fitxa": "https://cido.diba.cat/normativa_local/20763587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-807875",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20763587"
+   "fitxa": "https://cido.diba.cat/normativa_local/20763587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f90ef2",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20763587"
+   "fitxa": "https://cido.diba.cat/normativa_local/20763587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f6c02a",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20763587"
+   "fitxa": "https://cido.diba.cat/normativa_local/20763587",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-16b5b6",
@@ -197,7 +205,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21115976"
+   "fitxa": "https://cido.diba.cat/normativa_local/21115976",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-9339a4",
+   "titol": "Reglament de pressupostos participatius",
+   "data": "2026-02-10",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1036280&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1036280&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2026-9339a4.md",
+   "pagines": 1,
+   "paraules": 133,
+   "sha256": "acfd6ecf945e8a8c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20763115",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-e9e73e",
@@ -216,7 +245,188 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20763587"
+   "fitxa": "https://cido.diba.cat/normativa_local/20763587",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-d0135e",
+   "titol": "Reglament de pressupostos participatius — Aprovació definitiva (BOPB 0)",
+   "data": "2026-02-03",
+   "url": "http://bop.diba.cat/anunci/3891164",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3891164",
+   "fitxer": "documents/OR-2026-d0135e.md",
+   "pagines": 13,
+   "paraules": 6305,
+   "sha256": "13fc901fb9673b9c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20763115",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-c01cfb",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació definitiva — Serveis del centre cultural Mont-Àgora i servei del gimnàs Montaqua (BOPB 0)",
+   "data": "2026-02-03",
+   "url": "http://bop.diba.cat/anunci/3891162",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3891162",
+   "fitxer": "documents/OR-2026-c01cfb.md",
+   "pagines": 8,
+   "paraules": 3366,
+   "sha256": "0da83ddc7247be31",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20763587",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-e6e3f8",
+   "titol": "Plànol de delimitació de mesures de prevenció dels incendis forestals en les urbanitzacions, els nuclis de població, les edificacions i les instal·lacions situats en terrenys forestals",
+   "data": "2026-01-16",
+   "url": "http://bop.diba.cat/anunci/3885341",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3885341",
+   "fitxer": "documents/OR-2026-e6e3f8.md",
+   "pagines": 1,
+   "paraules": 175,
+   "sha256": "41b9e9c52cd73843",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20377339",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-24eb45",
+   "titol": "Planejament urbanístic — Aprovació inicial — Pla d'ordenació urbanística municipal (BOPB 0)",
+   "data": "2025-12-12",
+   "url": "http://bop.diba.cat/anunci/3871193",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3871193",
+   "fitxer": "documents/OR-2025-24eb45.md",
+   "pagines": 2,
+   "paraules": 713,
+   "sha256": "1e5c778e0e75148a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6970707",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-3ec66d",
+   "titol": "Planejament urbanístic",
+   "data": "2025-12-12",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031829&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031829&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-3ec66d.md",
+   "pagines": 2,
+   "paraules": 758,
+   "sha256": "265e9df140b9a400",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6970707",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-21e35f",
+   "titol": "Reglament de pressupostos participatius — Aprovació inicial (DOGC 9561)",
+   "data": "2025-12-11",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031622&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031622&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-21e35f.md",
+   "pagines": 2,
+   "paraules": 479,
+   "sha256": "18dae03758c141f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20763115",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-79137e",
+   "titol": "Reglament de pressupostos participatius — Aprovació inicial (BOPB 0)",
+   "data": "2025-12-11",
+   "url": "http://bop.diba.cat/anunci/3869819",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3869819",
+   "fitxer": "documents/OR-2025-79137e.md",
+   "pagines": 1,
+   "paraules": 422,
+   "sha256": "7efd53c889b14cad",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20763115",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-9e87b3",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació inicial — Serveis del centre cultural Mont-Àgora i servei de gimnàs Montaqua (DOGC 9561)",
+   "data": "2025-12-11",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031666&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1031666&type=01&language=ca_ES",
+   "fitxer": "documents/OR-2025-9e87b3.md",
+   "pagines": 2,
+   "paraules": 515,
+   "sha256": "e5635b429fb4dab2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20763587",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2025-bddcfb",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació inicial — Serveis del centre cultural Mont-Àgora i servei de gimnàs Montaqua (BOPB 0)",
+   "data": "2025-12-11",
+   "url": "http://bop.diba.cat/anunci/3869837",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3869837",
+   "fitxer": "documents/OR-2025-bddcfb.md",
+   "pagines": 2,
+   "paraules": 483,
+   "sha256": "eafde25041b02468",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20763587",
+   "revisat_obsolet": null
   }
  ]
 }

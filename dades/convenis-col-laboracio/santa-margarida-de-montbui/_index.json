@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santamargaridademontbui/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 6,
+  "total": 20,
+  "amb_text": 16,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 86,
+  "pagines": 136,
   "ocr": 0,
-  "pendents": 190
+  "pendents": 180
  },
- "pendents": 190,
+ "pendents": 180,
  "documents": [
   {
    "id": "CVL-2026-6958d6",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-2a0219",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-fde36b",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-d4a32e",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-7eb150",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-a3b77e",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-9867c7",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-4c27ae",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2022-b6ffb5",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2021-6cf029",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-8889e9",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i l'entitat TEA Anoia,  associació de familiars de persones amb trastorn de l'espectre autista, per a l'atorgament d'una subvenció per a l'activitat tallers  pel desenvolupament emocional i social dels infants i adults amb TEA de l'exercici 2021  així com l'atorgament de l'ús privatiu d'un  local de titularitat municipal.",
+   "data": "2021-07-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4079/2021_11_4079_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4079/2021_11_4079_0.pdf",
+   "fitxer": "documents/CVL-2021-8889e9.md",
+   "pagines": 5,
+   "paraules": 2241,
+   "sha256": "1224fee62b235896",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-bbf200",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i el Club Esportiu les Moreres de Santa Margarida de Montbui per a l'atorgament d'una subvenció nominativa directa per a l'organització de diverses activitats esportives durant l'any 2021.",
+   "data": "2021-07-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4072/2021_11_4072_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4072/2021_11_4072_0.pdf",
+   "fitxer": "documents/CVL-2021-bbf200.md",
+   "pagines": 5,
+   "paraules": 2156,
+   "sha256": "b5716d0e744f8c45",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-4670ae",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i el Club Petanca Montbui de Santa Margarida de Montbui, per a l'atorgament d'una subvenció directa per a la realització d'activitats esportives d'interès per al municipi durant l'exercici 2021.",
+   "data": "2021-07-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4073/2021_11_4073_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4073/2021_11_4073_0.pdf",
+   "fitxer": "documents/CVL-2021-4670ae.md",
+   "pagines": 5,
+   "paraules": 1946,
+   "sha256": "602f25adc0f9b3a4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-29b04c",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i l'entitat Mongats Montbui, per a l'atorgament d'una subvenció directa a l'activitat de control i la vigilància dels gats i campanyes de sensibilització de l'animal felí durant l'exercici 2021.",
+   "data": "2021-06-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4077/2021_11_4077_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4077/2021_11_4077_0.pdf",
+   "fitxer": "documents/CVL-2021-29b04c.md",
+   "pagines": 5,
+   "paraules": 2027,
+   "sha256": "5918bc050a49d721",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-c29998",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i l'entitat Gats Montbui, per a l'atorgament d'una subvenció directa  per a l'activitat de control i la vigilància dels gats i campanyes de sensibilització promoció de l'animal felí durant l'exercici 2021.",
+   "data": "2021-06-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4078/2021_11_4078_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4078/2021_11_4078_0.pdf",
+   "fitxer": "documents/CVL-2021-c29998.md",
+   "pagines": 5,
+   "paraules": 2025,
+   "sha256": "bdd2dff7d70c8639",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-c4f0e9",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i Artesanas del Corazón 2015 per a l'atorgament d'una subvenció nominativa i directa per al manteniment del Magatzem regulador del repartiment d'aliments de l'Anoia  sota al seu càrrec durant l'exercici 2021.",
+   "data": "2021-06-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4080/2021_11_4080_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4080/2021_11_4080_1.pdf",
+   "fitxer": "documents/CVL-2021-c4f0e9.md",
+   "pagines": 5,
+   "paraules": 1822,
+   "sha256": "79f20e6552b3d1e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-eb9c53",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i l'associació Ateneu Cultural i Recreatiu de Santa Margarida de Montbui, Secció C. Escacs per al foment de la pràctica esportiva.",
+   "data": "2021-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4019/2021_11_4019_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4019/2021_11_4019_0.pdf",
+   "fitxer": "documents/CVL-2021-eb9c53.md",
+   "pagines": 5,
+   "paraules": 1988,
+   "sha256": "3d796808e1860269",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-e7a3fc",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i el Moto Club Montbui, de Santa Margarida de Montbui, per a l'atorgament d'una subvenció directa per a la realització d'activitats esportives d'interès per al municipi durant l'exercici de 2021.",
+   "data": "2021-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4022/2021_11_4022_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4022/2021_11_4022_0.pdf",
+   "fitxer": "documents/CVL-2021-e7a3fc.md",
+   "pagines": 5,
+   "paraules": 1882,
+   "sha256": "cf58701639bb5bea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-75bba8",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i el Club Tennis Montbui de Santa Margarida de Montbui, per a l'atorgament d'una subvenció directa per a la realització d'activitats de l'escola esportiva municipal de tennis durant l'exercici de 2021.",
+   "data": "2021-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4021/2021_11_4021_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4021/2021_11_4021_0.pdf",
+   "fitxer": "documents/CVL-2021-75bba8.md",
+   "pagines": 5,
+   "paraules": 1957,
+   "sha256": "61bd5b03c87636dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2021-1dc293",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Santa Margarida de Montbui i el Club Esportiu Montbui, de Santa Margarida de Montbui, per a l'atorgament d'una subvenció directa per a la realització d'activitats esportives d'interès per al municipi durant l'exercici del 2021.",
+   "data": "2021-06-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4020/2021_11_4020_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_4020/2021_11_4020_0.pdf",
+   "fitxer": "documents/CVL-2021-1dc293.md",
+   "pagines": 5,
+   "paraules": 1880,
+   "sha256": "492c18a976bd4d3b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
