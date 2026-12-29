@@ -1,0 +1,154 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fea393"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08259"
+titol: "Pressupost i plantilla per a l'any 2018 — Aprovació definitiva de modificació pressupostària — 10/18 (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018025737.pdf&1"
+data: "2018-12-31"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018025737.pdf&1"
+fitxa: "https://cido.diba.cat/normativa_local/7650970"
+pagines: 4
+paraules: 753
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **EDICTE** 
+
+En compliment de l'article 169.1, per remissió del 177.2, del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat pel Reial decret Legislatiu 2/2004, de 5 de març, en no haver-se presentat al·legacions durant el termini d'exposició al públic, ha quedat automàticament elevat a definitiu l'Acord plenari de 25 d’octubre d'aprovació inicial de la modificació de crèdits 10/2018, com segueix a continuació: 
+
+## **<u>SUPLEMENT DE CRÈDIT</u>** 
+
+## **<u>APLICACIONS INCREMENTADES</u>** 
+
+|**Org. **|**Progr.**|**Eco**|**Descripció**|**Import**|
+|---|---|---|---|---|
+|1|151|62700|POLÍTIQUESD'HABITATGE - PLA LOCAL D'HABITATGE|950.000,00 €|
+|1|130|62399|MAQUINÀRIA,INSTAL·LACIONSIUTILLATGE|15.000,00 €|
+|1|3261|22707|TREBALLS REALITZATS PER ALTRES EMPRESES|5.000,00 €|
+|1|9200|62399|MAQUINÀRIA,INSTAL·LACIONSIUTILLATGE|5.000,00 €|
+|1|151|22706|ESTUDISI TREBALLSTÈCNICS|3.400,00 €|
+|1|130|22200|SERVEI DE TELECOMUNICACIONS|3.500,00 €|
+|1|161|22200|SERVEI DE TELECOMUNICACIONS|1.500,00 €|
+|1|3373|22200|SERVEI DE TELECOMUNICACIONS|600,00 €|
+|1|4312|22100|ENERGIA ELÈCTRICA|500,00 €|
+|1|330|22102|GAS|2.000,00 €|
+|1|2311|22102|GAS|300,00 €|
+|1|3232|22102|GAS|4.000,00 €|
+|1|3233|22102|GAS|3.000,00 €|
+|1|3234|22102|GAS|3.000,00 €|
+|1|3372|22102|GAS|2.000,00 €|
+|||**TOTAL**||**998.800,00 €**|
+
+
+## **<u>FINANÇAMENT</u>** 
+
+|**Subconcepte **|**Descripció**|**Import**|
+|---|---|---|
+|1.87000|ROMANENT DE TRESORERIA PER A DESPESES GENERALS|998.800,00 €|
+|**TOTAL**||**998.800,00 €**|
+
+<!-- pàgina 2 -->
+
+## **<u>CRÈDIT EXTRAORDINARI</u>** 
+
+## **<u>APLICACIONS INCREMENTADES</u>** 
+
+|**Org. **|**Progr.**|<sup>**Eco**</sup>|**Descripció**|**Import**|
+|---|---|---|---|---|
+|1|130|62500|MOBILIARI POLICIA LOCAL|2.000,00 €|
+|1|341|48951|SUBVENCIÓ GERMANS CAMACHO (KARATE)|1.000,00 €|
+|1|3372|62501|MOBILIARI|8.000,00 €|
+|1|2311|48911|SUBVENCIÓEXTRAORDINÀRIA AFADIS|9.600,00 €|
+|||**TOTAL**||**20.600,00 €**|
+
+
+## **<u>FINANÇAMENT</u>** 
+
+|**Subconcepte **|**Descripció**|**Import**|
+|---|---|---|
+|1.87000|ROMANENT DE TRESORERIA PER A DESPESES GENERALS|20.600,00 €|
+|**TOTAL**||**20.600,00 €**|
+
+
+## **<u>TRANSFERÈNCIA DE CRÈDIT</u>** 
+
+## **<u>APLICACIONS INCREMENTADES</u>** 
+
+|**Org. **|**Progr.**|<sup>**Eco**</sup>|**Descripció**|**Import**|
+|---|---|---|---|---|
+|1|163|62399|MAQUINÀRIA,INSTAL·LACIONSIUTILLATGE|4.200,00 €|
+|1|3321|62501|MOBILIARI BIBLIOTECA|6.000,00 €|
+|1|3321|63200|MILLORESEDIFICI BIBLIOTECA|17.400,00 €|
+|1|2311|22200|SERVEI DE TELECOMUNICACIONS|2.160,00 €|
+|1|130|15000|PRODUCTIVITAT|15.200,00 €|
+|1|150|15000|PRODUCTIVITAT|5.600,00 €|
+|1|1531|15000|PRODUCTIVITAT|5.600,00 €|
+|1|1611|15000|PRODUCTIVITAT|3.200,00 €|
+|1|163|15000|PRODUCTIVITAT|3.200,00 €|
+|1|165|15000|PRODUCTIVITAT|2.400,00 €|
+|1|170|15000|PRODUCTIVITAT|800,00 €|
+|1|171|15000|PRODUCTIVITAT|1.600,00 €|
+|1|2310|15000|PRODUCTIVITAT|4.000,00 €|
+|1|241|15000|PRODUCTIVITAT|800,00 €|
+|1|320|15000|PRODUCTIVITAT|800,00 €|
+
+<!-- pàgina 3 -->
+
+|1|3231|15000|PRODUCTIVITAT|800,00 €|
+|---|---|---|---|---|
+|1|3232|15000|PRODUCTIVITAT|800,00 €|
+|1|3260|15000|PRODUCTIVITAT|4.000,00 €|
+|1|330|15000|PRODUCTIVITAT|2.400,00 €|
+|1|3321|15000|PRODUCTIVITAT|1.600,00 €|
+|1|342|15000|PRODUCTIVITAT|3.200,00 €|
+|1|432|15000|PRODUCTIVITAT|800,00 €|
+|1|491|15000|PRODUCTIVITAT|800,00 €|
+|1|9200|15000|PRODUCTIVITAT|6.400,00 €|
+|1|9202|15000|PRODUCTIVITAT|800,00 €|
+|1|9203|15000|PRODUCTIVITAT|800,00 €|
+|1|9204|15000|PRODUCTIVITAT|3.200,00 €|
+|1|130|16000|SEGURETATSOCIAL|7.124,00 €|
+|1|150|16000|SEGURETATSOCIAL|1.848,00 €|
+|1|1531|16000|SEGURETATSOCIAL|1.848,00 €|
+|1|1611|16000|SEGURETATSOCIAL|1.056,00 €|
+|1|163|16000|SEGURETAT SOCIAL|1.056,00 €|
+|1|165|16000|SEGURETATSOCIAL|792,00 €|
+|1|170|16000|SEGURETATSOCIAL|264,00 €|
+|1|171|16000|SEGURETATSOCIAL|528,00 €|
+|1|2310|16000|SEGURETATSOCIAL|1.320,00 €|
+|1|241|16000|SEGURETATSOCIAL|264,00 €|
+|1|320|16000|SEGURETAT SOCIAL|264,00 €|
+|1|3231|16000|SEGURETATSOCIAL|264,00 €|
+|1|3232|16000|SEGURETATSOCIAL|264,00 €|
+|1|3260|16000|SEGURETATSOCIAL|1.320,00 €|
+|1|330|16000|SEGURETATSOCIAL|792,00 €|
+|1|3321|16000|SEGURETATSOCIAL|528,00 €|
+|1|342|16000|SEGURETAT SOCIAL|1.056,00 €|
+|1|432|16000|SEGURETATSOCIAL|264,00 €|
+|1|491|16000|SEGURETATSOCIAL|264,00 €|
+|1|9200|16000|SEGURETATSOCIAL|2.112,00 €|
+|1|9202|16000|SEGURETATSOCIAL|264,00 €|
+|1|9203|16000|SEGURETATSOCIAL|264,00 €|
+|1|9204|16000|SEGURETAT SOCIAL|1.056,00 €|
+|1|130|12101|COMPLEMENT ESPECÍFIC|6.388,00 €|
+|**TOT**|**AL**|||**129.760,00 €**|
+
+<!-- pàgina 4 -->
+
+## **<u>APLICACIONS DECREMENTADES</u>** 
+
+|**Org. **|**Progr.**|<sup>**Eco**</sup>|**Descripció**|**Import**|
+|---|---|---|---|---|
+|1|163|62400|ELEMENTSDE TRANSPORT|4.200,00 €|
+|1|929|50000|FONSDECONTINGÈNCIA|100.000,00 €|
+|1|2310|22200|SERVEI DE TELECOMUNICACIONS|2.160,00 €|
+|1|3321|62600|ADQUISICIO SISTEMA RFID|23.400,00 €|
+|**TOT**|**AL**|||**129.760,00 €**|
+
+
+Santa Maria de Palautordera, 28 de desembre de 2018 L’Alcalde, Jordi Xena i Ibáñez
+

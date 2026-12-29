@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 20,
+  "total": 21,
   "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 1050,
+  "pagines": 1111,
   "ocr": 0,
-  "pendents": 244
+  "pendents": 243
  },
- "pendents": 244,
+ "pendents": 243,
  "documents": [
   {
    "id": "AP-2026-b66884",
@@ -424,6 +424,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 106,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-611662",
+   "titol": "Acta del Ple ordinària del 19 de juny de 2025",
+   "data": "2025-06-19",
+   "url": "https://media.seu-e.cat/acteca/811920002/2025/4313bb42-c6b3-4b98-b73a-69a1ee18b279/PO250619.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/811920002/2025/4313bb42-c6b3-4b98-b73a-69a1ee18b279/PO250619.pdf",
+   "fitxer": null,
+   "pagines": 63,
+   "paraules": 31743,
+   "sha256": "6eaf8f584f89666f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 61,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

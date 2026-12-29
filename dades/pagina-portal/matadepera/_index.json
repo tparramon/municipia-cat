@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 660,
+  "total": 719,
   "pagines": 135,
   "pagines_text": 81,
-  "documents": 525,
-  "documents_text": 403,
+  "documents": 584,
+  "documents_text": 459,
   "sense_text": 57,
   "errors": 86,
-  "paraules": 7502924,
+  "paraules": 7934604,
   "actualitzat": "2026-12-29",
   "seccions_amb_data": 77,
   "seccions_antigues": 5,
   "actualitzat_propi": "2026-11-30",
   "seccions_propies_amb_data": 46,
   "actualitzat_extern": "2026-12-29",
-  "pagines_pdf": 12062
+  "pagines_pdf": 13586
  },
  "documents": [
   {
@@ -11639,8 +11639,1599 @@
     },
     "detall": "- Memòria Alcaldia"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0d295",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "- Informe Secretaria",
+   "url": "https://seu-e.cat/documents/1686281/21908230/07_Informe_Secretaria.pdf/0306b7a1-2373-4a1e-9db3-391903c2d901",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21908230/07_Informe_Secretaria.pdf/0306b7a1-2373-4a1e-9db3-391903c2d901",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 7189,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "e8ff0b226b0b88d5b8d9d797ceeadd826b46cb7e7c66dc44e50f2f9bd977d54a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0d295.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-PARADES",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "2.5"
+     ],
+     "IIVTNU": [
+      "2.4"
+     ],
+     "TX-RESIDUS": [
+      "3.5"
+     ],
+     "TX-URBANISME": [
+      "3.2"
+     ],
+     "TX-TAULES": [
+      "3.11"
+     ],
+     "TX-PARADES": [
+      "3.11"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "4.4"
+     ]
+    },
+    "detall": "- Informe Secretaria"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--5a3d14",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "08120",
+   "titol": "02_Proposta de tarifes de servei",
+   "url": "https://seu-e.cat/documents/1686281/10319483/Proposta+de+tarifes+de+servei/c6c8f78e-6600-4221-b9d1-e0404291e478",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/10319483/Proposta+de+tarifes+de+servei/c6c8f78e-6600-4221-b9d1-e0404291e478",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 12598,
+   "pagines": 45,
+   "extraccio": "mixt",
+   "sha256": "ccd552ad08a2a85bdd2f445ea1c8f40e18cbef3897467fafdbc5684d9f14e895",
+   "format": "pdf",
+   "avisos": "22 de 45 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--5a3d14.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd2f28",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "- Proposta de dictamen",
+   "url": "https://seu-e.cat/documents/1686281/21908230/08_Proposta_dictamen/fe85fa3f-98ee-41c0-b911-47959286a8b3",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21908230/08_Proposta_dictamen/fe85fa3f-98ee-41c0-b911-47959286a8b3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 62697,
+   "pagines": 133,
+   "extraccio": "mixt",
+   "sha256": "cf8926835046d014aa4b2cecd3b084fa5e805f774b1a77cf3f2eae6ab01bdef4",
+   "format": "pdf",
+   "avisos": "1 de 133 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd2f28.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "2.5"
+     ],
+     "IIVTNU": [
+      "2.4"
+     ],
+     "OGGIR": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "3.5"
+     ],
+     "TX-URBANISME": [
+      "3.2"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "4.4"
+     ]
+    },
+    "detall": "- Proposta de dictamen"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8d2c3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "- Dictamen",
+   "url": "https://seu-e.cat/documents/1686281/21908230/09_Dictamen/62d6cb0a-3d8f-41da-8b4e-247f0c6eda89",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21908230/09_Dictamen/62d6cb0a-3d8f-41da-8b4e-247f0c6eda89",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 62782,
+   "pagines": 147,
+   "extraccio": "mixt",
+   "sha256": "2240aafef7a10f00e408ddb6fae0e2bb62210b960df462dd6c9a26c6134294c1",
+   "format": "pdf",
+   "avisos": "2 de 147 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8d2c3.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "2.5"
+     ],
+     "IIVTNU": [
+      "2.4"
+     ],
+     "OGGIR": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "3.5"
+     ],
+     "TX-URBANISME": [
+      "3.2"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "4.4"
+     ]
+    },
+    "detall": "- Dictamen"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e7c25",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "- Edicte",
+   "url": "https://seu-e.cat/documents/1686281/21908230/11_Edicte/bf790c47-45e8-4e29-9b6c-c1cddbffcfce",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21908230/11_Edicte/bf790c47-45e8-4e29-9b6c-c1cddbffcfce",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 280,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "03351827b220fa3408b91c3bb1d469c394192032cf99b9235524f99d3094ba8b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e7c25.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "- Edicte"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd2e10",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "- Anunci BOPB",
+   "url": "https://seu-e.cat/documents/1686281/21908230/12_Publicaci%C3%B3_BOPB/93b91a72-3931-4e9e-ba33-60c1af758949",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21908230/12_Publicaci%C3%B3_BOPB/93b91a72-3931-4e9e-ba33-60c1af758949",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 280,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "81645a6a020c06ed61f0e1bb0fea6324c8f22f423aadbc02b84126d8b976993b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bd2e10.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "- Anunci BOPB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ad3b8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "- Certificat Secretaria no al·legacions",
+   "url": "https://seu-e.cat/documents/1686281/21908230/13_Certificat_Secretaria_No_al%C2%B7legacions/e62cb44c-9d9e-4415-b74d-87e19d2e116d",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21908230/13_Certificat_Secretaria_No_al%C2%B7legacions/e62cb44c-9d9e-4415-b74d-87e19d2e116d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 226,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1d1a8dff51dc6adf38b8a76a6cd3ac9fefa48670123dd9946e7d0389299c807a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ad3b8.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "- Certificat Secretaria no al·legacions"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ea802",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "- Anunci BOPB Aprovació definitiva",
+   "url": "https://seu-e.cat/documents/1686281/21908230/14_Publicaci%C3%B3_BOPB_Aprovaci%C3%B3+definitiva/2eed91b4-3505-4a56-80f6-d210f134c800",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21908230/14_Publicaci%C3%B3_BOPB_Aprovaci%C3%B3+definitiva/2eed91b4-3505-4a56-80f6-d210f134c800",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 31029,
+   "pagines": 114,
+   "extraccio": "text-natiu",
+   "sha256": "3a1f812b365b3ade4b87604c0e3e2aafec5d058587804d226d3fc4c051c340b8",
+   "format": "pdf",
+   "avisos": "Document gran (114 pàgines, plànols o imatges): 2 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ea802.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "2.5"
+     ],
+     "IIVTNU": [
+      "2.4"
+     ],
+     "TX-RESIDUS": [
+      "3.5"
+     ]
+    },
+    "fase": "definitiva",
+    "detall": "- Anunci BOPB Aprovació definitiva"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf24d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4009766",
+   "data": "2026-11-03",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4009766",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428669",
+   "paraules": 280,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d3dcfd2a9e414d7d14615f43815e66f7c820140e22ff01125872c849a2e6bfa7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf24d0.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--644a4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 2 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4030787",
+   "data": "2026-12-22",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030787",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428669",
+   "paraules": 31029,
+   "pagines": 114,
+   "extraccio": "text-natiu",
+   "sha256": "41a812e96588f0a39816ad16e3cc8db4b99f752372f3b1af277f942907d59cda",
+   "format": "pdf",
+   "avisos": "Document gran (114 pàgines, plànols o imatges): 2 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--644a4c.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "2.5"
+     ],
+     "IIVTNU": [
+      "2.4"
+     ],
+     "TX-RESIDUS": [
+      "3.5"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 2 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7d48c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3842118",
+   "data": "2025-10-29",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3842118",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515611",
+   "paraules": 280,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "40e764b39e1ff839456a579f997dd616fd5eb8edd0fa0c854d5687f27199230f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b7d48c.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--49750a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3874196",
+   "data": "2025-12-23",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3874196",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515611",
+   "paraules": 7746,
+   "pagines": 87,
+   "extraccio": "text-natiu",
+   "sha256": "cb12cfd7e9d95cfe75fa1f45099c5e48d654e17aba15b0ebe5b06c81825ff253",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (87 pàgines). S'ha transcrit el que fa referència a Matadepera (pàg. 1, 12–13, 40–41, 48–49, 51–52, 58–59, 67–68, 70–71, 84–87); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--49750a.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "OGGIR",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "2.5"
+     ],
+     "TX-EQUIPAMENTS": [
+      "3.13"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 4 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce6198",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 4.9, preu públic, venda d'entrades pels espectacles organitzats a les instal·lacions culturals municipals / Inclou derogació parcial de l'OF núm. 4.1 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3890425",
+   "data": "2026-01-28",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3890425",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515611",
+   "paraules": 728,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "da45f8398ca1b7758b0b3e634e49105fa936cf6dc8117d2b3c5c41cf09cd9309",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce6198.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "4.9"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 4.9, preu públic, venda d'entrades pels espectacles organitzats a les instal·lacions culturals municipals / Inclou derogació parcial de l'OF núm. 4.1",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd466e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de derogació — OF núm. 3.16, taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3954662",
+   "data": "2026-06-15",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3954662",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515611",
+   "paraules": 533,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f64c8dbbeb7e32b644ce0454e90fba19f58f83dff26d01e1b1d866436b4e03e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd466e.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "3.16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 3.16, taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca3981",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 4.8, preu públic, prestació de serveis a les instal·lacions esportives municipals / Inclou derogació parcial de l'OF núm. 4.1 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3970695",
+   "data": "2026-07-16",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3970695",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515611",
+   "paraules": 6098,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "c8cabdc6ea71064cebd5a31c26c5e57da0c07209e35006fc8a06476d514c0815",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ca3981.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "PP-ESPORTS": [
+      "4.8"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 4.8, preu públic, prestació de serveis a les instal·lacions esportives municipals / Inclou derogació parcial de l'OF núm. 4.1",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c3816",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de derogació — OF núm. 3.16, taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3977663",
+   "data": "2026-08-05",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3977663",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/20515611",
+   "paraules": 307,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6a760b28629dd569dc87c9c4b3c636c57fddb853943fd86c98845e559ebcbe33",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c3816.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "3.16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 3.16, taxa per la prestació dels serveis d'ensenyaments especials en establiments municipals",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdaf2c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3689694",
+   "data": "2024-10-28",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689694",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306614",
+   "paraules": 280,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1e74f68bd08a50d0d2ecaed7e501671d46e970671c25d75c0b0c8ec7a230f3f9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdaf2c.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "resum",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb5428",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3715097",
+   "data": "2024-12-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715097",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306614",
+   "paraules": 6737,
+   "pagines": 97,
+   "extraccio": "text-natiu",
+   "sha256": "b6e3bbd48339b9643cee05e260525a079a5aed554ecd51c593b80f99e0303e3d",
+   "format": "pdf",
+   "avisos": "El PDF enllaçat és el butlletí sencer del BOP (97 pàgines). S'ha transcrit el que fa referència a Matadepera (pàg. 13–14, 40–41, 49–50, 63–66, 73–74, 84–87, 96–97); la resta del número són altres anuncis.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb5428.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2.2"
+     ],
+     "ICIO": [
+      "2.5"
+     ],
+     "IIVTNU": [
+      "2.4"
+     ],
+     "TX-RESIDUS": [
+      "3.5"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4a30b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 3.20, taxa per la utilització de la deixalleria municipal (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3715098",
+   "data": "2024-12-31",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3715098",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306614",
+   "paraules": 279,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "73e92106bf16de55de568b4d205e6e8aa6be36700a18d54e08b19325c779991b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e4a30b.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3.20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 3.20, taxa per la utilització de la deixalleria municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62d148",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 3.20, taxa per la utilització de la deixalleria municipal (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3739275",
+   "data": "2025-03-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3739275",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18306614",
+   "paraules": 164,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cb58ba5ac7fec4d622e4e73c6b9aa33de72ae6dfa51a1f5c9a9c47ea24ef0a92",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62d148.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "3.20"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 3.20, taxa per la utilització de la deixalleria municipal",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--773d70",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "-Providència d'inici 9-10-2026",
+   "url": "https://seu-e.cat/documents/1686281/21900493/Providencia+d%27inici/bd7a5fbd-1912-4adc-995b-376d2079a982",
+   "data": "2026-10-09",
+   "pdf": "https://seu-e.cat/documents/1686281/21900493/Providencia+d%27inici/bd7a5fbd-1912-4adc-995b-376d2079a982",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 71,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6c42dc0d91be5c0f701b83e3537b58f0e1f8c4268ffac477887bf7df6d16e621",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--773d70.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--66366c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "-Document de consulta pública prèvia 9-10-2026",
+   "url": "https://seu-e.cat/documents/1686281/21900493/Document+de+consulta+p%C3%BAblica+pr%C3%A8via/6b441395-d4ae-4dbe-9ab7-d77d022390e2",
+   "data": "2026-10-09",
+   "pdf": "https://seu-e.cat/documents/1686281/21900493/Document+de+consulta+p%C3%BAblica+pr%C3%A8via/6b441395-d4ae-4dbe-9ab7-d77d022390e2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 727,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e128925442896fc30f866cf3aff9161feaeb0501ad8b56c3a69f9a24e9b91b16",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--66366c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a9098a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "-",
+   "url": "https://seu-e.cat/documents/1686281/15617537/INFORME_TECNIC/4fe55911-f033-48f4-be85-06a15e7ba004",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/INFORME_TECNIC/4fe55911-f033-48f4-be85-06a15e7ba004",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 106,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "71c2d388160e8f4aaf418b5217f624ebfed561a31c47b71d00725d53f212d13e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a9098a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7e7f9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08120",
+   "titol": "- Certificat Secretaria",
+   "url": "https://seu-e.cat/documents/1686281/21908230/10_Certificat+secretaria/ab4fd2de-f634-459c-973e-9c9692250fe0",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21908230/10_Certificat+secretaria/ab4fd2de-f634-459c-973e-9c9692250fe0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 71355,
+   "pagines": 155,
+   "extraccio": "mixt",
+   "sha256": "8c01d09992892aa1826365482a67d1a06a478d5d23c2b0517b542786c70479ff",
+   "format": "pdf",
+   "avisos": "1 de 155 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7e7f9.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2.1"
+     ],
+     "IVTM": [
+      "2.3"
+     ],
+     "ICIO": [
+      "2.5"
+     ],
+     "IIVTNU": [
+      "2.4"
+     ],
+     "OGGIR": [
+      "1.1"
+     ],
+     "TX-RESIDUS": [
+      "3.5"
+     ],
+     "TX-URBANISME": [
+      "3.2"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "4.4"
+     ]
+    },
+    "detall": "- Certificat Secretaria"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--27fb5d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Informe Tècnic",
+   "url": "https://seu-e.cat/documents/1686281/21577660/01_Informe_t%C3%A8cnic/d5a3afac-4a72-4a7e-a53c-6e723a98dfa7",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21577660/01_Informe_t%C3%A8cnic/d5a3afac-4a72-4a7e-a53c-6e723a98dfa7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 13950,
+   "pagines": 39,
+   "extraccio": "text-natiu",
+   "sha256": "f8e1be02dc019021ec23fb3d65f35b41ace68d2dfe788c67eaabf790b9b710d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--27fb5d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--084c5c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Informe de tresoreria",
+   "url": "https://seu-e.cat/documents/1686281/21577660/02_Informe_de_Tresoreria/a7c278c4-a884-467d-b867-4db842664b81",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21577660/02_Informe_de_Tresoreria/a7c278c4-a884-467d-b867-4db842664b81",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 951,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "930aafac16dc74b5d11055b8684dd9e418e8373bf8594ddb6cf9447077f3d02e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--084c5c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cba917",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "-",
+   "url": "https://seu-e.cat/documents/1686281/15617537/DECR396_16032023/235ae156-5bca-439a-9341-3436659f0d79",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/DECR396_16032023/235ae156-5bca-439a-9341-3436659f0d79",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 165,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6b8d1da9cfca5af7d2895bb9b6cbb3cbcc4a617b86a832df3c9c0cd7e3a742c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cba917.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b535f0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "-",
+   "url": "https://seu-e.cat/documents/1686281/15617537/REGLAMENT_US/965c695c-1aa8-44f3-9424-d8ac0f0924b8",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/REGLAMENT_US/965c695c-1aa8-44f3-9424-d8ac0f0924b8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 16919,
+   "pagines": 52,
+   "extraccio": "text-natiu",
+   "sha256": "aa4b909dd3fca3b2908227d2ff7c0e6e1f015865a6501805744baabf382dfdc1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b535f0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edf21a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "-",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Informe+Jur%C3%ADdic+de+Secretaria_73_20.03.2023_Previ+Acta/c98c1e56-fd4d-4cf2-b60f-1d33bcaeb919",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Informe+Jur%C3%ADdic+de+Secretaria_73_20.03.2023_Previ+Acta/c98c1e56-fd4d-4cf2-b60f-1d33bcaeb919",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 150,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "192e3239fb16f7c3c09c235e9af19159482e349627d497446d8c70dd9dae2f12",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edf21a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb8a9c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Proposta d'acord",
+   "url": "https://seu-e.cat/documents/1686281/21577660/03_Proposta_acord/d3529a41-85d8-404b-ba0a-17360e0d69da",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21577660/03_Proposta_acord/d3529a41-85d8-404b-ba0a-17360e0d69da",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 7541,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "7d40da7867f299811e33b9444b039cd961771a7033c536d9af0c7ebb493d63a5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb8a9c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--67cb2c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "-",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Acta+Comissi%C3%B3+d%27Estudi_20.03.2023/8bca6234-c10d-4be6-8fb7-44585eb133b3",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Acta+Comissi%C3%B3+d%27Estudi_20.03.2023/8bca6234-c10d-4be6-8fb7-44585eb133b3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 342,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "415a12c6b2b37ee764be5b2106279ef3971e6d9a27b743024f9ab4f0e7446aa4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--67cb2c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0ba5ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Dictamen de la Comissió informativa",
+   "url": "https://seu-e.cat/documents/1686281/21577660/04_Dictamen/3ae55848-9d36-446b-8c0f-7042219fe79e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21577660/04_Dictamen/3ae55848-9d36-446b-8c0f-7042219fe79e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 8262,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "0f258d736ee156acfdce7606c769f609b4747e541fa8901b758a998773177153",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0ba5ca.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9892f4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Informe Tècnic",
+   "url": "https://seu-e.cat/documents/1686281/21577660/06_Informe_t%C3%A8cnic_2/4c96177c-29f6-47bc-96b8-96c1365e2327",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21577660/06_Informe_t%C3%A8cnic_2/4c96177c-29f6-47bc-96b8-96c1365e2327",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 681,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "08ae72b65fec7d0f596dc67da8545b589824fe462fcf2295ff17baea2f8aa95c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9892f4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6cb010",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Decret",
+   "url": "https://seu-e.cat/documents/1686281/21577660/07_Decret/3a7456fa-43d9-4dc7-8c05-5e05adf44bfb",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21577660/07_Decret/3a7456fa-43d9-4dc7-8c05-5e05adf44bfb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 1127,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "fd4fb3c3ea154ce708f894c28fe618b8f81d95509bae7210c26d5a0aa9368a0e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6cb010.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--17f67e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Certificat de secretaria",
+   "url": "https://seu-e.cat/documents/1686281/21577660/05_Certificat/f407b15e-9da0-48f4-b0cd-63d7a4dad488",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21577660/05_Certificat/f407b15e-9da0-48f4-b0cd-63d7a4dad488",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 8487,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "11d1a3be668fdd43e361d063fc2bd0187dac9e8053c81880e418c8014bf9b90d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--17f67e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e12bf9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Edicte",
+   "url": "https://seu-e.cat/documents/1686281/21577660/08_Edicte/601a60ee-1a05-4e29-929d-1780c7aadcc1",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21577660/08_Edicte/601a60ee-1a05-4e29-929d-1780c7aadcc1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 6969,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "bb1614623afe3a6b55f84f0f0b3b7c7bf2b0d37923561c52135f3cbf5154a2f2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e12bf9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--640d28",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "1.Decret d'incoació",
+   "url": "https://seu-e.cat/documents/1686281/20882271/1.Decret+incoaci%C3%B3.pdf/7cce6859-8715-45a8-ba06-11c75dccd09a",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/20882271/1.Decret+incoaci%C3%B3.pdf/7cce6859-8715-45a8-ba06-11c75dccd09a",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0b0f6",
+   "paraules": 1663,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bd78a363d823a7a4869e2deeddc14bd8e86252c0f1eccb1fa8c0c9fb0b415399",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0b0f6)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--411241",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "2.Informe jurídic",
+   "url": "https://seu-e.cat/documents/1686281/20882271/2.Informe+jur%C3%ADdic.pdf/4c4017c5-18b0-4486-b913-4c15705b3d8f",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/20882271/2.Informe+jur%C3%ADdic.pdf/4c4017c5-18b0-4486-b913-4c15705b3d8f",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53be32",
+   "paraules": 3034,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "d8ed51eab858288f5129c4690b8ec947edd35732ba99233fc8e4a9ff1849d77e",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--53be32)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4834f0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "3.Informe tècnic",
+   "url": "https://seu-e.cat/documents/1686281/20882271/3.Informe+t%C3%A8cnic.pdf/788f2e52-4394-4586-8d71-03dc041448e5",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/20882271/3.Informe+t%C3%A8cnic.pdf/788f2e52-4394-4586-8d71-03dc041448e5",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5f5bcf",
+   "paraules": 1236,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fbeb9254b9ae56f1298265637d2cb8578985be5ec8a137a35b9b6d47cd54226e",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5f5bcf)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--af8d41",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Anunci BOPB",
+   "url": "https://seu-e.cat/documents/1686281/21577660/09_Anunci_BOPB/810fb424-338e-40c2-a688-6f31424813ef",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/21577660/09_Anunci_BOPB/810fb424-338e-40c2-a688-6f31424813ef",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 6098,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "bc949dacb1af67ffe2a5e9d35310ced6cda47f3f63622bca3490d6c86a061ffa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--af8d41.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a2436",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "-Edicte de l'aprovació definitiva de la modificació de l'Ordenança reguladora de la prestació patrimonial de caràcter públic no tributari sobre el servei d'abastament d'aigua.",
+   "url": "https://seu-e.cat/documents/1686281/19237501/Edicte+d%27aprovaci%C3%B3+definitiva+de+la+modificaci%C3%B3+de+l%27Ordenan%C3%A7a+reguladora+de+la+prestaci%C3%B3+patrimonial+de+car%C3%A0cter+p%C3%BAblic+no+tributari+sobre+el+servei+d%27abastament+d%27aigua.r/0c8c4724-a651-426c-be2a-2eaa399f86e8",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/19237501/Edicte+d%27aprovaci%C3%B3+definitiva+de+la+modificaci%C3%B3+de+l%27Ordenan%C3%A7a+reguladora+de+la+prestaci%C3%B3+patrimonial+de+car%C3%A0cter+p%C3%BAblic+no+tributari+sobre+el+servei+d%27abastament+d%27aigua.r/0c8c4724-a651-426c-be2a-2eaa399f86e8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 1193,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c5a566a9270be8827d61beb0238973eb165bc35ec7f1b2626e3432558be3dfc7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a2436.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--326871",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "Certificat de l'acord del Ple d'aprovació inicial",
+   "url": "https://seu-e.cat/documents/1686281/18431811/Certificat+aprovaci%C3%B3+inicial/0d13aaee-8e35-4255-ab83-bf1dc4778ebd",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/18431811/Certificat+aprovaci%C3%B3+inicial/0d13aaee-8e35-4255-ab83-bf1dc4778ebd",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 4629,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "b5719ff5a6434cd357b796958e4b7e777719eceb0778cdb9756cde606114782e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--326871.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bd6be4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "-Anunci modificació ordenança reguladora preus públics d'abstiment d'aigua de Matadepera",
+   "url": "https://seu-e.cat/documents/1686281/1776558/Consulta+p%C3%BAblica+mod+ordenan%C3%A7a+aigua/87b4aa50-d237-47c7-b182-3883a320d9c7",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/1776558/Consulta+p%C3%BAblica+mod+ordenan%C3%A7a+aigua/87b4aa50-d237-47c7-b182-3883a320d9c7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 1867,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a5d2bce6ab96b8e88b24ea055c287639c6f18fba5f8488cf545ecbb72bccb140",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bd6be4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d189e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Informe Jurídic de Secretaria_75_20.03.2023_Previ Comissió Informativa",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Informe+Jur%C3%ADdic+de+Secretaria_75_20.03.2023_Previ+Comissi%C3%B3+Informativa/61f23458-2a60-4172-8504-a5b2ddbff27f",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Informe+Jur%C3%ADdic+de+Secretaria_75_20.03.2023_Previ+Comissi%C3%B3+Informativa/61f23458-2a60-4172-8504-a5b2ddbff27f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 188,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "13e48f417a4defea86dc99f289e0d150ecf02815ba1c9df7362734863671f554",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d189e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--efa1ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Dictamen de la Comissió Informativa General",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Dictament+de+la+Comissi%C3%B3+Informativa+General/808ede02-af59-494f-9b10-82c3ea051ece",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Dictament+de+la+Comissi%C3%B3+Informativa+General/808ede02-af59-494f-9b10-82c3ea051ece",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 1391,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "222b0de5175daf3a7a3284f9cc3083ebf5598896a614b6750ee40660bede9992",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--efa1ec.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a72bc7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Proposta de Dictamen per l'aprovació inicial del Reglament d'ús IEM",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Proposta+Dictamen+aprovaci%C3%B3+inicial+Reglament+d%27%C3%BAs+IEM/33b61ad8-df49-4149-8423-503ba264c407",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Proposta+Dictamen+aprovaci%C3%B3+inicial+Reglament+d%27%C3%BAs+IEM/33b61ad8-df49-4149-8423-503ba264c407",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 2023,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "33b3b4211d3ea1563a109ddcdd0541f0eb742dd2f0ba27e7d04ef07fbb26547f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a72bc7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--99c9af",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Anunci aprovació inicial del Reglament d'ús IEM",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Anunci+aprovaci%C3%B3+inicial+del+Reglament+d%27%C3%BAs+IEM/42ffb404-52b1-42ba-a3d0-b7ad98bbbaee",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Anunci+aprovaci%C3%B3+inicial+del+Reglament+d%27%C3%BAs+IEM/42ffb404-52b1-42ba-a3d0-b7ad98bbbaee",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 51,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c9a371edef111e90dae0e8fecd5841f112d59593605446900ce19df3b4f87128",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--99c9af.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5a3c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- ANUNCI BOPB",
+   "url": "https://seu-e.cat/documents/1686281/15617537/ANUNCI+BOPB/d58825ad-3ae5-41db-ae56-52f1481dfbc6",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/ANUNCI+BOPB/d58825ad-3ae5-41db-ae56-52f1481dfbc6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 249,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f9f6320ab151b20f764ceb06da3f13d333a726feca59c4c5467dd0d7677acc2a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5a3c8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d82456",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- ANUNCI DOGC",
+   "url": "https://seu-e.cat/documents/1686281/15617537/ANUNCI+DOGC/a00f0be4-f511-4cb0-b781-d71ff240bcd6",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/ANUNCI+DOGC/a00f0be4-f511-4cb0-b781-d71ff240bcd6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 301,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c2df98c87b524df42c03e75a4bc83c380c8625a7d60f0a7313de7ab1d5f6b5c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d82456.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e9ca17",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Informe Tècnic del resultat d'al·legacions",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Informe+T%C3%A8cnic+resultat+al%C2%B7legacions/b08826d2-2801-4dc9-aa65-28917a5c5ef6",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Informe+T%C3%A8cnic+resultat+al%C2%B7legacions/b08826d2-2801-4dc9-aa65-28917a5c5ef6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 53,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ef09cbcc76742e58fa2ea11748c9ea0d1c044cd2ba719a25996974b816c3dbe5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e9ca17.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--34516b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Certificat del resultat d'informació pública",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Certificat+de+resultat+d%27informaci%C3%B3+p%C3%BAblica/99743cc9-6b57-4c8f-81eb-5744d5ab20c2",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Certificat+de+resultat+d%27informaci%C3%B3+p%C3%BAblica/99743cc9-6b57-4c8f-81eb-5744d5ab20c2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 50,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9e9b1748358c707baf110b1f04675b5421bd8bd9f76a24b0b36c55dc6791dbc5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--34516b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--934bcd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Certificat aprovació inicial Reglament d'ús IEM pel PLE 27.03.2023",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Certificat+aprovaci%C3%B3+inicial+Reglament+pel+PLE+27.03.2023/ef79b1f3-b78e-4aa9-b002-ea12510f7e76",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Certificat+aprovaci%C3%B3+inicial+Reglament+pel+PLE+27.03.2023/ef79b1f3-b78e-4aa9-b002-ea12510f7e76",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 2580,
+   "pagines": 46,
+   "extraccio": "text-natiu",
+   "sha256": "9453fb92842f0d95558d9cdac3064e6ab5c4a1e90e5df24e40e2a0188f99e97f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--934bcd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e634a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Proposta d'acord aprovació definitiva del Reglament",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Proposta+d%27acord+aprovaci%C3%B3+definitiva_31.07.2023/cd572b35-66e2-4cdb-a851-13f37db58314",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Proposta+d%27acord+aprovaci%C3%B3+definitiva_31.07.2023/cd572b35-66e2-4cdb-a851-13f37db58314",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 1633,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "808de77996199db759233dee0f275fd09fcb5a37522bade44dc2d16be85183a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e634a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--025923",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Certificat aprovació definitiva del Reglament_ 31.07.2023",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Certificat+aprovaci%C3%B3+definitiva+del+Reglament_31.07.2023/e53df158-374f-4573-92ac-83eeb1f89035",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Certificat+aprovaci%C3%B3+definitiva+del+Reglament_31.07.2023/e53df158-374f-4573-92ac-83eeb1f89035",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 2568,
+   "pagines": 47,
+   "extraccio": "text-natiu",
+   "sha256": "fac00a46653fc9510912febd45282a42dd781490894c109e3fef3a64a6406ba7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--025923.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d8c67",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Publicació DOGC 18.10.2023_CVE-DOCG-A-23283047-2023",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Publicaci%C3%B3+DOGC+18.10.2023_CVE_DOGC-A-23283047-2023/43932cfe-e56b-4182-9685-1c6dd8e6855d",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Publicaci%C3%B3+DOGC+18.10.2023_CVE_DOGC-A-23283047-2023/43932cfe-e56b-4182-9685-1c6dd8e6855d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 144,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "39845c7c5596894263b9129f35fda184000432bc7a5f51ec7af93eae8880cb61",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d8c67.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb4704",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Informe Tècnic 16.02.2023 Regidoria d'Esports",
+   "url": "https://seu-e.cat/documents/1686281/15617708/INFORME+T%C3%88CNIC_16022023/e939da3a-6294-4309-8a92-30bc2b5ecd10",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/1686281/15617708/INFORME+T%C3%88CNIC_16022023/e939da3a-6294-4309-8a92-30bc2b5ecd10",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 110,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f8df1118553add915ab154dc89030cd14e90cc6ca0515cb97b11149074d4a8a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fb4704.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03f068",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- Publicació BOPB 05.10.2023_CVE202310133541",
+   "url": "https://seu-e.cat/documents/1686281/15617537/Publicaci%C3%B3+BOPB+05.10.2023_CVE202310133541/bc07e74d-b2cf-4a5c-9312-93af7a853a61",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617537/Publicaci%C3%B3+BOPB+05.10.2023_CVE202310133541/bc07e74d-b2cf-4a5c-9312-93af7a853a61",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 17695,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "0013cda029bf9f99cc29e134e8fd1c6d9575ef8f104da216e9fb105a03191343",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03f068.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4443c0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- PLEM i MIEM Vol.1_ANNEX_ANÀLISI i DIAGNOSI",
+   "url": "https://seu-e.cat/documents/1686281/15617708/PLEM+i+MIEM+VOL.1_ANNEX_AN%C3%80LISI+i+DIAGNOSI/1848bfb7-f301-474e-82f7-1d2396dc35ce",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617708/PLEM+i+MIEM+VOL.1_ANNEX_AN%C3%80LISI+i+DIAGNOSI/1848bfb7-f301-474e-82f7-1d2396dc35ce",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 2836,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "5f743ec6ac72de25db671fbd6f42c6ef8511cc1976b149b6435b49447f75b6ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4443c0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dc1f55",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08120",
+   "titol": "- PLEM i MIEM Vol.2_FASE PROPOSITIVA",
+   "url": "https://seu-e.cat/documents/1686281/15617708/PLEM+i+MIEM+VOL.2_FASE+PROPOSITIVA/a8980887-1d2c-4fdb-9bb7-9fb02cc140b6",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1686281/15617708/PLEM+i+MIEM+VOL.2_FASE+PROPOSITIVA/a8980887-1d2c-4fdb-9bb7-9fb02cc140b6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 10743,
+   "pagines": 46,
+   "extraccio": "text-natiu",
+   "sha256": "069807dc4325aca26b74b47f44aab3837651bbb4e5ea1344e1cd6e766e66eae4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dc1f55.md"
   }
  ],
- "pendents": 2317,
+ "pendents": 2258,
  "en_curs": true
 }

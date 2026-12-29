@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 111,
-  "amb_text": 99,
+  "total": 113,
+  "amb_text": 100,
   "sense_document": 8,
   "sense_text": 1,
   "pendent_ocr": 0,
-  "errors": 3,
-  "pagines": 290,
+  "errors": 4,
+  "pagines": 296,
   "ocr": 6,
-  "pendents": 2
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CS-2026-1684c2",
@@ -2246,6 +2246,46 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6441543",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2016-e50f37",
+   "titol": "Ajuts municipals per a l'escolarització, curs 2016-2017 — Aprovació definitiva. Convocatòria (TA 0)",
+   "data": "2016-06-15",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=72134&idens=810560009",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "HTTP Error 404: Not Found",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2016-301800",
+   "titol": "Ajuts econòmics dels casals d'estiu 2016",
+   "data": "2016-05-25",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008342.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008342.pdf&1",
+   "fitxer": "documents/CS-2016-301800.md",
+   "pagines": 6,
+   "paraules": 3073,
+   "sha256": "2ece57c928681f92",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/6406482",
    "revisat_obsolet": null
   }
  ]
