@@ -1,0 +1,456 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics--08bec5"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics"
+municipi: "08006"
+titol: "Serveis d’assistència juridica oficina d'atenció al consumidor"
+url: "https://seu-e.cat/documents/988208/11606932/Serveis+d%E2%80%99assist%C3%A8ncia+juridica+oficina+d%27atenci%C3%B3+al+consumidor/a4d94f91-1f5d-4055-997f-b73c46cd5d5c"
+pdf: "https://seu-e.cat/documents/988208/11606932/Serveis+d%E2%80%99assist%C3%A8ncia+juridica+oficina+d%27atenci%C3%B3+al+consumidor/a4d94f91-1f5d-4055-997f-b73c46cd5d5c"
+pagines: 13
+paraules: 5641
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Antonio Moreno Baza, secretari de l'Ajuntament d’Arenys de Mar 
+
+# CERTIFICO: 
+
+Que la Junta de Govern Local, en sessió ordinària celebrada el dia 6 de juliol de 2021, adoptà entre d'altres el següent acord: 
+
+# **“ 4.- APROVACIÓ ADJUDICACIÓ CONTRACTE SERVEIS ASSESSORAMENT OAC.(PRP 2021/460).-** 
+
+L’alcaldessa, Sra. Moreno, dóna compte d’aquesta proposta d’acord: 
+
+“Expedient GENERAL EXPEDIENTS 2021/444  relatiu a Contractació assistència jurídica oficina Municipal d'Atenció al Consumidor 
+
+# **ANTECEDENTS:** 
+
+**1.-** Acord adoptat per la Junta de Govern Local, en sessió ordinària celebrada el dia el dia 27 d'abril de 2021, d’aprovació de l’expedient de contractació 2021/881,  del serveis d’assistència jurídica de l’Oficina Municipal d’atenció al Consumidor (OAMC) 
+
+**2.-** Publicació de l’anunci de licitació a la Plataforma de Contractació Pública i al Perfil del contractant de l’Ajuntament d’Arenys de Mar,  el dia  5 de maig de 2021 a les 14:00 hores,  amb atorgament d’un  termini de presentació d’ofertes de 10 dies hàbils  als licitadors interessats, que s’exhauria el 19 de maig a les 14:00 hores. 
+
+**3.-** Presentació dins de termini d’ ofertes per diferents licitadors/es 
+
+**4.-** Aixecament en data  d’acta de valoració final d’ofertes d’1 de juny de 2021. 
+
+**5.** Decret d’Alcaldia 2021/787 10 de juny de 2021,  de requeriment d’aportació documentació al licitador seleccionat 
+
+**6.-** Informe jurídic d’adjudicació de 15 de juny de 2021. 
+
+**7.-** Informe  fiscalitzador previ de conformitat  de la Intervenció  Municipal de 21 de juny de 2021. 
+
+# **FONAMENTS JURÍDICS I/O TÈCNICS:** 
+
+-Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es transposen a l’ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014 ( en endavant LCSP). 
+
+-RD 817/2009, de 8 de maig, pel que es desenvolupa parcialment la llei 30/2007 de Contractes del sector públic, en la part vigent. 
+
+ANTONIO MORENO BAZA - DNI 77621574R (TCAT) 
+
+-R.D. 1098/2001 de 12 d’octubre pel que s’aprova el Reglament de la Llei de Contractes de les Administracions públiques. ANNABEL 
+
+MORENO NOGUÉ - DNI 44011300H (TCAT)
+
+<!-- pàgina 2 -->
+
+- Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del Sector Públic Local. (…) Article 13 2. _Per a aquells casos en els quals el Ple acordi la fiscalització i intervenció limitada prèvia, l'òrgan interventor es limitarà a comprovar els requisits bàsics següents: a) L'existència de crèdit pressupostari i que el proposat és l'adequat a la naturalesa de la despesa o obligació que es proposi contreure. En els casos en els quals el crèdit pressupostari doni cobertura a despeses amb finançament afectat es comprovarà que els recursos que els financen són executius, acreditant-se amb l'existència de documents fefaents que acreditin la seva efectivitat. Quan es tracti de contreure compromisos de despeses de caràcter pluriennal es comprovarà, a més, si es compleix el preceptuat en l'article 174 del text refós de la Llei reguladora de les Hisendes Locals (…), b) Que les obligacions o despeses es generen per òrgan competent. En tot cas es comprovarà la competència de l'òrgan de contractació o concedent de la subvenció quan aquest òrgan no tingui atribuïda la facultat per a l'aprovació de les despeses de què es tracti. c) Aquells altres extrems que, per la seva transcendència en el procés de gestió, es determinin pel Ple a proposta del President previ informe de l'òrgan interventor_ . 
+
+- Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern 
+
+Es per això que, ús de les atribucions que m’atorga la D.A. 2a de la Llei /2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es transposen a l'ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014. 
+
+Es proposa a la Junta de Govern Local l’adopció dels següents acords: 
+
+# **1.-** Adjudicació 
+
+Declarar vàlida la licitació i adjudicar  el contracte serveis d’assistència jurídica de l’Oficina Municipal d’atenció al Consumidor (OAMC), per un import total inicialment pressupostat de de 23.785,88 € més 4.995,03 € d’IVA,   al senyor CONTRERAS DE LEQUERICA ORIOL NIF 46345321E, per un import de 19.062,00 € més 4.003,02 € d’IVA, 21 _%,_ que suma un total de 23.065,02  €. 
+
+# **2.** Autorització. 
+
+Autoritzar i disposar  la despesa derivada de l’adjudicació del contracte esmentat per  un import total  de  23.065,02  €. IVA inclòs per  la duració total  prevista  del contracte,  a comptar des de l’acceptació de la seva adjudicació, per el licitador  seleccionat amb càrrec a l’aplicació pressupostària. 
+
+|**Any**|**Orgànica**|**Programa**|**Econòmica**|**total**|
+|---|---|---|---|---|
+|2021|91|4930|22799|7.619,79 €|
+|2022|91|4930|22799|8.875,35 €|
+|2023|91|4930|22799|8.875,35 €|
+|2024|91|4930|22799|8.875,35 €|
+
+
+# **3.-** Durada del contracte 
+
+D’acord amb el que determina el plec de clàusules tècniques, la durada o període de vigència del present contracte serà de 3 anys i 6 mesos a comptar des del dia següent al d’acceptació resolució d’adjudicació per part de l’empresa adjudicatària
+
+<!-- pàgina 3 -->
+
+No es preveu la possibilitat de pròrroga, 
+
+**4.-** Inici de l’execució del contracte i condicions d’execució 
+
+1.-El termini d’inici del subministrament  contractat  serà el primer dia hàbil següent al de l’acceptació de la resolució d’adjudicació del contracte. 
+
+2.-El contracte s’executarà amb estricta subjecció a les disposicions d’aquest plec de clàusules i del plec de prescripcions tècniques, a la normativa, general o sectorial, que li sigui d’aplicació, al contingut de la proposició formulada per l’adjudicatari en allò que concreti l’objecte o el preu del contracte, i d’acord amb les normes i instruccions que, en desenvolupament o interpretació dels plecs, l’ajuntament comuniqui al contractista. 
+
+Si aquestes instruccions es formulessin verbalment, hauran de ser ratificades per escrit a la major brevetat. 
+
+3.-L’adjudicatari està obligat a realitzar l'objecte del contracte en el termini que figuri en el contracte o resolució d’adjudicació, i haurà de respectar les especificacions determinades en el plec tècnic que s'adjunta en annex. 
+
+**5** .-Lloc de prestació dels serveis . 
+
+El lloc fixat per a la prestació dels serveis és.. l’oficina municipal d’informació al consumidor ubicada  a la tercera planta de l’edifici Xifrè d’Arenys de Mar, en horari diürn un dia a la setmana de 09:00 a 13:00 hores. 
+
+S’hauran de complir en el desenvolupament del servei les prescripcions previstes a la RESOLUCIÓ SLT/2568/2020, de 19 d'octubre, per la qual es modifica la Resolució SLT/2546/2020, de 15 d'octubre, per la qual s'adopten noves mesures en matèria de salut pública per a la contenció del brot epidèmic de la pandèmia de COVID-19 en el territori de Catalunya. 
+
+# **6.-** Condicions especials d’execució 
+
+Com a condicions especial d’execució, i de conformitat al que es preveu a l’article 202 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es traslladen a l'ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014, es delimita la següent: _L’empresa adjudicatària es compromet a presentar amb caràcter previ un  informe justificatiu de les mesures de seguretat, protecció de la salut i prevenció de riscos aplicables dels seus treballadors_ 
+
+Aquet compromisos es formalitzaran a través del corresponent  escrit de declaració responsable, en el qual s’assumeixen  aquests compromisos 
+
+# **7.-** Responsable del contracte **<u>.</u>** 
+
+Es designa al Sr. Alberto G. Fosar Navarro TAG  de l’Ajuntament com a responsable del contracte. 
+
+A la responsable del contracte li correspondrà realitzar els informes tècnics necessaris per fixar la proposta d’adjudicació a l’òrgan de contractació, tenint en compte els criteris d’adjudicació previstos en el present Plec, així com també li correspondrà realitzar la comprovació, coordinació
+
+<!-- pàgina 4 -->
+
+i vigilància de la correcta prestació dels servei i exercirà les potestats de direcció i inspecció mitjançant les verificacions corresponents. 
+
+El responsable del contracte no podrà, en cap cas, ni per compte propi ni aliè, intervenir en aquest procés de contractació com a licitador. 
+
+En qualsevol cas, la impossibilitat d’intervenció abastarà a les persones jurídiques en que aquest o els seus cònjuges, convivents i/o descendents sobre els que tinguin representació legal ostentin una participació en el seu capital superior al 10% i/o en siguin administradors **.** 
+
+# **8.--** Modificació  del contracte. 
+
+No es preveu la possibilitat de modificar el contracte. No obstant, el règim de modificació s’ajustarà allò que es preveu a l’article 205 de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per la qual es transposen a l’ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014 pel que fa a les modificacions imprevistes 
+
+# **9.-** Drets i obligacions de les parts. 
+
+Els drets i les obligacions de les parts seran, a més dels indicats a continuació, aquells que resultin del plec de prescripcions tècniques i de la documentació contractual i la normativa aplicable: 
+
+1. Possessió de la titulació acadèmica i professional habilitant pel subministrament i serveis d’entrega i d’instal·lació contractats . L’empresari sleccionat haurà d’aportar  els recursos humans i materials necessaris per desenvolupar de la forma més òptima aquest servei, amb la capacitació i l’expertesa que fixa el plec de prescripcions tècniques. 
+
+2. El licitador està obligat a executar el contracte amb subjecció al que estableixin les presents clàusules, i el plec de prescripcions tècniques i d’acord amb les instruccions que per a la seva interpretació doni al empresari, l’òrgan de contractació i d’acord amb la normativa vigent d’aplicació. 
+
+3. El licitador  està obligat al compliment del contracte realitzant, d’acord amb els termes del mateix contracte i a satisfacció de l’Ajuntament, la totalitat de la prestació. 
+
+4. L’Ajuntament determinarà si els serveis prestats per el licitador s’ajusta a les prescripcions establertes per a la seva execució i compliment, i, si s’escau, ha de requerir la realització de les prestacions contractades i l’esmena dels defectes observats en ocasió de la seva recepció. 
+
+5. Si el serveis prestats, no s’adeqüen a la  prestació contractada, com a con seqüència de vicis o defectes imputables al empresari, l’Ajuntament podrà rebutjar-los, de manera que queda exempt de l’obligació de pagament o té dret, si s’escau, a la recuperació del preu satisfet. 
+
+6. El licitador  és responsable de la qualitat serveis prestats, com també de les conseqüències que es dedueixin per a l’Ajuntament o per a tercers de les omissions, errors, mètodes inadequats o conclusions incorrectes en l’execució del contracte. 
+
+7. És obligació del licitador adjudicatari tots els danys i perjudicis que es causin a tercers o al propi Ajuntament o al personal municipal com a conseqüència de les operacions que requereixi la prestació del servei.
+
+<!-- pàgina 5 -->
+
+8. La responsabilitat de l’empresa adjudicatària serà determinada per l’Ajuntament d’Arenys de Mar, i previ expedient tramitat de conformitat el que es preveu a la llei 39/2015 d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques en matèria de responsabilitat patrimonial. En cas que l’adjudicatari no satisfaci la quantitat indicada per l’Ajuntament en concepte d’indemnització en el termini de 10 dies, l’esmentat import serà retingut de la factura mensual corresponent. 
+
+9. El licitador adjudicatari exercirà ell mateix el contracte, amb prohibició de cedir-lo, arrendar-ho o traspassar-lo o subcontractar prestacions accessòries, llevat d’autorització explicita de l’Ajuntament d’Arenys de Mar, i presentarà a l’Ajuntament d’Arenys de Mar, tota la documentació que li sigui requerida relativa a als subministraments i serveis efectuats. 
+
+10. L’Ajuntament d’Arenys de Mar, podrà demanar al contractista, en qualsevol moment, la documentació que cregui convenient per comprovar la plena legalitat de l’empresa en l’ordre fiscal, laboral, administratiu i en els terminis que l’Ajuntament d’Arenys de Mar estimi convenients. 
+
+11. L’empresa adjudicatària serà la responsable de qualsevol possible dany o perjudici a persones i béns motivats per les actuacions i aplicacions que portin a terme en la prestació del servei, i a tal efecte ha de tenir vigent, i a disposició de l’Ajuntament d’Arenys de Mar, una pòlissa d’assegurança de responsabilitat civil que cobreixi un import mínim de 300.000€ per sinistres, i en qualsevol cas amb clàusula de reposició de prima. 
+
+Es presentarà igualment el rebut acreditatiu del pagament de l’assegurança de responsabilitat civil. S’acreditarà amb una pòlissa o certificat d’assegurança per riscos professionals vigent fins a la fi del termini de presentació d’ofertes,  i existirà el compromís de la seva renovació o pròrroga que garanteixi el manteniment de la seva cobertura durant tota l’execució del contracte 
+
+12. L’execució del contracte es fa a risc i ventura del contractista. 
+
+13. L’adjudicatari del servei en cap supòsit podrà considerar-se amb relació laboral, contractual, funcionarial o de qualsevol altra naturalesa amb l’Ajuntament d’Arenys de Mar, ja que la relació s’estableix únicament entre l’Ajuntament i l’adjudicatari. Aquesta circumstància serà comunicada al personal de l’adjudicatari, fent constar en els contractes de personal que l’adjudicatari realitzi, amb posterioritat a l’adjudicació dels serveis, expressament aquesta circumstància, així com que al finalitzar el contracte entre l’adjudicatari i l’Ajuntament no es produirà cap traspàs de personal. 
+
+14. El personal responsable ha de tenir la categoria professional pròpia de l’exercici de les tasques que realitza. L’Ajuntament pot, en qualsevol moment, sol·licitar els justificants que consideri oportuns per acreditar la categoria 
+
+15. L’Ajuntament pot, en qualsevol moment, sol·licitar els justificants que consideri oportuns per acreditar la categoria professional del personal. 
+
+16. Tot el personal ha de disposar dels contractes i assegurances preceptius d’acord amb la legislació vigent per a l’exercici de les tasques encomanades. 
+
+17. L’Ajuntament en qualsevol moment podrà requerir a l’adjudicatari la presentació dels contractes de treball del seu personal adscrit al servei, així com la documentació
+
+<!-- pàgina 6 -->
+
+acreditativa de l’alta, pagament de la seguretat social, i de retencions fiscals dels esmentats treballadors. 
+
+18. L’empresa adjudicatària designarà la persona que serà responsable de garantir la bona prestació del servei. 
+
+19. El contractista queda obligat al compliment dels terminis d’execució fixats per l’Ajuntament. 
+
+20. Guardar secret respecte de les dades o antecedents que, no essent públics, estiguin relacionats amb l’objecte del contracte, en els termes establerts a l’article 133 de la LCSP. 
+
+21. Adscriure a l’execució del contracte els mitjans personals o materials suficients i com a mínim els que s’especifiquen com a condicions especials d’execució. A més, l’adjudicatari no podrà substituir al personal facultatiu establert en la seva oferta, sense l’expressa autorització de l’Administració. 
+
+22. Presentar la documentació necessària que li sigui requerida en tema de prevenció de riscos i mantenir-la actualitzada, així com el compliment de les mesures de coordinació que es determinin. 
+
+**10.-** Obligacions laborals, socials, fiscals del contractista. 
+
+El licitador adjudicatari està obligat: 
+
+1.-Compliment de les disposicions vigents en matèria laboral, de Seguretat Social i de seguretat i salut en el treball i prevenció de riscos laborals. A aquest efectes abans de l’icnii d elamprestaciód els ervei haurà d’aportar la documentació següent. 
+
+- Fotocòpia del contracte vigent amb un Servei de Prevenció extern (incloent-hi les modalitats contractades) 
+
+- Avaluació de Riscos i mesures preventives específica a la seva activitat. 
+
+- Relació dels treballadors que realitzaran les tasques per les quals han estat contractats 
+
+- Fotocòpia de l'últim rebut de l'assegurança de responsabilitat civil. 
+
+2.-Aportar en el seu cas, relació del nou personal que contracti i adscrigui a l’execució del contracte i acreditar la seva alta i afiliació a la Seguretat Social, mitjançant la presentació de les RNT (Relació Nominal de Treballadors) i RLC (Relació Liquidació cotitzacions) corresponents. 
+
+3.-Complir les disposicions vigents en matèria d’integració social de persones amb discapacitat, fiscal i mediambientals. 
+
+4.- Comprometre-se’n en el supòsit de vaga, a oferir les solucions que garanteixin la seguretat de l’àmbit d’execució dels treballs. 
+
+5. - Compliment del Conveni Col·lectiu d’aplicació durant l’execució del contracte. 
+
+**<u>11</u>** <u>.--Obligacions relatives a l’ incorporació de principis ètics a la contractació</u> 
+
+El licitadors i contractistes de l’ajuntament d’Arenys de Mar resten obligats al compliment del següents principis ètics de manera automàtica en prendre part en una licitació o contractar amb l’Ajuntament.
+
+<!-- pàgina 7 -->
+
+- **a)** Els licitadors i els contractistes han d’adaptar una conducta èticament exemplar, abstenirse de fomentar, proposar, promoure qualsevol o realitzar pràctica èticament reprovable i posar en coneixement dels òrgans competents qualsevol manifestació d’aquestes pràctiques que, al seu parer, estigui present o pugui afectar al procediment o la relació contractual. 
+
+- **b)** Amb caràcter general els licitadors i els contractistes, en exercici de la seva activitat, assumeixen les obligacions següents: 
+
+   - Observar els principis,  les normes i el cànons ètics propis de la seva activitat, els oficis i/o les professions corresponents a les prestacions objecte del contracte. 
+
+   - No realitzar accions que posin en risc l’interès públic objecte del contracte. 
+
+   - Denunciar les situacions irregulars que es puguin presentar en el processos de contractació pública o durant l’execució del contracte. 
+
+- **c)** En particular, els licitadors i els contractistes assumeixen les obligacions següents: 
+
+   - Comunicar immediatament a l’òrgan de contractació les possibles situacions de conflicte d’interessos. 
+
+   - No sol·licitar, directament o indirectament, que un càrrec o empleat públic influeixi en l’adjudicació del contracte o en la seva continuïtat  en interès propi o de tercers. 
+
+   - No oferir ni facilitar a càrrecs, empleats públics, o a persones que puguin participar o influir en el procediment de contractació avantatges personals o materials, ni per a ells mateixos ni per a persones vinculades al seu entorn familiar o  a favor de tercers, amb la voluntat d’incidir en un procediment contractual. 
+
+   - No realitzar qualsevol altra acció  que pugui vulnerar els principis d’igualtat d’oportunitats i de lliure concurrència. 
+
+   - Respectar els principis de lliure mercat i de concurrència competitiva i abstenir-se de realitzar conductes que tinguin per objecte o puguin produir el efecte d’impedir, restringir o falsejar la competència, com per exemple els comportaments col·lusoris o de competència fraudulenta (ofertes de resguard, eliminació d’ofertes, assignació de mercats, rotació d’ofertes ,etc). Així mateix, denunciar qualsevol acte o conducta dirigits a aquelles finalitats i relacionades amb la licitació o el contracte dels que tingués coneixement. 
+
+   - No utilitzar informació confidencial, coneguda mitjançant el contracte, per tal d’obtenir, directa o indirectament, una avantatge o benefici de qualsevol tipus en interès propi o de tercers. 
+
+   - Col·laborar amb l’òrgan de contractació en les actuacions que aquest realitzi per al seguiment i/o avaluació del compliment del contracte, particularment facilitant la informació que li sigui sol·licitada per a aquestes finalitats. 
+
+   - Complir les obligacions de facilitar informació que la legislació de transparència i els contractes del sector públic imposin als adjudicataris en relació amb l’Administració o administracions de referència, sense perjudici del compliment de les obligacions de transparència que els corresponguin de forma directa per previsió legal. 
+
+   - Denunciar els actes dels que tinguin coneixement i que puguin comportar una infracció de les obligacions contingudes en aquesta clàusula.
+
+<!-- pàgina 8 -->
+
+**<u>12</u>** <u>.-De la direcció, funcions i organització del personal que executa el contracte.</u> 
+
+L’empresa adjudicatària assumeix l’obligació d’exercir de manera real, efectiva i continua el poder de direcció inherent a tot empresari sobre el personal que integra l’equip de treball encarregat de l’execució de les tasques contractades i vetllarà essencialment perquè els treballadors adscrits a l’execució del contracte, desenvolupin l’activitat sense extralimitar-se en les funcions encomanades respecte de l’activitat delimitada en l’objecte del contracte del present plec **.** 
+
+**<u>13</u>** <u>.-De les obligacions del contractista en relació al personal que executa el contracte</u> **<u>.</u>** 
+
+L’ adjudicatari del  servei haurà d’assignar, com a mínim, un responsable que estigui integrat en la seva plantilla, i tindrà entre les seves obligacions, les següents: 
+
+a) Actuar com interlocutor de l’empresa contractista davant l’Ajuntament de Arenys de Mar, canalitzant la comunicació entre l’empresa contractista i el personal integrant de l’equip de treball adscrit al contracte, d’una banda, i l’Ajuntament de Arenys de Mar, de l’altra, en tot allò que faci referència a qüestions derivades de l’execució del contracte. 
+
+b) Distribuir les tasques entre el personal encarregat de l’execució del contracte, donar les ordres i instruccions de treball que siguin necessàries als treballadors en relació amb la prestació del servei contractat. 
+
+c) Supervisar el correcte acompliment per part del personal que integra l’equip de treball de les funcions que té encomanades, així com controlar l’assistència d’aquest personal al lloc de treball. 
+
+d) Organitzar si s’escau,  el règim de vacances del personal adscrit a l’execució del contracte, havent de coordinar-se l’empresa contractista amb l’Ajuntament de Arenys de Mar, als efectes de no alterar el bon funcionament del servei. 
+
+e) Informar a l’Ajuntament de Arenys de Mar sobre les variacions, ocasionals  permanents, en la composició de l’equip adscrit a l’execució del contracte. 
+
+**<u>14</u>** <u>.--De l’empresari individual que executi personalment el contracte</u> **<u>.</u>** 
+
+En el cas que l’empresa contractista sigui un empresari individual que executi personalment el contracte, les clàusules anteriors per evitar actuacions que pugin ser considerades com determinants per reconèixer una relació laboral, s’adaptaran a la seva particular situació. 
+
+En concret, l’empresari individual que executi personalment el contracte: 
+
+a) Desenvoluparà la seva activitat sense extralimitar-se en les funcions encomanades respecte de l’activitat delimitada en l’objecte del contracte del present plec. 
+
+b) S’autoorganitzarà les tasques que siguin necessàries per a la correcta prestació del servei contractat. 
+
+c) Es responsabilitzarà l’ acompliment de les funcions i tasques que ell mateix hagi previst per a la correcta prestació del servei. 
+
+d) S’organitzarà, si s’escau,  el règim de vacances, havent-se de coordinar amb l’Ajuntament de Arenys de Mar als efectes de no alterar el bon funcionament del servei.
+
+<!-- pàgina 9 -->
+
+# **<u>15.-</u>** <u>Règim de pagament</u> 
+
+El licitador adjudicatari d’aquest contracte, haurà de presentar factures mensuals pel servei efectuat segons el següent: 
+
+a) Presentació factures plataforma electrònica e.FACT i documentació 
+
+L'adjudicatari presentarà través de la plataforma electrònica e.FACT factures mensuals dels serveis prestats , i de conformitat amb la responsable municipal del contracte, que donarà la seva conformitat al servei prestat 
+
+Sense aquesta certificació detallada de serveis executats  no es podrà procedir al pagament de cap factura. 
+
+# b) Pagament 
+
+El seu pagament es realitzarà dins els terminis fixats per l’article 198 i 311 de la LCSP.  En el supòsit que no siguin conformades pel tècnic competent, s’indicaran els defectes existents i, fins que no siguin esmenats, no es procedirà al pagament. 
+
+c) Comprovació prèvia compliment obligacions 
+
+Es podrà exigir la presentació “Relación Nominal de Trabajadores” (RNT) i “Relación de liquidación de cotizaciones” (RLC), del personal destinat a l’execució del contracte, als efectes de comprovar que es troba al corrent del compliment de les seves obligacions amb la Seguretat Social. 
+
+# d) Certificat dades bancàries nous empresaris 
+
+En el supòsit de tractar-se d’una empresa adjudicatària respecte de la qual no tingui l’Ajuntament cap dada prèvia, s’haurà de presentar prèviament un certificat de dades bancàries degudament signats,  per al seu registre i seguiment per part de la Tresoreria Local. 
+
+e) Dades addicionals factures. Codi’s DIR 
+
+En aplicació d’allò establert en la Disposició Addicional 32 a de la LCSP s’han de tenir en compte les dades següents a efectes de facturació: 
+
+- Òrgan amb competències en matèria de compatibilitat pública: Intervenció municipal. 
+
+- Òrgan de contractació:  Alcaldessa 
+
+- Destinatari de la factura: Ajuntament d’Arenys de Mar. 
+
+- Codi DIR3 Oficina Comptable: L01080060-Ajuntament d’Arenys de Mar 
+
+- Codi DIR3 Òrgan Gestor: L01080060-Ajuntament d’Arenys de Mar 
+
+- Codi DIR3 Unitat Tramitadora: L01080060-Ajuntament d’Arenys de Mar 
+
+# **16.-** Assegurances. 
+
+L’empresari licitador adjudicatari del servei contractat s’obliga a disposar d’una pòlissa
+
+<!-- pàgina 10 -->
+
+d’assegurança de responsabilitat pels danys que pugui ocasionar durant el desenvolupament del la prestació del servei, per un import mínim de 3 **00.000 €.** Aquesta assegurança haurà d’estar vigent durant tot el període del contracte. 
+
+# **17.--** Infraccions. 
+
+# 17.1 Seran molt greus: 
+
+- a) Demora en el començament de la prestació dels serveis contractats superior a un dia, sempre que no existeixi causa de força major. 
+
+- b) Paralitzacions o interrupcions en la prestació dels servei c) Retard sistemàtic i comprovat de prestació dels serveis en quan els horaris establerts (més de tres infraccions qualificades de greus). 
+
+- d) Prestació del servei  de manera molt deficient. 
+
+- e) Fraus en la forma de prestació dels serveis contractats. 
+
+- f) No utilització del mitjans professionals i humans oferts. 
+
+- g) Desobediència reiterada a les ordres escrites de l’Ajuntament relatives, a la prestació dels serveis. 
+
+- h) No seguiment de les prescripcions tècniques o incompliment de les ordres de l’Ajuntament per evitar situacions insalubres, perilloses o molestes pel veïnat o els mateixos operaris dels serveis 
+
+- i) Incompliment de les obligacions laborals i de la Seguretat Social amb el personal adscrit als serveis. 
+
+- j) Incompliment del Pla de prevenció de riscos. 
+
+- k) L’incompliment de la normativa laboral i o de seguretat social. 
+
+- l) No substituir el material subministrat en cas de ser inadequat o estar deteriorat **.** 
+
+# 17.2 Seran infraccions greus: 
+
+- a) Retards reiterats en la i prestació dels serveis contractats (més de tres advertències escrites de l’Ajuntament). 
+
+- b) Prestació del servei  de manera deficient. c) Tracte incorrecte amb els usuaris dels serveis. 
+
+- d) Incompliment d’acords o decisions de l’Ajuntament, sobre variacions de detall del servei, que no impliquin despeses per l’empresa adjudicatària.. 
+
+- e) Irregularitats inadmissibles en la prestació dels serveis d’instal·lació , d’acord amb les condicions fixades en el present plec i en els plecs de prescripcions tècniques. 
+
+- f) Reiteració en la realització de faltes lleus. 
+
+- g) Qualsevol altre incompliment de les condicions establertes en aquest plec o en el plec de prescripcions tècniques que afectin a la seguretat o salubritat pública, i no estiguin tipificat com a molt greu. 
+
+# 17.3 Seran infraccions lleus: 
+
+# a) Incompliments no essencials  en la prestació del servei. 
+
+b) Qualsevol altre incompliment de les condicions establertes en aquest plec o en el plec de prescripcions tècniques no tipificat, com greu o molt greu. 
+
+# 17.4 Efectivitat 
+
+Les penalitats es faran efectives mitjançant deducció de les quantitats que, en concepte de pagament total o parcial, s’hagin de fer efectives al contractista, o de la garantia quan els esmentats pagaments s’hagin de demorar més d’un mes.
+
+<!-- pàgina 11 -->
+
+# **18.-** Sancions 
+
+Les sancions que podrà imposar l’Ajuntament al contractista seran les següents: 
+
+a) Per les infraccions qualificades com a molt greus, multes de 351 € a 750 €. 
+
+b) Per la realització  d’infraccions greus, multes de 151 € a 350 €. 
+
+c) Per la realització de faltes lleus, multes de 100 € a 150 €. 
+
+# **19.-** Imposició de sancions 
+
+La imposició de sancions requerirà únicament informe del responsable del contracte i audiència del contractista en procediment tramitat de conformitat amb el que es preveu a les Lleis 39/2015 d’1 d’octubre de procediment administratiu comú i 40/2015 d’1 d’octubre de règim jurídic d eles administracions públiques.. 
+
+La resolució definitiva és competència de l’alcalde/ essa. 
+
+# **20.-** Confidencialitat de la informació. 
+
+Sense perjudici de les disposicions de la Llei de contractes del sector públic, relatives a la publicitat de l’adjudicació i a la informació que s’ha de donar als candidats i als licitadors, aquests podran designar com a confidencial part de la informació que hagin facilitat en formular les ofertes, en especial respecte als seus secrets tècnics o comercials i als seus aspectes confidencials **.** 
+
+Els òrgans de contractació no podran divulgar aquesta informació sense el seu consentiment. Aquesta declaració no pot ser genèrica ni pot declarar que tots els documents tenen caràcter confidencial, sinó que s’han d’especificar de forma expressa i precisa quins documents o informació tenen aquest caràcter, amb indicació de les circumstàncies en què es fonamenta aquesta declaració. 
+
+De la mateixa manera, el contractista haurà de respectar el caràcter confidencial d’aquella informació a què tingui accés amb motiu de l’execució del contracte a la qual s’hagués donat el referit caràcter en els plecs o en el contracte, o que per la seva mateixa naturalesa hagi de ser tractada com a tal. Aquest deure es mantindrà durant un termini de cinc anys des del coneixement d’aquesta informació. 
+
+# **21.-** Protecció de dades de caràcter personal. 
+
+L'adjudicatari s'obliga a complir amb les prescripcions que es prevegin a la normativa vigent en matèria de protecció de dades de caràcter personal i, en especial, les contingudes a la Llei orgànica 3/2018, de 5 de desembre, de Protecció de Dades Personals i garantia dels drets digitals, Reglament de desenvolupament de la Llei de Protecció de dades, aprovat per RD 1720/2007, de 21 de desembre i al REGLAMENT (UE) 2016/679 DEL PARLAMENT EUROPEU I DEL CONSELL de 27 d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d'aquestes dades i pel qual es deroga la Directiva 95/46/CE (Reglament general de protecció de dades). 
+
+En qualsevol cas, l'adjudicatari no podrà accedir als documents, arxius, sistemes i suports que continguin dades de caràcter personal sense autorització expressa de l'òrgan competent de l'ajuntament. En el cas que el personal vinculat a l'empresa adjudicatària tingués accés, directe o
+
+<!-- pàgina 12 -->
+
+indirecte, a dades o informacions de caràcter personal, l'empresa els exigirà el compliment del deure de secret respecte de les dades i informacions a què haguessin pogut tenir accés en el desenvolupament de l'activitat o servei prestat. 
+
+L’adjudicatari s’abstindrà d’efectuar cap tractament, ja es tracti de reproducció, ús, conservació... amb les dades subministrades per l’ajuntament o rebudes de tercers que intervinguin en els treballs, per a finalitats diferents de l’estricte compliment d’aquest contracte, Aquestes dades tenen el caràcter de confidencials d’acord amb la llei orgànica de protecció de dades i, en cap cas, es podran facilitar a tercers. 
+
+**22.-** Revisió de preus. 
+
+En cap cas l’adjudicatari tindrà dret a la revisió dels preus del contracte. El preu del contracte es inalterable i no experimentarà cap variació per cap circumstància independentment de la durada, el preu definitiu del contracte d’obres que dirigeix ni de cap altra circumstància 
+
+**23.-** Cessió. 
+
+L’adjudicatari solament podrà cedir vàlidament els drets i obligacions que neixin del contracte, mitjançant l’autorització prèvia i expressa de l’ajuntament d’Arenys de Mar, i de conformitat amb els requisits assenyalats a l’article 214 de la LCSP. 
+
+**24.-** Causes de resolució **<u>.</u>** 
+
+Són causes de resolució del contracte, a més de les previstes ala articles 211 i 313 de la LCSP, les següents: 
+
+- El fet d’incórrer el contractista en qualsevol de les causes de prohibició per a contractar amb l’Administració Pública estipulades a l’article 71 de la LCSP o als presents plecs durant l’execució del contracte, quan a criteri de l'Ajuntament puguin derivar-se perjudicis per a l’interès públic. 
+
+- L’incompliment de qualsevol obligació contractual, inclosa la de mantenir les condicions laborals durant la vigència del contracte, sens perjudici d’allò que disposa la clàusula referida a les Penalitats. 
+
+- L’incompliment del compromís d’adscripció de mitjans o el de contractació de persones en situació especial . 
+
+Els efectes que es deriven de la resolució del contracte són els que es determinen als articles 213 i 306 de la LCSP. 
+
+Quan el contracte es resol per causes imputables a l’adjudicatari, aquest haurà d’indemnitzar a l’Administració els danys i perjudicis ocasionats. 
+
+**25-** Termini de garantia del contracte. 
+
+Per la naturalesa del servei  aquesta garantia es farà efectiva per un import de mensualitat meritada, prèvia instrucció d’expedient per determinar eventuals deficiències en la prestació del servei contractat.
+
+<!-- pàgina 13 -->
+
+**26.-** Prerrogatives de l’Administració. 
+
+Dins dels límits i amb subjecció als requisits i efectes assenyalats en la LCSP, l’òrgan de contractació ostenta les prerrogatives d’interpretar el contracte, resoldre els dubtes que ofereixi el seu compliment, modificar-lo per raons d’interès públic, acordar la seva resolució i determinar-ne els efectes. 
+
+**27.-** Publicar la present adjudicació a la Plataforma de contractació pública en el Perfil del contractant. 
+
+**28.-** Notificar els presents acords a les empreses licitadores interessades  i comunicar-los a la tresoreria i a la intervenció municipal, als efectes escaients.” 
+
+I, perquè així consti, lliuro el present certificat, per ordre i amb el vistiplau de la Sra. alcaldessa, amb les reserves de l’article 206 del Reglament d’organització, funcionament i de règim jurídic de les entitats locals. 
+
+Vist i plau El secretari L’alcaldessa Antonio Moreno Baza Annabel Moreno Nogué 
+
+Arenys de Mar,  a la data de la signatura electrònica
+
