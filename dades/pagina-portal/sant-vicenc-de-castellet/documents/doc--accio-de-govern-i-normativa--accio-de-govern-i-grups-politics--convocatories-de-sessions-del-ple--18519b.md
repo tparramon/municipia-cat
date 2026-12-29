@@ -1,0 +1,62 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--18519b"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08262"
+titol: "Convocatòria PLE Ordinari de 28 d'agost de 2019"
+url: "https://seu-e.cat/documents/2576402/9124793/Convocat%C3%B2ria+PLE+Ordinari+de+28+d%27agost+de+2019/48402c4c-e682-4625-a220-e54301363fa4"
+data: "2019-08-28"
+pdf: "https://seu-e.cat/documents/2576402/9124793/Convocat%C3%B2ria+PLE+Ordinari+de+28+d%27agost+de+2019/48402c4c-e682-4625-a220-e54301363fa4"
+pagines: 1
+paraules: 339
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+## **NOTA INFORMATIVA** 
+
+#  
+
+PLE2019000014 
+
+Per al General coneixement es fa saber que el proper 28 d’agost de 2019 a les 19:30 hores, es celebrarà sessió ordinària de l’Ajuntament Ple, a la Sala de Plens municipal amb el següent 
+
+## **ORDRE DEL DIA** 
+
+## **1.- LECTURA I APROVACIÓ, SI PROCEDEIX, DE LA MINUTA DE L'ACTA DE LA SESSIÓ ANTERIOR** 
+
+## **2.- DESPATX D'OFICI** 
+
+## **3.- ALCALDIA PRESIDÈNCIA** 
+
+**3.1.-** APROVAR EL NOMENAMENT DE REPRESENTANTS DE LA CORPORACIÓ A ENS I ÒRGANS COL·LEGIATS 
+
+**3.2.-** ADJUDICACIÓ DEL CONTRACTE DELS SERVEIS DE RECOLLIDA DE DIVERSES FRACCIONS DE RESIDUS MUNICIPALS (RESTA I MATÉRIA ORGÀNICA) I DELA NETEJA VIÀRIA AL MUNICIPI DE SANT VICENÇ DE CASTELLET (Exp. 14/2018) 
+
+**4.- REGIDORIA DE CULTURA** 
+
+**4.1.-** APROVACIÓ DE LA DECLARACIÓ DE LA CATALOGACIÓ COM A BÉ CULTURAL D’INTERÈS LOCAL LES INSTAL·LACIONS DEL DIPÒSIT DE MÀQUINES DE L’ANTIGA ESTACIÓ DE FERROCARRIL DEL NORD 
+
+**5.- REGIDORIA D’HISENDA** 
+
+**5.1.-** APROVACIÓ EXPEDIENT EXTRAJUDICIAL O/2019/79 DE CRÈDIT PER A DESPESES REALITZADES EN L’EXERCICI 2018 PER IMPORT DE 1.453,50€ **5.2.-** APROVAICÓ EXPEDIENT EXTRAJUDICIAL O/2019/102 DE CRÈDIT PER A DESPESES REALITZADES EN L’EXERCICI 2018 PER IMPORT DE 1.905,62€ **5.3.-** EXPEDIENT DE MODIFICACIÓ DE CRÈDIT NÚMERO 16/2019 DEL PRESSUPOST MUNICIPAL PER A L’EXERCICI 2019 PER TRANSFERÈNCIES DE CRÈDIT 
+
+DONAR COMPTE DECRETS 
+
+**5.4.-** DONAR PER ASSABENTAT AL PLE DELS INFORMES DE MOROSITAT DEL 2N TRIMESTRE DE 2019, D’ACORD AMB LA LLEI 15/2010, PER LA QUE S’ESTABLEIXEN MESURES DE LLUITA CONTRA LA MOROSITAT EN LES OPERACIONS COMERCIALS 
+
+**5.5.-** DONAR PER ASSABENTAT AL PLE DE LES OBLIGACIONS TRIMESTRALS DE SUBMINISTRAMENT D’INFORMACIÓ DE LES ENTITATS LOCALS DEL 2N TRIMESTRES DE L’EXERCICI 2019 D’ACORD AMB L’ORDRE HAP/2105/2012 
+
+## **6.- DONAR COMPTE DE DECRETS** 
+
+## **7.- MOCIONS** 
+
+**8.- TEMES SOBREVINGUTS 9.- PRECS I PREGUNTES** 
+
+Signat electrònicament, 
+
+
+_Plaça de l’Ajuntament, 10 - 08295 Sant Vicenç de Castellet. Tel. 936930611 - Fax 936930610 - www.svc.cat - A/e: svcastellet@svc.cat_
+
