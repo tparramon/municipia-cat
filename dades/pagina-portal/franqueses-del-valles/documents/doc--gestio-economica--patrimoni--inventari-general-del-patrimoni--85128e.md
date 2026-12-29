@@ -1,0 +1,68 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--85128e"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08086"
+titol: "Electrodomèstics"
+url: "https://seu-e.cat/documents/2663179/20458963/PE+-+330202+-+ELECTRODOM%C3%88STICS.pdf/560e8467-586c-4c88-ac2a-3f096c350c36"
+pdf: "https://seu-e.cat/documents/2663179/20458963/PE+-+330202+-+ELECTRODOM%C3%88STICS.pdf/560e8467-586c-4c88-ac2a-3f096c350c36"
+pagines: 1
+paraules: 867
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**Bé**<br>**Descripció**<br>|**Situació**|**Import**<br>**Brut c**|**omptable total**<br>|**Base total Dot. amort**|**. total exercici**<br>**Fons a**|**mort. total**<br>**Deter**|**iorament**<br>**Valor**|**Contable Total**|
+|---|---|---|---|---|---|---|---|---|
+|39 PLANXA ELÈCTRICA|Contabilizado|1.101,10|1.101,10|1.101,10|110,11|1.100,79|0 0,309|999999999945|
+|40 BOTELLER|Contabilizado|1.239,04|1.239,04|1.239,04|123,90|1.238,66|0 0,379|999999999882|
+|41 MICROONES AMB GRILL|Contabilizado|258,94|258,94|258,94|25,89|258,83|0 0,110|000000000014|
+|42 RENTAPLATS|Contabilizado|1.648,02|1.648,02|1.648,02|164,80|1.647,55|0 0,470|000000000027|
+|43 DESCALSIFICADOR<br>|Contabilizado|102,85|102,85|102,85|10,28|102,77|0|0,08|
+|52 TELEVISIÓ|Contabilizado|497|497|497|49,70|348,03|0|148,97|
+|55 APARELL AIRE CONDICIONAT - SPLIT|Contabilizado|758|758|758|75,80|492,80|0|265,20|
+|60 RENTADORA<br>|Contabilizado|689,70|689,70|689,70|68,97|397,94|0|291,76|
+|62 TELEVISÓ|Contabilizado|562,99|562,99|562,99|56,29|281,60|0|281,39|
+|68 ASSECADORA-RENTADORA|Contabilizado|713,90|713,90|713,90|71,39|356,95|0|356,95|
+|69 CONGELADOR PETIT|Contabilizado|214,17|214,17|214,17|21,41|86,22|0|127,95|
+|77 AURICULARS|Contabilizado|252,85|252,85|252,85|25,28|50,62|0|202,23|
+|78 NEVERA|Contabilizado|208|208|208|20,80|46,72|0|161,28|
+|91 RENTADORA-SECADORA|Contabilizado|787|787|787|78,70|143,16|0|643,84|
+|93 FONT (2)|Contabilizado|1.315,39|1.315,39|1.315,39|131,53|149,18|0|1.166,21|
+|94 AIRE CONDICIONAT - SPLIT|Contabilizado|1.113,20|1.113,20|1.113,20|111,32|126,26|0|986,94|
+|95 AIRE CONDICIONAT - SPLIT|Contabilizado|1.113,20|1.113,20|1.113,20|111,32|126,26|0|986,94|
+|100 ASSECADOR DE MANS|Contabilizado|9.370,24|9.370,24|9.370,24|937,02|939,58|0|8.430,66|
+|103 TV|Contabilizado|612,93|612,93|612,93|61,29|72,54|0|540,39|
+|115 TV|Contabilizado|930,85|930,85|930,85|55,85|55,85|0|875|
+|119 AIRE CONDICIONAT (SPLIT)|Contabilizado|1936|1936|1936|164,42|164,42|0|1.771,58|
+|152 FONT D'AIGUA|Contabilizado|1.036,23|1.036,23|1.036,23 0,28|0,28||0|1.035,95|
+|153 FONT D'AIGUA|Contabilizado|1.036,23|1.036,23|1.036,23 0,28|0,28||0|1.035,95|
+|154 CAMPANA ESTRACTORA|Contabilizado|750|750|750 0,2|0,2||0|749,80|
+|155 RENTADORA|Contabilizado|500|500|500 0,13|0,13||0|499,87|
+|156 TANTALLA TV|Contabilizado|450|450|450 0,12|0,12||0|449,88|
+|157 GRAELLES BBQ|Contabilizado|850|850|850 0,23|0,23||0|849,77|
+|158 AIRE CONDICIONAT SPLIT|Contabilizado|1950|1950|1950 0,53|0,53||0|1.949,47|
+|159 CAMPANA ESTRACTORA|Contabilizado|750|750|750 0,2|0,2||0|749,80|
+|160 RENTADORA|Contabilizado|500|500|500 0,13|0,13||0|499,87|
+|161 PANTALLA TV|Contabilizado|450|450|450 0,12|0,12||0|449,88|
+|162 GRAELLES BBQ|Contabilizado|850|850|850 0,23|0,23||0|849,77|
+|163 AIRE CONDICIONAT SPLIT|Contabilizado|2700|2700|2700 0,73|0,73||0|2.699,27|
+|164 PLANXA ELÈCTRICA|Contabilizado|1.101,10|1.101,10|1.101,10 0,3|0,3||0|1.100,80|
+|165 BOTELLER|Contabilizado|1.239,04|1.239,04|1.239,04 0,33|0,33||0|1.238,71|
+|166 MICROONES AMB GRILL|Contabilizado|258,94|258,94|258,94 0,07|0,07||0|258,87|
+|167 RENTAPLATS|Contabilizado|1.648,02|1.648,02|1.648,02 0,45|0,45||0|1.647,57|
+|168 PANTALLA TV|Contabilizado|375|375|375 0,1|0,1||0|374,90|
+|169 PANTALA TV|Contabilizado|375|375|375 0,1|0,1||0|374,90|
+|170 RENTADORA|Contabilizado|900|900|900 0,24|0,24||0|899,76|
+|171 PANTALLA TV|Contabilizado|450|450|450 0,12|0,12||0|449,88|
+|172 PANTALLA TV|Contabilizado|450|450|450 0,12|0,12||0|449,88|
+|173 GRAELLES BBQ|Contabilizado|1500|1500|1500 0,41|0,41||0|1.499,59|
+|174 PLANXA ELÈCTRICA|Contabilizado|1.101,10|1.101,10|1.101,10 0,3|0,3||0|1.100,80|
+|175 BOTELLER|Contabilizado|1.239,04|1.239,04|1.239,04 0,33|0,33||0|1.238,71|
+|176 MICROONES AMB GRILL|Contabilizado|258,94|258,94|258,94 0,07|0,07||0|258,87|
+|177 RENTAPLATS|Contabilizado|1.648,02|1.648,02|1.648,02 0,45|0,45||0|1.647,57|
+|184 PANTALLA TV|Contabilizado|500|500|500 0,13|0,13||0|499,87|
+|TOTAL: 330202-ELECTRODOMÈSTICS||50.292,03|50.292,03|50.292,03|2.482,77|8.193,43|0|42.098,60|
+

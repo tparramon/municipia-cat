@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 208,
-  "publicacions": 38,
-  "publicacions_text": 28,
-  "amb_text": 28
+  "pagines": 231,
+  "publicacions": 39,
+  "publicacions_text": 29,
+  "amb_text": 29
  },
  "exercicis": [
   2025,
@@ -57,6 +57,7 @@
    "pagines_text": 20,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360177",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -130,6 +131,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360177",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -163,6 +165,7 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360177",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -228,6 +231,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360177",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -268,6 +272,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360177",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -308,6 +313,7 @@
    "pagines_text": 0,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360177",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ACTIVITATS"
@@ -343,6 +349,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360177",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-SERVEIS-SOCIALS"
@@ -378,6 +385,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360177",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -414,6 +422,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18360177",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -455,6 +464,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20575580",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -464,7 +474,8 @@
      "OGGIR",
      "TX-RESIDUS",
      "TX-AIGUA",
-     "TX-DOCUMENTS"
+     "TX-DOCUMENTS",
+     "TX-SERVEIS-SOCIALS"
     ],
     "metode": "regla-cos",
     "versio_cataleg": 2,
@@ -494,6 +505,9 @@
      ],
      "TX-DOCUMENTS": [
       "7"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "33"
      ]
     },
     "exercici": 2026,
@@ -524,6 +538,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20575580",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -560,6 +575,7 @@
    "pagines_text": 27,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20575580",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -594,6 +610,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20575580",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -634,6 +651,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20575580",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -675,6 +693,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20575580",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-PUBLICITAT"
@@ -710,6 +729,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20575580",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "ICIO"
@@ -751,6 +771,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22420952",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -759,6 +780,76 @@
     "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 8 sobre taxes i 1 sobre preus públics",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "OF-2026-603dfd",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 8 sobre taxes i 1 sobre preus públics (BOPB 0)",
+   "data": "2026-12-28",
+   "url": "http://bop.diba.cat/anunci/4033885",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4033885",
+   "fitxer": "documents/OF-2026-603dfd.md",
+   "pagines": 23,
+   "paraules": 10410,
+   "sha256": "6bdbab0c5f6f8ca1",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 23 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22420952",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-OVP-MATERIALS",
+     "TX-ENSENYAMENT",
+     "TX-ANIMALS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-AIGUA": [
+      "9"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-ENSENYAMENT": [
+      "30"
+     ],
+     "TX-ANIMALS": [
+      "35"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "33"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "2 ordenances fiscals sobre impostos, 8 sobre taxes i 1 sobre preus públics",
     "butlleti": {
@@ -1071,6 +1162,9 @@
     "numeros": {
      "TX-URBANISME": [
       "17"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "33"
      ]
     },
     "exercici": 2026
@@ -1314,6 +1408,11 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "33"
+     ]
+    },
     "exercici": 2026
    }
   },
@@ -1489,6 +1588,11 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "33"
+     ]
+    },
     "exercici": 2026
    }
   }
