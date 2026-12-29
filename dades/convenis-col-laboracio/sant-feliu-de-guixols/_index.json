@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santfeliudeguixols/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 20,
+  "amb_text": 6,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 7,
+  "pendent_ocr": 13,
   "errors": 0,
-  "pagines": 43,
-  "ocr": 0,
-  "pendents": 171
+  "pagines": 106,
+  "ocr": 1,
+  "pendents": 161
  },
- "pendents": 171,
+ "pendents": 161,
  "documents": [
   {
    "id": "CVL-2026-730d60",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-302311",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-f52584",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-455adc",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-5c4222",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-61d09d",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-7d82cc",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-adc686",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-26f9e8",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-80888d",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-36f623",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior i Seguretat Pública i l'Ajuntament de Sant Feliu de Guíxols per a la seva adhesió a la Xarxa de Radiocomunicacions i Emergències de Seguretat de Catalunya (RESCAT) en l'àmbit de les policies locals.",
+   "data": "2025-07-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0704/2025_5_0704_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0704/2025_5_0704_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 1721,
+   "sha256": "b794d3a23f68f3b5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-18bf70",
+   "titol": "Acord de col·laboració entre l'Ajuntament de Sant Feliu de Guíxols i la Filmoteca de Catalunya (Institut Català de les Empreses Culturals) per a la digitalització i difusió de quinze bobines de cinta magnetofònica amb l'enregistrament de les conferències de les tres edicions del Simposi d'Estudis Cinematogràfics celebrats a Sant Feliu entre els anys 1976-1980.",
+   "data": "2025-06-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0695/2025_5_0695_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0695/2025_5_0695_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 1365,
+   "sha256": "cb160ef4c33ecf72",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-f9cf9a",
+   "titol": "Acord marc de col·laboració per al desenvolupament econòmic i turístic de la marca Costa Brava Yacht Ports en la indústria de les grans eslores, entre Ports de la Generalitat, el Patronat de Turisme Costa Brava, SA, l'Ajuntament de Roses, l'Ajuntament de Palamós, l'Ajuntament Sant Feliu de Guíxols, la Cambra Oficial de Comerç, Indústria i Navegació de Girona i la Cambra Oficial de Comerç, Indústria i Navegació de Palamós.",
+   "data": "2025-06-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0241/2025_5_0241_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0241/2025_5_0241_0.pdf",
+   "fitxer": "documents/CVL-2025-f9cf9a.md",
+   "pagines": 7,
+   "paraules": 3591,
+   "sha256": "8017dfe462734f0c",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-2b2a43",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Sant Feliu de Guíxols, relatiu al Programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0358/2025_5_0358_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0358/2025_5_0358_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "d06b59869d065c02",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-649de5",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Sant Feliu de Guíxols en el marc del programa '30 Plus' 2024-2025.",
+   "data": "2025-03-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1245/2025_11_1245_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1245/2025_11_1245_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "2659bd2033a5f4ce",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-cc2ac7",
+   "titol": "Addenda de modificació del Conveni de col·laboració entre el Departament de Drets Socials i Inclusió i l'Ajuntament de Sant Feliu de Guíxols per a la cessió al Departament de l'ús gratuït d'un espai al Centre Cívic Vilatargues situat a la plaça Salvador Espriu, S/N per a la instal·lació d'una Oficina d'Afers Socials i Famílies.",
+   "data": "2025-02-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0354/2025_5_0354_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0354/2025_5_0354_0.pdf",
+   "fitxer": "documents/CVL-2025-cc2ac7.md",
+   "pagines": 2,
+   "paraules": 124,
+   "sha256": "add9f97be19cfbc6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-2063bc",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació i Formació Professional, i l'Ajuntament de Sant Feliu de Guíxols per a la realització d'accions formatives de primera fase de noves oportunitats de l'educació secundària obligatòria, adreçades a l'alumnat amb necessitats específiques de suport educatiu, en unitats d'escolarització compartida (UEC), per als cursos escolars 2024-2025 i 2025-2026.",
+   "data": "2024-09-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0763/2024_5_0763_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0763/2024_5_0763_0.pdf",
+   "fitxer": "documents/CVL-2024-2063bc.md",
+   "pagines": 10,
+   "paraules": 5199,
+   "sha256": "58d4757bd2d7b697",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-fbfd8f",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i de l'Ajuntament de Sant Feliu de Guíxols, per al foment de la conservació, manteniment i rehabilitació dels edificis d'habitatges, mitjançant la inspecció tècnica.",
+   "data": "2024-07-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0782/2024_5_0782_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0782/2024_5_0782_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "e1bec22b2505b272",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-0f1c6a",
+   "titol": "Conveni de col·laboració entre l'Agència Tributària de Catalunya (ATC) i l'Ajuntament de Sant Feliu de Guíxols en matèria tributària (2024/2028).",
+   "data": "2024-06-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0303/2024_5_0303_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0303/2024_5_0303_0.pdf",
+   "fitxer": "documents/CVL-2024-0f1c6a.md",
+   "pagines": 11,
+   "paraules": 5465,
+   "sha256": "e65169c06920d5ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-169245",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Sant Feliu de Guíxols en el marc del Programa 30 Plus 2023-2024.",
+   "data": "2024-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3318/2024_11_3318_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3318/2024_11_3318_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "e09301b2012a1b67",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

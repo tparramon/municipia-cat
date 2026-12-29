@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/vilaseca/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 9,
+  "total": 20,
+  "amb_text": 18,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 1,
+  "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 126,
+  "pagines": 300,
   "ocr": 0,
-  "pendents": 147
+  "pendents": 256
  },
- "pendents": 147,
+ "pendents": 256,
  "documents": [
   {
    "id": "OR-2026-12baf4",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 20,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22498359"
+   "fitxa": "https://cido.diba.cat/normativa_local/22498359",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-475903",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22498359"
+   "fitxa": "https://cido.diba.cat/normativa_local/22498359",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-664a68",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6755619"
+   "fitxa": "https://cido.diba.cat/normativa_local/6755619",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-9ceb81",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 46,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22199676"
+   "fitxa": "https://cido.diba.cat/normativa_local/22199676",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-667a77",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 39,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21646083"
+   "fitxa": "https://cido.diba.cat/normativa_local/21646083",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b20275",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17246888"
+   "fitxa": "https://cido.diba.cat/normativa_local/17246888",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-b21d35",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6670415"
+   "fitxa": "https://cido.diba.cat/normativa_local/6670415",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-c01651",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18597030"
+   "fitxa": "https://cido.diba.cat/normativa_local/18597030",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-ef995f",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21310735"
+   "fitxa": "https://cido.diba.cat/normativa_local/21310735",
+   "revisat_obsolet": null
   },
   {
    "id": "OR-2026-f53809",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17246888"
+   "fitxa": "https://cido.diba.cat/normativa_local/17246888",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-d439cb",
+   "titol": "Ordenança reguladora de la VilaCard — Aprovació definitiva (BOPT 0)",
+   "data": "2026-06-05",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360496",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360496",
+   "fitxer": "documents/OR-2026-d439cb.md",
+   "pagines": 8,
+   "paraules": 2845,
+   "sha256": "408cbf67d2267299",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21310735",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-d74431",
+   "titol": "Protocol d'actuació en situacions de discriminació per LGBTI-fòbia",
+   "data": "2026-05-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360074",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360074",
+   "fitxer": "documents/OR-2026-d74431.md",
+   "pagines": 1,
+   "paraules": 194,
+   "sha256": "7aad0fd6cb7ac7a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21650054",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-6065b5",
+   "titol": "Pla local de polítiques d'igualtat entre dones i homes i LGBTIQ+ — Aprovació definitiva — 2026-2029 (TA 0)",
+   "data": "2026-05-27",
+   "url": "https://seu-e.cat/documents/14043389/16348920/20260429_II+Pla+Igualtat+2026-2029.pdf/",
+   "pdf": "https://seu-e.cat/documents/14043389/16348920/20260429_II+Pla+Igualtat+2026-2029.pdf/",
+   "fitxer": "documents/OR-2026-6065b5.md",
+   "pagines": 81,
+   "paraules": 23168,
+   "sha256": "58566a1d6c5395a9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 81,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21646083",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-0dda30",
+   "titol": "Pla local de polítiques d'igualtat entre dones i homes i LGBTIQ+ — Aprovació definitiva — 2026-2029 (BOPT 0)",
+   "data": "2026-05-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360076",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360076",
+   "fitxer": "documents/OR-2026-0dda30.md",
+   "pagines": 1,
+   "paraules": 201,
+   "sha256": "0fe7ee7d4c5296ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21646083",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-6db20e",
+   "titol": "Pla local d'acció comunitària per a la inclusió, PLACI — Aprovació definitiva — 2026-2029 (TA 0)",
+   "data": "2026-05-27",
+   "url": "https://seu-e.cat/documents/14043389/16348920/20260505_I+PLACI.pdf/",
+   "pdf": "https://seu-e.cat/documents/14043389/16348920/20260505_I+PLACI.pdf/",
+   "fitxer": "documents/OR-2026-6db20e.md",
+   "pagines": 53,
+   "paraules": 14899,
+   "sha256": "363c2511b269a7ac",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 53,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21646044",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-775b94",
+   "titol": "Pla local d'acció comunitària per a la inclusió, PLACI",
+   "data": "2026-05-27",
+   "url": "https://www.dipta.cat/bopt/web/anunci/360078",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360078",
+   "fitxer": "documents/OR-2026-775b94.md",
+   "pagines": 1,
+   "paraules": 196,
+   "sha256": "aab9b4b2178a97e3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21646044",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-465377",
+   "titol": "Protocol d'actuació en situacions de discriminació per LGBTI-fòbia — Aprovació definitiva (TA 0)",
+   "data": "2026-05-26",
+   "url": "https://seu-e.cat/documents/14043389/16348920/20260429_PROTOCOL+LGBTIf%C3%B2bia+Vila-seca+26.pdf/526bc07b-d4d3-4576-bcdb-8ae1b8a92b28",
+   "pdf": "https://seu-e.cat/documents/14043389/16348920/20260429_PROTOCOL+LGBTIf%C3%B2bia+Vila-seca+26.pdf/526bc07b-d4d3-4576-bcdb-8ae1b8a92b28",
+   "fitxer": null,
+   "pagines": 22,
+   "paraules": 6075,
+   "sha256": "a4d5cbb4c4df4cdc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21650054",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-fcdaad",
+   "titol": "Reglament regulador del servei públic d'estacionament de vehicles amb limitació horària als espais públics en superficie i als aparcaments soterrats del municipi — Aprovació inicial de modificació — Articles 6.3, 7 i 19 (BOPT 0)",
+   "data": "2026-05-11",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359455",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359455",
+   "fitxer": "documents/OR-2026-fcdaad.md",
+   "pagines": 4,
+   "paraules": 1436,
+   "sha256": "058a34981d7b8703",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6670415",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-10c79c",
+   "titol": "Ordenança de civisme i convivència — Aprovació inicial de modificació (BOPT 0)",
+   "data": "2026-05-11",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359457",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359457",
+   "fitxer": "documents/OR-2026-10c79c.md",
+   "pagines": 2,
+   "paraules": 461,
+   "sha256": "5fd9df6bc720a245",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17246888",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "OR-2026-a93bd4",
+   "titol": "Ordenança reguladora de les prestacions patrimonials públiques no tributàries — Aprovació inicial de modificació — Servei d'estacionament de vehicles amb limitació horària als espais públics en superfície i als aparcaments soterrats (BOPT 0)",
+   "data": "2026-05-06",
+   "url": "https://www.dipta.cat/bopt/web/anunci/359274",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359274",
+   "fitxer": "documents/OR-2026-a93bd4.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "83099b4c38f62c4b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18597030",
+   "revisat_obsolet": null
   }
  ]
 }

@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/palafrugell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 40,
+  "errors": 3,
+  "pagines": 71,
   "ocr": 0,
-  "pendents": 255
+  "pendents": 851
  },
- "pendents": 255,
+ "pendents": 851,
  "documents": [
   {
    "id": "RP-2026-09a445",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18010862"
+   "fitxa": "https://cido.diba.cat/oposicions/18010862",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-c404f9",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19711493"
+   "fitxa": "https://cido.diba.cat/oposicions/19711493",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-89a451",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18010877"
+   "fitxa": "https://cido.diba.cat/oposicions/18010877",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-3f4117",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21580754"
+   "fitxa": "https://cido.diba.cat/oposicions/21580754",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-0312a3",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18010862"
+   "fitxa": "https://cido.diba.cat/oposicions/18010862",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-28ab26",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/15323870"
+   "fitxa": "https://cido.diba.cat/oposicions/15323870",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-279e71",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 25,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21580754"
+   "fitxa": "https://cido.diba.cat/oposicions/21580754",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-b03806",
@@ -178,7 +185,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22048548"
+   "fitxa": "https://cido.diba.cat/oposicions/22048548",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-30620d",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu",
+   "data": "2026-10-09",
+   "url": "https://seu.palafrugell.cat/images/documents/ofertes_treball/2026/2026-_ampliacio_borsa_auxiliars_administratius/Resultats_finals-ampliacio_borsa_aux_admin2026.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://seu.palafrugell.cat/images/documents/ofertes_treball/2026/2026-_ampliacio_borsa_auxiliars_administratius/Resultats_finals-ampliacio_borsa_aux_admin2026.pdf (https://seu.palafrugell.cat/images/documents/ofertes_treball/2026/2026-_ampliacio_borsa_auxiliars_administratius/R",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-8cef66",
@@ -197,7 +225,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19711493"
+   "fitxa": "https://cido.diba.cat/oposicions/19711493",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-108037",
@@ -216,7 +245,188 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/19711493"
+   "fitxa": "https://cido.diba.cat/oposicions/19711493",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-7af668",
+   "titol": "1 plaça de Tècnic de mobilitat",
+   "data": "2026-10-06",
+   "url": "https://seu.palafrugell.cat/images/documents/ofertes_treball/2026/2026-_tecnic_de_mobilitat/Resultats_finals_tec_mobilitat.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://seu.palafrugell.cat/images/documents/ofertes_treball/2026/2026-_tecnic_de_mobilitat/Resultats_finals_tec_mobilitat.pdf (https://seu.palafrugell.cat/images/documents/ofertes_treball/2026/2026-_tecnic_de_mobilitat/Resultats_finals_tec_mobilitat.pdf: HTTP Error 503: Service",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-2e1a9a",
+   "titol": "2 places de Tècnic especialista en esdeveniments - productor executiu — Modificació — Temari (BOPG 189)",
+   "data": "2026-10-01",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/189/202618908366.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/189/202618908366.pdf",
+   "fitxer": "documents/RP-2026-2e1a9a.md",
+   "pagines": 2,
+   "paraules": 484,
+   "sha256": "5d1ec4a4348a86ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18010862",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-1d27a6",
+   "titol": "2 places de Tècnic especialista en esdeveniments - productor executiu — Convocatòria (BOE 237)",
+   "data": "2026-09-25",
+   "url": "https://www.boe.es/boe/dias/2026/09/25/pdfs/BOE-A-2026-19883.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2026/09/25/pdfs/BOE-A-2026-19883.pdf",
+   "fitxer": "documents/RP-2026-1d27a6.md",
+   "pagines": 1,
+   "paraules": 219,
+   "sha256": "e410fc648406f379",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18010862",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-07d1ec",
+   "titol": "1 plaça de Tècnic especialista en promoció econòmica — Convocatòria (BOE 237)",
+   "data": "2026-09-25",
+   "url": "https://www.boe.es/boe/dias/2026/09/25/pdfs/BOE-A-2026-19882.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2026/09/25/pdfs/BOE-A-2026-19882.pdf",
+   "fitxer": "documents/RP-2026-07d1ec.md",
+   "pagines": 1,
+   "paraules": 220,
+   "sha256": "3d64fdf99687b0c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19711493",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-adbc38",
+   "titol": "1 plaça de Tècnic mitjà econòmic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "data": "2026-09-23",
+   "url": "https://seu.palafrugell.cat/images/documents/ofertes_treball/2026/2026-_tecnic_mitja_economic/Llista_provisional_tecnic_mitja_economic.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://seu.palafrugell.cat/images/documents/ofertes_treball/2026/2026-_tecnic_mitja_economic/Llista_provisional_tecnic_mitja_economic.pdf (https://seu.palafrugell.cat/images/documents/ofertes_treball/2026/2026-_tecnic_mitja_economic/Llista_provisional_tecnic_mitja_economic.pdf:",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-b44052",
+   "titol": "2 places de Tècnic especialista en esdeveniments - productor executiu — Convocatòria (DOGC 9753)",
+   "data": "2026-09-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1054600&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1054600&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2026-b44052.md",
+   "pagines": 1,
+   "paraules": 224,
+   "sha256": "352129404a31a8e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18010862",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-d73df5",
+   "titol": "2 places de Tècnic especialista en esdeveniments - productor executiu — Bases específiques. Convocatòria. Temari (BOPG 176)",
+   "data": "2026-09-14",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/176/202617607872.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/176/202617607872.pdf",
+   "fitxer": "documents/RP-2026-d73df5.md",
+   "pagines": 24,
+   "paraules": 11432,
+   "sha256": "ed1f9b2421693a44",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 24,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18010862",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-a621b3",
+   "titol": "1 plaça de Tècnic especialista en promoció econòmica — Convocatòria (DOGC 9750)",
+   "data": "2026-09-14",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1054173&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1054173&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2026-a621b3.md",
+   "pagines": 1,
+   "paraules": 215,
+   "sha256": "bc250abcaa31cf29",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19711493",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-a179bb",
+   "titol": "1 plaça de Tècnic mitjà econòmic — Convocatòria (BOE 226)",
+   "data": "2026-09-12",
+   "url": "https://www.boe.es/boe/dias/2026/09/12/pdfs/BOE-A-2026-19079.pdf",
+   "pdf": "https://www.boe.es/boe/dias/2026/09/12/pdfs/BOE-A-2026-19079.pdf",
+   "fitxer": "documents/RP-2026-a179bb.md",
+   "pagines": 1,
+   "paraules": 217,
+   "sha256": "ee770d55ca494db3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21580754",
+   "revisat_obsolet": null
   }
  ]
 }

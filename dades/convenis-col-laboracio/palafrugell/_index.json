@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/palafrugell/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 20,
+  "amb_text": 4,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 16,
   "errors": 0,
-  "pagines": 51,
+  "pagines": 131,
   "ocr": 0,
-  "pendents": 74
+  "pendents": 64
  },
- "pendents": 74,
+ "pendents": 64,
  "documents": [
   {
    "id": "CVL-2026-944457",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-aaa069",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-c5baba",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-c7d27d",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-0dbc7a",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-e85524",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-232038",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4affb0",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-44696e",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-690f33",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-264c73",
+   "titol": "Conveni de col·laboració entre el Departament de Justícia i Qualitat Democràtica i l'Ajuntament de Palafrugell per fomentar la mediació i altres formes de gestió adequada de conflictes (ADR) i aproximar-les a la ciutadania.",
+   "data": "2025-04-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0326/2025_5_0326_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0326/2025_5_0326_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "ab035b89d363bd23",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-5709e1",
+   "titol": "Conveni de col·laboració de l'Ajuntament de Palafrugell i el Consell Comarcal del Baix Empordà, per implementar el Programa Orienta 2024-2025.",
+   "data": "2025-03-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1254/2025_11_1254_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1254/2025_11_1254_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "c32976092a56e698",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-daa881",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Palafrugell en el març del Programa '30 Plus' 2024-2025.",
+   "data": "2025-02-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1219/2025_11_1219_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1219/2025_11_1219_0.pdf",
+   "fitxer": "documents/CVL-2025-daa881.md",
+   "pagines": 6,
+   "paraules": 2931,
+   "sha256": "76fbc588f713ac19",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-7748e2",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Palafrugell en l'organització de convocatòries del Premi Empordà de Novel·la per al període 2024-2028.",
+   "data": "2025-01-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1201/2025_11_1201_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1201/2025_11_1201_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "5efaf55fdde1e4b8",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-241790",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Palafrugell, en relació amb els ajuts destinats a les actuacions d'urbanització, reurbanització o millora de l'entorn físic complementàries al desenvolupament de les actuacions de millora de l'eficiència energètica en els edificis residencials i al funcionament de l'Oficina de rehabilitació de l'entorn residencial de rehabilitació programada (ERRP), en el marc del Programa d'actuacions de rehabilitació a nivell de barri del Pla de recuperació, transformació i resiliència.",
+   "data": "2024-10-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1517/2024_5_1517_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1517/2024_5_1517_0.pdf",
+   "fitxer": "documents/CVL-2024-241790.md",
+   "pagines": 10,
+   "paraules": 5183,
+   "sha256": "c3f4ec8211dd1e7b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-038906",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Palafrugell i el Consell Comarcal del Baix Empordà, per executar el Programa Som Diversitat 2024.",
+   "data": "2024-10-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3504/2024_11_3504_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3504/2024_11_3504_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "586423e1106e415a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-9c11fd",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació i Formació Professional, i l'Ajuntament de Palafrugell per a la realització d'accions formatives de primera fase de noves oportunitats de l'educació secundària obligatòria, adreçades a l'alumnat amb necessitats específiques de suport educatiu, en unitats d'escolarització compartida (UEC), per als cursos escolars 2024-2025 i 2025-2026.",
+   "data": "2024-09-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0750/2024_5_0750_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0750/2024_5_0750_0.pdf",
+   "fitxer": "documents/CVL-2024-9c11fd.md",
+   "pagines": 10,
+   "paraules": 5218,
+   "sha256": "527ea06278f7af20",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-481143",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Palafrugell pel desenvolupament de la Xarxa de Polígons del Baix Empordà.",
+   "data": "2024-04-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3226/2024_11_3226_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3226/2024_11_3226_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "20375aa9fe728be3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-60dbde",
+   "titol": "Conveni de col·laboració i d'encàrrec de gestió entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Palafrugell relatiu a l'Oficina local d'habitatge situada en aquest municipi, per als anys 2024-2027.",
+   "data": "2024-04-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0132/2024_5_0132_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0132/2024_5_0132_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "c30e264ad8447e98",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-f3c060",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Palafrugell relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0527/2024_5_0527_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0527/2024_5_0527_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "f2909dd41d003611",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
