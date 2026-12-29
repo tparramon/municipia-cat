@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/piera/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 12,
+  "amb_text": 9,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 93,
-  "ocr": 1,
-  "pendents": 19
+  "pagines": 105,
+  "ocr": 2,
+  "pendents": 17
  },
- "pendents": 19,
+ "pendents": 17,
  "documents": [
   {
    "id": "CVL-2026-47171d",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-c91d3f",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-28611c",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-bc353f",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-aea0f5",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-30de41",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-134e2a",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-fa842f",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-0a3ad9",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 14,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-d90f9f",
@@ -216,7 +225,48 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-e00411",
+   "titol": "Pròrroga del Conveni de col·laboració interadministrativa entre el Departament de Drets Socials de la Generalitat de Catalunya i l'Ajuntament de Piera per a la prestació del servei de centre de dia per a gent gran dependent Centre de Dia Mar i Cel, a Piera.",
+   "data": "2023-12-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1899/2023_5_1899_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1899/2023_5_1899_0.pdf",
+   "fitxer": "documents/CVL-2023-e00411.md",
+   "pagines": 3,
+   "paraules": 1145,
+   "sha256": "7d888c49bd3ebc74",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-3f7e10",
+   "titol": "Conveni de col·laboració de l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació i Ajuntament de Piera i Asociación Padres de Família de Piera per al desenvolupament del Projecte singular Popet, per als cursos del 2023-2024 al 2026-2027.",
+   "data": "2023-11-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1350/2023_5_1350_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1350/2023_5_1350_0.pdf",
+   "fitxer": "documents/CVL-2023-3f7e10.md",
+   "pagines": 9,
+   "paraules": 4176,
+   "sha256": "f546868ca2aebf90",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
