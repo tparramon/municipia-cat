@@ -29,7 +29,7 @@
    }
   ]
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 8,
@@ -50,44 +50,6 @@
  },
  "documents": [
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--22bfe5",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25126",
-   "titol": "Anuncio aprovació inicial",
-   "url": "https://llavorsi.eadministracio.cat/preview-document/8460ba94-6cf9-46bc-bba1-4918f33c417c",
-   "data": null,
-   "dins_de": "https://llavorsi.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 175,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6199410c752a786d7986a0da2e212e80d6a5248f2726b32317b5667b1054d182",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--22bfe5.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--752467",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25126",
-   "titol": "Notificació a l&#039;Interessat",
-   "url": "https://llavorsi.eadministracio.cat/preview-document/c6bbb32d-e1d6-412a-85eb-b4daca6b74c6",
-   "data": null,
-   "dins_de": "https://llavorsi.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1072,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "bcdc66500e0000d1e5fa777adf10c7cd49d0f06b79e7acb0d73eaa33237b2148",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--752467.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--098865",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -107,6 +69,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--098865.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--22bfe5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25126",
+   "titol": "Anuncio aprovació inicial",
+   "url": "https://llavorsi.eadministracio.cat/preview-document/8460ba94-6cf9-46bc-bba1-4918f33c417c",
+   "data": null,
+   "dins_de": "https://llavorsi.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 175,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6199410c752a786d7986a0da2e212e80d6a5248f2726b32317b5667b1054d182",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--22bfe5.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2791f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -124,6 +105,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f2791f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--752467",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25126",
+   "titol": "Notificació a l&#039;Interessat",
+   "url": "https://llavorsi.eadministracio.cat/preview-document/c6bbb32d-e1d6-412a-85eb-b4daca6b74c6",
+   "data": null,
+   "dins_de": "https://llavorsi.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1072,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "bcdc66500e0000d1e5fa777adf10c7cd49d0f06b79e7acb0d73eaa33237b2148",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--752467.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4b9e30",
@@ -164,25 +164,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--78fb6f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--848fa8",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25126",
-   "titol": "Esborrany d&#039;acta",
-   "url": "https://llavorsi.eadministracio.cat/preview-document/27c32fc1-36c2-4b03-8e48-03946d663d5f",
-   "data": null,
-   "dins_de": "https://llavorsi.eadministracio.cat/transparency/4b955ecc-7d9e-4d5a-b93b-1d1b826f7f1a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3964,
-   "pagines": 12,
-   "extraccio": "text-natiu",
-   "sha256": "7b204114abb88238838f6a0f2018f5f0f32375e012daa2188a397d91c969541f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--848fa8.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3d2e1d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -200,6 +181,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3d2e1d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--848fa8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25126",
+   "titol": "Esborrany d&#039;acta",
+   "url": "https://llavorsi.eadministracio.cat/preview-document/27c32fc1-36c2-4b03-8e48-03946d663d5f",
+   "data": null,
+   "dins_de": "https://llavorsi.eadministracio.cat/transparency/4b955ecc-7d9e-4d5a-b93b-1d1b826f7f1a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3964,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "7b204114abb88238838f6a0f2018f5f0f32375e012daa2188a397d91c969541f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--848fa8.md"
   }
  ],
  "pendents": 0

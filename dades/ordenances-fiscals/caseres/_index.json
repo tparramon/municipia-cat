@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/caseres/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 127,
+  "pagines": 3,
   "publicacions": 6,
-  "publicacions_text": 6,
-  "amb_text": 6
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2025,
@@ -38,97 +38,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 19 sobre taxes i 4 sobre preus públics (BOPT 0)",
    "data": "2024-10-31",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09777&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09777&v=i",
-   "fitxer": "documents/OF-2024-36920c.md",
-   "pagines": 3,
-   "paraules": 1292,
-   "sha256": "6eee0fe9649fb097",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 3,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18342573",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ACTIVITATS",
-     "TX-OVP-MATERIALS",
-     "TX-PARADES",
-     "TX-SUBMINISTRAMENTS",
-     "TX-ESPORTS",
-     "TX-ENSENYAMENT",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "TX-EQUIPAMENTS",
-     "PP-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4",
-      "4a",
-      "4l"
-     ],
-     "TX-RESIDUS": [
-      "7",
-      "31"
-     ],
-     "TX-CLAVEGUERAM": [
-      "18"
-     ],
-     "TX-AIGUA": [
-      "11"
-     ],
-     "TX-CEMENTIRI": [
-      "9"
-     ],
-     "TX-DOCUMENTS": [
-      "5"
-     ],
-     "TX-ACTIVITATS": [
-      "19"
-     ],
-     "TX-OVP-MATERIALS": [
-      "20"
-     ],
-     "TX-PARADES": [
-      "12"
-     ],
-     "TX-ESPORTS": [
-      "14",
-      "27"
-     ],
-     "TX-AUTOTAXI": [
-      "21"
-     ],
-     "TX-ANIMALS": [
-      "23"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -144,81 +73,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos i 19 sobre taxes (BOPT 0)",
    "data": "2024-12-27",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11845&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11845&v=i",
-   "fitxer": "documents/OF-2024-219b16.md",
-   "pagines": 77,
-   "paraules": 20090,
-   "sha256": "b9238fe9b0d537c2",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 77,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18342573",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-ESPORTS",
-     "TX-ENSENYAMENT",
-     "TX-AUTOTAXI",
-     "TX-ANIMALS",
-     "PP-EQUIPAMENTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "2"
-     ],
-     "IVTM": [
-      "3"
-     ],
-     "ICIO": [
-      "4a",
-      "4l"
-     ],
-     "TX-RESIDUS": [
-      "31"
-     ],
-     "TX-CLAVEGUERAM": [
-      "18"
-     ],
-     "TX-AIGUA": [
-      "11"
-     ],
-     "TX-CEMENTIRI": [
-      "9"
-     ],
-     "TX-DOCUMENTS": [
-      "5"
-     ],
-     "TX-ESPORTS": [
-      "14",
-      "27"
-     ],
-     "TX-AUTOTAXI": [
-      "21"
-     ],
-     "TX-ANIMALS": [
-      "23"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -234,45 +108,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Correcció d'errades — Anunci 27/12/2024 (BOPT 0)",
    "data": "2025-02-05",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250205&anyp=2025&num=00774&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250205&anyp=2025&num=00774&v=i",
-   "fitxer": "documents/OF-2025-d67140.md",
-   "pagines": 44,
-   "paraules": 18203,
-   "sha256": "67ae7a5ffca5d13a",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 44,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18342573",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IBI",
-     "IAE",
-     "IVTM",
-     "ICIO"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IBI": [
-      "1"
-     ],
-     "IAE": [
-      "3"
-     ],
-     "IVTM": [
-      "2"
-     ],
-     "ICIO": [
-      "4"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "correccio",
     "detall": "Anunci 27/12/2024",
@@ -377,15 +232,16 @@
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
-     "IBI"
+     "TX-GENERAL"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
-     "IBI": [
-      "1"
+     "TX-GENERAL": [
+      "1",
+      "2"
      ]
     },
     "exercici": 2027,

@@ -17,7 +17,7 @@
    }
   ]
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 6,
@@ -37,6 +37,26 @@
   "pagines_pdf": 203
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a6d24f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17143",
+   "titol": "Projecte Rabos 2019.02.14.pdf",
+   "url": "https://rabos.eadministracio.cat/preview-document/1f54c320-0629-4db3-a7b6-e8929bce54cf",
+   "data": null,
+   "dins_de": "https://rabos.eadministracio.cat/transparency/ea76f7c7-4b6c-4407-a8db-1ca8d431d180/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4631,
+   "pagines": 24,
+   "extraccio": "mixt",
+   "sha256": "5898b2cd3449a41ec81bc579af994cb56583290b36f149636f0b5260085446b4",
+   "format": "pdf",
+   "avisos": "8 de 24 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a6d24f.md"
+  },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--22c790",
    "classe": "document",
@@ -58,24 +78,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--22c790.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a6d24f",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cfb2ec",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "17143",
-   "titol": "Projecte Rabos 2019.02.14.pdf",
-   "url": "https://rabos.eadministracio.cat/preview-document/1f54c320-0629-4db3-a7b6-e8929bce54cf",
+   "titol": "Anunci en el [Butlletí Oficial de la Província/Diari] - Marta Roquet Rosas 47814493T",
+   "url": "https://rabos.eadministracio.cat/preview-document/7f024e07-01b6-497f-a789-e0927e08c3c3",
    "data": null,
    "dins_de": "https://rabos.eadministracio.cat/transparency/ea76f7c7-4b6c-4407-a8db-1ca8d431d180/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 4631,
-   "pagines": 24,
-   "extraccio": "mixt",
-   "sha256": "5898b2cd3449a41ec81bc579af994cb56583290b36f149636f0b5260085446b4",
+   "paraules": 196,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7a9e3d00ff908ebbe23d33c67d8a32f0d7b4de7f90d1776f53c7506482d64337",
    "format": "pdf",
-   "avisos": "8 de 24 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a6d24f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cfb2ec.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c833b0",
@@ -134,25 +153,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--132e53.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cfb2ec",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "17143",
-   "titol": "Anunci en el [Butlletí Oficial de la Província/Diari] - Marta Roquet Rosas 47814493T",
-   "url": "https://rabos.eadministracio.cat/preview-document/7f024e07-01b6-497f-a789-e0927e08c3c3",
-   "data": null,
-   "dins_de": "https://rabos.eadministracio.cat/transparency/ea76f7c7-4b6c-4407-a8db-1ca8d431d180/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 196,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7a9e3d00ff908ebbe23d33c67d8a32f0d7b4de7f90d1776f53c7506482d64337",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cfb2ec.md"
   }
  ],
  "pendents": 0

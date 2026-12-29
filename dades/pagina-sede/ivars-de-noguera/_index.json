@@ -57,7 +57,7 @@
    }
   ]
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
   "total": 21,
@@ -192,6 +192,25 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--cddd9e.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--031421",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25112",
+   "titol": "ACTA DE LA SESSIÓ DE PLE ORDINARI",
+   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/5ee03bfb-ee95-4740-8a08-97df19cb2d31",
+   "data": null,
+   "dins_de": "https://ivarsdenoguera.eadministracio.cat/transparency/f2825062-e069-425e-93fb-5437ff619bba/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2661,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "4f55a5d3d1d47264bda2fe543157869c9c0e284685bff484d60c9fd5d4bf6b17",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--031421.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4a0ddd",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -230,44 +249,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f1099.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--031421",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25112",
-   "titol": "ACTA DE LA SESSIÓ DE PLE ORDINARI",
-   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/5ee03bfb-ee95-4740-8a08-97df19cb2d31",
-   "data": null,
-   "dins_de": "https://ivarsdenoguera.eadministracio.cat/transparency/f2825062-e069-425e-93fb-5437ff619bba/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2661,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "4f55a5d3d1d47264bda2fe543157869c9c0e284685bff484d60c9fd5d4bf6b17",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--031421.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ba754d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25112",
-   "titol": "ACTES PLE 2023-0001 [ACTA PE 19 GENER 2023 24012023]",
-   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/6f211661-09b9-4c92-99f5-2a1b1b927d4e",
-   "data": null,
-   "dins_de": "https://ivarsdenoguera.eadministracio.cat/transparency/f2825062-e069-425e-93fb-5437ff619bba/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3866,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "6be1740abbdd7e170b0cf473b9771c300c40347a704d91df33575f9da6f632e2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ba754d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--268773",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -304,6 +285,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b3cf7a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ba754d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25112",
+   "titol": "ACTES PLE 2023-0001 [ACTA PE 19 GENER 2023 24012023]",
+   "url": "https://ivarsdenoguera.eadministracio.cat/preview-document/6f211661-09b9-4c92-99f5-2a1b1b927d4e",
+   "data": null,
+   "dins_de": "https://ivarsdenoguera.eadministracio.cat/transparency/f2825062-e069-425e-93fb-5437ff619bba/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3866,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "6be1740abbdd7e170b0cf473b9771c300c40347a704d91df33575f9da6f632e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ba754d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--36fe0a",
