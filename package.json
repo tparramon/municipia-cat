@@ -19,6 +19,7 @@
     "dev": "npm run dev -w web",
     "estadistiques": "node scripts/estadistiques.mjs",
     "identitat": "node scripts/genera-identitat.mjs",
+    "mapa:comarques": "node scripts/genera-comarques-mapa.mjs",
     "indexa": "node scripts/indexa-web.mjs",
     "metriques": "node scripts/metriques.mjs",
     "neteja:desplegaments": "node scripts/neta-desplegaments.mjs --projecte municipia-cat",

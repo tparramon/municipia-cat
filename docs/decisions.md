@@ -2480,3 +2480,31 @@ construeix l'índex, el desa i demana `desplega.yml`, que és l'únic que public
 refà els índexs ell mateix. `empaqueta-porcions.mjs` s'ha retirat. `recull.yml`
 deixa de mirar l'hora d'actualització de la pull request i mira si `main` ja és
 dins de `dades`.
+
+## 92. Les comarques dibuixades al mapa de la portada
+
+El mapa de la portada tenia 947 punts i cap contorn: es veia la silueta del
+país per acumulació de punts, no per la geografia. Ara darrere dels municipis
+hi ha les 43 comarques com a camins SVG (`web/src/lib/comarques-mapa.js`,
+generat per `scripts/genera-comarques-mapa.mjs` amb `npm run mapa:comarques`).
+
+La font és el GeoJSON oficial de divisions administratives de l'ICGC
+(`divisions-administratives-v2r2-20260120`, comarques a 1:1.000.000;
+metadades a `https://catalegs.ide.cat/geonetwork/srv/cat/catalog.search#/metadata/divisions-administratives-v2r2-20260120`).
+El fitxer original no es guarda al repositori: el generador el llegeix d'on li
+diguis i escriu només els camins. La projecció és la mateixa que la dels
+municipis (`posicioAlMapa`, `web/src/lib/mapa.js`), perquè els punts i els
+contorns coincideixin; es simplifica amb Douglas-Peucker a 1,5 unitats del
+mapa (menys d'un píxel a la mida que es veu) i es descarten els anells de
+menys de 8 unitats quadrades. «Val d'Aran» de l'ICGC es diu «Aran», com al
+directori.
+
+Al mapa (`Mapa.vue`) els camins es pinten abans dels cercles, amb un farcit i
+una vora derivats del negre (`color-mix`), `vector-effect: non-scaling-stroke`
+perquè la vora no s'aprimi al mòbil, i la comarca marcada (el filtre o el
+municipi que assenyales) es pinta amb el groc de `--tria` i la vora negra. El
+mapa continua sent una drecera visual fora de l'arbre d'accessibilitat, però
+la línia de crèdit de l'ICGC queda llegible. `tests/comarques-mapa.test.js`
+comprova que hi hagi exactament les comarques del directori i que cada camí
+sigui dins del quadrat del mapa.
+
