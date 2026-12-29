@@ -1112,21 +1112,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 445,
+  "total": 447,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 445,
-  "documents_text": 327,
+  "documents": 447,
+  "documents_text": 329,
   "sense_text": 13,
   "errors": 71,
-  "paraules": 2985811,
+  "paraules": 3436183,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 9066
+  "pagines_pdf": 10449
  },
  "documents": [
   {
@@ -9974,9 +9974,49 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5f9d22.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--90f91f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43047",
+   "titol": "22028 PEA SALA VETLLES CONSTANTÍ R02 visat",
+   "url": "https://constanti.eadministracio.cat/preview-document/bba3d49a-3fec-4575-aa62-dfd34e60cdba",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/10aa18a7-81f7-4c0c-be75-4ab56ec549de/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 347788,
+   "pagines": 1090,
+   "extraccio": "text-natiu",
+   "sha256": "b66966c4fd3f9d3f0ab24254caea66264c24f265ad8b8d611718f62284b0845e",
+   "format": "pdf",
+   "avisos": "Document gran (1090 pàgines, plànols o imatges): 79 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--90f91f.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f5245b",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "43047",
+   "titol": "Projecte d&#039;obres de renovació de la pavimentació i serveis del carrer Serafí Pitarra",
+   "url": "https://constanti.eadministracio.cat/preview-document/7b62442b-e808-4538-8dd1-37b155381b95",
+   "data": null,
+   "dins_de": "https://constanti.eadministracio.cat/transparency/a32421b8-7f28-493e-a449-103d6b137a1c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 102584,
+   "pagines": 293,
+   "extraccio": "mixt",
+   "sha256": "355ced582dc2326f084b708cce5e2875093744fd688915aa1373ae1b4adf9efb",
+   "format": "pdf",
+   "avisos": "5 de 293 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f5245b.md"
   }
  ],
- "pendents": 1278,
+ "pendents": 1276,
  "avisos": [
   "constanti: 1236 dels 1296 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
