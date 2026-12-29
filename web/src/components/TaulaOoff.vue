@@ -137,6 +137,13 @@ const resum = computed(() => {
   display: none;
 }
 
+/* El número local, en una línia («0f, 28» no ha de quedar partit). */
+@media (min-width: 721px) {
+  .taula-ooff td:nth-child(2) {
+    white-space: nowrap;
+  }
+}
+
 .docs {
   display: grid;
   gap: var(--e-1);

@@ -34,6 +34,12 @@ test('l HTML cru del text no es pinta', () => {
   assert.equal(renderitza('<a href="javascript:alert(1)">y</a>'), '<p>y</p>\n')
 })
 
+test('les taules es desplacen dins d’un marc amb regió', () => {
+  const html = renderitza('| A | B |\n|---|---|\n| 1 | 2 |')
+  assert.match(html, /^<div class="taula-marc" tabindex="0" role="region" aria-label="Taula del document"><table>/)
+  assert.match(html, /<\/table><\/div>\n?$/)
+})
+
 test('les marques de pàgina es converteixen en ancoratges', () => {
   const html = renderitza('Text.\n\n**[AB-1 · p. 3]**\n\nMés text.')
   assert.match(html, /id="p3"/)

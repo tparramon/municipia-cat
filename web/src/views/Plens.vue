@@ -522,6 +522,13 @@ function triaAny(any) {
   color: var(--ink-soft);
 }
 
+/* Les adreces llargues de les convocatòries (canals de vídeo, seus) no han
+   de sortir de la fitxa ni tallar el text. */
+.sessio-cos {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .sessio-titol {
   font-weight: 600;
 }
