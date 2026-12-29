@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 50,
+  "total": 51,
   "amb_text": 31,
-  "sense_document": 5,
+  "sense_document": 6,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 13,
   "pagines": 206,
   "ocr": 0,
-  "pendents": 582
+  "pendents": 581
  },
- "pendents": 582,
+ "pendents": 581,
  "documents": [
   {
    "id": "CP-2026-292f5a",
@@ -1021,6 +1021,26 @@
    "extraccio": null,
    "estat": "error",
    "error": "seuelectronica.santsadurni.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2025-6c3b59",
+   "titol": "Borsa de treball de places de Monitor socorrista del Servei d'Esports — Llista d'admesos i exclosos. Data de la prova — Definitiva (TA 0)",
+   "data": "2025-12-01",
+   "url": "https://seuelectronica.santsadurni.cat/siac/Tablon_ver_doc.aspx?id=8644&fichero=10354",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
