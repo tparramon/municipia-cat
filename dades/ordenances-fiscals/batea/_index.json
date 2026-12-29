@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/batea/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-29",
  "resum": {
   "total": 4,
   "exercicis": [
@@ -23,10 +23,10 @@
    2026,
    2027
   ],
-  "pagines": 75,
+  "pagines": 39,
   "publicacions": 15,
-  "publicacions_text": 15,
-  "amb_text": 15
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2024,
@@ -40,47 +40,26 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació (BOPT 0)",
    "data": "2023-11-13",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231113&anyp=2023&num=10036&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231113&anyp=2023&num=10036&v=i",
-   "fitxer": "documents/OF-2023-d02401.md",
-   "pagines": 2,
-   "paraules": 830,
-   "sha256": "b4ed7fe487957f4e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 2,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16357928",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-TAULES",
-     "TX-PUBLICITAT",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-RESIDUS": [
-      "6"
-     ],
-     "TX-AIGUA": [
-      "11"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
@@ -95,84 +74,26 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació (BOPT 0)",
    "data": "2023-12-21",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231221&anyp=2023&num=11323&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231221&anyp=2023&num=11323&v=i",
-   "fitxer": "documents/OF-2023-6e15d1.md",
-   "pagines": 15,
-   "paraules": 3887,
-   "sha256": "5ed4bae919d866b4",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 15,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16357928",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-TAULES",
-     "TX-PARADES",
-     "TX-PUBLICITAT",
-     "TX-ESCOLA-BRESSOL",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IVTM": [
-      "19"
-     ],
-     "TX-RESIDUS": [
-      "6"
-     ],
-     "TX-CLAVEGUERAM": [
-      "5"
-     ],
-     "TX-AIGUA": [
-      "11"
-     ],
-     "TX-CEMENTIRI": [
-      "4"
-     ],
-     "TX-DOCUMENTS": [
-      "1"
-     ],
-     "TX-URBANISME": [
-      "2"
-     ],
-     "TX-ACTIVITATS": [
-      "3"
-     ],
-     "TX-TAULES": [
-      "38"
-     ],
-     "TX-PARADES": [
-      "13"
-     ],
-     "TX-PUBLICITAT": [
-      "21"
-     ],
-     "TX-ESCOLA-BRESSOL": [
-      "26"
-     ],
-     "TX-ESPORTS": [
-      "10",
-      "23",
-      "34",
-      "41"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
@@ -187,19 +108,19 @@
    "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 8, preu públic de l'activitat extraescolar de música (BOPT 0)",
    "data": "2024-07-26",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240726&anyp=2024&num=06510&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240726&anyp=2024&num=06510&v=i",
-   "fitxer": "documents/OF-2024-b11d84.md",
-   "pagines": 1,
-   "paraules": 277,
-   "sha256": "aae072ecd80446fd",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16357928",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -224,84 +145,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 27 ordenances fiscals sobre taxes i 2 sobre preus públics (BOPT 0)",
    "data": "2024-11-04",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09650&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241104&anyp=2024&num=09650&v=i",
-   "fitxer": "documents/OF-2024-24a136.md",
-   "pagines": 3,
-   "paraules": 784,
-   "sha256": "200b14ac623b3e7b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 3,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18348616",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-TAULES",
-     "TX-PARADES",
-     "TX-PUBLICITAT",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IVTM": [
-      "19"
-     ],
-     "TX-RESIDUS": [
-      "6"
-     ],
-     "TX-CLAVEGUERAM": [
-      "5"
-     ],
-     "TX-AIGUA": [
-      "11"
-     ],
-     "TX-CEMENTIRI": [
-      "4"
-     ],
-     "TX-DOCUMENTS": [
-      "1"
-     ],
-     "TX-URBANISME": [
-      "2"
-     ],
-     "TX-ACTIVITATS": [
-      "3"
-     ],
-     "TX-GUALS": [
-      "15"
-     ],
-     "TX-TAULES": [
-      "38"
-     ],
-     "TX-PARADES": [
-      "13"
-     ],
-     "TX-PUBLICITAT": [
-      "21"
-     ],
-     "TX-ESPORTS": [
-      "10",
-      "23",
-      "34",
-      "41"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
@@ -317,80 +180,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 27 ordenances fiscals sobre taxes i 2 sobre preus públics (BOPT 0)",
    "data": "2024-12-17",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241217&anyp=2024&num=11435&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241217&anyp=2024&num=11435&v=i",
-   "fitxer": "documents/OF-2024-d9a03b.md",
-   "pagines": 14,
-   "paraules": 3529,
-   "sha256": "fec24da7f79d4abd",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 14,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18348616",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "IVTM",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-AIGUA",
-     "TX-CEMENTIRI",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-TAULES",
-     "TX-PARADES",
-     "TX-PUBLICITAT",
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-cos",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "annex",
-    "numeros": {
-     "IVTM": [
-      "19"
-     ],
-     "TX-RESIDUS": [
-      "6"
-     ],
-     "TX-CLAVEGUERAM": [
-      "5"
-     ],
-     "TX-AIGUA": [
-      "11"
-     ],
-     "TX-CEMENTIRI": [
-      "4"
-     ],
-     "TX-DOCUMENTS": [
-      "1"
-     ],
-     "TX-URBANISME": [
-      "2"
-     ],
-     "TX-ACTIVITATS": [
-      "3"
-     ],
-     "TX-TAULES": [
-      "38"
-     ],
-     "TX-PARADES": [
-      "13"
-     ],
-     "TX-PUBLICITAT": [
-      "21"
-     ],
-     "TX-ESPORTS": [
-      "10",
-      "23",
-      "34",
-      "41"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -406,34 +215,26 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre taxes (BOPT 0)",
    "data": "2025-01-10",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2024&num=12409&v=i",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250110&anyp=2024&num=12409&v=i",
-   "fitxer": "documents/OF-2025-a063d3.md",
-   "pagines": 1,
-   "paraules": 340,
-   "sha256": "e3adb36586ffbc9e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 1,
+   "pagines_text": null,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18348616",
+   "fitxa": null,
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-numero",
+    "codis": [],
+    "metode": "cap",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-ESPORTS": [
-      "34",
-      "41"
-     ]
-    },
+    "confianca": 0.0,
+    "contingut": "resum",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,

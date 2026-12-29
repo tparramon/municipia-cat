@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/lacelleradeter/govern-obert-i-transparencia/accio
 data: "2026-09-16"
 font_ens: "https://cultura.gencat.cat/ca/temes/arxius-i-gestio-document"
 pagines: 1
-paraules: 336
+paraules: 1200
 extraccio: "html"
 motor: "6"
 ---
@@ -32,3 +32,32 @@ Principal normativa aplicable:
 Podeu consultar el document del Registre sobre l’Eliminació de Documents, a continuació:
 
 - [Registre d’Eliminacions 2020](https://seu-e.cat/documents/2923246/11357801/Registre_Eliminacio_LaCellera_2020.pdf/7e3fad45-6fae-424b-a191-c081a298dea7)
+
+| ORGAN | MUNICIPI | COMARCA | ADMINISTRACIO | CODI | SERIE | ANY_DOCUMENTACIO | Ml | Gb | ORGAN_DESTRUCTOR | OBSERVACIONS | ANY_DESTRUCCIO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1981 | 011 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1982 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1983 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1988 | 011 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1989 | 011 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1991 | 011 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1992 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1993 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1994 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1995 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1996 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1997 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1998 | 033 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 1999 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2000 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2001 | 01 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2002 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2003 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2004 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2005 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2006 | 022 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2007 | 033 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2008 | 033 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2009 | 044 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #39 | Manaments d'ingrès | 2010 | 033 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |
+|  | Santa Coloma de Farners | Selva | Local | #69 | Modificacions del padró de l’impost de vehicles de tracció mecànica. | 2007 | 044 | 0 | Arxiu Comarcal de la Selva |  | 2020-12-31T00:00:00 |

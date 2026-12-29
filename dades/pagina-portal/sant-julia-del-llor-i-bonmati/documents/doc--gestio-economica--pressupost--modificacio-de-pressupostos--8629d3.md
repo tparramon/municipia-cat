@@ -1,0 +1,38 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8629d3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "17903"
+titol: "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 2/19 (BOPG 63)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2019/63/20196302244.pdf"
+data: "2019-03-29"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2019/63/20196302244.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/8231516"
+pagines: 1
+paraules: 196
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Pàg. 79** 
+
+**Núm. 63 – 29 de març de 2019** 
+
+# Núm. 2244 
+
+## **AJUntAment de sAnt JULiÀ deL LLOr i BOnmAtÍ** 
+
+_Edicte d’exposició pública d’un expedient de modificació de crèdits_ 
+
+Aprovat provisionalment per l’Ajuntament Ple, en sessió extraordinària del dia 13 de març de 2019, l’expedient d’aprovació de modificació de crèdits del Pressupost Municipal vigent 02/2019, per suplements de crèdits i crèdits extraordinaris, d’acord amb el que disposa el RDL 2/2004, de 5 de març, pel que s’aprova el text refós de la Llei Reguladora de les Hisendes Locals, restarà exposat al públic durant el termini de quinze dies hàbils, a comptar des de l’endemà de la publicació del present edicte en el Butlletí Oficial de la Província, als efectes que els interessats puguin examinar-lo i, si s’escau, presentar les oportunes reclamacions. 
+
+En cas de no presentar-s’hi cap reclamació, l’acord provisional es considerarà elevat a definitiu i es procedirà a la publicació de la modificació de crèdits resumida a nivell de capítol. 
+
+Sant Julià del Llor i  Bonmatí, 20 de març de 2019 
+
+Marc Garcia i Nadal Alcalde 
+
+**Administració Local** Ajuntaments
+
