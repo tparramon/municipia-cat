@@ -1,0 +1,196 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b37a03"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "08107"
+titol: "Subvencions per a projectes i activitats d'utilitat pública i interès social dins l'àmbit de l'esport, Línia 1, esdeveniments i actes esportius puntuals, any 2022 — Convocatòria — BDNS: 615063 (BOPB 0)"
+url: "https://bop.diba.cat/anunci/3206681/convocatoria-de-subvencions-a-projectes-i-activitats-de-l-ambit-d-esports-linia-1-per-a-l-any-2022-ajuntament-de-llica-d-amunt"
+data: "2022-03-18"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3206681"
+fitxa: "https://cido.diba.cat/subvencions/13065635"
+pagines: 5
+paraules: 1981
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Lliçà d’Amunt** 
+
+# **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+# ANUNCIO 
+
+Extracto de la Resolución de 28 de febrer de 2022, acuerdo de la Junta de Gobierno Local del Ayuntamiento de Lliçà d`Amunt, por la que se convocan subvenciones a proyectos y actividades de utilidad pública e interés social, del ámbito de Deportes-Línea 1, para el año 2022. 
+
+BDNS(Identif.):615063 
+
+De conformidad con lo previsto en los artículos 17.3.b y 20.8.a de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, se publica el extracto de la convocatoria cuyo texto completo puede consultarse en la Base de Datos Nacional de Subvenciones (https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/615063) De acuerdo con lo previsto en los artículos 17.3.b) y 20.8.a) de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, se publica el extracto de la convocatoria, el texto completo de la cual se puede consultar en la Base de Datos Nacional de Subvenciones (http://www.pap.minhap.gob.es/bdnstrans/index) 
+
+CÓDIGO DE LA CONVOCATORIA: 2022-ESP-1 
+
+# 1.- Normativa reguladora de la convocatoria 
+
+La presente convocatoria de ayudas para proyectos y actividades de utilidad pública e interés social del ámbito de deportes, Línea 1, para el año 2022, se regula por: 
+
+- Las Bases reguladoras específicas para la concesión anual de subvenciones, en régimen de concurrencia competitiva, para proyectos y actividades de utilidad pública e interés social del Ayuntamiento de Lliçà d'Amunt, aprobadas por la Junta de Gobierno Local el 3 de febrero de 2020, y publicadas al Boletín Oficial de la Provincia de Barcelona (BOPB) el 10 de julio de 2020 (https://bop.diba.cat/temp/07_022020009640.pdf), en su parte general aplicable a todos los proyectos y actividades. 
+
+- El Anexo 6 de las Bases reguladoras, que recoge las Bases específicas de las subvenciones de Deportes, en la parte general aplicable a todas las ayudas de deportes, y el apartado específico para la Línea 1: Subvenciones para acontecimientos y actos deportivos puntuales. 
+
+- La presente convocatoria. 
+
+- 2.- Periodo de ejecución 
+
+Las subvenciones irán destinadas a financiar proyectos o actividades que se realicen durante el año 2022. 
+
+# 3.- Presentación de solicitudes 
+
+Las solicitudes tienen que adjuntar la documentación indicada en la base reguladora 5. 
+
+Las solicitudes se tienen que presentar de acuerdo con el establecido en el artículo 6 de las Bases generales reguladoras, dentro del plazo de 10 días hábiles desde la publicación de la convocatoria en el Boletín Oficial de la Provincia de Barcelona. 
+
+El modelo de solicitud y de los otros documentos exigidos en la base reguladora 5, estarán disponibles a la web municipal o en la OAC, y la documentación se presentará telemáticamente a través de la web municipal <u>http://www.llicamunt.cat</u> , con firma digital, según indica la base reguladora 6. 
+
+- 4.- Justificación y pago
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Lliçà d’Amunt** 
+
+# **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+El plazo máximo para presentar la justificación será el día 31 de octubre de 2022. En el caso de tener planificada un gasto para los meses de noviembre o diciembre, se tendrá que informar a la concejalía mediante instancia genérica explicando los motivos y solicitando una prórroga para la justificación, que como máximo será hasta el 31 de diciembre. Se tiene que presentar telemáticamente. 
+
+Las subvenciones se tienen que justificar de acuerdo con la base reguladora 18, teniendo que justificar como mínimo la cantidad otorgada. Se tendrá que aportar una copia de todas las facturas y/o tickets que se presenten en la relación de gastos para justificar la ayuda otorgada. 
+
+El pago se hará en dos plazos: se hará un pago avanzado del 50% del total subvencionado como máximo el 30 de junio de 2022, y el pago del 50% restante de la ayuda se realizará previa justificación correcta de la realización de las actividades para las cuales se ha concedido el total de la subvención y del total importe otorgado, como máximo el 31 de diciembre de 2022, o el 31 de enero de 2023 en lo los casos que el plazo de justificación sea el 31 de diciembre. 
+
+ANEXO: Subvenciones de Deportes, Línea 1, año 2022 
+
+1.- Beneficiarios: Entidades deportivas debidamente inscritas en el registro municipal de entidades (REMAE), que desarrollan la práctica deportiva en el municipio. 
+
+2.- Objeto y finalidad: Las ayudas se pueden destinar a financiar acontecimientos y actos deportivos puntuales que tengan por objetivo fomentar el crecimiento de la entidad y la difusión del nombre del municipio de Lliçà d'Amunt en toda Cataluña, y/o impulsar el fomento del deporte mediante competiciones semanales, mensuales y anuales. 
+
+3.- Criterios de valoración: 
+
+La solicitud que presente cada entidad para las actividades o acontecimientos que planifique realizar durante la temporada se puntuará con un máximo de 20 puntos. 
+
+Para llegar a la valoración final, hará falta que la memoria presentada especifique: 
+
+- Acontecimiento e impacto deportivo en la población. 
+
+- Objetivos y motivación del acontecimiento. 
+
+- Fechas aproximadas de realización y horarios concretos. 
+
+- Espacio municipal donde se realizará. 
+
+- Necesidades extraordinarias derivadas: material, permisos, servicios de limpieza...etc. 
+
+- Previsión de público asistente al acto. 
+
+- Voluntarios destinados al desarrollo del acontecimiento. 
+
+- Presupuesto 
+
+4. Cuantía total de las ayudas y consignación presupuestaria: El importe total para esta línea de ayudas será de 8.500 euros, con cargo a la aplicación presupuestaria 07 3410 48000, Subvenciones a entidades deportivas, del Presupuesto municipal de gastos para el año 2022. 
+
+5. Importe individual de las ayudas: El importe a conceder a cada uno de los proyectos o actividades subvencionadas se determinará de forma proporcional entre las entidades solicitantes, en relación a los puntos o porcentajes asignados.
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Lliçà d’Amunt** 
+
+# **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+Lliçà d`Amunt, 2022-03-14 Ignasi Simón Ortoll, Alcalde 
+
+# ANUNCI 
+
+Extracte de la Resolució de 28 de febrer de 2022, acord de la Junta de Govern Local de l’Ajuntament de Lliçà d`Amunt, per la que es convoquen subvencions a projectes i activitats, de l’àmbit d`Esports-Línia 1, per a l’any 2022. 
+
+BDNS(Identif.):615063 
+
+De conformitat amb el que preveuen els articles 17.3.by 20.8.a de la Llei 38/2003, de 17 de novembre, general de subvencions, es publica l'extracte de la convocatòria el text complet es pot consultar a la Base de Dades Nacional de Subvencions (https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/615063) D’acord amb el previst en els articles 17.3.b) i 20.8.a) de la Llei 38/2003, de 17 de novembre, General de Subvencions, es publica l’extracte de la convocatòria, el text complet de la qual es pot consultar a la Base de Datos Nacional de Subvenciones (http://www.pap.minhap.gob.es/bdnstrans/index 
+
+CODI DE LA CONVOCATÒRIA: 2022-ESP-1 
+
+- 1.- Normativa reguladora de la convocatòria 
+
+La present convocatòria d’ajuts per a projectes i activitats d’utilitat pública i interès social de l’àmbit d’esports, Línia 1, per a l’any 2022, es regula per: 
+
+- Les Bases reguladores específiques per a la concessió anual de subvencions, en règim de concurrència competitiva, per a projectes i activitats d'utilitat pública i interès social de l’Ajuntament de Lliçà d’Amunt, aprovades per la Junta de Govern Local el 3 de febrer de 2020, i publicades al Butlletí Oficial de la Província de Barcelona (BOPB) el 10 de juliol de 2020 (https://bop.diba.cat/temp/07_022020009640.pdf), en la seva part general aplicable a tots els projectes i activitats. 
+
+- L’Annex 6 de les Bases reguladores, que recull les Bases específiques de les subvencions d’Esports, en la part general aplicable a tots els ajuts d’esports, i l’apartat específic per a la Línia 1: Subvencions per a esdeveniments i actes esportius puntuals. 
+
+- La present convocatòria. 
+
+# 2.- Període d’execució 
+
+Les subvencions aniran destinades a finançar projectes o activitats que es realitzin durant l’any 2022. 
+
+# 3.- Presentació de sol·licituds 
+
+Les sol·licituds han d’adjuntar la documentació indicada en la base reguladora 5. 
+
+Les sol·licituds s’han de presentar d’acord amb l’establert en l’article 6 de las Bases generals reguladores, dins el termini de 10 dies hàbils des de la publicació de la convocatòria en el Butlletí Oficial de la Província de Barcelona. 
+
+El model de sol·licitud i dels altres documents exigits en la base reguladora 5, estaran disponibles a la web municipal o a l’OAC, i la documentació es presentarà telemàticament a
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Lliçà d’Amunt** 
+
+# **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+través de la web municipal <u>http://www.llicamunt.cat</u> , amb signatura digital, segons indica la base reguladora 6. 
+
+# 4.- Justificació i pagament 
+
+El termini màxim per presentar la justificació serà el dia 31 d’octubre de 2022. En el cas de tenir planificada una despesa per als mesos de novembre o desembre, s’haurà d’informar a la regidoria mitjançant instància genèrica explicant els motius i sol·licitant un aplaçament de la justificació, que com a màxim serà fins al 31 de desembre. S’ha de presentar telemàticament. 
+
+Les subvencions s’han de justificar d’acord amb la base reguladora 18, havent de justificar com a mínim la quantitat atorgada. S’haurà d’aportar una còpia de totes les factures i/o tiquets que es presentin en la relació de despeses per justificar l’ajut atorgat. 
+
+El pagament es farà en dos terminis: es farà un pagament avançat del 50% del total subvencionat com a màxim el 30 de juny de 2022, i el pagament del 50% restant de l’ajut es realitzarà prèvia justificació correcta de la realització de les activitats per a les quals s’ha concedit el total de la subvenció i del total import atorgat, com a màxim el 31 de desembre de 2022, o el 31 de gener de 2023 en el els casos que el termini de justificació sigui el 31 de desembre. 
+
+ANNEX: Subvencions d’Esports, Línia 1, any 2022 
+
+1.- Beneficiaris: Entitats esportives degudament inscrites al registre municipal d’entitats (REMAE), que desenvolupen la pràctica esportiva al municipi. 
+
+2.- Objecte i finalitat: Els ajuts es poden destinar a finançar esdeveniments i actes esportius puntuals que tinguin per objectiu fomentar el creixement de l’entitat i la difusió del nom del poble de Lliçà d’Amunt arreu de Catalunya, i/o impulsar el foment de l’esport mitjançant competicions setmanals, mensuals i anuals. 
+
+3.- Criteris de valoració: 
+
+La sol·licitud que presenti cada entitat per a les activitats o esdeveniments que planifiqui realitzar durant la temporada es puntuarà amb un màxim de 20 punts. 
+
+Per tal d’arribar a la valoració final, caldrà que a la memòria presentada s’especifiqui: 
+
+- Esdeveniment i impacte esportiu a la població. 
+
+- Objectius i motivació de l’esdeveniment. 
+
+- Dates aproximades de realització i horaris concrets. 
+
+- Espai municipal on es realitzarà. 
+
+- Necessitats extraordinàries derivades: material, permisos, serveis de neteja...etc. 
+
+- Previsió de públic assistent a l’acte. 
+
+- Voluntaris destinats al desenvolupament de l’esdeveniment. 
+
+- Pressupost 
+
+4. Quantia total dels ajuts i consignació pressupostària: L’import total per a aquesta línia d’ajuts serà de 8.500 euros, amb càrrec a l’aplicació pressupostària 07 3410 48000, Subvencions a entitats esportives, del Pressupost municipal de despeses per a l’any 2022.
+
+<!-- pàgina 5 -->
+
+**Ajuntament de Lliçà d’Amunt** 
+
+# **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+5. Import individual dels ajuts: L’import a concedir a cadascun dels projectes o activitats subvencionades es determinarà de forma proporcional entre les entitats sol·licitants, en relació als punts o percentatges assignats. 
+
+Lliçà d`Amunt, 2022-03-14 Ignasi Simón Ortoll, Alcalde
+

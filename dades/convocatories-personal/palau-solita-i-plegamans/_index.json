@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/palau-solitaiplegamans/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 20,
+  "amb_text": 17,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 50,
+  "pagines": 96,
   "ocr": 0,
-  "pendents": 290
+  "pendents": 598
  },
- "pendents": 290,
+ "pendents": 598,
  "documents": [
   {
    "id": "CP-2026-1cc555",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22024541"
+   "fitxa": "https://cido.diba.cat/oposicions/22024541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-bdf34e",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22609967"
+   "fitxa": "https://cido.diba.cat/oposicions/22609967",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-64d02f",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22372274"
+   "fitxa": "https://cido.diba.cat/oposicions/22372274",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-c08b1b",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20863148"
+   "fitxa": "https://cido.diba.cat/oposicions/20863148",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-a77a43",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/20863165"
+   "fitxa": "https://cido.diba.cat/oposicions/20863165",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-b18f27",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18041139"
+   "fitxa": "https://cido.diba.cat/oposicions/18041139",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-da376a",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18041139"
+   "fitxa": "https://cido.diba.cat/oposicions/18041139",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-79b227",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22024541"
+   "fitxa": "https://cido.diba.cat/oposicions/22024541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-5982c5",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 9,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22024541"
+   "fitxa": "https://cido.diba.cat/oposicions/22024541",
+   "revisat_obsolet": null
   },
   {
    "id": "CP-2026-232df9",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22372274"
+   "fitxa": "https://cido.diba.cat/oposicions/22372274",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-d1daec",
+   "titol": "2 places d'Educador social — Correcció d'errades — Anunci 25/09/2026 (BOPB 0)",
+   "data": "2026-10-23",
+   "url": "http://bop.diba.cat/anunci/4005805",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005805",
+   "fitxer": "documents/CP-2026-d1daec.md",
+   "pagines": 1,
+   "paraules": 338,
+   "sha256": "90061969b17ee8b9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20863148",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-dc8995",
+   "titol": "1 plaça de Treballador social — Correcció d'errades — Anunci 25/09/2026 (BOPB 0)",
+   "data": "2026-10-23",
+   "url": "http://bop.diba.cat/anunci/4005613",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4005613",
+   "fitxer": "documents/CP-2026-dc8995.md",
+   "pagines": 1,
+   "paraules": 332,
+   "sha256": "29a80a94798e3cfa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20863165",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-23d7ca",
+   "titol": "9 places de Personal de brigada municipal: Peó i Conserge-Manteniment. Línia ACOL del Programa Treball i Formació 2026",
+   "data": "2026-09-27",
+   "url": "https://www.palauplegamans.cat/files/doc14308/bases-tif-acol-2026.pdf",
+   "pdf": "https://www.palauplegamans.cat/files/doc14308/bases-tif-acol-2026.pdf",
+   "fitxer": "documents/CP-2026-23d7ca.md",
+   "pagines": 11,
+   "paraules": 4693,
+   "sha256": "50dbaf1cfacbb420",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22239004",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-caa8a0",
+   "titol": "2 places d'Educador social — Convocatòria (DOGC 9758)",
+   "data": "2026-09-25",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055173&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055173&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-caa8a0.md",
+   "pagines": 1,
+   "paraules": 294,
+   "sha256": "0876a903d911ceb8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20863148",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-4aa39a",
+   "titol": "2 places d'Educador social — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2026-09-25",
+   "url": "http://bop.diba.cat/anunci/3991683",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3991683",
+   "fitxer": "documents/CP-2026-4aa39a.md",
+   "pagines": 11,
+   "paraules": 5272,
+   "sha256": "0ad33d514faa7771",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20863148",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-ffd736",
+   "titol": "1 plaça de Treballador social — Convocatòria (DOGC 9758)",
+   "data": "2026-09-25",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055169&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1055169&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-ffd736.md",
+   "pagines": 1,
+   "paraules": 293,
+   "sha256": "f319b132f3ec8775",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20863165",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-4dc772",
+   "titol": "1 plaça de Treballador social — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2026-09-25",
+   "url": "http://bop.diba.cat/anunci/3991551",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3991551",
+   "fitxer": "documents/CP-2026-4dc772.md",
+   "pagines": 10,
+   "paraules": 5031,
+   "sha256": "c5b0a75cffa60b4e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/20863165",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-01b08b",
+   "titol": "1 plaça de Responsable de Serveis Jurídics de Territori — Modificació — Oferta pública (DOGC 9753)",
+   "data": "2026-09-17",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1054585&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1054585&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-01b08b.md",
+   "pagines": 3,
+   "paraules": 961,
+   "sha256": "91b7d94642098521",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22024541",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-96988a",
+   "titol": "1 plaça d'Encarregat de la deixalleria municipal",
+   "data": "2026-09-16",
+   "url": "https://seu-e.cat/documents/20021850/0/04.+Llistat+admesos+definitiva+Encarregat+Deixalleria/b1fa6b01-2e24-4d60-8d4f-e74e327b71ed",
+   "pdf": "https://seu-e.cat/documents/20021850/0/04.+Llistat+admesos+definitiva+Encarregat+Deixalleria/b1fa6b01-2e24-4d60-8d4f-e74e327b71ed",
+   "fitxer": "documents/CP-2026-96988a.md",
+   "pagines": 3,
+   "paraules": 834,
+   "sha256": "4f588714c683b9b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21946620",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-240322",
+   "titol": "1 plaça de Responsable de Serveis Jurídics de Territori — Modificació — Oferta pública (BOPB 0)",
+   "data": "2026-09-10",
+   "url": "http://bop.diba.cat/anunci/3989122",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3989122",
+   "fitxer": "documents/CP-2026-240322.md",
+   "pagines": 4,
+   "paraules": 902,
+   "sha256": "89c4cc413455eaf6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22024541",
+   "revisat_obsolet": null
   }
  ]
 }

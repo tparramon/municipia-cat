@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 29,
-  "amb_text": 26,
+  "total": 30,
+  "amb_text": 27,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
   "errors": 0,
-  "pagines": 1196,
+  "pagines": 1262,
   "ocr": 0,
-  "pendents": 147
+  "pendents": 146
  },
- "pendents": 147,
+ "pendents": 146,
  "documents": [
   {
    "id": "AP-2025-d5bb13",
@@ -604,6 +604,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 22,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2023-042896",
+   "titol": "Acta del Ple ordinària del 30 de març de 2023",
+   "data": "2023-03-30",
+   "url": "https://media.seu-e.cat/acteca/2513700000/2023/94a72c8a-bcdc-4d5f-993d-96fe7d222174/Acta%203%20(30.03.023).pdf",
+   "pdf": "https://media.seu-e.cat/acteca/2513700000/2023/94a72c8a-bcdc-4d5f-993d-96fe7d222174/Acta%203%20(30.03.023).pdf",
+   "fitxer": "documents/AP-2023-042896.md",
+   "pagines": 66,
+   "paraules": 29653,
+   "sha256": "b2e2274d47c4eedd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 66,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

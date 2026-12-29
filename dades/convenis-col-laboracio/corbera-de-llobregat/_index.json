@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/corberadellobregat/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 7,
+  "total": 20,
+  "amb_text": 12,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 3,
+  "pendent_ocr": 8,
   "errors": 0,
-  "pagines": 59,
+  "pagines": 124,
   "ocr": 0,
-  "pendents": 55
+  "pendents": 45
  },
- "pendents": 55,
+ "pendents": 45,
  "documents": [
   {
    "id": "CVL-2026-ec9753",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-801792",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-6151d3",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-bbea78",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-ea682c",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-1ebf64",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-237d20",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-c6e1be",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-e46292",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-2ba6a0",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-cec230",
+   "titol": "Conveni de Caixa de crèdit entre la Diputació de Barcelona i l'Ajuntament de Corbera de Llobregat. Actuació: Obres 2025.",
+   "data": "2025-07-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0781/2025_11_0781_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0781/2025_11_0781_0.pdf",
+   "fitxer": "documents/CVL-2025-cec230.md",
+   "pagines": 3,
+   "paraules": 939,
+   "sha256": "4fe4768e208d1a99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-ab1b66",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Corbera de Llobregat i el Consell Comarcal del Baix Llobregat en la prestació de serveis d'assistència tècnica en l'àmbit del desenvolupament econòmic inclusiu i sostenible a les administracions locals per a l'impuls socioeconòmic, el desplegament de l'estratègia comarcal i la reactivació.",
+   "data": "2025-07-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0791/2025_11_0791_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0791/2025_11_0791_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 2683,
+   "sha256": "dfb3f742dddeae71",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-92fd49",
+   "titol": "Addenda al Conveni de col·laboració entre l'Àrea Metropolitana de Barcelona (AMB) i l'Ajuntament de Corbera de Llobregat per al manteniment i gestió del parc de les Palmeres per a la incorporació del parc de la Roda.",
+   "data": "2025-01-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0032/2025_11_0032_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_0032/2025_11_0032_0.pdf",
+   "fitxer": "documents/CVL-2025-92fd49.md",
+   "pagines": 3,
+   "paraules": 626,
+   "sha256": "5c3325d6d1cdf314",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-0ca3a4",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament de Territori, Habitatge i Transició Ecològica, l'Autoritat del Transport Metropolità (ATM), l'Ajuntament de Corbera de Llobregat, l'Ajuntament de la Palma de Cervelló i l'empresa Autocorb, SA, per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera entre Corbera de Llobregat i la Palma de Cervelló en horari nocturn.",
+   "data": "2024-11-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1324/2024_5_1324_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1324/2024_5_1324_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "13ae57d125ce26e9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-0d674b",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Corbera de Llobregat relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-07-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0477/2024_5_0477_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0477/2024_5_0477_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "84f2b113ba987a98",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-f1373e",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament de Territori, l'Autoritat del Transport Metropolità (ATM), l'Ajuntament de Corbera de Llobregat i l'empresa Autocorb, SA, per a la millora de les comunicacions mitjançant els serveis regulars de transport públic de viatgers per carretera a Corbera de Llobregat.",
+   "data": "2024-07-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1142/2024_5_1142_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1142/2024_5_1142_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "f8644e868694a029",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-29681a",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Corbera de Llobregat i l'Àrea Metropolitana de Barcelona (AMB) per al finançament de les obres del Parc esportiu la Roda, al municipi de Corbera de Llobregat. Programa d'actuacions de cohesió territorial (PACTE). 2016-2019 i 2020-2023.",
+   "data": "2024-07-17",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1552/2024_11_1552_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1552/2024_11_1552_0.pdf",
+   "fitxer": "documents/CVL-2024-29681a.md",
+   "pagines": 5,
+   "paraules": 2196,
+   "sha256": "8783f59484bab7ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-3232dd",
+   "titol": "Conveni-tipus entre la Diputació de Barcelona i l'Ajuntament de Corbera de Llobregat, regulador de les subvencions concedides amb càrrec al Programa de crèdit local, destinades a subsidiar el tipus d'interès dels préstecs contractats pels ajuntaments i EMD de la província per al finançament d'inversió en obres i serveis públics.",
+   "data": "2024-06-10",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0596/2024_11_0596_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0596/2024_11_0596_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 125,
+   "sha256": "89c915c7b2544adc",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-c57210",
+   "titol": "Conveni de Caixa de Crèdit entre la Diputació de Barcelona i l'Ajuntament de Corbera de Llobregat. Actuació: Projectes remodelació via pública. Exp. CC 6/2024.",
+   "data": "2024-05-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0401/2024_11_0401_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0401/2024_11_0401_0.pdf",
+   "fitxer": "documents/CVL-2024-c57210.md",
+   "pagines": 3,
+   "paraules": 900,
+   "sha256": "f387ce364e8e524a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-c07a05",
+   "titol": "Conveni de col·laboració subscrit entre la Diputació de Barcelona, el Consell Comarcal del Baix Llobregat i els ajuntaments de Begues, Castelldefels, Castellví de Rosanes, Cervelló, Corbera de Llobregat, Gavà, Martorell, Pallejà, la Palma de Cervelló, Sant Andreu de la Barca, Sant Boi de Llobregat, Sant Climent de Llobregat, Sant Vicenç dels Horts, Santa Coloma de Cervelló, Torrelles de Llobregat, Vallirana i Viladecans per a la prevenció d'incendis forestals mitjançant el foment de la gestió forestal estratègica.",
+   "data": "2024-04-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0315/2024_11_0315_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_0315/2024_11_0315_0.pdf",
+   "fitxer": "documents/CVL-2024-c07a05.md",
+   "pagines": 14,
+   "paraules": 4992,
+   "sha256": "bc2b6f8b3974b008",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

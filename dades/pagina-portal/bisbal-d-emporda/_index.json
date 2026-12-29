@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 1401,
+  "total": 1412,
   "pagines": 135,
   "pagines_text": 60,
-  "documents": 1266,
-  "documents_text": 1057,
+  "documents": 1277,
+  "documents_text": 1066,
   "sense_text": 75,
-  "errors": 196,
-  "paraules": 4789040,
+  "errors": 198,
+  "paraules": 4815078,
   "actualitzat": "2026-12-23",
   "seccions_amb_data": 58,
   "seccions_antigues": 8,
   "actualitzat_propi": "2025-10-13",
   "seccions_propies_amb_data": 23,
   "actualitzat_extern": "2026-12-23",
-  "pagines_pdf": 9831
+  "pagines_pdf": 9883
  },
  "documents": [
   {
@@ -27650,7 +27650,253 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1defdb.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d77ece",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://www.labisbal.cat/documents/producte/producte502.pdf",
+   "data": "2023-06-22",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12688978",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.labisbal.cat/documents/producte/producte502.pdf (https://www.labisbal.cat/documents/producte/producte502.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d6a5a0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Agent de la Policia Local — Llista d'admesos i exclosos (TA 0)",
+   "url": "https://www.labisbal.cat/documents/producte/producte473.pdf",
+   "data": "2023-05-12",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12688978",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.labisbal.cat/documents/producte/producte473.pdf (https://www.labisbal.cat/documents/producte/producte473.pdf: HTTP Error 404: Not Found)"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d37f53",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Agent de la Policia Local — Resultats (TA 0)",
+   "url": "https://labisbal.cat/wp-content/uploads/2023/05/18.-Anunci-resultats-finals-signat.pdf",
+   "data": "2023-09-27",
+   "pdf": "https://labisbal.cat/wp-content/uploads/2023/05/18.-Anunci-resultats-finals-signat.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12688978",
+   "paraules": 241,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7ec070c011cb4013b8cf5b4e696529296e5545308ab2c95ecd4da3b1144ca83d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d37f53.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--def0d4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Agent de la Policia Local — Resolució de la convocatòria — Nomenament (BOPG 5)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/5/20265016.pdf",
+   "data": "2026-01-09",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/5/20265016.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12688978",
+   "paraules": 330,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "db47b2d97ffd8768545ce2c4ae02404d06d8a901e3982f490834ed29aed75ac3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--def0d4.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--306613",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Agent de la Policia Local — Resolució de la convocatòria (TA 0)",
+   "url": "https://labisbal.cat/wp-content/uploads/2023/05/20.-Anunci-constitucio-borsa-agent-signat.pdf",
+   "data": "2023-09-27",
+   "pdf": "https://labisbal.cat/wp-content/uploads/2023/05/20.-Anunci-constitucio-borsa-agent-signat.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12688978",
+   "paraules": 620,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "bef06de24e6954fef764637161fdbb9aaec19dfe1a192e65fac65f5aa42549c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--306613.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e5c4a5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Arquitecte tècnic obra privada — Bases específiques. Convocatòria. Temari — Sense efecte (DOGC 9284)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998750&type=01&language=ca_ES",
+   "data": "2024-11-06",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=998750&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15334103",
+   "paraules": 7809,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "b70e2569394c7474927800e158a374d3086986403c8b07c7069e121e2ef48ade",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e5c4a5.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--461396",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Arquitecte tècnic obra privada — Anul·lació — Convocatòria (BOPG 244)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011292.pdf",
+   "data": "2024-12-20",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/244/2024244011292.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15334103",
+   "paraules": 268,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0d75f7d723ccf97b8430a9df1fa5694263c050c665b6e129fd7784bc69eb80cd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--461396.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7e0766",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Arquitecte tècnic obra privada — Bases específiques. Convocatòria. Temari — Sense efecte (BOPG 213)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309586.pdf",
+   "data": "2024-11-06",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/213/202421309586.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15334103",
+   "paraules": 7698,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "e272cf9c4cfef0b68eee73eb8a4cfe9e7ded7742248b065f5249dcca35b4cf96",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7e0766.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ff0e81",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Arquitecte tècnic obra privada — Anul·lació — Convocatòria (DOGC 9319)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003047&type=01&language=ca_ES",
+   "data": "2024-12-30",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1003047&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15334103",
+   "paraules": 301,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b4b0f232a55127e19333b3ce02f7e6f071820e53531c3119c7c6e3e175a1d163",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ff0e81.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bee6e7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Arquitecte tècnic obra privada — Modificació — Tipus de personal / Oferta pública (BOPG 89)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/89/20258904000.pdf",
+   "data": "2025-05-12",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/89/20258904000.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15334103",
+   "paraules": 236,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e1c6635364abf3cad8914a4a08e6bbf2ecd24d008471b92e6f15430f807d69f2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bee6e7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c700d2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "17022",
+   "titol": "1 plaça d'Arquitecte tècnic obra privada — Bases específiques. Convocatòria. Temari (DOGC 9419)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014702&type=01&language=ca_ES",
+   "data": "2025-05-23",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1014702&type=01&language=ca_ES",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15334103",
+   "paraules": 8535,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "beccfc67d9420aa74e91cb43997c5a2fc3b67f7e2cb17f74d31c71d531e55d99",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c700d2.md"
   }
  ],
- "pendents": 1107
+ "pendents": 900,
+ "en_curs": true
 }

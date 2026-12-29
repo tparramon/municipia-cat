@@ -14,38 +14,39 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/corberadellobregat/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 3,
+  "total": 13,
+  "amb_text": 6,
   "sense_document": 7,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 10,
+  "pagines": 18,
   "ocr": 0,
-  "pendents": 189
+  "pendents": 513
  },
- "pendents": 189,
+ "pendents": 513,
  "documents": [
   {
    "id": "RP-2026-644cca",
    "titol": "1 plaça de Tècnic superior d'atenció a les persones",
    "data": "2026-12-07",
    "url": "https://tauler.seu-e.cat/detall?idEns=807280001&idEdicte=663213",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/268508be-c2db-40ca-a440-40e7e4ce9d1d/info?ens=807280001",
+   "fitxer": "documents/RP-2026-644cca.md",
+   "pagines": 3,
+   "paraules": 1649,
+   "sha256": "a67387b9f782d394",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/16561015",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-1eaecd",
@@ -59,12 +60,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-791039",
@@ -83,26 +85,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16561015"
+   "fitxa": "https://cido.diba.cat/oposicions/16561015",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-81c915",
    "titol": "1 plaça de Tècnic auxiliar de gestió de Recursos Humans",
    "data": "2026-11-20",
    "url": "https://tauler.seu-e.cat/detall?idEns=807280001&idEdicte=660046",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://tauler.seu-e.cat/api/documents/f6f4d45d-cf1b-4d9e-ad33-99d60e8c6a22/info?ens=807280001",
+   "fitxer": "documents/RP-2026-81c915.md",
+   "pagines": 3,
+   "paraules": 1078,
+   "sha256": "e3cf5fc357ec3e8a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": "https://cido.diba.cat/oposicions/14566978",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-189126",
@@ -116,12 +120,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-570861",
@@ -135,12 +140,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-73c0e3",
@@ -154,12 +160,13 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-0c1eac",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16561035"
+   "fitxa": "https://cido.diba.cat/oposicions/16561035",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-735071",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/16561015"
+   "fitxa": "https://cido.diba.cat/oposicions/16561015",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-655cfd",
@@ -211,12 +220,73 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-bd86de",
+   "titol": "1 plaça de Tècnic superior d'atenció a les persones — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "data": "2026-10-13",
+   "url": "https://tauler.seu-e.cat/detall?idEns=807280001&idEdicte=652020",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-de482e",
+   "titol": "1 plaça de Tècnic de Serveis Públics",
+   "data": "2026-10-02",
+   "url": "https://tauler.seu-e.cat/detall?idEns=807280001&idEdicte=650090",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-6b1387",
+   "titol": "1 plaça de Tècnic de Serveis Públics — Resultats (TA 0)",
+   "data": "2026-09-23",
+   "url": "https://tauler.seu-e.cat/detall?idEns=807280001&idEdicte=648562",
+   "pdf": "https://tauler.seu-e.cat/api/documents/6f6eb871-8dda-4c20-a9a7-7936cfd94682/info?ens=807280001",
+   "fitxer": "documents/RP-2026-6b1387.md",
+   "pagines": 2,
+   "paraules": 807,
+   "sha256": "cec5713f712e8c8d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21673561",
+   "revisat_obsolet": null
   }
  ]
 }
