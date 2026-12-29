@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 1651,
+  "total": 1652,
   "pagines": 135,
   "pagines_text": 78,
-  "documents": 1516,
-  "documents_text": 1342,
+  "documents": 1517,
+  "documents_text": 1343,
   "sense_text": 65,
   "errors": 135,
-  "paraules": 11780181,
+  "paraules": 11795261,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 78,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-12-16",
   "seccions_propies_amb_data": 44,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 26138
+  "pagines_pdf": 26174
  },
  "documents": [
   {
@@ -28937,8 +28937,27 @@
    "avisos": "S'ha fet OCR de 23 pagines i 5 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--92167c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--65e3b1",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "08262",
+   "titol": "Execucio pressupostaria 3er trimestre 2023",
+   "url": "https://seu-e.cat/documents/2576402/15840617/Execucio+pressupostaria+3er+trimestre+2023.pdf/d7c6b0f7-f473-4479-96db-468835894b30",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/2576402/15840617/Execucio+pressupostaria+3er+trimestre+2023.pdf/d7c6b0f7-f473-4479-96db-468835894b30",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 15080,
+   "pagines": 36,
+   "extraccio": "mixt",
+   "sha256": "4126fcbfc39d7fe78f35a764fbbac182cc958490a7fa1fa89f09cc3beb68f5db",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 25 pagines i 7 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--65e3b1.md"
   }
  ],
- "pendents": 1262,
+ "pendents": 1261,
  "en_curs": true
 }
