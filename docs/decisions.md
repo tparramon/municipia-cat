@@ -2508,3 +2508,13 @@ la línia de crèdit de l'ICGC queda llegible. `tests/comarques-mapa.test.js`
 comprova que hi hagi exactament les comarques del directori i que cada camí
 sigui dins del quadrat del mapa.
 
+
+**Revisió del mòbil (mateixa tanda).** Les taules dels documents es van veure
+partides i tallades: `renderitza` (a `web/src/lib/markdown.js`) les embolcalla
+en un `.taula-marc` desplaçable amb `role="region"` i `tabindex="0"`, com la
+resta de taules. A la fitxa, els enllaços del text pla i la seva descripció
+s'apilen en pantalles estretes (abans es partien pel mig) i, amb un nombre
+senar de dreceres, l'última ocupa tota la fila en lloc de deixar una cel·la
+buida. A l'ordenança per ordenança, el número local no es parteix en dues
+línies a l'ordinador. A Plens, les adreces llargues de les convocatòries es
+parteixen dins de la fitxa (`overflow-wrap: anywhere`).

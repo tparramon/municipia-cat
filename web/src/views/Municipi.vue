@@ -998,6 +998,12 @@ watch(() => props.ine, carrega)
   .dreceres a {
     padding: var(--e-3) var(--e-4);
   }
+
+  /* Amb un nombre senar de dreceres, l'última ocupa tota la fila en lloc de
+     deixar una cel·la buida del color de la vora. */
+  .dreceres li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (max-width: 560px) {
@@ -1012,6 +1018,14 @@ watch(() => props.ine, carrega)
 
   .bloc-seccions li {
     padding: var(--e-3) 0;
+  }
+
+  /* L'enllaç i la seva descripció, un sota l'altre: si van de costat, les
+     adreces llargues es parteixen pel mig. */
+  .llista-enllacos li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--e-1);
   }
 
   .desplegable > summary,

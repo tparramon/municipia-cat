@@ -552,13 +552,15 @@ watch(() => [props.ine, props.id], carrega, { immediate: true })
   white-space: pre-wrap;
 }
 
-/* Una taula de moltes columnes es desplaça dins seu. */
-.text :deep(table) {
-  display: block;
-  width: max-content;
-  max-width: 100%;
+/* Una taula de moltes columnes es desplaça dins seu (el marc el posa
+   `renderitza`): així les dates i les xifres no es parteixen. */
+.text :deep(.taula-marc) {
   margin: var(--e-5) 0;
-  overflow-x: auto;
+}
+
+.text :deep(.taula-marc table) {
+  width: max-content;
+  min-width: 100%;
   border-collapse: collapse;
   font-size: var(--t-s);
   font-variant-numeric: tabular-nums;
