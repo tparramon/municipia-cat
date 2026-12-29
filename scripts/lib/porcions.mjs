@@ -15,7 +15,7 @@ import { gunzipSync, gzipSync } from 'node:zlib'
 // no s'acosta als 25 MiB per fitxer de Cloudflare Pages.
 export const TOPALL_PAQUET = 8 * 1024 * 1024
 
-export function empaquetador(dir) {
+export function empaquetador(dir, nom = 'paquet') {
   const paquets = {}
   let actual = -1
   let mida = Infinity
@@ -28,7 +28,7 @@ export function empaquetador(dir) {
       if (mida + comprimit.length > TOPALL_PAQUET) {
         if (fd !== null) closeSync(fd)
         actual += 1
-        fd = openSync(join(dir, `paquet-${actual}.bin`), 'w')
+        fd = openSync(join(dir, `${nom}-${actual}.bin`), 'w')
         mida = 0
       }
       writeSync(fd, comprimit)

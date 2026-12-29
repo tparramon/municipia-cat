@@ -1,755 +1,592 @@
 <script setup>
-import { computed, onMounted, ref, watch } from 'vue'
+// L'estat de les dades: una pregunta per bloc, repartides en quatre vistes que
+// van a l'adreça (`?vista=portals`) perquè es puguin enllaçar.
+//
+// Les xifres surten totes d'`estadistiques.json`, calculades amb el mateix
+// denominador: aquí no se suma res que no vingui ja resolt.
+import { computed, nextTick, onMounted, ref } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { carregaEstadistiques } from '@/lib/estadistiques.js'
-import { formataData, formataDecimal, formataNombre } from '@/lib/dades.js'
-import { FRANGES_POBLACIO, franjaPoblacio } from '@/lib/estat.js'
-import Xifres from '@/components/Xifres.vue'
+import { compta, formataData, formataDecimal, formataNombre, percentatge } from '@/lib/dades.js'
+import { FRANGES_POBLACIO, anyDePlens, franjaPoblacio } from '@/lib/estat.js'
+import { nomMunicipi, tipografia } from '@/lib/noms.js'
+import { nomTipus } from '@/lib/tipus.js'
 import Barres from '@/components/Barres.vue'
 import Histograma from '@/components/Histograma.vue'
+import Xifres from '@/components/Xifres.vue'
 
-// L'estat del corpus, amb una secció per pregunta. Les xifres surten totes de
-// `estadistiques.json`, que les calcula amb el mateix denominador: aquí no es
-// suma ni es divideix res que no vingui ja resolt. El fitxer és un actiu
-// estàtic que es demana en obrir la vista (issue #69), no en arrencar l'app.
-const dades = ref(null)
-const carregant = ref(true)
-
-// Quatre vistes per no haver de recórrer una pàgina interminable. La vista va
-// a la URL (`?vista=portals`) perquè es pugui enllaçar.
 const VISTES = [
   { clau: 'resum', nom: 'Resum' },
   { clau: 'portals', nom: 'Portals' },
   { clau: 'plens', nom: 'Plens' },
-  { clau: 'corpus', nom: 'Corpus' },
+  { clau: 'corpus', nom: 'Documents' },
 ]
 
 const route = useRoute()
 const router = useRouter()
 
-function vistaValida(valor) {
-  const text = String((Array.isArray(valor) ? valor[0] : valor) ?? '')
-  return VISTES.some((v) => v.clau === text) ? text : 'resum'
-}
+const dades = ref(null)
+const carregant = ref(true)
 
-const vista = ref(vistaValida(route.query.vista))
-
-function triaVista(clau) {
-  if (vista.value === clau) return
-  vista.value = clau
-  const query = { ...route.query }
-  if (clau === 'resum') delete query.vista
-  else query.vista = clau
-  router.replace({ query }).catch(() => {})
-  document.getElementById('vistes')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-}
-
-watch(
-  () => route.query.vista,
-  (valor) => {
-    const nova = vistaValida(valor)
-    if (nova !== vista.value) vista.value = nova
-  }
-)
-
-onMounted(async () => {
+async function carrega() {
+  carregant.value = true
   dades.value = await carregaEstadistiques()
   carregant.value = false
+}
+onMounted(carrega)
+
+// ---- Pestanyes ----
+
+const vista = computed(() => {
+  const valor = [route.query.vista].flat()[0]
+  return VISTES.some((v) => v.clau === valor) ? valor : 'resum'
 })
 
-const estadistiques = computed(() => dades.value ?? {})
-const xifres = computed(() => estadistiques.value.xifres ?? {})
-const totals = computed(() => estadistiques.value.totals ?? {})
-const ingerits = computed(() => estadistiques.value.ingerits ?? 0)
-
-function percentatge(part, total) {
-  if (!total) return 0
-  return Math.round((part / total) * 100)
+function triaVista(clau) {
+  router
+    .replace({ query: { ...route.query, vista: clau === 'resum' ? undefined : clau } })
+    .catch(() => {})
 }
 
-// ---- Les quatre xifres de capçalera ----
+// Amb el teclat, una llista de pestanyes es recorre amb les fletxes.
+function mou(event) {
+  const pas = { ArrowRight: 1, ArrowLeft: -1 }[event.key]
+  if (!pas) return
+  event.preventDefault()
+  const actual = VISTES.findIndex((v) => v.clau === vista.value)
+  const { clau } = VISTES[(actual + pas + VISTES.length) % VISTES.length]
+  triaVista(clau)
+  nextTick(() => document.getElementById(`pestanya-${clau}`)?.focus())
+}
 
-const capcalera = computed(() => {
+// ---- Peces comunes ----
+
+const xifres = computed(() => dades.value?.xifres ?? {})
+const ranquings = computed(() => dades.value?.ranquings ?? {})
+const total = computed(() => xifres.value.municipis ?? 947)
+
+const nom = (m) => nomMunicipi(m.nom, m.ine, { inici: true })
+const habitants = (m) => compta(m.poblacio, 'habitant', 'habitants')
+const lloc = (m) => [tipografia(m.comarca), habitants(m)].filter(Boolean).join(', ')
+const part = (n, de) => (de ? (n / de) * 100 : 0)
+
+// ---- Resum ----
+
+const abast = computed(() => {
   const x = xifres.value
   return [
+    { valor: formataNombre(x.revisats), etiqueta: 'municipis revisats' },
+    { valor: formataNombre(x.documents), etiqueta: 'documents amb text' },
+    { valor: formataNombre(x.pagines), etiqueta: 'pàgines llegides' },
     {
-      valor: formataNombre(x.revisats ?? ingerits.value),
-      etiqueta: 'municipis revisats',
-      nota: `de ${formataNombre(x.municipis ?? 0)}`,
-    },
-    { valor: formataNombre(x.documents ?? 0), etiqueta: 'documents amb text' },
-    { valor: formataNombre(x.pagines ?? 0), etiqueta: 'pàgines transcrites' },
-    {
-      valor: formataNombre(x.seccions_amb_contingut ?? 0),
-      etiqueta: 'seccions del portal amb contingut',
-      nota: `de ${formataNombre(x.seccions ?? 0)} revisades`,
+      valor: formataNombre(x.seccions_amb_contingut),
+      etiqueta: 'seccions amb contingut',
+      nota: `de ${formataNombre(x.seccions)} seccions dels portals`,
     },
   ]
 })
 
-// ---- Les quatre dimensions ----
-
-const xifresDimensions = computed(() => {
+const mitjanes = computed(() => {
   const d = xifres.value.dimensions ?? {}
   return [
-    {
-      valor: `${d.cob ?? 0}%`,
-      etiqueta: 'cobertura mitjana',
-      nota: 'apartats del portal amb documents llegits',
-    },
-    {
-      valor: `${d.fres ?? 0}%`,
-      etiqueta: 'frescor mitjana',
-      nota: 'apartats amb l’últim document dins del termini',
-    },
-    {
-      valor: `${d.lect ?? 0}%`,
-      etiqueta: 'lectura mitjana',
-      nota: 'documents enllaçats que n’hem pogut llegir',
-    },
-    {
-      valor: formataDecimal(d.fonts ?? 0),
-      etiqueta: 'fonts per municipi',
-      nota: 'fonts oficials amb algun document',
-    },
+    { valor: percentatge(d.cob, 1), etiqueta: 'cobertura', nota: 'seccions del portal amb documents que hem pogut llegir' },
+    { valor: percentatge(d.fres, 1), etiqueta: 'actualització', nota: 'seccions amb l’últim document dins del termini' },
+    { valor: percentatge(d.lect, 1), etiqueta: 'lectura', nota: 'documents enllaçats que hem pogut llegir' },
+    { valor: formataDecimal(d.fonts), etiqueta: 'fonts per municipi', nota: 'fonts oficials amb algun document' },
   ]
 })
 
-// ---- Rànquings per dimensió, filtrables per franja i comarca (issue #74) ----
-
-const DIMENSIONS = [
+const INDICADORS = [
   {
     clau: 'cob',
     nom: 'Cobertura',
-    unitat: '%',
-    desc: 'Percentatge dels 135 apartats del portal de transparència on l’ajuntament ha publicat documents que n’hem pogut llegir. És el que publica l’ajuntament.',
-    filtre: (m) => m.documents > 0,
+    tant: true,
+    desc: 'Percentatge de les 135 seccions del portal de transparència amb documents que hem pogut llegir.',
   },
   {
     clau: 'fres',
-    nom: 'Frescor',
-    unitat: '%',
-    desc: 'Apartats amb data en què l’últim document és dins del període que els toca. Un portal pot tenir molts documents i estar aturat: això ho diu la frescor.',
-    filtre: (m) => m.documents > 0,
+    nom: 'Actualització',
+    tant: true,
+    desc: 'Percentatge de seccions en què l’últim document és dins del període que els correspon.',
   },
   {
     clau: 'lect',
     nom: 'Lectura',
-    unitat: '%',
-    desc: 'Percentatge de documents enllaçats que n’hem pogut llegir. És l’única dimensió que depèn de nosaltres: un percentatge baix no diu res dolent de l’ajuntament.',
-    filtre: (m) => m.documents > 0,
+    tant: true,
+    desc: 'Percentatge de documents enllaçats que hem pogut llegir. Depèn de MunicipIA, no de l’ajuntament.',
   },
   {
     clau: 'fonts',
     nom: 'Fonts',
-    unitat: '',
-    desc: 'Quantitat de fonts oficials que han aportat algun document: portal de l’AOC, datasets oberts, web municipal, butlletins, RPUC i sessions del Ple.',
-    filtre: () => true,
+    desc: 'Nombre de fonts oficials amb algun document: portal de transparència, conjunts de dades obertes, web municipal, butlletins, RPUC i plens.',
   },
   {
     clau: 'documents',
     nom: 'Documents',
-    unitat: '',
-    desc: 'Documents amb text transcrit, en absolut. No és comparable entre municipis de mides diferents; per això hi ha el filtre de franja de població.',
-    filtre: () => true,
+    desc: 'Nombre de documents amb text. Per comparar municipis de mida semblant, filtra per població.',
   },
 ]
 
-const dimensio = ref('cob')
-const filtreFranja = ref('')
-const filtreComarca = ref('')
+const clauIndicador = ref('cob')
+const franja = ref('')
+const comarca = ref('')
+const indicador = computed(() => INDICADORS.find((i) => i.clau === clauIndicador.value))
 
-const dimensioActual = computed(
-  () => DIMENSIONS.find((d) => d.clau === dimensio.value) ?? DIMENSIONS[0]
+const comarques = computed(() =>
+  [...new Set((dades.value?.municipis ?? []).map((m) => m.comarca).filter(Boolean))].sort((a, b) =>
+    a.localeCompare(b, 'ca')
+  )
 )
-
-const municipisDades = computed(() => estadistiques.value.municipis ?? [])
-
-const comarques = computed(() => {
-  const vistos = new Set(municipisDades.value.map((m) => m.comarca).filter(Boolean))
-  return [...vistos].sort((a, b) => a.localeCompare(b, 'ca'))
-})
 
 const filtrats = computed(() =>
-  municipisDades.value.filter((m) => {
-    if (filtreFranja.value && franjaPoblacio(m.poblacio)?.id !== filtreFranja.value) return false
-    if (filtreComarca.value && m.comarca !== filtreComarca.value) return false
-    return true
-  })
+  (dades.value?.municipis ?? []).filter(
+    (m) =>
+      m.documents > 0 &&
+      (!franja.value || franjaPoblacio(m.poblacio)?.id === franja.value) &&
+      (!comarca.value || m.comarca === comarca.value)
+  )
 )
 
-const barresDimensio = computed(() => {
-  const d = dimensioActual.value
-  const llista = filtrats.value
-    .filter(d.filtre)
-    .filter((m) => Number.isFinite(Number(m[d.clau])))
-    .sort((a, b) => b[d.clau] - a[d.clau] || a.nom.localeCompare(b.nom, 'ca'))
+const ranquing = computed(() => {
+  const { clau, tant } = indicador.value
+  return [...filtrats.value]
+    .sort((a, b) => b[clau] - a[clau] || a.nom.localeCompare(b.nom, 'ca'))
     .slice(0, 10)
-  return llista.map((m) => ({
-    nom: m.nom,
-    valor: m[d.clau],
-    text: d.unitat ? `${m[d.clau]}${d.unitat}` : formataNombre(m[d.clau]),
-    nota: `${m.comarca ?? '—'} · ${formataNombre(m.poblacio)} hab. · ${formataNombre(m.documents)} documents · cobertura ${m.cob}% · frescor ${m.fres}% · lectura ${m.lect}%`,
-    to: `/municipi/${m.ine}`,
-  }))
+    .map((m) => ({
+      clau: m.ine,
+      nom: nom(m),
+      valor: m[clau],
+      maxim: tant ? 100 : undefined,
+      text: tant ? percentatge(m[clau]) : formataNombre(m[clau]),
+      nota: lloc(m),
+      to: `/municipi/${m.ine}`,
+    }))
 })
 
-const quantsFiltrats = computed(() => {
-  const d = dimensioActual.value
-  return filtrats.value.filter(d.filtre).length
-})
-
-function netejaFiltres() {
-  filtreFranja.value = ''
-  filtreComarca.value = ''
+function treuFiltres() {
+  franja.value = ''
+  comarca.value = ''
 }
 
-// ---- Què hi ha a les seccions ----
+// ---- Portals ----
 
 const seccions = computed(() => {
   const x = xifres.value
+  const totes = x.seccions ?? 0
   const ambDocuments = x.seccions_amb_documents ?? 0
-  const ambPagina = (x.seccions_amb_contingut ?? 0) - ambDocuments
+  const nomesPagina = (x.seccions_amb_contingut ?? 0) - ambDocuments
   const enBlanc = x.seccions_en_blanc ?? 0
-  const total = x.seccions ?? 0
-  const altres = Math.max(0, total - ambDocuments - ambPagina - enBlanc)
+  const fila = (nomFila, n, nota, buit = false) => ({
+    nom: nomFila,
+    valor: n,
+    maxim: totes,
+    text: percentatge(part(n, totes)),
+    nota: `${formataNombre(n)} seccions${nota ? `, ${nota}` : ''}`,
+    buit,
+  })
   return [
-    {
-      nom: 'Amb documents transcrits',
-      valor: ambDocuments,
-      text: formataNombre(ambDocuments),
-      nota: `${percentatge(ambDocuments, total)}% de les seccions`,
-    },
-    {
-      nom: 'Només amb el text de la pàgina oficial',
-      valor: ambPagina,
-      text: formataNombre(ambPagina),
-      nota: `${percentatge(ambPagina, total)}% de les seccions`,
-    },
-    {
-      nom: 'Amb la pàgina en blanc',
-      valor: enBlanc,
-      text: formataNombre(enBlanc),
-      nota: `${percentatge(enBlanc, total)}% · la pàgina existeix però no hi ha res publicat`,
-      buit: true,
-    },
-    {
-      nom: 'Sense dades ni text',
-      valor: altres,
-      text: formataNombre(altres),
-      nota: `${percentatge(altres, total)}% · ni documents ni pàgina`,
-      buit: true,
-    },
+    fila('Amb documents llegits', ambDocuments),
+    fila('Només amb el text de la pàgina', nomesPagina),
+    fila('En blanc', enBlanc, 'la pàgina hi és però no s’hi publica res', true),
+    fila('Encara sense revisar o sense font', Math.max(0, totes - ambDocuments - nomesPagina - enBlanc)),
   ]
 })
 
-// ---- Què publiquen, per tipus ----
-
-const barresTipus = computed(() =>
-  (estadistiques.value.per_tipus ?? []).slice(0, 8).map((t) => ({
-    nom: t.nom,
+const perTipus = computed(() =>
+  (dades.value?.per_tipus ?? []).slice(0, 8).map((t) => ({
+    clau: t.id,
+    nom: nomTipus(t.id),
     valor: t.documents,
     text: formataNombre(t.documents),
-    nota: `${formataNombre(t.municipis)} municipis (${t.cobertura}%) · ${formataDecimal(t.mitjana)} de mitjana`,
+    nota: `a ${compta(t.municipis, 'municipi', 'municipis')}`,
   }))
 )
 
-const documentsDeDades = computed(() => xifres.value.documents_de_dades ?? 0)
-const documentsDePagina = computed(() => xifres.value.documents_de_pagina ?? 0)
-
-// ---- Manteniment ----
-
-const manteniment = computed(() => estadistiques.value.manteniment ?? null)
-
-const barresDominants = computed(() =>
-  (estadistiques.value.tipus_dominant ?? []).slice(0, 6).map((t) => ({
-    nom: t.nom,
+const dominants = computed(() =>
+  (dades.value?.tipus_dominant ?? []).slice(0, 6).map((t) => ({
+    clau: t.id,
+    nom: nomTipus(t.id),
     valor: t.municipis,
     text: formataNombre(t.municipis),
-    nota: `${t.percentatge}% dels municipis amb algun document · ${formataDecimal(t.mitjana)} de mitjana`,
+    nota: `${percentatge(t.percentatge)} dels municipis`,
   }))
 )
 
-const barresParats = computed(() =>
-  (estadistiques.value.ranquings?.parats ?? []).slice(0, 6).map((m) => ({
-    nom: m.nom,
+const manteniment = computed(() => dades.value?.manteniment ?? null)
+
+const activitat = computed(() =>
+  (manteniment.value?.per_any ?? []).slice(-12).map((a) => ({ etiqueta: a.any, n: a.municipis }))
+)
+
+const aturats = computed(() =>
+  (ranquings.value.parats ?? []).map((m) => ({
+    clau: m.ine,
+    nom: nom(m),
     valor: m.pct_antigues,
-    text: `${m.pct_antigues}%`,
-    nota: `${formataNombre(m.seccions_antigues)} de ${formataNombre(m.seccions_amb_data)} seccions amb data són anteriors al 2019`,
+    maxim: 100,
+    text: percentatge(m.pct_antigues),
+    nota: `${m.seccions_antigues} de ${m.seccions_amb_data} seccions tenen una data anterior al 2019`,
     to: `/municipi/${m.ine}`,
   }))
 )
 
-// ---- Planejament ----
+// ---- Plens ----
 
-const rpuc = computed(() => estadistiques.value.rpuc ?? null)
+const plens = computed(() => dades.value?.plens ?? {})
+const anyPlens = computed(() => plens.value.any ?? anyDePlens())
 
-const xifresRpuc = computed(() => {
-  const r = rpuc.value
-  if (!r) return []
-  return [
-    { valor: formataNombre(r.municipis), etiqueta: 'municipis amb expedients' },
-    { valor: formataNombre(r.expedients), etiqueta: 'expedients' },
-    { valor: formataNombre(r.documents), etiqueta: 'documents enllistats' },
-    {
-      valor: formataNombre(r.amb_text),
-      etiqueta: 'amb el text transcrit',
-      nota: `${percentatge(r.amb_text, r.documents)}% del total`,
-    },
-  ]
-})
-
-// ---- Qui publica més ----
-
-const barresDocuments = computed(() =>
-  (estadistiques.value.ranquings?.documents ?? []).slice(0, 10).map((m) => ({
-    nom: m.nom,
-    valor: m.documents,
-    text: formataNombre(m.documents),
-    nota: `${m.comarca ?? '—'} · ${formataNombre(m.poblacio)} hab. · cobertura ${m.cob}%`,
-    to: `/municipi/${m.ine}`,
-  }))
-)
-
-const barresPerHabitant = computed(() =>
-  (estadistiques.value.ranquings?.documents_per_mil ?? []).slice(0, 10).map((m) => ({
-    nom: m.nom,
-    valor: m.documents_per_mil,
-    text: formataDecimal(m.documents_per_mil),
-    nota: `${formataNombre(m.documents)} documents per a ${formataNombre(m.poblacio)} habitants · ${m.comarca ?? '—'}`,
-    to: `/municipi/${m.ine}`,
-  }))
-)
-
-// ---- Plens que no arriben al mínim legal (issue #72) ----
-
-const plens = computed(() => estadistiques.value.plens ?? null)
-const anyActual = new Date().getFullYear()
-
-const barresPlens = computed(() =>
-  (plens.value?.llista ?? []).slice(0, 12).map((m) => ({
-    nom: m.nom,
-    valor: Math.max(0, m.plens_minim - m.plens_any),
-    text: `${m.plens_any}/${m.plens_minim}`,
-    nota: `${m.comarca ?? '—'} · ${formataNombre(m.poblacio)} hab. · ${formataNombre(m.plens_total)} sessions al corpus${
-      m.plens_ultima ? ` · última: ${m.plens_ultima}` : ''
-    }`,
+const perSota = computed(() =>
+  (plens.value.llista ?? []).slice(0, 12).map((m) => ({
+    clau: m.ine,
+    nom: nom(m),
+    valor: part(m.plens_any, m.plens_minim),
+    maxim: 100,
+    text: `${m.plens_any} de ${m.plens_minim}`,
+    nota: `${lloc(m)}${m.plens_ultima ? `. Últim ple trobat: ${formataData(m.plens_ultima)}` : ''}`,
     to: `/municipi/${m.ine}/plens`,
   }))
 )
 
-// ---- Convocatòries de Ple sense acta publicada ----
-//
-// El senyal que el mínim legal de l'any no dona: l'ajuntament ha convocat una
-// sessió posterior a l'última acta publicada. La barra fa els dies que fa que
-// el forat és obert (de l'última acta a la convocatòria).
-function diesEntre(a, b) {
-  const da = Date.parse(`${a}T00:00:00Z`)
-  const db = Date.parse(`${b}T00:00:00Z`)
-  if (Number.isNaN(da) || Number.isNaN(db)) return null
-  return Math.round((db - da) / 86400000)
+function dies(a, b) {
+  return Math.round((Date.parse(b) - Date.parse(a)) / 86400000)
 }
 
-const plensSenseActa = computed(() =>
-  (plens.value?.llista_sense_acta ?? []).slice(0, 12).map((m) => {
-    const dies = m.plens_acta ? diesEntre(m.plens_acta, m.plens_convocatoria) : null
-    return {
-      nom: m.nom,
-      valor: dies ?? 0,
-      text: dies === null ? 'cap acta' : `${formataNombre(dies)} dies`,
-      nota: `${m.comarca ?? '—'} · ${formataNombre(m.poblacio)} hab. · convocatòria del ${formataData(m.plens_convocatoria)}${
-        m.plens_acta ? ` · última acta: ${formataData(m.plens_acta)}` : ' · cap acta al corpus'
-      }`,
-      to: `/municipi/${m.ine}/plens`,
-    }
-  })
+const senseActa = computed(() =>
+  (plens.value.llista_sense_acta ?? [])
+    .filter((m) => m.plens_acta)
+    .slice(0, 12)
+    .map((m) => {
+      const n = dies(m.plens_acta, m.plens_convocatoria)
+      return {
+        clau: m.ine,
+        nom: nom(m),
+        valor: n,
+        text: compta(n, 'dia', 'dies'),
+        nota: `Última acta: ${formataData(m.plens_acta)}. Convocatòria: ${formataData(m.plens_convocatoria)}`,
+        to: `/municipi/${m.ine}/plens`,
+      }
+    })
 )
 
-// ---- Quan es va tocar el portal ----
+// ---- Documents ----
 
-const activitat = computed(() =>
-  (manteniment.value?.per_any ?? []).slice(-12).map((a) => ({
-    etiqueta: a.any,
-    n: a.municipis,
+const perHabitant = computed(() =>
+  (ranquings.value.documents_per_mil ?? []).slice(0, 10).map((m) => ({
+    clau: m.ine,
+    nom: nom(m),
+    valor: part(m.documents, m.poblacio) * 10,
+    text: formataNombre(Math.round(part(m.documents, m.poblacio) * 10)),
+    nota: `${compta(m.documents, 'document', 'documents')} per a ${habitants(m)}`,
+    to: `/municipi/${m.ine}`,
   }))
 )
+
+const mesDocuments = computed(() =>
+  (ranquings.value.documents ?? []).slice(0, 10).map((m) => ({
+    clau: m.ine,
+    nom: nom(m),
+    valor: m.documents,
+    text: formataNombre(m.documents),
+    nota: lloc(m),
+    to: `/municipi/${m.ine}`,
+  }))
+)
+
+const planejament = computed(() => {
+  const r = dades.value?.rpuc
+  if (!r) return []
+  return [
+    { valor: formataNombre(r.expedients), etiqueta: 'expedients' },
+    { valor: formataNombre(r.documents), etiqueta: 'documents registrats' },
+    {
+      valor: formataNombre(r.amb_text),
+      etiqueta: 'documents amb text',
+      nota: `${percentatge(part(r.amb_text, r.documents))} del total`,
+    },
+  ]
+})
 </script>
 
 <template>
   <div class="marc">
-    <header class="cap-pagina cap-dades">
-      <p class="eyebrow">Estat del corpus</p>
-      <h1 class="titular">Com està el corpus, sense adorns</h1>
+    <header class="cap-pagina">
+      <h1 class="titular">Estat de les dades</h1>
       <p class="entradeta">
-        Què s’ha pogut transcriure dels portals de transparència dels
-        {{ formataNombre(xifres.municipis ?? 0) }} municipis, què s’hi publica i
-        què continua sent una pàgina buida.
+        Què publiquen els {{ formataNombre(total) }} ajuntaments de Catalunya als
+        portals de transparència, què hi falta i què n’hem pogut llegir.
       </p>
-      <Xifres v-if="dades" :items="capcalera" />
     </header>
 
-    <p v-if="carregant" class="buit" role="status">Carregant les dades del corpus…</p>
+    <p v-if="carregant" class="panell buit" role="status">Carregant les dades…</p>
+    <div v-else-if="!dades" class="panell buit">
+      <p>No s’han pogut carregar les dades.</p>
+      <button type="button" class="boto" @click="carrega">Torna-ho a provar</button>
+    </div>
 
     <template v-else>
-      <div id="vistes" class="pestanyes pestanyes-dades" role="group" aria-label="Vistes de les dades">
+      <div class="pestanyes" role="tablist" aria-label="Vistes de les dades" @keydown="mou">
         <button
           v-for="v in VISTES"
+          :id="`pestanya-${v.clau}`"
           :key="v.clau"
           type="button"
+          role="tab"
           class="pestanya"
-          :aria-pressed="vista === v.clau"
+          aria-controls="vista"
+          :aria-selected="vista === v.clau"
+          :tabindex="vista === v.clau ? 0 : -1"
           @click="triaVista(v.clau)"
         >
           {{ v.nom }}
         </button>
       </div>
 
-      <!-- ---------- Resum ---------- -->
-      <template v-if="vista === 'resum'">
-        <section class="bloc-dades" aria-labelledby="dimensions-titol">
-          <div class="cap-seccio">
-            <h2 id="dimensions-titol" class="subtitular">Quatre dimensions, sense nota global</h2>
-            <p class="nota-dades">
-              Cada municipi té quatre xifres separades: què publica l’ajuntament
-              (cobertura i frescor) i què n’hem pogut llegir nosaltres (lectura i
-              fonts). Cap índex compost no les barreja.
+      <div id="vista" :key="vista" role="tabpanel" class="vista" :aria-labelledby="`pestanya-${vista}`">
+        <template v-if="vista === 'resum'">
+          <Xifres :items="abast" />
+
+          <section class="bloc" aria-labelledby="mitjanes-titol">
+            <div class="bloc-cap">
+              <h2 id="mitjanes-titol" class="subtitular">Quatre indicadors</h2>
+              <p class="nota">
+                Cobertura i actualització descriuen què publica l’ajuntament;
+                lectura i fonts, què n’hem pogut llegir.
+              </p>
+            </div>
+            <Xifres :items="mitjanes" />
+            <p class="nota peu-bloc">
+              Mitjanes dels municipis amb algun document. Més de la meitat de les
+              seccions dels portals estan en blanc.
             </p>
-          </div>
-          <Xifres :items="xifresDimensions" />
-          <p class="peu-dades">
-            Mitjanes sobre els municipis amb algun document. Cobertura i frescor
-            són baixes perquè gairebé la meitat dels apartats dels portals estan
-            en blanc; la lectura i les fonts depenen de nosaltres.
-          </p>
-        </section>
+          </section>
 
-        <section class="bloc-dades" aria-labelledby="ranquings-titol">
-          <div class="cap-seccio">
-            <h2 id="ranquings-titol" class="subtitular">Rànquings per dimensió</h2>
-            <p class="nota-dades">
-              Tria una dimensió i, si vols, una franja de població o una comarca.
-              El rànquing mostra els deu primers.
+          <section class="bloc" aria-labelledby="ranquing-titol">
+            <div class="bloc-cap">
+              <h2 id="ranquing-titol" class="subtitular">Els deu primers de cada indicador</h2>
+              <p class="nota">{{ indicador.desc }}</p>
+            </div>
+
+            <div class="filtres" role="group" aria-label="Indicador">
+              <button
+                v-for="i in INDICADORS"
+                :key="i.clau"
+                type="button"
+                class="filtre"
+                :aria-pressed="clauIndicador === i.clau"
+                @click="clauIndicador = i.clau"
+              >
+                {{ i.nom }}
+              </button>
+            </div>
+
+            <div class="eines">
+              <label class="camp">
+                <span class="etiqueta">Població</span>
+                <select v-model="franja" class="entrada">
+                  <option value="">Qualsevol població</option>
+                  <option v-for="f in FRANGES_POBLACIO" :key="f.id" :value="f.id">{{ f.nom }}</option>
+                </select>
+              </label>
+              <label class="camp">
+                <span class="etiqueta">Comarca</span>
+                <select v-model="comarca" class="entrada">
+                  <option value="">Totes les comarques</option>
+                  <option v-for="c in comarques" :key="c" :value="c">{{ tipografia(c) }}</option>
+                </select>
+              </label>
+              <button v-if="franja || comarca" type="button" class="boto" @click="treuFiltres">
+                Treu els filtres
+              </button>
+              <p class="recompte" role="status">{{ compta(filtrats.length, 'municipi', 'municipis') }}</p>
+            </div>
+
+            <Barres v-if="ranquing.length" :items="ranquing" :etiqueta="`Rànquing: ${indicador.nom}`" />
+            <p v-else class="panell buit">Cap municipi coincideix amb els filtres.</p>
+          </section>
+        </template>
+
+        <template v-else-if="vista === 'portals'">
+          <section class="bloc" aria-labelledby="seccions-titol">
+            <div class="bloc-cap">
+              <h2 id="seccions-titol" class="subtitular">Què hi ha a les seccions dels portals</h2>
+              <p class="nota">
+                Cada portal de transparència té 135 seccions. Aquesta és la suma
+                de tots els municipis.
+              </p>
+            </div>
+            <Barres :items="seccions" etiqueta="Seccions dels portals segons el contingut" llargues :numerada="false" />
+          </section>
+
+          <div class="parella">
+            <section aria-labelledby="tipus-titol">
+              <div class="bloc-cap">
+                <h2 id="tipus-titol" class="subtitular">Què publiquen els ajuntaments</h2>
+                <p class="nota">
+                  Documents per tipus. S’hi afegeixen
+                  {{ formataNombre(xifres.documents_de_pagina) }} documents i
+                  pàgines dels webs oficials, que no tenen tipus.
+                </p>
+              </div>
+              <Barres :items="perTipus" etiqueta="Documents per tipus" />
+            </section>
+
+            <section aria-labelledby="dominant-titol">
+              <div class="bloc-cap">
+                <h2 id="dominant-titol" class="subtitular">Què publica més cada ajuntament</h2>
+                <p class="nota">Nombre de municipis segons el tipus de document que més publiquen.</p>
+              </div>
+              <Barres :items="dominants" etiqueta="Municipis segons el tipus de document més freqüent" />
+            </section>
+          </div>
+
+          <div class="parella">
+            <section v-if="activitat.length" aria-labelledby="activitat-titol">
+              <div class="bloc-cap">
+                <h2 id="activitat-titol" class="subtitular">Última actualització de cada portal</h2>
+                <p class="nota">
+                  Municipis segons l’any de la secció més recent que actualitza
+                  l’ajuntament, sense les que s’actualitzen automàticament.
+                </p>
+              </div>
+              <Histograma :items="activitat" etiqueta="Municipis per any de l’última actualització" destaca="cap" />
+            </section>
+
+            <section v-if="manteniment" aria-labelledby="manteniment-titol">
+              <div class="bloc-cap">
+                <h2 id="manteniment-titol" class="subtitular">Seccions aturades abans del 2019</h2>
+                <p class="nota">
+                  Municipis segons la part de les seccions amb data que no
+                  s’actualitza des d’abans del 2019. A
+                  {{ formataNombre(xifres.portals_parats) }} en són més de la meitat.
+                </p>
+              </div>
+              <Histograma :items="manteniment.franges" etiqueta="Municipis per proporció de seccions aturades" destaca="cap" />
+            </section>
+          </div>
+
+          <section v-if="aturats.length" class="bloc" aria-labelledby="aturats-titol">
+            <div class="bloc-cap">
+              <h2 id="aturats-titol" class="subtitular">Els portals menys actualitzats</h2>
+              <p class="nota">
+                Percentatge de seccions amb una data anterior al 2019, entre els
+                municipis que tenen data a vint seccions o més.
+              </p>
+            </div>
+            <Barres :items="aturats" etiqueta="Municipis amb més seccions aturades" llargues />
+          </section>
+        </template>
+
+        <template v-else-if="vista === 'plens'">
+          <section class="bloc" aria-labelledby="minim-titol">
+            <div class="bloc-cap">
+              <h2 id="minim-titol" class="subtitular">Plens per sota del mínim legal</h2>
+              <p class="nota">
+                La Llei de bases del règim local (article 46.2.a) exigeix un ple
+                ordinari cada mes als municipis de més de 20.000 habitants, cada
+                dos mesos als de 5.001 a 20.000 i cada tres mesos a la resta. El
+                {{ anyPlens }}, {{ compta(plens.no_arriben ?? 0, 'municipi està', 'municipis estan') }}
+                per sota del mínim. Aquests són els que en tenen menys.
+              </p>
+            </div>
+            <Barres v-if="perSota.length" :items="perSota" etiqueta="Municipis amb menys plens ordinaris que el mínim legal" llargues />
+            <p class="nota peu-bloc">
+              Només compten els plens publicats que hem trobat: un ajuntament pot
+              haver fet el ple i no haver-ne penjat l’acta.
             </p>
-          </div>
+          </section>
 
-          <div class="pestanyes" role="group" aria-label="Dimensió del rànquing">
-            <button
-              v-for="d in DIMENSIONS"
-              :key="d.clau"
-              type="button"
-              class="pestanya"
-              :aria-pressed="dimensio === d.clau"
-              @click="dimensio = d.clau"
-            >
-              {{ d.nom }}
-            </button>
-          </div>
-
-          <div class="eines filtres-ranquing">
-            <label class="camp">
-              <span class="etiqueta">Franja de població</span>
-              <select v-model="filtreFranja">
-                <option value="">Totes les franges</option>
-                <option v-for="f in FRANGES_POBLACIO" :key="f.id" :value="f.id">
-                  {{ f.nom }}
-                </option>
-              </select>
-            </label>
-            <label class="camp">
-              <span class="etiqueta">Comarca</span>
-              <select v-model="filtreComarca">
-                <option value="">Totes les comarques</option>
-                <option v-for="c in comarques" :key="c" :value="c">{{ c }}</option>
-              </select>
-            </label>
-            <button
-              v-if="filtreFranja || filtreComarca"
-              type="button"
-              class="boto"
-              @click="netejaFiltres"
-            >
-              Neteja els filtres
-            </button>
-            <p class="recompte mono" aria-live="polite">
-              {{ formataNombre(quantsFiltrats) }} municipis
+          <section v-if="senseActa.length" class="bloc" aria-labelledby="acta-titol">
+            <div class="bloc-cap">
+              <h2 id="acta-titol" class="subtitular">Convocatòries de ple sense acta publicada</h2>
+              <p class="nota">
+                {{ compta(plens.sense_acta ?? 0, 'municipi ha', 'municipis han') }}
+                convocat un ple després de l’última acta publicada al portal. La
+                barra mesura els dies que van d’una data a l’altra.
+              </p>
+            </div>
+            <Barres :items="senseActa" etiqueta="Municipis amb una convocatòria de ple posterior a l’última acta" llargues />
+            <p class="nota peu-bloc">
+              La convocatòria pot ser recent i l’acta, encara pendent d’aprovar.
             </p>
+          </section>
+        </template>
+
+        <template v-else>
+          <div class="parella">
+            <section aria-labelledby="habitant-titol">
+              <div class="bloc-cap">
+                <h2 id="habitant-titol" class="subtitular">Qui publica més, per habitant</h2>
+                <p class="nota">Documents amb text per cada mil habitants.</p>
+              </div>
+              <Barres :items="perHabitant" etiqueta="Documents per mil habitants" />
+            </section>
+
+            <section aria-labelledby="documents-titol">
+              <div class="bloc-cap">
+                <h2 id="documents-titol" class="subtitular">Qui publica més documents</h2>
+                <p class="nota">Nombre total de documents amb text.</p>
+              </div>
+              <Barres :items="mesDocuments" etiqueta="Municipis amb més documents amb text" />
+            </section>
           </div>
 
-          <p class="nota-dimensio">{{ dimensioActual.desc }}</p>
-
-          <Barres
-            v-if="barresDimensio.length"
-            :items="barresDimensio"
-            :etiqueta="`Rànquing de ${dimensioActual.nom}`"
-            llargues
-          />
-          <p v-else class="buit">No hi ha cap municipi amb aquests filtres.</p>
-        </section>
-      </template>
-
-      <!-- ---------- Portals ---------- -->
-      <template v-else-if="vista === 'portals'">
-        <section class="bloc-dades" aria-labelledby="seccions-titol">
-          <div class="cap-seccio">
-            <h2 id="seccions-titol" class="subtitular">Què hi ha a cada secció del portal</h2>
-            <p class="nota-dades">
-              Suma de les seccions dels {{ formataNombre(ingerits) }} municipis
-              revisats. Una pàgina en blanc no és informació: és un forat de
-              transparència.
+          <section v-if="planejament.length" class="bloc" aria-labelledby="rpuc-titol">
+            <div class="bloc-cap">
+              <h2 id="rpuc-titol" class="subtitular">Planejament urbanístic</h2>
+              <p class="nota">
+                El POUM i les normes subsidiàries són al Registre de Planejament
+                Urbanístic de Catalunya, de la Generalitat. N’hi ha dels
+                {{ formataNombre(total) }} municipis.
+              </p>
+            </div>
+            <Xifres :items="planejament" />
+            <p class="nota peu-bloc">
+              Moltes normes subsidiàries dels anys vuitanta són documents
+              escanejats, sense text que es pugui seleccionar.
             </p>
-          </div>
-          <Barres :items="seccions" etiqueta="Seccions del portal per estat" llargues :numerada="false" />
-        </section>
+          </section>
+        </template>
+      </div>
 
-        <section class="bloc-dades" aria-labelledby="tipus-titol">
-          <div class="cap-seccio">
-            <h2 id="tipus-titol" class="subtitular">Què publiquen els ajuntaments</h2>
-            <p class="nota-dades">
-              Documents dels conjunts de dades oberts, per tipus, sumats als
-              {{ formataNombre(ingerits) }} municipis revisats.
-            </p>
-          </div>
-          <Barres :items="barresTipus" etiqueta="Documents per tipus" llargues />
-          <p class="peu-dades">
-            {{ formataNombre(documentsDeDades) }} documents venen dels conjunts de
-            dades i {{ formataNombre(documentsDePagina) }} són documents i
-            pàgines de la web oficial.
-          </p>
-        </section>
-
-        <section v-if="barresDominants.length" class="bloc-dades" aria-labelledby="dominant-titol">
-          <div class="cap-seccio">
-            <h2 id="dominant-titol" class="subtitular">De què va cada portal</h2>
-            <p class="nota-dades">
-              El tipus de document que cada ajuntament publica més, comptat per
-              municipis (no per volum de documents).
-            </p>
-          </div>
-          <Barres :items="barresDominants" etiqueta="Tipus dominant de cada municipi" llargues :numerada="false" />
-        </section>
-
-        <section v-if="manteniment" class="bloc-dades" aria-labelledby="manteniment-titol">
-          <div class="cap-seccio">
-            <h2 id="manteniment-titol" class="subtitular">Portals que no es mantenen</h2>
-            <p class="nota-dades">
-              De les seccions que declaren una data, quantes no s’han tocat des
-              del 2019.
-            </p>
-          </div>
-          <Histograma
-            :items="manteniment.franges"
-            etiqueta="Municipis per proporció de seccions parades"
-            destaca="primera"
-          />
-          <p class="peu-dades">
-            {{ formataNombre(xifres.portals_parats ?? 0) }} municipis tenen més de
-            la meitat de les seccions datades aturades.
-          </p>
-        </section>
-
-        <section v-if="activitat.length" class="bloc-dades" aria-labelledby="activitat-titol">
-          <div class="cap-seccio">
-            <h2 id="activitat-titol" class="subtitular">Quan van tocar el portal per última vegada</h2>
-            <p class="nota-dades">
-              Municipis segons l’any de la secció datada més recent que manté
-              l’ajuntament (sense els datasets que es refresquen sols).
-            </p>
-          </div>
-          <Histograma
-            :items="activitat"
-            etiqueta="Municipis per any de la darrera actualització pròpia"
-            destaca="cap"
-          />
-        </section>
-
-        <section class="bloc-dades" aria-labelledby="parats-titol">
-          <div class="cap-seccio">
-            <h2 id="parats-titol" class="subtitular">Els portals més parats</h2>
-            <p class="nota-dades">
-              Proporció de seccions amb data anterior al 2019, entre els
-              municipis amb almenys vint seccions datades.
-            </p>
-          </div>
-          <Barres :items="barresParats" etiqueta="Municipis amb més seccions parades" llargues />
-        </section>
-      </template>
-
-      <!-- ---------- Plens ---------- -->
-      <template v-else-if="vista === 'plens'">
-        <section class="bloc-dades" aria-labelledby="plens-titol">
-          <div class="cap-seccio">
-            <h2 id="plens-titol" class="subtitular">Plens per sota del mínim legal</h2>
-            <p class="nota-dades">
-              L’article 46.2.a de la Llei de bases del règim local demana una
-              sessió ordinària cada mes als municipis de més de 20.000 habitants,
-              cada dos mesos fins a 20.000 i cada tres mesos fins a 5.000.
-              {{ formataNombre(plens?.no_arriben ?? 0) }} municipis consten el
-              {{ anyActual }} per sota del mínim.
-            </p>
-          </div>
-          <Barres
-            v-if="barresPlens.length"
-            :items="barresPlens"
-            etiqueta="Municipis amb menys sessions ordinàries del Ple que el mínim legal"
-            llargues
-          />
-          <p class="peu-dades">
-            Això diu el que consta publicat, no el que passa a l’ajuntament: un
-            portal pot no penjar les actes o pot ser que no les hàgim trobat.
-          </p>
-        </section>
-
-        <section
-          v-if="plensSenseActa.length"
-          class="bloc-dades"
-          aria-labelledby="sense-acta-titol"
-        >
-          <div class="cap-seccio">
-            <h2 id="sense-acta-titol" class="subtitular">
-              Convocatòries de Ple sense acta publicada
-            </h2>
-            <p class="nota-dades">
-              Municipis que han convocat el Ple després de l’última acta que el
-              portal té publicada. La barra mesura els dies entre l’última acta i
-              la convocatòria. {{ formataNombre(plens?.sense_acta ?? 0) }} municipis.
-            </p>
-          </div>
-          <Barres
-            :items="plensSenseActa"
-            etiqueta="Municipis amb convocatòria de Ple posterior a l'última acta"
-            llargues
-          />
-          <p class="peu-dades">
-            És un senyal, no una acusació: la convocatòria pot ser recent i
-            l’acta encara no haver-se aprovat.
-          </p>
-        </section>
-      </template>
-
-      <!-- ---------- Corpus ---------- -->
-      <template v-else>
-        <section v-if="barresPerHabitant.length" class="bloc-dades" aria-labelledby="habitant-titol">
-          <div class="cap-seccio">
-            <h2 id="habitant-titol" class="subtitular">Qui publica més, per habitant</h2>
-            <p class="nota-dades">
-              Documents transcrits per cada mil habitants. En termes absoluts, sempre
-              guanyen les ciutats; per habitant es veu l’esforç de qui té menys
-              gent.
-            </p>
-          </div>
-          <Barres :items="barresPerHabitant" etiqueta="Documents per mil habitants" llargues />
-        </section>
-
-        <section class="bloc-dades" aria-labelledby="publica-titol">
-          <div class="cap-seccio">
-            <h2 id="publica-titol" class="subtitular">Qui publica més documents</h2>
-            <p class="nota-dades">
-              Els deu municipis amb més documents transcrits, de
-              {{ formataNombre(ingerits) }} revisats.
-            </p>
-          </div>
-          <Barres :items="barresDocuments" etiqueta="Municipis amb més documents transcrits" llargues />
-          <p class="peu-dades">
-            {{ formataNombre(totals.documents) }} documents i
-            {{ formataNombre(totals.pagines) }} pàgines en total.
-          </p>
-        </section>
-
-        <section v-if="rpuc" class="bloc-dades" aria-labelledby="rpuc-titol">
-          <div class="cap-seccio">
-            <h2 id="rpuc-titol" class="subtitular">El planejament urbanístic de tots els municipis</h2>
-            <p class="nota-dades">
-              El POUM o les normes subsidiàries no els publica l’ajuntament: són
-              al Registre de Planejament Urbanístic de Catalunya, de la
-              Generalitat. És l’única cosa que hi ha als 947 municipis.
-            </p>
-          </div>
-          <Xifres :items="xifresRpuc" />
-          <p class="peu-dades">
-            El planejament municipal és on hi ha els escaneigs: les NNSS dels
-            vuitanta no tenen capa de text.
-          </p>
-        </section>
-      </template>
-
-      <p class="enllac-dades">
-        <RouterLink to="/">Torna al directori</RouterLink> ·
-        <RouterLink to="/cerca">Cerca dins del text</RouterLink> ·
-        <RouterLink to="/agents">Per a agents d’IA</RouterLink>
+      <p class="nota peu-dades">
+        Dades del {{ formataData(dades.generat) }}. També les pots
+        <RouterLink to="/agents">consultar en obert des d’un programa o una IA</RouterLink>.
       </p>
     </template>
   </div>
 </template>
 
 <style scoped>
-.cap-dades .titular {
-  max-width: 22ch;
-}
-
-.cap-dades .xifres {
-  margin-top: var(--e-6);
-}
-
-#vistes {
-  /* Les pestanyes són enganxoses sota la capçalera: enllaçar-hi no ha de
-     quedar tapat pel capdamunt. */
-  scroll-margin-top: 4.5rem;
-}
-
-.pestanyes-dades {
-  position: sticky;
-  top: 3.5rem;
-  z-index: 3;
-  background: var(--paper);
-  padding: var(--e-4) 0;
-  margin-bottom: 0;
-  border-bottom: var(--vora);
-}
-
-.bloc-dades {
-  padding: var(--e-5) 0;
-  border-bottom: var(--vora);
-}
-
-.bloc-dades > .xifres,
-.bloc-dades > .barres,
-.bloc-dades > .histograma {
+.vista > .bloc:first-child,
+.vista > .parella:first-child {
   margin-top: 0;
 }
 
-.bloc-dades .barres + .peu-dades,
-.bloc-dades .histograma + .peu-dades,
-.bloc-dades .xifres + .peu-dades {
-  margin-top: var(--e-4);
+.filtres {
+  margin-bottom: var(--e-4);
 }
 
-.filtres-ranquing {
-  border-bottom: 0;
-  padding-top: 0;
+.parella {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--e-8);
+  align-items: start;
+  margin-top: var(--e-8);
 }
 
-.nota-dimensio {
-  max-width: var(--mesura);
-  margin: 0 0 var(--e-3);
-  font-size: var(--t-s);
-  line-height: 1.6;
-  color: var(--ink-soft);
+.peu-dades {
+  margin-top: var(--e-8);
 }
 
-.enllac-dades {
-  margin: var(--e-6) 0 0;
-  font-size: var(--t-s);
-}
-
-@media (max-width: 760px) {
-  .pestanyes-dades {
-    position: static;
+@media (max-width: 960px) {
+  .parella {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
-@media (max-width: 640px) {
-  .pestanya {
-    flex: 1 1 40%;
+@media (max-width: 560px) {
+  .eines > .camp {
+    flex: 1 1 100%;
   }
 }
 </style>

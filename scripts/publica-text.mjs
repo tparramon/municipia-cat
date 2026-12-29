@@ -23,7 +23,7 @@ import { mkdir, open, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { dirname, relative, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { dataPlausible, dataIso, normalitzaOrgan } from '../web/src/lib/estat.js'
+import { dataPlausible, dataIso, normalitzaOrgan, resumSessions, uneixSessions } from '../web/src/lib/estat.js'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DADES = resolve(ARREL, 'dades')
@@ -143,6 +143,10 @@ for (const tipus of await readdir(DADES)) {
     // Els plens no son documents: son sessions estandarditzades que apunten a
     // documents. Es tracten a part (vegeu `plens` mes avall).
     if (tipus === 'plens') {
+      index.sessions = uneixSessions(
+        (index.sessions ?? []).map((s) => ({ ...s, organ_normalitzat: normalitzaOrgan(s.organ) }))
+      )
+      index.resum = resumSessions(index.sessions, index.resum)
       plens.set(ine, index)
       continue
     }
@@ -318,10 +322,7 @@ for (const entrada of [...municipis.values()].sort((a, b) => a.ine.localeCompare
       municipi: index.municipi,
       generat: AVUI,
       resum: sessions.resum,
-      sessions: (sessions.sessions ?? []).map((s) => ({
-        ...s,
-        organ_normalitzat: normalitzaOrgan(s.organ),
-      })),
+      sessions: sessions.sessions,
     }
     await writeFile(resolve(carpeta, 'plens.json'), `${JSON.stringify(cos)}\n`, 'utf8')
   }

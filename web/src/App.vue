@@ -5,6 +5,7 @@ import Simbol from './components/Simbol.vue'
 import Correu from './components/Correu.vue'
 import EnllacExtern from './components/EnllacExtern.vue'
 import { carregaMeta } from './lib/directori.js'
+import { formataData } from './lib/dades.js'
 
 const route = useRoute()
 const meta = ref({})
@@ -21,6 +22,7 @@ const navegacio = [
   { nom: 'Dades', to: '/dades', rutes: ['dades'] },
   { nom: 'Ordenances', to: '/ordenances-fiscals', rutes: ['ordenances-fiscals'] },
   { nom: 'Per a la IA', to: '/agents', rutes: ['agents'] },
+  { nom: 'Contacte', to: '/contacte', rutes: ['contacte'] },
 ]
 
 function esActual(item) {
@@ -30,7 +32,6 @@ function esActual(item) {
 
 <template>
   <a class="salta" href="#contingut">Salta al contingut</a>
-  <div class="franja" aria-hidden="true"></div>
   <header class="capcalera">
     <div class="marc">
       <RouterLink to="/" class="marca">
@@ -49,21 +50,14 @@ function esActual(item) {
         >
           {{ item.nom }}
         </RouterLink>
-        <RouterLink
-          to="/contacte"
-          class="navegacio-contacte"
-          :aria-current="route.name === 'contacte' ? 'page' : null"
-        >
-          Contacte
-        </RouterLink>
-        <RouterLink
-          to="/plans"
-          class="navegacio-acces"
-          :aria-current="route.name === 'plans' ? 'page' : null"
-        >
-          Accés
-        </RouterLink>
       </nav>
+      <RouterLink
+        to="/plans"
+        class="navegacio-acces"
+        :aria-current="route.name === 'plans' ? 'page' : null"
+      >
+        Accés
+      </RouterLink>
     </div>
   </header>
 
@@ -80,9 +74,9 @@ function esActual(item) {
             <span>MUNICIPIA</span>
           </RouterLink>
           <p>
-            Projecte obert i col·laboratiu que aplega la informació que
-            publiquen els ajuntaments de Catalunya i la deixa en text
-            reutilitzable, amb l’enllaç a la font oficial de cada document.
+            Projecte obert i col·laboratiu que aplega els documents que publiquen
+            els ajuntaments de Catalunya i en publica el text, amb l’enllaç a la
+            font oficial.
           </p>
           <p>
             Els documents originals són de cada ajuntament i conserven la
@@ -94,8 +88,8 @@ function esActual(item) {
           <p>
             Per a agents d’IA i cercadors:
             <a href="/llms.txt">llms.txt</a>,
-            <a href="/text/index.json">corpus en text pla</a> i
-            <RouterLink to="/agents">com s’hi accedeix</RouterLink>.
+            <a href="/text/index.json">documents en text pla</a> i
+            <RouterLink to="/agents">com accedir-hi</RouterLink>.
           </p>
         </div>
 
@@ -104,7 +98,7 @@ function esActual(item) {
           <ul>
             <li><RouterLink to="/">Els municipis</RouterLink></li>
             <li><RouterLink to="/cerca">Cerca dins del text</RouterLink></li>
-            <li><RouterLink to="/dades">Com està el corpus</RouterLink></li>
+            <li><RouterLink to="/dades">Estat de les dades</RouterLink></li>
             <li><RouterLink to="/ordenances-fiscals">Ordenances fiscals</RouterLink></li>
             <li><RouterLink to="/agents">Per a la IA</RouterLink></li>
             <li><RouterLink to="/plans">Accés</RouterLink></li>
@@ -128,11 +122,11 @@ function esActual(item) {
         <p v-if="meta.nom">
           Directori generat a partir de
           <EnllacExtern :href="meta.url">{{ meta.nom }}</EnllacExtern>,
-          {{ meta.organisme }}. Llicència {{ meta.llicencia }}.
+          {{ meta.organisme }}. Llicència {{ String(meta.llicencia ?? '').replace('CC-BY', 'CC BY') }}.
         </p>
-        <p class="mono">
-          descarregat {{ meta.descarregat }} · {{ meta.total_municipis }} municipis ·
-          {{ meta.total_comarques }} comarques
+        <p v-if="meta.descarregat">
+          Actualització: {{ formataData(meta.descarregat) }}.
+          {{ meta.total_municipis }} municipis i {{ meta.total_comarques }} comarques.
         </p>
       </div>
     </div>

@@ -1,13 +1,11 @@
 <script setup>
 import { RouterLink } from 'vue-router'
-import Correu from '@/components/Correu.vue'
 import EnllacExtern from '@/components/EnllacExtern.vue'
 </script>
 
 <template>
   <div class="marc">
-    <article class="pagina-text">
-      <p class="eyebrow">Informació legal</p>
+    <header class="cap-pagina">
       <h1 class="titular">Avís legal</h1>
       <p class="entradeta">
         MunicipIA aplega informació que els ajuntaments i la Generalitat ja
@@ -15,6 +13,9 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         reutilitzable. Aquest text diu qui hi ha al darrere, què s’hi pot
         trobar i quina responsabilitat té cadascú.
       </p>
+    </header>
+
+    <article class="pagina-text">
 
       <h2>Què és MunicipIA</h2>
       <p>
@@ -45,9 +46,8 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         finalitat diferent de la publicació i la reutilització.
       </p>
       <p>
-        Cada document de MunicipIA enllaça la seva font oficial i original, i la
-        fitxa de cada municipi enllaça el portal de transparència i la web de
-        l’ajuntament. La font oficial és l’única que té valor jurídic: si hi ha
+        Cada document de MunicipIA enllaça amb la font oficial, i la fitxa de cada
+        municipi enllaça amb el portal de transparència i el web de l’ajuntament. La font oficial és l’única que té valor jurídic: si hi ha
         una discrepància, preval el document publicat per l’ajuntament o per la
         Generalitat.
       </p>
@@ -67,7 +67,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
 
       <h2>Reutilització i propietat intel·lectual</h2>
       <p>
-        El treball propi de MunicipIA —la web, el programari, la classificació
+        El treball propi de MunicipIA —el web, el programari, la classificació
         dels documents, els resums i els textos de presentació— es publica sota
         la llicència
         <EnllacExtern href="https://creativecommons.org/licenses/by/4.0/"
@@ -85,7 +85,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         >, i, pel que fa a drets d’autor, pel text refós de la Llei de propietat
         intel·lectual, que no considera objecte de propietat intel·lectual les
         disposicions legals ni els actes, els acords i les resolucions dels
-        òrgans públics. MunicipIA enllaça sempre la font original i no n’altera
+        òrgans públics. MunicipIA enllaça sempre amb la font oficial i no n’altera
         el contingut.
       </p>
 
@@ -106,8 +106,8 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         l’organisme que la va publicar.
       </p>
       <p>
-        També pots escriure-nos per demanar que una dada s’esborri o se
-        suprimeixi de MunicipIA o que el document es desindexi dels cercadors.
+        També pots escriure-nos per demanar que s’esborri una dada de MunicipIA o que el document deixi de sortir als
+        cercadors.
         Ho valorarem i, si escau, en retirarem la còpia i n’informarem
         l’administració que el va publicar. Els detalls són a la
         <RouterLink to="/privacitat">política de privacitat</RouterLink>.
@@ -116,8 +116,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
       <h2>Enllaços a webs de tercers</h2>
       <p>
         Els enllaços als portals oficials i als documents originals porten a
-        webs d’altres organismes. MunicipIA no respon del seu contingut ni de si
-        són disponibles o canvien d’adreça.
+        webs d’altres organismes. MunicipIA no respon del seu contingut ni de si estan disponibles o canvien d’adreça.
       </p>
 
       <h2>Normativa aplicable i modificacions</h2>
@@ -136,7 +135,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         que hi ha aquí sota.
       </p>
 
-      <p class="meta-pagina">Darrera revisió: 26 de desembre de 2026.</p>
+      <p class="revisio">Darrera revisió: 26 de desembre de 2026.</p>
     </article>
   </div>
 </template>

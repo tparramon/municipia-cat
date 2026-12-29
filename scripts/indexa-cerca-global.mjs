@@ -14,7 +14,16 @@
 //                    porció és `{ termes: { paraula: postings } }` (postings =
 //                    índexs del manifest, delta-codificats i en base64 com a la
 //                    resta) i el navegador en baixa només el tros amb `Range`.
-//   docs-<n>.json    blocs de 10.000 documents del manifest
+//   docs-<n>.bin     les fitxes dels documents (títol, data, municipis), en
+//                    blocs de 250 comprimits igual que les porcions
+//
+// **L'ordre dels documents és el dels resultats.** Fins al format 2 el número
+// d'un document no volia dir res i, per ordenar, el navegador havia de baixar la
+// fitxa de tots els que coincidien: 84 fitxers de 1,5 MB per cerca, que a més
+// topaven amb el límit de 60 peticions cada 10 segons i deixaven la cerca sense
+// resultats. Ara els documents van numerats del més recent al més antic i les
+// paraules del títol tenen llista pròpia (`~terme`): amb les llistes n'hi ha
+// prou per ordenar i només es demanen les fitxes que s'ensenyen.
 //
 // **Per què paquets i no un fitxer per porció.** Cloudflare Pages accepta
 // 20.000 fitxers per desplegament i les porcions ja eren 4.960 i en sumaven
@@ -52,14 +61,9 @@
 // la més gran fa uns 15 MB i cap agrupació no passa dels 4 MB d'una porció.
 //
 // El planejament compartit és el punt delicat: un pla de la Generalitat surt al
-// catàleg de centenars de municipis (43.709 ocurrències per a 785 fitxers), i
-// llegir-lo i tokenitzar-lo una vegada per municipi era el 84% del temps
-// d'aquest script. Aquí cada fitxer es llegeix i es tokenitza UNA vegada i els
-// seus termes s'apunten a totes les ocurrències. Perquè les llistes de postings
-// continuïn sent creixents (el client les desxifra amb deltes), els documents que
-// comparteixen fitxer van seguits al manifest: primer els de fitxer propi, en
-// l'ordre de sempre, i després els compartits agrupats per fitxer. L'ordre del
-// manifest és intern; el client només el fa servir per numerar els resultats.
+// catàleg de centenars de municipis, i el mateix PDF penja sovint de més d'una
+// secció. Aquí el mateix fitxer és UN sol document amb la llista de municipis on
+// surt: es llegeix una vegada i als resultats també surt una vegada.
 
 import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readdirSync, readFileSync, readSync, statSync, unlinkSync } from 'node:fs'
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
@@ -67,7 +71,7 @@ import { StringDecoder } from 'node:string_decoder'
 import { tmpdir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { parellesDe, termesDe, varints } from './lib/termes.mjs'
+import { TITOL, parellesDe, termesDe, varints } from './lib/termes.mjs'
 import { empaquetador } from './lib/porcions.mjs'
 
 const ARREL = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -90,9 +94,7 @@ const municipis = JSON.parse(await readFile(resolve(TEXT, 'index.json'), 'utf8')
 const PILES = join(tmpdir(), `municipia-cerca-${process.pid}`)
 mkdirSync(PILES, { recursive: true })
 
-// Manifest: cada document té un número global. El municipi també va indexat
-// perquè el client pugui dir de quin poble és cada resultat sense baixar-se res
-// més.
+// Cada document té un número global, que és la seva posició aquí.
 const docs = []
 let saltats = 0
 
@@ -145,102 +147,66 @@ function buidaTotes() {
   for (const [clau, pila] of piles) buida(clau, pila)
 }
 
-function apunta(index, termes, parelles) {
+function apunta(index, termes, parelles, delTitol) {
   for (const terme of termes) encua(terme, index)
+  for (const terme of delTitol) encua(`${TITOL}${terme}`, index)
   // Les parelles de noms propis («josep·maria») van al mateix índex: són el
   // que permet cercar «josep maria» com una expressió.
   for (const parella of parelles) encua(parella, index)
 }
 
-function entrada(municipi, doc) {
-  return {
-    m: municipi.ine,
-    n: municipi.nom,
-    i: doc.id,
-    t: doc.titol ?? doc.id,
-    d: doc.data ?? null,
-    k: doc.classe ?? null,
-  }
-}
+// Una data de més enllà de dos mesos és un error de lectura (o l'exercici d'un
+// pressupost): no pot anar davant de tot.
+const LIMIT_DATA = new Date(Date.now() + 60 * 864e5).toISOString().slice(0, 10)
+const dataOrdre = (data) => (data && data <= LIMIT_DATA ? data : '')
 
-// Els catàlegs es llegeixen tres vegades (una per comptar quins fitxers es
-// comparteixen i dues per indexar). No es guarden en un `Map`: són 947 fitxers
-// petits i tenir-los tots parsed costa més memòria que rellegir-los.
-function* catalegs() {
-  for (const municipi of municipis.municipis) {
-    const cami = resolve(TEXT, municipi.ine, 'index.json')
-    if (!existsSync(cami)) continue
-    yield [municipi, JSON.parse(readFileSync(cami, 'utf8'))]
-  }
-}
-
-const ocurrencies = new Map() // ruta -> quantes vegades surt al corpus
-for (const [, cataleg] of catalegs()) {
-  for (const doc of cataleg.documents) {
+// Tots els documents amb text, sense repetits: el mateix fitxer original
+// (`sha256`) o el mateix text (`ruta`) és un sol document.
+const unics = new Map()
+let ocurrencies = 0
+for (const municipi of municipis.municipis) {
+  const cami = resolve(TEXT, municipi.ine, 'index.json')
+  if (!existsSync(cami)) continue
+  for (const doc of JSON.parse(readFileSync(cami, 'utf8')).documents) {
     if (!doc.ruta) continue
-    ocurrencies.set(doc.ruta, (ocurrencies.get(doc.ruta) ?? 0) + 1)
-  }
-}
-
-// Primera passada: els documents amb fitxer propi, en l'ordre de sempre. Un sol
-// fitxer, un sol document, així que els índexs ja surten creixents.
-for (const [municipi, cataleg] of catalegs()) {
-  for (const doc of cataleg.documents) {
-    if (!doc.ruta) continue
-    if (ocurrencies.get(doc.ruta) > 1) continue
-    const camiText = resolve(ARREL, doc.ruta)
-    if (!existsSync(camiText)) {
-      saltats += 1
-      continue
+    ocurrencies += 1
+    const clau = doc.sha256 || doc.ruta
+    const vist = unics.get(clau)
+    if (!vist) {
+      unics.set(clau, {
+        ruta: doc.ruta,
+        municipis: [municipi],
+        id: doc.id,
+        titol: doc.titol ?? doc.id,
+        data: doc.data ?? null,
+        classe: doc.classe ?? null,
+      })
+    } else if (!vist.municipis.includes(municipi)) {
+      vist.municipis.push(municipi)
     }
-    let text
-    try {
-      text = readFileSync(camiText, 'utf8')
-    } catch {
-      saltats += 1
-      continue
-    }
-    apunta(docs.length, termesDe(text), parellesDe(text))
-    docs.push(entrada(municipi, doc))
-    if (docs.length % 25000 === 0) console.log(`  ${docs.length} documents llegits`)
   }
 }
 
-// Segona passada: els fitxers compartits, agrupats. Cada bloc ocupa posicions
-// consecutives del manifest i es llegeix una vegada.
-const blocs = new Map() // ruta -> [{ municipi, doc }]
-for (const [municipi, cataleg] of catalegs()) {
-  for (const doc of cataleg.documents) {
-    if (!doc.ruta) continue
-    if (ocurrencies.get(doc.ruta) === 1) continue
-    const bloc = blocs.get(doc.ruta)
-    if (bloc) bloc.push({ municipi, doc })
-    else blocs.set(doc.ruta, [{ municipi, doc }])
-  }
-}
+const ordenats = [...unics.values()].sort((a, b) => {
+  const da = dataOrdre(a.data)
+  const db = dataOrdre(b.data)
+  return da < db ? 1 : da > db ? -1 : 0
+})
+unics.clear()
 
-for (const [ruta, ocurrencia] of blocs) {
-  const camiText = resolve(ARREL, ruta)
-  if (!existsSync(camiText)) {
-    saltats += ocurrencia.length
-    continue
-  }
-  let termes
-  let parelles
+// Un sol recorregut en l'ordre definitiu: els índexs que s'apunten a cada terme
+// ja surten creixents, que és el que demanen les deltes dels postings.
+for (const doc of ordenats) {
+  let text
   try {
-    const text = readFileSync(camiText, 'utf8')
-    termes = termesDe(text)
-    parelles = parellesDe(text)
+    text = readFileSync(resolve(ARREL, doc.ruta), 'utf8')
   } catch {
-    saltats += ocurrencia.length
+    saltats += 1
     continue
   }
-  // Les ocurrències d'un mateix fitxer van seguides: els índexs que s'apunten
-  // són creixents i la llista de cada terme continua ben ordenada.
-  for (const { municipi, doc } of ocurrencia) {
-    apunta(docs.length, termes, parelles)
-    docs.push(entrada(municipi, doc))
-  }
+  apunta(docs.length, termesDe(text), parellesDe(text), termesDe(doc.titol))
+  docs.push(doc)
+  if (docs.length % 25000 === 0) console.log(`  ${docs.length} documents llegits`)
 }
 
 for (const [clau, pila] of piles) buida(clau, pila)
@@ -481,84 +447,43 @@ await rm(PILES, { recursive: true, force: true })
 const { nombre: nombrePaquets, bytes: bytesComprimits } = paquet.tanca()
 porcions.sort()
 
-// El manifest porta una entrada per document i cada entrada pesa el mateix
-// (municipi, títol, data, classe). Amb 170.458 documents feia 26,9 MB i
-// Cloudflare Pages no accepta cap fitxer de més de 25 MiB: el desplegament va
-// morir amb «Pages only supports files up to 25 MiB in size».
-//
-// Com que el corpus encara ha de créixer (queden municipis i la segona onada
-// d'OCR), no s'hi posa un pedaç: el manifest es parteix en blocs de `PER_BLOC`
-// documents i el navegador baixa només els blocs on cauen els documents que han
-// coincidit. Dins de cada bloc el codi INE i el nom del municipi van una sola
-// vegada en una taula i cada document hi apunta per posició; això estalvia uns
-// 37 bytes per document (el 20% del manifest) que es repetien 170.000 vegades.
-//
-// L'ordre dels documents no canvia: els índexs de les porcions hi continuen
-// apuntant i el bloc d'un índex és `Math.floor(i / perBloc)`.
-const PER_BLOC = 10000
-const trossos = []
-for (let i = 0; i < docs.length; i += PER_BLOC) trossos.push(docs.slice(i, i + PER_BLOC))
-
-let bytesManifest = 0
-let blocMesGran = 0
-for (let i = 0; i < trossos.length; i += 1) {
-  const ines = []
-  const noms = []
-  const posicio = new Map()
-  const entrades = trossos[i].map((doc) => {
-    let k = posicio.get(doc.m)
-    if (k === undefined) {
-      k = ines.length
-      posicio.set(doc.m, k)
-      ines.push(doc.m)
-      noms.push(doc.n)
-    }
-    return [k, doc.i, doc.t, doc.d, doc.k]
-  })
-  const json = `${JSON.stringify({ ine: ines, noms, docs: entrades })}\n`
-  const mida = Buffer.byteLength(json)
-  bytesManifest += mida
-  if (mida > blocMesGran) blocMesGran = mida
-  await writeFile(join(SORTIDA, `docs-${i}.json`), json, 'utf8')
+// Les fitxes dels documents: `[[posicions a \`municipis\`], id, títol, data,
+// classe]`. Van en blocs petits perquè una pàgina de resultats en demani pocs
+// quilobytes; els blocs seguits que calen es demanen junts.
+const PER_BLOC = 250
+const paquetDocs = empaquetador(SORTIDA, 'docs')
+const posicio = new Map(municipis.municipis.map((m, i) => [m.ine, i]))
+for (let i = 0; i < docs.length; i += PER_BLOC) {
+  const fitxes = docs
+    .slice(i, i + PER_BLOC)
+    .map((d) => [d.municipis.map((m) => posicio.get(m.ine)), d.id, d.titol, d.data, d.classe])
+  paquetDocs.afegeix(String(i / PER_BLOC), JSON.stringify(fitxes))
 }
+const { nombre: nombreDocs, bytes: bytesDocs } = paquetDocs.tanca()
 
 const manifest = {
   generat: new Date().toISOString().slice(0, 10),
   municipis: municipis.municipis.length,
   documents: docs.length,
-  // 2: les porcions són dins de `paquet-<n>.bin` (vegeu el capçal). El client
-  // encara llegeix el format 1, d'un fitxer per porció, per si es restaura una
-  // cau vella.
-  format: 2,
+  // 3: documents per data, títols a part i fitxes en paquets (vegeu el capçal).
+  format: 3,
   // Va a l'URL dels paquets (`?v=`): `/text/*` es cacheja una hora i un
   // manifest nou amb un paquet vell donaria trossos que no són porcions.
   versio: Date.now().toString(36),
   porcions,
   paquets: paquet.paquets,
-  // El navegador en té prou amb aquests dos números per saber a quin bloc cau
-  // cada índex de les porcions.
   perBloc: PER_BLOC,
-  blocs: trossos.length,
+  // El bloc `i` és `blocs[i]`: [paquet, inici, llargada].
+  blocs: Object.values(paquetDocs.paquets),
+  llocs: municipis.municipis.map((m) => [m.ine, m.nom]),
 }
-const jsonManifest = `${JSON.stringify(manifest)}\n`
-await writeFile(join(SORTIDA, 'index.json'), jsonManifest, 'utf8')
-
-// Cloudflare Pages talla a 25 MiB per fitxer. Si algun dia un bloc s'hi acosta,
-// és que `PER_BLOC` ha de baixar.
-const TOPALL = 25 * 1024 * 1024
-if (blocMesGran > TOPALL) {
-  console.error(
-    `El bloc més gran fa ${(blocMesGran / 1048576).toFixed(1)} MiB i Cloudflare Pages ` +
-      `només accepta 25 MiB per fitxer. Baixa PER_BLOC.`
-  )
-  process.exit(1)
-}
+await writeFile(join(SORTIDA, 'index.json'), `${JSON.stringify(manifest)}\n`, 'utf8')
 
 console.log(
-  `Cerca global: ${docs.length} documents, ${termes} termes, ${porcions.length} porcions ` +
-    `en ${nombrePaquets} paquets, ${(bytes / 1e6).toFixed(1)} MB de termes ` +
-    `(${(bytesComprimits / 1e6).toFixed(1)} MB comprimits) + ${(bytesManifest / 1e6).toFixed(1)} MB de manifest ` +
-    `en ${trossos.length} blocs (el més gran, ${(blocMesGran / 1048576).toFixed(1)} MiB)`
+  `Cerca global: ${docs.length} documents (${ocurrencies} aparicions), ${termes} termes, ` +
+    `${porcions.length} porcions en ${nombrePaquets} paquets, ${(bytes / 1e6).toFixed(1)} MB de termes ` +
+    `(${(bytesComprimits / 1e6).toFixed(1)} MB comprimits) + ${(bytesDocs / 1e6).toFixed(1)} MB de fitxes ` +
+    `en ${nombreDocs} paquets`
 )
 if (saltats) console.log(`  (${saltats} documents sense fitxer de text, fora de l'índex)`)
 if (MEMORIA) console.log(`  pic de heap: ${(pic / 1048576).toFixed(0)} MB de ${(process.memoryUsage().heapTotal / 1048576).toFixed(0)} MB`)

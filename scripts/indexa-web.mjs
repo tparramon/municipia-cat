@@ -44,10 +44,13 @@ import {
   tipusDominant,
 } from '../web/src/lib/tipus.js'
 import {
+  anyDePlens,
   dataPlausible,
   estatFrescor,
   minimLegalPlens,
   normalitzaOrgan,
+  resumSessions,
+  uneixSessions,
   resumDimensions,
 } from '../web/src/lib/estat.js'
 import {
@@ -63,6 +66,9 @@ import {
   documentsDeIndex,
   keyDe,
 } from './lib/estat-municipi.mjs'
+import { posicioAlMapa } from '../web/src/lib/mapa.js'
+import { deNom, nomMunicipi as ambArticle } from '../web/src/lib/noms.js'
+import { titolNet } from '../web/src/lib/titols.js'
 import { carregaCataleg, classifica } from './lib/ooff-classifica.mjs'
 import {
   OOFF_SECCIO,
@@ -373,10 +379,10 @@ try {
     const index = JSON.parse(await readFile(resolve(DADES, 'plens', entrada.name, '_index.json'), 'utf8'))
     const ine = index.municipi?.ine
     if (ine) {
-      index.sessions = (index.sessions ?? []).map((s) => ({
-        ...s,
-        organ_normalitzat: normalitzaOrgan(s.organ),
-      }))
+      index.sessions = uneixSessions(
+        (index.sessions ?? []).map((s) => ({ ...s, organ_normalitzat: normalitzaOrgan(s.organ) }))
+      )
+      index.resum = resumSessions(index.sessions, index.resum)
       plens.set(ine, index)
     }
   }
@@ -1134,7 +1140,7 @@ for (const [ine, dadesMunicipi] of municipis) {
       plens_ultima: estat.ajuntament.frescor.plens.ultima_sessio,
       plens_any:
         estat.ajuntament.frescor.plens.per_any.find(
-          (p) => p.any === Number(AVUI.slice(0, 4))
+          (p) => p.any === anyDePlens(AVUI)
         )?.sessions ?? 0,
       plens_minim: estat.ajuntament.frescor.plens.minim_legal_any,
       // Si hi ha convocatòria de Ple posterior a l'última acta publicada: és
@@ -1267,7 +1273,16 @@ const municipisSetmana = new Set(alaSetmana.map((n) => n.ine))
 novetatsCatalunya.sort(
   (a, b) => b.data.localeCompare(a.data) || String(a.titol).localeCompare(String(b.titol), 'ca')
 )
-const topCatalunya = novetatsCatalunya.slice(0, 10)
+// Un document per municipi: si no, un ajuntament que penja vint anuncis el
+// mateix dia ocupa la llista sencera.
+const vistosPortada = new Set()
+const topCatalunya = novetatsCatalunya
+  .filter((n) => {
+    if (vistosPortada.has(n.ine) || titolNet(n.titol, { url: n.url }).split(' ').length < 3) return false
+    vistosPortada.add(n.ine)
+    return true
+  })
+  .slice(0, 10)
 await writeFile(
   resolve(DESTI, 'novetats-catalunya.json'),
   `${JSON.stringify({
@@ -1376,6 +1391,7 @@ for (const municipi of directoriDades.municipis) {
     fonts: r.fonts,
     plens_any: r.plens_any,
     revisat: r.revisat,
+    ...posicioAlMapa(municipi),
   }
 }
 await writeFile(resolve(DESTI, 'resums-curt.json'), `${JSON.stringify(resumsCurt)}\n`, 'utf8')

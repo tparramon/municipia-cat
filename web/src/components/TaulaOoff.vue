@@ -1,13 +1,21 @@
 <script setup>
+// Les ordenances fiscals d'un municipi, en el mateix ordre i amb els mateixos
+// noms a tots els ajuntaments (vegeu `cataleg/ooff.yaml`).
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
-import { formataNombre } from '@/lib/dades.js'
+import { compta } from '@/lib/dades.js'
+import { tipografia } from '@/lib/noms.js'
+import { ESTATS } from '@/lib/ooff.js'
+import { titolNet } from '@/lib/titols.js'
 import EnllacExtern from './EnllacExtern.vue'
 
 const props = defineProps({
   ooff: { type: Object, required: true },
   ine: { type: String, required: true },
 })
+
+// Els mateixos anuncis surten a moltes ordenances i tots són a la llista de sota.
+const MAX_DOCS = 2
 
 const NATURESES = [
   ['impost', 'Impostos'],
@@ -17,12 +25,11 @@ const NATURESES = [
   ['general', 'Ordenança general'],
 ]
 
-const ESTATS = {
-  publicada: 'Publicada',
-  'dins-anunci': "Dins d'un anunci",
+const ESTATS_OOFF = {
+  ...ESTATS,
+  publicada: 'Text complet',
   'nomes-modificacio': 'Només la modificació',
   referenciada: 'Citada en un anunci',
-  'no-publicada': 'No publicada',
 }
 
 const grups = computed(() =>
@@ -30,253 +37,205 @@ const grups = computed(() =>
     clau,
     nom,
     entrades: (props.ooff.entrades ?? []).filter((e) => e.naturalesa === clau),
-  })).filter((g) => g.entrades.length > 0)
+  })).filter((g) => g.entrades.length)
 )
+
+const resum = computed(() => {
+  const r = props.ooff.resum ?? {}
+  const parts = [`${compta(r.publiques ?? 0, 'té', 'tenen')} el text publicat`]
+  if (r.referenciades) parts.push(`${compta(r.referenciades, 'només surt citada', 'només surten citades')} en un anunci`)
+  return `Hem identificat ${compta(r.trobades ?? 0, 'ordenança', 'ordenances')}: ${parts.join(' i ')}.`
+})
 </script>
 
 <template>
-  <section class="bloc ooff" aria-labelledby="ooff-titol">
-    <div class="cap-ooff">
-      <h2 id="ooff-titol" class="subtitular">Ordenances fiscals estandarditzades</h2>
-      <p class="nota-ooff">
-        {{ formataNombre(ooff.resum?.trobades ?? 0) }} ordenances identificades
-        · {{ formataNombre(ooff.resum?.publiques ?? 0) }} amb el text publicat
-        <template v-if="ooff.resum?.referenciades">
-          · {{ formataNombre(ooff.resum.referenciades) }} només citades en un anunci</template
-        >. Cada fila és un codi del catàleg canònic (versió {{ ooff.versio }}) i
-        enllaça al document que l'acompanya; el número és el que li dona
-        l'ajuntament quan el document el fa constar.
-      </p>
+  <section class="bloc" aria-labelledby="ooff-titol">
+    <div class="bloc-cap">
+      <h2 id="ooff-titol" class="subtitular">Ordenança per ordenança</h2>
+      <p class="nota">{{ resum }} El número és el que hi posa l’ajuntament.</p>
     </div>
 
-    <div v-for="grup in grups" :key="grup.clau" class="grup-ooff">
-      <h3 class="grup-nom mono">
-        {{ grup.nom }}
-        <span class="recompte-grup">{{ grup.entrades.length }}</span>
-      </h3>
-      <table class="taula-ooff">
+    <div class="panell">
+      <table class="taula-dades taula-ooff">
         <thead>
           <tr>
-            <th scope="col">Codi</th>
-            <th scope="col">Núm.</th>
             <th scope="col">Ordenança</th>
+            <th scope="col">Núm.</th>
             <th scope="col">Estat</th>
-            <th scope="col">Document</th>
+            <th scope="col">Documents</th>
           </tr>
         </thead>
-        <tbody>
+        <tbody v-for="grup in grups" :key="grup.clau">
+          <tr class="grup">
+            <th scope="colgroup" colspan="4">{{ grup.nom }}</th>
+          </tr>
           <tr v-for="e in grup.entrades" :key="e.codi">
-            <td class="mono codi">{{ e.codi }}</td>
-            <td class="mono num-local">{{ e.numeros?.join(', ') ?? '—' }}</td>
+            <th scope="row">{{ tipografia(e.nom) }}</th>
             <td>
-              {{ e.nom }}
-              <span v-if="e.generic" class="generic mono">genèrica</span>
+              <template v-if="e.numeros?.length"><span class="nomes-mobil">Núm. </span>{{ e.numeros.join(', ') }}</template>
             </td>
             <td>
-              <span class="estat mono" :class="e.estat">{{ ESTATS[e.estat] ?? e.estat }}</span>
+              <span class="badge" :class="{ ple: ['publicada', 'dins-anunci'].includes(e.estat) }">{{
+                ESTATS_OOFF[e.estat] ?? e.estat
+              }}</span>
             </td>
-            <td class="docs">
-              <template v-for="d in e.docs" :key="d.id">
-                <RouterLink
-                  v-if="d.ruta"
-                  :to="`/municipi/${ine}/document/${d.id}`"
-                  class="doc-ref"
-                >
-                  {{ d.titol ?? d.id }}
-                </RouterLink>
-                <EnllacExtern
-                  v-else-if="d.url"
-                  :href="d.url"
-                  class="doc-ref"
-                >
-                  {{ d.titol ?? d.id }}
-                </EnllacExtern>
-                <span v-else class="doc-ref pendent">{{ d.titol ?? d.id }}</span>
-              </template>
-              <span v-if="e.n > e.docs.length" class="mes mono">+{{ e.n - e.docs.length }}</span>
+            <td>
+              <ul class="docs">
+                <li v-for="d in e.docs.slice(0, MAX_DOCS)" :key="d.id">
+                  <RouterLink v-if="d.ruta" :to="`/municipi/${ine}/document/${encodeURIComponent(d.id)}`">{{
+                    titolNet(d.titol, { url: d.url, alternatiu: d.id })
+                  }}</RouterLink>
+                  <EnllacExtern v-else-if="d.url" :href="d.url">{{
+                    titolNet(d.titol, { url: d.url, alternatiu: d.id })
+                  }}</EnllacExtern>
+                  <template v-else>{{ titolNet(d.titol, { alternatiu: d.id }) }}</template>
+                </li>
+                <li v-if="e.n > MAX_DOCS" class="mes">
+                  i {{ compta(e.n - MAX_DOCS, 'document més', 'documents més') }} a la llista de sota
+                </li>
+              </ul>
             </td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div v-if="ooff.registre?.length" class="registre">
-      <h3 class="grup-nom mono">
-        Registre original
-        <span class="recompte-grup">{{ ooff.registre.length }} posicions</span>
-      </h3>
-      <p class="nota-ooff">
-        Les posicions amb què el portal publica les ordenances, tal com són a
-        l'índex original, amb la classificació que els ha donat el catàleg.
-      </p>
-      <ul class="slots">
-        <li v-for="s in ooff.registre" :key="s.id" class="slot">
-          <span class="mono slot-id">{{ s.id }}</span>
-          <span class="mono slot-estat">{{ ESTATS[s.estat] ?? s.estat }}</span>
-          <span class="slot-titol">{{ s.titol ?? '—' }}</span>
-          <span v-if="s.codis?.length" class="mono slot-codis">{{ s.codis.join(', ') }}</span>
-        </li>
-      </ul>
-    </div>
+    <details v-if="ooff.registre?.length" class="panell desplegable original">
+      <summary>
+        Llista original del portal
+        <span class="desplegable-xifra">{{ compta(ooff.registre.length, 'ordenança', 'ordenances') }}</span>
+      </summary>
+      <div class="desplegable-cos">
+        <ul class="registre">
+          <li v-for="s in ooff.registre" :key="s.id">
+            <span>{{ s.id }}</span>
+            <span>{{ s.titol ? tipografia(s.titol) : 'Sense títol' }}</span>
+            <span>{{ ESTATS_OOFF[s.estat] ?? s.estat }}</span>
+          </li>
+        </ul>
+      </div>
+    </details>
   </section>
 </template>
 
 <style scoped>
-.ooff {
-  padding: 2rem 0;
-  border-bottom: 1px solid var(--rule);
-}
-
-.cap-ooff {
-  margin-bottom: 1.5rem;
-}
-
-.nota-ooff {
-  margin: 0.4rem 0 0;
-  max-width: 60rem;
-  color: var(--ink-soft);
-  font-size: var(--t-xs);
-}
-
-.grup-ooff + .grup-ooff {
-  margin-top: 2rem;
-}
-
-.grup-nom {
-  font-size: var(--t-s);
-  font-weight: 700;
-  color: var(--ink);
-  margin: 0 0 0.6rem;
-}
-
-.grup-nom .recompte-grup {
-  margin-left: 0.4rem;
+.taula-ooff tbody th {
+  width: 34%;
   font-weight: 400;
 }
 
-.taula-ooff {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: var(--t-s);
-}
-
-.taula-ooff thead th {
-  text-align: left;
-  font-size: var(--t-xs);
+.taula-ooff .grup th {
+  padding-top: var(--e-5);
   font-weight: 600;
-  color: var(--ink-soft);
-  padding: 0.35rem 0.6rem 0.35rem 0;
-  border-bottom: 2px solid var(--ink);
 }
 
-.taula-ooff td {
-  padding: 0.5rem 0.6rem 0.5rem 0;
-  vertical-align: baseline;
-  border-bottom: 1px solid color-mix(in srgb, var(--rule) 65%, transparent);
+.taula-ooff tbody + tbody .grup th {
+  border-top: var(--vora);
 }
 
-.codi {
-  font-size: var(--t-2xs);
-  white-space: nowrap;
-  color: var(--ink-soft);
-}
-
-.num-local {
-  font-size: var(--t-2xs);
-  white-space: nowrap;
-  color: var(--ink-faint);
-}
-
-.generic {
-  font-size: var(--t-2xs);
-  color: var(--ink-faint);
-  margin-left: 0.35rem;
-}
-
-.estat {
-  font-size: var(--t-2xs);
-  white-space: nowrap;
-  color: var(--ink-faint);
-}
-
-.estat.publicada {
-  color: var(--accent);
+.nomes-mobil {
+  display: none;
 }
 
 .docs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.15rem 0.7rem;
+  display: grid;
+  gap: var(--e-1);
+  padding: 0;
+  list-style: none;
 }
 
-.doc-ref {
-  font-size: var(--t-2xs);
+.docs li {
+  overflow-wrap: anywhere;
 }
 
-.doc-ref.pendent,
-.mes {
+.docs a {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.docs .mes {
   color: var(--ink-faint);
+}
+
+.original {
+  margin-top: var(--e-4);
+  overflow: hidden;
 }
 
 .registre {
-  margin-top: 2.5rem;
-}
-
-.slots {
-  list-style: none;
-  margin: 0.8rem 0 0;
   padding: 0;
-  border-top: 1px solid var(--rule);
+  list-style: none;
+  font-size: var(--t-s);
 }
 
-.slot {
+.registre li {
   display: grid;
-  grid-template-columns: 4.5rem 8.5rem minmax(0, 1fr) auto;
-  gap: 0.6rem;
-  align-items: baseline;
-  padding: 0.35rem 0;
-  border-bottom: 1px solid color-mix(in srgb, var(--rule) 55%, transparent);
-  font-size: var(--t-2xs);
+  grid-template-columns: 4rem minmax(0, 1fr) auto;
+  gap: var(--e-3);
+  padding: var(--e-2) 0;
 }
 
-.slot-id {
-  font-size: var(--t-2xs);
+.registre li + li {
+  border-top: var(--vora);
 }
 
-.slot-estat,
-.slot-codis {
+.registre span:not(:nth-child(2)) {
   color: var(--ink-faint);
-  font-size: var(--t-2xs);
 }
 
 @media (max-width: 720px) {
-  .slot {
-    grid-template-columns: 4rem minmax(0, 1fr);
-  }
-
-  .slot-codis {
-    grid-column: 2;
-  }
-
   .taula-ooff,
   .taula-ooff tbody,
   .taula-ooff tr,
+  .taula-ooff th,
   .taula-ooff td {
     display: block;
+    width: auto;
   }
 
   .taula-ooff thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .taula-ooff tbody tr {
+    padding: var(--e-3) var(--e-4);
+  }
+
+  .taula-ooff tbody tr + tr {
+    border-top: var(--vora);
+  }
+
+  .taula-ooff tbody tr > * {
+    width: auto;
+    padding: var(--e-1) 0;
+    border: 0;
+  }
+
+  .taula-ooff tbody td:empty {
     display: none;
   }
 
-  .taula-ooff tr {
-    border-bottom: 1px solid var(--rule);
-    padding: 0.5rem 0;
+  .taula-ooff tbody + tbody {
+    border-top: var(--vora);
   }
 
-  .taula-ooff td {
+  .taula-ooff tbody .grup th {
+    padding: var(--e-2) 0 0;
     border: 0;
-    padding: 0.15rem 0;
+  }
+
+  .taula-ooff tbody tr:not(.grup) > th {
+    font-weight: 600;
+  }
+
+  .nomes-mobil {
+    display: inline;
   }
 }
 </style>

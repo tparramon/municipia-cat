@@ -1,4 +1,6 @@
-// Funcions pures del directori. Sense imports perque es puguin testar amb node --test.
+// Funcions pures del directori, provables amb `node --test`.
+
+import { nomMunicipi } from './noms.js'
 
 export function normalitza(valor) {
   return String(valor ?? '')
@@ -9,11 +11,14 @@ export function normalitza(valor) {
 }
 
 export function cercaMunicipis(municipis, { consulta = '', comarca = '' } = {}) {
-  const agulla = normalitza(consulta)
+  const agulla = normalitza(consulta).replace(/’/g, "'")
   return municipis.filter((m) => {
     if (comarca && m.comarca !== comarca) return false
     if (!agulla) return true
-    const palla = normalitza(`${m.nom} ${m.comarca} ${m.provincia} ${m.ine}`)
+    // Amb l'article i sense: «l'Escala» i «Escala» són el mateix poble.
+    const palla = normalitza(
+      `${nomMunicipi(m.nom, m.ine)} ${m.comarca} ${m.provincia} ${m.ine}`
+    ).replace(/’/g, "'")
     return palla.includes(agulla)
   })
 }
@@ -33,6 +38,18 @@ export function formataDecimal(valor, decimals = 1) {
   }).format(valor)
 }
 
+// «1 document», «2 documents»: el singular i el plural, sempre amb el separador
+// de milers.
+export function compta(n, singular, plural) {
+  return `${formataNombre(n)} ${n === 1 ? singular : plural}`
+}
+
+// Un percentatge amb l'espai que demana el català i la coma decimal: «24,9 %».
+export function percentatge(valor, decimals = 0) {
+  if (valor === null || valor === undefined) return '—'
+  return `${formataDecimal(valor, decimals)}\u00a0%`
+}
+
 // La font dona la superficie en hectarees, pero te valors inconsistents
 // (per exemple Barcelona). Es queda al JSON i no es mostra a la vista.
 
@@ -49,6 +66,18 @@ export function formataData(valor) {
     month: 'long',
     year: 'numeric',
   }).format(data)
+}
+
+const MESOS_CURTS = ['gen.', 'febr.', 'març', 'abr.', 'maig', 'juny', 'jul.', 'ag.', 'set.', 'oct.', 'nov.', 'des.']
+
+// La data d'una llista o d'una taula: «2 nov. 2026».
+export function formataDataCurta(valor) {
+  const text = String(valor ?? '')
+  if (/^\d{4}$/.test(text)) return text
+  const trobat = /^(\d{4})-(\d{2})-(\d{2})/.exec(text)
+  const mes = trobat ? MESOS_CURTS[Number(trobat[2]) - 1] : null
+  if (!mes) return '—'
+  return `${Number(trobat[3])} ${mes} ${trobat[1]}`
 }
 
 // --- Enllaços oficials d'un document ---

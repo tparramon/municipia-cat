@@ -74,7 +74,11 @@ export const router = createRouter({
       name: 'privacitat',
       component: () => import('./views/Privacitat.vue'),
     },
-    { path: '/:pathMatch(.*)*', redirect: '/' },
+    {
+      path: '/:pathMatch(.*)*',
+      name: 'no-trobada',
+      component: () => import('./views/NoTrobada.vue'),
+    },
   ],
   scrollBehavior(to, from, saved) {
     // Tornar enrere ha de deixar la pàgina on era.
@@ -86,8 +90,10 @@ export const router = createRouter({
       // `to.hash` pot ser qualsevol id; els ids amb números al davant no són
       // selectors CSS vàlids, així que es busca per atribut.
       const id = decodeURIComponent(to.hash.slice(1))
-      return { el: `[id=${JSON.stringify(id)}]`, top: 16, behavior: 'smooth' }
+      return { el: `[id=${JSON.stringify(id)}]`, top: 84, behavior: 'smooth' }
     }
+    // Un filtre o un ordre que només canvia la consulta no mou la pàgina.
+    if (to.path === from.path) return false
     return { top: 0 }
   },
 })
