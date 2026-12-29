@@ -14,19 +14,19 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/balaguer/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 28,
+  "pagines": 49,
   "ocr": 0,
-  "pendents": 267
+  "pendents": 302
  },
- "pendents": 267,
+ "pendents": 302,
  "documents": [
   {
    "id": "PR-2026-7479e9",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21191842"
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-4b271f",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21191842"
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-17a97f",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21191842"
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-95ee26",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21191842"
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-a77feb",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/19560784"
+   "fitxa": "https://cido.diba.cat/normativa_local/19560784",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-5c1213",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21191842"
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-3dcc79",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21191842"
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-32647b",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21191842"
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-c94a4c",
@@ -197,7 +205,28 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21191842"
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-f69fa7",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 3/26 - IMPIC (BOPL 104)",
+   "data": "2026-06-03",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404536.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/104/202610404536.pdf",
+   "fitxer": "documents/PR-2026-f69fa7.md",
+   "pagines": 3,
+   "paraules": 867,
+   "sha256": "4aa01d5865077741",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
   },
   {
    "id": "PR-2026-413740",
@@ -216,7 +245,188 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21191842"
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-6dcf77",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 6/26 (BOPL 81)",
+   "data": "2026-04-29",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103285.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/81/20268103285.pdf",
+   "fitxer": "documents/PR-2026-6dcf77.md",
+   "pagines": 2,
+   "paraules": 580,
+   "sha256": "443ae352aaccbd9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-2034f7",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 3/26 (BOPL 62)",
+   "data": "2026-03-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/62/20266202394.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/62/20266202394.pdf",
+   "fitxer": "documents/PR-2026-2034f7.md",
+   "pagines": 2,
+   "paraules": 552,
+   "sha256": "9d3be38e94f8d85d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-8843f3",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 1/26 - IMPIC (BOPL 62)",
+   "data": "2026-03-31",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/62/20266202395.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/62/20266202395.pdf",
+   "fitxer": "documents/PR-2026-8843f3.md",
+   "pagines": 2,
+   "paraules": 560,
+   "sha256": "769ceb2b69bb09e6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-2d5842",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 3/26 (BOPL 44)",
+   "data": "2026-03-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/44/20264401636.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/44/20264401636.pdf",
+   "fitxer": "documents/PR-2026-2d5842.md",
+   "pagines": 1,
+   "paraules": 311,
+   "sha256": "680adaa96ec27741",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2026-f56f4e",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació inicial de modificació pressupostària — 1/26 - IMPIC (BOPL 44)",
+   "data": "2026-03-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/44/20264401635.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/44/20264401635.pdf",
+   "fitxer": "documents/PR-2026-f56f4e.md",
+   "pagines": 1,
+   "paraules": 320,
+   "sha256": "d1cd4115c0a59858",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21191842",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2025-0c6069",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 11/25 (BOPL 247)",
+   "data": "2025-12-30",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010976.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/247/2025247010976.pdf",
+   "fitxer": "documents/PR-2025-0c6069.md",
+   "pagines": 2,
+   "paraules": 591,
+   "sha256": "057cc2af84cce56e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19560784",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2025-e4bb91",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 2/25 - Institut Municipal Progrés i Cultura (BOPL 229)",
+   "data": "2025-12-01",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/229/202522909877.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/229/202522909877.pdf",
+   "fitxer": "documents/PR-2025-e4bb91.md",
+   "pagines": 2,
+   "paraules": 631,
+   "sha256": "b05e99e6d34e4e75",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19560784",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2025-3f2c71",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació pressupostària — 10/25 (BOPL 229)",
+   "data": "2025-12-01",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/229/202522909878.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/229/202522909878.pdf",
+   "fitxer": "documents/PR-2025-3f2c71.md",
+   "pagines": 4,
+   "paraules": 1209,
+   "sha256": "bdd36c5e54c764dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19560784",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "PR-2025-e33cb8",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació inicial de modificació pressupostària — 2/25 - Institut Municipal Progrés i Cultura (BOPL 210)",
+   "data": "2025-11-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/210/202521009005.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/210/202521009005.pdf",
+   "fitxer": "documents/PR-2025-e33cb8.md",
+   "pagines": 2,
+   "paraules": 422,
+   "sha256": "69a1dc1d30b881d1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/19560784",
+   "revisat_obsolet": null
   }
  ]
 }

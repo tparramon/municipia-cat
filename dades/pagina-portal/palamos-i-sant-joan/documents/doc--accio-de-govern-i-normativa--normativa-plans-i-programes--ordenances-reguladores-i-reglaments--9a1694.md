@@ -1,0 +1,34 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9a1694"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "17118"
+titol: "Reglament d'ús de la sala polivalent de la Nau dels 50 Metres — Aprovació inicial de modificació (BOPG 205)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2022/205/202220509241.pdf"
+data: "2022-10-26"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2022/205/202220509241.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/389561"
+pagines: 1
+paraules: 153
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+AJUNTAMENT DE PALAMÓS 
+
+
+# **EDICTE** 
+
+El Ple de l’Ajuntament de Palamós, en sessió del dia **20 de setembre de 2022** , ha acordat aprovar inicialment la **modificació del Reglament d’ús de la Sala Polivalent “Nau dels 50 metres”** 
+
+D’acord amb allò que preveu l’article 63 del Reglament d’obres, activitats i serveis dels Ens locals, el propi acord, juntament amb el projecte de la norma, se sotmeten a informació pública durant 30 dies per tal que els interessats puguin formular reclamacions i al·legacions. 
+
+Durant el període indicat, qualsevol persona podrà consultar el text del projecte de modificació del Reglament d’ús de la Sala Polivalent “Nau dels 50 metres” i el contingut íntegre de l’expedient a l’apartat “ _Expedients en informació pública_ ” de la seu electrònica (seu.palamos.cat). 
+
+
+Signat per: Diputació de Girona 
+
+Document signat per Lluís Puig Martorell - DNI  (TCAT) en data 17/10/2022
+
