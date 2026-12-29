@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/premiademar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 10,
+  "total": 20,
+  "amb_text": 20,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 43,
+  "pagines": 82,
   "ocr": 0,
-  "pendents": 172
+  "pendents": 365
  },
- "pendents": 172,
+ "pendents": 365,
  "documents": [
   {
    "id": "RP-2026-85cf6f",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22314426"
+   "fitxa": "https://cido.diba.cat/oposicions/22314426",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-401693",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22314426"
+   "fitxa": "https://cido.diba.cat/oposicions/22314426",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-2d1b4c",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22314426"
+   "fitxa": "https://cido.diba.cat/oposicions/22314426",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-4550f9",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22314426"
+   "fitxa": "https://cido.diba.cat/oposicions/22314426",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-6cebae",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18062704"
+   "fitxa": "https://cido.diba.cat/oposicions/18062704",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-75c70a",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22193967"
+   "fitxa": "https://cido.diba.cat/oposicions/22193967",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-8ea317",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/22193967"
+   "fitxa": "https://cido.diba.cat/oposicions/22193967",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-e9555e",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18062704"
+   "fitxa": "https://cido.diba.cat/oposicions/18062704",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-3f3322",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/18062704"
+   "fitxa": "https://cido.diba.cat/oposicions/18062704",
+   "revisat_obsolet": null
   },
   {
    "id": "RP-2026-ec9f44",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/oposicions/21742409"
+   "fitxa": "https://cido.diba.cat/oposicions/21742409",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-3765af",
+   "titol": "3 places d'Oficial de brigada i obres",
+   "data": "2026-06-10",
+   "url": "http://bop.diba.cat/anunci/3954287",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3954287",
+   "fitxer": "documents/RP-2026-3765af.md",
+   "pagines": 1,
+   "paraules": 363,
+   "sha256": "a3a875e1595af544",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18968784",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-478dff",
+   "titol": "1 plaça d'Orientador laboral del Programa Treball i Formació — Bases específiques. Convocatòria (TA 0)",
+   "data": "2026-06-10",
+   "url": "https://premiademar.cat/fitxes.php?categoria=914",
+   "pdf": "https://premiademar.cat/ARXIUS/documents/entitats/Inscripcio_entitat.pdf",
+   "fitxer": "documents/RP-2026-478dff.md",
+   "pagines": 1,
+   "paraules": 218,
+   "sha256": "0a671d5e275ce86e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21742409",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-df1eeb",
+   "titol": "3 places de Tècnic mitjà de Serveis Socials: Treballador social",
+   "data": "2026-06-02",
+   "url": "https://premiademar.cat/ARXIUS/documents/noindex/processos_selectius_personal/TORN_LLIURE/TMig_Serv.Socials_5pl/24._Anunci_resultats_finals_ES_sign.pdf",
+   "pdf": "https://premiademar.cat/ARXIUS/documents/noindex/processos_selectius_personal/TORN_LLIURE/TMig_Serv.Socials_5pl/24._Anunci_resultats_finals_ES_sign.pdf",
+   "fitxer": "documents/RP-2026-df1eeb.md",
+   "pagines": 1,
+   "paraules": 374,
+   "sha256": "9c19e5154c6f9893",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19763860",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-3988f5",
+   "titol": "1 plaça de Tècnic mitjà de medi ambient",
+   "data": "2026-06-01",
+   "url": "https://premiademar.cat/ARXIUS/documents/noindex/processos_selectius_personal/substitucions/Anunci_resultats_entrevistes_TM_Medi_Ambient.pdf",
+   "pdf": "https://premiademar.cat/ARXIUS/documents/noindex/processos_selectius_personal/substitucions/Anunci_resultats_entrevistes_TM_Medi_Ambient.pdf",
+   "fitxer": "documents/RP-2026-3988f5.md",
+   "pagines": 2,
+   "paraules": 479,
+   "sha256": "e85f6869d67f0140",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21485803",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-47aae3",
+   "titol": "5 places d'Agent de la Policia Local — Convocatòria (DOGC 9674)",
+   "data": "2026-05-28",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045367&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1045367&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2026-47aae3.md",
+   "pagines": 1,
+   "paraules": 410,
+   "sha256": "4cb70c9dec82a42f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18062704",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-18b991",
+   "titol": "5 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "data": "2026-05-22",
+   "url": "http://bop.diba.cat/anunci/3945952",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3945952",
+   "fitxer": "documents/RP-2026-18b991.md",
+   "pagines": 25,
+   "paraules": 12599,
+   "sha256": "609d40f13041f608",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 25,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18062704",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-6d4fd3",
+   "titol": "2 places de Tècnic mitjà de Serveis Territorials",
+   "data": "2026-05-22",
+   "url": "https://premiademar.cat/ARXIUS/documents/noindex/processos_selectius_personal/TORN_LLIURE/TMig_SSTT_3pl/15._Anunci_resultats_merits_i_resultats_finals_Tm_SSTT_i_Tm_Activitats.pdf",
+   "pdf": "https://premiademar.cat/ARXIUS/documents/noindex/processos_selectius_personal/TORN_LLIURE/TMig_SSTT_3pl/15._Anunci_resultats_merits_i_resultats_finals_Tm_SSTT_i_Tm_Activitats.pdf",
+   "fitxer": "documents/RP-2026-6d4fd3.md",
+   "pagines": 3,
+   "paraules": 778,
+   "sha256": "967c845699b513a6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19317415",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-e4072b",
+   "titol": "3 places de Tècnic mitjà de Serveis Socials: Treballador social — Resolució de la convocatòria (TA 0)",
+   "data": "2026-05-15",
+   "url": "https://premiademar.cat/ARXIUS/documents/noindex/processos_selectius_personal/TORN_LLIURE/TMig_Serv.Socials_5pl/21b._Anunci_resultas_finals_treballadores_socials.pdf",
+   "pdf": "https://premiademar.cat/ARXIUS/documents/noindex/processos_selectius_personal/TORN_LLIURE/TMig_Serv.Socials_5pl/21b._Anunci_resultas_finals_treballadores_socials.pdf",
+   "fitxer": "documents/RP-2026-e4072b.md",
+   "pagines": 1,
+   "paraules": 517,
+   "sha256": "bbcee87b41d618b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19763860",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-3ac405",
+   "titol": "1 plaça de Tècnic mitjà de medi ambient — Bases específiques. Convocatòria (TA 0)",
+   "data": "2026-04-27",
+   "url": "https://premiademar.cat/fitxa.php?id=36526",
+   "pdf": "https://premiademar.cat/ARXIUS/documents/noindex/processos_selectius_personal/substitucions/Anunci_resultats_entrevistes_TM_Medi_Ambient.pdf",
+   "fitxer": "documents/RP-2026-3ac405.md",
+   "pagines": 2,
+   "paraules": 479,
+   "sha256": "e85f6869d67f0140",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21485803",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-273b0d",
+   "titol": "5 places d'Agent de la Policia Local — Modificació — Oferta pública 2026 / sistema selectiu (DOGC 9652)",
+   "data": "2026-04-24",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042730&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1042730&type=01&language=ca_ES",
+   "fitxer": "documents/RP-2026-273b0d.md",
+   "pagines": 2,
+   "paraules": 480,
+   "sha256": "4ada68a67abdb8fa",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/18062704",
+   "revisat_obsolet": null
   }
  ]
 }
