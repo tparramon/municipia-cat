@@ -12,10 +12,10 @@ name: Recull de dades
 # Per què hi ha un guard: el repositori fa ~800 MB i un checkout sencer són
 # minuts. Amb una tongada d'OCR hi ha un push cada pocs minuts per màquina;
 # llançar un runner a cada push seria cremar runners per res. Per això el primer
-# pas (que no fa checkout, costa uns segons) mira si la pull request s'ha
-# actualitzat fa menys de 12 minuts i, si és així, s'atura aquí. El rellotge de
-# cada 20 minuts queda com a xarxa: si un dia els pushos s'aturen, la pull
-# request s'actualitza igualment.
+# pas (que no fa checkout, costa uns segons) mira si `main` ja és dins de
+# `dades` i, si és així, s'atura aquí. El rellotge de cada 20 minuts queda com
+# a xarxa: si un dia els pushos s'aturen, la pull request s'actualitza
+# igualment.
 #
 # Quan la fusiones, fes servir **Merge commit** (no Squash): si escataes, la
 # branca `dades` i `main` divergeixen i el recull següent arrossega conflictes a
@@ -53,16 +53,14 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             exit 0
           fi
-          actualitzada=$(gh api \
-            "repos/${GITHUB_REPOSITORY}/pulls?state=open&head=${GITHUB_REPOSITORY_OWNER}:dades&per_page=1" \
-            --jq '.[0].updated_at // empty')
-          if [ -z "$actualitzada" ]; then
-            echo "Encara no hi ha pull request oberta: es fa la feina."
-            exit 0
-          fi
-          minuts=$(( ( $(date -u +%s) - $(date -u -d "$actualitzada" +%s) ) / 60 ))
-          echo "La pull request es va actualitzar fa ${minuts} minuts."
-          if [ "$minuts" -lt 12 ]; then
+          # Si `dades` ja és dins de `main` no hi ha res per fer: el checkout
+          # del corpus és el que costa i no es fa. Abans es mirava l'hora
+          # d'actualització de la pull request (menys de 12 minuts, salta),
+          # però això deixava la fusió de `main` a `dades` fins a 20 minuts
+          # enrere cada cop que hi havia un push a `main`.
+          falten=$(gh api "repos/${GITHUB_REPOSITORY}/compare/dades...main" --jq '.ahead_by' 2>/dev/null || echo desconegut)
+          echo "main va ${falten} commits per davant de dades."
+          if [ "$falten" = "0" ]; then
             echo "saltar=si" >> "$GITHUB_OUTPUT"
           fi
 

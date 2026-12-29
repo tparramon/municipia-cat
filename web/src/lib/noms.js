@@ -41,6 +41,9 @@ export function tipografia(text) {
 }
 
 function uneix(article, nom) {
+  // «el» i «la» s'elideixen davant de vocal o hac: l’Escala, l’Hospitalet.
+  // La llista de l'Idescat hi posa l'article sense elidir («la Escala»).
+  if ((article === 'el' || article === 'la') && /^h?[aeiouàèéíòóúïü]/i.test(nom)) return `l’${nom}`
   return article === 'l’' ? `l’${nom}` : `${article} ${nom}`
 }
 

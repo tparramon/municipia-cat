@@ -35,7 +35,7 @@ export async function onRequestGet({ request, env, params }) {
     documents.find((d) => `${d.id}.md` === nom) ??
     documents.find((d) => d.id === nom.replace(/\.md$/, ''))
   if (!doc?.ruta) {
-    return new Response('Aquest document no té text transcrit', { status: 404 })
+    return new Response('No tenim el text d’aquest document', { status: 404 })
   }
 
   const base = (env.CORPUS_BASE ?? BASE).replace(/\/$/, '')

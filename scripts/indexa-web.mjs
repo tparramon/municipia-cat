@@ -67,7 +67,7 @@ import {
   keyDe,
 } from './lib/estat-municipi.mjs'
 import { posicioAlMapa } from '../web/src/lib/mapa.js'
-import { deNom, nomMunicipi as ambArticle } from '../web/src/lib/noms.js'
+import { deNom } from '../web/src/lib/noms.js'
 import { titolNet } from '../web/src/lib/titols.js'
 import { carregaCataleg, classifica } from './lib/ooff-classifica.mjs'
 import {
@@ -1194,7 +1194,7 @@ for (const [ine, dadesMunicipi] of municipis) {
   await writeFile(
     resolve(destiMun, 'novetats.xml'),
     atomFeed({
-      titol: `Novetats de ${nomMunicipi} · MunicipIA`,
+      titol: `Novetats ${deNom(nomMunicipi, ine)} · MunicipIA`,
       id: `${SITE}/dades/${dadesMunicipi.slug}/novetats.xml`,
       link: `${SITE}/municipi/${ine}`,
       self: `${SITE}/dades/${dadesMunicipi.slug}/novetats.xml`,
@@ -1328,7 +1328,7 @@ for (const [comarca, llista] of novetatsComarques) {
   await writeFile(
     resolve(DESTI, 'comarques', `${slug}.xml`),
     atomFeed({
-      titol: `Novetats de ${comarca} · MunicipIA`,
+      titol: `Novetats · ${comarca} · MunicipIA`,
       id: `${SITE}/dades/comarques/${slug}.xml`,
       link: `${SITE}/?comarca=${encodeURIComponent(comarca)}`,
       self: `${SITE}/dades/comarques/${slug}.xml`,
