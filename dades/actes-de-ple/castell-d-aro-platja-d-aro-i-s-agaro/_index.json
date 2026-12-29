@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/castellplatjadaro/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 10,
+  "total": 20,
   "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 9,
+  "pendent_ocr": 19,
   "errors": 0,
-  "pagines": 186,
+  "pagines": 498,
   "ocr": 0,
-  "pendents": 198
+  "pendents": 188
  },
- "pendents": 198,
+ "pendents": 188,
  "documents": [
   {
    "id": "AP-2026-ee6f07",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-371904",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 33,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-16ed1e",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 23,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-bb1de1",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 15,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-996296",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-4ad851",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 27,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-39387f",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-baa851",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 34,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-3c626b",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 16,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "AP-2026-509e8a",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-3f69fb",
+   "titol": "Acta del Ple ordinària del 15 de desembre de 2025",
+   "data": "2025-12-15",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/14156106-4fca-40d2-b4c5-81151927b095/PLE2025000012%20ORD%2015%20DESEMBRE%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/14156106-4fca-40d2-b4c5-81151927b095/PLE2025000012%20ORD%2015%20DESEMBRE%202025.pdf",
+   "fitxer": null,
+   "pagines": 21,
+   "paraules": 0,
+   "sha256": "ba1366292d288afe",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 21 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-a76b12",
+   "titol": "Acta del Ple ordinària del 24 de novembre de 2025",
+   "data": "2025-11-24",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/466e1316-79ee-4c0a-b83a-5388d49af5aa/PLE2025000011%2024%20novembre%202025_Censurado.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/466e1316-79ee-4c0a-b83a-5388d49af5aa/PLE2025000011%2024%20novembre%202025_Censurado.pdf",
+   "fitxer": null,
+   "pagines": 131,
+   "paraules": 45865,
+   "sha256": "eb611ce6fc4c056d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 18 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 113,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-a0b045",
+   "titol": "Acta del Ple ordinària del 20 de octubre de 2025",
+   "data": "2025-10-20",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/a8bccbfb-f422-46cc-9aff-03de2446374d/PLE2025000010.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/a8bccbfb-f422-46cc-9aff-03de2446374d/PLE2025000010.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 3745,
+   "sha256": "d834306bcedb3f0a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-d4a4d1",
+   "titol": "Acta del Ple ordinària del 29 de setembre de 2025",
+   "data": "2025-09-29",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/9137eaf4-332a-4371-b89c-a732b4245e3c/PLE2025000009%20ORD%2029%20SETEMBRE%202025.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/9137eaf4-332a-4371-b89c-a732b4245e3c/PLE2025000009%20ORD%2029%20SETEMBRE%202025.pdf",
+   "fitxer": null,
+   "pagines": 33,
+   "paraules": 10405,
+   "sha256": "498625ba0328b11a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-82ad8f",
+   "titol": "Acta del Ple ordinària del 28 de juliol de 2025",
+   "data": "2025-07-28",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/7d76ada1-6d3c-41ee-8b2f-32c6ca0b1968/PLE2025000007%20ORD%2028%20JULIOL%202025-Censurado.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/7d76ada1-6d3c-41ee-8b2f-32c6ca0b1968/PLE2025000007%20ORD%2028%20JULIOL%202025-Censurado.pdf",
+   "fitxer": null,
+   "pagines": 24,
+   "paraules": 7409,
+   "sha256": "859b1b800ecb68c0",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-cf605e",
+   "titol": "Acta del Ple ordinària del 30 de juny de 2025",
+   "data": "2025-06-30",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/7df870da-5fa5-4cb4-b291-a2665fda26af/PLE2025000006%20ORD%2030%20JUNY%202025_Censurado.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/7df870da-5fa5-4cb4-b291-a2665fda26af/PLE2025000006%20ORD%2030%20JUNY%202025_Censurado.pdf",
+   "fitxer": null,
+   "pagines": 44,
+   "paraules": 18484,
+   "sha256": "4072aa8285c9e426",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 42,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-aff9b9",
+   "titol": "Acta del Ple ordinària del 26 de maig de 2025",
+   "data": "2025-05-26",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/6ec6b012-98bd-4b86-ac70-9ef03d2f002a/PLE2025000005%20ORD%2026%20MAIG%202025_Censurado.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/6ec6b012-98bd-4b86-ac70-9ef03d2f002a/PLE2025000005%20ORD%2026%20MAIG%202025_Censurado.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 3798,
+   "sha256": "158dd38ab677bc7d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-d072c2",
+   "titol": "Acta del Ple ordinària del 28 de abril de 2025",
+   "data": "2025-04-28",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/a07bda7b-4d01-483e-8c23-51dde4b7a92d/PLE2025000004%20ORD%2028%20ABRIL%202025_Censurado.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/a07bda7b-4d01-483e-8c23-51dde4b7a92d/PLE2025000004%20ORD%2028%20ABRIL%202025_Censurado.pdf",
+   "fitxer": null,
+   "pagines": 38,
+   "paraules": 8227,
+   "sha256": "a14aac0ed15d608a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 15 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-2f882a",
+   "titol": "Acta del Ple ordinària del 31 de març de 2025",
+   "data": "2025-03-31",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/4bb31b1b-4b31-40cc-8e51-e775720d9bf7/PLE2025000003%20ORD%2031%20MAR%c7%202025_Censurado.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/4bb31b1b-4b31-40cc-8e51-e775720d9bf7/PLE2025000003%20ORD%2031%20MAR%c7%202025_Censurado.pdf",
+   "fitxer": null,
+   "pagines": 43,
+   "paraules": 16381,
+   "sha256": "d63edf900e7b590c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 38,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-518d85",
+   "titol": "Acta del Ple del 24 de febrer de 2025",
+   "data": "2025-02-24",
+   "url": "https://media.seu-e.cat/acteca/1704860009/2025/74da0c2a-6c1f-4277-a564-553c7bea5c76/PLE2025000002%20ORD%2024%20FEBRER%202025_Censurado.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/1704860009/2025/74da0c2a-6c1f-4277-a564-553c7bea5c76/PLE2025000002%20ORD%2024%20FEBRER%202025_Censurado.pdf",
+   "fitxer": null,
+   "pagines": 15,
+   "paraules": 5737,
+   "sha256": "4bbf66ae68d1d18c",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

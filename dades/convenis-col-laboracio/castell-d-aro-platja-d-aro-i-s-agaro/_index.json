@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/castellplatjadaro/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 10,
-  "amb_text": 2,
+  "total": 20,
+  "amb_text": 7,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 13,
   "errors": 0,
-  "pagines": 42,
+  "pagines": 77,
   "ocr": 0,
-  "pendents": 63
+  "pendents": 53
  },
- "pendents": 63,
+ "pendents": 53,
  "documents": [
   {
    "id": "CVL-2025-93e1d0",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-65c89c",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-9ec6eb",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-198187",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-192b4c",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-11f3a0",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-395d3e",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-00767a",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-6c894e",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2023-33eb9e",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-56fb7d",
+   "titol": "Primera Addenda al Conveni de col·laboració de 29 de juliol de 2020 formalitzat entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació i l'Ajuntament de Castell-Platja d'Aro, per a l'execució de les obres de nova construcció de l'Escola Fanals d'Aro d'aquest municipi.",
+   "data": "2023-06-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0341/2023_5_0341_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0341/2023_5_0341_0.pdf",
+   "fitxer": "documents/CVL-2023-56fb7d.md",
+   "pagines": 2,
+   "paraules": 1052,
+   "sha256": "eae0d40e4bf31225",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-a39ab5",
+   "titol": "Addenda al Conveni entre el Consorci per a la Normalització Lingüística (CPNL) i l'Ajuntament de Castell-Platja d'Aro per a desplegar actuacions d'acolliment lingüístic al municipi. Segon trimestre de l'any 2023.",
+   "data": "2023-04-26",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1378/2023_5_1378_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1378/2023_5_1378_0.pdf",
+   "fitxer": "documents/CVL-2023-a39ab5.md",
+   "pagines": 2,
+   "paraules": 1047,
+   "sha256": "5f28893594960ae9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-3ee7a9",
+   "titol": "Conveni de col·laboració entre els Ajuntaments de Castell-Platja d'Aro i S'Agaró, de Sant Feliu de Guíxols i de Santa Cristina d'Aro per a la realització del programa de formació i inserció Guíxols -Vall d'Aro organitzat en la modalitat Pla de Transició de Treball pel curs 2022-2023.",
+   "data": "2023-03-15",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3483/2023_11_3483_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3483/2023_11_3483_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 746,
+   "sha256": "d1169650d4022520",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-035db2",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Castell-Platja d'Aro i S'Agaró en el marc del Programa '30 Plus' 2022-2023.",
+   "data": "2023-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1914/2023_11_1914_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1914/2023_11_1914_0.pdf",
+   "fitxer": "documents/CVL-2023-035db2.md",
+   "pagines": 4,
+   "paraules": 1580,
+   "sha256": "b292737ec0d3e5f1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-387cc4",
+   "titol": "Conveni d'encàrrec de gestió de l'Ajuntament de Castell d'Aro, Platja d'Aro i S'Agaró al Consell Comarcal del Baix Empordà, per la implantació del servei de suport a l'ocupació local per l'any 2023.",
+   "data": "2023-02-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1671/2023_11_1671_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1671/2023_11_1671_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "f1f8f1a0b7e3cb34",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-9bf18e",
+   "titol": "Conveni d'encàrrec de gestió de l'Ajuntament de Castell-Platja d'Aro i S'Agaró al Consell Comarcal del Baix Empordà, per implantar el servei del Club de la Feina per millorar l'ocupació i la dinamització econòmica a Castell-Platja d'Aro i S'Agaró per al primer trimestre de 2023.",
+   "data": "2023-01-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1179/2023_11_1179_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1179/2023_11_1179_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "94d33824b09bc831",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-38c2ba",
+   "titol": "Addenda al Conveni entre el Consorci per a la Normalització Lingüística (CPNL) i l'Ajuntament de Castell-Platja d'Aro per a desplegar actuacions d'acolliment lingüístic al municipi. Primer trimestre de l'any 2023.",
+   "data": "2023-01-18",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1372/2023_5_1372_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_1372/2023_5_1372_0.pdf",
+   "fitxer": "documents/CVL-2023-38c2ba.md",
+   "pagines": 2,
+   "paraules": 1094,
+   "sha256": "67ec84127b6c808a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-b885e5",
+   "titol": "Addenda al Conveni entre el Consorci per a la Normalització Lingüística (CPNL) i l'Ajuntament de Castell-Platja d'Aro per a desplegar actuacions d'acolliment lingüístic al municipi.",
+   "data": "2022-10-04",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1314/2022_5_1314_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_5_1314/2022_5_1314_0.pdf",
+   "fitxer": "documents/CVL-2022-b885e5.md",
+   "pagines": 2,
+   "paraules": 1022,
+   "sha256": "951033be9fc71133",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-6b6232",
+   "titol": "Conveni d'encàrrec de gestió de l'Ajuntament de Castell-Platja d'Aro al Consell Comarcal del Baix Empordà per al desenvolupament del Programa de gestió del servei municipal d'habitatge i tasques tècniques d'habitatge (anys 2022-2025).",
+   "data": "2022-09-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2696/2022_11_2696_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_2696/2022_11_2696_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 1731,
+   "sha256": "840dd840eb7dabdf",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2022-375672",
+   "titol": "Conveni de col·laboració entre els Ajuntaments de Sant Feliu de Guíxols i Castell-Platja d'Aro, per a la prestació del servei d'Escola de Música a través de l'Organisme Autònom municipal 'Escola de Música de Sant Feliu de Guíxols', curs 2022-2023 i 2023-2024.",
+   "data": "2022-09-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4245/2022_11_4245_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_4245/2022_11_4245_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "068046f9bc5b6451",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

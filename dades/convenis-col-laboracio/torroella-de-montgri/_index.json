@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/torroellademontgri/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-28",
  "resum": {
-  "total": 10,
-  "amb_text": 1,
+  "total": 20,
+  "amb_text": 4,
   "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 15,
   "errors": 0,
-  "pagines": 37,
+  "pagines": 102,
   "ocr": 0,
-  "pendents": 54
+  "pendents": 44
  },
- "pendents": 54,
+ "pendents": 44,
  "documents": [
   {
    "id": "CVL-2026-451b2b",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-73fa5f",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-924e6c",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-7c2fbe",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-6d99a8",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4b5596",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-aaccd1",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b1067e",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-0478ce",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-151852",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-1f5b7f",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació i Formació Professional, i l'Ajuntament de Torroella de Montgrí per a la realització d'accions formatives de primera fase de noves oportunitats de l'educació secundària obligatòria, adreçades a l'alumnat amb necessitats específiques de suport educatiu, en unitats d'escolarització compartida (UEC), per als cursos escolars 2024-2025 i 2025-2026.",
+   "data": "2024-10-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0907/2024_5_0907_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0907/2024_5_0907_0.pdf",
+   "fitxer": "documents/CVL-2024-1f5b7f.md",
+   "pagines": 10,
+   "paraules": 5242,
+   "sha256": "57f1a1f944214f7b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-328c17",
+   "titol": "Addenda de pròrroga del Conveni de col·laboració entre el Departament d'Interior i Seguretat Pública de la Generalitat de Catalunya i l'Ajuntament de Torroella de Montgrí per a la seva adhesió a la Xarxa de Radiocomunicacions d'Emergències i Seguretat de Catalunya (RESCAT).",
+   "data": "2024-10-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0938/2024_5_0938_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0938/2024_5_0938_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "6759ff615f38e08f",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-e86c32",
+   "titol": "Conveni entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Torroella de Montgrí per a la utilització i desenvolupament de l'aplicació informàtica de gestió de padrons i recaptació anomenada GIAL.",
+   "data": "2024-09-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3491/2024_11_3491_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3491/2024_11_3491_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "be967ca9acbbdaef",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-cfaa93",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Torroella de Montgrí per al desenvolupament del Programa Treball i Formació EELL 2024.",
+   "data": "2024-06-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3335/2024_11_3335_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3335/2024_11_3335_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "c532f8123221d749",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-d2e022",
+   "titol": "Conveni específic de col·laboració entre el Departament de Cultura de la Generalitat de Catalunya i l'Ajuntament de Torroella de Montgrí (Museu de la  Mediterrània), sobre el programa de museu de suport territorial, per a l'any 2024.",
+   "data": "2024-05-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0878/2024_5_0878_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0878/2024_5_0878_0.pdf",
+   "fitxer": "documents/CVL-2024-d2e022.md",
+   "pagines": 6,
+   "paraules": 2432,
+   "sha256": "682fe3efdaf2b9dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-d7693e",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Torroella de Montgrí, en relació amb els ajuts destinats a les actuacions d'urbanització, reurbanització o millora de l'entorn físic complementàries al desenvolupament de les actuacions de millora de l'eficiència energètica en els edificis residencials i al funcionament de l'oficina de rehabilitació de l'entorn residencial de rehabilitació programada (ERRP), en el marc del programa d'actuacions de rehabilitació a nivell de barri del pla de recuperació, transformació i resiliència.",
+   "data": "2024-04-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0885/2024_5_0885_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0885/2024_5_0885_0.pdf",
+   "fitxer": null,
+   "pagines": 10,
+   "paraules": 0,
+   "sha256": "4494db3a258537ae",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 10 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-d1882b",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Baix Empordà i l'Ajuntament de Torroella de Montgrí pel desenvolupament de la Xarxa de Polígons del Baix Empordà.",
+   "data": "2024-02-28",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2865/2024_11_2865_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2865/2024_11_2865_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 2223,
+   "sha256": "2f722e55d515b6df",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-0a4de3",
+   "titol": "Conveni de col·laboració entre l'Agència Tributària de Catalunya i l'Ajuntament de Torroella de Montgrí en matèria tributària (2024/2028).",
+   "data": "2024-02-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0222/2024_5_0222_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0222/2024_5_0222_0.pdf",
+   "fitxer": "documents/CVL-2024-0a4de3.md",
+   "pagines": 11,
+   "paraules": 5399,
+   "sha256": "865459cdb4a2415b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-124ec8",
+   "titol": "Addenda de pròrroga i modificació al Conveni subscrit el 4 de desembre de 2020 entre la Secretaria d'Estat de Turisme, el Departament d'Empresa i Coneixement de la Generalitat de Catalunya i l'Ajuntament de Torroella de Montgrí, per a l'execució del Pla de sostenibilitat turística a Torroella de Montgrí i l'Estartit.",
+   "data": "2024-02-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_2_0045/2024_2_0045_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_2_0045/2024_2_0045_1.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "39b60f5a9c903dcf",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-6e270b",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura de la Generalitat de Catalunya i l'Ajuntament de Torroella de Montgrí per a la itinerància de l'exposició Tota pedra fa paret. La pedra seca a Catalunya.",
+   "data": "2024-01-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1316/2024_5_1316_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1316/2024_5_1316_0.pdf",
+   "fitxer": null,
+   "pagines": 3,
+   "paraules": 0,
+   "sha256": "3af92faf6602ae61",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
