@@ -362,7 +362,8 @@ I a l'arrel de `web/public/dades/`:
   derivats; no el baixa cap portada.
 - **`resums-curt.json`**: el mateix resum sense el detall que no cal (237 KB en
   lloc de 1,2 MB): slug, nom, comarca, província, població, documents, pàgines,
-  seccions, `amb_dades`, les quatre dimensions, `plens_any` i `revisat`. El
+  seccions, `amb_dades`, les quatre dimensions, `plens_any`, `revisat` i les
+  coordenades `x`/`y` al mapa de la portada (`posicioAlMapa`). El
   demanen la portada (llistat i comparació de comarques), la fitxa (comparació
   amb municipis semblants) i `Llistat.vue`, que en treu el directori sense
   carregar `municipis.json` al bundle.
@@ -438,7 +439,18 @@ exclòs de Functions a `_routes.json` perquè el serveixi la CDN.
 
 ### La cerca
 
-L'índex invertit és a nivell de document (terme → documents), sense posicions.
+**Cerca global (format 3).** `scripts/indexa-cerca-global.mjs` escriu a
+`web/public/text/tothom/`: `index.json` (manifest amb `format: 3`, `paquets`,
+`perBloc: 250`, `blocs: [[paquet, inici, llargada]…]` i `llocs: [[ine, nom]…]`),
+`paquet-N.bin` (porcions gzip) i `docs-N.bin` (blocs gzip de 250 fitxes
+`[[posicions a llocs], id, títol, data, classe]`). Els documents es
+dedupliquen per `sha256 || ruta` i es numeren per data descendent: el número és
+l'ordre dels resultats. Els termes del títol van amb prefix `~` a la mateixa
+porció. El client (`web/src/lib/cerca.js`: `cercaGlobal`, `fitxesGlobals`,
+`ambFragments`) només baixa les porcions i els blocs que li calen. Les dates de
+més de 60 dies enllà compten com a sense data. El format 2 ja no es llegeix.
+
+L'índex invertit per municipi és a nivell de document (terme → documents), sense posicions.
 Perquè «josep maria» no sigui un AND de dues paraules que apareixen en llocs
 diferents, `parellesDe()` indexa les parelles de paraules seguides que comencen
 amb majúscula («josep·maria», «santa·maria»), separades només per espais. El
@@ -599,6 +611,8 @@ tests/      tests de node
 ```bash
 npm install                  # instal·la la web
 npm run dev                  # Vite a http://localhost:5173
+#   MUNICIPIA_ORIGEN=https://municipia.cat  demana a producció el text que no és al checkout
+#   MUNICIPIA_TOTHOM=/ruta/tothom           serveix un índex global d'un altre directori
 npm run build                # build estatic a web/dist (uns 15 s)
 npm test                     # tests de dades, text, cerca, portal, SEO i esquemes
 npm run indexa               # regenera l'arbre de la web des de dades/ (inclou OOFF)
@@ -635,12 +649,14 @@ A GitHub els derivats van partits per responsabilitat (decisió 85):
   el cap de `main` abans de fer el checkout (si no ho és, s'atura sense baixar
   el corpus), i llavors `npm run deriva:rapid` (`indexa`, i després `publica` i
   `estadistiques`; uns 2-3 min en local i ~5 min a la CI) i reaprofita els
-  índexs de cerca de la cau `cerca-complet-`.
+  índexs de cerca de la cau `cerca-complet-v3-` (si no n'hi ha cap, els refà).
 - `cerca-municipis.yml`, cada 6 hores al minut 15: `npm run cerca` incremental
   (reaprofita els municipis sense canvis) i desa la cau `cerca-municipis-`;
   si aquesta no hi és, arrenca de `cerca-complet-`.
 - `cerca-global.yml`, cada 6 hores al minut 45: fusiona tot el corpus amb
-  `npm run cerca:global`, desplega i desa la cau `cerca-complet-`.
+  `npm run cerca:global`, desa la cau `cerca-complet-v3-` i demana el
+  desplegament amb `gh workflow run desplega.yml`. No publica mai ell mateix:
+  `desplega.yml` és l'únic publicador (grup `desplega-produccio`).
 - `valida-dades.yml` fa checkout parcial (només índexs, `_municipi.yaml` i
   portals) com `ci.yml`: validar esquemes no necessita els 13 GB de corpus.
 

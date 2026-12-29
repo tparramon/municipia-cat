@@ -31,13 +31,13 @@ function destacada(i) {
 </script>
 
 <template>
-  <ul class="histograma" :aria-label="etiqueta ?? undefined">
+  <ul class="histograma panell" :class="{ dens: items.length > 8 }" :aria-label="etiqueta ?? undefined">
     <li v-for="(item, i) in items" :key="item.etiqueta" :class="{ destacada: destacada(i) }">
-      <span class="histograma-xifra mono">{{ formataNombre(item.n) }}</span>
+      <span class="histograma-xifra">{{ formataNombre(item.n) }}</span>
       <span class="histograma-pista" aria-hidden="true">
         <span class="histograma-barra" :style="{ height: alcada(item.n) }"></span>
       </span>
-      <span class="histograma-etiqueta mono">{{ item.etiqueta }}</span>
+      <span class="histograma-etiqueta">{{ item.etiqueta }}</span>
     </li>
   </ul>
 </template>

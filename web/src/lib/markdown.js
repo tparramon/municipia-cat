@@ -7,7 +7,7 @@
 // per poder contrastar el text amb la pàgina del PDF oficial.
 
 import { marked } from 'marked'
-import { reflueix } from './text.js'
+import { reflueix, taulesDeFulls } from './text.js'
 
 marked.use({ gfm: true, renderer: { html: () => '' } })
 
@@ -33,9 +33,11 @@ const MARCAPAGINA =
 
 export function renderitza(text) {
   const cos = String(text ?? '').replace(/^---\n[\s\S]*?\n---\n/, '')
-  const ambMarques = cos.replace(MARCAPAGINA, (_, a, b) => `§§PAGINA:${a ?? b}§§`)
+  // «1.- El fet imposable» arriba com a «1. - El fet»: sense treure el guionet,
+  // markdown hi veu una llista dins d'una llista.
+  const ambMarques = cos.replace(/^(\s*\d+[.)])[ \t]*[-–][ \t]+/gm, '$1 ').replace(MARCAPAGINA, (_, a, b) => `§§PAGINA:${a ?? b}§§`)
   return netaEnllacos(marked
-    .parse(reflueix(ambMarques))
+    .parse(reflueix(taulesDeFulls(ambMarques)))
     .replace(
       /§§PAGINA:(\d+)§§/g,
       (_, p) => `<span class="marca-pagina" id="p${p}" data-pagina="${p}">pàg. ${p}</span>`

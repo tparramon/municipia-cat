@@ -6,8 +6,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
 
 <template>
   <div class="marc">
-    <article class="pagina-text">
-      <p class="eyebrow">Informació legal</p>
+    <header class="cap-pagina">
       <h1 class="titular">Privacitat</h1>
       <p class="entradeta">
         MunicipIA no recull dades per fer-te un perfil ni per vendre res: només
@@ -15,6 +14,9 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         envies si ens escrius. Aquí ho expliquem, i també què fem amb les dades
         personals que apareixen dins dels documents publicats.
       </p>
+    </header>
+
+    <article class="pagina-text">
 
       <h2>Qui és el responsable</h2>
       <p>
@@ -39,14 +41,14 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         Inc.) registra dades tècniques de la connexió —adreça IP, navegador,
         pàgina demanada, hora i codi de resposta— per servir el lloc, protegir-lo
         d’abusos i limitar l’accés massiu. No les fem servir per a publicitat ni
-        per perfilar-te, i no les creuem amb altres fonts. La base jurídica és
+        per fer-te un perfil, i no les creuem amb altres fonts. La base jurídica és
         l’interès legítim en la seguretat i el funcionament del servei (article
         6.1.f del RGPD).
       </p>
       <p>
         No fem servir galetes de seguiment ni d’analítica. El navegador pot desar
-        a la memòria local (`localStorage`) els municipis que has visitat, per
-        mostrar-te’ls a «Torna-hi». Aquesta informació es queda al teu
+        a la memòria local els municipis que has visitat, per
+        mostrar-te’ls a «Visitats fa poc». Aquesta informació es queda al teu
         dispositiu i no s’envia mai a nosaltres.
       </p>
 
@@ -54,19 +56,17 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
       <p>
         Si escrius a qualsevol de les nostres adreces, rebem el teu correu i les
         dades que hi incloguis. Les fem servir només per respondre’t i atendre la
-        teva petició, i les conservem el temps necessari per fer-ho i per als
-        terminis de responsabilitat que puguin aplicar. La base jurídica és el
+        teva petició, i les conservem el temps necessari per fer-ho i durant els terminis de responsabilitat aplicables. La base jurídica és el
         consentiment que dones en escriure’ns i l’interès legítim a respondre.
         No cedim els correus a tercers ni fem llistes comercials.
       </p>
 
       <h3>Dades personals dels documents publicats</h3>
       <p>
-        El corpus conté documents —actes de ple, ordenances, pressupostos,
+        MunicipIA conté documents —actes de ple, ordenances, pressupostos,
         contractes— que els ajuntaments i la Generalitat publiquen als seus
         portals i que poden contenir dades personals. MunicipIA no les crea: les
-        transcriu d’informació que ja era pública a la font oficial, que enllaça
-        a cada document, i les manté amb la mateixa finalitat de transparència i
+        transcriu d’informació que ja era pública a la font oficial, que s’enllaça a cada document, i les manté amb la mateixa finalitat de transparència i
         amb la mateixa base jurídica que la publicació original.
       </p>
       <p>
@@ -76,14 +76,13 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         demanar-nos que la retirem de MunicipIA: <Correu
           compte="incidencies"
           text="escriu-nos"
-        />, digues el document i el fragment, i indica si la teva petició es
-        refereix a una dada que ja no és pública, a una resolució d’esborrat o a
-        dades sensibles. Ho valorarem i, si escau, eliminarem la nostra còpia i
-        desindexarem el document, i n’informarem l’administració que el va
+        />, digues-nos quin document i quin fragment és, i indica si la teva petició es
+        refereix a una dada que ja no és pública, a una resolució de supressió o a
+        dades sensibles. Ho valorarem i, si escau, eliminarem la nostra còpia i farem que el document deixi de sortir als cercadors, i n’informarem l’administració que el va
         publicar.
       </p>
       <p>
-        Si no estem d’acord amb la teva petició o creus que no hem tractat bé la
+        Si no acceptem la teva petició o creus que no hem tractat bé la
         teva informació, pots reclamar davant l’Agència Espanyola de Protecció de
         Dades (<EnllacExtern href="https://www.aepd.es">www.aepd.es</EnllacExtern
         >).
@@ -107,18 +106,18 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         necessaris per atendre la petició i, si generen un dret o una
         obligació, durant el termini de prescripció que correspongui. Les
         transcripcions de documents públics es conserven mentre l’organisme que
-        les va publicar les mantingui publicades.
+        els va publicar els mantingui publicats.
       </p>
 
       <h2>Menors i canvis</h2>
       <p>
         El lloc no s’adreça específicament a menors de 14 anys i no demana cap
-        dada d’identificació. Aquesta política es pot actualitzar; la data de
-        l’última revisió és la que hi ha a continuació i els canvis importants
-        es notaran a la pàgina.
+        dada d’identificació. Aquesta política es pot actualitzar; la data de la
+        darrera revisió és aquí sota i els canvis importants s’indicaran en aquesta
+        pàgina.
       </p>
 
-      <p class="meta-pagina">Darrera revisió: 26 de desembre de 2026.</p>
+      <p class="revisio">Darrera revisió: 26 de desembre de 2026.</p>
     </article>
   </div>
 </template>

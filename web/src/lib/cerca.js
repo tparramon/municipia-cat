@@ -7,7 +7,8 @@
 // coincidències al títol i la data del document. Les ocurrències dins del text
 // no es poden ordenar perquè l'índex no les porta.
 
-import { descarregaText } from './text-fetch.js'
+import { carregaJson } from './carrega.js'
+import { demana, descarregaText } from './text-fetch.js'
 
 const cacheIndexos = new Map()
 const cachePorcions = new Map()
@@ -39,6 +40,9 @@ const PARAULA_MINIMA = 3
 // El mateix separador que fa servir l'índex per a les parelles de noms propis
 // («josep·maria»). Vegeu `parellesDe()` a scripts/lib/termes.mjs.
 const PARELLA = '·'
+
+// Davant d'un terme de l'índex global: els documents que el tenen al títol.
+const TITOL = '~'
 
 // ---- Variants morfològiques ----
 //
@@ -87,21 +91,24 @@ export function variantsDe(paraula) {
 }
 
 export async function municipisAmbCerca() {
-  const resposta = await fetch('/text/cerca.json', { cache: 'force-cache' })
-  if (!resposta.ok) return []
-  const dades = await resposta.json()
-  return dades.municipis ?? []
+  const dades = await carregaJson('/text/cerca.json')
+  return dades?.municipis ?? []
 }
 
 export async function carregaIndex(ine) {
   if (cacheIndexos.has(ine)) return cacheIndexos.get(ine)
-  const promesa = fetch(`/text/${ine}/cerca.json`)
+  const promesa = demana(`/text/${ine}/cerca.json`)
     .then((r) => (r.ok ? r.json() : null))
     .then((dades) => {
       if (!dades) return null
       return { ...dades, documents: dades.documents ?? [], termes: dades.termes ?? {} }
     })
     .catch(() => null)
+    .then((dades) => {
+      // Una baixada fallida no es desa: la propera cerca ho torna a provar.
+      if (!dades) cacheIndexos.delete(ine)
+      return dades
+    })
   cacheIndexos.set(ine, promesa)
   return promesa
 }
@@ -396,81 +403,6 @@ export function destaca(text, consulta) {
   return trossos
 }
 
-function blocsDe(text) {
-  return String(text ?? '')
-    .replace(/^---\n[\s\S]*?\n---\n/, '')
-    .split(/\n{2,}/)
-    .map((bloc) => bloc.trim())
-    .filter(
-      (bloc) =>
-        bloc.length >= 40 &&
-        !bloc.startsWith('#') &&
-        !bloc.startsWith('|') &&
-        !bloc.startsWith('---') &&
-        !/^\*\*\[[A-Z0-9-]+ · p\. \d+\]\*\*/.test(bloc)
-    )
-}
-
-// Tria el paràgraf que conté més paraules de la consulta (no cal que les
-// contingui totes: en un document llarg sovint són en paràgrafs diferents) i
-// en retalla una finestra al voltant de la primera coincidència.
-export function fragmentDelText(text, consulta, llargada = 300) {
-  const paraules = paraulesDe(consulta)
-  if (!paraules.length) return null
-  const blocs = blocsDe(text)
-  let millor = null
-  let millorPunts = 0
-  for (const bloc of blocs) {
-    const mots = normalitza(bloc).split(' ')
-    let punts = 0
-    for (const paraula of paraules) {
-      if (mots.some((mot) => coincideix(mot, [paraula]))) punts += 1
-    }
-    if (punts > millorPunts) {
-      millorPunts = punts
-      millor = bloc
-    }
-  }
-  if (!millor) return null
-
-  const textPla = millor.replace(/\s+/g, ' ')
-  if (textPla.length <= llargada) return textPla
-
-  // Posició del primer mot que coincideix, en el text original (no en la
-  // versió normalitzada: els accents canvien les longituds).
-  let inici = -1
-  for (const mot of textPla.matchAll(/[\p{L}\p{N}·]+/gu)) {
-    if (coincideix(normalitza(mot[0]), paraules)) {
-      inici = mot.index
-      break
-    }
-  }
-  if (inici < 0) inici = 0
-
-  // Finestra al voltant de la coincidència, sense tallar paraules.
-  let desde = Math.max(0, inici - Math.floor(llargada / 3))
-  let fins = Math.min(textPla.length, desde + llargada)
-  desde = Math.max(0, fins - llargada)
-  if (desde > 0) {
-    const espai = textPla.indexOf(' ', desde)
-    if (espai > 0 && espai - desde < 20) desde = espai + 1
-  }
-  if (fins < textPla.length) {
-    const espai = textPla.lastIndexOf(' ', fins)
-    if (espai > desde) fins = espai
-  }
-  return `${desde > 0 ? '…' : ''}${textPla.slice(desde, fins).trim()}${fins < textPla.length ? '…' : ''}`
-}
-
-// Demana el `.md` del document i en treu el fragment. El text el serveix la
-// Pages Function `/text/<ine>/<id>.md`; en desenvolupament es llegeix del
-// repositori (vegeu `text-fetch.js`).
-export async function fragmentDe(doc, consulta, ine = null) {
-  const text = await descarregaText({ ine, id: doc.id, fitxer: doc.fitxer })
-  if (!text) return null
-  return fragmentDelText(text, consulta)
-}
-
 // ---- Fragments amb la pàgina ----
 //
 // El text transcrit porta les pàgines marcades (`<!-- pàgina 12 -->` o
@@ -480,17 +412,37 @@ export async function fragmentDe(doc, consulta, ine = null) {
 const MARCADOR =
   /<!--\s*pàgina(?: de l'escaneig)?\s+(\d+)[^>]*-->|\*\*\[[A-Z0-9-]+ · p\. (\d+)\]\*\*/g
 
-// Blocs de text amb la pàgina a què pertanyen, en ordre de document.
+// El text d'un bloc sense les marques de markdown: al fragment es llegeixen
+// paraules, no asteriscos ni barres de taula.
+function senseMarques(bloc) {
+  return bloc
+    .replace(/<!--[\s\S]*?-->|<[^>]{1,80}>/g, ' ')
+    .replace(/^[ \t]*(?:#{1,6}|>|[-*•]|\|)[ \t]+/gm, '')
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/\*+|~~|`|(?<![\p{L}\p{N}])_+|_+(?![\p{L}\p{N}])|[\uFFFD\uE000-\uF8FF□]/gu, '')
+    .replace(/\s*\|\s*(?=\S)/g, ', ')
+    .replace(/\s*\|\s*$/gm, '')
+    .replace(/\s+/g, ' ')
+    .replace(/(?:, )+(?=, )/g, '')
+    .replace(/^[\s,-]+/, '')
+    .trim()
+}
+
+// Blocs de text amb la pàgina a què pertanyen, en ordre de document. Cada fila
+// d'una taula és un bloc: moltes llistes (càrrecs, contractes) són taules.
 export function blocsAmbPagina(text) {
   const cos = String(text ?? '').replace(/^---\n[\s\S]*?\n---\n/, '')
   const blocs = []
 
   const afegeix = (tros, pagina) => {
     for (const bloc of tros.split(/\n{2,}/)) {
-      const net = bloc.trim()
-      if (net.length < 40) continue
-      if (net.startsWith('#') || net.startsWith('|') || net.startsWith('---')) continue
-      blocs.push({ text: net, pagina })
+      const cru = bloc.trim()
+      if (cru.startsWith('#')) continue
+      const parts = cru.startsWith('|') ? cru.split('\n').filter((f) => !/^[\s|:-]+$/.test(f)) : [cru]
+      for (const part of parts) {
+        const net = senseMarques(part)
+        if (net.length >= 40 || (parts.length > 1 && net.length > 8)) blocs.push({ text: net, pagina })
+      }
     }
   }
 
@@ -509,18 +461,16 @@ export function blocsAmbPagina(text) {
   return blocs
 }
 
-// Talla una finestra al voltant de la primera coincidència, sense partir
-// paraules, perquè el fragment es pugui llegir.
+// Talla una finestra al voltant de la coincidència, sense partir paraules. Si hi
+// ha les paraules de costat, és aquest el lloc que es vol veure i no la primera
+// «Maria» que surti.
 function retalla(textPla, paraules, llargada) {
   if (textPla.length <= llargada) return textPla
-  let inici = -1
-  for (const mot of textPla.matchAll(/[\p{L}\p{N}·]+/gu)) {
-    if (coincideix(normalitza(mot[0]), paraules)) {
-      inici = mot.index
-      break
-    }
-  }
-  if (inici < 0) inici = 0
+  const mots = [...textPla.matchAll(/[\p{L}\p{N}·]+/gu)]
+  const es = (i, p) => i < mots.length && coincideix(normalitza(mots[i][0]), [p])
+  let quin = paraules.length > 1 ? mots.findIndex((_, i) => paraules.every((p, k) => es(i + k, p))) : -1
+  if (quin < 0) quin = mots.findIndex((mot) => coincideix(normalitza(mot[0]), paraules))
+  const inici = quin < 0 ? 0 : mots[quin].index
   let desde = Math.max(0, inici - Math.floor(llargada / 3))
   let fins = Math.min(textPla.length, desde + llargada)
   desde = Math.max(0, fins - llargada)
@@ -563,7 +513,16 @@ export function fragmentsAmbPagina(text, consulta, maxim = 2) {
   }
 
   puntuats.sort((a, b) => b.punts - a.punts || a.pagina - b.pagina)
-  return puntuats.slice(0, maxim).map((bloc) => ({
+  // Al costat d'un fragment amb totes les paraules, un que només en té una no
+  // aporta res; i el mateix paràgraf repetit a cada pàgina, tampoc.
+  const [primer] = puntuats
+  const vistos = new Set()
+  const bons = puntuats.filter((bloc) => {
+    const repetit = vistos.has(bloc.text)
+    vistos.add(bloc.text)
+    return !repetit && bloc.trobades === primer.trobades
+  })
+  return bons.slice(0, maxim).map((bloc) => ({
     texte: retalla(bloc.text.replace(/\s+/g, ' '), paraules, 260),
     pagina: bloc.pagina,
     punts: bloc.punts,
@@ -642,7 +601,9 @@ export function porcioGlobal(index, terme) {
 // algú busca a tot el corpus, no en entrar a la pàgina.
 export function carregaIndexGlobal() {
   if (!promesaGlobal) {
-    promesaGlobal = fetch('/text/tothom/index.json')
+    // `no-cache` vol dir «pregunta si ha canviat»: un manifest vell apuntaria a
+    // trossos de paquet que ja no hi són.
+    promesaGlobal = demana('/text/tothom/index.json', { cache: 'no-cache' })
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null)
       .then((dades) => {
@@ -656,67 +617,18 @@ export function carregaIndexGlobal() {
   return promesaGlobal
 }
 
-// El manifest no porta els documents: amb 170.000 entrades feia 26,9 MB i
-// Cloudflare Pages no accepta cap fitxer de més de 25 MiB, així que el
-// desplegament va caure sencer. Ara van en blocs de `perBloc` i aquí només es
-// baixen els blocs on cauen els documents que han coincidit. Un índex global
-// «antic», amb tots els documents dins del manifest, encara es llegeix.
-const cacheBlocs = new Map()
-
-function carregaBloc(numero) {
-  if (cacheBlocs.has(numero)) return cacheBlocs.get(numero)
-  const promesa = fetch(`/text/tothom/docs-${numero}.json`)
-    .then((r) => (r.ok ? r.json() : null))
-    .catch(() => null)
-    .then((dades) => {
-      if (!dades) cacheBlocs.delete(numero)
-      return dades
-    })
-  cacheBlocs.set(numero, promesa)
-  return promesa
-}
-
-// Reconstrueix les entrades del manifest a partir dels blocs. Dins d'un bloc el
-// codi INE i el nom del municipi són una taula i cada document hi apunta per
-// posició; el que en surt té la mateixa forma que abans (`m`, `n`, `i`, `t`,
-// `d`, `k`), perquè la resta de la cerca no canviï.
-export async function docsDelIndexGlobal(index, indexos) {
-  const unics = [...new Set(indexos)]
-  const perBloc = index?.perBloc ?? 0
-  if (!perBloc) {
-    return unics.map((i) => index?.docs?.[i]).filter(Boolean)
-  }
-  const numeros = new Set(unics.map((i) => Math.floor(i / perBloc)))
-  const blocs = new Map()
-  await Promise.all(
-    [...numeros].map(async (numero) => {
-      blocs.set(numero, await carregaBloc(numero))
-    })
-  )
-  return unics
-    .map((i) => {
-      const bloc = blocs.get(Math.floor(i / perBloc))
-      const entrada = bloc?.docs?.[i % perBloc]
-      if (!entrada) return null
-      const [municipi, id, titol, data, classe] = entrada
-      return { m: bloc.ine[municipi], n: bloc.noms[municipi], i: id, t: titol, d: data, k: classe }
-    })
-    .filter(Boolean)
-}
-
-// Les porcions viuen dins de `paquet-<n>.bin` (format 2 de l'índex global): cada
-// una és un tros comprimit amb gzip i se'n demana només aquest tros amb `Range`.
-// Si el servidor torna el paquet sencer (un 200 en lloc d'un 206), es talla aquí
-// i es guarda per a les porcions següents del mateix paquet.
-async function bytesDePorcio(index, [n, inici, llargada]) {
-  if (cachePaquets.has(n)) return (await cachePaquets.get(n)).slice(inici, inici + llargada)
-  const r = await fetch(`/text/tothom/paquet-${n}.bin?v=${index.versio ?? ''}`, {
+// L'índex va dins de fitxers `.bin` grossos i se'n demana només el tros que cal
+// amb `Range`. Si el servidor torna el fitxer sencer (un 200 en lloc d'un 206),
+// es talla aquí i es guarda per als trossos següents.
+async function bytesDe(index, fitxer, inici, llargada) {
+  if (cachePaquets.has(fitxer)) return (await cachePaquets.get(fitxer)).slice(inici, inici + llargada)
+  const r = await demana(`/text/tothom/${fitxer}.bin?v=${index.versio ?? ''}`, {
     headers: { Range: `bytes=${inici}-${inici + llargada - 1}` },
   })
-  if (!r.ok) throw new Error(`paquet-${n}.bin: ${r.status}`)
+  if (!r.ok) throw new Error(`${fitxer}.bin: ${r.status}`)
   const bytes = await r.arrayBuffer()
   if (r.status === 206) return bytes
-  cachePaquets.set(n, Promise.resolve(bytes))
+  cachePaquets.set(fitxer, Promise.resolve(bytes))
   return bytes.slice(inici, inici + llargada)
 }
 
@@ -727,17 +639,15 @@ async function desfesGzip(bytes) {
 
 function carregaPorcio(index, prefix) {
   if (cachePorcions.has(prefix)) return cachePorcions.get(prefix)
-  // Sense `paquets` és un índex del format 1, amb un fitxer per porció.
   const lloc = index.paquets?.[prefix]
-  const dadesPorcio = lloc
-    ? bytesDePorcio(index, lloc).then(desfesGzip)
-    : fetch(`/text/tothom/${prefix}.json`).then((r) => (r.ok ? r.json() : null))
-  const promesa = dadesPorcio
+  if (!lloc) return Promise.resolve(null)
+  const [n, inici, llargada] = lloc
+  const promesa = bytesDe(index, `paquet-${n}`, inici, llargada)
+    .then(desfesGzip)
     .then((dades) => {
-      if (!dades) return null
       const termes = dades.termes ?? {}
       const llista = Object.keys(termes)
-      const simples = llista.filter((terme) => !terme.includes(PARELLA))
+      const simples = llista.filter((terme) => !terme.includes(PARELLA) && terme[0] !== TITOL)
       return { termes, llista, simples, conjunt: new Set(llista) }
     })
     .catch(() => null)
@@ -749,13 +659,28 @@ function carregaPorcio(index, prefix) {
   return promesa
 }
 
+// Si el manifest diu que la porció hi és i no arriba, ha fallat la xarxa: dir
+// «cap document no conté la paraula» seria fals.
+async function porcioObligada(index, clau) {
+  const porcio = await carregaPorcio(index, clau)
+  if (!porcio && conjuntDePorcions(index).has(clau)) throw new Error(`Porció ${clau} no disponible`)
+  return porcio
+}
+
 // Els documents d'una paraula a l'índex global, amb les mateixes variants
-// morfològiques que la cerca dins d'un municipi. Baixa només la porció de la
-// paraula (i la de les variants, que comparteixen prefix).
+// morfològiques que la cerca dins d'un municipi, i els que la tenen al títol.
+// Baixa només la porció de la paraula (les variants comparteixen prefix).
 async function documentsDeParaulaGlobal(index, paraula) {
-  const porcio = await carregaPorcio(index, porcioGlobal(index, paraula))
+  const porcio = await porcioObligada(index, porcioGlobal(index, paraula))
   if (!porcio) return null
-  return documentsDeParaula({ termes: porcio.termes }, paraula, porcio)
+  const trobat = documentsDeParaula({ termes: porcio.termes }, paraula, porcio)
+  if (!trobat) return null
+  const alTitol = new Set()
+  for (const forma of variantsDe(paraula)) {
+    const llista = porcio.termes[`${TITOL}${forma}`]
+    if (llista) for (const doc of descodifica(llista)) alTitol.add(doc)
+  }
+  return { ...trobat, alTitol }
 }
 
 // Totes les claus de parella que es podrien provar per a una consulta, sense
@@ -787,7 +712,7 @@ async function docsDeParellesGlobal(perParella, index) {
     }
     const unio = new Set()
     for (const [prefix, clausPorcio] of perPrefix) {
-      const porcio = await carregaPorcio(index, prefix)
+      const porcio = await porcioObligada(index, prefix)
       if (!porcio) continue
       for (const clau of clausPorcio) {
         if (!porcio.conjunt.has(clau)) continue
@@ -807,150 +732,98 @@ async function docsDeParellesGlobal(perParella, index) {
   return interseccio
 }
 
-// Els índexs del manifest global són números: es converteixen en documents, es
-// deduplica el mateix document penjat a diversos portals i s'ordena.
-async function preparaGlobal(index, indexos, paraules, consulta) {
-  const frase = normalitza(consulta)
-  const docs = (await docsDelIndexGlobal(index, indexos)).map((doc) => ({
-    ine: doc.m,
-    municipi: doc.n,
-    id: doc.i,
-    titol: doc.t,
-    data: doc.d,
-    classe: doc.k,
-  }))
-
-  // El mateix document (un conveni, una ordenança supramunicipal) penja del
-  // portal de diversos ajuntaments amb el mateix títol i la mateixa data. Es
-  // mostra una vegada i s'anoten els altres municipis: si no, la primera
-  // pàgina de resultats és el mateix document vuit vegades.
-  //
-  // I dins d'un mateix portal, el mateix PDF apareix en més d'una secció. Es
-  // veu de seguida perquè el títol i la data són els mateixos: es queda una
-  // entrada, sense «també a», perquè no és un altre municipi.
-  const perId = new Map()
-  const perTitol = new Set()
-  const unics = []
-  for (const doc of docs) {
-    const perTitolClau = `${doc.ine}|${normalitza(doc.titol ?? '')}|${doc.data ?? ''}`
-    const perIdClau = `${doc.id}|${normalitza(doc.titol ?? '')}|${doc.data ?? ''}`
-    const vist = perId.get(perIdClau)
-    if (vist) {
-      vist.tambeA = vist.tambeA ?? []
-      if (doc.municipi) vist.tambeA.push(doc.municipi)
-      continue
-    }
-    perId.set(perIdClau, doc)
-    if (perTitol.has(perTitolClau)) continue
-    perTitol.add(perTitolClau)
-    unics.push(doc)
+// Els documents surten de l'índex numerats del més recent al més antic. Primer
+// van els que tenen més paraules de la consulta al títol i, en empat, els més
+// recents. No cal saber res més dels documents, i per això no se'n baixa cap
+// fitxa fins que s'ha d'ensenyar.
+async function ordenaGlobal(index, documents, paraules) {
+  const punts = new Map()
+  for (const paraula of paraules) {
+    const trobat = await documentsDeParaulaGlobal(index, paraula)
+    for (const doc of trobat?.alTitol ?? []) punts.set(doc, (punts.get(doc) ?? 0) + 1)
   }
-
-  // Mateixa puntuació que dins d'un municipi (títol i data), però en global el
-  // volum és molt més gran i el títol encara ajuda més a encertar.
-  for (const doc of unics) {
-    const titol = normalitza(doc.titol ?? '')
-    let total = 0
-    for (const paraula of paraules) {
-      if (titol.split(' ').includes(paraula)) total += 12
-      else if (titol.includes(paraula)) total += 8
-    }
-    if (titol.includes(frase)) total += 20
-    doc.punts = total
-  }
-
-  unics.sort(
-    (a, b) =>
-      b.punts - a.punts ||
-      comparaData(a, b) ||
-      String(a.titol ?? '').localeCompare(String(b.titol ?? ''), 'ca')
-  )
-  return unics
+  return [...documents].sort((a, b) => (punts.get(b) ?? 0) - (punts.get(a) ?? 0) || a - b)
 }
 
 export async function cercaGlobal(index, consulta) {
   const paraules = paraulesDe(consulta)
-  if (!index || paraules.length === 0) {
-    return { resultats: [], paraules, absents: [], mode: 'cap' }
-  }
+  if (!index || paraules.length === 0) return { indexos: [], paraules, absents: [], mode: 'cap' }
 
   // L'expressió sencera primer: és el que fa que «josep maria» trobi el nom i
   // no els 13.000 documents amb les dues paraules per separat.
   if (paraules.length > 1) {
     const deFrase = await docsDeParellesGlobal(parellesDeConsultaGlobal(paraules), index)
     if (deFrase) {
-      return {
-        resultats: await preparaGlobal(index, deFrase, paraules, consulta),
-        paraules,
-        absents: [],
-        mode: 'frase',
-      }
+      return { indexos: await ordenaGlobal(index, deFrase, paraules), paraules, absents: [], mode: 'frase' }
     }
-  }
-  if (paraules.length > 1 && obligatoria(consulta)) {
-    return { resultats: [], paraules, absents: [], mode: 'frase' }
+    if (obligatoria(consulta)) return { indexos: [], paraules, absents: [], mode: 'frase' }
   }
 
-  const absents = []
-  let interseccio = null
-  const exactes = new Map()
+  const trobats = await Promise.all(paraules.map((p) => documentsDeParaulaGlobal(index, p)))
+  const absents = paraules.filter((_, i) => !trobats[i])
+  if (absents.length) return { indexos: [], paraules, absents, mode: 'paraules' }
 
-  for (const paraula of paraules) {
-    const trobat = await documentsDeParaulaGlobal(index, paraula)
-    if (!trobat) {
-      absents.push(paraula)
-      continue
-    }
-    for (const doc of trobat.exactes) exactes.set(doc, (exactes.get(doc) ?? 0) + 1)
-    const altres = new Set(trobat.docs)
-    if (interseccio === null) {
-      interseccio = altres
-    } else {
-      const seguent = new Set()
-      for (const doc of interseccio) if (altres.has(doc)) seguent.add(doc)
-      interseccio = seguent
-    }
-    if (interseccio.size === 0) break
+  // De la llista més curta a la més llarga: la intersecció només es pot reduir.
+  const llistes = trobats.map((t) => t.docs).sort((a, b) => a.length - b.length)
+  let comuns = llistes[0]
+  for (const llista of llistes.slice(1)) {
+    const conjunt = new Set(llista)
+    comuns = comuns.filter((doc) => conjunt.has(doc))
   }
-
-  if (absents.length > 0 || !interseccio) {
-    return { resultats: [], paraules, absents, mode: 'paraules' }
-  }
-
-  return {
-    resultats: await preparaGlobal(index, interseccio, paraules, consulta),
-    paraules,
-    absents,
-    mode: 'paraules',
-  }
+  return { indexos: await ordenaGlobal(index, comuns, paraules), paraules, absents, mode: 'paraules' }
 }
 
-// Reordena els primers resultats amb el text a la mà: primer els que tenen la
-// frase sencera, després els que la tenen més vegades. Retorna els resultats
-// amb `fragments` i `puntsText` afegits.
-export async function refinaAmbText(resultats, consulta, maxim = 24) {
-  const primers = resultats.slice(0, maxim)
-  const resta = resultats.slice(maxim)
-  const textos = await Promise.all(
-    primers.map((doc) =>
-      descarregaText({ ine: doc.ine, id: doc.id, fitxer: doc.fitxer }).catch(() => null)
-    )
-  )
-  const refinats = primers.map((doc, i) => {
-    const text = textos[i]
-    if (!text) return { ...doc, fragments: [], puntsText: null }
-    return {
-      ...doc,
-      fragments: fragmentsAmbPagina(text, consulta),
-      puntsText: puntsDeText(text, consulta),
+// ---- Les fitxes dels documents de l'índex global ----
+
+const cacheBlocs = new Map()
+
+// Dos blocs que cauen a menys d'aquesta distància es demanen junts: baixar uns
+// quants quilobytes de més és més barat que una altra petició.
+const FORAT_MAX = 256 * 1024
+
+async function carregaBlocs(index, numeros) {
+  const falten = [...new Set(numeros)].filter((n) => !cacheBlocs.has(n)).sort((a, b) => a - b)
+  const trams = []
+  for (const n of falten) {
+    const [paquet, inici, llargada] = index.blocs[n]
+    const tram = trams.at(-1)
+    if (tram && tram.paquet === paquet && inici - tram.fi < FORAT_MAX) {
+      tram.fi = inici + llargada
+      tram.blocs.push([n, inici, llargada])
+    } else {
+      trams.push({ paquet, inici, fi: inici + llargada, blocs: [[n, inici, llargada]] })
     }
+  }
+  await Promise.all(
+    trams.map(async (tram) => {
+      const bytes = await bytesDe(index, `docs-${tram.paquet}`, tram.inici, tram.fi - tram.inici)
+      for (const [n, inici, llargada] of tram.blocs) {
+        const desde = inici - tram.inici
+        cacheBlocs.set(n, await desfesGzip(bytes.slice(desde, desde + llargada)))
+      }
+    })
+  )
+}
+
+// Les fitxes d'uns quants documents, en el mateix ordre. Si algun bloc no
+// arriba, llança un error: un resultat que falta s'ha de dir.
+export async function fitxesGlobals(index, indexos) {
+  await carregaBlocs(index, indexos.map((i) => Math.floor(i / index.perBloc)))
+  return indexos.map((i) => {
+    const [llocs, id, titol, data, classe] = cacheBlocs.get(Math.floor(i / index.perBloc))[i % index.perBloc]
+    const [primer, ...altres] = llocs.map((n) => index.llocs[n])
+    return { ine: primer[0], municipi: primer[1], tambeA: altres.map(([, nom]) => nom), id, titol, data, classe }
   })
-  // Sense text no es pot afirmar res: aquests van al darrere dels que sí que
-  // tenen la paraula al text (que és el que s'ha buscat).
-  refinats.sort((a, b) => {
-    const ta = a.puntsText ?? -1
-    const tb = b.puntsText ?? -1
-    return tb - ta || b.punts - a.punts || comparaData(a, b)
-  })
-  return [...refinats, ...resta]
+}
+
+// Els documents amb els fragments on surt la consulta i la pàgina de cadascun.
+// Baixa el text de cada document: només es crida amb els que s'ensenyen.
+export async function ambFragments(docs, consulta) {
+  return Promise.all(
+    docs.map(async (doc) => {
+      const text = await descarregaText({ ine: doc.ine, id: doc.id, fitxer: doc.fitxer }).catch(() => null)
+      if (!text) return { ...doc, fragments: [], puntsText: 0 }
+      return { ...doc, fragments: fragmentsAmbPagina(text, consulta), puntsText: puntsDeText(text, consulta) }
+    })
+  )
 }

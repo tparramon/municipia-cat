@@ -1,770 +1,589 @@
 <script setup>
 // Els plens i les juntes de govern de qualsevol ajuntament, amb la mateixa
-// forma. Cada ajuntament ho publica com vol (una DataTable, una llista per
-// anys, una carpeta de PDFs); el que es veu aqui surt de `plens.json`, que ja
-// ha passat per la plantilla d'estandarditzacio.
-import { computed, onMounted, ref } from 'vue'
+// forma. Cada ajuntament ho publica com vol (una taula, una llista per anys,
+// una carpeta de PDF); el que es veu aquí surt de `plens.json`, que ja ho porta
+// tot amb els mateixos camps.
+import { computed, ref, watch } from 'vue'
 import { RouterLink } from 'vue-router'
-import directori from '@dades/municipis.json'
-import { formataData, formataNombre } from '@/lib/dades.js'
-import { minimLegalPlens, normalitzaOrgan, teActa, NOMS_ORGAN } from '@/lib/estat.js'
-import { carregaJson } from '@/lib/carrega.js'
-import { actualitzaMetadades, ORIGEN } from '@/lib/seo.js'
+import { compta, formataData, formataNombre, normalitza } from '@/lib/dades.js'
+import {
+  anyDePlens,
+  esExtraordinaria,
+  minimLegalPlens,
+  normalitzaOrgan,
+  NOMS_ORGAN,
+  teActa,
+  uneixSessions,
+} from '@/lib/estat.js'
+import { carregaJson, haFallat } from '@/lib/carrega.js'
+import { deNom, nomMunicipi, tipografia } from '@/lib/noms.js'
+import { arbreDe } from '@/lib/ooff.js'
+import { titolNet } from '@/lib/titols.js'
+import { actualitzaMetadades, metadadesRuta, ORIGEN } from '@/lib/seo.js'
 import EnllacExtern from '@/components/EnllacExtern.vue'
 
 const props = defineProps({
   ine: { type: String, required: true },
 })
 
+const PAS = 40
+const MESOS = ['gener', 'febrer', 'març', 'abril', 'maig', 'juny', 'juliol', 'agost', 'setembre', 'octubre', 'novembre', 'desembre']
+const INICIALS = ['G', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D']
+
+const municipi = ref(null)
 const dades = ref(null)
-const carregant = ref(true)
-const error = ref(null)
-const filtreAny = ref(null)
-const filtreOrgan = ref(null)
+// 'carregant', 'error', 'desconegut' o 'fet'.
+const estat = ref('carregant')
+const filtreAny = ref('')
+const filtreOrgan = ref('')
 const consulta = ref('')
-const oberts = ref(new Set())
+const limit = ref(PAS)
 
-const municipi = computed(() => directori.municipis.find((m) => m.ine === props.ine))
-const anyActual = new Date().getFullYear()
+const nom = computed(() => nomMunicipi(municipi.value?.nom, props.ine, { inici: true }))
+const denom = computed(() => deNom(municipi.value?.nom, props.ine))
 
-onMounted(async () => {
-  try {
-    dades.value = await carregaJson(`/text/${props.ine}/plens.json`)
-  } catch (e) {
-    error.value = String(e)
-  } finally {
-    carregant.value = false
+// ---- Càrrega ----
+
+let peticio = 0
+
+async function carrega() {
+  const meva = ++peticio
+  const { ine } = props
+  const cami = `/text/${ine}/plens.json`
+  estat.value = 'carregant'
+  filtreAny.value = ''
+  filtreOrgan.value = ''
+  consulta.value = ''
+
+  const [arbre, plens] = await Promise.all([arbreDe(ine), carregaJson(cami)])
+  if (meva !== peticio) return
+  municipi.value = arbre?.municipi ?? plens?.municipi ?? null
+  dades.value = plens
+
+  if (haFallat(cami)) estat.value = 'error'
+  else estat.value = municipi.value ? 'fet' : 'desconegut'
+
+  if (!municipi.value) {
+    actualitzaMetadades(metadadesRuta({ name: 'no-trobada' }))
+    return
   }
-  if (municipi.value) {
-    const nom = municipi.value.nom
-    actualitzaMetadades({
-      title: `Plens i sessions de ${nom} (${municipi.value.comarca}) · MunicipIA`,
-      description: `Les sessions del Ple i dels òrgans de govern de ${nom} (${municipi.value.comarca}): dates, tipus de sessió, documents enllaçats i el mínim legal de l’article 46.2.a LBRL.`,
-      url: `${ORIGEN}/municipi/${props.ine}/plens`,
-    })
-  }
-})
-
-const sessions = computed(() => dades.value?.sessions ?? [])
-const nom = computed(() => dades.value?.municipi?.nom ?? '')
-const anyos = computed(() => Object.keys(dades.value?.resum?.anys ?? {}).filter((a) => /^\d{4}$/.test(a)))
-// L'òrgan arriba normalitzat de l'índex (`ple`, `junta-govern`, `comissio`,
-// `altre`); el text original es conserva per si no hi és.
-function organDe(sessio) {
-  return sessio.organ_normalitzat ?? normalitzaOrgan(sessio.organ)
+  const lloc = `${nom.value} (${tipografia(municipi.value.comarca)})`
+  actualitzaMetadades({
+    title: `Plens: ${lloc} · MunicipIA`,
+    description: `Plens i òrgans de govern: ${lloc}. Dates, tipus de sessió, documents i mínim legal de plens.`,
+    url: `${ORIGEN}/municipi/${ine}/plens`,
+  })
 }
 
-const organs = computed(() => {
-  const vistos = new Set(sessions.value.map((s) => organDe(s)))
-  return [...vistos].sort()
-})
+watch(() => props.ine, carrega, { immediate: true })
 
-function nomOrgan(organ) {
-  return NOMS_ORGAN[organ] ?? organ
-}
+// ---- Sessions ----
 
-// El mínim legal de l'article 46.2.a LBRL depèn de la població del municipi.
-const poblacio = computed(() => Number(municipi.value?.poblacio) || 0)
-const minimLegal = computed(() => minimLegalPlens(poblacio.value))
+const organDe = (sessio) => sessio.organ_normalitzat ?? normalitzaOrgan(sessio.organ)
+const nomOrgan = (organ) => NOMS_ORGAN[organ] ?? organ
 
-// Només les sessions amb acta compten per al mínim legal: l'índex també porta
-// les convocatòries, que són sessions convocades i no pas celebrades.
-const sessionsPleAnyActual = computed(
-  () =>
-    sessions.value.filter(
-      (s) =>
-        organDe(s) === 'ple' &&
-        teActa(s) &&
-        s.any === String(anyActual) &&
-        !/extraord|urgent/i.test(String(s.tipus ?? ''))
-    ).length
+const sessions = computed(() => uneixSessions(dades.value?.sessions))
+const organs = computed(() => [...new Set(sessions.value.map(organDe))].sort())
+const anys = computed(() =>
+  [...new Set(sessions.value.map((s) => s.any).filter((a) => /^\d{4}$/.test(String(a ?? ''))))]
+    .map(String)
+    .sort()
+    .reverse()
 )
 
-const ultimaSessioPle = computed(() => {
-  const dates = sessions.value
-    .filter(
-      (s) =>
-        organDe(s) === 'ple' &&
-        teActa(s) &&
-        /^\d{4}-\d{2}-\d{2}$/.test(String(s.data ?? ''))
-    )
-    .map((s) => s.data)
-    .sort()
-  return dates.at(-1) ?? null
+const resum = computed(() => {
+  const n = sessions.value.length
+  if (!n) return ''
+  const documents = sessions.value.reduce((t, s) => t + (s.documents?.length ?? 0), 0)
+  const ordres = sessions.value.filter((s) => s.ordre_del_dia).length
+  const periode = anys.value.length
+    ? anys.value.length > 1
+      ? ` entre el ${anys.value.at(-1)} i el ${anys.value[0]}`
+      : ` del ${anys.value[0]}`
+    : ''
+  const amb = [documents ? compta(documents, 'document', 'documents') : 'cap document']
+  if (ordres) amb.push(`l’ordre del dia ${ordres === 1 ? 'd’una' : `de ${formataNombre(ordres)}`}`)
+  return `${compta(n, 'sessió', 'sessions')}${periode}, amb ${amb.join(' i ')}.`
 })
 
-function normalitza(text) {
-  return String(text ?? '')
-    .normalize('NFD')
-    .replace(/\p{Diacritic}/gu, '')
-    .toLowerCase()
-}
-
 const visibles = computed(() => {
-  const agulla = normalitza(consulta.value.trim())
+  const agulla = normalitza(consulta.value)
   return sessions.value.filter((s) => {
-    if (filtreAny.value && s.any !== filtreAny.value) return false
+    if (filtreAny.value && String(s.any) !== filtreAny.value) return false
     if (filtreOrgan.value && organDe(s) !== filtreOrgan.value) return false
     if (!agulla) return true
-    const palla = normalitza(
+    return normalitza(
       [s.numero, s.lloc, s.tipus, s.ordre_del_dia, ...(s.documents ?? []).map((d) => d.titol)].join(' ')
-    )
-    return palla.includes(agulla)
+    ).includes(agulla)
   })
 })
 
-// Les sessions s'agrupen per any perque es pugui seguir la serie d'un ple any
-// a any, que es el que fa un huma quan mira un tauler d'anuncis.
+const hiHaFiltres = computed(() => Boolean(filtreAny.value || filtreOrgan.value || consulta.value.trim()))
+
+// Per anys, perquè es pugui seguir la sèrie.
 const perAny = computed(() => {
   const grups = new Map()
   for (const sessio of visibles.value) {
-    const any = sessio.any ?? 'Sense data'
-    if (!grups.has(any)) grups.set(any, [])
-    grups.get(any).push(sessio)
+    const any = sessio.any ? String(sessio.any) : 'Sense data'
+    if (!grups.has(any)) grups.set(any, { any, total: 0, sessions: [] })
+    grups.get(any).total += 1
   }
-  return [...grups.entries()].map(([any, llista]) => ({ any, sessions: llista }))
+  for (const sessio of visibles.value.slice(0, limit.value)) {
+    grups.get(sessio.any ? String(sessio.any) : 'Sense data').sessions.push(sessio)
+  }
+  return [...grups.values()].filter((g) => g.sessions.length)
 })
 
-// ---- Cronologia per any i mes (issue #72) ----
+watch([filtreAny, filtreOrgan, consulta], () => {
+  limit.value = PAS
+})
+
+function netejaFiltres() {
+  filtreAny.value = ''
+  filtreOrgan.value = ''
+  consulta.value = ''
+}
+
+function titolSessio(sessio) {
+  const organ = organDe(sessio)
+  const base = organ === 'altre' ? tipografia(sessio.organ || 'Sessió') : nomOrgan(organ)
+  const tipus = String(sessio.tipus ?? '').toLowerCase()
+  if (!/^(ordin|extraord|urgent|constitu)/.test(tipus)) return base
+  // «Ple» és masculí; la junta i la comissió, femenines, com ve a les dades.
+  const masculi = { ordinària: 'ordinari', extraordinària: 'extraordinari', constitutiva: 'constitutiu' }
+  return `${base} ${organ === 'ple' ? tipus.replace(/\p{L}+/gu, (p) => masculi[p] ?? p) : tipus}`
+}
+
+// Hi ha ajuntaments que pengen dos o tres fitxers amb el mateix nom.
+function documentsDe(sessio) {
+  const vistos = new Map()
+  return (sessio.documents ?? []).map((d) => {
+    const titol = titolNet(d.titol, { url: d.url })
+    const n = (vistos.get(titol) ?? 0) + 1
+    vistos.set(titol, n)
+    return { ...d, titol: n > 1 ? `${titol} (${n})` : titol }
+  })
+}
+
+function detallSessio(sessio) {
+  return [
+    sessio.numero && `núm. ${sessio.numero}`,
+    sessio.hora && `${sessio.hora} h`,
+    sessio.lloc && tipografia(sessio.lloc),
+    !teActa(sessio) && 'només convocatòria',
+  ]
+    .filter(Boolean)
+    .join(', ')
+}
+
+// ---- El calendari ----
 //
-// Un punt per sessió del Ple: negre si és ordinària, groc si és extraordinària.
-// La línia vermella és el mínim legal de sessions ordinàries de l'any.
-const MESOS = ['gen', 'feb', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'oct', 'nov', 'des']
+// Només hi compten els plens amb acta: l'índex també porta convocatòries, que
+// són sessions convocades i no pas celebrades.
 
-const cronologia = computed(() => {
-  const perAny = new Map()
-  for (const s of sessions.value) {
-    if (organDe(s) !== 'ple' || !teActa(s)) continue
-    if (!/^\d{4}$/.test(String(s.any ?? ''))) continue
-    const any = String(s.any)
-    const mes = Number(String(s.data ?? '').slice(5, 7)) - 1
-    if (mes < 0 || mes > 11) continue
-    if (!perAny.has(any)) {
-      perAny.set(any, {
-        any,
-        mesos: Array.from({ length: 12 }, () => ({ ordinaria: 0, extraordinaria: 0 })),
-        ordinaries: 0,
-        total: 0,
-      })
+const minim = computed(() => minimLegalPlens(municipi.value?.poblacio))
+const anyTancat = anyDePlens()
+
+const plensAmbActa = computed(() =>
+  sessions.value.filter((s) => organDe(s) === 'ple' && teActa(s) && /^\d{4}-\d{2}-\d{2}$/.test(String(s.data ?? '')))
+)
+
+const ultimPle = computed(() => plensAmbActa.value.map((s) => s.data).sort().at(-1) ?? null)
+
+const calendari = computed(() => {
+  const files = new Map()
+  for (const s of plensAmbActa.value) {
+    const any = s.data.slice(0, 4)
+    if (!files.has(any)) {
+      files.set(any, { any, ordinaris: 0, extraordinaris: 0, mesos: MESOS.map(() => ({ o: 0, e: 0 })) })
     }
-    const entrada = perAny.get(any)
-    const extraordinaria = /extraord|urgent/i.test(String(s.tipus ?? ''))
-    entrada.mesos[mes][extraordinaria ? 'extraordinaria' : 'ordinaria'] += 1
-    if (extraordinaria) entrada.total += 1
-    else {
-      entrada.ordinaries += 1
-      entrada.total += 1
-    }
+    const fila = files.get(any)
+    const extra = esExtraordinaria(s)
+    fila.mesos[Number(s.data.slice(5, 7)) - 1][extra ? 'e' : 'o'] += 1
+    fila[extra ? 'extraordinaris' : 'ordinaris'] += 1
   }
-  return [...perAny.values()]
+  return [...files.values()]
     .sort((a, b) => b.any.localeCompare(a.any))
-    .slice(0, 14)
-    .map((a) => ({ ...a, compleix: a.ordinaries >= minimLegal.value }))
+    .map((f) => ({ ...f, falten: Number(f.any) <= anyTancat && f.ordinaris < minim.value }))
 })
 
-function mesComplet(any, i) {
-  return `${MESOS[i]} ${any}`
+const algunAnyCurt = computed(() => calendari.value.some((f) => f.falten))
+
+function diuMes({ o, e }) {
+  const parts = []
+  if (o) parts.push(compta(o, 'ordinari', 'ordinaris'))
+  if (e) parts.push(compta(e, 'extraordinari', 'extraordinaris'))
+  return parts.join(' i ') || 'cap ple'
 }
 
-function ariaMes(any, i, cel) {
-  const total = cel.ordinaria + cel.extraordinaria
-  if (!total) return `${mesComplet(any, i)}: cap sessió`
-  return `${mesComplet(any, i)}: ${cel.ordinaria} ordinàries i ${cel.extraordinaria} extraordinàries`
+function punts({ o, e }) {
+  return [...Array(o).fill('ordinari'), ...Array(e).fill('extraordinari')]
 }
 
-function alterna(id) {
-  const nou = new Set(oberts.value)
-  if (nou.has(id)) nou.delete(id)
-  else nou.add(id)
-  oberts.value = nou
-}
-
-function curtaData(sessio) {
-  if (!sessio.data) return '—'
-  return formataData(sessio.data)
-}
-
-function teOrdre(sessio) {
-  return Boolean(sessio.ordre_del_dia)
+function triaAny(any) {
+  filtreAny.value = filtreAny.value === any ? '' : any
 }
 </script>
 
 <template>
   <div class="marc">
-    <p class="tornar">
-      <RouterLink :to="`/municipi/${ine}`">Torna a la fitxa del municipi</RouterLink>
-    </p>
-
-    <header class="cap">
-      <p class="eyebrow">Sessions del ple (INE {{ ine }})</p>
-      <h1 class="titular">Plens i sessions {{ nom ? `de ${nom}` : '' }}</h1>
-      <p v-if="dades?.resum" class="entradeta">
-        {{ formataNombre(dades.resum.sessions) }} sessions
-        <span class="mono">·</span>
-        {{ formataNombre(dades.resum.documents) }} documents enllacats
-        <span class="mono">·</span>
-        {{ formataNombre(dades.resum.amb_ordre_del_dia) }} amb l'ordre del dia
-        <template v-if="anyos.length">
-          <span class="mono">·</span> {{ anyos[0] }}–{{ anyos[anyos.length - 1] }}
-        </template>
-      </p>
-      <p v-if="ultimaSessioPle" class="minim">
-        Últim ple: <strong>{{ formataData(ultimaSessioPle) }}</strong> ·
-        {{ sessionsPleAnyActual }} {{ sessionsPleAnyActual === 1 ? 'sessió ordinària' : 'sessions ordinàries' }}
-        el {{ anyActual }} (mínim legal: {{ minimLegal }}).
-      </p>
-      <p class="nota">
-        Cada ajuntament publica els plens a la seva manera. Aquí els hem
-        estandarditzat: òrgan, número, data, hora, lloc, tipus, ordre del dia i
-        documents, amb l'enllaç al text transcrit de cada PDF.
+    <header class="cap-pagina">
+      <nav v-if="municipi" aria-label="On ets">
+        <ol class="engrunes">
+          <li><RouterLink to="/">Municipis</RouterLink></li>
+          <li><RouterLink :to="`/municipi/${ine}`">{{ nom }}</RouterLink></li>
+        </ol>
+      </nav>
+      <h1 class="titular">{{ municipi ? `Plens ${denom}` : 'Plens' }}</h1>
+      <p v-if="resum" class="entradeta">
+        {{ resum }}
+        <template v-if="ultimPle">L’últim ple amb acta és del {{ formataData(ultimPle) }}.</template>
       </p>
     </header>
 
-    <section v-if="cronologia.length" class="cronologia" aria-labelledby="cronologia-titol">
-      <div class="cap-seccio">
-        <h2 id="cronologia-titol" class="subtitular">Cronologia dels plens</h2>
-        <p class="nota-dades">
-          Un punt per sessió del Ple, per mes: negre si és ordinària i groc si és
-          extraordinària. La línia vermella de sota cada any és el mínim legal
-          de sessions ordinàries segons la població ({{ formataNombre(poblacio) }}
-          habitants: {{ minimLegal }} l’any).
-        </p>
-      </div>
-      <ol class="crono-anys">
-        <li v-for="any in cronologia" :key="any.any" :class="{ incompleix: !any.compleix }">
-          <div class="crono-cap">
-            <span class="crono-any mono">{{ any.any }}</span>
-            <span class="crono-recompte mono">
-              {{ any.ordinaries }} {{ any.ordinaries === 1 ? 'ordinària' : 'ordinàries' }}
-              <template v-if="any.total - any.ordinaries">
-                · {{ any.total - any.ordinaries }} extraordinàries
-              </template>
-            </span>
-          </div>
-          <ol class="crono-mesos">
-            <li
-              v-for="(cel, i) in any.mesos"
-              :key="i"
-              class="crono-mes"
-              :aria-label="ariaMes(any.any, i, cel)"
-              :title="ariaMes(any.any, i, cel)"
-            >
-              <span class="crono-punts" aria-hidden="true">
-                <span
-                  v-for="n in cel.ordinaria"
-                  :key="`o${n}`"
-                  class="punt ordinaria"
-                ></span>
-                <span
-                  v-for="n in cel.extraordinaria"
-                  :key="`e${n}`"
-                  class="punt extraordinaria"
-                ></span>
-              </span>
-              <span class="crono-mes-nom mono" aria-hidden="true">{{ MESOS[i] }}</span>
-            </li>
-          </ol>
-          <div class="crono-minim" aria-hidden="true">
-            <span class="crono-minim-marca"></span>
-            <span class="crono-minim-text mono">mínim legal: {{ minimLegal }}</span>
-          </div>
-        </li>
-      </ol>
-    </section>
+    <p v-if="estat === 'carregant'" class="buit" role="status">Carregant les sessions…</p>
 
-    <p v-if="carregant" class="buit" role="status">Carregant les sessions…</p>
+    <div v-else-if="estat === 'error'" class="buit" role="alert">
+      <p>No s’han pogut carregar les sessions.</p>
+      <button type="button" class="boto" @click="carrega">Torna-ho a provar</button>
+    </div>
 
-    <template v-else-if="!sessions.length">
-      <p class="buit">
-        <template v-if="error">
-          No s'han pogut carregar les sessions ({{ error }}).
-        </template>
-        <template v-else>
-          Aquest municipi encara no té cap sessió estandarditzada. Pot ser que
-          el portal no publiqui els plens en una taula, o que no els publiqui.
-          <RouterLink :to="`/municipi/${ine}`">Torna a la fitxa</RouterLink>.
-        </template>
+    <div v-else-if="estat === 'desconegut'" class="buit">
+      <p>No tenim cap municipi amb el codi {{ ine }}.</p>
+      <RouterLink class="boto" to="/">Consulta tots els municipis</RouterLink>
+    </div>
+
+    <div v-else-if="!sessions.length" class="buit panell">
+      <p>
+        Encara no tenim cap ple d’aquest municipi. Pot ser que el portal no els publiqui o que no els hàgim pogut
+        llegir.
       </p>
-    </template>
+      <RouterLink class="boto" :to="`/municipi/${ine}`">Torna a la fitxa {{ denom }}</RouterLink>
+    </div>
 
     <template v-else>
-      <div class="filtres">
-        <div class="anys" role="group" aria-label="Filtra per any">
-          <button
-            type="button"
-            class="any-boto"
-            :class="{ actiu: filtreAny === null }"
-            @click="filtreAny = null"
-          >
-            Tots
-          </button>
-          <button
-            v-for="any in anyos"
-            :key="any"
-            type="button"
-            class="any-boto"
-            :class="{ actiu: filtreAny === any }"
-            @click="filtreAny = filtreAny === any ? null : any"
-          >
-            {{ any }}
-          </button>
+      <section v-if="calendari.length" class="bloc" aria-labelledby="calendari-titol">
+        <div class="bloc-cap">
+          <h2 id="calendari-titol" class="subtitular">Calendari dels plens</h2>
+          <p class="nota">
+            La llei demana un mínim de {{ minim }} plens ordinaris l’any a un municipi
+            {{ municipi.poblacio ? `de ${formataNombre(municipi.poblacio)} habitants` : 'd’aquesta mida' }}.
+            <template v-if="algunAnyCurt">En vermell, els anys en què no n’hem trobat prou de publicats.</template>
+          </p>
         </div>
 
-        <label v-if="organs.length > 1" class="selector">
-          <span class="sr-only">Òrgan</span>
-          <select v-model="filtreOrgan">
-            <option :value="null">Tots els òrgans</option>
-            <option v-for="organ in organs" :key="organ" :value="organ">{{ nomOrgan(organ) }}</option>
-          </select>
-        </label>
+        <div class="panell taula-marc">
+          <table class="calendari">
+            <caption class="sr-only">Plens amb acta publicada, per any i mes</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="sr-only">Any</span></th>
+                <th v-for="(mes, i) in MESOS" :key="mes" scope="col">
+                  <abbr :title="mes"><span aria-hidden="true">{{ INICIALS[i] }}</span><span class="sr-only">{{ mes }}</span></abbr>
+                </th>
+                <th scope="col" class="dreta">Ordinaris</th>
+                <th scope="col" class="dreta extra">Extraordinaris</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="fila in calendari" :key="fila.any" :class="{ triat: filtreAny === fila.any }">
+                <th scope="row">
+                  <button
+                    type="button"
+                    class="boto-text"
+                    :aria-pressed="filtreAny === fila.any"
+                    :title="`Filtra les sessions del ${fila.any}`"
+                    @click="triaAny(fila.any)"
+                  >
+                    {{ fila.any }}
+                  </button>
+                </th>
+                <td v-for="(mes, i) in fila.mesos" :key="i" :title="`${MESOS[i]} del ${fila.any}: ${diuMes(mes)}`">
+                  <span class="punts" aria-hidden="true">
+                    <i v-for="(tipus, n) in punts(mes)" :key="n" class="punt" :class="tipus"></i>
+                  </span>
+                  <span class="sr-only">{{ diuMes(mes) }}</span>
+                </td>
+                <td class="dreta" :class="{ curt: fila.falten }">{{ fila.ordinaris }}</td>
+                <td class="dreta extra">{{ fila.extraordinaris }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="llegenda">
+          <span><i class="punt ordinari" aria-hidden="true"></i> Ordinari</span>
+          <span><i class="punt extraordinari" aria-hidden="true"></i> Extraordinari o urgent</span>
+        </p>
+      </section>
 
-        <label class="cerca">
-          <span class="sr-only">Cerca dins de les sessions</span>
-          <input v-model="consulta" type="search" placeholder="Cerca número, lloc, ordre del dia…" />
-        </label>
-      </div>
+      <section class="bloc" aria-labelledby="sessions-titol">
+        <div class="bloc-cap">
+          <h2 id="sessions-titol" class="subtitular">Sessions i documents</h2>
+        </div>
 
-      <p class="recompte mono">
-        {{ visibles.length }} de {{ sessions.length }} sessions
-        <template v-if="filtreAny || filtreOrgan || consulta">
-          · <button type="button" class="net" @click="filtreAny = null; filtreOrgan = null; consulta = ''">
-            Neteja els filtres
-          </button>
-        </template>
-      </p>
-
-      <section v-for="grup in perAny" :key="grup.any" class="grup">
-        <h2 class="any-capitol">
-          {{ grup.any }}
-          <span class="mono recompte-any">{{ grup.sessions.length }}</span>
-        </h2>
-
-        <ul class="sessions">
-          <li v-for="sessio in grup.sessions" :key="sessio.id" class="sessio">
-            <div class="fila">
-              <span class="data mono">{{ curtaData(sessio) }}</span>
-              <span v-if="sessio.hora" class="hora mono">{{ sessio.hora }}</span>
-              <span class="organ">
-                {{ sessio.organ ?? 'Sessió' }}
-                <span v-if="sessio.numero" class="numero mono">núm. {{ sessio.numero }}</span>
-              </span>
-              <span v-if="sessio.tipus" class="tipus" :class="{ extraordinaria: sessio.tipus.includes('extraordin') }">
-                {{ sessio.tipus }}
-              </span>
-              <span v-if="sessio.lloc" class="lloc">{{ sessio.lloc }}</span>
-            </div>
-
-            <ul v-if="sessio.documents?.length" class="fitxers">
-              <li v-for="fitxer in sessio.documents" :key="fitxer.url">
-                <RouterLink
-                  v-if="fitxer.id"
-                  class="boto-doc"
-                  :to="`/municipi/${ine}/document/${encodeURIComponent(fitxer.id)}`"
-                >
-                  {{ fitxer.titol }}
-                  <span class="mono text">text</span>
-                </RouterLink>
-                <EnllacExtern v-else class="boto-doc extern" :href="fitxer.url">
-                  {{ fitxer.titol }}
-                  <span class="mono text">PDF</span>
-                </EnllacExtern>
-              </li>
-            </ul>
-
-            <template v-if="teOrdre(sessio)">
-              <button
-                type="button"
-                class="obre-ordre"
-                :aria-expanded="oberts.has(sessio.id)"
-                @click="alterna(sessio.id)"
-              >
-                {{ oberts.has(sessio.id) ? 'Amaga' : 'Mostra' }} l'ordre del dia
-              </button>
-              <div v-if="oberts.has(sessio.id)" class="ordre">
-                <p v-for="(linia, i) in sessio.ordre_del_dia.split('\n')" :key="i">{{ linia }}</p>
-              </div>
+        <div class="eines">
+          <label class="camp creix">
+            <span class="etiqueta">Cerca a les sessions</span>
+            <input v-model="consulta" class="entrada" type="search" placeholder="Número, lloc, ordre del dia…" />
+          </label>
+          <label class="camp">
+            <span class="etiqueta">Any</span>
+            <select v-model="filtreAny" class="entrada">
+              <option value="">Tots els anys</option>
+              <option v-for="any in anys" :key="any" :value="any">{{ any }}</option>
+            </select>
+          </label>
+          <label v-if="organs.length > 1" class="camp">
+            <span class="etiqueta">Òrgan</span>
+            <select v-model="filtreOrgan" class="entrada">
+              <option value="">Tots els òrgans</option>
+              <option v-for="organ in organs" :key="organ" :value="organ">{{ nomOrgan(organ) }}</option>
+            </select>
+          </label>
+          <p class="recompte" role="status">
+            <template v-if="hiHaFiltres">
+              {{ formataNombre(visibles.length) }} de {{ compta(sessions.length, 'sessió', 'sessions') }}
             </template>
-          </li>
-        </ul>
+            <template v-else>{{ compta(sessions.length, 'sessió', 'sessions') }}</template>
+          </p>
+        </div>
+
+        <div v-if="!visibles.length" class="buit panell">
+          <p>Cap sessió no compleix aquests filtres.</p>
+          <button type="button" class="boto" @click="netejaFiltres">Treu els filtres</button>
+        </div>
+
+        <section v-for="grup in perAny" :key="grup.any" class="any" :aria-label="`Sessions: ${grup.any}`">
+          <h3 class="any-titol">
+            {{ grup.any }} <span class="recompte">{{ compta(grup.total, 'sessió', 'sessions') }}</span>
+          </h3>
+          <ul class="files panell">
+            <li v-for="sessio in grup.sessions" :key="sessio.id" class="sessio">
+              <p class="sessio-data">{{ sessio.data ? formataData(sessio.data) : 'Sense data' }}</p>
+              <div class="sessio-cos">
+                <p class="sessio-titol">{{ titolSessio(sessio) }}</p>
+                <p v-if="detallSessio(sessio)" class="document-meta">{{ detallSessio(sessio) }}</p>
+                <ul v-if="sessio.documents?.length" class="sessio-documents">
+                  <li v-for="fitxer in documentsDe(sessio)" :key="fitxer.url">
+                    <RouterLink v-if="fitxer.id" :to="`/municipi/${ine}/document/${encodeURIComponent(fitxer.id)}`">
+                      {{ fitxer.titol }}
+                    </RouterLink>
+                    <EnllacExtern v-else :href="fitxer.url">{{ fitxer.titol }}</EnllacExtern>
+                  </li>
+                </ul>
+                <details v-if="sessio.ordre_del_dia" class="ordre">
+                  <summary>Ordre del dia</summary>
+                  <p v-for="(linia, i) in sessio.ordre_del_dia.split('\n').filter((l) => l.trim())" :key="i">
+                    {{ tipografia(linia) }}
+                  </p>
+                </details>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <p v-if="visibles.length > limit" class="mes">
+          <button type="button" class="boto" @click="limit += PAS * 2">
+            Mostra més sessions ({{ formataNombre(visibles.length - limit) }})
+          </button>
+        </p>
+
+        <p class="nota peu-bloc">
+          Cada ajuntament publica els plens a la seva manera. Aquí tots tenen els mateixos camps, amb l’enllaç al
+          document original.
+        </p>
       </section>
     </template>
   </div>
 </template>
 
 <style scoped>
-.tornar {
-  margin: 0;
-  padding: var(--e-5) 0 0;
+.calendari {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
   font-size: var(--t-s);
 }
 
-.cap {
-  padding: var(--e-5) 0 var(--e-5);
-  border-bottom: 2px solid var(--ink);
-}
-
-.cap .titular {
-  font-size: clamp(1.625rem, 2.2vw, 2.125rem);
-  margin: 0;
-}
-
-.nota {
-  max-width: var(--mesura);
-  margin: var(--e-4) 0 0;
-  font-size: var(--t-s);
-  color: var(--ink-soft);
-  line-height: 1.6;
-}
-
-/* No es diu `.barra`: al full d'estil global `.barra` és la barra d'un
-   rànquing, que és negra i fa tota l'alçada, i aquí pintava una banda negra
-   darrere els filtres. */
-.filtres {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--e-4);
-  align-items: center;
-  justify-content: space-between;
-  margin: var(--e-5) 0 var(--e-2);
-}
-
-.anys {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem;
-}
-
-.any-boto,
-.net {
-  font: inherit;
-  font-family: var(--mono);
-  font-size: var(--t-xs);
-  cursor: pointer;
-  background: var(--paper-alt);
-  border: 1px solid var(--rule-strong);
-  border-radius: var(--r-p);
-  padding: 0.35rem 0.8rem;
-  color: var(--ink-soft);
-}
-
-.net {
-  border: 0;
-  padding: 0;
-  color: var(--ink);
-  text-decoration: underline;
-  text-decoration-color: var(--rule-strong);
-}
-
-.any-boto.actiu {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
-}
-
-.selector select,
-.cerca input {
-  font: inherit;
-  font-size: var(--t-s);
-  min-height: 44px;
-  padding: 0.55rem 0.8rem;
-  border: 1px solid var(--rule-strong);
-  border-radius: var(--radi);
-  background: var(--paper-alt);
-  color: var(--ink);
-}
-
-.cerca input {
-  min-width: 20rem;
-}
-
-.selector select:focus-visible,
-.cerca input:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 1px;
-}
-
-.recompte {
-  font-size: var(--t-xs);
-  color: var(--ink-faint);
-  margin: 0 0 var(--e-5);
-}
-
-.grup {
-  margin-bottom: var(--e-6);
-}
-
-.any-capitol {
-  font-size: var(--t-m);
-  font-weight: 700;
-  color: var(--ink);
-  border-bottom: 1px solid var(--rule);
-  padding-bottom: 0.4rem;
-  margin: 0 0 0.75rem;
-}
-
-.recompte-any {
-  margin-left: 0.5rem;
+.calendari th,
+.calendari td {
+  height: 2.25rem;
+  padding: var(--e-1);
   font-weight: 400;
+  text-align: center;
+  border-left: var(--vora);
 }
 
-.sessions {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.sessio {
-  padding: var(--e-4) 0;
-  border-bottom: 1px solid var(--rule);
-}
-
-.fila {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.35rem 0.85rem;
-}
-
-.data {
-  font-size: var(--t-xs);
-  min-width: 9.5rem;
-  color: var(--ink);
-}
-
-.hora {
+.calendari thead th {
   font-size: var(--t-xs);
   color: var(--ink-soft);
+  border-bottom: var(--vora-forta);
 }
 
-.organ {
-  font-weight: 600;
-  font-size: var(--t-m);
-}
-
-.numero {
-  font-weight: 400;
-  font-size: var(--t-xs);
-  color: var(--ink-faint);
-  margin-left: 0.35rem;
-}
-
-.tipus {
-  font-size: var(--t-2xs);
-  font-weight: 600;
-  border: 1px solid var(--rule-strong);
-  padding: 0.05rem 0.4rem;
-  color: var(--ink-soft);
-}
-
-.tipus.extraordinaria {
-  background: var(--groc);
-  border-color: var(--groc);
-  color: var(--negre);
-}
-
-.lloc {
-  font-size: var(--t-xs);
-  color: var(--ink-faint);
-}
-
-.fitxers {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin: 0.5rem 0 0;
-  padding: 0;
-}
-
-.boto-doc {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.4rem;
-  font-size: var(--t-xs);
-  color: var(--ink);
-  border-bottom: 1px solid var(--rule-strong);
+.calendari abbr {
   text-decoration: none;
-  padding-bottom: 0.1rem;
 }
 
-.boto-doc:hover {
-  border-bottom-color: var(--accent);
+.calendari tbody tr + tr > * {
+  border-top: var(--vora);
 }
 
-.boto-doc .text {
-  font-size: var(--t-2xs);
+.calendari :is(th, td):first-child {
+  width: 4.5rem;
+  padding-left: var(--e-5);
+  text-align: left;
+  border-left: 0;
+}
+
+.calendari .dreta {
+  width: 7.5rem;
+  padding-right: var(--e-5);
+  text-align: right;
+}
+
+.calendari tbody .dreta {
   font-weight: 600;
-  color: var(--ink-faint);
 }
 
-.obre-ordre {
-  font: inherit;
-  font-family: var(--mono);
-  font-size: var(--t-2xs);
-  background: transparent;
-  border: 0;
-  padding: 0.35rem 0 0;
-  color: var(--ink-faint);
-  text-decoration: underline;
-  cursor: pointer;
-}
-
-.ordre {
-  margin: 0.6rem 0 0;
-  padding: 0.75rem 0.9rem;
-  background: var(--paper-alt);
-  border-left: 3px solid var(--groc);
-  font-size: var(--t-s);
-  line-height: 1.55;
-}
-
-.ordre p {
-  margin: 0 0 0.35rem;
-}
-
-.ordre p:last-child {
-  margin-bottom: 0;
-}
-
-.buit {
-  padding: 2rem 0;
+.calendari tbody .extra {
+  font-weight: 400;
   color: var(--ink-soft);
 }
 
-
-/* ---- Cronologia ---- */
-
-.cronologia {
-  margin: var(--e-5) 0 0;
+.calendari .triat {
+  background: var(--tria);
 }
 
-.minim {
-  margin: 0.75rem 0 0;
-  font-size: var(--t-s);
-  color: var(--ink);
+.calendari .curt {
+  color: var(--vermell);
 }
 
-.crono-anys {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.crono-anys > li {
-  padding: var(--e-3) 0;
-  border-bottom: var(--vora);
-}
-
-.crono-cap {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--e-3);
-  margin-bottom: var(--e-1);
-}
-
-.crono-any {
-  font-weight: 700;
-  font-size: var(--t-s);
-}
-
-.crono-recompte {
-  font-size: var(--t-2xs);
-  color: var(--ink-faint);
-}
-
-.crono-anys > li.incompleix .crono-recompte {
-  color: var(--accent);
-}
-
-.crono-mesos {
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 2px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.crono-mes {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2px;
-  min-height: 2.4rem;
-  padding: 2px 1px;
-  background: color-mix(in srgb, var(--rule) 35%, transparent);
-}
-
-.crono-punts {
+.punts {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 2px;
-  min-height: 0.85rem;
-  align-content: flex-start;
+  gap: 3px;
 }
 
 .punt {
-  display: block;
-  width: 0.55rem;
-  height: 0.55rem;
+  display: inline-block;
+  width: 0.625rem;
+  height: 0.625rem;
   border: 1px solid var(--ink);
+  border-radius: 50%;
 }
 
-.punt.ordinaria {
+.punt.ordinari {
   background: var(--ink);
 }
 
-.punt.extraordinaria {
+.punt.extraordinari {
   background: var(--groc);
 }
 
-.crono-mes-nom {
-  font-size: var(--t-2xs);
-  color: var(--ink-faint);
-  line-height: 1;
-}
-
-.crono-minim {
-  position: relative;
+.llegenda {
   display: flex;
-  align-items: center;
-  gap: var(--e-2);
-  margin-top: 3px;
+  flex-wrap: wrap;
+  gap: var(--e-1) var(--e-5);
+  margin-top: var(--e-3);
+  font-size: var(--t-s);
+  color: var(--ink-soft);
 }
 
-.crono-minim-marca {
-  flex: 1;
-  height: 0;
-  border-top: 2px solid var(--vermell);
+.llegenda .punt {
+  margin-right: var(--e-1);
 }
 
-.crono-minim-text {
-  font-size: var(--t-2xs);
-  color: var(--accent);
-  white-space: nowrap;
+.any + .any {
+  margin-top: var(--e-6);
 }
 
-.crono-anys > li.compleix .crono-minim-marca {
-  border-color: var(--rule-strong);
+.any-titol {
+  margin-bottom: var(--e-2);
+  font-size: var(--t-l);
 }
 
-.crono-anys > li.compleix .crono-minim-text {
-  color: var(--ink-faint);
+.any-titol .recompte {
+  margin-left: var(--e-1);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.sessio {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: var(--e-1) var(--e-5);
+  padding: var(--e-3) var(--e-5);
+}
+
+.sessio-data {
+  font-size: var(--t-s);
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+.sessio-titol {
+  font-weight: 600;
+}
+
+.sessio-documents {
+  padding: 0;
+  list-style: none;
+}
+
+.sessio-documents li {
+  margin-top: var(--e-1);
+  font-size: var(--t-s);
+  overflow-wrap: anywhere;
+}
+
+.ordre {
+  margin-top: var(--e-2);
+  font-size: var(--t-s);
+}
+
+.ordre p {
+  max-width: var(--mesura);
+  margin-top: var(--e-2);
+  color: var(--ink-soft);
+}
+
+.mes {
+  margin-top: var(--e-5);
+  text-align: center;
 }
 
 @media (max-width: 640px) {
-  .crono-mes-nom {
+  .calendari :is(th, td) {
+    padding: 2px 0;
+  }
+
+  .calendari :is(th, td):first-child {
+    width: 3.25rem;
+    padding-left: var(--e-3);
+  }
+
+  .calendari .dreta {
+    width: 4.25rem;
+    padding-right: var(--e-3);
+  }
+
+  .calendari .extra {
     display: none;
   }
 
-  .crono-mes {
-    min-height: 1.2rem;
+  .punts {
+    gap: 2px;
   }
 
-  .any-boto {
-    min-height: 44px;
+  .punt {
+    width: 0.5rem;
+    height: 0.5rem;
+  }
+
+  .sessio {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: var(--e-4);
   }
 }
 </style>
