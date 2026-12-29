@@ -328,7 +328,7 @@ function teOrdre(sessio) {
         {{ visibles.length }} de {{ sessions.length }} sessions
         <template v-if="filtreAny || filtreOrgan || consulta">
           · <button type="button" class="net" @click="filtreAny = null; filtreOrgan = null; consulta = ''">
-            treu els filtres
+            Neteja els filtres
           </button>
         </template>
       </p>

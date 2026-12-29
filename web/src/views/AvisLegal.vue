@@ -33,7 +33,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
 
       <h2>De qui és la responsabilitat de les dades</h2>
       <p>
-        Els documents originals els publiquen cada ajuntament i la Generalitat.
+        Els documents originals els publiquen els ajuntaments i la Generalitat.
         La responsabilitat del seu contingut i del tractament de les dades que
         hi consten —també de les dades personals— és de l’organisme que els
         publica, no de MunicipIA.

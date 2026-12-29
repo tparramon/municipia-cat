@@ -379,7 +379,7 @@ const activitat = computed(() =>
   <div class="marc">
     <header class="cap-pagina cap-dades">
       <p class="eyebrow">Estat del corpus</p>
-      <h1 class="titular">Com està el corpus, sense adornos</h1>
+      <h1 class="titular">Com està el corpus, sense adorns</h1>
       <p class="entradeta">
         Què s’ha pogut transcriure dels portals de transparència dels
         {{ formataNombre(xifres.municipis ?? 0) }} municipis, què s’hi publica i
@@ -468,7 +468,7 @@ const activitat = computed(() =>
               class="boto"
               @click="netejaFiltres"
             >
-              Treu els filtres
+              Neteja els filtres
             </button>
             <p class="recompte mono" aria-live="polite">
               {{ formataNombre(quantsFiltrats) }} municipis
@@ -610,8 +610,8 @@ const activitat = computed(() =>
             </h2>
             <p class="nota-dades">
               Municipis que han convocat el Ple després de l’última acta que el
-              portal té publicada. La barra són els dies entre l’última acta i la
-              convocatòria. {{ formataNombre(plens?.sense_acta ?? 0) }} municipis.
+              portal té publicada. La barra mesura els dies entre l’última acta i
+              la convocatòria. {{ formataNombre(plens?.sense_acta ?? 0) }} municipis.
             </p>
           </div>
           <Barres
@@ -632,7 +632,7 @@ const activitat = computed(() =>
           <div class="cap-seccio">
             <h2 id="habitant-titol" class="subtitular">Qui publica més, per habitant</h2>
             <p class="nota-dades">
-              Documents transcrits per cada mil habitants. En absolut sempre
+              Documents transcrits per cada mil habitants. En termes absoluts, sempre
               guanyen les ciutats; per habitant es veu l’esforç de qui té menys
               gent.
             </p>
