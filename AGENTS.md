@@ -380,6 +380,11 @@ I a l'arrel de `web/public/dades/`:
   comarca; `ooff-matriu.json` i `ooff-cataleg.json`: matriu «qui té què»
   d'ordenances fiscals.
 
+El mapa de la portada porta, darrere dels 947 punts, les siluetes de les 43
+comarques a `web/src/lib/comarques-mapa.js`, generat amb `npm run mapa:comarques`
+a partir del GeoJSON de divisions administratives de l'ICGC (decisió 92). El
+fitxer generat no s'edita a mà.
+
 `ruta` de cada document: el fitxer `.md` de `dades/` que conté el text. El
 bundle no porta cap fitxer per document; el text el serveix
 `functions/text/[[path]].js` a `/text/<ine>/<id>.md` i el navegador el

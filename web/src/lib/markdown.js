@@ -36,10 +36,18 @@ export function renderitza(text) {
   // «1.- El fet imposable» arriba com a «1. - El fet»: sense treure el guionet,
   // markdown hi veu una llista dins d'una llista.
   const ambMarques = cos.replace(/^(\s*\d+[.)])[ \t]*[-–][ \t]+/gm, '$1 ').replace(MARCAPAGINA, (_, a, b) => `§§PAGINA:${a ?? b}§§`)
-  return netaEnllacos(marked
+  const html = netaEnllacos(marked
     .parse(reflueix(taulesDeFulls(ambMarques)))
     .replace(
       /§§PAGINA:(\d+)§§/g,
       (_, p) => `<span class="marca-pagina" id="p${p}" data-pagina="${p}">pàg. ${p}</span>`
     ))
+  // Una taula ampla es desplaça dins seu sense eixamplar la pàgina ni partir
+  // les dates i les xifres cel·la a cel·la.
+  return html
+    .replace(
+      /<table>/g,
+      '<div class="taula-marc" tabindex="0" role="region" aria-label="Taula del document"><table>'
+    )
+    .replace(/<\/table>/g, '</table></div>')
 }
