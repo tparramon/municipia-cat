@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 422,
+  "pagines": 424,
   "publicacions": 18,
-  "publicacions_text": 16,
-  "amb_text": 16
+  "publicacions_text": 17,
+  "amb_text": 17
  },
  "exercicis": [
   2025,
@@ -44,29 +44,54 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 4 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació / Inclou derogació de l'OF núm. 25, taxa per la prestació del servei de llar d'infants municipal (BOPB 0)",
    "data": "2024-10-29",
    "url": "http://bop.diba.cat/anunci/3690129",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3690129",
+   "fitxer": "documents/OF-2024-9f2398.md",
+   "pagines": 2,
+   "paraules": 563,
+   "sha256": "95090e28576f24db",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18320516",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
-     "TX-ESCOLA-BRESSOL"
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-ESCOLA-BRESSOL",
+     "TX-SERVEIS-SOCIALS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-URBANISME": [
+      "20"
+     ],
      "TX-ESCOLA-BRESSOL": [
       "25"
      ]

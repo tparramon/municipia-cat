@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 49,
-  "amb_text": 45,
+  "total": 50,
+  "amb_text": 46,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 0,
-  "pagines": 3139,
+  "pagines": 3201,
   "ocr": 0,
-  "pendents": 197
+  "pendents": 196
  },
- "pendents": 197,
+ "pendents": 196,
  "documents": [
   {
    "id": "AP-2026-754337",
@@ -1004,6 +1004,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 138,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2023-b7e932",
+   "titol": "Acta del Ple ordinària del 27 de novembre de 2023",
+   "data": "2023-11-27",
+   "url": "https://media.seu-e.cat/acteca/824010007/2023/3402e8a7-d182-4779-ab5b-6debcba0228c/PLE_17_2023.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/824010007/2023/3402e8a7-d182-4779-ab5b-6debcba0228c/PLE_17_2023.pdf",
+   "fitxer": "documents/AP-2023-b7e932.md",
+   "pagines": 62,
+   "paraules": 39138,
+   "sha256": "9c120da47e47a513",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 62,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

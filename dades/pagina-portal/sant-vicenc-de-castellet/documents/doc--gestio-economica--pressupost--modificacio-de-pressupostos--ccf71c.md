@@ -1,0 +1,59 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ccf71c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08262"
+titol: "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 22/21 (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3128647"
+data: "2021-10-04"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3128647"
+fitxa: "https://cido.diba.cat/normativa_local/11053150"
+pagines: 1
+paraules: 277
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+Havent estat sotmès a informació pública l’acord d’aprovació inicial de la modificació de crèdit número 22 del Pressupost municipal per a l’exercici 2021, i no havent-se presentat  reclamacions, queden definitivament aprovades de conformitat amb el que disposa l’article 169 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei reguladora de les Hisendes Locals i es fa públic el resum per capítols del pressupost definitiu per a l’exercici 2021. 
+
+# **<u>RESUM DEL PRESSUPOST PER A L’EXERCICI 2021</u>** 
+
+|**INGRESSOS**|**IMPORT**|
+|---|---|
+|C1- Impostos directes|3.900.783,62 €|
+|C2-Impostos indirectes|105.000,00 €|
+|C3-Taxes i altres ingressos|1.394.584,32 €|
+|C4-Transferències corrents|2.859.561,17 €|
+|C5-Ingressospatrimonials|34.920,00 €|
+|**INGRESSOS CORRENTS**|**8.294.849,11 €**|
+|C6-Alienació de inversions reals|0,00 €|
+|C7-Transferències de capital|846.915,84 €|
+|C8-Actius financers|550.022,77 €|
+|C9-Passius financers|2.145.359,43 €|
+|**TOTAL INGRESSOS**|**11.837.147,15 €**|
+|**DESPESES**|**IMPORT**|
+|C1-Personal|4.334.230,98 €|
+|C2-Béns corrents i serveis|3.356.321,14 €|
+|C3-Despesa financera|28.500,00 €|
+|C4-Transferències corrents|401.299,30 €|
+|C5-Fons de contingència|28.393,50 €|
+|**DESPESES CORRENTS**|**8.148.744,92 €**|
+|C6-Inversions reals|2.129.590,41 €|
+|C7-Transferències de capital|1.073.311,82 €|
+|C9-Passius financers|485.500,00 €|
+|**TOTAL DESPESES**|**11.837.147,15 €**|
+
+
+## L’Alcaldessa, 
+
+## Adriana Delgado i Herreros 
+
+Sant Vicenç de Castellet, 28 de setembre de 2021. 
+
+
+Plaça Ajuntament, 10 08295 Sant Vicenç de Castellet. Tel. 936930611 - Fax 936930610 - www.svc.cat - A/e: svcastellet@svc.cat
+
