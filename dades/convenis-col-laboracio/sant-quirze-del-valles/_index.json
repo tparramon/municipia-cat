@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santquirzedelvalles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 6,
+  "total": 20,
+  "amb_text": 13,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 89,
+  "pagines": 126,
   "ocr": 1,
-  "pendents": 57
+  "pendents": 47
  },
- "pendents": 57,
+ "pendents": 47,
  "documents": [
   {
    "id": "CVL-2025-c67ed2",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-4a8e99",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f49dd5",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f046db",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-35a51e",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-466482",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-dba265",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-c2315b",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 13,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-85fd1d",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-a8af6a",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-eb3be3",
+   "titol": "Addenda per a la pròrroga del Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Sant Quirze del Vallès per a la dinamització i suport al desenvolupament del sector industrial.",
+   "data": "2023-12-27",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1709/2023_11_1709_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1709/2023_11_1709_0.pdf",
+   "fitxer": "documents/CVL-2023-eb3be3.md",
+   "pagines": 3,
+   "paraules": 622,
+   "sha256": "378f82e2a45b423f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-19d372",
+   "titol": "Conveni de cessió d'ús del quadre 'Pallers, Santiga, 1934', propietat de l'Ajuntament de Sant Quirze del Vallès, al Museu Comarcal, de l'Ajuntament de Tàrrega, per a l'exposició temporal 'Trobades i paisatges 1936. El pintor Joan Vila-Puig a Tàrrega'.",
+   "data": "2023-11-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2738/2023_11_2738_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_2738/2023_11_2738_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "15769354419de43e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-afcfa5",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Sant Quirze del Vallès per al desenvolupament del programa 'Treball i Formació' de la convocatòria anticipada 2023 que promou el Servei Públic d'Ocupació de Catalunya (SOC).",
+   "data": "2023-08-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1218/2023_11_1218_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1218/2023_11_1218_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "0bc74c86cdf1373e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-a4e5fa",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Sant Quirze del Vallès per al desenvolupament del programa Treball i Formació, línies MG52, PRGC i PANP, de la convocatòria 2022, que promou el Servei Públic d'Ocupació de Catalunya.",
+   "data": "2023-06-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1771/2023_11_1771_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1771/2023_11_1771_0.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "2433866445a6119a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-4c7611",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Sant Quirze del Vallès per al desenvolupament del Programa Referents d'Ocupació Juvenil de la convocatòria 2021, que promou el Servei Públic d'Ocupació de Catalunya.",
+   "data": "2023-05-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1769/2023_11_1769_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1769/2023_11_1769_0.pdf",
+   "fitxer": "documents/CVL-2023-4c7611.md",
+   "pagines": 5,
+   "paraules": 2014,
+   "sha256": "0e8be32facf4352a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-b6c411",
+   "titol": "Primera addenda al Conveni de 9 de maig de 2022 de col·laboració entre l'administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Sant Quirze del Vallès relatiu a l'assumpció de les despeses que deriven del funcionament de l'institut Salas i Xandri.",
+   "data": "2023-05-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0243/2023_5_0243_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0243/2023_5_0243_0.pdf",
+   "fitxer": "documents/CVL-2023-b6c411.md",
+   "pagines": 3,
+   "paraules": 1199,
+   "sha256": "1d134b7e69d7dd02",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-d2fb3a",
+   "titol": "Addenda al Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Sant Quirze del Vallès relatiu a l'assumpció de les despeses que deriven del funcionament de l'Institut escola Onze de Setembre.",
+   "data": "2023-05-23",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0244/2023_5_0244_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0244/2023_5_0244_0.pdf",
+   "fitxer": "documents/CVL-2023-d2fb3a.md",
+   "pagines": 2,
+   "paraules": 750,
+   "sha256": "b84479da0d3be0e0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-7e4870",
+   "titol": "Addenda de pròrroga del Conveni de col·laboració i encàrrec de gestions entre l'Agència de l'Habitatge de Catalunya (AHC) i L'Ajuntament de Sant Quirze del Vallès, relatiu a l'Oficina d'Habitatge situada en aquest municipi, per l'any 2023.",
+   "data": "2023-05-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0287/2023_5_0287_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0287/2023_5_0287_0.pdf",
+   "fitxer": "documents/CVL-2023-7e4870.md",
+   "pagines": 2,
+   "paraules": 937,
+   "sha256": "f2fe4a46f6e7a66e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-7e121b",
+   "titol": "Addenda de pròrroga del Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Sant Quirze del Vallès, relatiu al Programa de mediació per al lloguer social per a l'any 2023.",
+   "data": "2023-05-03",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0215/2023_5_0215_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0215/2023_5_0215_0.pdf",
+   "fitxer": "documents/CVL-2023-7e121b.md",
+   "pagines": 2,
+   "paraules": 945,
+   "sha256": "87ede7595a656bcd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2023-56164b",
+   "titol": "Conveni de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Sant Quirze del Vallès per al desenvolupament del programa Referents d'Ocupació Juvenil de la convocatòria 2022, que promou el Servei Públic d'Ocupació de Catalunya.",
+   "data": "2023-04-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1824/2023_11_1824_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1824/2023_11_1824_0.pdf",
+   "fitxer": "documents/CVL-2023-56164b.md",
+   "pagines": 5,
+   "paraules": 1979,
+   "sha256": "804698520e0d39ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }
