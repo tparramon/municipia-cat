@@ -1420,21 +1420,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 597,
+  "total": 599,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 597,
-  "documents_text": 512,
+  "documents": 599,
+  "documents_text": 513,
   "sense_text": 1,
   "errors": 9,
-  "paraules": 6295004,
+  "paraules": 6366215,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 14505
+  "pagines_pdf": 14561
  },
  "documents": [
   {
@@ -12575,10 +12575,48 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f2d9fc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09041f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43004",
+   "titol": "ACTA DEL PLE 2022-0001 [Acta PLE 24-02-2022]",
+   "url": "https://alcanar.eadministracio.cat/preview-document/78901f04-de91-4a09-bd88-72dad68c20ac",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5d665c",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 40400,
+   "pagines": 69,
+   "extraccio": "text-natiu",
+   "sha256": "90e95895746299e3fdcffc80a15fae226e6a706571737985485ea81b834a0394",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5d665c)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0c634",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43004",
+   "titol": "ACTA PLE 2023-0014 [ACTA PLE 28-12-2023]",
+   "url": "https://alcanar.eadministracio.cat/preview-document/89ba37ef-742c-4831-b142-69e68b71f3b1",
+   "data": null,
+   "dins_de": "https://alcanar.eadministracio.cat/transparency/fc3e73fa-10bd-49a5-a280-d71b22711419/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 30811,
+   "pagines": 56,
+   "extraccio": "text-natiu",
+   "sha256": "bec39a26ce3a871d726d866aac4bdd3e7d9953e0f6f768d2959caac80a6211fa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a0c634.md"
   }
  ],
- "pendents": 1600,
+ "pendents": 1589,
  "avisos": [
-  "alcanar: 1591 dels 1651 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "alcanar: 1532 dels 1592 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
