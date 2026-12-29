@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/tarrega/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
+  "total": 20,
   "amb_text": 2,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 8,
+  "pendent_ocr": 18,
   "errors": 0,
-  "pagines": 76,
+  "pagines": 150,
   "ocr": 0,
-  "pendents": 153
+  "pendents": 143
  },
- "pendents": 153,
+ "pendents": 143,
  "documents": [
   {
    "id": "CVL-2025-6051bf",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-8e00cf",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-be6adb",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-f4d830",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-e1673e",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-888a60",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-10f358",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-24be48",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-cba649",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2024-95ed47",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 7,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-d8c90c",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura, el Consell Comarcal de l'Urgell i l'Ajuntament de Tàrrega per a la gestió de l'Arxiu Comarcal de l'Urgell.",
+   "data": "2024-10-01",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1251/2024_5_1251_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1251/2024_5_1251_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 24,
+   "sha256": "be27e66745d4ad76",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-e41bb0",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Tàrrega i l'Institut Català de la Salut (Equip d'Atenció Primària de Tàrrega) per a la senyalització d'una ruta saludable urbana al nucli urbà de la ciutat. Conv. 4949.",
+   "data": "2024-08-21",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1510/2024_5_1510_1.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1510/2024_5_1510_1.pdf",
+   "fitxer": null,
+   "pagines": 6,
+   "paraules": 0,
+   "sha256": "35eb85a9b0273e7e",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 6 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-7cadda",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Tàrrega, la Societat Urbanística Municipal de Tàrrega d'Habitatge Social SL, l'Institut Català del Sòl i l'Agència de l'Habitatge de Catalunya (AHC) per a la promoció d'habitatges amb protecció oficial, de lloguer assequible a la Via Lacetània, del municipi de Tàrrega.",
+   "data": "2024-07-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0686/2024_5_0686_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0686/2024_5_0686_0.pdf",
+   "fitxer": null,
+   "pagines": 11,
+   "paraules": 0,
+   "sha256": "0db9f186297bd2fb",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 11 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-1b4e9c",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Tàrrega per a la realització de programes de formació i inserció organitzats en la modalitat Pla de transició al treball (PTT), per a joves que han finalitzat l'ensenyament obligatori sense obtenir el títol de graduat/da en educació secundària obligatòria.",
+   "data": "2024-06-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1126/2024_5_1126_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1126/2024_5_1126_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "05c386a57b4cdd7d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-6cd22f",
+   "titol": "Conveni de col·laboració interadministrativa entre el Consell Comarcal de l'Urgell i l'Ajuntament de Tàrrega en matèria de prestació de serveis de cura puntual per a nenes i nens dels 0 als 16 anys (resolució IFE/3681/2023 de 31 d'octubre).",
+   "data": "2024-05-08",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2549/2024_11_2549_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_2549/2024_11_2549_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "04e513425fdc2152",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-c7c686",
+   "titol": "Conveni de col·laboració entre l'Ajuntament de Tàrrega i la Cambra Oficial de Comerç i Indústria de Tàrrega per l'execució del projecte Bons Tàrrega (Campanya Abril-maig 2024).",
+   "data": "2024-03-31",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3035/2024_11_3035_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3035/2024_11_3035_0.pdf",
+   "fitxer": null,
+   "pagines": 7,
+   "paraules": 0,
+   "sha256": "439c4516cc724167",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 7 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-891a28",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Tàrrega relatiu al Programa de mediació per al lloguer social d'habitatges, per a l'any 2024.",
+   "data": "2024-03-13",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0544/2024_5_0544_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0544/2024_5_0544_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "cafa9457e9c05034",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-62224f",
+   "titol": "Primera Addenda de pròrroga de la vigència al Conveni de col·laboració de l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació i els Ajuntaments de Mollerussa i Tàrrega per a la realització de programes de formació i inserció organitzats en la modalitat pla de transició al treball (ptt), per a joves que han finalitzat l'ensenyament obligatori sense obtenir el títol de graduat/da en educació secundària obligatòria.",
+   "data": "2024-03-11",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0100/2024_5_0100_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0100/2024_5_0100_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "3ec172a4b8a41541",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-7035a1",
+   "titol": "Conveni de col·laboració i d'encàrrec de gestió entre l'Agència de l'Habitatge de Catalunya (AHC) i l'Ajuntament de Tàrrega relatiu a l'Oficina local d'habitatge situada en aquest/a municipi/comarca, per als anys 2024-2027.",
+   "data": "2024-02-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0046/2024_5_0046_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0046/2024_5_0046_0.pdf",
+   "fitxer": null,
+   "pagines": 12,
+   "paraules": 0,
+   "sha256": "fa4d8d38a94e753a",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 12 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-ec401d",
+   "titol": "Conveni de col·laboració entre la Diputació de Lleida i l'Ajuntament de Tàrrega per a la realització d'activitats firals, any 2023.",
+   "data": "2024-01-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1105/2024_11_1105_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_1105/2024_11_1105_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 76,
+   "sha256": "2d8e7cf630439d91",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

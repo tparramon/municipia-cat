@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/banyoles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-29",
  "resum": {
-  "total": 10,
-  "amb_text": 6,
-  "sense_document": 0,
+  "total": 20,
+  "amb_text": 9,
+  "sense_document": 1,
   "sense_text": 0,
-  "pendent_ocr": 4,
+  "pendent_ocr": 10,
   "errors": 0,
-  "pagines": 62,
+  "pagines": 115,
   "ocr": 1,
-  "pendents": 99
+  "pendents": 89
  },
- "pendents": 99,
+ "pendents": 89,
  "documents": [
   {
    "id": "CVL-2026-abddcf",
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2026-5b863a",
@@ -64,7 +65,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-dd94aa",
@@ -83,7 +85,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-16e9af",
@@ -102,7 +105,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-446e71",
@@ -121,7 +125,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-b8c1bb",
@@ -140,7 +145,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-819429",
@@ -159,7 +165,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-361dcc",
@@ -178,7 +185,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-70b5f9",
@@ -197,7 +205,8 @@
    "finestra": null,
    "pagines_text": 0,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CVL-2025-40e7a0",
@@ -216,7 +225,208 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-39c5c5",
+   "titol": "Conveni de col·laboració entre l'Agència de l'Habitatge de Catalunya (AHC)  i l'Ajuntament de Banyoles relatiu al Programa de mediació per al lloguer social d'habitatges, durant els anys 2025, 2026 i 2027.",
+   "data": "2025-05-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0261/2025_5_0261_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0261/2025_5_0261_0.pdf",
+   "fitxer": null,
+   "pagines": 9,
+   "paraules": 0,
+   "sha256": "8c36345c3c8fcee5",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 9 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-25a16a",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior i Seguretat Pública i l'Ajuntament de Banyoles per a la instrucció d'expedients d'informació reservada o expedients disciplinaris en l'àmbit de la policia local.",
+   "data": "2025-05-22",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0893/2025_5_0893_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_5_0893/2025_5_0893_0.pdf",
+   "fitxer": null,
+   "pagines": 5,
+   "paraules": 0,
+   "sha256": "27642d982afa09d7",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 5 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-f276cd",
+   "titol": "Conveni de col·laboració entre el Departament d'Interior i Seguretat Pública i l'Ajuntament de Banyoles per a la seva adhesió a la Xarxa de Radiocomunicacions i Emergències de Seguretat de Catalunya (Rescat) en l'àmbit de les policies locals.",
+   "data": "2025-04-02",
+   "url": null,
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "La fila no porta cap enllas.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2025-173486",
+   "titol": "Addenda al Conveni interadministratiu de col·laboració entre el Consell Comarcal del Pla de l'Estany i l'Ajuntament de Banyoles per al finançament del servei de transport escolar no obligatori del Pla d'Escolarització Extensiva, per al curs 2024-2025.",
+   "data": "2025-04-02",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1244/2025_11_1244_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2025/2025_11_1244/2025_11_1244_0.pdf",
+   "fitxer": "documents/CVL-2025-173486.md",
+   "pagines": 2,
+   "paraules": 170,
+   "sha256": "d6d7ef927b7beada",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-b66c6f",
+   "titol": "Addenda i pròrroga del Conveni de col·laboració per l'ús compartit de les instal·lacions de la comissaria conjunta de la Policia Local i de la Policia de la Generalitat  Mossos d'Esquadra, entre el Departament d'Interior i Seguretat Pública (abans, Departament d'Interior) de la Generalitat de Catalunya i l'Ajuntament de Banyoles, per a l'any 2025.",
+   "data": "2024-12-16",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0992/2024_5_0992_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0992/2024_5_0992_0.pdf",
+   "fitxer": null,
+   "pagines": 4,
+   "paraules": 0,
+   "sha256": "dc0a5f54f7be72e3",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-fd62e8",
+   "titol": "Conveni entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació i Formació Professional, i l'Ajuntament de Banyoles per a la realització d'accions formatives de primera fase de noves oportunitats de l'educació secundària obligatòria, adreçades a l'alumnat amb necessitats específiques de suport educatiu, en unitats d'escolarització compartida (UEC), per als cursos escolars 2024-2025 i 2025-2026.",
+   "data": "2024-09-09",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0764/2024_5_0764_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_0764/2024_5_0764_0.pdf",
+   "fitxer": "documents/CVL-2024-fd62e8.md",
+   "pagines": 11,
+   "paraules": 5403,
+   "sha256": "a03d7895899083e1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-7ba630",
+   "titol": "Addenda per a l'any 2024 al Conveni de delegació de competències de l'Ajuntament de Banyoles a favor del Consell Comarcal del Pla de l'Estany per a la prestació dels serveis en matèria de recollida i tractament de residus municipals.",
+   "data": "2024-08-05",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3483/2024_11_3483_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_11_3483/2024_11_3483_0.pdf",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 0,
+   "sha256": "50a24549b081fad0",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 2 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-2b3886",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Banyoles per al desenvolupament del Projecte singular Som-hi, per als cursos del 2024-2025 al 2026-2027.",
+   "data": "2024-07-30",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1200/2024_5_1200_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1200/2024_5_1200_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "1ebf9ba7e2158778",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-567e67",
+   "titol": "Conveni de col·laboració entre l'Administració de la Generalitat de Catalunya, mitjançant el Departament d'Educació, i l'Ajuntament de Banyoles per al desenvolupament del Projecte singular drac, per als cursos del 2024-2025 al 2026-2027.",
+   "data": "2024-07-24",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1201/2024_5_1201_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1201/2024_5_1201_0.pdf",
+   "fitxer": null,
+   "pagines": 8,
+   "paraules": 0,
+   "sha256": "10cde969a3d90287",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 8 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 0,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2024-594291",
+   "titol": "Conveni de col·laboració entre el Departament de Cultura, el Consell Comarcal del Pla de l'Estany i l'Ajuntament de Banyoles per a la gestió de l'Arxiu Comarcal del Pla de l'Estany.",
+   "data": "2024-06-14",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1311/2024_5_1311_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2024/2024_5_1311/2024_5_1311_0.pdf",
+   "fitxer": "documents/CVL-2024-594291.md",
+   "pagines": 4,
+   "paraules": 1785,
+   "sha256": "403a016486705ca6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   }
  ]
 }

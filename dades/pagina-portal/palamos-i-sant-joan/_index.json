@@ -14,21 +14,21 @@
  "revisat": "2026-12-29",
  "motor": "6",
  "resum": {
-  "total": 956,
+  "total": 958,
   "pagines": 135,
   "pagines_text": 74,
-  "documents": 821,
-  "documents_text": 578,
+  "documents": 823,
+  "documents_text": 580,
   "sense_text": 61,
   "errors": 235,
-  "paraules": 2261311,
+  "paraules": 2280253,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 68,
   "seccions_antigues": 2,
   "actualitzat_propi": "2026-12-15",
   "seccions_propies_amb_data": 35,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 5208
+  "pagines_pdf": 5279
  },
  "documents": [
   {
@@ -16855,8 +16855,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--0a6a00.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--d8bc81",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+   "ine": "17118",
+   "titol": "2019-2178 PMU Mas Pareras",
+   "url": "https://seu-e.cat/documents/28532/12133432/2019-2178+PMU+Mas+Pareras/7a431c89-af6d-455c-9e97-75c9e300429c",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/28532/12133432/2019-2178+PMU+Mas+Pareras/7a431c89-af6d-455c-9e97-75c9e300429c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
+   "paraules": 6328,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "081f21ce4ceb7e47a4a0d1464c8b71d5d0a9bca22fdb14f47c5b9f423eaf52c7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--d8bc81.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--8018d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+   "ine": "17118",
+   "titol": "2020-1641 EIIP Mas Perals",
+   "url": "https://seu-e.cat/documents/28532/12133432/2020-1641+EIIP+Mas+Perals/a389cf50-c15f-4634-a455-e5654cabe71c",
+   "data": "2020",
+   "pdf": "https://seu-e.cat/documents/28532/12133432/2020-1641+EIIP+Mas+Perals/a389cf50-c15f-4634-a455-e5654cabe71c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
+   "paraules": 12614,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "f86377f5797f0cd3ccedaa63178daedd1125c75a35698eae53333c7a18444225",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--8018d3.md"
   }
  ],
- "pendents": 1261,
+ "pendents": 1259,
  "en_curs": true
 }
