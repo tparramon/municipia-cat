@@ -1,0 +1,45 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--a25cac"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08161"
+titol: "Gener - setembre"
+url: "https://seu-e.cat/documents/853672/12440476/gen.set.pdf/ffeaa54f-2156-4dbf-a311-4b97cdd582e8"
+pdf: "https://seu-e.cat/documents/853672/12440476/gen.set.pdf/ffeaa54f-2156-4dbf-a311-4b97cdd582e8"
+pagines: 1
+paraules: 544
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de Piera Data obtenció 22/11/2019 —12:09:28PM
+PRESSUPOST D'INGRESSOS 2019 ESTAT D'EXECUCIÓ DES DE 1/1/2019 FINS A 30/9/2019 Pàg. 1
+Classificació DENOMINACIÓ DELS CAPÍTOLS Previsions Modificacions Previsions Drets nets Ingressos Devolucions Recaptació Pendent de Estat d'execució
+CAPÍTOL inicials definitives realitzats d'ingressos líquida cobr.
+1 IMPOSTOS DIRECTES 6.597.875,28 6.597.875,28 6.083.639,73) —4.359.602,58 13.837,76). —/4.345.764,82)/1.737.874,91 -514.235,55
+2 IMPOSTOS INDIRECTES 122.000,00 122.000,00 58.088,50 44.745,72 15,50 44.730,22 13.358,28 63.911,50
+3 TAXES, PREUS PÚBLICS lt ALTRES INGRESSOS 1.950.800,50 1.950.800,50 1.636.002,05/.— 1.025.732,18 3.804,08/— 1.021.928,10 614.073,95 -314.798,45
+4 TRANSFERÈNCIES CORRENTS 3.392.361,26 440.271,91 3.832.633,17 3.076.177,771.—/3.081.897,77 5.720,001.—3.076.177,77 -756.455,40
+5 INGRESSOS PATRIMONIALS 88.504,18 88.504,18 68.983,42 38.671,00 38.671,00 30.312,42 -19.520,76
+7 TRANSFERÈNCIES DE CAPITAL 556.727,21 243.325,11 800.052,82 438.321,53 438.321,53 438.321,53 -861.730,79
+8 ACTIUS FINANCERS 1.051.282,08J.— 1.051.282,08 -1.051.282,08
+Suma total ingressos Í. 12.708.268,43 1.734.879,10). 14.443.147,53). — 11.361.213,00)—8.988.970,78 23.377,34) —8.985.593.44) 2.395.619,56 -3.081.934,53
+PRESSUPOST DE DESPESES 2019
+Classificació DENOMINACIÓ DELS CAPÍTOLS Crèdits inicials Modificacions Crèdits totals Obligacions Pag. realitzats J Reintegr. de Pag. líquids J Pendent de Estat
+CAPÍTOL reconegudes despeses pag. d'execució
+
+1 DESPESES DE PERSONAL 3.911.316,28 249.791,54 4.161.107,82 2.051.060,65/—2.051.060,65 2.051.060,65 2.110.047,17
+2 DESPESES CORRENTS EN BÉNS I SERVEIS 6.506.717,04 540.564,25 7.047.281,29 4.479.210,81 3.993.972,38 7.412,67) —3.986.559,71 492.651,10 2.568.070,48
+3 DESPESES FINANCERES 1.000,00 1.192,40 2.192,40 1.195,15 1.195,15 1.195,15 897,25
+4 TRANSFERÈNCIES CORRENTS 638.724,81 8.783,62 647.508,43 184.225,20 149.062,07 149.062,07 35.163,13 463.283,23
+6 INVERSIONS REALS 1.650.510,30 929.863,86 2.580.374,16 569.694,67 504.808,12 504.808,12 64.886,55 2.010.679,49
+
+7 TRANSFERÈNCIES DE CAPITAL 4.683,43 4.683,43 4.683,43 4.683,43
+Suma total despeses 12.708.268,43 1.734.879,10)—/14.443.147,53 7.290.069,91J.—6.700.098,87 741267) 6.692.685,70 597.384,21/.— 7.153.077,62
+
+-
+
+Diferència. . . 4.071.143,09/.—2.288.872,41 15.964,67 —2.272.907,74) 1.798.235,35.—4.071.143,09
+

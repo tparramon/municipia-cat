@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-29",
  "resum": {
-  "total": 59,
-  "amb_text": 58,
+  "total": 60,
+  "amb_text": 59,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 2418,
+  "pagines": 2451,
   "ocr": 0,
-  "pendents": 151
+  "pendents": 150
  },
- "pendents": 151,
+ "pendents": 150,
  "documents": [
   {
    "id": "AP-2026-5f7a1c",
@@ -1204,6 +1204,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 36,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2022-593cb2",
+   "titol": "Acta del Ple ordinària del 21 de juliol de 2022",
+   "data": "2022-07-21",
+   "url": "https://media.seu-e.cat/acteca/815550006/2022/9d945630-5ee0-40c2-b6ec-02cacfba35e2/220721PLE%207-2022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/815550006/2022/9d945630-5ee0-40c2-b6ec-02cacfba35e2/220721PLE%207-2022.pdf",
+   "fitxer": "documents/AP-2022-593cb2.md",
+   "pagines": 33,
+   "paraules": 13983,
+   "sha256": "065652c932209232",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 33,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
