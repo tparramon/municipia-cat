@@ -165,21 +165,21 @@
  "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 412,
+  "total": 414,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 412,
-  "documents_text": 315,
+  "documents": 414,
+  "documents_text": 317,
   "sense_text": 93,
   "errors": 4,
-  "paraules": 4475280,
+  "paraules": 4479368,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 11737
+  "pagines_pdf": 11754
  },
  "documents": [
   {
@@ -9105,8 +9105,50 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--06a8a4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--05f956",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Projecte d'obres supressió de les pèrdues d'aigües residuals al medi natural al carrer Pere Castells (4 de 5)",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_I/Projecte_d_obres_supressio_de_les_perdues_d_aigues_residuals_al_medi_natural_al_carrer_Pere_Castells__4_de_5_.pdf",
+   "data": null,
+   "pdf": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_I/Projecte_d_obres_supressio_de_les_perdues_d_aigues_residuals_al_medi_natural_al_carrer_Pere_Castells__4_de_5_.pdf",
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/projectes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 465,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "0628cb6476cb273d0856785d702b99942b27da97ed91de93922174f65e31518f",
+   "format": "pdf",
+   "avisos": "2 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--05f956.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9064e8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Projecte d'obres supressió de les pèrdues d'aigües residuals al medi natural al carrer Pere Castells (5 de 5)",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_I/Projecte_d_obres_supressio_de_les_perdues_d_aigues_residuals_al_medi_natural_al_carrer_Pere_Castells__5_de_5_.pdf",
+   "data": null,
+   "pdf": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_I/Projecte_d_obres_supressio_de_les_perdues_d_aigues_residuals_al_medi_natural_al_carrer_Pere_Castells__5_de_5_.pdf",
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/projectes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3623,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "d0ddd12890a53a14f6ebbaee9cfcd9546ddcbaa1f823ba68c1bc60db91114ff4",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 3 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9064e8.md"
   }
  ],
- "pendents": 369,
+ "pendents": 367,
  "en_curs": true
 }

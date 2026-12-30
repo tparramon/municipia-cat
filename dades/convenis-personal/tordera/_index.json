@@ -1,0 +1,72 @@
+{
+ "municipi": {
+  "ine": "08284",
+  "nom": "Tordera",
+  "comarca": "Maresme",
+  "provincia": "Barcelona",
+  "web": "https://www.tordera.cat",
+  "slug_portal": "tordera"
+ },
+ "font": {
+  "datasets": [
+   "iio-p-convenis-funcionarials-laborals-sindicals"
+  ],
+  "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+  "portal": "https://seu-e.cat/ca/web/tordera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+ },
+ "revisat": "2026-12-30",
+ "resum": {
+  "total": 2,
+  "amb_text": 2,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 45,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "CV-2013-1291c8",
+   "titol": "Ajuntament de Tordera, personal funcionari",
+   "data": "2013-05-21",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/062013000620.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/062013000620.pdf",
+   "fitxer": "documents/CV-2013-1291c8.md",
+   "pagines": 23,
+   "paraules": 14820,
+   "sha256": "964521ff5f587a6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 23,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18270",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CV-2013-71c554",
+   "titol": "Ajuntament de Tordera, personal laboral",
+   "data": "2013-05-15",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/062013000600.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&05/062013000600.pdf",
+   "fitxer": "documents/CV-2013-71c554.md",
+   "pagines": 22,
+   "paraules": 14475,
+   "sha256": "a786eb3b55a13fd4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 22,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/18267",
+   "revisat_obsolet": null
+  }
+ ]
+}
