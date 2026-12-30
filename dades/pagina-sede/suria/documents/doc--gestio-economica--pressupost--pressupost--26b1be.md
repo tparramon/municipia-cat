@@ -1,0 +1,191 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--26b1be"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08274"
+titol: "Desglossi Ingressos de capital i financers"
+url: "https://suria.eadministracio.cat/preview-document/183d0769-f377-4f89-b328-81b8ed4278cf"
+pdf: "https://suria.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgfyyfUPLrWGLtEyM7AGFULgPmlGTluBohcjKov5i2Jswp1pv2aLTMG1wze144_AdGxBcahb6P1Bdm4H3A-xDMxtXvE_pHONdRcSr7U83yByXtBUUK9WqbP6m5BWwU8u1y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 3
+paraules: 1482
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+5/5/23, 11:35 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2022 
+
+
+**Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2022** 
+
+**Entidad Local: 09-08-274-AA-000 Súria** _(14186)_ v.3.2T- 
+
+10.34.251.72 
+
+# **F.1.1.3 Desglose de Ingresos de capital y financieros** 
+
+**Comunicación ejecución trimestral correspondiente al 1º trimestre del ejercicio 2022** 
+
+**<u>(Unidad: Euros)</u>** 
+
+|**No olvide pulsa**<br>**Los total**<br>|**r “Enviar” antes de a**<br>**es coinciden con la**|**bandonar el formular**<br>**Económica.**|**io**|||
+|---|---|---|---|---|---|
+|**Desglose de los ingresos de operaciones de capital y**<br>**financieras**||**Ejercicio**<br>**Estimación**|**Corriente**||**Ejercicios**<br>**cerrados**|
+||**Previsiones**<br>**iniciales**<br>**Presupuesto**<br>**2022**|**Previsiones**<br>**definitivas**<br>**al final de**<br>**ejercicio(1)**|**Derechos**<br>**Reconocidos**<br>**Netos**<br>**(2)**|**Recaudación**<br>**Líquida (2)**|**Recaudación**<br>**Líquida (2)**|
+|**6**<br>**ENAJENACIÓN DE INVERSIONES REALES**|**140.000,00**|**140.000,00**|**0,00**|**0,00**|**0,00**|
+|**60 De terrenos**||||||
+|600 Venta de solares||||||
+|601 Venta de fincas rústicas||||||
+|602 Parcelas sobrantes de la vía pública||||||
+|603 Patrimonio público del suelo||||||
+|609 Otros terrenos.||||||
+|**61 De las demás inversiones reales**|**140.000,00**|**140.000,00**|**0,00**|**0,00**|**0,00**|
+|611 De inversiones de carácter inmaterial||||||
+|612 De objetos valiosos||||||
+|619 De otras inversiones reales|**140.000,00**|**140.000,00**|**0,00**|**0,00**|**0,00**|
+|**68 Reintegros por operaciones de capital**||||||
+|680 De ejercicios cerrados||||||
+|**7**<br>**TRANSFERENCIAS DE CAPITAL**|**184.186,76**|**323.358,61**|**211.607,43**|**211.607,43**|**0,00**|
+|**70 De la Administración General de la Entidad Local.**||||||
+|**71 De Organismos Autónomos de la Entidad Local**||||||
+|**72 De la Administración del Estado**||||||
+|720 De la Administración General del Estado.||||||
+|**721 De Organismos Autónomos y agencias estatales.**||||||
+|721.00 Del Servicio Público de Empleo Estatal||||||
+|721.90 De otros Organismos Autónomos y agencias.||||||
+|722 De fundaciones estatales.||||||
+|**723 **<sup>**De sociedades mercantiles estatales, entidades**</sup><br>**públicas empresarialesy otros organismospúblicos.**||||||
+|723.00 De Loterías y Apuestas del Estado||||||
+|723.90<sup>De otras sociedades mercantiles estatales, entidades</sup><br>públicas empresarialesyotros organismospúblicos||||||
+|**73 De la Seguridad Social.**||||||
+|**74 **<sup>**De entes públicos y sociedades mercantiles de la Entidad**</sup><br>**local.**||||||
+|740 De entes públicos.||||||
+|741 De sociedades mercantiles||||||
+|**75 De Comunidades Autónomas**|**114.503,42**|**136.248,31**|**49.519,37**|**49.519,37**|**0,00**|
+|**750 **<sup>**De la Administración General de las Comunidades**</sup><br>**Autónomas**|**114.503,42**|**117.148,28**|**49.519,37**|**49.519,37**|**0,00**|
+|750.00<sup>Subvenciones afectas a la amortización de</sup><br>préstamosyoperaciones financieras.||||||
+|Transferencias de capital en cumplimiento de<br>||||||
+|750.02<br>convenios suscritos con la Comunidad Autónoma en<br>materia de Servicios SocialesyPolíticas de Igualdad.||||||
+
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2022/aspx/DesgloseIG.aspx?T=I&C=69 
+
+1/3
+
+<!-- pàgina 2 -->
+
+5/5/23, 11:35 
+
+## Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2022 
+
+|750.30<br>Transferencias de capital en cumplimiento de<br>convenios suscritos con la Comunidad Autónoma en<br>materia de Educación.||||||
+|---|---|---|---|---|---|
+|750.50<br>Transferencias de capital en cumplimiento de<br>convenios suscritos con la Comunidad Autónoma en<br>materia de EmleoDesarrollo local||||||
+|p y.<br>750.60<sup>Otras transferencias de capital en cumplimiento de</sup><br>convenios suscritos con la Comunidad Autónoma.<br>||||||
+|750.80<sup>Otras transferencias de capital de la Administración</sup><br>General de la Comunidad Autónoma.|**114.503,42**|**117.148,28**|**49.519,37**|**49.519,37**|**0,00**|
+|751 <sup>De Organismos Autónomos y agencias de las Comunidades</sup><br>Autónomas.|**0,00**|**19.100,03**|**0,00**|**0,00**|**0,00**|
+|752 De fundaciones de las Comunidades Autónomas<br>||||||
+|753<br>De sociedades mercantiles, entidades públicas<br>empresariales y otros organismos públicos dependientes de<br>las Comunidades Autónomas.||||||
+|**76 De Entidades Locales**|**69.683,34**|**187.110,30**|**162.088,06**|**162.088,06**|**0,00**|
+|761 De Diputaciones, Consejos o Cabildos|**69.683,34**|**187.110,30**|**162.088,06**|**162.088,06**|**0,00**|
+|762 De Ayuntamientos||||||
+|763 De Mancomunidades||||||
+|764 De Áreas Metropolitanas||||||
+|765 De Comarcas||||||
+|766 De otras Entidades que agrupen Municipios||||||
+|767 De Consorcios||||||
+|768 De Entidades locales Menores||||||
+|**77 De empresas privadas**||||||
+|**78 De familias e instituciones sin fines de lucro**||||||
+|**79 Del exterior**||||||
+|790 Del Fondo Social Europeo||||||
+|791 Del Fondo de Desarrollo Regional||||||
+|792 Del Fondo de Cohesión||||||
+|793 Del Fondo Europeo Agrícola de Garantía (FEAGA)||||||
+|794 Del Fondo Europeo Agrícola de Desarrollo Rural (FEADER)||||||
+|795 Del FEOGA-Orientación||||||
+|796 Del Fondo Europeo de la Pesca (FEP)||||||
+|797 Otras transferencias de la Unión Europea||||||
+|799 <sup>Otras transferencias del exterior, excluyendo la Unión</sup><br>Europea||||||
+|**8**<br>**ACTIVOS FINANCIEROS**|**0,00**|**2.092.680,43**|**0,00**|**0,00**|**0,00**|
+|**80 Enajenación de deuda del sector público**||||||
+|**800 Enajenación de deuda del sector público a corto plazo**||||||
+|800.00 Del Estado||||||
+|800.10 De Comunidades Autónomas||||||
+|800.20 De Entidades locales||||||
+|**801 Enajenación de deuda del sector público a largo plazo**||||||
+|801.00 Del Estado||||||
+|801.10 De Comunidades Autónomas||||||
+|801.20 De Entidades locales||||||
+|**81 **<sup>**Enajenación de obligaciones y bonos fuera del sector**</sup><br>**público**||||||
+|810 <sup>Enajenación de obligaciones y bonos fuera del sector público</sup><br>a cortoplazo||||||
+|811 <sup>Enajenación de obligaciones y bonos fuera del sector público</sup><br>a largoplazo||||||
+|**82 **<sup>**Reintegro de préstamos y anticipos concedidos al sector**</sup><br>**público**||||||
+|**820 **<sup>**Reintegro de préstamos y anticipos concedidos al**</sup><br>**sectorpúblico a cortoplazo**||||||
+|<br>820.00 Del Estado<br>21  idd ó||||||
+|80.0 De Comunaes Autnomas<br>820.20 De Entidades locales||||||
+|**821 **<sup>**Reintegro de préstamos y anticipos concedidos al**</sup><br>**sectorpúblico a largo plazo**||||||
+|<br>821.00 Del Estado||||||
+|821.10 De Comunidades Autónomas||||||
+|821.20 De Entidades locales||||||
+|**83 Reintegros de préstamos de fuera del sector público**||||||
+|830 <sup>Reintegros de préstamos de fuera del sector público a corto</sup><br>plazo||||||
+|.<br>831 <sup>Reintegros de préstamos de fuera del sector público a largo</sup><br>l||||||
+|pazo.<br>**84 Devolución de depósitos y fianzas constituidos**||||||
+
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2022/aspx/DesgloseIG.aspx?T=I&C=69 
+
+2/3
+
+<!-- pàgina 3 -->
+
+5/5/23, 11:35 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 1 - Ejercicio 2022 
+
+||840 Devolución de depósitos<br>841 Devolución de fianzas||||||
+|---|---|---|---|---|---|---|
+||**85 **<sup>**Enajenación de acciones y participaciones del sector**</sup><br>**público.**||||||
+||**86 **<sup>**Enajenación de acciones y participaciones fuera del sector**</sup><br>**público.**||||||
+||**87 Remanente de tesorería**|**0,00**|**2.092.680,43**|**0,00**|**0,00**|**0,00**|
+||**870 Remanente de tesorería.**|**0,00**|**2.092.680,43**|**0,00**|**0,00**|**0,00**|
+||870.00 Para gastos generales|**0,00**|**1.912.096,38**|**0,00**|**0,00**|**0,00**|
+||870.10 Para gastos con financiación afectada|**0,00**|**180.584,05**|**0,00**|**0,00**|**0,00**|
+|**9**<br>**P**|**ASIVOS FINANCIEROS**|**262.370,09**|**262.370,09**|**0,00**|**0,00**|**0,00**|
+||**90 Emisión de Deuda Pública en euros**||||||
+||900 Emisión de Deuda Pública en euros a corto plazo.||||||
+||901 Emisión de Deuda Pública en euros a largo plazo.||||||
+||**91 Préstamos recibidos en euros**|**262.370,09**|**262.370,09**|**0,00**|**0,00**|**0,00**|
+||910 <sup>Préstamos recibidos a corto plazo de entes del sector</sup><br>público.||||||
+||911 <sup>Préstamos recibidos a largo plazo de entes del sector</sup><br>público.|**200.000,00**|**200.000,00**|**0,00**|**0,00**|**0,00**|
+||912 <sup>Préstamos recibidos a corto plazo de entes de fuera del</sup><br>sectorpúblico.||||||
+||913 <sup>Préstamos recibidos a largo plazo de entes de fuera del</sup><br>sectorpúblico.|**62.370,09**|**62.370,09**|**0,00**|**0,00**|**0,00**|
+||**92 Emisión de Deuda Pública en moneda distinta del euro**||||||
+||920 <sup>Emisión de Deuda Pública en moneda distinta del euro a</sup><br>cortoplazo.||||||
+||921 <sup>Emisión de Deuda Pública en moneda distinta del euro a</sup><br>largoplazo.||||||
+||**93 Préstamos recibidos en moneda distinta del euro**||||||
+||930 <sup>Préstamos recibidos en moneda distinta del euro a corto</sup><br>plazo.||||||
+||931 <sup>Préstamos recibidos en moneda distinta del euro a largo</sup><br>plazo.||||||
+||**94 Depósitos y fianzas recibidos**||||||
+||940 Depósitos recibidos||||||
+||941 Fianzas recibidas||||||
+|**TOT**<br>**FIN**|**AL INGRESOS DE OPERACIONES DE CAPITAL Y**<br>**ANCIERAS**|**586.556,85**|**2.818.409,13**|**211.607,43**|**211.607,43**|**0,00**|
+
+
+(1) Estimación Previsiones definitivas al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio. 
+
+(2) Datos de ejecución acumulados a final del trimestre vencido 
+
+**Los totales coinciden con la Económica.** 
+
+**No olvide pulsar “Enviar” antes de abandonar el formulario** 
+
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2022/aspx/DesgloseIG.aspx?T=I&C=69 
+
+3/3
+
