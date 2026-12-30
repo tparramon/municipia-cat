@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-30",
  "resum": {
-  "total": 65,
-  "amb_text": 59,
+  "total": 66,
+  "amb_text": 60,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 4,
   "errors": 2,
-  "pagines": 2512,
-  "ocr": 2,
-  "pendents": 131
+  "pagines": 2662,
+  "ocr": 3,
+  "pendents": 130
  },
- "pendents": 131,
+ "pendents": 130,
  "documents": [
   {
    "id": "AP-2026-7d90af",
@@ -1324,6 +1324,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 56,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2022-f976a1",
+   "titol": "Acta del Ple ordinària del 16 de juny de 2022",
+   "data": "2022-06-16",
+   "url": "https://media.seu-e.cat/acteca/821910007/2022/c62a71be-c5ed-4cbe-85b5-9e736f46c2a9/ACTA%20DE%20LA%20SESSI%d3%20DEL%20PLE%2016-06-2022.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/821910007/2022/c62a71be-c5ed-4cbe-85b5-9e736f46c2a9/ACTA%20DE%20LA%20SESSI%d3%20DEL%20PLE%2016-06-2022.pdf",
+   "fitxer": "documents/AP-2022-f976a1.md",
+   "pagines": 150,
+   "paraules": 59230,
+   "sha256": "1cc08b7f556ad809",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 150 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 150,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
