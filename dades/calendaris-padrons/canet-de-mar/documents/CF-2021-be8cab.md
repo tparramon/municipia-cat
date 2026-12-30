@@ -1,0 +1,67 @@
+---
+id: "CF-2021-be8cab"
+tipus: "calendaris-padrons"
+municipi: "08040"
+titol: "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró del preu públic de l'escola bressol, dels serveis d'escolaritat i serveis complementaris, febrer (BOPB)"
+data: "2021-03-18"
+font:
+  url: "http://bop.diba.cat/anunci/3022956"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3022956"
+  format: "pdf"
+  finestra: null
+  pagines_text: 2
+  pagines: 2
+  sha256: "2ee5c65fd036902c"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/11021351"
+---
+
+<!-- pàgina 1 -->
+
+**Identificació de l’expedient:** 2005/2021 645 **Assumpte:** Aprovació i exposició pública padró preu públic Escola Bressol - Serveis d'escolaritat i serveis complementaris Febrer 2021 
+
+# **ANUNCI** 
+
+L’Alcaldia, mitjançant Decret 2021/520 de data 8 de març, ha resolt aprovar el padró de les quotes del preu públic pels serveis d’escolaritat i serveis complementaris del mes de febrer de 2021, i exposar-lo al públic mitjançant publicació de l’anunci al Butlletí Oficial de la Província i a la seu electrònica de l’Ajuntament. 
+
+El termini d’exposició pública serà de vint dies naturals comptats a partir de 10 dies abans de l’inici del període voluntari de pagament, encara que aquest es faci de forma fraccionada. 
+
+Durant el període d’exposició pública dels padrons qualsevol persona podrà consultar l’expedient, llevat de les dades excloses del dret d’accés. 
+
+La consulta es podrà fer a les dependències de la Tresoreria municipal (c/Ample 11) de dilluns a divendres, de 9h a 14h. 
+
+Les condicions de cobrament de les quotes són les següents: 
+
+a) Termini d’ingrés en voluntària : 
+
+||**Període**|**voluntari**|**Data**|
+|---|---|---|---|
+||**Inici**|**Final**|**càrrec**<br>**domiciliats**|
+|PREU PÚBLIC ESCOLA BRESSOL 2021/02|06/04/2021|07/06/2021|06/04/2021|
+
+
+- b) Modalitat de cobrament: 
+
+- Domiciliació bancària efectuada amb aquesta finalitat. 
+
+- A través de la xarxa de caixers automàtics de l’entitat col·laboradora Banco Sabadell, mitjançant document amb codi de barres i targeta de crèdit o dèbit de qualsevol entitat, i els clients de Banco Sabadell, a través de BS online i BS mòbil. 
+
+- c) Període executiu: 
+
+S’adverteix que, transcorregut el termini d’ingrés en període voluntari sense que s’hagi efectuat el pagament, els deutes s’exigiran pel procediment de constrenyiment previst en els articles 163 i ss de la Llei 58/2003, de 17 de desembre, general tributària i en els articles 70 i ss del Reial Decret 939/2005 de 29 de juliol, pel qual s’aprova el Reglament general de recaptació (RGR), meritant-se els recàrrecs corresponents així com els interessos de demora. 
+
+Carrer Ample, 11 – 08360 Canet de Mar – Barcelona - Tel. 93 794 39 40 – Fax 93 794 12 31 a/e :canetdemar@canetdemar.cat - www.canetdemar.cat 
+
+**Aquest document és una còpia autèntica d'un document electrònic validable a:** Serveis **Codi Segur de Validació** Administra **3c9cbce46ba9421a9da6867a310812c0001** ció **Url de validació** Electrònica _https://sedesimplifica03.absiscloud.com/absis/idi/arx/idiarxabsaweb/catala/asp/verificadorfirma.asp?NodeAbsisini=063_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 2 -->
+
+# d) Recursos: 
+
+Contra l’exposició pública dels padrons i de les liquidacions que porten incorporades, els interessats podran interposar el recurs de reposició al qual es refereix l’article 14 del Text refós de la Llei d’Hisendes Locals, aprovat pel RDLeg, 2/2004, de 5 de març, davant el mateix òrgan que va dictar l’acte, en el termini d’un mes comptat des de la data de finalització del termini d’exposició pública. Contra la resolució expressa del recurs de reposició es podrà interposar recurs contenciós-administratiu davant el Jutjat del contenciós administratiu que, per torn de repartiment li correspongui, en el termini de dos mesos comptats des de la notificació. Transcorregut un mes des de la interposició del recurs de reposició sense que hagi recaigut resolució expressa del mateix, s’entendrà desestimat i es podrà interposar recurs contenciós en el termini de sis mesos. Tot això sense perjudici de que pugui exercitar qualsevol altre recurs o acció que estimi convenient al seu dret. 
+
+Canet de Mar, a la data de signatura electrònica. 
+
+Carrer Ample, 11 – 08360 Canet de Mar – Barcelona - Tel. 93 794 39 40 – Fax 93 794 12 31 a/e :canetdemar@canetdemar.cat - www.canetdemar.cat 
+
+**Aquest document és una còpia autèntica d'un document electrònic validable a: Codi Segur de Validació 3c9cbce46ba9421a9da6867a310812c0001 Url de validació** _https://sedesimplifica03.absiscloud.com/absis/idi/arx/idiarxabsaweb/catala/asp/verificadorfirma.asp?NodeAbsisini=063_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
