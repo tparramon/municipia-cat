@@ -165,12 +165,12 @@
  "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 122,
+  "total": 123,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 122,
+  "documents": 123,
   "documents_text": 92,
-  "sense_text": 28,
+  "sense_text": 29,
   "errors": 2,
   "paraules": 887208,
   "actualitzat": null,
@@ -3166,8 +3166,29 @@
    "avisos": "8 de 54 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6c322e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a5b7d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Plànols d'informació",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Pla_de_Millora_Urbana_del_sector_PE4__subsector_Nord/Planols_d_27informacio.pdf",
+   "data": null,
+   "pdf": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Pla_de_Millora_Urbana_del_sector_PE4__subsector_Nord/Planols_d_27informacio.pdf",
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/planejament-urbanistic-derivat.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "5ed46a88b1c96c5eefb70c3639fd0104c7310475a8eeaa1bdecb3600ef4883de",
+   "format": "pdf",
+   "avisos": "El document no te text llegible ni per OCR.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
   }
  ],
- "pendents": 780,
+ "pendents": 659,
  "en_curs": true
 }
