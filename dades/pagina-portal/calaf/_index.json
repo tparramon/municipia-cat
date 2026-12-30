@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 1324,
   "pagines": 135,
   "pagines_text": 62,
   "documents": 1189,
-  "documents_text": 952,
+  "documents_text": 1009,
   "sense_text": 76,
-  "errors": 206,
-  "paraules": 6129799,
+  "errors": 149,
+  "paraules": 6528944,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 58,
   "seccions_antigues": 5,
   "actualitzat_propi": "2026-12-16",
   "seccions_propies_amb_data": 25,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 12198
+  "pagines_pdf": 13139
  },
  "documents": [
   {
@@ -7351,7 +7351,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/62527",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030218/BOPB_20030218_020_021.pdf&fd198d22f6fa219d5fb9ae37ac95fe6fefbecd45aeca8ab7ab629d5083e9454a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030218/BOPB_20030218_020_021.pdf&fd198d22f6fa219d5fb9ae37ac95fe6fefbecd45aeca8ab7ab629d5083e9454a: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030218/BOPB_20030218_020_021.pdf&fd198d22f6fa219d5fb9ae37ac95fe6fefbecd45aeca8ab7ab629d5083e9454a (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9d8af2",
@@ -22220,7 +22220,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/04/20030407/DOGC_20030407_094_094.pdf&2f01715c758fcc0da713374855e26f01f55de102042348c440a34f88ed6df7ff (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/04/20030407/DOGC_20030407_094_094.pdf&2f01715c758fcc0da713374855e26f01f55de102042348c440a34f88ed6df7ff: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/04/20030407/DOGC_20030407_094_094.pdf&2f01715c758fcc0da713374855e26f01f55de102042348c440a34f88ed6df7ff (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/04/20030407/DOGC_20030407_094_094.pdf&2f01715c758fcc0da713374855e26f01f55de102042348c440a34f88ed6df7ff: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8d5764",
@@ -22240,7 +22240,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030410/BOPB_20030410_058_058.pdf&a9b126a9cecf16ace1e2f99e6888b058d46140757c0af9ba97c300acf8974ec9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030410/BOPB_20030410_058_058.pdf&a9b126a9cecf16ace1e2f99e6888b058d46140757c0af9ba97c300acf8974ec9: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030410/BOPB_20030410_058_058.pdf&a9b126a9cecf16ace1e2f99e6888b058d46140757c0af9ba97c300acf8974ec9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030410/BOPB_20030410_058_058.pdf&a9b126a9cecf16ace1e2f99e6888b058d46140757c0af9ba97c300acf8974ec9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ba0918",
@@ -22260,7 +22260,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_023_024.pdf&e63d9e47a95edf65c0f4baa2b0cb7342f0a8c2c52faad71b7e8b6d94ed0675e4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_023_024.pdf&e63d9e47a95edf65c0f4baa2b0cb7342f0a8c2c52faad71b7e8b6d94ed0675e4: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_023_024.pdf&e63d9e47a95edf65c0f4baa2b0cb7342f0a8c2c52faad71b7e8b6d94ed0675e4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_023_024.pdf&e63d9e47a95edf65c0f4baa2b0cb7342f0a8c2c52faad71b7e8b6d94ed0675e4: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bd0d80",
@@ -22280,7 +22280,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_024_024.pdf&f9141c4be45c449de94b7c57c8146d80ffe0075896c33bb6cc954f9635f24639 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_024_024.pdf&f9141c4be45c449de94b7c57c8146d80ffe0075896c33bb6cc954f9635f24639: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_024_024.pdf&f9141c4be45c449de94b7c57c8146d80ffe0075896c33bb6cc954f9635f24639 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_024_024.pdf&f9141c4be45c449de94b7c57c8146d80ffe0075896c33bb6cc954f9635f24639: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--589f04",
@@ -22300,7 +22300,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68305",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/06/20040615/BOPB_20040615_023_023.pdf&da4e4f7958abd186df752b57d01ae65710a9a1aa2eaecf881c2415a9ca9d4871 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/06/20040615/BOPB_20040615_023_023.pdf&da4e4f7958abd186df752b57d01ae65710a9a1aa2eaecf881c2415a9ca9d4871: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/06/20040615/BOPB_20040615_023_023.pdf&da4e4f7958abd186df752b57d01ae65710a9a1aa2eaecf881c2415a9ca9d4871 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/06/20040615/BOPB_20040615_023_023.pdf&da4e4f7958abd186df752b57d01ae65710a9a1aa2eaecf881c2415a9ca9d4871: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c11b32",
@@ -22320,7 +22320,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19944",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/01/20020122/BOPB_20020122_014_014.pdf&f8d2c44dea31bae31f8b7a0b8158931de1dc43aa205c674ae1c59408722a3ce6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/01/20020122/BOPB_20020122_014_014.pdf&f8d2c44dea31bae31f8b7a0b8158931de1dc43aa205c674ae1c59408722a3ce6: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/01/20020122/BOPB_20020122_014_014.pdf&f8d2c44dea31bae31f8b7a0b8158931de1dc43aa205c674ae1c59408722a3ce6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/01/20020122/BOPB_20020122_014_014.pdf&f8d2c44dea31bae31f8b7a0b8158931de1dc43aa205c674ae1c59408722a3ce6: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--57a07c",
@@ -22340,7 +22340,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19944",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020201/BOPB_20020201_025_025.pdf&cd9a8672be89a87c0d29421bf62c33e15ca1c761aa93908d706f9702da38944a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020201/BOPB_20020201_025_025.pdf&cd9a8672be89a87c0d29421bf62c33e15ca1c761aa93908d706f9702da38944a: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020201/BOPB_20020201_025_025.pdf&cd9a8672be89a87c0d29421bf62c33e15ca1c761aa93908d706f9702da38944a (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020201/BOPB_20020201_025_025.pdf&cd9a8672be89a87c0d29421bf62c33e15ca1c761aa93908d706f9702da38944a: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--50e8a0",
@@ -22360,7 +22360,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19944",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/03/20020313/BOPB_20020313_027_027.pdf&cb94dc8db427cd9c114777d96a2d0b4c4d48129ad40b5c4db35fb12655644ce3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/03/20020313/BOPB_20020313_027_027.pdf&cb94dc8db427cd9c114777d96a2d0b4c4d48129ad40b5c4db35fb12655644ce3: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/03/20020313/BOPB_20020313_027_027.pdf&cb94dc8db427cd9c114777d96a2d0b4c4d48129ad40b5c4db35fb12655644ce3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/03/20020313/BOPB_20020313_027_027.pdf&cb94dc8db427cd9c114777d96a2d0b4c4d48129ad40b5c4db35fb12655644ce3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1fbe95",
@@ -22380,7 +22380,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19944",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040311/BOPB_20040311_044_045.pdf&32bc58a0ae0e4aa817cad066fba9ea44d2787479bdec223e2f4b657ea67a07dd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040311/BOPB_20040311_044_045.pdf&32bc58a0ae0e4aa817cad066fba9ea44d2787479bdec223e2f4b657ea67a07dd: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040311/BOPB_20040311_044_045.pdf&32bc58a0ae0e4aa817cad066fba9ea44d2787479bdec223e2f4b657ea67a07dd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040311/BOPB_20040311_044_045.pdf&32bc58a0ae0e4aa817cad066fba9ea44d2787479bdec223e2f4b657ea67a07dd: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4cc0f8",
@@ -22400,7 +22400,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20529",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/01/20010125/BOPB_20010125_030_031.pdf&bb8012e55d3c501adfa88f5e857f7f19dbe612bf294b23234a21455cf04893ed (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/01/20010125/BOPB_20010125_030_031.pdf&bb8012e55d3c501adfa88f5e857f7f19dbe612bf294b23234a21455cf04893ed: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/01/20010125/BOPB_20010125_030_031.pdf&bb8012e55d3c501adfa88f5e857f7f19dbe612bf294b23234a21455cf04893ed (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/01/20010125/BOPB_20010125_030_031.pdf&bb8012e55d3c501adfa88f5e857f7f19dbe612bf294b23234a21455cf04893ed: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3fb24d",
@@ -22420,7 +22420,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/20529",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020212/BOPB_20020212_045_045.pdf&6865507a75bf7918bd6638386dad26108e54b9aca1b738018f5665eb66f9dba3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020212/BOPB_20020212_045_045.pdf&6865507a75bf7918bd6638386dad26108e54b9aca1b738018f5665eb66f9dba3: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020212/BOPB_20020212_045_045.pdf&6865507a75bf7918bd6638386dad26108e54b9aca1b738018f5665eb66f9dba3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/02/20020212/BOPB_20020212_045_045.pdf&6865507a75bf7918bd6638386dad26108e54b9aca1b738018f5665eb66f9dba3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d78aea",
@@ -22440,7 +22440,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6373",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000301/BOPB_20000301_021_021.pdf&7790f457d62f3a1cf1dfa153fb7b03e73111719c2b4e28df03fc47ae992f4098 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000301/BOPB_20000301_021_021.pdf&7790f457d62f3a1cf1dfa153fb7b03e73111719c2b4e28df03fc47ae992f4098: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000301/BOPB_20000301_021_021.pdf&7790f457d62f3a1cf1dfa153fb7b03e73111719c2b4e28df03fc47ae992f4098 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000301/BOPB_20000301_021_021.pdf&7790f457d62f3a1cf1dfa153fb7b03e73111719c2b4e28df03fc47ae992f4098: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b5fb8a",
@@ -22460,7 +22460,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/6373",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/04/20000401/BOPB_20000401_024_024.pdf&f7920b721a67f8026ed186be3e3a22ec53cb0cddd636e6425c4b7a3b438d6858 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/04/20000401/BOPB_20000401_024_024.pdf&f7920b721a67f8026ed186be3e3a22ec53cb0cddd636e6425c4b7a3b438d6858: dibaaps.diba.cat: 9 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/04/20000401/BOPB_20000401_024_024.pdf&f7920b721a67f8026ed186be3e3a22ec53cb0cddd636e6425c4b7a3b438d6858 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/04/20000401/BOPB_20000401_024_024.pdf&f7920b721a67f8026ed186be3e3a22ec53cb0cddd636e6425c4b7a3b438d6858: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f47d23",
@@ -22512,16 +22512,20 @@
    "titol": "1 plaça d'Arquitecte tècnic — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/4008175",
    "data": "2026-11-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008175",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/22418634",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 11938,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "3b3077fb08a25e87276c46fbff8577bb13763142c594035c5506f18a8f0a0a91",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--34a69f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--cf0db0",
@@ -22558,7 +22562,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/22418634",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://calaf.eadministracio.cat/preview-document/3976c239-785b-4a21-9391-ed62a13b6600/ (https://calaf.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJkIIKPkXeVuT0vx15GMDwDPTagwASKPivbJzo0RuMqy51uzBz8vxI-ZnktwxImWUmmxBcahb6P1Bdm4H3A-xDMx2sZz_D_HoFziceVy8QJxIDDd1-sfXZR_YkqaEVRdtlkI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: Cap document a https://calaf.eadministracio.cat/preview-document/3976c239-785b-4a21-9391-ed62a13b6600/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d77500",
@@ -22568,16 +22572,20 @@
    "titol": "Borsa de treball de places de Vigilant — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3993998",
    "data": "2026-09-29",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3993998",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/22243541",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8212,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "bb87eaab911093dc1b66bb75065e43b2ba067a191eae8c1834e46c0fdf8dd982",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d77500.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--38a1e5",
@@ -22610,16 +22618,20 @@
    "titol": "1 plaça d'Agent de transparència. Pla d'ocupació local 2025 — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3958027",
    "data": "2026-06-18",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3958027",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21782434",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 4927,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "90cfd654f6cba0147c0cdbdf403407ddb1c6d25eb8da447e4fd58d027d3fa8cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ec9c19.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b971ad",
@@ -22648,16 +22660,20 @@
    "titol": "1 plaça d'Operari de neteja d'instal·lacions — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3946232",
    "data": "2026-05-27",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3946232",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21644914",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 4863,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "34473d2bb004a4cb2a009c838d2a8768df1c8b52bcfd6e425c82d9e564cd5b45",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ac32c9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0bfd95",
@@ -22690,16 +22706,20 @@
    "titol": "1 plaça de Tècnic superior intervenció — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3903636",
    "data": "2026-02-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3903636",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/21151278",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 10330,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "01c35ec5b869ec0df58ed4ec5f90b445e31420160c292d68ff771d01eeaad13f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1ddb59.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3e2d07",
@@ -22732,16 +22752,20 @@
    "titol": "1 plaça d'Arquitecte tècnic — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3867261",
    "data": "2025-12-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3867261",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/20736028",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 11951,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "ce6050576f1e9993d557ae4cfd7dde36838ca75476d39bbc37fa96747bd67b08",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9ea5ce.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9c4455",
@@ -22751,16 +22775,20 @@
    "titol": "1 plaça de Tècnic superior intervenció — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3887065",
    "data": "2026-01-16",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3887065",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/20924583",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 10339,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "74e9a5b9636940fe53de15d6f4de454b18f4f58c91a3819789b625b65ea466d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9c4455.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dd81f6",
@@ -22770,16 +22798,20 @@
    "titol": "Borsa de treball de places de Professor de l'escola municipal de música per a diferents especialitats — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3775872",
    "data": "2025-06-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3775872",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19567126",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7666,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "d0fd9198f6752e5560b18f6908dbfa6f0fe533131400d0319326f13312607885",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dd81f6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--484021",
@@ -22812,16 +22844,20 @@
    "titol": "1 plaça de Tècnic mitjà de promoció econòmica — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3818968",
    "data": "2025-09-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3818968",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/20107176",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7060,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "06c1ba44eb8ff7901a32c1abb39c9a8a97e72c18ba0d1603b9071dc80530045d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--193174.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4a73e7",
@@ -22831,16 +22867,20 @@
    "titol": "1 plaça d'Agent de digitalització. Pla Local d'Ocupació 2025 — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3775870",
    "data": "2025-06-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3775870",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19567179",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 4796,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "02fc083c4a3177ea8f58bb86092b3bf0e97d42f7eceb660768aa3d482d2aeefd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4a73e7.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f1388",
@@ -22850,16 +22890,21 @@
    "titol": "Borsa de treball de places de Vigilant municipal — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3788855",
    "data": "2025-07-03",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3788855",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19735142",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8221,
+   "pagines": 22,
+   "extraccio": "mixt",
+   "sha256": "e98b0a15ce78fe6024a2d267e878a279f41b221b06dd531bdaa17d82daea551f",
+   "format": "pdf",
+   "avisos": "1 de 22 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f1388.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--26751c",
@@ -22869,16 +22914,21 @@
    "titol": "1 plaça de Tècnic auxiliar de turisme — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3759564",
    "data": "2025-04-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3759564",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19316930",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8065,
+   "pagines": 17,
+   "extraccio": "mixt",
+   "sha256": "98ba55342c22f37f2d641411cf82e909507ee48f922062ac98e93b08258c4ae7",
+   "format": "pdf",
+   "avisos": "15 de 17 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--26751c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b9f82b",
@@ -22911,16 +22961,20 @@
    "titol": "1 plaça de Tècnic auxiliar de turisme — Resolució de la convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3779959",
    "data": "2025-06-13",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3779959",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19316930",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 503,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "64850d74870145ecad64689c5ef61103cd9269eabf896643bc057b0e64ef6313",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c12535.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7a51ee",
@@ -22976,16 +23030,20 @@
    "titol": "1 plaça d'Oficial de 2a — Modificació — Oferta Pública (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3397355",
    "data": "2023-02-27",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3397355",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/15246655",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 1459,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "7333708e6ce6a8e60c1b8abbdc51fba4ac418a4c55f012d4b4e518d04329739f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--38fb65.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0b5fb5",
@@ -22995,16 +23053,20 @@
    "titol": "1 plaça d'Oficial de 2a — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3759573",
    "data": "2025-04-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3759573",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/15246655",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 5500,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "ccfbae1c577b7bc8ecaf5672847e6aed04de49d638a7be04c50f6bb4472dbdce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0b5fb5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c026a2",
@@ -23014,16 +23076,21 @@
    "titol": "1 plaça d'Auxiliar administratiu adscrit a l'àrea de turisme — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3747294",
    "data": "2025-03-26",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3747294",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19162291",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 6409,
+   "pagines": 15,
+   "extraccio": "mixt",
+   "sha256": "45adf3adfa14dcf41290c7775da11fa52659889d158790586c3b0f2a6bab1b8a",
+   "format": "pdf",
+   "avisos": "13 de 15 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c026a2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e2a16b",
@@ -23056,16 +23123,20 @@
    "titol": "1 plaça d'Auxiliar administratiu adscrit a l'àrea de turisme — Resolució de la convocatòria — Nomenament (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3769141",
    "data": "2025-05-19",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3769141",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/19162291",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 451,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "b73c676d0eba0bb7edbe0ae0e084f22296288e9b1b57f5f40442b15f661ad184",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e1363f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--369d36",
@@ -23098,16 +23169,20 @@
    "titol": "1 plaça de Tècnic auxiliar de joventut i igualtat — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3727003",
    "data": "2025-02-06",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3727003",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18872868",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7337,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "93bf1873dcb1e3c0878441e1c3182c032541567be8f668253e496fcfbe9163dc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3c66a9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--92857a",
@@ -23117,16 +23192,20 @@
    "titol": "1 plaça de Tècnic auxiliar de joventut i igualtat — Resolució de la convocatòria — Nomenament (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3762609",
    "data": "2025-05-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3762609",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18872868",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 514,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ff07c1fe4521649bc4e3c6c8784dce4d8e3ff0527025bbf88a164b56aefbaf67",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--92857a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75f763",
@@ -23136,16 +23215,20 @@
    "titol": "1 plaça de Tècnic mitjà de gestió laboral — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3727112",
    "data": "2025-02-06",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3727112",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18872832",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8941,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "4caebc9f3610d70118994580c7fcbb2c052a1c9c98dff3aaeea1c5b4da944c97",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--75f763.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c00403",
@@ -23203,16 +23286,20 @@
    "titol": "1 plaça de Tècnic superior enginyer — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3726934",
    "data": "2025-02-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3726934",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18866379",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 12302,
+   "pagines": 29,
+   "extraccio": "text-natiu",
+   "sha256": "66a8b348fcb24a15972de8f57f9b52aa75081bbc783ea3314b62e8b3b2131acf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2b1214.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8abe73",
@@ -23246,16 +23333,20 @@
    "titol": "1 plaça de Tècnic auxiliar de turisme — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3727139",
    "data": "2025-02-06",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3727139",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18872819",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 6917,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "1a9722414fda4b9e78e3916c028f1df9e380e6eef5269fa4fec2615f95fc41d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--de571e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--424048",
@@ -23288,16 +23379,20 @@
    "titol": "1 plaça d'Administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3726958",
    "data": "2025-02-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3726958",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18866435",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 6094,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "2fa33473348438a49b85a05768aaa7db925954e8f94a81fd7b626f307644d4f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6446e3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5d33fb",
@@ -23349,16 +23444,20 @@
    "titol": "1 plaça d'Auxiliar administratiu (adscrit a turisme) — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3726970",
    "data": "2025-02-05",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3726970",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18866471",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 5123,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "b3a29a182b68e3b590073008f470e870007829f41623e5acb00bfcc867f73a89",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ae8028.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5b9db0",
@@ -23368,16 +23467,21 @@
    "titol": "1 plaça de Conserge de les instal·lacions esportives municipals — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3719240",
    "data": "2025-01-15",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3719240",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18739212",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7782,
+   "pagines": 18,
+   "extraccio": "mixt",
+   "sha256": "93adf00ec28486c731bdf4b39b85b6b592db8203a11b7a686b0883f2c7814ea6",
+   "format": "pdf",
+   "avisos": "15 de 18 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5b9db0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6aad2f",
@@ -23387,16 +23491,20 @@
    "titol": "1 plaça de Tècnic d'atenció a les persones — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3685293",
    "data": "2024-10-22",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685293",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18269813",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9848,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "128c004b671c37e772c05b7988dc584f487d6179c0f94f303a2e1117bd83186d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6aad2f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--94822e",
@@ -23430,16 +23538,20 @@
    "titol": "4 places d'Educador de la llar d'infants — Oferta pública (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3246871",
    "data": "2022-05-31",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3246871",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711547",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 565,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d7658990d975bcbbbc050edd600a3d9e002bc05abe81785357d5e3998351b3d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f6d019.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--03e8a7",
@@ -23449,16 +23561,21 @@
    "titol": "4 places d'Educador de la llar d'infants — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3689487",
    "data": "2024-11-04",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3689487",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711547",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9816,
+   "pagines": 19,
+   "extraccio": "mixt",
+   "sha256": "39faf26e1b8b21ba470aee5c242d73c0526ab477f1dd099dbd7eb978d7828c35",
+   "format": "pdf",
+   "avisos": "18 de 19 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--03e8a7.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bfa088",
@@ -23468,16 +23585,21 @@
    "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3644617",
    "data": "2024-06-28",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3644617",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711473",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9061,
+   "pagines": 18,
+   "extraccio": "mixt",
+   "sha256": "e1e227bda7ee7e2c6d72605fedb509ec4e3ceeb4a98080325fe915c95b92fedc",
+   "format": "pdf",
+   "avisos": "17 de 18 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bfa088.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a82fe8",
@@ -23487,16 +23609,20 @@
    "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3698299",
    "data": "2024-11-22",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3698299",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711473",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 360,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2d99452e3897f567c85f9b16290dd8d101ec105ff531572b55ba102eb4d4eab6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a82fe8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--91372e",
@@ -23506,16 +23632,20 @@
    "titol": "1 plaça de Tècnic mitjà de gestió (Alcaldia/Cultura i Festes) — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3677166",
    "data": "2024-09-27",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3677166",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18122584",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7803,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "ba6031d6cd5ff6c7d78e3971df61a820c8b58884a36d833e661a716b6d8526b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--91372e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0cdd86",
@@ -23548,16 +23678,20 @@
    "titol": "1 plaça de Tècnic mitjà de gestió (Alcaldia/Cultura i Festes) — Resolució de la convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3693101",
    "data": "2024-11-11",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3693101",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/18122584",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 354,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8bb747a8886f8482a542e1b358054989fcc764b6b3f6f7ca758b6f5ddbfbdf99",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--af824a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9ea3b6",
@@ -23567,16 +23701,21 @@
    "titol": "1 plaça d'Operari neteja viària — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3681058",
    "data": "2024-10-08",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3681058",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711578",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9247,
+   "pagines": 24,
+   "extraccio": "mixt",
+   "sha256": "95bb8f3d3408f82299f49ba10d6a56330d5fa8e78c7617ad5b0af2c0694bc7c8",
+   "format": "pdf",
+   "avisos": "1 de 24 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9ea3b6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cd779c",
@@ -23586,16 +23725,20 @@
    "titol": "Borsa de treball de places de Conductors i Operaris del servei de neteja viària porta a porta — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3652234",
    "data": "2024-07-11",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3652234",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17747116",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 5602,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "8d214af4e56fe74217826f04144f4a48a859759e16766e81fd6d8da5d2dc34d7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cd779c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--294f2e",
@@ -23605,16 +23748,21 @@
    "titol": "Borsa de treball de places de Tècnic superior en enginyeria — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3633115",
    "data": "2024-05-31",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3633115",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17525718",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 14399,
+   "pagines": 30,
+   "extraccio": "ocr",
+   "sha256": "20a9086016733c42da74cc775a85a7fd5ebd266f552a9ab3cc0c11e57cea36e4",
+   "format": "pdf",
+   "avisos": "30 de 30 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--294f2e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ea9881",
@@ -23624,16 +23772,20 @@
    "titol": "1 plaça de TS Comunicació — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3652938",
    "data": "2024-07-12",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3652938",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17754892",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9480,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "3cae9260d4b734224f753061d89d101d3a6a096839f3af9323be19b1e15d1485",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ea9881.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--196702",
@@ -23643,16 +23795,20 @@
    "titol": "1 plaça de Tècnic mitjà de gestió laboral — Oferta pública (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3650374",
    "data": "2024-07-10",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3650374",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17748669",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 167,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d100ea36373a3a33ec6ab962b4cf463ee64b20947e1f99e3cb30d19433f346eb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--196702.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a2b239",
@@ -23662,16 +23818,20 @@
    "titol": "1 plaça de Vigilant — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3626082",
    "data": "2024-05-17",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3626082",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17443987",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8183,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "d208b6d9f6363605d09e3138ea2ef919705274fca05b4274652b25b7824fecf1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a2b239.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9f1d58",
@@ -23705,16 +23865,20 @@
    "titol": "Borsa de treball de places d'Operari de neteja viària per al servei de recollida de residus porta a porta — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3614771",
    "data": "2024-04-22",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3614771",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17270793",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 5423,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "07d63742d5d9555854ac3837beba6d45e9c3232f8de4ddeaf229edae72a7ad89",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e85ef0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--80d138",
@@ -23724,16 +23888,20 @@
    "titol": "Borsa de treball de places d'Educador de la llar d'infants municipal — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3613263",
    "data": "2024-04-17",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3613263",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17247125",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9588,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "c8457d38ef6f42e3a41c5e6f84de8d4f1f8b6ea71f7dd6e97377cc16ed7256ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--80d138.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--33d158",
@@ -23743,16 +23911,20 @@
    "titol": "2 places d'Operari de neteja viària — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3603239",
    "data": "2024-03-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3603239",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/17135248",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 5119,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "84f9725c9d9ba584333aa0794be9ceb97d1434987eb844f5546d5c384284ff89",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--33d158.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c98f95",
@@ -23762,16 +23934,20 @@
    "titol": "1 plaça d'Auxiliar administratiu (adscrita a l'Àrea de Turisme i altres necessitats concretes i prioritàries) — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3586943",
    "data": "2024-02-14",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3586943",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16885210",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 5122,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "adb6a81c0f0eb96ab10963b168136d922a79e6311abaf49004236cb95483a927",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c98f95.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--82474c",
@@ -23781,16 +23957,21 @@
    "titol": "2 places d'Oficial 2a d'obres i manteniment — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3560903",
    "data": "2023-12-11",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3560903",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711565",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 11160,
+   "pagines": 22,
+   "extraccio": "mixt",
+   "sha256": "b474b461abdbfa9f9257360f6dadc122c797db3708366c1ccce8cd5fd01ba693",
+   "format": "pdf",
+   "avisos": "21 de 22 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--82474c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0a3d32",
@@ -23823,16 +24004,20 @@
    "titol": "1 plaça de TS Comunicació — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3555251",
    "data": "2023-11-23",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3555251",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16426743",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9462,
+   "pagines": 23,
+   "extraccio": "text-natiu",
+   "sha256": "7ec3006a293a8f0f390b9429dc23a7ee08ac59e93305c8abad5ee30981c89685",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1fb54d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1fbdfa",
@@ -23866,16 +24051,21 @@
    "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3546204",
    "data": "2023-11-03",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3546204",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/15246631",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9033,
+   "pagines": 19,
+   "extraccio": "mixt",
+   "sha256": "4ba2749e59cefbc4a13af305565212863f320ecfa7389afed4ed3e272a48b660",
+   "format": "pdf",
+   "avisos": "17 de 19 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0b3ab3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a6b8b2",
@@ -23885,16 +24075,20 @@
    "titol": "1 plaça de Tècnic superior enginyer — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3533135",
    "data": "2023-10-06",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3533135",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/16141745",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8857,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "ea35c9cd404fece85960cc52ec7cdf93a62ff43995c75b4075a4cc75f2aaaced",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a6b8b2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a8af47",
@@ -23927,16 +24121,21 @@
    "titol": "1 plaça de Vigilant municipal — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3455831",
    "data": "2023-06-09",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3455831",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/15246603",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8280,
+   "pagines": 23,
+   "extraccio": "mixt",
+   "sha256": "49039744f2aa83b9e38efe9463db8b4cb306c5810c028dff53c4d12b733530cd",
+   "format": "pdf",
+   "avisos": "1 de 23 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6a33f3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f604f6",
@@ -23969,16 +24168,20 @@
    "titol": "1 plaça de Tècnic de Medi Ambient — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3407263",
    "data": "2023-03-17",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3407263",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/15098659",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 12501,
+   "pagines": 26,
+   "extraccio": "text-natiu",
+   "sha256": "9eba775ab9a153fa2ff9b33a6259390fc6336943bec7ce17e8ffd62df8d83c0c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8fa420.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--00f8c9",
@@ -24034,16 +24237,20 @@
    "titol": "1 plaça d'Administratiu. Pla Local d'Ocupació — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3408679",
    "data": "2023-03-21",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3408679",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/15116624",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 3408,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "329464a27f59bc2613ebf55376b1ed5e5ba9b9a09d9b3999559a937eda6ab16d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b5e9f0.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--714964",
@@ -24053,16 +24260,20 @@
    "titol": "1 plaça de Treballador familiar — Bases específiques. Convocatòria. Temari (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3398292",
    "data": "2023-02-27",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3398292",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/14984024",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7375,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "76c541133b09aa9dd48f462cd91d73a338f0df0fee106ac3fd20e67ba0f61aa5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--714964.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--876481",
@@ -24095,16 +24306,20 @@
    "titol": "1 plaça de Tècnic Superior Arquitecte — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3413700",
    "data": "2023-03-30",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3413700",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711438",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7884,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "da2a2c62fd94c109ebde8ddda21294e430d84714a36d46634444d66f578eb4b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6e33ec.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--667528",
@@ -24138,16 +24353,20 @@
    "titol": "1 plaça d'Arquitecte tècnic — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3380470",
    "data": "2023-01-19",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3380470",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/14709397",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8485,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "3c21c9b0efd8160427e7c400782a43471aaf67c2a8523593b055bc0cad8303f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--52e312.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3981f6",
@@ -24157,16 +24376,20 @@
    "titol": "1 plaça de Tècnic superior de comunicació — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3324248",
    "data": "2022-10-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3324248",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711489",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 8027,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "72df1860d4b6ee1fc9d906705b9241df5a67b5448de9927bb1fbc6299f35c0dd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3981f6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c798f3",
@@ -24176,16 +24399,20 @@
    "titol": "1 plaça de Tècnic superior de comunicació — Modificació — Bases novena i tretzena (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3330489",
    "data": "2022-11-02",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3330489",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711489",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 1998,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3ab1fa46413fd65fb1a1c6abd675d5e036160ba7f782a3b2ab26b7db7aa7999a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c798f3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eb7b16",
@@ -24218,16 +24445,20 @@
    "titol": "1 plaça de Tècnic mitjà de promoció econòmica — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3324245",
    "data": "2022-10-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3324245",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711528",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 9029,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "bf4ebf9b38ab8f5172208eb5c3e5b6a96d74221d78df81d9055a98da797aa8ef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9babe3.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6daf01",
@@ -24237,16 +24468,20 @@
    "titol": "1 plaça de Tècnic mitjà insertor laboral — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3324244",
    "data": "2022-10-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3324244",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711516",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7820,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "7768c004d4ddf6c6a8321b93892b82d477bf7a4c4fa81a58af6fdd10ccc8f5ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6daf01.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f2fc1d",
@@ -24279,16 +24514,20 @@
    "titol": "1 plaça de Tècnic Mitjà Recursos Humans — Bases específiques. Convocatòria (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/3309249",
    "data": "2022-09-29",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3309249",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
    "fitxa": "https://cido.diba.cat/oposicions/13711455",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "HostBloquejat: bop.diba.cat: 6 fallades seguides; no es torna a provar en aquesta tasca"
+   "paraules": 7989,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "47463b2bc5fa3c5b8243041bd0736e9ebe068b492f42aee0a05613bb8d275795",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d38ffc.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cec426",
@@ -26768,5 +27007,6 @@
    "fitxer": "documents/doc--participacio--xarxes-socials--a7154f.md"
   }
  ],
- "pendents": 206
+ "pendents": 116,
+ "en_curs": true
 }

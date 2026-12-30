@@ -10,31 +10,159 @@
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "https://www.parets.cat/ajuntament/informacio-oficial/normativa--ordenances-generals"
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/planejament-urbanistic-derivat.html"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "https://www.parets.cat/ajuntament/informacio-oficial/ordenances-fiscals"
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.parets.cat/temes/larxiu-municipal-de-parets-del-valles-ampv/laparador-de-larxiu-pagina-1/laparador-de-larxiu-pagina-3"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/planejament-urbanistic-general.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.parets.cat/temes/larxiu-municipal-de-parets-del-valles-ampv/laparador-de-larxiu-pagina-1/laparador-de-larxiu-pagina-2"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.parets.cat/ajuntament/informacio-oficial/normativa--ordenances-generals/ordenances-municipals.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.parets.cat/ajuntament/informacio-oficial/normativa--ordenances-generals/reglaments.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.parets.cat/temes/larxiu-municipal-de-parets-del-valles-ampv/laparador-de-larxiu-pagina-1/laparador-de-larxiu-pagina-4"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/gestio-urbanistica.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.parets.cat/temes/esports/piscina-descoberta/reglament"
    },
    {
     "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
     "url": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-    "url": "https://www.parets.cat/serveis-i-tramits/perfil-de-contractant"
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.parets.cat/temes/larxiu-municipal-de-parets-del-valles-ampv/laparador-de-larxiu-pagina-1"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-    "url": "https://www.parets.cat/temes/comerc/subvencions-ajuts-i-premis"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.parets.cat/ajuntament/organitzacio-municipal/ple-municipal"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.parets.cat/ajuntament/informacio-oficial/pressupostos-i-plantilles"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.parets.cat/ajuntament/informacio-oficial/ordenances-fiscals"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.parets.cat/temes/habitatge/subvencions-per-al-pagament-del-lloguer-o-cessio-dus-per-a-persones-dentre-36-a-64-anys-fora-de-termini"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.parets.cat/temes/habitatge/subvencions-per-al-pagament-del-lloguer-o-preu-de-cessio-dhabitatge-o-habitacio-per-a-persones-joves-fora-de-termini"
+   },
+   {
+    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+    "url": "https://www.parets.cat/ajuntament/informacio-oficial/informacio-corporativa-inventari"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.parets.cat/ajuntament/organitzacio-municipal/junta-de-govern"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "https://www.parets.cat/temes/larxiu-municipal-de-parets-del-valles-ampv"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/dedicacions-retribucions-i-indemnitzacions"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/aleix-rosell-balada.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/carme-herrero-endrino.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/casandra-garcia-rodriguez.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/didac-cayuela-nunez.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/enrique-villegas-alvarez-lozano.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/francesc-de-la-torre-escobar-.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/francesc-juzgado-molla-.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/gemma-garcia-galindo.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/joan-martorell-mompart.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/jordi-seguer-romero-.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/kenia-domenech-alvarez.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/laura-lozano-carrasco.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/lucio-gat-lavado.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/montserrat-folguera-sans.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/neus-jorda-fernandez.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/noelia-hormigo-valle.html"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.parets.cat/ajuntament/govern/consistori/ohara-valdivia-rojas.html"
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 122,
@@ -3040,6 +3168,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6c322e.md"
   }
  ],
- "pendents": 522,
+ "pendents": 780,
  "en_curs": true
 }
