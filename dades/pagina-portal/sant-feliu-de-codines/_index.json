@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 1058,
@@ -2234,20 +2234,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/691779/0/ACTES+2024/ee62a824-9b1f-4ce5-a4ab-ff8385181268 (https://seu-e.cat/documents/691779/0/ACTES+2024/ee62a824-9b1f-4ce5-a4ab-ff8385181268: ZIP que no sabem llegir a https://seu-e.cat/documents/691779/0/ACTES+2024/ee62a824-9b1f-4ce5-a4ab-ff8385181268)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3be627",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08210",
-   "titol": "ACTES 2025",
-   "url": "https://seu-e.cat/documents/691779/0/ACTES+2025/7667346d-16fe-4ce0-b15c-85545b3cd049",
-   "data": "2025",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/691779/0/ACTES+2025/7667346d-16fe-4ce0-b15c-85545b3cd049 (https://seu-e.cat/documents/691779/0/ACTES+2025/7667346d-16fe-4ce0-b15c-85545b3cd049: ZIP que no sabem llegir a https://seu-e.cat/documents/691779/0/ACTES+2025/7667346d-16fe-4ce0-b15c-85545b3cd049)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--18605b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2264,6 +2250,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--18605b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bafe20",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08210",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/821070005/2026/ceef23a1-aa95-46f8-8267-b3a1b189582b/Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20ple%20de%2010%20de%20setembre%20de%202026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/821070005/2026/ceef23a1-aa95-46f8-8267-b3a1b189582b/Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20ple%20de%2010%20de%20setembre%20de%202026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1566,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "6d8f71e2b0b51194d3789750bf9e424d1963d10c6de8f4edd1efc062fe99a2d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bafe20.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5a39d4",
@@ -3366,22 +3370,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ec0914.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bafe20",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9e2e1d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08210",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/821070005/2026/ceef23a1-aa95-46f8-8267-b3a1b189582b/Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20ple%20de%2010%20de%20setembre%20de%202026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/821070005/2026/ceef23a1-aa95-46f8-8267-b3a1b189582b/Acta%20de%20la%20sessi%f3%20extraordin%e0ria%20del%20ple%20de%2010%20de%20setembre%20de%202026.pdf",
+   "url": "https://media.seu-e.cat/acteca/821070005/2021/f16489a8-083b-4d58-b35b-0b803bc234bd/Acta%20de%20la%20sessi%f3%20ordin%e0ria%20del%20Ple%20de%2024%20de%20febrer%20de%202021.pdf",
+   "data": "2021",
+   "pdf": "https://media.seu-e.cat/acteca/821070005/2021/f16489a8-083b-4d58-b35b-0b803bc234bd/Acta%20de%20la%20sessi%f3%20ordin%e0ria%20del%20Ple%20de%2024%20de%20febrer%20de%202021.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1566,
-   "pagines": 3,
+   "paraules": 7960,
+   "pagines": 15,
    "extraccio": "text-natiu",
-   "sha256": "6d8f71e2b0b51194d3789750bf9e424d1963d10c6de8f4edd1efc062fe99a2d0",
+   "sha256": "c4a1504635c30d21cad652cb7c4701a6d982d3e45fb425b7d9cd483ab754ef03",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bafe20.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9e2e1d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d661f7",
@@ -5058,22 +5062,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--446ff3.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9e2e1d",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6f29f",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08210",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/821070005/2021/f16489a8-083b-4d58-b35b-0b803bc234bd/Acta%20de%20la%20sessi%f3%20ordin%e0ria%20del%20Ple%20de%2024%20de%20febrer%20de%202021.pdf",
-   "data": "2021",
-   "pdf": "https://media.seu-e.cat/acteca/821070005/2021/f16489a8-083b-4d58-b35b-0b803bc234bd/Acta%20de%20la%20sessi%f3%20ordin%e0ria%20del%20Ple%20de%2024%20de%20febrer%20de%202021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 7960,
-   "pagines": 15,
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Matrícula de l'Impost sobre activitats econòmiques, quota nacional / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/anunci/3076921/exposicio-publica-de-la-matricula-de-quotes-nacionals-de-l-impost-sobre-activitats-economiques-de-l-any-2021-i-de-quotes-municipals-de-l-hospitalet-de-llobregat-del-mateix-concepte-i-exercici-diputacio-de-barcelona-organisme-de-gestio-tributaria",
+   "data": "2021-06-14",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3076921",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/11062494",
+   "paraules": 808,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "c4a1504635c30d21cad652cb7c4701a6d982d3e45fb425b7d9cd483ab754ef03",
+   "sha256": "04aeaf56da9d366a627a03a36cbfcf611daa745ac9341539b2f8f5ebac4b2031",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9e2e1d.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6f29f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--977b8f",
@@ -5589,25 +5594,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--368aec.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6f29f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08210",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Matrícula de l'Impost sobre activitats econòmiques, quota nacional / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/anunci/3076921/exposicio-publica-de-la-matricula-de-quotes-nacionals-de-l-impost-sobre-activitats-economiques-de-l-any-2021-i-de-quotes-municipals-de-l-hospitalet-de-llobregat-del-mateix-concepte-i-exercici-diputacio-de-barcelona-organisme-de-gestio-tributaria",
-   "data": "2021-06-14",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3076921",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11062494",
-   "paraules": 808,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "04aeaf56da9d366a627a03a36cbfcf611daa745ac9341539b2f8f5ebac4b2031",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6f29f.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6d0ece",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5626,6 +5612,26 @@
    "avisos": "18 de 18 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6d0ece.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8648c2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08210",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 76)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070329/BOPB_20070329_019_021.pdf&51368fd6e2f9b6463f3a9e3625bf14c3f69a65495ffb63ce10f59036791b482a",
+   "data": "2007-03-29",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_03_20070329_BOPB_20070329_019_021.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/251590",
+   "paraules": 2332,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "46d7a0defa2c2e92bcac796f46c76f5977aca99738b8b110f8967c79ad49c197",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8648c2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b601ba",
@@ -8024,19 +8030,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3c30ec.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dbe36c",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3be627",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08210",
-   "titol": "Pla d'emergència per situacions de sequera — Aprovació inicial (TA 0)",
-   "url": "https://santfeliudecodines.eadministracio.cat/preview-document/5f7ba160-71f7-421b-8782-94c95386210a/",
-   "data": "2026-10-07",
+   "titol": "ACTES 2025",
+   "url": "https://seu-e.cat/documents/691779/0/ACTES+2025/7667346d-16fe-4ce0-b15c-85545b3cd049",
+   "data": "2025",
    "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/22302230",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/preview-document/5f7ba160-71f7-421b-8782-94c95386210a/"
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/691779/0/ACTES+2025/7667346d-16fe-4ce0-b15c-85545b3cd049 (https://seu-e.cat/documents/691779/0/ACTES+2025/7667346d-16fe-4ce0-b15c-85545b3cd049: ZIP que no sabem llegir a https://seu-e.cat/documents/691779/0/ACTES+2025/7667346d-16fe-4ce0-b15c-85545b3cd049)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--606c3f",
@@ -10723,26 +10728,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--099322.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8648c2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08210",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 76)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070329/BOPB_20070329_019_021.pdf&51368fd6e2f9b6463f3a9e3625bf14c3f69a65495ffb63ce10f59036791b482a",
-   "data": "2007-03-29",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_03_20070329_BOPB_20070329_019_021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/251590",
-   "paraules": 2332,
-   "pagines": 3,
-   "extraccio": "ocr",
-   "sha256": "46d7a0defa2c2e92bcac796f46c76f5977aca99738b8b110f8967c79ad49c197",
-   "format": "pdf",
-   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8648c2.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e4c15",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -10760,6 +10745,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6e4c15.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--16c854",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08210",
+   "titol": "Reglament sobre funcionament dels mitjans de comunicació municipals — Aprovació inicial (BOPB 113)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090512/B901_20090512_028_028.pdf&a62a9dd359ffac609520f3af650581900f41039d88ecc05f7634eb8bd0012b60",
+   "data": "2009-05-12",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_05_20090512_B901_20090512_028_028.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/332025",
+   "paraules": 1116,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "435b032ab23e9e26a50f62de3bfd8d8f8b1127bb7e2a0bd403151f56a443875e",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--16c854.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7ad2eb",
@@ -19303,24 +19308,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--2a10bc.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--16c854",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2c5a5",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08210",
-   "titol": "Reglament sobre funcionament dels mitjans de comunicació municipals — Aprovació inicial (BOPB 113)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090512/B901_20090512_028_028.pdf&a62a9dd359ffac609520f3af650581900f41039d88ecc05f7634eb8bd0012b60",
-   "data": "2009-05-12",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_05_20090512_B901_20090512_028_028.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/332025",
-   "paraules": 1116,
+   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 9/10 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&01/022010038692.pdf&082ba43c4ad710b54fab5961a9ad42a7e78a70562e153db82b1fd11788d9879b",
+   "data": "2011-01-14",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&01/022010038692.pdf&082ba43c4ad710b54fab5961a9ad42a7e78a70562e153db82b1fd11788d9879b",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/347533",
+   "paraules": 148,
    "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "435b032ab23e9e26a50f62de3bfd8d8f8b1127bb7e2a0bd403151f56a443875e",
+   "extraccio": "text-natiu",
+   "sha256": "36c596fb65c57922164c24647a30a805b051d03481d0789cf9e47d09d65d9bba",
    "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--16c854.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2c5a5.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--929256",
@@ -21293,7 +21302,7 @@
    "fitxa": "https://cido.diba.cat/oposicions/22389005",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://santfeliudecodines.eadministracio.cat/preview-document/c4700718-a3dc-40f8-a1bf-501d9712088c (https://santfeliudecodines.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJhcFll-Y81V_l1bJe7YGyECMdvSc3yaKpj_uWMhKjNEM90eiS6LGaGH8T0hPF70XfWxBcahb6P1Bdm4H3A-xDMx2b4FO9S4-bhMPbHz3CviNUtvZlEtJnzUqZwQfJal0GUI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: No s'ha pogut llegir https://santfeliudecodines.eadministracio.cat/preview-document/c4700718-a3dc-40f8-a1bf-501d9712088c (https://santfeliudecodines.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJt4PZrnGiSeqLadgrqaHqBQPPpSA5huVRNPSWK3PTLXQ2DM8bc14hqlUT4C7i0pbnWxBcahb6P1Bdm4H3A-xDMywYnfTs4kIfOPReqMGoLursdr1JVXrcaaApBfG-beqfy8Mw-H0CjB4Ak1SYLjEBz0.pdf: HTTP Error 403: Forbidden)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--15e60f",
@@ -21338,23 +21347,19 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f2d948.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--390bab",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dbe36c",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08210",
-   "titol": "Borsa de treball de places de Mestre de l'escola bressol — Llista d'admesos i exclosos. Data de la prova — Definitiva (TA 0)",
-   "url": "https://santfeliudecodines.eadministracio.cat/preview-document/fe8c6428-b0db-4e55-9b67-763bbff7757f",
-   "data": "2026-11-26",
+   "titol": "Pla d'emergència per situacions de sequera — Aprovació inicial (TA 0)",
+   "url": "https://santfeliudecodines.eadministracio.cat/preview-document/5f7ba160-71f7-421b-8782-94c95386210a/",
+   "data": "2026-10-07",
    "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/22319541",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/22302230",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://santfeliudecodines.eadministracio.cat/preview-document/fe8c6428-b0db-4e55-9b67-763bbff7757f (https://santfeliudecodines.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjOf6hpD1Ws6VAGXQzk-iykIOX8Iz7MmH3qs9bPIGd5XosG1i1QqDRGQfmghAHPaVWxBcahb6P1Bdm4H3A-xDMzjguRlsCcj61QDzoVvixIQdI1uXy38RPhpqXc7YAUaNUI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
+   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/preview-document/5f7ba160-71f7-421b-8782-94c95386210a/"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25ff4d",
@@ -22136,6 +22141,25 @@
    "motiu": "ValueError: Cap document a https://www.santfeliudecodines.cat/actualitat/noticies/13755-proces-de-seleccio-de-personal-1-tecnica-auxiliar-de-medi-ambient-i-energia.html"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--390bab",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08210",
+   "titol": "Borsa de treball de places de Mestre de l'escola bressol — Llista d'admesos i exclosos. Data de la prova — Definitiva (TA 0)",
+   "url": "https://santfeliudecodines.eadministracio.cat/preview-document/fe8c6428-b0db-4e55-9b67-763bbff7757f",
+   "data": "2026-11-26",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/22319541",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://santfeliudecodines.eadministracio.cat/preview-document/fe8c6428-b0db-4e55-9b67-763bbff7757f (https://santfeliudecodines.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiZ5RfIccktgEsOH3H2OFp_T8M2H_fuKUivzUPzV-mtFWoErSscneaQ76EvXdaOoPGxBcahb6P1Bdm4H3A-xDMwcQjU63pCdc0WKNLFVbGaXLs2u0fzcdY0H-2aMdAjH_UI6zoUbMeHXrEpPf3Q9w9U.pdf: HTTP Error 403: Forbidden)"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--576d7d",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -22172,25 +22196,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/preview-document.2"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--356102",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08210",
-   "titol": "1 plaça d'Oficial segon polivalent dedicat a tasques de jardineria — Bases específiques. Temari (TA 0)",
-   "url": "https://santfeliudecodines.eadministracio.cat/preview-document.5",
-   "data": "2024-10-11",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/18222178",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/preview-document.5"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6801ea",
@@ -22286,23 +22291,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--edbd34.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cda463",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--356102",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08210",
-   "titol": "1 plaça de Professional d'atenció als joves en el medi obert — Bases específiques. Convocatòria (TA 0)",
-   "url": "https://santfeliudecodines.eadministracio.cat/?x=ldogrci1hGbsDpLc6yWTkg",
-   "data": "2023-06-12",
+   "titol": "1 plaça d'Oficial segon polivalent dedicat a tasques de jardineria — Bases específiques. Temari (TA 0)",
+   "url": "https://santfeliudecodines.eadministracio.cat/preview-document.5",
+   "data": "2024-10-11",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/15599929",
+   "fitxa": "https://cido.diba.cat/oposicions/18222178",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/?x=ldogrci1hGbsDpLc6yWTkg"
+   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/preview-document.5"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a6d0e1",
@@ -22374,6 +22379,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--374983.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cda463",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08210",
+   "titol": "1 plaça de Professional d'atenció als joves en el medi obert — Bases específiques. Convocatòria (TA 0)",
+   "url": "https://santfeliudecodines.eadministracio.cat/?x=ldogrci1hGbsDpLc6yWTkg",
+   "data": "2023-06-12",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/15599929",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/?x=ldogrci1hGbsDpLc6yWTkg"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3c2ace",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -22410,25 +22434,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/?x=o1Q2hwp7u4zeHjr3dGUJ-A"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ac4ccb",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08210",
-   "titol": "1 plaça de Treballador social — Llista d'admesos i exclosos. Tribunal (TA 0)",
-   "url": "https://santfeliudecodines.eadministracio.cat/?x=mcy1jEN5cZjqjwvOM0EhRw",
-   "data": "2023-05-22",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/15375017",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/?x=mcy1jEN5cZjqjwvOM0EhRw"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--601b43",
@@ -22477,23 +22482,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a829ae.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3b4cae",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ac4ccb",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08210",
-   "titol": "1 plaça de Tècnic superior de projectes — Bases específiques. Convocatòria. Temari (TA 0)",
-   "url": "https://santfeliudecodines.eadministracio.cat/board",
-   "data": "2020-02-20",
+   "titol": "1 plaça de Treballador social — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "url": "https://santfeliudecodines.eadministracio.cat/?x=mcy1jEN5cZjqjwvOM0EhRw",
+   "data": "2023-05-22",
    "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/9800739",
+   "fitxa": "https://cido.diba.cat/oposicions/15375017",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/board"
+   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/?x=mcy1jEN5cZjqjwvOM0EhRw"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--15fe39",
@@ -22653,6 +22658,25 @@
    "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/board/974e6d5e-f59b-11de-b600-00237da12c6a/"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--3b4cae",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08210",
+   "titol": "1 plaça de Tècnic superior de projectes — Bases específiques. Convocatòria. Temari (TA 0)",
+   "url": "https://santfeliudecodines.eadministracio.cat/board",
+   "data": "2020-02-20",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/9800739",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://santfeliudecodines.eadministracio.cat/board"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--25fbfa",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -22689,25 +22713,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a http://santfeliudecodines.eadministracio.cat/?x=mZIu8G7CMxjI-HdjcQlCzCzWqS1T9Gl4c-0bD0Vd*FAKgKrPnNsA8eGTUPHnebS*U9x7zsPNVkZW3G68zFqXfnemj29DUtvK1h7dBMFOPER2Rw*seqiuSIWc2EW3pBK1"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7192a9",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08210",
-   "titol": "1 plaça d'Educador social — Bases específiques. Convocatòria (TA 0)",
-   "url": "http://santfeliudecodines.eadministracio.cat/board",
-   "data": "2018-11-08",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/8230720",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://santfeliudecodines.eadministracio.cat/board"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--090ce2",
@@ -23500,28 +23505,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--da731e.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2c5a5",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--7192a9",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08210",
-   "titol": "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 9/10 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&01/022010038692.pdf&082ba43c4ad710b54fab5961a9ad42a7e78a70562e153db82b1fd11788d9879b",
-   "data": "2011-01-14",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&01/022010038692.pdf&082ba43c4ad710b54fab5961a9ad42a7e78a70562e153db82b1fd11788d9879b",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "titol": "1 plaça d'Educador social — Bases específiques. Convocatòria (TA 0)",
+   "url": "http://santfeliudecodines.eadministracio.cat/board",
+   "data": "2018-11-08",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/347533",
-   "paraules": 148,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "36c596fb65c57922164c24647a30a805b051d03481d0789cf9e47d09d65d9bba",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b2c5a5.md"
+   "fitxa": "https://cido.diba.cat/oposicions/8230720",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://santfeliudecodines.eadministracio.cat/board"
   }
  ],
  "pendents": 32

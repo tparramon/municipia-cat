@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/artes/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 185,
   "amb_text": 92,
-  "sense_document": 12,
+  "sense_document": 22,
   "sense_text": 0,
   "pendent_ocr": 16,
-  "errors": 65,
+  "errors": 55,
   "pagines": 885,
   "ocr": 17,
   "pendents": 0
@@ -29,8 +29,8 @@
  "pendents": 0,
  "documents": [
   {
-   "id": "CP-2026-ea8c05",
-   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "id": "CP-2026-045eec",
+   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA)",
    "data": "2026-12-22",
    "url": "https://artes.eadministracio.cat/preview-document/a626c24a-1e2b-4735-b2a4-a5d6c97d250b",
    "pdf": null,
@@ -40,7 +40,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://artes.eadministracio.cat/preview-document/a626c24a-1e2b-4735-b2a4-a5d6c97d250b (https://artes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJnPLZ9-r1pbbwyHMtxyzsFQ9g6GFxHFG3f8BXBsgZfWMO_T7tnNyqta_g81u9n3himxBcahb6P1Bdm4H3A-xDMyAhKccxU88xXRJXmCqbRYnxRyZU0Pz_XIai9dV2a",
+   "error": "No s'ha pogut llegir https://artes.eadministracio.cat/preview-document/a626c24a-1e2b-4735-b2a4-a5d6c97d250b (https://artes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJq5xvP8MNdIHf3kxo4fhjNs7ArY68r2TQj6vrNQMSEswPWO5AjN2fqp0emVG8fjnWGxBcahb6P1Bdm4H3A-xDMx1_t2X8sgHDTjL9e77xYkwwnUyX7ApZq-mxfDZDi",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -129,12 +129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2026-425f73",
-   "titol": "2 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2026-c964aa",
+   "titol": "2 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2026-11-16",
    "url": "http://bop.diba.cat/anunci/4014167",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4014167",
-   "fitxer": "documents/CP-2026-425f73.md",
+   "fitxer": "documents/CP-2026-c964aa.md",
    "pagines": 38,
    "paraules": 18228,
    "sha256": "3ff17cded6cd10df",
@@ -209,12 +209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2026-c73fc8",
-   "titol": "Borsa de treball de places de Mestre d'educació infantil — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2026-fa13d8",
+   "titol": "Borsa de treball de places de Mestre d'educació infantil — Bases específiques. Convocatòria (BOPB)",
    "data": "2026-07-30",
    "url": "http://bop.diba.cat/anunci/3977377",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3977377",
-   "fitxer": "documents/CP-2026-c73fc8.md",
+   "fitxer": "documents/CP-2026-fa13d8.md",
    "pagines": 22,
    "paraules": 10335,
    "sha256": "f0572f0b245ace71",
@@ -229,12 +229,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2026-c5706a",
-   "titol": "1 plaça de Tècnic auxiliar d'informàtica — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2026-ade953",
+   "titol": "1 plaça de Tècnic auxiliar d'informàtica — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2026-07-23",
    "url": "http://bop.diba.cat/anunci/3974474",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3974474",
-   "fitxer": "documents/CP-2026-c5706a.md",
+   "fitxer": "documents/CP-2026-ade953.md",
    "pagines": 22,
    "paraules": 11010,
    "sha256": "1eaaaf6e167da0f8",
@@ -249,12 +249,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2026-2c86e2",
-   "titol": "Borsa de treball de places d'Oficial 1a de brigada — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2026-72352d",
+   "titol": "Borsa de treball de places d'Oficial 1a de brigada — Bases específiques. Convocatòria (BOPB)",
    "data": "2026-05-21",
    "url": "http://bop.diba.cat/anunci/3941849",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3941849",
-   "fitxer": "documents/CP-2026-2c86e2.md",
+   "fitxer": "documents/CP-2026-72352d.md",
    "pagines": 21,
    "paraules": 9796,
    "sha256": "8e987369630c13aa",
@@ -280,7 +280,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://artes.eadministracio.cat/preview-document/d2c7deb0-898b-43ca-9d18-c2048c93306e/ (https://artes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJp25enDoLNFEWfnZd6R1pDPF8FXTPZ7qbXDxRoy3vDOltr0QLTi-38ZOBiL8q8yewGxBcahb6P1Bdm4H3A-xDMzxStqf3HPIWq1JuQJYprU5wlAq63oZXccQAcZ3O",
+   "error": "No s'ha pogut llegir https://artes.eadministracio.cat/preview-document/d2c7deb0-898b-43ca-9d18-c2048c93306e/ (https://artes.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJuZK5L4nJJO_C81xv09w4odCTmrOKjEI51oFbeEGAm6NSuk25XwyVM95Er_r34a-UmxBcahb6P1Bdm4H3A-xDMwPX9rG7Nrg7qEHutQivkSTAOaCtGhE3li3qnUJm",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -309,12 +309,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2025-f248e2",
-   "titol": "Borsa de treball de places de Professor de música de diferents especialitats per a l'Escola de Música Municipal — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2025-27ef0e",
+   "titol": "Borsa de treball de places de Professor de música de diferents especialitats per a l'Escola de Música Municipal — Bases específiques. Convocatòria (BOPB)",
    "data": "2025-11-21",
    "url": "http://bop.diba.cat/anunci/3862909",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3862909",
-   "fitxer": "documents/CP-2025-f248e2.md",
+   "fitxer": "documents/CP-2025-27ef0e.md",
    "pagines": 22,
    "paraules": 10303,
    "sha256": "019a6acf0a609b8a",
@@ -489,12 +489,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2023-9c5d14",
-   "titol": "1 plaça de Professor de música especialitat d'oboè — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2023-eefb1d",
+   "titol": "1 plaça de Professor de música especialitat d'oboè — Bases específiques. Convocatòria (BOPB)",
    "data": "2023-01-20",
    "url": "http://bop.diba.cat/anunci/3380666",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3380666",
-   "fitxer": "documents/CP-2023-9c5d14.md",
+   "fitxer": "documents/CP-2023-eefb1d.md",
    "pagines": 14,
    "paraules": 6668,
    "sha256": "2b17e65352445328",
@@ -509,12 +509,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2023-703c7c",
-   "titol": "5 places d'Operari de neteja — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2023-7c2b23",
+   "titol": "5 places d'Operari de neteja — Bases específiques. Convocatòria (BOPB)",
    "data": "2023-01-17",
    "url": "http://bop.diba.cat/anunci/3379131",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3379131",
-   "fitxer": "documents/CP-2023-703c7c.md",
+   "fitxer": "documents/CP-2023-7c2b23.md",
    "pagines": 13,
    "paraules": 6142,
    "sha256": "0f2c23f8215f30de",
@@ -549,12 +549,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2023-76569d",
-   "titol": "1 plaça d'Enginyer — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2023-8130d4",
+   "titol": "1 plaça d'Enginyer — Bases específiques. Convocatòria (BOPB)",
    "data": "2023-01-13",
    "url": "http://bop.diba.cat/anunci/3378974",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3378974",
-   "fitxer": "documents/CP-2023-76569d.md",
+   "fitxer": "documents/CP-2023-8130d4.md",
    "pagines": 14,
    "paraules": 6743,
    "sha256": "1618731e5d8d371e",
@@ -649,12 +649,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2022-561ec0",
-   "titol": "5 places d'Operari de neteja — Oferta pública (BOPB 0)",
+   "id": "CP-2022-3890ac",
+   "titol": "5 places d'Operari de neteja — Oferta pública (BOPB)",
    "data": "2022-05-30",
    "url": "http://bop.diba.cat/anuncio/3246253",
    "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3246253",
-   "fitxer": "documents/CP-2022-561ec0.md",
+   "fitxer": "documents/CP-2022-3890ac.md",
    "pagines": 3,
    "paraules": 729,
    "sha256": "4ce3ea705f27533b",
@@ -969,12 +969,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2020-1641cf",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2020-bdf5c7",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2020-05-25",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&05/022020006178.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&05/022020006178.pdf&1",
-   "fitxer": "documents/CP-2020-1641cf.md",
+   "fitxer": "documents/CP-2020-bdf5c7.md",
    "pagines": 15,
    "paraules": 8932,
    "sha256": "5347b776cb0b0ddc",
@@ -1029,12 +1029,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2020-e41f38",
-   "titol": "Borsa de treball de places de Socorrista — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2020-1d5cc0",
+   "titol": "Borsa de treball de places de Socorrista — Bases específiques. Convocatòria (BOPB)",
    "data": "2020-03-02",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020002901.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020002901.pdf&1",
-   "fitxer": "documents/CP-2020-e41f38.md",
+   "fitxer": "documents/CP-2020-1d5cc0.md",
    "pagines": 4,
    "paraules": 2140,
    "sha256": "a643855748ce953a",
@@ -1069,12 +1069,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2020-313f20",
-   "titol": "Borsa de treball de places d'Enginyer — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2020-ddf57e",
+   "titol": "Borsa de treball de places d'Enginyer — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2020-01-14",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000221.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000221.pdf&1",
-   "fitxer": "documents/CP-2020-313f20.md",
+   "fitxer": "documents/CP-2020-ddf57e.md",
    "pagines": 12,
    "paraules": 5188,
    "sha256": "93fa465fd39c4df5",
@@ -1089,12 +1089,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2019-5430ac",
-   "titol": "1 plaça de Tècnic superior de recursos humans — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "CP-2019-65c4c9",
+   "titol": "1 plaça de Tècnic superior de recursos humans — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2019-12-27",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019022571.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019022571.pdf&1",
-   "fitxer": "documents/CP-2019-5430ac.md",
+   "fitxer": "documents/CP-2019-65c4c9.md",
    "pagines": 2,
    "paraules": 688,
    "sha256": "9322d1fe6a14c4ac",
@@ -1129,12 +1129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2019-3a1dff",
-   "titol": "1 plaça de Tècnic superior de recursos humans — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2019-b10661",
+   "titol": "1 plaça de Tècnic superior de recursos humans — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2019-11-05",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&11/022019019163.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&11/022019019163.pdf&1",
-   "fitxer": "documents/CP-2019-3a1dff.md",
+   "fitxer": "documents/CP-2019-b10661.md",
    "pagines": 17,
    "paraules": 9314,
    "sha256": "2e754dc8ecd3a169",
@@ -1189,12 +1189,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2019-b87a55",
-   "titol": "1 plaça de Tècnic superior d'administració general, cap de l'Àrea de Serveis Generals i Territorials — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "CP-2019-0781eb",
+   "titol": "1 plaça de Tècnic superior d'administració general, cap de l'Àrea de Serveis Generals i Territorials — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2019-07-23",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019013187.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019013187.pdf&1",
-   "fitxer": "documents/CP-2019-b87a55.md",
+   "fitxer": "documents/CP-2019-0781eb.md",
    "pagines": 2,
    "paraules": 763,
    "sha256": "6deb753b4f6c5ead",
@@ -1249,8 +1249,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2019-dd3e5e",
-   "titol": "1 plaça de Tècnic superior d'administració general, cap de l'Àrea de Serveis Generals i Territorials — Modificació. Ampliació de termini — Resolució d'un recurs potestatiu de reposició. Nova redacció de la base setena (BOPB 0)",
+   "id": "CP-2019-42e344",
+   "titol": "1 plaça de Tècnic superior d'administració general, cap de l'Àrea de Serveis Generals i Territorials — Modificació. Ampliació de termini — Resolució d'un recurs potestatiu de reposició. Nova redacció de la base setena (BOPB)",
    "data": "2019-06-12",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&06/022019010587.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&06/022019010587.pdf&1",
@@ -1289,8 +1289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2019-4afa5b",
-   "titol": "Borsa de treball de places de Taquiller - netejador — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2019-ad6cae",
+   "titol": "Borsa de treball de places de Taquiller - netejador — Bases específiques. Convocatòria (TA)",
    "data": "2019-04-10",
    "url": "http://www.artes.cat/sites/default/files/20190404_Anunci%20Definitiu%20Bases%20Borsa%20Taquilla-Neteja%20%281%29.pdf",
    "pdf": null,
@@ -1369,8 +1369,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2019-1dcc63",
-   "titol": "1 plaça de Tècnic superior d'administració general, cap de l'Àrea de Serveis Generals i Territorials — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2019-68dc42",
+   "titol": "1 plaça de Tècnic superior d'administració general, cap de l'Àrea de Serveis Generals i Territorials — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2019-03-06",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019003565.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019003565.pdf&1",
@@ -1389,8 +1389,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2019-367593",
-   "titol": "Borsa de treball de places d'Educador social — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2019-32b231",
+   "titol": "Borsa de treball de places d'Educador social — Bases específiques. Convocatòria (TA)",
    "data": "2019-02-04",
    "url": "http://www.artes.cat/sites/default/files/20190125_Anunci_RH01_2019.pdf",
    "pdf": null,
@@ -1489,8 +1489,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-e11432",
-   "titol": "1 plaça de Tècnic superior d'administració general, cap de l'Àrea de Serveis Generals i Territorials — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2018-78624e",
+   "titol": "1 plaça de Tècnic superior d'administració general, cap de l'Àrea de Serveis Generals i Territorials — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2018-10-26",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020806.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020806.pdf&1",
@@ -1549,8 +1549,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-b14cf2",
-   "titol": "Borsa de treball de places d'Operari de neteja — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2018-d79261",
+   "titol": "Borsa de treball de places d'Operari de neteja — Bases específiques. Convocatòria (BOPB)",
    "data": "2018-09-10",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&09/022018017942.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&09/022018017942.pdf&1",
@@ -1629,12 +1629,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-47eaee",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "CP-2018-88274a",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2018-05-10",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018009760.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018009760.pdf&1",
-   "fitxer": "documents/CP-2018-47eaee.md",
+   "fitxer": "documents/CP-2018-88274a.md",
    "pagines": 2,
    "paraules": 580,
    "sha256": "a74882b0596ae470",
@@ -1689,8 +1689,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-c072e0",
-   "titol": "Borsa de treball de places de Socorrista — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2018-ee6b5c",
+   "titol": "Borsa de treball de places de Socorrista — Bases específiques. Convocatòria (TA)",
    "data": "2018-04-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=147968&idens=801090004",
    "pdf": null,
@@ -1699,8 +1699,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=147968&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1709,8 +1709,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-af1f08",
-   "titol": "Borsa de treball de places de Socorrista — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2018-9879e4",
+   "titol": "Borsa de treball de places de Socorrista — Bases específiques. Convocatòria (BOPB)",
    "data": "2018-04-05",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018006949.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018006949.pdf&1",
@@ -1769,8 +1769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-5f523d",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (TA 0)",
+   "id": "CP-2018-16d21e",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (TA)",
    "data": "2018-03-12",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=144684&idens=801090004",
    "pdf": null,
@@ -1779,8 +1779,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=144684&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1789,8 +1789,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-462c8a",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2018-53891c",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2018-03-12",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018005051.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018005051.pdf&1",
@@ -1829,8 +1829,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-9b9796",
-   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "CP-2018-ef501c",
+   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2018-03-07",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=144940&idens=801090004",
    "pdf": null,
@@ -1839,8 +1839,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=144940&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1849,8 +1849,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-762547",
-   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "CP-2018-ff92a4",
+   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2018-03-07",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004939.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004939.pdf&1",
@@ -1869,8 +1869,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-7ebd21",
-   "titol": "1 plaça d'Arquitecte — Correcció d'errades — Anunci 10/01/2018 (TA 0)",
+   "id": "CP-2018-ce887f",
+   "titol": "1 plaça d'Arquitecte — Correcció d'errades — Anunci 10/01/2018 (TA)",
    "data": "2018-03-07",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=145503&idens=801090004",
    "pdf": null,
@@ -1879,8 +1879,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=145503&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1889,8 +1889,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-2f8fcd",
-   "titol": "1 plaça d'Arquitecte — Correcció d'errades — Anunci 10/01/2018 (BOPB 0)",
+   "id": "CP-2018-c80871",
+   "titol": "1 plaça d'Arquitecte — Correcció d'errades — Anunci 10/01/2018 (BOPB)",
    "data": "2018-03-07",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004784.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004784.pdf&1",
@@ -1929,8 +1929,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-e98287",
-   "titol": "1 plaça d'Operari de manteniment i neteja de zona esportiva i altres equipaments municipals (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2018-2ce9ee",
+   "titol": "1 plaça d'Operari de manteniment i neteja de zona esportiva i altres equipaments municipals (PFO) — Bases específiques. Convocatòria (TA)",
    "data": "2018-02-19",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=143226&idens=801090004",
    "pdf": null,
@@ -1939,8 +1939,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=143226&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1949,8 +1949,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-ce6b85",
-   "titol": "1 plaça d'Operari de brigada — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2018-29e1f3",
+   "titol": "1 plaça d'Operari de brigada — Bases específiques. Convocatòria (BOPB)",
    "data": "2018-02-13",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&02/022018002808.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&02/022018002808.pdf&1",
@@ -1989,8 +1989,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-2c9172",
-   "titol": "1 plaça d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2018-df811d",
+   "titol": "1 plaça d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2018-01-10",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&01/022017026063.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&01/022017026063.pdf&1",
@@ -2069,8 +2069,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-d885af",
-   "titol": "1 plaça de Tècnic en promoció econòmica i ocupació, Programa de Garantia Juvenil — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2017-3dbd78",
+   "titol": "1 plaça de Tècnic en promoció econòmica i ocupació, Programa de Garantia Juvenil — Bases específiques. Convocatòria (TA)",
    "data": "2017-11-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=131866&idens=801090004",
    "pdf": null,
@@ -2079,8 +2079,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=131866&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2089,8 +2089,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-461530",
-   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "CP-2017-ef956d",
+   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2017-11-16",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=131685&idens=801090004",
    "pdf": null,
@@ -2099,8 +2099,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=131685&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2109,12 +2109,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-a52d2e",
-   "titol": "Borsa de treball de places d'Operari de neteja — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2017-4c5cff",
+   "titol": "Borsa de treball de places d'Operari de neteja — Bases específiques. Convocatòria (BOPB)",
    "data": "2017-10-31",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&10/022017020751.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&10/022017020751.pdf&1",
-   "fitxer": "documents/CP-2017-a52d2e.md",
+   "fitxer": "documents/CP-2017-4c5cff.md",
    "pagines": 5,
    "paraules": 2629,
    "sha256": "b576ad174a2b4673",
@@ -2129,12 +2129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-7b8ce9",
-   "titol": "Borsa de treball de places d'Administratiu — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2017-4fdc3d",
+   "titol": "Borsa de treball de places d'Administratiu — Bases específiques. Convocatòria (BOPB)",
    "data": "2017-10-30",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&10/022017020138.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&10/022017020138.pdf&1",
-   "fitxer": "documents/CP-2017-7b8ce9.md",
+   "fitxer": "documents/CP-2017-4fdc3d.md",
    "pagines": 5,
    "paraules": 2666,
    "sha256": "26059020205ab256",
@@ -2189,8 +2189,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-dce124",
-   "titol": "1 plaça d'Ajudant de dinamitzador juvenil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "CP-2017-74e693",
+   "titol": "1 plaça d'Ajudant de dinamitzador juvenil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2017-06-08",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=112845&idens=801090004",
    "pdf": null,
@@ -2199,8 +2199,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=112845&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2209,12 +2209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-33e996",
-   "titol": "1 plaça d'Arquitecte tècnic - aparellador — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "CP-2017-6dc823",
+   "titol": "1 plaça d'Arquitecte tècnic - aparellador — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2017-06-07",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&06/022017010606.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&06/022017010606.pdf&1",
-   "fitxer": "documents/CP-2017-33e996.md",
+   "fitxer": "documents/CP-2017-6dc823.md",
    "pagines": 2,
    "paraules": 505,
    "sha256": "8c8aa820c017a747",
@@ -2289,12 +2289,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-8c021f",
-   "titol": "Borsa de treball de places d'Educador infantil de l'escola bressol Moixaines — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2017-b2836e",
+   "titol": "Borsa de treball de places d'Educador infantil de l'escola bressol Moixaines — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2017-05-15",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017008725.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017008725.pdf&1",
-   "fitxer": "documents/CP-2017-8c021f.md",
+   "fitxer": "documents/CP-2017-b2836e.md",
    "pagines": 6,
    "paraules": 3393,
    "sha256": "a66cd9ff74e48c06",
@@ -2309,8 +2309,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-e7fd05",
-   "titol": "1 plaça d'Ajudant de dinamitzador juvenil — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2017-ef97b5",
+   "titol": "1 plaça d'Ajudant de dinamitzador juvenil — Bases específiques. Convocatòria (TA)",
    "data": "2017-05-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=109198&idens=801090004",
    "pdf": null,
@@ -2319,8 +2319,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=109198&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2369,12 +2369,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-704dc5",
-   "titol": "Borsa de treball de places de Treballador familiar — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2017-db5d85",
+   "titol": "Borsa de treball de places de Treballador familiar — Bases específiques. Convocatòria (BOPB)",
    "data": "2017-04-21",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006823.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006823.pdf&1",
-   "fitxer": "documents/CP-2017-704dc5.md",
+   "fitxer": "documents/CP-2017-db5d85.md",
    "pagines": 6,
    "paraules": 3115,
    "sha256": "d41e7dfaccf60fef",
@@ -2389,12 +2389,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-a02b3c",
-   "titol": "Borsa de treball de places de Taquiller - netejador — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2017-55b91b",
+   "titol": "Borsa de treball de places de Taquiller - netejador — Bases específiques. Convocatòria (BOPB)",
    "data": "2017-04-21",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006826.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006826.pdf&1",
-   "fitxer": "documents/CP-2017-a02b3c.md",
+   "fitxer": "documents/CP-2017-55b91b.md",
    "pagines": 4,
    "paraules": 2002,
    "sha256": "c349ccb07f924f40",
@@ -2409,12 +2409,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-870fbd",
-   "titol": "1 plaça d'Arquitecte tècnic - aparellador — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2017-5c10c2",
+   "titol": "1 plaça d'Arquitecte tècnic - aparellador — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2017-04-13",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006328.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006328.pdf&1",
-   "fitxer": "documents/CP-2017-870fbd.md",
+   "fitxer": "documents/CP-2017-5c10c2.md",
    "pagines": 8,
    "paraules": 4255,
    "sha256": "47b4efa93535781a",
@@ -2429,8 +2429,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-44f005",
-   "titol": "1 plaça d'Operari de manteniment i neteja de zona esportiva i altres equipaments municipals (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2017-d63e62",
+   "titol": "1 plaça d'Operari de manteniment i neteja de zona esportiva i altres equipaments municipals (PFO) — Bases específiques. Convocatòria (TA)",
    "data": "2017-03-31",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=103319&idens=801090004",
    "pdf": null,
@@ -2439,8 +2439,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=103319&idens=801090004",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2529,12 +2529,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-0aceac",
-   "titol": "Borsa de treball de places de Tècnic de promoció econòmica — Convocatòria (BOPB 0)",
+   "id": "CP-2016-463dd5",
+   "titol": "Borsa de treball de places de Tècnic de promoció econòmica — Convocatòria (BOPB)",
    "data": "2016-10-27",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018694.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&10/022016018694.pdf&1",
-   "fitxer": "documents/CP-2016-0aceac.md",
+   "fitxer": "documents/CP-2016-463dd5.md",
    "pagines": 1,
    "paraules": 204,
    "sha256": "0cbb066703178f4f",
@@ -2549,8 +2549,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-4accd4",
-   "titol": "Borsa de treball de places de Tècnic de promoció econòmica — Bases específiques. Convocatòria. Temari (TA 0)",
+   "id": "CP-2016-f0990e",
+   "titol": "Borsa de treball de places de Tècnic de promoció econòmica — Bases específiques. Convocatòria. Temari (TA)",
    "data": "2016-10-27",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=85851&idens=801090004",
    "pdf": null,
@@ -2609,12 +2609,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-b68c64",
-   "titol": "2 places de Netejador (PFO) — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2016-a1ab6c",
+   "titol": "2 places de Netejador (PFO) — Bases específiques. Convocatòria (BOPB)",
    "data": "2016-09-26",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016016158.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016016158.pdf&1",
-   "fitxer": "documents/CP-2016-b68c64.md",
+   "fitxer": "documents/CP-2016-a1ab6c.md",
    "pagines": 4,
    "paraules": 1879,
    "sha256": "099483ed90f92fac",
@@ -2669,12 +2669,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-58378e",
-   "titol": "1 plaça de Terapeuta ocupacional — Modificació. Ampliació de termini (BOPB 0)",
+   "id": "CP-2016-ac63ca",
+   "titol": "1 plaça de Terapeuta ocupacional — Modificació. Ampliació de termini (BOPB)",
    "data": "2016-08-16",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016014791.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016014791.pdf&1",
-   "fitxer": "documents/CP-2016-58378e.md",
+   "fitxer": "documents/CP-2016-ac63ca.md",
    "pagines": 1,
    "paraules": 272,
    "sha256": "ce0c9ae58fd7eca7",
@@ -2689,12 +2689,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-c22b6b",
-   "titol": "1 plaça d'Oficial 1a de brigada de manteniment (jardineria) — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2016-e21a9e",
+   "titol": "1 plaça d'Oficial 1a de brigada de manteniment (jardineria) — Bases específiques. Convocatòria (BOPB)",
    "data": "2016-08-12",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016014389.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016014389.pdf&1",
-   "fitxer": "documents/CP-2016-c22b6b.md",
+   "fitxer": "documents/CP-2016-e21a9e.md",
    "pagines": 6,
    "paraules": 3039,
    "sha256": "a1006e8ebc8ad711",
@@ -2709,12 +2709,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-81cc68",
-   "titol": "1 plaça de Terapeuta ocupacional — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2016-ded320",
+   "titol": "1 plaça de Terapeuta ocupacional — Bases específiques. Convocatòria (BOPB)",
    "data": "2016-08-03",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013368.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&08/022016013368.pdf&1",
-   "fitxer": "documents/CP-2016-81cc68.md",
+   "fitxer": "documents/CP-2016-ded320.md",
    "pagines": 6,
    "paraules": 2882,
    "sha256": "62a3f9e4fb1401ad",
@@ -2729,12 +2729,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-286491",
-   "titol": "1 plaça d'Auxiliar administratiu per a l'escola municipal de música — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2016-6f7679",
+   "titol": "1 plaça d'Auxiliar administratiu per a l'escola municipal de música — Bases específiques. Convocatòria (BOPB)",
    "data": "2016-07-21",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012458.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016012458.pdf&1",
-   "fitxer": "documents/CP-2016-286491.md",
+   "fitxer": "documents/CP-2016-6f7679.md",
    "pagines": 5,
    "paraules": 2349,
    "sha256": "b1c0d0aefa7f21d3",
@@ -2849,12 +2849,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-fcee08",
-   "titol": "Borsa de treball de places de Treballador familiar — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2016-8af036",
+   "titol": "Borsa de treball de places de Treballador familiar — Bases específiques. Convocatòria (BOPB)",
    "data": "2016-05-11",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016007609.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016007609.pdf&1",
-   "fitxer": "documents/CP-2016-fcee08.md",
+   "fitxer": "documents/CP-2016-8af036.md",
    "pagines": 5,
    "paraules": 2723,
    "sha256": "352a3db5e38bf69c",
@@ -2869,8 +2869,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-8b5948",
-   "titol": "Borsa de treball de places de Taquiller-netejador de la piscina municipal — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2016-dbb2ce",
+   "titol": "Borsa de treball de places de Taquiller-netejador de la piscina municipal — Bases específiques. Convocatòria (TA)",
    "data": "2016-05-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=68737&idens=801090004",
    "pdf": null,
@@ -2889,8 +2889,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-f795be",
-   "titol": "Borsa de treball de places de Socorrista — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2016-53dba6",
+   "titol": "Borsa de treball de places de Socorrista — Bases específiques. Convocatòria (TA)",
    "data": "2016-05-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=68735&idens=801090004",
    "pdf": null,
@@ -2909,8 +2909,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-faaa09",
-   "titol": "Borsa de treball de places de Dinamitzador de la bibliopiscina — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2016-f6eb07",
+   "titol": "Borsa de treball de places de Dinamitzador de la bibliopiscina — Bases específiques. Convocatòria (TA)",
    "data": "2016-05-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=68734&idens=801090004",
    "pdf": null,
@@ -3009,8 +3009,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-460cff",
-   "titol": "1 plaça de Peó de brigada d'obres (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2016-9d780a",
+   "titol": "1 plaça de Peó de brigada d'obres (PFO) — Bases específiques. Convocatòria (TA)",
    "data": "2016-04-01",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=65234&idens=801090004",
    "pdf": null,
@@ -3029,12 +3029,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-23922d",
-   "titol": "1 plaça de Tècnic auxiliar en cultura i joventut — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2016-661784",
+   "titol": "1 plaça de Tècnic auxiliar en cultura i joventut — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2016-03-07",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003074.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003074.pdf&1",
-   "fitxer": "documents/CP-2016-23922d.md",
+   "fitxer": "documents/CP-2016-661784.md",
    "pagines": 6,
    "paraules": 3041,
    "sha256": "5d1150291c277fdc",
@@ -3109,12 +3109,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-1d1b68",
-   "titol": "5 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "CP-2016-157af4",
+   "titol": "5 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2016-01-25",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000689.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000689.pdf&1",
-   "fitxer": "documents/CP-2016-1d1b68.md",
+   "fitxer": "documents/CP-2016-157af4.md",
    "pagines": 5,
    "paraules": 1134,
    "sha256": "e4402efd995d9b32",
@@ -3129,12 +3129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-b5a849",
-   "titol": "5 places d'Agent de la Policia Local — Correcció d'errades — Anunci 13/11/2015 (BOPB 0)",
+   "id": "CP-2016-7d467d",
+   "titol": "5 places d'Agent de la Policia Local — Correcció d'errades — Anunci 13/11/2015 (BOPB)",
    "data": "2016-01-19",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000378.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000378.pdf&1",
-   "fitxer": "documents/CP-2016-b5a849.md",
+   "fitxer": "documents/CP-2016-7d467d.md",
    "pagines": 1,
    "paraules": 451,
    "sha256": "d3630b151c3f23b5",
@@ -3209,12 +3209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-ba561e",
-   "titol": "5 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "CP-2015-1bf587",
+   "titol": "5 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2015-11-13",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024927.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024927.pdf&1",
-   "fitxer": "documents/CP-2015-ba561e.md",
+   "fitxer": "documents/CP-2015-1bf587.md",
    "pagines": 13,
    "paraules": 7162,
    "sha256": "e5079087ceabf3fa",
@@ -3229,8 +3229,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-7e5b93",
-   "titol": "1 plaça de Terapeuta ocupacional — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2015-e4e8e6",
+   "titol": "1 plaça de Terapeuta ocupacional — Bases específiques. Convocatòria (TA)",
    "data": "2015-11-13",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=54978&idens=801090004",
    "pdf": null,
@@ -3269,12 +3269,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-552751",
-   "titol": "1 plaça d'Auxiliar administratiu per a l'Escola Municipal de Música — Convocatòria (BOPB 0)",
+   "id": "CP-2015-33d9ea",
+   "titol": "1 plaça d'Auxiliar administratiu per a l'Escola Municipal de Música — Convocatòria (BOPB)",
    "data": "2015-09-25",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&09/022015022040.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&09/022015022040.pdf&1",
-   "fitxer": "documents/CP-2015-552751.md",
+   "fitxer": "documents/CP-2015-33d9ea.md",
    "pagines": 1,
    "paraules": 202,
    "sha256": "44bd00f2d7886290",
@@ -3289,8 +3289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-63a702",
-   "titol": "1 plaça d'Auxiliar administratiu per a l'Escola Municipal de Música — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2015-dd98de",
+   "titol": "1 plaça d'Auxiliar administratiu per a l'Escola Municipal de Música — Bases específiques. Convocatòria (TA)",
    "data": "2015-09-25",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=51074&idens=801090004",
    "pdf": null,
@@ -3329,12 +3329,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-69bec4",
-   "titol": "5 places d'Agent de la Policia Local — Oferta pública (BOPB 0)",
+   "id": "CP-2015-baccb7",
+   "titol": "5 places d'Agent de la Policia Local — Oferta pública (BOPB)",
    "data": "2015-08-10",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015019870.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015019870.pdf&1",
-   "fitxer": "documents/CP-2015-69bec4.md",
+   "fitxer": "documents/CP-2015-baccb7.md",
    "pagines": 1,
    "paraules": 112,
    "sha256": "4cdc27b35d8b8e85",
@@ -3369,12 +3369,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-bd458f",
-   "titol": "Borsa de treball de places d'Educador infantil de l'escola bressol Moixaines per als cursos 2015-2016 i 2016-2017 — Convocatòria (BOPB 0)",
+   "id": "CP-2015-6ea874",
+   "titol": "Borsa de treball de places d'Educador infantil de l'escola bressol Moixaines per als cursos 2015-2016 i 2016-2017 — Convocatòria (BOPB)",
    "data": "2015-07-27",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018780.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018780.pdf&1",
-   "fitxer": "documents/CP-2015-bd458f.md",
+   "fitxer": "documents/CP-2015-6ea874.md",
    "pagines": 1,
    "paraules": 201,
    "sha256": "a734b5037a01a160",
@@ -3409,8 +3409,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-cf21d0",
-   "titol": "1 plaça de Dinamitzador per a la bibliopiscina, agost de 2015 — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2015-7b2bc0",
+   "titol": "1 plaça de Dinamitzador per a la bibliopiscina, agost de 2015 — Bases específiques. Convocatòria (TA)",
    "data": "2015-07-07",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=46192&idens=801090004",
    "pdf": null,
@@ -3489,8 +3489,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-5117f8",
-   "titol": "1 plaça de Peó de jardineria (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2015-35a666",
+   "titol": "1 plaça de Peó de jardineria (PFO) — Bases específiques. Convocatòria (TA)",
    "data": "2015-05-14",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=41668&idens=801090004",
    "pdf": null,
@@ -3509,8 +3509,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-c59995",
-   "titol": "3 places de Socorrista per a les piscines municipals — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2015-cbe14c",
+   "titol": "3 places de Socorrista per a les piscines municipals — Bases específiques. Convocatòria (TA)",
    "data": "2015-04-27",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=40310&idens=801090004",
    "pdf": null,
@@ -3529,8 +3529,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-63cf29",
-   "titol": "2 places de Taquiller netejador — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2015-28116c",
+   "titol": "2 places de Taquiller netejador — Bases específiques. Convocatòria (TA)",
    "data": "2015-04-27",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=40309&idens=801090004",
    "pdf": null,
@@ -3629,8 +3629,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-765877",
-   "titol": "1 plaça de Paleta oficial 2a per a la brigada d'obres (PFO) — Llista d'admesos i exclosos (TA 0)",
+   "id": "CP-2015-f55816",
+   "titol": "1 plaça de Paleta oficial 2a per a la brigada d'obres (PFO) — Llista d'admesos i exclosos (TA)",
    "data": "2015-03-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=36392&idens=801090004",
    "pdf": null,
@@ -3669,8 +3669,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-814dbb",
-   "titol": "1 plaça de Paleta oficial 2a per a la brigada d'obres (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2015-d749e2",
+   "titol": "1 plaça de Paleta oficial 2a per a la brigada d'obres (PFO) — Bases específiques. Convocatòria (TA)",
    "data": "2015-03-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=35217&idens=801090004",
    "pdf": null,
@@ -3709,8 +3709,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2015-d7bb4f",
-   "titol": "1 plaça de Professor de flauta travessera per a l'Escola de Música — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2015-501f93",
+   "titol": "1 plaça de Professor de flauta travessera per a l'Escola de Música — Bases específiques. Convocatòria (TA)",
    "data": "2015-01-23",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=31383&idens=801090004",
    "pdf": null,
