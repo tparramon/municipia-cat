@@ -2206,6 +2206,20 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.subirats.cat/JGL/42_JGL16122026.pdf (http://www.subirats.cat/JGL/42_JGL16122026.pdf: <urlopen error timed out>)"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1d2e69",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08273",
+   "titol": "Enllaç acta",
+   "url": "http://www.subirats.cat/JGL/41_JGL09122026.pdf",
+   "data": "2026-12-09",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://www.subirats.cat/JGL/41_JGL09122026.pdf (http://www.subirats.cat/JGL/41_JGL09122026.pdf: <urlopen error timed out>)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--128378",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2222,24 +2236,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--128378.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6c80d1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08273",
-   "titol": "Enllaç acta",
-   "url": "http://www.subirats.cat/JGL/39_JGL25112026.pdf",
-   "data": null,
-   "pdf": "http://www.subirats.cat/JGL/39_JGL25112026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 496,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "8827eec7719919798aabfc0ab80bcd4a943a32675a9468ac81363cd6f06da08a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6c80d1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f46dd3",
@@ -3252,22 +3248,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0ff253.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--398764",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6c80d1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08273",
    "titol": "Enllaç acta",
-   "url": "http://www.subirats.cat/ftp/JGL23072025.pdf",
+   "url": "http://www.subirats.cat/JGL/39_JGL25112026.pdf",
    "data": null,
-   "pdf": "http://www.subirats.cat/ftp/JGL23072025.pdf",
+   "pdf": "http://www.subirats.cat/JGL/39_JGL25112026.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 694,
-   "pagines": 2,
+   "paraules": 496,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "310c8ccb3cfda980e67b4a76e56eef6c9e78eb2d1d0a7d752f4c2bc636f703c6",
+   "sha256": "8827eec7719919798aabfc0ab80bcd4a943a32675a9468ac81363cd6f06da08a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--398764.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6c80d1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--93574b",
@@ -9071,18 +9067,18 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--40539c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1d2e69",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bce418",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08273",
-   "titol": "Enllaç acta",
-   "url": "http://www.subirats.cat/JGL/41_JGL09122026.pdf",
-   "data": "2026-12-09",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/827320002/2024/da78e7b9-1915-4825-b774-605edcfdc2b6/SESSIO%20ORDINARIA%20PLE%208%20DE%20MAIG%202024.pdf",
+   "data": "2024",
    "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.subirats.cat/JGL/41_JGL09122026.pdf (http://www.subirats.cat/JGL/41_JGL09122026.pdf: <urlopen error timed out>)"
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/827320002/2024/da78e7b9-1915-4825-b774-605edcfdc2b6/SESSIO%20ORDINARIA%20PLE%208%20DE%20MAIG%202024.pdf (https://media.seu-e.cat/acteca/827320002/2024/da78e7b9-1915-4825-b774-605edcfdc2b6/SESSIO%20ORDINARIA%20PLE%208%20DE%20MAIG%202024.pdf: code=4: not a dict (null))"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b1a364",
@@ -13992,18 +13988,94 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bce418",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b30dc6",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08273",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/827320002/2024/da78e7b9-1915-4825-b774-605edcfdc2b6/SESSIO%20ORDINARIA%20PLE%208%20DE%20MAIG%202024.pdf",
-   "data": "2024",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/827320002/2024/da78e7b9-1915-4825-b774-605edcfdc2b6/SESSIO%20ORDINARIA%20PLE%208%20DE%20MAIG%202024.pdf (https://media.seu-e.cat/acteca/827320002/2024/da78e7b9-1915-4825-b774-605edcfdc2b6/SESSIO%20ORDINARIA%20PLE%208%20DE%20MAIG%202024.pdf: code=4: not a dict (null))"
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3685783",
+   "data": "2024-10-17",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685783",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18221944",
+   "paraules": 779,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "0feba71ca4642e38a7bfd670fecc598906cb70f281aac49c2a340eb2a037dee1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b30dc6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-RASES"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "OGGIR": [
+      "1",
+      "23"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-RASES": [
+      "15"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0b5b42",
@@ -16000,6 +16072,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1a0265.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--398764",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08273",
+   "titol": "Enllaç acta",
+   "url": "http://www.subirats.cat/ftp/JGL23072025.pdf",
+   "data": null,
+   "pdf": "http://www.subirats.cat/ftp/JGL23072025.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 694,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "310c8ccb3cfda980e67b4a76e56eef6c9e78eb2d1d0a7d752f4c2bc636f703c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--398764.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--25ec9d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -16017,25 +16107,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--25ec9d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--982003",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08273",
-   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal en l'àmbit SUDr-8 Can Ràfols (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3901765",
-   "data": "2026-02-27",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3901765",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/6924880",
-   "paraules": 589,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "148e7c97435b8d2aedbfe2d8457e650328c1e00817bc04b732e07fe87a43a812",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--982003.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cd497c",
@@ -16076,23 +16147,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--32089b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b24bd9",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--982003",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08273",
-   "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals — Aprovació inicial (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3972487",
-   "data": "2026-07-24",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3972487",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla d'ordenació urbanística municipal en l'àmbit SUDr-8 Can Ràfols (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3901765",
+   "data": "2026-02-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3901765",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/21985816",
-   "paraules": 249,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/normativa_local/6924880",
+   "paraules": 589,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "0f315df0d61ddcfd4f31f25bcaa74a171c366a1a738eda9c48528490545c80d7",
+   "sha256": "148e7c97435b8d2aedbfe2d8457e650328c1e00817bc04b732e07fe87a43a812",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b24bd9.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--982003.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--07d9bc",
@@ -16438,23 +16509,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2ea7e8.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a6bbb",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b24bd9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08273",
-   "titol": "Ordenança municipal reguladora dels usos i serveis de l'àrea d'estacionament d'autocaravanes i campers — Aprovació inicial (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3742950",
-   "data": "2025-03-14",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3742950",
+   "titol": "Plànol de delimitació de mesures de prevenció d'incendis forestals — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3972487",
+   "data": "2026-07-24",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3972487",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/19100294",
-   "paraules": 222,
+   "fitxa": "https://cido.diba.cat/normativa_local/21985816",
+   "paraules": 249,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "9ee98da5261f2e37f6dab2a234f44b4352a9d151a4cd86af02d1bf1064aeee8f",
+   "sha256": "0f315df0d61ddcfd4f31f25bcaa74a171c366a1a738eda9c48528490545c80d7",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a6bbb.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b24bd9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--43bd0e",
@@ -18363,22 +18434,23 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/08/19980808/BOPB_19980808_024_037.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/08/19980808/BOPB_19980808_024_037.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--4dc8bf",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a6bbb",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08273",
-   "titol": "Estudi del paisatge vitivinícola de l'Alt Penedès. Anàlisi i establiment de criteris generals per a la intervenció i la gestió del paisatge vitivinícola de la DO Penedès a la comarca de l'Alt Penedès - Maig de 2004",
-   "url": "https://www.seu-e.cat/documents/28344/19842493/Estudi+impacte+-+maig+2024.pdf/d7884840-1c32-455b-8f82-8e1ea5c85da2",
-   "data": "2004",
-   "pdf": "https://www.seu-e.cat/documents/28344/19842493/Estudi+impacte+-+maig+2024.pdf/d7884840-1c32-455b-8f82-8e1ea5c85da2",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
-   "paraules": 4388,
-   "pagines": 83,
+   "titol": "Ordenança municipal reguladora dels usos i serveis de l'àrea d'estacionament d'autocaravanes i campers — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3742950",
+   "data": "2025-03-14",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3742950",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/19100294",
+   "paraules": 222,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "5f783bc4b777911d11784062ec1fee6f68c14d5d0fb8580f82b86b3775aaf8e4",
+   "sha256": "9ee98da5261f2e37f6dab2a234f44b4352a9d151a4cd86af02d1bf1064aeee8f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--4dc8bf.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2a6bbb.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--429db5",
@@ -19470,23 +19542,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--5bd4fd.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6d1eb1",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--4dc8bf",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
    "ine": "08273",
-   "titol": "Subvencions per a la retirada de nius de vespa asiàtica en terrenys particulars del municipi, any 2026 — Aprovació inicial. Convocatòria (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3961396",
-   "data": "2026-06-30",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3961396",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/21840734",
-   "paraules": 1661,
-   "pagines": 5,
+   "titol": "Estudi del paisatge vitivinícola de l'Alt Penedès. Anàlisi i establiment de criteris generals per a la intervenció i la gestió del paisatge vitivinícola de la DO Penedès a la comarca de l'Alt Penedès - Maig de 2004",
+   "url": "https://www.seu-e.cat/documents/28344/19842493/Estudi+impacte+-+maig+2024.pdf/d7884840-1c32-455b-8f82-8e1ea5c85da2",
+   "data": "2004",
+   "pdf": "https://www.seu-e.cat/documents/28344/19842493/Estudi+impacte+-+maig+2024.pdf/d7884840-1c32-455b-8f82-8e1ea5c85da2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
+   "paraules": 4388,
+   "pagines": 83,
    "extraccio": "text-natiu",
-   "sha256": "9ada1cb3cfaba9e2bf73ad7eb9ae925946fae12a2575e5ae9e8db805517453c3",
+   "sha256": "5f783bc4b777911d11784062ec1fee6f68c14d5d0fb8580f82b86b3775aaf8e4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6d1eb1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--4dc8bf.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ad0ebe",
@@ -19527,23 +19598,23 @@
    "motiu": "Ja transcrit a pagina-portal (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--ajuts-atorgats--429db5)."
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--bbe2a0",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6d1eb1",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08273",
-   "titol": "Ajuts per al transport escolar no obligatori dels alumnes d'educació infantil i primària (d'I3 a 6è) empadronats al municipi, curs 2025-2026 — Convocatòria (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3973048",
-   "data": "2026-07-27",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3973048",
+   "titol": "Subvencions per a la retirada de nius de vespa asiàtica en terrenys particulars del municipi, any 2026 — Aprovació inicial. Convocatòria (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3961396",
+   "data": "2026-06-30",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3961396",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/21997128",
-   "paraules": 390,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/subvencions/21840734",
+   "paraules": 1661,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "30c3b1f1f1d246169c6e31cc2939b1cfa76eb08ff54875c88e08ddae0560a5d6",
+   "sha256": "9ada1cb3cfaba9e2bf73ad7eb9ae925946fae12a2575e5ae9e8db805517453c3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--bbe2a0.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6d1eb1.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--18d5dc",
@@ -21428,94 +21499,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7686d9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b30dc6",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0a53bd",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08273",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3685783",
-   "data": "2024-10-17",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685783",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18221944",
-   "paraules": 779,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "0feba71ca4642e38a7bfd670fecc598906cb70f281aac49c2a340eb2a037dee1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b30dc6.md",
-   "classificacio": {
-    "codis": [
-     "IBI",
-     "IVTM",
-     "ICIO",
-     "IIVTNU",
-     "OGGIR",
-     "TX-RESIDUS",
-     "TX-CLAVEGUERAM",
-     "TX-DOCUMENTS",
-     "TX-URBANISME",
-     "TX-ACTIVITATS",
-     "TX-GUALS",
-     "TX-PARADES",
-     "TX-RASES"
-    ],
-    "metode": "regla-numero",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "IBI": [
-      "2"
-     ],
-     "IVTM": [
-      "4"
-     ],
-     "ICIO": [
-      "6"
-     ],
-     "IIVTNU": [
-      "5"
-     ],
-     "OGGIR": [
-      "1",
-      "23"
-     ],
-     "TX-RESIDUS": [
-      "12"
-     ],
-     "TX-CLAVEGUERAM": [
-      "11"
-     ],
-     "TX-DOCUMENTS": [
-      "8"
-     ],
-     "TX-URBANISME": [
-      "7"
-     ],
-     "TX-ACTIVITATS": [
-      "9"
-     ],
-     "TX-GUALS": [
-      "16"
-     ],
-     "TX-PARADES": [
-      "17"
-     ],
-     "TX-RASES": [
-      "15"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
+   "titol": "Ajuts individuals per a la pràctica esportiva, temporada 2016-2017 — Aprovació definitiva. Convocatòria (TA 0)",
+   "url": "http://subirats.cat/wp-content/uploads/2013/10/Beques-esport-def.pdf",
+   "data": "2016-10-13",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/6607213",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir http://subirats.cat/wp-content/uploads/2013/10/Beques-esport-def.pdf (http://subirats.cat/wp-content/uploads/2013/10/Beques-esport-def.pdf: <urlopen error timed out>)"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3ffeee",
@@ -25715,28 +25711,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ac9df8.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cab622",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--bbe2a0",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08273",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 7/20 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013296.pdf&1",
-   "data": "2020-09-08",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013296.pdf&1",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9606914",
-   "paraules": 474,
-   "pagines": 2,
+   "titol": "Ajuts per al transport escolar no obligatori dels alumnes d'educació infantil i primària (d'I3 a 6è) empadronats al municipi, curs 2025-2026 — Convocatòria (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3973048",
+   "data": "2026-07-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3973048",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/21997128",
+   "paraules": 390,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "e9f5b580bb23bb001d0ab0942da7f21fddf5b063793e421f53d65a72eb727f3f",
+   "sha256": "30c3b1f1f1d246169c6e31cc2939b1cfa76eb08ff54875c88e08ddae0560a5d6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--cab622.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--bbe2a0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b1e153",
@@ -25811,14 +25802,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4aaa15.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--eb7f4d",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cab622",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08273",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 11/20 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018485.pdf&1",
-   "data": "2020-11-26",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018485.pdf&1",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 7/20 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013296.pdf&1",
+   "data": "2020-09-08",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013296.pdf&1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -25826,13 +25817,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9606914",
-   "paraules": 114,
-   "pagines": 1,
+   "paraules": 474,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "6f9122acf0def925220d9e2be255011ed81295fa0b8f4a88a65ee4cf6cea96ee",
+   "sha256": "e9f5b580bb23bb001d0ab0942da7f21fddf5b063793e421f53d65a72eb727f3f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--eb7f4d.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--cab622.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7f99c3",
@@ -30483,19 +30474,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c81515.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0a53bd",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c1fd97",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08273",
-   "titol": "Ajuts individuals per a la pràctica esportiva, temporada 2016-2017 — Aprovació definitiva. Convocatòria (TA 0)",
-   "url": "http://subirats.cat/wp-content/uploads/2013/10/Beques-esport-def.pdf",
-   "data": "2016-10-13",
+   "titol": "1 plaça de Peó de brigada municipal. Pla Local d'Ocupació0 2026 — Llista d'admesos i exclosos — Provisional (TA 0)",
+   "url": "https://subirats.cat/wp-content/uploads/2026/06/admesos_exclosos_plaocupacio26.pdf",
+   "data": "2026-06-01",
    "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/6607213",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/21537758",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://subirats.cat/wp-content/uploads/2013/10/Beques-esport-def.pdf (http://subirats.cat/wp-content/uploads/2013/10/Beques-esport-def.pdf: <urlopen error timed out>)"
+   "motiu": "ValueError: No s'ha pogut llegir https://subirats.cat/wp-content/uploads/2026/06/admesos_exclosos_plaocupacio26.pdf (https://subirats.cat/wp-content/uploads/2026/06/admesos_exclosos_plaocupacio26.pdf: <urlopen error timed out>)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c60b32",
@@ -37131,22 +37126,28 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--670f9e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--aa4a94",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--eb7f4d",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08273",
-   "titol": "ACTIVITATS",
-   "url": "https://www.seu-e.cat/documents/28344/17502092/LARA+BALAGUE+ACTIVITATS/655b9b8b-307b-4a2d-b89f-9285fcf0f0e3",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/28344/17502092/LARA+BALAGUE+ACTIVITATS/655b9b8b-307b-4a2d-b89f-9285fcf0f0e3",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
-   "paraules": 417,
-   "pagines": 3,
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 11/20 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018485.pdf&1",
+   "data": "2020-11-26",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018485.pdf&1",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9606914",
+   "paraules": 114,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "8587f362aac220cb46d487dd27bbc183118bf6e50eb324427b9d2e0d8f2dc990",
+   "sha256": "6f9122acf0def925220d9e2be255011ed81295fa0b8f4a88a65ee4cf6cea96ee",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--aa4a94.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--eb7f4d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--b62fec",
@@ -37583,23 +37584,22 @@
    "fitxer": "documents/doc--participacio--normativa-reglaments-i-directrius-de-participacio-ciutadana--2a31ef.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c1fd97",
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--aa4a94",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
    "ine": "08273",
-   "titol": "1 plaça de Peó de brigada municipal. Pla Local d'Ocupació0 2026 — Llista d'admesos i exclosos — Provisional (TA 0)",
-   "url": "https://subirats.cat/wp-content/uploads/2026/06/admesos_exclosos_plaocupacio26.pdf",
-   "data": "2026-06-01",
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/21537758",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://subirats.cat/wp-content/uploads/2026/06/admesos_exclosos_plaocupacio26.pdf (https://subirats.cat/wp-content/uploads/2026/06/admesos_exclosos_plaocupacio26.pdf: <urlopen error timed out>)"
+   "titol": "ACTIVITATS",
+   "url": "https://www.seu-e.cat/documents/28344/17502092/LARA+BALAGUE+ACTIVITATS/655b9b8b-307b-4a2d-b89f-9285fcf0f0e3",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/28344/17502092/LARA+BALAGUE+ACTIVITATS/655b9b8b-307b-4a2d-b89f-9285fcf0f0e3",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+   "paraules": 417,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8587f362aac220cb46d487dd27bbc183118bf6e50eb324427b9d2e0d8f2dc990",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu--aa4a94.md"
   }
  ],
  "pendents": 164
