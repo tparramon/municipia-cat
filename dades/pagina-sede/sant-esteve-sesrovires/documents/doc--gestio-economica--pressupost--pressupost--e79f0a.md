@@ -1,0 +1,1911 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--e79f0a"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08208"
+titol: "P0820700C_2017_NOR_LIQUIDACIO_RESUMS"
+url: "https://santestevesesrovires.eadministracio.cat/preview-document/1f8c013f-633b-47b4-a2d4-d8a4951dcb9f"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJovK-jT5i58epXxcBb0J1cnp0niF3teuKf8HzMyVwu6ozpB1CF0OxvinGQ8qU1w4iWxBcahb6P1Bdm4H3A-xDMxL4Jk6tbffIbzIavU1b4YWhUc9J2DwRhT1UGLKr1uxGi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 50
+paraules: 18625
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_1_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE|CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|10|Òrgans de govern i personal directiu||||||||||
+||100<br>Retribucions bàsiques i altres remu<br>dels membres|neracions|||||||||
+||10000<br>Retribucions bàsiques||103.000,00||103.000,00|97.253,76|97.253,76|97.253,76||5.746,24|
+|||Total Concepte|103.000,00||103.000,00|97.253,76|97.253,76|97.253,76||5.746,24|
+|||Total Article|103.000,00||103.000,00|97.253,76|97.253,76|97.253,76||5.746,24|
+|12|Personal Funcionari||||||||||
+||120<br>Retribucions bàsiques||||||||||
+||12009<br>Altres retribucions bàsiques||357.554,29|3.100,00|360.654,29|299.235,32|299.235,32|299.235,32||61.418,97|
+|||Total Concepte|357.554,29|3.100,00|360.654,29|299.235,32|299.235,32|299.235,32||61.418,97|
+||121<br>Retribucions complementàries||||||||||
+||12103<br>Altres complements||661.558,49|-1.400,00|660.158,49|623.885,52|623.885,52|623.885,52||36.272,97|
+|||Total Concepte|661.558,49|-1.400,00|660.158,49|623.885,52|623.885,52|623.885,52||36.272,97|
+|||Total Article|1.019.112,78|1.700,00|1.020.812,78|923.120,84|923.120,84|923.120,84||97.691,94|
+|13|Personal Laboral||||||||||
+||130<br>Laboral Fix||||||||||
+||13000<br>Retribucions bàsiques||953.427,77|7.054,89|960.482,66|936.623,36|936.623,36|936.255,56|367,80|23.859,30|
+||13002<br>Altres remuneracions||1.436.213,22|28.813,04|1.465.026,26|1.485.913,44|1.485.913,44|1.485.913,44||-20.887,18|
+|||Total Concepte|2.389.640,99|35.867,93|2.425.508,92|2.422.536,80|2.422.536,80|2.422.169,00|367,80|2.972,12|
+|||Total Article|2.389.640,99|35.867,93|2.425.508,92|2.422.536,80|2.422.536,80|2.422.169,00|367,80|2.972,12|
+|14|Altre personal||||||||||
+||143<br>Altre personal||||||||||
+||14300<br>Altre personal|||86.336,39|86.336,39|45.985,78|45.985,78|45.985,78||40.350,61|
+|||Total Concepte||86.336,39|86.336,39|45.985,78|45.985,78|45.985,78||40.350,61|
+|||Total Article||86.336,39|86.336,39|45.985,78|45.985,78|45.985,78||40.350,61|
+
+<!-- pàgina 2 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_2_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS||OBLIGACIONS||OBLIGACIONS<br>||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|||||||DESPESES<br>|RECONEGUDES|PAGAMENTS|PENDENTS DE<br>|ROMANENTS<br>|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|15|Incenti|us al rendiment||||||||||
+||150|Productivitat||||||||||
+||15000|Personal||54.250,18|-3.713,04|50.537,14|34.995,76|34.995,76|34.995,76||15.541,38|
+||||Total Concepte|54.250,18|-3.713,04|50.537,14|34.995,76|34.995,76|34.995,76||15.541,38|
+||151|Gratificacions||||||||||
+||15100|||24.589,99||24.589,99|11.110,08|11.110,08|11.110,08||13.479,91|
+||||Total Concepte|24.589,99||24.589,99|11.110,08|11.110,08|11.110,08||13.479,91|
+||||Total Article|78.840,17|-3.713,04|75.127,13|46.105,84|46.105,84|46.105,84||29.021,29|
+|16|Quotes<br>l'ocupa|, prestacions i despeses socials a càrrec<br>do|de|||||||||
+||160|Quotes socials||||||||||
+||16000|Seguretat Social||1.060.572,12||1.060.572,12|1.002.464,05|1.002.464,05|916.649,51|85.814,54|58.108,07|
+||16008|Assistència medicofarmacèutica||19.000,00||19.000,00|16.109,17|16.109,17|13.323,05|2.786,12|2.890,83|
+||||Total Concepte|1.079.572,12||1.079.572,12|1.018.573,22|1.018.573,22|929.972,56|88.600,66|60.998,90|
+||162|Despeses socials del personal||||||||||
+||16200|Formació i perfeccionament del perso|nal|4.000,00||4.000,00|2.211,40|1.450,60|850,60|600,00|2.549,40|
+||16205|Assegurances||16.700,00||16.700,00|14.730,33|14.730,33|14.730,33||1.969,67|
+||||Total Concepte|20.700,00||20.700,00|16.941,73|16.180,93|15.580,93|600,00|4.519,07|
+||||Total Article|1.100.272,12||1.100.272,12|1.035.514,95|1.034.754,15|945.553,49|89.200,66|65.517,97|
+||||Total Capítol|4.690.866,06|120.191,28|4.811.057,34|4.570.517,97|4.569.757,17|4.480.188,71|89.568,46|241.300,17|
+
+<!-- pàgina 3 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_3_ 
+
+**(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|20|Arrend|aments i cànons|||||||||
+||202|Arrendaments d'edificis i altres construccions|||||||||
+||20200||36.834,96|400,00|37.234,96|37.085,67|37.085,67|37.085,67||149,29|
+|||Total Concepte|36.834,96|400,00|37.234,96|37.085,67|37.085,67|37.085,67||149,29|
+||203|Arrendaments de maquinària, instal·lacions i<br>utillatge|||||||||
+||20300|Arrendaments de maquinària, instal·lacions i<br>utillatge|41.191,60|-23.870,68|17.320,92|8.599,35|8.331,41|8.331,41||8.989,51|
+|||Total Concepte|41.191,60|-23.870,68|17.320,92|8.599,35|8.331,41|8.331,41||8.989,51|
+||204|Arrendaments de material de transport|||||||||
+||20400||30.031,26|972,19|31.003,45|28.492,54|28.492,54|28.492,54||2.510,91|
+|||Total Concepte|30.031,26|972,19|31.003,45|28.492,54|28.492,54|28.492,54||2.510,91|
+||205|Arrendaments de mobiliari i estris|||||||||
+||20500|Lloguers|11.700,00|-726,36|10.973,64|8.592,20|7.280,73|6.784,87|495,86|3.692,91|
+|||Total Concepte|11.700,00|-726,36|10.973,64|8.592,20|7.280,73|6.784,87|495,86|3.692,91|
+||209|Cànons|||||||||
+||20900|Cànons|4.000,00|4.151.657,00|4.155.657,00|4.155.396,91|4.155.396,91|3.925.028,43|230.368,48|260,09|
+|||Total Concepte|4.000,00|4.151.657,00|4.155.657,00|4.155.396,91|4.155.396,91|3.925.028,43|230.368,48|260,09|
+|||Total Article|123.757,82|4.128.432,15|4.252.189,97|4.238.166,67|4.236.587,26|4.005.722,92|230.864,34|15.602,71|
+|21|Repara|cions, manteniment i conservació|||||||||
+||210|Infraestructures i béns naturals|||||||||
+||21000||60.000,00|12.000,00|72.000,00|63.218,61|57.605,81|47.612,56|9.993,25|14.394,19|
+|||Total Concepte|60.000,00|12.000,00|72.000,00|63.218,61|57.605,81|47.612,56|9.993,25|14.394,19|
+||212|Edificis i altres construccions|||||||||
+||21200||33.600,00|4.500,00|38.100,00|27.699,21|25.967,21|22.670,12|3.297,09|12.132,79|
+|||Total Concepte|33.600,00|4.500,00|38.100,00|27.699,21|25.967,21|22.670,12|3.297,09|12.132,79|
+
+<!-- pàgina 4 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_4_ 
+
+**(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+||213|Maquinària, instal·lacions tècniques i|utillatge|||||||||
+||21300|Maquinària, instal·lacions tècniques i|utillatge|49.474,32|3.400,00|52.874,32|42.685,43|41.279,66|36.336,61|4.943,05|11.594,66|
+||||Total Concepte|49.474,32|3.400,00|52.874,32|42.685,43|41.279,66|36.336,61|4.943,05|11.594,66|
+||214|Elements de transport||||||||||
+||21400|Elements de transport||10.500,00|1.000,00|11.500,00|10.286,49|10.286,47|10.230,99|55,48|1.213,53|
+||||Total Concepte|10.500,00|1.000,00|11.500,00|10.286,49|10.286,47|10.230,99|55,48|1.213,53|
+||215|Mobiliari||||||||||
+||21500|||20.300,00|-6.000,00|14.300,00|3.867,55|3.867,55|3.867,55||10.432,45|
+||||Total Concepte|20.300,00|-6.000,00|14.300,00|3.867,55|3.867,55|3.867,55||10.432,45|
+||216|Equips per a processos d'informació||||||||||
+||21600|||23.738,00||23.738,00|26.419,55|22.973,47|21.160,77|1.812,70|764,53|
+||||Total Concepte|23.738,00||23.738,00|26.419,55|22.973,47|21.160,77|1.812,70|764,53|
+||219|Altre immobilitzat material||||||||||
+||21900|MANTENIMENT||122.327,00|44.300,00|166.627,00|122.919,83|110.252,31|97.880,29|12.372,02|56.374,69|
+||||Total Concepte|122.327,00|44.300,00|166.627,00|122.919,83|110.252,31|97.880,29|12.372,02|56.374,69|
+||||Total Article|319.939,32|59.200,00|379.139,32|297.096,67|272.232,48|239.758,89|32.473,59|106.906,84|
+|22|Materia|l, subministraments i altres||||||||||
+||220|Material d'oficina||||||||||
+||22000|Ordinari no inventariable||26.500,00||26.500,00|17.634,80|17.602,82|16.436,76|1.166,06|8.897,18|
+||22001|Premsa, revistes, llibres i altres publi|cacions|3.000,00||3.000,00|1.613,95|1.366,95|1.366,95||1.633,05|
+||22002|Material informàtic no inventariable||2.500,00||2.500,00|631,24|235,24|183,73|51,51|2.264,76|
+||||Total Concepte|32.000,00||32.000,00|19.879,99|19.205,01|17.987,44|1.217,57|12.794,99|
+||221|Subministraments||||||||||
+||22100|Energia elèctrica||538.750,00||538.750,00|415.685,47|415.685,47|415.685,47||123.064,53|
+
+<!-- pàgina 5 -->
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_5_ 
+
+**(2017)** 
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+||22101|Aigua||10.500,00||10.500,00|9.804,37|9.804,37|8.040,55|1.763,82|695,63|
+||22102|Gas||147.600,00||147.600,00|116.104,96|116.104,96|112.942,59|3.162,37|31.495,04|
+||22103|Combustibles i carburants||42.500,00||42.500,00|31.089,15|31.089,15|26.133,83|4.955,32|11.410,85|
+||22104|Vestuari||14.000,00|8.000,00|22.000,00|18.424,63|16.873,99|16.798,03|75,96|5.126,01|
+||22199|Altres subministraments||20.600,00||20.600,00|21.253,59|16.432,74|10.521,87|5.910,87|4.167,26|
+||||Total Concepte|773.950,00|8.000,00|781.950,00|612.362,17|605.990,68|590.122,34|15.868,34|175.959,32|
+||222|Comunicacions||||||||||
+||22200|Serveis de telecomunicacions||83.000,00||83.000,00|71.911,19|71.911,19|67.291,93|4.619,26|11.088,81|
+||22203|Informàtiques||5.412,00||5.412,00|5.092,53|5.092,53|3.487,79|1.604,74|319,47|
+||22299|Altres despeses en comunicacions||14.050,00|94.787,52|108.837,52|86.061,93|86.061,93|83.843,45|2.218,48|22.775,59|
+||||Total Concepte|102.462,00|94.787,52|197.249,52|163.065,65|163.065,65|154.623,17|8.442,48|34.183,87|
+||223|Transports||||||||||
+||22300|||71.233,00||71.233,00|78.597,65|78.597,65|66.544,54|12.053,11|-7.364,65|
+||||Total Concepte|71.233,00||71.233,00|78.597,65|78.597,65|66.544,54|12.053,11|-7.364,65|
+||224|Primes d'assegurances||||||||||
+||22400|||36.050,00||36.050,00|29.691,44|29.691,44|29.431,59|259,85|6.358,56|
+||||Total Concepte|36.050,00||36.050,00|29.691,44|29.691,44|29.431,59|259,85|6.358,56|
+||226|Despeses diverses||||||||||
+||22601|Atencions protocol·làries i representa|tives|1.000,00||1.000,00|583,26|583,26|571,41|11,85|416,74|
+||22602|Publicitat i propaganda||4.950,00||4.950,00|2.292,20|2.292,20|2.292,20||2.657,80|
+||22603|Publicació en Diaris Oficials||17.500,00||17.500,00|27.548,35|27.010,16|24.773,75|2.236,41|-9.510,16|
+||22604|Jurídics, contenciosos||98.300,00|15.000,00|113.300,00|97.584,75|88.721,50|83.476,15|5.245,35|24.578,50|
+||22606|Reunions, conferències i cursos||1.700,00||1.700,00|2.636,09|2.636,09|2.630,64|5,45|-936,09|
+||22609|Activitats culturals i esportives||49.650,00|17.500,00|67.150,00|56.755,52|56.103,44|54.831,27|1.272,17|11.046,56|
+||22610|ASSISTENCIA SOCIAL||5.350,00||5.350,00|6.855,96|6.323,56|4.472,81|1.850,75|-973,56|
+
+<!-- pàgina 6 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_6_ 
+
+**(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+||22699|Altres despeses diverses||98.072,00|1.573,00|99.645,00|84.078,08|82.197,77|78.532,91|3.664,86|17.447,23|
+||||Total Concepte|276.522,00|34.073,00|310.595,00|278.334,21|265.867,98|251.581,14|14.286,84|44.727,02|
+||227|Treballs realitzats per altres emprese<br>professionals|s i|||||||||
+||22700|Neteja i lavabo||1.641.853,00||1.641.853,00|1.616.368,72|1.615.520,66|1.387.103,54|228.417,12|26.332,34|
+||22701|Seguretat||500,00||500,00|399,30|399,30|399,30||100,70|
+||22704|Custòdia, dipòsit i emmagatzematge||19.500,00||19.500,00|8.462,16|8.462,16|6.503,07|1.959,09|11.037,84|
+||22706|Estudis i treballs tècnics||85.570,00|39.323,96|124.893,96|74.516,13|34.482,07|27.229,33|7.252,74|90.411,89|
+||22799|Altres treballs realitzats per altres em<br>professiona|preses i|351.591,23|52.144,20|403.735,43|398.331,70|393.326,55|378.401,13|14.925,42|10.408,88|
+||||Total Concepte|2.099.014,23|91.468,16|2.190.482,39|2.098.078,01|2.052.190,74|1.799.636,37|252.554,37|138.291,65|
+||||Total Article|3.391.231,23|228.328,68|3.619.559,91|3.280.009,12|3.214.609,15|2.909.926,59|304.682,56|404.950,76|
+|23|Indemn|itzacions per raó del servei||||||||||
+||230|Dietes||||||||||
+||23000|Dels membres dels òrgans de govern||500,00||500,00|7,20|7,20|7,20||492,80|
+||23020|Del personal no directiu||500,00||500,00|4,00|4,00|4,00||496,00|
+||||Total Concepte|1.000,00||1.000,00|11,20|11,20|11,20||988,80|
+||231|Locomoció||||||||||
+||23120|Del personal no directiu||5.200,00|1.000,00|6.200,00|5.374,94|5.374,94|5.348,39|26,55|825,06|
+||||Total Concepte|5.200,00|1.000,00|6.200,00|5.374,94|5.374,94|5.348,39|26,55|825,06|
+||233|Despeses de personal. Quilometratge||||||||||
+||23300|Despeses de personal. Quilometratge||50.640,00||50.640,00|51.030,00|51.030,00|48.987,70|2.042,30|-390,00|
+||||Total Concepte|50.640,00||50.640,00|51.030,00|51.030,00|48.987,70|2.042,30|-390,00|
+||||Total Article|56.840,00|1.000,00|57.840,00|56.416,14|56.416,14|54.347,29|2.068,85|1.423,86|
+||||Total Capítol|3.891.768,37|4.416.960,83|8.308.729,20|7.871.688,60|7.779.845,03|7.209.755,69|570.089,34|528.884,17|
+
+<!-- pàgina 7 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_7_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 3 DESPESES FINANCERES** 
+
+|||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS||OBLIGACIONS||OBLIGACIONS||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|||||||DESPESES|<br>RECONEGUDES|PAGAMENTS|PENDENTS DE|ROMANENTS|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|31|De pré|stecs i altres operacions financeres en eur|os|||||||||
+||310|Interessos||||||||||
+||31000|Interessos||578.412,91||578.412,91|479.335,07|479.335,07|479.335,07||99.077,84|
+||||Total Concepte|578.412,91||578.412,91|479.335,07|479.335,07|479.335,07||99.077,84|
+||311|Despeses de formalització, modificació<br>cancel·lació|i|||||||||
+||31100|||3.000,00||3.000,00|2.364,07|2.364,07|2.364,07||635,93|
+||||Total Concepte|3.000,00||3.000,00|2.364,07|2.364,07|2.364,07||635,93|
+||||Total Article|581.412,91||581.412,91|481.699,14|481.699,14|481.699,14||99.713,77|
+|35|Interes|sos de demora i altres despeses financere|s|||||||||
+||352|Interessos de demora||||||||||
+||35200|||10.000,00||10.000,00|0,01|0,01|0,01||9.999,99|
+||||Total Concepte|10.000,00||10.000,00|0,01|0,01|0,01||9.999,99|
+||||Total Article|10.000,00||10.000,00|0,01|0,01|0,01||9.999,99|
+||||Total Capítol|591.412,91||591.412,91|481.699,15|481.699,15|481.699,15||109.713,76|
+
+<!-- pàgina 8 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_8_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE|CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|44|A ens públics i societats mercantils de l'entitat Boja|||||||||
+||449<br>Altres subvencions a ens públics i societats<br>mercantils|||||||||
+||44900|202.000,00||202.000,00|202.000,00|202.000,00|202.000,00|||
+||Total Concepte|202.000,00||202.000,00|202.000,00|202.000,00|202.000,00|||
+||Total Article|202.000,00||202.000,00|202.000,00|202.000,00|202.000,00|||
+|45|A Comunitats Autònomes|||||||||
+||450<br>A l'Administració General de les Comunitats<br>Autònomes|||||||||
+||45000|1.751,88||1.751,88|||||1.751,88|
+||Total Concepte|1.751,88||1.751,88|||||1.751,88|
+||Total Article|1.751,88||1.751,88|||||1.751,88|
+|46|A Entitats Locals|||||||||
+||462<br>A Ajuntaments|||||||||
+||46200|7.500,00|8.500,00|16.000,00|12.074,12|12.074,12|11.777,84|296,28|3.925,88|
+||Total Concepte|7.500,00|8.500,00|16.000,00|12.074,12|12.074,12|11.777,84|296,28|3.925,88|
+||466<br>A altres entitats que agrupin municipis|||||||||
+||46600<br>A altres entitats que agrupin municipis|12.000,00||12.000,00|9.471,76|9.471,76|6.943,90|2.527,86|2.528,24|
+||Total Concepte|12.000,00||12.000,00|9.471,76|9.471,76|6.943,90|2.527,86|2.528,24|
+||467<br>A Consorcis|||||||||
+||46700|1.690,00||1.690,00|||||1.690,00|
+||Total Concepte|1.690,00||1.690,00|||||1.690,00|
+||Total Article|21.190,00|8.500,00|29.690,00|21.545,88|21.545,88|18.721,74|2.824,14|8.144,12|
+|47|A Empreses privades|||||||||
+||470<br>Subvencions per foment de l'ocupació|||||||||
+||47000<br>Subvencions per foment de l'ocupació|850,00||850,00|||||850,00|
+
+<!-- pàgina 9 -->
+
+_Data obtenció_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_9_ 
+
+# **(2017)** 
+
+_08/05/2018_ 
+
+_Pàg._ 
+
+_1:47:12PM_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||||Total Concepte|850,00||850,00|||||850,00|
+||472|Subvencions per reduir el preu a pag<br>consumiu|ar pels|||||||||
+||47200|Subvencions per reduir el preu a pag<br>consumiu|ar pels|76.000,00||76.000,00|75.000,00|75.000,00|75.000,00||1.000,00|
+||||Total Concepte|76.000,00||76.000,00|75.000,00|75.000,00|75.000,00||1.000,00|
+||||Total Article|76.850,00||76.850,00|75.000,00|75.000,00|75.000,00||1.850,00|
+|48|A famíl|ies i institucions sense ànim de lucre||||||||||
+||480|A famílies i institucions sense ànim d|e lucre|||||||||
+||48000|A famílies i institucions sense ànim d|e lucre|146.000,00|12.671,00|158.671,00|88.711,73|88.711,73|58.455,88|30.255,85|69.959,27|
+||||Total Concepte|146.000,00|12.671,00|158.671,00|88.711,73|88.711,73|58.455,88|30.255,85|69.959,27|
+||||Total Article|146.000,00|12.671,00|158.671,00|88.711,73|88.711,73|58.455,88|30.255,85|69.959,27|
+||||Total Capítol|447.791,88|21.171,00|468.962,88|387.257,61|387.257,61|354.177,62|33.079,99|81.705,27|
+
+<!-- pàgina 10 -->
+
+# **Ajuntament de Sant Esteve Sesrovires** 
+
+# **(2017)** 
+
+_Data obtenció 08/05/2018 1:47:12PM_ 
+
+_Pàg. 10_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+**Capítol: 5 FONS DE CONTINGENCIA I ALTRES IMPREVISTOS** 
+
+|ARTICLE|CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|50|Dotacio al Fons de Contingencia d¿Execucio<br>Pressupostaria||||||||||
+||500<br>Fons de Contingencia d¿Execucio<br>Pressupostaria||||||||||
+||50000<br>Fons de contingencia d¿Execucio<br>Pressupostaria||120.000,00||120.000,00|||||120.000,00|
+|||Total Concepte|120.000,00||120.000,00|||||120.000,00|
+|||Total Article|120.000,00||120.000,00|||||120.000,00|
+|||Total Capítol|120.000,00||120.000,00|||||120.000,00|
+
+<!-- pàgina 11 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_11_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|60|Inversi|ó nova en infraestructures i béns destinats a l'ús|||||||||
+||609|Altres inversions noves en infraestructures i<br>béns destin|||||||||
+||60900|Infraestructures|7.766.517,39||7.766.517,39|7.578.517,39|14.459,50|14.459,50||7.752.057,89|
+|||Total Concepte|7.766.517,39||7.766.517,39|7.578.517,39|14.459,50|14.459,50||7.752.057,89|
+|||Total Article|7.766.517,39||7.766.517,39|7.578.517,39|14.459,50|14.459,50||7.752.057,89|
+|62|Inversi|ó nova associada al funcionament operatiu dels|||||||||
+||623|Maquinària, instal·lacions tècniques i utillatge|||||||||
+||62300|||11.717,00|11.717,00|5.383,48|5.383,48||5.383,48|6.333,52|
+|||Total Concepte||11.717,00|11.717,00|5.383,48|5.383,48||5.383,48|6.333,52|
+||624|Elements de transport|||||||||
+||62400|Elements de transport|10.196,00||10.196,00|6.900,00|5.702,48|5.702,48||4.493,52|
+|||Total Concepte|10.196,00||10.196,00|6.900,00|5.702,48|5.702,48||4.493,52|
+||626|Equips per a processos d'informació|||||||||
+||62600|||1.100,00|1.100,00|1.089,19|1.089,19|1.089,19||10,81|
+|||Total Concepte||1.100,00|1.100,00|1.089,19|1.089,19|1.089,19||10,81|
+||629|Altres inversions noves associades al<br>funcionament operatiu|||||||||
+||62900|Altres inversions noves associades al<br>funcionament operatiu||13.733,50|13.733,50|13.733,50|13.733,50|13.733,50|||
+|||Total Concepte||13.733,50|13.733,50|13.733,50|13.733,50|13.733,50|||
+|||Total Article|10.196,00|26.550,50|36.746,50|27.106,17|25.908,65|20.525,17|5.383,48|10.837,85|
+|63|Inversi|ó de reposició associada al funcionament operatiu|||||||||
+||632|Edificis i altres construccions|||||||||
+||63200|Edificis i altres construccions|169.035,00|128.077,75|297.112,75|302.168,55|300.473,98|297.594,60|2.879,38|-3.361,23|
+|||Total Concepte|169.035,00|128.077,75|297.112,75|302.168,55|300.473,98|297.594,60|2.879,38|-3.361,23|
+
+<!-- pàgina 12 -->
+
+_Data obtenció 08/05/2018_ 
+
+# **Ajuntament de Sant Esteve Sesrovires** 
+
+# **(2017)** 
+
+_1:47:12PM_ 
+
+_Pàg. 12_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||633|Maquinària, instal·lacions tècniques i|utillatge|||||||||
+||63300|Maquinària, instal·lacions tècniques i|utillatge|61.550,00|18.000,00|79.550,00|66.758,17|44.540,17|18.644,84|25.895,33|35.009,83|
+||||Total Concepte|61.550,00|18.000,00|79.550,00|66.758,17|44.540,17|18.644,84|25.895,33|35.009,83|
+||636|Equips per a processos d'informació||||||||||
+||63600|Equips per a processos d'informació|||93.223,73|93.223,73|92.110,61|84.256,54|68.803,63|15.452,91|8.967,19|
+||||Total Concepte||93.223,73|93.223,73|92.110,61|84.256,54|68.803,63|15.452,91|8.967,19|
+||||Total Article|230.585,00|239.301,48|469.886,48|461.037,33|429.270,69|385.043,07|44.227,62|40.615,79|
+||||Total Capítol|8.007.298,39|265.851,98|8.273.150,37|8.066.660,89|469.638,84|420.027,74|49.611,10|7.803.511,53|
+
+<!-- pàgina 13 -->
+
+_Data obtenció 08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+# **(2017)** 
+
+_Pàg. 13_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 8 ACTIUS FINANCERS** 
+
+|ARTICLE||CONCEPTE||CRÈ|DITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|82|Concess|ió de préstecs al sector públic||||||||||
+||821|Préstecs a llarg termini||||||||||
+||82102|Préstecs a llarg termini|||2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|||
+||||Total Concepte||2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|||
+||||Total Article||2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|||
+||||Total Capítol||2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|||
+
+<!-- pàgina 14 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:12PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+# **(2017)** 
+
+_Pàg. 14_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 9 PASSIUS FINANCERS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|91|Amorti|tzació de préstecs i de||||||||||
+||911|Amortització de préstecs a llarg ter<br>sector|mini d'ens del|||||||||
+||91100|Amortització de préstecs a llarg ter<br>sector|mini d'ens del|256.640,76||256.640,76|19.366,32|19.366,32|19.366,32||237.274,44|
+||||Total Concepte|256.640,76||256.640,76|19.366,32|19.366,32|19.366,32||237.274,44|
+||913|Amortització de préstecs a llarg ter<br>fora de|mini d'ens de|||||||||
+||91300|Amortització de préstecs a llarg ter<br>fora de|mini d'ens de|929.000,00|317.725,00|1.246.725,00|1.142.987,11|1.142.987,11|1.142.987,11||103.737,89|
+||||Total Concepte|929.000,00|317.725,00|1.246.725,00|1.142.987,11|1.142.987,11|1.142.987,11||103.737,89|
+||||Total Article|1.185.640,76|317.725,00|1.503.365,76|1.162.353,43|1.162.353,43|1.162.353,43||341.012,33|
+||||Total Capítol|1.185.640,76|317.725,00|1.503.365,76|1.162.353,43|1.162.353,43|1.162.353,43||341.012,33|
+||||Total|18.934.778,37|7.536.211,97|26.470.990,34|24.934.489,53|17.244.863,11|16.502.514,22|742.348,89|9.226.127,23|
+
+<!-- pàgina 15 -->
+
+_08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+# **(2017)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+_1:47:16PM_ 
+
+_1_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 0 DEUTE PÚBLIC.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTAR|IS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|01|DEUT|E PÚBLIC.||||||||||
+||011|DEUTE PÚBLIC.||||||||||
+||011|DEUTE PÚBLIC.||1.764.053,67|317.725,00|2.081.778,67|1.641.688,50|1.641.688,50|1.641.688,50||440.090,17|
+||||Total Gr. Progra. . .|1.764.053,67|317.725,00|2.081.778,67|1.641.688,50|1.641.688,50|1.641.688,50||440.090,17|
+||||Total Política|1.764.053,67|317.725,00|2.081.778,67|1.641.688,50|1.641.688,50|1.641.688,50||440.090,17|
+||||Total Àrea de Despesa|1.764.053,67|317.725,00|2.081.778,67|1.641.688,50|1.641.688,50|1.641.688,50||440.090,17|
+
+<!-- pàgina 16 -->
+
+_08/05/2018_ 
+
+_1:47:16PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_2_ 
+
+## _Data obtenció_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|13|SEGU|RETAT I MOBILITAT CIUTADANA.|||||||||
+||132|SEGURETAT I ORDRE PÚBLIC.|||||||||
+||132|SEGURETAT I ORDRE PÚBLIC.|77.778,73|10.072,19|87.850,92|66.646,41|65.001,89|63.414,84|1.587,05|22.849,03|
+|||Total Gr. Progra. . .|77.778,73|10.072,19|87.850,92|66.646,41|65.001,89|63.414,84|1.587,05|22.849,03|
+||133|ORDENACIÓ DEL TRÀNSIT I DE<br>L'ESTACIONAMENT.|||||||||
+||133|ORDENACIÓ DEL TRÀNSIT I DE<br>L'ESTACIONAMENT.|5.000,00|10.000,00|15.000,00|12.227,31|12.223,68|11.331,79|891,89|2.776,32|
+|||Total Gr. Progra. . .|5.000,00|10.000,00|15.000,00|12.227,31|12.223,68|11.331,79|891,89|2.776,32|
+||135|PROTECCIÓ CIVIL|||||||||
+||135|PROTECCIÓ CIVIL|7.000,00||7.000,00|4.432,10|3.040,60|3.040,60||3.959,40|
+|||Total Gr. Progra. . .|7.000,00||7.000,00|4.432,10|3.040,60|3.040,60||3.959,40|
+||136|SERVEI DE PREVENCIÓ I EXTINCIÓ<br>D'INCENDIS|||||||||
+||136|SERVEI DE PREVENCIÓ I EXTINCIÓ<br>D'INCENDIS||4.100,00|4.100,00|||||4.100,00|
+|||Total Gr. Progra. . .||4.100,00|4.100,00|||||4.100,00|
+|||Total Política|89.778,73|24.172,19|113.950,92|83.305,82|80.266,17|77.787,23|2.478,94|33.684,75|
+|15|HABIT|ATGE I URBANISME.|||||||||
+||150|ADMINISTRACIÓ GENERAL D'HABITATGE I<br>URBANISME.|||||||||
+||150|ADMINISTRACIÓ GENERAL D'HABITATGE I<br>URBANISME.|90.450,00|16.800,00|107.250,00|80.489,63|64.797,11|60.296,79|4.500,32|42.452,89|
+|||Total Gr. Progra. . .|90.450,00|16.800,00|107.250,00|80.489,63|64.797,11|60.296,79|4.500,32|42.452,89|
+||151|URBANISME.|||||||||
+||151|URBANISME.|7.620.080,39|-10.000,00|7.610.080,39|7.578.517,39|14.459,50|14.459,50||7.595.620,89|
+|||Total Gr. Progra. . .|7.620.080,39|-10.000,00|7.610.080,39|7.578.517,39|14.459,50|14.459,50||7.595.620,89|
+||152|HABITATGE.|||||||||
+||1522|CONSERVACIÓ I REHABILITACIÓ DE<br>L'EDIFICACIÓ|9.507,00||9.507,00|||||9.507,00|
+
+<!-- pàgina 17 -->
+
+_08/05/2018_ 
+
+_1:47:16PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_3_ 
+
+_Data obtenció_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|||Total Gr. Progra. . .|9.507,00||9.507,00|||||9.507,00|
+||153|VIES PÚBLIQUES|||||||||
+||1531|ACCÉS ALS NUCLIS DE POBLACIÓ|40.000,00|26.000,00|66.000,00|59.127,65|58.907,51|54.168,24|4.739,27|7.092,49|
+||1532|PAVIMENTACIÓ DE VIES PÚBLIQUES|2.000,00||2.000,00|170,44|170,44|170,44||1.829,56|
+|||Total Gr. Progra. . .|42.000,00|26.000,00|68.000,00|59.298,09|59.077,95|54.338,68|4.739,27|8.922,05|
+|||Total Política|7.762.037,39|32.800,00|7.794.837,39|7.718.305,11|138.334,56|129.094,97|9.239,59|7.656.502,83|
+|16|BENES|TAR COMUNITARI.|||||||||
+||160|CLAVEGUERAM|||||||||
+||160|CLAVEGUERAM|3.000,00||3.000,00|578,38|578,38|578,38||2.421,62|
+|||Total Gr. Progra. . .|3.000,00||3.000,00|578,38|578,38|578,38||2.421,62|
+||161|PROVEÏMENT DOMICILIARI D'AIGUA|||||||||
+||161|PROVEÏMENT DOMICILIARI D'AIGUA|10.500,00|4.151.657,00|4.162.157,00|4.161.461,37|4.161.461,37|3.929.352,55|232.108,82|695,63|
+|||Total Gr. Progra. . .|10.500,00|4.151.657,00|4.162.157,00|4.161.461,37|4.161.461,37|3.929.352,55|232.108,82|695,63|
+||162|RECOLLIDA, GESTIÓ I TRACTAMENT DE<br>RESIDUS.|||||||||
+||1621|RECOLLIDA DE RESIDUS.|717.000,00|1.553,64|718.553,64|640.742,79|639.431,32|533.425,04|106.006,28|79.122,32|
+||1622|GESTIÓ DE RESIDUS SÒLIDS URBANS|7.000,00||7.000,00|11.305,04|11.305,04|8.589,79|2.715,25|-4.305,04|
+||1623|TRACTAMENT DE RESIDUS|200.000,00||200.000,00|229.741,07|229.741,07|205.799,94|23.941,13|-29.741,07|
+|||Total Gr. Progra. . .|924.000,00|1.553,64|925.553,64|881.788,90|880.477,43|747.814,77|132.662,66|45.076,21|
+||164|CEMENTIRI I SERVEIS FUNERARIS.|||||||||
+||164|CEMENTIRI I SERVEIS FUNERARIS.|1.500,00||1.500,00|1.128,96|1.128,96|947,00|181,96|371,04|
+|||Total Gr. Progra. . .|1.500,00||1.500,00|1.128,96|1.128,96|947,00|181,96|371,04|
+||165|ENLLUMENAT PÚBLIC.|||||||||
+||165|ENLLUMENAT PÚBLIC.|268.500,00||268.500,00|192.894,09|192.894,07|191.452,36|1.441,71|75.605,93|
+|||Total Gr. Progra. . .|268.500,00||268.500,00|192.894,09|192.894,07|191.452,36|1.441,71|75.605,93|
+|||Total Política|1.207.500,00|4.153.210,64|5.360.710,64|5.237.851,70|5.236.540,21|4.870.145,06|366.395,15|124.170,43|
+
+<!-- pàgina 18 -->
+
+_08/05/2018_ 
+
+_1:47:16PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Data obtenció_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+_4_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|17|MEDI|AMBIENT.||||||||||
+||171|PARCS I JARDINS.||||||||||
+||171|PARCS I JARDINS.||16.000,00|6.000,00|22.000,00|25.029,14|19.636,50|17.750,56|1.885,94|2.363,50|
+||||Total Gr. Progra. . .|16.000,00|6.000,00|22.000,00|25.029,14|19.636,50|17.750,56|1.885,94|2.363,50|
+||172|PROTECCIÓ I MILLORA DE|L MEDI AMBIENT.|||||||||
+||1721|PROTECCIÓ CONTRA LA CO<br>ACÚSTICA,LUMÍNICA I ATM|NTAMINACIÓ<br>O|10.750,00||10.750,00|21.287,47|21.287,47|17.669,57|3.617,90|-10.537,47|
+||||Total Gr. Progra. . .|10.750,00||10.750,00|21.287,47|21.287,47|17.669,57|3.617,90|-10.537,47|
+||||Total Política|26.750,00|6.000,00|32.750,00|46.316,61|40.923,97|35.420,13|5.503,84|-8.173,97|
+||||Total Àrea de Despesa|9.086.066,12|4.216.182,83|13.302.248,95|13.085.779,24|5.496.064,91|5.112.447,39|383.617,52|7.806.184,04|
+
+<!-- pàgina 19 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:16PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_5_ 
+
+**(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|21|PENS|IONS.|||||||||
+||211|PENSIONS.|||||||||
+||211|PENSIONS.|1.060.572,12||1.060.572,12|1.002.464,05|1.002.464,05|916.649,51|85.814,54|58.108,07|
+|||Total Gr. Progra. . .|1.060.572,12||1.060.572,12|1.002.464,05|1.002.464,05|916.649,51|85.814,54|58.108,07|
+|||Total Política|1.060.572,12||1.060.572,12|1.002.464,05|1.002.464,05|916.649,51|85.814,54|58.108,07|
+|22|ALTR<br>D'EMP|ES PRESTACIONS ECONÒMIQUES A favor<br>LEATS.|||||||||
+||221|ALTRES PRESTACIONS ECONÒMIQUES A<br>favor D'EMPLEATS.|||||||||
+||221|ALTRES PRESTACIONS ECONÒMIQUES A<br>favor D'EMPLEATS.|19.500,00||19.500,00|17.961,01|17.767,54|14.981,42|2.786,12|1.732,46|
+|||Total Gr. Progra. . .|19.500,00||19.500,00|17.961,01|17.767,54|14.981,42|2.786,12|1.732,46|
+|||Total Política|19.500,00||19.500,00|17.961,01|17.767,54|14.981,42|2.786,12|1.732,46|
+|23|SERV|EIS SOCIALS I PROMOCIÓ SOCIAL.|||||||||
+||231|ASSISTÈNCIA SOCIAL PRIMÀRIA|||||||||
+||231|ASSISTÈNCIA SOCIAL PRIMÀRIA|205.050,00|21.171,00|226.221,00|149.306,11|148.773,71|137.541,37|11.232,34|77.447,29|
+|||Total Gr. Progra. . .|205.050,00|21.171,00|226.221,00|149.306,11|148.773,71|137.541,37|11.232,34|77.447,29|
+|||Total Política|205.050,00|21.171,00|226.221,00|149.306,11|148.773,71|137.541,37|11.232,34|77.447,29|
+|24|FOME|NT DE L'OCUPACIÓ.|||||||||
+||241|FOMENT DE L'OCUPACIÓ.|||||||||
+||241|FOMENT DE L'OCUPACIÓ.|14.018,56|14.000,00|28.018,56|26.478,71|26.478,71|26.478,71||1.539,85|
+|||Total Gr. Progra. . .|14.018,56|14.000,00|28.018,56|26.478,71|26.478,71|26.478,71||1.539,85|
+|||Total Política|14.018,56|14.000,00|28.018,56|26.478,71|26.478,71|26.478,71||1.539,85|
+|||Total Àrea de Despesa|1.299.140,68|35.171,00|1.334.311,68|1.196.209,88|1.195.484,01|1.095.651,01|99.833,00|138.827,67|
+
+<!-- pàgina 20 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:16PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_6_ 
+
+**(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTARIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|DEFINITIVES<br>MODIFICACIONS|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|31|SANITA|T.||||||||
+||311|PROTECCIÓ DE LA SALUBRITAT PÚBLICA||||||||
+||311|PROTECCIÓ DE LA SALUBRITAT PÚBLICA|32.398,00|32.398,00|19.037,14|16.069,89|16.069,89||16.328,11|
+|||Total Gr. Progra. . .|32.398,00|32.398,00|19.037,14|16.069,89|16.069,89||16.328,11|
+||312|HOSPITALS, SERVEIS ASSISTENCIALS I<br>CENTRES DE SALUT.||||||||
+||312|HOSPITALS, SERVEIS ASSISTENCIALS I<br>CENTRES DE SALUT.|16.800,00|16.800,00|13.001,37|13.001,37|12.953,09|48,28|3.798,63|
+|||Total Gr. Progra. . .|16.800,00|16.800,00|13.001,37|13.001,37|12.953,09|48,28|3.798,63|
+|||Total Política|49.198,00|49.198,00|32.038,51|29.071,26|29.022,98|48,28|20.126,74|
+|32|EDUCA|CIÓ.||||||||
+||320|ADMINISTRACIÓ GENERAL D'EDUCACIÓ.||||||||
+||320|ADMINISTRACIÓ GENERAL D'EDUCACIÓ.|450,00|450,00|37,00|37,00|37,00||413,00|
+|||Total Gr. Progra. . .|450,00|450,00|37,00|37,00|37,00||413,00|
+||323|FUNCIONAMENT DE CENTRES<br>D'ENSENYAMENT PREESCOLAR I PRIMÀRIA||||||||
+||323|FUNCIONAMENT DE CENTRES<br>D'ENSENYAMENT PREESCOLAR I PRIMÀRIA|292.906,23|292.906,23|268.381,79|267.832,01|258.642,63|9.189,38|25.074,22|
+|||Total Gr. Progra. . .|292.906,23|292.906,23|268.381,79|267.832,01|258.642,63|9.189,38|25.074,22|
+||326|SERVEIS COMPLEMENTARIS D'EDUCACIÓ||||||||
+||326|SERVEIS COMPLEMENTARIS D'EDUCACIÓ|5.122,00|5.122,00|3.016,37|3.016,37|2.294,93|721,44|2.105,63|
+|||Total Gr. Progra. . .|5.122,00|5.122,00|3.016,37|3.016,37|2.294,93|721,44|2.105,63|
+||327|FOMENT DE LA CONVIVÈNCIA CIUTADANA||||||||
+||327|FOMENT DE LA CONVIVÈNCIA CIUTADANA|1.500,00|1.500,00|1.118,79|917,32|917,32||582,68|
+|||Total Gr. Progra. . .|1.500,00|1.500,00|1.118,79|917,32|917,32||582,68|
+|||Total Política|299.978,23|299.978,23|272.553,95|271.802,70|261.891,88|9.910,82|28.175,53|
+|33|CULTUR|A.||||||||
+||332|BIBLIOTEQUES I ARXIUS.||||||||
+
+<!-- pàgina 21 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:16PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_7_ 
+
+**(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||3321|BIBLIOTEQUES PÚBLIQUES|3.050,00||3.050,00|2.565,11|2.565,11|2.565,11||484,89|
+||3322|ARXIUS|4.500,00||4.500,00|3.320,61|3.320,61|1.361,52|1.959,09|1.179,39|
+|||Total Gr. Progra. . .|7.550,00||7.550,00|5.885,72|5.885,72|3.926,63|1.959,09|1.664,28|
+||333|EQUIPAMENTS CULTURALS I MUSEUS|||||||||
+||333|EQUIPAMENTS CULTURALS I MUSEUS|227.185,00|42.853,96|270.038,96|241.305,95|237.494,69|211.599,36|25.895,33|32.544,27|
+|||Total Gr. Progra. . .|227.185,00|42.853,96|270.038,96|241.305,95|237.494,69|211.599,36|25.895,33|32.544,27|
+||334|PROMOCIÓ CULTURAL.|||||||||
+||334|PROMOCIÓ CULTURAL.|2.500,00||2.500,00|1.513,30|1.513,30||1.513,30|986,70|
+|||Total Gr. Progra. . .|2.500,00||2.500,00|1.513,30|1.513,30||1.513,30|986,70|
+||336|PROTECCIÓ I GESTIÓ DEL PATRIMONI<br>HISTÒRIC-ARTÍSTIC.|||||||||
+||336|PROTECCIÓ I GESTIÓ DEL PATRIMONI<br>HISTÒRIC-ARTÍSTIC.|600,00||600,00|344,37|344,37|344,37||255,63|
+|||Total Gr. Progra. . .|600,00||600,00|344,37|344,37|344,37||255,63|
+||337|INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|||||||||
+||337|INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|32.784,00||32.784,00|20.562,01|20.562,01|20.562,01||12.221,99|
+|||Total Gr. Progra. . .|32.784,00||32.784,00|20.562,01|20.562,01|20.562,01||12.221,99|
+||338|FESTES POPULARS|||||||||
+||338|FESTES POPULARS|43.400,00|1.000,00|44.400,00|31.657,21|31.657,21|31.168,04|489,17|12.742,79|
+|||Total Gr. Progra. . .|43.400,00|1.000,00|44.400,00|31.657,21|31.657,21|31.168,04|489,17|12.742,79|
+|||Total Política|314.019,00|43.853,96|357.872,96|301.268,56|297.457,30|267.600,41|29.856,89|60.415,66|
+|34|ESPOR|T.|||||||||
+||340|ADMINISTRACIÓ GENERAL D'ESPORTS.|||||||||
+||340|ADMINISTRACIÓ GENERAL D'ESPORTS.|167.982,41|2.568,16|170.550,57|194.129,24|186.303,14|177.225,47|9.077,67|-15.752,57|
+||341|Total Gr. Progra. . .<br>PROMOCIÓ I FOMENT DE L'ESPORT.|167.982,41|2.568,16|170.550,57|194.129,24|186.303,14|177.225,47|9.077,67|-15.752,57|
+
+<!-- pàgina 22 -->
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+# **(2017)** 
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_Pàg._ 
+
+_1:47:16PM_ 
+
+_8_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||341|PROMOCIÓ I FOMENT DE L'ESPORT.|3.500,00||3.500,00|1.416,07|1.416,07|1.416,07||2.083,93|
+|||Total Gr. Progra. . .|3.500,00||3.500,00|1.416,07|1.416,07|1.416,07||2.083,93|
+||342|INSTAL·LACIONS ESPORTIVES.|||||||||
+||342|INSTAL·LACIONS ESPORTIVES.|530.033,92|87.070,11|617.104,03|560.613,05|537.855,76|498.225,70|39.630,06|79.248,27|
+|||Total Gr. Progra. . .|530.033,92|87.070,11|617.104,03|560.613,05|537.855,76|498.225,70|39.630,06|79.248,27|
+|||Total Política|701.516,33|89.638,27|791.154,60|756.158,36|725.574,97|676.867,24|48.707,73|65.579,63|
+|||Total Àrea de Despesa|1.364.711,56|133.492,23|1.498.203,79|1.362.019,38|1.323.906,23|1.235.382,51|88.523,72|174.297,56|
+
+<!-- pàgina 23 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:16PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_9_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|43|COME<br>EMPR|RÇ, TURISME I PETITES I MITJANES<br>ESES.|||||||||
+||431|COMERÇ.|||||||||
+||4311|FIRES|1.200,00|1.573,00|2.773,00|3.596,66|3.596,66|3.596,66||-823,66|
+||4313|COMERÇ AMBULANT||28.344,20|28.344,20|24.679,38|24.679,38|21.521,76|3.157,62|3.664,82|
+|||Total Gr. Progra. . .|1.200,00|29.917,20|31.117,20|28.276,04|28.276,04|25.118,42|3.157,62|2.841,16|
+||432|INFORMACIÓ I PROMOCIÓ TURÍSTICA.|||||||||
+||432|INFORMACIÓ I PROMOCIÓ TURÍSTICA.|1.940,00||1.940,00|||||1.940,00|
+|||Total Gr. Progra. . .|1.940,00||1.940,00|||||1.940,00|
+|||Total Política|3.140,00|29.917,20|33.057,20|28.276,04|28.276,04|25.118,42|3.157,62|4.781,16|
+|44|TRAN|SPORT PÚBLIC.|||||||||
+||440|ADMINISTRACIÓ GENERAL DEL<br>TRANSPORT.|||||||||
+||440|ADMINISTRACIÓ GENERAL DEL TRANSPORT.|1.580,00||1.580,00|||||1.580,00|
+|||Total Gr. Progra. . .|1.580,00||1.580,00|||||1.580,00|
+||441|TRANSPORT DE VIATGERS|||||||||
+||4411|TRANSPORT COL·LECTIU URBÀ DE<br>VIATGERS|71.233,00||71.233,00|78.597,65|78.597,65|66.544,54|12.053,11|-7.364,65|
+||4412|ALTRE TRANSPORT DE VIATGERS|3.500,00||3.500,00|2.714,26|2.714,26|594,01|2.120,25|785,74|
+|||Total Gr. Progra. . .|74.733,00||74.733,00|81.311,91|81.311,91|67.138,55|14.173,36|-6.578,91|
+|||Total Política|76.313,00||76.313,00|81.311,91|81.311,91|67.138,55|14.173,36|-4.998,91|
+|45|INFRA|ESTRUCTURES.|||||||||
+||450|ADMINISTRACIÓ GENERAL<br>D'INFRAESTRUCTURES.|||||||||
+||450|ADMINISTRACIÓ GENERAL<br>D'INFRAESTRUCTURES.|6.000,00||6.000,00|9.737,08|9.737,06|6.467,81|3.269,25|-3.737,06|
+|||Total Gr. Progra. . .|6.000,00||6.000,00|9.737,08|9.737,06|6.467,81|3.269,25|-3.737,06|
+||452|RECURSOS HIDRÀULICS.|||||||||
+||452|RECURSOS HIDRÀULICS.|238.000,00|9.633,50|247.633,50|34.145,50|34.145,50|34.145,50||213.488,00|
+
+<!-- pàgina 24 -->
+
+_08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 10_ 
+
+_Data obtenció_ 
+
+_1:47:16PM_ 
+
+# **(2017)** 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||||||||<br>|RECONEGUDES||<br>|<br>|
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||T|otal Gr. Progra. . .|238.000,00|9.633,50|247.633,50|34.145,50|34.145,50|34.145,50||213.488,00|
+||459|ALTRES INFRAESTRUCTURES.||||||||||
+||459|ALTRES INFRAESTRUCTURES.||23.000,00|-6.000,00|17.000,00|5.043,43|5.043,43|5.043,43||11.956,57|
+|||T|otal Gr. Progra. . .|23.000,00|-6.000,00|17.000,00|5.043,43|5.043,43|5.043,43||11.956,57|
+||||Total Política|267.000,00|3.633,50|270.633,50|48.926,01|48.925,99|45.656,74|3.269,25|221.707,51|
+|49|ALTRE|S ACTUACIONS DE CARÀCTER ECO|NÒMIC.|||||||||
+||491|SOCIETAT DE LA INFORMACIÓ|.|||||||||
+||491|SOCIETAT DE LA INFORMACIÓ.||54.042,40|98.687,52|152.729,92|121.786,63|120.490,15|112.946,79|7.543,36|32.239,77|
+|||T|otal Gr. Progra. . .|54.042,40|98.687,52|152.729,92|121.786,63|120.490,15|112.946,79|7.543,36|32.239,77|
+||||Total Política|54.042,40|98.687,52|152.729,92|121.786,63|120.490,15|112.946,79|7.543,36|32.239,77|
+|||Tota|l Àrea de Despesa|400.495,40|132.238,22|532.733,62|280.300,59|279.004,09|250.860,50|28.143,59|253.729,53|
+
+<!-- pàgina 25 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:16PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_11_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|91|ÒRGA|NS DE GOVERN.|||||||||
+||912|ÒRGANS DE GOVERN.|||||||||
+||912|ÒRGANS DE GOVERN.|157.190,00||157.190,00|149.836,77|149.836,77|147.651,94|2.184,83|7.353,23|
+|||Total Gr. Progra. . .|157.190,00||157.190,00|149.836,77|149.836,77|147.651,94|2.184,83|7.353,23|
+|||Total Política|157.190,00||157.190,00|149.836,77|149.836,77|147.651,94|2.184,83|7.353,23|
+|92|SERV|EIS DE CARÀCTER GENERAL.|||||||||
+||920|ADMINISTRACIÓ GENERAL.|||||||||
+||920|ADMINISTRACIÓ GENERAL.|4.527.070,94|290.590,81|4.817.661,75|4.471.692,04|4.412.567,55|4.273.319,22|139.248,33|405.094,20|
+|||Total Gr. Progra. . .|4.527.070,94|290.590,81|4.817.661,75|4.471.692,04|4.412.567,55|4.273.319,22|139.248,33|405.094,20|
+||924|PARTICIPACIÓ CIUTADANA|||||||||
+||924|PARTICIPACIÓ CIUTADANA|2.550,00|16.500,00|19.050,00|19.921,99|19.269,91|18.910,41|359,50|-219,91|
+|||Total Gr. Progra. . .|2.550,00|16.500,00|19.050,00|19.921,99|19.269,91|18.910,41|359,50|-219,91|
+||929|IMPREVISTOS I FUNCIONS NO<br>CLASSIFICADES.|||||||||
+||929|IMPREVISTOS I FUNCIONS NO<br>CLASSIFICADES.|1.000,00||1.000,00|||||1.000,00|
+|||Total Gr. Progra. . .|1.000,00||1.000,00|||||1.000,00|
+|||Total Política|4.530.620,94|307.090,81|4.837.711,75|4.491.614,03|4.431.837,46|4.292.229,63|139.607,83|405.874,29|
+|93|ADMIN|ISTRACIÓ FINANCERA I TRIBUTÀRIA.|||||||||
+||932|GESTIÓ DEL SISTEMA TRIBUTARI.|||||||||
+||932|GESTIÓ DEL SISTEMA TRIBUTARI.|122.000,00||122.000,00|123.421,29|123.421,29|122.982,89|438,40|-1.421,29|
+|||Total Gr. Progra. . .|122.000,00||122.000,00|123.421,29|123.421,29|122.982,89|438,40|-1.421,29|
+||934|GESTIÓ DEL DEUTE I DE LA TRESORERIA.|||||||||
+||934|GESTIÓ DEL DEUTE I DE LA TRESORERIA.|3.000,00||3.000,00|2.364,07|2.364,07|2.364,07||635,93|
+|||Total Gr. Progra. . .|3.000,00||3.000,00|2.364,07|2.364,07|2.364,07||635,93|
+|||Total Política|125.000,00||125.000,00|125.785,36|125.785,36|125.346,96|438,40|-785,36|
+
+<!-- pàgina 26 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:16PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_12_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|94|TRAN<br>PÚBLI|SFERÈNCIES A ALTRES ADMINISTRACIONS<br>QUES.|||||||||
+||942|TRANSFERÈNCIES A ENTITATS LOCALS<br>TERRITORIALS.|||||||||
+||942|TRANSFERÈNCIES A ENTITATS LOCALS<br>TERRITORIALS.|2.000,00||2.000,00|890,72|890,72|890,72||1.109,28|
+|||Total Gr. Progra. . .|2.000,00||2.000,00|890,72|890,72|890,72||1.109,28|
+||943|TRANSFERÈNCIES A ALTRES ENTITATS<br>LOCALS.|||||||||
+||943|TRANSFERÈNCIES A ALTRES ENTITATS<br>LOCALS.|205.500,00|2.394.311,88|2.599.811,88|2.600.365,06|2.600.365,06|2.600.365,06||-553,18|
+|||Total Gr. Progra. . .|205.500,00|2.394.311,88|2.599.811,88|2.600.365,06|2.600.365,06|2.600.365,06||-553,18|
+|||Total Política|207.500,00|2.394.311,88|2.601.811,88|2.601.255,78|2.601.255,78|2.601.255,78||556,10|
+|||Total Àrea de Despesa|5.020.310,94|2.701.402,69|7.721.713,63|7.368.491,94|7.308.715,37|7.166.484,31|142.231,06|412.998,26|
+|||Total|18.934.778,37|7.536.211,97|26.470.990,34|24.934.489,53|17.244.863,11|16.502.514,22|742.348,89|9.226.127,23|
+
+<!-- pàgina 27 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:19PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_1_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTOL|||TOTAL|
+|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4<br>6|7|9<br>8||
+|0<br>**DEUTE PÚBLIC.**<br>01<br>DEUTE PÚBLIC.||||||||
+|011<br>DEUTE PÚBLIC.|||479.335,07|||1.162.353,43|1.641.688,50|
+|Total Política|||479.335,07|||1.162.353,43|1.641.688,50|
+|Total Àrea de Despesa|||479.335,07|||1.162.353,43|1.641.688,50|
+|1<br>**SERVEIS PÚBLICS BÀSICS.**<br>13<br>SEGURETAT I MOBILITAT CIUTADANA.||||||||
+|132<br>SEGURETAT I ORDRE PÚBLIC.||65.001,89|||||65.001,89|
+|133<br>ORDENACIÓ DEL TRÀNSIT I DE<br>L'ESTACIONAMENT.||12.223,68|||||12.223,68|
+|135<br>PROTECCIÓ CIVIL||1.040,60||2.000,00|||3.040,60|
+|136<br>SERVEI DE PREVENCIÓ I EXTINCIÓ D'INCENDIS||||||||
+|Total Política||78.266,17||2.000,00|||80.266,17|
+|15<br>HABITATGE I URBANISME.||||||||
+|150<br>ADMINISTRACIÓ GENERAL D'HABITATGE I<br>URBANISME.||64.797,11|||||64.797,11|
+|151<br>URBANISME.||||14.459,50|||14.459,50|
+|152<br>HABITATGE.||||||||
+|153<br>VIES PÚBLIQUES||59.077,95|||||59.077,95|
+|Total Política||123.875,06||14.459,50|||138.334,56|
+|16<br>BENESTAR COMUNITARI.||||||||
+|160<br>CLAVEGUERAM||578,38|||||578,38|
+|161<br>PROVEÏMENT DOMICILIARI D'AIGUA||4.161.461,37|||||4.161.461,37|
+|162<br>RECOLLIDA, GESTIÓ I TRACTAMENT DE<br>RESIDUS.||880.477,43|||||880.477,43|
+|164<br>CEMENTIRI I SERVEIS FUNERARIS.||1.128,96|||||1.128,96|
+|165<br>ENLLUMENAT PÚBLIC.||192.894,07|||||192.894,07|
+|Total Política||5.236.540,21|||||5.236.540,21|
+|17<br>MEDI AMBIENT.||||||||
+
+<!-- pàgina 28 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:19PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_2_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|ÀREA DE DESPESA||||CAPÍTOL||||
+|---|---|---|---|---|---|---|---|
+|POLÍTICA|||||||TOTAL|
+|GRUP PROG.|1|2|3|4<br>6|7|9<br>8||
+|171<br>PARCS I JARDINS.||19.636,50|||||19.636,50|
+|172<br>PROTECCIÓ I MILLORA DEL MEDI AMBIENT.||21.287,47|||||21.287,47|
+|Total Política||40.923,97|||||40.923,97|
+|Total Àrea de Despesa||5.479.605,41||2.000,00<br>14.459,50|||5.496.064,91|
+|2<br>**ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.**<br>21<br>PENSIONS.<br>211<br>PENSIONS.|1.002.464,05||||||1.002.464,05|
+|Total Política|1.002.464,05||||||1.002.464,05|
+|22<br>ALTRES PRESTACIONS ECONÒMIQUES A favor<br>D'EMPLEATS.<br>221<br>ALTRES PRESTACIONS ECONÒMIQUES A favor<br>D'EMPLEATS.|16.109,17|1.658,37|||||17.767,54|
+|Total Política|16.109,17|1.658,37|||||17.767,54|
+|23<br>SERVEIS SOCIALS I PROMOCIÓ SOCIAL.<br>231<br>ASSISTÈNCIA SOCIAL PRIMÀRIA||74.460,00||74.313,71|||148.773,71|
+|Total Política||74.460,00||74.313,71|||148.773,71|
+|24<br>FOMENT DE L'OCUPACIÓ.<br>241<br>FOMENT DE L'OCUPACIÓ.||26.478,71|||||26.478,71|
+|Total Política||26.478,71|||||26.478,71|
+|Total Àrea de Despesa|1.018.573,22|102.597,08||74.313,71|||1.195.484,01|
+|3<br>**PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER**<br>**PREFERENT.**<br>31<br>SANITAT.||||||||
+|311<br>PROTECCIÓ DE LA SALUBRITAT PÚBLICA||16.069,89|||||16.069,89|
+|312<br>HOSPITALS, SERVEIS ASSISTENCIALS I<br>CENTRES DE SALUT.||13.001,37|||||13.001,37|
+|Total Política||29.071,26|||||29.071,26|
+|32<br>EDUCACIÓ.||||||||
+|320<br>ADMINISTRACIÓ GENERAL D'EDUCACIÓ.||37,00|||||37,00|
+
+<!-- pàgina 29 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:19PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_3_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA|||CAPÍTOL||||TOTAL|
+|---|---|---|---|---|---|---|---|
+|GRUP PROG.<br>1|2|3|4|6|7|9<br>8||
+|323<br>FUNCIONAMENT DE CENTRES<br>D'ENSENYAMENT PREESCOLAR I PRIMÀRIA|188.061,01||79.771,00||||267.832,01|
+|326<br>SERVEIS COMPLEMENTARIS D'EDUCACIÓ|3.016,37||||||3.016,37|
+|327<br>FOMENT DE LA CONVIVÈNCIA CIUTADANA|917,32||||||917,32|
+|Total Política|192.031,70||79.771,00||||271.802,70|
+|33<br>CULTURA.||||||||
+|332<br>BIBLIOTEQUES I ARXIUS.|5.885,72||||||5.885,72|
+|333<br>EQUIPAMENTS CULTURALS I MUSEUS|16.969,92|||220.524,77|||237.494,69|
+|334<br>PROMOCIÓ CULTURAL.|||1.513,30||||1.513,30|
+|336<br>PROTECCIÓ I GESTIÓ DEL PATRIMONI<br>HISTÒRIC-ARTÍSTIC.|344,37||||||344,37|
+|337<br>INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|20.562,01||||||20.562,01|
+|338<br>FESTES POPULARS|31.657,21||||||31.657,21|
+|Total Política|75.419,23||1.513,30|220.524,77|||297.457,30|
+|34<br>ESPORT.||||||||
+|340<br>ADMINISTRACIÓ GENERAL D'ESPORTS.|180.600,66|||5.702,48|||186.303,14|
+|341<br>PROMOCIÓ I FOMENT DE L'ESPORT.|1.200,37||215,70||||1.416,07|
+|342<br>INSTAL·LACIONS ESPORTIVES.|410.150,20|||127.705,56|||537.855,76|
+|Total Política|591.951,23||215,70|133.408,04|||725.574,97|
+|Total Àrea de Despesa|888.473,42||81.500,00|353.932,81|||1.323.906,23|
+|4<br>**ACTUACIONS DE CARÀCTER ECONÒMIC.**<br>43<br>COMERÇ, TURISME I PETITES I MITJANES EMPRESES.||||||||
+|431<br>COMERÇ.|28.276,04||||||28.276,04|
+|432<br>INFORMACIÓ I PROMOCIÓ TURÍSTICA.||||||||
+|Total Política|28.276,04||||||28.276,04|
+|44<br>TRANSPORT PÚBLIC.||||||||
+|440<br>ADMINISTRACIÓ GENERAL DEL TRANSPORT.||||||||
+|441<br>TRANSPORT DE VIATGERS|81.311,91||||||81.311,91|
+
+<!-- pàgina 30 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:19PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_4_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTOL|||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|8|9||
+|Total Política||81.311,91|||||||81.311,91|
+|45<br>INFRAESTRUCTURES.||||||||||
+|450<br>ADMINISTRACIÓ GENERAL<br>D'INFRAESTRUCTURES.||9.737,06|||||||9.737,06|
+|452<br>RECURSOS HIDRÀULICS.||20.412,00|||13.733,50||||34.145,50|
+|459<br>ALTRES INFRAESTRUCTURES.||5.043,43|||||||5.043,43|
+|Total Política||35.192,49|||13.733,50||||48.925,99|
+|49<br>ALTRES ACTUACIONS DE CARÀCTER ECONÒMIC.||||||||||
+|491<br>SOCIETAT DE LA INFORMACIÓ.||118.169,03|||2.321,12||||120.490,15|
+|Total Política||118.169,03|||2.321,12||||120.490,15|
+|Total Àrea de Despesa||262.949,47|||16.054,62||||279.004,09|
+|9<br>**ACTUACIONS DE CARÀCTER GENERAL.**<br>91<br>ÒRGANS DE GOVERN.||||||||||
+|912<br>ÒRGANS DE GOVERN.|97.951,25|51.885,52|||||||149.836,77|
+|Total Política|97.951,25|51.885,52|||||||149.836,77|
+|92<br>SERVEIS DE CARÀCTER GENERAL.||||||||||
+|920<br>ADMINISTRACIÓ GENERAL.|3.453.232,70|851.642,93|0,01|22.500,00|85.191,91||||4.412.567,55|
+|924<br>PARTICIPACIÓ CIUTADANA||19.269,91|||||||19.269,91|
+|929<br>IMPREVISTOS I FUNCIONS NO CLASSIFICADES.||||||||||
+|Total Política|3.453.232,70|870.912,84|0,01|22.500,00|85.191,91||||4.431.837,46|
+|93<br>ADMINISTRACIÓ FINANCERA I TRIBUTÀRIA.||||||||||
+|932<br>GESTIÓ DEL SISTEMA TRIBUTARI.||123.421,29|||||||123.421,29|
+|934<br>GESTIÓ DEL DEUTE I DE LA TRESORERIA.|||2.364,07||||||2.364,07|
+|Total Política||123.421,29|2.364,07||||||125.785,36|
+|94<br>TRANSFERÈNCIES A ALTRES ADMINISTRACIONS<br>PÚBLIQUES.||||||||||
+|942<br>TRANSFERÈNCIES A ENTITATS LOCALS<br>TERRITORIALS.<br>943<br>TRANSFERÈNCIES A ALTRES ENTITATS<br>LOCALS.||||890,72<br>206.053,18|||2.394.311,88||890,72<br>2.600.365,06|
+
+<!-- pàgina 31 -->
+
+_Data obtenció 08/05/2018 1:47:19PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+# **(2017)** 
+
+_Pàg._ 
+
+_5_ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA|||||CAPÍTOL|||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.||1|2|3|4|6|7|8|9||
+||Total Política||||206.943,90|||2.394.311,88||2.601.255,78|
+||Total Àrea de Despesa|3.551.183,95|1.046.219,65|2.364,08|229.443,90|85.191,91||2.394.311,88||7.308.715,37|
+||Total|4.569.757,17|7.779.845,03|481.699,15|387.257,61|469.638,84||2.394.311,88|1.162.353,43|17.244.863,11|
+
+<!-- pàgina 32 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 1_ 
+
+# **(2017)** 
+
+|**Capítol:**|**1**<br>**IMPOSTOS DIRECTES**<br>|||À||||||DRETS|É|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|IONS PRESSUPOST<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCS / DEFECTE<br>PREVISIÓ|
+|11|Impostos sobre el capital|||||||||||
+||112<br>Impost sobre Béns Immobles.<br>Béns Immobles de Natural|||||||||||
+||11200 IMPOST SOBRE BENS DE<br>NATURALESA RÙSTEGA|4.100,00||4.100,00|23.315,13|560,14||22.754,99|13.267,67|9.487,32|18.654,99|
+||Total Concepte|4.100,00||4.100,00|23.315,13|560,14||22.754,99|13.267,67|9.487,32|18.654,99|
+||113<br>Impost sobre Béns Immobles.<br>Béns Immobles de Natural|||||||||||
+||11300 IMPOST SOBRE BENS DE<br>NATURALESA URBANA|5.132.729,61||5.132.729,61|5.834.104,64|54.004,71|39.200,84|5.740.899,09|4.925.295,34|815.603,75|608.169,48|
+||Total Concepte|5.132.729,61||5.132.729,61|5.834.104,64|54.004,71|39.200,84|5.740.899,09|4.925.295,34|815.603,75|608.169,48|
+||115<br>Impost sobre Vehicles de<br>Tracció|||||||||||
+||11500 IMPOST SOBRE VEHICLES DE<br>TRACCIÓ MECÀNICA|571.936,43||571.936,43|602.321,08|14.736,82|836,06|586.748,20|539.759,37|46.988,83|14.811,77|
+||Total Concepte|571.936,43||571.936,43|602.321,08|14.736,82|836,06|586.748,20|539.759,37|46.988,83|14.811,77|
+||116<br>Impost sobre l'Increment del<br>Valor dels Terrenys de Na|||||||||||
+||11600 IMPOST SOBRE INCREMENT<br>DE VALORS TERRENYS<br>URBANS|573.000,00||573.000,00|562.646,82|13.003,86|11.783,24|537.859,72|401.322,54|136.537,18|-35.140,28|
+||Total Concepte|573.000,00||573.000,00|562.646,82|13.003,86|11.783,24|537.859,72|401.322,54|136.537,18|-35.140,28|
+||Total Article|6.281.766,04||6.281.766,04|7.022.387,67|82.305,53|51.820,14|6.888.262,00|5.879.644,92|1.008.617,08|606.495,96|
+|13|Impost sobre les Activitats<br>Econòmiques|||||||||||
+||130<br>Impost sobre Activitats<br>Econòmiques|||||||||||
+||13000 IMPOST SOBRE ACTIVITATS<br>EMPRESARIALS|640.000,00||640.000,00|699.120,24|307,17||698.813,07|672.263,50|26.549,57|58.813,07|
+||13015 IMPOST SOBRE ACTIVITATS<br>ECONÒMIQUES (Sent.<br>Martorell)|141.975,42||141.975,42|247.602,99|||247.602,99|95.646,45|151.956,54|105.627,57|
+||Total Concepte|781.975,42||781.975,42|946.723,23|307,17||946.416,06|767.909,95|178.506,11|164.440,64|
+
+<!-- pàgina 33 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 2_ 
+
+# **(2017)** 
+
+|**Capítol:**|**1**<br>**IMPOSTOS DIRECTES**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|ÀRIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+||Total Article|781.975,42||781.975,42|946.723,23|307,17||946.416,06|767.909,95|178.506,11|164.440,64|
+||Total Capítol|7.063.741,46||7.063.741,46|7.969.110,90|82.612,70|51.820,14|7.834.678,06|6.647.554,87|1.187.123,19|770.936,60|
+
+<!-- pàgina 34 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 3_ 
+
+# **(2017)** 
+
+|**Capítol:**|**2**<br>**IMPOSTOS INDIRECTES**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|29|Altres impostos indirectes|||||||||||
+||290<br>Impost sobre construccions,<br>instal·lacions i obres|||||||||||
+||29000 IMPOST SOBRE<br>CONSTRUCCIONS,<br>INSTAL·LACIONS I OBRES|75.000,00||75.000,00|144.361,40|832,67||143.528,73|142.022,08|1.506,65|68.528,73|
+||29001 IMP.SOBRE<br>CONSTRUCCIONS, INSTAL. I<br>OBRES P.I. CAN MARGARIT||233.200,00|233.200,00|284.515,80|||284.515,80|284.515,80||51.315,80|
+||Total Concepte|75.000,00|233.200,00|308.200,00|428.877,20|832,67||428.044,53|426.537,88|1.506,65|119.844,53|
+||Total Article|75.000,00|233.200,00|308.200,00|428.877,20|832,67||428.044,53|426.537,88|1.506,65|119.844,53|
+||Total Capítol|75.000,00|233.200,00|308.200,00|428.877,20|832,67||428.044,53|426.537,88|1.506,65|119.844,53|
+
+<!-- pàgina 35 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 4_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+|30|Taxes per la prestació de serveis<br>públics bàsics|||||||||||
+||300<br>Servei d'abastament d'aigua|||||||||||
+||30000 Servei d'abastament d'aigua|||||||||||
+||Total Concepte|||||||||||
+||302<br>Servei de recollida<br>d'escombraries|||||||||||
+||30200 SERVEIS GENERALS<br>RECOLLIDA ESCOMBRERIES|490.000,00||490.000,00|523.492,56|52.578,01||470.914,55|431.670,15|39.244,40|-19.085,45|
+||Total Concepte|490.000,00||490.000,00|523.492,56|52.578,01||470.914,55|431.670,15|39.244,40|-19.085,45|
+||303<br>Servei de tractament de residus|||||||||||
+||30300 INGRESSOS PROCC.<br>RECICLATGE DEIXALLERIA|68.000,00||68.000,00|57.417,86|||57.417,86|54.065,06|3.352,80|-10.582,14|
+||Total Concepte|68.000,00||68.000,00|57.417,86|||57.417,86|54.065,06|3.352,80|-10.582,14|
+||Total Article|558.000,00||558.000,00|580.910,42|52.578,01||528.332,41|485.735,21|42.597,20|-29.667,59|
+|31|Taxes per la prestació de serveis<br>públics de caràcter social|||||||||||
+||311<br>Serveis assistencials|||||||||||
+||31100 Serveis assistencials.|1.500,00||1.500,00|1.412,84|||1.412,84|1.412,84||-87,16|
+||31101 Serveis assistencials.|8.500,00||8.500,00|10.554,62|||10.554,62|10.554,62||2.054,62|
+||31102 Serveis assistencials|8.000,00||8.000,00|7.857,94|25,00||7.832,94|7.832,94||-167,06|
+||Total Concepte|18.000,00||18.000,00|19.825,40|25,00||19.800,40|19.800,40||1.800,40|
+||313<br>Serveis esportius|||||||||||
+||31300 Serveis esportius.|630.000,00||630.000,00|634.653,22|580,73||634.072,49|633.798,47|274,02|4.072,49|
+||31301 Serveis esportius.|110.000,00||110.000,00|107.239,57|||107.239,57|107.239,57||-2.760,43|
+||31302 Serveis esportius.|37.000,00||37.000,00|10.275,88|||10.275,88|10.275,88||-26.724,12|
+||Total Concepte|777.000,00||777.000,00|752.168,67|580,73||751.587,94|751.313,92|274,02|-25.412,06|
+
+<!-- pàgina 36 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 5_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+||319<br>Altres taxes per prestació de<br>serveis de caràcterpreferent|||||||||||
+||31900 SERVEIS GENERALS<br>CEMENTIRI|8.000,00||8.000,00|8.320,42|40,36||8.280,06|8.017,72|262,34|280,06|
+||31901 LLIC. ANIMALS PERILLOSOS|300,00||300,00|451,25|||451,25|451,25||151,25|
+||Total Concepte|8.300,00||8.300,00|8.771,67|40,36||8.731,31|8.468,97|262,34|431,31|
+||Total Article|803.300,00||803.300,00|780.765,74|646,09||780.119,65|779.583,29|536,36|-23.180,35|
+|32|Taxes per la realització d'activitats de<br>competència local|||||||||||
+||321<br>Llicències urbanístiques|||||||||||
+||32100 LLICENCIES URBANISTIQUES|60.000,00||60.000,00|142.044,00|11.822,38||130.221,62|129.599,14|622,48|70.221,62|
+||32101 TAXA LLIC. OBRES POL. IND.<br>CAN MARGARIT||68.392,80|68.392,80|100.382,30|||100.382,30|100.382,30||31.989,50|
+||Total Concepte|60.000,00|68.392,80|128.392,80|242.426,30|11.822,38||230.603,92|229.981,44|622,48|102.211,12|
+||325<br>Taxa per expedició de<br>documents|||||||||||
+||32500 SERVEIS GENERALS EXP.<br>DOCUMENTS|10.500,00||10.500,00|8.421,36|98,33||8.323,03|8.303,51|19,52|-2.176,97|
+||Total Concepte|10.500,00||10.500,00|8.421,36|98,33||8.323,03|8.303,51|19,52|-2.176,97|
+||329<br>Altres taxes per la realització<br>d'activitats de competència|||||||||||
+||32900 LLICENCIES D'ACTIVITATS|7.000,00||7.000,00|56.614,45|49,95||56.564,50|54.914,95|1.649,55|49.564,50|
+||32901 LLICÈNCIES D´ACTIVITATS<br>POL. IND. CAN MARGARIT||||22.460,26|||22.460,26|22.460,26||22.460,26|
+||Total Concepte|7.000,00||7.000,00|79.074,71|49,95||79.024,76|77.375,21|1.649,55|72.024,76|
+||Total Article|77.500,00|68.392,80|145.892,80|329.922,37|11.970,66||317.951,71|315.660,16|2.291,55|172.058,91|
+|33|Taxes per la utilització privativa o<br>l'aprofitament especial|||||||||||
+||331<br>Taxa per entrada de vehicles|||||||||||
+
+<!-- pàgina 37 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 6_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||33100 RESERVA ENTRADES<br>(GUALS)|15.768,84||15.768,84|16.891,76|347,79||16.543,97|16.318,76|225,21|775,13|
+||Total Concepte|15.768,84||15.768,84|16.891,76|347,79||16.543,97|16.318,76|225,21|775,13|
+||333<br>Taxa per utilització privativa o<br>aprofitament especialpo|||||||||||
+||33300 TAXA APROFITAMENTS<br>ESPECIALS|325.000,00||325.000,00|302.488,21|||302.488,21|260.808,01|41.680,20|-22.511,79|
+||Total Concepte|325.000,00||325.000,00|302.488,21|||302.488,21|260.808,01|41.680,20|-22.511,79|
+||336<br>Taxa per ocupació de la via<br>pública amb suspensió temporal|||||||||||
+||33600 UTILITZACIÓ VIA PUBLICA|2.500,00||2.500,00|2.349,64|108,76||2.240,88|2.240,88||-259,12|
+||Total Concepte|2.500,00||2.500,00|2.349,64|108,76||2.240,88|2.240,88||-259,12|
+||339<br>Altres taxes per utilització<br>privativa del dominipúblic|||||||||||
+||33900 Altres taxes per utilització<br>privativa del domini públic.|800,00||800,00|729,18|||729,18|729,18||-70,82|
+||33901 Altres taxes per utilització<br>privativa del domini públic.|19.000,00||19.000,00|18.913,71|236,19||18.677,52|18.523,08|154,44|-322,48|
+||33902 Altres taxes per utilització<br>privativa del domini públic.|2.000,00||2.000,00|1.747,88|||1.747,88|1.747,88||-252,12|
+||33903 Altres taxes per utilització<br>privativa del dominipúblic.|300,00||300,00|754,24|||754,24|754,24||454,24|
+||Total Concepte|22.100,00||22.100,00|22.145,01|236,19||21.908,82|21.754,38|154,44|-191,18|
+||Total Article|365.368,84||365.368,84|343.874,62|692,74||343.181,88|301.122,03|42.059,85|-22.186,96|
+|34|Preus públics|||||||||||
+||344<br>Entrades a museus,<br>exposicions,espectacles|||||||||||
+||34401 Entrades a museus,<br>exposicions, espectacles.<br>34402 Entrades a museus,<br>exposicions,espectacles.|4.000,00<br>500,00||4.000,00<br>500,00|5.601,41<br>28,00|||5.601,41<br>28,00|5.601,41<br>28,00||1.601,41<br>-472,00|
+||Total Concepte|4.500,00||4.500,00|5.629,41|||5.629,41|5.629,41||1.129,41|
+
+<!-- pàgina 38 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 7_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||345<br>Servei de transport públic urbà|||||||||||
+||34500 Servei de transport públic urbà.|4.000,00||4.000,00|194,95|4,10||190,85|190,85||-3.809,15|
+||Total Concepte|4.000,00||4.000,00|194,95|4,10||190,85|190,85||-3.809,15|
+||349<br>Altres preus públics|||||||||||
+||34900 TAXA RECOLLIDA D'ANIMALS|200,00||200,00|130,16|||130,16|130,16||-69,84|
+||34901 TAXA CONEXIÓ<br>CLAVAGUERAM|1.500,00||1.500,00|1.355,00|||1.355,00|946,00|409,00|-145,00|
+||34902 Altres preus públics.|10.000,00||10.000,00|10.502,72|||10.502,72|10.502,72||502,72|
+||34903 Altres preus públics.|15.000,00||15.000,00|9.746,00|||9.746,00|9.746,00||-5.254,00|
+||34905 CURSOS D'ESPECIALITZACIÓ|||||||||||
+||Total Concepte|26.700,00||26.700,00|21.733,88|||21.733,88|21.324,88|409,00|-4.966,12|
+||Total Article|35.200,00||35.200,00|27.558,24|4,10||27.554,14|27.145,14|409,00|-7.645,86|
+|35|Contribucions especials|||||||||||
+||350<br>Per a l'execució d'obres|||||||||||
+||35000 OBRES URBANITZACIÓ CAN<br>BARGALLÓ||||2.372,48|||2.372,48|611,66|1.760,82|2.372,48|
+||Total Concepte||||2.372,48|||2.372,48|611,66|1.760,82|2.372,48|
+||Total Article||||2.372,48|||2.372,48|611,66|1.760,82|2.372,48|
+|38|Reintegraments d'operacions corrents|||||||||||
+||389<br>Altres reintegraments<br>d'operacions corrents|||||||||||
+||38900 Altres reintegraments<br>d'operacions corrents||||10.374,99|1.816,79||8.558,20|8.558,20||8.558,20|
+||Total Concepte||||10.374,99|1.816,79||8.558,20|8.558,20||8.558,20|
+|39|Total Article<br>Altres ingressos||||10.374,99|1.816,79||8.558,20|8.558,20||8.558,20|
+
+<!-- pàgina 39 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 8_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|CONCEPTE<br>ARTICLE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|
+|SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|391<br>Multes|||||||||||
+|39190 Altres multes i sancions|38.000,00||38.000,00|120.109,50|1.700,00|2.440,00|115.969,50|28.588,57|87.380,93|77.969,50|
+|Total Concepte|38.000,00||38.000,00|120.109,50|1.700,00|2.440,00|115.969,50|28.588,57|87.380,93|77.969,50|
+|392<br>Recàrrecs del període executiu i<br>per declaració extemporàne|||||||||||
+|39200 Recàrrecs per declaració<br>extemporània sense requeriment<br>prev|4.000,00||4.000,00|1.419,00||170,76|1.248,24|576,16|672,08|-2.751,76|
+|Total Concepte|4.000,00||4.000,00|1.419,00||170,76|1.248,24|576,16|672,08|-2.751,76|
+|393<br>Interessos de demora|||||||||||
+|39300 INTERESSOS DEMORA|34.000,00||34.000,00|84.093,92|158,21|1.169,79|82.765,92|65.404,49|17.361,43|48.765,92|
+|Total Concepte|34.000,00||34.000,00|84.093,92|158,21|1.169,79|82.765,92|65.404,49|17.361,43|48.765,92|
+|396<br>Ingressos per actuacions<br>d'urbanització|||||||||||
+|39610 Quotes d'urbanització|7.578.517,39||7.578.517,39|||||||-7.578.517,39|
+|Total Concepte|7.578.517,39||7.578.517,39|||||||-7.578.517,39|
+|398<br>Indemnitzacions d'assegurances<br>de no vida|||||||||||
+|39800 Indemnitzacions d'assegurances<br>de no vida|3.000,00||3.000,00|8.181,21|||8.181,21|8.181,21||5.181,21|
+|Total Concepte|3.000,00||3.000,00|8.181,21|||8.181,21|8.181,21||5.181,21|
+|399<br>Altres ingressos diversos|||||||||||
+|39900 RECURSOS EVENTUALS<br>(IMPREVIST)|92.000,00||92.000,00|157.497,37|0,42||157.496,95|85.729,28|71.767,67|65.496,95|
+|Total Concepte|92.000,00||92.000,00|157.497,37|0,42||157.496,95|85.729,28|71.767,67|65.496,95|
+|Total Article|7.749.517,39||7.749.517,39|371.301,00|1.858,63|3.780,55|365.661,82|188.479,71|177.182,11|-7.383.855,57|
+|Total Capítol|9.588.886,23|68.392,80|9.657.279,03|2.447.079,86|69.567,02|3.780,55|2.373.732,29|2.106.895,40|266.836,89|-7.283.546,74|
+
+<!-- pàgina 40 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 9_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES COR**<br>|**RENTS**<br>||||||||DRETS||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|IONS PRESSUPOST<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|42|De l'Administració de l'Estat|||||||||||
+||420<br>De l'Administració Gral de<br>l'Estat|||||||||||
+||42000 Participació en Tributs de l'Estat|1.411.374,70||1.411.374,70|1.522.677,22|||1.522.677,22|1.522.677,22||111.302,52|
+||Total Concepte|1.411.374,70||1.411.374,70|1.522.677,22|||1.522.677,22|1.522.677,22||111.302,52|
+||421<br>D'organismes autònoms i<br>agències estatals|||||||||||
+||42190 D'altres organismes autònoms i<br>agències|3.000,00||3.000,00|||||||-3.000,00|
+||Total Concepte|3.000,00||3.000,00|||||||-3.000,00|
+||Total Article|1.414.374,70||1.414.374,70|1.522.677,22|||1.522.677,22|1.522.677,22||108.302,52|
+|45|De Comunitats Autònomes|||||||||||
+||450<br>De l'administració general de les<br>comunitats autònomes|||||||||||
+||45000 Participació en els tributs de la<br>Comunitat Autònoma|143.000,00||143.000,00|143.861,24|||143.861,24|143.861,24||861,24|
+||45001 Altres transferències<br>incondicionades|2.000,00||2.000,00|26.300,00|||26.300,00|26.300,00||24.300,00|
+||45060 Altres transferències corrents en<br>compliment de convenis|188.000,00||188.000,00|188.722,00|||188.722,00|188.722,00||722,00|
+||45080 Altres subvencions corrents de<br>l'Administració General d'||||58.177,15|||58.177,15||58.177,15|58.177,15|
+||Total Concepte|333.000,00||333.000,00|417.060,39|||417.060,39|358.883,24|58.177,15|84.060,39|
+||451<br>D'organismes autònoms i<br>agències de les comunitats<br>autònomes|||||||||||
+||45101 De Organismes Autònoms i<br>agències de les C.A|20.000,00||20.000,00|12.844,43|||12.844,43|12.844,43||-7.155,57|
+||Total Concepte|20.000,00||20.000,00|12.844,43|||12.844,43|12.844,43||-7.155,57|
+||453<br>De societats mercantils, entitats<br>públiques empresarials|||||||||||
+
+<!-- pàgina 41 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 10_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES CORR**<br>|**ENTS**<br>||||||||DRETS|É|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|PENDENTS DE<br>|EXCS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||45300 De societats mercantils, entitats<br>públiques empresarials|39.000,00||39.000,00|49.793,41|||49.793,41|39.893,67|9.899,74|10.793,41|
+||Total Concepte|39.000,00||39.000,00|49.793,41|||49.793,41|39.893,67|9.899,74|10.793,41|
+||Total Article|392.000,00||392.000,00|479.698,23|||479.698,23|411.621,34|68.076,89|87.698,23|
+|46|D'entitats locals|||||||||||
+||461<br>De Diputacions, Consells o<br>Cabildos|||||||||||
+||46100 APORTACIÓ DIPUTACIÓ<br>CONVENI SUPERVISSIÓ<br>ESPAIS FAMILIARS|100.000,00|14.000,00|114.000,00|96.462,83|||96.462,83|96.462,83||-17.537,17|
+||46101 CONVENI ICCS||86.366,39|86.366,39|69.069,12|||69.069,12|69.069,12||-17.297,27|
+||46102 De Diputacions, Consells o<br>Cabildos|2.500,00||2.500,00|||||||-2.500,00|
+||46103 De Diputacions, Consells o<br>Cabildos|76.000,00||76.000,00|79.821,74|||79.821,74|32.358,50|47.463,24|3.821,74|
+||46104 De Diputacions, Consells o<br>Cabildos||1.573,00|1.573,00|||||||-1.573,00|
+||Total Concepte|178.500,00|101.939,39|280.439,39|245.353,69|||245.353,69|197.890,45|47.463,24|-35.085,70|
+||462<br>D'Ajuntaments|||||||||||
+||46200 D'Ajuntaments|2.300,00||2.300,00|19.958,06|||19.958,06|19.606,52|351,54|17.658,06|
+||Total Concepte|2.300,00||2.300,00|19.958,06|||19.958,06|19.606,52|351,54|17.658,06|
+||465<br>De Comarques|||||||||||
+||46500 De Comarques.|130.000,00||130.000,00|116.261,64|||116.261,64||116.261,64|-13.738,36|
+||Total Concepte|130.000,00||130.000,00|116.261,64|||116.261,64||116.261,64|-13.738,36|
+||466<br>D'altres entitats que agrupin<br>municipis|||||||||||
+||46600 D'altres entitats que agrupin<br>municipis|10.000,00||10.000,00|||||||-10.000,00|
+||Total Concepte|10.000,00||10.000,00|||||||-10.000,00|
+
+<!-- pàgina 42 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 11_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES COR**<br>|**RENTS**<br>||||||||DRETS||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+||Total Article|320.800,00|101.939,39|422.739,39|381.573,39|||381.573,39|217.496,97|164.076,42|-41.166,00|
+|47|D'empreses privades|||||||||||
+||470<br>D'empreses privades|||||||||||
+||47000 D¿Empreses privades|2.500,00||2.500,00|1.950,00|||1.950,00|1.950,00||-550,00|
+||47001 PATROCINI DIVERSES<br>ACTIVITATS||94.787,52|94.787,52|79.816,05|||79.816,05|79.816,05||-14.971,47|
+||47002 D'empreses privades||18.046,40|18.046,40|19.825,92|||19.825,92|12.306,54|7.519,38|1.779,52|
+||Total Concepte|2.500,00|112.833,92|115.333,92|101.591,97|||101.591,97|94.072,59|7.519,38|-13.741,95|
+||Total Article|2.500,00|112.833,92|115.333,92|101.591,97|||101.591,97|94.072,59|7.519,38|-13.741,95|
+|48|De famílies i institucions sense ànim de<br>lucre|||||||||||
+||480<br>De famílies i institucions sense<br>ànim de lucre|||||||||||
+||48000 De famílies i institucions sense<br>ànim de lucre|750,00||750,00|745,00|||745,00|745,00||-5,00|
+||48001 AJUT D¿ENTITATS PRIVADES<br>(CAIXABANK S.A.)||||3.000,00|||3.000,00|3.000,00||3.000,00|
+||Total Concepte|750,00||750,00|3.745,00|||3.745,00|3.745,00||2.995,00|
+||Total Article|750,00||750,00|3.745,00|||3.745,00|3.745,00||2.995,00|
+|49|De l'exterior|||||||||||
+||497<br>Altres transferències de la Unió<br>Europea|||||||||||
+||49700 Altres transferències de la Unió<br>Europea||16.500,00|16.500,00|16.500,00|||16.500,00|16.500,00|||
+||Total Concepte||16.500,00|16.500,00|16.500,00|||16.500,00|16.500,00|||
+||Total Article||16.500,00|16.500,00|16.500,00|||16.500,00|16.500,00|||
+||Total Capítol|2.130.424,70|231.273,31|2.361.698,01|2.505.785,81|||2.505.785,81|2.266.113,12|239.672,69|144.087,80|
+
+<!-- pàgina 43 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 12_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+|**Capítol:**|**5**<br>**INGRESSOS PATRIMONI**<br>CONCEPTE|**ALS**<br>PREVI|IONS PRESSUPOST|RIES||||DRETS||DRETS|EXCÉS / DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|SUBCONCEPTE|<br>INICIALS|<br>MODIFICACIONS|<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|52|Interessos de dipòsits|||||||||||
+||520<br>Interessos de dipòsits|||||||||||
+||52000 INTERESSOS DE BANCS I<br>CAIXES|75,00||75,00|45,36|||45,36|45,36||-29,64|
+||Total Concepte|75,00||75,00|45,36|||45,36|45,36||-29,64|
+||Total Article|75,00||75,00|45,36|||45,36|45,36||-29,64|
+|54|Rendes de béns immobles|||||||||||
+||541<br>Arrendaments de finques<br>urbanes|||||||||||
+||54100 Arrendaments de finques<br>urbanes|40.000,00||40.000,00|29.332,30|||29.332,30|27.632,80|1.699,50|-10.667,70|
+||Total Concepte|40.000,00||40.000,00|29.332,30|||29.332,30|27.632,80|1.699,50|-10.667,70|
+||Total Article|40.000,00||40.000,00|29.332,30|||29.332,30|27.632,80|1.699,50|-10.667,70|
+|55|Productes d'explotacions forestals|||||||||||
+||550<br>Productes de concessions i<br>aprofitaments especials|||||||||||
+||55001 CANON VARIABLE<br>CONCESSIÓ SERVEI D'AGUA|16.000,00||16.000,00|32.867,77|||32.867,77|32.867,77||16.867,77|
+||Total Concepte|16.000,00||16.000,00|32.867,77|||32.867,77|32.867,77||16.867,77|
+||551<br>De concessions administratives<br>amb contraprestació noperiòd|||||||||||
+||55100 CÀNON CONCESSIÓ SERVEIS<br>PÙBLICS ABAST AIGUA<br>POTABLE, CLAVEGU<br>55101 De concessions administratives<br>amb contraprestació noperiòd|5.000,00|4.574.382,00|5.000,00<br>4.574.382,00|5.377,78<br>4.574.382,00|||5.377,78<br>4.574.382,00|4.344,18<br>4.574.382,00|1.033,60|377,78|
+||Total Concepte|5.000,00|4.574.382,00|4.579.382,00|4.579.759,78|||4.579.759,78|4.578.726,18|1.033,60|377,78|
+||552<br>Dret de superfície amb<br>contraprestacióperiòdica|||||||||||
+||55200 Dret de superfície amb<br>contraprestació periòdica|34.000,00||34.000,00|||||||-34.000,00|
+
+<!-- pàgina 44 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 13_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+|**Capítol:**|**5**<br>**INGRESSOS PATRIMONI**|**ALS**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOSTÀ<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+||55201 Dret de superfície amb<br>contraprestacióperiòdica|46.800,00||46.800,00|19.500,00|||19.500,00|11.700,00|7.800,00|-27.300,00|
+||Total Concepte|80.800,00||80.800,00|19.500,00|||19.500,00|11.700,00|7.800,00|-61.300,00|
+||553<br>Dret de superfície amb<br>contraprestació noperiòdica|||||||||||
+||55300 EXPLOTACIÓ XARXA WIFI|1,00||1,00|||||||-1,00|
+||Total Concepte|1,00||1,00|||||||-1,00|
+||Total Article|101.801,00|4.574.382,00|4.676.183,00|4.632.127,55|||4.632.127,55|4.623.293,95|8.833,60|-44.055,45|
+||Total Capítol|141.876,00|4.574.382,00|4.716.258,00|4.661.505,21|||4.661.505,21|4.650.972,11|10.533,10|-54.752,79|
+
+<!-- pàgina 45 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 14_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+|**Capítol:**|**6**<br>**ALIENACIÓ D'INVERSION**|**S**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREV<br>INICIALS|ISIONS PRESSUPOSTÀ<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|60|De terrenys|||||||||||
+||600<br>Venda de solars|||||||||||
+||60000 Venda de solars||81.940,79|81.940,79|81.940,79|||81.940,79|81.940,79|||
+||60001 Venda de solars||||72.680,00|||72.680,00|72.680,00||72.680,00|
+||Total Concepte||81.940,79|81.940,79|154.620,79|||154.620,79|154.620,79||72.680,00|
+||Total Article||81.940,79|81.940,79|154.620,79|||154.620,79|154.620,79||72.680,00|
+|61|De les altres inversions reals|||||||||||
+||619<br>D'altres inversions reals|||||||||||
+||61900 D'altres inversions reals.||5.500,00|5.500,00|5.500,00|||5.500,00|5.500,00|||
+||Total Concepte||5.500,00|5.500,00|5.500,00|||5.500,00|5.500,00|||
+||Total Article||5.500,00|5.500,00|5.500,00|||5.500,00|5.500,00|||
+||Total Capítol||87.440,79|87.440,79|160.120,79|||160.120,79|160.120,79||72.680,00|
+
+<!-- pàgina 46 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 15_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+|**Capítol:**|**7**<br>**TRANSFERÈNCIES DE C**|**APITAL**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||||À|||||||DRETS|É|
+|ARTICLE|CONCEPTE|PREVI|IONS PRESSUPOST|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|PENDENTS DE<br>|EXCS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|75|De Comunitats Autònomes|||||||||||
+||750<br>De l'administració general de les<br>comunitats autònomes|||||||||||
+||75000 Subvencions afectes a<br>l'amortització de préstecs i<br>operacion<br>75080 Altres transferències de capital<br>de l'Administració General|||||275.683,42<br>410.512,08||-275.683,42<br>-410.512,08|-275.683,42<br>-410.512,08||-275.683,42<br>-410.512,08|
+||Total Concepte|||||686.195,50||-686.195,50|-686.195,50||-686.195,50|
+||Total Article|||||686.195,50||-686.195,50|-686.195,50||-686.195,50|
+|76|D'entitats locals|||||||||||
+||761<br>De Diputacions, Consells o<br>Cabildos|||||||||||
+||76100 MESES DE CONCERTACIÓ<br>2016-2019 (DIPUTACIÓ<br>BARCELONA)|169.035,00|104.357,23|273.392,23|13.733,50|||13.733,50|13.733,50||-259.658,73|
+||76101 Ajut de Diputació - Prog.<br>compl.suport<br>inv.financ.sostenible||42.853,96|42.853,96|42.853,96|||42.853,96|42.853,96|||
+||Total Concepte|169.035,00|147.211,19|316.246,19|56.587,46|||56.587,46|56.587,46||-259.658,73|
+||Total Article|169.035,00|147.211,19|316.246,19|56.587,46|||56.587,46|56.587,46||-259.658,73|
+||Total Capítol|169.035,00|147.211,19|316.246,19|56.587,46|686.195,50||-629.608,04|-629.608,04||-945.854,23|
+
+<!-- pàgina 47 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 16_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+|**Capítol:**|**8**<br>**ACTIUS FINANCERS**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PRE<br>INICIALS|VISIONS PRESSUPOSTÀ<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|82|Reintegrament de préstecs i bestretes<br>concedits al sectorpú|||||||||||
+||821<br>Reintegrament de préstecs i<br>bestretes concedits al sectorpú|||||||||||
+||82120 D'entitats locals||2.194.311,88|2.194.311,88|2.194.311,88|||2.194.311,88||2.194.311,88||
+||Total Concepte||2.194.311,88|2.194.311,88|2.194.311,88|||2.194.311,88||2.194.311,88||
+||Total Article||2.194.311,88|2.194.311,88|2.194.311,88|||2.194.311,88||2.194.311,88||
+||Total Capítol||2.194.311,88|2.194.311,88|2.194.311,88|||2.194.311,88||2.194.311,88||
+
+<!-- pàgina 48 -->
+
+_Data obtenció 1:47:22PM 08/05/2018_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_Pàg. 17_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2017)** 
+
+|**Capítol:**|**9**<br>**PASSIUS FINANCERS**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOSTÀ<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|91|Préstecs rebuts en euros|||||||||||
+||911<br>Préstecs rebuts a llarg termini<br>d'ens del sectorpúblic|||||||||||
+||91100 Préstecs rebuts a llarg termini<br>d'ens del sectorpúblic||||9.882.866,92|||9.882.866,92|9.882.866,92||9.882.866,92|
+||Total Concepte||||9.882.866,92|||9.882.866,92|9.882.866,92||9.882.866,92|
+||Total Article||||9.882.866,92|||9.882.866,92|9.882.866,92||9.882.866,92|
+||Total Capítol||||9.882.866,92|||9.882.866,92|9.882.866,92||9.882.866,92|
+||Total|19.168.963,39|7.536.211,97|26.705.175,36|30.306.246,03|839.207,89|55.600,69|29.411.437,45|25.511.453,05|3.899.984,40|2.706.262,09|
+
+
+**Resum Electrònic**
+
+<!-- pàgina 49 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:27PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_1_ 
+
+**(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BORSA DE V|INCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|
+|||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|0|31|578.412,91||578.412,91|479.335,07|479.335,07|479.335,07||99.077,84|
+|0|91|1.185.640,76|317.725,00|1.503.365,76|1.162.353,43|1.162.353,43|1.162.353,43||341.012,33|
+|1|20|28.826,85|4.154.182,83|4.183.009,68|4.180.819,42|4.179.507,95|3.949.162,95|230.345,00|3.501,73|
+|1|21|191.000,00|58.400,00|249.400,00|192.030,47|173.750,13|153.767,17|19.982,96|75.649,87|
+|1|22|1.283.970,00|3.600,00|1.287.570,00|1.132.411,96|1.126.347,33|993.057,77|133.289,56|161.222,67|
+|1|44|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|1|45|1.751,88||1.751,88|||||1.751,88|
+|1|60|7.578.517,39||7.578.517,39|7.578.517,39|14.459,50|14.459,50||7.564.057,89|
+|2|16|1.079.572,12||1.079.572,12|1.018.573,22|1.018.573,22|929.972,56|88.600,66|60.998,90|
+|2|20|10.768,56|400,00|11.168,56|11.142,67|11.142,67|11.142,67||25,89|
+|2|22|78.950,00|13.600,00|92.550,00|92.180,28|91.454,41|84.517,76|6.936,65|1.095,59|
+|2|46|12.000,00|8.500,00|20.500,00|14.601,98|14.601,98|11.777,84|2.824,14|5.898,02|
+|2|47|850,00||850,00|||||850,00|
+|2|48|117.000,00|12.671,00|129.671,00|59.711,73|59.711,73|58.240,18|1.471,55|69.959,27|
+|3|20|48.930,01|-23.870,68|25.059,33|16.017,11|15.749,17|15.749,17||9.310,16|
+|3|21|61.759,32|4.500,00|66.259,32|50.989,91|48.052,09|44.551,88|3.500,21|18.207,23|
+|3|22|930.741,23|3.568,16|934.309,39|834.469,46|824.672,16|777.923,84|46.748,32|109.637,23|
+|3|47|76.000,00||76.000,00|75.000,00|75.000,00|75.000,00||1.000,00|
+|3|48|6.500,00||6.500,00|6.500,00|6.500,00|215,70|6.284,30||
+|3|62|10.196,00|3.217,00|13.413,00|10.116,18|8.918,66|5.702,48|3.216,18|4.494,34|
+|3|63|230.585,00|146.077,75|376.662,75|368.926,72|345.014,15|316.239,44|28.774,71|31.648,60|
+|4|20|12.632,40||12.632,40|12.632,40|12.632,40|12.632,40|||
+|4|21|30.000,00|-4.700,00|25.300,00|15.906,37|15.706,42|11.711,17|3.995,25|9.593,58|
+|4|22|168.173,00|120.604,72|288.777,72|235.605,60|234.610,65|210.462,31|24.148,34|54.167,07|
+|4|46|1.690,00||1.690,00|||||1.690,00|
+|4|60|188.000,00||188.000,00|||||188.000,00|
+|4|62||13.733,50|13.733,50|13.733,50|13.733,50|13.733,50|||
+|4|63||2.600,00|2.600,00|2.422,72|2.321,12|2.321,12||278,88|
+|9|10|103.000,00||103.000,00|97.253,76|97.253,76|97.253,76||5.746,24|
+|9|12|1.019.112,78|1.700,00|1.020.812,78|923.120,84|923.120,84|923.120,84||97.691,94|
+|9|13|2.389.640,99|35.867,93|2.425.508,92|2.422.536,80|2.422.536,80|2.422.169,00|367,80|2.972,12|
+||**Suma**|17.426.221,20|4.872.377,21|22.298.598,41|21.008.908,99|13.379.059,14|12.778.573,51|600.485,63|8.919.539,27|
+
+<!-- pàgina 50 -->
+
+_Data obtenció_ 
+
+_08/05/2018_ 
+
+_1:47:27PM_ 
+
+**Ajuntament de Sant Esteve Sesrovires** 
+
+_2_ 
+
+# **(2017)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BORSA DE V|INCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|
+|||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|9|14||86.336,39|86.336,39|45.985,78|45.985,78|45.985,78||40.350,61|
+|9|15|78.840,17|-3.713,04|75.127,13|46.105,84|46.105,84|46.105,84||29.021,29|
+|9|16|20.700,00||20.700,00|16.941,73|16.180,93|15.580,93|600,00|4.519,07|
+|9|20|22.600,00|-2.280,00|20.320,00|17.555,07|17.555,07|17.035,73|519,34|2.764,93|
+|9|21|37.180,00|1.000,00|38.180,00|38.169,92|34.723,84|29.728,67|4.995,17|3.456,16|
+|9|22|929.397,00|86.955,80|1.016.352,80|985.341,82|937.524,60|843.964,91|93.559,69|78.828,20|
+|9|23|56.840,00|1.000,00|57.840,00|56.416,14|56.416,14|54.347,29|2.068,85|1.423,86|
+|9|31|3.000,00||3.000,00|2.364,07|2.364,07|2.364,07||635,93|
+|9|35|10.000,00||10.000,00|0,01|0,01|0,01||9.999,99|
+|9|44|200.000,00||200.000,00|200.000,00|200.000,00|200.000,00|||
+|9|46|7.500,00||7.500,00|6.943,90|6.943,90|6.943,90||556,10|
+|9|48|22.500,00||22.500,00|22.500,00|22.500,00||22.500,00||
+|9|50|120.000,00||120.000,00|||||120.000,00|
+|9|62||9.600,00|9.600,00|3.256,49|3.256,49|1.089,19|2.167,30|6.343,51|
+|9|63||90.623,73|90.623,73|89.687,89|81.935,42|66.482,51|15.452,91|8.688,31|
+|9|82||2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|2.394.311,88|||
+||**Suma**|18.934.778,37|7.536.211,97|26.470.990,34|24.934.489,53|17.244.863,11|16.502.514,22|742.348,89|9.226.127,23|
+
