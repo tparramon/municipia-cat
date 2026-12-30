@@ -1,0 +1,47 @@
+---
+id: "CF-2020-beaa1a"
+tipus: "calendaris-padrons"
+municipi: "08214"
+titol: "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de la taxa del servei teleassistència, 4t trimestre (BOPB)"
+data: "2020-01-16"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000241.pdf&1"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000241.pdf&1"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "83bd1529300fdf17"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/8324981"
+---
+
+<!-- pàgina 1 -->
+
+# **EDICTE** 
+
+Per Decret del Regidor Delegat de l’Àrea de Serveis Econòmics núm. 2019AJUN001726 de data 18/12/2019, dictat en exercici de les competències conferides en virtut de delegació efectuada per aquesta alcaldia d’aquest ajuntament, per Decret 857 de 28 de juny de 2019 i publicat al BOP de data 29 de juliol de 2019, s'ha resolt aprovar el padró fiscal de taxa de Servei de Tele-assistència, corresponent al quart trimestre de 2019, per un import de 1.677,45€, que s’exposarà al públic a l' Oficina d'Atenció Ciutadana durant un període de 20 dies naturals, a comptar des de l'endemà de la seva publicació al Butlletí Oficial del a Província. 
+
+Si durant aquest període de temps no s’haguessin presentat reclamacions, el padró s’entendrà definitivament aprovat. 
+
+Durant el període d’exposició pública dels padrons, qualsevol persona podrà consultar l’expedient, llevat de les dades excloses del dret d’accés. 
+
+La consulta es podrà fer directament a l’oficina d’Atenció Ciutadana  ( Plaça de Vila, núm.1 ) en dies laborables  de 09.00h a 14:00h excepte festius,  de conformitat amb el que preveu la Llei del Parlament de Catalunya 26/2010, de 3 d’agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, en el seu article 52.2. 
+
+PAGAMENT: El període voluntari de pagament s'estableix des del dia 20/12/2019 al dia 20/02/2020, ambdós inclosos. El càrrec dels rebuts domiciliats, s’efectuarà a partir del tres de gener de dos mil vint. 
+
+Finalitzat el termini de pagament en període voluntari, els deutes impagats s’exigiran per via executiva i meritaran el recàrrec de constrenyiment, els interessos de demora i, si escau les costes que reglamentàriament es produeixin. 
+
+LLOC DE PAGAMENT: A les entitats col·laboradores que s’especifiquen a cadascun dels documents cobratoris, en horari d’oficina. 
+
+Es fa públic pel general coneixement, segons els que preveuen els articles 102.3 de la Llei general tributària i el 24 del Reglament general de recaptació. 
+
+RECURSOS: Contra l’exposició pública dels padrons i de les liquidacions que porten incorporades, es podrà interposar recurs de reposició davant l’alcaldessa, previ al contenciós administratiu, en el termini d’un mes a comptar des del dia següent al de finalització del període d’exposició pública del corresponent padró. 
+
+Transcorregut un mes des de la interposició del recurs de reposició sense que hagi estat resolt, s’entendrà desestimat per silenci administratiu i a partir de l’endemà podrà ésser interposat recurs contenciós administratiu davant els Jutjats de la Província de Barcelona. 
+
+Vilassar de Dalt, 9 de gener de 2020 
+
+El Cap de Gestió Tributària i Recaptació, Albert Alvira Andrés _Document signat electrònicament._ 
+
+Ajuntament de Vilassar de Dalt – Plaça de la Vila, 2 – 08339, Vilassar de Dalt – Barcelona – 93 753 98 00
