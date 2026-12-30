@@ -1,0 +1,75 @@
+---
+id: "RP-2026-cf3ada"
+tipus: "resultats-personal"
+municipi: "08076"
+titol: "1 plaça de Mestre d'escola bressol — Data de la prova (TA)"
+data: "2026-10-05"
+font:
+  url: "https://tauler.seu-e.cat/detall?idEns=807650006&idEdicte=807650006_1791209887621"
+  pdf: "https://tauler.seu-e.cat/api/documents/cba01ada-4494-4c3e-b78e-4e1e3a904c04/info?ens=807650006"
+  format: "pdf"
+  finestra: null
+  pagines_text: 2
+  pagines: 2
+  sha256: "9d9f575af1c72622"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/20851418"
+---
+
+<!-- pàgina 1 -->
+
+DOCUMENTS REFERÈNCIES TIPUS: Anunci EXPEDIENTS: 1461-9713/2026 NOM: ANU Convocatoria Proves MESTRE LLIURE 05102026 SIGNATURES UNITAT: RECURSOS HUMANS I ORGANITZACIÓ Ajuntament d'Esparreguera: 05/10/2026 13:28 ORIGEN: Administració Gal·la Fernández Collado : 05/10/2026 14:07 CODI SEGUR DE VERIFICACIÓ: 93b0de4f-7dd0-4ff0-a04b-b54adf0a2d3a IDENTIFICADOR: ES_L01080765_2026_000000000000000000000001615860 ESTAT D'ELABORACIÓ: Signat/validat 
+
+
+_Expedient:_ 1461-9713/2026 Selecció de personal per concurs-oposició _Assumpte:_ CONVOCATÒRIA 3 PLACES PERSONAL MESTRE-A ( 2 PROMOCIÓ INTERNA I 1 LLIURE) OPO 2024 I 2025.- 7PLA-8634 
+
+ANUNCI DE LA CONVOCATÒRIA A LA 1A FASE DE OPOSICIÓ DEL PROCÉS SELECTIU PER A L'ACCÉS A UNA PLAÇA DE PERSONAL MESTRE D’ESCOLES BRESSOL, SUBGRUP A2, MITJANÇANT CONCURS-OPOSICIÓ PER TORN LLIURE DE L’AJUNTAMENT D’ESPARREGUERA 
+
+# 1. <u>Convocatòria 1a Fase Prova Teòrica: Primer i Segon Exercici</u> 
+
+ES CONVOCA a les persones aspirants que han superat les proves anteriors a la realització de la prova teòrica, primer i segon exercici, en data 16 d’Octubre de 2026, a les 09:00 hores, a la <u>l’Escola Municipal de les Arts, situada  al carrer Cavallers, 60, 1, 08292, Esparreguera.</u> 
+
+D’acord amb les bases específiques i la convocatòria del present procés selectiu la prova teòrica consistirà en la realització dels següents exercicis: 
+
+#  <u>Primer exercici:</u> 
+
+Consisteix en respondre un qüestionari amb 50 preguntes i 5 preguntes de reserva amb respostes alternatives, sobre el contingut del temari GENERAL que s'indiqui en la convocatòria de cada procés selectiu, i que s'hauran de resoldre en un temps màxim d'una hora i trenta minuts. Cada pregunta tindrà quatre possibles respostes, de les quals només una serà correcte. Les preguntes de reserva s'hauran de respondre, però només es tindran en compte en cas que sigui necessari. 
+
+Aquest qüestionari es valorarà fins a un màxim de 10 punts, les preguntes contestades de forma correcta sumaran. Les preguntes contestades de forma incorrecte restaran una quarta part del valor d'una resposta correcta. Les preguntes no contestades no descomptaran. Les persones aspirants que no obtinguin una puntuació mínima de 5 punts quedaran eliminades del procés selectiu 
+
+#  <u>Segon exercici:</u> 
+
+Desenvolupar dos temes a triar per la persona aspirant d'entre cinc possibles extrets per sorteig, sobre el conjunt del temari ESPECÍFIC que s'indicarà a l'Annex de cada convocatòria, en un temps màxim de tres hores. Amb caràcter general es valorarà l'establiment de la normativa reguladora en cada cas i justificació de la seva aplicació, si escau, el desenvolupament adequat i suficient del temari específic establert a la convocatòria de cada procés, el nivell de domini i coneixements exposats sobre els temes que correspongui, així com la claredat, ordre d'idees i la qualitat de l'expressió escrita. 
+
+Aquest exercici serà valorat fins a un màxim de 10 punts. Les persones aspirants que no obtinguin una puntuació mínima de 2.5 punts en el desenvolupament de cada tema, quedaran eliminades del procés selectiu. 
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat 
+
+PÀGINA: 1 de 2    DATA I HORA DE LA GENERACIÓ DE LA CÒPIA: 05/10/2026 16:18 Aquest document és una còpia autèntica del document electrònic original. Podeu comprovar la seva validesa a https://tramits.esparreguera.cat/Ciutadania/ValidarDocuments.aspx?csv=93b0de4f-7dd0-4ff0-a04b-b54adf0a2d3a emprant el codi segur de verificació.
+
+<!-- pàgina 2 -->
+
+REFERÈNCIES EXPEDIENTS: 1461-9713/2026 SIGNATURES Ajuntament d'Esparreguera: 05/10/2026 13:28 Gal·la Fernández Collado : 05/10/2026 14:07 
+
+DOCUMENTS TIPUS: Anunci NOM: ANU Convocatoria Proves MESTRE LLIURE 05102026 UNITAT: RECURSOS HUMANS I ORGANITZACIÓ ORIGEN: Administració CODI SEGUR DE VERIFICACIÓ: 93b0de4f-7dd0-4ff0-a04b-b54adf0a2d3a IDENTIFICADOR: ES_L01080765_2026_000000000000000000000001615860 ESTAT D'ELABORACIÓ: Signat/validat 
+
+
+# 2. <u>Convocatòria Exercici 3 de 1a Fase: Prova Teòric-Pràctica</u> 
+
+Es PREVEU CONVOCAR <u>a les persones aspirants que han superat les proves anteriors a la prova pràctica 6 de Novembre 2026, a les 09:00 hores, a la Sala de Plens de l’Ajuntament d’Esparreguera, situat a la plaça de l’Ajuntament, 1, 08292, Esparreguera.</u> 
+
+Consisteix en la resolució en un temps màxim de dues hores, d'un supòsit de caràcter pràctic a escollir entre dos proposats, que podrà constar de preguntes de tipus obert i/o amb resposta alternativa, relacionades amb les funcions pròpies del lloc a proveir i amb el temari ESPECÍFIC establert a la convocatòria de cada procés selectiu. Es valorarà la capacitat de raciocini, la sistemàtica i claredat d'idees, i la correcta interpretació de la normativa aplicable als casos plantejats. 
+
+Aquest exercici serà valorat fins a un màxim de 10 punts. Les persones aspirants que no obtinguin una puntuació mínima se 5 punts quedaran eliminades del procés selectiu. 
+
+Contra aquest acte de tràmit no es pot interposar recurs, sense perjudici que pugueu executar el que estimeu procedent, de conformitat amb el que disposa l’article 40.2 de la Llei 39/2015, del Procediment Administratiu Comú de les Administracions Públiques. 
+
+La qual cosa es fa pública per a general coneixement. 
+
+Esparreguera, a data de la signatura electrònica. 
+
+La Secretaria de L’Òrgan de Selecció Sra. Gal·la Fernandez Collado 
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat 
+
+PÀGINA: 2 de 2    DATA I HORA DE LA GENERACIÓ DE LA CÒPIA: 05/10/2026 16:18 Aquest document és una còpia autèntica del document electrònic original. Podeu comprovar la seva validesa a https://tramits.esparreguera.cat/Ciutadania/ValidarDocuments.aspx?csv=93b0de4f-7dd0-4ff0-a04b-b54adf0a2d3a emprant el codi segur de verificació.
