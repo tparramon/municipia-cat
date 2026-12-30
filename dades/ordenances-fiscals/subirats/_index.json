@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 370,
+  "pagines": 372,
   "publicacions": 22,
-  "publicacions_text": 20,
-  "amb_text": 20
+  "publicacions_text": 21,
+  "amb_text": 21
  },
  "exercicis": [
   2025,
@@ -40,12 +40,12 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-3d571c",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per les entrades del Festival de Música SonaBé (BOPB 0)",
+   "id": "OF-2024-2b9bec",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics per les entrades del Festival de Música SonaBé (BOPB)",
    "data": "2024-10-11",
    "url": "http://bop.diba.cat/anunci/3683870",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3683870",
-   "fitxer": "documents/OF-2024-3d571c.md",
+   "fitxer": "documents/OF-2024-2b9bec.md",
    "pagines": 1,
    "paraules": 135,
    "sha256": "2a0a779acb7da27b",
@@ -68,55 +68,103 @@
     "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "Preus públics per les entrades del Festival de Música SonaBé",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "Preus públics per les entrades del Festival de Música SonaBé (BOPB)"
    }
   },
   {
-   "id": "OF-2024-f6e99c",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "id": "OF-2024-e4320a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB)",
    "data": "2024-10-17",
    "url": "http://bop.diba.cat/anunci/3685783",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685783",
+   "fitxer": "documents/OF-2024-e4320a.md",
+   "pagines": 2,
+   "paraules": 779,
+   "sha256": "0feba71ca4642e38",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18221944",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-PARADES",
+     "TX-RASES"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "OGGIR": [
+      "1",
+      "23"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "7"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "17"
+     ],
+     "TX-RASES": [
+      "15"
+     ]
+    },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB)"
    }
   },
   {
-   "id": "OF-2024-8832a7",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "id": "OF-2024-50ac87",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB)",
    "data": "2024-12-20",
    "url": "http://bop.diba.cat/anunci/3711381",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711381",
-   "fitxer": "documents/OF-2024-8832a7.md",
+   "fitxer": "documents/OF-2024-50ac87.md",
    "pagines": 128,
    "paraules": 63332,
    "sha256": "0314fe10bf029dff",
@@ -194,20 +242,16 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "4 ordenances fiscals sobre impostos, 11 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB)"
    }
   },
   {
-   "id": "OF-2024-1d1161",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de derogació — OF núm. 29, reguladora del preu públic dels serveis de promoció turística i comercial (BOPB 0)",
+   "id": "OF-2024-8959a0",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de derogació — OF núm. 29, reguladora del preu públic dels serveis de promoció turística i comercial (BOPB)",
    "data": "2024-12-30",
    "url": "http://bop.diba.cat/anunci/3713692",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3713692",
-   "fitxer": "documents/OF-2024-1d1161.md",
+   "fitxer": "documents/OF-2024-8959a0.md",
    "pagines": 1,
    "paraules": 205,
    "sha256": "f0b1a224664f56fa",
@@ -230,20 +274,16 @@
     "contingut": "anunci",
     "exercici": 2025,
     "fase": "derogacio",
-    "detall": "OF núm. 29, reguladora del preu públic dels serveis de promoció turística i comercial",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 29, reguladora del preu públic dels serveis de promoció turística i comercial (BOPB)"
    }
   },
   {
-   "id": "OF-2025-77cbf6",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de promoció turística (BOPB 0)",
+   "id": "OF-2025-97d16b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics de promoció turística (BOPB)",
    "data": "2025-03-04",
    "url": "http://bop.diba.cat/anunci/3737547",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3737547",
-   "fitxer": "documents/OF-2025-77cbf6.md",
+   "fitxer": "documents/OF-2025-97d16b.md",
    "pagines": 6,
    "paraules": 1424,
    "sha256": "99aebb6206392002",
@@ -266,20 +306,16 @@
     "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "Preus públics de promoció turística",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "Preus públics de promoció turística (BOPB)"
    }
   },
   {
-   "id": "OF-2025-8d7c77",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de derogació — OF núm. 29, reguladora del preu públic dels serveis de promoció turística i comercial (BOPB 0)",
+   "id": "OF-2025-7d8e14",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de derogació — OF núm. 29, reguladora del preu públic dels serveis de promoció turística i comercial (BOPB)",
    "data": "2025-03-04",
    "url": "http://bop.diba.cat/anunci/3737559",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3737559",
-   "fitxer": "documents/OF-2025-8d7c77.md",
+   "fitxer": "documents/OF-2025-7d8e14.md",
    "pagines": 1,
    "paraules": 274,
    "sha256": "e8840337478a0579",
@@ -302,20 +338,16 @@
     "contingut": "anunci",
     "exercici": 2025,
     "fase": "derogacio",
-    "detall": "OF núm. 29, reguladora del preu públic dels serveis de promoció turística i comercial",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 29, reguladora del preu públic dels serveis de promoció turística i comercial (BOPB)"
    }
   },
   {
-   "id": "OF-2025-ea5dc9",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per a la venda de llibre infantil del paleontològic (BOPB 0)",
+   "id": "OF-2025-761879",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic per a la venda de llibre infantil del paleontològic (BOPB)",
    "data": "2025-03-10",
    "url": "http://bop.diba.cat/anunci/3739216",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3739216",
-   "fitxer": "documents/OF-2025-ea5dc9.md",
+   "fitxer": "documents/OF-2025-761879.md",
    "pagines": 1,
    "paraules": 142,
    "sha256": "c83796c32c4fa084",
@@ -338,20 +370,16 @@
     "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "Preu públic per a la venda de llibre infantil del paleontològic",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "Preu públic per a la venda de llibre infantil del paleontològic (BOPB)"
    }
   },
   {
-   "id": "OF-2025-eed928",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB 0)",
+   "id": "OF-2025-64d760",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB)",
    "data": "2025-03-11",
    "url": "http://bop.diba.cat/anunci/3741223",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3741223",
-   "fitxer": "documents/OF-2025-eed928.md",
+   "fitxer": "documents/OF-2025-64d760.md",
    "pagines": 1,
    "paraules": 380,
    "sha256": "1c88900dabea9aac",
@@ -380,20 +408,16 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 19, taxa per la prestació de serveis en la piscina municipal",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB)"
    }
   },
   {
-   "id": "OF-2025-2fee93",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB 0)",
+   "id": "OF-2025-7393ad",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB)",
    "data": "2025-05-14",
    "url": "http://bop.diba.cat/anunci/3767079",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3767079",
-   "fitxer": "documents/OF-2025-2fee93.md",
+   "fitxer": "documents/OF-2025-7393ad.md",
    "pagines": 5,
    "paraules": 1941,
    "sha256": "2c32a9b056069bce",
@@ -422,20 +446,16 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 19, taxa per la prestació de serveis en la piscina municipal",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB)"
    }
   },
   {
-   "id": "OF-2025-747d8a",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "id": "OF-2025-4324a7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 4 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)",
    "data": "2025-10-17",
    "url": "http://bop.diba.cat/anunci/3834797",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3834797",
-   "fitxer": "documents/OF-2025-747d8a.md",
+   "fitxer": "documents/OF-2025-4324a7.md",
    "pagines": 2,
    "paraules": 654,
    "sha256": "06b10f4e3270200e",
@@ -508,20 +528,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "4 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "4 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)"
    }
   },
   {
-   "id": "OF-2025-0bf512",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "id": "OF-2025-52f95d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)",
    "data": "2025-12-24",
    "url": "http://bop.diba.cat/anunci/3877006",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3877006",
-   "fitxer": "documents/OF-2025-0bf512.md",
+   "fitxer": "documents/OF-2025-52f95d.md",
    "pagines": 126,
    "paraules": 61286,
    "sha256": "9c140961cb1c34e8",
@@ -598,20 +614,16 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "4 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "4 ordenances fiscals sobre impostos, 10 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)"
    }
   },
   {
-   "id": "OF-2026-ad0a98",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per la sortida al teatre per a la gent gran (BOPB 0)",
+   "id": "OF-2026-2337cb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics per la sortida al teatre per a la gent gran (BOPB)",
    "data": "2026-02-16",
    "url": "http://bop.diba.cat/anunci/3896892",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3896892",
-   "fitxer": "documents/OF-2026-ad0a98.md",
+   "fitxer": "documents/OF-2026-2337cb.md",
    "pagines": 1,
    "paraules": 263,
    "sha256": "5232aad3612b506b",
@@ -634,20 +646,16 @@
     "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
-    "detall": "Preus públics per la sortida al teatre per a la gent gran",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "Preus públics per la sortida al teatre per a la gent gran (BOPB)"
    }
   },
   {
-   "id": "OF-2026-ebbecf",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la Festa de la Gent Gran 2026 (BOPB 0)",
+   "id": "OF-2026-29c67a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la Festa de la Gent Gran 2026 (BOPB)",
    "data": "2026-09-08",
    "url": "http://bop.diba.cat/anunci/3986899",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3986899",
-   "fitxer": "documents/OF-2026-ebbecf.md",
+   "fitxer": "documents/OF-2026-29c67a.md",
    "pagines": 1,
    "paraules": 146,
    "sha256": "c9f7b44a9b6b59c0",
@@ -670,20 +678,16 @@
     "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
-    "detall": "Preu públic per la Festa de la Gent Gran 2026",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "Preu públic per la Festa de la Gent Gran 2026 (BOPB)"
    }
   },
   {
-   "id": "OF-2026-269e10",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la visita al celler de la Festa de la Gent Gran 2026 (BOPB 0)",
+   "id": "OF-2026-50108f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la visita al celler de la Festa de la Gent Gran 2026 (BOPB)",
    "data": "2026-09-08",
    "url": "http://bop.diba.cat/anunci/3986898",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3986898",
-   "fitxer": "documents/OF-2026-269e10.md",
+   "fitxer": "documents/OF-2026-50108f.md",
    "pagines": 1,
    "paraules": 147,
    "sha256": "cf43d51c0912735d",
@@ -706,16 +710,12 @@
     "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
-    "detall": "Preu públic per la visita al celler de la Festa de la Gent Gran 2026",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "Preu públic per la visita al celler de la Festa de la Gent Gran 2026 (BOPB)"
    }
   },
   {
-   "id": "OF-2026-52c246",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 12, taxes per la prestació del servei de gestió de residus municipals i OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB 0)",
+   "id": "OF-2026-7a49a6",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 12, taxes per la prestació del servei de gestió de residus municipals i OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB)",
    "data": "2026-10-26",
    "url": "http://bop.diba.cat/anunci/4006189",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4006189",
@@ -752,20 +752,16 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 12, taxes per la prestació del servei de gestió de residus municipals i OF núm. 19, taxa per la prestació de serveis en la piscina municipal",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 12, taxes per la prestació del servei de gestió de residus municipals i OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB)"
    }
   },
   {
-   "id": "OF-2026-de0b79",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 12, taxes per la prestació del servei de gestió de residus municipals i OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB 0)",
+   "id": "OF-2026-f3920a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 12, taxes per la prestació del servei de gestió de residus municipals i OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB)",
    "data": "2026-12-18",
    "url": "http://bop.diba.cat/anunci/4030193",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030193",
-   "fitxer": "documents/OF-2026-de0b79.md",
+   "fitxer": "documents/OF-2026-f3920a.md",
    "pagines": 19,
    "paraules": 6994,
    "sha256": "ceb9d40a18fd30f6",
@@ -798,11 +794,7 @@
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 12, taxes per la prestació del servei de gestió de residus municipals i OF núm. 19, taxa per la prestació de serveis en la piscina municipal",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 12, taxes per la prestació del servei de gestió de residus municipals i OF núm. 19, taxa per la prestació de serveis en la piscina municipal (BOPB)"
    }
   },
   {
