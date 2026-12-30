@@ -1,0 +1,31 @@
+---
+id: "OR-2018-eafe1f"
+tipus: "ordenances-reguladores"
+municipi: "08005"
+titol: "Planejament urbanístic — Aprovació inicial de modificació — Pla parcial de Can Draper (BOPB)"
+data: "2018-04-30"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018008803.pdf&1"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018008803.pdf&1"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "7f35b06f896f19e4"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/6735989"
+---
+
+<!-- pàgina 1 -->
+
+Urb 2018/15 /af 
+
+# **ANUNCI** 
+
+El Ple de l’Ajuntament en sessió Ordinària celebrada el dia 17 d’abril de 2018 va aprovar inicialment la modificació puntual del Pla Parcial de Can Draper referent a l’admissió de nous usos i la regularització de dues parcel·les de la illa delimitada pels carrers A, B i C i carrer Barcelona, el qual  es sotmet a informació pública pel termini d’un mes, a comptar a partir de l’endemà de la darrera publicació del present anunci al tauler d’anuncis municipals, en la pàgina web de l’ajuntament, al Butlletí Oficial de la Província, al Diari Oficial de la Generalitat de Catalunya i a un dels diaris de més difusió de la província, als efectes que puguin presentar les al·legacions que s’estimin pertinents. 
+
+L’expedient es podrà consultar a l’Àrea de Serveis Territorials de l’ajuntament de l’Ametlla del Vallès, situat al C. Torregassa, 35-37, en horari de 9 a 13 hores. 
+
+L’Alcalde / Andreu González Gil 
+
+L’Ametlla del Vallès, 20 d’abril de 2018

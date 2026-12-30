@@ -1,0 +1,39 @@
+---
+id: "PR-2017-bbf4db"
+tipus: "pressupost"
+municipi: "08143"
+titol: "Pressupost i plantilla per a l'any 2017 — Aprovació inicial (BOPB)"
+data: "2017-01-05"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016023283.pdf&1"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&01/022016023283.pdf&1"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "a71f5c70a1c588cd"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/6766511"
+---
+
+<!-- pàgina 1 -->
+
+Dijous, 5 de gener de 2017 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament d'Òdena** 
+
+_ANUNCI_ 
+
+Expedient: C1022017001. 
+
+Aprovat inicialment per l'Ajuntament, en sessió plenària de data 23 de desembre de 2016, el Pressupost General de l'Entitat per a l'exercici de l'any 2017, estarà de manifest al públic a la Secretaria d'aquest Ajuntament per espai de quinze dies, comptats a partir del següent al de la publicació d'aquest anunci en el Butlletí Oficial de la Província, termini durant el qual qualsevol habitant del terme o persona interessada podrà examinar i presentar contra el mateix i davant del Ple les reclamacions que estimi convenients, tal com disposa l'article 169.1 del Text refós de la Llei reguladora de les hisendes locals, aprovat per Reial decret legislatiu 2/2004, de 5 de març, i l'article 20.1 del Reial decret 500/1990, de 20 d'abril. 
+
+En el supòsit que no sigui presentada cap reclamació, el Pressupost i la plantilla es consideraran definitivament aprovats. En cas contrari el Ple disposarà d'un termini d'un mes per a resoldre-les, comptat a partir del dia següent a l'acabament de l'exposició al públic. 
+
+Les reclamacions es consideraran denegades en qualsevol cas, si no es resolguessin en l'acte d'aprovació definitiva. Òdena, 27 de desembre de 2016 L'alcalde, Francisco Guisado Santano 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002

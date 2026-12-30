@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 1132,
   "pagines": 135,
   "pagines_text": 51,
   "documents": 997,
-  "documents_text": 629,
+  "documents_text": 630,
   "sense_text": 138,
-  "errors": 236,
-  "paraules": 3603952,
+  "errors": 235,
+  "paraules": 3604721,
   "actualitzat": "2026-12-27",
   "seccions_amb_data": 48,
   "seccions_antigues": 12,
   "actualitzat_propi": "2026-09-18",
   "seccions_propies_amb_data": 14,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 7637
+  "pagines_pdf": 7641
  },
  "documents": [
   {
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--076ab9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08209",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/39003/13816434/JGL_5_07_2022/c9bd6a2f-1cf8-4105-9e41-08568759719d",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/39003/13816434/JGL_5_07_2022/c9bd6a2f-1cf8-4105-9e41-08568759719d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 487,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "2b20dc4feb6de80ba31c5e4347578096548c6b085f4a309294014efb89e9018b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--076ab9.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fb1eb6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--fb1eb6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--076ab9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08209",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/39003/13816434/JGL_5_07_2022/c9bd6a2f-1cf8-4105-9e41-08568759719d",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/39003/13816434/JGL_5_07_2022/c9bd6a2f-1cf8-4105-9e41-08568759719d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 487,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2b20dc4feb6de80ba31c5e4347578096548c6b085f4a309294014efb89e9018b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--076ab9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4385fe",
@@ -2246,24 +2246,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4385fe.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7fac5d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08209",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/39003/13816434/JGL_7_06_2022/8b9406e8-4e0c-4389-8ca5-3d7ba2cf7538",
-   "data": null,
-   "pdf": "https://www.seu-e.cat/documents/39003/13816434/JGL_7_06_2022/8b9406e8-4e0c-4389-8ca5-3d7ba2cf7538",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 416,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "de8fa577d19bb9f74b426536d0bbf9598529e62c662e8290ac1edac384c98c02",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7fac5d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8eb653",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2282,22 +2264,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8eb653.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--761c62",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7fac5d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08209",
    "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/39003/13816434/JGL_24_05_2022/318f7ce9-8ab9-440d-bd48-344ee0748bdf",
+   "url": "https://www.seu-e.cat/documents/39003/13816434/JGL_7_06_2022/8b9406e8-4e0c-4389-8ca5-3d7ba2cf7538",
    "data": null,
-   "pdf": "https://www.seu-e.cat/documents/39003/13816434/JGL_24_05_2022/318f7ce9-8ab9-440d-bd48-344ee0748bdf",
+   "pdf": "https://www.seu-e.cat/documents/39003/13816434/JGL_7_06_2022/8b9406e8-4e0c-4389-8ca5-3d7ba2cf7538",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 809,
-   "pagines": 5,
+   "paraules": 416,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "2b945f1943bf7e338bd838a3d25385cf74ba5a77890a02775014b2df1d80c39e",
+   "sha256": "de8fa577d19bb9f74b426536d0bbf9598529e62c662e8290ac1edac384c98c02",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--761c62.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7fac5d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7e32c2",
@@ -2336,24 +2318,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--6cf743.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--86626c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08209",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/39003/13816434/03-05-2022/d2d5e4ea-a096-458b-b504-a0beede36664",
-   "data": "2022-05-03",
-   "pdf": "https://www.seu-e.cat/documents/39003/13816434/03-05-2022/d2d5e4ea-a096-458b-b504-a0beede36664",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 682,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "8ca0d59dfcc9e09ee791b0c63a905ced3a06fd5e3ed9a0cee367e87564972912",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--86626c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--03fe83",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2372,22 +2336,40 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--03fe83.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cd4930",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--761c62",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08209",
    "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/39003/13816434/05-04-2022/3b68cd24-9dde-4f41-8e2f-55eb26f41e4e",
-   "data": "2022-04-05",
-   "pdf": "https://www.seu-e.cat/documents/39003/13816434/05-04-2022/3b68cd24-9dde-4f41-8e2f-55eb26f41e4e",
+   "url": "https://www.seu-e.cat/documents/39003/13816434/JGL_24_05_2022/318f7ce9-8ab9-440d-bd48-344ee0748bdf",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/39003/13816434/JGL_24_05_2022/318f7ce9-8ab9-440d-bd48-344ee0748bdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 786,
-   "pagines": 6,
+   "paraules": 809,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "5aa692c2480f09bb956414ffc861f5ebad900741f811aad611f6b0371c15b74c",
+   "sha256": "2b945f1943bf7e338bd838a3d25385cf74ba5a77890a02775014b2df1d80c39e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cd4930.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--761c62.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--86626c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08209",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/39003/13816434/03-05-2022/d2d5e4ea-a096-458b-b504-a0beede36664",
+   "data": "2022-05-03",
+   "pdf": "https://www.seu-e.cat/documents/39003/13816434/03-05-2022/d2d5e4ea-a096-458b-b504-a0beede36664",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 682,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8ca0d59dfcc9e09ee791b0c63a905ced3a06fd5e3ed9a0cee367e87564972912",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--86626c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--040095",
@@ -2408,22 +2390,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--040095.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4dc713",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cd4930",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "08209",
    "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/39003/13816434/29-03-2022/1abd74fd-9f03-48e9-9c2a-eba16fe40975",
-   "data": "2022-03-29",
-   "pdf": "https://www.seu-e.cat/documents/39003/13816434/29-03-2022/1abd74fd-9f03-48e9-9c2a-eba16fe40975",
+   "url": "https://www.seu-e.cat/documents/39003/13816434/05-04-2022/3b68cd24-9dde-4f41-8e2f-55eb26f41e4e",
+   "data": "2022-04-05",
+   "pdf": "https://www.seu-e.cat/documents/39003/13816434/05-04-2022/3b68cd24-9dde-4f41-8e2f-55eb26f41e4e",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 521,
-   "pagines": 3,
+   "paraules": 786,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "8690a881653b953b2d80b9f2b94853c915c200815a515e1433738dd44ab6f2d4",
+   "sha256": "5aa692c2480f09bb956414ffc861f5ebad900741f811aad611f6b0371c15b74c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4dc713.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cd4930.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5edbaa",
@@ -2442,6 +2424,42 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5edbaa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4dc713",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08209",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/39003/13816434/29-03-2022/1abd74fd-9f03-48e9-9c2a-eba16fe40975",
+   "data": "2022-03-29",
+   "pdf": "https://www.seu-e.cat/documents/39003/13816434/29-03-2022/1abd74fd-9f03-48e9-9c2a-eba16fe40975",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 521,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "8690a881653b953b2d80b9f2b94853c915c200815a515e1433738dd44ab6f2d4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--4dc713.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7ab49d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08209",
+   "titol": "Enllaç acta",
+   "url": "https://www.seu-e.cat/documents/39003/13816434/15-03-2022/a091f658-8ce0-4beb-8784-43e421e13835",
+   "data": "2022-03-15",
+   "pdf": "https://www.seu-e.cat/documents/39003/13816434/15-03-2022/a091f658-8ce0-4beb-8784-43e421e13835",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 561,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "974cc1f4bbc0864fff9c21f1fd96db707f307801fe35777cb93155a72d655f4b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7ab49d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d881fa",
@@ -2751,24 +2769,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--be6ab5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a809d6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08209",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/820930008/2022/094c40ea-7bf5-467a-ad26-ed8127acd7c2/5.-ACTA_PLE_ORDINARI_14_JUNY_2022.pdf",
-   "data": "2022",
-   "pdf": "https://media.seu-e.cat/acteca/820930008/2022/094c40ea-7bf5-467a-ad26-ed8127acd7c2/5.-ACTA_PLE_ORDINARI_14_JUNY_2022.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 23008,
-   "pagines": 64,
-   "extraccio": "text-natiu",
-   "sha256": "851813069b0ebf39640a91c38c33c31e839d11584ced883cb835542cdb6e0547",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a809d6.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d12777",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2786,6 +2786,24 @@
    "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d12777.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a809d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08209",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/820930008/2022/094c40ea-7bf5-467a-ad26-ed8127acd7c2/5.-ACTA_PLE_ORDINARI_14_JUNY_2022.pdf",
+   "data": "2022",
+   "pdf": "https://media.seu-e.cat/acteca/820930008/2022/094c40ea-7bf5-467a-ad26-ed8127acd7c2/5.-ACTA_PLE_ORDINARI_14_JUNY_2022.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 23008,
+   "pagines": 64,
+   "extraccio": "text-natiu",
+   "sha256": "851813069b0ebf39640a91c38c33c31e839d11584ced883cb835542cdb6e0547",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a809d6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eefecc",
@@ -2877,24 +2895,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--09da50.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ed16c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08209",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/820930008/2021/6d7df818-d69f-421c-9f12-193e5e338ccc/N%fam_7_acta_Ple_extra_i_urg_10_09_2021_Sig.pdf",
-   "data": "2021",
-   "pdf": "https://media.seu-e.cat/acteca/820930008/2021/6d7df818-d69f-421c-9f12-193e5e338ccc/N%fam_7_acta_Ple_extra_i_urg_10_09_2021_Sig.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 231,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "ee8b3f5376102e06ceaa3838939b469a734ae8a66551b8eb723003efa3a9310e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ed16c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f800b3",
@@ -3562,6 +3562,24 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ed16c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08209",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/820930008/2021/6d7df818-d69f-421c-9f12-193e5e338ccc/N%fam_7_acta_Ple_extra_i_urg_10_09_2021_Sig.pdf",
+   "data": "2021",
+   "pdf": "https://media.seu-e.cat/acteca/820930008/2021/6d7df818-d69f-421c-9f12-193e5e338ccc/N%fam_7_acta_Ple_extra_i_urg_10_09_2021_Sig.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 231,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ee8b3f5376102e06ceaa3838939b469a734ae8a66551b8eb723003efa3a9310e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ed16c.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c4065",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3655,25 +3673,6 @@
    "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7668ff.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cd3be0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08209",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/820930008/2016/feb274f8-492d-492d-81c4-bc14517454c9/ACTA%20PLE%20ORDINARI%20%2021%20DE%20JUNY%202016.pdf",
-   "data": "2016",
-   "pdf": "https://media.seu-e.cat/acteca/820930008/2016/feb274f8-492d-492d-81c4-bc14517454c9/ACTA%20PLE%20ORDINARI%20%2021%20DE%20JUNY%202016.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 7543,
-   "pagines": 13,
-   "extraccio": "ocr",
-   "sha256": "2e1b64835a8d4be89076c6af88e60be0fccf7f9487f705facc0d7937565ab5d9",
-   "format": "pdf",
-   "avisos": "13 de 13 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cd3be0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--06e18b",
@@ -4037,6 +4036,25 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cd3be0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08209",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/820930008/2016/feb274f8-492d-492d-81c4-bc14517454c9/ACTA%20PLE%20ORDINARI%20%2021%20DE%20JUNY%202016.pdf",
+   "data": "2016",
+   "pdf": "https://media.seu-e.cat/acteca/820930008/2016/feb274f8-492d-492d-81c4-bc14517454c9/ACTA%20PLE%20ORDINARI%20%2021%20DE%20JUNY%202016.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 7543,
+   "pagines": 13,
+   "extraccio": "ocr",
+   "sha256": "2e1b64835a8d4be89076c6af88e60be0fccf7f9487f705facc0d7937565ab5d9",
+   "format": "pdf",
+   "avisos": "13 de 13 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cd3be0.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--48ca2d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
@@ -4053,24 +4071,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--48ca2d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--da4556",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
-   "ine": "08209",
-   "titol": "Opinió grups municipals - Desembre 2016",
-   "url": "https://www.seu-e.cat/documents/39003/5759216/Opini%C3%B3+grups+municipals+-+Desembre+2016/22c95c2e-35f9-48ec-b681-3113ae6d3a98",
-   "data": "2016",
-   "pdf": "https://www.seu-e.cat/documents/39003/5759216/Opini%C3%B3+grups+municipals+-+Desembre+2016/22c95c2e-35f9-48ec-b681-3113ae6d3a98",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals",
-   "paraules": 975,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "bbbb6965e1a090b6de441d0962753de7e2b1ca6ac551c6902a2393bcaad53c63",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--da4556.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--adc2d1",
@@ -4091,40 +4091,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--adc2d1.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7ab49d",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08209",
-   "titol": "Enllaç acta",
-   "url": "https://www.seu-e.cat/documents/39003/13816434/15-03-2022/a091f658-8ce0-4beb-8784-43e421e13835",
-   "data": "2022-03-15",
-   "pdf": "https://www.seu-e.cat/documents/39003/13816434/15-03-2022/a091f658-8ce0-4beb-8784-43e421e13835",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 561,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "974cc1f4bbc0864fff9c21f1fd96db707f307801fe35777cb93155a72d655f4b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--7ab49d.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--728ff1",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--da4556",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
    "ine": "08209",
-   "titol": "Opinió grups municipals - Març 2016",
-   "url": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Mar%C3%A7+2016/c0adb1aa-cd53-4b4f-85af-fa1ac3be7e6f",
+   "titol": "Opinió grups municipals - Desembre 2016",
+   "url": "https://www.seu-e.cat/documents/39003/5759216/Opini%C3%B3+grups+municipals+-+Desembre+2016/22c95c2e-35f9-48ec-b681-3113ae6d3a98",
    "data": "2016",
-   "pdf": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Mar%C3%A7+2016/c0adb1aa-cd53-4b4f-85af-fa1ac3be7e6f",
+   "pdf": "https://www.seu-e.cat/documents/39003/5759216/Opini%C3%B3+grups+municipals+-+Desembre+2016/22c95c2e-35f9-48ec-b681-3113ae6d3a98",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals",
-   "paraules": 1112,
+   "paraules": 975,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "82106091b7303216212d41f1cfdcb966af06ce0287940768000d0f2f542f0bf3",
+   "sha256": "bbbb6965e1a090b6de441d0962753de7e2b1ca6ac551c6902a2393bcaad53c63",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--728ff1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--da4556.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--be7f9d",
@@ -4145,22 +4127,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--be7f9d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--f5fbd2",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--728ff1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
    "ine": "08209",
-   "titol": "Opinió grups municipals - Setembre 2015",
-   "url": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Setembre+2015/6cd2367a-ce19-4ab8-ad5c-b5b7c2f545e7",
-   "data": "2015",
-   "pdf": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Setembre+2015/6cd2367a-ce19-4ab8-ad5c-b5b7c2f545e7",
+   "titol": "Opinió grups municipals - Març 2016",
+   "url": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Mar%C3%A7+2016/c0adb1aa-cd53-4b4f-85af-fa1ac3be7e6f",
+   "data": "2016",
+   "pdf": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Mar%C3%A7+2016/c0adb1aa-cd53-4b4f-85af-fa1ac3be7e6f",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals",
-   "paraules": 1102,
+   "paraules": 1112,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "0995debcad51f519aa5cc0cd7e0a50639deef4d6970c5872a2caa9a31ba9c854",
+   "sha256": "82106091b7303216212d41f1cfdcb966af06ce0287940768000d0f2f542f0bf3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--f5fbd2.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--728ff1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--eaad19",
@@ -4179,6 +4161,42 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--eaad19.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--f5fbd2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
+   "ine": "08209",
+   "titol": "Opinió grups municipals - Setembre 2015",
+   "url": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Setembre+2015/6cd2367a-ce19-4ab8-ad5c-b5b7c2f545e7",
+   "data": "2015",
+   "pdf": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Setembre+2015/6cd2367a-ce19-4ab8-ad5c-b5b7c2f545e7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals",
+   "paraules": 1102,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0995debcad51f519aa5cc0cd7e0a50639deef4d6970c5872a2caa9a31ba9c854",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--f5fbd2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--ce7f7f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
+   "ine": "08209",
+   "titol": "Opinió grups municipals - Juliol 2015",
+   "url": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Juliol+2015/0aaf4a95-005f-46c3-8289-9f6c1000b954",
+   "data": "2015",
+   "pdf": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Juliol+2015/0aaf4a95-005f-46c3-8289-9f6c1000b954",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals",
+   "paraules": 1003,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a6f6e2d36b928b01bf24860deda51d8a69ec9aadefaee3278998e8e2230436b9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--ce7f7f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--02f110",
@@ -4200,22 +4218,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--02f110.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--ce7f7f",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--79f633",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08209",
-   "titol": "Opinió grups municipals - Juliol 2015",
-   "url": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Juliol+2015/0aaf4a95-005f-46c3-8289-9f6c1000b954",
-   "data": "2015",
-   "pdf": "https://www.seu-e.cat/documents/39003/0/Opini%C3%B3+grups+municipals+-+Juliol+2015/0aaf4a95-005f-46c3-8289-9f6c1000b954",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals",
-   "paraules": 1003,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "a6f6e2d36b928b01bf24860deda51d8a69ec9aadefaee3278998e8e2230436b9",
+   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 9 d'abril de 2019",
+   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+090419/6d92f6f0-8a2a-461a-a499-3bfeeb2f8973",
+   "data": "2019",
+   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+090419/6d92f6f0-8a2a-461a-a499-3bfeeb2f8973",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 1662,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "25f16aa1eee1906220d12bd120b4c1d8149d91a187b92c634eb850993645b4f2",
    "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--opinions-i-propostes-dels-grups-municipals--ce7f7f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--79f633.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9306ab",
@@ -4236,23 +4255,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9306ab.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--79f633",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a6e76c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08209",
-   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 9 d'abril de 2019",
-   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+090419/6d92f6f0-8a2a-461a-a499-3bfeeb2f8973",
-   "data": "2019",
-   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+090419/6d92f6f0-8a2a-461a-a499-3bfeeb2f8973",
+   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 10 d'abril de 2018",
+   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+100418/33232c28-6654-413b-9847-a85a768b087d",
+   "data": "2018",
+   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+100418/33232c28-6654-413b-9847-a85a768b087d",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1662,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "25f16aa1eee1906220d12bd120b4c1d8149d91a187b92c634eb850993645b4f2",
+   "paraules": 1877,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d55468a4a3e33943f438f0e6a1e7b1f7083322cb053b7aa3e45cedfbcf1e937c",
    "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--79f633.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a6e76c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c18062",
@@ -4273,42 +4291,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c18062.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a6e76c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08209",
-   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 10 d'abril de 2018",
-   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+100418/33232c28-6654-413b-9847-a85a768b087d",
-   "data": "2018",
-   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+100418/33232c28-6654-413b-9847-a85a768b087d",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1877,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "d55468a4a3e33943f438f0e6a1e7b1f7083322cb053b7aa3e45cedfbcf1e937c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a6e76c.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--720055",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "08209",
-   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 9 d'octubre de 2018",
-   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+091018/00b12b75-40d1-4c98-abea-b7c549162781",
-   "data": "2018",
-   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+091018/00b12b75-40d1-4c98-abea-b7c549162781",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1300,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "226a3d3e5e9690978cc827fb70e81e02c8b9aae18093b393d58e4fe69551e9b1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--720055.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--da06a4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -4327,22 +4309,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--da06a4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9e7baa",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--720055",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08209",
-   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 13 de febrer de 2018",
-   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+2017+ple+130217/28fa3b88-7666-4437-a1a3-eba222f1bd33",
+   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 9 d'octubre de 2018",
+   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+091018/00b12b75-40d1-4c98-abea-b7c549162781",
    "data": "2018",
-   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+2017+ple+130217/28fa3b88-7666-4437-a1a3-eba222f1bd33",
+   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+091018/00b12b75-40d1-4c98-abea-b7c549162781",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 387,
-   "pagines": 1,
+   "paraules": 1300,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "fa66c4f0aa044105ebbf2cc8444960bc1959d617b7a2051e91ef86b38267c21c",
+   "sha256": "226a3d3e5e9690978cc827fb70e81e02c8b9aae18093b393d58e4fe69551e9b1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9e7baa.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--720055.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--19560a",
@@ -4364,22 +4346,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--19560a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4dc9a0",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9e7baa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08209",
-   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 21 de novembre de 2017",
-   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+211117/a55b8dbd-c565-4a83-8e20-a495fb5fb753",
-   "data": "2017",
-   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+211117/a55b8dbd-c565-4a83-8e20-a495fb5fb753",
+   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 13 de febrer de 2018",
+   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+2017+ple+130217/28fa3b88-7666-4437-a1a3-eba222f1bd33",
+   "data": "2018",
+   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+2017+ple+130217/28fa3b88-7666-4437-a1a3-eba222f1bd33",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1398,
-   "pagines": 4,
+   "paraules": 387,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "684a988002e9ffd537a7f7392cded4bea75b6d39f37a46a6ff1741998774a23d",
+   "sha256": "fa66c4f0aa044105ebbf2cc8444960bc1959d617b7a2051e91ef86b38267c21c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4dc9a0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--9e7baa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--64eb42",
@@ -4400,23 +4382,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--64eb42.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0996c9",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4dc9a0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08209",
-   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 13 de juny de 2017",
-   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+130617/8a82e611-3975-4144-a531-7de99ad84a27",
+   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 21 de novembre de 2017",
+   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+211117/a55b8dbd-c565-4a83-8e20-a495fb5fb753",
    "data": "2017",
-   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+130617/8a82e611-3975-4144-a531-7de99ad84a27",
+   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+211117/a55b8dbd-c565-4a83-8e20-a495fb5fb753",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 1917,
+   "paraules": 1398,
    "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "b4f3def51cc9082dc4cfc957d01bb4836658c23fc6d83f3f6d009ee38d2b858f",
+   "extraccio": "text-natiu",
+   "sha256": "684a988002e9ffd537a7f7392cded4bea75b6d39f37a46a6ff1741998774a23d",
    "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0996c9.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--4dc9a0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8842a3",
@@ -4438,23 +4419,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--8842a3.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2a0d9b",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0996c9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "08209",
-   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 14 de febrer de 2017",
-   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+140217/4b003c0d-5beb-4042-a54b-8db121c54d2c",
+   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 13 de juny de 2017",
+   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+130617/8a82e611-3975-4144-a531-7de99ad84a27",
    "data": "2017",
-   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+140217/4b003c0d-5beb-4042-a54b-8db121c54d2c",
+   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+130617/8a82e611-3975-4144-a531-7de99ad84a27",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 867,
-   "pagines": 2,
+   "paraules": 1917,
+   "pagines": 4,
    "extraccio": "ocr",
-   "sha256": "4491fc245f60aeec7edf0f812e33b11f05dc059a4241d3a07481d2c84ebd7290",
+   "sha256": "b4f3def51cc9082dc4cfc957d01bb4836658c23fc6d83f3f6d009ee38d2b858f",
    "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2a0d9b.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0996c9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5e0105",
@@ -4474,6 +4455,25 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5e0105.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2a0d9b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "08209",
+   "titol": "Decrets i resolucions aprovats i donats compte al Ple de 14 de febrer de 2017",
+   "url": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+140217/4b003c0d-5beb-4042-a54b-8db121c54d2c",
+   "data": "2017",
+   "pdf": "https://www.seu-e.cat/documents/39003/7330169/decrets+ple+140217/4b003c0d-5beb-4042-a54b-8db121c54d2c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 867,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "4491fc245f60aeec7edf0f812e33b11f05dc059a4241d3a07481d2c84ebd7290",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2a0d9b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0c794e",
@@ -4514,6 +4514,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--558490.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--33a4df",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08209",
+   "titol": "Calendari i padrons fiscals per a l'any 2027 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4025359",
+   "data": "2026-12-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025359",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/22665231",
+   "paraules": 131233,
+   "pagines": 334,
+   "extraccio": "text-natiu",
+   "sha256": "1af24b8badaf8889ccd6e43f8e54db8b89a8fcc32fd457ba3e04c33836c79194",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--33a4df.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ce937a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4534,23 +4553,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ce937a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--33a4df",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6b4c4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08209",
-   "titol": "Calendari i padrons fiscals per a l'any 2027 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/4025359",
-   "data": "2026-12-10",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025359",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3910925",
+   "data": "2026-03-30",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3910925",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/22665231",
-   "paraules": 131233,
-   "pagines": 334,
+   "fitxa": "https://cido.diba.cat/normativa_local/20911678",
+   "paraules": 1362,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "1af24b8badaf8889ccd6e43f8e54db8b89a8fcc32fd457ba3e04c33836c79194",
+   "sha256": "3d213094e91878bccf66e6cb7ee09b57eca9471dba29f38339ce62f03b5a1e1f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--33a4df.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6b4c4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e35c51",
@@ -5085,25 +5104,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a5699d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6b4c4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08209",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3910925",
-   "data": "2026-03-30",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3910925",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911678",
-   "paraules": 1362,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "3d213094e91878bccf66e6cb7ee09b57eca9471dba29f38339ce62f03b5a1e1f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6b4c4.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--673a09",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5121,6 +5121,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--673a09.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6da310",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08209",
+   "titol": "Calendari i padrons fiscals per a l'any 2018 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&05/022018009317.pdf&1",
+   "data": "2018-05-02",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&05/022018009317.pdf&1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/7518014",
+   "paraules": 3562,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "5cb9eb1f7261e84e7c37bf3c6ad68cfc012afdad03a08d2e51131eb1b8726158",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6da310.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--2c1df0",
@@ -5180,25 +5199,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--27c202.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f74a03",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08209",
-   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1",
-   "data": "2014-12-10",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/1702915",
-   "paraules": 69281,
-   "pagines": 72,
-   "extraccio": "text-natiu",
-   "sha256": "d3c2b13370d758b21e192f02fc2e8c83b2a5252a3576d1d1a566cd0951a413a2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f74a03.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fb0e2b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5216,6 +5216,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fb0e2b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f74a03",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08209",
+   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1",
+   "data": "2014-12-10",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014032413.pdf&1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/1702915",
+   "paraules": 69281,
+   "pagines": 72,
+   "extraccio": "text-natiu",
+   "sha256": "d3c2b13370d758b21e192f02fc2e8c83b2a5252a3576d1d1a566cd0951a413a2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f74a03.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a10395",
@@ -5408,21 +5427,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--aa0570.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5896ca",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08209",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 309)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061227/BOPB_20061227_021_038.pdf",
-   "data": "2006-12-27",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/251593",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061227/BOPB_20061227_021_038.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061227/BOPB_20061227_021_038.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c59078",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5436,6 +5440,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070329/BOPB_20070329_019_021.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070329/BOPB_20070329_019_021.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5896ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08209",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 309)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061227/BOPB_20061227_021_038.pdf",
+   "data": "2006-12-27",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/251593",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061227/BOPB_20061227_021_038.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061227/BOPB_20061227_021_038.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ddea68",
@@ -5528,21 +5547,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050526/BOPB_20050526_039_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050526/BOPB_20050526_039_040.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--040493",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08209",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 312)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/B906_20031230_022_032.pdf",
-   "data": "2003-12-30",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/108573",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/B906_20031230_022_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/B906_20031230_022_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d81505",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5558,19 +5562,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/03/20040329/BOPB_20040329_026_028.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--deb576",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--040493",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08209",
-   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 310)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf",
-   "data": "2002-12-27",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 312)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/B906_20031230_022_032.pdf",
+   "data": "2003-12-30",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/53787",
+   "fitxa": "https://cido.diba.cat/normativa_local/108573",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/B906_20031230_022_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/B906_20031230_022_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7977d9",
@@ -5586,6 +5590,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--deb576",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08209",
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 310)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf",
+   "data": "2002-12-27",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/53787",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021227/BOPB_20021227_003_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--125cbf",
@@ -6151,25 +6170,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ab38f6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--140fd4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08209",
-   "titol": "Planejament urbanístic — Aprovació definitiva — Text refós del Pla especial de protecció i millora de Mas Llombrat / Anunci emès pel Departament de la Vicepresidència i de Polítiques Digitals i Territori (DOGC 8557)",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=915613&type=01&language=ca_ES",
-   "data": "2021-12-03",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=915613&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/6873032",
-   "paraules": 1929,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "ceaf9d1bc6cf00c2c4ddeb3d9432089d6dc2e6953573952383a5ddba5e764964",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--140fd4.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--20a620",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6187,6 +6187,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--20a620.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--140fd4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08209",
+   "titol": "Planejament urbanístic — Aprovació definitiva — Text refós del Pla especial de protecció i millora de Mas Llombrat / Anunci emès pel Departament de la Vicepresidència i de Polítiques Digitals i Territori (DOGC 8557)",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=915613&type=01&language=ca_ES",
+   "data": "2021-12-03",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=915613&type=01&language=ca_ES",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/6873032",
+   "paraules": 1929,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ceaf9d1bc6cf00c2c4ddeb3d9432089d6dc2e6953573952383a5ddba5e764964",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--140fd4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b9a9ea",
@@ -6569,23 +6588,42 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--360e53.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6da310",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--487e5b",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08209",
-   "titol": "Calendari i padrons fiscals per a l'any 2018 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&05/022018009317.pdf&1",
-   "data": "2018-05-02",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&05/022018009317.pdf&1",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/7518014",
-   "paraules": 3562,
-   "pagines": 12,
+   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3589250",
+   "data": "2024-02-22",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3589250",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/1645879",
+   "paraules": 320,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "5cb9eb1f7261e84e7c37bf3c6ad68cfc012afdad03a08d2e51131eb1b8726158",
+   "sha256": "0048567c087f133cfe821fb736c71adb657489502d0f6cfb54ef1d09780cdec9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6da310.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--487e5b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c52f19",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08209",
+   "titol": "Ordenança per regular l'ús de la pirotècnia — Aprovació inicial (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3252296",
+   "data": "2022-06-02",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3252296",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--353b6c",
+   "fitxa": "https://cido.diba.cat/normativa_local/13451017",
+   "paraules": 2680,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "590bbe557b583a329e75d7cee328f2ac74a003e1068a618692ecae195d7a9a25",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--353b6c)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--66aff5",
@@ -6608,40 +6646,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--66aff5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c52f19",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08209",
-   "titol": "Ordenança per regular l'ús de la pirotècnia — Aprovació inicial (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3252296",
-   "data": "2022-06-02",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3252296",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--353b6c",
-   "fitxa": "https://cido.diba.cat/normativa_local/13451017",
-   "paraules": 2680,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "590bbe557b583a329e75d7cee328f2ac74a003e1068a618692ecae195d7a9a25",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--353b6c)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3394ed",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08209",
-   "titol": "Ordenança general de convivència ciutadana i via pública — Aprovació inicial (BOPB 20)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070123/BOPB_20070123_066_066.pdf",
-   "data": "2007-01-23",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/241448",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070123/BOPB_20070123_066_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070123/BOPB_20070123_066_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f5cc03",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -6657,19 +6661,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070125/DOGC_20070125_072_072.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/01/20070125/DOGC_20070125_072_072.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f81472",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3394ed",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08209",
-   "titol": "Ordenança general de convivència ciutadana i via pública — Aprovació definitiva (BOPB 80)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070403/B901_20070403_064_091.pdf",
-   "data": "2007-04-03",
+   "titol": "Ordenança general de convivència ciutadana i via pública — Aprovació inicial (BOPB 20)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070123/BOPB_20070123_066_066.pdf",
+   "data": "2007-01-23",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/241448",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070403/B901_20070403_064_091.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070403/B901_20070403_064_091.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070123/BOPB_20070123_066_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/01/20070123/BOPB_20070123_066_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3fa077",
@@ -6689,6 +6693,21 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3fa077.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f81472",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08209",
+   "titol": "Ordenança general de convivència ciutadana i via pública — Aprovació definitiva (BOPB 80)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070403/B901_20070403_064_091.pdf",
+   "data": "2007-04-03",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/241448",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070403/B901_20070403_064_091.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070403/B901_20070403_064_091.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--656164",
@@ -6777,21 +6796,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a http://www.santfost.cat/index.php?tipus=5&info=4994"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dae321",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08209",
-   "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Reducció de serveis i horaris de la Biblioteca Municipal (TA 0)",
-   "url": "http://www.santfost.cat/index.php?tipus=5&info=5179",
-   "data": "2020-10-30",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/10002002",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/index.php?tipus=5&info=5179"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f3f6e6",
@@ -7938,19 +7942,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e72814.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--927ade",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dae321",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08209",
-   "titol": "Ajuts per a facilitar l'accés a la realització d'activitats extraescolars, any 2024-2025 — Convocatòria (TA 0)",
-   "url": "http://www.santfost.cat/actualitat/noticies/convocatoria-per-a-la-concessio-dajuts-economics-per-a-la-realitzacio-dactivitats-extraescolars-curs-2024-2025.html",
-   "data": "2024-09-26",
+   "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Reducció de serveis i horaris de la Biblioteca Municipal (TA 0)",
+   "url": "http://www.santfost.cat/index.php?tipus=5&info=5179",
+   "data": "2020-10-30",
    "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/18080019",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/10002002",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/convocatoria-per-a-la-concessio-dajuts-economics-per-a-la-realitzacio-dactivitats-extraescolars-curs-2024-2025.html"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/index.php?tipus=5&info=5179"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c53a63",
@@ -8291,19 +8295,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6cd29d.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--de1d00",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--927ade",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Ajuts a l'escolarització de l'alumnat d'ensenyaments obligatoris i de segon cicle d'educació infantil, curs 2023-2024 — Convocatòria (TA 0)",
-   "url": "http://www.santfost.cat/actualitat/noticies/obert-el-termini-per-sollicitar-les-ajudes-per-al-curs-escolar-2023-2024.html",
-   "data": "2023-05-17",
+   "titol": "Ajuts per a facilitar l'accés a la realització d'activitats extraescolars, any 2024-2025 — Convocatòria (TA 0)",
+   "url": "http://www.santfost.cat/actualitat/noticies/convocatoria-per-a-la-concessio-dajuts-economics-per-a-la-realitzacio-dactivitats-extraescolars-curs-2024-2025.html",
+   "data": "2024-09-26",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/15292341",
+   "fitxa": "https://cido.diba.cat/subvencions/18080019",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/obert-el-termini-per-sollicitar-les-ajudes-per-al-curs-escolar-2023-2024.html"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/convocatoria-per-a-la-concessio-dajuts-economics-per-a-la-realitzacio-dactivitats-extraescolars-curs-2024-2025.html"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--461e82",
@@ -8382,19 +8386,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--282f04.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--084c2e",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--de1d00",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Ajuts d'urgència social per fer front els subministraments de la llar — Convocatòria (TA 0)",
-   "url": "http://www.santfost.cat/actualitat/noticies/ajuts-durgencia-social-per-fer-front-els-subministraments-de-la-llar.html",
-   "data": "2023-01-26",
+   "titol": "Ajuts a l'escolarització de l'alumnat d'ensenyaments obligatoris i de segon cicle d'educació infantil, curs 2023-2024 — Convocatòria (TA 0)",
+   "url": "http://www.santfost.cat/actualitat/noticies/obert-el-termini-per-sollicitar-les-ajudes-per-al-curs-escolar-2023-2024.html",
+   "data": "2023-05-17",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/14825213",
+   "fitxa": "https://cido.diba.cat/subvencions/15292341",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/ajuts-durgencia-social-per-fer-front-els-subministraments-de-la-llar.html"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/obert-el-termini-per-sollicitar-les-ajudes-per-al-curs-escolar-2023-2024.html"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ad4909",
@@ -8602,19 +8606,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--2f7bbe.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--eb3f4f",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--084c2e",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Ajuts per a facilitar l'accés a la realització d'activitats extraescolars, any 2022 — Bases. Convocatòria (TA 0)",
-   "url": "https://www.santfost.cat/ajuntament/informacio-oficial/subvencions-i-ajuts/ajuts-per-a-les-activitats-extraescolars.html#prettyPhoto",
-   "data": "2022-08-02",
+   "titol": "Ajuts d'urgència social per fer front els subministraments de la llar — Convocatòria (TA 0)",
+   "url": "http://www.santfost.cat/actualitat/noticies/ajuts-durgencia-social-per-fer-front-els-subministraments-de-la-llar.html",
+   "data": "2023-01-26",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/13564577",
+   "fitxa": "https://cido.diba.cat/subvencions/14825213",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.santfost.cat/ajuntament/informacio-oficial/subvencions-i-ajuts/ajuts-per-a-les-activitats-extraescolars.html#prettyPhoto"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/ajuts-durgencia-social-per-fer-front-els-subministraments-de-la-llar.html"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--007c2f",
@@ -8674,19 +8678,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c3edd2.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--aae9f2",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--eb3f4f",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Ajuts a l'escolarització de l'alumnat d'ensenyaments obligatoris i de segon cicle d'educació infantil, curs 2022-2023 — Convocatòria (TA 0)",
-   "url": "http://www.santfost.cat/ajuntament/informacio-oficial/subvencions-i-ajuts/ajuts-a-lescolaritzacio-2022-2023.html",
-   "data": "2022-05-18",
+   "titol": "Ajuts per a facilitar l'accés a la realització d'activitats extraescolars, any 2022 — Bases. Convocatòria (TA 0)",
+   "url": "https://www.santfost.cat/ajuntament/informacio-oficial/subvencions-i-ajuts/ajuts-per-a-les-activitats-extraescolars.html#prettyPhoto",
+   "data": "2022-08-02",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/13227874",
+   "fitxa": "https://cido.diba.cat/subvencions/13564577",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/ajuntament/informacio-oficial/subvencions-i-ajuts/ajuts-a-lescolaritzacio-2022-2023.html"
+   "motiu": "ValueError: Cap document a https://www.santfost.cat/ajuntament/informacio-oficial/subvencions-i-ajuts/ajuts-per-a-les-activitats-extraescolars.html#prettyPhoto"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4f7c5f",
@@ -8746,19 +8750,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--53a33a.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e46138",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--aae9f2",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Concurs de dibuix de punts de llibre Sant Jordi 2022 — Concessió (TA 0)",
-   "url": "http://www.santfost.cat/actualitat/noticies/guanyadors-del-concurs-punts-de-llibre.html",
-   "data": "2022-05-12",
+   "titol": "Ajuts a l'escolarització de l'alumnat d'ensenyaments obligatoris i de segon cicle d'educació infantil, curs 2022-2023 — Convocatòria (TA 0)",
+   "url": "http://www.santfost.cat/ajuntament/informacio-oficial/subvencions-i-ajuts/ajuts-a-lescolaritzacio-2022-2023.html",
+   "data": "2022-05-18",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/13059172",
+   "fitxa": "https://cido.diba.cat/subvencions/13227874",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/guanyadors-del-concurs-punts-de-llibre.html"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/ajuntament/informacio-oficial/subvencions-i-ajuts/ajuts-a-lescolaritzacio-2022-2023.html"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--2dd174",
@@ -8837,19 +8841,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--74e412.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--49027b",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e46138",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Concurs fotogràfic d'instagram Carnaval 2022 — Concessió (TA 0)",
-   "url": "http://www.santfost.cat/actualitat/noticies/guanyadors-de-carnestoltes-2022.html",
-   "data": "2022-03-07",
+   "titol": "Concurs de dibuix de punts de llibre Sant Jordi 2022 — Concessió (TA 0)",
+   "url": "http://www.santfost.cat/actualitat/noticies/guanyadors-del-concurs-punts-de-llibre.html",
+   "data": "2022-05-12",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/12889433",
+   "fitxa": "https://cido.diba.cat/subvencions/13059172",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/guanyadors-de-carnestoltes-2022.html"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/guanyadors-del-concurs-punts-de-llibre.html"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--81af13",
@@ -8928,19 +8932,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ca27e0.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cd5791",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--49027b",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Concurs de cartells de la Festa Major 2021 — Concessió (TA 0)",
-   "url": "http://www.santfost.cat/actualitat/noticies/ja-tenim-guanyador-del-cartell-daquesta-festa-major.html",
-   "data": "2021-07-01",
+   "titol": "Concurs fotogràfic d'instagram Carnaval 2022 — Concessió (TA 0)",
+   "url": "http://www.santfost.cat/actualitat/noticies/guanyadors-de-carnestoltes-2022.html",
+   "data": "2022-03-07",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/11830200",
+   "fitxa": "https://cido.diba.cat/subvencions/12889433",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/ja-tenim-guanyador-del-cartell-daquesta-festa-major.html"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/guanyadors-de-carnestoltes-2022.html"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--2b585c",
@@ -9292,19 +9296,19 @@
    "motiu": "ValueError: No s'ha pogut llegir http://www.santfost.cat/documents/bases_concursos_fostfestivat__DEFINITIVES.pdf (http://www.santfost.cat/documents/bases_concursos_fostfestivat__DEFINITIVES.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--9cd1c4",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--cd5791",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Concurs de TikTok Fostfestiva't — Bases. Convocatòria (TA 0)",
-   "url": "http://www.santfost.cat/index.php?tipus=5&info=5073",
-   "data": "2020-07-13",
+   "titol": "Concurs de cartells de la Festa Major 2021 — Concessió (TA 0)",
+   "url": "http://www.santfost.cat/actualitat/noticies/ja-tenim-guanyador-del-cartell-daquesta-festa-major.html",
+   "data": "2021-07-01",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/10413127",
+   "fitxa": "https://cido.diba.cat/subvencions/11830200",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/index.php?tipus=5&info=5073"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/actualitat/noticies/ja-tenim-guanyador-del-cartell-daquesta-festa-major.html"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0eb75e",
@@ -9409,19 +9413,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3ba429.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--fe17ef",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--9cd1c4",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Concurs de fotografia durant les festes de Nadal 2019-2020 — Bases. Convocatòria (TA 0)",
-   "url": "http://www.santfost.cat/index.php?tipus=5&info=4763",
-   "data": "2019-12-08",
+   "titol": "Concurs de TikTok Fostfestiva't — Bases. Convocatòria (TA 0)",
+   "url": "http://www.santfost.cat/index.php?tipus=5&info=5073",
+   "data": "2020-07-13",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/9497575",
+   "fitxa": "https://cido.diba.cat/subvencions/10413127",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/index.php?tipus=5&info=4763"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/index.php?tipus=5&info=5073"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a12cf9",
@@ -9586,19 +9590,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://seuelectronica.santfost.cat/opensiac/action/infopublica?method=descarga&id=998&nombre=20%E9%20CONCURS%20DE%20CARTELLS%20FESTA%20MAJOR%202019.pdf (https://seuelectronica.santfost.cat/opensiac/action/infopublica?method=descarga&id=998&nombre=20%E9%20CONCURS%20DE%20CARTELLS%20FESTA%20MAJOR%202019.pdf: HTTP Error 404: No Encontrado)"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--947197",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--fe17ef",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Concurs de cartells de Festa Major 2019 — Concessió (TA 0)",
-   "url": "http://www.santfost.cat/index.php?tipus=5&info=4527",
-   "data": "2019-07-15",
+   "titol": "Concurs de fotografia durant les festes de Nadal 2019-2020 — Bases. Convocatòria (TA 0)",
+   "url": "http://www.santfost.cat/index.php?tipus=5&info=4763",
+   "data": "2019-12-08",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/8854813",
+   "fitxa": "https://cido.diba.cat/subvencions/9497575",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.santfost.cat/index.php?tipus=5&info=4527"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/index.php?tipus=5&info=4763"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0efd5f",
@@ -9730,23 +9734,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--bf25dc.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--487e5b",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--8451ef",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Pla de protecció civil — Aprovació inicial — Document únic de protecció civil municipal (DUPROCIM) (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3589250",
-   "data": "2024-02-22",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3589250",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/1645879",
-   "paraules": 320,
+   "titol": "Subvencions de participació ciutadana per a entitats — Convocatòria — Exercici 2018 / BDNS: 394968 (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018008724.pdf&1",
+   "data": "2018-04-26",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018008724.pdf&1",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/7766844",
+   "paraules": 388,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "0048567c087f133cfe821fb736c71adb657489502d0f6cfb54ef1d09780cdec9",
+   "sha256": "38f196a1f439f554715cf5aaa06b3af77afe6112a2fd0e9a6dd7c1040b6779ee",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--487e5b.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--8451ef.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--901896",
@@ -10337,18 +10341,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--b08089.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics--ad18bc",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--947197",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "08209",
-   "titol": "Relació de contractes menors exercici 2016",
-   "url": "https://seu-e.cat/documents/39003/6749249/Relaci%C3%B3+de+contractes+menors+exercici+2016/dc2658af-3c25-4b38-82ab-a5a9bbd92647",
-   "data": "2016",
+   "titol": "Concurs de cartells de Festa Major 2019 — Concessió (TA 0)",
+   "url": "http://www.santfost.cat/index.php?tipus=5&info=4527",
+   "data": "2019-07-15",
    "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/8854813",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/39003/6749249/Relaci%C3%B3+de+contractes+menors+exercici+2016/dc2658af-3c25-4b38-82ab-a5a9bbd92647"
+   "motiu": "ValueError: Cap document a http://www.santfost.cat/index.php?tipus=5&info=4527"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f4e6f7",
@@ -10367,6 +10372,20 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f4e6f7.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics--ad18bc",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics",
+   "ine": "08209",
+   "titol": "Relació de contractes menors exercici 2016",
+   "url": "https://seu-e.cat/documents/39003/6749249/Relaci%C3%B3+de+contractes+menors+exercici+2016/dc2658af-3c25-4b38-82ab-a5a9bbd92647",
+   "data": "2016",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/39003/6749249/Relaci%C3%B3+de+contractes+menors+exercici+2016/dc2658af-3c25-4b38-82ab-a5a9bbd92647"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--fa6010",
@@ -10411,20 +10430,6 @@
    "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/39003/6749249/Contractes+menors+2022/cc33725a-b0f4-4d33-932f-25397cf41022"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--771a1f",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "08209",
-   "titol": "Relació de contractes menors 2021",
-   "url": "https://www.seu-e.cat/documents/39003/6749249/contractes+2021/55a45c2e-ad69-4869-96cc-b36d55e2107f",
-   "data": "2021",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/39003/6749249/contractes+2021/55a45c2e-ad69-4869-96cc-b36d55e2107f"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f3cb0a",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -10439,6 +10444,20 @@
    "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/39003/6749249/Contractes+menors+2020/be34387c-a181-4688-8659-d7002987bfdd"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--771a1f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "08209",
+   "titol": "Relació de contractes menors 2021",
+   "url": "https://www.seu-e.cat/documents/39003/6749249/contractes+2021/55a45c2e-ad69-4869-96cc-b36d55e2107f",
+   "data": "2021",
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/39003/6749249/contractes+2021/55a45c2e-ad69-4869-96cc-b36d55e2107f"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--ceb0de",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -10451,20 +10470,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/39003/6749249/Contractes+menors+2019/f8c18820-c9eb-406c-aee5-ad72d498098e"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--224d33",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "08209",
-   "titol": "Relació de contractes menors 2018",
-   "url": "https://www.seu-e.cat/documents/39003/6749249/Contractes+menors+2018/55b3cd56-3772-4563-b9ac-49a5dc472340",
-   "data": "2018",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/39003/6749249/Contractes+menors+2018/55b3cd56-3772-4563-b9ac-49a5dc472340"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--9f4bbd",
@@ -10485,18 +10490,18 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--9f4bbd.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f940b4",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--224d33",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
    "ine": "08209",
-   "titol": "Relació de contractes menors 2016",
-   "url": "https://www.seu-e.cat/documents/39003/6749249/Relaci%C3%B3+de+contractes+menors+exercici+2016/dc2658af-3c25-4b38-82ab-a5a9bbd92647",
-   "data": "2016",
+   "titol": "Relació de contractes menors 2018",
+   "url": "https://www.seu-e.cat/documents/39003/6749249/Contractes+menors+2018/55b3cd56-3772-4563-b9ac-49a5dc472340",
+   "data": "2018",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/39003/6749249/Relaci%C3%B3+de+contractes+menors+exercici+2016/dc2658af-3c25-4b38-82ab-a5a9bbd92647"
+   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/39003/6749249/Contractes+menors+2018/55b3cd56-3772-4563-b9ac-49a5dc472340"
   },
   {
    "id": "doc--gestio-economica--gestio-economica--indicadors-de-gestio-economica--146ddf",
@@ -11911,24 +11916,18 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a1e6cc.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c3b40",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--f940b4",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
    "ine": "08209",
-   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3121287",
-   "data": "2021-09-13",
+   "titol": "Relació de contractes menors 2016",
+   "url": "https://www.seu-e.cat/documents/39003/6749249/Relaci%C3%B3+de+contractes+menors+exercici+2016/dc2658af-3c25-4b38-82ab-a5a9bbd92647",
+   "data": "2016",
    "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12140719",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bop.diba.cat/anunci/3121287"
+   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/39003/6749249/Relaci%C3%B3+de+contractes+menors+exercici+2016/dc2658af-3c25-4b38-82ab-a5a9bbd92647"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--579323",
@@ -22361,6 +22360,30 @@
    "motiu": "ValueError: No s'ha pogut llegir https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT9VIDEOVIGIANCIA (https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT9VIDEOVIGIANCIA: File is not a zip file)"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c3b40",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08209",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3121287",
+   "data": "2021-09-13",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3121287",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12140719",
+   "paraules": 769,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3b5d9efe6701b1e76abcaa1e5e252731485d67475a1737a1d4dbded93d4cf39b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7c3b40.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--c8bddc",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
@@ -22445,20 +22468,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT15SERVEISSOCIALS (https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT15SERVEISSOCIALS: File is not a zip file)"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--d638bf",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
-   "ine": "08209",
-   "titol": "Seguretat ciutadana",
-   "url": "https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT16SEGURETATCIUTADANA",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT16SEGURETATCIUTADANA (https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT16SEGURETATCIUTADANA: File is not a zip file)"
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--calendari-dies-inhabils--b9a420",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/calendari-dies-inhabils",
@@ -22478,24 +22487,19 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--calendari-dies-inhabils--b9a420.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--8451ef",
+   "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--d638bf",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
    "ine": "08209",
-   "titol": "Subvencions de participació ciutadana per a entitats — Convocatòria — Exercici 2018 / BDNS: 394968 (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018008724.pdf&1",
-   "data": "2018-04-26",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018008724.pdf&1",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/7766844",
-   "paraules": 388,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "38f196a1f439f554715cf5aaa06b3af77afe6112a2fd0e9a6dd7c1040b6779ee",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--8451ef.md"
+   "titol": "Seguretat ciutadana",
+   "url": "https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT16SEGURETATCIUTADANA",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT16SEGURETATCIUTADANA (https://santfost-my.sharepoint.com/personal/sgarcia_santfost_cat/Documents/Documents/Protecci%C3%B3%20de%20dades/RAT/04%20RAT%20versi%C3%B3%20definitiva.docx#AT16SEGURETATCIUTADANA: File is not a zip file)"
   }
  ],
- "pendents": 236
+ "pendents": 235
 }

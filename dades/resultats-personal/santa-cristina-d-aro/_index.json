@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santacristinadaro/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 209,
   "amb_text": 121,
-  "sense_document": 8,
+  "sense_document": 15,
   "sense_text": 0,
   "pendent_ocr": 66,
-  "errors": 14,
+  "errors": 7,
   "pagines": 1114,
   "ocr": 47,
   "pendents": 0
@@ -129,8 +129,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-1d98be",
-   "titol": "2 places d'Educador per a l'Escola Bressol Guirigall. Estiu 2025 — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "id": "RP-2025-f60099",
+   "titol": "2 places d'Educador per a l'Escola Bressol Guirigall. Estiu 2025 — Llista d'admesos i exclosos. Tribunal (TA)",
    "data": "2025-06-26",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=574119",
    "pdf": "https://tauler.seu-e.cat/api/documents/05f2935f-0e5c-44ca-a729-c77be952baf3/info?ens=1718120002",
@@ -169,8 +169,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-0d7832",
-   "titol": "2 places d'Educador per a l'Escola Bressol Guirigall. Estiu 2025 — Bases específiques. Convocatòria (TA 0)",
+   "id": "RP-2025-ededd2",
+   "titol": "2 places d'Educador per a l'Escola Bressol Guirigall. Estiu 2025 — Bases específiques. Convocatòria (TA)",
    "data": "2025-06-10",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=570893",
    "pdf": "https://tauler.seu-e.cat/api/documents/d2489ea0-3fec-46ac-9eba-caa74ee842f6/info?ens=1718120002",
@@ -189,8 +189,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-2b71ae",
-   "titol": "1 plaça d'Auxiliar de serveis — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2025-c7e24f",
+   "titol": "1 plaça d'Auxiliar de serveis — Resolució de la convocatòria (TA)",
    "data": "2025-06-04",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=569582",
    "pdf": null,
@@ -229,8 +229,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-6df327",
-   "titol": "1 plaça d'Educador d'Escola Bressol — Resultats (TA 0)",
+   "id": "RP-2025-1e87ee",
+   "titol": "1 plaça d'Educador d'Escola Bressol — Resultats (TA)",
    "data": "2025-05-22",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=566893",
    "pdf": null,
@@ -249,8 +249,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-7d84cd",
-   "titol": "1 plaça d'Auxiliar de serveis — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2025-17ae4e",
+   "titol": "1 plaça d'Auxiliar de serveis — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2025-05-16",
    "url": "https://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=565739",
    "pdf": null,
@@ -269,8 +269,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-f4175a",
-   "titol": "1 plaça d'Educador d'Escola Bressol — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "id": "RP-2025-e05b92",
+   "titol": "1 plaça d'Educador d'Escola Bressol — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA)",
    "data": "2025-05-08",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=564030",
    "pdf": null,
@@ -289,8 +289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-1d0366",
-   "titol": "1 plaça d'Educador d'Escola Bressol — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "id": "RP-2025-619406",
+   "titol": "1 plaça d'Educador d'Escola Bressol — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA)",
    "data": "2025-04-25",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=561776",
    "pdf": null,
@@ -299,8 +299,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=561776",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -369,8 +369,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-042b28",
-   "titol": "Borsa de treball de places d'Arxiver — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "id": "RP-2025-e0e78c",
+   "titol": "Borsa de treball de places d'Arxiver — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA)",
    "data": "2025-04-09",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=559058",
    "pdf": "https://tauler.seu-e.cat/api/documents/b52655f3-a335-4947-8c51-4a431d6000dd/info?ens=1718120002",
@@ -389,8 +389,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-123899",
-   "titol": "1 plaça d'Educador d'Escola Bressol — Convocatòria (TA 0)",
+   "id": "RP-2025-9dd20a",
+   "titol": "1 plaça d'Educador d'Escola Bressol — Convocatòria (TA)",
    "data": "2025-03-19",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=554664",
    "pdf": "https://tauler.seu-e.cat/api/documents/eeb459c2-dbb1-45ec-8fd0-802e24fcaf4d/info?ens=1718120002",
@@ -529,8 +529,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-cc7f04",
-   "titol": "1 plaça de Tècnic superior d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA 0)",
+   "id": "RP-2025-9b9fae",
+   "titol": "1 plaça de Tècnic superior d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA)",
    "data": "2025-02-10",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=547682",
    "pdf": null,
@@ -539,8 +539,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=547682",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -549,8 +549,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-caf335",
-   "titol": "1 plaça de Tècnic informàtic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2025-b2fbb0",
+   "titol": "1 plaça de Tècnic informàtic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2025-02-06",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=547177",
    "pdf": null,
@@ -559,8 +559,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=547177",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -569,8 +569,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-528958",
-   "titol": "1 plaça de Tècnic superior d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2025-4b1bde",
+   "titol": "1 plaça de Tècnic superior d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2025-01-31",
    "url": "http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=546192",
    "pdf": null,
@@ -579,8 +579,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=1718120002&idEdicte=546192",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -749,8 +749,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-0abc6e",
-   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-08fb0e",
+   "titol": "1 plaça de Secretari — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-11-06",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=530229&idens=1718120002",
    "pdf": null,
@@ -759,8 +759,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=530229&idens=1718120002",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -789,8 +789,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-916e3d",
-   "titol": "1 plaça de Tècnic de projectes 3 - Serveis a les Persones — Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-e5739b",
+   "titol": "1 plaça de Tècnic de projectes 3 - Serveis a les Persones — Tribunal. Data de la prova (TA)",
    "data": "2024-10-30",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=528706&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/d22b3f0f-8c65-44b2-9f99-1e73ecb420ee/info?ens=1718120002",
@@ -829,8 +829,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-df83bd",
-   "titol": "1 plaça de Tècnic de projectes 3 - Serveis a les Persones — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "id": "RP-2024-e55bad",
+   "titol": "1 plaça de Tècnic de projectes 3 - Serveis a les Persones — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA)",
    "data": "2024-10-11",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=524603&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/b8c14aa1-6fec-40c5-ab10-04e29ac22d84/info?ens=1718120002",
@@ -849,8 +849,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-d579a1",
-   "titol": "1 plaça d'Oficial 1a Lampista — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2024-3317ad",
+   "titol": "1 plaça d'Oficial 1a Lampista — Resolució de la convocatòria (TA)",
    "data": "2024-10-08",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=523861&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/5c519b90-f92b-4fda-ba0a-5db39c6c78e0/info?ens=1718120002",
@@ -889,8 +889,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-211a85",
-   "titol": "1 plaça d'Oficial 1a Lampista — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-cd6859",
+   "titol": "1 plaça d'Oficial 1a Lampista — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-09-24",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=520698&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/c2ed3c07-8a68-484c-a249-05b7d49ffb01/info?ens=1718120002",
@@ -989,8 +989,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-651af4",
-   "titol": "Borsa de treball de places d'Educador Social per a l'àrea bàsica de serveis socials — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2024-a584d0",
+   "titol": "Borsa de treball de places d'Educador Social per a l'àrea bàsica de serveis socials — Resolució de la convocatòria (TA)",
    "data": "2024-07-25",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=512694&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/d02e8e43-96fb-4ec7-9ee9-a846f700c1ff/info?ens=1718120002",
@@ -1029,8 +1029,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-ea81d6",
-   "titol": "Borsa de treball de places d'Educador Social per a l'àrea bàsica de serveis socials — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-bb4b38",
+   "titol": "Borsa de treball de places d'Educador Social per a l'àrea bàsica de serveis socials — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-07-23",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=512267&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/fb63fc26-483b-4ff7-bb84-504401548a40/info?ens=1718120002",
@@ -1049,8 +1049,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-c049a8",
-   "titol": "Borsa de treball de places d'Educador Social per a l'àrea bàsica de serveis socials — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-7e7bfe",
+   "titol": "Borsa de treball de places d'Educador Social per a l'àrea bàsica de serveis socials — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-07-12",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=510064&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/89edb716-e3fd-42ed-adc1-da05ab55cb1f/info?ens=1718120002",
@@ -1089,8 +1089,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-d7dd55",
-   "titol": "Borsa de treball de places de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-bb753f",
+   "titol": "Borsa de treball de places de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-07-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=509328&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/5f95e1ca-74ed-493d-aca0-4cfdda28c0f0/info?ens=1718120002",
@@ -1129,8 +1129,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-500b37",
-   "titol": "Borsa de treball de places de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-d5dfb0",
+   "titol": "Borsa de treball de places de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-06-26",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=506760&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/ebdfacaf-95f6-4e05-8b7f-6d5da6b7e679/info?ens=1718120002",
@@ -1149,8 +1149,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-8094be",
-   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-b9134c",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-06-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=504883&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/ed63d72a-ca20-41e1-ada3-46a68bca58ac/info?ens=1718120002",
@@ -1269,8 +1269,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-94649f",
-   "titol": "Borsa de treball de places d'Arquitecte — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2024-74de0f",
+   "titol": "Borsa de treball de places d'Arquitecte — Resolució de la convocatòria (TA)",
    "data": "2024-04-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=492554&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/1a805ff5-9370-45b6-9a37-f59ff10c3d09/info?ens=1718120002",
@@ -1329,8 +1329,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-cf598f",
-   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-245afc",
+   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-03-28",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=488593&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/43b431d6-c0f6-4f07-9ffc-5c9de7a87519/info?ens=1718120002",
@@ -1509,8 +1509,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-fbf664",
-   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-c776dd",
+   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-11-30",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=466777&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/b2429b8f-2204-4f6f-9534-f9d3db45c7dd/info?ens=1718120002",
@@ -1569,8 +1569,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-2a961c",
-   "titol": "Borsa de treball de places d'Operari de deixalleria — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-eaa76c",
+   "titol": "Borsa de treball de places d'Operari de deixalleria — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-11-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=463426&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/532c266d-9822-471b-9488-54e6f73aa5d3/info?ens=1718120002",
@@ -1609,8 +1609,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-3f70eb",
-   "titol": "1 plaça d'Interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-7acc0a",
+   "titol": "1 plaça d'Interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-11-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=462321&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/d5b40e01-517c-469e-8419-3150e31e53c6/info?ens=1718120002",
@@ -1769,8 +1769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-8761c9",
-   "titol": "Borsa de treball de places de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-03c087",
+   "titol": "Borsa de treball de places de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-10-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=457365&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/3949be66-45b9-4348-a01a-2714870deaee/info?ens=1718120002",
@@ -1829,8 +1829,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-8a26cc",
-   "titol": "Borsa de treball de places de Tècnic en informàtica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-d49bc4",
+   "titol": "Borsa de treball de places de Tècnic en informàtica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-10-10",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=455767&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/1adbffd4-387f-43c2-af31-2762f43848a2/info?ens=1718120002",
@@ -1849,8 +1849,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-20c545",
-   "titol": "Borsa de treball de places de Tècnic auxiliar d'informàtica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-b1dcd8",
+   "titol": "Borsa de treball de places de Tècnic auxiliar d'informàtica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-10-10",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=455770&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/129cb14e-c50d-477f-a64a-550fe55ab7ff/info?ens=1718120002",
@@ -2029,8 +2029,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-85eea6",
-   "titol": "Borsa de treball de places de Tècnic en comunicació — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-743272",
+   "titol": "Borsa de treball de places de Tècnic en comunicació — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-05-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=426846&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/b31c1fb5-0b50-4af0-8bad-340d21c9b38b/info?ens=1718120002",
@@ -2089,8 +2089,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-ea779c",
-   "titol": "Borsa de treball de places d'Educador d'escola bressol — Resultats (TA 0)",
+   "id": "RP-2023-f67a83",
+   "titol": "Borsa de treball de places d'Educador d'escola bressol — Resultats (TA)",
    "data": "2023-04-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=423807&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/e6265ec1-d599-4f7b-842f-546aed25b561/info?ens=1718120002",
@@ -2129,8 +2129,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-e99dc5",
-   "titol": "Borsa de treball de places de Tècnic economista — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-e52598",
+   "titol": "Borsa de treball de places de Tècnic economista — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-04-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=421081&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/16789a5a-8dac-4dd6-b36b-235bad5371b9/info?ens=1718120002",
@@ -2149,8 +2149,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-ee79a9",
-   "titol": "Borsa de treball de places d'Educador d'escola bressol — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-f40c28",
+   "titol": "Borsa de treball de places d'Educador d'escola bressol — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-04-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=421082&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/90a8cf04-92b0-47d3-b877-11dad58a86c2/info?ens=1718120002",
@@ -2169,8 +2169,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-38e220",
-   "titol": "Borsa de treball de places d'Educador d'escola bressol — Bases específiques. Convocatòria. Temari (TA 0)",
+   "id": "RP-2023-ff7a1f",
+   "titol": "Borsa de treball de places d'Educador d'escola bressol — Bases específiques. Convocatòria. Temari (TA)",
    "data": "2023-03-29",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=419013&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/1377a4c4-7ada-42fb-8ffc-a8703cd3e7d2/info?ens=1718120002",
@@ -2229,8 +2229,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-bcf9dc",
-   "titol": "1 plaça de Tresorer — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-ce71bc",
+   "titol": "1 plaça de Tresorer — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-09-16",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=380785&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/47589427-1e5b-4399-b56d-22ca4e14f616/info?ens=1718120002",
@@ -2849,8 +2849,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-d0b810",
-   "titol": "Borsa de treball de places de Tècnic de Joventut — Modificació — Data de la prova (TA 0)",
+   "id": "RP-2021-7e1e50",
+   "titol": "Borsa de treball de places de Tècnic de Joventut — Modificació — Data de la prova (TA)",
    "data": "2021-05-21",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=301922&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/e51ba654-c402-431c-9e8d-b9576095b3af/info?ens=1718120002",
@@ -2889,8 +2889,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-0136f6",
-   "titol": "Borsa de treball de places de Tècnic de Joventut — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2021-8eca87",
+   "titol": "Borsa de treball de places de Tècnic de Joventut — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2021-05-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=301167&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/26444d9d-f189-4f88-8e32-5ce305119d2c/info?ens=1718120002",
@@ -2909,8 +2909,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-d8872b",
-   "titol": "Borsa de treball de places d'Educador Social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2021-c4fb2a",
+   "titol": "Borsa de treball de places d'Educador Social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2021-05-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=301170&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/2d769713-7454-457d-b2bf-bff092944840/info?ens=1718120002",
@@ -3109,8 +3109,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-d910a2",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "id": "RP-2021-6839c7",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Data de la prova (TA)",
    "data": "2021-03-08",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=289738&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/b0952771-59d5-4e15-87e9-39815f5f9b1b/info?ens=1718120002",
@@ -3189,8 +3189,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-19ae81",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2021-e1ca90",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2021-02-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=286791&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/f30760d2-f798-406b-8183-360eeff7b8cf/info?ens=1718120002",
@@ -3289,8 +3289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-87f12a",
-   "titol": "Borsa de treball de places de Dinamitzador juvenil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2020-a5a5bc",
+   "titol": "Borsa de treball de places de Dinamitzador juvenil — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2020-09-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=263159&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/23d956d3-b64c-4719-a6d5-8da3dcbdf825/info?ens=1718120002",
@@ -3469,8 +3469,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-851f34",
-   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2020-73f335",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2020-07-30",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=258542&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/7b720bdf-e42a-44bf-a4a5-dae2f29a340c/info?ens=1718120002",
@@ -3529,8 +3529,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-0f6e2f",
-   "titol": "Borsa de treball de places de Tècnic economista — Llista d'admesos i exclosos. Tribunal. Data de la prova — Nova data prova (TA 0)",
+   "id": "RP-2020-9d7200",
+   "titol": "Borsa de treball de places de Tècnic economista — Llista d'admesos i exclosos. Tribunal. Data de la prova — Nova data prova (TA)",
    "data": "2020-07-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=255358&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/3fec21be-bc72-4048-ada5-474ed8c7f482/info?ens=1718120002",
@@ -3589,8 +3589,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-36c3fb",
-   "titol": "Borsa de treball de places d'Enginyer tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2020-21a162",
+   "titol": "Borsa de treball de places d'Enginyer tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2020-06-26",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=253483&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/040e5268-ce65-4a6f-ba12-4422c2945775/info?ens=1718120002",
@@ -3609,8 +3609,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-151440",
-   "titol": "Borsa de treball de places de Tècnic economista — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2020-41e0a5",
+   "titol": "Borsa de treball de places de Tècnic economista — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2020-03-04",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=242141&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/0ca35c3a-4e5e-4d14-a343-6dc9e93e2aa2/info?ens=1718120002",
@@ -3769,12 +3769,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-b0ef52",
-   "titol": "Borsa de treball de places d'Operari de deixalleria, jardineria, taller, lampisteria, paleteria, pintura, tractorista i servei de neteja — Resolució de la convocatòria — Deixalleria (TA 0)",
+   "id": "RP-2019-75cdbf",
+   "titol": "Borsa de treball de places d'Operari de deixalleria, jardineria, taller, lampisteria, paleteria, pintura, tractorista i servei de neteja — Resolució de la convocatòria — Deixalleria (TA)",
    "data": "2019-10-08",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=223610&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/70b5c8fe-43b8-40fb-87c1-4c6b21508816/info?ens=1718120002",
-   "fitxer": "documents/RP-2019-b0ef52.md",
+   "fitxer": "documents/RP-2019-75cdbf.md",
    "pagines": 2,
    "paraules": 344,
    "sha256": "cc76f7ccef0125be",
@@ -3789,12 +3789,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-5dff42",
-   "titol": "Borsa de treball de places d'Operari de deixalleria, jardineria, taller, lampisteria, paleteria, pintura, tractorista i servei de neteja — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2019-b1b4b9",
+   "titol": "Borsa de treball de places d'Operari de deixalleria, jardineria, taller, lampisteria, paleteria, pintura, tractorista i servei de neteja — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2019-09-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=220786&idens=1718120002",
    "pdf": "https://tauler.seu-e.cat/api/documents/5351509b-1e9c-45d3-83b7-c361a345c6e6/info?ens=1718120002",
-   "fitxer": "documents/RP-2019-5dff42.md",
+   "fitxer": "documents/RP-2019-b1b4b9.md",
    "pagines": 4,
    "paraules": 1452,
    "sha256": "654863a5a5ac3c33",
@@ -3909,8 +3909,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-0ab780",
-   "titol": "1 plaça d'Agent de la Policia Local — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2018-ef2fad",
+   "titol": "1 plaça d'Agent de la Policia Local — Llista d'admesos i exclosos (TA)",
    "data": "2018-09-13",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=171237&idens=1718120002",
    "pdf": null,
@@ -3919,8 +3919,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=171237&idens=1718120002",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -3949,8 +3949,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-04bde8",
-   "titol": "1 plaça d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2018-d06388",
+   "titol": "1 plaça d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2018-08-22",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=169439&idens=1718120002",
    "pdf": null,
@@ -3959,8 +3959,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=169439&idens=1718120002",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -4109,8 +4109,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-a9cac1",
-   "titol": "1 plaça de Tècnic de joventut — Bases específiques. Convocatòria. Temari (TA 0)",
+   "id": "RP-2018-247bc6",
+   "titol": "1 plaça de Tècnic de joventut — Bases específiques. Convocatòria. Temari (TA)",
    "data": "2018-05-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=155775&idens=1718120002",
    "pdf": null,
@@ -4149,8 +4149,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-e24134",
-   "titol": "1 plaça d'Educador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2018-8efa30",
+   "titol": "1 plaça d'Educador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2018-05-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=154481&idens=1718120002",
    "pdf": null,

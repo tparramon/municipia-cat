@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/agramunt/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 130,
   "amb_text": 98,
-  "sense_document": 1,
+  "sense_document": 4,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 30,
+  "errors": 27,
   "pagines": 424,
   "ocr": 5,
   "pendents": 0
@@ -1769,8 +1769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-43dc65",
-   "titol": "1 plaça de Tècnic en manteniment informàtic — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2018-0cbff3",
+   "titol": "1 plaça de Tècnic en manteniment informàtic — Bases específiques. Convocatòria (TA)",
    "data": "2018-12-27",
    "url": "http://agramunt.ddl.net/fotos/agramunt//noticies/Edicte_Pla_a_Informatic_2018.pdf",
    "pdf": null,
@@ -1780,7 +1780,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir http://agramunt.ddl.net/fotos/agramunt//noticies/Edicte_Pla_a_Informatic_2018.pdf (http://agramunt.ddl.net/fotos/agramunt//noticies/Edicte_Pla_a_Informatic_2018.pdf: HTTP Error 404: Not Found)",
+   "error": "No s'ha pogut llegir http://agramunt.ddl.net/fotos/agramunt//noticies/Edicte_Pla_a_Informatic_2018.pdf (http://agramunt.ddl.net/fotos/agramunt//noticies/Edicte_Pla_a_Informatic_2018.pdf: HTTP Error 500: Internal Server Error)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1829,8 +1829,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-ed3553",
-   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "id": "CP-2018-bae7f0",
+   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (TA)",
    "data": "2018-05-31",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=157806&idens=2500300000",
    "pdf": null,
@@ -1839,8 +1839,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=157806&idens=2500300000",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1889,8 +1889,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-abe81a",
-   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "CP-2018-b27452",
+   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2018-05-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=155254&idens=2500300000",
    "pdf": null,
@@ -1899,8 +1899,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=155254&idens=2500300000",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2169,8 +2169,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-dd6b72",
-   "titol": "1 plaça de Tècnic de promoció econòmica i dinamització cultural — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2017-e079db",
+   "titol": "1 plaça de Tècnic de promoció econòmica i dinamització cultural — Bases específiques. Convocatòria (TA)",
    "data": "2017-11-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=132021&idens=2500300000",
    "pdf": null,
@@ -2179,8 +2179,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=132021&idens=2500300000",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
