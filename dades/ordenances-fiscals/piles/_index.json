@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/lespiles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 12,
+  "pagines": 16,
   "publicacions": 8,
-  "publicacions_text": 6,
-  "amb_text": 6
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2025,
@@ -34,23 +34,23 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-47acee",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per a la recollida , tractament i eliminació d¿escombraries i a altres residus sòlids urbans (BOPT 0)",
+   "id": "OF-2024-723d32",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per a la recollida , tractament i eliminació d¿escombraries i a altres residus sòlids urbans (BOPT)",
    "data": "2024-11-11",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241111&anyp=2024&num=09959&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241111&anyp=2024&num=09959&v=i",
+   "fitxer": "documents/OF-2024-723d32.md",
+   "pagines": 1,
+   "paraules": 174,
+   "sha256": "6e38303f61cbcaaf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18384291",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -63,31 +63,27 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa per a la recollida , tractament i eliminació d¿escombraries i a altres residus sòlids urbans",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per a la recollida , tractament i eliminació d¿escombraries i a altres residus sòlids urbans (BOPT)"
    }
   },
   {
-   "id": "OF-2024-84bab5",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per a la recollida, tractament i eliminació d'escombraries i a altres residus sòlids urbans (BOPT 0)",
+   "id": "OF-2024-128c10",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per a la recollida, tractament i eliminació d'escombraries i a altres residus sòlids urbans (BOPT)",
    "data": "2024-12-23",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11782&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11782&v=i",
+   "fitxer": "documents/OF-2024-128c10.md",
+   "pagines": 3,
+   "paraules": 1160,
+   "sha256": "9ce47958acd8fa16",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18384291",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -96,23 +92,19 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "Taxa per a la recollida, tractament i eliminació d'escombraries i a altres residus sòlids urbans",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per a la recollida, tractament i eliminació d'escombraries i a altres residus sòlids urbans (BOPT)"
    }
   },
   {
-   "id": "OF-2026-8c779e",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost sobre construccions, instal·lacions i obres (BOPT 0)",
+   "id": "OF-2026-54084e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost sobre construccions, instal·lacions i obres (BOPT)",
    "data": "2026-07-01",
    "url": "https://www.dipta.cat/bopt/web/anunci/361507",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361507",
-   "fitxer": "documents/OF-2026-8c779e.md",
+   "fitxer": "documents/OF-2026-54084e.md",
    "pagines": 1,
    "paraules": 247,
    "sha256": "cf8a09de70789c9a",
@@ -136,20 +128,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Impost sobre construccions, instal·lacions i obres",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Impost sobre construccions, instal·lacions i obres (BOPT)"
    }
   },
   {
-   "id": "OF-2026-c0252c",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost sobre construccions, instal·lacions i obres (BOPT 0)",
+   "id": "OF-2026-f3bdd8",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost sobre construccions, instal·lacions i obres (BOPT)",
    "data": "2026-09-29",
    "url": "https://www.dipta.cat/bopt/web/anunci/364453",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/364453",
-   "fitxer": "documents/OF-2026-c0252c.md",
+   "fitxer": "documents/OF-2026-f3bdd8.md",
    "pagines": 2,
    "paraules": 680,
    "sha256": "2f170748393d433a",
@@ -173,20 +161,16 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Impost sobre construccions, instal·lacions i obres",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Impost sobre construccions, instal·lacions i obres (BOPT)"
    }
   },
   {
-   "id": "OF-2026-c56027",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT 0)",
+   "id": "OF-2026-e7593f",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial — Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT)",
    "data": "2026-10-21",
    "url": "https://www.dipta.cat/bopt/web/anunci/365326",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365326",
-   "fitxer": "documents/OF-2026-c56027.md",
+   "fitxer": "documents/OF-2026-e7593f.md",
    "pagines": 1,
    "paraules": 261,
    "sha256": "0058eb349820ab6d",
@@ -210,20 +194,16 @@
     "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
-    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT)"
    }
   },
   {
-   "id": "OF-2026-853849",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "id": "OF-2026-0d79f8",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT)",
    "data": "2026-10-21",
    "url": "https://www.dipta.cat/bopt/web/anunci/365317",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365317",
-   "fitxer": "documents/OF-2026-853849.md",
+   "fitxer": "documents/OF-2026-0d79f8.md",
    "pagines": 1,
    "paraules": 365,
    "sha256": "cd9db56ff6d72d8b",
@@ -247,20 +227,16 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT)"
    }
   },
   {
-   "id": "OF-2026-819988",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT 0)",
+   "id": "OF-2026-5321dc",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT)",
    "data": "2026-12-09",
    "url": "https://www.dipta.cat/bopt/web/anunci/367429",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367429",
-   "fitxer": "documents/OF-2026-819988.md",
+   "fitxer": "documents/OF-2026-5321dc.md",
    "pagines": 6,
    "paraules": 2553,
    "sha256": "4699bc864b1116f8",
@@ -284,20 +260,16 @@
     "contingut": "annex",
     "exercici": 2027,
     "fase": "definitiva",
-    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT)"
    }
   },
   {
-   "id": "OF-2026-1308c6",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "id": "OF-2026-d6bd35",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT)",
    "data": "2026-12-15",
    "url": "https://www.dipta.cat/bopt/web/anunci/367420",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367420",
-   "fitxer": "documents/OF-2026-1308c6.md",
+   "fitxer": "documents/OF-2026-d6bd35.md",
    "pagines": 1,
    "paraules": 303,
    "sha256": "755e25c41e32718a",
@@ -321,11 +293,7 @@
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la recollida, tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT)"
    }
   }
  ]

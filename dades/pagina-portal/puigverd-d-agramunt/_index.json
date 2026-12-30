@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 137,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--bcce2c",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "25181",
-   "titol": "FACTURES 2017",
-   "url": "https://seu-e.cat/documents/4605674/0/FACTURES+2017/a108dead-c5e1-43e9-9c8d-00259e7b2761",
-   "data": "2017",
-   "pdf": "https://seu-e.cat/documents/4605674/0/FACTURES+2017/a108dead-c5e1-43e9-9c8d-00259e7b2761",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "paraules": 31445,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "949baba9cf35c78640cbbaabff3a81b6f361a2ebb5a1e8ce3cc653ac35c5a2ca",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--bcce2c.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--9817d9",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
@@ -2226,6 +2208,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--9817d9.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--bcce2c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "25181",
+   "titol": "FACTURES 2017",
+   "url": "https://seu-e.cat/documents/4605674/0/FACTURES+2017/a108dead-c5e1-43e9-9c8d-00259e7b2761",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/4605674/0/FACTURES+2017/a108dead-c5e1-43e9-9c8d-00259e7b2761",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 31445,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "949baba9cf35c78640cbbaabff3a81b6f361a2ebb5a1e8ce3cc653ac35c5a2ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--bcce2c.md"
   }
  ],
  "pendents": 0
