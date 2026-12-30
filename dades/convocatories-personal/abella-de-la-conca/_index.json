@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/abelladelaconca/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 9,
   "amb_text": 8,
-  "sense_document": 0,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
+  "errors": 0,
   "pagines": 28,
   "ocr": 0,
   "pendents": 0
@@ -49,12 +49,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2025-f1126a",
-   "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (TA 0)",
+   "id": "CP-2025-f79527",
+   "titol": "1 plaça d'Auxiliar administratiu — Resolució de la convocatòria (TA)",
    "data": "2025-03-31",
    "url": "http://tauler.seu-e.cat/detall?idEns=2500190004&idEdicte=557181",
    "pdf": "https://tauler.seu-e.cat/api/documents/500e0f6d-9506-44fb-8c4f-ee5b43411254/info?ens=2500190004",
-   "fitxer": "documents/CP-2025-f1126a.md",
+   "fitxer": "documents/CP-2025-f79527.md",
    "pagines": 1,
    "paraules": 403,
    "sha256": "cdd543357873a312",
@@ -69,8 +69,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2025-a4080f",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos — Definitiva (TA 0)",
+   "id": "CP-2025-e12814",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos — Definitiva (TA)",
    "data": "2025-02-06",
    "url": "http://tauler.seu-e.cat/detall?idEns=2500190004&idEdicte=547040",
    "pdf": null,
@@ -79,8 +79,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=2500190004&idEdicte=547040",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
