@@ -51,13 +51,6 @@ function esActual(item) {
           {{ item.nom }}
         </RouterLink>
       </nav>
-      <RouterLink
-        to="/plans"
-        class="navegacio-acces"
-        :aria-current="route.name === 'plans' ? 'page' : null"
-      >
-        Accés
-      </RouterLink>
     </div>
   </header>
 
@@ -101,7 +94,6 @@ function esActual(item) {
             <li><RouterLink to="/dades">Estat de les dades</RouterLink></li>
             <li><RouterLink to="/ordenances-fiscals">Ordenances fiscals</RouterLink></li>
             <li><RouterLink to="/agents">Per a la IA</RouterLink></li>
-            <li><RouterLink to="/plans">Accés</RouterLink></li>
           </ul>
         </div>
 
