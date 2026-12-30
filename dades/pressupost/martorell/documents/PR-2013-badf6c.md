@@ -1,0 +1,35 @@
+---
+id: "PR-2013-badf6c"
+tipus: "pressupost"
+municipi: "08114"
+titol: "Pressupost i plantilla per a l'any 2013 — Aprovació inicial de modificació pressupostària — 13/13 (BOPB)"
+data: "2013-10-14"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023684.pdf"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&10/022013023684.pdf"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "c69091934c113bf6"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/421723"
+---
+
+<!-- pàgina 1 -->
+
+Dilluns, 14 d'octubre de 2013 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Martorell** 
+
+## _EDICTE_ 
+
+Aprovat inicialment per l’ Ajuntament en Ple, amb el quòrum legalment establert, en sessió ordinària celebrada el dia 16 de setembre d’enguany, l’expedient de Modificació de Crèdit número 13 dintre del vigent pressupost de la pròpia Entitat local, per concessió de crèdit extraordinari, a finançar mitjançant la baixa per anul·lació de dues aplicacions pressupostàries incorporades d’exercicis anteriors, per import de 15.000 EUR; en compliment del que disposa l’ article 179.2, en relació amb l’ article 169, ambdós, del Real Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el Text Refós de la Llei Reguladora de les Hisendes Locals, estarà de manifest al públic a la Intervenció de Fons d’aquest Ajuntament, per espai de quinze dies hàbils, des de l’endemà al de la seva publicació, durant els quals els interessats podran examinar-lo i presentar reclamacions davant el Ple de l’Ajuntament. L’esmentat expedient es considerarà aprovat definitivament si durant el termini d’exposició al públic no s’hagués presentat cap reclamació, ja que en cas contrari, el Ple corporatiu disposarà d’un termini d’un mes per a resoldre-les, abans de la seva aprovació definitiva. 
+
+Martorell, 17 de setembre de 2013 L’alcalde, Salvador Esteve i Figueras 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002

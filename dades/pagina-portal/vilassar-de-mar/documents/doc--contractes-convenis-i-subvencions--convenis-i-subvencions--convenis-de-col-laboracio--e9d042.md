@@ -1,0 +1,618 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e9d042"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08219"
+titol: "Conveni 2017"
+url: "https://www.seu-e.cat/documents/1648005/3514707/MAGIC+GRUP+MARESME+2017.pdf/4b5f3738-a1f2-4e9c-a3f4-e4da09f6add9"
+data: "2017"
+pdf: "https://www.seu-e.cat/documents/1648005/3514707/MAGIC+GRUP+MARESME+2017.pdf/4b5f3738-a1f2-4e9c-a3f4-e4da09f6add9"
+pagines: 10
+paraules: 4559
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+CONVENI ENTRE L'AJUNTAMENT DE VILASSAR DE MAR I L'ASSOCIACIÓ
+MAGIC GRUP MARESME DE VILASSAR DE MAR
+
+A Vilassar de Mar, a 19 d'abril de 2017
+
+REUNITS
+
+D'una part, el senyor DAMIÀ DEL CLOT I TRIAS, Alcalde-President del ll-lm.
+Ajuntament de Vilassar de Mar, amb NIF núm. P-0821700-B.
+
+D'altra part, el senyor JUAN LUIS ANGULO SANCHEZ, en nom i representació de
+l'Associació Màgic Grup Maresme de Vilassar de Mar, com a president de la mateixa,
+amb NIF núm.37680477Z
+
+Ambdues parts es reconeixen, tal com intervenen, capacitat suficient per atorgar el
+present compromís i de les lliures i espontànies voluntats.
+
+MANIFESTEN
+L. Que l'Associació Màgic Grup Maresme de Vilassar de Mar és una entitat
+interessada en donar a conèixer i promoure la màgia, l'il'lusionisme i la
+
+prestidigitació com a activitat artística, cultural, formativa i educativa,
+
+Que l'Ajuntament de Vilassar de Mar té interès a potenciar la màgia,
+l'il'lusionisme i la prestidigitació com a activitat artística, cultural, formativa i
+educativa en el municipi,
+III. Que l'Associació Màgic Grup Maresme, com a entitat cultural de Vilassar de Mar,
+té interès a col-laborar amb les altres entitats del poble en allò que toqui a la
+— seva activitat principal,
+
+a PE l'Ajuntament és propietari de la Sala Cultural Roser Carrau, situada al carrer
+Montserrat, 8.
+
+V. —Que l'Ajuntament de Vilassar de Mar és propietari d'un local situat al carrer Sant
+Joan, 36, anomenat Hotel d'entitats, per posar a disposició de les entitats de
+Vilassar de Mar.
+
+VI. V.- Que el Ple de l'Ajuntament de Vilassar de Mar, en sessió celebrada el 29 de
+novembre de 2012, va aprovar definitivament el Reglament d'usos dels locals
+municipals de Vilassar de Mar.
+
+VII. VI.- Que l'Ajuntament de Vilassar de Mar té voluntat de col-laborar amb els fins
+I estatutaris de l'entitat.
+
+Per tot el manifestat i amb el desig d'establir un conveni de col-laboració entre
+ambdues parts,
+
+ACORDEN
+
+PRIMER. L'Ajuntament de Vilassar de Mar, d'acord amb el que estableix el reglament
+'usos dels locals municipals de Vilassar de Mar, cedeix, en règim d'ús a precari, la
+ala 5 de l'Hotel d'entitats, local propietat municipal situat al carrer Sant Joan, 36, a
+
+l'entitat Associació Màgic Grup Maresme de Vilassar de Mar, perquè puguin utilitzar-lo
+
+el les hores acordades amb els responsables de la Regidoria de Cultura
+
+(oldinàriament els dimecres de 19 a 21 h) per al compliment de les seves activitats i
+
+finalitats estatuàries, amb subjecció a les segúents condicions:
+
+<!-- pàgina 2 -->
+
+a) En atenció a que el local té la qualificació d'equipament municipal, la cessió
+del seu ús serà a precari i, en, consequència, l'entitat cessionària haurà de
+deixar-lo lliure i a plena disposició de l'Ajuntament, si aquest així ho
+requeria mitjançant acord motivat en tal sentit basat en un cas de notòria
+necessitat i interès públic, amb una antelació mínima de sis mesos.
+
+b) La cessió de l'ús del local no serà amb exclusivitat i l'entitat només té
+autorització per fer-lo servir en les dies i franges horàries que es determini
+de mutu acord amb l'Ajuntament. Qualsevol modificació haurà de ser
+sol-licitada per l'entitat a la Regidoria de Cultura.
+
+c) La utilització del local tindrà caràcter gratuit i l'Ajuntament es farà càrrec,
+exclusivament, dels consums d'electricitat i aigua, així com la neteja.
+
+d) Dins de l'horari de funcionament habitual de l'entitat, l'Ajuntament, prèvia
+notificació i de mutu acord amb l'entitat, podrà disposar del local durant el
+període de cessió, per desenvolupar altres activitats.
+
+Igualment, cedeix a l'entitat en règim d'ús a precari la Sala Roser Carrau propietat
+municipal situada del carrer de Montserrat, 8, perquè pugui fer les activitats
+escèniques així com els assajos corresponents, ens els horaris i dies que s'estableixin
+des de la Regidoria de Cultura, que ordinàriament seran els dijous de 19 a 21 h.
+
+De
+
+1,
+
+forma extraordinària es podran acordar, conjuntament per les parts, altres franges
+
+horàries diferents a les estipulades.
+EGON. En contraprestació l'entitat Associació Màgic Grup Maresme de Vilassar de
+
+ompromet a desenvolupar les activitats que li són pròpies estatutàriament ,
+
+atenent les obligacions seguents:
+
+Lliurar la memòria de l'activitat i la liquidació econòmica de l'any anterior, el
+pressupost i la programació d'activitats de l'any en curs i, finalment, l'horari d'ús de
+les instal-lacions.
+
+es
+
+9.
+
+Conservar i mantenir l'equipament cedit, en perfecte estat de conservació i
+netedat.
+
+Seguir els canals establerts per l'Ajuntament de Vilassar de Mar, respecte a les
+questions de manteniment, subvencions i relacions amb les àrees de gestió.
+
+Notificar els canvis de composició de la junta de govern i la persona de contacte de
+l'entitat.
+
+No utilitzar el centre per cap activitat que no estigui dins de les seves activitats i
+finalitats estatuàries. En cas que l'entitat vulgui desenvolupar una activitat
+extraordinària ho haurà de demanar per escrit al Registre General de l'Ajuntament
+de Vilassar de Mar. Queda expressament prohibit pernoctar a les instal-lacions.
+
+A subscriure una assegurança d'accidents per als usuaris de les activitats que
+organitzi i una pòlissa de responsabilitat civil segons els capitals indicats a la
+normativa, amb els coeficients correctors aplicables, amb inclusió de la garantia de
+responsabilitat civil locativa per danys a local.
+
+A complir amb tota la normativa general i sectorial, que la Generalitat de Catalunya
+i l'Ajuntament de Vilassar de Mar estableixi per a la tipologia d'activitats que
+desenvolupa l'entitat.
+
+A complir en tots els seus termes, el que estableix el Reglament d'usos dels locals
+municipals de Vilassar de Mar, que s'inclou com annex a aquest conveni.
+
+L'entitat Associació Màgic Grup Maresme de Vilassar de Mar es compromet a dur
+a terme en el decurs del 2017 les seguents activitats:
+
+<!-- pàgina 3 -->
+
+a) Organitzar cursos i tallers de màgia, especialment adreçats al públic
+infantil
+
+b) Organitzar 4 espectacles de màgia, 2 de mags de l'Associació Màgic
+Grup Maresme i 2 de mags reconeguts
+
+c) Collaborar amb l'Ajuntament i el teixit associatiu local promovent i
+realitzant activitats vinculades amb la màgia en els actes que
+s'organitzen al municipi (Festa Major, Marató de TV3, Fires...)
+
+10. L'Associació Màgic Grup Maresme es compromet igualment a assistir i participar
+activament en el Consell Municipal de Cultura, i formar part de les Comissions que
+es formi en l'esmentat Consell i tinguin que veure amb l'activitat de l'entitat.
+
+11. A incloure en tota la publicitat que elaborin l'escut de l'Ajuntament de Vilassar de
+Mar, juntament amb l'expressió "Entitat en conveni amb l'Ajuntament de Vilassar
+
+de Mar".
+TERCER. Sens perjudici del que estableix l'acord primer, condició 19, la vigència
+d'aquest conveni és fins al 31 de desembre de l'any 2017, i es podrà prorrogar per
+
+anys naturals, de forma expressa, si cap de les dues parts el denuncia avisant l'altre,
+amb un mínim de tres mesos d'antelació a la finalització de l'any en curs.
+
+UART. Aquest conveni pot ser revisat o quedar sense efecte en els casos seguents:
+
+1. Extinció de l'associació o entitat.
+Modificació substancial dels objectius dels estatuts de l'associació o entitat.
+
+Utilització inadequada o amb fins il-lícits dels locals municipals per part de qui
+en té la cessió.
+
+Canvi substancial de les circumstàncies o dels motius que propiciaren la
+cessió.
+
+No utilització habitual i continuada de les dependències cedides.
+
+. Incompliment de les normes del Reglament d'usos dels locals municipals de
+Vilassar de Mar o utilització incorrecta i continuada de les instal-lacions i dels
+mitjans materials del local.
+
+7. Necessitat de fer obres de reforma i millora que obliguin a desocupar les
+dependències o a reorganitzar els espais que hi ha.
+
+8. Canvi d'ús o de serveis que es prestin en el local social o tancament de
+l'equipament.
+
+9. l en qualsevol altre cas no contemplat, en que l'Ajuntament ho consideri oportú
+i de forma justificada.
+
+Els compareixent, conformes amb el contingut del present document el signen per
+uplicat i amb un sol efecte al lloc i data consignats al/principi .
+
+Pèr l'Associació Màgic Grup Maresme Per l'Ajuntament d de Mar
+
+Juan uis Angulo Sànchez Damià del Clot i Trias
+nt Associació Màgic Grup Maresme Alcalde-President
+
+<!-- pàgina 4 -->
+
+ANNEX
+
+REGLAMENT D'USOS DEL LOCALS MUNICIPALS DE VILASSAR DE MAR
+
+PREÀMBUL
+
+L'element associatiu es configura avui dia, com a clau en la construcció d'una societat
+més participativa i democràtica i com a factor essencial per al progrés social. Per això
+resulta necessària la participació de la ciutadania a través de les entitats i les
+associacions que componen l'anomenat teixit social per tal de preservar i enriquir la
+cultura social de la comunitat i tractar aquelles questions que afecten els interessos del
+
+sector que representen.
+
+Els locals municipals són centres de titularitat municipal adreçats a potenciar el
+desenvolupament social, cultural i de participació de la ciutadania. Aquests tenen
+també com a funció promoure i potenciar el teixit associatiu del municipi.
+
+Aquestes normes que es presenten tot seguit tenen com a finalitat regular el
+funcionament i l'ús dels locals de l'Ajuntament de Vilassar de Mar que són, en certa
+anera, una de les eines de participació ciutadana.
+
+questes normes hauran d'estar sempre a disposició de qualsevol ciutadà o ciutadana
+ue el requereixi, dels responsables dels equipaments municipals, al mateix
+quipament i també a la resta d'espais municipals d'informació a la ciutadania.
+
+ts els ciutadans i ciutadanes i els grups, associacions o entitats ciutadanes que
+vulguin fer ús d'aquests equipaments, estan obligats a respectar el que estableix
+questa normativa.
+
+municipals
+
+Article 1. Definició. Els locals municipals són espais o dependències, de titularitat
+municipal, adscrits a diferents regidories de l'Ajuntament de Vilassar de Mar, destinats
+a l'ús d'associacions, entitats ciutadanes o el propi ajuntament.
+
+Estan destinats a l'ús públic, amb la finalitat de prestar serveis a entitats i particulars,
+per impulsar la realització d'activitats que tinguin per objecte el desenvolupament
+social, cultural, esportiu i de lleure, i promoure l'associacionisme i la participació
+ciutadana, en general.
+
+Article 2. Les finalitats dels locals municipals són:
+
+1) Fomentar i potenciar la participació ciutadana en els assumptes relacionats amb el
+municipi.
+
+2) Oferir espais de trobada, realització d'activitats, reunió, relació i participació a la
+ciutadania de Vilassar de Mar.
+
+83) Donar suport infraestructural perquè les associacions i entitats duguin a la pràctica
+la realització d'activitats puntuals que li són pròpies.
+
+) Oferir un servei, amb la dotació d'uns espais adequats i com a seu social, a
+sociacions i entitats de Vilassar de Mar per promoure-les i consolidar-les.
+
+Article 3. Els locals municipals, han d'estar al servei de les associacions, entitats i
+particulars, als quals s'hagi concedit la cessió d'ús i tenen la consideració de béns de
+domini públic, destinats aquests al servei públic, quan reuneixin els requisits que
+
+<!-- pàgina 5 -->
+
+estableix la legislació vigent a aquests efecte. Altrament, també podran tenir caràcter
+de béns patrimonials o de béns sobre els quals es disposi de qualsevol dret real que
+permeti a l'Ajuntament fer-ne ús.
+
+Per utilitzar-los cal seguir el procediment que estableix aquest Reglament o el seu
+reglament particular, Si n'hi ha.
+
+Article 4. Relació de locals municipals.
+
+La Junta de Govern Local aprovarà la relació de locals municipals de l'Ajuntament de
+Vilassar de Mar susceptibles de posar-se a disposició de les associacions i entitats en
+la qual constarà a quina regidoria estan adscrits. L'aprovació inclourà un model de
+sol-licitud
+
+En el cas dels locals o equipaments que disposin de reglament propi, el present
+reglament tindrà caràcter supletori.
+
+En cas que alguns dels locals municipals siguin proposats per l'Ajuntament de
+Vilassar de Mar a la Junta Electoral de Zona, com a espais per a la realització d'actes
+polítics en campanyes electorals, la reglamentació d'ús serà la que disposa la Junta
+Electoral de Zona. Fora d'aquest període concret, els partits polítics s'atendran al que
+disposa aquest Reglament, tractant-los de la mateixa manera que qualsevol associació
+i entitat.
+
+En cas que alguns dels locals municipals s'aprovin com a Collegis Electorals,
+quedarà prohibit expressament celebrar cap activitat els dia anterior a la celebració de
+les eleccions així com el dia en que s'hi celebrin.
+
+CAPÍTOL II. Dels usuaris i usuàries, requisits i procediment d'ús
+
+SECCIÓ I. Dels usuaris i usuàries:
+Article 5. Poden ser usuaris i usuàries dels locals municipals:
+
+a) Com a seu social: les associacions, els col:lectius i les entitats ciutadanes, sense
+finalitat de lucre, de diferents centres d'interès, que no tinguin seu social pròpia,
+independentment que la població a qui vagi dirigida la seva activitat sigui la del barri on
+hi ha el local o la ciutadania en general. Queden expressament exclosos d'aquesta
+ió artits polítics.
+
+b) Per activitats o actes concrets temporals o puntuals: les associacions, col-lectius o
+entitats sense seu al local, i inclòs les persones a títol particular que reuneixin els
+requisits que estableix aquest Reglament. I si volen fer ús dels locals municipals els
+hauran de demanar i obtenir-ne la corresponent autorització.
+
+c) Es consideraran també usuàries dels locals , totes les persones que participin a títol
+individual o col-lectiu en alguna de les activitats que s'hi desenvolupin.
+
+SECCIÓ II. Requisits d'utilització
+
+Article 6.Requisists.
+
+. És indispensable que l'entitat sol-licitant de la instal-lació estigui inscrita en els
+registres corresponents i que compleixi les disposicions que li siguin aplicables.
+
+oden ser usuàries dels locals de forma continuada, i com a seu social, totes les
+associacions sempre que, a més de complir els requisits d'accés, estiguin inscrites en
+
+<!-- pàgina 6 -->
+
+3. Pel que fa a les sol:licituds d'ús dels locals per entitats o grups de caràcter no
+associatiu i dels particulars per a usos puntuals, s'ha de valorar en cada cas els fins de
+l'activitat concreta que s'hi vol dur a terme. En aquests casos també és l'Ajuntament
+qui n'ha d'autoritzar la seva utilització, sempre d'acord amb l'entitat o entitats que té o
+tinguin concedida la utilització habitual de l'equipament.
+
+4. En tots els casos, s'ha de tenir sempre present el que estableix el capítol 1, i la resta
+de drets i deures establerts en aquest Reglament.
+
+9. En les utilitzacions puntuals d'aquests equipaments, és de compliment obligatori,
+llevat que hi hagi exempció, pagar les taxes municipals que afectin aquestes
+instal-lacions, en els termes que estableixi l'ordenança fiscal corresponent. Aquest
+preu públic no s'ha d'aplicar, de manera habitual, a les activitats desenvolupades per
+entitats sense finalitat de lucre.
+
+6. El criteri d'adjudicació d'un local municipal serà l'ordre de presentació de la
+sol-licitud.
+
+En casos de solapament, tindran prioritat les activitats o accions municipals, per
+davant de les de les entitats, associacions, col:lectius i particulars. I entre aquestes,
+tindran prioritat les que estiguin inscrites al registre municipal.
+
+Un cop adjudicat l'ús d'un local municipal, aquesta només es podrà modificar per força
+ajor o causa motivada per l'Ajuntament de Vilassar de Mar.
+
+SECCIÓ III. Procediment
+icle-/. Condicions prèvies
+. Ús continuat, habitual o temporal
+
+n tots els casos que el local social esdevingui seu continuada d'una associació, grup
+o entitat, s'ha de signar un conveni de cessió d'ús en els termes i les condicions que
+exigeix la normativa vigent, en el qual s'ha d'explicitar el tipus de cessió d'ús. Aquesta
+
+a $
+
+essió sempre té el caràcter precari a tots els efectes legals.
+
+B. Ús puntual
+
+En aquells casos que una associació, entitat, col-lectiu o bé un particular, vulguin
+utilitzar de manera puntual alguna o algunes instal-lacions a les quals fa referència
+aquest Reglament, haurà de tramitar la sol-licitud corresponent a l'Ajuntament de
+Vilassar de Mar, seguint el model que s'estableix a l'article 4 o en el seu defecte
+mitjançant instància. La Regidoria responsable del local esmentat donarà l'autorització
+pertinent, tenint en compte les disponibilitats d'ús.
+
+Article 8. Procediment
+
+1. Les sol'licituds es poden fer per escrit, per correu electrònic o a través de la pàgina
+vveb de l'Ajuntament. En aquest sentit, l'Ajuntament pot demanar a l'entitat la
+documentació complementària que estimi oportuna.
+
+2. De manera habitual, cal fer la sol-licitud prèviament, amb una antelació mínima de
+vint dies a la realització de l'acte. Es recomana consultar prèviament la disponibilitat.
+La consulta prèvia, si es fa per conducte fefaent, determinarà la data de sol-licitud.
+
+83. L'alcalde o regidor/a en qui delegui, a proposta de la Regidoria o tècnic/a
+esponsable de l'equipament autoritzarà, si s'escau, l'ús del local social municipal.
+
+4NSi en el termini de 10 dies no s'ha comunicat l'autorització, s'entendrà denegada per
+silènci administratiu.
+
+<!-- pàgina 7 -->
+
+5. En notificar l'autorització s'ha de lliurar un exemplar de les normes que s'han de
+complir, i s'ha d'especificar que el Reglament sempre està a disposició de tots els
+usuaris i usuàries a l'equipament. El sol:licitant haurà d'acceptar el compliment de la
+normativa.
+
+6. Per acord de la junta de govern, es podran establir criteris per repartir els espais
+segons el tipus d'acte.
+
+7. L'Ajuntament es reserva el dret de modificar les autoritzacions per causes majors o
+motivades.
+
+CAPÍTOL. III. De l'organització i gestió dels locals municipals
+
+Article 9. La gestió dels locals municipals és competència de l'Ajuntament de Vilassar
+de Mar a través de les regidories corresponents.
+
+Article 10. En la cessió dels locals municipals com a seu d'una entitat, s'ha de signar
+un conveni, en el qual han de figurar totes les condicions particulars de la cessió.
+
+En aquest document s'han d'establir les condicions específiques, que han d'incloure
+com a mínim: el període de durada, l'avaluació, els costos de la utilització de
+l'equipament i els drets i deures de l'entitat sol:licitant.
+
+Al conveni s'ha d'annexar el Reglament de funcionament de locals municipals que les
+entitats signants estan obligades a respectar.
+
+Article 11. En els esmentats convenis de cessió s'ha d'especificar, entre altres
+aspectes, les responsabilitats seguents que les entitats cessionàries han de complir:
+
+1. Vetllar pel bon funcionament dels locals, tant pel que fa al seu manteniment, estalvi
+energètic, com a l'adequat desenvolupament de les activitats.
+
+. Facilitar la utilització del local, de manera puntual i sempre que no perjudiqui el seu
+funcionament normal, a altres entitats i grups, d'acord amb la Regidoria responsable.
+
+3. Conèixer l'ús diari de cada espai del Local.
+
+4. Vetllar pel manteniment de la convivència en el local en un clima d'ordre, i respecte
+a les persones, a les normes i a l'equipament.
+
+5. Informar la Regidoria responsable de totes les incidències o modificacions en les
+
+condicions d'ús, que es produeixin en el Local.
+
+6. Vetllar per la correcta utilització i distribució de les claus d'accés al local, així com
+l'ús adequat de les alarmes dels edificis. Queda expressament prohibida la realització
+de còpies de les claus i comandaments.
+
+Article 12. Llevat que per conveni s'estipuli el contrari, cada associació que tingui cedit
+un local municipal haurà d'assumir les despeses de funcionament ordinari pròpies del
+
+local: llum, telèfon, neteja...
+
+L'Ajuntament se'n fa càrrec del seu manteniment.
+
+APÍTOL IV. Del funcionament intern del local social municipal
+
+Article 13. Drets i Deures
+
+1. Qualsevol associació, entitat o particular que faci ús d'aquestes instal-lacions o
+dependències, haurà de respectar unes normes de convivència mínimes vers la resta
+d'ustaris i usuàries dels locals municipals, i especialment no incórrer en cap falta de
+respècte i discriminació per raó de sexe, creença, ètnia o ideologia.
+
+<!-- pàgina 8 -->
+
+2. Les associacions o entitats usuàries que hagin estat autoritzades per usar el local
+com a seu social, són responsables dels danys que hi puguin causar i hauran de fer-se
+càrrec de la reparació dels possibles danys en instal-lacions i materials i la
+indemnització per danys a persones i béns aliens.
+
+3. Hauran de respectar i mantenir en perfecte estat totes les instal-lacions, d'acord
+amb les indicacions dels responsables municipals. Si es produeix algun desperfecte en
+les instal-lacions o es deteriora algun recurs per mal ús o negligència, les despeses de
+reparació o de reposició seran a càrrec de l'associació o entitat usuària.
+
+4. Les associacions, entitats i persones usuàries, assumeixen totes les responsabilitats
+derivades de la contractació de personal o serveis de tota mena per dur a terme les
+actuacions o activitats desenvolupades o impulsades mentre en facin ús, sense que
+l'Ajuntament en pugui assumir cap responsabilitat o obligació directa o indirecta.
+
+5. S'han de respectar de forma estricta la capacitat de cada espai que se cedeix, el
+control del qual és responsabilitat de l'entitat sol:licitant.
+
+6. Les entitats usuàries hauran de nomenar una persona responsable del control i
+seguiment de les incidències del Local, que han de conèixer els responsables
+municipals.
+
+7. Cap activitat ha d'acabar més tard de les 2 de la matinada, sense autorització
+específica.
+
+8. L'entitat haurà de demanar sempre l'autorització específica a l'ajuntament quan hi
+vulgui dur a terme activitats extraordinàries, fora de l'horari que tenen adjudicat o que
+puguin causar molèsties evidents als veins.
+
+9/ No es permet cuinar en aquests equipaments, llevat que hi hagi una autorització
+xpressa per casos particulars (tallers de cuina, demostracions autoritzades...).
+
+rticle 14. Conforme a la legislació autonòmica, està totalment prohibit fumar als
+
+dre cap producte ni dur a terme activitats de caràcter lucratiu al recinte
+el local sense autorització municipal.
+
+2. En les activitats de jocs de taula i semblants no es podran apostar quantitats
+dineràries llevat que s'autoritzi expressament d'acord amb la normativa vigent sobre
+jocs i apostes.
+
+Article 16. L'Ajuntament de Vilassar de Mar només es compromet a facilitar la
+utilització dels equipaments a les associacions i entitats usuàries. No es fa
+responsable en cap cas de les activitats que hi desenvolupin, tant dins com fora dels
+locals.
+
+S'ha de fer constar de forma expressa en tots els convenis de cessió d'ús que no hi ha
+relació de dependència del precarista respecte de l'ens local cedent, als efectes que
+estableix l'article 120 del Codi penal vigent.
+
+Article 17. No s'hi poden dur a terme, en cap cas, activitats o actes il-lícits o il-legals.
+
+rticle 18. Les entitats i associacions amb seu als locals no poden, sota cap concepte,
+gar ni cedir els espais que ocupen a terceres entitats, sempre ha de ser l'Ajuntament
+dè Vilassar de Mar qui faci aquestes cessions. Quan l'Ajuntament faci una cessió
+puhtual, qui la demani haurà d'actuar de la mateixa manera.
+
+Article 19. No s'hi podrà emmagatzemar objectes o matèries susceptibles de produir
+qualsevol tipus de combustió o explosió.
+
+<!-- pàgina 9 -->
+
+Article 20. Les associacions i entitats amb seu al Local hauran de presentar, juntament
+amb el programa d'activitats, l'inventari dels béns que hi ha a les dependències
+cedides, amb la distinció entre béns de l'Ajuntament, béns cedits i béns propis.
+
+Article 21. Els rètols i cartells d'identificació del local, han de tenir la mateixa uniformitat
+que els de la resta d'edificis municipals, i els han de dissenyar els serveis tècnics
+
+municipals competents.
+
+Article 22. A tota publicitat o document (cartells, díptics, revistes, fullets, etc.)
+d'informació de les associacions i entitats amb seu al local o usuàries, o referent a les
+activitats que s'hi duguin a terme, caldrà que consti que es tracta d'un equipament de
+l'Ajuntament de Vilassar de Mar i també la col-laboració genèrica de l'Ajuntament hi
+haurà de constar la col-laboració de l'Ajuntament amb la fórmula "Amb el suport de
+l'Ajuntament de Vilassar de Mar" i l'anagrama oficial de l'Ajuntament.
+
+Article 23. Les claus de totes les dependències del local han d'estar sota la custòdia i
+responsabilitat del responsable de l'entitat. Una còpia de les claus d'accés al local es
+dipositarà, també, a les dependències de la Policia Local, a la Brigada Municipal i a la
+Regidoria responsable del local.
+
+Article 24. El conveni o l'autorització de la cessió de les dependències del Local a les
+associacions o entitats tindrà la consideració de cessió d'ús en precari, per tant, serà
+de la seva responsabilitat vetllar pel bon funcionament i conservació de les
+dependències.
+
+Aquest conveni o autorització pot ser revisat o quedar sense efecte en els casos
+egúuents:
+
+11 Extinció de l'associació o entitat.
+
+. Modificació substancial dels objectius dels estatuts de l'associació o entitat.
+
+3. Utilització inadequada o amb fins il-lícits del locals municipals per part de qui en té
+cessió.
+
+4. Canvi substancial de les circumstàncies o dels motius que propiciaren la cessió.
+
+5. No utilització habitual i continuada de les dependències cedides.
+
+. Incompliment de les normes d'aquest Reglament o utilització incorrecta i continuada
+
+de les instal-lacions i dels mitjans materials del Local.
+
+7. Necessitat de fer obres de reforma i millora que obliguin a desocupar les
+dependències o a reorganitzar els espais que hi ha.
+
+8. Canvi d'ús o de serveis que es prestin en el Local Social o tancament de
+l'equipament.
+
+9. l en qualsevol altre cas no contemplat, en que l'Ajuntament ho consideri oportú i de
+forma justificada.
+
+Article 25. Quan en el local hi hagi servei de Bar, la gestió o explotació d'aquest servei
+s'haurà de sotmetre al que estableixi la normativa municipal d'aplicació o decideixi
+l'Ajuntament en cada cas.
+
+Article 26. Les entitats usuàries no poden fer cap tipus d'obra o actuació que impliqui
+modificacions de la seva configuració, estructura o instal-lacions, llevat que compti
+mb l'autorització expressa de l'Ajuntament.
+
+ANicle 27. Les entitats usuàries dels locals han de tenir actualitzades les dades del
+Registre municipal d'entitats.
+
+Article 28. Aquest Reglament, i també qualsevol modificació posterior, haurà de ser
+
+ú
+
+aprovada per l'Ajuntament en Ple, i se n'haurà de donar còpia a cada una de les
+
+<!-- pàgina 10 -->
+
+ssociacions i entitats amb seu als locals municipals, i també a les associacions i
+ntitats usuàries temporals que el demanin. Les possibles modificacions, també les
+rà d'aprovar l'Ajuntament en Ple i posteriorment comunicar-les a les associacions i
+entitats.
+
+DIPOSICIÓ FINAL: Aquest reglament entrarà en vigor als quinze dies de la seva
+ublicació integra al BOP.
+
+Ple de l'Ajuntament en la sessió del dia 20/09/2012, es Va publicar el seu text íntegre
+al BOP del 19/12/2012 i entrarà en vigor als-quinze die
+Butlletí Oficial de la Província
+
+DILIGÈNCIA per fer constar que el Present Reglament va aubjèr es inicialment pel
+el
+
+a seva publicació al
+
+10
+

@@ -1,0 +1,142 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2ec51f"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08219"
+titol: "Conveni 2025"
+url: "https://seu-e.cat/documents/1648005/19696548/CONVENI+AFA+ESCOLA+DEL+MAR+2025.doc/767e1c84-3682-4182-9492-bb2263987f1d"
+data: "2025"
+pdf: "https://seu-e.cat/documents/1648005/19696548/CONVENI+AFA+ESCOLA+DEL+MAR+2025.doc/767e1c84-3682-4182-9492-bb2263987f1d"
+pagines: 1
+paraules: 1338
+extraccio: "doc (textutil)"
+motor: "6"
+---
+CONVENI ENTRE L’AJUNTAMENT DE VILASSAR DE MAR I L’ASSOCIACIÓ DE FAMILIES DE L’ESCOLA DEL MAR, PER A SUBVENCIONAR PART DE LES DESPESES DEL CASAL D’ESTIU DE L’ANY 2025
+
+A Vilassar de Mar, 23 de desembre de 2025
+
+REUNIDES
+
+D'una part, la senyora Elena López Luján, en nom i representació de l'Ajuntament de Vilassar de Mar com a alcaldessa-presidenta.
+
+D’altra part, la senyora Laura Royo Olmos, en nom i representació de l’Associació de Famílies de l’escola del Mar, amb NIF núm. G59857185.
+
+ANTECEDENTS I MOTIVACIÓ
+
+Que les associacions de famílies del municipi organitzen conjuntament els casals d’estiu des de l’any 2017 a les instal·lacions de les escoles públiques del municipi.
+
+Que en els darrers anys, les despeses d’organització dels casals d’estiu han augmentat. Perquè les quotes que paguen les famílies siguin més econòmiques, a partir de la subvenció rebuda de la Generalitat de Catalunya, del programa Temps de cures, l’ajuntament subvenciona a través de l’AFA l’increment del cost del servei que inicialment assumeix l’empresa organitzadora, en aquest cas, Fundació Cercle.
+
+Que és voluntat de l’Ajuntament col·laborar amb les AFA en l’organització dels casals d’estiu.
+
+Per tot això, ambdues parts, de comú acord, i reconeixent-se plena capacitat per a aquest acte, formalitzen aquest conveni, que es regirà pels següents:
+
+PACTES
+
+PRIMER. OBJECTE
+
+L’Objecte d’aquest conveni és regular la col·laboració econòmica de l’Ajuntament de Vilassar de Mar, a favor de l’Associació de famílies de l’escola del Mar, per l’execució de les activitats del casal d’estiu de l’any 2025, a través de l’empresa organitzadora Fundació Cercle, amb NIF G62818984.
+
+SEGON. IMPORT DE LA SUBVENCIÓ
+
+1. L’Ajuntament de Vilassar de Mar subvencionarà a l’Associació de famílies de l’escola del Mar per un import de deu mil euros (10.000,00 €), per col·laborar en la realització de les activitats descrites a l’apartat anterior amb càrrec de l’aplicació pressupostària SP-23121-48013, centre de cost 15013 del pressupost municipal de despeses per a l’any 2025.
+
+2. L’import de la subvenció atorgada no excedirà, en qualsevol cas, del 100% del cost total de les activitats subvencionades i amb el límit de la consignació pressupostària anteriorment fixada.
+
+TERCER. ACCEPTACIÓ DE LA SUBVENCIÓ
+
+S’entendrà acceptada la subvenció per la signatura d’aquest conveni per part de l’entitat beneficiari/ària.
+
+QUART. TERMINI D'EXECUCIÓ
+
+El termini d'execució es durà a terme en el període comprés de l'1 de gener fins al 31 de desembre de 2025.
+
+CINQUÈ. TERMINI I FORMA DE JUSTIFICACIÓ
+
+1. La subvenció atorgada haurà de justificar-se com a màxim fins al 31 de març de 2026.
+
+2. Aquesta justificació es presentarà telemàticament a través del Registre d'Entrada Municipal mitjançant els documents normalitzats que facilitarà l’Ajuntament i es detallen a continuació:
+
+• Compte justificatiu:
+
+• Annex A Memòria de l’actuació.
+
+• Annex B Relació de despeses.
+
+• Annex C Relació d’ingressos rebuts.
+
+• Factures per import total que es proposa atorgar, a nom de Fundació Cercle, que compleixen amb tots els requisits legals i amb el que estableixen les bases d’execució i també la documentació acreditativa del seu pagament.
+
+• Liquidació econòmica de l’activitat objecte de la subvenció, inclòs el comprovant de transferència de l’Associació de famílies de l’escola del Mar en favor de Fundació Cercle.
+
+3. En cas que la quantia justificada sigui inferior a l’import atorgat, hi haurà la consegüent renúncia amb la devolució per part de l’entitat, de la diferència entre la quantia atorgada i la justificada.
+
+4. La part de subvenció no justificada serà exigible per la via de constrenyiment, amb interessos de demora, calculats segons el tipus d’interès legal de la Llei general de pressupostos, meritats des del moment de pagament fins la data de l’acord de reintegrament.
+
+SISÈ. PAGAMENT
+
+L’Ajuntament farà un avançament del 100% de l’import atorgat a l’entitat, mitjançant transferència bancària al compte acreditat per l’entitat beneficiària, el qual quedarà condicionat a l’acreditació que l’entitat es troba al corrent de pagament de les seves obligacions fiscals amb Hisenda i de les obligacions laborals amb la Seguretat Social i no té cap deute amb l’Ajuntament de Vilassar de Mar.
+
+SETÈ. OBLIGACIONS DEL BENEFICIARI
+
+1.- El/la beneficiari/ària, com a perceptor de la subvenció concedida per l’Ajuntament de Vilassar de Mar, s’obliga a executar les activitats subvencionades de conformitat amb els principis de bona administració, bona fe i presumpció de legalitat, així com a la seva justificació mitjançant l’empresa Cercle.
+
+2.- El/la beneficiari/ària, està obligat a sotmetre’s a les actuacions de comprovació i de control financer que realitzi la Intervenció General de l’Ajuntament, i a aportar tota la informació que els sigui requerida en l’exercici de les actuacions anteriors i en relació a la subvenció concedida.
+
+3.- Els documents, de qualsevol mena, justificatius de l’aplicació dels fons rebuts, s’hauran de con-servar per un període no inferior a 6 anys, comptadors des de la finalització del termini de presentació de les justificacions.
+
+L’incompliment d’aquestes obligacions originarà les responsabilitats que en cada cas corresponguin i podrà suposar la revocació, reducció o reintegrament de la subvenció concedida.
+
+VUITÈ. COMPATIBILITAT AMB D’ALTRES SUBVENCIONS
+
+1.- Els/les beneficiaris/àries hauran de comunicar la petició i/o obtenció de qualsevol subvenció pública concurrent que no s’hagi declarat a la sol·licitud.
+
+2.- La subvenció atorgada serà compatible amb qualsevol altra concedida per altres administracions o ens públics o privats. Tanmateix, l’import total de les subvencions rebudes per la mateixa finalitat no podrà superar el cost total del projecte/activitat a desenvolupar.
+
+NOVÈ. MODIFICACIONS
+
+Aquest conveni pot ser revisat o quedar sense efecte en els casos següents:
+
+1. Extinció de l’associació o entitat.
+
+2. Modificació substancial dels objectius dels estatuts de l’associació o entitat.
+
+3. I en qualsevol altre cas no contemplat, en que l’Ajuntament ho consideri oportú i de forma justificada.
+
+El contingut d’aquest conveni es podrà modificar únicament per acord d’ambdues parts, que haurà de ser manifestat per escrit, i haurà de ser aprovat pel mateix òrgan d’aprovació del conveni original.
+
+DESÈ. INCOMPLIMENT DE CONTRACTE I COMISSÓ DE SEGUIMENT
+
+En cas d’incompliment d’alguna d’aquestes condicions per part d’alguna de les parts, el conveni quedarà resolt. Per evitar arribar a aquest extrem, es proposa la creació de mecanismes de segui-ment, vigilància i control per tal de resoldre els problemes d’interpretació i compliment dels punts del conveni; aquest mecanisme consistirà en la reunió per part d’un o més membres de cadascuna de les parts signants del conveni per tal de solucionar els conflictes i evitar la resolució del conveni. Aquestes reunions podran realitzar-se periòdicament o bé quan sorgeixi el conflicte.
+
+ONZÈ. CONTROL FINANCER
+
+Aquesta subvenció queda sotmesa al regim de control financer en aplicació de l’article 214.2 de TRLRHL, en els termes establerts en la Llei General de Subvenciones.
+
+DOZÈ. RÈGIM JURÍDIC SUPLETORI
+
+En tot allò no previst en la present resolució s’estarà al que estableix l’Ordenança General de Subvencions de l’Ajuntament, les Bases d’Execució aprovades i la Llei General de Subvencions i el seu Reglament de desenvolupament.
+
+TRETZÈ. VIGÈNCIA
+
+Aquest conveni serà vigent des de la seva signatura fins al 31 de desembre de 2025. Aquest conveni podrà quedar sense efecte o en suspens en els casos que prevegi la legislació vigent.
+
+I en prova de conformitat i acceptació, ambdues parts signen per duplicat el present document en lloc i la data anteriorment referits,
+
+Per l’AFA de l’escola del Mar Per l’Ajuntament de Vilassar de Mar
+
+Laura Royo Olmos Elena López Luján
+
+Representant Alcaldessa-presidenta
+
+Plaça de l’Ajuntament, 6
+
+08340 Vilassar de Mar
+
+T. 93 754 24 00
+
+F. 93 759 49 50
+
+vilassardemar.cat
