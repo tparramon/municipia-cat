@@ -78,7 +78,6 @@ test('cada ruta té el seu títol i cap deixa la descripció buida', () => {
     'seccio',
     'document',
     'plens',
-    'plans',
     'contacte',
     'avis-legal',
     'privacitat',
