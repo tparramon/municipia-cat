@@ -61,12 +61,15 @@ jobs:
           falten=$(gh api "repos/${GITHUB_REPOSITORY}/compare/dades...main" --jq '.ahead_by' 2>/dev/null || echo desconegut)
           echo "main va ${falten} commits per davant de dades."
           if [ "$falten" = "0" ]; then
-            numero=$(gh pr list --base main --head dades --state open --json number --jq '.[0].number // empty')
+            # Aquest pas no fa checkout, o sigui que totes les ordres `gh pr`
+            # han de dir a quin repositori miren (`-R`): sense això fallen amb
+            # «not a git repository».
+            numero=$(gh pr list -R "${GITHUB_REPOSITORY}" --base main --head dades --state open --json number --jq '.[0].number // empty')
             if [ -n "$numero" ]; then
               fets=$(gh api "repos/${GITHUB_REPOSITORY}/compare/main...dades" --jq '.ahead_by' 2>/dev/null || echo 0)
               if [ "$fets" -gt 0 ]; then
                 desitjat="dades: recull automàtic de la cua ($fets commits)"
-                actual=$(gh pr view "$numero" --json title --jq .title)
+                actual=$(gh pr view -R "${GITHUB_REPOSITORY}" "$numero" --json title --jq .title)
                 if [ "$actual" != "$desitjat" ]; then
                   commits=$(gh api "repos/${GITHUB_REPOSITORY}/compare/main...dades" \
                     --jq '.commits[-20:] | reverse | .[] | .sha[0:11] + " " + (.commit.message | split("\n")[0])')
@@ -83,7 +86,7 @@ jobs:
                     "\`npm run cua:estat\` (a \`municipia-cat-ops\`) diu què estan fent les màquines ara mateix." \
                     "" \
                     "_Oberta automàticament pel workflow Recull de dades._")
-                  gh pr edit "$numero" --title "$desitjat" --body "$cos"
+                  gh pr edit -R "${GITHUB_REPOSITORY}" "$numero" --title "$desitjat" --body "$cos"
                 fi
               fi
             fi
