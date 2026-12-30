@@ -1,0 +1,36 @@
+---
+id: "CS-2021-eb2bfe"
+tipus: "convocatories-subvencions"
+municipi: "43100"
+titol: "Ajuts per al comerç, petites empreses i autònoms, en atenció a la crisi provocada per la COVID-19 — Aprovació inicial (BOPT)"
+data: "2021-04-12"
+font:
+  url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210412&anyp=2021&num=02886&v=i"
+  pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210412&anyp=2021&num=02886&v=i"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "13121647c698bdde"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/subvencions/11550789"
+---
+
+<!-- pàgina 1 -->
+
+# **Ajuntament dels Pallaresos** 
+
+## **ANUNCI** 
+
+El Ple de l’Ajuntament de Pallaresos, amb data 25 de març de 2021, en sessió ordinària, ha aprovat inicialment les BASES REGULADORES DELS AJUTS PEL COMERÇ, PETITES EMPRESES I AUTÒNOMS, EN ATENCIÓ A LA CRISI PROVOCADA PEL COVID. 
+
+
+D’acord amb el que estableix l’article 82 de la Llei de Procediment Administratiu Comú de les Administracions Públiques 39/2015 d’1 d’octubre, Les esmentades bases s’exposen al públic per un termini de vint dies hàbils, a comptar des del dia següent a la publicació d’aquest edicte en el Butlletí Oficial de la Província de Tarragona, durant els quals els interessats legitimats podran examinar-lo i presentar reclamacions davant el Ple. Es considerarà definitivament aprovat si no es presenten reclamacions durant el període d’exposició al públic. 
+
+L’expedient es troba a disposició de les persones que ho sol·licitin a través de mitjans electrònics en la seu electrònica de l’Ajuntament dels Pallaresos. 
+
+https://ajuntamentdelspallaresos.eadministracio.cat/transparency/1337fef2-3b88-4a11b58e-485316336de4/ 
+
+Els Pallaresos, a la data de signatura electrònica L’Alcalde, Sr. F. Xavier Marcos Tuebols 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
