@@ -14,21 +14,21 @@
  "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 1135,
+  "total": 1138,
   "pagines": 135,
   "pagines_text": 58,
-  "documents": 1000,
-  "documents_text": 757,
+  "documents": 1003,
+  "documents_text": 760,
   "sense_text": 167,
   "errors": 146,
-  "paraules": 6135051,
+  "paraules": 6330513,
   "actualitzat": "2026-12-30",
   "seccions_amb_data": 55,
   "seccions_antigues": 3,
   "actualitzat_propi": "2026-12-18",
   "seccions_propies_amb_data": 23,
   "actualitzat_extern": "2026-12-30",
-  "pagines_pdf": 8641
+  "pagines_pdf": 8862
  },
  "documents": [
   {
@@ -21219,7 +21219,62 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--181dc3.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--946abd",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "25217",
+   "titol": "-1r Trimestre despeses i ingressos de l'Ajuntament de Tàrrega 2019",
+   "url": "https://seu-e.cat/documents/1135715/0/EXECUCI%C3%93+PRESPOST%C3%80RIA+TRIMESTRE+1+2019.pdf/6b67443b-d476-4a94-b5ae-191061b42492",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1135715/0/EXECUCI%C3%93+PRESPOST%C3%80RIA+TRIMESTRE+1+2019.pdf/6b67443b-d476-4a94-b5ae-191061b42492",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 65290,
+   "pagines": 71,
+   "extraccio": "text-natiu",
+   "sha256": "e6f2259364eebf86a64a912647f6cd3c391b307d2fad41cbe7aebc1e2d3a615d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--946abd.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8777b8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "25217",
+   "titol": "-2n Trimestre despeses i ingressos de l'Ajuntament de Tàrrega 2019",
+   "url": "https://seu-e.cat/documents/1135715/0/2on+Trimestre+despeses+i+ingressos+de+l%27Ajuntament+de+T%C3%A0rrega.pdf/131cb6a3-712b-4a45-9d8b-495cad1804d7",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/1135715/0/2on+Trimestre+despeses+i+ingressos+de+l%27Ajuntament+de+T%C3%A0rrega.pdf/131cb6a3-712b-4a45-9d8b-495cad1804d7",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 67597,
+   "pagines": 72,
+   "extraccio": "text-natiu",
+   "sha256": "b43a5d302183706db0b7ae2a8eb7ced16b928651f241258ade7130d56dd987da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8777b8.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--7952a1",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "25217",
+   "titol": "1r Trimestre despeses i ingressos de l'Ajuntament de Tàrrega i els seus organismes autònoms.",
+   "url": "https://seu-e.cat/documents/1135715/0/1er+Trimestre+despeses+i+ingressos+de+L%27Ajuntament+de+T%C3%A0rrega+i+els+seus+organismes+aut%C3%B2noms.pdf/1bc8ca51-4e93-4151-9414-90d7f1ea0183",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1135715/0/1er+Trimestre+despeses+i+ingressos+de+L%27Ajuntament+de+T%C3%A0rrega+i+els+seus+organismes+aut%C3%B2noms.pdf/1bc8ca51-4e93-4151-9414-90d7f1ea0183",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 62575,
+   "pagines": 78,
+   "extraccio": "text-natiu",
+   "sha256": "d9b2138f17472af2437b2d2857fa32c1145caf9dfeaa963afd19783eb96c0c87",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--7952a1.md"
   }
  ],
- "pendents": 1828
+ "pendents": 1679,
+ "en_curs": true
 }

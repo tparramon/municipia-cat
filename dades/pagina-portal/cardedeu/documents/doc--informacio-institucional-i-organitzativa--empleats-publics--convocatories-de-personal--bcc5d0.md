@@ -1,0 +1,56 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bcc5d0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08046"
+titol: "2 places d'Auxiliar administratiu — Anunci de referència (DOGC 6624)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=662299&type=01&language=ca_ES"
+data: "2014-05-16"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=662299&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/oposicions/1505657"
+pagines: 1
+paraules: 240
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 6624 - 16.5.2014 
+
+CVE-DOGC-A-14133058-2014 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE CARDEDEU** 
+
+### **EDICTE sobre publicació de les bases del procés selectiu de dues places d'auxiliar administratiu/iva.** 
+
+Per decret d’ Alcaldia de data 30 d’abril de 2014, s’ha resolt iniciar el procés de selecció per cobrir amb caràcter de personal funcionari de dues places d’ Auxiliar administratiu/iva més les que resultin vacants durant el procés de selecció de l’ajuntament de Cardedeu i les corresponents bases de la convocatòria. 
+
+Aquestes Bases han estat publicades al BOPB de data 14 de maig de 2014. 
+
+Les sol·licituds amb la documentació exigida per prendre part en l’ esmentat procés de selecció es poden presentar dins el termini de vint dies naturals des dels següents a la publicació d’aquest anunci al BOE en el registre general d’aquest ajuntament o en la forma establerta a l’article 38.4 de la llei 30/1992, de 26 de novembre, de règim jurídic de les administracions públiques i el procediment administratiu comú, modificada per la llei 4/1999. 
+
+Els anuncis successius d’aquesta convocatòria es publicaran únicament en el tauler d’anuncis d’aquest ajuntament. 
+
+Cardedeu, 14 de maig de 2014 
+
+Calamanda Vila Borralleras 
+
+Alcaldessa 
+
+(14.133.058) 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+http://www.gencat.cat/dogc
+
