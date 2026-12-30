@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elvilosell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 13,
-  "publicacions": 10,
-  "publicacions_text": 10,
-  "amb_text": 10
+  "pagines": 15,
+  "publicacions": 11,
+  "publicacions_text": 11,
+  "amb_text": 11
  },
  "exercicis": [
   2025,
@@ -466,6 +466,64 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 213
+    }
+   }
+  },
+  {
+   "id": "OF-2026-44b07b",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 3 sobre taxes (BOPL 247)",
+   "data": "2026-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247010954.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247010954.pdf",
+   "fitxer": "documents/OF-2026-44b07b.md",
+   "pagines": 2,
+   "paraules": 804,
+   "sha256": "f62a770af8f81613",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22459170",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-CLAVEGUERAM": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "6"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 3 sobre taxes",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
     }
    }
   }
