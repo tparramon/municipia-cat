@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-30",
  "resum": {
-  "total": 105,
-  "amb_text": 102,
+  "total": 109,
+  "amb_text": 106,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 0,
-  "pagines": 630,
+  "pagines": 656,
   "ocr": 0,
-  "pendents": 444
+  "pendents": 440
  },
- "pendents": 444,
+ "pendents": 440,
  "documents": [
   {
    "id": "CP-2026-ba7df3",
@@ -1769,6 +1769,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CP-2025-9519e1",
+   "titol": "1 plaça de Cap de Benestar social",
+   "data": "2025-06-16",
+   "url": "http://tauler.seu-e.cat/detall?idEns=822120002&idEdicte=PER-2025-128-11_1",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b3a6429b-f052-42ae-bb47-c1b91ae34d70/info?ens=822120002",
+   "fitxer": "documents/CP-2025-9519e1.md",
+   "pagines": 1,
+   "paraules": 190,
+   "sha256": "d50e648a64b8f531",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19488890",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2025-b573f5",
    "titol": "Borsa de treball de places de Tècnic auxiliar d'inspecció — Correcció d'errades. Ampliació de termini — Anunci 22/05/2025 (BOPB)",
    "data": "2025-06-06",
@@ -1786,6 +1806,26 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19488862",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2025-96f031",
+   "titol": "1 plaça d'Educador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
+   "data": "2025-05-29",
+   "url": "http://tauler.seu-e.cat/detall?idEns=822120002&idEdicte=PER-2025-72-7_1",
+   "pdf": "https://tauler.seu-e.cat/api/documents/ce823afe-42f8-494c-8b55-6db7f53161ac/info?ens=822120002",
+   "fitxer": "documents/CP-2025-96f031.md",
+   "pagines": 4,
+   "paraules": 1393,
+   "sha256": "a16a6239f79d1139",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19302880",
    "revisat_obsolet": null
   },
   {
@@ -1826,6 +1866,26 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19488862",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2025-a6ef76",
+   "titol": "1 plaça de Cap de Benestar social — Bases específiques. Convocatòria (BOPB)",
+   "data": "2025-05-22",
+   "url": "http://bop.diba.cat/anunci/3773192",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3773192",
+   "fitxer": "documents/CP-2025-a6ef76.md",
+   "pagines": 2,
+   "paraules": 675,
+   "sha256": "ea0f1cb263f2b107",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19488890",
    "revisat_obsolet": null
   },
   {
@@ -1906,6 +1966,26 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19302868",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2025-37e00a",
+   "titol": "1 plaça d'Educador social — Bases específiques. Convocatòria. Temari (BOPB)",
+   "data": "2025-04-17",
+   "url": "http://bop.diba.cat/anunci/3759559",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3759559",
+   "fitxer": "documents/CP-2025-37e00a.md",
+   "pagines": 19,
+   "paraules": 8590,
+   "sha256": "e718af3a75f4a5ea",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/19302880",
    "revisat_obsolet": null
   },
   {
