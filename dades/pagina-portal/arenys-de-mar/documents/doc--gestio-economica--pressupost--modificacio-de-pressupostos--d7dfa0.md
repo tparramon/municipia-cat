@@ -1,0 +1,32 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d7dfa0"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08006"
+titol: "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 19/20 (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020010609.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+data: "2020-07-23"
+pdf: "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020010609.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712"
+fitxa: "https://cido.diba.cat/normativa_local/9618652"
+pagines: 1
+paraules: 222
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **A N U N C I** 
+
+El Ple de l’Ajuntament en sessió de data 16 de juliol de 2020 va acordar aprovar inicialment la modificació de crèdit 19/2020 sota les modalitats de crèdit extraordinari i suplement de crèdit. 
+
+Conforme amb allò que disposen els articles 177.2 i 169.1 del Text refós de la Llei reguladora de les hisendes locals aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març, l’expedient de referència restarà exposat al públic a la seu electrònica d’aquest Ajuntament (https://arenysdemar.cat/document.php?id=38465), durant el termini de quinze dies hàbils comptadors des de l’endemà de la publicació d’aquest anunci al Butlletí Oficial de la Província, durant els quals els interessats podran examinar-lo i presentar reclamacions davant del Ple. 
+
+La modificació de crèdit es considerarà definitivament aprovada si durant el citat termini no s’haguessin presentat reclamacions; en cas contrari, el Ple disposarà d’un mes per a resoldre-les. 
+
+Arenys de Mar, a la data de la signatura electrònica L’ alcaldessa, 
+
+Annabel Moreno Nogué 
+
+**Para descargar una copia de este documento consulte la siguiente página web Codi Segur de Validació 14d60287bd68411ea5f7b92f9cb60bc5001 Url de validació** _https://tramits.arenysdemar.cat/absis/idi/arx/idiarxabsaweb/catala/asp/verificadorfirma.asp_ **Metadades Origen: Origen administració    Estat d'elaboració: Original**
+
