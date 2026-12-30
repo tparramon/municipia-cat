@@ -14,14 +14,14 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/bellpuig/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
-  "total": 40,
+  "total": 41,
   "amb_text": 37,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
+  "errors": 1,
   "pagines": 141,
   "ocr": 0,
   "pendents": 0
@@ -249,12 +249,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2024-d9f0e1",
-   "titol": "39a Edició Premi Valeri Serra i Boldú per a les categories infantil i juvenil, any 2024",
+   "id": "CS-2024-fef060",
+   "titol": "40a Edició Premi Valeri Serra i Boldú a la millor obra d'assaig sobre cultura popular dels territoris de parla catalana i/o aranesa, any 2025 — Aprovació definitiva de modificació (BOPL 21)",
    "data": "2024-01-30",
    "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/21/2024210765.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/21/2024210765.pdf",
-   "fitxer": "documents/CS-2024-d9f0e1.md",
+   "fitxer": "documents/CS-2024-fef060.md",
    "pagines": 5,
    "paraules": 1767,
    "sha256": "6939823fb57dd624",
@@ -266,6 +266,26 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/18306492",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2024-c52bb6",
+   "titol": "39a Edició Premi Valeri Serra i Boldú a la millor obra d'assaig sobre cultura popular dels territoris de parla catalana i/o aranesa, any 2024",
+   "data": "2024-01-30",
+   "url": "https://www.bellpuig.cat/el-municipi/concursos/pagines/triptic-valeri-serra-2024-web.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://www.bellpuig.cat/el-municipi/concursos/pagines/triptic-valeri-serra-2024-web.pdf (https://www.bellpuig.cat/el-municipi/concursos/pagines/triptic-valeri-serra-2024-web.pdf: HTTP Error 503: Service Unavailable)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   },
   {
@@ -689,8 +709,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-94b757",
-   "titol": "Subvencions a entitats que realitzin activitats en l'àmbit esportiu, temporada 2017-2018 — Convocatòria — 2a convocatòria (TA 0)",
+   "id": "CS-2018-6e064c",
+   "titol": "Subvencions a entitats que realitzin activitats en l'àmbit esportiu, temporada 2017-2018 — Convocatòria — 2a convocatòria (TA)",
    "data": "2018-10-24",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=176491&idens=2505010007",
    "pdf": null,
@@ -729,8 +749,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-1893d9",
-   "titol": "Subvencions a entitats que realitzin activitats en l'àmbit esportiu, temporada 2017-2018 — Convocatòria — 1a convocatòria (TA 0)",
+   "id": "CS-2018-8c79ab",
+   "titol": "Subvencions a entitats que realitzin activitats en l'àmbit esportiu, temporada 2017-2018 — Convocatòria — 1a convocatòria (TA)",
    "data": "2018-07-16",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=163899&idens=2505010007",
    "pdf": null,
@@ -749,8 +769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-49125d",
-   "titol": "Subvencions a entitats que realitzin activitats en l'àmbit esportiu, temporada 2017-2018 — Aprovació inicial (TA 0)",
+   "id": "CS-2018-81ed30",
+   "titol": "Subvencions a entitats que realitzin activitats en l'àmbit esportiu, temporada 2017-2018 — Aprovació inicial (TA)",
    "data": "2018-05-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=155184&idens=2505010007",
    "pdf": null,

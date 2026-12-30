@@ -14,7 +14,7 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/bellpuig/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 193,
   "amb_text": 191,
@@ -309,12 +309,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "PR-2025-309f70",
-   "titol": "Pressupost i plantilla per a l'any 2024 — Informació pública del compte general (BOPB 0)",
+   "id": "PR-2025-2722fd",
+   "titol": "Pressupost i plantilla per a l'any 2024 — Informació pública del compte general (BOPB)",
    "data": "2025-05-21",
    "url": "http://bop.diba.cat/anunci/3772304",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3772304",
-   "fitxer": "documents/PR-2025-309f70.md",
+   "fitxer": "documents/PR-2025-2722fd.md",
    "pagines": 1,
    "paraules": 136,
    "sha256": "329777597c6dd6b2",
@@ -3180,7 +3180,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_012_012.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_012_012.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2007/08/20070816/BOPL_20070816_012_012.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -3360,7 +3360,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051231/L900_20051231_079_079.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051231/L900_20051231_079_079.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051231/L900_20051231_079_079.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2005/12/20051231/L900_20051231_079_079.pdf: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
