@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-30",
  "resum": {
-  "total": 635,
-  "amb_text": 495,
+  "total": 636,
+  "amb_text": 496,
   "sense_document": 23,
   "sense_text": 0,
   "pendent_ocr": 38,
   "errors": 79,
-  "pagines": 3102,
+  "pagines": 3111,
   "ocr": 0,
-  "pendents": 14
+  "pendents": 13
  },
- "pendents": 14,
+ "pendents": 13,
  "documents": [
   {
    "id": "CP-2026-1cc555",
@@ -12726,6 +12726,26 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6941208",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2017-951647",
+   "titol": "Borsa de treball de places de Peó de la Brigada de Manteniment i Serveis — Bases específiques. Convocatòria (BOPB)",
+   "data": "2017-03-24",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017004799.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&03/022017004799.pdf&1",
+   "fitxer": "documents/CP-2017-951647.md",
+   "pagines": 9,
+   "paraules": 5646,
+   "sha256": "6e5973f50793e407",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/6924179",
    "revisat_obsolet": null
   }
  ]
