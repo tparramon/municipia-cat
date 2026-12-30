@@ -1,0 +1,36 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--433034"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08263"
+titol: "Pla de protecció civil — Aprovació inicial de modificació — Document únic de protecció civil municipal (DUPROCIM) (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3383382"
+data: "2023-01-20"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3383382"
+fitxa: "https://cido.diba.cat/normativa_local/17093047"
+pagines: 1
+paraules: 306
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+El Ple de l’Ajuntament de Sant Vicenç dels Horts, en sessió ordinària celebrada el dia 22 de desembre de 2022, va adoptar, entre d’altres, l’acord següent: 
+
+“ **Primer.** Aprovar inicialment la revisió del Document Únic de Protecció Civil Municipal (DUPROCIM) de Sant Vicenç dels Hort corresponent a l’any 2022. 
+
+**Segon.** Sotmetre a informació pública, el present acord i el Document Únic de Protecció Civil Municipal (DUPROCIM) pel termini de trenta dies, a fi que s’hi puguin presentar al·legacions i reclamacions, mitjançant la inserció dels anuncis corresponents al Butlletí Oficial de la Província de Barcelona, al web municipal, al web municipal i al tauler electrònic d’anuncis i edictes de l’Ajuntament. 
+
+**Tercer.** Disposar que, si no s’hi formula cap al·legació ni reclamació durant el termini d’informació pública, el Document Únic de Protecció Civil Municipal (DUPROCIM) que ara s’aprova inicialment quedarà aprovat definitivament sense necessitat de cap tràmit ulterior, i es procedirà a trametre’l a la Comissió General de Protecció Civil de la Generalitat de Catalunya per a la seva homologació. 
+
+**Quart.-** Comunicar a la resta de departaments municipals implicats en la gestió del DUPROCIM i notificar-ho a la Direcció General de Protecció Civil de Catalunya.” 
+
+El document el pot consultar qualsevol interessat a les oficines municipals de la Comissaria de Policia Local al Carrer el Serral, 114. 08620 Sant Vicenç dels Horts, tots els dies feiners, entre les 09.00 i les 14.00, durant el termini d’informació pública, que serà de 30 dies, des de l’endemà de la publicació d’aquest anunci al Butlletí Oficial de la Província de Barcelona (BOPB) i en el tauler d’anuncis municipal (e-tauler). 
+
+Miquel Comino Haro Alcalde de Sant Vicenç dels Horts 
+
+Sant Vicenç dels Horts, a 18 de gener de 2023.
+
