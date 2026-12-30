@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/cornudellademontsant/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2025
   ],
-  "pagines": 2,
+  "pagines": 56,
   "publicacions": 9,
-  "publicacions_text": 1,
-  "amb_text": 1
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2024,
@@ -77,23 +77,23 @@
    }
   },
   {
-   "id": "OF-2023-1e9745",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 4, impost d'instal·lacions, construccions i obres (ICIO) i OF núm. 5, impost sobre el valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT 0)",
+   "id": "OF-2023-3ac179",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 4, impost d'instal·lacions, construccions i obres (ICIO) i OF núm. 5, impost sobre el valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT)",
    "data": "2023-11-21",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231121&anyp=2023&num=10116&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231121&anyp=2023&num=10116&v=i",
+   "fitxer": "documents/OF-2023-3ac179.md",
+   "pagines": 1,
+   "paraules": 414,
+   "sha256": "b1c5ff2ec0322214",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16402831",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -115,31 +115,27 @@
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 4, impost d'instal·lacions, construccions i obres (ICIO) i OF núm. 5, impost sobre el valor dels terrenys de naturalesa urbana (IIVTNU)",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 4, impost d'instal·lacions, construccions i obres (ICIO) i OF núm. 5, impost sobre el valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT)"
    }
   },
   {
-   "id": "OF-2024-d3b04f",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 11, taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans (BOPT 0)",
+   "id": "OF-2024-60dd44",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 11, taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans (BOPT)",
    "data": "2024-01-10",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240110&anyp=2024&num=00001&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240110&anyp=2024&num=00001&v=i",
+   "fitxer": "documents/OF-2024-60dd44.md",
+   "pagines": 2,
+   "paraules": 327,
+   "sha256": "68f47408d98a3d9a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16402831",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -157,31 +153,27 @@
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 11, taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 11, taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans (BOPT)"
    }
   },
   {
-   "id": "OF-2024-70d1ee",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 4, impost d'instal·lacions, construccions i obres (ICIO) i OF núm. 5, impost sobre el valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT 0)",
+   "id": "OF-2024-6023d9",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 4, impost d'instal·lacions, construccions i obres (ICIO) i OF núm. 5, impost sobre el valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT)",
    "data": "2024-03-22",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240322&anyp=2024&num=02411&v=i",
-   "pdf": null,
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240322&anyp=2024&num=02411&v=i",
    "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pagines": 39,
+   "paraules": 4497,
+   "sha256": "dca45dfd2feed6d9",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 39 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 39,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16402831",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -203,68 +195,27 @@
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 4, impost d'instal·lacions, construccions i obres (ICIO) i OF núm. 5, impost sobre el valor dels terrenys de naturalesa urbana (IIVTNU)",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 4, impost d'instal·lacions, construccions i obres (ICIO) i OF núm. 5, impost sobre el valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT)"
    }
   },
   {
-   "id": "OF-2024-de4c6f",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans (BOPT 0)",
+   "id": "OF-2024-6b99d8",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans (BOPT)",
    "data": "2024-05-13",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240513&anyp=2024&num=03994&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240513&anyp=2024&num=03994&v=i",
+   "fitxer": "documents/OF-2024-6b99d8.md",
+   "pagines": 1,
+   "paraules": 205,
+   "sha256": "0a3e7065daf5b416",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "exercici": 2024,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "Taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
-   }
-  },
-  {
-   "id": "OF-2024-9c5116",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 11, taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans (BOPT 0)",
-   "data": "2024-09-03",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240903&anyp=2024&num=07674&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16402831",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -280,33 +231,67 @@
      ]
     },
     "exercici": 2024,
-    "fase": "definitiva",
+    "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 11, taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans (BOPT)"
    }
   },
   {
-   "id": "OF-2024-63c1a4",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 14, taxa per l'ocupació de terrenys d'ús públic amb taules, cadires i altres elements anàlegs (BOPT 0)",
-   "data": "2024-09-13",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240913&anyp=2024&num=07904&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "id": "OF-2024-c1f812",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 11, taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans (BOPT)",
+   "data": "2024-09-03",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240903&anyp=2024&num=07674&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240903&anyp=2024&num=07674&v=i",
+   "fitxer": "documents/OF-2024-c1f812.md",
+   "pagines": 4,
+   "paraules": 1750,
+   "sha256": "f90767de49b6e630",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16402831",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2024,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa per recollida domiciliària, transport, valorització, disposició de rebuig i eliminació dels residus sòlids urbans (BOPT)"
+   }
+  },
+  {
+   "id": "OF-2024-2d9e6c",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 14, taxa per l'ocupació de terrenys d'ús públic amb taules, cadires i altres elements anàlegs (BOPT)",
+   "data": "2024-09-13",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240913&anyp=2024&num=07904&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240913&anyp=2024&num=07904&v=i",
+   "fitxer": "documents/OF-2024-2d9e6c.md",
+   "pagines": 1,
+   "paraules": 248,
+   "sha256": "9130f5154d290f21",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16402831",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -324,31 +309,27 @@
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 14, taxa per l'ocupació de terrenys d'ús públic amb taules, cadires i altres elements anàlegs",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 14, taxa per l'ocupació de terrenys d'ús públic amb taules, cadires i altres elements anàlegs (BOPT)"
    }
   },
   {
-   "id": "OF-2024-039b3f",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 14, taxa per l'ocupació de terrenys d'ús públic amb taules, cadires i altres elements anàlegs (BOPT 0)",
+   "id": "OF-2024-d73a72",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 14, taxa per l'ocupació de terrenys d'ús públic amb taules, cadires i altres elements anàlegs (BOPT)",
    "data": "2024-12-05",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241205&anyp=2024&num=10939&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241205&anyp=2024&num=10939&v=i",
+   "fitxer": "documents/OF-2024-d73a72.md",
+   "pagines": 1,
+   "paraules": 311,
+   "sha256": "d749b498cff48e2b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16402831",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -366,31 +347,27 @@
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 14, taxa per l'ocupació de terrenys d'ús públic amb taules, cadires i altres elements anàlegs",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 14, taxa per l'ocupació de terrenys d'ús públic amb taules, cadires i altres elements anàlegs (BOPT)"
    }
   },
   {
-   "id": "OF-2024-a8ee7b",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 7, taxa de llicències urbanístiques (BOPT 0)",
+   "id": "OF-2024-5c33bf",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 7, taxa de llicències urbanístiques (BOPT)",
    "data": "2024-12-05",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241205&anyp=2024&num=10930&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241205&anyp=2024&num=10930&v=i",
+   "fitxer": "documents/OF-2024-5c33bf.md",
+   "pagines": 5,
+   "paraules": 2212,
+   "sha256": "80a58780f0ee3943",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18544516",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -399,7 +376,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-URBANISME": [
       "7"
@@ -407,11 +384,7 @@
     },
     "exercici": 2025,
     "fase": "inicial",
-    "detall": "OF núm. 7, taxa de llicències urbanístiques",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 7, taxa de llicències urbanístiques (BOPT)"
    }
   }
  ]

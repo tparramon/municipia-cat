@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 152,
@@ -2192,20 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--03193f",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
-   "ine": "25251",
-   "titol": "carrega_contractes_menors.2N TRIM 2022xls",
-   "url": "https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors.2N+TRIM+2022xls.xls/8f4fda64-fdb3-4865-a5e6-7f4808436630",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors.2N+TRIM+2022xls.xls/8f4fda64-fdb3-4865-a5e6-7f4808436630"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--925565",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
@@ -2232,6 +2218,20 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors_import_reduit.+2N+TRIM+2022.xls/f1e7d1a4-a367-471b-9bba-99696bfc95c8"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--03193f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "25251",
+   "titol": "carrega_contractes_menors.2N TRIM 2022xls",
+   "url": "https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors.2N+TRIM+2022xls.xls/8f4fda64-fdb3-4865-a5e6-7f4808436630",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2272747/10706274/carrega_contractes_menors.2N+TRIM+2022xls.xls/8f4fda64-fdb3-4865-a5e6-7f4808436630"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--873c53",
