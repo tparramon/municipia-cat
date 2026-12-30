@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
   "portal": "https://seu-e.cat/ca/web/bell-llocdurgell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 72,
-  "amb_text": 51,
+  "amb_text": 52,
   "sense_document": 0,
-  "sense_text": 1,
+  "sense_text": 0,
   "pendent_ocr": 2,
   "errors": 18,
-  "pagines": 486,
+  "pagines": 669,
   "ocr": 0,
   "pendents": 0
  },
@@ -529,21 +529,21 @@
    "revisat_obsolet": null
   },
   {
-   "id": "OR-2020-3c0c7a",
-   "titol": "Pla director d'abastament d'aigua — Aprovació inicial (TA 0)",
+   "id": "OR-2020-827b6a",
+   "titol": "Pla director d'abastament d'aigua — Aprovació inicial (TA)",
    "data": "2020-04-06",
    "url": "https://www.bell-lloc.cat/fitxers/PlaDirectordAbastamentdelmunicipideBellllocdUrgellannexosinclosos_signat.pdf",
    "pdf": "https://www.bell-lloc.cat/fitxers/PlaDirectordAbastamentdelmunicipideBellllocdUrgellannexosinclosos_signat.pdf",
-   "fitxer": "documents/OR-2020-3c0c7a.md",
-   "pagines": 0,
-   "paraules": 0,
-   "sha256": "829a123a987ee46f",
+   "fitxer": "documents/OR-2020-827b6a.md",
+   "pagines": 212,
+   "paraules": 65748,
+   "sha256": "1ecf61837fca529a",
    "extraccio": "text-natiu",
-   "estat": "sense-text",
-   "error": "El document no te text llegible ni per OCR.",
+   "estat": "extret",
+   "error": "Document gran (212 pàgines, plànols o imatges): 29 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 0,
+   "pagines_text": 183,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/9990396",
    "revisat_obsolet": null
@@ -769,8 +769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "OR-2017-2b5508",
-   "titol": "Pla d'acció per a l'energia sostenible i el clima (PAESC) — Aprovació inicial — 2018-2030 (TA 0)",
+   "id": "OR-2017-a008a9",
+   "titol": "Pla d'acció per a l'energia sostenible i el clima (PAESC) — Aprovació inicial — 2018-2030 (TA)",
    "data": "2017-12-13",
    "url": "https://www.bell-lloc.cat/fitxers/copy_of_PAESC_BELLLLOC_DURGELLDefinitiu.pdf",
    "pdf": "https://www.bell-lloc.cat/fitxers/copy_of_PAESC_BELLLLOC_DURGELLDefinitiu.pdf",
@@ -789,8 +789,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "OR-2017-d9bf73",
-   "titol": "Pla d'igualtat intern efectiva entre dones i homes — Aprovació definitiva — 2017-2021 (TA 0)",
+   "id": "OR-2017-d2d3d9",
+   "titol": "Pla d'igualtat intern efectiva entre dones i homes — Aprovació definitiva — 2017-2021 (TA)",
    "data": "2017-11-29",
    "url": "http://www.bell-lloc.cat/fitxers/PlaIgualtatIntern2017Bellllocrevisat.pdf",
    "pdf": "http://www.bell-lloc.cat/fitxers/PlaIgualtatIntern2017Bellllocrevisat.pdf",
