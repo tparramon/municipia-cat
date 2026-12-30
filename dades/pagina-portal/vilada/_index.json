@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 138,
@@ -2210,6 +2210,20 @@
    "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--9ef998.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--1f76f5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
+   "ine": "08299",
+   "titol": "Quadre de classificació de l'Ajuntament de Vilada",
+   "url": "https://xam.diba.cat/sites/xam.diba.cat/files/qc_vilada_0.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://xam.diba.cat/sites/xam.diba.cat/files/qc_vilada_0.pdf (https://xam.diba.cat/sites/xam.diba.cat/files/qc_vilada_0.pdf: HTTP Error 404: Not Found)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--b210e3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
@@ -2226,20 +2240,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--b210e3.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--1f76f5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
-   "ine": "08299",
-   "titol": "Quadre de classificació de l'Ajuntament de Vilada",
-   "url": "https://xam.diba.cat/sites/xam.diba.cat/files/qc_vilada_0.pdf",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://xam.diba.cat/sites/xam.diba.cat/files/qc_vilada_0.pdf (https://xam.diba.cat/sites/xam.diba.cat/files/qc_vilada_0.pdf: HTTP Error 404: Not Found)"
   }
  ],
  "pendents": 1

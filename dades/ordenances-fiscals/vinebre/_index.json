@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/vinebre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 46,
+  "pagines": 85,
   "publicacions": 9,
-  "publicacions_text": 6,
-  "amb_text": 6
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2025,
@@ -32,57 +32,55 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-5bcd5c",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPT 0)",
+   "id": "OF-2024-35b4db",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació (BOPT)",
    "data": "2024-11-12",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241112&anyp=2024&num=10299&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241112&anyp=2024&num=10299&v=i",
+   "fitxer": "documents/OF-2024-35b4db.md",
+   "pagines": 1,
+   "paraules": 195,
+   "sha256": "faae371d7ea85f05",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18392150",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
-    "modificacio": true,
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "modificacio": true
    }
   },
   {
-   "id": "OF-2024-053ed6",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics casal de Nadal i sopar de Cap d'any (BOPT 0)",
+   "id": "OF-2024-305651",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preus públics casal de Nadal i sopar de Cap d'any (BOPT)",
    "data": "2024-12-23",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11669&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241223&anyp=2024&num=11669&v=i",
+   "fitxer": "documents/OF-2024-305651.md",
+   "pagines": 2,
+   "paraules": 243,
+   "sha256": "0cd4a2c3172cf66a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18392150",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -94,55 +92,74 @@
     "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "Preus públics casal de Nadal i sopar de Cap d'any",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Preus públics casal de Nadal i sopar de Cap d'any (BOPT)"
    }
   },
   {
-   "id": "OF-2024-b193e1",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 14 sobre taxes, preus públics, contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPT 0)",
+   "id": "OF-2024-34f520",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 14 sobre taxes, preus públics, contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPT)",
    "data": "2024-12-30",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11923&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=11923&v=i",
+   "fitxer": "documents/OF-2024-34f520.md",
+   "pagines": 36,
+   "paraules": 12755,
+   "sha256": "5fd3401d8a9c9aa0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 36,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18392150",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1",
+      "1.1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "1.3",
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "4 ordenances fiscals sobre impostos, 14 sobre taxes, preus públics, contribucions especials i l'Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "4 ordenances fiscals sobre impostos, 14 sobre taxes, preus públics, contribucions especials i l'Ordenança general de gestió, inspecció i recaptació (BOPT)"
    }
   },
   {
-   "id": "OF-2025-24d0e1",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic, publicitat a l'àrea recreativa de l'embarcador i a l'àrea d'estacionament de caravanes (BOPT 0)",
+   "id": "OF-2025-a36bde",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic, publicitat a l'àrea recreativa de l'embarcador i a l'àrea d'estacionament de caravanes (BOPT)",
    "data": "2025-05-13",
    "url": "https://www.dipta.cat/bopt/web/anunci/345583",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/345583",
-   "fitxer": "documents/OF-2025-24d0e1.md",
+   "fitxer": "documents/OF-2025-a36bde.md",
    "pagines": 2,
    "paraules": 614,
    "sha256": "629a911d3da04489",
@@ -165,20 +182,16 @@
     "contingut": "anunci",
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "Preu públic, publicitat a l'àrea recreativa de l'embarcador i a l'àrea d'estacionament de caravanes",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Preu públic, publicitat a l'àrea recreativa de l'embarcador i a l'àrea d'estacionament de caravanes (BOPT)"
    }
   },
   {
-   "id": "OF-2025-4c9300",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança general d'impostos, contribucions especials, taxes i preus públics (BOPT 0)",
+   "id": "OF-2025-b5a8a1",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança general d'impostos, contribucions especials, taxes i preus públics (BOPT)",
    "data": "2025-10-28",
    "url": "https://www.dipta.cat/bopt/web/anunci/352118",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352118",
-   "fitxer": "documents/OF-2025-4c9300.md",
+   "fitxer": "documents/OF-2025-b5a8a1.md",
    "pagines": 1,
    "paraules": 195,
    "sha256": "539fb7bc6737864d",
@@ -202,20 +215,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Ordenança general d'impostos, contribucions especials, taxes i preus públics",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Ordenança general d'impostos, contribucions especials, taxes i preus públics (BOPT)"
    }
   },
   {
-   "id": "OF-2025-a29e57",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenança general d'impostos, contribucions especials, taxes i preus públics (BOPT 0)",
+   "id": "OF-2025-350b8e",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Ordenança general d'impostos, contribucions especials, taxes i preus públics (BOPT)",
    "data": "2025-12-15",
    "url": "https://www.dipta.cat/bopt/web/anunci/354138",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354138",
-   "fitxer": "documents/OF-2025-a29e57.md",
+   "fitxer": "documents/OF-2025-350b8e.md",
    "pagines": 37,
    "paraules": 13287,
    "sha256": "1556d970d0c5d116",
@@ -268,20 +277,16 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Ordenança general d'impostos, contribucions especials, taxes i preus públics",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Ordenança general d'impostos, contribucions especials, taxes i preus públics (BOPT)"
    }
   },
   {
-   "id": "OF-2025-e942d7",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic, recàrrega de vehicles elèctrics (BOPT 0)",
+   "id": "OF-2025-289961",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic, recàrrega de vehicles elèctrics (BOPT)",
    "data": "2025-12-29",
    "url": "https://www.dipta.cat/bopt/web/anunci/354751",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354751",
-   "fitxer": "documents/OF-2025-e942d7.md",
+   "fitxer": "documents/OF-2025-289961.md",
    "pagines": 3,
    "paraules": 786,
    "sha256": "76c48ed475c961da",
@@ -304,20 +309,16 @@
     "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
-    "detall": "Preu públic, recàrrega de vehicles elèctrics",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Preu públic, recàrrega de vehicles elèctrics (BOPT)"
    }
   },
   {
-   "id": "OF-2026-28ffd3",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança general d'impostos, contribucions especials, taxes i preus públics (BOPT 0)",
+   "id": "OF-2026-2c4000",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Ordenança general d'impostos, contribucions especials, taxes i preus públics (BOPT)",
    "data": "2026-03-04",
    "url": "https://www.dipta.cat/bopt/web/anunci/357126",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/357126",
-   "fitxer": "documents/OF-2026-28ffd3.md",
+   "fitxer": "documents/OF-2026-2c4000.md",
    "pagines": 1,
    "paraules": 184,
    "sha256": "49f114e5af20bf79",
@@ -341,20 +342,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Ordenança general d'impostos, contribucions especials, taxes i preus públics",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Ordenança general d'impostos, contribucions especials, taxes i preus públics (BOPT)"
    }
   },
   {
-   "id": "OF-2026-397f75",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic per les rutes turístiques (BOPT 0)",
+   "id": "OF-2026-8799e6",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic per les rutes turístiques (BOPT)",
    "data": "2026-06-29",
    "url": "https://www.dipta.cat/bopt/web/anunci/361630",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361630",
-   "fitxer": "documents/OF-2026-397f75.md",
+   "fitxer": "documents/OF-2026-8799e6.md",
    "pagines": 2,
    "paraules": 325,
    "sha256": "7aec131014408346",
@@ -378,11 +375,7 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Preu públic per les rutes turístiques",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Preu públic per les rutes turístiques (BOPT)"
    }
   }
  ]
