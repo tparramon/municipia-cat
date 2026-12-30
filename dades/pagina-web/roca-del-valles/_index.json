@@ -10,52 +10,128 @@
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-    "url": "http://www.laroca.cat/ajuntament/informacio-oficial/899-convenis-subscrits-amb-lajuntament"
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "http://www.laroca.cat/ajuntament/informacio-oficial/junta-de-govern-local"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "http://www.laroca.cat/serveis-i-tramits/206-subvencions/subvencions-atorgades"
    },
    {
     "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
     "url": "http://www.laroca.cat/ajuntament/informacio-oficial/ordenances-fiscals"
    },
    {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "http://www.laroca.cat/ajuntament/informacio-oficial/900-resolucions-dalcaldia"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "http://www.laroca.cat/ajuntament/informacio-oficial/pressupostos"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "http://www.laroca.cat/serveis-i-tramits/206-subvencions/subvencions-2026"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "http://www.laroca.cat/serveis-i-tramits/206-subvencions/justificacio-subvencions-2025"
+   },
+   {
     "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
     "url": "http://www.laroca.cat/ajuntament/informacio-oficial/ordenances-i-reglaments-generals"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
-    "url": "http://www.laroca.cat/ajuntament/informacio-oficial/perfil-del-contractant"
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "http://www.laroca.cat/serveis-i-tramits/206-subvencions/normativa-reguladora"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-    "url": "http://www.laroca.cat/el-municipi/premi-roma-planas-arxiu-de-la-memoria-popular/convocatoria-premi-any-2025"
+    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+    "url": "http://www.laroca.cat/ajuntament/338-consistori/organigrama-municipal"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-    "url": "http://www.laroca.cat/serveis-i-tramits/206-subvencions"
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "http://www.laroca.cat/temes/informatica-i-noves-tecnologies/certificat-aprovacio-normativa-interna-dus-dels-sistemes-dinformacio"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "http://www.laroca.cat/temes/medi-ambient-i-pagesia/ordenanca-de-sequera"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "url": "http://www.laroca.cat/temes/recursos-humans/plantilla-i-cataleg-retributiu-2025"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "http://www.laroca.cat/temes/urbanisme-i-habitatge"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental",
+    "url": "http://www.laroca.cat/el-municipi/premi-roma-planas-arxiu-de-la-memoria-popular"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio",
+    "url": "http://www.laroca.cat/seu-electronica/perfil-de-contractant"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "http://www.laroca.cat/ajuntament/338-consistori/arees/area-de-servei-i-atencio-a-les-persones/regidoria-dinsercio-laboral"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "http://laroca.cat/ajuntament/338-consistori/arees/623-area-de-serveis-transversals/2138-regidoria-de-participacio-ciutadana"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "http://www.laroca.cat/ajuntament/338-consistori/organitzacio-politica/consistori"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "http://www.laroca.cat/ajuntament/338-consistori/arees/area-de-servei-i-atencio-a-les-persones"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "http://www.laroca.cat/ajuntament/338-consistori/arees/623-area-de-serveis-transversals"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "http://www.laroca.cat/ajuntament/338-consistori/plans-i-estudis-municipals"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "http://www.laroca.cat/ajuntament/338-consistori/grups-municipals"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "http://www.laroca.cat/ajuntament/338-consistori"
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 120,
+  "total": 131,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 120,
-  "documents_text": 114,
+  "documents": 131,
+  "documents_text": 125,
   "sense_text": 0,
   "errors": 1,
-  "paraules": 675743,
+  "paraules": 691245,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1521
+  "pagines_pdf": 1586
  },
  "documents": [
   {
@@ -3968,10 +4044,228 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--24c485.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b58800",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Calendari de Sessions del Ple i de les Comissions Informatives, fins el maig de 2027",
+   "url": "http://www.laroca.cat/media/repository//documents_oficials/actes_del_ple/calendari_organitzacio_anual_plens/2027/2026-11-18_PLE.pdf",
+   "data": "2027",
+   "pdf": "http://www.laroca.cat/media/repository//documents_oficials/actes_del_ple/calendari_organitzacio_anual_plens/2027/2026-11-18_PLE.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1088,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "37bf145c3d68a8b8c022aa105e3b1907f47b19f1b4fcb3d11c477ca7c08747ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b58800.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--72cf9d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Calendari de sessions del Ple i de les Comissions Informatives any 2026",
+   "url": "http://www.laroca.cat/media/repository//documents_oficials/actes_del_ple/calendari_organitzacio_anual_plens/2026/2025-11-17_Ple.pdf",
+   "data": "2026",
+   "pdf": "http://www.laroca.cat/media/repository//documents_oficials/actes_del_ple/calendari_organitzacio_anual_plens/2026/2025-11-17_Ple.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1160,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9025240a77e32c05b99c47cc6a91bd6729dd10eb7a2026f70b418fc3f2d1631e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--72cf9d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d0c5af",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Calendari sessions Ple 2025",
+   "url": "http://www.laroca.cat/media/repository//documents_oficials/actes_del_ple/2025/2025-01-29_Certificat_aprovacio_Calendari_sessions_Comissions_Plens_2025.pdf",
+   "data": "2025",
+   "pdf": "http://www.laroca.cat/media/repository//documents_oficials/actes_del_ple/2025/2025-01-29_Certificat_aprovacio_Calendari_sessions_Comissions_Plens_2025.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 757,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ab00a04b74654a1dddc150007f7c98d1aa1f58deeb3504c5a0e3fb14bd94cb82",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d0c5af.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b08147",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Distribució escons de la sala de plens",
+   "url": "http://www.laroca.cat/media/repository//ajuntament/mandat_2023-2027/Distribucio_escons_de_la_sala_de_plens.pdf",
+   "data": "2027",
+   "pdf": "http://www.laroca.cat/media/repository//ajuntament/mandat_2023-2027/Distribucio_escons_de_la_sala_de_plens.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 356,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "daedb26f5e4e171f2286832dba38ba74ea290db6d781a98b3c82d2785e74fb59",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b08147.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39e8d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Periodicitat sessions Ple",
+   "url": "http://www.laroca.cat/media/repository//documents_oficials/actes_del_ple/2025/2025-01-29_Certificat_aprovacio_Periodicitat_sessions_Comissions_Plens_2025.pdf",
+   "data": "2025-01-29",
+   "pdf": "http://www.laroca.cat/media/repository//documents_oficials/actes_del_ple/2025/2025-01-29_Certificat_aprovacio_Periodicitat_sessions_Comissions_Plens_2025.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 830,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1df07fe386bc24d4d509e2b0f71ca0c2248eb3753921c70f3f5d5e49fe596824",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--39e8d5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5cfc0a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Ordre del dia Ple ordinari 17 desembre 2026",
+   "url": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-12-17.pdf",
+   "data": "2026",
+   "pdf": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-12-17.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal/ordre-del-dia-i-actas-ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 418,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a0d88a06aac75ea68b332a0887e6bca217236cf4922253ae562c0ddce44540ce",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5cfc0a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5fa744",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Ordre del dia Ple ordinari 12 novembre 2026",
+   "url": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-11-12.pdf",
+   "data": "2026",
+   "pdf": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-11-12.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal/ordre-del-dia-i-actas-ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 454,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f46059177a5c158bfba4b1054a6a7b1c5418b40c879f390e6655297dfc4f7f3f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5fa744.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7d7009",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Ordre del dia Ple extraordinari 3 novembre 2026",
+   "url": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-11-03.pdf",
+   "data": "2026",
+   "pdf": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-11-03.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal/ordre-del-dia-i-actas-ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 81,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0318529e8b9f6f97249aec2c9e0307dc3f666006665d32620b7baf8f601266bb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7d7009.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2a315e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Ordre del dia Ple ordinari 8 octubre 2026",
+   "url": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-10-08.pdf",
+   "data": "2026",
+   "pdf": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-10-08.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal/ordre-del-dia-i-actas-ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 289,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3b1ee63bca2bc6ee30ad210f0190964578f3c4871def43c91db07e607b20db52",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2a315e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6a7085",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Esmena error convocatòria Ple ordinari 8 octubre 2026",
+   "url": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-10-08_esmena.pdf",
+   "data": "2026",
+   "pdf": "http://www.laroca.cat/media/repository/documents_oficials/ordre_dia_ple/2026/2026-10-08_esmena.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal/ordre-del-dia-i-actas-ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 756,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f7a3c6bb5d620e0eb7209445ba1153cfd2dd67b9357c2914b06860ad70c90ae0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6a7085.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d39e9a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08181",
+   "titol": "Acta Ple extraordinari 3 novembre 202",
+   "url": "http://www.laroca.cat/media/repository/documents_oficials/actes_del_ple/2026/2026-11-03.pdf",
+   "data": "2026-11-03",
+   "pdf": "http://www.laroca.cat/media/repository/documents_oficials/actes_del_ple/2026/2026-11-03.pdf",
+   "dins_de": "http://www.laroca.cat/ajuntament/informacio-oficial/ple-municipal/ordre-del-dia-i-actas-ple-municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9313,
+   "pagines": 47,
+   "extraccio": "text-natiu",
+   "sha256": "55552f4870573ce3207fb6b1d898941154d4a95d804847412d8c39aee8f115cd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d39e9a.md"
   }
  ],
- "pendents": 0,
- "avisos": [
-  "http://www.laroca.cat/ajuntament/informacio-oficial/perfil-del-contractant: ValueError: http://www.laroca.cat/ajuntament/informacio-oficial/perfil-del-contractant: els 1 documents que enllaca són fora de la seva carpeta (/ajuntament/informacio-oficial/) i no són a cap dipòsit de documents del web. Cal una arengada que apunti a la pàgina que els publica."
- ]
+ "pendents": 1882,
+ "en_curs": true
 }
