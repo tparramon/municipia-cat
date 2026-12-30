@@ -235,8 +235,11 @@ function esConcepte(col) {
   color: var(--ink-soft);
 }
 
+/* Una adreça sencera sense espais no es trenca a mig mot: si no hi cap, el
+   valor es desplaça horitzontalment dins de la seva cel·la. */
 .fitxa dd {
-  overflow-wrap: anywhere;
+  min-width: 0;
+  overflow-x: auto;
 }
 
 .capitol > td {
