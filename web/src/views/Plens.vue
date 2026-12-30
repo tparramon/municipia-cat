@@ -526,7 +526,6 @@ function triaAny(any) {
    de sortir de la fitxa ni tallar el text. */
 .sessio-cos {
   min-width: 0;
-  overflow-wrap: anywhere;
 }
 
 .sessio-titol {
@@ -541,7 +540,6 @@ function triaAny(any) {
 .sessio-documents li {
   margin-top: var(--e-1);
   font-size: var(--t-s);
-  overflow-wrap: anywhere;
 }
 
 .ordre {

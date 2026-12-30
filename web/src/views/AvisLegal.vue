@@ -15,9 +15,23 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
       </p>
     </header>
 
-    <article class="pagina-text">
+    <div class="legal">
+      <aside class="panell legal-index" aria-label="En aquesta pàgina">
+        <h2>En aquesta pàgina</h2>
+        <ol>
+          <li><a href="#que-es-municipia">Què és MunicipIA</a></li>
+          <li><a href="#responsabilitat-de-les-dades">De qui és la responsabilitat de les dades</a></li>
+          <li><a href="#transcripcions-automatiques">Les transcripcions són automàtiques</a></li>
+          <li><a href="#reutilitzacio">Reutilització i propietat intel·lectual</a></li>
+          <li><a href="#proteccio-de-dades">Protecció de dades</a></li>
+          <li><a href="#enllacos-a-webs-de-tercers">Enllaços a webs de tercers</a></li>
+          <li><a href="#normativa-aplicable">Normativa aplicable i modificacions</a></li>
+        </ol>
+      </aside>
 
-      <h2>Què és MunicipIA</h2>
+      <article class="pagina-text">
+
+        <h2 id="que-es-municipia">Què és MunicipIA</h2>
       <p>
         MunicipIA és un projecte obert i col·laboratiu, sense ànim de lucre, que
         recull la informació pública dels ajuntaments de Catalunya i del
@@ -32,7 +46,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         <RouterLink to="/contacte">contacte</RouterLink>.
       </p>
 
-      <h2>De qui és la responsabilitat de les dades</h2>
+        <h2 id="responsabilitat-de-les-dades">De qui és la responsabilitat de les dades</h2>
       <p>
         Els documents originals els publiquen els ajuntaments i la Generalitat.
         La responsabilitat del seu contingut i del tractament de les dades que
@@ -52,7 +66,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         Generalitat.
       </p>
 
-      <h2>Les transcripcions són automàtiques</h2>
+        <h2 id="transcripcions-automatiques">Les transcripcions són automàtiques</h2>
       <p>
         El text que es llegeix a MunicipIA surt d’una transcripció automàtica
         dels documents originals, feta per cercar-los i llegir-los. Pot contenir
@@ -65,7 +79,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         trobes una errada, ens ho pots dir i la corregim.
       </p>
 
-      <h2>Reutilització i propietat intel·lectual</h2>
+        <h2 id="reutilitzacio">Reutilització i propietat intel·lectual</h2>
       <p>
         El treball propi de MunicipIA —el web, el programari, la classificació
         dels documents, els resums i els textos de presentació— es publica sota
@@ -89,7 +103,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         el contingut.
       </p>
 
-      <h2>Protecció de dades</h2>
+        <h2 id="proteccio-de-dades">Protecció de dades</h2>
       <p>
         MunicipIA no publica cap informació que no fos ja pública. Els documents
         poden contenir dades personals —noms, càrrecs, adreces, signatures o
@@ -113,13 +127,13 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         <RouterLink to="/privacitat">política de privacitat</RouterLink>.
       </p>
 
-      <h2>Enllaços a webs de tercers</h2>
+        <h2 id="enllacos-a-webs-de-tercers">Enllaços a webs de tercers</h2>
       <p>
         Els enllaços als portals oficials i als documents originals porten a
         webs d’altres organismes. MunicipIA no respon del seu contingut ni de si estan disponibles o canvien d’adreça.
       </p>
 
-      <h2>Normativa aplicable i modificacions</h2>
+        <h2 id="normativa-aplicable">Normativa aplicable i modificacions</h2>
       <p>
         MunicipIA es regeix per la legislació espanyola i catalana, en
         particular per la Llei 37/2007, de reutilització de la informació del
@@ -135,7 +149,8 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         que hi ha aquí sota.
       </p>
 
-      <p class="revisio">Darrera revisió: 26 de desembre de 2026.</p>
-    </article>
+        <p class="revisio">Darrera revisió: 26 de desembre de 2026.</p>
+      </article>
+    </div>
   </div>
 </template>

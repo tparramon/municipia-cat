@@ -16,9 +16,21 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
       </p>
     </header>
 
-    <article class="pagina-text">
+    <div class="legal">
+      <aside class="panell legal-index" aria-label="En aquesta pàgina">
+        <h2>En aquesta pàgina</h2>
+        <ol>
+          <li><a href="#responsable">Qui és el responsable</a></li>
+          <li><a href="#quines-dades-tractem">Quines dades tractem</a></li>
+          <li><a href="#amb-qui-es-comparteixen">Amb qui es comparteixen</a></li>
+          <li><a href="#quant-de-temps">Quant de temps les guardem</a></li>
+          <li><a href="#menors-i-canvis">Menors i canvis</a></li>
+        </ol>
+      </aside>
 
-      <h2>Qui és el responsable</h2>
+      <article class="pagina-text">
+
+        <h2 id="responsable">Qui és el responsable</h2>
       <p>
         El responsable de MunicipIA és el projecte MunicipIA, obert i
         col·laboratiu, que no té ànim de lucre. No publiquem dades personals
@@ -33,7 +45,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         >.
       </p>
 
-      <h2>Quines dades tractem</h2>
+        <h2 id="quines-dades-tractem">Quines dades tractem</h2>
 
       <h3>Navegació: dades tècniques</h3>
       <p>
@@ -88,7 +100,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         >).
       </p>
 
-      <h2>Amb qui es comparteixen</h2>
+        <h2 id="amb-qui-es-comparteixen">Amb qui es comparteixen</h2>
       <p>
         MunicipIA funciona amb serveis tècnics de tercers: Cloudflare, per
         allotjar el lloc i protegir el trànsit, i el proveïdor de correu del
@@ -99,7 +111,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         d’això no cedim dades a ningú, excepte si ho exigeix una llei.
       </p>
 
-      <h2>Quant de temps les guardem</h2>
+        <h2 id="quant-de-temps">Quant de temps les guardem</h2>
       <p>
         Els registres tècnics de Cloudflare es conserven segons la seva
         configuració habitual. Els correus que rebem es guarden mentre siguin
@@ -109,7 +121,7 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         els va publicar els mantingui publicats.
       </p>
 
-      <h2>Menors i canvis</h2>
+        <h2 id="menors-i-canvis">Menors i canvis</h2>
       <p>
         El lloc no s’adreça específicament a menors de 14 anys i no demana cap
         dada d’identificació. Aquesta política es pot actualitzar; la data de la
@@ -117,7 +129,8 @@ import EnllacExtern from '@/components/EnllacExtern.vue'
         pàgina.
       </p>
 
-      <p class="revisio">Darrera revisió: 26 de desembre de 2026.</p>
-    </article>
+        <p class="revisio">Darrera revisió: 26 de desembre de 2026.</p>
+      </article>
+    </div>
   </div>
 </template>

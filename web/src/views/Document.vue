@@ -407,7 +407,6 @@ watch(() => [props.ine, props.id], carrega, { immediate: true })
 <style scoped>
 .titol {
   max-width: 44ch;
-  overflow-wrap: anywhere;
 }
 
 .metadades {
@@ -500,7 +499,9 @@ watch(() => [props.ine, props.id], carrega, { immediate: true })
 .text {
   max-width: var(--mesura);
   line-height: 1.65;
-  overflow-wrap: break-word;
+  /* Una adreça sencera sense espais no es trenca a mig mot: si no hi cap, el
+     text es desplaça horitzontalment en lloc de sortir de la pàgina. */
+  overflow-x: auto;
 }
 
 .text :deep(:is(h1, h2, h3, h4, h5, h6)) {

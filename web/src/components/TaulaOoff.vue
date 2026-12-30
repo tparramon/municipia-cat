@@ -151,10 +151,6 @@ const resum = computed(() => {
   list-style: none;
 }
 
-.docs li {
-  overflow-wrap: anywhere;
-}
-
 .docs a {
   display: -webkit-box;
   overflow: hidden;
