@@ -14,14 +14,14 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/mediona/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 58,
   "amb_text": 25,
-  "sense_document": 2,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 31,
+  "errors": 32,
   "pagines": 166,
   "ocr": 2,
   "pendents": 0
@@ -89,8 +89,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2025-d3dd98",
-   "titol": "Beques escolars 2026-2027 — Bases (TA 0)",
+   "id": "CS-2025-01d8b2",
+   "titol": "Beques escolars 2026-2027 — Bases (TA)",
    "data": "2025-05-05",
    "url": "https://mediona.cat/wp-content/uploads/2024/05/BASES-BEQUES-ESCOLARS.pdf",
    "pdf": null,
@@ -100,7 +100,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/05/BASES-BEQUES-ESCOLARS.pdf (https://mediona.cat/wp-content/uploads/2024/05/BASES-BEQUES-ESCOLARS.pdf: <urlopen error timed out>)",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/05/BASES-BEQUES-ESCOLARS.pdf (https://mediona.cat/wp-content/uploads/2024/05/BASES-BEQUES-ESCOLARS.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -119,8 +119,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -169,12 +169,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2025-0f085c",
-   "titol": "Ordenança de subvencions — Aprovació inicial (BOPB 0)",
+   "id": "CS-2025-cf489c",
+   "titol": "Ordenança de subvencions — Aprovació inicial (BOPB)",
    "data": "2025-02-13",
    "url": "http://bop.diba.cat/anunci/3730551",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3730551",
-   "fitxer": "documents/CS-2025-0f085c.md",
+   "fitxer": "documents/CS-2025-cf489c.md",
    "pagines": 1,
    "paraules": 369,
    "sha256": "714f0203fc4cc384",
@@ -209,8 +209,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2024-edb255",
-   "titol": "Ajuts individuals a la pràctica esportiva, 2026-2027 — Bases. Convocatòria (TA 0)",
+   "id": "CS-2024-a7ae6f",
+   "titol": "Ajuts individuals a la pràctica esportiva, 2026-2027 — Bases. Convocatòria (TA)",
    "data": "2024-11-06",
    "url": "https://mediona.cat/wp-content/uploads/2024/11/bases-beques-esportives-1.pdf",
    "pdf": null,
@@ -220,7 +220,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "error",
-   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/11/bases-beques-esportives-1.pdf (https://mediona.cat/wp-content/uploads/2024/11/bases-beques-esportives-1.pdf: <urlopen error timed out>)",
+   "error": "No s'ha pogut llegir https://mediona.cat/wp-content/uploads/2024/11/bases-beques-esportives-1.pdf (https://mediona.cat/wp-content/uploads/2024/11/bases-beques-esportives-1.pdf: mediona.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -269,12 +269,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2024-2fd708",
-   "titol": "Ajuts per a material escolar, llibres, sortides i colònies per al curs escolar 2024-2025 — Aprovació inicial (BOPB 0)",
+   "id": "CS-2024-ba19ad",
+   "titol": "Ajuts per a material escolar, llibres, sortides i colònies per al curs escolar 2024-2025 — Aprovació inicial (BOPB)",
    "data": "2024-04-30",
    "url": "http://bop.diba.cat/anunci/3617760",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3617760",
-   "fitxer": "documents/CS-2024-2fd708.md",
+   "fitxer": "documents/CS-2024-ba19ad.md",
    "pagines": 20,
    "paraules": 4907,
    "sha256": "3bd453b67e15ab33",
@@ -309,12 +309,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2024-6bc695",
-   "titol": "Ajuts individuals a la pràctica esportiva, 2026-2027 — Aprovació inicial (BOPB 0)",
+   "id": "CS-2024-58ae52",
+   "titol": "Ajuts individuals a la pràctica esportiva, 2026-2027 — Aprovació inicial (BOPB)",
    "data": "2024-04-30",
    "url": "http://bop.diba.cat/anunci/3617761",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3617761",
-   "fitxer": "documents/CS-2024-6bc695.md",
+   "fitxer": "documents/CS-2024-58ae52.md",
    "pagines": 20,
    "paraules": 4505,
    "sha256": "b63563371fd6da53",
@@ -389,12 +389,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2023-154da2",
-   "titol": "Ajuts individuals a la pràctica esportiva, 2023-2024 — Convocatòria (TA 0)",
+   "id": "CS-2023-ab6a25",
+   "titol": "Ajuts individuals a la pràctica esportiva, 2023-2024 — Convocatòria (TA)",
    "data": "2023-09-01",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=812280001_238&idens=812280001",
    "pdf": "https://tauler.seu-e.cat/api/documents/25de7527-e102-4d74-a27f-4bca565cb35f/info?ens=812280001",
-   "fitxer": "documents/CS-2023-154da2.md",
+   "fitxer": "documents/CS-2023-ab6a25.md",
    "pagines": 1,
    "paraules": 161,
    "sha256": "68b147b104f4b0d4",
@@ -409,8 +409,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2023-8eb29e",
-   "titol": "Ajuts individuals a la pràctica esportiva, 2023-2024 — Bases (TA 0)",
+   "id": "CS-2023-53028b",
+   "titol": "Ajuts individuals a la pràctica esportiva, 2023-2024 — Bases (TA)",
    "data": "2023-09-01",
    "url": "https://mediona.cat/wp-content/uploads/2022/09/bequesesportives_bases.pdf",
    "pdf": null,
@@ -429,12 +429,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2023-f4ec52",
-   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2023-2024 — Convocatòria (TA 0)",
+   "id": "CS-2023-677e35",
+   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2023-2024 — Convocatòria (TA)",
    "data": "2023-05-30",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=812280001_216&idens=812280001",
    "pdf": "https://tauler.seu-e.cat/api/documents/b74b3ec8-54d5-4a49-a735-f9806dd170b6/info?ens=812280001",
-   "fitxer": "documents/CS-2023-f4ec52.md",
+   "fitxer": "documents/CS-2023-677e35.md",
    "pagines": 1,
    "paraules": 172,
    "sha256": "73d4859d44e82228",
@@ -449,8 +449,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2023-98cdea",
-   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2023-2024 — Bases (TA 0)",
+   "id": "CS-2023-fab45e",
+   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2023-2024 — Bases (TA)",
    "data": "2023-05-30",
    "url": "https://mediona.cat/wp-content/uploads/2023/05/AJM_beques2324_BASES-BEQUES-ESCOLES-MAIG-2023-I-SEGUENTS.pdf",
    "pdf": null,
@@ -489,12 +489,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2023-885cba",
-   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2023-2024 — Aprovació inicial (BOPB 0)",
+   "id": "CS-2023-f5bfa4",
+   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2023-2024 — Aprovació inicial (BOPB)",
    "data": "2023-05-29",
    "url": "http://bop.diba.cat/anunci/3450537",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3450537",
-   "fitxer": "documents/CS-2023-885cba.md",
+   "fitxer": "documents/CS-2023-f5bfa4.md",
    "pagines": 18,
    "paraules": 4303,
    "sha256": "e5d5f0295a640f0f",
@@ -609,12 +609,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2022-57459e",
-   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2022-2023 — Convocatòria (BOPB 0)",
+   "id": "CS-2022-2e149f",
+   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2022-2023 — Convocatòria (BOPB)",
    "data": "2022-06-13",
    "url": "http://bop.diba.cat/anunci/3255255",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3255255",
-   "fitxer": "documents/CS-2022-57459e.md",
+   "fitxer": "documents/CS-2022-2e149f.md",
    "pagines": 1,
    "paraules": 162,
    "sha256": "d2c450def294278f",
@@ -629,12 +629,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2022-7bfcf7",
-   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2022-2023 — Aprovació inicial (BOPB 0)",
+   "id": "CS-2022-1b7ea1",
+   "titol": "Ajuts per a material escolar, llibres, sortides i colònies durant el curs escolar, 2022-2023 — Aprovació inicial (BOPB)",
    "data": "2022-06-13",
    "url": "http://bop.diba.cat/anunci/3255251",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3255251",
-   "fitxer": "documents/CS-2022-7bfcf7.md",
+   "fitxer": "documents/CS-2022-1b7ea1.md",
    "pagines": 18,
    "paraules": 4359,
    "sha256": "35da8c5f8fe0bb83",
@@ -649,8 +649,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2022-9294c1",
-   "titol": "Beques escolars 2022-2023 — Bases. Convocatòria (TA 0)",
+   "id": "CS-2022-fb543e",
+   "titol": "Beques escolars 2022-2023 — Bases. Convocatòria (TA)",
    "data": "2022-06-10",
    "url": "https://mediona.cat/wp-content/uploads/2022/06/AJM_beques2022_bases.pdf",
    "pdf": null,
@@ -669,12 +669,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2022-2f6acc",
-   "titol": "Ajuts per al foment de l'allotjament de persones emprenedores i empreses en un espai de coworking, any 2022 — Aprovació inicial (BOPB 0)",
+   "id": "CS-2022-888474",
+   "titol": "Ajuts per al foment de l'allotjament de persones emprenedores i empreses en un espai de coworking, any 2022 — Aprovació inicial (BOPB)",
    "data": "2022-05-19",
    "url": "http://bop.diba.cat/anunci/3238135",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3238135",
-   "fitxer": "documents/CS-2022-2f6acc.md",
+   "fitxer": "documents/CS-2022-888474.md",
    "pagines": 9,
    "paraules": 3192,
    "sha256": "bc7942cd8c1ab0ba",
@@ -729,8 +729,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-11f7b3",
-   "titol": "Ajuts individuals a la pràctica esportiva, 2021-2022 — Bases (TA 0)",
+   "id": "CS-2021-65278e",
+   "titol": "Ajuts individuals a la pràctica esportiva, 2021-2022 — Bases (TA)",
    "data": "2021-10-20",
    "url": "https://mediona.cat/wp-content/uploads/2020/10/BASES-REGULADORES-AJUTS-INDIVIDUALS-ESPORTS.-PLE-21012020.pdf",
    "pdf": null,
@@ -769,8 +769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-6640ac",
-   "titol": "Beques escolars 2021-2022 — Convocatòria (TA 0)",
+   "id": "CS-2021-dd644c",
+   "titol": "Beques escolars 2021-2022 — Convocatòria (TA)",
    "data": "2021-05-31",
    "url": "https://mediona.cat/convocatoria-beques-escolars-2021-2022-del-1-al-25-juny/",
    "pdf": null,
@@ -929,8 +929,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2019-69d9ed",
-   "titol": "Ajuts individuals a la pràctica esportiva, any 2019 — Bases (TA 0)",
+   "id": "CS-2019-b6c330",
+   "titol": "Ajuts individuals a la pràctica esportiva, any 2019 — Bases (TA)",
    "data": "2019-10-14",
    "url": "https://mediona.cat/wp-content/uploads/2019/10/BASES_REGULADORES_AJUTS_INDIVIDUALS_PRACTICA_ESPORTIVA.pdf",
    "pdf": null,
@@ -1029,12 +1029,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-e5d941",
-   "titol": "Prestacions econòmiques de caràcter social — Aprovació definitiva (BOPB 0)",
+   "id": "CS-2018-6bf1be",
+   "titol": "Prestacions econòmiques de caràcter social — Aprovació definitiva (BOPB)",
    "data": "2018-10-30",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020972.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020972.pdf&1",
-   "fitxer": "documents/CS-2018-e5d941.md",
+   "fitxer": "documents/CS-2018-6bf1be.md",
    "pagines": 38,
    "paraules": 6511,
    "sha256": "498b7f53cf5a1ed8",
@@ -1049,12 +1049,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-4842a9",
-   "titol": "Prestacions econòmiques de caràcter social — Aprovació inicial (BOPB 0)",
+   "id": "CS-2018-f5958b",
+   "titol": "Prestacions econòmiques de caràcter social — Aprovació inicial (BOPB)",
    "data": "2018-08-03",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&08/022018016256.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&08/022018016256.pdf&1",
-   "fitxer": "documents/CS-2018-4842a9.md",
+   "fitxer": "documents/CS-2018-f5958b.md",
    "pagines": 1,
    "paraules": 146,
    "sha256": "3fd168331ec5890b",
@@ -1069,8 +1069,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-42017d",
-   "titol": "Prestacions econòmiques de caràcter social — Aprovació inicial (TA 0)",
+   "id": "CS-2018-90bb15",
+   "titol": "Prestacions econòmiques de caràcter social — Aprovació inicial (TA)",
    "data": "2018-08-02",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=166895&idens=812280001",
    "pdf": null,
@@ -1169,12 +1169,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2016-70592a",
-   "titol": "Ajuts per al casal d'estiu destinats a famílies amb necessitats socioeconòmiques — Aprovació definitiva. Convocatòria — Exercici 2016 (BOPB 0)",
+   "id": "CS-2016-a09e9f",
+   "titol": "Ajuts per al casal d'estiu destinats a famílies amb necessitats socioeconòmiques — Aprovació definitiva. Convocatòria — Exercici 2016 (BOPB)",
    "data": "2016-06-16",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016010006.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016010006.pdf&1",
-   "fitxer": "documents/CS-2016-70592a.md",
+   "fitxer": "documents/CS-2016-a09e9f.md",
    "pagines": 3,
    "paraules": 1080,
    "sha256": "890c0a9d32399a05",
