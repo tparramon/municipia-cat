@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 460,
@@ -2192,42 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d8a124",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08069",
-   "titol": "ACTA_JGL16_01_2026",
-   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL16_01_2026/34cf3e51-124c-4960-b541-6855f81caa8c",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL16_01_2026/34cf3e51-124c-4960-b541-6855f81caa8c",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 2085,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "65ee63e0a25e2598c0bc6d06f6f8fd9e4303d9f3d84588fdf88a23cf67f0de7e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d8a124.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--849821",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08069",
-   "titol": "ACTA_JGL_21_01_2026",
-   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_21_01_2026/1dabd5ae-aad8-4fb9-8c2c-1d3ef0df89d6",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_21_01_2026/1dabd5ae-aad8-4fb9-8c2c-1d3ef0df89d6",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 486,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "60d45d266f3c3a77bc7ac7a203506079fc39c8d1dff115f16e7d10a5eb012dcd",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--849821.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--09ca81",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2246,6 +2210,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--09ca81.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d8a124",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08069",
+   "titol": "ACTA_JGL16_01_2026",
+   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL16_01_2026/34cf3e51-124c-4960-b541-6855f81caa8c",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL16_01_2026/34cf3e51-124c-4960-b541-6855f81caa8c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 2085,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "65ee63e0a25e2598c0bc6d06f6f8fd9e4303d9f3d84588fdf88a23cf67f0de7e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d8a124.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cefa50",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2262,6 +2244,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cefa50.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--849821",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08069",
+   "titol": "ACTA_JGL_21_01_2026",
+   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_21_01_2026/1dabd5ae-aad8-4fb9-8c2c-1d3ef0df89d6",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_21_01_2026/1dabd5ae-aad8-4fb9-8c2c-1d3ef0df89d6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 486,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "60d45d266f3c3a77bc7ac7a203506079fc39c8d1dff115f16e7d10a5eb012dcd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--849821.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--84febd",
@@ -2390,6 +2390,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8636fa.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--483638",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08069",
+   "titol": "ACTA_JGL_25_03_2026",
+   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_25_03_2026/66078339-b7c0-4237-9cdf-022cfd7cb2b7",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_25_03_2026/66078339-b7c0-4237-9cdf-022cfd7cb2b7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 20838,
+   "pagines": 45,
+   "extraccio": "text-natiu",
+   "sha256": "d3cc57f646181ea495b21537e2d53b1343c9f1f849b80cb9e7c0f60d21128de5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--483638.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a539e0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2408,6 +2426,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--a539e0.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5f621f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "08069",
+   "titol": "ACTA_JGL_16_04_2026",
+   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_16_04_2026/edc39f6c-80b8-41cd-9beb-3fd15f1e4a23",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_16_04_2026/edc39f6c-80b8-41cd-9beb-3fd15f1e4a23",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 23133,
+   "pagines": 47,
+   "extraccio": "text-natiu",
+   "sha256": "35712e70023105f9a457dea02ebfac51914648a453d929a9c944e4df8d557a8e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5f621f.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--396fe7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2424,24 +2460,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--396fe7.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--483638",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "08069",
-   "titol": "ACTA_JGL_25_03_2026",
-   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_25_03_2026/66078339-b7c0-4237-9cdf-022cfd7cb2b7",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_25_03_2026/66078339-b7c0-4237-9cdf-022cfd7cb2b7",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 20838,
-   "pagines": 45,
-   "extraccio": "text-natiu",
-   "sha256": "d3cc57f646181ea495b21537e2d53b1343c9f1f849b80cb9e7c0f60d21128de5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--483638.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--df6ee1",
@@ -2750,24 +2768,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--909300.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--461d02",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-   "ine": "08069",
-   "titol": "DECRET 221 ACTIVACIÓ PLA PROTECCIÓ CIVIL 200320",
-   "url": "https://seu-e.cat/documents/2011258/10944236/DECRET+221+ACTIVACI%C3%93+PLA+PROTECCI%C3%93+CIVIL+200320.pdf/46638042-4397-4ac2-953a-3feb741860cd",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/10944236/DECRET+221+ACTIVACI%C3%93+PLA+PROTECCI%C3%93+CIVIL+200320.pdf/46638042-4397-4ac2-953a-3feb741860cd",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
-   "paraules": 465,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "058494ec01a82b64519a9236c79fd81c29c290d92d34e071b2e40566ac2ca358",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--461d02.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--e27df3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
@@ -2784,6 +2784,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--e27df3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--461d02",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
+   "ine": "08069",
+   "titol": "DECRET 221 ACTIVACIÓ PLA PROTECCIÓ CIVIL 200320",
+   "url": "https://seu-e.cat/documents/2011258/10944236/DECRET+221+ACTIVACI%C3%93+PLA+PROTECCI%C3%93+CIVIL+200320.pdf/46638042-4397-4ac2-953a-3feb741860cd",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/10944236/DECRET+221+ACTIVACI%C3%93+PLA+PROTECCI%C3%93+CIVIL+200320.pdf/46638042-4397-4ac2-953a-3feb741860cd",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics",
+   "paraules": 465,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "058494ec01a82b64519a9236c79fd81c29c290d92d34e071b2e40566ac2ca358",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--461d02.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics--29a246",
@@ -3129,24 +3147,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--105921.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2384ce",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2025/4fe824e1-2646-45b1-b29c-ae10ce9d87f1/ACTA_DE_LA_SESSIO_DE_PLE_DIA_29_05_2025_signada.pdf",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2025/4fe824e1-2646-45b1-b29c-ae10ce9d87f1/ACTA_DE_LA_SESSIO_DE_PLE_DIA_29_05_2025_signada.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 7234,
-   "pagines": 17,
-   "extraccio": "text-natiu",
-   "sha256": "699d237202b2b7741830c681f05b61c8b421776422cc0ce58b4a540ee89756f2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2384ce.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fbe05e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3163,6 +3163,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fbe05e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2384ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2025/4fe824e1-2646-45b1-b29c-ae10ce9d87f1/ACTA_DE_LA_SESSIO_DE_PLE_DIA_29_05_2025_signada.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2025/4fe824e1-2646-45b1-b29c-ae10ce9d87f1/ACTA_DE_LA_SESSIO_DE_PLE_DIA_29_05_2025_signada.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 7234,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "699d237202b2b7741830c681f05b61c8b421776422cc0ce58b4a540ee89756f2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2384ce.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bd854f",
@@ -3814,6 +3832,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--872872.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--30b5ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2021/ac60ef6a-73b6-4589-8d66-d828913895ac/ACTA%20SESSIO%20NUMERO%203%20DEL%20PLE%20ORDINARI%2015-03-2021.pdf",
+   "data": "2021-03-15",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/806920002/2021/ac60ef6a-73b6-4589-8d66-d828913895ac/ACTA%20SESSIO%20NUMERO%203%20DEL%20PLE%20ORDINARI%2015-03-2021.pdf (https://media.seu-e.cat/acteca/806920002/2021/ac60ef6a-73b6-4589-8d66-d828913895ac/ACTA%20SESSIO%20NUMERO%203%20DEL%20PLE%20ORDINARI%2015-03-2021.pdf: HTTP Error 404: Not Found)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--617fc4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3830,20 +3862,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--617fc4.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--30b5ce",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2021/ac60ef6a-73b6-4589-8d66-d828913895ac/ACTA%20SESSIO%20NUMERO%203%20DEL%20PLE%20ORDINARI%2015-03-2021.pdf",
-   "data": "2021-03-15",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/806920002/2021/ac60ef6a-73b6-4589-8d66-d828913895ac/ACTA%20SESSIO%20NUMERO%203%20DEL%20PLE%20ORDINARI%2015-03-2021.pdf (https://media.seu-e.cat/acteca/806920002/2021/ac60ef6a-73b6-4589-8d66-d828913895ac/ACTA%20SESSIO%20NUMERO%203%20DEL%20PLE%20ORDINARI%2015-03-2021.pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--777684",
@@ -4062,6 +4080,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9751e1.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--60a9d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2019/7fc838ef-d897-401f-a7df-62ae3e7f6d60/2019-11-18_PLE_ACTA%2013.pdf",
+   "data": "2019-11-18",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/806920002/2019/7fc838ef-d897-401f-a7df-62ae3e7f6d60/2019-11-18_PLE_ACTA%2013.pdf (https://media.seu-e.cat/acteca/806920002/2019/7fc838ef-d897-401f-a7df-62ae3e7f6d60/2019-11-18_PLE_ACTA%2013.pdf: HTTP Error 404: Not Found)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5fef86",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4078,20 +4110,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5fef86.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--60a9d0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2019/7fc838ef-d897-401f-a7df-62ae3e7f6d60/2019-11-18_PLE_ACTA%2013.pdf",
-   "data": "2019-11-18",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/806920002/2019/7fc838ef-d897-401f-a7df-62ae3e7f6d60/2019-11-18_PLE_ACTA%2013.pdf (https://media.seu-e.cat/acteca/806920002/2019/7fc838ef-d897-401f-a7df-62ae3e7f6d60/2019-11-18_PLE_ACTA%2013.pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e939d0",
@@ -4206,6 +4224,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6cdd99.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b0c569",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2019/abd1212c-fa69-4e98-bf60-28469b56d90c/2019-06-15_ACTA%20PLE.doc",
+   "data": "2019-06-15",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/806920002/2019/abd1212c-fa69-4e98-bf60-28469b56d90c/2019-06-15_ACTA%20PLE.doc (https://media.seu-e.cat/acteca/806920002/2019/abd1212c-fa69-4e98-bf60-28469b56d90c/2019-06-15_ACTA%20PLE.doc: HTTP Error 404: Not Found)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4653bd",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4225,20 +4257,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4653bd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b0c569",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2019/abd1212c-fa69-4e98-bf60-28469b56d90c/2019-06-15_ACTA%20PLE.doc",
-   "data": "2019-06-15",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/806920002/2019/abd1212c-fa69-4e98-bf60-28469b56d90c/2019-06-15_ACTA%20PLE.doc (https://media.seu-e.cat/acteca/806920002/2019/abd1212c-fa69-4e98-bf60-28469b56d90c/2019-06-15_ACTA%20PLE.doc: HTTP Error 404: Not Found)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0a642b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4255,24 +4273,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0a642b.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c79a03",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2019/83446ad9-9330-41f1-a5e8-da63040839dc/ADJUNT_ACTA%20PLE_2019-05-20_17052021.pdf",
-   "data": "2019-05-20",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2019/83446ad9-9330-41f1-a5e8-da63040839dc/ADJUNT_ACTA%20PLE_2019-05-20_17052021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 27171,
-   "pagines": 71,
-   "extraccio": "text-natiu",
-   "sha256": "5dc9ab681a3a0cce246d490304ee598a5c82a4e680a6c6d9e51f2a0fdd8443c8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c79a03.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b50730",
@@ -4303,22 +4303,22 @@
    "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/806920002/2019/1c8c2054-4faf-4c36-b22c-5b8913bec18f/ADJUNT_2021-03-15_PRE%20ACTA_PLE_10032021.DOCX (https://media.seu-e.cat/acteca/806920002/2019/1c8c2054-4faf-4c36-b22c-5b8913bec18f/ADJUNT_2021-03-15_PRE%20ACTA_PLE_10032021.DOCX: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f66c4",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c79a03",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08069",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2019/fb8edfc1-bd0e-490c-99b8-02f470e63092/2019-04-30_ACTA%20PLE%20EXT_SORTEIG.docx",
-   "data": "2019-04-30",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2019/fb8edfc1-bd0e-490c-99b8-02f470e63092/2019-04-30_ACTA%20PLE%20EXT_SORTEIG.docx",
+   "url": "https://media.seu-e.cat/acteca/806920002/2019/83446ad9-9330-41f1-a5e8-da63040839dc/ADJUNT_ACTA%20PLE_2019-05-20_17052021.pdf",
+   "data": "2019-05-20",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2019/83446ad9-9330-41f1-a5e8-da63040839dc/ADJUNT_ACTA%20PLE_2019-05-20_17052021.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 235,
-   "pagines": null,
-   "extraccio": "docx",
-   "sha256": "6f510300993ba199d87d60cb852d908c7068034c843b022d3832a11c34c235e5",
-   "format": "docx",
+   "paraules": 27171,
+   "pagines": 71,
+   "extraccio": "text-natiu",
+   "sha256": "5dc9ab681a3a0cce246d490304ee598a5c82a4e680a6c6d9e51f2a0fdd8443c8",
+   "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f66c4.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c79a03.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fbd0a5",
@@ -4339,6 +4339,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fbd0a5.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f66c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2019/fb8edfc1-bd0e-490c-99b8-02f470e63092/2019-04-30_ACTA%20PLE%20EXT_SORTEIG.docx",
+   "data": "2019-04-30",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2019/fb8edfc1-bd0e-490c-99b8-02f470e63092/2019-04-30_ACTA%20PLE%20EXT_SORTEIG.docx",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 235,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "6f510300993ba199d87d60cb852d908c7068034c843b022d3832a11c34c235e5",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8f66c4.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d0a462",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4356,24 +4374,6 @@
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d0a462.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--efe79a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2019/683e2675-f6f1-413b-9900-fc7d9ad2ff95/2019-01-21%20ACTA%20PLE.docx",
-   "data": "2019-01-21",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2019/683e2675-f6f1-413b-9900-fc7d9ad2ff95/2019-01-21%20ACTA%20PLE.docx",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 25728,
-   "pagines": null,
-   "extraccio": "docx",
-   "sha256": "c846ba899d626633dea4e6dae6af04dd69abcfc441311f13713a28df9ef98fce",
-   "format": "docx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--efe79a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--38a012",
@@ -4404,22 +4404,22 @@
    "motiu": "ValueError: No s'ha pogut llegir https://media.seu-e.cat/acteca/806920002/2018/2905bec2-eb44-4134-8556-29a0c2516946/certificat%20RLLT.pdf (https://media.seu-e.cat/acteca/806920002/2018/2905bec2-eb44-4134-8556-29a0c2516946/certificat%20RLLT.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3272b2",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--efe79a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08069",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2018/e755f79d-be8b-42b7-bdf7-2fc320850e58/2018-11-26_ACTA%20PLE.pdf",
-   "data": "2018-11-26",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2018/e755f79d-be8b-42b7-bdf7-2fc320850e58/2018-11-26_ACTA%20PLE.pdf",
+   "url": "https://media.seu-e.cat/acteca/806920002/2019/683e2675-f6f1-413b-9900-fc7d9ad2ff95/2019-01-21%20ACTA%20PLE.docx",
+   "data": "2019-01-21",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2019/683e2675-f6f1-413b-9900-fc7d9ad2ff95/2019-01-21%20ACTA%20PLE.docx",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 25557,
-   "pagines": 61,
-   "extraccio": "text-natiu",
-   "sha256": "1477e926f28504ad53e759630ce6acd16d4968133ccd84f592e35b9fd03fb7d3",
-   "format": "pdf",
+   "paraules": 25728,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "c846ba899d626633dea4e6dae6af04dd69abcfc441311f13713a28df9ef98fce",
+   "format": "docx",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3272b2.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--efe79a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a23490",
@@ -4440,23 +4440,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a23490.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cee12f",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3272b2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08069",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2018/09f8de89-e5da-4219-ab98-4caeec1e122e/certificat%20RLLT.pdf",
-   "data": "2018",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2018/09f8de89-e5da-4219-ab98-4caeec1e122e/certificat%20RLLT.pdf",
+   "url": "https://media.seu-e.cat/acteca/806920002/2018/e755f79d-be8b-42b7-bdf7-2fc320850e58/2018-11-26_ACTA%20PLE.pdf",
+   "data": "2018-11-26",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2018/e755f79d-be8b-42b7-bdf7-2fc320850e58/2018-11-26_ACTA%20PLE.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1033,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "4d09d5ce560688159d14ed7f4db9b66e11aaeb591300e4c6515b78d7894dc514",
+   "paraules": 25557,
+   "pagines": 61,
+   "extraccio": "text-natiu",
+   "sha256": "1477e926f28504ad53e759630ce6acd16d4968133ccd84f592e35b9fd03fb7d3",
    "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cee12f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3272b2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--568781",
@@ -4475,6 +4474,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--568781.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cee12f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2018/09f8de89-e5da-4219-ab98-4caeec1e122e/certificat%20RLLT.pdf",
+   "data": "2018",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2018/09f8de89-e5da-4219-ab98-4caeec1e122e/certificat%20RLLT.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1033,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "4d09d5ce560688159d14ed7f4db9b66e11aaeb591300e4c6515b78d7894dc514",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cee12f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1e2f43",
@@ -4627,25 +4645,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--86e043.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--699eb0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2017/81ecbe89-2dbe-45a1-bca7-4dea0ae3dee5/ple170320.doc",
-   "data": "2017",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2017/81ecbe89-2dbe-45a1-bca7-4dea0ae3dee5/ple170320.doc",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 17722,
-   "pagines": null,
-   "extraccio": "doc (textutil)",
-   "sha256": "863f785583d113d8098691bad4c05450372e0f1dcc01306ec3608a5049c1be50",
-   "format": "doc",
-   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--699eb0.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--50e3df",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4663,6 +4662,25 @@
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--50e3df.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--699eb0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2017/81ecbe89-2dbe-45a1-bca7-4dea0ae3dee5/ple170320.doc",
+   "data": "2017",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2017/81ecbe89-2dbe-45a1-bca7-4dea0ae3dee5/ple170320.doc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 17722,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "863f785583d113d8098691bad4c05450372e0f1dcc01306ec3608a5049c1be50",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--699eb0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5040eb",
@@ -4798,25 +4816,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--622b6b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5f7310",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2016/99d988a3-ddee-4a4a-8f6e-e452bad9a0aa/Ple%2001-02-2016.doc",
-   "data": "2016-02-01",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2016/99d988a3-ddee-4a4a-8f6e-e452bad9a0aa/Ple%2001-02-2016.doc",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 10043,
-   "pagines": null,
-   "extraccio": "doc (textutil)",
-   "sha256": "f448f137f754b673eeab9b78be62e78797845282b54ed464274836888eeaee8c",
-   "format": "doc",
-   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5f7310.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5aa027",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4836,23 +4835,23 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5f7310)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8ed7f",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5f7310",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08069",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/806920002/2016/90ed8188-6e28-43ec-96e5-eb03be1c4b80/Ple%2018-01-2016.doc",
-   "data": "2016-01-18",
-   "pdf": "https://media.seu-e.cat/acteca/806920002/2016/90ed8188-6e28-43ec-96e5-eb03be1c4b80/Ple%2018-01-2016.doc",
+   "url": "https://media.seu-e.cat/acteca/806920002/2016/99d988a3-ddee-4a4a-8f6e-e452bad9a0aa/Ple%2001-02-2016.doc",
+   "data": "2016-02-01",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2016/99d988a3-ddee-4a4a-8f6e-e452bad9a0aa/Ple%2001-02-2016.doc",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 19651,
+   "paraules": 10043,
    "pagines": null,
    "extraccio": "doc (textutil)",
-   "sha256": "9ca728682ddc1a01f4e8aadfd515f82a301ba41da8ceabeebaada04b12e9897c",
+   "sha256": "f448f137f754b673eeab9b78be62e78797845282b54ed464274836888eeaee8c",
    "format": "doc",
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8ed7f.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5f7310.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c8119e",
@@ -4872,6 +4871,25 @@
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8ed7f)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8ed7f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08069",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/806920002/2016/90ed8188-6e28-43ec-96e5-eb03be1c4b80/Ple%2018-01-2016.doc",
+   "data": "2016-01-18",
+   "pdf": "https://media.seu-e.cat/acteca/806920002/2016/90ed8188-6e28-43ec-96e5-eb03be1c4b80/Ple%2018-01-2016.doc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 19651,
+   "pagines": null,
+   "extraccio": "doc (textutil)",
+   "sha256": "9ca728682ddc1a01f4e8aadfd515f82a301ba41da8ceabeebaada04b12e9897c",
+   "format": "doc",
+   "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d8ed7f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4d3d49",
@@ -5778,20 +5796,6 @@
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+RECOLLIDA+I+TRANSPORT+DE+RESIDUS+MUNICIPALS+A+COLLBATO/98a33f89-7c7c-490a-80d9-a46ba048c4eb"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--554674",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "08069",
-   "titol": "ORDENANCA REGULADORA DE LA TINENCA D'ANIMALS DOMESTICS",
-   "url": "https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+TINENCA+D%27ANIMALS+DOMESTICS/a61ac8e4-c2f0-4638-9ed7-943dfdfdd18f",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+TINENCA+D%27ANIMALS+DOMESTICS/a61ac8e4-c2f0-4638-9ed7-943dfdfdd18f"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--71b79c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
@@ -6564,22 +6568,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--95871b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5f621f",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eed639",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08069",
-   "titol": "ACTA_JGL_16_04_2026",
-   "url": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_16_04_2026/edc39f6c-80b8-41cd-9beb-3fd15f1e4a23",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/0/ACTA_JGL_16_04_2026/edc39f6c-80b8-41cd-9beb-3fd15f1e4a23",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 23133,
-   "pagines": 47,
-   "extraccio": "text-natiu",
-   "sha256": "35712e70023105f9a457dea02ebfac51914648a453d929a9c944e4df8d557a8e",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0609/2018_11_0609_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0609/2018_11_0609_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1715,
+   "pagines": 5,
+   "extraccio": "ocr",
+   "sha256": "adc1cba593909e0273888c2735c3dc8d90b50af8e4741f1915f8451a2c723e51",
    "format": "pdf",
+   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--5f621f.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eed639.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--a13eae",
@@ -7408,23 +7413,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--liquidacio-del-pressupost--0de2a3.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eed639",
+   "id": "doc--gestio-economica--pressupost--liquidacio-del-pressupost--7c6f7e",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "seccio": "gestio-economica/pressupost/liquidacio-del-pressupost",
    "ine": "08069",
-   "titol": "enllaç",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0609/2018_11_0609_0.pdf",
-   "data": "2018",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0609/2018_11_0609_0.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 1715,
-   "pagines": 5,
-   "extraccio": "ocr",
-   "sha256": "adc1cba593909e0273888c2735c3dc8d90b50af8e4741f1915f8451a2c723e51",
+   "titol": "RESULTAT PRESSUPOSTARI",
+   "url": "https://seu-e.cat/documents/2011258/12136084/RESULTAT+PRESSUPOSTARI/fbd3c7e9-56dc-46a3-aa54-78d2fae58511",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2011258/12136084/RESULTAT+PRESSUPOSTARI/fbd3c7e9-56dc-46a3-aa54-78d2fae58511",
+   "dins_de": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost",
+   "paraules": 227,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f7e22541ccf3ddbc98e58c2373f582d0b65c6d16f290eb885e27edfa3b9b1330",
    "format": "pdf",
-   "avisos": "5 de 5 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--eed639.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--liquidacio-del-pressupost--7c6f7e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--liquidacio-del-pressupost--8ed31e",
@@ -7848,22 +7852,22 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--dades-estadistiques--32218c.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--liquidacio-del-pressupost--7c6f7e",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--4fe095",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/liquidacio-del-pressupost",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
    "ine": "08069",
-   "titol": "RESULTAT PRESSUPOSTARI",
-   "url": "https://seu-e.cat/documents/2011258/12136084/RESULTAT+PRESSUPOSTARI/fbd3c7e9-56dc-46a3-aa54-78d2fae58511",
+   "titol": "ORGANIGRAMA LLOCS",
+   "url": "https://seu-e.cat/documents/2011258/12402238/ORGANIGRAMA+LLOCS/a58427c0-3069-42fc-b319-78c2ff24b590",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/12136084/RESULTAT+PRESSUPOSTARI/fbd3c7e9-56dc-46a3-aa54-78d2fae58511",
-   "dins_de": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost",
-   "paraules": 227,
-   "pagines": 1,
+   "pdf": "https://seu-e.cat/documents/2011258/12402238/ORGANIGRAMA+LLOCS/a58427c0-3069-42fc-b319-78c2ff24b590",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
+   "paraules": 527,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "f7e22541ccf3ddbc98e58c2373f582d0b65c6d16f290eb885e27edfa3b9b1330",
+   "sha256": "91f2feb5e666029d90651406578b432df88529791a881dc819f813aea95313d4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--liquidacio-del-pressupost--7c6f7e.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--4fe095.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--da3629",
@@ -8101,22 +8105,18 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--equipaments-municipals--c1ac03.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--4fe095",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--554674",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
    "ine": "08069",
-   "titol": "ORGANIGRAMA LLOCS",
-   "url": "https://seu-e.cat/documents/2011258/12402238/ORGANIGRAMA+LLOCS/a58427c0-3069-42fc-b319-78c2ff24b590",
+   "titol": "ORDENANCA REGULADORA DE LA TINENCA D'ANIMALS DOMESTICS",
+   "url": "https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+TINENCA+D%27ANIMALS+DOMESTICS/a61ac8e4-c2f0-4638-9ed7-943dfdfdd18f",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/2011258/12402238/ORGANIGRAMA+LLOCS/a58427c0-3069-42fc-b319-78c2ff24b590",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens",
-   "paraules": 527,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "91f2feb5e666029d90651406578b432df88529791a881dc819f813aea95313d4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--4fe095.md"
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2011258/0/ORDENANCA+REGULADORA+DE+LA+TINENCA+D%27ANIMALS+DOMESTICS/a61ac8e4-c2f0-4638-9ed7-943dfdfdd18f"
   }
  ],
  "pendents": 9
