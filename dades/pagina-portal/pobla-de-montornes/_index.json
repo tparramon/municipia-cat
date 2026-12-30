@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 667,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--16a556",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43111",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4311140003/2016/019268c8-9607-4b2c-bbac-1a872fd7a090/SE210716.pdf",
+   "data": "2016",
+   "pdf": "https://media.seu-e.cat/acteca/4311140003/2016/019268c8-9607-4b2c-bbac-1a872fd7a090/SE210716.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 6377,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "9ceb4b746dd215aa0d1dd217fc6ca1ac564a4b2a042586e02278feb7a3941f21",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--16a556.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3d7ec7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2230,39 +2248,21 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--16a556",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--75237b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43111",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4311140003/2016/019268c8-9607-4b2c-bbac-1a872fd7a090/SE210716.pdf",
-   "data": "2016",
-   "pdf": "https://media.seu-e.cat/acteca/4311140003/2016/019268c8-9607-4b2c-bbac-1a872fd7a090/SE210716.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 6377,
-   "pagines": 16,
-   "extraccio": "text-natiu",
-   "sha256": "9ceb4b746dd215aa0d1dd217fc6ca1ac564a4b2a042586e02278feb7a3941f21",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--16a556.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27c128",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "43111",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4311140003/2016/701e11da-c652-4ab7-b4e8-1f7b1fddb33b/SE02032016.pdf",
-   "data": "2016-03-02",
-   "pdf": "https://media.seu-e.cat/acteca/4311140003/2016/701e11da-c652-4ab7-b4e8-1f7b1fddb33b/SE02032016.pdf",
+   "url": "https://media.seu-e.cat/acteca/4311140003/2016/b8b0d8b2-c59c-4d28-ae94-9131f309f849/SE08022016.pdf",
+   "data": "2016-02-08",
+   "pdf": "https://media.seu-e.cat/acteca/4311140003/2016/b8b0d8b2-c59c-4d28-ae94-9131f309f849/SE08022016.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "paraules": 0,
-   "pagines": 4,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "3c5feab26de1b1f357e38b6f423398f46d1493b1358d1dba899d6f8733263a69",
+   "sha256": "26965434e2285393869dc2dbbd0758a8bbda13353337834521a2689df3b0058f",
    "format": "pdf",
-   "avisos": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "avisos": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "sense-text",
    "motiu": "El document no te text llegible ni per OCR."
   },
@@ -3407,23 +3407,42 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--75237b",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27c128",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "43111",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/4311140003/2016/b8b0d8b2-c59c-4d28-ae94-9131f309f849/SE08022016.pdf",
-   "data": "2016-02-08",
-   "pdf": "https://media.seu-e.cat/acteca/4311140003/2016/b8b0d8b2-c59c-4d28-ae94-9131f309f849/SE08022016.pdf",
+   "url": "https://media.seu-e.cat/acteca/4311140003/2016/701e11da-c652-4ab7-b4e8-1f7b1fddb33b/SE02032016.pdf",
+   "data": "2016-03-02",
+   "pdf": "https://media.seu-e.cat/acteca/4311140003/2016/701e11da-c652-4ab7-b4e8-1f7b1fddb33b/SE02032016.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "paraules": 0,
-   "pagines": 3,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "26965434e2285393869dc2dbbd0758a8bbda13353337834521a2689df3b0058f",
+   "sha256": "3c5feab26de1b1f357e38b6f423398f46d1493b1358d1dba899d6f8733263a69",
    "format": "pdf",
-   "avisos": "Passada ràpida: 3 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "avisos": "Passada ràpida: 4 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
    "estat": "sense-text",
    "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d13496",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43111",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250127&anyp=2025&num=00416&v=i",
+   "data": "2025-01-27",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250127&anyp=2025&num=00416&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18855468",
+   "paraules": 32739,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "cdeca0e8da91ebd2409b1a10d29a75912fcdbbf7b5058af2197f26ba7c86005c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d13496.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e56a03",
@@ -3483,25 +3502,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--96015e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4053a6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43111",
-   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240123&anyp=2024&num=00578&v=i",
-   "data": "2024-01-23",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240123&anyp=2024&num=00578&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/16766998",
-   "paraules": 34088,
-   "pagines": 69,
-   "extraccio": "text-natiu",
-   "sha256": "0c37fdfadea0282661adcbb8108cfdf79d9b1984bdde8bfed609466bc4c824a0",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4053a6.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c4c67c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -3519,6 +3519,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c4c67c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4053a6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43111",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240123&anyp=2024&num=00578&v=i",
+   "data": "2024-01-23",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240123&anyp=2024&num=00578&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/16766998",
+   "paraules": 34088,
+   "pagines": 69,
+   "extraccio": "text-natiu",
+   "sha256": "0c37fdfadea0282661adcbb8108cfdf79d9b1984bdde8bfed609466bc4c824a0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4053a6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--f38967",
@@ -3616,25 +3635,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5c22ed.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9fba65",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43111",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210215&anyp=2021&num=01197&v=i",
-   "data": "2021-02-15",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210215&anyp=2021&num=01197&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11309109",
-   "paraules": 34367,
-   "pagines": 74,
-   "extraccio": "text-natiu",
-   "sha256": "d32d3abb90c787b2fa544fa0501a3f100542fef45eb364d60c1cd10ebb0443f5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9fba65.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--db2f3d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -3654,23 +3654,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--db2f3d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c55b4a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9fba65",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "43111",
-   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200214&anyp=2020&num=01119&v=i",
-   "data": "2020-02-14",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200214&anyp=2020&num=01119&v=i",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210215&anyp=2021&num=01197&v=i",
+   "data": "2021-02-15",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20210215&anyp=2021&num=01197&v=i",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/9780643",
-   "paraules": 35190,
-   "pagines": 66,
+   "fitxa": "https://cido.diba.cat/normativa_local/11309109",
+   "paraules": 34367,
+   "pagines": 74,
    "extraccio": "text-natiu",
-   "sha256": "0a1d6e370adedc9a5bec5e124c68be24f5c4e27f965eed8780107b107e2aea5a",
+   "sha256": "d32d3abb90c787b2fa544fa0501a3f100542fef45eb364d60c1cd10ebb0443f5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c55b4a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9fba65.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8c0d4a",
@@ -3691,6 +3691,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8c0d4a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c55b4a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43111",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200214&anyp=2020&num=01119&v=i",
+   "data": "2020-02-14",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200214&anyp=2020&num=01119&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/9780643",
+   "paraules": 35190,
+   "pagines": 66,
+   "extraccio": "text-natiu",
+   "sha256": "0a1d6e370adedc9a5bec5e124c68be24f5c4e27f965eed8780107b107e2aea5a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c55b4a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0ff36c",
@@ -3731,25 +3750,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8caaf2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d13496",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43111",
-   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250127&anyp=2025&num=00416&v=i",
-   "data": "2025-01-27",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250127&anyp=2025&num=00416&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18855468",
-   "paraules": 32739,
-   "pagines": 42,
-   "extraccio": "text-natiu",
-   "sha256": "cdeca0e8da91ebd2409b1a10d29a75912fcdbbf7b5058af2197f26ba7c86005c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d13496.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--10bb8b",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -3767,6 +3767,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--10bb8b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b96ad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43111",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Ampliació de la matrícula de l'impost sobre activitats econòmiques / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200507&anyp=2020&num=02465&v=i",
+   "data": "2020-05-07",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200507&anyp=2020&num=02465&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/9780643",
+   "paraules": 1073,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1e080bc9c78792c8620f50e155bd5cec89efae24c1924ed91c6ea95143e4b516",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b96ad.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d73498",
@@ -3985,21 +4004,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_033_054.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--246642",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "43111",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 65)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf",
-   "data": "2006-03-18",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/202890",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--489f2e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4015,19 +4019,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/03/20050323/BOPT_20050323_022_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dd99b7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--246642",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "43111",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 83)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf",
-   "data": "2005-04-12",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 65)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf",
+   "data": "2006-03-18",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/154975",
+   "fitxa": "https://cido.diba.cat/normativa_local/202890",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/03/20060318/BOPT_20060318_031_033.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a6a22f",
@@ -4043,6 +4047,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2004/03/20040320/BOPT_20040320_009_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dd99b7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "43111",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès per la Diputació de Tarragona (BOPT 83)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf",
+   "data": "2005-04-12",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/154975",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/04/20050412/BOPT_20050412_008_009.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--452877",
@@ -4522,47 +4541,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a235c0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "43111",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa d'escombraries (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241014&anyp=2024&num=08910&v=i",
-   "data": "2024-10-14",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241014&anyp=2024&num=08910&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18224758",
-   "paraules": 188,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "188128f964e8e106adbe4886115ac4ab23af39aa459fa02e23c0e03390efd622",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a235c0.md",
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-RESIDUS": [
-      "11"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "OF núm. 11, taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ffd8df",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -4728,6 +4706,47 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 14 bis, taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament",
+    "butlleti": {
+     "nom": "BOPT",
+     "num": 0
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a235c0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43111",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa d'escombraries (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241014&anyp=2024&num=08910&v=i",
+   "data": "2024-10-14",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241014&anyp=2024&num=08910&v=i",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18224758",
+   "paraules": 188,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "188128f964e8e106adbe4886115ac4ab23af39aa459fa02e23c0e03390efd622",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a235c0.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 11, taxa d'escombraries",
     "butlleti": {
      "nom": "BOPT",
      "num": 0
@@ -5134,21 +5153,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--073398.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e46f1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43111",
-   "titol": "Reglament del servei del cementiri municipal — Aprovació inicial (BOPT 234)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/10/20101011/BOPT_20101011_045_045.pdf",
-   "data": "2010-10-11",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/365535",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/10/20101011/BOPT_20101011_045_045.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/10/20101011/BOPT_20101011_045_045.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8ed196",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -5162,6 +5166,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111122/BOPT_20111122_015_015.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/11/20111122/BOPT_20111122_015_015.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7e46f1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43111",
+   "titol": "Reglament del servei del cementiri municipal — Aprovació inicial (BOPT 234)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/10/20101011/BOPT_20101011_045_045.pdf",
+   "data": "2010-10-11",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/365535",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/10/20101011/BOPT_20101011_045_045.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2010/10/20101011/BOPT_20101011_045_045.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d7a4a7",
@@ -5681,21 +5700,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/02/20060218/BOPT_20060218_040_040.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/02/20060218/BOPT_20060218_040_040.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7d1a5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43111",
-   "titol": "Ordenança municipal general sobre edificació i ús del sòl — Aprovació definitiva de modificació (BOPT 88)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/04/20060415/BOPT_20060415_019_019.pdf",
-   "data": "2006-04-15",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/200492",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/04/20060415/BOPT_20060415_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/04/20060415/BOPT_20060415_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--614832",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -5709,6 +5713,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/10/20061010/BOPT_20061010_020_020.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/10/20061010/BOPT_20061010_020_020.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7d1a5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43111",
+   "titol": "Ordenança municipal general sobre edificació i ús del sòl — Aprovació definitiva de modificació (BOPT 88)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/04/20060415/BOPT_20060415_019_019.pdf",
+   "data": "2006-04-15",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/200492",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/04/20060415/BOPT_20060415_019_019.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/04/20060415/BOPT_20060415_019_019.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1aeb7d",
@@ -5876,21 +5895,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030522/BOPT_20030522_040_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2003/05/20030522/BOPT_20030522_040_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a432f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43111",
-   "titol": "Ordenança reguladora sobre l'obertura d'establiments per a activitats i/o instal·lacions incloses a l'annex III, de la Llei 3/1998, de 27 de febrer, de la intervenció integral de l'Administració ambiental — Aprovació definitiva (BOPT 292)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2000/12/20001221/BOPT_20001221_040_044.pdf",
-   "data": "2000-12-21",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/1657",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2000/12/20001221/BOPT_20001221_040_044.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2000/12/20001221/BOPT_20001221_040_044.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7f9b80",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -5910,6 +5914,21 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--7f9b80.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a432f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43111",
+   "titol": "Ordenança reguladora sobre l'obertura d'establiments per a activitats i/o instal·lacions incloses a l'annex III, de la Llei 3/1998, de 27 de febrer, de la intervenció integral de l'Administració ambiental — Aprovació definitiva (BOPT 292)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2000/12/20001221/BOPT_20001221_040_044.pdf",
+   "data": "2000-12-21",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/1657",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2000/12/20001221/BOPT_20001221_040_044.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2000/12/20001221/BOPT_20001221_040_044.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--082e36",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
@@ -5927,26 +5946,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--082e36.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d69ff6",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-   "ine": "43111",
-   "titol": "I Gala de l'Esport — Aprovació definitiva (TA 0)",
-   "url": "https://lapoblademontornes.eadministracio.cat/board/",
-   "data": "2026-03-24",
-   "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "seccions": [
-    "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/subvencions/21131316",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://lapoblademontornes.eadministracio.cat/board/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--9460de",
@@ -6192,19 +6191,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ceeb43.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b20195",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d69ff6",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "43111",
-   "titol": "V Concurs del cartell del programa de la Festa Major 2024 — Aprovació inicial (TA 0)",
-   "url": "https://lapoblademontornes.eadministracio.cat/preview-document/ec1c3821-bbad-4f0e-a2e5-e59c7387cd0e",
-   "data": "2024-07-03",
+   "titol": "I Gala de l'Esport — Aprovació definitiva (TA 0)",
+   "url": "https://lapoblademontornes.eadministracio.cat/board/",
+   "data": "2026-03-24",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/17706319",
+   "seccions": [
+    "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/subvencions/21131316",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://lapoblademontornes.eadministracio.cat/preview-document/ec1c3821-bbad-4f0e-a2e5-e59c7387cd0e"
+   "motiu": "ValueError: Cap document a https://lapoblademontornes.eadministracio.cat/board/"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--34c648",
@@ -6321,19 +6325,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6324ad.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0e71a9",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--b20195",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "43111",
-   "titol": "Concurs de la rua de Carnaval, 2019 — Aprovació inicial (TA 0)",
-   "url": "https://lapoblademontornes.eadministracio.cat/info.12?x=gTJEJ3aJf3sYSy1tqdvSZgatlUzsW2vxaNC7Mvu0c0DpAaMgReqwwaY9V*mkLYF5FRQKe1djYiYBNMNjsjSNJj-FOYWHj5WjiaY59FQu6AhIIW6phAIWHCxMWuhrsZgA",
-   "data": "2019-01-18",
+   "titol": "V Concurs del cartell del programa de la Festa Major 2024 — Aprovació inicial (TA 0)",
+   "url": "https://lapoblademontornes.eadministracio.cat/preview-document/ec1c3821-bbad-4f0e-a2e5-e59c7387cd0e",
+   "data": "2024-07-03",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/8437204",
+   "fitxa": "https://cido.diba.cat/subvencions/17706319",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://lapoblademontornes.eadministracio.cat/info.12?x=gTJEJ3aJf3sYSy1tqdvSZgatlUzsW2vxaNC7Mvu0c0DpAaMgReqwwaY9V*mkLYF5FRQKe1djYiYBNMNjsjSNJj-FOYWHj5WjiaY59FQu6AhIIW6phAIWHCxMWuhrsZgA"
+   "motiu": "ValueError: Cap document a https://lapoblademontornes.eadministracio.cat/preview-document/ec1c3821-bbad-4f0e-a2e5-e59c7387cd0e"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--95be5a",
@@ -6408,19 +6412,19 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--13d126.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--780e56",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--0e71a9",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "43111",
-   "titol": "Concurs de la rua de Carnaval, 2017 — Aprovació definitiva. Convocatòria (TA 0)",
-   "url": "http://www.lapoblademontornes.cat/index.php?mod=4&acc=doc&blo=1&d=319&idi=cat",
-   "data": "2017-01-26",
+   "titol": "Concurs de la rua de Carnaval, 2019 — Aprovació inicial (TA 0)",
+   "url": "https://lapoblademontornes.eadministracio.cat/info.12?x=gTJEJ3aJf3sYSy1tqdvSZgatlUzsW2vxaNC7Mvu0c0DpAaMgReqwwaY9V*mkLYF5FRQKe1djYiYBNMNjsjSNJj-FOYWHj5WjiaY59FQu6AhIIW6phAIWHCxMWuhrsZgA",
+   "data": "2019-01-18",
    "pdf": null,
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/6810679",
+   "fitxa": "https://cido.diba.cat/subvencions/8437204",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lapoblademontornes.cat/index.php?mod=4&acc=doc&blo=1&d=319&idi=cat"
+   "motiu": "ValueError: Cap document a https://lapoblademontornes.eadministracio.cat/info.12?x=gTJEJ3aJf3sYSy1tqdvSZgatlUzsW2vxaNC7Mvu0c0DpAaMgReqwwaY9V*mkLYF5FRQKe1djYiYBNMNjsjSNJj-FOYWHj5WjiaY59FQu6AhIIW6phAIWHCxMWuhrsZgA"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0dc4ec",
@@ -12278,23 +12282,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e314ed.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b96ad",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--007b8f",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43111",
-   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Ampliació de la matrícula de l'impost sobre activitats econòmiques / Anunci emès per la Diputació de Tarragona - Base. Gestió d'Ingressos (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200507&anyp=2020&num=02465&v=i",
-   "data": "2020-05-07",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200507&anyp=2020&num=02465&v=i",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/9780643",
-   "paraules": 1073,
-   "pagines": 5,
+   "titol": "1 plaça d'Oficial de brigada — Llista d'admesos i exclosos (BOPT 0)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230901&anyp=2023&num=07662&v=i",
+   "data": "2023-09-01",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230901&anyp=2023&num=07662&v=i",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12671435",
+   "paraules": 1284,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "1e080bc9c78792c8620f50e155bd5cec89efae24c1924ed91c6ea95143e4b516",
+   "sha256": "8e194932311cee5d679d1fad6b51f466f21e7deab911ca2d56adaff9f3b637a2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8b96ad.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--007b8f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ace5f6",
@@ -12688,46 +12696,42 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--76e1a0.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9d9137",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--780e56",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
    "ine": "43111",
-   "titol": "1 plaça de Tècnic de gestió — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "http://www.lapoblademontornes.cat/index.php?mod=4&acc=doc&blo=1&d=294&idi=cat",
-   "data": "2015-11-06",
+   "titol": "Concurs de la rua de Carnaval, 2017 — Aprovació definitiva. Convocatòria (TA 0)",
+   "url": "http://www.lapoblademontornes.cat/index.php?mod=4&acc=doc&blo=1&d=319&idi=cat",
+   "data": "2017-01-26",
    "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/6183035",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/6810679",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a http://www.lapoblademontornes.cat/index.php?mod=4&acc=doc&blo=1&d=294&idi=cat"
+   "motiu": "ValueError: Cap document a http://www.lapoblademontornes.cat/index.php?mod=4&acc=doc&blo=1&d=319&idi=cat"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--007b8f",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0f1e2f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43111",
-   "titol": "1 plaça d'Oficial de brigada — Llista d'admesos i exclosos (BOPT 0)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230901&anyp=2023&num=07662&v=i",
-   "data": "2023-09-01",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230901&anyp=2023&num=07662&v=i",
+   "titol": "1 plaça d'Encarregat de la brigada municipal — Bases específiques. Convocatòria (BOPT 51)",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150303&anyp=2015&num=02033&v=i",
+   "data": "2015-03-03",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150303&anyp=2015&num=02033&v=i",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/12671435",
-   "paraules": 1284,
-   "pagines": 3,
+   "fitxa": "https://cido.diba.cat/oposicions/1741454",
+   "paraules": 3829,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "8e194932311cee5d679d1fad6b51f466f21e7deab911ca2d56adaff9f3b637a2",
+   "sha256": "f8e7963a89384dfec06123c4f85a8dc744b0a101283de43e6b619a3976055594",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--007b8f.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0f1e2f.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8c5d03",
@@ -13604,27 +13608,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--329029.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0f1e2f",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9d9137",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "43111",
-   "titol": "1 plaça d'Encarregat de la brigada municipal — Bases específiques. Convocatòria (BOPT 51)",
-   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150303&anyp=2015&num=02033&v=i",
-   "data": "2015-03-03",
-   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20150303&anyp=2015&num=02033&v=i",
+   "titol": "1 plaça de Tècnic de gestió — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "http://www.lapoblademontornes.cat/index.php?mod=4&acc=doc&blo=1&d=294&idi=cat",
+   "data": "2015-11-06",
+   "pdf": null,
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/1741454",
-   "paraules": 3829,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "f8e7963a89384dfec06123c4f85a8dc744b0a101283de43e6b619a3976055594",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0f1e2f.md"
+   "fitxa": "https://cido.diba.cat/oposicions/6183035",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a http://www.lapoblademontornes.cat/index.php?mod=4&acc=doc&blo=1&d=294&idi=cat"
   }
  ],
  "pendents": 127
