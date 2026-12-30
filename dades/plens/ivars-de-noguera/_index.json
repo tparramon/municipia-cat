@@ -12,22 +12,22 @@
   "tipus": "plens",
   "origen": "actes+taules"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "sessions": 145,
   "amb_documents": 143,
   "documents": 157,
   "amb_ordre_del_dia": 0,
-  "sense_data": 2,
+  "sense_data": 1,
   "data_no_plausible": 0,
   "anys": {
-   "sense-any": 2,
+   "sense-any": 1,
    "2026": 3,
    "2025": 7,
    "2024": 15,
    "2023": 17,
    "2022": 15,
-   "2021": 13,
+   "2021": 14,
    "2020": 8,
    "2019": 11,
    "2018": 4,
@@ -1267,6 +1267,31 @@
    ],
    "origen": "actes",
    "id": "2021-11-07--ple"
+  },
+  {
+   "organ": "Ple extraordinari de 10 de novembre 2021",
+   "numero": null,
+   "data": "2021-11-04",
+   "any": "2021",
+   "hora": null,
+   "lloc": null,
+   "tipus": null,
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "20211104_Comunicació_OFICI VEÏNS CONVOCATORIA PLE.pdf",
+     "url": "https://seu-e.cat/documents/1506845/12048646/20211104_Comunicaci%C3%B3_OFICI+VE%C3%8FNS+CONVOCATORIA+PLE.pdf/2641d0d2-2285-4656-bc3a-0dbf50cfed86",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--992e96",
+     "paraules": 116
+    }
+   ],
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "titol_seccio": "Convocatòries de sessions del Ple",
+   "url": "https://seu-e.cat/ca/web/ivarsdenoguera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
+   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
+   "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
+   "origen": "taules",
+   "id": "2021-11-04--ple-extraordinari-de-10"
   },
   {
    "organ": "Ple ordinari 9 de setembre de 2021",
@@ -2994,32 +3019,6 @@
    "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
    "origen": "taules",
    "id": "sense-data--ple-extraordinari-19-de"
-  },
-  {
-   "organ": "Ple extraordinari de 10 de novembre 2021",
-   "numero": null,
-   "data": null,
-   "any": null,
-   "hora": null,
-   "lloc": null,
-   "tipus": null,
-   "ordre_del_dia": null,
-   "documents": [
-    {
-     "titol": "20211104_Comunicació_OFICI VEÏNS CONVOCATORIA PLE.pdf",
-     "url": "https://seu-e.cat/documents/1506845/12048646/20211104_Comunicaci%C3%B3_OFICI+VE%C3%8FNS+CONVOCATORIA+PLE.pdf/2641d0d2-2285-4656-bc3a-0dbf50cfed86",
-     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--992e96",
-     "paraules": 116
-    }
-   ],
-   "motiu": "La fila de la taula no porta cap data reconeixible.",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "titol_seccio": "Convocatòries de sessions del Ple",
-   "url": "https://seu-e.cat/ca/web/ivarsdenoguera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-   "pagina": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple",
-   "taula": "_101_INSTANCE_TXlOQIKC8jRL_dataTable",
-   "origen": "taules",
-   "id": "sense-data--ple-extraordinari-de-10"
   }
  ]
 }

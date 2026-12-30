@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/bellmuntdelpriorat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2025,
    2027
   ],
-  "pagines": 8,
+  "pagines": 18,
   "publicacions": 7,
-  "publicacions_text": 3,
-  "amb_text": 3
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2024,
@@ -34,23 +34,23 @@
  ],
  "documents": [
   {
-   "id": "OF-2023-3742c7",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 4, taxa del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPT 0)",
+   "id": "OF-2023-33e10e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 4, taxa del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPT)",
    "data": "2023-10-25",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231025&anyp=2023&num=09043&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231025&anyp=2023&num=09043&v=i",
+   "fitxer": "documents/OF-2023-33e10e.md",
+   "pagines": 2,
+   "paraules": 725,
+   "sha256": "706556b523dfa18d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16251568",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -68,31 +68,27 @@
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 4, taxa del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 4, taxa del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPT)"
    }
   },
   {
-   "id": "OF-2023-e6e886",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 4, taxa del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPT 0)",
+   "id": "OF-2023-c2da09",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 4, taxa del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPT)",
    "data": "2023-12-20",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231220&anyp=2023&num=11135&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231220&anyp=2023&num=11135&v=i",
+   "fitxer": "documents/OF-2023-c2da09.md",
+   "pagines": 3,
+   "paraules": 1135,
+   "sha256": "d8548197fbd1bc40",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16251568",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -101,7 +97,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-CEMENTIRI": [
       "4"
@@ -110,11 +106,7 @@
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 4, taxa del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 4, taxa del cementiri local, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPT)"
    }
   },
   {
@@ -160,23 +152,23 @@
    }
   },
   {
-   "id": "OF-2024-72ca24",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 6, taxa d'escombraries (BOPT 0)",
+   "id": "OF-2024-44f5b9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 6, taxa d'escombraries (BOPT)",
    "data": "2024-11-07",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241107&anyp=2024&num=10158&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241107&anyp=2024&num=10158&v=i",
+   "fitxer": "documents/OF-2024-44f5b9.md",
+   "pagines": 1,
+   "paraules": 151,
+   "sha256": "0c71982591452b9d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18368443",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -194,31 +186,27 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 6, taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 6, taxa d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2024-718c03",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa d'escombraries (BOPT 0)",
+   "id": "OF-2024-288a2c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa d'escombraries (BOPT)",
    "data": "2024-12-30",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12143&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12143&v=i",
+   "fitxer": "documents/OF-2024-288a2c.md",
+   "pagines": 4,
+   "paraules": 1367,
+   "sha256": "10336f5d1c4d4533",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18368443",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -227,7 +215,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
       "6"
@@ -236,20 +224,16 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 6, taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 6, taxa d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2026-4e5feb",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 6, taxa d'escombraries (BOPT 0)",
+   "id": "OF-2026-def4a7",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 6, taxa d'escombraries (BOPT)",
    "data": "2026-11-06",
    "url": "https://www.dipta.cat/bopt/web/anunci/366227",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366227",
-   "fitxer": "documents/OF-2026-4e5feb.md",
+   "fitxer": "documents/OF-2026-def4a7.md",
    "pagines": 1,
    "paraules": 131,
    "sha256": "40378fdcc2fa70eb",
@@ -278,20 +262,16 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 6, taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 6, taxa d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2026-8f0701",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 6, taxa d'escombraries (BOPT 0)",
+   "id": "OF-2026-99ac07",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 6, taxa d'escombraries (BOPT)",
    "data": "2026-12-22",
    "url": "https://www.dipta.cat/bopt/web/anunci/367603",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367603",
-   "fitxer": "documents/OF-2026-8f0701.md",
+   "fitxer": "documents/OF-2026-99ac07.md",
    "pagines": 4,
    "paraules": 1248,
    "sha256": "7887e4c7b6e21e63",
@@ -320,11 +300,7 @@
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 6, taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 6, taxa d'escombraries (BOPT)"
    }
   }
  ]
