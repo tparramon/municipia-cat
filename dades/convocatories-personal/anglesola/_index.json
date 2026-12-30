@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/anglesola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 46,
   "amb_text": 39,
-  "sense_document": 1,
+  "sense_document": 4,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 5,
+  "errors": 2,
   "pagines": 245,
   "ocr": 0,
   "pendents": 0
@@ -309,8 +309,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2024-619c6c",
-   "titol": "1 plaça de Director — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "id": "CP-2024-c6933e",
+   "titol": "1 plaça de Director — Llista d'admesos i exclosos. Tribunal (TA)",
    "data": "2024-02-14",
    "url": "https://elpalaudanglesola.eadministracio.cat/board",
    "pdf": null,
@@ -549,12 +549,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2022-03f347",
-   "titol": "Borsa de treball de places d'Agutzil — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "id": "CP-2022-d10a0c",
+   "titol": "Borsa de treball de places d'Agutzil — Llista d'admesos i exclosos. Data de la prova (TA)",
    "data": "2022-05-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=361174&idens=2502730008",
    "pdf": "https://tauler.seu-e.cat/api/documents/77f6d902-4dc9-4347-a6c7-eb5f919005ee/info?ens=2502730008",
-   "fitxer": "documents/CP-2022-03f347.md",
+   "fitxer": "documents/CP-2022-d10a0c.md",
    "pagines": 3,
    "paraules": 837,
    "sha256": "b8acf8e6e12fb4b5",
@@ -589,12 +589,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2022-9217e3",
-   "titol": "Borsa de treball de places d'Agutzil — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2022-843ff3",
+   "titol": "Borsa de treball de places d'Agutzil — Bases específiques. Convocatòria (TA)",
    "data": "2022-04-25",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=356037&idens=2502730008",
    "pdf": "https://tauler.seu-e.cat/api/documents/cf6d928b-f231-45f1-b6ee-3c8120a9736d/info?ens=2502730008",
-   "fitxer": "documents/CP-2022-9217e3.md",
+   "fitxer": "documents/CP-2022-843ff3.md",
    "pagines": 14,
    "paraules": 5312,
    "sha256": "5d06bc44a003451c",
@@ -749,8 +749,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-f28a20",
-   "titol": "1 plaça de Monitor de menjador de la llar d'infants — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "CP-2018-01b85a",
+   "titol": "1 plaça de Monitor de menjador de la llar d'infants — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2018-08-24",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=169709&idens=2502730008",
    "pdf": null,
@@ -759,8 +759,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=169709&idens=2502730008",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -769,8 +769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-211392",
-   "titol": "1 plaça de Monitor de menjador de la llar d'infants — Llista d'admesos i exclosos (TA 0)",
+   "id": "CP-2018-b2e9cb",
+   "titol": "1 plaça de Monitor de menjador de la llar d'infants — Llista d'admesos i exclosos (TA)",
    "data": "2018-08-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=168623&idens=2502730008",
    "pdf": null,
@@ -779,8 +779,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=168623&idens=2502730008",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -789,8 +789,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-c653f2",
-   "titol": "1 plaça de Monitor de menjador de la llar d'infants — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2018-34a055",
+   "titol": "1 plaça de Monitor de menjador de la llar d'infants — Bases específiques. Convocatòria (TA)",
    "data": "2018-07-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=165181&idens=2502730008",
    "pdf": null,
@@ -799,8 +799,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=165181&idens=2502730008",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
