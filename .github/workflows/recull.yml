@@ -53,14 +53,40 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             exit 0
           fi
-          # Si `dades` ja és dins de `main` no hi ha res per fer: el checkout
-          # del corpus és el que costa i no es fa. Abans es mirava l'hora
-          # d'actualització de la pull request (menys de 12 minuts, salta),
-          # però això deixava la fusió de `main` a `dades` fins a 20 minuts
-          # enrere cada cop que hi havia un push a `main`.
+          # Si `dades` ja és dins de `main`, el checkout del corpus no cal (el
+          # que costa és el checkout, no el recompte). Però la pull request
+          # oberta s'ha de refrescar igualment: abans aquest pas s'aturava
+          # aquí i el títol i el cos es quedaven congelats amb el recompte del
+          # primer dia («2 commits» quan ja n'hi havia quaranta).
           falten=$(gh api "repos/${GITHUB_REPOSITORY}/compare/dades...main" --jq '.ahead_by' 2>/dev/null || echo desconegut)
           echo "main va ${falten} commits per davant de dades."
           if [ "$falten" = "0" ]; then
+            numero=$(gh pr list --base main --head dades --state open --json number --jq '.[0].number // empty')
+            if [ -n "$numero" ]; then
+              fets=$(gh api "repos/${GITHUB_REPOSITORY}/compare/main...dades" --jq '.ahead_by' 2>/dev/null || echo 0)
+              if [ "$fets" -gt 0 ]; then
+                desitjat="dades: recull automàtic de la cua ($fets commits)"
+                actual=$(gh pr view "$numero" --json title --jq .title)
+                if [ "$actual" != "$desitjat" ]; then
+                  commits=$(gh api "repos/${GITHUB_REPOSITORY}/compare/main...dades" \
+                    --jq '.commits[-20:] | reverse | .[] | .sha[0:11] + " " + (.commit.message | split("\n")[0])')
+                  cos=$(printf '%s\n' \
+                    "Recull automàtic dels workers d'OCR i de text natiu." \
+                    "" \
+                    "- Commits pendents d'entrar a \`main\`: **$fets**" \
+                    "- Últims:" \
+                    "" \
+                    '```' \
+                    "$commits" \
+                    '```' \
+                    "" \
+                    "\`npm run cua:estat\` (a \`municipia-cat-ops\`) diu què estan fent les màquines ara mateix." \
+                    "" \
+                    "_Oberta automàticament pel workflow Recull de dades._")
+                  gh pr edit "$numero" --title "$desitjat" --body "$cos"
+                fi
+              fi
+            fi
             echo "saltar=si" >> "$GITHUB_OUTPUT"
           fi
 
