@@ -1,0 +1,46 @@
+---
+id: "PR-2023-ece3bf"
+tipus: "pressupost"
+municipi: "08076"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 25/23 (BOPB)"
+data: "2023-08-02"
+font:
+  url: "http://bop.diba.cat/anunci/3505591"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3505591"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "861744b224398f67"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/14298247"
+---
+
+<!-- pàgina 1 -->
+
+# <u>E D I CT E</u> 
+
+El Ple d’aquesta Corporació, en sessió extraordinària número 12 de data 26 de juliol de 2023, ha aprovat inicialment l’expedient de modificació de crèdit número 25/2023 en la modalitat de  crèdit extraordinari finançat amb baixes de crèdits d'altres partides del pressupost, que s’exposa al públic pel termini de 15 dies hàbils comptadors a partir de l’endemà de la present publicació, per tal que les persones interessades puguin examinar-lo i presentar-hi reclamacions, les quals seran resoltes pel Ple de la Corporació en el termini d’un mes. 
+
+En el supòsit que no es presentin reclamacions, els esmentats expedients esdevindran aprovats definitivament. 
+
+# DESCRIPCIÓ DE LA MODIFICACIÓ DE CRÈDIT 
+
+||CRÈDITS EN ALÇA||
+|---|---|---|
+|Partida|Descripció|Augment|
+|210-334-78000|Subvencions rehabilitació i dotació equipaments a teatres|40.000,00 €|
+||Total|40.000,00 €|
+||CRÈDITS BAIXA||
+|Partida|Descripció|Disminució|
+|210-334-48901|Fundació Privada La Passió d’Esparreguera|40.000,00 €|
+||Total|40.000,00 €|
+
+
+L’Alcalde 
+
+Eduard Rivas Mateo 
+
+Esparreguera, a 27 de juliol de 2023. 
+
+Plaça de l’Ajuntament,1 • 08292 Esparreguera (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
