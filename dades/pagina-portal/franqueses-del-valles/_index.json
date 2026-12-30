@@ -11,24 +11,24 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 2404,
+  "total": 2408,
   "pagines": 135,
   "pagines_text": 117,
-  "documents": 2269,
-  "documents_text": 2034,
-  "sense_text": 24,
-  "errors": 178,
-  "paraules": 12782253,
+  "documents": 2273,
+  "documents_text": 2039,
+  "sense_text": 25,
+  "errors": 176,
+  "paraules": 12829635,
   "actualitzat": "2026-12-19",
   "seccions_amb_data": 117,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-12-18",
   "seccions_propies_amb_data": 91,
   "actualitzat_extern": "2026-12-19",
-  "pagines_pdf": 30974
+  "pagines_pdf": 31084
  },
  "documents": [
   {
@@ -26920,7 +26920,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/110126",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/04/20040423/BOPB_20040423_035_035.pdf&113f12f92192402489d4bb657a0eea8dbf22ada03b21e5eba2706a39a38c3da7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/04/20040423/BOPB_20040423_035_035.pdf&113f12f92192402489d4bb657a0eea8dbf22ada03b21e5eba2706a39a38c3da7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/04/20040423/BOPB_20040423_035_035.pdf&113f12f92192402489d4bb657a0eea8dbf22ada03b21e5eba2706a39a38c3da7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b7d89b",
@@ -26935,7 +26935,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/110126",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040721/BOPB_20040721_074_076.pdf&65f04ba5ffd4836e0333101e58625e5e4bde58aa15d72e6fad04e5b340a76bca (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040721/BOPB_20040721_074_076.pdf&65f04ba5ffd4836e0333101e58625e5e4bde58aa15d72e6fad04e5b340a76bca: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040721/BOPB_20040721_074_076.pdf&65f04ba5ffd4836e0333101e58625e5e4bde58aa15d72e6fad04e5b340a76bca (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3d90f7",
@@ -26950,7 +26950,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/110126",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081111/BOPB_20081111_033_033.pdf&2ad7ae464dc32c99687d71fe820454bd7f57e52ec494691b0490d97234e6b73d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081111/BOPB_20081111_033_033.pdf&2ad7ae464dc32c99687d71fe820454bd7f57e52ec494691b0490d97234e6b73d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081111/BOPB_20081111_033_033.pdf&2ad7ae464dc32c99687d71fe820454bd7f57e52ec494691b0490d97234e6b73d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c3aaa9",
@@ -26965,7 +26965,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/110126",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/02/20090214/BOPB_20090214_023_024.pdf&47e465e3bf802680383573869a9a1d051f7ebcc0f535a4ac037ce4321c121e94 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/02/20090214/BOPB_20090214_023_024.pdf&47e465e3bf802680383573869a9a1d051f7ebcc0f535a4ac037ce4321c121e94: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/02/20090214/BOPB_20090214_023_024.pdf&47e465e3bf802680383573869a9a1d051f7ebcc0f535a4ac037ce4321c121e94 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fcaa8c",
@@ -27250,7 +27250,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/164840",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050808/BOPB_20050808_079_087.pdf&1c763bbe66f3d7a3f44970563c5851719ba7bc821edf0588ac0d4f2461f6c512 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050808/BOPB_20050808_079_087.pdf&1c763bbe66f3d7a3f44970563c5851719ba7bc821edf0588ac0d4f2461f6c512: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050808/BOPB_20050808_079_087.pdf&1c763bbe66f3d7a3f44970563c5851719ba7bc821edf0588ac0d4f2461f6c512 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--3cdb6e",
@@ -27265,7 +27265,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/164840",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080213/BOPB_20080213_088_088.pdf&123830ec964d5c6ab4ebd86b97d0a713221f49f7a890b3e80c5fd906a0254ba1 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080213/BOPB_20080213_088_088.pdf&123830ec964d5c6ab4ebd86b97d0a713221f49f7a890b3e80c5fd906a0254ba1: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080213/BOPB_20080213_088_088.pdf&123830ec964d5c6ab4ebd86b97d0a713221f49f7a890b3e80c5fd906a0254ba1 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a46b77",
@@ -27280,7 +27280,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/164840",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090309/BOPB_20090309_034_035.pdf&6e3eb9040124aeaa9ff123fa47c08c958060fe384328a55f90ea4a85546d8904 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090309/BOPB_20090309_034_035.pdf&6e3eb9040124aeaa9ff123fa47c08c958060fe384328a55f90ea4a85546d8904: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090309/BOPB_20090309_034_035.pdf&6e3eb9040124aeaa9ff123fa47c08c958060fe384328a55f90ea4a85546d8904 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f26a8e",
@@ -27295,7 +27295,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/164840",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090530/BOPB_20090530_108_109.pdf&081e5fd22eec6183c661a80744f2c356c228299e34541a2a3ba9943555daea0b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090530/BOPB_20090530_108_109.pdf&081e5fd22eec6183c661a80744f2c356c228299e34541a2a3ba9943555daea0b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090530/BOPB_20090530_108_109.pdf&081e5fd22eec6183c661a80744f2c356c228299e34541a2a3ba9943555daea0b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39d503",
@@ -27310,7 +27310,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/164840",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091124/BOPB_20091124_044_045.pdf&c66fce66d865e02450530d8c18a92ed61ce0b1c53ed93e3eb25cd581347eeb3f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091124/BOPB_20091124_044_045.pdf&c66fce66d865e02450530d8c18a92ed61ce0b1c53ed93e3eb25cd581347eeb3f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091124/BOPB_20091124_044_045.pdf&c66fce66d865e02450530d8c18a92ed61ce0b1c53ed93e3eb25cd581347eeb3f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0701c6",
@@ -28662,7 +28662,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/112346",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/05/20040520/BOPB_20040520_036_037.pdf&2379743057594e9aaf928dd3ea75d417f4c14cf5aabc6319da80053561680f58 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/05/20040520/BOPB_20040520_036_037.pdf&2379743057594e9aaf928dd3ea75d417f4c14cf5aabc6319da80053561680f58: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/05/20040520/BOPB_20040520_036_037.pdf&2379743057594e9aaf928dd3ea75d417f4c14cf5aabc6319da80053561680f58 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--852d0f",
@@ -28677,7 +28677,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/112346",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040715/BOPB_20040715_045_047.pdf&58dad5d9ac6faeb2cf100c4bf56b8805d7048a205dabd4eb9487a05cd5e5facd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040715/BOPB_20040715_045_047.pdf&58dad5d9ac6faeb2cf100c4bf56b8805d7048a205dabd4eb9487a05cd5e5facd: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040715/BOPB_20040715_045_047.pdf&58dad5d9ac6faeb2cf100c4bf56b8805d7048a205dabd4eb9487a05cd5e5facd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--294e6d",
@@ -28730,7 +28730,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300778",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080416/BOPB_20080416_047_047.pdf&26b06dd4c38c8d23c2b37a89ae0f97b17876ce275d0b1b69840e8949405de870 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080416/BOPB_20080416_047_047.pdf&26b06dd4c38c8d23c2b37a89ae0f97b17876ce275d0b1b69840e8949405de870: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/04/20080416/BOPB_20080416_047_047.pdf&26b06dd4c38c8d23c2b37a89ae0f97b17876ce275d0b1b69840e8949405de870 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--821750",
@@ -28745,7 +28745,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/300778",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080610/BOPB_20080610_042_053.pdf&69f0145e5d3474d6c6b8cbc04db4ab8edaf31286da549cfa07a8992518b42287 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080610/BOPB_20080610_042_053.pdf&69f0145e5d3474d6c6b8cbc04db4ab8edaf31286da549cfa07a8992518b42287: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080610/BOPB_20080610_042_053.pdf&69f0145e5d3474d6c6b8cbc04db4ab8edaf31286da549cfa07a8992518b42287 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--89bb77",
@@ -28760,7 +28760,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/260248",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/07/20070724/BOPB_20070724_040_040.pdf&fcb1bc6c4029a857e48442c1eb77267cf4d824f22b7e7cabe456b6326887d901 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/07/20070724/BOPB_20070724_040_040.pdf&fcb1bc6c4029a857e48442c1eb77267cf4d824f22b7e7cabe456b6326887d901: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/07/20070724/BOPB_20070724_040_040.pdf&fcb1bc6c4029a857e48442c1eb77267cf4d824f22b7e7cabe456b6326887d901 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0e8959",
@@ -28775,7 +28775,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/260248",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071002/BOPB_20071002_038_040.pdf&f7b5a0f4da116af1ebdb28ecf1e631bf2ab2fae325b78055aecb8582e728b371 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071002/BOPB_20071002_038_040.pdf&f7b5a0f4da116af1ebdb28ecf1e631bf2ab2fae325b78055aecb8582e728b371: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071002/BOPB_20071002_038_040.pdf&f7b5a0f4da116af1ebdb28ecf1e631bf2ab2fae325b78055aecb8582e728b371 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5447a9",
@@ -28790,7 +28790,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258490",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070420/BOPB_20070420_042_042.pdf&9917c28ee499a3471a9449cba439ebc2a34810b2c8e3009313985279c5de604c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070420/BOPB_20070420_042_042.pdf&9917c28ee499a3471a9449cba439ebc2a34810b2c8e3009313985279c5de604c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070420/BOPB_20070420_042_042.pdf&9917c28ee499a3471a9449cba439ebc2a34810b2c8e3009313985279c5de604c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--08e396",
@@ -28805,7 +28805,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/258490",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/06/20070615/B902_20070615_106_109.pdf&edb847f81d35e5a457d42e2019d6d7a0030fa513092bd42597610e97ec11e99e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/06/20070615/B902_20070615_106_109.pdf&edb847f81d35e5a457d42e2019d6d7a0030fa513092bd42597610e97ec11e99e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/06/20070615/B902_20070615_106_109.pdf&edb847f81d35e5a457d42e2019d6d7a0030fa513092bd42597610e97ec11e99e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1cba84",
@@ -28820,7 +28820,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73624",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970726/BOPB_19970726_030_030.pdf&ab1433b62a685837293e77227cc299810e5928e9b1016968e835fe171958d200 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970726/BOPB_19970726_030_030.pdf&ab1433b62a685837293e77227cc299810e5928e9b1016968e835fe171958d200: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970726/BOPB_19970726_030_030.pdf&ab1433b62a685837293e77227cc299810e5928e9b1016968e835fe171958d200 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f39175",
@@ -28835,7 +28835,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73624",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/09/19970924/BOPB_19970924_021_023.pdf&7c617d021301b1532287c78f74fb62aa6187386acf7f75ab8fb505df7bbf29cb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/09/19970924/BOPB_19970924_021_023.pdf&7c617d021301b1532287c78f74fb62aa6187386acf7f75ab8fb505df7bbf29cb: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/09/19970924/BOPB_19970924_021_023.pdf&7c617d021301b1532287c78f74fb62aa6187386acf7f75ab8fb505df7bbf29cb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a3c542",
@@ -28850,7 +28850,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73624",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/06/20050616/BOPB_20050616_041_041.pdf&47e8a18cb5ce959892b6b25df03f5b3e6f3f323ebd445f1e52daa30f17b6e4fc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/06/20050616/BOPB_20050616_041_041.pdf&47e8a18cb5ce959892b6b25df03f5b3e6f3f323ebd445f1e52daa30f17b6e4fc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/06/20050616/BOPB_20050616_041_041.pdf&47e8a18cb5ce959892b6b25df03f5b3e6f3f323ebd445f1e52daa30f17b6e4fc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0617f2",
@@ -28865,7 +28865,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73624",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/06/20050622/DOGC_20050622_111_112.pdf&a43b4324ba8752a09be35390ab994c2012e14f1af63611defdea25fa958d30cc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/06/20050622/DOGC_20050622_111_112.pdf&a43b4324ba8752a09be35390ab994c2012e14f1af63611defdea25fa958d30cc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/06/20050622/DOGC_20050622_111_112.pdf&a43b4324ba8752a09be35390ab994c2012e14f1af63611defdea25fa958d30cc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d02f6d",
@@ -28880,7 +28880,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73624",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/09/20050916/BOPB_20050916_057_058.pdf&6282d32e40380e1aa5a7a8099c61de4993773c65654352f9db11075e32f13a5c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/09/20050916/BOPB_20050916_057_058.pdf&6282d32e40380e1aa5a7a8099c61de4993773c65654352f9db11075e32f13a5c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/09/20050916/BOPB_20050916_057_058.pdf&6282d32e40380e1aa5a7a8099c61de4993773c65654352f9db11075e32f13a5c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8c09ca",
@@ -28895,7 +28895,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14535",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/10/20011019/BOPB_20011019_058_058.pdf&f8e7bce011f690324918b35c5087a130be72fe81b4139a553d9b26598959b699 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/10/20011019/BOPB_20011019_058_058.pdf&f8e7bce011f690324918b35c5087a130be72fe81b4139a553d9b26598959b699: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/10/20011019/BOPB_20011019_058_058.pdf&f8e7bce011f690324918b35c5087a130be72fe81b4139a553d9b26598959b699 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--df617d",
@@ -28910,7 +28910,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14535",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011229/BOPB_20011229_039_041.pdf&8ac6d719454d4268bd9c42b69fa791c3b6c115ba8f116c3db51841e8c03e8013 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011229/BOPB_20011229_039_041.pdf&8ac6d719454d4268bd9c42b69fa791c3b6c115ba8f116c3db51841e8c03e8013: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011229/BOPB_20011229_039_041.pdf&8ac6d719454d4268bd9c42b69fa791c3b6c115ba8f116c3db51841e8c03e8013 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cbcc22",
@@ -28925,7 +28925,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14535",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050315/BOPB_20050315_026_026.pdf&844a4d31dd1de0fcb36ab8feb6d610bc645f75fce86f766668b0e8ad7816615b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050315/BOPB_20050315_026_026.pdf&844a4d31dd1de0fcb36ab8feb6d610bc645f75fce86f766668b0e8ad7816615b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050315/BOPB_20050315_026_026.pdf&844a4d31dd1de0fcb36ab8feb6d610bc645f75fce86f766668b0e8ad7816615b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4972e3",
@@ -28940,7 +28940,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/14535",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050512/BOPB_20050512_061_065.pdf&afb5612edd8bf0c8f528dc8a9ca4022db016ca27fd9abf699ab44dc161bcf90d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050512/BOPB_20050512_061_065.pdf&afb5612edd8bf0c8f528dc8a9ca4022db016ca27fd9abf699ab44dc161bcf90d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/05/20050512/BOPB_20050512_061_065.pdf&afb5612edd8bf0c8f528dc8a9ca4022db016ca27fd9abf699ab44dc161bcf90d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f85ac5",
@@ -28955,7 +28955,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/30061",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/06/20020622/BOPB_20020622_037_041.pdf&dc50bfc92e1833e6de344835246c3bc58a9568652bac1fee241ec999f9f5f1e2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/06/20020622/BOPB_20020622_037_041.pdf&dc50bfc92e1833e6de344835246c3bc58a9568652bac1fee241ec999f9f5f1e2: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/06/20020622/BOPB_20020622_037_041.pdf&dc50bfc92e1833e6de344835246c3bc58a9568652bac1fee241ec999f9f5f1e2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c353c4",
@@ -28970,7 +28970,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/30061",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040802/BOPB_20040802_008_009.pdf&d2d4a293bac970ac82638d6eba6741a1bb14f1b2962d7881725f3b7f7ae3cd86 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040802/BOPB_20040802_008_009.pdf&d2d4a293bac970ac82638d6eba6741a1bb14f1b2962d7881725f3b7f7ae3cd86: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040802/BOPB_20040802_008_009.pdf&d2d4a293bac970ac82638d6eba6741a1bb14f1b2962d7881725f3b7f7ae3cd86 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2243c6",
@@ -28985,7 +28985,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/93348",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_029_029.pdf&a8296c8c6f157614241e81bfcdb7d993d92eec11d329f0050b6cd3e70aa4954f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_029_029.pdf&a8296c8c6f157614241e81bfcdb7d993d92eec11d329f0050b6cd3e70aa4954f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_029_029.pdf&a8296c8c6f157614241e81bfcdb7d993d92eec11d329f0050b6cd3e70aa4954f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d1c6ad",
@@ -29000,7 +29000,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/74460",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/08/20030802/BOPB_20030802_024_024.pdf&a0fe8bd7aa4ab471d5a7631d64bb134e1dadbb87d7f1225d3d7d2f637260fd97 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/08/20030802/BOPB_20030802_024_024.pdf&a0fe8bd7aa4ab471d5a7631d64bb134e1dadbb87d7f1225d3d7d2f637260fd97: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/08/20030802/BOPB_20030802_024_024.pdf&a0fe8bd7aa4ab471d5a7631d64bb134e1dadbb87d7f1225d3d7d2f637260fd97 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f9e9f",
@@ -29015,7 +29015,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/72470",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030424/BOPB_20030424_039_039.pdf&bca49b79a5464d59184467dba2dfd2b3dae2e36931617c9db381bf4f0b9e3d69 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030424/BOPB_20030424_039_039.pdf&bca49b79a5464d59184467dba2dfd2b3dae2e36931617c9db381bf4f0b9e3d69: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030424/BOPB_20030424_039_039.pdf&bca49b79a5464d59184467dba2dfd2b3dae2e36931617c9db381bf4f0b9e3d69 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--296afb",
@@ -29030,7 +29030,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/72470",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/06/20030630/BOPB_20030630_084_084.pdf&a7e98fa784b10bf067a091b31219056dd8f442362a7a85a5d9fb32cbf970a05e (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/06/20030630/BOPB_20030630_084_084.pdf&a7e98fa784b10bf067a091b31219056dd8f442362a7a85a5d9fb32cbf970a05e: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/06/20030630/BOPB_20030630_084_084.pdf&a7e98fa784b10bf067a091b31219056dd8f442362a7a85a5d9fb32cbf970a05e (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fdf25e",
@@ -29045,7 +29045,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68695",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000323/BOPB_20000323_028_028.pdf&ecb0319166256d91c775c5fb236dc3fbcb1aeec8ac1d62ac37ab142ab36ea0ab (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000323/BOPB_20000323_028_028.pdf&ecb0319166256d91c775c5fb236dc3fbcb1aeec8ac1d62ac37ab142ab36ea0ab: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/03/20000323/BOPB_20000323_028_028.pdf&ecb0319166256d91c775c5fb236dc3fbcb1aeec8ac1d62ac37ab142ab36ea0ab (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b0e3dd",
@@ -29060,7 +29060,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68695",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/06/20000601/BOPB_20000601_023_061.pdf&b5da1b4752887a0cd74d50f12eb9fa6bfbdb3d1afa8fa6897ef5cb9514472b9c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/06/20000601/BOPB_20000601_023_061.pdf&b5da1b4752887a0cd74d50f12eb9fa6bfbdb3d1afa8fa6897ef5cb9514472b9c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/06/20000601/BOPB_20000601_023_061.pdf&b5da1b4752887a0cd74d50f12eb9fa6bfbdb3d1afa8fa6897ef5cb9514472b9c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--de720e",
@@ -29075,7 +29075,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68695",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/04/20010427/BOPB_20010427_044_044.pdf&f25ad437b0b2f10ebcde3b794053da9f7cf6447b249053b9b8baff3667a056d3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/04/20010427/BOPB_20010427_044_044.pdf&f25ad437b0b2f10ebcde3b794053da9f7cf6447b249053b9b8baff3667a056d3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/04/20010427/BOPB_20010427_044_044.pdf&f25ad437b0b2f10ebcde3b794053da9f7cf6447b249053b9b8baff3667a056d3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2f8b3d",
@@ -29090,7 +29090,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68695",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010704/BOPB_20010704_020_021.pdf&21aa2bd535272f9ed9b7f1f542bd7e75b3d5b72a5f85d09160c707e5b1a68cd9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010704/BOPB_20010704_020_021.pdf&21aa2bd535272f9ed9b7f1f542bd7e75b3d5b72a5f85d09160c707e5b1a68cd9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010704/BOPB_20010704_020_021.pdf&21aa2bd535272f9ed9b7f1f542bd7e75b3d5b72a5f85d09160c707e5b1a68cd9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--00d829",
@@ -29105,7 +29105,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68695",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030220/BOPB_20030220_033_033.pdf&84ed2d6592f728a05b2d3365cf3141a41df055fcbee8426fca9a0ca7e32b2f50 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030220/BOPB_20030220_033_033.pdf&84ed2d6592f728a05b2d3365cf3141a41df055fcbee8426fca9a0ca7e32b2f50: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030220/BOPB_20030220_033_033.pdf&84ed2d6592f728a05b2d3365cf3141a41df055fcbee8426fca9a0ca7e32b2f50 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8bcc8c",
@@ -29120,7 +29120,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68695",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030411/BOPB_20030411_027_027.pdf&feaff89741112fcd53e1034cbf9521ea65cc191445f7c1a2f5d540d14da15166 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030411/BOPB_20030411_027_027.pdf&feaff89741112fcd53e1034cbf9521ea65cc191445f7c1a2f5d540d14da15166: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030411/BOPB_20030411_027_027.pdf&feaff89741112fcd53e1034cbf9521ea65cc191445f7c1a2f5d540d14da15166 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--71d231",
@@ -29135,7 +29135,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68243",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030218/BOPB_20030218_051_051.pdf&77552ec74f26112813ccaf6e7224693047b0fba5f8d53c85dd2372b3faa2e7b6 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030218/BOPB_20030218_051_051.pdf&77552ec74f26112813ccaf6e7224693047b0fba5f8d53c85dd2372b3faa2e7b6: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030218/BOPB_20030218_051_051.pdf&77552ec74f26112813ccaf6e7224693047b0fba5f8d53c85dd2372b3faa2e7b6 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fcdd59",
@@ -29150,7 +29150,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68243",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030221/BOPB_20030221_049_049.pdf&40453dc24f188b912c520852aa13df75c8808b23aaa159c2fd3b0d1c55ba8fda (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030221/BOPB_20030221_049_049.pdf&40453dc24f188b912c520852aa13df75c8808b23aaa159c2fd3b0d1c55ba8fda: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030221/BOPB_20030221_049_049.pdf&40453dc24f188b912c520852aa13df75c8808b23aaa159c2fd3b0d1c55ba8fda (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--56574d",
@@ -29165,7 +29165,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68243",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030405/BOPB_20030405_027_031.pdf&61237d1a87171f1ae476bd7092190c9da6ff1b6f9ec1e5d5ae80b3412d5f8c2c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030405/BOPB_20030405_027_031.pdf&61237d1a87171f1ae476bd7092190c9da6ff1b6f9ec1e5d5ae80b3412d5f8c2c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030405/BOPB_20030405_027_031.pdf&61237d1a87171f1ae476bd7092190c9da6ff1b6f9ec1e5d5ae80b3412d5f8c2c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5a1b90",
@@ -29180,7 +29180,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/45920",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/06/20000602/BOPB_20000602_055_055.pdf&1f811bc34a43329acaab7db77c293183d0033bcfd6332201008dcf8a2750a0b4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/06/20000602/BOPB_20000602_055_055.pdf&1f811bc34a43329acaab7db77c293183d0033bcfd6332201008dcf8a2750a0b4: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/06/20000602/BOPB_20000602_055_055.pdf&1f811bc34a43329acaab7db77c293183d0033bcfd6332201008dcf8a2750a0b4 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5ffb07",
@@ -29195,7 +29195,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/45920",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/09/20000909/BOPB_20000909_027_030.pdf&fe2ad991a35cc615515d6f707108bb65c080be65d3d70422d3e444ee46c12054 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/09/20000909/BOPB_20000909_027_030.pdf&fe2ad991a35cc615515d6f707108bb65c080be65d3d70422d3e444ee46c12054: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/09/20000909/BOPB_20000909_027_030.pdf&fe2ad991a35cc615515d6f707108bb65c080be65d3d70422d3e444ee46c12054 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--73a3a8",
@@ -29210,7 +29210,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/45920",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/05/20020501/BOPB_20020501_023_023.pdf&45df8072c97c216e10e26978cea454f3acd684cdea283a02532aa64267b994d3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/05/20020501/BOPB_20020501_023_023.pdf&45df8072c97c216e10e26978cea454f3acd684cdea283a02532aa64267b994d3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/05/20020501/BOPB_20020501_023_023.pdf&45df8072c97c216e10e26978cea454f3acd684cdea283a02532aa64267b994d3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--16a405",
@@ -29225,7 +29225,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/45920",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/10/20021017/B904_20021017_029_040.pdf&5b226d7d9b788d6fa114c4954deb7b62c223776f74e4082519eba49afe7b2121 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/10/20021017/B904_20021017_029_040.pdf&5b226d7d9b788d6fa114c4954deb7b62c223776f74e4082519eba49afe7b2121: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/10/20021017/B904_20021017_029_040.pdf&5b226d7d9b788d6fa114c4954deb7b62c223776f74e4082519eba49afe7b2121 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51c6a6",
@@ -29240,7 +29240,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/4552",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010731/BOPB_20010731_024_026.pdf&892c4c2f0256c9105c7c7c023d1c655818d5012c7fab2d39704721cbfa000987 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010731/BOPB_20010731_024_026.pdf&892c4c2f0256c9105c7c7c023d1c655818d5012c7fab2d39704721cbfa000987: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/07/20010731/BOPB_20010731_024_026.pdf&892c4c2f0256c9105c7c7c023d1c655818d5012c7fab2d39704721cbfa000987 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8973a9",
@@ -29255,7 +29255,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/2994",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/04/20000420/BOPB_20000420_034_034.pdf&ce2378670f94df4d63b22bcce1dc9813f62433b1a74cc8d72fa0e0a71dc799b0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/04/20000420/BOPB_20000420_034_034.pdf&ce2378670f94df4d63b22bcce1dc9813f62433b1a74cc8d72fa0e0a71dc799b0: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/04/20000420/BOPB_20000420_034_034.pdf&ce2378670f94df4d63b22bcce1dc9813f62433b1a74cc8d72fa0e0a71dc799b0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b024ee",
@@ -29270,7 +29270,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/2994",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/07/20000725/BOPB_20000725_021_023.pdf&01dc6ec78b72db9718f7f0aaab2fe2729b5e913f87d60869eb271adebb62c24b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/07/20000725/BOPB_20000725_021_023.pdf&01dc6ec78b72db9718f7f0aaab2fe2729b5e913f87d60869eb271adebb62c24b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/07/20000725/BOPB_20000725_021_023.pdf&01dc6ec78b72db9718f7f0aaab2fe2729b5e913f87d60869eb271adebb62c24b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--792b40",
@@ -29285,7 +29285,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/4029",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/07/20000720/BOPB_20000720_020_022.pdf&67614b5a4374252f9b484c177a56e20e0b10da42b5302937a1a1c8963c667830 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/07/20000720/BOPB_20000720_020_022.pdf&67614b5a4374252f9b484c177a56e20e0b10da42b5302937a1a1c8963c667830: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/07/20000720/BOPB_20000720_020_022.pdf&67614b5a4374252f9b484c177a56e20e0b10da42b5302937a1a1c8963c667830 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--63c692",
@@ -29295,12 +29295,17 @@
    "titol": "Ordenança reguladora de la intervenció integral de l'Administració municipal en les activitats i instal·lacions — Aprovació inicial d'adhesió (BOPB 218)",
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/09/19990911/BOPB_19990911_038_038.pdf&866f5cf5634c4c505ccd3bb1a37cf157ec852e47fca504ad42789198647a578b",
    "data": "1999-09-11",
-   "pdf": null,
+   "pdf": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/09/19990911/BOPB_19990911_038_038.pdf&866f5cf5634c4c505ccd3bb1a37cf157ec852e47fca504ad42789198647a578b",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/1972",
-   "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/09/19990911/BOPB_19990911_038_038.pdf&866f5cf5634c4c505ccd3bb1a37cf157ec852e47fca504ad42789198647a578b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/09/19990911/BOPB_19990911_038_038.pdf&866f5cf5634c4c505ccd3bb1a37cf157ec852e47fca504ad42789198647a578b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6a6b6c14c9d7dc0ab2346ef9ae21e23b6ff0a54e103fa1a43a0fbe3d210a20b8",
+   "format": "pdf",
+   "avisos": "El document no te text llegible ni per OCR.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f6bb88",
@@ -29315,7 +29320,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/1972",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000122/BOPB_20000122_044_047.pdf&59f6307665a1aea9982fd974352f9654747cae7224ffb70c831cef3f054b84ea (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000122/BOPB_20000122_044_047.pdf&59f6307665a1aea9982fd974352f9654747cae7224ffb70c831cef3f054b84ea: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000122/BOPB_20000122_044_047.pdf&59f6307665a1aea9982fd974352f9654747cae7224ffb70c831cef3f054b84ea (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7d1886",
@@ -29330,7 +29335,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/2511",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000110/BOPB_20000110_055_060.pdf&bbfe7e2982aaacb40cc90481e4b22bca1782e8bf9ce47941446b8215421e8a79 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000110/BOPB_20000110_055_060.pdf&bbfe7e2982aaacb40cc90481e4b22bca1782e8bf9ce47941446b8215421e8a79: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2000/01/20000110/BOPB_20000110_055_060.pdf&bbfe7e2982aaacb40cc90481e4b22bca1782e8bf9ce47941446b8215421e8a79 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--639fc8",
@@ -29345,7 +29350,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/4162",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990605/BOPB_19990605_027_029.pdf&9a6c2300f4343d59d1c03d07e202e7c84516fe4448c7bd5af27bc5febefc7ae3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990605/BOPB_19990605_027_029.pdf&9a6c2300f4343d59d1c03d07e202e7c84516fe4448c7bd5af27bc5febefc7ae3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1999/06/19990605/BOPB_19990605_027_029.pdf&9a6c2300f4343d59d1c03d07e202e7c84516fe4448c7bd5af27bc5febefc7ae3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--af9226",
@@ -29360,7 +29365,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73794",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/10/19981020/BOPB_19981020_026_032.pdf&850c9d9d75344de6ed27bca613314acbb3fcb7130bcf83ce65652555d2d11224 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/10/19981020/BOPB_19981020_026_032.pdf&850c9d9d75344de6ed27bca613314acbb3fcb7130bcf83ce65652555d2d11224: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1998/10/19981020/BOPB_19981020_026_032.pdf&850c9d9d75344de6ed27bca613314acbb3fcb7130bcf83ce65652555d2d11224 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5e56f",
@@ -29375,7 +29380,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73669",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/05/19970507/BOPB_19970507_040_040.pdf&ba58b0c5e204d69014e590e65db65620a5ba067f1467a3805545a3260bd0d364 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/05/19970507/BOPB_19970507_040_040.pdf&ba58b0c5e204d69014e590e65db65620a5ba067f1467a3805545a3260bd0d364: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/05/19970507/BOPB_19970507_040_040.pdf&ba58b0c5e204d69014e590e65db65620a5ba067f1467a3805545a3260bd0d364 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ee314",
@@ -29390,7 +29395,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73669",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970702/BOPB_19970702_022_037.pdf&dd26a659c4336299354d877bb7f59ed129ec92b76b29ddefdc4e73a70d7c3db7 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970702/BOPB_19970702_022_037.pdf&dd26a659c4336299354d877bb7f59ed129ec92b76b29ddefdc4e73a70d7c3db7: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970702/BOPB_19970702_022_037.pdf&dd26a659c4336299354d877bb7f59ed129ec92b76b29ddefdc4e73a70d7c3db7 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--096821",
@@ -29405,7 +29410,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73689",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/05/19970507/BOPB_19970507_043_043.pdf&bdfe1fe110131a82cbe48c50909619655f23db420555b7e1f8c398dd82fc545d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/05/19970507/BOPB_19970507_043_043.pdf&bdfe1fe110131a82cbe48c50909619655f23db420555b7e1f8c398dd82fc545d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/05/19970507/BOPB_19970507_043_043.pdf&bdfe1fe110131a82cbe48c50909619655f23db420555b7e1f8c398dd82fc545d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f743b2",
@@ -29420,7 +29425,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73689",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970702/B905_19970702_037_043.pdf&c151206d65d28070090e699f6415a59a43811261ca51e46943b28708caff91f9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970702/B905_19970702_037_043.pdf&c151206d65d28070090e699f6415a59a43811261ca51e46943b28708caff91f9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970702/B905_19970702_037_043.pdf&c151206d65d28070090e699f6415a59a43811261ca51e46943b28708caff91f9 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--01c7c9",
@@ -29435,7 +29440,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73716",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970702/BOPB_19970702_043_044.pdf&e3c7a5e9b5379e21472f65d10809df49adecb37a204ef461a5462ddfb91f3af3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970702/BOPB_19970702_043_044.pdf&e3c7a5e9b5379e21472f65d10809df49adecb37a204ef461a5462ddfb91f3af3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/07/19970702/BOPB_19970702_043_044.pdf&e3c7a5e9b5379e21472f65d10809df49adecb37a204ef461a5462ddfb91f3af3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aa3065",
@@ -29450,7 +29455,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/73529",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/02/19970207/BOPB_19970207_054_055.pdf&9de24066bdf6a87eae1e29b1e9b0d95494be451cac391d6274b5b164e5bed3b2 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/02/19970207/BOPB_19970207_054_055.pdf&9de24066bdf6a87eae1e29b1e9b0d95494be451cac391d6274b5b164e5bed3b2: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/1997/02/19970207/BOPB_19970207_054_055.pdf&9de24066bdf6a87eae1e29b1e9b0d95494be451cac391d6274b5b164e5bed3b2 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--528a5b",
@@ -29465,7 +29470,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/326827",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/02/20090227/BOPB_20090227_103_112.pdf&b0b40c4291884adfdc732c0b709b8179cdf5250f65c776f253a561f4bf397749 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/02/20090227/BOPB_20090227_103_112.pdf&b0b40c4291884adfdc732c0b709b8179cdf5250f65c776f253a561f4bf397749: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/02/20090227/BOPB_20090227_103_112.pdf&b0b40c4291884adfdc732c0b709b8179cdf5250f65c776f253a561f4bf397749 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--7f167a",
@@ -37112,7 +37117,7 @@
    "titol": "Pressupost i plantilla per a l'any 2027 — Aprovació inicial (BOPB 0)",
    "url": "http://bop.diba.cat/anunci/4020301",
    "data": "2026-11-25",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4020301",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -37120,9 +37125,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/22561330",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bop.diba.cat/anunci/4020301"
+   "paraules": 262,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "63e5c048313d145eb4753ad4c44feca03a31c6219787cbac317940f0b1dfadfc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--58abb9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8cc4dc",
@@ -39617,7 +39626,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/305116",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080604/BOPB_20080604_025_025.pdf&6a2a84ec0e0fc6b8f0fabae6b0225ed5e161f233534c802c0e556d4ae41a3807 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080604/BOPB_20080604_025_025.pdf&6a2a84ec0e0fc6b8f0fabae6b0225ed5e161f233534c802c0e556d4ae41a3807: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/06/20080604/BOPB_20080604_025_025.pdf&6a2a84ec0e0fc6b8f0fabae6b0225ed5e161f233534c802c0e556d4ae41a3807 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e1dd31",
@@ -39637,7 +39646,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/305116",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/08/20080805/B903_20080805_033_035.pdf&7c2c93d8a518f91f09a2b1c1d1dd4c5e4c9c8707284bc8ff5ab1b85dec129269 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/08/20080805/B903_20080805_033_035.pdf&7c2c93d8a518f91f09a2b1c1d1dd4c5e4c9c8707284bc8ff5ab1b85dec129269: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/08/20080805/B903_20080805_033_035.pdf&7c2c93d8a518f91f09a2b1c1d1dd4c5e4c9c8707284bc8ff5ab1b85dec129269 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d6a5a4",
@@ -39657,7 +39666,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/305116",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080929/BOPB_20080929_029_029.pdf&c29b6d2ccd22a065ac452f5c2596bdaebc3c4b687625d72bb4da54ba073b0a31 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080929/BOPB_20080929_029_029.pdf&c29b6d2ccd22a065ac452f5c2596bdaebc3c4b687625d72bb4da54ba073b0a31: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/09/20080929/BOPB_20080929_029_029.pdf&c29b6d2ccd22a065ac452f5c2596bdaebc3c4b687625d72bb4da54ba073b0a31 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--020954",
@@ -39677,7 +39686,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/305116",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081103/BOPB_20081103_020_020.pdf&483a2e58d7f6ef55ccc84f43dfc39810f5cd7f358e5689dc728c379b837c5c16 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081103/BOPB_20081103_020_020.pdf&483a2e58d7f6ef55ccc84f43dfc39810f5cd7f358e5689dc728c379b837c5c16: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081103/BOPB_20081103_020_020.pdf&483a2e58d7f6ef55ccc84f43dfc39810f5cd7f358e5689dc728c379b837c5c16 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bf0735",
@@ -39697,7 +39706,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/305116",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081204/BOPB_20081204_036_036.pdf&434666007c136449c360690fea4763a6035c1550dbac0c39d92462c60e5d4ecd (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081204/BOPB_20081204_036_036.pdf&434666007c136449c360690fea4763a6035c1550dbac0c39d92462c60e5d4ecd: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081204/BOPB_20081204_036_036.pdf&434666007c136449c360690fea4763a6035c1550dbac0c39d92462c60e5d4ecd (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b21342",
@@ -39717,7 +39726,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/305116",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081231/BOPB_20081231_029_029.pdf&eb70daf9d4db482867f6ffab1dcc924da82ee22c7837bb2ee04999b0a297753f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081231/BOPB_20081231_029_029.pdf&eb70daf9d4db482867f6ffab1dcc924da82ee22c7837bb2ee04999b0a297753f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/12/20081231/BOPB_20081231_029_029.pdf&eb70daf9d4db482867f6ffab1dcc924da82ee22c7837bb2ee04999b0a297753f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--92e95c",
@@ -39737,7 +39746,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/305116",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/02/20100224/BOPB_20100224_045_045.pdf&374948afdc961d4ba95a2d03795642aebd659653fc735acfaf117c9912a31628 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/02/20100224/BOPB_20100224_045_045.pdf&374948afdc961d4ba95a2d03795642aebd659653fc735acfaf117c9912a31628: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2010/02/20100224/BOPB_20100224_045_045.pdf&374948afdc961d4ba95a2d03795642aebd659653fc735acfaf117c9912a31628 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1a0bd4",
@@ -39757,7 +39766,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/230670",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061206/BOPB_20061206_034_034.pdf&49f87f1296d3e67143d3abad5ed7ca0cd85b90b7f371c014851c9258e3d0e6cc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061206/BOPB_20061206_034_034.pdf&49f87f1296d3e67143d3abad5ed7ca0cd85b90b7f371c014851c9258e3d0e6cc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061206/BOPB_20061206_034_034.pdf&49f87f1296d3e67143d3abad5ed7ca0cd85b90b7f371c014851c9258e3d0e6cc (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c4ff4d",
@@ -39777,7 +39786,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/230670",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061230/B909_20061230_038_038.pdf&6777ed645a3655b2558a45b522a1e3390e33b8b9f5c9c9015bfa2bc782b23e74 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061230/B909_20061230_038_038.pdf&6777ed645a3655b2558a45b522a1e3390e33b8b9f5c9c9015bfa2bc782b23e74: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061230/B909_20061230_038_038.pdf&6777ed645a3655b2558a45b522a1e3390e33b8b9f5c9c9015bfa2bc782b23e74 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ccbf7c",
@@ -39797,7 +39806,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/230670",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071003/BOPB_20071003_023_023.pdf&48bcaf249594627efb1b2afc362e809cce017ae4d0887bb23b9f332065203b29 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071003/BOPB_20071003_023_023.pdf&48bcaf249594627efb1b2afc362e809cce017ae4d0887bb23b9f332065203b29: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/10/20071003/BOPB_20071003_023_023.pdf&48bcaf249594627efb1b2afc362e809cce017ae4d0887bb23b9f332065203b29 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--23ebfb",
@@ -39817,7 +39826,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/230670",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071114/BOPB_20071114_071_071.pdf&805e1eac5f07cab21abad7346d936204bb2a21dd1465ea12699e0f42709c0eeb (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071114/BOPB_20071114_071_071.pdf&805e1eac5f07cab21abad7346d936204bb2a21dd1465ea12699e0f42709c0eeb: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071114/BOPB_20071114_071_071.pdf&805e1eac5f07cab21abad7346d936204bb2a21dd1465ea12699e0f42709c0eeb (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2dc0c2",
@@ -39837,7 +39846,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/230670",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071206/BOPB_20071206_032_032.pdf&8fe50617773ac23c12a21f6a88687beeaef9d790577989ec8b0c80f854f68f0c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071206/BOPB_20071206_032_032.pdf&8fe50617773ac23c12a21f6a88687beeaef9d790577989ec8b0c80f854f68f0c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071206/BOPB_20071206_032_032.pdf&8fe50617773ac23c12a21f6a88687beeaef9d790577989ec8b0c80f854f68f0c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e07f7f",
@@ -39857,7 +39866,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/230670",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071229/BOPB_20071229_070_071.pdf&c78bf1245206ffbe317d5e23ee442cc9eeec0e0afdf8ed0bff246b429deea14d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071229/BOPB_20071229_070_071.pdf&c78bf1245206ffbe317d5e23ee442cc9eeec0e0afdf8ed0bff246b429deea14d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071229/BOPB_20071229_070_071.pdf&c78bf1245206ffbe317d5e23ee442cc9eeec0e0afdf8ed0bff246b429deea14d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f206ad",
@@ -39877,7 +39886,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/230670",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090325/BOPB_20090325_043_043.pdf&cd08c534b9e464ae5c7e8c037e94b15035fb4c2a753e977dd621b01f4f78be3f (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090325/BOPB_20090325_043_043.pdf&cd08c534b9e464ae5c7e8c037e94b15035fb4c2a753e977dd621b01f4f78be3f: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/03/20090325/BOPB_20090325_043_043.pdf&cd08c534b9e464ae5c7e8c037e94b15035fb4c2a753e977dd621b01f4f78be3f (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--696a00",
@@ -39897,7 +39906,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/181222",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051206/BOPB_20051206_034_034.pdf&974efd9b390a9db5591cfbb0c19dbeb457c44c5f674af8f7b66356040028eae3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051206/BOPB_20051206_034_034.pdf&974efd9b390a9db5591cfbb0c19dbeb457c44c5f674af8f7b66356040028eae3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051206/BOPB_20051206_034_034.pdf&974efd9b390a9db5591cfbb0c19dbeb457c44c5f674af8f7b66356040028eae3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--484f45",
@@ -39917,7 +39926,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/181222",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051229/BOPB_20051229_036_037.pdf&5261e2e32ca31be1024319b6ad0e56817e6dfd29d3727c1eda4800a539f410d5 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051229/BOPB_20051229_036_037.pdf&5261e2e32ca31be1024319b6ad0e56817e6dfd29d3727c1eda4800a539f410d5: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051229/BOPB_20051229_036_037.pdf&5261e2e32ca31be1024319b6ad0e56817e6dfd29d3727c1eda4800a539f410d5 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2b53b0",
@@ -39937,7 +39946,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/181222",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/08/20060810/B901_20060810_022_022.pdf&dfd5f662bfd20f7ff9c8dabf16caa2538ce44644469aa6088e344a48a7ddb6f0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/08/20060810/B901_20060810_022_022.pdf&dfd5f662bfd20f7ff9c8dabf16caa2538ce44644469aa6088e344a48a7ddb6f0: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/08/20060810/B901_20060810_022_022.pdf&dfd5f662bfd20f7ff9c8dabf16caa2538ce44644469aa6088e344a48a7ddb6f0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8356ff",
@@ -39957,7 +39966,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/181222",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/09/20060914/BOPB_20060914_071_071.pdf&840a5a9a50ba1d4feb3026a2309a27c20f8ae6f775bd3b1fc5391977393ecd59 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/09/20060914/BOPB_20060914_071_071.pdf&840a5a9a50ba1d4feb3026a2309a27c20f8ae6f775bd3b1fc5391977393ecd59: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/09/20060914/BOPB_20060914_071_071.pdf&840a5a9a50ba1d4feb3026a2309a27c20f8ae6f775bd3b1fc5391977393ecd59 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--adc03e",
@@ -39977,7 +39986,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/181222",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/10/20061024/BOPB_20061024_072_072.pdf&7a89e174939acedf34263ddb94cf5f84b1684ea142075914576b0878903ef695 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/10/20061024/BOPB_20061024_072_072.pdf&7a89e174939acedf34263ddb94cf5f84b1684ea142075914576b0878903ef695: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/10/20061024/BOPB_20061024_072_072.pdf&7a89e174939acedf34263ddb94cf5f84b1684ea142075914576b0878903ef695 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1b2b33",
@@ -39997,7 +40006,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/181222",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061230/B909_20061230_038_039.pdf&7e4def180115b2892aad3479744de4473b1b3a1ce479d4fbbea48ff4ec1e1575 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061230/B909_20061230_038_039.pdf&7e4def180115b2892aad3479744de4473b1b3a1ce479d4fbbea48ff4ec1e1575: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/12/20061230/B909_20061230_038_039.pdf&7e4def180115b2892aad3479744de4473b1b3a1ce479d4fbbea48ff4ec1e1575 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--53a9b5",
@@ -40017,7 +40026,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/181222",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070820/BOPB_20070820_030_030.pdf&2c85ef2715d95dfb8ace4f3b8425f4db403a75d79eda669e16a7dadba3a5a065 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070820/BOPB_20070820_030_030.pdf&2c85ef2715d95dfb8ace4f3b8425f4db403a75d79eda669e16a7dadba3a5a065: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/08/20070820/BOPB_20070820_030_030.pdf&2c85ef2715d95dfb8ace4f3b8425f4db403a75d79eda669e16a7dadba3a5a065 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--305f98",
@@ -40037,7 +40046,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/135371",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041223/BOPB_20041223_042_042.pdf&71dd9729d4e5b19c6aa0baaea47937e26b39d905edeb146262451c0dad2a7480 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041223/BOPB_20041223_042_042.pdf&71dd9729d4e5b19c6aa0baaea47937e26b39d905edeb146262451c0dad2a7480: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041223/BOPB_20041223_042_042.pdf&71dd9729d4e5b19c6aa0baaea47937e26b39d905edeb146262451c0dad2a7480 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9d26bb",
@@ -40057,7 +40066,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/135371",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/01/20050124/BOPB_20050124_055_056.pdf&895d8675cbae238d2147c170299233ba90554d417ecfaa23e4239f78a8194b9b (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/01/20050124/BOPB_20050124_055_056.pdf&895d8675cbae238d2147c170299233ba90554d417ecfaa23e4239f78a8194b9b: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/01/20050124/BOPB_20050124_055_056.pdf&895d8675cbae238d2147c170299233ba90554d417ecfaa23e4239f78a8194b9b (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--07fee2",
@@ -40077,7 +40086,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/135371",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050806/BOPB_20050806_029_029.pdf&a4ec53604d526a71bf7b5147eb62b7ad43f4037b9e70f481893ea93533c6c4ad (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050806/BOPB_20050806_029_029.pdf&a4ec53604d526a71bf7b5147eb62b7ad43f4037b9e70f481893ea93533c6c4ad: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/08/20050806/BOPB_20050806_029_029.pdf&a4ec53604d526a71bf7b5147eb62b7ad43f4037b9e70f481893ea93533c6c4ad (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1cd1d2",
@@ -40097,7 +40106,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/135371",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051229/BOPB_20051229_036_036.pdf&9bc4f62b45fb11d306b09dfa9bc74873ad29ed94d9832278357cc7dc9df90403 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051229/BOPB_20051229_036_036.pdf&9bc4f62b45fb11d306b09dfa9bc74873ad29ed94d9832278357cc7dc9df90403: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051229/BOPB_20051229_036_036.pdf&9bc4f62b45fb11d306b09dfa9bc74873ad29ed94d9832278357cc7dc9df90403 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--68f207",
@@ -40117,7 +40126,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/135371",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/06/20060624/BOPB_20060624_051_052.pdf&0ba28bddbe32541490a786a33bdce43d63b359e8858bf73ec570598490ed2126 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/06/20060624/BOPB_20060624_051_052.pdf&0ba28bddbe32541490a786a33bdce43d63b359e8858bf73ec570598490ed2126: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/06/20060624/BOPB_20060624_051_052.pdf&0ba28bddbe32541490a786a33bdce43d63b359e8858bf73ec570598490ed2126 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c144f4",
@@ -40137,7 +40146,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/86967",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031129/BOPB_20031129_022_022.pdf&771fd77a9f41609986b85e298de7aaa794138558e30ea5accb0f53cd8273edb0 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031129/BOPB_20031129_022_022.pdf&771fd77a9f41609986b85e298de7aaa794138558e30ea5accb0f53cd8273edb0: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031129/BOPB_20031129_022_022.pdf&771fd77a9f41609986b85e298de7aaa794138558e30ea5accb0f53cd8273edb0 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--85c5a2",
@@ -40157,7 +40166,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/86967",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031231/B909_20031231_136_136.pdf&11e09c279ced5511b54592fe699c934833be3326569de6a35cd1db4727631b11 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031231/B909_20031231_136_136.pdf&11e09c279ced5511b54592fe699c934833be3326569de6a35cd1db4727631b11: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031231/B909_20031231_136_136.pdf&11e09c279ced5511b54592fe699c934833be3326569de6a35cd1db4727631b11 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3d73ff",
@@ -40177,7 +40186,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/86967",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040713/BOPB_20040713_045_045.pdf&270125dc0a2ffdb799ef261f29be54bcabc9a9469a09ef5977f14c46ecccc829 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040713/BOPB_20040713_045_045.pdf&270125dc0a2ffdb799ef261f29be54bcabc9a9469a09ef5977f14c46ecccc829: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040713/BOPB_20040713_045_045.pdf&270125dc0a2ffdb799ef261f29be54bcabc9a9469a09ef5977f14c46ecccc829 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--547cd5",
@@ -40197,7 +40206,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/86967",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040909/BOPB_20040909_038_038.pdf&a4594457ca35c7340e1dff4384b589489069e3402d233c83fa09c67abf519c1c (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040909/BOPB_20040909_038_038.pdf&a4594457ca35c7340e1dff4384b589489069e3402d233c83fa09c67abf519c1c: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040909/BOPB_20040909_038_038.pdf&a4594457ca35c7340e1dff4384b589489069e3402d233c83fa09c67abf519c1c (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c137a0",
@@ -40217,7 +40226,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/86967",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/01/20050125/BOPB_20050125_036_036.pdf&996223060d4f65b0a270e95edf6749173fc12639dfd1778a9ff2e8f0b0545473 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/01/20050125/BOPB_20050125_036_036.pdf&996223060d4f65b0a270e95edf6749173fc12639dfd1778a9ff2e8f0b0545473: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/01/20050125/BOPB_20050125_036_036.pdf&996223060d4f65b0a270e95edf6749173fc12639dfd1778a9ff2e8f0b0545473 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8a9fa9",
@@ -40237,7 +40246,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/86967",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/07/20050701/BOPB_20050701_040_040.pdf&edb653119dff33f27208d3082d8f21496e7d99c279c023cf01fc7cb44b927028 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/07/20050701/BOPB_20050701_040_040.pdf&edb653119dff33f27208d3082d8f21496e7d99c279c023cf01fc7cb44b927028: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/07/20050701/BOPB_20050701_040_040.pdf&edb653119dff33f27208d3082d8f21496e7d99c279c023cf01fc7cb44b927028 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--632f42",
@@ -40257,7 +40266,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68249",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021207/BOPB_20021207_051_051.pdf&a1d1e3aeca0908a7a9a2fc37835e114959dcb0244c7edbd3e4e2f4649f090875 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021207/BOPB_20021207_051_051.pdf&a1d1e3aeca0908a7a9a2fc37835e114959dcb0244c7edbd3e4e2f4649f090875: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021207/BOPB_20021207_051_051.pdf&a1d1e3aeca0908a7a9a2fc37835e114959dcb0244c7edbd3e4e2f4649f090875 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6e1e1c",
@@ -40277,7 +40286,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68249",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021231/B911_20021231_010_011.pdf&e1c246863883c6bf546d83f2d68dfa0714735cd35cddd398da8d0839fee8a785 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021231/B911_20021231_010_011.pdf&e1c246863883c6bf546d83f2d68dfa0714735cd35cddd398da8d0839fee8a785: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021231/B911_20021231_010_011.pdf&e1c246863883c6bf546d83f2d68dfa0714735cd35cddd398da8d0839fee8a785 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8ce704",
@@ -40297,7 +40306,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68249",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030405/BOPB_20030405_031_031.pdf&fc8db7bfd0fe46ecc001d5b1b9dc54c4c36da9dde0acdb8870ce9ac6b70dc202 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030405/BOPB_20030405_031_031.pdf&fc8db7bfd0fe46ecc001d5b1b9dc54c4c36da9dde0acdb8870ce9ac6b70dc202: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/04/20030405/BOPB_20030405_031_031.pdf&fc8db7bfd0fe46ecc001d5b1b9dc54c4c36da9dde0acdb8870ce9ac6b70dc202 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c4a167",
@@ -40317,7 +40326,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68249",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/10/20031007/BOPB_20031007_037_037.pdf&ede515c0d0bde1031ce4f49ffb9f341c0e2bc54d805df6da952e4dfd6d85b34d (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/10/20031007/BOPB_20031007_037_037.pdf&ede515c0d0bde1031ce4f49ffb9f341c0e2bc54d805df6da952e4dfd6d85b34d: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/10/20031007/BOPB_20031007_037_037.pdf&ede515c0d0bde1031ce4f49ffb9f341c0e2bc54d805df6da952e4dfd6d85b34d (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--607341",
@@ -40337,7 +40346,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68249",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031105/BOPB_20031105_047_047.pdf&c50aad885c452bf9e9d9d115b959c00fdcab63b4411713547f03028bfc45a223 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031105/BOPB_20031105_047_047.pdf&c50aad885c452bf9e9d9d115b959c00fdcab63b4411713547f03028bfc45a223: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031105/BOPB_20031105_047_047.pdf&c50aad885c452bf9e9d9d115b959c00fdcab63b4411713547f03028bfc45a223 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f11d07",
@@ -40357,7 +40366,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68249",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031129/BOPB_20031129_021_022.pdf&3f6edadbcf26151f7585906d9f315e7ffdcd65358f1324ef6782884be0401cd3 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031129/BOPB_20031129_021_022.pdf&3f6edadbcf26151f7585906d9f315e7ffdcd65358f1324ef6782884be0401cd3: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/11/20031129/BOPB_20031129_021_022.pdf&3f6edadbcf26151f7585906d9f315e7ffdcd65358f1324ef6782884be0401cd3 (http://dibaaps.diba.cat/vnis/pendent/pendent.htm: Format desconegut a http://dibaaps.diba.cat/vnis/pendent/pendent.htm)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb766f",
@@ -40377,7 +40386,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68249",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031231/B908_20031231_049_049.pdf&b6c95f7cacebd3ada3bb19a3c0bea53f89209e40d3fef911a8bc3940353b67fc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031231/B908_20031231_049_049.pdf&b6c95f7cacebd3ada3bb19a3c0bea53f89209e40d3fef911a8bc3940353b67fc: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031231/B908_20031231_049_049.pdf&b6c95f7cacebd3ada3bb19a3c0bea53f89209e40d3fef911a8bc3940353b67fc (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031231/B908_20031231_049_049.pdf&b6c95f7cacebd3ada3bb19a3c0bea53f89209e40d3fef911a8bc3940353b67fc: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1c853f",
@@ -40397,7 +40406,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/68249",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040803/BOPB_20040803_041_041.pdf&e72f8213324c1035febc59415df4334259ce29257c702cb553b5e5fe930eeb23 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040803/BOPB_20040803_041_041.pdf&e72f8213324c1035febc59415df4334259ce29257c702cb553b5e5fe930eeb23: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040803/BOPB_20040803_041_041.pdf&e72f8213324c1035febc59415df4334259ce29257c702cb553b5e5fe930eeb23 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/08/20040803/BOPB_20040803_041_041.pdf&e72f8213324c1035febc59415df4334259ce29257c702cb553b5e5fe930eeb23: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f9a81f",
@@ -40417,7 +40426,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/58999",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011206/BOPB_20011206_029_029.pdf&5295f38fba8fdc0117519a7c5d6558be01a349f506c10ded0f578e2dd1d488d9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011206/BOPB_20011206_029_029.pdf&5295f38fba8fdc0117519a7c5d6558be01a349f506c10ded0f578e2dd1d488d9: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011206/BOPB_20011206_029_029.pdf&5295f38fba8fdc0117519a7c5d6558be01a349f506c10ded0f578e2dd1d488d9 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011206/BOPB_20011206_029_029.pdf&5295f38fba8fdc0117519a7c5d6558be01a349f506c10ded0f578e2dd1d488d9: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--73d70e",
@@ -40437,7 +40446,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/58999",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B912_20011231_004_005.pdf&76084253171926287fe0007b6db57532151c7d1fb3ee2e781b60d37eb6e70e02 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B912_20011231_004_005.pdf&76084253171926287fe0007b6db57532151c7d1fb3ee2e781b60d37eb6e70e02: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B912_20011231_004_005.pdf&76084253171926287fe0007b6db57532151c7d1fb3ee2e781b60d37eb6e70e02 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B912_20011231_004_005.pdf&76084253171926287fe0007b6db57532151c7d1fb3ee2e781b60d37eb6e70e02: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1035)>)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--62d833",
@@ -40457,7 +40466,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/58999",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021207/BOPB_20021207_051_052.pdf&996dc333fca6c8467165445b2d5d45acdfacd868ea5f8227c020b677c3c2c8c4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021207/BOPB_20021207_051_052.pdf&996dc333fca6c8467165445b2d5d45acdfacd868ea5f8227c020b677c3c2c8c4: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021207/BOPB_20021207_051_052.pdf&996dc333fca6c8467165445b2d5d45acdfacd868ea5f8227c020b677c3c2c8c4 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/12/20021207/BOPB_20021207_051_052.pdf&996dc333fca6c8467165445b2d5d45acdfacd868ea5f8227c020b677c3c2c8c4: dibaaps.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--142254",
@@ -40477,7 +40486,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/58999",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030123/BOPB_20030123_026_026.pdf&5af0e893288f3d550ed44087fe12b41d144cc5c83b7c3d09d53ae2a8f1884097 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030123/BOPB_20030123_026_026.pdf&5af0e893288f3d550ed44087fe12b41d144cc5c83b7c3d09d53ae2a8f1884097: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030123/BOPB_20030123_026_026.pdf&5af0e893288f3d550ed44087fe12b41d144cc5c83b7c3d09d53ae2a8f1884097 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/01/20030123/BOPB_20030123_026_026.pdf&5af0e893288f3d550ed44087fe12b41d144cc5c83b7c3d09d53ae2a8f1884097: dibaaps.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0fab96",
@@ -40497,7 +40506,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/58999",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/10/20031018/BOPB_20031018_038_038.pdf&95fc7ac76191afdeaa712e6aaa3789ff8f508fa4ebaba8478b8ab6a3b129dc66 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/10/20031018/BOPB_20031018_038_038.pdf&95fc7ac76191afdeaa712e6aaa3789ff8f508fa4ebaba8478b8ab6a3b129dc66: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/10/20031018/BOPB_20031018_038_038.pdf&95fc7ac76191afdeaa712e6aaa3789ff8f508fa4ebaba8478b8ab6a3b129dc66 (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/10/20031018/BOPB_20031018_038_038.pdf&95fc7ac76191afdeaa712e6aaa3789ff8f508fa4ebaba8478b8ab6a3b129dc66: dibaaps.diba.cat: 10 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--a88c8f",
@@ -47767,8 +47776,84 @@
    "avisos": "38 de 38 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--0da175.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--a0e7a1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats",
+   "ine": "08086",
+   "titol": "Acta CA 04/06/2024",
+   "url": "https://seu-e.cat/documents/2663179/18621589/3.-Acta+CAPME+04.06.2024.pdf/82f6693a-d950-4c56-bfb3-76a67f492aea",
+   "data": "2024-06-04",
+   "pdf": "https://seu-e.cat/documents/2663179/18621589/3.-Acta+CAPME+04.06.2024.pdf/82f6693a-d950-4c56-bfb3-76a67f492aea",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats",
+   "paraules": 6743,
+   "pagines": 16,
+   "extraccio": "ocr",
+   "sha256": "376edc1077b3bd8a6a5f6323048fe2e30e862a9a9006211093a08afe8667a17d",
+   "format": "pdf",
+   "avisos": "16 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--a0e7a1.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--3f31fd",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats",
+   "ine": "08086",
+   "titol": "Acta CA 08/04/2022",
+   "url": "https://seu-e.cat/documents/2663179/18621578/2.-Acta+CAPME+08.04.2022.pdf/6e0eac1d-899e-49a9-a9f3-3ff4bd0b979d",
+   "data": "2022-04-08",
+   "pdf": "https://seu-e.cat/documents/2663179/18621578/2.-Acta+CAPME+08.04.2022.pdf/6e0eac1d-899e-49a9-a9f3-3ff4bd0b979d",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats",
+   "paraules": 7196,
+   "pagines": 18,
+   "extraccio": "ocr",
+   "sha256": "14157af6295be19d3ef460b332cf42bda1a8a10bf7df15e03a449a616493edf0",
+   "format": "pdf",
+   "avisos": "18 de 18 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--3f31fd.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--f21eba",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats",
+   "ine": "08086",
+   "titol": "Acta CA 25/02/2022",
+   "url": "https://seu-e.cat/documents/2663179/18621578/1.-Acta+CAPME+25.02.2022.pdf/ef7f4712-dd5b-4cc7-8b78-55a844035711",
+   "data": "2022-02-25",
+   "pdf": "https://seu-e.cat/documents/2663179/18621578/1.-Acta+CAPME+25.02.2022.pdf/ef7f4712-dd5b-4cc7-8b78-55a844035711",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats",
+   "paraules": 9882,
+   "pagines": 24,
+   "extraccio": "ocr",
+   "sha256": "94ace72c89b70bd6d1652a5197028087fcff615b6df4b2988ec358269e2c721e",
+   "format": "pdf",
+   "avisos": "24 de 24 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--f21eba.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--4ea30a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats",
+   "ine": "08086",
+   "titol": "Acta CA 30/04/2024",
+   "url": "https://seu-e.cat/documents/2663179/18621589/2.-Acta+CAPME+30.04.2024.pdf/68131b8d-6ce0-4097-b654-1de8a726417b",
+   "data": "2024-04-30",
+   "pdf": "https://seu-e.cat/documents/2663179/18621589/2.-Acta+CAPME+30.04.2024.pdf/68131b8d-6ce0-4097-b654-1de8a726417b",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats",
+   "paraules": 23299,
+   "pagines": 51,
+   "extraccio": "ocr",
+   "sha256": "fffb192c0acc46921ad115774e43d71f4d4d90098a1c1b49e3642046addbfcfc",
+   "format": "pdf",
+   "avisos": "51 de 51 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--organismes-dependents-o-vinculats--4ea30a.md"
   }
  ],
- "pendents": 174,
+ "pendents": 170,
  "en_curs": true
 }
