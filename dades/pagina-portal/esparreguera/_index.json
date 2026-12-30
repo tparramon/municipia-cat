@@ -14,21 +14,21 @@
  "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 322,
+  "total": 324,
   "pagines": 135,
   "pagines_text": 77,
-  "documents": 187,
-  "documents_text": 179,
+  "documents": 189,
+  "documents_text": 181,
   "sense_text": 58,
   "errors": 4,
-  "paraules": 2932786,
+  "paraules": 2968589,
   "actualitzat": "2026-12-30",
   "seccions_amb_data": 75,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-11-09",
   "seccions_propies_amb_data": 46,
   "actualitzat_extern": "2026-12-30",
-  "pagines_pdf": 6470
+  "pagines_pdf": 6557
  },
  "documents": [
   {
@@ -5544,8 +5544,45 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--387b5c.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b254e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08076",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/807650006/2013/e1650106-9e19-4acf-9ac3-96f8727cb843/Acta%20_Ple_2013_10_17.pdf",
+   "data": "2013",
+   "pdf": "https://media.seu-e.cat/acteca/807650006/2013/e1650106-9e19-4acf-9ac3-96f8727cb843/Acta%20_Ple_2013_10_17.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 14857,
+   "pagines": 38,
+   "extraccio": "ocr",
+   "sha256": "2b8d7ddd69c5d80011a32bb4a23aae1f866196320f321cb3c995d8efac1e105f",
+   "format": "pdf",
+   "avisos": "38 de 38 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b254e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0ba216",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08076",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/807650006/2013/4fff2a28-3736-4dcf-93e6-f54b6ec03926/1_%20Acta_Ple_2013_07_18.pdf",
+   "data": "2013",
+   "pdf": "https://media.seu-e.cat/acteca/807650006/2013/4fff2a28-3736-4dcf-93e6-f54b6ec03926/1_%20Acta_Ple_2013_07_18.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 20946,
+   "pagines": 49,
+   "extraccio": "text-natiu",
+   "sha256": "ea1ea9746451e8aa0122242ec568a31fbf3a99b2faf3e9a041f9f32b9a5ccf41",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0ba216.md"
   }
  ],
- "pendents": 3000,
+ "pendents": 2998,
  "en_curs": true
 }
