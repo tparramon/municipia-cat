@@ -14,19 +14,19 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
   "portal": "https://seu-e.cat/ca/web/santquirzedelvalles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
-  "total": 50,
-  "amb_text": 26,
+  "total": 51,
+  "amb_text": 27,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 23,
   "errors": 0,
-  "pagines": 310,
+  "pagines": 348,
   "ocr": 2,
-  "pendents": 17
+  "pendents": 16
  },
- "pendents": 17,
+ "pendents": 16,
  "documents": [
   {
    "id": "CVL-2025-c67ed2",
@@ -1024,6 +1024,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 16,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CVL-2018-2a63c0",
+   "titol": "Conveni marc de col·laboració entre el Consell Comarcal del Vallès Occidental i l'Ajuntament de Sant Quirze del Vallès en matèria de serveis socials i altres programes relatius al benestar social i polítiques d'igualtat (2018-2019).",
+   "data": "2018-12-12",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2492/2018_11_2492_0.pdf",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_2492/2018_11_2492_0.pdf",
+   "fitxer": "documents/CVL-2018-2a63c0.md",
+   "pagines": 38,
+   "paraules": 13145,
+   "sha256": "a3f15f074e558570",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 38,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
