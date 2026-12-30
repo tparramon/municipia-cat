@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/capafonts/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2027
   ],
-  "pagines": 1,
+  "pagines": 3,
   "publicacions": 3,
-  "publicacions_text": 1,
-  "amb_text": 1
+  "publicacions_text": 3,
+  "amb_text": 3
  },
  "exercicis": [
   2024,
@@ -32,23 +32,23 @@
  ],
  "documents": [
   {
-   "id": "OF-2023-dd89f1",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa recollida d'escombraries i l'impost de béns immobles (BOPT 0)",
+   "id": "OF-2023-47ac52",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa recollida d'escombraries i l'impost de béns immobles (BOPT)",
    "data": "2023-11-28",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231128&anyp=2023&num=10310&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231128&anyp=2023&num=10310&v=i",
+   "fitxer": "documents/OF-2023-47ac52.md",
+   "pagines": 1,
+   "paraules": 257,
+   "sha256": "9ad44f94f454a78f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16452572",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -62,31 +62,27 @@
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa recollida d'escombraries i l'impost de béns immobles",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa recollida d'escombraries i l'impost de béns immobles (BOPT)"
    }
   },
   {
-   "id": "OF-2024-786d29",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per la prestació del servei de recollida d'escombraries (BOPT 0)",
+   "id": "OF-2024-01266f",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — Taxa per la prestació del servei de recollida d'escombraries (BOPT)",
    "data": "2024-06-11",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240611&anyp=2024&num=04920&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240611&anyp=2024&num=04920&v=i",
+   "fitxer": "documents/OF-2024-01266f.md",
+   "pagines": 1,
+   "paraules": 179,
+   "sha256": "53b73dce1f0dff27",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16452572",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -99,20 +95,16 @@
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa per la prestació del servei de recollida d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la prestació del servei de recollida d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2026-3b6da8",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxes per la utilització de l'aparcament i de la pista de pàdel municipals (BOPT 0)",
+   "id": "OF-2026-0206a0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxes per la utilització de l'aparcament i de la pista de pàdel municipals (BOPT)",
    "data": "2026-11-10",
    "url": "https://www.dipta.cat/bopt/web/anunci/366346",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366346",
-   "fitxer": "documents/OF-2026-3b6da8.md",
+   "fitxer": "documents/OF-2026-0206a0.md",
    "pagines": 1,
    "paraules": 347,
    "sha256": "1683646851fba4e9",
@@ -137,11 +129,7 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxes per la utilització de l'aparcament i de la pista de pàdel municipals",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxes per la utilització de l'aparcament i de la pista de pàdel municipals (BOPT)"
    }
   }
  ]
