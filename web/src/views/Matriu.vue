@@ -231,7 +231,7 @@ watch([comarca, codi], () => {
       </p>
 
       <div v-if="!filtrades.length" class="buit panell">
-        <p>Cap municipi no compleix aquests filtres.</p>
+        <p>Cap municipi compleix aquests filtres.</p>
         <button type="button" class="boto" @click="treuFiltres">Treu els filtres</button>
       </div>
 

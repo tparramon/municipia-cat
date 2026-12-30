@@ -201,13 +201,6 @@ export function metadadesRuta(ruta) {
           'Quines ordenances fiscals té publicades cada municipi (IBI, IAE, IVTM, ICIO, taxes i preus públics) als portals de transparència.',
         noindex: false,
       }
-    case 'plans':
-      return {
-        title: `Accés · ${MARCA}`,
-        description:
-          'El model d’accés de MunicipIA: la consulta pública, els comptes per seguir municipis i l’accés professional per a exportacions i API.',
-        noindex: false,
-      }
     case 'contacte':
       return {
         title: `Contacte · ${MARCA}`,

@@ -54,11 +54,10 @@ export const router = createRouter({
     // l'adreça perquè hi ha enllaços fora (i al llms.txt dels desplegaments
     // vells) que hi apunten.
     { path: '/mcp', redirect: '/agents' },
-    {
-      path: '/plans',
-      name: 'plans',
-      component: () => import('./views/Plans.vue'),
-    },
+    // La pàgina d'accés i plans es va retirar mentre els comptes no existeixin;
+    // el contingut es conserva a `docs/roadmap.md`. Qui tingui l'adreça antiga
+    // torna a la portada.
+    { path: '/plans', redirect: '/' },
     {
       path: '/contacte',
       name: 'contacte',

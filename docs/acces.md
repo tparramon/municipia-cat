@@ -5,7 +5,9 @@ que caldrà aplicar quan s'activin els comptes. La web, el text pla i les API es
 preparen perquè la capa pública i els nivells amb compte convisquin sense
 canvis d'arquitectura.
 
-La pàgina pública que resumeix el model és `/plans` (`web/src/views/Plans.vue`).
+La pàgina pública que resumia el model (`/plans`) es va retirar de la web
+mentre els comptes no existeixin. El text es conserva a `docs/roadmap.md` per
+tornar-lo a publicar quan s'activi el model.
 
 ## Per què hi haurà comptes
 

@@ -542,7 +542,6 @@ const pagines = [
   entradaSitemap(`${SITE}/cerca`, AVUI),
   entradaSitemap(`${SITE}/agents`, AVUI),
   entradaSitemap(`${SITE}/ordenances-fiscals`, AVUI),
-  entradaSitemap(`${SITE}/plans`, AVUI),
   entradaSitemap(`${SITE}/llms.txt`, AVUI),
 ]
 for (const m of resumMunicipis) {

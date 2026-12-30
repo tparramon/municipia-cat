@@ -349,7 +349,7 @@ function triaAny(any) {
         </div>
 
         <div v-if="!visibles.length" class="buit panell">
-          <p>Cap sessió no compleix aquests filtres.</p>
+          <p>Cap sessió compleix aquests filtres.</p>
           <button type="button" class="boto" @click="netejaFiltres">Treu els filtres</button>
         </div>
 
