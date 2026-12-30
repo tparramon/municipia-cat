@@ -14,21 +14,21 @@
  "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 1102,
+  "total": 1103,
   "pagines": 135,
   "pagines_text": 62,
-  "documents": 967,
-  "documents_text": 797,
+  "documents": 968,
+  "documents_text": 798,
   "sense_text": 83,
   "errors": 136,
-  "paraules": 4300341,
+  "paraules": 4327082,
   "actualitzat": "2026-12-30",
   "seccions_amb_data": 60,
   "seccions_antigues": 6,
   "actualitzat_propi": "2026-11-17",
   "seccions_propies_amb_data": 28,
   "actualitzat_extern": "2026-12-30",
-  "pagines_pdf": 9483
+  "pagines_pdf": 9491
  },
  "documents": [
   {
@@ -19960,7 +19960,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-adjudicats-historics--976f4b.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b998d9",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "ine": "08035",
+   "titol": "CONTRACTES-MENORS-1r-TRIM-2019",
+   "url": "https://seu-e.cat/documents/29405/7184957/CONTRACTES-MENORS-1r-TRIM-2019.pdf/ea594c9f-9d30-464f-a896-087afeb742f6",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/29405/7184957/CONTRACTES-MENORS-1r-TRIM-2019.pdf/ea594c9f-9d30-464f-a896-087afeb742f6",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "paraules": 26741,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "0fca88247a26177bd1eb17b52c19439b79cc8c9d0da40d5cae1aa7b3fcd0304a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--b998d9.md"
   }
  ],
- "pendents": 1182
+ "pendents": 1045,
+ "en_curs": true
 }

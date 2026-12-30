@@ -10,52 +10,220 @@
  "font": {
   "plataforma": "web-municipal",
   "tipus": "pagina-web",
-  "origen": "auto",
+  "origen": "graf",
   "arengades": [
    {
     "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-    "url": "https://www.cardedeu.cat/ajuntament/grups-municipals/httpsactescardedeucatsessionsessiondetail8a8081848c6d6f2a018d16dab4020096"
+    "url": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-    "url": "https://www.cardedeu.cat/ajuntament/1861-informacio-municipal/normativa-ordenances-i-reglaments"
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.cardedeu.cat/ajuntament/gestio-economica/pressupost-2026"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-    "url": "https://www.cardedeu.cat/ajuntament/1861-informacio-municipal/normativa-ordenances-i-reglaments/ordenances-fiscals"
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.cardedeu.cat/ajuntament/gestio-economica/execucio-pressupostaria-trimestral"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.cardedeu.cat/ajuntament/c10-serveis-i-manteniments-sl/pressupost-c10-serveis-i-manteniments"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.cardedeu.cat/ajuntament/gestio-economica/compliment-objectius-estabilitat-pressupostaria"
+   },
+   {
+    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+    "url": "https://www.cardedeu.cat/ajuntament/gestio-economica/2247-inventari"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.cardedeu.cat/ajuntament/gestio-economica/liquidacio-de-pressupostos"
    },
    {
     "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
     "url": "https://www.cardedeu.cat/ajuntament/gestio-economica/contractacio"
    },
    {
-    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple",
-    "url": "https://www.cardedeu.cat/ajuntament/ple-municipal/convocatories-del-ple-i-ordre-del-dia"
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.cardedeu.cat/temes/planejament-i-gestio-urbanistica/poum-pla-dordenacio-urbanistica-municipal-de-cardedeu"
    },
    {
-    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.cardedeu.cat/ajuntament/1861-informacio-municipal/normativa-ordenances-i-reglaments"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.cardedeu.cat/ajuntament/ple-municipal/ple-accessible"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.cardedeu.cat/ajuntament/resolucions-judicials/resolucions-judicials-any-2021-"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.cardedeu.cat/ajuntament/resolucions-judicials/resolucions-judicials-any-2022"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.cardedeu.cat/ajuntament/resolucions-judicials/resolucions-judicials-any-2024"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.cardedeu.cat/ajuntament/resolucions-judicials/resolucions-judicials-any-2025"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+    "url": "https://www.cardedeu.cat/ajuntament/1861-informacio-municipal/organigrama-tecnic"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.cardedeu.cat/ajuntament/decrets/decrets-2023"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.cardedeu.cat/ajuntament/decrets/decrets-2024"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.cardedeu.cat/ajuntament/decrets/decrets-2025"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://www.cardedeu.cat/ajuntament/decrets/decrets-2026"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.cardedeu.cat/ajuntament/resolucions-judicials/resolucions-judicials-any-2020"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.cardedeu.cat/ajuntament/resolucions-judicials/resolucions-judicials-any-2023"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+    "url": "https://www.cardedeu.cat/ajuntament/resolucions-judicials/resolucions-judicials-any-2026"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.cardedeu.cat/serveis-i-tramits/convenis/convenis-2020"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.cardedeu.cat/serveis-i-tramits/convenis/convenis-2021"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.cardedeu.cat/serveis-i-tramits/convenis/convenis-2022"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.cardedeu.cat/serveis-i-tramits/convenis/convenis-2023"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.cardedeu.cat/serveis-i-tramits/convenis/convenis-2024"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.cardedeu.cat/serveis-i-tramits/convenis/convenis-2025"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://www.cardedeu.cat/serveis-i-tramits/convenis/convenis-2026"
+   },
+   {
+    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+    "url": "https://www.cardedeu.cat/temes/medi-ambient/inventari-de-patrimoni-vegetal"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.cardedeu.cat/temes/mobilitat/ordenanca-de-circulacio"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.cardedeu.cat/temes/participacio/consulta-publica-previa-ordenances-i-reglaments"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.cardedeu.cat/temes/participacio/reglament-de-participacio-ciutadana"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.cardedeu.cat/temes/planejament-i-gestio-urbanistica"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
     "url": "https://www.cardedeu.cat/serveis-i-tramits/subvencions"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://www.cardedeu.cat/ajuntament/1865-junta-de-govern-local"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://www.cardedeu.cat/ajuntament/ple-municipal"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.cardedeu.cat/ajuntament/grups-municipals/mocions-presentades/2069-any-2021"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.cardedeu.cat/ajuntament/grups-municipals/mocions-presentades/2354-any-2024"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.cardedeu.cat/ajuntament/grups-municipals/mocions-presentades/any-2022"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.cardedeu.cat/ajuntament/grups-municipals/mocions-presentades/2201-any-2023"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.cardedeu.cat/ajuntament/grups-municipals/mocions-presentades/2409-any-2025"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://www.cardedeu.cat/ajuntament/govern/consistori"
+   },
+   {
+    "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+    "url": "https://www.cardedeu.cat/ajuntament/gestio-economica/termini-de-pagament-a-proveidors"
+   },
+   {
+    "seccio": "gestio-economica/gestio-economica/endeutament",
+    "url": "https://www.cardedeu.cat/ajuntament/gestio-economica/nivell-dendeutament"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.cardedeu.cat/serveis-i-tramits/subvencions/fons-next-generation"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://www.cardedeu.cat/ajuntament/grups-municipals"
    }
   ]
  },
- "revisat": "2026-12-19",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 17,
+  "total": 26,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 17,
-  "documents_text": 12,
+  "documents": 26,
+  "documents_text": 21,
   "sense_text": 0,
   "errors": 5,
-  "paraules": 181757,
+  "paraules": 383898,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 510
+  "pagines_pdf": 1110
  },
  "documents": [
   {
@@ -379,7 +547,189 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--742497.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d3b4ae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08046",
+   "titol": "2/2026 Acta Ple Anonimitzada",
+   "url": "https://www.cardedeu.cat/media/repository/transparencia/ACTES_PLE/2-2026_Acta_Ple_Redacted.pdf",
+   "data": "2026",
+   "pdf": "https://www.cardedeu.cat/media/repository/transparencia/ACTES_PLE/2-2026_Acta_Ple_Redacted.pdf",
+   "dins_de": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple/actes-del-ple-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1436,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "8814aecebd3d07d7c15cbd5285b63d0f9bb272b20ea6d4850e2d67f1a198901c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d3b4ae.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fa3b52",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08046",
+   "titol": "3/2026 Acta Ple anonimitzada",
+   "url": "https://www.cardedeu.cat/media/repository/transparencia/ACTES_PLE/3-2026_Acta_Ple_anonimitzada_Redacted.pdf",
+   "data": "2026",
+   "pdf": "https://www.cardedeu.cat/media/repository/transparencia/ACTES_PLE/3-2026_Acta_Ple_anonimitzada_Redacted.pdf",
+   "dins_de": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple/actes-del-ple-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 46186,
+   "pagines": 120,
+   "extraccio": "text-natiu",
+   "sha256": "33dd925fb9e617b7f93082bbdba8e17d2080ded3491f6886534601f29843632d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fa3b52.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5aa088",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08046",
+   "titol": "4/2026 Acta Ple anonimitzada",
+   "url": "https://www.cardedeu.cat/media/repository/transparencia/ACTES_PLE/4-2026__Acta_Ple_Redacted.pdf",
+   "data": "2026",
+   "pdf": "https://www.cardedeu.cat/media/repository/transparencia/ACTES_PLE/4-2026__Acta_Ple_Redacted.pdf",
+   "dins_de": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple/actes-del-ple-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 889,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "77058ab2abb76b05da593c57b897c7ccac81cbe580ab4f538c23fff598ca3822",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5aa088.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b57b8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08046",
+   "titol": "Acta del Ple 23.01.2025",
+   "url": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/23.01.2025_anonimitzada.pdf",
+   "data": "2025",
+   "pdf": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/23.01.2025_anonimitzada.pdf",
+   "dins_de": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple/actes-del-ple-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 846,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "697fc0824f6fd3827263184f82f0b54751b7db6b4dd1a7643917571efa50375e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b57b8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--578317",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08046",
+   "titol": "1/2026 Acta Ple Anononimitzada",
+   "url": "https://www.cardedeu.cat/media/repository/transparencia/ACTES_PLE/1-2026_Acta_Ple_anonimitzada_Redacted.pdf",
+   "data": "2026",
+   "pdf": "https://www.cardedeu.cat/media/repository/transparencia/ACTES_PLE/1-2026_Acta_Ple_anonimitzada_Redacted.pdf",
+   "dins_de": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple/actes-del-ple-2026",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 51674,
+   "pagines": 163,
+   "extraccio": "text-natiu",
+   "sha256": "d1fe5c919e1e6c79eb4abbc0dc14bb0b63f0525806ef0b886f3da160f5a4f3a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--578317.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e75d5e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08046",
+   "titol": "Acta del Ple 30.01.2025",
+   "url": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/30.01.2025_Redacted.pdf",
+   "data": "2025",
+   "pdf": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/30.01.2025_Redacted.pdf",
+   "dins_de": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple/actes-del-ple-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 29312,
+   "pagines": 89,
+   "extraccio": "text-natiu",
+   "sha256": "ccf4f633a9520651f7c863cddb24062916d0d6f471a1377d94e2cbf182e15b9d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e75d5e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--64f14d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08046",
+   "titol": "Acta del Ple 27.02.2025",
+   "url": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/27.02.2025_Redacted.pdf",
+   "data": "2025",
+   "pdf": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/27.02.2025_Redacted.pdf",
+   "dins_de": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple/actes-del-ple-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 36343,
+   "pagines": 109,
+   "extraccio": "text-natiu",
+   "sha256": "1d8380d4d0acf24615a315c2665f58407217a501bc19510ad799c924476e256c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--64f14d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6508fa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08046",
+   "titol": "Acta del Ple 27.03.2025",
+   "url": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/27.03.2025_Redacted.pdf",
+   "data": "2025",
+   "pdf": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/27.03.2025_Redacted.pdf",
+   "dins_de": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple/actes-del-ple-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 14069,
+   "pagines": 42,
+   "extraccio": "text-natiu",
+   "sha256": "02d8a3d13a6570c0b6c0d0cd9743255572671d8f6bae70841b8ee0db2d73c67b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6508fa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--32d265",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08046",
+   "titol": "Acta del Ple 24.04.2025",
+   "url": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/24.04.2025_Redacted.pdf",
+   "data": "2025",
+   "pdf": "https://www.cardedeu.cat/media/repository/transparencia/Actes_del_Ple_Anonimitzades/2025/24.04.2025_Redacted.pdf",
+   "dins_de": "https://www.cardedeu.cat/ajuntament/ple-municipal/actes-del-ple/actes-del-ple-2025",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 21386,
+   "pagines": 66,
+   "extraccio": "text-natiu",
+   "sha256": "e9f33f5cac301f3c9f7ee8d1267175c5cb5ed08e1fc93fdac4cccb5971f27e4a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--32d265.md"
   }
  ],
- "pendents": 0
+ "pendents": 346,
+ "en_curs": true
 }
