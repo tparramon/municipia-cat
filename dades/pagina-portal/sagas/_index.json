@@ -2192,20 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--f0e855",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
-   "ine": "08188",
-   "titol": "aquí",
-   "url": "https://xam.diba.cat/sites/xam.diba.cat/files/qc_sagas_1.pdf",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://xam.diba.cat/sites/xam.diba.cat/files/qc_sagas_1.pdf (https://xam.diba.cat/sites/xam.diba.cat/files/qc_sagas_1.pdf: HTTP Error 404: Not Found)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ce937a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2226,6 +2212,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ce937a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental--f0e855",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/gestio-documental-i-arxiu/quadre-de-classificacio-documental",
+   "ine": "08188",
+   "titol": "aquí",
+   "url": "https://xam.diba.cat/sites/xam.diba.cat/files/qc_sagas_1.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--gestio-documental-i-arxiu--quadre-de-classificacio-documental",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://xam.diba.cat/sites/xam.diba.cat/files/qc_sagas_1.pdf (https://xam.diba.cat/sites/xam.diba.cat/files/qc_sagas_1.pdf: HTTP Error 404: Not Found)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--33a4df",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2244,25 +2244,6 @@
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (334 pàgines). S'ha transcrit el que fa referència a Sagàs (pàg. 216–217); la resta del número són altres anuncis.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--33a4df.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6b4c4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08188",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3910925",
-   "data": "2026-03-30",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3910925",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/20911504",
-   "paraules": 1362,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "3d213094e91878bccf66e6cb7ee09b57eca9471dba29f38339ce62f03b5a1e1f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6b4c4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8ad424",
@@ -2322,25 +2303,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1b21ab.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe5762",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08188",
-   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/anunci/3350410/aprovacio-del-calendari-fiscal-per-a-l-exercici-2023-i-anunci-de-cobranca-i-exposicio-publica-de-padrons-dels-ajuntaments-i-altres-ens-publics-que-tenen-delegades-funcions-de-recaptacio-tributaria-en-la-diputacio-de-barcelona-diputacio-de-barcelona-organisme-de-gestio-tributaria",
-   "data": "2022-12-12",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3350410",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/14852078",
-   "paraules": 119443,
-   "pagines": 264,
-   "extraccio": "text-natiu",
-   "sha256": "ee5b1e4578a1e1071003f2fc5a24f61a9f7661d18ab4ef84c71bca886bc9f0c8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe5762.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d9171",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -2358,6 +2320,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d9171.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe5762",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08188",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/anunci/3350410/aprovacio-del-calendari-fiscal-per-a-l-exercici-2023-i-anunci-de-cobranca-i-exposicio-publica-de-padrons-dels-ajuntaments-i-altres-ens-publics-que-tenen-delegades-funcions-de-recaptacio-tributaria-en-la-diputacio-de-barcelona-diputacio-de-barcelona-organisme-de-gestio-tributaria",
+   "data": "2022-12-12",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3350410",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/14852078",
+   "paraules": 119443,
+   "pagines": 264,
+   "extraccio": "text-natiu",
+   "sha256": "ee5b1e4578a1e1071003f2fc5a24f61a9f7661d18ab4ef84c71bca886bc9f0c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe5762.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--21a75b",
@@ -2417,42 +2398,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--78503b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8af89f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6b4c4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08188",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2020-12-10",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3910925",
+   "data": "2026-03-30",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3910925",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11061976",
-   "paraules": 119045,
-   "pagines": 266,
-   "extraccio": "text-natiu",
-   "sha256": "dda18551bebf22d1d4545808c734570ac5295a48a087584d93f668e3cc4fd363",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8af89f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7207e3",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "08188",
-   "titol": "Calendari i padrons fiscals per a l'any 2021 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3036745",
-   "data": "2021-04-01",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3036745",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/11061976",
-   "paraules": 1457,
+   "fitxa": "https://cido.diba.cat/normativa_local/20911504",
+   "paraules": 1362,
    "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "db5149451d7a4399bdc8c07b420b25b8444d5aeadddf05c04ea72c82baa43fd0",
+   "sha256": "3d213094e91878bccf66e6cb7ee09b57eca9471dba29f38339ce62f03b5a1e1f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7207e3.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b6b4c4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--446ff3",
@@ -2472,6 +2434,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--446ff3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7207e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "08188",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3036745",
+   "data": "2021-04-01",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3036745",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/11061976",
+   "paraules": 1457,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "db5149451d7a4399bdc8c07b420b25b8444d5aeadddf05c04ea72c82baa43fd0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7207e3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e45bc2",
@@ -2703,23 +2684,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1354eb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--780754",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8af89f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08188",
-   "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Matrícula de la quota municipal de l'IAE / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2017&03/022017004575.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2017-03-29",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2017&03/022017004575.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2020-12-10",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020019584.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/6783773",
-   "paraules": 1230,
-   "pagines": 6,
+   "fitxa": "https://cido.diba.cat/normativa_local/11061976",
+   "paraules": 119045,
+   "pagines": 266,
    "extraccio": "text-natiu",
-   "sha256": "d24c343324413257371a0f97e4e2eb8a60b50a8768aa29a63360fc3e476415cb",
+   "sha256": "dda18551bebf22d1d4545808c734570ac5295a48a087584d93f668e3cc4fd363",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--780754.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8af89f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6e7ca1",
@@ -2836,23 +2817,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--21359e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c131ec",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--780754",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08188",
-   "titol": "Calendari i padrons fiscals per a l'any 2013 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028168.pdf&01fb44c428dd1d466569170ea53361327640ceb2e0c07c8c489f155957e977c2",
-   "data": "2012-12-10",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028168.pdf&01fb44c428dd1d466569170ea53361327640ceb2e0c07c8c489f155957e977c2",
+   "titol": "Calendari i padrons fiscals per a l'any 2017 — Exposició al públic — Matrícula de la quota municipal de l'IAE / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2017&03/022017004575.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2017-03-29",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2017&03/022017004575.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/421149",
-   "paraules": 58904,
-   "pagines": 84,
+   "fitxa": "https://cido.diba.cat/normativa_local/6783773",
+   "paraules": 1230,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "47a352e5cd6659d6bfe0659061567c611e5a555277d53656ce8baa9db2e8b714",
+   "sha256": "d24c343324413257371a0f97e4e2eb8a60b50a8768aa29a63360fc3e476415cb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c131ec.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--780754.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a6f8cd",
@@ -3031,24 +3012,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5d6fcb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0b493e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c131ec",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08188",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 66)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050318/BOPB_20050318_046_047.pdf&81b0f4b78d8aa1c2cf2d503ee3d27588aa2a33106884026ef6a7db14b1e0f8e3",
-   "data": "2005-03-18",
-   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2005_03_20050318_BOPB_20050318_046_047.pdf",
+   "titol": "Calendari i padrons fiscals per a l'any 2013 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028168.pdf&01fb44c428dd1d466569170ea53361327640ceb2e0c07c8c489f155957e977c2",
+   "data": "2012-12-10",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&12/022012028168.pdf&01fb44c428dd1d466569170ea53361327640ceb2e0c07c8c489f155957e977c2",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/146735",
-   "paraules": 1309,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "a27de9bd138827b618fc80c859b01f81512083f2981414ee539b01f719e99e9b",
+   "fitxa": "https://cido.diba.cat/normativa_local/421149",
+   "paraules": 58904,
+   "pagines": 84,
+   "extraccio": "text-natiu",
+   "sha256": "47a352e5cd6659d6bfe0659061567c611e5a555277d53656ce8baa9db2e8b714",
    "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0b493e.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c131ec.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d7826c",
@@ -3546,40 +3526,24 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e92233",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0b493e",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "08188",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3711877",
-   "data": "2024-12-24",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711877",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/18375504",
-   "paraules": 18350,
-   "pagines": 29,
-   "extraccio": "text-natiu",
-   "sha256": "8fa5bec435dcf2c184d8e59aa5929118b7917edc251914ae0d5b45d817e661f6",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 66)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/03/20050318/BOPB_20050318_046_047.pdf&81b0f4b78d8aa1c2cf2d503ee3d27588aa2a33106884026ef6a7db14b1e0f8e3",
+   "data": "2005-03-18",
+   "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2005_03_20050318_BOPB_20050318_046_047.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/146735",
+   "paraules": 1309,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "a27de9bd138827b618fc80c859b01f81512083f2981414ee539b01f719e99e9b",
    "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e92233.md",
-   "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "exercici": 2025,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "Ordenança general de gestió, inspecció i recaptació",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
-   }
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0b493e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2e15cc",
@@ -3696,23 +3660,40 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--994a18.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f90ffe",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e92233",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08188",
-   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla especial del catàleg de masies i cases rurals en sòl no urbanitzable, Casaponsa (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/4008155",
-   "data": "2026-11-02",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008155",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/7405547",
-   "paraules": 162,
-   "pagines": 1,
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Ordenança general de gestió, inspecció i recaptació (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3711877",
+   "data": "2024-12-24",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711877",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/18375504",
+   "paraules": 18350,
+   "pagines": 29,
    "extraccio": "text-natiu",
-   "sha256": "db1f2b0325d2363c3fdf45744e638d9e0f2da90ab4e3a387a65da07240b0ceec",
+   "sha256": "8fa5bec435dcf2c184d8e59aa5929118b7917edc251914ae0d5b45d817e661f6",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f90ffe.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e92233.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Ordenança general de gestió, inspecció i recaptació",
+    "butlleti": {
+     "nom": "BOPB",
+     "num": 0
+    }
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dd9f10",
@@ -4229,6 +4210,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--54e0f4.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f90ffe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08188",
+   "titol": "Planejament urbanístic — Aprovació inicial de modificació — Pla especial del catàleg de masies i cases rurals en sòl no urbanitzable, Casaponsa (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/4008155",
+   "data": "2026-11-02",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4008155",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/7405547",
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "db1f2b0325d2363c3fdf45744e638d9e0f2da90ab4e3a387a65da07240b0ceec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f90ffe.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2d6ba7",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -4246,25 +4246,6 @@
    "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--2d6ba7.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--86e83e",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08188",
-   "titol": "enllaç",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2535/2021_11_2535_0.pdf",
-   "data": "2021",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2535/2021_11_2535_0.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 1494,
-   "pagines": 6,
-   "extraccio": "ocr",
-   "sha256": "174c8156eda86c9b3148a82a313712d337f75cdb867162208be8c51e8c4a0bee",
-   "format": "pdf",
-   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--86e83e.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--ca6058",
@@ -4396,6 +4377,25 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--35a576.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--86e83e",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08188",
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2535/2021_11_2535_0.pdf",
+   "data": "2021",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2021/2021_11_2535/2021_11_2535_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 1494,
+   "pagines": 6,
+   "extraccio": "ocr",
+   "sha256": "174c8156eda86c9b3148a82a313712d337f75cdb867162208be8c51e8c4a0bee",
+   "format": "pdf",
+   "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--86e83e.md"
+  },
+  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1b4f48",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -4448,24 +4448,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--727434.md"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--39b09e",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08188",
-   "titol": "enllaç",
-   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0813/2018_11_0813_0.pdf",
-   "data": "2018",
-   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0813/2018_11_0813_0.pdf",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
-   "paraules": 6940,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "55b1562c42cab8e4bfb7372de82d33e3fbf0815fd358bb4dd50b40067a4f92ab",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--39b09e.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1a33e9",
@@ -4578,6 +4560,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4c6b9a.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9af8bd",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08188",
+   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3794681",
+   "data": "2025-07-15",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3794681",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/19489470",
+   "paraules": 371,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3b11632a38b5c4072f499df3cc5eac2eaf5d86e31388a2944278a8a9b1d350b2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9af8bd.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--067709",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4648,30 +4654,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--219717.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9af8bd",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08188",
-   "titol": "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3794681",
-   "data": "2025-07-15",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3794681",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/19489470",
-   "paraules": 371,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "3b11632a38b5c4072f499df3cc5eac2eaf5d86e31388a2944278a8a9b1d350b2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9af8bd.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8f5c79",
@@ -4770,28 +4752,22 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3fb4db.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--67b3e0",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--39b09e",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08188",
-   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 1/23 (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3560135",
-   "data": "2023-12-12",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3560135",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/16521288",
-   "paraules": 168,
-   "pagines": 1,
+   "titol": "enllaç",
+   "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0813/2018_11_0813_0.pdf",
+   "data": "2018",
+   "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2018/2018_11_0813/2018_11_0813_0.pdf",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio",
+   "paraules": 6940,
+   "pagines": 18,
    "extraccio": "text-natiu",
-   "sha256": "73f4777c88cf63717e43f9661d4c26fd4ef50cabc8704001d9a4e7e14ecd5523",
+   "sha256": "55b1562c42cab8e4bfb7372de82d33e3fbf0815fd358bb4dd50b40067a4f92ab",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--67b3e0.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--39b09e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ed9a47",
@@ -4816,6 +4792,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ed9a47.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--67b3e0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08188",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 1/23 (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3560135",
+   "data": "2023-12-12",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3560135",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/16521288",
+   "paraules": 168,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "73f4777c88cf63717e43f9661d4c26fd4ef50cabc8704001d9a4e7e14ecd5523",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--67b3e0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aea454",
@@ -4938,30 +4938,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--059a21.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0b8732",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08188",
-   "titol": "Pressupost i plantilla per a l'any 2021 — Informació pública del compte general (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3304577",
-   "data": "2022-09-16",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3304577",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/11646930",
-   "paraules": 194,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "26366bde18e91b17cf29591c910a5476c1c32cc77b474bf29a9c8a4e5ed576fb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0b8732.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c85ad5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -4987,28 +4963,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c85ad5.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--32b41f",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0b8732",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08188",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Informació pública del compte general (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3145402",
-   "data": "2021-11-08",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3145402",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Informació pública del compte general (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3304577",
+   "data": "2022-09-16",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3304577",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9759260",
-   "paraules": 123,
+   "fitxa": "https://cido.diba.cat/normativa_local/11646930",
+   "paraules": 194,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "fd2c237307a9d8d245eca6aff6bb41bb9278096437f616e64dab4ae7f00791c6",
+   "sha256": "26366bde18e91b17cf29591c910a5476c1c32cc77b474bf29a9c8a4e5ed576fb",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--32b41f.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0b8732.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6c5b5a",
@@ -5034,6 +5010,30 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6c5b5a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--32b41f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08188",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Informació pública del compte general (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3145402",
+   "data": "2021-11-08",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3145402",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9759260",
+   "paraules": 123,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fd2c237307a9d8d245eca6aff6bb41bb9278096437f616e64dab4ae7f00791c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--32b41f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c9913e",
@@ -5109,30 +5109,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c435c4.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--99d1f8",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08188",
-   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial — Plantilla (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018007901.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2018-04-18",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018007901.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/7747107",
-   "paraules": 208,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "1f1ba3d3b430f9e6b2b01b6e610ed2fed61fb287d57680970e380e08a0edfa06",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--99d1f8.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c2600f",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5156,6 +5132,30 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c2600f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--99d1f8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08188",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial — Plantilla (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018007901.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2018-04-18",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018007901.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/7747107",
+   "paraules": 208,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1f1ba3d3b430f9e6b2b01b6e610ed2fed61fb287d57680970e380e08a0edfa06",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--99d1f8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ecac99",
@@ -5401,30 +5401,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ece47f.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3bf00f",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08188",
-   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPB 0)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034373.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "data": "2014-12-31",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034373.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/1649845",
-   "paraules": 354,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "0f8fa77149611203d0340c6a7612a47620513732795d3b3bd53e87a07eb29d5d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3bf00f.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb98e8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -5447,6 +5423,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bb98e8.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3bf00f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08188",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació definitiva (BOPB 0)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034373.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "data": "2014-12-31",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&12/022014034373.pdf&1&74e178437da5dfd92fdcefa0b3916289fa1df7de10f9e07bd3f41687b4068712",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/1649845",
+   "paraules": 354,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0f8fa77149611203d0340c6a7612a47620513732795d3b3bd53e87a07eb29d5d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3bf00f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--adf65b",
@@ -6700,29 +6700,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--19b271.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e4db4b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08188",
-   "titol": "2 places d'Informador turístic, Pla d'ocupació municipal 2022 — Bases específiques. Convocatòria (BOPB 0)",
-   "url": "http://bop.diba.cat/anunci/3264321",
-   "data": "2022-06-30",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3264321",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13597374",
-   "paraules": 2425,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "bb7268a8f22399178b10ad6853a6e09fb3953a609c46004b140e5d74805ac098",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e4db4b.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c3137f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6769,6 +6746,52 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--b5b254.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e4db4b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08188",
+   "titol": "2 places d'Informador turístic, Pla d'ocupació municipal 2022 — Bases específiques. Convocatòria (BOPB 0)",
+   "url": "http://bop.diba.cat/anunci/3264321",
+   "data": "2022-06-30",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3264321",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13597374",
+   "paraules": 2425,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "bb7268a8f22399178b10ad6853a6e09fb3953a609c46004b140e5d74805ac098",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e4db4b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--af21da",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08188",
+   "titol": "2 places d'Informador turístic (PFO) — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "url": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2958/20.06.2022_LLista_elevada_definitiva_d_admesos_i_exclosos_sag%C3%A0s.pdf",
+   "data": "2022-06-20",
+   "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2958/20.06.2022_LLista_elevada_definitiva_d_admesos_i_exclosos_sag%C3%A0s.pdf",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13483577",
+   "paraules": 163,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "23bf5e6fe27d773c0a750a21f3a228d8bbe130bce6a28cd1b0ad81f3f03fb01a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--af21da.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--594021",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -6808,29 +6831,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--985cb2.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--af21da",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08188",
-   "titol": "2 places d'Informador turístic (PFO) — Llista d'admesos i exclosos. Data de la prova (TA 0)",
-   "url": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2958/20.06.2022_LLista_elevada_definitiva_d_admesos_i_exclosos_sag%C3%A0s.pdf",
-   "data": "2022-06-20",
-   "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2958/20.06.2022_LLista_elevada_definitiva_d_admesos_i_exclosos_sag%C3%A0s.pdf",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13483577",
-   "paraules": 163,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "23bf5e6fe27d773c0a750a21f3a228d8bbe130bce6a28cd1b0ad81f3f03fb01a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--af21da.md"
   }
  ],
  "pendents": 1
