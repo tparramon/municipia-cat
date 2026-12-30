@@ -897,7 +897,6 @@ watch(() => props.ine, carrega)
 
 .llista-enllacos a {
   min-width: 0;
-  overflow-wrap: anywhere;
 }
 
 .columnes ol {

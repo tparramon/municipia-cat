@@ -418,7 +418,6 @@ function tambeA(doc) {
   margin-top: var(--e-2);
   font-size: var(--t-s);
   color: var(--ink-soft);
-  overflow-wrap: anywhere;
 }
 
 .fragment mark {

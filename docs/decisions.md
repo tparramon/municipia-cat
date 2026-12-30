@@ -2533,3 +2533,30 @@ tornar a publicar quan els comptes estiguin disponibles. La resta de textos
 s'han passat per LanguageTool (català) i s'han corregit les dues negacions
 redundants amb «cap» («Cap sessió no compleix…», «Cap municipi no compleix…»)
 i la descripció del catàleg de transparència.
+
+## 94. Contacte tradicional, pàgines legals amb índex i fora el trencament del text
+
+Tres coses de la mateixa passada per les pàgines de contacte, avís legal i
+privacitat.
+
+- **Cap propietat de trencament, una altra vegada.** El redisseny de la 91 va
+  tornar a posar `text-wrap: balance` als títols, `text-wrap: pretty` als
+  paràgrafs i `overflow-wrap: anywhere` a vuit llocs (fitxa, detall de fonts,
+  document, cerca, plens, llistat de documents del municipi, portada i
+  citació). Són les de la decisió 79 i es tornen a treure totes de `web/src`.
+  On el text no té cap oportunitat de saltar (una adreça sencera, un
+  identificador), el contenidor és qui s'adapta: el valor de la fitxa de dades
+  (`.fitxa dd`) i el text d'un document (`.text`) es desplacen horitzontalment
+  dins de la seva caixa amb `overflow-x: auto` quan no hi cap. Comprovat amb
+  captures a 390, 768 i 1440 px que cap pàgina no té desplaçament horitzontal.
+- **Contacte, com una pàgina de contacte qualsevol.** El text llarg en un sol
+  fil d'article es canvia per una llista de tres motius (incidències i errors,
+  supressió de dades, dubtes, col·laboració i mitjans), cadascun amb el seu
+  botó de correu, i una columna lateral amb «Què pots demanar», «Informació
+  útil» i la nota sobre dades personals. Els botons segueixen obrint el
+  programa de correu (`Correu.vue`); no hi ha formulari ni cap dada que surti
+  del navegador.
+- **Avís legal i privacitat amb índex.** El contingut queda dins de `--mesura`
+  (44 rem) i al costat hi ha un índex «En aquesta pàgina» (`aside.legal-index`,
+  `position: sticky`) amb els enllaços a les seccions, que baixa a static i es
+  posa a sobre quan la pantalla fa 900 px o menys. El text no canvia.
