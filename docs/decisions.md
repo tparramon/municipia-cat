@@ -2518,3 +2518,18 @@ senar de dreceres, l'última ocupa tota la fila en lloc de deixar una cel·la
 buida. A l'ordenança per ordenança, el número local no es parteix en dues
 línies a l'ordinador. A Plens, les adreces llargues de les convocatòries es
 parteixen dins de la fitxa (`overflow-wrap: anywhere`).
+
+## 93. La pàgina d'accés es retira i es conserva com a roadmap
+
+`/plans` anunciava quatre nivells d'accés (públic, compte, professional i
+entitats) que encara no existeixen. Publicar-la ara és prometre una cosa que
+no hi és, i a més el botó groc «Accés» de la capçalera quedava desajustat al
+mòbil i a la tauleta. S'ha retirat de la web: no surt a la navegació ni al peu,
+la ruta fa una redirecció a la portada, el cas `plans` desapareix de
+`web/src/lib/seo.js`, i també surt del sitemap (`scripts/publica-text.mjs`).
+La vista `Plans.vue` s'ha esborrat, però el contingut es conserva a
+`docs/roadmap.md` (i els paràmetres tècnics a `docs/acces.md`) perquè es pugui
+tornar a publicar quan els comptes estiguin disponibles. La resta de textos
+s'han passat per LanguageTool (català) i s'han corregit les dues negacions
+redundants amb «cap» («Cap sessió no compleix…», «Cap municipi no compleix…»)
+i la descripció del catàleg de transparència.

@@ -303,25 +303,6 @@ dd {
   border-bottom-color: var(--groc);
 }
 
-.navegacio-acces {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--control-petit);
-  padding: 0 var(--e-4);
-  font-size: var(--t-s);
-  font-weight: 600;
-  text-decoration: none;
-  color: var(--negre);
-  background: var(--groc);
-  border: 1px solid var(--negre);
-  border-radius: var(--r-m);
-}
-
-.navegacio-acces:hover {
-  background: var(--negre);
-  color: var(--crema);
-}
-
 @media (max-width: 860px) {
   /* Amb dues files, la capçalera enganxada es menjaria mitja pantalla. */
   .capcalera {
