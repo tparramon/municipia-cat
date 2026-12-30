@@ -159,12 +159,10 @@ h4 {
   font-weight: 700;
   letter-spacing: -0.018em;
   line-height: 1.2;
-  text-wrap: balance;
 }
 
 p {
   margin: 0;
-  text-wrap: pretty;
 }
 
 ul,
@@ -219,7 +217,6 @@ dd {
 .codi {
   font-family: var(--mono);
   font-size: 0.9em;
-  overflow-wrap: anywhere;
 }
 
 /* ------------------------------------------------------------------
@@ -975,7 +972,6 @@ a.barra-fila:hover {
 
 .barra-nom {
   line-height: 1.35;
-  overflow-wrap: anywhere;
 }
 
 .barra-secundari {
@@ -1221,7 +1217,6 @@ a.barra-fila:hover {
 
 .document-titol {
   font-weight: 500;
-  overflow-wrap: anywhere;
 }
 
 .document-meta {
@@ -1275,10 +1270,6 @@ a.barra-fila:hover {
   border-top: var(--vora);
 }
 
-.recents li > a {
-  overflow-wrap: anywhere;
-}
-
 .recent-meta {
   display: block;
   margin-top: var(--e-1);
@@ -1307,9 +1298,76 @@ a.barra-fila:hover {
   max-width: 44rem;
 }
 
+/* Les pàgines legals porten el text i, al costat, l'índex de seccions. */
+.legal {
+  display: grid;
+  grid-template-columns: minmax(0, 44rem) minmax(12rem, 18rem);
+  justify-content: space-between;
+  gap: var(--e-7) var(--e-8);
+  align-items: start;
+}
+
+.legal > .pagina-text {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.legal-index {
+  grid-column: 2;
+  grid-row: 1;
+  position: sticky;
+  top: calc(var(--capcalera) + var(--e-4));
+  padding: var(--e-5);
+  font-size: var(--t-s);
+}
+
+.legal-index h2 {
+  font-size: var(--t-s);
+}
+
+.legal-index ol {
+  margin-top: var(--e-3);
+  padding: 0;
+  list-style: none;
+}
+
+.legal-index li + li {
+  margin-top: var(--e-2);
+}
+
+.legal-index a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.legal-index a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .legal {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .legal > .pagina-text,
+  .legal-index {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .legal-index {
+    position: static;
+  }
+}
+
 .pagina-text h2 {
   margin: var(--e-7) 0 var(--e-2);
   font-size: var(--t-xl);
+}
+
+.pagina-text > h2:first-child {
+  margin-top: 0;
 }
 
 .pagina-text h3 {
@@ -1335,7 +1393,7 @@ a.barra-fila:hover {
   margin-top: var(--e-2);
 }
 
-.pagina-text .revisio {
+.revisio {
   margin-top: var(--e-7);
   font-size: var(--t-s);
   color: var(--ink-faint);

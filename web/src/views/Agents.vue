@@ -261,7 +261,6 @@ const preguntes = [
   padding: var(--e-4) 0;
   font-size: var(--t-l);
   line-height: 1.4;
-  text-wrap: pretty;
   border-top: var(--vora);
 }
 
