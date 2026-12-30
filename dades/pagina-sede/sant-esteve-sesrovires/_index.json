@@ -1964,37 +1964,23 @@
  "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 816,
+  "total": 865,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 816,
-  "documents_text": 706,
+  "documents": 865,
+  "documents_text": 755,
   "sense_text": 11,
   "errors": 15,
-  "paraules": 13067816,
+  "paraules": 13244417,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 26748
+  "pagines_pdf": 27184
  },
  "documents": [
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c7e02e",
-   "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08208",
-   "titol": "Pla d’Inspecció d’Obres i del Territori Sant Esteve Sesrovires",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/f323e481-52a0-42e1-8ed0-c1bcc1286392",
-   "pagines": 15,
-   "paraules": 4505,
-   "extraccio": "mixt",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c7e02e.md"
-  },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--16912c",
    "classe": "document",
@@ -2008,6 +1994,20 @@
    "extraccio": "text-natiu",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--16912c.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c7e02e",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08208",
+   "titol": "Pla d’Inspecció d’Obres i del Territori Sant Esteve Sesrovires",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/f323e481-52a0-42e1-8ed0-c1bcc1286392",
+   "pagines": 15,
+   "paraules": 4505,
+   "extraccio": "mixt",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c7e02e.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--ffded2",
@@ -2024,18 +2024,18 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--ffded2.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--9ec79d",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9381cc",
    "classe": "document",
    "tipus": "pagina-sede",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08208",
-   "titol": "Edicte aprovació inicial",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/55102bcc-176c-4e2a-b4de-d0444e1bbbc4",
-   "pagines": 18,
-   "paraules": 4080,
-   "extraccio": "mixt",
+   "titol": "EDICTE - RÈGIM SANCIONADOR",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/434e9cb6-8617-4679-9837-5cf577fcadf1",
+   "pagines": 6,
+   "paraules": 2996,
+   "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--9ec79d.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9381cc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77f086",
@@ -4192,23 +4192,18 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--c6292f.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7ceed2",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--9ec79d",
    "classe": "document",
-   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
-   "ine": "08208",
-   "titol": "assentament inventari béns Can Margarit _Finca 7445_ Novembre 2017",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/0a284a7b-9908-4dbc-98db-2161c7e54ddb",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/c18c3c05-ffe2-4bd7-b59c-9ac9ae70df1d/",
    "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 383,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "44cec8888fd7adb5e55e705d2aca21b5f40c955520fa9a822886115ad25c332c",
-   "format": "pdf",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "08208",
+   "titol": "Edicte aprovació inicial",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/55102bcc-176c-4e2a-b4de-d0444e1bbbc4",
+   "pagines": 18,
+   "paraules": 4080,
+   "extraccio": "mixt",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7ceed2.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--9ec79d.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--c5917a",
@@ -4443,18 +4438,24 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--8aff66.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9381cc",
+   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--8ba469",
    "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
    "ine": "08208",
-   "titol": "EDICTE - RÈGIM SANCIONADOR",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/434e9cb6-8617-4679-9837-5cf577fcadf1",
-   "pagines": 6,
-   "paraules": 2996,
-   "extraccio": "text-natiu",
+   "titol": "ESCRIPTURA 1350 (RECTIFICACIÓ DE SUPERFÍCIE, AMPLIACIÓ D&#039;OBRA ANTIGA ACABADA, SEGREGACIÓ DE FINCA, DESCRIPCIÓ DE RESTA I CONSTITUCIÓ DE SERVITUD) FINCA JARDINS AJUNTAMENT",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/2dfa719b-b930-4c99-8296-a5f3d7af4cfa",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/36a3ffac-e979-4917-954f-25e81ea77c87/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19694,
+   "pagines": 84,
+   "extraccio": "mixt",
+   "sha256": "c76d9f8b2056a3d78d966ee5ed70439093d422562cbb36be73f6cae0e66938d7",
+   "format": "pdf",
+   "avisos": "80 de 84 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9381cc.md"
+   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--8ba469.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--4b09e0",
@@ -6026,24 +6027,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c490a8.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--8ba469",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1a26f9",
    "classe": "document",
-   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08208",
-   "titol": "ESCRIPTURA 1350 (RECTIFICACIÓ DE SUPERFÍCIE, AMPLIACIÓ D&#039;OBRA ANTIGA ACABADA, SEGREGACIÓ DE FINCA, DESCRIPCIÓ DE RESTA I CONSTITUCIÓ DE SERVITUD) FINCA JARDINS AJUNTAMENT",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/2dfa719b-b930-4c99-8296-a5f3d7af4cfa",
+   "titol": "PE_Rotonda_PI_Ca_N_Estella_SES_censurat",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b888573c-9822-4749-af96-e84c5dd56f42",
    "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/36a3ffac-e979-4917-954f-25e81ea77c87/",
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/93865c79-27a3-408b-99f4-9f4d15cb3e7b/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 19694,
-   "pagines": 84,
+   "paraules": 180655,
+   "pagines": 233,
    "extraccio": "mixt",
-   "sha256": "c76d9f8b2056a3d78d966ee5ed70439093d422562cbb36be73f6cae0e66938d7",
+   "sha256": "2e9e3758b43d2e231342cf50e1af998227382969bb340c54a61f900ef54a80bf",
    "format": "pdf",
-   "avisos": "80 de 84 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "20 de 233 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--8ba469.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1a26f9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f818c8",
@@ -6943,23 +6944,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7069ec.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a4cfa0",
+   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7ceed2",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
    "ine": "08208",
-   "titol": "CERTPLE 16.10.2017 _5_",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/f65f5002-4b56-4819-b633-74a27973449f",
+   "titol": "assentament inventari béns Can Margarit _Finca 7445_ Novembre 2017",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/0a284a7b-9908-4dbc-98db-2161c7e54ddb",
    "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/799be642-b9e7-45fe-8a9a-24ecc304f730/",
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/c18c3c05-ffe2-4bd7-b59c-9ac9ae70df1d/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1386,
-   "pagines": 3,
+   "paraules": 383,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "9a9efac71444ba2bb526c2a922f56ee288b354f3ca07cb9659d7bf073a860718",
+   "sha256": "44cec8888fd7adb5e55e705d2aca21b5f40c955520fa9a822886115ad25c332c",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a4cfa0.md"
+   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7ceed2.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8b9377",
@@ -7019,24 +7020,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e6770f.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1a26f9",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--394190",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08208",
-   "titol": "PE_Rotonda_PI_Ca_N_Estella_SES_censurat",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b888573c-9822-4749-af96-e84c5dd56f42",
+   "titol": "DECRET 2018-0165 [DECRET ALCALDIA _ reestructuració regidories Polítiques de Gènere i Salut i Joventut_]",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/8d8bcbb2-ab81-478b-8bd8-44eb879642ed",
    "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/93865c79-27a3-408b-99f4-9f4d15cb3e7b/",
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/799be642-b9e7-45fe-8a9a-24ecc304f730/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 180655,
-   "pagines": 233,
-   "extraccio": "mixt",
-   "sha256": "2e9e3758b43d2e231342cf50e1af998227382969bb340c54a61f900ef54a80bf",
+   "paraules": 568,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1b8e0ea54181ed4832e44bcc6e8b2a2dc92b6d2a3936c2cc4e47f21146a6136e",
    "format": "pdf",
-   "avisos": "20 de 233 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1a26f9.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--394190.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7693d6",
@@ -8182,23 +8182,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--10bdfe.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--394190",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ad0324",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08208",
-   "titol": "DECRET 2018-0165 [DECRET ALCALDIA _ reestructuració regidories Polítiques de Gènere i Salut i Joventut_]",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/8d8bcbb2-ab81-478b-8bd8-44eb879642ed",
+   "titol": "Certificat d&#039;acord (Autorització compatibilitat - Sra. Roser Brosed Yuste)",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/1652aae2-37d1-4d3c-8c49-0229c78a6c28",
    "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/799be642-b9e7-45fe-8a9a-24ecc304f730/",
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/e52bf4c2-30a6-4603-94d2-917462e676ad/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 568,
-   "pagines": 2,
+   "paraules": 739,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "1b8e0ea54181ed4832e44bcc6e8b2a2dc92b6d2a3936c2cc4e47f21146a6136e",
+   "sha256": "52b1c3372480252e4618062503bf07a708c9a3149ffb7937ce9925bd4fe6dac4",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--394190.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ad0324.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3fc6f4",
@@ -9007,23 +9007,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f2c25.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ad0324",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--faf843",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08208",
-   "titol": "Certificat d&#039;acord (Autorització compatibilitat - Sra. Roser Brosed Yuste)",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/1652aae2-37d1-4d3c-8c49-0229c78a6c28",
+   "titol": "REGLAMENT CONSELL CONSULTIU MUNICIPAL",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/ab97a4ed-e14f-418d-90eb-9980c7d2af1c",
    "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/e52bf4c2-30a6-4603-94d2-917462e676ad/",
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/ee762a89-6ce7-4176-bc47-78f7cdab2ece/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 739,
-   "pagines": 3,
+   "paraules": 2192,
+   "pagines": 7,
    "extraccio": "text-natiu",
-   "sha256": "52b1c3372480252e4618062503bf07a708c9a3149ffb7937ce9925bd4fe6dac4",
+   "sha256": "4a868846e89e9973fd8d03fa415bc8bd477f588c06acc9458bb2dd0705c8f100",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ad0324.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--faf843.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--219ded",
@@ -11199,23 +11199,24 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--abbf3c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--faf843",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1e7956",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
    "ine": "08208",
-   "titol": "REGLAMENT CONSELL CONSULTIU MUNICIPAL",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/ab97a4ed-e14f-418d-90eb-9980c7d2af1c",
+   "titol": "Modificacio contracte de serveis per a la direcció facultativa i la coordinació de seguretat i salut de les obres d’urbanització del Polígon Industrial Sesrovires",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/03be3f7d-93c0-4bb1-bbfd-9500c1fce24b",
    "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/ee762a89-6ce7-4176-bc47-78f7cdab2ece/",
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/8f513ffb-e167-41eb-88cc-459241114862/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 2192,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "4a868846e89e9973fd8d03fa415bc8bd477f588c06acc9458bb2dd0705c8f100",
+   "paraules": 447,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "381b88f21d81bebbde22cd4754781a103c667d5cc6887094c38c71e02989c9b6",
    "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--faf843.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1e7956.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--e79a73",
@@ -16404,246 +16405,6 @@
    }
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c39c65",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08208",
-   "titol": "Contracte relatiu a les obres de reforma i ampliació de la Biblioteca municipal Joan Pomar i Sola",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b7c8984e-9c84-498c-a4d0-1138e8c1332b",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/e2171122-fe3f-4bd2-8047-943433d91dcd/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 64,
-   "extraccio": "text-natiu",
-   "sha256": "0b916c05a7e40343f7e07059fa117c29e6bff5a8d20394c7129c77249b5ec1e1",
-   "format": "pdf",
-   "avisos": "Document gran (64 pàgines, plànols o imatges): 64 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4981f7",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08208",
-   "titol": "6-ProjExec_FV_Casal_EscolesVelles_Publicació",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/a31288d5-c51a-453e-8759-36e9b2962c9c",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a423f354-e422-4191-9a89-ba519f157fd0/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 212,
-   "extraccio": "mixt",
-   "sha256": "aba384f42866312085eb40158872ac1d395472a94884e3ff41da6d3261aa9605",
-   "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3d1cd3",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08208",
-   "titol": "1.FP_Vallserrat_StEsteveSesrovires_A1_Censurado",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/aafd60db-fad9-425b-b9f0-e04823b3ab08",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/92ba9e9d-419f-4e88-89cd-20e5347380f1/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d354321abd0e09795f4e838e5963eb70b9570e7ce3e24d656ab0b29db4e096ea",
-   "format": "pdf",
-   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--87b924",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08208",
-   "titol": "2.FP_Vallserrat_SES_A1_Censurado",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/9ad2605a-da1b-4a50-85e2-81bb8e8b570d",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/92ba9e9d-419f-4e88-89cd-20e5347380f1/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d1d8e54dd2aeb4190eb37ffcb9f7cc964f3e768d3e4c148d91f902ffd4a4c626",
-   "format": "pdf",
-   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c4255f",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08208",
-   "titol": "CONVENI AMB EL CLUB JUDO SANT ESTEVE SESROVIRES PER A LA TEMPORADA 2025-2026",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/eaf7875a-a323-49ee-b6a8-a6d6ac9389d4",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/250b9505-b9f7-4768-b08c-a0dce33416f3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "15341d8e315455c0e3a2ddcc2e430159aaf5e8279b66484eb960aba9ebfbf18d",
-   "format": "pdf",
-   "avisos": "Document gran (7 pàgines, plànols o imatges): 7 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--922406",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08208",
-   "titol": "Projecte modificat obres urbanització Can Margarit (V)",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/36dabc06-4c31-4475-9eba-e23ba91f4331",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a6ced272-6ddd-4b77-89dd-a65e0ff6d33a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 70,
-   "extraccio": "text-natiu",
-   "sha256": "a80a56e081cfd41bb81a7e1940f2ee4d0c22b35acc67417248daf43f749c9b6c",
-   "format": "pdf",
-   "avisos": "Document gran (70 pàgines, plànols o imatges): 70 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--01a6da",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08208",
-   "titol": "Projecte modificat obres urbanització Can Margarit (VI)",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/9c1d4772-6e07-43a7-b5c1-cfe631ff270f",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a6ced272-6ddd-4b77-89dd-a65e0ff6d33a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 70,
-   "extraccio": "text-natiu",
-   "sha256": "2c2541750c34a75bff16a3f63cf855bd305eec4d71765f56fe56cd9e69e30b56",
-   "format": "pdf",
-   "avisos": "Document gran (70 pàgines, plànols o imatges): 70 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--056c58",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08208",
-   "titol": "VOLUM 3 (2 de 3)",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b36b55b0-d44f-4433-bba9-775d860e224b",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a32b894b-4b2f-4a99-8d03-b54dbffa6006/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 27,
-   "extraccio": "text-natiu",
-   "sha256": "d8c9298b5545d9d07dfff8bcd68f5edc5ddcba4c656384ebae4eff140bb9d229",
-   "format": "pdf",
-   "avisos": "Document gran (27 pàgines, plànols o imatges): 27 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b6e2d4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08208",
-   "titol": "VOLUM 3 (3 de 3)",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/313d7dae-3da5-47f4-b6ee-9a93f0e11f6f",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a32b894b-4b2f-4a99-8d03-b54dbffa6006/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 58,
-   "extraccio": "text-natiu",
-   "sha256": "f7eab31c44bade3f58205429f77ad4d2ad32b24d8c9130d7f35d07522c81cbde",
-   "format": "pdf",
-   "avisos": "Document gran (58 pàgines, plànols o imatges): 58 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5d146a",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08208",
-   "titol": "PROJECTE REPARCEL·LACIÓ PAU CARRERS SANT JOAN, MARTORELL I SUCRE (RECTIFICAT)",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/893aefe9-558f-4d19-81b0-920d479835ed",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/30e5b65a-b448-423b-8ba9-2ae2a3c0495b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 108,
-   "extraccio": "text-natiu",
-   "sha256": "92b4112270059482677ece131333dc4dafeec8aa1f67317a18bc1efc51e7e600",
-   "format": "pdf",
-   "avisos": "Document gran (108 pàgines, plànols o imatges): 108 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--010f7f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08208",
-   "titol": "Plànol_Annexos_Infocat_Sant_Esteve_Sesrovires_revisió_15_02_12_públic",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/4b826f13-b850-46b6-9ce1-d1b3a8301c17",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/419fb8c0-2d0e-437a-883c-b0b7b5ea3bf7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "320ebef3885f20246e500a70821bba79cb68a5adb45e4476eaa4fddc12ee921e",
-   "format": "pdf",
-   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1e7956",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "08208",
-   "titol": "Modificacio contracte de serveis per a la direcció facultativa i la coordinació de seguretat i salut de les obres d’urbanització del Polígon Industrial Sesrovires",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/03be3f7d-93c0-4bb1-bbfd-9500c1fce24b",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/8f513ffb-e167-41eb-88cc-459241114862/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 447,
-   "pagines": 2,
-   "extraccio": "ocr",
-   "sha256": "381b88f21d81bebbde22cd4754781a103c667d5cc6887094c38c71e02989c9b6",
-   "format": "pdf",
-   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--1e7956.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--45d033",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -16704,6 +16465,36 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db41e6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 00-2024 Ordenança general de gestió",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/01edbdc7-97d6-40b6-9668-326a736a0454",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/567bb14d-25c3-4af5-8d3c-2f561174393f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19824,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "685fea1eb720e0832d0dfab0452d1dba4c17058a9890aeb4a0b3120367c7976a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db41e6.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2024,
+    "detall": "ORD FIS 00-2024 Ordenança general de gestió"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b879a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -16736,36 +16527,6 @@
     },
     "exercici": 2024,
     "detall": "ORD FIS 01-2024 IBI"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db41e6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08208",
-   "titol": "ORD FIS 00-2024 Ordenança general de gestió",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/01edbdc7-97d6-40b6-9668-326a736a0454",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/567bb14d-25c3-4af5-8d3c-2f561174393f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 19824,
-   "pagines": 44,
-   "extraccio": "text-natiu",
-   "sha256": "685fea1eb720e0832d0dfab0452d1dba4c17058a9890aeb4a0b3120367c7976a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db41e6.md",
-   "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "exercici": 2024,
-    "detall": "ORD FIS 00-2024 Ordenança general de gestió"
    }
   },
   {
@@ -16840,41 +16601,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4988f1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08208",
-   "titol": "ORD FIS 05-2021 IAE",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/d85e8318-6851-4532-aa42-9aa84936eef6",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/567bb14d-25c3-4af5-8d3c-2f561174393f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5723,
-   "pagines": 15,
-   "extraccio": "text-natiu",
-   "sha256": "4a387e7577bcbf4fdf88a8b6582936a53c31d1de6d2c09ee51b89bbdb5e67a2b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4988f1.md",
-   "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IAE": [
-      "5"
-     ]
-    },
-    "exercici": 2021,
-    "detall": "ORD FIS 05-2021 IAE"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9fb931",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -16907,6 +16633,41 @@
     },
     "exercici": 2023,
     "detall": "ORD FIS 04-2023 IIVTNU"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4988f1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 05-2021 IAE",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/d85e8318-6851-4532-aa42-9aa84936eef6",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/567bb14d-25c3-4af5-8d3c-2f561174393f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5723,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "4a387e7577bcbf4fdf88a8b6582936a53c31d1de6d2c09ee51b89bbdb5e67a2b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4988f1.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 05-2021 IAE"
    }
   },
   {
@@ -16975,36 +16736,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--782410",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08208",
-   "titol": "ORD FIS 09-2020 Taxa Cementiri",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/a4db50c1-735d-4933-8c9b-34fe846c5133",
-   "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--662c80",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1771,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "f966d54de652540152ac01e35bbe8ed4b06fb6d5f77b484e9fce75b9b978f4b6",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--662c80).",
-   "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "exercici": 2020,
-    "detall": "ORD FIS 09-2020 Taxa Cementiri"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ce9e3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -17032,6 +16763,36 @@
     "contingut": "base",
     "exercici": 2022,
     "detall": "ORD FIS 08-2022 Taxa Llic Obertura"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--782410",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 09-2020 Taxa Cementiri",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/a4db50c1-735d-4933-8c9b-34fe846c5133",
+   "data": null,
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--662c80",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1771,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f966d54de652540152ac01e35bbe8ed4b06fb6d5f77b484e9fce75b9b978f4b6",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--662c80).",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2020,
+    "detall": "ORD FIS 09-2020 Taxa Cementiri"
    }
   },
   {
@@ -17345,6 +17106,36 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2bb21e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 00-2022 Ordenança general de gestió",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/bf5b29f5-18a2-4dbd-9275-ebdcddd2c4af",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/cd922b4b-f813-4fb6-bcc7-5135b3bcc656/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19833,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "0b493fc5f039c64b858b6240c3276c355d8250789a05caf5bafc638b670d514a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2bb21e.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "exercici": 2022,
+    "detall": "ORD FIS 00-2022 Ordenança general de gestió"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4c72f0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -17377,36 +17168,6 @@
     },
     "exercici": 2023,
     "detall": "ORD FIS 01-2023 IBI"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2bb21e",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08208",
-   "titol": "ORD FIS 00-2022 Ordenança general de gestió",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/bf5b29f5-18a2-4dbd-9275-ebdcddd2c4af",
-   "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/cd922b4b-f813-4fb6-bcc7-5135b3bcc656/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 19833,
-   "pagines": 44,
-   "extraccio": "text-natiu",
-   "sha256": "0b493fc5f039c64b858b6240c3276c355d8250789a05caf5bafc638b670d514a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2bb21e.md",
-   "classificacio": {
-    "codis": [
-     "OGGIR"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "exercici": 2022,
-    "detall": "ORD FIS 00-2022 Ordenança general de gestió"
    }
   },
   {
@@ -17741,6 +17502,11 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
+    "numeros": {
+     "CE": [
+      "12"
+     ]
+    },
     "exercici": 2020,
     "detall": "ORD FIS 12-2020 Contribucions especials"
    }
@@ -18230,6 +17996,1961 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44da4e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 05-2021 IAE",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/c116e11a-aba8-4bbf-98fc-fa2c26d09e8b",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5723,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "2818314762bfb31fed6a401bbe008c5bb800c275e86d0488bc3cd10f82ece01a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44da4e.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 05-2021 IAE"
+   }
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c39c65",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08208",
+   "titol": "Contracte relatiu a les obres de reforma i ampliació de la Biblioteca municipal Joan Pomar i Sola",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b7c8984e-9c84-498c-a4d0-1138e8c1332b",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/e2171122-fe3f-4bd2-8047-943433d91dcd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 64,
+   "extraccio": "text-natiu",
+   "sha256": "0b916c05a7e40343f7e07059fa117c29e6bff5a8d20394c7129c77249b5ec1e1",
+   "format": "pdf",
+   "avisos": "Document gran (64 pàgines, plànols o imatges): 64 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4981f7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08208",
+   "titol": "6-ProjExec_FV_Casal_EscolesVelles_Publicació",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/a31288d5-c51a-453e-8759-36e9b2962c9c",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a423f354-e422-4191-9a89-ba519f157fd0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 212,
+   "extraccio": "mixt",
+   "sha256": "aba384f42866312085eb40158872ac1d395472a94884e3ff41da6d3261aa9605",
+   "format": "pdf",
+   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3d1cd3",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08208",
+   "titol": "1.FP_Vallserrat_StEsteveSesrovires_A1_Censurado",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/aafd60db-fad9-425b-b9f0-e04823b3ab08",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/92ba9e9d-419f-4e88-89cd-20e5347380f1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d354321abd0e09795f4e838e5963eb70b9570e7ce3e24d656ab0b29db4e096ea",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--87b924",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08208",
+   "titol": "2.FP_Vallserrat_SES_A1_Censurado",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/9ad2605a-da1b-4a50-85e2-81bb8e8b570d",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/92ba9e9d-419f-4e88-89cd-20e5347380f1/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d1d8e54dd2aeb4190eb37ffcb9f7cc964f3e768d3e4c148d91f902ffd4a4c626",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--c4255f",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "08208",
+   "titol": "CONVENI AMB EL CLUB JUDO SANT ESTEVE SESROVIRES PER A LA TEMPORADA 2025-2026",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/eaf7875a-a323-49ee-b6a8-a6d6ac9389d4",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/250b9505-b9f7-4768-b08c-a0dce33416f3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "15341d8e315455c0e3a2ddcc2e430159aaf5e8279b66484eb960aba9ebfbf18d",
+   "format": "pdf",
+   "avisos": "Document gran (7 pàgines, plànols o imatges): 7 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--922406",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08208",
+   "titol": "Projecte modificat obres urbanització Can Margarit (V)",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/36dabc06-4c31-4475-9eba-e23ba91f4331",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a6ced272-6ddd-4b77-89dd-a65e0ff6d33a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 70,
+   "extraccio": "text-natiu",
+   "sha256": "a80a56e081cfd41bb81a7e1940f2ee4d0c22b35acc67417248daf43f749c9b6c",
+   "format": "pdf",
+   "avisos": "Document gran (70 pàgines, plànols o imatges): 70 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--01a6da",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08208",
+   "titol": "Projecte modificat obres urbanització Can Margarit (VI)",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/9c1d4772-6e07-43a7-b5c1-cfe631ff270f",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a6ced272-6ddd-4b77-89dd-a65e0ff6d33a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 70,
+   "extraccio": "text-natiu",
+   "sha256": "2c2541750c34a75bff16a3f63cf855bd305eec4d71765f56fe56cd9e69e30b56",
+   "format": "pdf",
+   "avisos": "Document gran (70 pàgines, plànols o imatges): 70 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--056c58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08208",
+   "titol": "VOLUM 3 (2 de 3)",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b36b55b0-d44f-4433-bba9-775d860e224b",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a32b894b-4b2f-4a99-8d03-b54dbffa6006/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 27,
+   "extraccio": "text-natiu",
+   "sha256": "d8c9298b5545d9d07dfff8bcd68f5edc5ddcba4c656384ebae4eff140bb9d229",
+   "format": "pdf",
+   "avisos": "Document gran (27 pàgines, plànols o imatges): 27 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b6e2d4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08208",
+   "titol": "VOLUM 3 (3 de 3)",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/313d7dae-3da5-47f4-b6ee-9a93f0e11f6f",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a32b894b-4b2f-4a99-8d03-b54dbffa6006/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 58,
+   "extraccio": "text-natiu",
+   "sha256": "f7eab31c44bade3f58205429f77ad4d2ad32b24d8c9130d7f35d07522c81cbde",
+   "format": "pdf",
+   "avisos": "Document gran (58 pàgines, plànols o imatges): 58 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5d146a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08208",
+   "titol": "PROJECTE REPARCEL·LACIÓ PAU CARRERS SANT JOAN, MARTORELL I SUCRE (RECTIFICAT)",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/893aefe9-558f-4d19-81b0-920d479835ed",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/30e5b65a-b448-423b-8ba9-2ae2a3c0495b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 108,
+   "extraccio": "text-natiu",
+   "sha256": "92b4112270059482677ece131333dc4dafeec8aa1f67317a18bc1efc51e7e600",
+   "format": "pdf",
+   "avisos": "Document gran (108 pàgines, plànols o imatges): 108 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--010f7f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08208",
+   "titol": "Plànol_Annexos_Infocat_Sant_Esteve_Sesrovires_revisió_15_02_12_públic",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/4b826f13-b850-46b6-9ce1-d1b3a8301c17",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/419fb8c0-2d0e-437a-883c-b0b7b5ea3bf7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "320ebef3885f20246e500a70821bba79cb68a5adb45e4476eaa4fddc12ee921e",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a4cfa0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08208",
+   "titol": "CERTPLE 16.10.2017 _5_",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/f65f5002-4b56-4819-b633-74a27973449f",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/799be642-b9e7-45fe-8a9a-24ecc304f730/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1386,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9a9efac71444ba2bb526c2a922f56ee288b354f3ca07cb9659d7bf073a860718",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a4cfa0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d68df0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 08-2022 Taxa Llic Obertura",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/4560a918-eca3-46ae-aba5-6d784c923101",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2544,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "35249c8c72f2dd49563d4e27b0d714bd07489550347ee32e75da4bc102dbc99d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d68df0.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "ORD FIS 08-2022 Taxa Llic Obertura"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5707fe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 07-2022 Taxa Llic Urban",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/cd57335b-d819-4c93-9afa-c0206be7504b",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2807,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "52a586b286b9f79af11597e168e3385029d8035145ebe72dfc017bc8004f15c7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5707fe.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "ORD FIS 07-2022 Taxa Llic Urban"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42a915",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 13-2020 Taxa OVP materials",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/8916a2b8-f63d-43bc-9601-aadffd131904",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1597,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "9d44eb1f84b6549d49bee185587031c647b361b5c6576e869c4915b4e7e2ff93",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--42a915.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "13"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 13-2020 Taxa OVP materials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e39953",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 11-2020 Taxa Aigua",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/14b47daa-74b8-4bcb-a551-234ab051e459",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1798,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "5ddb51701f6c9e50057514a85a2ecf3394d3d69abfa0238a231762fb30344b4e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e39953.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 11-2020 Taxa Aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--677d24",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 09-2020 Taxa Cementiri",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/d416c574-b8ba-4329-b2e5-d71193207e16",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1771,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "9551f74ede1b635c56c21c31f13e6353ccd95262f939df6714f93654ac7f53c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--677d24.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 09-2020 Taxa Cementiri"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d173ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 12-2020 Contribucions especials",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b2929669-ebde-4689-bee3-271d5dd96239",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3899,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "3c71d931976ee5f5b1da5c550e02b1c54c290d0a40514630a96285a13c109c99",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d173ab.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "12"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 12-2020 Contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--388c42",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 17-2022 Taxa Llar Infants",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/af02e6fd-b094-488d-a703-85366ac1cb73",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1185,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3583673e38330d5d6d1416efeb8b0428e4a81a3c2eaeb2f953e857710f10195c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--388c42.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "ORD FIS 17-2022 Taxa Llar Infants"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--785e07",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 15-2022 Taxa OVP diverses activitats",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/86029026-87f6-4e86-9ac6-65bd16e07931",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2698,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "a20b1564105e389e72eaf555cc45d25024343480ab90a3071b9acc48334f3166",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--785e07.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "15"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "ORD FIS 15-2022 Taxa OVP diverses activitats"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a17246",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 16-2020 Taxa OVP 15 per cent",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/ce4fdc96-7a11-4e21-8962-025e4e86110b",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2234,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "5fd64eed2ab5b9c72fcf646d9a3119e05b503feec75c4f6a027ec0ef453f1e22",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a17246.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 16-2020 Taxa OVP 15 per cent"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--36f0a8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 18-2021 Taxa Lloguer Instal.lacions",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/5ab81820-6f34-4bdd-ab61-93f55405b7b2",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1884,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "e1423398c5f36d5d9d882101b469c803134fe492d984af66c5949e009b4eef44",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--36f0a8.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "18"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 18-2021 Taxa Lloguer Instal.lacions"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--601571",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 10-2022 Taxa d&#039;Escombraries",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/cca4c98b-0e3d-451a-8d64-9f5b4f43703f",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2995,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "07253891ba42365bfd71a85ccb0cb821289ef12f798014dd56db472570cd0cc1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--601571.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "ORD FIS 10-2022 Taxa d'Escombraries"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4dd2d9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 19-2021 Taxa bus",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/28195ad7-3b59-4805-8e2d-8379f4fb90f6",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 673,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "08f980ddaaf68dd08a37be5764969641fad52ba25df76cfa756b13c259df6131",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4dd2d9.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "19"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 19-2021 Taxa bus"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdc771",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 14-2020 Taxa Guals",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/fdb9caa7-c9ee-431c-9099-2b6aa315fe0e",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1773,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d7b0898e767ed8f17f59101592e678c5afd39bb007f05b228d1af2925d50fbdb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fdc771.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "14"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 14-2020 Taxa Guals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f2e64",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 03-2021 ICIO SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/2c5d1d5f-bc80-478c-8d12-bd17bfef9e21",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3329,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "2d5b5bfad4df709cfab7e69bdeba083178e18b47c384e27194d1699444fc6241",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f2e64.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 03-2021 ICIO SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--573e85",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 00-2021 Ordenança general SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/0fa92752-e1b1-4fe6-9785-8dafa571514f",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19507,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "48e40bd84f84df5f1bdcd3cfb257c29654aa6a596f70b9eea84830b85baa7fa0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--573e85.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2021,
+    "detall": "ORD FIS 00-2021 Ordenança general SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--249e76",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 01-2021 IBI SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/dbde786e-d176-44b1-b447-38d39a2899b2",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8532,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "5d7849875bc5f21f660496d8a976b9b9395c978bd9c37927031dab0c0c7e9546",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--249e76.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 01-2021 IBI SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a03f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 02-2021 IVTM SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b51419ab-7f64-4edd-b50c-05bed062deee",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3944,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "6ba2b18189e40f39f5eb222d0f2f57864d33574bbbf77f6d31aeea39ca4ab035",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5a03f3.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 02-2021 IVTM SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89be06",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 07-2021 Taxa Llic Urban SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/4400bd49-c47e-4921-ba32-12adb9c04bee",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2695,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "345ac5c69c23ea83a6b46f6c31411f6f85aebfc5138cccd6605f0fda5dffb163",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--89be06.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 07-2021 Taxa Llic Urban SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8ab67",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 04-2021 IIVTNU SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/bda97aea-da84-4dc5-a258-2b69ee093ef2",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6816,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "655eca686ee5829917738c9cfb4cfe32fee7156152df70500333283a58540892",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8ab67.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 04-2021 IIVTNU SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20bc6a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 05-2021 IAE SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/5bcd1b0f-4fa3-4b12-9c27-108636ac6b9b",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5794,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "e5365bcb4af56da42ab4b0d9c714bef0d4823db2a08be1eac931799cf4bcf8b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20bc6a.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 05-2021 IAE SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbf9f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 11-2020 Taxa Aigua SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/04a66edc-97ad-4cfe-ba8f-f9bb0511e820",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1779,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "fdcb6d10056d0090a20556a8614e59ba65bc04d260454b3e7d66ecb39c6d01a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fbf9f3.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 11-2020 Taxa Aigua SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3a3a99",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 06-2021 Taxa d&#039;expedició documents administratius modificació aprovada pel Ple de la Corporació el 21-04-2021.",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/e850960d-2088-465f-8faa-b58f158f1dd6",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1869,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "cf7761a607df517f9b262584049517598186350fa70677ee684c15ef526ad599",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3a3a99.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "ORD FIS 06-2021 Taxa d'expedició documents administratius modificació aprovada pel Ple de la Corporació el 21-04-2021."
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1814b2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 10-2021 Taxa d&#039;Escombraries SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/2d160eb2-a014-46cb-8434-37bc4888c99a",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3008,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "03340673cbba72a74363d8bf58b8c424e9764a3145d05c704cc0f484e24d644a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1814b2.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 10-2021 Taxa d'Escombraries SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--100b4e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 09-2020 Taxa Cementiri SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/ac011fd6-9383-4252-a281-8f0e568132fd",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1821,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "3cc289e0b27b4f1cd34cd8563066df300db6d51ed3249389a60172b1f880d0ce",
+   "format": "pdf",
+   "avisos": "2 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--100b4e.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 09-2020 Taxa Cementiri SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f987a0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 13-2020 Taxa OVP materials SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/0874cde1-1fa8-4e31-8886-d292e820a4f8",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1602,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "dc8fa706d51a4858ae52d6d653a98dc103aee719c375d641cc78be556c377ee9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f987a0.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "13"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 13-2020 Taxa OVP materials SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--710927",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 14-2020 Taxa Guals SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b667743a-4fe9-44c7-ae6d-e010804265a7",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1780,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "9efe413576eafa09b52564f84b79b00bab97e74a7416a292fbbd76ed1f39dfd4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--710927.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "14"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 14-2020 Taxa Guals SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3558d1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 12-2020 Contribucions especials SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/c4678664-a0e1-4b73-929f-e65ef1e9f365",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3899,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "1ddc872bd38d13893aaa9451c153793ec289d4f19a7d7d3c5ca0636698ae0023",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3558d1.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "12"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 12-2020 Contribucions especials SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63ac19",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 08-2020 Taxa Llic Obertura",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/3285300f-0c3f-4ecf-a3a6-8254a87b8439",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2521,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "805474a26bdb3dbb93d3ae22a6c7f434f3a0a6430fe735eebe1a566cdb3f3eff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63ac19.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 08-2020 Taxa Llic Obertura"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--845310",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 17-2020 Taxa Llar Infants SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/51467a3c-f4ed-4d81-8ecb-06da2feb37ce",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1148,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f417fa32cd6effd9b3f3ea4459ef0e5ac0dd3ac7927f8b6ccb8e83e3293cb011",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--845310.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "17"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 17-2020 Taxa Llar Infants SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf6f98",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 19-2021 Taxa bus SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/930a26b1-9bc1-4b3d-bd97-2c266e2c43f0",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 673,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "77126b6a8498d13c8459f39d4032496879b2673dbec63b27d543de6a280b0f6e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bf6f98.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "19"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 19-2021 Taxa bus SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebdc1b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 18-2021 Taxa Lloguer Instal.lacions SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/4a428f32-2ae0-49f5-9827-3ab139b7d31d",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1914,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "9d9350d7482ddf79f45b9e75da19363ad5b494fb23d9faf4a80fbf6eb627458c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebdc1b.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "18"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "ORD FIS 18-2021 Taxa Lloguer Instal.lacions SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--893cdd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 15-2021Taxa OVP diverses activitats SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/2c410a92-7de4-4d5e-b44b-d078c91f309f",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2807,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "0e74d9e96097a81c3e37794f59175c1305294140c293798fafeb39738c5757cb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--893cdd.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "15"
+     ]
+    },
+    "detall": "ORD FIS 15-2021Taxa OVP diverses activitats SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--35bf9e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 16-2020 Taxa OVP 15 per cent SES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/d44b9462-d87f-4e64-b86a-60e6d8fcfe3f",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0455d891-4116-4c1d-a5ff-735edac884bf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2307,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a03525be7d991b39a9b9be47acfd743b2cb26b968a3d642c46ebda6ac084fcaa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--35bf9e.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "16"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 16-2020 Taxa OVP 15 per cent SES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd5cd4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "TRIPTIC BONIFICACIONS TRIBUTS 2020",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/ea012a4f-91b9-4061-8de5-afc502cd37fe",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3109,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0345d937b6b37c7f296dd55c3064a35afc03499ff4e9a48258719ad50844d639",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dd5cd4.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESPORTS",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2020,
+    "detall": "TRIPTIC BONIFICACIONS TRIBUTS 2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6d6931",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 00-2020 Ordenança general SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/f1107573-360a-4ce4-a6b1-6a9446ad7ae2",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19352,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "1683ed7df593b68bccdaa4d78c3ad8d0c80edba0d131b243a4593b648a5604c4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6d6931.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2020,
+    "detall": "ORD FIS 00-2020 Ordenança general SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8170d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 01-2020 IBI SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/d4e911f7-5b6c-4e6b-956b-545c45984e0b",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 8363,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "1b6a53b2d43e65155bc4ead24364e28f0089c87c9b6521235ae32d14dfa2dc67",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8170d0.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 01-2020 IBI SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ef169",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 02-2020 IVTM SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/ef246c1b-ede1-48ba-9cb2-fb672f19c090",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3915,
+   "pagines": 9,
+   "extraccio": "mixt",
+   "sha256": "5a02242deac64e3fa17f35564f33b29ca0ed9637b2013aef267268e1b08a4846",
+   "format": "pdf",
+   "avisos": "1 de 9 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ef169.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 02-2020 IVTM SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af6108",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 03-2020 ICIO SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/2e9a8785-0be7-4711-9beb-135ba3cd0eb6",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3298,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "fe8843438cef1cd02b8161eea7a441ad5193a7fa20ff07977d10b62b76b1085f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af6108.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "3"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 03-2020 ICIO SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f67110",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 04-2020 IIVTNU SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/3035c538-e73c-4bb2-a7b8-0f0c910c1a11",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6626,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "d3a915bebb8110d5188b6a5ffc2334b6d7b51f8c6294cfee47436721fa531a51",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f67110.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 04-2020 IIVTNU SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c35641",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 05-2020 IAE SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/04223598-9fc9-45ec-956c-eb2f5211cb1a",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5793,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "aa79f710a33ad0fc54610ca0965218000eeee318a08cf81f7732a0db8e116a09",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c35641.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "5"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 05-2020 IAE SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d8da0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 06-2020 Taxa Exped Docum SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/02430d80-692f-41c4-ac6f-819f05fb106b",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1554,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "8da89c552e99704a6cfa8b8d643892984d81d0f364a2cea9849cdc5bed15a005",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7d8da0.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "6"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 06-2020 Taxa Exped Docum SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d57ef",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 07-2020 Taxa Llic Urban SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/13bf2d3a-3b84-404c-9ff6-a6ea0eb3fa33",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2675,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f4cef7413925a0c6c8fd6fc415dad0f712d17d872a62ef110a0909f930d3f7ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2d57ef.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "7"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 07-2020 Taxa Llic Urban SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--989d48",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 08-2020 Taxa Llic Obertura",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/a25612c5-c2af-403c-b7b9-ccebaa43ae32",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2521,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c1e09679bcd65f9937ed16c95f3f8d29768d41ebc4e91088ceb6aca9c4e72d94",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--989d48.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "8"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 08-2020 Taxa Llic Obertura"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--659d2a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 09-2020 Taxa Cementiri SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/82420899-3a5f-4d7c-90c3-57542c2752a7",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1766,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "d635181b52898c4997bf2204766a07980d70edbcc2ebc2efb26e4a928e17674a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--659d2a.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "9"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 09-2020 Taxa Cementiri SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b791b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 10-2020 Taxa d&#039;Escombraries SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/21d02a15-8e79-4129-bbf4-045525db867c",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2977,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "1382d014c6077c066184d2094ee24dd254bd67f4cd688b9d0981307221236b88",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b791b0.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "10"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 10-2020 Taxa d'Escombraries SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--de0c2f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 11-2020 Taxa Aigua SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/82d04ac5-5397-4a8f-8eca-2ada5a9acab4",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1780,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "b57d0a37ae6f67b08f6eefcf1c9ffd21ca871f2097857706af38a90c5fd20165",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--de0c2f.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "11"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 11-2020 Taxa Aigua SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef5b53",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 12-2020 Contribucions especials SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/79f92f85-fcd6-469b-a4c3-768ebf09e024",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3899,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "e8015756d79161c6c19ecda199feca70b67c11fb14a34f8bcbbef094ad378d5d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef5b53.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "12"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 12-2020 Contribucions especials SANES"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df2fca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08208",
+   "titol": "ORD FIS 13-2020 Taxa OVP materials SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/d1db22db-e95d-4ce0-8f9b-b34c159d52d0",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1597,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "1faf811c125fa141ada26813d31845a467e5131fa78e40bcb2dc277e1ee2b91f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df2fca.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "13"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "ORD FIS 13-2020 Taxa OVP materials SANES"
+   }
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b7165b",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -18488,43 +20209,43 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44da4e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b260be",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08208",
-   "titol": "ORD FIS 05-2021 IAE",
-   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/c116e11a-aba8-4bbf-98fc-fa2c26d09e8b",
+   "titol": "ORD FIS 14-2020 Taxa Guals SANES",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/de7b7e38-38e6-45a3-bf1b-4c006fa0e5d9",
    "data": null,
-   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/a710ca8b-c584-42b7-8459-6a396a3bbde0/",
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/b7d8d6bd-792f-4821-910c-aad21d36a1df/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 5723,
-   "pagines": 15,
+   "paraules": 1773,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "2818314762bfb31fed6a401bbe008c5bb800c275e86d0488bc3cd10f82ece01a",
+   "sha256": "69a50abbc04b20562286352a2bbe1bd42a204aeab0e68c06e6899e617c739bd3",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44da4e.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b260be.md",
    "classificacio": {
     "codis": [
-     "IAE"
+     "TX-GUALS"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "IAE": [
-      "5"
+     "TX-GUALS": [
+      "14"
      ]
     },
-    "exercici": 2021,
-    "detall": "ORD FIS 05-2021 IAE"
+    "exercici": 2020,
+    "detall": "ORD FIS 14-2020 Taxa Guals SANES"
    }
   }
  ],
- "pendents": 2458,
+ "pendents": 2409,
  "avisos": [
-  "sant-esteve-sesrovires: 2443 dels 2503 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "sant-esteve-sesrovires: 2394 dels 2454 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
