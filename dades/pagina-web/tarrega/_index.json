@@ -1,0 +1,104 @@
+{
+ "municipi": {
+  "ine": "25217",
+  "nom": "Tàrrega",
+  "comarca": "Urgell",
+  "provincia": "Lleida",
+  "web": "https://www.tarrega.cat",
+  "slug_portal": "tarrega"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+    "url": "https://www.tarrega.cat/convocatories-de-personal/contractacions-temporals-i-borses"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.tarrega.cat/destaquem/pressupost-municipal"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://www.tarrega.cat/finances/liquidacio-pressupost-municipal"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.tarrega.cat/ordenances-i-reglaments/ordenances-en-tramit"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "url": "https://www.tarrega.cat/convocatories-de-personal"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.tarrega.cat/ordenances-i-reglaments"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.tarrega.cat/urbanisme"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "url": "https://www.tarrega.cat/convocatories-de-personal/oferta-publica-docupacio-per-estabilitzacio"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "url": "https://www.tarrega.cat/convocatories-de-personal/provisio-de-llocs-de-treball"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "url": "https://www.tarrega.cat/convocatories-de-personal/proces-selectiu-de-funcionaritzacio"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.tarrega.cat/ordenances-i-reglaments/accio-social"
+   }
+  ]
+ },
+ "revisat": "2026-12-30",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 1,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 221,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 0
+ },
+ "documents": [
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5c5504",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "25217",
+   "titol": "Model Solicitud i annex I proves selectives tecnic mitja esports",
+   "url": "https://www.tarrega.cat/convocatories-de-personal/fitxers-temporals-i-borses/Model%20Solicitud%20i%20annex%20I_proves%20selectives_tecnic_mitja_esports.docx",
+   "data": null,
+   "pdf": "https://www.tarrega.cat/convocatories-de-personal/fitxers-temporals-i-borses/Model%20Solicitud%20i%20annex%20I_proves%20selectives_tecnic_mitja_esports.docx",
+   "dins_de": "https://www.tarrega.cat/convocatories-de-personal/contractacions-temporals-i-borses",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 221,
+   "pagines": null,
+   "extraccio": "docx",
+   "sha256": "f1198080ded3162981d31bc98b0347e8188ad9c611a180bdbc3c1556f46aedc2",
+   "format": "docx",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5c5504.md"
+  }
+ ],
+ "pendents": 670,
+ "en_curs": true
+}

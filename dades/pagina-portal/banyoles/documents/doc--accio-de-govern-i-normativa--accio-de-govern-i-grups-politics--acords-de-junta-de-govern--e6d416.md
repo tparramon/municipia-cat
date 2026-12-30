@@ -1,0 +1,667 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e6d416"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
+municipi: "17015"
+titol: "Junta de govern del 24 01 2022"
+url: "https://seu-e.cat/documents/553417/0/Junta+de+govern+del+24+01+2022/738e681a-ca31-4b45-9ce0-4723f8e08fe0"
+data: "2022"
+pdf: "https://seu-e.cat/documents/553417/0/Junta+de+govern+del+24+01+2022/738e681a-ca31-4b45-9ce0-4723f8e08fe0"
+pagines: 20
+paraules: 8310
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ACTA DE LA JUNTA DE GOVERN LOCAL** 
+
+# **<u><mark>IDENTIFICACIÓ DE LA SESSIÓ</mark></u>** 
+
+Número:  4/2022 Caràcter: ordinària Convocatòria: primera Dia: 24 de gener de 2022 Horari: de 12:00 hores a les 12:30 hores 
+
+A la Casa Consistorial de Banyoles, essent les 12:00 hores del dia 24 de gener de 2022, es reuneixen presencialment en sessió ordinària prèvia convocatòria realitzada a l’efecte en els termes legalment establerts, els membres integrats de la Junta de Govern Local que a continuació es relacionen, en sessió ordinària i primera convocatòria, sota la presidència del Senyor Alcalde President, i assistit per mi, la Secretària municipal. 
+
+# **Assistents** 
+
+Miquel Noguer Planas, Alcalde Jordi Congost Genis, 1r Tinent Alcalde Esther Busquets Fernández, 2na Tinent Alcalde Miquel Cuenca Vallmajó, 3r Tinent Alcalde Lluis Miquel Costabella Portella, 4t Tinent Alcalde Anna Tarafa Güell, 5na Tinent Alcalde 
+
+# **Convidats** 
+
+Albert Tubert Yani, Regidor Gemma Feixas Mir, Regidora 
+
+# **Secretària** 
+
+Rosa M. Melero Agea 
+
+# **Interventora** 
+
+Anna Puig Puigcorbé 
+
+1
+
+<!-- pàgina 2 -->
+
+# **<mark>DESENVOLUPAMENT DE LA SESSIÓ</mark>** 
+
+Es declara oberta la sessió, i es passen a despatxar els assumptes que figuren a l'ordre del dia i que són els següents: 
+
+# **1. APROVACIÓ DE L’ACTA DE LA SESSIÓ ORDINÀRIA DE LA JUNTA DE GOVERN LOCAL CELEBRADA EL DIA 17 DE GENER DE 2022.** 
+
+Es dóna per llegida l’acta de la sessió ordinària de la Junta de Govern Local celebrada el dia 17 de gener de 2022, la qual ha estat tramesa a tots els membres, i s’aprova per unanimitat. 
+
+# **EN MATÈRIA D’URBANISME** 
+
+# **2. CONCESSIÓ DE LLICÈNCIA URBANÍSTICA PER LA REHABILITACIÓ I CANVI D’ÚS DEL LOCAL UBICAT A LA PLANTA BAIXA D’UN EDIFICI SITUAT AL CARRER SANT PERE, 9 (expedient X2021012194).** 
+
+# **<u>ANTECEDENTS DE FET</u>** 
+
+**Primer.-** En data 9 de setembre de 2021 (E2021013528) el Sr. D.F.X,  en nom i representació del Sr. A.P.R, en representació de PUIGDEMONT RIBAS, S.L. sol·licita llicència d’obres per a la rehabilitació i canvi d'us del local ubicat a la planta baixa d'un edifici situat al carrer Sant Pere, 9. 
+
+**Segon.-** En data 29 de novembre de 2021 es justifica el pagament de l’autoliquidació de la taxa per llicència urbanística. 
+
+**Tercer.-** En data 1 de desembre de 2021 ( E2021018607) s’aporta documentació. 
+
+**Quart** .- En data 17 de gener de 2022 l’enginyer emet informe favorable en matèria de seguretat en cas d’incendi. 
+
+**Cinquè.-** En data 19 de gener de 2022  l’arquitecte municipal emet informe favorable. 
+
+Atenent la documentació aportada s’estima  que l’import de les obres és el següent: SEGONS INFORME TÈCNIC: 113.739,96 €. 
+
+**Sisè** .- En data 19 de gener de 2022 la Cap del Servei d’Urbanisme emet informe jurídic en el sentit que procedeix atorgar la llicència urbanística sol·licitada. 
+
+# **<u>FONAMENTS DE DRET</u>** 
+
+La normativa aplicable està constituïda, essencialment, per la següent: 
+
+- Decret legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el Text Refós de la Llei d’Urbanisme de Catalunya (en endavant, TRLUC). 
+
+2
+
+<!-- pàgina 3 -->
+
+- Decret 305/2006, de 18 de juliol, pel qual s’aprova el Reglament de la Llei d’urbanisme. 
+
+- Decret 64/2014, de 13 de maig, pel qual s’aprova el Reglament sobre Protecció de la Legalitat Urbanística (en endavant, Decret 64/2014). 
+
+- Decret 179/1995, de 13 de juny, pel qual s’aprova el Reglament d’obres, activitats i serveis de les entitats locals (en endavant, ROAS). 
+
+- Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local (en endavant, LRBRL). 
+
+- Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya (en endavant, TRLMC). 
+
+- Llei 39/2015, de 1 d'octubre, del procediment administratiu comú de les Administracions Públiques. 
+
+- Llei 26/2010, de 3 d’agost, de Règim Jurídic i del Procediment de les Administracions Públiques de Catalunya. 
+
+- Reial Decret Legislatiu 7/2015, de 30 d’octubre, pel qual s’aprova el Text Refós de la Llei de Sòl i Rehabilitació Urbana ( TRLSRU). 
+
+- Pla Territorial parcial de les Comarques de Girona ( PTPCG), aprovat definitivament en data 14 de setembre de 2010 i publicat al DOGC núm. 5735, de 15 d’octubre de 2010. 
+
+- Pla Director Urbanístic del Pla de l’Estany, aprovat definitivament en data 12 d’abril de 2010 i publicat al DOGC núm. 5613, de 22 d’abril. 
+
+- Pla d’Ordenació Urbanístic Municipal aprovat definitivament per la Comissió Territorial d’Urbanisme de Catalunya el 22/12/2020 i publicat  al DOGC número 8340, de data 12/02/2021, a efectes de la seva executivitat. 
+
+- <mark>Text Refós de les Ordenances de l’edificació relatives al municipi de Banyoles, aprovades definitivament per acord del Ple de data 1 d’octubre de 2007 i les seves modificacions.</mark> 
+
+ATÈS que l’adopció d’aquest acord és competència de la Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest Ajuntament, mitjançant Decret d’Alcaldia 2019DECR003113, de data 19 de juny de 2019. 
+
+D’acord amb les competències que corresponen a la Junta de Govern Local segons l’article 54.2 b) del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya. 
+
+Per tot això, la Junta de Govern Local aprova per unanimitat l’adopció del següent 
+
+# **ACORD** 
+
+**PRIMER.- ATORGAR** llicència a PUIGDEMONT RIBAS, S.L. per a la rehabilitació i canvi d'us del local ubicat a la planta baixa d'un edifici situat al carrer Sant Pere, 9, 
+
+3
+
+<!-- pàgina 4 -->
+
+de  referència cadastral 0831218DG8603S0001YO d’acord amb els informes tècnic i jurídic obrants a l’expedient X2021012194. 
+
+**El temps que hom tindrà per tal de fer l’obra serà de 18 MESOS** , a comptar des de l’endemà de la data de notificació de l’autorització, llevat que s’obtingui una pròrroga, segons els termes previstos en les ordenances vigents. 
+
+**SEGON.- CONDICIONAR** l’executivitat de la llicència a l’aportació, abans de l’inici de les obres, de la següent documentació: 
+
+- Cal disposar del projecte visat pel col·legi professional en cas ho determini la legislació vigent, i presentar-ne una còpia a l’Ajuntament juntament amb un informe signat per la direcció facultativa de l’obra on s’indiqui que el projecte executiu s’ajusta al projecte sobre el qual s’ha concedit la llicència d’obres (article 34.3 del Decret 64/2014). També haurà d’incloure la justificació dels aspectes indicats a la nota aclaridora sobre la substitució de l’aportació solar mínima per a la producció d’ACS mitjançant bomba de calor aerotèrmica de 10 de març de 2016, de la Direcció General d’Energia, Mines i Seguretat Industrial de la GENCAT. 
+
+- El full d’assumeix de la direcció d’obra, visat. 
+
+- El nomenament del constructor. 
+
+- El document d’acceptació amb el gestor de residus autoritzat, dels residus generats previstos en l’execució de l’obra. En aquest document hi ha de constar el codi de gestor, el domicili de l'obra i l'import rebut en concepte de dipòsit per a la posterior gestió, corresponentment signat. 
+
+ALTRES CONDICIONANTS 
+
+- Caldrà reposar el paviment de la vorera. 
+
+**TERCER.- ADVERTIR** al Sr. A.P.R, en representació de PUIGDEMONT RIBAS, S.L. que, pel que fa a l'execució de les obres, mentre estigui vigent la situació d’emergència sanitària derivada del COVID-19, s’hauran de tenir en consideració les limitacions, restriccions o mesures que puguin ser d’aplicació, que imposi la normativa dictada o que dictin les autoritats competents, a la qual hauran de donar compliment. 
+
+**QUART.- COMUNICAR** que l’atorgament de la llicència comporta l’obligació de l’interessat d’ingressar dins els 10 dies següents a la recepció d’aquesta notificació l’autoliquidació de la quota provisional de l’Impost sobre Construccions, Instal·lacions i Obres mitjançant el document que s’acompanya. 
+
+# **CONDICIONS GENERALS** 
+
+1. S’atorga sense perjudici de les atribucions d’altres Autoritats o Organismes, salvant els possibles drets de tercers i amb subjecció a la normativa urbanística vigent i projecte presentat. 
+
+2. S’haurà d’ajustar a l’alineació i rasants establertes, construir tots els serveis urbanístics exigits per la vigent legislació i reposar adequadament i d’immediat les 
+
+4
+
+<!-- pàgina 5 -->
+
+instal·lacions de servei públic afectades per les obres, en la forma i terminis que indiquin els Serveis Tècnics Municipals. 
+
+3. El promotor haurà de cedir gratuïtament el terreny per al vial fronter, en el supòsit de nova alineació. 
+
+4. L’encarregat de l’obra ha de tenir a disposició de la Inspecció Municipal una còpia del projecte d’execució. 
+
+5. **Les obres s’han d’iniciar dins del termini de 6 MESOS** a comptar des de l'endemà de la data de notificació de la llicència i hauran de finalitzar-se en la data assenyalada en el primer paràgraf de la present notificació. 
+
+6. Als efectes previstos en l’article 189 del Decret Legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el text refós de la Llei d’Urbanisme, s’adverteix que la llicència urbanística caduca, si en finir qualsevol dels terminis anteriorment expressats, o les pròrrogues corresponents, no s’han començat o no s’han acabat les obres. 
+
+7. Si la llicència urbanística ha caducat, les obres no es poden iniciar ni prosseguir si no se’n demana i se n’obté una de nova, ajustada a l’ordenació urbanística en vigor, llevat dels casos en què s’hagi acordat la suspensió de l’atorgament. 
+
+8. Els titulars de la llicència urbanística tenen dret a obtenir una pròrroga tant del termini de començament com del termini d’acabament de les obres, i l’obtenen, en virtut de la llei, per la meitat del termini de què es tracti, si la sol·liciten d’una manera justificada abans d’exhaurir-se  els terminis establerts. 
+
+9. D’acord amb el que disposa l’article 40.5 i 6 del Text Refós de les ordenances relatives a l’edificació del municipi de Banyoles i el Reglament del servei municipal de clavegueram la persona titular de la llicència ha de <u>comunicar l’acabament de cada una de les següents fases a efectes control de l’execució de les obres i de la correcta connexió a la xarxa de clavegueram:</u> 
+
+   1. L’inici de les obres quan la llicència hagi establert la necessitat de replanteig. 
+
+   2. La finalització de l’estructura corresponent a la planta baixa, en cas d’obra nova o de la primera que s’addicioni si es tracta d’una ampliació. 
+
+   3. L’acabament de la coberta 
+
+En tot cas, encara que no coincideixi amb les fases anteriors,  la persona titular de la llicència ha de comunicar la finalització de les obres que permeti comprovar <u>la correcta connexió a la xarxa de clavegueram,</u> d’acord amb el que preveu el Reglament del servei municipal de clavegueram. 
+
+10. Les liquidacions de taxes i provisional de l’impost sobre construccions, instal·lacions i obres, li seran notificades d’acord amb l’article 103 del Text Refós de la Llei Reguladora de les Hisendes Locals, de 5 de març de 2004. 
+
+11. Per a les obres de moviment a la via pública (obres de construcció, renovació, millora o reparació d’instal·lacions de servei a la via pública consistents en cales, 
+
+5
+
+<!-- pàgina 6 -->
+
+canalitzacions i connexions), s'haurà d'obtenir llicència municipal.  Aquestes autoritzacions d’ús privatiu de la via pública estaran subjectes a concessió administrativa, en la qual s’establirà la durada i les condicions de la concessió. 
+
+12. Qualsevol tipus d’ocupació de la via publica amb materials de construcció, runes, tanques, bastides o altres instal·lacions anàlogues hauran d’estar subjectes a l’obtenció de la corresponent llicència. 
+
+13. No s'atorgaran llicències d'obres que impliquin el moviment de paviments que s'haguessin construït en els dos anys anteriors, excepte en casos de necessitat urgent, acreditada a l'expedient oportú, motiu pel qual serà obligació del sol·licitant l'avís a la resta de companyies i afectats, cosa que s'haurà d'acreditar amb avís de rebuda a l'Ajuntament. 
+
+14. Les llicències de cales, canalitzacions i connexions caducaran als sis mesos del seu atorgament i hi figurarà al durada màxima per a la realització de les obres. 
+
+15. En l’execució d’obertura de rases i cales a la via pública s’han d’observar els següents extrems: 
+
+   1. En l’autorització que es concedeixi quedaran incloses les fases d’obertura i reposició de paviment. 
+
+   2. Les rases no podran romandre obertes per un període superior a cinc dies. Tampoc no podran ser interceptats els accessos a habitatges i locals comercials i industrials. En cap cas no podrà obrir-se la rasa amb una longitud superior a 100 m i hauran de tapar-la abans de començar l’obertura d’un altre tram d’igual longitud que la rasa autoritzada. Les rases efectuades com a conseqüència de campanyes comercials hauran d’efectuar-se segons el calendari d’execució proposat. Les cales s’hauran d’obrir per carrers i no es podrà començar un carrer fins que no s’hagi fet la reposició de l’anterior. La reposició d’encreuaments en la calçada s’haurà d’efectuar el mateix dia de la seva obertura, excepte si s’escau en festiu; en aquest cas, la reposició s’efectuarà el dia hàbil següent. 
+
+   3. L’execució de les obres i instal·lacions s’haurà d’ajustar a les disposicions de les ordenances específiques en la matèria. 
+
+   4. Una vegada acabada la rasa, tota la zona d’arbres haurà de quedar ben neta, sense restes de morter, formigó o terra, ni restes amb materials utilitzats per a la reposició. També s’haurà de netejar amb aigua a pressió. 
+
+   5. Quan ho requereixin les necessitats del servei públic i, especialment, del trànsit urbà, l’Administració municipal podrà imposar la modificació de les condicions de la concessió, sense que el peticionari tingui dreta a cap tipus d’indemnització. 
+
+   6. Per a la reposició del paviment, el titular de l’autorització haurà de reclamar la intervenció i l’execució de les empreses a les quals l’Ajuntament tingui concedida l’autorització per efectuar obres de reposició en les vies públiques. 
+
+   7. S’haurà de notificar la present autorització a la resta de companyies de serveis amb l’objecte de coordinar altres possibles rases de traçat parcialment o total coincident. 
+
+6
+
+<!-- pàgina 7 -->
+
+8. Les rases s’hauran de reblir, en la seva totalitat, amb subbase estesa i compactada, en capes de màxim 30 cm, fins a obtenir una compactació del 95% en vorera i del 98% en calçada de l’assaig proctor modificat. La capa d’acabat en el paviment de calçada i vorera haurà d’estar formada per 20 cm de formigó H-175 i 5 cm, com a mínim, de col·locació d’aglomerat asfàltic o el panot de vorera corresponent. 
+
+   9. Les rases s’han de reblir, en la seva totalitat, amb materials adequats que, segons els casos, seran grava-ciment a les calçades o materials procedents de matxucat 0/30, tipus subbase, tant en voreres com en calçades, que els serveis tècnics municipals determinin. L’estesa i compactació es faran en tongades de 30 cm com a mínim, fins a obtenir una densitat del 95% en vorera i 98% en calçada, de l’assaig proctor modificat. La capa de l’acabat en paviment de vorera haurà d’estar formada per 10 cm de formigó H- 175, sobre la qual es col·locarà el panot i, en els llocs on hi hagi gual, per 20 cm de formigó H-175 més el panot. A les calçades s’haurà de fer un reg d’imprimació sobre el reble i, finalment, s’hi haurà de col·locar una capa d’aglomerat asfàltic en calent, tipus S- 12 o D-12, d’un mínim de 5 cm de gruix. 
+
+16. El propietari es responsabilitzarà de tractar les façanes d’una manera adequada, per tal que tinguin un bon aspecte estètic. D’altra banda, les façanes se subjectaran a la servitud gratuïta, en instal·lar-hi plaques, números i suports que la Corporació Municipal cregui convenient de posar-hi. 
+
+17. Es recolliran, mitjançant canelons, les aigües de la pluja, fent-les escopir a la xarxa municipal, i les aigües residuals, per conducte de canonades impermeables que impedeixin emanacions, es portaran a la xarxa municipal mitjançant arqueta sifònica. La connexió a la xarxa, si fa el cas, serà efectuada per un treballador municipal, bé que anirà a càrrec del propietari. 
+
+18. La concessió d’aquesta llicència no es fa extensiva a l’ús de la construcció projectada. 
+
+19. En quant a l'acreditació del compliment de les obligacions tributàries i fiscals en relació amb l’Impost sobre Activitats Econòmiques, s'estarà al següent: 
+
+   1. Subjectes passius no exempts (Persones jurídiques amb xifra de negocis superior a 1 milió d’euros) 
+
+   <u>Rebut o justificant de pagament de l’I.A.E. de l’exercici corrent en alguna de les 3 modalitats següents:</u> 
+
+      - (1)  quota municipal del municipi de Banyoles 
+
+      - (2)  quota provincial de la província de Girona. 
+
+      - (3)  quota nacional 
+
+   2. Subjectes Passius exempts 
+
+      - (1)  Persones físiques. 
+
+      - (2)  Persones jurídiques amb xifra de negocis inferior a 1 milió d’euros. 
+
+7
+
+<!-- pàgina 8 -->
+
+<u>Certificat de l’Agència Estatal d’Administració Tributària que acrediti</u> que consten donats d’alta al Cens d’obligats tributaris. 
+
+20. En el supòsit d’haver-se d’instal·lar una grua per al desenvolupament de les obres, s’haurà d’aportar la següent documentació: 
+
+DOCUMENTACIO A PRESENTAR ABANS DEL MUNTATGE DE LA GRUA 
+
+      1. Model GR-1 del Departament d’Indústria i Energia de la Generalitat de Catalunya, degudament segellat per una E.I.C. (Entitat d’Inspecció i Control concessionària del Departament). 
+
+      2. Plànol de situació de la grua, amb les àrees de radi d’acció del seu braç giratori. Tot plegat anirà signat per l’arquitecte autor del projecte o pel director de les obres. 
+
+      3. Pòlissa d’assegurança amb cobertura total per qualsevol mena d’accident, que sigui ocasionat per la grua, mentre es faci estada a l’obra. 
+
+   - DOCUMENTACIO A PRESENTAR UNA VEGADA INSTAL·LADA LA GRUA: 
+
+      4. Certificat de bon funcionament de la seguretat de la grua mentre durin les obres i fins que aquesta es paralitzarà i/o es desmuntarà. El certificat haurà d’haver estat expedit per un tècnic competent, d’acord amb les disposicions legals vigents, i haurà d’haver estat visada pel col·legi corresponent. 
+
+      5. Certificació de la casa que hagi fet la instal·lació, que acrediti el perfecte estat de muntatge i funcionament de la grua. 
+
+21. En el supòsit que com a conseqüència de diferents alçades, reculades, profunditat edificable, o d’altres causes, puguin sortir mitgeres al descobert, s’hauran d’acabar amb materials de façana. 
+
+22. En els cas que les edificacions siguin de nova planta o s’hagi de reposar una part important de les voreres o els serveis situats en aquestes com a conseqüència de les obres atorgades, s’haurà d’executar una nova vorera amb una amplada mínima de 150 cm, en la mesura del possible i prèvia aprovació per part dels serveis tècnics de l’àrea de serveis territorials de l’Ajuntament de Banyoles. 
+
+23. L’horari dels treballs a la via pública i obres estarà comprès entre les 8:00 hores i les 20:00 hores, de dilluns a dissabte, excepte festius. En cas que el treball s’hagi de realitzar fora de l’horari establert, s’exigirà una autorització expressa de l’Ajuntament, que estableix l’horari per a l’exercici de l’activitat. 
+
+# **3. CONCESSIÓ DE LLICÈNCIA URBANÍSTICA PER LA REFORMA INTERIOR D’UN HABITATGE AL PSG. LLUIS MARIÀ VIDAL, 20 (expedient X2021011517).** 
+
+# **<u>ANTECEDENTS DE FET</u>** 
+
+**Primer.** - En data 4 de novembre de 2021 (E2021016979) el Sr. M.D.LL,  en nom i representació del Sr. J.I.M.A,  sol·licita llicència d’obres per a reforma interior d’un habitatge situat al Pg. Lluís Maria Vidal, 20. 
+
+**Segon.-** En data 22 de novembre de 2021 es justifica el pagament de l’autoliquidació de la taxa per llicència urbanística. 
+
+8
+
+<!-- pàgina 9 -->
+
+**Tercer** .- En data 20 de gener de 2022  l’arquitecte municipal emet informe favorable. 
+
+**Quart** .- Atenent la documentació aportada s’estima  que l’import de les obres és el següent: SEGONS INFORME TÈCNIC: 75.438,93 €. 
+
+**Cinquè** .- En data 20 de gener de 2022 la Cap del Servei d’Urbanisme emet informe jurídic en el sentit que procedeix atorgar la llicència urbanística sol·licitada. 
+
+# **<u>FONAMENTS DE DRET</u>** 
+
+La normativa aplicable està constituïda, essencialment, per la següent: 
+
+- Decret legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el Text Refós de la Llei d’Urbanisme de Catalunya (en endavant, TRLUC). 
+
+- Decret 305/2006, de 18 de juliol, pel qual s’aprova el Reglament de la Llei d’urbanisme. 
+
+- Decret 64/2014, de 13 de maig, pel qual s’aprova el Reglament sobre Protecció de la Legalitat Urbanística (en endavant, Decret 64/2014). 
+
+- Decret 179/1995, de 13 de juny, pel qual s’aprova el Reglament d’obres, activitats i serveis de les entitats locals (en endavant, ROAS). 
+
+- Llei 7/1985, de 2 d’abril, Reguladora de les Bases del Règim Local (en endavant, LRBRL). 
+
+- Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal i de Règim Local de Catalunya (en endavant, TRLMC). 
+
+- Llei 39/2015, de 1 d'octubre, del procediment administratiu comú de les Administracions Públiques. 
+
+- Llei 26/2010, de 3 d’agost, de Règim Jurídic i del Procediment de les Administracions Públiques de Catalunya. 
+
+- Reial Decret Legislatiu 7/2015, de 30 d’octubre, pel qual s’aprova el Text Refós de la Llei de Sòl i Rehabilitació Urbana ( TRLSRU). 
+
+- Pla Territorial parcial de les Comarques de Girona ( PTPCG), aprovat definitivament en data 14 de setembre de 2010 i publicat al DOGC núm. 5735, de 15 d’octubre de 2010. 
+
+- Pla Director Urbanístic del Pla de l’Estany, aprovat definitivament en data 12 d’abril de 2010 i publicat al DOGC núm. 5613, de 22 d’abril. 
+
+- Pla d’Ordenació Urbanístic Municipal aprovat definitivament per la Comissió Territorial d’Urbanisme de Catalunya el 22/12/2020 i publicat  al DOGC número 8340, de data 12/02/2021, a efectes de la seva executivitat. 
+
+- <mark>Text Refós de les Ordenances de l’edificació relatives al municipi de Banyoles, aprovades definitivament per acord del Ple de data 1 d’octubre de 2007 i les seves modificacions.</mark> 
+
+9
+
+<!-- pàgina 10 -->
+
+ATÈS que l’adopció d’aquest acord és competència de la Junta de Govern Local, en virtut de les delegacions efectuades per l’alcalde d’aquest Ajuntament, mitjançant Decret d’Alcaldia 2019DECR003113, de data 19 de juny de 2019. 
+
+D’acord amb les competències que corresponen a la Junta de Govern Local segons l’article 54.2 b) del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya. 
+
+Per tot això, la Junta de Govern Local aprova per unanimitat l’adopció del següent 
+
+# **ACORD** 
+
+**PRIMER.- ATORGAR** llicència al Sr. J.I.M.A, per a la reforma interior de l’habitatge del Passeig Lluis Marià Vidal, 20, de  referència cadastral 0134704DG8603S, d’acord amb els informes tècnic i jurídic obrants a l’expedient X2021011517. 
+
+**El temps que hom tindrà per tal de fer l’obra serà de 18 MESOS** , a comptar des de l’endemà de la data de notificació de l’autorització, llevat que s’obtingui una pròrroga, segons els termes previstos en les ordenances vigents. 
+
+**SEGON.- CONDICIONAR** l’executivitat de la llicència a l’aportació, abans de l’inici de les obres, de la següent documentació: 
+
+- El nomenament del constructor abans de començar les obres. 
+
+- El document d’acceptació amb el gestor de residus autoritzat, dels residus generats previstos en l’execució de l’obra. En aquest document hi ha de constar el codi de gestor, el domicili de l'obra i l'import rebut en concepte de dipòsit per a la posterior gestió, corresponentment signat. 
+
+# ALTRES CONDICIONANTS 
+
+- Caldrà reposar el paviment de la vorera 
+
+**TERCER.- ADVERTIR** al Sr. J.I.M.A, que, pel que fa a l'execució de les obres, mentre estigui vigent la situació d’emergència sanitària derivada del COVID-19, s’hauran de tenir en consideració les limitacions, restriccions o mesures que puguin ser d’aplicació, que imposi la normativa dictada o que dictin les autoritats competents, a la qual hauran de donar compliment. 
+
+**QUART.- COMUNICAR** que l’atorgament de la llicència comporta l’obligació de l’interessat d’ingressar dins els 10 dies següents a la recepció d’aquesta notificació l’autoliquidació de la quota provisional de l’Impost sobre Construccions, Instal·lacions i Obres mitjançant el document que s’acompanya. 
+
+# **CONDICIONS GENERALS** 
+
+1. S’atorga sense perjudici de les atribucions d’altres Autoritats o Organismes, salvant els possibles drets de tercers i amb subjecció a la normativa urbanística vigent i projecte presentat. 
+
+10
+
+<!-- pàgina 11 -->
+
+2. S’haurà d’ajustar a l’alineació i rasants establertes, construir tots els serveis urbanístics exigits per la vigent legislació i reposar adequadament i d’immediat les instal·lacions de servei públic afectades per les obres, en la forma i terminis que indiquin els Serveis Tècnics Municipals. 
+
+3. El promotor haurà de cedir gratuïtament el terreny per al vial fronter, en el supòsit de nova alineació. 
+
+4. L’encarregat de l’obra ha de tenir a disposició de la Inspecció Municipal una còpia del projecte d’execució. 
+
+5. Les obres s’han d’iniciar dins del termini de 6 MESOS a comptar des de l'endemà de la data de notificació de la llicència i hauran de finalitzar-se en la data assenyalada en el primer paràgraf de la present notificació. 
+
+6. Als efectes previstos en l’article 189 del Decret Legislatiu 1/2010, de 3 d’agost, pel qual s’aprova el text refós de la Llei d’Urbanisme, s’adverteix que la llicència urbanística caduca, si en finir qualsevol dels terminis anteriorment expressats, o les pròrrogues corresponents, no s’han començat o no s’han acabat les obres. 
+
+7. Si la llicència urbanística ha caducat, les obres no es poden iniciar ni prosseguir si no se’n demana i se n’obté una de nova, ajustada a l’ordenació urbanística en vigor, llevat dels casos en què s’hagi acordat la suspensió de l’atorgament. 
+
+8. Els titulars de la llicència urbanística tenen dret a obtenir una pròrroga tant del termini de començament com del termini d’acabament de les obres, i l’obtenen, en virtut de la llei, per la meitat del termini de què es tracti, si la sol·liciten d’una manera justificada abans d’exhaurir-se  els terminis establerts. 
+
+9. D’acord amb el que disposa l’article 40.5 i 6 del Text Refós de les ordenances relatives a l’edificació del municipi de Banyoles i el Reglament del servei municipal de clavegueram la persona titular de la llicència ha de <u>comunicar l’acabament de cada una de les següents fases a efectes control de l’execució de les obres i de la correcta connexió a la xarxa de clavegueram:</u> 
+
+   1. L’inici de les obres quan la llicència hagi establert la necessitat de replanteig. 
+
+   2. La finalització de l’estructura corresponent a la planta baixa, en cas d’obra nova o de la primera que s’addicioni si es tracta d’una ampliació. 
+
+   3. L’acabament de la coberta 
+
+En tot cas, encara que no coincideixi amb les fases anteriors,  la persona titular de la llicència ha de comunicar la finalització de les obres que permeti comprovar <u>la correcta connexió a la xarxa de clavegueram,</u> d’acord amb el que preveu el Reglament del servei municipal de clavegueram. 
+
+10. Les liquidacions de taxes i provisional de l’impost sobre construccions, instal·lacions i obres, li seran notificades d’acord amb l’article 103 del Text Refós de la Llei Reguladora de les Hisendes Locals, de 5 de març de 2004. 
+
+11
+
+<!-- pàgina 12 -->
+
+11. Per a les obres de moviment a la via pública (obres de construcció, renovació, millora o reparació d’instal·lacions de servei a la via pública consistents en cales, canalitzacions i connexions), s'haurà d'obtenir llicència municipal.  Aquestes autoritzacions d’ús privatiu de la via pública estaran subjectes a concessió administrativa, en la qual s’establirà la durada i les condicions de la concessió. 
+
+12. Qualsevol tipus d’ocupació de la via publica amb materials de construcció, runes, tanques, bastides o altres instal·lacions anàlogues hauran d’estar subjectes a l’obtenció de la corresponent llicència. 
+
+13. No s'atorgaran llicències d'obres que impliquin el moviment de paviments que s'haguessin construït en els dos anys anteriors, excepte en casos de necessitat urgent, acreditada a l'expedient oportú, motiu pel qual serà obligació del sol·licitant l'avís a la resta de companyies i afectats, cosa que s'haurà d'acreditar amb avís de rebuda a l'Ajuntament. 
+
+14. Les llicències de cales, canalitzacions i connexions caducaran als sis mesos del seu atorgament i hi figurarà al durada màxima per a la realització de les obres. 
+
+15. En l’execució d’obertura de rases i cales a la via pública s’han d’observar els següents extrems: 
+
+   1. En l’autorització que es concedeixi quedaran incloses les fases d’obertura i reposició de paviment. 
+
+   2. Les rases no podran romandre obertes per un període superior a cinc dies. Tampoc no podran ser interceptats els accessos a habitatges i locals comercials i industrials. En cap cas no podrà obrir-se la rasa amb una longitud superior a 100 m i hauran de tapar-la abans de començar l’obertura d’un altre tram d’igual longitud que la rasa autoritzada. Les rases efectuades com a conseqüència de campanyes comercials hauran d’efectuar-se segons el calendari d’execució proposat. Les cales s’hauran d’obrir per carrers i no es podrà començar un carrer fins que no s’hagi fet la reposició de l’anterior. La reposició d’encreuaments en la calçada s’haurà d’efectuar el mateix dia de la seva obertura, excepte si s’escau en festiu; en aquest cas, la reposició s’efectuarà el dia hàbil següent. 
+
+   3. L’execució de les obres i instal·lacions s’haurà d’ajustar a les disposicions de les ordenances específiques en la matèria. 
+
+   4. Una vegada acabada la rasa, tota la zona d’arbres haurà de quedar ben neta, sense restes de morter, formigó o terra, ni restes amb materials utilitzats per a la reposició. També s’haurà de netejar amb aigua a pressió. 
+
+   5. Quan ho requereixin les necessitats del servei públic i, especialment, del trànsit urbà, l’Administració municipal podrà imposar la modificació de les condicions de la concessió, sense que el peticionari tingui dreta a cap tipus d’indemnització. 
+
+   6. Per a la reposició del paviment, el titular de l’autorització haurà de reclamar la intervenció i l’execució de les empreses a les quals l’Ajuntament tingui concedida l’autorització per efectuar obres de reposició en les vies públiques. 
+
+12
+
+<!-- pàgina 13 -->
+
+7. S’haurà de notificar la present autorització a la resta de companyies de serveis amb l’objecte de coordinar altres possibles rases de traçat parcialment o total coincident. 
+
+   8. Les rases s’hauran de reblir, en la seva totalitat, amb subbase estesa i compactada, en capes de màxim 30 cm, fins a obtenir una compactació del 95% en vorera i del 98% en calçada de l’assaig proctor modificat. La capa d’acabat en el paviment de calçada i vorera haurà d’estar formada per 20 cm de formigó H-175 i 5 cm, com a mínim, de col·locació d’aglomerat asfàltic o el panot de vorera corresponent. 
+
+   9. Les rases s’han de reblir, en la seva totalitat, amb materials adequats que, segons els casos, seran grava-ciment a les calçades o materials procedents de matxucat 0/30, tipus subbase, tant en voreres com en calçades, que els serveis tècnics municipals determinin. L’estesa i compactació es faran en tongades de 30 cm com a mínim, fins a obtenir una densitat del 95% en vorera i 98% en calçada, de l’assaig proctor modificat. La capa de l’acabat en paviment de vorera haurà d’estar formada per 10 cm de formigó H- 175, sobre la qual es col·locarà el panot i, en els llocs on hi hagi gual, per 20 cm de formigó H-175 més el panot. A les calçades s’haurà de fer un reg d’imprimació sobre el reble i, finalment, s’hi haurà de col·locar una capa d’aglomerat asfàltic en calent, tipus S- 12 o D-12, d’un mínim de 5 cm de gruix. 
+
+16. El propietari es responsabilitzarà de tractar les façanes d’una manera adequada, per tal que tinguin un bon aspecte estètic. D’altra banda, les façanes se subjectaran a la servitud gratuïta, en instal·lar-hi plaques, números i suports que la Corporació Municipal cregui convenient de posar-hi. 
+
+17. Es recolliran, mitjançant canelons, les aigües de la pluja, fent-les escopir a la xarxa municipal, i les aigües residuals, per conducte de canonades impermeables que impedeixin emanacions, es portaran a la xarxa municipal mitjançant arqueta sifònica. La connexió a la xarxa, si fa el cas, serà efectuada per un treballador municipal, bé que anirà a càrrec del propietari. 
+
+18. La concessió d’aquesta llicència no es fa extensiva a l’ús de la construcció projectada. 
+
+19. En quant a l'acreditació del compliment de les obligacions tributàries i fiscals en relació amb l’Impost sobre Activitats Econòmiques, s'estarà al següent: 
+
+   1. Subjectes passius no exempts (Persones jurídiques amb xifra de negocis superior a 1 milió d’euros) 
+
+   <u>Rebut o justificant de pagament de l’I.A.E. de l’exercici corrent en alguna de les 3 modalitats següents:</u> 
+
+      - (1)  quota municipal del municipi de Banyoles 
+
+      - (2)  quota provincial de la província de Girona. 
+
+      - (3)  quota nacional 
+
+   2. Subjectes Passius exempts 
+
+      - (1)  Persones físiques. 
+
+13
+
+<!-- pàgina 14 -->
+
+- (2)  Persones jurídiques amb xifra de negocis inferior a 1 milió d’euros. 
+
+<u>Certificat de l’Agència Estatal d’Administració Tributària que acrediti</u> que consten donats d’alta al Cens d’obligats tributaris. 
+
+20. En el supòsit d’haver-se d’instal·lar una grua per al desenvolupament de les obres, s’haurà d’aportar la següent documentació: 
+
+   - DOCUMENTACIO A PRESENTAR ABANS DEL MUNTATGE DE LA GRUA 
+
+      1. Model GR-1 del Departament d’Indústria i Energia de la Generalitat de Catalunya, degudament segellat per una E.I.C. (Entitat d’Inspecció i Control concessionària del Departament). 
+
+      2. Plànol de situació de la grua, amb les àrees de radi d’acció del seu braç giratori. Tot plegat anirà signat per l’arquitecte autor del projecte o pel director de les obres. 
+
+      3. Pòlissa d’assegurança amb cobertura total per qualsevol mena d’accident, que sigui ocasionat per la grua, mentre es faci estada a l’obra. 
+
+# DOCUMENTACIO A PRESENTAR UNA VEGADA INSTAL·LADA LA GRUA: 
+
+   4. Certificat de bon funcionament de la seguretat de la grua mentre durin les obres i fins que aquesta es paralitzarà i/o es desmuntarà. El certificat haurà d’haver estat expedit per un tècnic competent, d’acord amb les disposicions legals vigents, i haurà d’haver estat visada pel col·legi corresponent. 
+
+   5. Certificació de la casa que hagi fet la instal·lació, que acrediti el perfecte estat de muntatge i funcionament de la grua. 
+
+21. En el supòsit que com a conseqüència de diferents alçades, reculades, profunditat edificable, o d’altres causes, puguin sortir mitgeres al descobert, s’hauran d’acabar amb materials de façana. 
+
+22. En els cas que les edificacions siguin de nova planta o s’hagi de reposar una part important de les voreres o els serveis situats en aquestes com a conseqüència de les obres atorgades, s’haurà d’executar una nova vorera amb una amplada mínima de 150 cm, en la mesura del possible i prèvia aprovació per part dels serveis tècnics de l’àrea de serveis territorials de l’Ajuntament de Banyoles. 
+
+23. L’horari dels treballs a la via pública i obres estarà comprès entre les 8:00 hores i les 20:00 hores, de dilluns a dissabte, excepte festius. En cas que el treball s’hagi de realitzar fora de l’horari establert, s’exigirà una autorització expressa de l’Ajuntament, que estableix l’horari per a l’exercici de l’activitat. 
+
+# **ALTRES ASSUMPTES DE CARÀCTER URGENT** 
+
+En compliment del que estableix l’article 44 del ROM es proposa que s’inclogui per raó d’urgència a la consideració de la Junta de Govern Local un assumpte no comprès dins l’ordre del dia i que correspon a l’aprovació de l'adjudicació del contracte administratiu de les obres del projecte bàsic i executiu de reforma i ampliació del Museu Arqueològic Comarcal de Banyoles. 
+
+L’Alcalde sotmet la urgència a votació d’aquest assumpte, que s’aprova per unanimitat. 
+
+14
+
+<!-- pàgina 15 -->
+
+# **4. APROVACIÓ DE L'ADJUDICACIÓ DEL CONTRACTE ADMINISTRATIU DE LES OBRES DEL PRJOJECTE BÀSIC I EXECUTIU DE REFORMA I AMPLIACIÓ DEL MUSEU ARQUEOLÒGIC COMARCAL DE BANYOLES (expedient X2021009753).** 
+
+# **ANTECEDENTS DE FET** 
+
+I.- La Junta de Govern Local, en la sessió ordinària de data 22 de novembre de 2021, va aprovar l’expedient de contractació de les obres del Projecte bàsic i executiu de reforma i ampliació del museu arqueològic comarcal de Banyoles (MACB), per import de 1.781.416,52 €, es va aprovar el plec de clàusules administratives particulars i es va disposar l’obertura del procediment d’adjudicació, mitjançant procediment obert simplificat. 
+
+L’anunci de licitació es va publicar en el perfil del contractant de l’Ajuntament en data 13 de desembre de 2021, finalitzant el termini de presentació d’ofertes en data 13 de desembre de 2021. 
+
+Per Decret d’alcaldia 4997/2021 de 13 de desembre de 2021 es va resoldre ampliar el termini de presentació d’ofertes fins el dia 17.12.2021. Aquest Decret es va ratificar per la Junta de Govern Local de data 20.12.2021. 
+
+III.- En data 22 de desembre de 2021 es va reunir la Mesa de contractació de la licitació esmentada per procedir a l’obertura dels sobres digitals presentats per la única empresa que es va presentar a la licitació, VESTA REHABILITACIÓN SL, i un cop valorada la oferta va acordar, entre d’altres: 
+
+**“Primer.-** Que la unitat de contractació requereixi a l’empresa VESTA REHABILITACIÓN SL en ser l’oferta classificada en primer lloc (única oferta), resultar la millor oferta en relació a la qualitat preu, ajustar-se al que disposen els plecs de clàusules administratives particulars i el projecte de les obres objecte d’aquesta contractació, per tal que en el termini màxim de 7 dies hàbils presenti la documentació que correspongui per dur a terme l’adjudicació del contracte. 
+
+En ser obligatòria la inscripció al Registre Oficial de Licitadors i Empreses classificades del Sector Públic o al Registre Oficial de la corresponent Comunitat Autònoma, el licitador proposat com a adjudicatari restarà eximit de presentar la documentació relativa als requisits previs per a contractar amb l’Administració si aquesta documentació consta en algun dels dits Registres. Això no obstant, si que haurà de presentar els documents que no estiguin vigents en els esmentats registres. 
+
+**Segon.-** Que presentada la documentació per l’adjudicació, i un cop qualificada per la unitat de contractació, s’elevi la proposta d’adjudicació del contracte de les obres del Projecte bàsic i executiu de reforma i ampliació del 
+
+museu arqueològic comarcal de Banyoles (MACB) a la Junta de Govern Local, a favor de l’empresa VESTA REHABILITACIÓN SL amb NIF B64892839, d’acord amb la proposició que a continuació es detalla: 
+
+15
+
+<!-- pàgina 16 -->
+
+# **1) Oferta econòmica:** 
+
+|PBL<br>(Pressupost<br>base de licitació<br>IVA inclòs)|_Preu ofertat_<br>_(sense IVA)_|_IVA_|_Total preu ofertat_|
+|---|---|---|---|
+|1.781.416,52 €|1.469.093,10 €|308.509,55 €|1.777.602,65 €|
+
+
+# **2) Pressupost desglossat:** 
+
+Es presenta juntament amb aquest annex d’oferta un **SI** pressupost desglossat per partides d’obra amb el detall <u>dels preus unitaris complet segons l’oferta efectuada.</u> 
+
+El percentatge global de baixa ofert sobre el preu base de licitació, es repercutirà sobre cadascuna de les partides d’obra per un igual. 
+
+# **3)** **<u>Oferta sobre les millores:</u>** 
+
+# **3.1 Millores de l’obra** 
+
+||**Millora**|**Puntuació**|**Marcar la opció**<br>**que s’oferta amb**<br>**una X**|
+|---|---|---|---|
+|MILLORA 1|Porta corredissa automàtica|1,08|X|
+|MILLORA 2|Tancament sala reunions P2|1,35|X|
+|MILLORA 3|Repàs cobertes existents|3,07|X|
+|MILLORA 4|Revestiment escala rodona|0,94|X|
+|MILLORA 5|Compactes magatzem|8,29||
+|MILLORA 6|Fals sostre lames fusta|4,34|X|
+|MILLORA 7|Cadires i taules|3,35|X|
+|MILLORA 8|Sistema híbrid|7,58|X|
+
+
+# **3.2 Millora 2: Reducció del termini d’execució: Fins a un màxim de 15 punts** 
+
+|**Reducció del**<br>**termini d’execució**|**Total termini**<br>**execució**|**puntuació**|**Marcar la opció**<br>**amb una X**|
+|---|---|---|---|
+|1 mes|14 mesos|5||
+|2 mesos|13 mesos|10||
+|3 mesos|12 mesos|15|X|
+
+
+# **3.3 Millora 3: Termini de garantia: fins a un màxim de 5 punts** 
+
+16
+
+<!-- pàgina 17 -->
+
+|**Termini de**<br>**garantia**|**Termini**<br>**garantia total**|**Puntuació**|**Marcar la opció**<br>**que s’oferta**<br>**amb una X**|
+|---|---|---|---|
+|1 anyaddicional|2 anys|1||
+|2 anys addicionals|3 anys|2||
+|3 anys addicionals|4 anys|3||
+|4 anys addicionals|5 anys|4||
+|5 anys addicionals|6 anys|5|X|
+
+
+# (…)” 
+
+L’acta de la sessió està publicada al perfil del contractant de la licitació. 
+
+III.- En data 22.12.2021 es va notificar el requeriment de documentació a VESTA REHABILITACIÓN SL i en data 30.12.2021, registre d’entrada E2021020238, l’empresa va presentar la documentació requerida. 
+
+IV.- En data 3.01.2022 es requereix a l’empresa VESTA REHABILITACIÓN SL per tal que acrediti, abans de l’adjudicació del contracte, la obligació essencial del contracte d’acord amb el que preveu la clàusula 3.2 C) referent al personal que adscriurà al contracte, i en data 12.01.2021, registre d’entrada E2022000478, es presenta l’esmentada documentació. Aquesta documentació va ser esmenada, per falta de signatura, en data 14 de gener de 2022 (registre E2022000611). 
+
+V.- En data 17 de gener de 2022, la tècnica de contractació emet informe sobre l’anàlisi de la documentació presentada, qualificant-la com a correcta, i informa favorablement l’adjudicació del contracte de les obres del Projecte bàsic i executiu de reforma i ampliació del museu arqueològic comarcal de Banyoles (MACB, a favor de l’empresa VESTA REHABILITACIÓN SL. 
+
+Aquest informe consta a l’expedient amb codi segur de verificació CSV: b833b8292b46-4bb7-8505-08708458358ª. 
+
+VI.- També consta en l’expedient informe de conformitat de la Intervenció municipal. 
+
+VII. Per acord de la Junta de Govern de data 8 de març de 2021 es va adjudicar el contracte de serveis de redacció del projecte bàsic i executiu i posterior direcció d’obres de reforma i ampliació del museu arqueològic de Banyoles i la urbanització de l’entorn, a favor de l’empresa BIRULES CABRE ROMANS ARQUITECTES SCP, amb NIF J17211079. 
+
+Aquest contracte es va formalitzar en data 29 de març de 2021. 
+
+17
+
+<!-- pàgina 18 -->
+
+# **FONAMENTS DE DRET** 
+
+- Plec de clàusules administratives particulars que regeixen el contracte de les obres del Projecte bàsic i executiu de reforma i ampliació del museu arqueològic comarcal de Banyoles (MACB). Clàusula 2.12 _Adjudicació._ 
+
+- Articles 150 a 154 de la Llei 9/2017 de 8 de novembre, de contractes del sector Públic. 
+
+- De conformitat amb l’article 151 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic, la resolució d’adjudicació ha de ser motivada i s’ha de notificar als candidats o licitadors, havent-se de publicar en el perfil del contractant en el termini de 15 dies. 
+
+- La notificació s’ha de realitzar per mitjans electrònics de conformitat amb allò que s’estableix en la disposició addicional quinzena. 
+
+- El contracte es perfeccionarà amb la seva formalització i aquesta serà requisit imprescindible per poder iniciar-ne l’execució. 
+
+- Al tractar-se d’un contracte no susceptible de recurs especial, el contracte s’haurà de formalitzar dins els 15 dies hàbils següents a la notificació de l’adjudicació. 
+
+- Un cop formalitzat el contracte es comunicaran les dades bàsiques del contracte al Registre Públic de Contractes de la Generalitat, de conformitat amb el que disposa l’article 346 de la Llei 9/2017, de 8 de novembre, de contractes del sector públic 
+
+L’adopció d’aquest acord és competència d’aquesta Junta de Govern Local, en virtut de la delegació conferida per l’Alcaldia mitjançant Decret núm. 2019DECR003113 de data 19 de juny de 2019. 
+
+Per tot l’exposat, i de conformitat amb la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, mitjançant la qual es transposen a l’ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014, i la seva normativa de desplegament, pel Decret Llei 3/2016, de 31 de maig, de mesures urgents en matèria de contractació pública, així com per la resta de normativa legal aplicable. 
+
+Per tot això, la Junta de Govern Local aprova per unanimitat l’adopció del següent 
+
+# **ACORD** 
+
+**PRIMER.-** Classificar en primer lloc l’oferta presentada per l’empresa VESTA REHABILITACIÓN SL, amb NIF B64892839 (única oferta)  i adjudicar el contracte de les obres del projecte bàsic i executiu de reforma i ampliació del museu arqueològic comarcal de Banyoles (MACB), a favor de l’empresa esmentada, tal i com s’estableix a l’acord de l’acta de la Mesa de contractació del dia 22 de desembre de 2021, i d’acord amb la proposició que es detalla tot seguit: 
+
+18
+
+<!-- pàgina 19 -->
+
+# **1) Oferta econòmica:** 
+
+|Pressupost<br>base<br>de<br>licitació<br>IVA<br>inclòs.|_Preu ofertat_<br>_(sense IVA)_|_IVA_|_Total preu ofertat_|
+|---|---|---|---|
+|1.781.416,52 €|1.469.093,10 €|308.509,55 €|1.777.602,65 €|
+
+
+- **2)** **<u>Pressupost desglossat:</u>** Es presenta juntament amb aquest annex d’oferta un pressupost desglossat per partides d’obra amb el detall dels preus unitaris complet segons l’oferta efectuada 
+
+El percentatge global de baixa ofert sobre el preu base de licitació, es repercutirà sobre cadascuna de les partides d’obra per un igual. 
+
+# **<u>3) Millores:</u>** 
+
+# **3.1 Millores de l’obra** 
+
+||**Millora**|**Puntuació**|**Marcar la opció**<br>**que s’oferta amb**<br>**una X**|
+|---|---|---|---|
+|MILLORA 1|Porta corredissa automàtica|1,08|X|
+|MILLORA 2|Tancament sala reunions P2|1,35|X|
+|MILLORA 3|Repàs cobertes existents|3,07|X|
+|MILLORA 4|Revestiment escala rodona|0,94|X|
+|MILLORA 5|Compactes magatzem|8,29||
+|MILLORA 6|Fals sostre lames fusta|4,34|X|
+|MILLORA 7|Cadires i taules|3,35|X|
+|MILLORA 8|Sistema híbrid|7,58|X|
+
+
+- **3.2 Millora 2: Reducció del termini d’execució:** S’ofereix un termini de reducció de 3 mesos. Termini d’execució de l’obra de 12 mesos. 
+
+**3.3 Millora 3: Termini de garantia:** S’ofereix un termini de garantia addicional de 5 anys. Termini de garantia total de 6 anys. 
+
+Tal i com s’estableix la DA 3ª punt segon de la LCSP, en tractar-se d’un expedient de tramitació anticipada, aquesta adjudicació queda sotmesa a la condició suspensiva de l’efectiva consolidació dels recursos que han de finançar el contracte. 
+
+**SEGON.-** Autoritzar i disposar la despesa derivada del contracte per un import total de 1.777.602,65 € (IVA inclòs) a favor de l’empresa VESTA REHABILITACIÓN SL amb NIF B64892839, amb càrrec de la partida pressupostària 2022/40.33301.62246. MACB. Obres de restauració final. 
+
+19
+
+<!-- pàgina 20 -->
+
+**TERCER.-** Notificar aquest acord a BIRULES CABRE ROMANS ARQUITECTES SCP, amb NIF J17211079, que exercirà les funcions de direcció de l’obra i responsable del contracte d’acord amb el que estableix l’acord de la Junta de govern Local de data 8.03.2021 i el corresponent contracte formalitzat en data 29.03.2021 (expedient X2021000282). 
+
+**QUART.-** Nomenar al Sr. A.X.S,  com a Director d’execució de l’obra i coordinador de seguretat i salut, i notificar-li el present acord. 
+
+**CINQUÈ.-** Comunicar aquest acord al Sr. O.B.T, arquitecte municipal, com a responsable el seguiment d’aquest contracte. 
+
+**SISÈ.-** Traslladar l’acord a la Intervenció municipal, i a les Àrees d’urbanisme i cultura. 
+
+**SETÈ.-** Notificar aquest acord a l’empresa adjudicatària. 
+
+**VUITÈ.-** Publicar l’adjudicació del contracte en el Perfil del contractant de conformitat amb el estableix l’article 151.1 de la LCSP. 
+
+**NOVÈ.-** Citar el representant de l’empresa adjudicatària perquè formalitzi el corresponent contracte administratiu, en el termini màxim de 15 dies hàbils següents a la notificació d’aquest acord d’adjudicació, en els termes que disposa la DA 15ª de la LCSP. 
+
+**DESÈ.-** Inscriure les dades d’adjudicació del contracte, un cop formalitzat, en el Registre Públic de contractes de la Generalitat de Catalunya. 
+
+**CLOENDA.-** No havent-hi cap altre assumpte a tractar es conclou la sessió, sent les 12:30 hores de tot el qual, jo, com a Secretària, en dono fe. 
+
+20
+

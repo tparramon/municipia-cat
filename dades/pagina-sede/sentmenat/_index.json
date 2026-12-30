@@ -133,7 +133,7 @@
    }
   ]
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 207,
@@ -154,25 +154,6 @@
  },
  "documents": [
   {
-   "id": "doc--participacio--processos-participatius-en-tramit--0861e4",
-   "classe": "document",
-   "seccio": "participacio/processos-participatius-en-tramit",
-   "ine": "08267",
-   "titol": "Incorporació de senders i consulta massiva de fonts històriques al Catàleg de camins municipals",
-   "url": "https://sentmenat.eadministracio.cat/preview-document/ec1afba0-6118-4a72-a823-1cea0ac647b5",
-   "data": null,
-   "dins_de": "https://sentmenat.eadministracio.cat/transparency/3b61c282-91ad-4f8f-a800-1ddf01f35486/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 13639,
-   "pagines": 33,
-   "extraccio": "text-natiu",
-   "sha256": "316479b9862f0a0183a614ad6c76b6192fd4b93600da80a509a2055f54cc7061",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--0861e4.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--703e88",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -192,24 +173,42 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--703e88.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7050c5",
+   "id": "doc--participacio--processos-participatius-en-tramit--0861e4",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "participacio/processos-participatius-en-tramit",
    "ine": "08267",
-   "titol": "Catàleg de camins municipals del Terme municipal de Sentmenat",
-   "url": "https://sentmenat.eadministracio.cat/preview-document/3a51c01e-122b-4c69-9eb1-8e33f218b72e",
+   "titol": "Incorporació de senders i consulta massiva de fonts històriques al Catàleg de camins municipals",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/ec1afba0-6118-4a72-a823-1cea0ac647b5",
    "data": null,
    "dins_de": "https://sentmenat.eadministracio.cat/transparency/3b61c282-91ad-4f8f-a800-1ddf01f35486/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 30090,
-   "pagines": 269,
-   "extraccio": "mixt",
-   "sha256": "9097ece5d6b0be225a2212ad75f44b21548e34b1c15f70a2dcd8e06bfb379036",
+   "paraules": 13639,
+   "pagines": 33,
+   "extraccio": "text-natiu",
+   "sha256": "316479b9862f0a0183a614ad6c76b6192fd4b93600da80a509a2055f54cc7061",
    "format": "pdf",
-   "avisos": "57 de 269 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7050c5.md"
+   "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--0861e4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d652fe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08267",
+   "titol": "REGLAM_Reglament del Canal denuncies de l&#039;&#039;Ajuntament de Sentmenat",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/51b753fc-1003-4402-a1d2-62739b2f0663",
+   "data": null,
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/59bbfd42-7176-46e0-bf04-0acaf813ad3f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4929,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "66bb7bf9b3f86a091e3db02a73d588cb325859f8df3781c9bdad8425b135e848",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d652fe.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5ca2cf",
@@ -5017,23 +5016,24 @@
    "motiu": "El document no te text llegible ni per OCR."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d652fe",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7050c5",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08267",
-   "titol": "REGLAM_Reglament del Canal denuncies de l&#039;&#039;Ajuntament de Sentmenat",
-   "url": "https://sentmenat.eadministracio.cat/preview-document/51b753fc-1003-4402-a1d2-62739b2f0663",
+   "titol": "Catàleg de camins municipals del Terme municipal de Sentmenat",
+   "url": "https://sentmenat.eadministracio.cat/preview-document/3a51c01e-122b-4c69-9eb1-8e33f218b72e",
    "data": null,
-   "dins_de": "https://sentmenat.eadministracio.cat/transparency/59bbfd42-7176-46e0-bf04-0acaf813ad3f/",
+   "dins_de": "https://sentmenat.eadministracio.cat/transparency/3b61c282-91ad-4f8f-a800-1ddf01f35486/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 4929,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "66bb7bf9b3f86a091e3db02a73d588cb325859f8df3781c9bdad8425b135e848",
+   "paraules": 30090,
+   "pagines": 269,
+   "extraccio": "mixt",
+   "sha256": "9097ece5d6b0be225a2212ad75f44b21548e34b1c15f70a2dcd8e06bfb379036",
    "format": "pdf",
+   "avisos": "57 de 269 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d652fe.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7050c5.md"
   }
  ],
  "pendents": 0

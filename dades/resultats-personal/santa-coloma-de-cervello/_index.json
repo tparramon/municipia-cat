@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santacolomadecervello/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 316,
   "amb_text": 219,
-  "sense_document": 66,
+  "sense_document": 84,
   "sense_text": 0,
   "pendent_ocr": 11,
-  "errors": 20,
+  "errors": 2,
   "pagines": 1175,
   "ocr": 1,
   "pendents": 0
@@ -49,8 +49,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-095722",
-   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos — Definitiva (TA 0)",
+   "id": "RP-2026-5be91b",
+   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos — Definitiva (TA)",
    "data": "2026-10-08",
    "url": "https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=651355",
    "pdf": null,
@@ -69,12 +69,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-396886",
-   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPB 0)",
+   "id": "RP-2026-636e1a",
+   "titol": "1 plaça d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPB)",
    "data": "2026-09-23",
    "url": "http://bop.diba.cat/anunci/3992596",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3992596",
-   "fitxer": "documents/RP-2026-396886.md",
+   "fitxer": "documents/RP-2026-636e1a.md",
    "pagines": 2,
    "paraules": 576,
    "sha256": "c779ca6e04186b19",
@@ -89,8 +89,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-2117a7",
-   "titol": "Borsa de treball de places de Cap de la brigada — Resolució de la convocatòria — Borsa (TA 0)",
+   "id": "RP-2026-da59f1",
+   "titol": "Borsa de treball de places de Cap de la brigada — Resolució de la convocatòria — Borsa (TA)",
    "data": "2026-08-24",
    "url": "https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=644209",
    "pdf": null,
@@ -129,8 +129,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-25d47f",
-   "titol": "2 places d'Agent de la Policia Local — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2026-bc4e81",
+   "titol": "2 places d'Agent de la Policia Local — Resolució de la convocatòria (TA)",
    "data": "2026-08-24",
    "url": "https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=644211",
    "pdf": null,
@@ -209,12 +209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-02395c",
-   "titol": "1 plaça d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2026-e2da28",
+   "titol": "1 plaça d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2026-07-27",
    "url": "http://bop.diba.cat/anunci/3974459",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3974459",
-   "fitxer": "documents/RP-2026-02395c.md",
+   "fitxer": "documents/RP-2026-e2da28.md",
    "pagines": 13,
    "paraules": 8505,
    "sha256": "a63f3d429052303a",
@@ -229,8 +229,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-e9d535",
-   "titol": "4 places d'Educador de la Llar d'Infants Municipal — Llista d'admesos i exclosos — Definitiva (TA 0)",
+   "id": "RP-2026-c70a75",
+   "titol": "4 places d'Educador de la Llar d'Infants Municipal — Llista d'admesos i exclosos — Definitiva (TA)",
    "data": "2026-07-16",
    "url": "https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=639715",
    "pdf": null,
@@ -239,8 +239,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=639715",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -249,8 +249,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-076a24",
-   "titol": "4 places d'Educador de la Llar d'Infants Municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA 0)",
+   "id": "RP-2026-06c61f",
+   "titol": "4 places d'Educador de la Llar d'Infants Municipal — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (TA)",
    "data": "2026-07-02",
    "url": "https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=636950",
    "pdf": null,
@@ -259,8 +259,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=636950",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -289,8 +289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-d980ba",
-   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2026-3d6362",
+   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA)",
    "data": "2026-05-29",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=ba85d9e4-51ca-4f8a-e45c-08de8a448e8a&type=0#f000f9e1bb1e80ca5c4914d5b041a6f8",
    "pdf": null,
@@ -309,12 +309,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-8babcb",
-   "titol": "4 places d'Educador de la Llar d'Infants Municipal — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2026-b40dae",
+   "titol": "4 places d'Educador de la Llar d'Infants Municipal — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2026-05-28",
    "url": "http://bop.diba.cat/anunci/3947950",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3947950",
-   "fitxer": "documents/RP-2026-8babcb.md",
+   "fitxer": "documents/RP-2026-b40dae.md",
    "pagines": 13,
    "paraules": 7830,
    "sha256": "e180eafa0c8c081c",
@@ -329,8 +329,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-89be9b",
-   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2026-984ad1",
+   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2026-05-14",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=ba85d9e4-51ca-4f8a-e45c-08de8a448e8a&type=0#d04a1d7c451ad0893861421203d81f25",
    "pdf": null,
@@ -349,12 +349,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-874e8c",
-   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2026-91a20d",
+   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2026-05-14",
    "url": "http://bop.diba.cat/anunci/3941237",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3941237",
-   "fitxer": "documents/RP-2026-874e8c.md",
+   "fitxer": "documents/RP-2026-91a20d.md",
    "pagines": 3,
    "paraules": 1339,
    "sha256": "38187a2648173821",
@@ -369,12 +369,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-cdf179",
-   "titol": "Borsa de treball de places de Cap de la brigada — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2026-f050d9",
+   "titol": "Borsa de treball de places de Cap de la brigada — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2026-04-16",
    "url": "http://bop.diba.cat/anunci/3926042",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3926042",
-   "fitxer": "documents/RP-2026-cdf179.md",
+   "fitxer": "documents/RP-2026-f050d9.md",
    "pagines": 9,
    "paraules": 4776,
    "sha256": "c20fdcb0f77b86cb",
@@ -409,12 +409,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-2fe014",
-   "titol": "4 places d'Educador de la Llar d'Infants Municipal — Oferta pública (BOPB 0)",
+   "id": "RP-2026-4d78fa",
+   "titol": "4 places d'Educador de la Llar d'Infants Municipal — Oferta pública (BOPB)",
    "data": "2026-04-14",
    "url": "http://bop.diba.cat/anunci/3924001",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3924001",
-   "fitxer": "documents/RP-2026-2fe014.md",
+   "fitxer": "documents/RP-2026-4d78fa.md",
    "pagines": 1,
    "paraules": 557,
    "sha256": "1a0b38dbcf3fe44c",
@@ -449,12 +449,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-890d51",
-   "titol": "2 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2026-2a2851",
+   "titol": "2 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2026-04-01",
    "url": "http://bop.diba.cat/anunci/3915890",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3915890",
-   "fitxer": "documents/RP-2026-890d51.md",
+   "fitxer": "documents/RP-2026-2a2851.md",
    "pagines": 24,
    "paraules": 12933,
    "sha256": "c5fd657a8a95455f",
@@ -529,8 +529,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-05e5d6",
-   "titol": "Borsa de treball de places de Conserge d'edificis i instal·lacions municipals — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2026-43b790",
+   "titol": "Borsa de treball de places de Conserge d'edificis i instal·lacions municipals — Llista d'admesos i exclosos (TA)",
    "data": "2026-02-10",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=66241318-91bd-44a9-1ba9-08de3294a91b&type=1#21c775c2e70a07a08bbe662602b4381b",
    "pdf": null,
@@ -549,8 +549,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-bfb7cb",
-   "titol": "Borsa de treball de places d'Enginyer — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2026-fe43a7",
+   "titol": "Borsa de treball de places d'Enginyer — Llista d'admesos i exclosos (TA)",
    "data": "2026-01-27",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=8dfcaa29-63e4-45ca-e740-08de3e38aace&type=1#c2437bcc5ad18861ada491f2da345edd",
    "pdf": null,
@@ -569,8 +569,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-afb6a2",
-   "titol": "Borsa de treball de places de Conserge d'edificis i instal·lacions municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2026-21990e",
+   "titol": "Borsa de treball de places de Conserge d'edificis i instal·lacions municipals — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2026-01-23",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=66241318-91bd-44a9-1ba9-08de3294a91b&type=1#8ffab63e235be8189024bc418f3c9c74",
    "pdf": null,
@@ -589,8 +589,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-c7a256",
-   "titol": "Borsa de treball de places d'Enginyer — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2026-f53b70",
+   "titol": "Borsa de treball de places d'Enginyer — Llista d'admesos i exclosos (TA)",
    "data": "2026-01-19",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=8dfcaa29-63e4-45ca-e740-08de3e38aace&type=1#04116dfde69c44803d3c4917baeaf48d",
    "pdf": null,
@@ -609,12 +609,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2026-30f3b2",
-   "titol": "Borsa de treball de places d'Enginyer — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2026-00f3e4",
+   "titol": "Borsa de treball de places d'Enginyer — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2026-01-05",
    "url": "http://bop.diba.cat/anunci/3881970",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3881970",
-   "fitxer": "documents/RP-2026-30f3b2.md",
+   "fitxer": "documents/RP-2026-00f3e4.md",
    "pagines": 8,
    "paraules": 4972,
    "sha256": "9519ef9fdc0e7b80",
@@ -669,8 +669,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-a297c5",
-   "titol": "Borsa de treball de places de Tècnic mitjà en economia — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2025-4cb2b7",
+   "titol": "Borsa de treball de places de Tècnic mitjà en economia — Resolució de la convocatòria (TA)",
    "data": "2025-12-19",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=4c6bbe03-278f-4bf1-61bc-08de04b173d0&type=1#1dd9d9a012a8c084405e00b6e568829d",
    "pdf": null,
@@ -689,8 +689,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-adf68c",
-   "titol": "Borsa de treball de places de Conserge d'edificis i instal·lacions municipals — Modificació — Temari (TA 0)",
+   "id": "RP-2025-84cbd8",
+   "titol": "Borsa de treball de places de Conserge d'edificis i instal·lacions municipals — Modificació — Temari (TA)",
    "data": "2025-12-16",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=66241318-91bd-44a9-1ba9-08de3294a91b&type=1",
    "pdf": null,
@@ -709,12 +709,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-2b1334",
-   "titol": "Borsa de treball de places de Conserge d'edificis i instal·lacions municipals — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2025-407fe0",
+   "titol": "Borsa de treball de places de Conserge d'edificis i instal·lacions municipals — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2025-12-15",
    "url": "http://bop.diba.cat/anunci/3871038",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3871038",
-   "fitxer": "documents/RP-2025-2b1334.md",
+   "fitxer": "documents/RP-2025-407fe0.md",
    "pagines": 8,
    "paraules": 4633,
    "sha256": "00daf547b6e6a85b",
@@ -729,8 +729,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-f98662",
-   "titol": "Borsa de treball de places de Tècnic mitjà en economia — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2025-e0c913",
+   "titol": "Borsa de treball de places de Tècnic mitjà en economia — Llista d'admesos i exclosos (TA)",
    "data": "2025-12-01",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=4c6bbe03-278f-4bf1-61bc-08de04b173d0&type=1#e6339de343052137145569475ac394f4",
    "pdf": null,
@@ -749,12 +749,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-abaa4d",
-   "titol": "Borsa de treball de places de Tècnic mitjà en economia — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2025-5033db",
+   "titol": "Borsa de treball de places de Tècnic mitjà en economia — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2025-11-17",
    "url": "http://bop.diba.cat/anunci/3858403",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3858403",
-   "fitxer": "documents/RP-2025-abaa4d.md",
+   "fitxer": "documents/RP-2025-5033db.md",
    "pagines": 2,
    "paraules": 585,
    "sha256": "bc407a82e67b3c65",
@@ -769,12 +769,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-9fa3f7",
-   "titol": "Borsa de treball de places de Lletrat — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2025-add016",
+   "titol": "Borsa de treball de places de Lletrat — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2025-11-17",
    "url": "http://bop.diba.cat/anunci/3858134",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3858134",
-   "fitxer": "documents/RP-2025-9fa3f7.md",
+   "fitxer": "documents/RP-2025-add016.md",
    "pagines": 2,
    "paraules": 564,
    "sha256": "05220bf1be1f0f18",
@@ -829,12 +829,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-ad0e51",
-   "titol": "2 places d'Agent de la Policia Local — Oferta pública (BOPB 0)",
+   "id": "RP-2025-4d9bc6",
+   "titol": "2 places d'Agent de la Policia Local — Oferta pública (BOPB)",
    "data": "2025-10-22",
    "url": "http://bop.diba.cat/anunci/3833956",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3833956",
-   "fitxer": "documents/RP-2025-ad0e51.md",
+   "fitxer": "documents/RP-2025-4d9bc6.md",
    "pagines": 1,
    "paraules": 546,
    "sha256": "61d9f44dae7a22cc",
@@ -849,8 +849,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-79af67",
-   "titol": "Borsa de treball de places de Zelador/inspector de SSTT i via pública — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2025-1c599c",
+   "titol": "Borsa de treball de places de Zelador/inspector de SSTT i via pública — Resolució de la convocatòria (TA)",
    "data": "2025-10-21",
    "url": "https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=591331",
    "pdf": null,
@@ -859,8 +859,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=591331",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -869,12 +869,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-eb65cd",
-   "titol": "Borsa de treball de places de Tècnic mitjà en economia — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2025-451a05",
+   "titol": "Borsa de treball de places de Tècnic mitjà en economia — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2025-10-15",
    "url": "http://bop.diba.cat/anunci/3830615",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3830615",
-   "fitxer": "documents/RP-2025-eb65cd.md",
+   "fitxer": "documents/RP-2025-451a05.md",
    "pagines": 8,
    "paraules": 4654,
    "sha256": "37f23c86e6624644",
@@ -889,12 +889,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-b380fd",
-   "titol": "Borsa de treball de places de Lletrat — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2025-b5a65b",
+   "titol": "Borsa de treball de places de Lletrat — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2025-10-15",
    "url": "http://bop.diba.cat/anunci/3830485",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3830485",
-   "fitxer": "documents/RP-2025-b380fd.md",
+   "fitxer": "documents/RP-2025-b5a65b.md",
    "pagines": 9,
    "paraules": 5296,
    "sha256": "01983d9ba29174ba",
@@ -909,8 +909,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-90733d",
-   "titol": "1 plaça d'Auxiliar administratiu — Resultats — Resultats valoració de mèrits (TA 0)",
+   "id": "RP-2025-f56d69",
+   "titol": "1 plaça d'Auxiliar administratiu — Resultats — Resultats valoració de mèrits (TA)",
    "data": "2025-10-09",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=4b557613-6e9f-44a9-d39e-08dd5a3250cf&type=0Politepol#7861fa6c39435abd46f50accf3031701",
    "pdf": null,
@@ -969,8 +969,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-4db05c",
-   "titol": "Borsa de treball de places d'Educador infantil — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2025-e8beb8",
+   "titol": "Borsa de treball de places d'Educador infantil — Resolució de la convocatòria (TA)",
    "data": "2025-08-18",
    "url": "https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=582194",
    "pdf": null,
@@ -979,8 +979,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=582194",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1009,8 +1009,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-18db76",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "id": "RP-2025-6703bd",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (TA)",
    "data": "2025-07-21",
    "url": "http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=577072",
    "pdf": null,
@@ -1019,8 +1019,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=577072",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1029,12 +1029,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-89d9db",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (BOPB 0)",
+   "id": "RP-2025-c925b0",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (BOPB)",
    "data": "2025-07-21",
    "url": "http://bop.diba.cat/anunci/3794678",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3794678",
-   "fitxer": "documents/RP-2025-89d9db.md",
+   "fitxer": "documents/RP-2025-c925b0.md",
    "pagines": 2,
    "paraules": 634,
    "sha256": "676d21b558d9f669",
@@ -1049,8 +1049,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-d5e8a7",
-   "titol": "Borsa de treball de places de Zelador/inspector de SSTT i via pública — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2025-c859a9",
+   "titol": "Borsa de treball de places de Zelador/inspector de SSTT i via pública — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2025-07-15",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=73ca0c61-fabd-4034-4f8d-08dda27aff1d&type=1#6211d8ca34feede678cfb116c661f04c",
    "pdf": null,
@@ -1069,12 +1069,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-187755",
-   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos — Definitiva (BOPB 0)",
+   "id": "RP-2025-19d3f4",
+   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos — Definitiva (BOPB)",
    "data": "2025-07-15",
    "url": "http://bop.diba.cat/anunci/3794453",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3794453",
-   "fitxer": "documents/RP-2025-187755.md",
+   "fitxer": "documents/RP-2025-19d3f4.md",
    "pagines": 1,
    "paraules": 349,
    "sha256": "8ec3d9a8e356b375",
@@ -1089,8 +1089,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-b12d6b",
-   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2025-f750e8",
+   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos (TA)",
    "data": "2025-07-15",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=45febd35-9023-4861-3423-08dd9868a3e3&type=0#ab5e1880c7cbaab349369b97f23eee02",
    "pdf": null,
@@ -1109,8 +1109,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-90fb90",
-   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2025-3cb567",
+   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos (TA)",
    "data": "2025-07-14",
    "url": "http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=577017",
    "pdf": null,
@@ -1119,8 +1119,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=577017",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1129,12 +1129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-dfac36",
-   "titol": "1 plaça de Tècnic de medi ambient — Modificació — Tribunal (BOPB 0)",
+   "id": "RP-2025-012f18",
+   "titol": "1 plaça de Tècnic de medi ambient — Modificació — Tribunal (BOPB)",
    "data": "2025-06-26",
    "url": "http://bop.diba.cat/anunci/3786715",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3786715",
-   "fitxer": "documents/RP-2025-dfac36.md",
+   "fitxer": "documents/RP-2025-012f18.md",
    "pagines": 1,
    "paraules": 175,
    "sha256": "1d880e96d6013462",
@@ -1149,12 +1149,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-f8e2f4",
-   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPB 0)",
+   "id": "RP-2025-8cbab4",
+   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPB)",
    "data": "2025-06-25",
    "url": "http://bop.diba.cat/anunci/3786469",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3786469",
-   "fitxer": "documents/RP-2025-f8e2f4.md",
+   "fitxer": "documents/RP-2025-8cbab4.md",
    "pagines": 2,
    "paraules": 752,
    "sha256": "c2d7acf515c0b44d",
@@ -1169,12 +1169,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-4a78e4",
-   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2025-a55f3b",
+   "titol": "1 plaça de Tècnic de medi ambient — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2025-06-25",
    "url": "http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=573393",
    "pdf": "https://tauler.seu-e.cat/api/documents/38b1253f-e7ff-4949-ab98-7d81771b270b/info?ens=824440003",
-   "fitxer": "documents/RP-2025-4a78e4.md",
+   "fitxer": "documents/RP-2025-a55f3b.md",
    "pagines": 2,
    "paraules": 755,
    "sha256": "c7ed48dbe6cb9df4",
@@ -1189,12 +1189,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-b7f88c",
-   "titol": "1 plaça d'Arquitecte als Serveis Territorials — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPB 0)",
+   "id": "RP-2025-890d67",
+   "titol": "1 plaça d'Arquitecte als Serveis Territorials — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPB)",
    "data": "2025-06-25",
    "url": "http://bop.diba.cat/anunci/3786459",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3786459",
-   "fitxer": "documents/RP-2025-b7f88c.md",
+   "fitxer": "documents/RP-2025-890d67.md",
    "pagines": 2,
    "paraules": 548,
    "sha256": "1f7b9271a19c2624",
@@ -1209,12 +1209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-d4325e",
-   "titol": "1 plaça d'Auxiliar administratiu — Modificació — Tribunal (BOPB 0)",
+   "id": "RP-2025-8da3f6",
+   "titol": "1 plaça d'Auxiliar administratiu — Modificació — Tribunal (BOPB)",
    "data": "2025-06-18",
    "url": "http://bop.diba.cat/anunci/3784225",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3784225",
-   "fitxer": "documents/RP-2025-d4325e.md",
+   "fitxer": "documents/RP-2025-8da3f6.md",
    "pagines": 1,
    "paraules": 195,
    "sha256": "6079216a54b273f7",
@@ -1229,8 +1229,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-a060be",
-   "titol": "1 plaça d'Auxiliar administratiu — Modificació — Tribunal (TA 0)",
+   "id": "RP-2025-0439ae",
+   "titol": "1 plaça d'Auxiliar administratiu — Modificació — Tribunal (TA)",
    "data": "2025-06-17",
    "url": "http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=572184",
    "pdf": null,
@@ -1239,8 +1239,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=572184",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1249,8 +1249,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-dbf8ba",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "id": "RP-2025-4193c8",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (TA)",
    "data": "2025-06-17",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=4b557613-6e9f-44a9-d39e-08dd5a3250cf&type=0Politepol#a968381044449359fa044adb0e98eebc",
    "pdf": null,
@@ -1269,12 +1269,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-1dbd97",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (BOPB 0)",
+   "id": "RP-2025-83bae5",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (BOPB)",
    "data": "2025-06-16",
    "url": "http://bop.diba.cat/anunci/3780487",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3780487",
-   "fitxer": "documents/RP-2025-1dbd97.md",
+   "fitxer": "documents/RP-2025-83bae5.md",
    "pagines": 3,
    "paraules": 1055,
    "sha256": "19293d3fb811bda6",
@@ -1289,8 +1289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-e7edc4",
-   "titol": "Borsa de treball de places d'Educador infantil — Llista d'admesos i exclosos — Definitiva (TA 0)",
+   "id": "RP-2025-baaaac",
+   "titol": "Borsa de treball de places d'Educador infantil — Llista d'admesos i exclosos — Definitiva (TA)",
    "data": "2025-06-13",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=af76ca48-e998-40fc-d2e9-08dd6163b98a&type=1#9136de8122cedaed4bf7840d7620559f",
    "pdf": null,
@@ -1309,12 +1309,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-fdba64",
-   "titol": "Borsa de treball de places de Zelador/inspector de SSTT i via pública — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2025-100d4f",
+   "titol": "Borsa de treball de places de Zelador/inspector de SSTT i via pública — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2025-06-06",
    "url": "http://bop.diba.cat/anunci/3779953",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3779953",
-   "fitxer": "documents/RP-2025-fdba64.md",
+   "fitxer": "documents/RP-2025-100d4f.md",
    "pagines": 10,
    "paraules": 5552,
    "sha256": "f9aa2e284315a72f",
@@ -1349,12 +1349,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-1c6af3",
-   "titol": "1 plaça d'Arquitecte als Serveis Territorials — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2025-3279f6",
+   "titol": "1 plaça d'Arquitecte als Serveis Territorials — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2025-05-27",
    "url": "http://bop.diba.cat/anunci/3772354",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3772354",
-   "fitxer": "documents/RP-2025-1c6af3.md",
+   "fitxer": "documents/RP-2025-3279f6.md",
    "pagines": 13,
    "paraules": 8498,
    "sha256": "531a942ad0f54040",
@@ -1369,8 +1369,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-f1382e",
-   "titol": "Borsa de treball de places d'Educador infantil — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
+   "id": "RP-2025-409428",
+   "titol": "Borsa de treball de places d'Educador infantil — Llista d'admesos i exclosos. Tribunal — Provisional (TA)",
    "data": "2025-05-26",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=af76ca48-e998-40fc-d2e9-08dd6163b98a&type=1#35483e7c23c22cab8f37c64f8f23ada8",
    "pdf": null,
@@ -1409,12 +1409,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-5a1822",
-   "titol": "1 plaça de Tècnic de medi ambient — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2025-f062f1",
+   "titol": "1 plaça de Tècnic de medi ambient — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2025-05-26",
    "url": "http://bop.diba.cat/anunci/3772082",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3772082",
-   "fitxer": "documents/RP-2025-5a1822.md",
+   "fitxer": "documents/RP-2025-f062f1.md",
    "pagines": 14,
    "paraules": 9037,
    "sha256": "339fe5ecfce0abc5",
@@ -1469,12 +1469,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-6c958c",
-   "titol": "Borsa de treball de places d'Educador infantil — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2025-dcdc8f",
+   "titol": "Borsa de treball de places d'Educador infantil — Bases específiques. Convocatòria (BOPB)",
    "data": "2025-03-21",
    "url": "http://bop.diba.cat/anunci/3744696",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3744696",
-   "fitxer": "documents/RP-2025-6c958c.md",
+   "fitxer": "documents/RP-2025-dcdc8f.md",
    "pagines": 5,
    "paraules": 2829,
    "sha256": "e2f54d672bf9e79f",
@@ -1529,8 +1529,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-9ee89c",
-   "titol": "1 plaça de Peó de brigada — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2025-59e257",
+   "titol": "1 plaça de Peó de brigada — Resolució de la convocatòria (TA)",
    "data": "2025-03-20",
    "url": "http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=553978",
    "pdf": null,
@@ -1539,8 +1539,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=553978",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1549,8 +1549,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-2769e8",
-   "titol": "1 plaça de Dinamitzador — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2025-0e2790",
+   "titol": "1 plaça de Dinamitzador — Resolució de la convocatòria (TA)",
    "data": "2025-03-20",
    "url": "http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=553987",
    "pdf": null,
@@ -1559,8 +1559,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=553987",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1569,12 +1569,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-54e5bf",
-   "titol": "1 plaça de Tècnic superior de patrimoni — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPB 0)",
+   "id": "RP-2025-d03f9b",
+   "titol": "1 plaça de Tècnic superior de patrimoni — Llista d'admesos i exclosos. Tribunal. Data de la prova — Provisional (BOPB)",
    "data": "2025-03-10",
    "url": "http://bop.diba.cat/anunci/3741371",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3741371",
-   "fitxer": "documents/RP-2025-54e5bf.md",
+   "fitxer": "documents/RP-2025-d03f9b.md",
    "pagines": 1,
    "paraules": 521,
    "sha256": "f36efbd41ea0879c",
@@ -1609,12 +1609,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-c39d19",
-   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2025-469d5a",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2025-03-07",
    "url": "http://bop.diba.cat/anunci/3738714",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3738714",
-   "fitxer": "documents/RP-2025-c39d19.md",
+   "fitxer": "documents/RP-2025-469d5a.md",
    "pagines": 12,
    "paraules": 6669,
    "sha256": "4f9286d12a2818b8",
@@ -1629,8 +1629,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-862035",
-   "titol": "Borsa de treball de places de Tècnic Mitjà per executar el programa temporal per l'ampliació de serveis destinats a la joventut — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2025-a08e68",
+   "titol": "Borsa de treball de places de Tècnic Mitjà per executar el programa temporal per l'ampliació de serveis destinats a la joventut — Llista d'admesos i exclosos (TA)",
    "data": "2025-02-28",
    "url": "http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=551443",
    "pdf": null,
@@ -1639,8 +1639,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): http://tauler.seu-e.cat/detall?idEns=824440003&idEdicte=551443",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1649,8 +1649,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-12e1fb",
-   "titol": "Borsa de treball de places de Tècnic Mitjà per executar el programa temporal per l'ampliació de serveis destinats a la joventut — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2025-81ce62",
+   "titol": "Borsa de treball de places de Tècnic Mitjà per executar el programa temporal per l'ampliació de serveis destinats a la joventut — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2025-02-24",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=dda1c679-ea0d-4291-aa85-08dd49ade84e&type=1#ddc00e83a5a81e118c1c9a2b8771710d",
    "pdf": null,
@@ -1669,12 +1669,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-3c2955",
-   "titol": "Borsa de treball de places de Tècnic Mitjà per executar el programa temporal per l'ampliació de serveis destinats a la joventut — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2025-18406d",
+   "titol": "Borsa de treball de places de Tècnic Mitjà per executar el programa temporal per l'ampliació de serveis destinats a la joventut — Bases específiques. Convocatòria (BOPB)",
    "data": "2025-02-11",
    "url": "http://bop.diba.cat/anunci/3731668",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3731668",
-   "fitxer": "documents/RP-2025-3c2955.md",
+   "fitxer": "documents/RP-2025-18406d.md",
    "pagines": 9,
    "paraules": 5551,
    "sha256": "989ea0c878a91987",
@@ -1709,8 +1709,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-dccdfa",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Resultats (TA 0)",
+   "id": "RP-2025-9b8f2c",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Resultats (TA)",
    "data": "2025-01-23",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=d0de4b93-e9c1-48f3-2903-08dd18e6e7ac&type=1#8e0d5f097eeb67cc38b3757eff9cab5f",
    "pdf": null,
@@ -1729,8 +1729,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-9f59aa",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova — Definitiva (TA 0)",
+   "id": "RP-2025-3ed696",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova — Definitiva (TA)",
    "data": "2025-01-10",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=542637&idens=824440003",
    "pdf": null,
@@ -1739,8 +1739,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=542637&idens=824440003",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1749,12 +1749,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-ae5cc9",
-   "titol": "1 plaça de Tècnic superior de patrimoni — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2025-b62cab",
+   "titol": "1 plaça de Tècnic superior de patrimoni — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2025-01-09",
    "url": "http://bop.diba.cat/anunci/3717053",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717053",
-   "fitxer": "documents/RP-2025-ae5cc9.md",
+   "fitxer": "documents/RP-2025-b62cab.md",
    "pagines": 14,
    "paraules": 8464,
    "sha256": "97f766bfae8bc4cd",
@@ -1789,12 +1789,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-5479d2",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2025-16ff41",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2025-01-03",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=541890&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/db16f904-bac8-4191-834b-e4486347a10d/info?ens=824440003",
-   "fitxer": "documents/RP-2025-5479d2.md",
+   "fitxer": "documents/RP-2025-16ff41.md",
    "pagines": 3,
    "paraules": 985,
    "sha256": "d559ea83dc68c907",
@@ -1809,12 +1809,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-5149cb",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2024-c46f0e",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPB)",
    "data": "2024-12-11",
    "url": "http://bop.diba.cat/anunci/3707556",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3707556",
-   "fitxer": "documents/RP-2024-5149cb.md",
+   "fitxer": "documents/RP-2024-c46f0e.md",
    "pagines": 10,
    "paraules": 5817,
    "sha256": "06f6ed813b4b77bd",
@@ -1829,8 +1829,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-a44d0f",
-   "titol": "1 plaça de Peó de brigada — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2024-918539",
+   "titol": "1 plaça de Peó de brigada — Llista d'admesos i exclosos (TA)",
    "data": "2024-12-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=537459&idens=824440003",
    "pdf": null,
@@ -1839,8 +1839,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=537459&idens=824440003",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1849,8 +1849,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-a542c9",
-   "titol": "1 plaça de Dinamitzador — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2024-30d396",
+   "titol": "1 plaça de Dinamitzador — Llista d'admesos i exclosos (TA)",
    "data": "2024-12-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=537460&idens=824440003",
    "pdf": null,
@@ -1859,8 +1859,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=537460&idens=824440003",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -1869,12 +1869,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-065cac",
-   "titol": "3 places d'Auxiliar administratiu — Resolució de la convocatòria — Nomenament (BOPB 0)",
+   "id": "RP-2024-c350d3",
+   "titol": "3 places d'Auxiliar administratiu — Resolució de la convocatòria — Nomenament (BOPB)",
    "data": "2024-11-25",
    "url": "http://bop.diba.cat/anunci/3698667",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3698667",
-   "fitxer": "documents/RP-2024-065cac.md",
+   "fitxer": "documents/RP-2024-c350d3.md",
    "pagines": 1,
    "paraules": 231,
    "sha256": "a8fac6365af08780",
@@ -1889,12 +1889,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-bf7125",
-   "titol": "3 places d'Auxiliar administratiu — Resolució de la convocatòria — Borsa (BOPB 0)",
+   "id": "RP-2024-2734d6",
+   "titol": "3 places d'Auxiliar administratiu — Resolució de la convocatòria — Borsa (BOPB)",
    "data": "2024-11-25",
    "url": "http://bop.diba.cat/anunci/3698673",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3698673",
-   "fitxer": "documents/RP-2024-bf7125.md",
+   "fitxer": "documents/RP-2024-2734d6.md",
    "pagines": 1,
    "paraules": 187,
    "sha256": "ca90116ed2fa5a3d",
@@ -1929,12 +1929,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-2e9fa5",
-   "titol": "1 plaça de Peó de brigada — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2024-947a05",
+   "titol": "1 plaça de Peó de brigada — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2024-11-21",
    "url": "http://bop.diba.cat/anunci/3699256",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3699256",
-   "fitxer": "documents/RP-2024-2e9fa5.md",
+   "fitxer": "documents/RP-2024-947a05.md",
    "pagines": 2,
    "paraules": 591,
    "sha256": "74d597650e2e2104",
@@ -1949,12 +1949,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-d9dbb9",
-   "titol": "1 plaça de Dinamitzador — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2024-a69113",
+   "titol": "1 plaça de Dinamitzador — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2024-11-21",
    "url": "http://bop.diba.cat/anunci/3699253",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3699253",
-   "fitxer": "documents/RP-2024-d9dbb9.md",
+   "fitxer": "documents/RP-2024-a69113.md",
    "pagines": 2,
    "paraules": 628,
    "sha256": "9950773d7fceac95",
@@ -1989,8 +1989,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-ea1607",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2024-2ac340",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA)",
    "data": "2024-10-07",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=155eb2e8-6467-4e35-b096-08dca6262b6a&type=1#212bf2714664e0ad52bc9b2fe7b2b24e",
    "pdf": null,
@@ -2009,8 +2009,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-e286f0",
-   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2024-c8c86e",
+   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos (TA)",
    "data": "2024-10-07",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=14e8d360-6c6c-4384-96c5-08dcbabed4a4&type=0#212bf2714664e0ad52bc9b2fe7b2b24e",
    "pdf": null,
@@ -2029,12 +2029,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-e06992",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2024-9545c4",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2024-09-20",
    "url": "http://bop.diba.cat/anunci/3675354",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3675354",
-   "fitxer": "documents/RP-2024-e06992.md",
+   "fitxer": "documents/RP-2024-9545c4.md",
    "pagines": 4,
    "paraules": 1445,
    "sha256": "20a4fc580fed247f",
@@ -2049,12 +2049,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-d15a3d",
-   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2024-762b85",
+   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2024-09-20",
    "url": "http://bop.diba.cat/anunci/3675329",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3675329",
-   "fitxer": "documents/RP-2024-d15a3d.md",
+   "fitxer": "documents/RP-2024-762b85.md",
    "pagines": 2,
    "paraules": 841,
    "sha256": "e5359bde64ecd1ca",
@@ -2069,12 +2069,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-0a5e95",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-c63a18",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-09-19",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=519626&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/cd8580a0-5622-4072-86b4-db36f52b6c9e/info?ens=824440003",
-   "fitxer": "documents/RP-2024-0a5e95.md",
+   "fitxer": "documents/RP-2024-c63a18.md",
    "pagines": 4,
    "paraules": 1443,
    "sha256": "ec4b7942216d1bbc",
@@ -2089,12 +2089,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-c8ec75",
-   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-f9b847",
+   "titol": "3 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-09-19",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=519619&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/016de706-75f9-41a3-83b0-5bb22255d7d4/info?ens=824440003",
-   "fitxer": "documents/RP-2024-c8ec75.md",
+   "fitxer": "documents/RP-2024-f9b847.md",
    "pagines": 2,
    "paraules": 841,
    "sha256": "54fe698c51ff3a9d",
@@ -2129,12 +2129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-f61eee",
-   "titol": "3 places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2024-f62413",
+   "titol": "3 places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2024-08-23",
    "url": "http://bop.diba.cat/anunci/3668164",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3668164",
-   "fitxer": "documents/RP-2024-f61eee.md",
+   "fitxer": "documents/RP-2024-f62413.md",
    "pagines": 12,
    "paraules": 6774,
    "sha256": "d83287735b4ef2ed",
@@ -2149,12 +2149,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-b64d74",
-   "titol": "1 plaça de Peó de brigada — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2024-b20899",
+   "titol": "1 plaça de Peó de brigada — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2024-08-23",
    "url": "http://bop.diba.cat/anunci/3668138",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3668138",
-   "fitxer": "documents/RP-2024-b64d74.md",
+   "fitxer": "documents/RP-2024-b20899.md",
    "pagines": 9,
    "paraules": 5495,
    "sha256": "9b99c75937d5a25f",
@@ -2169,12 +2169,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-106ee9",
-   "titol": "1 plaça de Dinamitzador — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2024-0d7962",
+   "titol": "1 plaça de Dinamitzador — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2024-08-23",
    "url": "http://bop.diba.cat/anunci/3668161",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3668161",
-   "fitxer": "documents/RP-2024-106ee9.md",
+   "fitxer": "documents/RP-2024-0d7962.md",
    "pagines": 10,
    "paraules": 6313,
    "sha256": "188f8783493b1ab7",
@@ -2209,12 +2209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-8062e8",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2024-1d1b4c",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2024-08-08",
    "url": "http://bop.diba.cat/anunci/3663115",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3663115",
-   "fitxer": "documents/RP-2024-8062e8.md",
+   "fitxer": "documents/RP-2024-1d1b4c.md",
    "pagines": 18,
    "paraules": 10165,
    "sha256": "7b75c45cd6a751bb",
@@ -2269,8 +2269,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-fae304",
-   "titol": "4 places d'Agent de la Policia Local — Modificació — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2024-6d3839",
+   "titol": "4 places d'Agent de la Policia Local — Modificació — Llista d'admesos i exclosos (TA)",
    "data": "2024-05-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=498639&idens=824440003",
    "pdf": null,
@@ -2279,8 +2279,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=498639&idens=824440003",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2289,8 +2289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-d73205",
-   "titol": "4 places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2024-342c2a",
+   "titol": "4 places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA)",
    "data": "2024-05-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=498495&idens=824440003",
    "pdf": null,
@@ -2299,8 +2299,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=498495&idens=824440003",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2309,8 +2309,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-acff25",
-   "titol": "1 plaça de Tècnic mitjà de benestar animal — Resultats (TA 0)",
+   "id": "RP-2024-0144d8",
+   "titol": "1 plaça de Tècnic mitjà de benestar animal — Resultats (TA)",
    "data": "2024-05-17",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=4cbc02f8-cfaf-465e-bd5f-08dc49215612&type=1",
    "pdf": null,
@@ -2329,12 +2329,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-4d9f50",
-   "titol": "4 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2024-f4a2ce",
+   "titol": "4 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2024-05-02",
    "url": "http://bop.diba.cat/anunci/3621207",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3621207",
-   "fitxer": "documents/RP-2024-4d9f50.md",
+   "fitxer": "documents/RP-2024-f4a2ce.md",
    "pagines": 6,
    "paraules": 1996,
    "sha256": "bfeadf31fbe0cf33",
@@ -2349,12 +2349,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-16d4da",
-   "titol": "1 plaça de Tècnic mitjà de benestar animal — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-74d889",
+   "titol": "1 plaça de Tècnic mitjà de benestar animal — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-04-12",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=491542&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/30acd1bb-9f46-4eb3-b236-2792a93a086d/info?ens=824440003",
-   "fitxer": "documents/RP-2024-16d4da.md",
+   "fitxer": "documents/RP-2024-74d889.md",
    "pagines": 1,
    "paraules": 397,
    "sha256": "9e0ef0bb69bcd2c2",
@@ -2409,8 +2409,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-e010f5",
-   "titol": "4 places d'Agent de la Policia Local — Ampliació de termini (TA 0)",
+   "id": "RP-2024-aaab7f",
+   "titol": "4 places d'Agent de la Policia Local — Ampliació de termini (TA)",
    "data": "2024-03-22",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=66818e04-9fe2-431d-bd60-08dc49215612&type=0",
    "pdf": null,
@@ -2449,12 +2449,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-e86705",
-   "titol": "4 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2024-4a88d8",
+   "titol": "4 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2024-03-20",
    "url": "http://bop.diba.cat/anunci/3601754",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3601754",
-   "fitxer": "documents/RP-2024-e86705.md",
+   "fitxer": "documents/RP-2024-4a88d8.md",
    "pagines": 19,
    "paraules": 10794,
    "sha256": "0b7c76d1e3bc4683",
@@ -2469,12 +2469,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-866da2",
-   "titol": "1 plaça de Tècnic mitjà de benestar animal — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2024-7ad34b",
+   "titol": "1 plaça de Tècnic mitjà de benestar animal — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2024-03-20",
    "url": "http://bop.diba.cat/anunci/3601766",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3601766",
-   "fitxer": "documents/RP-2024-866da2.md",
+   "fitxer": "documents/RP-2024-7ad34b.md",
    "pagines": 11,
    "paraules": 6427,
    "sha256": "61bbe373213089ac",
@@ -2509,8 +2509,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-181cb4",
-   "titol": "Borsa de treball de Treballador social — Resultats (TA 0)",
+   "id": "RP-2024-0ce127",
+   "titol": "Borsa de treball de Treballador social — Resultats (TA)",
    "data": "2024-02-16",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=0768a2f2-2076-46d0-89c6-08dc11d5b6d9&type=1#3c27759f37fde72bc43e94f0ac379f12",
    "pdf": null,
@@ -2529,8 +2529,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-5a9d16",
-   "titol": "Borsa de treball de Treballador social — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2024-ee5775",
+   "titol": "Borsa de treball de Treballador social — Llista d'admesos i exclosos (TA)",
    "data": "2024-02-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=478933&idens=824440003",
    "pdf": null,
@@ -2539,8 +2539,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=478933&idens=824440003",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2549,12 +2549,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-f493ce",
-   "titol": "Borsa de treball de Treballador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2024-43d73a",
+   "titol": "Borsa de treball de Treballador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2024-02-01",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=477600&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/4dcc87f3-49f1-4c63-bf82-964b44ee4f5d/info?ens=824440003",
-   "fitxer": "documents/RP-2024-f493ce.md",
+   "fitxer": "documents/RP-2024-43d73a.md",
    "pagines": 2,
    "paraules": 661,
    "sha256": "da7ed485462320e5",
@@ -2569,12 +2569,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-835804",
-   "titol": "Borsa de treball de Treballador social — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2024-a7097d",
+   "titol": "Borsa de treball de Treballador social — Bases específiques. Convocatòria (BOPB)",
    "data": "2024-01-16",
    "url": "http://bop.diba.cat/anunci/3576199",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3576199",
-   "fitxer": "documents/RP-2024-835804.md",
+   "fitxer": "documents/RP-2024-a7097d.md",
    "pagines": 9,
    "paraules": 5454,
    "sha256": "afe50715f2e40fda",
@@ -2609,8 +2609,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-d1ddaf",
-   "titol": "Borsa de treball de places de Treballador social — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2024-b2138b",
+   "titol": "Borsa de treball de places de Treballador social — Resolució de la convocatòria (TA)",
    "data": "2024-01-08",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=472208&idens=824440003",
    "pdf": null,
@@ -2619,8 +2619,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=472208&idens=824440003",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2669,12 +2669,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2024-0db9ef",
-   "titol": "1 plaça de Tècnic superior de patrimoni — Modificació — Jornada (BOPB 0)",
+   "id": "RP-2024-e80f87",
+   "titol": "1 plaça de Tècnic superior de patrimoni — Modificació — Jornada (BOPB)",
    "data": "2024-01-02",
    "url": "https://bop.diba.cat/anunci/3567532/",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3567532",
-   "fitxer": "documents/RP-2024-0db9ef.md",
+   "fitxer": "documents/RP-2024-e80f87.md",
    "pagines": 2,
    "paraules": 852,
    "sha256": "8ad8f6b1be7331ea",
@@ -2689,8 +2689,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-e6e234",
-   "titol": "Borsa de treball de places d'Arquitecte — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2023-be78e9",
+   "titol": "Borsa de treball de places d'Arquitecte — Resolució de la convocatòria (TA)",
    "data": "2023-10-27",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=457899&idens=824440003",
    "pdf": null,
@@ -2699,8 +2699,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=457899&idens=824440003",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -2729,8 +2729,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-3584cd",
-   "titol": "Borsa de treball de places d'Arquitecte — Resultats (TA 0)",
+   "id": "RP-2023-c278f1",
+   "titol": "Borsa de treball de places d'Arquitecte — Resultats (TA)",
    "data": "2023-10-17",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=f9400fbb-6160-40b5-d766-08db8da6cc5d&type=1#0eb98cb9a8666e7e3fc64b3f27ddb42e",
    "pdf": null,
@@ -2749,8 +2749,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-e2ea8f",
-   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2023-20fa47",
+   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos (TA)",
    "data": "2023-09-28",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=f9400fbb-6160-40b5-d766-08db8da6cc5d&type=1#4430028b7b9a584f6389e4a03f50046b",
    "pdf": null,
@@ -2769,8 +2769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-9c7f65",
-   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-fdd4b0",
+   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-09-18",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=f9400fbb-6160-40b5-d766-08db8da6cc5d&type=1#d360ee78f3edf13a320a37a0f22aa82e",
    "pdf": null,
@@ -2809,8 +2809,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-4b000b",
-   "titol": "Borsa de treball de places de Monitor de menjador de la llar d'infants municipal — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2023-8279ac",
+   "titol": "Borsa de treball de places de Monitor de menjador de la llar d'infants municipal — Llista d'admesos i exclosos (TA)",
    "data": "2023-08-30",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=e13d8f5a-722d-40db-d76f-08db8da6cc5d&type=1#90b10b5ad4ddd74732289c3a6484a921",
    "pdf": null,
@@ -2829,12 +2829,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-c5b0f6",
-   "titol": "Borsa de treball de places d'Arquitecte — Ampliació de termini (BOPB 0)",
+   "id": "RP-2023-fa4e28",
+   "titol": "Borsa de treball de places d'Arquitecte — Ampliació de termini (BOPB)",
    "data": "2023-08-22",
    "url": "http://bop.diba.cat/anunci/3513437",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3513437",
-   "fitxer": "documents/RP-2023-c5b0f6.md",
+   "fitxer": "documents/RP-2023-fa4e28.md",
    "pagines": 1,
    "paraules": 231,
    "sha256": "af93fa69b0f9d13c",
@@ -2849,12 +2849,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-62ec16",
-   "titol": "Borsa de treball de places de Monitor de menjador de la llar d'infants municipal — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2023-2e3764",
+   "titol": "Borsa de treball de places de Monitor de menjador de la llar d'infants municipal — Bases específiques. Convocatòria (BOPB)",
    "data": "2023-08-03",
    "url": "http://bop.diba.cat/anunci/3502299",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3502299",
-   "fitxer": "documents/RP-2023-62ec16.md",
+   "fitxer": "documents/RP-2023-2e3764.md",
    "pagines": 6,
    "paraules": 3329,
    "sha256": "92db0ef447e3e6a2",
@@ -2869,12 +2869,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-317af9",
-   "titol": "Borsa de treball de places d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2023-063cc4",
+   "titol": "Borsa de treball de places d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2023-08-03",
    "url": "http://bop.diba.cat/anunci/3502303",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3502303",
-   "fitxer": "documents/RP-2023-317af9.md",
+   "fitxer": "documents/RP-2023-063cc4.md",
    "pagines": 11,
    "paraules": 7194,
    "sha256": "3bb00b6ff57a8be3",
@@ -2889,12 +2889,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-ba0b78",
-   "titol": "Borsa de treball de places de Tècnic mitjà de gestió econòmica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2023-327b10",
+   "titol": "Borsa de treball de places de Tècnic mitjà de gestió econòmica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2023-07-04",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=440047&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/a3fed444-5201-42d4-94a7-980db3bd827f/info?ens=824440003",
-   "fitxer": "documents/RP-2023-ba0b78.md",
+   "fitxer": "documents/RP-2023-327b10.md",
    "pagines": 1,
    "paraules": 382,
    "sha256": "bb63be6eb16b3304",
@@ -2929,12 +2929,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-828e45",
-   "titol": "1 plaça d'Arquitecte — Oferta pública (BOPB 0)",
+   "id": "RP-2023-99f82e",
+   "titol": "1 plaça d'Arquitecte — Oferta pública (BOPB)",
    "data": "2023-06-29",
    "url": "http://bop.diba.cat/anunci/3479949",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3479949",
-   "fitxer": "documents/RP-2023-828e45.md",
+   "fitxer": "documents/RP-2023-99f82e.md",
    "pagines": 2,
    "paraules": 720,
    "sha256": "21c7e50eaddf4928",
@@ -2949,12 +2949,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-299e2f",
-   "titol": "Borsa de treball de places de Tècnic mitjà de gestió econòmica — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2023-748e08",
+   "titol": "Borsa de treball de places de Tècnic mitjà de gestió econòmica — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2023-05-16",
    "url": "http://bop.diba.cat/anunci/3436577",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3436577",
-   "fitxer": "documents/RP-2023-299e2f.md",
+   "fitxer": "documents/RP-2023-748e08.md",
    "pagines": 8,
    "paraules": 4674,
    "sha256": "eb3281919bbf695d",
@@ -2989,12 +2989,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-a5a6ef",
-   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos (BOPB 0)",
+   "id": "RP-2023-a42ab3",
+   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos (BOPB)",
    "data": "2023-04-11",
    "url": "http://bop.diba.cat/anunci/3420447",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3420447",
-   "fitxer": "documents/RP-2023-a5a6ef.md",
+   "fitxer": "documents/RP-2023-a42ab3.md",
    "pagines": 4,
    "paraules": 1037,
    "sha256": "0318efa2e1c9b6af",
@@ -3009,8 +3009,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-e9591c",
-   "titol": "1 plaça de Conserge notificador — Resultats (TA 0)",
+   "id": "RP-2023-6e0b22",
+   "titol": "1 plaça de Conserge notificador — Resultats (TA)",
    "data": "2023-03-24",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=1b2c187c-7caa-4c85-ea73-08dad123e119&type=0#b4c6b90d12ba84d9790b0e60b0a7297e",
    "pdf": null,
@@ -3049,8 +3049,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-d321c7",
-   "titol": "1 plaça de Peó electricista — Resultats (TA 0)",
+   "id": "RP-2023-6cde9a",
+   "titol": "1 plaça de Peó electricista — Resultats (TA)",
    "data": "2023-03-23",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=417992&idens=824440003",
    "pdf": null,
@@ -3069,8 +3069,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-97f50d",
-   "titol": "1 plaça de Cap de la brigada d'obres — Resultats (TA 0)",
+   "id": "RP-2023-10dbff",
+   "titol": "1 plaça de Cap de la brigada d'obres — Resultats (TA)",
    "data": "2023-03-23",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=417991&idens=824440003",
    "pdf": null,
@@ -3129,12 +3129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-c633f0",
-   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2023-5de0ac",
+   "titol": "2 places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2023-03-22",
    "url": "http://bop.diba.cat/anunci/3410022",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3410022",
-   "fitxer": "documents/RP-2023-c633f0.md",
+   "fitxer": "documents/RP-2023-5de0ac.md",
    "pagines": 5,
    "paraules": 1732,
    "sha256": "0626e63edaf6c920",
@@ -3149,12 +3149,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-b818e1",
-   "titol": "2 places de Peó de manteniment — Llista d'admesos i exclosos. Tribunal (BOPB 0)",
+   "id": "RP-2023-1950ef",
+   "titol": "2 places de Peó de manteniment — Llista d'admesos i exclosos. Tribunal (BOPB)",
    "data": "2023-02-23",
    "url": "http://bop.diba.cat/anunci/3397463",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3397463",
-   "fitxer": "documents/RP-2023-b818e1.md",
+   "fitxer": "documents/RP-2023-1950ef.md",
    "pagines": 1,
    "paraules": 509,
    "sha256": "41df818b12ed32f6",
@@ -3169,8 +3169,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-bb4dbc",
-   "titol": "1 plaça de Peó electricista — Llista d'admesos i exclosos. Tribunal — Provisional (TA 0)",
+   "id": "RP-2023-76eacb",
+   "titol": "1 plaça de Peó electricista — Llista d'admesos i exclosos. Tribunal — Provisional (TA)",
    "data": "2023-02-23",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=f73be5c7-f696-46e9-ea6d-08dad123e119&type=0#848a1dbe5f86970fa1d42e45e7b9ad04",
    "pdf": null,
@@ -3189,12 +3189,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-d0e1b4",
-   "titol": "1 plaça de Peó electricista — Llista d'admesos i exclosos. Tribunal (BOPB 0)",
+   "id": "RP-2023-24260a",
+   "titol": "1 plaça de Peó electricista — Llista d'admesos i exclosos. Tribunal (BOPB)",
    "data": "2023-02-23",
    "url": "http://bop.diba.cat/anunci/3397456",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3397456",
-   "fitxer": "documents/RP-2023-d0e1b4.md",
+   "fitxer": "documents/RP-2023-24260a.md",
    "pagines": 1,
    "paraules": 462,
    "sha256": "22810f7435cf8b78",
@@ -3209,12 +3209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-7ae6bf",
-   "titol": "1 plaça de Conserge notificador — Llista d'admesos i exclosos. Tribunal (BOPB 0)",
+   "id": "RP-2023-ddf290",
+   "titol": "1 plaça de Conserge notificador — Llista d'admesos i exclosos. Tribunal (BOPB)",
    "data": "2023-02-23",
    "url": "http://bop.diba.cat/anunci/3397410",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3397410",
-   "fitxer": "documents/RP-2023-7ae6bf.md",
+   "fitxer": "documents/RP-2023-ddf290.md",
    "pagines": 1,
    "paraules": 481,
    "sha256": "36c83272474e5a74",
@@ -3229,12 +3229,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-f39157",
-   "titol": "1 plaça de Cap de la brigada d'obres — Llista d'admesos i exclosos. Tribunal (BOPB 0)",
+   "id": "RP-2023-634126",
+   "titol": "1 plaça de Cap de la brigada d'obres — Llista d'admesos i exclosos. Tribunal (BOPB)",
    "data": "2023-02-23",
    "url": "http://bop.diba.cat/anunci/3397412",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3397412",
-   "fitxer": "documents/RP-2023-f39157.md",
+   "fitxer": "documents/RP-2023-634126.md",
    "pagines": 1,
    "paraules": 305,
    "sha256": "9da394e7a82193ef",
@@ -3249,12 +3249,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-b7c149",
-   "titol": "1 plaça d'Educador — Llista d'admesos i exclosos. Tribunal (BOPB 0)",
+   "id": "RP-2023-f31a4e",
+   "titol": "1 plaça d'Educador — Llista d'admesos i exclosos. Tribunal (BOPB)",
    "data": "2023-02-23",
    "url": "http://bop.diba.cat/anunci/3397414",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3397414",
-   "fitxer": "documents/RP-2023-b7c149.md",
+   "fitxer": "documents/RP-2023-f31a4e.md",
    "pagines": 1,
    "paraules": 458,
    "sha256": "a9f3e27dd3211743",
@@ -3289,12 +3289,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-060033",
-   "titol": "2 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2023-a83227",
+   "titol": "2 places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2023-02-16",
    "url": "http://bop.diba.cat/anunci/3394092",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3394092",
-   "fitxer": "documents/RP-2023-060033.md",
+   "fitxer": "documents/RP-2023-a83227.md",
    "pagines": 18,
    "paraules": 10289,
    "sha256": "d2f36f2970c001f9",
@@ -3389,12 +3389,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-77efe0",
-   "titol": "1 plaça de Peó electricista — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2022-07fd8c",
+   "titol": "1 plaça de Peó electricista — Bases específiques. Convocatòria (BOPB)",
    "data": "2022-12-05",
    "url": "http://bop.diba.cat/anunci/3344703",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3344703",
-   "fitxer": "documents/RP-2022-77efe0.md",
+   "fitxer": "documents/RP-2022-07fd8c.md",
    "pagines": 13,
    "paraules": 7054,
    "sha256": "d65e13e4ce2bca5d",
@@ -3429,12 +3429,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-3963ed",
-   "titol": "1 plaça de Peó electricista — Modificació — Sistema de selecció (BOPB 0)",
+   "id": "RP-2022-7c5ab3",
+   "titol": "1 plaça de Peó electricista — Modificació — Sistema de selecció (BOPB)",
    "data": "2022-11-24",
    "url": "http://bop.diba.cat/anunci/3339421",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3339421",
-   "fitxer": "documents/RP-2022-3963ed.md",
+   "fitxer": "documents/RP-2022-7c5ab3.md",
    "pagines": 1,
    "paraules": 262,
    "sha256": "76946ba545852dd1",
@@ -3449,8 +3449,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-0fbdba",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "id": "RP-2022-cec253",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Data de la prova (TA)",
    "data": "2022-11-23",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=eb8246a6-03c3-4dc2-1d12-08da9d51704c&type=0#a065420d62d162f77e6d433fc3f4a74e",
    "pdf": null,
@@ -3469,12 +3469,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-364be5",
-   "titol": "1 plaça d'Auxiliar administratiu — Modificació — Data de la prova (BOPB 0)",
+   "id": "RP-2022-52ceed",
+   "titol": "1 plaça d'Auxiliar administratiu — Modificació — Data de la prova (BOPB)",
    "data": "2022-11-22",
    "url": "http://bop.diba.cat/anunci/3340691",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3340691",
-   "fitxer": "documents/RP-2022-364be5.md",
+   "fitxer": "documents/RP-2022-52ceed.md",
    "pagines": 1,
    "paraules": 536,
    "sha256": "c24c2cfbc4cb9d09",
@@ -3489,8 +3489,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-e23ede",
-   "titol": "1 plaça d'Auxiliar administratiu — Modificació — Data de la prova (TA 0)",
+   "id": "RP-2022-a897cb",
+   "titol": "1 plaça d'Auxiliar administratiu — Modificació — Data de la prova (TA)",
    "data": "2022-11-21",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=eb8246a6-03c3-4dc2-1d12-08da9d51704c&type=0#aafa343d045dd02be45583976cc95dcf",
    "pdf": null,
@@ -3509,12 +3509,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-3b453c",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2022-2f0774",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2022-11-08",
    "url": "http://bop.diba.cat/anunci/3334597",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3334597",
-   "fitxer": "documents/RP-2022-3b453c.md",
+   "fitxer": "documents/RP-2022-2f0774.md",
    "pagines": 3,
    "paraules": 850,
    "sha256": "0eca8d45843df165",
@@ -3549,12 +3549,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-10ebfa",
-   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2022-35e9ec",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2022-09-23",
    "url": "http://bop.diba.cat/anunci/3307363",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3307363",
-   "fitxer": "documents/RP-2022-10ebfa.md",
+   "fitxer": "documents/RP-2022-35e9ec.md",
    "pagines": 10,
    "paraules": 6318,
    "sha256": "3e27b263db9f5e6f",
@@ -3569,12 +3569,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-295cf5",
-   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-a30e23",
+   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-09-08",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=379469&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/29811970-2c68-4d1f-a30a-757b69436929/info?ens=824440003",
-   "fitxer": "documents/RP-2022-295cf5.md",
+   "fitxer": "documents/RP-2022-a30e23.md",
    "pagines": 1,
    "paraules": 363,
    "sha256": "e74211cee644fc8c",
@@ -3649,8 +3649,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-5282e0",
-   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2022-20b3fa",
+   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Resolució de la convocatòria (TA)",
    "data": "2022-07-22",
    "url": "https://apigw.convoca.online/api/files/cb4325dc-a91f-49bf-a020-32bd2ea47c38/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3689,8 +3689,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-4eb9fb",
-   "titol": "1 plaça de Tècnic superior d'enginyeria — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2022-a3a500",
+   "titol": "1 plaça de Tècnic superior d'enginyeria — Resolució de la convocatòria (TA)",
    "data": "2022-07-20",
    "url": "https://apigw.convoca.online/api/files/841d87c5-5e5a-40c6-8f99-94a021401416/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3729,8 +3729,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-d06d4a",
-   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2022-0f11c8",
+   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Llista d'admesos i exclosos (TA)",
    "data": "2022-07-07",
    "url": "https://apigw.convoca.online/api/files/e7a7a9ef-ffeb-4c88-b8c9-211e5c3c070a/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3749,12 +3749,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-987aec",
-   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2022-c41422",
+   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Llista d'admesos i exclosos (TA)",
    "data": "2022-07-06",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=370414&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/7a8bd738-3a6f-44ec-866a-86ae7af7bb99/info?ens=824440003",
-   "fitxer": "documents/RP-2022-987aec.md",
+   "fitxer": "documents/RP-2022-c41422.md",
    "pagines": 1,
    "paraules": 255,
    "sha256": "040135badb729ec7",
@@ -3769,8 +3769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-68884c",
-   "titol": "Borsa de treball de places de Conserge mantenidor d'instal·lacions (ampliació) — Bases específiques. Convocatòria (TA 0)",
+   "id": "RP-2022-f75d63",
+   "titol": "Borsa de treball de places de Conserge mantenidor d'instal·lacions (ampliació) — Bases específiques. Convocatòria (TA)",
    "data": "2022-07-01",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=d6fd842c-facd-4d66-7fae-08da59c2f496&type=1",
    "pdf": null,
@@ -3789,8 +3789,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-470c19",
-   "titol": "Borsa de treball de places de Tècnic de medi ambient — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2022-354be2",
+   "titol": "Borsa de treball de places de Tècnic de medi ambient — Resolució de la convocatòria (TA)",
    "data": "2022-06-29",
    "url": "https://apigw.convoca.online/api/files/41479a8b-5c46-4a32-8b3a-127499f71c86/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3809,12 +3809,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-9fe90c",
-   "titol": "1 plaça de Tècnic superior d'enginyeria — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2022-13c302",
+   "titol": "1 plaça de Tècnic superior d'enginyeria — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2022-06-29",
    "url": "http://bop.diba.cat/anunci/3263704",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3263704",
-   "fitxer": "documents/RP-2022-9fe90c.md",
+   "fitxer": "documents/RP-2022-13c302.md",
    "pagines": 1,
    "paraules": 414,
    "sha256": "a66d1e4fea203da7",
@@ -3829,8 +3829,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-2d7b5e",
-   "titol": "1 plaça de Tècnic superior d'enginyeria — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-43df3b",
+   "titol": "1 plaça de Tècnic superior d'enginyeria — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-06-28",
    "url": "https://apigw.convoca.online/api/files/5dfef1d7-c2c8-42ac-b1bb-a36e8c12fb81/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3849,8 +3849,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-050b57",
-   "titol": "Borsa de treball de places d'Arquitecte — Data de la prova — S'ajorna la data de les proves, fins l'establiment d'una nova data (TA 0)",
+   "id": "RP-2022-a4a84d",
+   "titol": "Borsa de treball de places d'Arquitecte — Data de la prova — S'ajorna la data de les proves, fins l'establiment d'una nova data (TA)",
    "data": "2022-06-23",
    "url": "https://apigw.convoca.online/api/files/9a32c24c-4801-4c3c-b012-e22ef2a15e0f/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3889,8 +3889,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-51d69c",
-   "titol": "Borsa de treball de places de Tècnic de medi ambient — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2022-c7ec7d",
+   "titol": "Borsa de treball de places de Tècnic de medi ambient — Llista d'admesos i exclosos (TA)",
    "data": "2022-06-22",
    "url": "https://apigw.convoca.online/api/files/8d65e2bc-da74-48d1-8e6d-a2621051c3f9/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3909,8 +3909,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-2195bd",
-   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-c21f3b",
+   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-06-22",
    "url": "https://apigw.convoca.online/api/files/107a6ef1-9dac-4e0a-a875-0dddd82f750c/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3929,12 +3929,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-7a9166",
-   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-03acfc",
+   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-06-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=366351&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/624e3aea-7103-43e1-b2a9-cbbfe9f670c3/info?ens=824440003",
-   "fitxer": "documents/RP-2022-7a9166.md",
+   "fitxer": "documents/RP-2022-03acfc.md",
    "pagines": 2,
    "paraules": 447,
    "sha256": "f4cac7c6a3d4817f",
@@ -3949,8 +3949,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-e50d7e",
-   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-7c1880",
+   "titol": "Borsa de treball de places d'Arquitecte — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-06-15",
    "url": "https://apigw.convoca.online/api/files/68d35da7-4221-42b0-9cb8-81f593893bca/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3969,8 +3969,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-c6b613",
-   "titol": "Borsa de treball de places de Tècnic de medi ambient — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-8158aa",
+   "titol": "Borsa de treball de places de Tècnic de medi ambient — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-06-14",
    "url": "https://apigw.convoca.online/api/files/ebd9b45d-05fa-4647-a09a-d39434ff2904/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -3989,8 +3989,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-469c72",
-   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-96bcba",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-06-14",
    "url": "https://apigw.convoca.online/api/files/aeb51e74-b33f-400c-8839-c9c5172d4c13/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -4009,12 +4009,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-2052d3",
-   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-f0706e",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-06-13",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=365860&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/c5dbeb9f-f5da-4af5-91c8-6b1642fb9884/info?ens=824440003",
-   "fitxer": "documents/RP-2022-2052d3.md",
+   "fitxer": "documents/RP-2022-f0706e.md",
    "pagines": 1,
    "paraules": 351,
    "sha256": "1be490be5672a834",
@@ -4029,12 +4029,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-4be9ce",
-   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Modificació. Ampliació de termini (BOPB 0)",
+   "id": "RP-2022-c083c4",
+   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Modificació. Ampliació de termini (BOPB)",
    "data": "2022-06-09",
    "url": "http://bop.diba.cat/anunci/3254155",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3254155",
-   "fitxer": "documents/RP-2022-4be9ce.md",
+   "fitxer": "documents/RP-2022-c083c4.md",
    "pagines": 2,
    "paraules": 658,
    "sha256": "ecf21deed08dd102",
@@ -4049,12 +4049,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-51facc",
-   "titol": "1 plaça de Tècnic de grau mitjà de gestió econòmica — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2022-3ef3bb",
+   "titol": "1 plaça de Tècnic de grau mitjà de gestió econòmica — Llista d'admesos i exclosos (TA)",
    "data": "2022-06-07",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=364701&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/ea1e0500-8fa1-45f6-bcc8-fdc8adb4672b/info?ens=824440003",
-   "fitxer": "documents/RP-2022-51facc.md",
+   "fitxer": "documents/RP-2022-3ef3bb.md",
    "pagines": 1,
    "paraules": 221,
    "sha256": "479344a3da13af30",
@@ -4089,12 +4089,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-b5e35c",
-   "titol": "1 plaça de Tècnic superior d'enginyeria — Modificació. Ampliació de termini — Base 4.b) (BOPB 0)",
+   "id": "RP-2022-4f2af2",
+   "titol": "1 plaça de Tècnic superior d'enginyeria — Modificació. Ampliació de termini — Base 4.b) (BOPB)",
    "data": "2022-06-02",
    "url": "http://bop.diba.cat/anunci/3250110",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3250110",
-   "fitxer": "documents/RP-2022-b5e35c.md",
+   "fitxer": "documents/RP-2022-4f2af2.md",
    "pagines": 2,
    "paraules": 720,
    "sha256": "553b6d2539610712",
@@ -4109,12 +4109,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-dc5c8d",
-   "titol": "Borsa de treball de places de Tècnic de medi ambient — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2022-8ac719",
+   "titol": "Borsa de treball de places de Tècnic de medi ambient — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2022-05-24",
    "url": "http://bop.diba.cat/anunci/3240935",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3240935",
-   "fitxer": "documents/RP-2022-dc5c8d.md",
+   "fitxer": "documents/RP-2022-8ac719.md",
    "pagines": 12,
    "paraules": 6941,
    "sha256": "6ac6924a5fa6c9bb",
@@ -4129,12 +4129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-80ff10",
-   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2022-d8f980",
+   "titol": "Borsa de treball de places de Dinamitzador d'igualtat de gènere — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2022-05-24",
    "url": "http://bop.diba.cat/anunci/3240940",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3240940",
-   "fitxer": "documents/RP-2022-80ff10.md",
+   "fitxer": "documents/RP-2022-d8f980.md",
    "pagines": 12,
    "paraules": 6563,
    "sha256": "e456da92d8a98088",
@@ -4149,12 +4149,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-b1fa9a",
-   "titol": "Borsa de treball de places d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2022-956856",
+   "titol": "Borsa de treball de places d'Arquitecte — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2022-05-24",
    "url": "http://bop.diba.cat/anunci/3240906",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3240906",
-   "fitxer": "documents/RP-2022-b1fa9a.md",
+   "fitxer": "documents/RP-2022-956856.md",
    "pagines": 13,
    "paraules": 7043,
    "sha256": "46011a03400f813f",
@@ -4169,12 +4169,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-93350d",
-   "titol": "Borsa de treball de places d'Arquitecte tècnic — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2022-095dc5",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2022-05-24",
    "url": "http://bop.diba.cat/anunci/3240928",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3240928",
-   "fitxer": "documents/RP-2022-93350d.md",
+   "fitxer": "documents/RP-2022-095dc5.md",
    "pagines": 14,
    "paraules": 7446,
    "sha256": "109a23ef349b5aab",
@@ -4189,12 +4189,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-5f069e",
-   "titol": "1 plaça de Tècnic de grau mitjà de gestió econòmica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-f7a312",
+   "titol": "1 plaça de Tècnic de grau mitjà de gestió econòmica — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-05-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=359857&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/4a9b7faa-a800-437a-a7ba-f2d46621dcd7/info?ens=824440003",
-   "fitxer": "documents/RP-2022-5f069e.md",
+   "fitxer": "documents/RP-2022-f7a312.md",
    "pagines": 2,
    "paraules": 469,
    "sha256": "cf94dd8a786e5b11",
@@ -4209,12 +4209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-e6d276",
-   "titol": "1 plaça de Tècnic de grau mitjà de gestió econòmica — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2022-bd99e6",
+   "titol": "1 plaça de Tècnic de grau mitjà de gestió econòmica — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2022-05-20",
    "url": "http://bop.diba.cat/anunci/3239314",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3239314",
-   "fitxer": "documents/RP-2022-e6d276.md",
+   "fitxer": "documents/RP-2022-bd99e6.md",
    "pagines": 2,
    "paraules": 476,
    "sha256": "5016350a6a7c5a7e",
@@ -4229,8 +4229,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-2d6bec",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2022-b763c1",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA)",
    "data": "2022-05-11",
    "url": "https://apigw.convoca.online/api/files/8b88901d-85d7-45c4-a9ce-d56eb2030006/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -4249,8 +4249,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-ac4ed4",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Data de la prova (TA 0)",
+   "id": "RP-2022-23d9e2",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Data de la prova (TA)",
    "data": "2022-05-11",
    "url": "https://apigw.convoca.online/api/files/470695c2-c3a1-46d1-aa56-7f3e65025b2a/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -4309,8 +4309,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-e65c51",
-   "titol": "1 plaça de Tècnic superior d'enginyeria — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2022-f766b0",
+   "titol": "1 plaça de Tècnic superior d'enginyeria — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2022-05-10",
    "url": "http://bop.diba.cat/anunci/3234272",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3234272",
@@ -4329,8 +4329,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-005e15",
-   "titol": "1 plaça de Tècnic superior d'enginyeria — Bases específiques. Convocatòria. Temari (TA 0)",
+   "id": "RP-2022-0752ef",
+   "titol": "1 plaça de Tècnic superior d'enginyeria — Bases específiques. Convocatòria. Temari (TA)",
    "data": "2022-05-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=358170&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/70348076-9555-462f-a842-1a8412953d42/info?ens=824440003",
@@ -4369,12 +4369,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-6a3096",
-   "titol": "1 plaça d'Arquitecte tècnic — Resolució de la convocatòria — Borsa (TA 0)",
+   "id": "RP-2022-46a4c8",
+   "titol": "1 plaça d'Arquitecte tècnic — Resolució de la convocatòria — Borsa (TA)",
    "data": "2022-04-27",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=356693&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/ed621d94-b247-4176-94c4-e2000b486c84/info?ens=824440003",
-   "fitxer": "documents/RP-2022-6a3096.md",
+   "fitxer": "documents/RP-2022-46a4c8.md",
    "pagines": 1,
    "paraules": 192,
    "sha256": "fefbb71fda0c1a08",
@@ -4389,12 +4389,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-d5a10e",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-e999ff",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-04-26",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=356497&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/17d4dca5-4a28-411c-ab65-2fb567e3192a/info?ens=824440003",
-   "fitxer": "documents/RP-2022-d5a10e.md",
+   "fitxer": "documents/RP-2022-e999ff.md",
    "pagines": 5,
    "paraules": 2513,
    "sha256": "1499ed6b96a85b62",
@@ -4409,12 +4409,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-09cbe9",
-   "titol": "1 plaça de Tècnic mitjà de salut — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2022-1ca391",
+   "titol": "1 plaça de Tècnic mitjà de salut — Llista d'admesos i exclosos (TA)",
    "data": "2022-04-25",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=356092&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/88d15b39-810b-43b0-a7d0-61afa159bb27/info?ens=824440003",
-   "fitxer": "documents/RP-2022-09cbe9.md",
+   "fitxer": "documents/RP-2022-1ca391.md",
    "pagines": 1,
    "paraules": 140,
    "sha256": "b7a6f33615746f67",
@@ -4429,8 +4429,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-d3b5a3",
-   "titol": "1 plaça de Tècnic mitjà de salut — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2022-552f92",
+   "titol": "1 plaça de Tècnic mitjà de salut — Llista d'admesos i exclosos (TA)",
    "data": "2022-04-25",
    "url": "https://santacolomadecervello.convoca.online/processDetail.html?id=76f2ea55-3d88-4667-c3a4-08d9dc08745b&type=0",
    "pdf": null,
@@ -4449,12 +4449,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-91afa9",
-   "titol": "1 plaça de Tècnic mitjà de salut — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2022-b85099",
+   "titol": "1 plaça de Tècnic mitjà de salut — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2022-04-06",
    "url": "http://bop.diba.cat/anuncio/3216140",
    "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3216140",
-   "fitxer": "documents/RP-2022-91afa9.md",
+   "fitxer": "documents/RP-2022-b85099.md",
    "pagines": 1,
    "paraules": 395,
    "sha256": "a91eb2e9dc82d87c",
@@ -4469,12 +4469,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-82f9ac",
-   "titol": "1 plaça de Tècnic mitjà de salut — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-562c10",
+   "titol": "1 plaça de Tècnic mitjà de salut — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-04-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=352840&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/0fa2eb4d-b416-4505-8da8-4e951ea57fb9/info?ens=824440003",
-   "fitxer": "documents/RP-2022-82f9ac.md",
+   "fitxer": "documents/RP-2022-562c10.md",
    "pagines": 1,
    "paraules": 389,
    "sha256": "ae0f1163e851fe1a",
@@ -4489,8 +4489,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-b16f37",
-   "titol": "1 plaça d'Arquitecte tècnic — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2022-ba3625",
+   "titol": "1 plaça d'Arquitecte tècnic — Resolució de la convocatòria (TA)",
    "data": "2022-04-01",
    "url": "https://apigw.convoca.online/api/files/6b2c38d4-47db-4e96-898f-60c9ad604dbd/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -4529,12 +4529,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-40c03d",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació. Ampliació de termini (BOPB 0)",
+   "id": "RP-2022-20b201",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació. Ampliació de termini (BOPB)",
    "data": "2022-03-30",
    "url": "http://bop.diba.cat/anunci/3212291",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3212291",
-   "fitxer": "documents/RP-2022-40c03d.md",
+   "fitxer": "documents/RP-2022-20b201.md",
    "pagines": 14,
    "paraules": 7995,
    "sha256": "17d6047abb13cc93",
@@ -4549,8 +4549,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-18ae1d",
-   "titol": "1 plaça d'Arquitecte tècnic — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2022-7fafec",
+   "titol": "1 plaça d'Arquitecte tècnic — Llista d'admesos i exclosos (TA)",
    "data": "2022-03-30",
    "url": "https://apigw.convoca.online/api/files/524d31f7-8657-4fa2-aa91-6cf6ef085531/Content?origin=https://santacolomadecervello.convoca.online",
    "pdf": null,
@@ -4589,12 +4589,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-96601d",
-   "titol": "1 plaça de Tècnic de grau mitjà de gestió econòmica — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2022-54f2c2",
+   "titol": "1 plaça de Tècnic de grau mitjà de gestió econòmica — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2022-03-28",
    "url": "http://bop.diba.cat/anunci/3211657",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3211657",
-   "fitxer": "documents/RP-2022-96601d.md",
+   "fitxer": "documents/RP-2022-54f2c2.md",
    "pagines": 13,
    "paraules": 8033,
    "sha256": "b1d10434f30fdbd4",
@@ -4609,12 +4609,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-4eca59",
-   "titol": "1 plaça d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2022-5c7fef",
+   "titol": "1 plaça d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2022-03-15",
    "url": "http://bop.diba.cat/anunci/3204427",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3204427",
-   "fitxer": "documents/RP-2022-4eca59.md",
+   "fitxer": "documents/RP-2022-5c7fef.md",
    "pagines": 2,
    "paraules": 566,
    "sha256": "05adc7aca4aacb38",
@@ -4629,12 +4629,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-4f0ca9",
-   "titol": "1 plaça d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2022-5c2e6a",
+   "titol": "1 plaça d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2022-03-10",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=348849&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/a4e2b4d2-4190-4221-8a6c-4f142f78eab0/info?ens=824440003",
-   "fitxer": "documents/RP-2022-4f0ca9.md",
+   "fitxer": "documents/RP-2022-5c2e6a.md",
    "pagines": 2,
    "paraules": 563,
    "sha256": "05aeeab010f2601c",
@@ -4649,12 +4649,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-18cdc8",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Correcció d'errades — Anunci 10/02/2022 (BOPB 0)",
+   "id": "RP-2022-e0ac0d",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Correcció d'errades — Anunci 10/02/2022 (BOPB)",
    "data": "2022-02-28",
    "url": "http://bop.diba.cat/anunci/3194847",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3194847",
-   "fitxer": "documents/RP-2022-18cdc8.md",
+   "fitxer": "documents/RP-2022-e0ac0d.md",
    "pagines": 2,
    "paraules": 733,
    "sha256": "f42f235f9f88ab16",
@@ -4689,12 +4689,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-2621aa",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2022-1a90d6",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria (BOPB)",
    "data": "2022-02-10",
    "url": "http://bop.diba.cat/anunci/3186894",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3186894",
-   "fitxer": "documents/RP-2022-2621aa.md",
+   "fitxer": "documents/RP-2022-1a90d6.md",
    "pagines": 13,
    "paraules": 7543,
    "sha256": "9d0bdcc457056e24",
@@ -4729,12 +4729,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-1b6ab8",
-   "titol": "1 plaça de Tècnic mitjà de salut — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2022-025601",
+   "titol": "1 plaça de Tècnic mitjà de salut — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2022-02-10",
    "url": "http://bop.diba.cat/anunci/3186108",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3186108",
-   "fitxer": "documents/RP-2022-1b6ab8.md",
+   "fitxer": "documents/RP-2022-025601.md",
    "pagines": 13,
    "paraules": 8035,
    "sha256": "7ac88e68d106da98",
@@ -4769,12 +4769,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-c96b09",
-   "titol": "1 plaça d'Arquitecte tècnic — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2022-302328",
+   "titol": "1 plaça d'Arquitecte tècnic — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2022-02-10",
    "url": "http://bop.diba.cat/anunci/3186106",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3186106",
-   "fitxer": "documents/RP-2022-c96b09.md",
+   "fitxer": "documents/RP-2022-302328.md",
    "pagines": 14,
    "paraules": 8472,
    "sha256": "35a3ec22dd763f79",
@@ -4809,12 +4809,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-fca22d",
-   "titol": "2 places d'Agent de la Policia Local — Oferta pública (BOPB 0)",
+   "id": "RP-2021-6d1bf0",
+   "titol": "2 places d'Agent de la Policia Local — Oferta pública (BOPB)",
    "data": "2021-12-27",
    "url": "http://bop.diba.cat/anunci/3166275",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3166275",
-   "fitxer": "documents/RP-2021-fca22d.md",
+   "fitxer": "documents/RP-2021-6d1bf0.md",
    "pagines": 2,
    "paraules": 666,
    "sha256": "c7fea520be52639e",
@@ -4849,12 +4849,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-4d0ba7",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu (ampliació) — Resolució de la convocatòria (BOPB 0)",
+   "id": "RP-2021-63780d",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu (ampliació) — Resolució de la convocatòria (BOPB)",
    "data": "2021-10-11",
    "url": "http://bop.diba.cat/anunci/3131099",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3131099",
-   "fitxer": "documents/RP-2021-4d0ba7.md",
+   "fitxer": "documents/RP-2021-63780d.md",
    "pagines": 1,
    "paraules": 311,
    "sha256": "ec214f35298b53db",
@@ -4869,12 +4869,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-b11826",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu (ampliació) — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2021-da0288",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu (ampliació) — Llista d'admesos i exclosos (TA)",
    "data": "2021-09-24",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=321400&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/ddc5e479-4f07-48e4-a3ea-a0f9e6eddbb8/info?ens=824440003",
-   "fitxer": "documents/RP-2021-b11826.md",
+   "fitxer": "documents/RP-2021-da0288.md",
    "pagines": 4,
    "paraules": 736,
    "sha256": "c7936295ee6395f7",
@@ -4889,12 +4889,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-b8995d",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu (ampliació) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2021-71ba88",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu (ampliació) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2021-09-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=320531&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/eaef717e-8e9a-41ea-9eeb-bec2391e744c/info?ens=824440003",
-   "fitxer": "documents/RP-2021-b8995d.md",
+   "fitxer": "documents/RP-2021-71ba88.md",
    "pagines": 4,
    "paraules": 1067,
    "sha256": "886c8f3ec0064d8b",
@@ -4909,12 +4909,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-9bced5",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu (ampliació) — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2021-8da285",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu (ampliació) — Bases específiques. Convocatòria (BOPB)",
    "data": "2021-09-09",
    "url": "http://bop.diba.cat/anunci/3119580",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3119580",
-   "fitxer": "documents/RP-2021-9bced5.md",
+   "fitxer": "documents/RP-2021-8da285.md",
    "pagines": 6,
    "paraules": 3421,
    "sha256": "71ca72379cbc75cd",
@@ -4949,12 +4949,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-b1ac3d",
-   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2021-a2d765",
+   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Resolució de la convocatòria (TA)",
    "data": "2021-06-01",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=303883&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/24ed39af-ed53-46ff-aee6-f1a253d09f3d/info?ens=824440003",
-   "fitxer": "documents/RP-2021-b1ac3d.md",
+   "fitxer": "documents/RP-2021-a2d765.md",
    "pagines": 1,
    "paraules": 186,
    "sha256": "7450b14687150ceb",
@@ -4969,12 +4969,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-db16d9",
-   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2021-f33770",
+   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Llista d'admesos i exclosos (TA)",
    "data": "2021-05-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=301870&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/b000494c-7911-4f21-9dc0-2f302d078682/info?ens=824440003",
-   "fitxer": "documents/RP-2021-db16d9.md",
+   "fitxer": "documents/RP-2021-f33770.md",
    "pagines": 1,
    "paraules": 260,
    "sha256": "35cd6f6da124976c",
@@ -4989,12 +4989,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-9b4460",
-   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2021-f85186",
+   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2021-05-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=298321&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/ab463831-10c6-496c-b2fe-10f33cb4ce2e/info?ens=824440003",
-   "fitxer": "documents/RP-2021-9b4460.md",
+   "fitxer": "documents/RP-2021-f85186.md",
    "pagines": 2,
    "paraules": 598,
    "sha256": "a11e6f2b8775474d",
@@ -5009,12 +5009,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-9c633c",
-   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2021-548fd8",
+   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2021-05-05",
    "url": "http://bop.diba.cat/anunci/3056459",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3056459",
-   "fitxer": "documents/RP-2021-9c633c.md",
+   "fitxer": "documents/RP-2021-548fd8.md",
    "pagines": 2,
    "paraules": 596,
    "sha256": "5beb402ab94ae070",
@@ -5089,12 +5089,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-ad3149",
-   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2021-029cf6",
+   "titol": "1 plaça de Tècnic superior de cultura i patrimoni — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2021-04-06",
    "url": "http://bop.diba.cat/anunci/3035735",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3035735",
-   "fitxer": "documents/RP-2021-ad3149.md",
+   "fitxer": "documents/RP-2021-029cf6.md",
    "pagines": 14,
    "paraules": 8369,
    "sha256": "59ebde9e7e43408c",
@@ -5109,12 +5109,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-8a1835",
-   "titol": "2 places de Peó de brigada d'obres (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "id": "RP-2021-92b6ea",
+   "titol": "2 places de Peó de brigada d'obres (PFO) — Bases específiques. Convocatòria (TA)",
    "data": "2021-03-26",
    "url": "https://www.santacolomadecervello.cat/actualitat/noticies/pla-docupacio-per-a-la-contractacio-de-dos-peons-de-brigada-municipal-i-dos-persones-per-a-la-neteja-dedificis-municipals.html",
    "pdf": "http://www.santacolomadecervello.cat/media/repository/noticies/2021/03-marc/01_Bases_PO_Jta_20210325.pdf",
-   "fitxer": "documents/RP-2021-8a1835.md",
+   "fitxer": "documents/RP-2021-92b6ea.md",
    "pagines": 4,
    "paraules": 2128,
    "sha256": "a6e75e4261731ba8",
@@ -5169,12 +5169,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-b10e56",
-   "titol": "Borsa de treball de places de Tècnic de medi ambient — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2021-c560af",
+   "titol": "Borsa de treball de places de Tècnic de medi ambient — Resolució de la convocatòria (TA)",
    "data": "2021-03-03",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=289150&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/abc74929-5b17-4936-8008-bda14286f0f0/info?ens=824440003",
-   "fitxer": "documents/RP-2021-b10e56.md",
+   "fitxer": "documents/RP-2021-c560af.md",
    "pagines": 1,
    "paraules": 139,
    "sha256": "a80da7e25da441c8",
@@ -5189,12 +5189,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-83ea2d",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2021-a6ceb2",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos (TA)",
    "data": "2021-02-19",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=287046&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/1e1d5be3-889e-44e9-9797-f6d3ce681a15/info?ens=824440003",
-   "fitxer": "documents/RP-2021-83ea2d.md",
+   "fitxer": "documents/RP-2021-a6ceb2.md",
    "pagines": 3,
    "paraules": 669,
    "sha256": "48fbbab69cddb41d",
@@ -5209,12 +5209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-9c95ec",
-   "titol": "Borsa de treball de places de Tècnic de medi ambient — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2021-15fd2a",
+   "titol": "Borsa de treball de places de Tècnic de medi ambient — Llista d'admesos i exclosos (TA)",
    "data": "2021-02-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=286828&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/5b63a0c7-a36b-4379-9c3e-93c026667a5b/info?ens=824440003",
-   "fitxer": "documents/RP-2021-9c95ec.md",
+   "fitxer": "documents/RP-2021-15fd2a.md",
    "pagines": 2,
    "paraules": 390,
    "sha256": "92060248836d9d88",
@@ -5229,12 +5229,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-0a67b7",
-   "titol": "Borsa de treball de places de Tècnic de medi ambient — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2021-c8987f",
+   "titol": "Borsa de treball de places de Tècnic de medi ambient — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2021-02-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=285664&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/538e596c-03a5-4b34-b0a9-9a2bcb4d34c8/info?ens=824440003",
-   "fitxer": "documents/RP-2021-0a67b7.md",
+   "fitxer": "documents/RP-2021-c8987f.md",
    "pagines": 3,
    "paraules": 758,
    "sha256": "17d614dc21abd544",
@@ -5249,12 +5249,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-2a328a",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2021-490b2e",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2021-02-04",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=285043&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/1730a963-0d17-4aa4-a715-0d23c9b393a9/info?ens=824440003",
-   "fitxer": "documents/RP-2021-2a328a.md",
+   "fitxer": "documents/RP-2021-490b2e.md",
    "pagines": 4,
    "paraules": 976,
    "sha256": "63d1287ba2dc66f4",
@@ -5289,12 +5289,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-1e2f77",
-   "titol": "1 plaça de Tècnic d'administració especial d'Intervenció (tècnic superior d'economia) — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2021-28fbf9",
+   "titol": "1 plaça de Tècnic d'administració especial d'Intervenció (tècnic superior d'economia) — Resolució de la convocatòria (TA)",
    "data": "2021-01-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=282374&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/af9d97af-0a77-47d7-bbc2-483d9cac8cff/info?ens=824440003",
-   "fitxer": "documents/RP-2021-1e2f77.md",
+   "fitxer": "documents/RP-2021-28fbf9.md",
    "pagines": 1,
    "paraules": 173,
    "sha256": "3696bbb521333159",
@@ -5309,8 +5309,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2021-3c3f17",
-   "titol": "Borsa de treball de places de Tècnic de medi ambient — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2021-a84a2f",
+   "titol": "Borsa de treball de places de Tècnic de medi ambient — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2021-01-14",
    "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2021&01/022021000261.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2021&01/022021000261.pdf&1",
@@ -5329,8 +5329,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-1c5933",
-   "titol": "3 places d'Auxiliar de biblioteca — Resolució de la convocatòria (BOPB 0)",
+   "id": "RP-2020-ace72d",
+   "titol": "3 places d'Auxiliar de biblioteca — Resolució de la convocatòria (BOPB)",
    "data": "2020-12-04",
    "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&12/022020019254.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&12/022020019254.pdf&1",
@@ -5369,8 +5369,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-184343",
-   "titol": "1 plaça de Tècnic d'administració especial d'Intervenció (tècnic superior d'economia) — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2020-a724d2",
+   "titol": "1 plaça de Tècnic d'administració especial d'Intervenció (tècnic superior d'economia) — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2020-12-01",
    "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&12/022020018844.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&12/022020018844.pdf&1",
@@ -5409,8 +5409,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-0cbb30",
-   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2020-53b771",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2020-11-27",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018599.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018599.pdf&1",
@@ -5449,8 +5449,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-630287",
-   "titol": "1 plaça de Tècnic d'administració especial d'Intervenció (tècnic superior d'economia) — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2020-18273a",
+   "titol": "1 plaça de Tècnic d'administració especial d'Intervenció (tècnic superior d'economia) — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2020-10-30",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&10/022020016419.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&10/022020016419.pdf&1",
@@ -5489,12 +5489,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-8b52a9",
-   "titol": "2 places d'Agent cívic per Pla d'Ocupació (PFO) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2020-05c51c",
+   "titol": "2 places d'Agent cívic per Pla d'Ocupació (PFO) — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2020-10-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=267597&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/2cf9b44e-4a95-41b5-a3c5-ed55b609ba72/info?ens=824440003",
-   "fitxer": "documents/RP-2020-8b52a9.md",
+   "fitxer": "documents/RP-2020-05c51c.md",
    "pagines": 2,
    "paraules": 835,
    "sha256": "5b22866b67b4800a",
@@ -5509,12 +5509,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-c75ed9",
-   "titol": "3 places d'Auxiliar de biblioteca — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "id": "RP-2020-21b86f",
+   "titol": "3 places d'Auxiliar de biblioteca — Llista d'admesos i exclosos. Data de la prova (TA)",
    "data": "2020-10-02",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=265558&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/c1c0ee27-b778-44e4-9364-0e57ee1d2924/info?ens=824440003",
-   "fitxer": "documents/RP-2020-c75ed9.md",
+   "fitxer": "documents/RP-2020-21b86f.md",
    "pagines": 3,
    "paraules": 825,
    "sha256": "9f12f57da8e2b4b2",
@@ -5529,8 +5529,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-6790f1",
-   "titol": "3 places d'Auxiliar de biblioteca — Tribunal (BOPB 0)",
+   "id": "RP-2020-be21b5",
+   "titol": "3 places d'Auxiliar de biblioteca — Tribunal (BOPB)",
    "data": "2020-09-28",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020014257.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020014257.pdf&1",
@@ -5549,12 +5549,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-c69409",
-   "titol": "3 places d'Auxiliar de biblioteca — Tribunal (TA 0)",
+   "id": "RP-2020-4627b2",
+   "titol": "3 places d'Auxiliar de biblioteca — Tribunal (TA)",
    "data": "2020-09-23",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=264091&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/a7c8e6f1-83f9-4e63-b3be-7c81d2e0fb42/info?ens=824440003",
-   "fitxer": "documents/RP-2020-c69409.md",
+   "fitxer": "documents/RP-2020-4627b2.md",
    "pagines": 1,
    "paraules": 304,
    "sha256": "155ac331e0df9ea0",
@@ -5569,12 +5569,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-5fbffc",
-   "titol": "2 places d'Agent cívic per Pla d'Ocupació (PFO) — Ampliació de termini (TA 0)",
+   "id": "RP-2020-4c6f17",
+   "titol": "2 places d'Agent cívic per Pla d'Ocupació (PFO) — Ampliació de termini (TA)",
    "data": "2020-09-23",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=264262&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/4bb2da83-07b7-4b0e-a3e9-50d47b6ca565/info?ens=824440003",
-   "fitxer": "documents/RP-2020-5fbffc.md",
+   "fitxer": "documents/RP-2020-4c6f17.md",
    "pagines": 1,
    "paraules": 182,
    "sha256": "3ec68ea5975cf50c",
@@ -5589,8 +5589,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-638287",
-   "titol": "3 places d'Auxiliar de biblioteca — Llista d'admesos i exclosos. Data de la prova (BOPB 0)",
+   "id": "RP-2020-7cc397",
+   "titol": "3 places d'Auxiliar de biblioteca — Llista d'admesos i exclosos. Data de la prova (BOPB)",
    "data": "2020-09-17",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013909.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&09/022020013909.pdf&1",
@@ -5609,12 +5609,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-2963d8",
-   "titol": "2 places d'Agent cívic per Pla d'Ocupació (PFO) — Bases específiques. Convocatòria. Temari (TA 0)",
+   "id": "RP-2020-010ef5",
+   "titol": "2 places d'Agent cívic per Pla d'Ocupació (PFO) — Bases específiques. Convocatòria. Temari (TA)",
    "data": "2020-09-14",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=262954&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/22ab4d40-a71c-4437-9d34-60ee8137ca70/info?ens=824440003",
-   "fitxer": "documents/RP-2020-2963d8.md",
+   "fitxer": "documents/RP-2020-010ef5.md",
    "pagines": 7,
    "paraules": 2924,
    "sha256": "655b498a397840c2",
@@ -5629,12 +5629,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-a32e7e",
-   "titol": "3 places d'Auxiliar de biblioteca — Correcció d'errades — Anunci 20/07/2020 (BOPB 0)",
+   "id": "RP-2020-1b071b",
+   "titol": "3 places d'Auxiliar de biblioteca — Correcció d'errades — Anunci 20/07/2020 (BOPB)",
    "data": "2020-07-22",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010713.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010713.pdf&1",
-   "fitxer": "documents/RP-2020-a32e7e.md",
+   "fitxer": "documents/RP-2020-1b071b.md",
    "pagines": 1,
    "paraules": 298,
    "sha256": "fcdb47dcaecfbe43",
@@ -5649,12 +5649,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-e48acf",
-   "titol": "3 places d'Auxiliar de biblioteca — Correcció d'errades — Anunci 20/07/2020 (TA 0)",
+   "id": "RP-2020-f5e433",
+   "titol": "3 places d'Auxiliar de biblioteca — Correcció d'errades — Anunci 20/07/2020 (TA)",
    "data": "2020-07-21",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=256963&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/a3e22153-3f43-4610-8e38-d372b680cfcd/info?ens=824440003",
-   "fitxer": "documents/RP-2020-e48acf.md",
+   "fitxer": "documents/RP-2020-f5e433.md",
    "pagines": 1,
    "paraules": 305,
    "sha256": "6d9996c0cb3a3113",
@@ -5669,12 +5669,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-83a4fc",
-   "titol": "3 places d'Auxiliar de biblioteca — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2020-937a87",
+   "titol": "3 places d'Auxiliar de biblioteca — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2020-07-20",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010491.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&07/022020010491.pdf&1",
-   "fitxer": "documents/RP-2020-83a4fc.md",
+   "fitxer": "documents/RP-2020-937a87.md",
    "pagines": 12,
    "paraules": 7115,
    "sha256": "1ec53cda7285ba6c",
@@ -5689,8 +5689,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-a89e38",
-   "titol": "Borsa de treball de places de Treballador social — Resolució de la convocatòria (BOPB 0)",
+   "id": "RP-2020-b48592",
+   "titol": "Borsa de treball de places de Treballador social — Resolució de la convocatòria (BOPB)",
    "data": "2020-06-22",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020008213.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020008213.pdf&1",
@@ -5709,12 +5709,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-e3b6ac",
-   "titol": "Borsa de treball de places de Treballador social — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2020-1b7ada",
+   "titol": "Borsa de treball de places de Treballador social — Resolució de la convocatòria (TA)",
    "data": "2020-06-12",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=251533&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/7d22b339-8c2d-488e-9cc1-0920295fb36a/info?ens=824440003",
-   "fitxer": "documents/RP-2020-e3b6ac.md",
+   "fitxer": "documents/RP-2020-1b7ada.md",
    "pagines": 1,
    "paraules": 180,
    "sha256": "fe425f46a23c61e0",
@@ -5729,12 +5729,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-520218",
-   "titol": "Borsa de treball de places de Treballador social — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "id": "RP-2020-e0464a",
+   "titol": "Borsa de treball de places de Treballador social — Llista d'admesos i exclosos. Data de la prova (TA)",
    "data": "2020-02-25",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=241190&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/9409b4c6-af8f-4061-a138-9ef01d294140/info?ens=824440003",
-   "fitxer": "documents/RP-2020-520218.md",
+   "fitxer": "documents/RP-2020-e0464a.md",
    "pagines": 2,
    "paraules": 481,
    "sha256": "5f03ca2f6ddbf235",
@@ -5749,12 +5749,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-f22a92",
-   "titol": "Borsa de treball de places de Treballador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2020-639c49",
+   "titol": "Borsa de treball de places de Treballador social — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2020-02-17",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=240096&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/b64bd327-0746-4b0b-95a7-aaa723ff928c/info?ens=824440003",
-   "fitxer": "documents/RP-2020-f22a92.md",
+   "fitxer": "documents/RP-2020-639c49.md",
    "pagines": 2,
    "paraules": 663,
    "sha256": "c4d715746acc594c",
@@ -5769,8 +5769,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2020-00eabf",
-   "titol": "Borsa de treball de places de Treballador social — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2020-d49046",
+   "titol": "Borsa de treball de places de Treballador social — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2020-01-28",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000834.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000834.pdf&1",
@@ -5809,12 +5809,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-fb8c1f",
-   "titol": "Borsa de treball de places de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2019-8f77cf",
+   "titol": "Borsa de treball de places de Tècnic d'administració general — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2019-09-05",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=219909&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/7febbb1b-070a-4bb1-aa7e-3a2dbd045f16/info?ens=824440003",
-   "fitxer": "documents/RP-2019-fb8c1f.md",
+   "fitxer": "documents/RP-2019-8f77cf.md",
    "pagines": 2,
    "paraules": 604,
    "sha256": "3fcdd51183058553",
@@ -5829,12 +5829,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-db2e0d",
-   "titol": "Borsa de treball de places de Tècnic d'administració general — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2019-657295",
+   "titol": "Borsa de treball de places de Tècnic d'administració general — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2019-08-06",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014371.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014371.pdf&1",
-   "fitxer": "documents/RP-2019-db2e0d.md",
+   "fitxer": "documents/RP-2019-657295.md",
    "pagines": 14,
    "paraules": 6961,
    "sha256": "095cb545df215b52",
@@ -5849,12 +5849,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-28463c",
-   "titol": "Borsa de treball de places de Tècnic d'administració general — Bases específiques. Convocatòria (TA 0)",
+   "id": "RP-2019-499332",
+   "titol": "Borsa de treball de places de Tècnic d'administració general — Bases específiques. Convocatòria (TA)",
    "data": "2019-08-05",
    "url": "https://www.santacolomadecervello.cat/pdf?file=/media/repository/noticies/2019/agost/04_anc_convocatoria_bases_signat.pdf&iframe=true&height=100%&width=100%",
    "pdf": "https://www.santacolomadecervello.cat/pdf?file=/media/repository/noticies/2019/agost/04_anc_convocatoria_bases_signat.pdf&iframe=true&height=100%&width=100%",
-   "fitxer": "documents/RP-2019-28463c.md",
+   "fitxer": "documents/RP-2019-499332.md",
    "pagines": 2,
    "paraules": 113,
    "sha256": "5e2f442159c2ee58",
@@ -5889,12 +5889,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-0e8f8e",
-   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPB 0)",
+   "id": "RP-2019-039678",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPB)",
    "data": "2019-03-14",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019004226.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019004226.pdf&1",
-   "fitxer": "documents/RP-2019-0e8f8e.md",
+   "fitxer": "documents/RP-2019-039678.md",
    "pagines": 2,
    "paraules": 617,
    "sha256": "75036be606c98063",
@@ -5909,12 +5909,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-d23921",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Resolució de la convocatòria (BOPB 0)",
+   "id": "RP-2019-41658b",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Resolució de la convocatòria (BOPB)",
    "data": "2019-03-05",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019003418.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019003418.pdf&1",
-   "fitxer": "documents/RP-2019-d23921.md",
+   "fitxer": "documents/RP-2019-41658b.md",
    "pagines": 1,
    "paraules": 137,
    "sha256": "552cd7d1660953e6",
@@ -5989,12 +5989,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-e58b55",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2019-08a77c",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos (TA)",
    "data": "2019-02-07",
    "url": "https://www.santacolomadecervello.cat/pdf?file=https://www.santacolomadecervello.cat/media/repository/noticies/2019/febrer/personaltecnicgestioeconomica/19_anc_rhp__llista_definitiva_admesos_exclosos_tauler.pdf&iframe=true&height=100%&width=100%",
    "pdf": "https://www.santacolomadecervello.cat/pdf?file=https://www.santacolomadecervello.cat/media/repository/noticies/2019/febrer/personaltecnicgestioeconomica/19_anc_rhp__llista_definitiva_admesos_exclosos_tauler.pdf&iframe=true&height=100%&width=100%",
-   "fitxer": "documents/RP-2019-e58b55.md",
+   "fitxer": "documents/RP-2019-08a77c.md",
    "pagines": 2,
    "paraules": 113,
    "sha256": "5e2f442159c2ee58",
@@ -6009,12 +6009,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-187589",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació — Base 2.2 (BOPB 0)",
+   "id": "RP-2019-1d2f95",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació — Base 2.2 (BOPB)",
    "data": "2019-01-25",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000939.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000939.pdf&1",
-   "fitxer": "documents/RP-2019-187589.md",
+   "fitxer": "documents/RP-2019-1d2f95.md",
    "pagines": 2,
    "paraules": 926,
    "sha256": "1699eb968b6e8291",
@@ -6029,12 +6029,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-245cf4",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB 0)",
+   "id": "RP-2019-42e6b6",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (BOPB)",
    "data": "2019-01-23",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000968.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000968.pdf&1",
-   "fitxer": "documents/RP-2019-245cf4.md",
+   "fitxer": "documents/RP-2019-42e6b6.md",
    "pagines": 4,
    "paraules": 1242,
    "sha256": "d8f992a880669794",
@@ -6049,12 +6049,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-f28c94",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2019-c60cdd",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2019-01-21",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=188875&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/98a9a801-92ef-4b1f-9cd2-c9969308704d/info?ens=824440003",
-   "fitxer": "documents/RP-2019-f28c94.md",
+   "fitxer": "documents/RP-2019-c60cdd.md",
    "pagines": 4,
    "paraules": 1271,
    "sha256": "67edaeefc46c5cfe",
@@ -6069,12 +6069,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-6d5790",
-   "titol": "Borsa de treball de places d'Educador infantil — Bases específiques. Convocatòria (TA 0)",
+   "id": "RP-2019-55e2d3",
+   "titol": "Borsa de treball de places d'Educador infantil — Bases específiques. Convocatòria (TA)",
    "data": "2019-01-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=188942&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/2d334a15-c8b5-4326-9287-159a813ffd0f/info?ens=824440003",
-   "fitxer": "documents/RP-2019-6d5790.md",
+   "fitxer": "documents/RP-2019-55e2d3.md",
    "pagines": 5,
    "paraules": 2152,
    "sha256": "569531c1d69e0de1",
@@ -6089,12 +6089,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-e5cd8f",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació — Base 8 (TA 0)",
+   "id": "RP-2019-2a7c02",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació — Base 8 (TA)",
    "data": "2019-01-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=188917&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/1693022c-a739-403d-840b-85323946f2c1/info?ens=824440003",
-   "fitxer": "documents/RP-2019-e5cd8f.md",
+   "fitxer": "documents/RP-2019-2a7c02.md",
    "pagines": 2,
    "paraules": 959,
    "sha256": "a84cb59b1773fe26",
@@ -6109,12 +6109,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-846e63",
-   "titol": "5 places d'Auxiliar administratiu — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2019-64a3ff",
+   "titol": "5 places d'Auxiliar administratiu — Llista d'admesos i exclosos (TA)",
    "data": "2019-01-14",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=188020&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/5f1d7545-f461-4b72-a41a-cd0fffcdf3e0/info?ens=824440003",
-   "fitxer": "documents/RP-2019-846e63.md",
+   "fitxer": "documents/RP-2019-64a3ff.md",
    "pagines": 3,
    "paraules": 925,
    "sha256": "9b1aa289cee548b0",
@@ -6129,12 +6129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-9fa3f1",
-   "titol": "5 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2018-5bd89d",
+   "titol": "5 places d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2018-12-21",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=185056&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/4a75bdef-7f10-4f19-b9ee-6f89c822d5ea/info?ens=824440003",
-   "fitxer": "documents/RP-2018-9fa3f1.md",
+   "fitxer": "documents/RP-2018-5bd89d.md",
    "pagines": 3,
    "paraules": 1174,
    "sha256": "977e50f07fa2a3f5",
@@ -6189,12 +6189,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-cbe06e",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació — Base 2.2 (BOPB 0)",
+   "id": "RP-2018-4a6f57",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació — Base 2.2 (BOPB)",
    "data": "2018-11-29",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018023086.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018023086.pdf&1",
-   "fitxer": "documents/RP-2018-cbe06e.md",
+   "fitxer": "documents/RP-2018-4a6f57.md",
    "pagines": 1,
    "paraules": 185,
    "sha256": "ecdc1257479df5d3",
@@ -6209,12 +6209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-f0649e",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació — Base 2.2 (TA 0)",
+   "id": "RP-2018-470f0c",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Modificació — Base 2.2 (TA)",
    "data": "2018-11-26",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=181639&idens=824440003",
    "pdf": "https://tauler.seu-e.cat/api/documents/e3a4bd2c-4af4-447f-a1bb-9f59f4ec3e49/info?ens=824440003",
-   "fitxer": "documents/RP-2018-f0649e.md",
+   "fitxer": "documents/RP-2018-470f0c.md",
    "pagines": 1,
    "paraules": 219,
    "sha256": "a308066c05e1507a",
@@ -6249,12 +6249,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-abe5f6",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2018-094d5c",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2018-11-13",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018021940.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018021940.pdf&1",
-   "fitxer": "documents/RP-2018-abe5f6.md",
+   "fitxer": "documents/RP-2018-094d5c.md",
    "pagines": 15,
    "paraules": 8808,
    "sha256": "5b5c595cd40b7602",
@@ -6269,12 +6269,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-29a15c",
-   "titol": "5 places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB 0)",
+   "id": "RP-2018-53a4da",
+   "titol": "5 places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (BOPB)",
    "data": "2018-11-13",
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018022099.pdf&1",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018022099.pdf&1",
-   "fitxer": "documents/RP-2018-29a15c.md",
+   "fitxer": "documents/RP-2018-53a4da.md",
    "pagines": 8,
    "paraules": 4403,
    "sha256": "568ea84aa61347f7",
@@ -6289,8 +6289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-4f7b8b",
-   "titol": "5 places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (TA 0)",
+   "id": "RP-2018-9a7464",
+   "titol": "5 places d'Auxiliar administratiu — Bases específiques. Convocatòria. Temari (TA)",
    "data": "2018-11-08",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=179072&idens=824440003",
    "pdf": null,
@@ -6309,8 +6309,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-2def15",
-   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (TA 0)",
+   "id": "RP-2018-86f640",
+   "titol": "Borsa de treball de places d'Agent de la Policia Local — Bases específiques. Convocatòria. Temari (TA)",
    "data": "2018-11-07",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=178946&idens=824440003",
    "pdf": null,

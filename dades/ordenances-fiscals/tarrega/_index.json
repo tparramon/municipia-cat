@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/tarrega/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-20",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -51,6 +51,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -92,6 +93,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -133,6 +135,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -168,6 +171,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -209,6 +213,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -250,6 +255,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -274,42 +280,6 @@
    }
   },
   {
-   "id": "OF-2025-5c40a8",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 22, preu públic per la venda de llibres i marxandatge (BOPL 73)",
-   "data": "2025-04-15",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/73/20257303178.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/73/20257303178.pdf",
-   "fitxer": "documents/OF-2025-5c40a8.md",
-   "pagines": 3,
-   "paraules": 820,
-   "sha256": "e153d136c4d84cb9",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 3,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18339778",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "exercici": 2025,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "OF núm. 22, preu públic per la venda de llibres i marxandatge",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 73
-    }
-   }
-  },
-  {
    "id": "OF-2025-1be1a3",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 7, taxes per la utilització privativa i l'aprofitament especial del domini públic, annex 16 (BOPL 73)",
    "data": "2025-04-15",
@@ -327,6 +297,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-PARADES"
@@ -351,6 +322,43 @@
    }
   },
   {
+   "id": "OF-2025-5c40a8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 22, preu públic per la venda de llibres i marxandatge (BOPL 73)",
+   "data": "2025-04-15",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/73/20257303178.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/73/20257303178.pdf",
+   "fitxer": "documents/OF-2025-5c40a8.md",
+   "pagines": 3,
+   "paraules": 820,
+   "sha256": "e153d136c4d84cb9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 22, preu públic per la venda de llibres i marxandatge",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 73
+    }
+   }
+  },
+  {
    "id": "OF-2025-241653",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Preus públics, llar d'infants (BOPL 89)",
    "data": "2025-05-13",
@@ -368,6 +376,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ESCOLA-BRESSOL"
@@ -404,6 +413,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -439,6 +449,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -474,6 +485,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-PARADES"
@@ -515,6 +527,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -550,6 +563,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS"
@@ -590,6 +604,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/18339778",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-DOCUMENTS"
@@ -630,6 +645,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI",
@@ -675,6 +691,7 @@
    "pagines_text": 15,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -716,6 +733,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "IBI"
@@ -757,6 +775,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -792,6 +811,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -827,6 +847,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -838,47 +859,6 @@
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 22, preu públic, venda de llibres i marxandatge",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 107
-    }
-   }
-  },
-  {
-   "id": "OF-2026-a7fe4f",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 22, taxa per la prestació del servei d'allotjament per situacions d'emergència d'habitatge (BOPL 107)",
-   "data": "2026-06-08",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/107/202610704730.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/107/202610704730.pdf",
-   "fitxer": "documents/OF-2026-a7fe4f.md",
-   "pagines": 1,
-   "paraules": 236,
-   "sha256": "51adfd3356164ab9",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593190",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-GENERAL": [
-      "22"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "OF núm. 22, taxa per la prestació del servei d'allotjament per situacions d'emergència d'habitatge",
     "butlleti": {
      "nom": "BOPL",
      "num": 107
@@ -903,6 +883,7 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-ESCOLA-BRESSOL"
@@ -914,47 +895,6 @@
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preu públic pels serveis de les llars d'infants",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 107
-    }
-   }
-  },
-  {
-   "id": "OF-2026-dbff6b",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 16, taxa per la prestació de serveis en les piscines municipals (BOPL 107)",
-   "data": "2026-06-08",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/107/202610704733.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/107/202610704733.pdf",
-   "fitxer": "documents/OF-2026-dbff6b.md",
-   "pagines": 1,
-   "paraules": 232,
-   "sha256": "0bd1f146016cceeb",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593190",
-   "classificacio": {
-    "codis": [
-     "TX-ESPORTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "numeros": {
-     "TX-ESPORTS": [
-      "16"
-     ]
-    },
-    "exercici": 2026,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "OF núm. 16, taxa per la prestació de serveis en les piscines municipals",
     "butlleti": {
      "nom": "BOPL",
      "num": 107
@@ -979,6 +919,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -1014,6 +955,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -1025,6 +967,90 @@
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "OF núm. 22, preu públic, venda de llibres i marxandatge",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 107
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a7fe4f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 22, taxa per la prestació del servei d'allotjament per situacions d'emergència d'habitatge (BOPL 107)",
+   "data": "2026-06-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/107/202610704730.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/107/202610704730.pdf",
+   "fitxer": "documents/OF-2026-a7fe4f.md",
+   "pagines": 1,
+   "paraules": 236,
+   "sha256": "51adfd3356164ab9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-GENERAL": [
+      "22"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 22, taxa per la prestació del servei d'allotjament per situacions d'emergència d'habitatge",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 107
+    }
+   }
+  },
+  {
+   "id": "OF-2026-dbff6b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 16, taxa per la prestació de serveis en les piscines municipals (BOPL 107)",
+   "data": "2026-06-08",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/107/202610704733.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/107/202610704733.pdf",
+   "fitxer": "documents/OF-2026-dbff6b.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "0bd1f146016cceeb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-ESPORTS": [
+      "16"
+     ]
+    },
+    "exercici": 2026,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 16, taxa per la prestació de serveis en les piscines municipals",
     "butlleti": {
      "nom": "BOPL",
      "num": 107
@@ -1049,6 +1075,7 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -1090,6 +1117,7 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-ESPORTS"
@@ -1114,15 +1142,15 @@
    }
   },
   {
-   "id": "OF-2026-05c0eb",
-   "titol": "Ordenances fiscals per a l'any 2026 — Derogació parcial — OF núm. 19, preus públics, activitats del projecte Sigues súper Nadal jove (BOPL 148)",
+   "id": "OF-2026-5a6bb7",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 19, preu públic, activitats de l'àrea de joventut (BOPL 148)",
    "data": "2026-08-05",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806778.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806778.pdf",
-   "fitxer": "documents/OF-2026-05c0eb.md",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806782.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806782.pdf",
+   "fitxer": "documents/OF-2026-5a6bb7.md",
    "pagines": 1,
-   "paraules": 277,
-   "sha256": "186252d39e8e869b",
+   "paraules": 169,
+   "sha256": "7bd751b756b3934c",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -1131,6 +1159,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -1140,43 +1169,8 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2026,
-    "fase": "derogacio",
-    "detall": "OF núm. 19, preus públics, activitats del projecte Sigues súper Nadal jove",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 148
-    }
-   }
-  },
-  {
-   "id": "OF-2026-8e1251",
-   "titol": "Ordenances fiscals per a l'any 2026 — Derogació parcial — OF núm. 22, preu públic, venda de llibres i marxandatge (BOPL 148)",
-   "data": "2026-08-05",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806779.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806779.pdf",
-   "fitxer": "documents/OF-2026-8e1251.md",
-   "pagines": 3,
-   "paraules": 851,
-   "sha256": "1b48c7832e92d104",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 3,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20593190",
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "exercici": 2026,
-    "fase": "derogacio",
-    "detall": "OF núm. 22, preu públic, venda de llibres i marxandatge",
+    "fase": "definitiva",
+    "detall": "OF núm. 19, preu públic, activitats de l'àrea de joventut",
     "butlleti": {
      "nom": "BOPL",
      "num": 148
@@ -1201,6 +1195,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -1242,6 +1237,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -1261,15 +1257,15 @@
    }
   },
   {
-   "id": "OF-2026-5a6bb7",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 19, preu públic, activitats de l'àrea de joventut (BOPL 148)",
+   "id": "OF-2026-05c0eb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Derogació parcial — OF núm. 19, preus públics, activitats del projecte Sigues súper Nadal jove (BOPL 148)",
    "data": "2026-08-05",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806782.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806782.pdf",
-   "fitxer": "documents/OF-2026-5a6bb7.md",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806778.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806778.pdf",
+   "fitxer": "documents/OF-2026-05c0eb.md",
    "pagines": 1,
-   "paraules": 169,
-   "sha256": "7bd751b756b3934c",
+   "paraules": 277,
+   "sha256": "186252d39e8e869b",
    "extraccio": "text-natiu",
    "estat": "extret",
    "error": null,
@@ -1278,6 +1274,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "PP-GENERAL"
@@ -1287,8 +1284,44 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "OF núm. 19, preu públic, activitats de l'àrea de joventut",
+    "fase": "derogacio",
+    "detall": "OF núm. 19, preus públics, activitats del projecte Sigues súper Nadal jove",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 148
+    }
+   }
+  },
+  {
+   "id": "OF-2026-8e1251",
+   "titol": "Ordenances fiscals per a l'any 2026 — Derogació parcial — OF núm. 22, preu públic, venda de llibres i marxandatge (BOPL 148)",
+   "data": "2026-08-05",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806779.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/148/202614806779.pdf",
+   "fitxer": "documents/OF-2026-8e1251.md",
+   "pagines": 3,
+   "paraules": 851,
+   "sha256": "1b48c7832e92d104",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20593190",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "derogacio",
+    "detall": "OF núm. 22, preu públic, venda de llibres i marxandatge",
     "butlleti": {
      "nom": "BOPL",
      "num": 148
@@ -1313,6 +1346,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22422102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-PARADES"
@@ -1354,6 +1388,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22422102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -1395,6 +1430,7 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22422102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-PARADES"
@@ -1436,6 +1472,7 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/22422102",
+   "revisat_obsolet": null,
    "classificacio": {
     "codis": [
      "TX-RESIDUS"

@@ -1,0 +1,44 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--c26bd3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+municipi: "17152"
+titol: "Personal Laboral"
+url: "https://www.seu-e.cat/documents/1471516/4662440/Personal+laboral/621db510-715f-4bf3-97e3-ff7b6516eaea"
+pdf: "https://www.seu-e.cat/documents/1471516/4662440/Personal+laboral/621db510-715f-4bf3-97e3-ff7b6516eaea"
+pagines: 1
+paraules: 192
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# PERSONAL LABORAL 
+
+|**DENOMINACIÓN PUESTO DE TRABAJO**|**GRUPO**|**Nº EFECTIVOS**|**RETRIBUCIÓN TOTAL**<br>**BRUTA ANUAL**|
+|---|---|---|---|
+|JEFE DEPARTAMENTO SERVICIOS GENERALES|1|1|40.663,56 €|
+|JEFE DEPARTAMENTO DEPORTES Y JUVENTUD|1|1|60.012,68 €|
+|DIRECTORA GUARDERIA|2|2|34.994,74 €|
+|PROFESORA ESCUELA ADULTOS|2|2|32.072,80 €|
+|ENCARGADO BRIGADA|3|1|27.548,85 €|
+|COORDINADOR INSTALACIONES|4|1|28.159,67 €|
+|EDUCADORA GUARDERIA|5|12|27.861,96 €|
+|CONDUCTOR GRUA|6|1|25.250,49 €|
+|OPERARIO OFICIOS VARIOS|8|1|19.835,48 €|
+|MONITOR DE ACTIVIDADES|6|2|20.194,44 €|
+|CONSERJE|6|5|17.794,42 €|
+|PEON CONTROLADOR SERVICIOS|6|1|17.794,42 €|
+|AUXILIAR EDUCADORA GUARDERIA|7|12|20.883,80 €|
+|AUXILIAR INSPECCION|7|1|19.548,06 €|
+|OFICIAL PRIMERA CEMENTERIO|8|1|26.582,92 €|
+|OFICIAL PRIMERA DEPORTES|8|2|23.435,09 €|
+|OFICIAL PRIMERA BRIGADA|8|2|23.214,38 €|
+|PEON BRIGADA|10|2|18.980,78 €|
+|PEON BRIGADA PATRIMONIO|10|4|18.119,15 €|
+|AUXILIAR EDUCADORA GUARDERIA|7|1|13.921,14 €|
+|AUXILIAR EDUCADORA GUARDERIA|7|1|6.960,58 €|
+|MONITORA GUARDERIA|6|1|5.942,16 €|
+|ENCARGADO BRIGADA|3|2|29.039,08 €|
+

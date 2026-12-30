@@ -1,0 +1,37 @@
+---
+id: "CF-2016-dbe3cf"
+tipus: "calendaris-padrons"
+municipi: "08001"
+titol: "Calendari i padrons fiscals per a l'any 2016 — Modificació — Calendari de cobrança de 3 taxes / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)"
+data: "2016-05-25"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008703.pdf&1"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008703.pdf&1"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "d0bb04454378df66"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/6291782"
+---
+
+<!-- pàgina 1 -->
+
+Dimecres, 25 de maig de 2016 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Diputació de Barcelona. Organisme de Gestió Tributària** 
+
+_ANUNCI de modificació de calendari fiscal_ 
+
+Respecte a la publicació efectuada en el _Butlletí Oficial de la Província de Barcelona_ de data 10 de desembre de 2015, relativa al Calendari fiscal de 2016 de l'Ajuntament d'Abrera que té delegades funcions de recaptació tributària en la Diputació de Barcelona, l'Ajuntament ha aprovat la següent modificació: 
+
+|TAXA OCUPACIÓ VIA PÚBLICA. TAULES I CADIRES - ABRIL<br>TAXA PER PUBLICITAT - ABRIL<br>TAXA ESCOLA DE MÚSICA-MAIG|27/05/2016<br>27/05/2016<br>27/05/2016|28/07/2016<br>28/07/2016<br>28/07/2016|
+|---|---|---|
+|Barcelona, 20 de maig de 2016<br>La gerent, Silvia Cano Arteseros|||
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002

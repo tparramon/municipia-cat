@@ -1,0 +1,223 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--54b8b7"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08274"
+titol: "Desglossi Operacions de capital i financers"
+url: "https://suria.eadministracio.cat/preview-document/40e4ff00-1c30-45a6-9e22-16177c3ab5df"
+pdf: "https://suria.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJi58wz4GaKVRcxL3KMwhcOGKi6QTwT2hDVppiS02sGFg-yjH-nmGdmWi6nogVeMRumxBcahb6P1Bdm4H3A-xDMxtXvE_pHONdRcSr7U83yByXtBUUK9WqbP6m5BWwU8u1y8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 4
+paraules: 1622
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+5/5/23, 11:53 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2022 
+
+
+# **Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2022** 
+
+**Entidad Local: 09-08-274-AA-000 Súria** _(14186)_ v.3.2T- 
+
+10.34.251.72 
+
+# **F.1.1.5 Desglose de Operaciones de capital y financieras** 
+
+# **Comunicación ejecución trimestral correspondiente al 3º trimestre del ejercicio 2022** 
+
+**<u>(Unidad: Euros)</u>** 
+
+|**No olvide pulsar “Enviar” antes de abandonar el formulario**|
+|---|
+
+
+||**Los totale**<br>|**s coinciden con la**|**Económica.**||||
+|---|---|---|---|---|---|---|
+|**Desglo**<br>**financi**|**se de los gastos de operaciones de capital y**<br>**eras**||**Ejercicio**<br>|**Corriente**||**Ejercicios**<br>**cerrados**|
+||||**Estimación**||||
+|||**Créditos**<br>**iniciales**<br>**Presupuesto**<br>**2022**|**Créditos**<br>**definitivos al**<br>**final de**<br>**ejercicio(1)**|**Obligaciones**<br>**Reconocidas**<br>**Netos**<br>**(2)**|**Pagos**<br>**Líquidos (2)**|**Pagos**<br>**Líquidos (2)**|
+|**6**<br>**INV**|**ERSIONES REALES**|**612.224,69**|**3.246.206,28**|**1.227.677,99**|**1.227.677,99**|**294.018,96**|
+|**60 **|<sup>**Inversión nueva en infraestructuras y bienes destinados**</sup><br>**al usogeneral**|**11.000,00**|**112.570,34**|**50.000,00**|**50.000,00**|**0,00**|
+||600 Inversiones en terrenos|**1.000,00**|**96.100,00**|**50.000,00**|**50.000,00**|**0,00**|
+||609 <sup>Otras inversiones nuevas en infraestructuras y bienes</sup><br>destinados al usogeneral|**10.000,00**|**16.470,34**|**0,00**|**0,00**|**0,00**|
+|**61 **|<sup>**Inversiones de reposición de infraestructuras y bienes**</sup><br>**destinados al usogeneral**|**454.799,13**|**1.620.952,33**|**862.142,99**|**862.142,99**|**197.299,28**|
+||610 Inversiones en terrenos||||||
+||619 <sup>Otras inversiones de reposición en infraestructuras y</sup><br>bienes destinados al usogeneral|**454.799,13**|**1.620.952,33**|**862.142,99**|**862.142,99**|**197.299,28**|
+|**62 **|<sup>**Inversión nueva asociada al funcionamiento operativo de**</sup><br>**los servicios**|**146.425,56**|**1.512.683,61**|**315.535,00**|**315.535,00**|**96.719,68**|
+||621 Terrenos y bienes naturales||||||
+||622 Edificios y otras construcciones|**0,00**|**655.552,90**|**0,00**|**0,00**|**0,00**|
+||623 Maquinaria, instalaciones técnicas y utillaje|**25.300,00**|**56.910,27**|**10.769,91**|**10.769,91**|**7.398,67**|
+||624 Elementos de transporte||||||
+||625 Mobiliario|**5.000,00**|**129.626,96**|**118.094,72**|**118.094,72**|**84.098,04**|
+||626 Equipos para procesos de información|**10.000,00**|**15.294,18**|**8.642,06**|**8.642,06**|**4.342,69**|
+||627 Proyectos complejos|**0,00**|**216.613,00**|**79.255,00**|**79.255,00**|**0,00**|
+||629 <sup>Otras inversiones nuevas asociadas al funcionamiento</sup><br>operativo de los servicios|**106.125,56**|**438.686,30**|**98.773,31**|**98.773,31**|**880,28**|
+|**63 **|<sup>**Inversión de reposición asociada al funcionamiento**</sup><br>**operativo de los servicios**||||||
+||631 Terrenos y bienes naturales||||||
+||632 Edificios y otras construcciones||||||
+||633 Maquinaria, instalaciones técnicas y utillaje||||||
+||634 Elementos de transporte||||||
+||635 Mobiliario||||||
+||636 Equipos para procesos de información||||||
+||637 Proyectos complejos||||||
+||639 <sup>Otras inversiones de reposición asociadas al</sup><br>funcionamiento operativo de los servicios||||||
+|**64 **|**Gastos en inversiones de carácter inmaterial**||||||
+||640 Gastos en inversiones de carácter inmaterial||||||
+||641 Gastos en aplicaciones informáticas||||||
+||648 <sup>Cuotas netas de intereses por operaciones de</sup><br>arrendamiento financiero(leasing)||||||
+|**65 **|**Inversiones gestionadas para otros entes públicos**||||||
+||650 <sup>Gastos en inversiones gestionadas para otros entes</sup><br>públicos||||||
+|**68 **|**Gastos en inversiones de bienes patrimoniales**||||||
+||681 Terrenos y bienes naturales||||||
+
+
+https://serviciostelematicosext.hacienda.gob.es/sgcief/Trimestrales2022/aspx/DesgloseIG.aspx?T=G&C=69 
+
+1/4
+
+<!-- pàgina 2 -->
+
+5/5/23, 11:53 Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2022 
+
+|682 Edificios y otras construcciones<br>689 Otros gastos en inversiones de bienes patrimoniales||||||
+|---|---|---|---|---|---|
+|<br>**69 Inversiones en bienes comunales**||||||
+|690 Terrenos y bienes naturales<br>||||||
+|692 Inversión en infraestructuras||||||
+|**7**<br>**TRANSFERENCIAS DE CAPITAL**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**70 A la Administración General de la Entidad Local**<br>||||||
+|**71 A Organismos Autónomos de la Entidad Local**||||||
+|**72 A la Administración del Estado**||||||
+|720 A la Administración General del Estado||||||
+|**721 A Organismos Autónomos y agencias**||||||
+|721.00<br>Al Servicio Público de Empleo Estatal||||||
+|721.09<br>A otros organismos autónomos||||||
+|722 A fundaciones estatales||||||
+|723 <sup>A sociedades mercantiles estatales, entidades públicas</sup><br>empresarialesyotros organismospúblicos||||||
+|**73 A la Seguridad Social**||||||
+|**74 **<sup>**A entes públicos y sociedades mercantiles de la Entidad**</sup><br>**local**||||||
+|**75 A Comunidades Autónomas**||||||
+|750 <sup>A la Administración General de las Comunidades</sup><br>Autónomas||||||
+|751 <sup>A Organismos Autónomos y agencias de las Comunidades</sup><br>||||||
+|Autónomas<br>752 A fundaciones de las Comunidades Autónomas<br>||||||
+|753<br>A sociedades mercantiles, entidades públicas<br>empresariales y otros organismos públicos dependientes<br>de las Comunidades Autónomas||||||
+|**76 A Entidades Locales**||||||
+|761 A Diputaciones, Consejos o Cabildos||||||
+|762 A Ayuntamientos||||||
+|763 A Mancomunidades||||||
+|764A Áreas Metroolitanas||||||
+|p<br>765 A Comarcas||||||
+|766 A Entidades que agrupen Municipios||||||
+|767 A Consorcios||||||
+|768 A Entidades Locales Menores||||||
+|**77 A empresas privadas**||||||
+|**78 A familias e instituciones sin fines de lucro**||||||
+|**79 Al exterior**||||||
+|**8**<br>**ACTIVOS FINANCIEROS**|**0,00**|**0,00**|**0,00**|**0,00**|**0,00**|
+|**80 Adquisición de deuda del sector público**||||||
+|**800 **<sup>**Adquisición de deuda del sector público a corto**</sup><br>**plazo**||||||
+|800.00<br>Al Estado||||||
+|800.10<br>A Comunidades Autónomas||||||
+|800.20<br>A Entidades locales||||||
+|800.90<br>A otros subsectores||||||
+|**801 **<sup>**Adquisición de deuda del sector público a largo**</sup><br>**plazo**||||||
+|801.00<br>Al Estado||||||
+|801.10<br>A Comunidades Autónomas||||||
+|801.20<br>A Entidades locales||||||
+|801.90<br>A otros subsectores||||||
+|**81 **<sup>**Adquisición de Obligaciones y Bonos fuera del sector**</sup><br>**público**||||||
+|810 <sup>Adquisición de obligaciones y bonos fuera del sector</sup><br>público a cortoplazo Desarrollopor sectores||||||
+|..<br>811 <sup>Adquisición de obligaciones y bonos fuera del sector</sup><br>público a largoplazo. Desarrollopor sectores.||||||
+|<br>**82 Concesión préstamos al sector público**||||||
+|**820 Préstamos a corto plazo**||||||
+|820.00<br>Al Estado||||||
+|820.10<br>A Comunidades Autónomas||||||
+|820.20<br>A Entidades locales||||||
+|820.90<br>A otros subsectores||||||
+|**821 Préstamos a largo plazo**<br>821.00<br>Al Estado||||||
+
+
+2/4
+
+<!-- pàgina 3 -->
+
+5/5/23, 11:53 
+
+## Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2022 
+
+|821.10<br>A Comunidades Autónomas<br>821.20<br>A Entidades locales||||||
+|---|---|---|---|---|---|
+|821.90<br>A otros subsectores||||||
+|**83 Concesión de préstamos fuera del sector público**||||||
+|830 Préstamos a corto plazo. Desarrollo por sectores.||||||
+|831 Préstamos a largo plazo. Desarrollo por sectores.||||||
+|**84 Constitución de depósitos y fianzas**||||||
+|**840 Depósitos**||||||
+|840.00<br>A corto plazo||||||
+|840.10<br>A largo plazo||||||
+|**841 Fianzas**||||||
+|841.00<br>A corto plazo||||||
+|841.10<br>A largo plazo||||||
+|**85 **<sup>**Adquisición de acciones y participaciones del sector**</sup><br>**público**||||||
+|**850 **<sup>**Adquisición de acciones y participaciones del sector**</sup><br>**público**||||||
+|850.10<br>Adquisición de acciones y participaciones para<br>compensarpérdidas||||||
+|850.20<br>Adquisición de acciones y participaciones para<br>financiar inversiones no rentables||||||
+|850.90<br>Resto de adquisiciones de acciones dentro del<br>sectorpúblico||||||
+|**86 **<sup>**Adquisición de acciones y participaciones fuera del sector**</sup><br>**público**||||||
+|**860 **<sup>**Adquisición de acciones y participaciones fuera del**</sup><br>**sectorpúblico**||||||
+|860.10<br>De empresas nacionales||||||
+|860.20<br>De empresas de la Unión Europea||||||
+|860.90<br>De otras empresas||||||
+|**87 Aportaciones patrimoniales**||||||
+|870 Aportaciones a fundaciones||||||
+|871 Aportaciones a consorcios||||||
+|**872 Aportaciones a otros entes**||||||
+|872.10<br>Aportaciones para compensar pérdidas||||||
+|872.20<br>Aportaciones para financiar inversiones no<br>rentables||||||
+|872.90<br>Resto de aportaciones||||||
+|**9**<br>**PASIVOS FINANCIEROS**|**20.000,00**|**20.000,00**|**20.000,00**|**20.000,00**|**0,00**|
+|**90 Amortización de Deuda Pública en euros**||||||
+|900 Amortización de Deuda Pública en euros a corto plazo||||||
+|901 Amortización de Deuda Pública en euros a largo plazo||||||
+|**91 Amortización de préstamos y de operaciones en euros**|**20.000,00**|**20.000,00**|**20.000,00**|**20.000,00**|**0,00**|
+|910 <sup>Amortización de préstamos a corto plazo de entes del</sup><br>sectorpúblico||||||
+|911 <sup>Amortización de préstamos a largo plazo de entes del</sup><br>sectorpúblico|**20.000,00**|**20.000,00**|**20.000,00**|**20.000,00**|**0,00**|
+|<sup>Amortización de préstamos a corto plazo de entes de</sup>||||||
+|912  <br>fuera del sector Público||||||
+|913 <sup>Amortización de préstamos a largo plazo de entes de</sup><br>fuera del sectorpúblico||||||
+|<br>**92 **<sup>**Amortización de Deuda Pública en moneda distinta del**</sup><br>||||||
+|**euro**<br>920 <sup>Amortización de Deuda Pública en moneda distinta del</sup><br>euro a cortoplazo||||||
+|921 <sup>Amortización de Deuda Pública en moneda distinta del</sup><br>euro a largoplazo||||||
+|**93 Amortización de préstamos en moneda distinta del euro**||||||
+|930 <sup>Amortización de préstamos en moneda distinta del euro a</sup><br>cortolazo||||||
+|p<br>931 <sup>Amortización de préstamos en moneda distinta del euro a</sup><br>largoplazo||||||
+|**94 Devolución de depósitos y fianzas**||||||
+|940 Devolución de depósitos||||||
+|941 Devolución de fianzas||||||
+|**TOTAL GASTOS DE OPERACIONES DE CAPITAL Y**<br>**FINANCIERAS**|**632.224,69**|**3.266.206,28**|**1.247.677,99**|**1.247.677,99**|**294.018,96**|
+
+
+(1) Estimación Creditos definitivos al final ejercicio - Presupuesto actualizado, incluyendo las modificaciones ya tramitadas y/o previstas tramitar hasta final de ejercicio. 
+
+(2) Datos de ejecución acumulados a final del trimestre vencido 
+
+**Los totales coinciden con la Económica.** 
+
+**No olvide pulsar “Enviar” antes de abandonar el formulario** 
+
+
+3/4
+
+<!-- pàgina 4 -->
+
+5/5/23, 11:53 
+
+Ejecuciones trimestrales de las Entidades Locales. Trimestre 3 - Ejercicio 2022 
+
+
+4/4
+
