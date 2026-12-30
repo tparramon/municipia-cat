@@ -1,0 +1,52 @@
+{
+ "municipi": {
+  "ine": "43153",
+  "nom": "Torredembarra",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://www.torredembarra.cat",
+  "slug_portal": "torredembarra"
+ },
+ "font": {
+  "datasets": [
+   "agn-n-estatuts"
+  ],
+  "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
+  "portal": "https://seu-e.cat/ca/web/torredembarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
+ },
+ "revisat": "2026-12-30",
+ "resum": {
+  "total": 1,
+  "amb_text": 1,
+  "sense_document": 0,
+  "sense_text": 0,
+  "pendent_ocr": 0,
+  "errors": 0,
+  "pagines": 1,
+  "ocr": 0,
+  "pendents": 0
+ },
+ "pendents": 0,
+ "documents": [
+  {
+   "id": "ET-2016-7b2d47",
+   "titol": "Estatuts del Consell Municipal de Turisme",
+   "data": "2016-07-05",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=746027&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=746027&type=01&language=ca_ES",
+   "fitxer": "documents/ET-2016-7b2d47.md",
+   "pagines": 1,
+   "paraules": 222,
+   "sha256": "b1a3cd9449d771de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6467717",
+   "revisat_obsolet": null
+  }
+ ]
+}
