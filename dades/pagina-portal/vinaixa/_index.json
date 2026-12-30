@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 137,
@@ -2192,25 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5bdec1",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
-   "ine": "25255",
-   "titol": "Volum_1_Inventario de Vinaixa",
-   "url": "https://seu-e.cat/documents/28175/0/Volum_1_Inventario+de+Vinaixa.pdf/637b5dca-f317-4162-a022-64ae6b7fbf56",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/28175/0/Volum_1_Inventario+de+Vinaixa.pdf/637b5dca-f317-4162-a022-64ae6b7fbf56",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
-   "paraules": 46143,
-   "pagines": 255,
-   "extraccio": "mixt",
-   "sha256": "08712bf88b723d30262da4959c2dcaaa6399282bd33e23305a4f7bae47286186",
-   "format": "pdf",
-   "avisos": "92 de 255 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5bdec1.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--198465",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
@@ -2228,6 +2209,25 @@
    "avisos": "26 de 130 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--198465.md"
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5bdec1",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+   "ine": "25255",
+   "titol": "Volum_1_Inventario de Vinaixa",
+   "url": "https://seu-e.cat/documents/28175/0/Volum_1_Inventario+de+Vinaixa.pdf/637b5dca-f317-4162-a022-64ae6b7fbf56",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/28175/0/Volum_1_Inventario+de+Vinaixa.pdf/637b5dca-f317-4162-a022-64ae6b7fbf56",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-general-del-patrimoni",
+   "paraules": 46143,
+   "pagines": 255,
+   "extraccio": "mixt",
+   "sha256": "08712bf88b723d30262da4959c2dcaaa6399282bd33e23305a4f7bae47286186",
+   "format": "pdf",
+   "avisos": "92 de 255 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--5bdec1.md"
   }
  ],
  "pendents": 0

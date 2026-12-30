@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/bausen/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 15,
   "amb_text": 14,
-  "sense_document": 0,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 1,
+  "errors": 0,
   "pagines": 74,
   "ocr": 0,
   "pendents": 0
@@ -89,12 +89,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2026-441888",
-   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Data de la prova (TA 0)",
+   "id": "CP-2026-068af6",
+   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos. Data de la prova (TA)",
    "data": "2026-05-26",
    "url": "https://tauler.seu-e.cat/detall?idEns=2504500000&idEdicte=629489",
    "pdf": "https://tauler.seu-e.cat/api/documents/a4212c77-b682-4837-9018-e0d098f13501/info?ens=2504500000",
-   "fitxer": "documents/CP-2026-441888.md",
+   "fitxer": "documents/CP-2026-068af6.md",
    "pagines": 2,
    "paraules": 514,
    "sha256": "0217117793af8413",
@@ -309,8 +309,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2017-4254ba",
-   "titol": "1 plaça de Peó de la brigada d'obres — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2017-765c8f",
+   "titol": "1 plaça de Peó de la brigada d'obres — Bases específiques. Convocatòria (TA)",
    "data": "2017-05-26",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=110911&idens=2504500000",
    "pdf": null,
@@ -319,8 +319,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=110911&idens=2504500000",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

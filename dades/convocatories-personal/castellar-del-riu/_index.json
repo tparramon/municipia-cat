@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/castellardelriu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 18,
   "amb_text": 14,
-  "sense_document": 1,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
+  "errors": 2,
   "pagines": 82,
   "ocr": 4,
   "pendents": 0
@@ -49,12 +49,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2026-02e9bd",
-   "titol": "1 plaça de Peó de manteniment. Pla Local d'Ocupació 2026 — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "CP-2026-196369",
+   "titol": "1 plaça de Peó de manteniment. Pla Local d'Ocupació 2026 — Bases específiques. Convocatòria (BOPB)",
    "data": "2026-05-12",
    "url": "http://bop.diba.cat/anunci/3939641",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3939641",
-   "fitxer": "documents/CP-2026-02e9bd.md",
+   "fitxer": "documents/CP-2026-196369.md",
    "pagines": 8,
    "paraules": 3053,
    "sha256": "462f54587c14ca08",
@@ -249,12 +249,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-a97002",
-   "titol": "1 plaça d'Oficial de manteniment — Oferta pública (BOPB 0)",
+   "id": "CP-2018-553c2a",
+   "titol": "1 plaça d'Oficial de manteniment — Oferta pública (BOPB)",
    "data": "2018-12-20",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018024515.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018024515.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
-   "fitxer": "documents/CP-2018-a97002.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018024515.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018024515.pdf&1",
+   "fitxer": "documents/CP-2018-553c2a.md",
    "pagines": 1,
    "paraules": 272,
    "sha256": "0d54f1fec5859542",
@@ -289,8 +289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-c1ea9b",
-   "titol": "1 plaça de Peó de manteniment (PFO) — Convocatòria (TA 0)",
+   "id": "CP-2018-567767",
+   "titol": "1 plaça de Peó de manteniment (PFO) — Convocatòria (TA)",
    "data": "2018-05-28",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=157171&idens=805000000",
    "pdf": null,
@@ -299,8 +299,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=157171&idens=805000000",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -309,12 +309,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2018-f964ec",
-   "titol": "1 plaça de Peó de manteniment (PFO) — Convocatòria (BOPB 0)",
+   "id": "CP-2018-3209c1",
+   "titol": "1 plaça de Peó de manteniment (PFO) — Convocatòria (BOPB)",
    "data": "2018-05-25",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010635.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010635.pdf&1&9909853b68158dc8dd55e2b693d1093665a35d0ba7ce98d288dd45cabd4d9998",
-   "fitxer": "documents/CP-2018-f964ec.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010635.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018010635.pdf&1",
+   "fitxer": "documents/CP-2018-3209c1.md",
    "pagines": 1,
    "paraules": 254,
    "sha256": "c232579c461e8747",
@@ -369,8 +369,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2016-ec6dcc",
-   "titol": "1 plaça de Peó de brigada (PFO) — Bases específiques. Convocatòria (TA 0)",
+   "id": "CP-2016-dfc36c",
+   "titol": "1 plaça de Peó de brigada (PFO) — Bases específiques. Convocatòria (TA)",
    "data": "2016-06-09",
    "url": "http://www.castellardelriu.com/wp-content/uploads/tmp/BASES_PO2016-2.pdf",
    "pdf": null,

@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/botarell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 74,
+  "pagines": 139,
   "publicacions": 14,
-  "publicacions_text": 9,
-  "amb_text": 9
+  "publicacions_text": 14,
+  "amb_text": 14
  },
  "exercicis": [
   2025,
@@ -32,65 +32,89 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-301bbf",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 1 sobre taxes i OF núm. 4, de les contribucions especials (BOPT 0)",
+   "id": "OF-2024-0ec26c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — 5 ordenances fiscals sobre impostos, 1 sobre taxes i OF núm. 4, de les contribucions especials (BOPT)",
    "data": "2024-10-25",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241025&anyp=2024&num=09318&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241025&anyp=2024&num=09318&v=i",
+   "fitxer": "documents/OF-2024-0ec26c.md",
+   "pagines": 1,
+   "paraules": 394,
+   "sha256": "4dc12b51a789954b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18304085",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
-     "CE"
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "17"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "18"
+     ],
      "CE": [
       "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "22"
+     ],
+     "TX-EQUIPAMENTS": [
+      "22"
      ]
     },
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes i OF núm. 4, de les contribucions especials",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes i OF núm. 4, de les contribucions especials (BOPT)"
    }
   },
   {
-   "id": "OF-2024-e21068",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries (BOPT 0)",
+   "id": "OF-2024-2b4069",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries (BOPT)",
    "data": "2024-10-25",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241025&anyp=2024&num=09317&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241025&anyp=2024&num=09317&v=i",
+   "fitxer": "documents/OF-2024-2b4069.md",
+   "pagines": 1,
+   "paraules": 172,
+   "sha256": "7419d4ad215bcf79",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18304085",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -108,66 +132,93 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2024-097487",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 6 ordenances fiscals sobre impostos i 1 sobre taxes (BOPT 0)",
+   "id": "OF-2024-a3c6a9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 6 ordenances fiscals sobre impostos i 1 sobre taxes (BOPT)",
    "data": "2024-12-20",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11956&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11956&v=i",
+   "fitxer": "documents/OF-2024-a3c6a9.md",
+   "pagines": 60,
+   "paraules": 32437,
+   "sha256": "e5a82156f130c3bb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 60,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18304085",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "17"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "18"
+     ],
+     "CE": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "22"
+     ],
+     "TX-EQUIPAMENTS": [
+      "22"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "6 ordenances fiscals sobre impostos i 1 sobre taxes",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "6 ordenances fiscals sobre impostos i 1 sobre taxes (BOPT)"
    }
   },
   {
-   "id": "OF-2024-ef5ad1",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries (BOPT 0)",
+   "id": "OF-2024-b846af",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries (BOPT)",
    "data": "2024-12-20",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11602&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11602&v=i",
+   "fitxer": "documents/OF-2024-b846af.md",
+   "pagines": 2,
+   "paraules": 655,
+   "sha256": "43edd2f9b48a559a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18304085",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -185,31 +236,27 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2025-0ffc45",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives i altres serveis anàlegs (BOPT 0)",
+   "id": "OF-2025-0f531d",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 19, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives i altres serveis anàlegs (BOPT)",
    "data": "2025-04-02",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250402&anyp=2025&num=02629&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250402&anyp=2025&num=02629&v=i",
+   "fitxer": "documents/OF-2025-0f531d.md",
+   "pagines": 1,
+   "paraules": 184,
+   "sha256": "ee510fc4182413a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18304085",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -227,20 +274,16 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 19, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives i altres serveis anàlegs",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 19, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives i altres serveis anàlegs (BOPT)"
    }
   },
   {
-   "id": "OF-2025-9b5a26",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 19, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives i altres serveis anàlegs (BOPT 0)",
+   "id": "OF-2025-018726",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 19, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives i altres serveis anàlegs (BOPT)",
    "data": "2025-05-28",
    "url": "https://www.dipta.cat/bopt/web/anunci/346169",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346169",
-   "fitxer": "documents/OF-2025-9b5a26.md",
+   "fitxer": "documents/OF-2025-018726.md",
    "pagines": 2,
    "paraules": 512,
    "sha256": "0a4eed7a8211224d",
@@ -269,20 +312,16 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 19, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives i altres serveis anàlegs",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 19, taxa per la prestació de serveis de piscina municipal, instal·lacions esportives i altres serveis anàlegs (BOPT)"
    }
   },
   {
-   "id": "OF-2025-cd1802",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa pel subministrament d'aigua, gas i electricitat (BOPT 0)",
+   "id": "OF-2025-f3c249",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa pel subministrament d'aigua, gas i electricitat (BOPT)",
    "data": "2025-06-03",
    "url": "https://www.dipta.cat/bopt/web/anunci/346386",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346386",
-   "fitxer": "documents/OF-2025-cd1802.md",
+   "fitxer": "documents/OF-2025-f3c249.md",
    "pagines": 1,
    "paraules": 191,
    "sha256": "50bc83b330cc70f1",
@@ -311,20 +350,16 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa pel subministrament d'aigua, gas i electricitat",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa pel subministrament d'aigua, gas i electricitat (BOPT)"
    }
   },
   {
-   "id": "OF-2025-38f7aa",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa pel subministrament d'aigua, gas i electricitat (BOPT 0)",
+   "id": "OF-2025-15d226",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa pel subministrament d'aigua, gas i electricitat (BOPT)",
    "data": "2025-07-29",
    "url": "https://www.dipta.cat/bopt/web/anunci/348505",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348505",
-   "fitxer": "documents/OF-2025-38f7aa.md",
+   "fitxer": "documents/OF-2025-15d226.md",
    "pagines": 2,
    "paraules": 636,
    "sha256": "1f5f335ffd0f15b9",
@@ -353,20 +388,16 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Taxa pel subministrament d'aigua, gas i electricitat",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa pel subministrament d'aigua, gas i electricitat (BOPT)"
    }
   },
   {
-   "id": "OF-2025-88d3ed",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 6 ordenances fiscals sobre impostos, 1 sobre taxes i Ordenança general de contribucions especials (BOPT 0)",
+   "id": "OF-2025-cee9e3",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — 6 ordenances fiscals sobre impostos, 1 sobre taxes i Ordenança general de contribucions especials (BOPT)",
    "data": "2025-10-29",
    "url": "https://www.dipta.cat/bopt/web/anunci/351836",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351836",
-   "fitxer": "documents/OF-2025-88d3ed.md",
+   "fitxer": "documents/OF-2025-cee9e3.md",
    "pagines": 1,
    "paraules": 391,
    "sha256": "ade87396205544fb",
@@ -423,20 +454,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "6 ordenances fiscals sobre impostos, 1 sobre taxes i Ordenança general de contribucions especials",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "6 ordenances fiscals sobre impostos, 1 sobre taxes i Ordenança general de contribucions especials (BOPT)"
    }
   },
   {
-   "id": "OF-2025-1af3cc",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de derogació — OF núm. 15, preu públic per la prestació del servei de veu pública (BOPT 0)",
+   "id": "OF-2025-61a5de",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de derogació — OF núm. 15, preu públic per la prestació del servei de veu pública (BOPT)",
    "data": "2025-10-29",
    "url": "https://www.dipta.cat/bopt/web/anunci/351834",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351834",
-   "fitxer": "documents/OF-2025-1af3cc.md",
+   "fitxer": "documents/OF-2025-61a5de.md",
    "pagines": 1,
    "paraules": 181,
    "sha256": "5a21fa250d3bc38e",
@@ -459,20 +486,16 @@
     "contingut": "anunci",
     "exercici": 2026,
     "fase": "derogacio",
-    "detall": "OF núm. 15, preu públic per la prestació del servei de veu pública",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 15, preu públic per la prestació del servei de veu pública (BOPT)"
    }
   },
   {
-   "id": "OF-2025-1f1860",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries, article 7è.2 (BOPT 0)",
+   "id": "OF-2025-70f3fe",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries, article 7è.2 (BOPT)",
    "data": "2025-10-29",
    "url": "https://www.dipta.cat/bopt/web/anunci/351820",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351820",
-   "fitxer": "documents/OF-2025-1f1860.md",
+   "fitxer": "documents/OF-2025-70f3fe.md",
    "pagines": 1,
    "paraules": 192,
    "sha256": "072a8930b5885bd6",
@@ -501,20 +524,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries, article 7è.2",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries, article 7è.2 (BOPT)"
    }
   },
   {
-   "id": "OF-2025-ab268b",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 6 ordenances fiscals sobre impostos, 1 sobre taxes i Ordenança general de contribucions especials (BOPT 0)",
+   "id": "OF-2025-9ae6b9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — 6 ordenances fiscals sobre impostos, 1 sobre taxes i Ordenança general de contribucions especials (BOPT)",
    "data": "2025-12-23",
    "url": "https://www.dipta.cat/bopt/web/anunci/354178",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354178",
-   "fitxer": "documents/OF-2025-ab268b.md",
+   "fitxer": "documents/OF-2025-9ae6b9.md",
    "pagines": 62,
    "paraules": 32777,
    "sha256": "697bca9b0dc07adf",
@@ -571,20 +590,16 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "6 ordenances fiscals sobre impostos, 1 sobre taxes i Ordenança general de contribucions especials",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "6 ordenances fiscals sobre impostos, 1 sobre taxes i Ordenança general de contribucions especials (BOPT)"
    }
   },
   {
-   "id": "OF-2025-02b597",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries, article 7è.2 (BOPT 0)",
+   "id": "OF-2025-893a20",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries, article 7è.2 (BOPT)",
    "data": "2025-12-23",
    "url": "https://www.dipta.cat/bopt/web/anunci/354179",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354179",
-   "fitxer": "documents/OF-2025-02b597.md",
+   "fitxer": "documents/OF-2025-893a20.md",
    "pagines": 2,
    "paraules": 539,
    "sha256": "8922d48169775bc2",
@@ -613,20 +628,16 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries, article 7è.2",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 9, taxa pels serveis de recollida i tractament d'escombraries, article 7è.2 (BOPT)"
    }
   },
   {
-   "id": "OF-2025-c2dd12",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 15, preu públic per la prestació del servei de veu pública (BOPT 0)",
+   "id": "OF-2025-7a0c38",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 15, preu públic per la prestació del servei de veu pública (BOPT)",
    "data": "2025-12-23",
    "url": "https://www.dipta.cat/bopt/web/anunci/354196",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354196",
-   "fitxer": "documents/OF-2025-c2dd12.md",
+   "fitxer": "documents/OF-2025-7a0c38.md",
    "pagines": 2,
    "paraules": 618,
    "sha256": "a8a2cfa0123e88ac",
@@ -649,11 +660,7 @@
     "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
-    "detall": "OF núm. 15, preu públic per la prestació del servei de veu pública",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 15, preu públic per la prestació del servei de veu pública (BOPT)"
    }
   }
  ]

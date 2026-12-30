@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/espunyola/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 15,
   "amb_text": 12,
-  "sense_document": 0,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
+  "errors": 2,
   "pagines": 67,
   "ocr": 0,
   "pendents": 0
@@ -49,8 +49,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-bc8108",
-   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2024 — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2025-eb2e5b",
+   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2024 — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2025-01-14",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=46867&idens=807870005",
    "pdf": null,
@@ -59,8 +59,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=46867&idens=807870005",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -69,12 +69,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2025-33be51",
-   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2024 — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2025-0ce498",
+   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2024 — Bases específiques. Convocatòria (BOPB)",
    "data": "2025-01-03",
    "url": "https://bop.diba.cat/anunci/3718048/",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3718048",
-   "fitxer": "documents/RP-2025-33be51.md",
+   "fitxer": "documents/RP-2025-0ce498.md",
    "pagines": 8,
    "paraules": 3058,
    "sha256": "770743eb4bccde00",
@@ -109,12 +109,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-bc2416",
-   "titol": "1 plaça d'Auxiliar administratiu — Tribunal (TA 0)",
+   "id": "RP-2023-344b5c",
+   "titol": "1 plaça d'Auxiliar administratiu — Tribunal (TA)",
    "data": "2023-04-18",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=423228&idens=807870005",
    "pdf": "https://tauler.seu-e.cat/api/documents/c013bdee-7fa8-471d-8212-14a7363cffc4/info?ens=807870005",
-   "fitxer": "documents/RP-2023-bc2416.md",
+   "fitxer": "documents/RP-2023-344b5c.md",
    "pagines": 4,
    "paraules": 1350,
    "sha256": "c9ccaa7b800a7c15",
@@ -129,12 +129,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-dec3b3",
-   "titol": "1 plaça d'Auxiliar administratiu — Tribunal (TA 0)",
+   "id": "RP-2023-3e4aa3",
+   "titol": "1 plaça d'Auxiliar administratiu — Tribunal (TA)",
    "data": "2023-03-14",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=415931&idens=807870005",
    "pdf": "https://tauler.seu-e.cat/api/documents/5eb35ec9-ed7a-408c-b66b-50cfacbb873f/info?ens=807870005",
-   "fitxer": "documents/RP-2023-dec3b3.md",
+   "fitxer": "documents/RP-2023-3e4aa3.md",
    "pagines": 3,
    "paraules": 1147,
    "sha256": "1545328bf8f19086",
@@ -149,12 +149,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-636e3c",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2023-71d637",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos (TA)",
    "data": "2023-02-09",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=408405&idens=807870005",
    "pdf": "https://tauler.seu-e.cat/api/documents/bc2fc25a-8a0c-4666-83c7-e58bcc976707/info?ens=807870005",
-   "fitxer": "documents/RP-2023-636e3c.md",
+   "fitxer": "documents/RP-2023-71d637.md",
    "pagines": 4,
    "paraules": 1202,
    "sha256": "a42fe9352a846d5e",
@@ -169,8 +169,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2023-c57d28",
-   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "id": "RP-2023-4f9e3c",
+   "titol": "1 plaça d'Auxiliar administratiu — Llista d'admesos i exclosos. Tribunal (TA)",
    "data": "2023-02-07",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=407932&idens=807870005",
    "pdf": null,
@@ -209,12 +209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-4c49e7",
-   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPB 0)",
+   "id": "RP-2022-a62fe4",
+   "titol": "1 plaça d'Auxiliar administratiu — Bases específiques. Convocatòria (BOPB)",
    "data": "2022-12-23",
    "url": "http://bop.diba.cat/anunci/3361759",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3361759",
-   "fitxer": "documents/RP-2022-4c49e7.md",
+   "fitxer": "documents/RP-2022-a62fe4.md",
    "pagines": 29,
    "paraules": 9302,
    "sha256": "c25822bdf1ea53e9",
@@ -249,12 +249,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-78b35a",
-   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2022 — Convocatòria (BOPB 0)",
+   "id": "RP-2022-81edd4",
+   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2022 — Convocatòria (BOPB)",
    "data": "2022-06-15",
    "url": "http://bop.diba.cat/anunci/3257329",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3257329",
-   "fitxer": "documents/RP-2022-78b35a.md",
+   "fitxer": "documents/RP-2022-81edd4.md",
    "pagines": 1,
    "paraules": 223,
    "sha256": "7e3f9d8f4b73b049",
@@ -269,12 +269,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-158bf9",
-   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2022 — Bases específiques. Convocatòria (TA 0)",
+   "id": "RP-2022-bd14b9",
+   "titol": "1 plaça de Peó de manteniment. Pla local d'ocupació 2022 — Bases específiques. Convocatòria (TA)",
    "data": "2022-06-15",
    "url": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2941/Bases_PO__diba_l_Espunyola__002_.pdf",
    "pdf": "https://adbergueda-web.s3.amazonaws.com/uploads/ckeditor/attachments/2941/Bases_PO__diba_l_Espunyola__002_.pdf",
-   "fitxer": "documents/RP-2022-158bf9.md",
+   "fitxer": "documents/RP-2022-bd14b9.md",
    "pagines": 8,
    "paraules": 2532,
    "sha256": "fd12ea74b219a9e1",
@@ -309,12 +309,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2022-3ad942",
-   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPB 0)",
+   "id": "RP-2022-bcf88b",
+   "titol": "1 plaça d'Auxiliar administratiu — Oferta pública (BOPB)",
    "data": "2022-05-31",
    "url": "http://bop.diba.cat/anunci/3245442",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3245442",
-   "fitxer": "documents/RP-2022-3ad942.md",
+   "fitxer": "documents/RP-2022-bcf88b.md",
    "pagines": 3,
    "paraules": 1133,
    "sha256": "f961f15cdc7ac56b",

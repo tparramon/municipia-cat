@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 188,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07cc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "25052",
+   "titol": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957.pdf",
+   "data": "2023",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "paraules": 427,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "14a174252c4ddf2aa0a64b9eeec34227245bd7f0ca532034cc25ceaed56fdadc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07cc.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0a4438",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2222,6 +2240,39 @@
      ]
     },
     "detall": "1. IBI"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb515e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25052",
+   "titol": "2. IAE",
+   "url": "https://seu-e.cat/documents/3084397/0/2.+IAE/7ca773a0-875e-4629-bf9f-6d32df797a9e",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/0/2.+IAE/7ca773a0-875e-4629-bf9f-6d32df797a9e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 4354,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "08b46e63792d5570a348c2e13467fb9cf3c7a0a5522f1189eb97eec4475e397c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb515e.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "2. IAE"
    }
   },
   {
@@ -2256,24 +2307,6 @@
     },
     "detall": "5. TAXA RECOLLIDA ESCOMBRARIES"
    }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07cc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "25052",
-   "titol": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957.pdf",
-   "data": "2023",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2023/210/202321008957.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "paraules": 427,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "14a174252c4ddf2aa0a64b9eeec34227245bd7f0ca532034cc25ceaed56fdadc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--da07cc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10bc50",
@@ -2739,36 +2772,37 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb515e",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce0e67",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "25052",
-   "titol": "2. IAE",
-   "url": "https://seu-e.cat/documents/3084397/0/2.+IAE/7ca773a0-875e-4629-bf9f-6d32df797a9e",
+   "titol": "18. Taxa per ocupació de terrenys amb parades",
+   "url": "https://seu-e.cat/documents/3084397/6332591/18.+Taxa+per+ocupaci%C3%B3+de+terrenys+amb+parades.pdf/48c25ea5-07c7-433c-920c-ad8a4da04a95",
    "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/0/2.+IAE/7ca773a0-875e-4629-bf9f-6d32df797a9e",
+   "pdf": "https://seu-e.cat/documents/3084397/6332591/18.+Taxa+per+ocupaci%C3%B3+de+terrenys+amb+parades.pdf/48c25ea5-07c7-433c-920c-ad8a4da04a95",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 4354,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "08b46e63792d5570a348c2e13467fb9cf3c7a0a5522f1189eb97eec4475e397c",
+   "paraules": 1452,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "2da5880952d1a7b9f62d2aa9ac909a41a0ca1bc47c1619e5f86ab476963a184b",
    "format": "pdf",
+   "avisos": "2 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cb515e.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce0e67.md",
    "classificacio": {
     "codis": [
-     "IAE"
+     "TX-PARADES"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "IAE": [
-      "2"
+     "TX-PARADES": [
+      "18"
      ]
     },
-    "detall": "2. IAE"
+    "detall": "18. Taxa per ocupació de terrenys amb parades"
    }
   },
   {
@@ -3003,24 +3037,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25052",
-   "titol": "Reglament Mercat setmanal Bellvís",
-   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+Mercat+setmanal+Bellv%C3%ADs.pdf/6c3edb27-47fe-48d3-8c10-5da6b4535dd9",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+Mercat+setmanal+Bellv%C3%ADs.pdf/6c3edb27-47fe-48d3-8c10-5da6b4535dd9",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 5835,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "333fac94e4003a1ce5a4257211ffbd912947d8d4fb8707e1d92cf6c8a8ac0ab4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5dbf8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3037,6 +3053,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5dbf8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25052",
+   "titol": "Reglament Mercat setmanal Bellvís",
+   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+Mercat+setmanal+Bellv%C3%ADs.pdf/6c3edb27-47fe-48d3-8c10-5da6b4535dd9",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+Mercat+setmanal+Bellv%C3%ADs.pdf/6c3edb27-47fe-48d3-8c10-5da6b4535dd9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 5835,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "333fac94e4003a1ce5a4257211ffbd912947d8d4fb8707e1d92cf6c8a8ac0ab4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8f4d6a",
@@ -3386,6 +3420,20 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--77821e.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--db9899",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25052",
+   "titol": "VOLUM VI",
+   "url": "https://seu-e.cat/documents/3084397/19325431/VOLUM+VI/26c3e1e5-66b8-4ab2-9f8d-0456e6b15b95",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3084397/19325431/VOLUM+VI/26c3e1e5-66b8-4ab2-9f8d-0456e6b15b95"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f274ef",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3403,20 +3451,6 @@
    "avisos": "2 de 260 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f274ef.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--db9899",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25052",
-   "titol": "VOLUM VI",
-   "url": "https://seu-e.cat/documents/3084397/19325431/VOLUM+VI/26c3e1e5-66b8-4ab2-9f8d-0456e6b15b95",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3084397/19325431/VOLUM+VI/26c3e1e5-66b8-4ab2-9f8d-0456e6b15b95"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--db68cd",
@@ -3491,40 +3525,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--418f8e.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce0e67",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25052",
-   "titol": "18. Taxa per ocupació de terrenys amb parades",
-   "url": "https://seu-e.cat/documents/3084397/6332591/18.+Taxa+per+ocupaci%C3%B3+de+terrenys+amb+parades.pdf/48c25ea5-07c7-433c-920c-ad8a4da04a95",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6332591/18.+Taxa+per+ocupaci%C3%B3+de+terrenys+amb+parades.pdf/48c25ea5-07c7-433c-920c-ad8a4da04a95",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 1452,
-   "pagines": 4,
-   "extraccio": "mixt",
-   "sha256": "2da5880952d1a7b9f62d2aa9ac909a41a0ca1bc47c1619e5f86ab476963a184b",
-   "format": "pdf",
-   "avisos": "2 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce0e67.md",
-   "classificacio": {
-    "codis": [
-     "TX-PARADES"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-PARADES": [
-      "18"
-     ]
-    },
-    "detall": "18. Taxa per ocupació de terrenys amb parades"
-   }
   }
  ],
  "pendents": 1

@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/arboli/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 25,
+  "pagines": 26,
   "publicacions": 8,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2025,
@@ -34,23 +34,23 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-6d1afd",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per subministrament d'aigua (BOPT 0)",
+   "id": "OF-2024-61ce0f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per subministrament d'aigua (BOPT)",
    "data": "2024-10-24",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241024&anyp=2024&num=09277&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241024&anyp=2024&num=09277&v=i",
+   "fitxer": "documents/OF-2024-61ce0f.md",
+   "pagines": 1,
+   "paraules": 235,
+   "sha256": "fff0943a6a10eddb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18295786",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -63,20 +63,16 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa per subministrament d'aigua",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per subministrament d'aigua (BOPT)"
    }
   },
   {
-   "id": "OF-2025-38ae3c",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries (BOPT 0)",
+   "id": "OF-2025-e834ce",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries (BOPT)",
    "data": "2025-10-31",
    "url": "https://www.dipta.cat/bopt/web/anunci/352280",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352280",
-   "fitxer": "documents/OF-2025-38ae3c.md",
+   "fitxer": "documents/OF-2025-e834ce.md",
    "pagines": 1,
    "paraules": 252,
    "sha256": "09d8e36b9f72262c",
@@ -106,20 +102,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2025-a6b617",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries (BOPT 0)",
+   "id": "OF-2025-b84f5b",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries (BOPT)",
    "data": "2025-12-18",
    "url": "https://www.dipta.cat/bopt/web/anunci/354282",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354282",
-   "fitxer": "documents/OF-2025-a6b617.md",
+   "fitxer": "documents/OF-2025-b84f5b.md",
    "pagines": 11,
    "paraules": 3853,
    "sha256": "21bb87a4bf50437b",
@@ -152,20 +144,16 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 7, taxa pel subministrament d'aigua i per la recollida d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2026-c1e95e",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic pel servei de recàrrega de vehicles elèctrics (BOPT 0)",
+   "id": "OF-2026-32fcda",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Preu públic pel servei de recàrrega de vehicles elèctrics (BOPT)",
    "data": "2026-05-11",
    "url": "https://www.dipta.cat/bopt/web/anunci/359329",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359329",
-   "fitxer": "documents/OF-2026-c1e95e.md",
+   "fitxer": "documents/OF-2026-32fcda.md",
    "pagines": 2,
    "paraules": 575,
    "sha256": "c0aa6f7e2358ad55",
@@ -189,20 +177,16 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Preu públic pel servei de recàrrega de vehicles elèctrics",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Preu públic pel servei de recàrrega de vehicles elèctrics (BOPT)"
    }
   },
   {
-   "id": "OF-2026-003e98",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preu públic per la recollida de matalassos (BOPT 0)",
+   "id": "OF-2026-e04bba",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — Preu públic per la recollida de matalassos (BOPT)",
    "data": "2026-05-12",
    "url": "https://www.dipta.cat/bopt/web/anunci/359342",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359342",
-   "fitxer": "documents/OF-2026-003e98.md",
+   "fitxer": "documents/OF-2026-e04bba.md",
    "pagines": 1,
    "paraules": 242,
    "sha256": "a9f9fac9ca6106ae",
@@ -225,20 +209,16 @@
     "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
-    "detall": "Preu públic per la recollida de matalassos",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Preu públic per la recollida de matalassos (BOPT)"
    }
   },
   {
-   "id": "OF-2026-60f2ff",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la recollida de matalassos (BOPT 0)",
+   "id": "OF-2026-70bafa",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic per la recollida de matalassos (BOPT)",
    "data": "2026-07-03",
    "url": "https://www.dipta.cat/bopt/web/anunci/361624",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361624",
-   "fitxer": "documents/OF-2026-60f2ff.md",
+   "fitxer": "documents/OF-2026-70bafa.md",
    "pagines": 3,
    "paraules": 921,
    "sha256": "991480ba22ae7c21",
@@ -261,20 +241,16 @@
     "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
-    "detall": "Preu públic per la recollida de matalassos",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Preu públic per la recollida de matalassos (BOPT)"
    }
   },
   {
-   "id": "OF-2026-7d2be2",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT 0)",
+   "id": "OF-2026-b2aa38",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT)",
    "data": "2026-07-15",
    "url": "https://www.dipta.cat/bopt/web/anunci/362276",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/362276",
-   "fitxer": "documents/OF-2026-7d2be2.md",
+   "fitxer": "documents/OF-2026-b2aa38.md",
    "pagines": 6,
    "paraules": 2556,
    "sha256": "ab9051fe1c1ff811",
@@ -298,20 +274,16 @@
     "contingut": "annex",
     "exercici": 2026,
     "fase": "definitiva",
-    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la utilització privativa o aprofitament especial del domini públic local per empreses o entitats explotadores de serveis de subministrament (BOPT)"
    }
   },
   {
-   "id": "OF-2026-065d85",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per les subministradores (BOPT 0)",
+   "id": "OF-2026-07e48d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per les subministradores (BOPT)",
    "data": "2026-11-06",
    "url": "https://www.dipta.cat/bopt/web/anunci/366237",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/366237",
-   "fitxer": "documents/OF-2026-065d85.md",
+   "fitxer": "documents/OF-2026-07e48d.md",
    "pagines": 1,
    "paraules": 266,
    "sha256": "d360fa9d4ca8f018",
@@ -335,11 +307,7 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa per les subministradores",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per les subministradores (BOPT)"
    }
   }
  ]

@@ -269,24 +269,24 @@
    }
   ]
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 131,
   "pagines": 0,
   "pagines_text": 0,
   "documents": 131,
-  "documents_text": 127,
+  "documents_text": 128,
   "sense_text": 0,
-  "errors": 3,
-  "paraules": 1138903,
+  "errors": 2,
+  "paraules": 1151104,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 3616
+  "pagines_pdf": 3712
  },
  "documents": [
   {
@@ -309,25 +309,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--b21f8f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--adc1a8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25002",
-   "titol": "Anunci BOP",
-   "url": "https://ager.eadministracio.cat/preview-document/bb699424-37b4-4af2-9479-785b2d4942ee",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/7554cd63-158a-48c7-9f96-b44aff42a6a4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 168,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "1b45a9e735a558064fe4b30809767f517969cebeeb176ed9e05a7d52b6fc17ed",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--adc1a8.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1b4804",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -347,23 +328,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--1b4804.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f5c378",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--adc1a8",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
    "ine": "25002",
-   "titol": "20260123_433-22-25 EAE Adequació accés i aparcament de la Pertusa_signat",
-   "url": "https://ager.eadministracio.cat/preview-document/ab0caf1b-ec10-4ed0-bde8-cfc34e083891",
+   "titol": "Anunci BOP",
+   "url": "https://ager.eadministracio.cat/preview-document/bb699424-37b4-4af2-9479-785b2d4942ee",
    "data": null,
    "dins_de": "https://ager.eadministracio.cat/transparency/7554cd63-158a-48c7-9f96-b44aff42a6a4/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 19382,
-   "pagines": 39,
+   "paraules": 168,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "ec6013697c472cd6517496435d62b282b3bd2fe7e18dff9f3211f561b8c9f0d6",
+   "sha256": "1b45a9e735a558064fe4b30809767f517969cebeeb176ed9e05a7d52b6fc17ed",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f5c378.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--adc1a8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a815ab",
@@ -426,25 +407,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--92c89a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f294ff",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "25002",
-   "titol": "20260312_DOC_ANNEX2_SGEU0001_SGEU0001_8DD3B797-D05D-4A4A-AFC6-11A70200A635",
-   "url": "https://ager.eadministracio.cat/preview-document/1fd3473f-b8bf-4975-9cad-79b7acb25ef0",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/c082913e-c19b-47cc-8267-87f254a60b52/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5825,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "f3e957bfd280677ff585731226ee5f3347aaf8a7c0eb3a8ba01e2cba4b90250b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f294ff.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c248c9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
@@ -462,6 +424,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c248c9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f294ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25002",
+   "titol": "20260312_DOC_ANNEX2_SGEU0001_SGEU0001_8DD3B797-D05D-4A4A-AFC6-11A70200A635",
+   "url": "https://ager.eadministracio.cat/preview-document/1fd3473f-b8bf-4975-9cad-79b7acb25ef0",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/c082913e-c19b-47cc-8267-87f254a60b52/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5825,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "f3e957bfd280677ff585731226ee5f3347aaf8a7c0eb3a8ba01e2cba4b90250b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f294ff.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8b8a60",
@@ -829,25 +810,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--f1d626.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--1a55c3",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "25002",
-   "titol": "Anunci aprovació inicial projecte Campanar",
-   "url": "https://ager.eadministracio.cat/preview-document/6c3154a0-4d5d-4362-92da-47d9841bd44b",
-   "data": null,
-   "dins_de": "doc--serveis-i-tramits--serveis--atencio-ciutadana--76e600",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 237,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "85a9ed1ddff50df3ffcd6035d1f1078efe7295b9382d898c1226605d70bc3e9b",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--serveis-i-tramits--serveis--atencio-ciutadana--76e600)."
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--d97b28",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
@@ -868,23 +830,23 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--d97b28.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--b28887",
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--1a55c3",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
    "ine": "25002",
-   "titol": "Anunci BOP",
-   "url": "https://ager.eadministracio.cat/preview-document/916d0bdb-8ed4-4c12-92c2-f1445f6b07c3",
+   "titol": "Anunci aprovació inicial projecte Campanar",
+   "url": "https://ager.eadministracio.cat/preview-document/6c3154a0-4d5d-4362-92da-47d9841bd44b",
    "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/80b3e32a-6b25-41c3-bbf9-ea0bedadaa50/",
+   "dins_de": "doc--serveis-i-tramits--serveis--atencio-ciutadana--76e600",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 432,
+   "paraules": 237,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "3ce5aa67063ed1d3dc185b405c40a47438717967a1545c273657fd861c3c6f28",
+   "sha256": "85a9ed1ddff50df3ffcd6035d1f1078efe7295b9382d898c1226605d70bc3e9b",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--b28887.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--serveis-i-tramits--serveis--atencio-ciutadana--76e600)."
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--12fd18",
@@ -904,6 +866,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--12fd18.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--b28887",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25002",
+   "titol": "Anunci BOP",
+   "url": "https://ager.eadministracio.cat/preview-document/916d0bdb-8ed4-4c12-92c2-f1445f6b07c3",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/80b3e32a-6b25-41c3-bbf9-ea0bedadaa50/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 432,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3ce5aa67063ed1d3dc185b405c40a47438717967a1545c273657fd861c3c6f28",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--b28887.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--2ab463",
@@ -926,25 +907,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--2ab463.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--e36c65",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "25002",
-   "titol": "Anunci aprovació definitiva",
-   "url": "https://ager.eadministracio.cat/preview-document/3ed49736-22ce-438f-a3c3-3f00471770bd",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/db646549-5b0a-4641-bbe6-f444431ecfe8/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 348,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "6e812842cf9819cf3f377756b088a0834ef079c6104ef65c926ae35a81b42610",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--e36c65.md"
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--7a198f",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
@@ -962,6 +924,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--7a198f.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--e36c65",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25002",
+   "titol": "Anunci aprovació definitiva",
+   "url": "https://ager.eadministracio.cat/preview-document/3ed49736-22ce-438f-a3c3-3f00471770bd",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/db646549-5b0a-4641-bbe6-f444431ecfe8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 348,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "6e812842cf9819cf3f377756b088a0834ef079c6104ef65c926ae35a81b42610",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--e36c65.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--2fa859",
@@ -1061,25 +1042,6 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--50409b.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--93725e",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "25002",
-   "titol": "Anunci aprovació provisional",
-   "url": "https://ager.eadministracio.cat/preview-document/b94430be-2867-4423-9a6e-5000acc2c232",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/473071f4-48b5-4037-b3df-71af7834e7b5/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 267,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "30c23607c1faebc3e8f4ab2e6c6a1e5377bcc499a8757ba75f714a3a61e6a66e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--93725e.md"
-  },
-  {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--1f61a1",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
@@ -1097,6 +1059,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--1f61a1.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--93725e",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25002",
+   "titol": "Anunci aprovació provisional",
+   "url": "https://ager.eadministracio.cat/preview-document/b94430be-2867-4423-9a6e-5000acc2c232",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/473071f4-48b5-4037-b3df-71af7834e7b5/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 267,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "30c23607c1faebc3e8f4ab2e6c6a1e5377bcc499a8757ba75f714a3a61e6a66e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--93725e.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--3ff94b",
@@ -1156,25 +1137,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--cfb10f.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--2815b9",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25002",
-   "titol": "Anunci_ANUNCI BOP DEFINITIU PRESSUPOST 2023",
-   "url": "https://ager.eadministracio.cat/preview-document/98c58b78-7266-4ae7-87e4-25ed1a14a7a7",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/26de7626-718c-4229-88f3-4b511fc04aee/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 610,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "9e9c1ddfa6cfd7e524c78bca38b78a27a40d9586e220eee13356778205d690cb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2815b9.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--25bb61",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -1192,6 +1154,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--25bb61.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--2815b9",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25002",
+   "titol": "Anunci_ANUNCI BOP DEFINITIU PRESSUPOST 2023",
+   "url": "https://ager.eadministracio.cat/preview-document/98c58b78-7266-4ae7-87e4-25ed1a14a7a7",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/26de7626-718c-4229-88f3-4b511fc04aee/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 610,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9e9c1ddfa6cfd7e524c78bca38b78a27a40d9586e220eee13356778205d690cb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2815b9.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--06072a",
@@ -1329,25 +1310,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--256d13.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f32131",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25002",
-   "titol": "Anunci aprovació definitiva DUPROCIM",
-   "url": "https://ager.eadministracio.cat/preview-document/d5f04df1-78a1-46ae-a2f6-64493f7c3f26",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/55ff172f-a637-4c37-beb3-3eda7cac0387/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 276,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7e6306d3eddcebb1ad00e7809c62e18fedcc98af9c71e7575c8b4cc6b1339fcc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f32131.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2f17fe",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -1367,6 +1329,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2f17fe.md"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f32131",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25002",
+   "titol": "Anunci aprovació definitiva DUPROCIM",
+   "url": "https://ager.eadministracio.cat/preview-document/d5f04df1-78a1-46ae-a2f6-64493f7c3f26",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/55ff172f-a637-4c37-beb3-3eda7cac0387/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 276,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7e6306d3eddcebb1ad00e7809c62e18fedcc98af9c71e7575c8b4cc6b1339fcc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f32131.md"
+  },
+  {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7d81c0",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
@@ -1384,6 +1365,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--7d81c0.md"
+  },
+  {
+   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--025191",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
+   "ine": "25002",
+   "titol": "Anunci",
+   "url": "https://ager.eadministracio.cat/preview-document/ffa4a474-78e7-42ee-acc6-baa0a343ea34",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/311773b2-9787-49f8-86e5-81f1787e01b9/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 170,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c02ff275874e9a22162a51a2f44bd1bca05b766aebc9b8a3268958650dfb5a5f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--025191.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--69b4e1",
@@ -1406,25 +1406,6 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--69b4e1.md"
   },
   {
-   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--025191",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
-   "ine": "25002",
-   "titol": "Anunci",
-   "url": "https://ager.eadministracio.cat/preview-document/ffa4a474-78e7-42ee-acc6-baa0a343ea34",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/311773b2-9787-49f8-86e5-81f1787e01b9/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 170,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c02ff275874e9a22162a51a2f44bd1bca05b766aebc9b8a3268958650dfb5a5f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--025191.md"
-  },
-  {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--123a7f",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
@@ -1442,25 +1423,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--123a7f.md"
-  },
-  {
-   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--4b1ff6",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
-   "ine": "25002",
-   "titol": "Anunci aprovació provisional",
-   "url": "https://ager.eadministracio.cat/preview-document/3a7680a8-2a46-42e0-9223-604879bcef9a",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/e6caab4c-176b-4e9e-82b8-79f28ef3644e/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 469,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "00b77b4e7d26c6fc4f11132b9bb419cc551639fe189786dacebb3486e5ec1933",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--4b1ff6.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--1b6212",
@@ -1482,6 +1444,25 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--1b6212.md"
   },
   {
+   "id": "doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--4b1ff6",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/informacio-relativa-a-la-gestio-del-patrimoni",
+   "ine": "25002",
+   "titol": "Anunci aprovació provisional",
+   "url": "https://ager.eadministracio.cat/preview-document/3a7680a8-2a46-42e0-9223-604879bcef9a",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/e6caab4c-176b-4e9e-82b8-79f28ef3644e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 469,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "00b77b4e7d26c6fc4f11132b9bb419cc551639fe189786dacebb3486e5ec1933",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--4b1ff6.md"
+  },
+  {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--f78d53",
    "classe": "document",
    "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
@@ -1499,25 +1480,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--f78d53.md"
-  },
-  {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--d71e50",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "25002",
-   "titol": "Anunci aprovació inicial PPIF",
-   "url": "https://ager.eadministracio.cat/preview-document/605edfd1-c019-46ac-bea9-5b64d27e125c",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/c5ec2a7f-f059-4190-b7a1-767d9e595e48/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 218,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "efbf4ad2fa86660a309e4ee99e2659d13e8e3c1ede4681883024d53764cc5ec1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--d71e50.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--209b74",
@@ -1539,6 +1501,25 @@
    "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--209b74.md"
   },
   {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--d71e50",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25002",
+   "titol": "Anunci aprovació inicial PPIF",
+   "url": "https://ager.eadministracio.cat/preview-document/605edfd1-c019-46ac-bea9-5b64d27e125c",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/c5ec2a7f-f059-4190-b7a1-767d9e595e48/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 218,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "efbf4ad2fa86660a309e4ee99e2659d13e8e3c1ede4681883024d53764cc5ec1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--d71e50.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77c546",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1556,25 +1537,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77c546.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44f3dc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25002",
-   "titol": "Anunci aprovació provisional",
-   "url": "https://ager.eadministracio.cat/preview-document/7ba3e309-ef52-45b7-8d6b-add9d3ddcc5d",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/4afa9d15-73c4-4cbc-a0fe-fb25dfa09cf3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 307,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e6be4f0141db7837726e3e2888bb2e25c6ecba18f71d34677dedfb2c67194996",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44f3dc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ae194a",
@@ -1596,6 +1558,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ae194a.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44f3dc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25002",
+   "titol": "Anunci aprovació provisional",
+   "url": "https://ager.eadministracio.cat/preview-document/7ba3e309-ef52-45b7-8d6b-add9d3ddcc5d",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/4afa9d15-73c4-4cbc-a0fe-fb25dfa09cf3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 307,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e6be4f0141db7837726e3e2888bb2e25c6ecba18f71d34677dedfb2c67194996",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44f3dc.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8e222",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -1613,6 +1594,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8e222.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1942b0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25002",
+   "titol": "Consulta Pública prèvia",
+   "url": "https://ager.eadministracio.cat/preview-document/c1293429-98aa-4c0e-a0f1-294c9cf39318",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/bc4cf7d2-03b5-4a8d-8f30-3573d10b01ce/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 530,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d39a816236ef3998b62695dc79d9512d104847d7ffc9958c1ec36ec9c292529a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1942b0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2cca8",
@@ -1649,25 +1649,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1942b0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25002",
-   "titol": "Consulta Pública prèvia",
-   "url": "https://ager.eadministracio.cat/preview-document/c1293429-98aa-4c0e-a0f1-294c9cf39318",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/bc4cf7d2-03b5-4a8d-8f30-3573d10b01ce/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 530,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "d39a816236ef3998b62695dc79d9512d104847d7ffc9958c1ec36ec9c292529a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1942b0.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7179c7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1694,33 +1675,6 @@
     "confianca": 1.0,
     "contingut": "base",
     "detall": "1.- IBI"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--398391",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25002",
-   "titol": "BOP-414275949",
-   "url": "https://ager.eadministracio.cat/preview-document/227c5df3-a25d-48ea-a05e-8eb7c963fc0c",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/f7e35de3-deb8-4c77-8aff-b7eff93ff613/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 474,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c7ff08341e698b67e46d9734036e0be224f8f8b7dbe1e5d0ef318d9ceae3407b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--398391.md",
-   "classificacio": {
-    "codis": [],
-    "metode": "cap",
-    "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
-    "detall": "BOP-414275949"
    }
   },
   {
@@ -1766,6 +1720,33 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--398391",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25002",
+   "titol": "BOP-414275949",
+   "url": "https://ager.eadministracio.cat/preview-document/227c5df3-a25d-48ea-a05e-8eb7c963fc0c",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/f7e35de3-deb8-4c77-8aff-b7eff93ff613/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 474,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c7ff08341e698b67e46d9734036e0be224f8f8b7dbe1e5d0ef318d9ceae3407b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--398391.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "BOP-414275949"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b98bed",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1792,35 +1773,6 @@
     "confianca": 1.0,
     "contingut": "base",
     "detall": "2.- IVTM"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--252a28",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25002",
-   "titol": "5.- Taxa llicències urbanístiques",
-   "url": "https://ager.eadministracio.cat/preview-document/43ca87cd-fba8-43af-a727-01d03db4947b",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/7308088d-6a9c-44b3-84fe-9cf487aee325/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 57,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "8a7cd2f2c9b732a735e4810d79c5b08419f1462232cc74ef6d18fe2318b582c3",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--252a28.md",
-   "classificacio": {
-    "codis": [
-     "TX-URBANISME"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "5.- Taxa llicències urbanístiques"
    }
   },
   {
@@ -1888,6 +1840,35 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--252a28",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25002",
+   "titol": "5.- Taxa llicències urbanístiques",
+   "url": "https://ager.eadministracio.cat/preview-document/43ca87cd-fba8-43af-a727-01d03db4947b",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/7308088d-6a9c-44b3-84fe-9cf487aee325/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 57,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8a7cd2f2c9b732a735e4810d79c5b08419f1462232cc74ef6d18fe2318b582c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--252a28.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "5.- Taxa llicències urbanístiques"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f58f67",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1952,6 +1933,35 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f20137",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25002",
+   "titol": "6.- Taxa recollida d&#039;escombreries",
+   "url": "https://ager.eadministracio.cat/preview-document/9bb90d82-7015-4512-97ba-6483c4cdad4d",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/1b02b312-fb38-4f3a-a8b4-83821a91c4db/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 57,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2fefb1e2ef01a0e4ab3dab78de345b1036ee550cc2fa766aea21cb19d4f1b706",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f20137.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "6.- Taxa recollida d'escombreries"
+   }
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--607cf6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -1994,35 +2004,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f20137",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25002",
-   "titol": "6.- Taxa recollida d&#039;escombreries",
-   "url": "https://ager.eadministracio.cat/preview-document/9bb90d82-7015-4512-97ba-6483c4cdad4d",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/1b02b312-fb38-4f3a-a8b4-83821a91c4db/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 57,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "2fefb1e2ef01a0e4ab3dab78de345b1036ee550cc2fa766aea21cb19d4f1b706",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f20137.md",
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "6.- Taxa recollida d'escombreries"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4a7867",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2054,6 +2035,40 @@
       "12"
      ]
     }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b040dc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25002",
+   "titol": "20261030_Uns altres_Ordenanc a fiscal nu mero 12 taxa cementiri",
+   "url": "https://ager.eadministracio.cat/preview-document/90e6c9f5-9057-4e36-8abd-d6adaba1a6f1",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/d9b7708a-3af8-4b87-a39c-198f1ab49791/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1739,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "41c15e0f97199012a06d23fc7657e068c04dade3cc001153afabb4477a660886",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b040dc.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "12"
+     ]
+    },
+    "detall": "20261030_Uns altres_Ordenanc a fiscal nu mero 12 taxa cementiri"
    }
   },
   {
@@ -2092,40 +2107,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b040dc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25002",
-   "titol": "20261030_Uns altres_Ordenanc a fiscal nu mero 12 taxa cementiri",
-   "url": "https://ager.eadministracio.cat/preview-document/90e6c9f5-9057-4e36-8abd-d6adaba1a6f1",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/d9b7708a-3af8-4b87-a39c-198f1ab49791/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1739,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "41c15e0f97199012a06d23fc7657e068c04dade3cc001153afabb4477a660886",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b040dc.md",
-   "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-CEMENTIRI": [
-      "12"
-     ]
-    },
-    "detall": "20261030_Uns altres_Ordenanc a fiscal nu mero 12 taxa cementiri"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a0d980",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2161,25 +2142,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--841fdd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25002",
-   "titol": "CIDO_bopl_2001_01_20010109_BOPL_20010109_007_009",
-   "url": "https://ager.eadministracio.cat/preview-document/3c3a6588-4b78-41f9-af4d-4621a3fd992e",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/007a14a3-dd4f-4fe3-8745-c995fe72bd17/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3386,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "39cea5e0758c1c1b0a2f2cb8feba03ade900bd411d5bfc9989f9562e3f037da7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--841fdd.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9b012",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2210,6 +2172,25 @@
    }
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--841fdd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25002",
+   "titol": "CIDO_bopl_2001_01_20010109_BOPL_20010109_007_009",
+   "url": "https://ager.eadministracio.cat/preview-document/3c3a6588-4b78-41f9-af4d-4621a3fd992e",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/007a14a3-dd4f-4fe3-8745-c995fe72bd17/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3386,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "39cea5e0758c1c1b0a2f2cb8feba03ade900bd411d5bfc9989f9562e3f037da7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--841fdd.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4e4399",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2227,25 +2208,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4e4399.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--496bf1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25002",
-   "titol": "CIDO_bopl_2009_03_20090307_BOPL_20090307_048_048",
-   "url": "https://ager.eadministracio.cat/preview-document/c58bd4ac-4b4d-4c4f-8539-3a9f62453e93",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/196cb2f4-b61c-4411-bf47-ffb354347021/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1028,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "1a8aa33618d2442efacfe279992d83f03fe833e85a59556d81c0d827df3e9c86",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--496bf1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8eb8d",
@@ -2267,6 +2229,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a8eb8d.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--496bf1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25002",
+   "titol": "CIDO_bopl_2009_03_20090307_BOPL_20090307_048_048",
+   "url": "https://ager.eadministracio.cat/preview-document/c58bd4ac-4b4d-4c4f-8539-3a9f62453e93",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/196cb2f4-b61c-4411-bf47-ffb354347021/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1028,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1a8aa33618d2442efacfe279992d83f03fe833e85a59556d81c0d827df3e9c86",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--496bf1.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6bc18f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2284,25 +2265,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6bc18f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4e14d5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25002",
-   "titol": "Reglament gestió integral de residus municipals",
-   "url": "https://ager.eadministracio.cat/preview-document/6b3a7801-4f5e-4ee5-b697-59985f7168e5",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/76ed2c60-19a7-4767-a6ed-03e77882a73a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 15973,
-   "pagines": 34,
-   "extraccio": "text-natiu",
-   "sha256": "e7ccb2761a6c89521b2923df92d3f21fb58146555702bb2a643128fc7682f526",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4e14d5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d02085",
@@ -2324,6 +2286,25 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d02085.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4e14d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25002",
+   "titol": "Reglament gestió integral de residus municipals",
+   "url": "https://ager.eadministracio.cat/preview-document/6b3a7801-4f5e-4ee5-b697-59985f7168e5",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/76ed2c60-19a7-4767-a6ed-03e77882a73a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 15973,
+   "pagines": 34,
+   "extraccio": "text-natiu",
+   "sha256": "e7ccb2761a6c89521b2923df92d3f21fb58146555702bb2a643128fc7682f526",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4e14d5.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b0b237",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2343,25 +2324,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b0b237.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7c2310",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25002",
-   "titol": "PLN 2026_2",
-   "url": "https://ager.eadministracio.cat/preview-document/1ad1b30e-d860-4ea7-a107-89a86876fb7b",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/175b534f-193b-407d-9805-6124f933d8d5/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1931,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "c73db66cd1505c272027db6c73d926ef193e4d25712ed20b4c4f0e0ea52292db",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7c2310.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--977f05",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2379,6 +2341,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--977f05.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7c2310",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25002",
+   "titol": "PLN 2026_2",
+   "url": "https://ager.eadministracio.cat/preview-document/1ad1b30e-d860-4ea7-a107-89a86876fb7b",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/175b534f-193b-407d-9805-6124f933d8d5/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1931,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "c73db66cd1505c272027db6c73d926ef193e4d25712ed20b4c4f0e0ea52292db",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7c2310.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad8e5d",
@@ -2401,25 +2382,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ad8e5d.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6471ae",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25002",
-   "titol": "PLN 2025_3",
-   "url": "https://ager.eadministracio.cat/preview-document/3c66e04c-f6ec-401d-8c4e-daf37e06c0ae",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/ee30d046-b2bb-47ed-b281-d6851abcb1e3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 26383,
-   "pagines": 75,
-   "extraccio": "text-natiu",
-   "sha256": "a62430828c974a5cc8b7490287451eb02f253546f1687bde2350d0695f96139a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6471ae.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5a79d7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2437,6 +2399,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5a79d7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6471ae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25002",
+   "titol": "PLN 2025_3",
+   "url": "https://ager.eadministracio.cat/preview-document/3c66e04c-f6ec-401d-8c4e-daf37e06c0ae",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/ee30d046-b2bb-47ed-b281-d6851abcb1e3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 26383,
+   "pagines": 75,
+   "extraccio": "text-natiu",
+   "sha256": "a62430828c974a5cc8b7490287451eb02f253546f1687bde2350d0695f96139a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6471ae.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--929548",
@@ -2458,25 +2439,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--929548.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6ac441",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25002",
-   "titol": "PLN 2025_6",
-   "url": "https://ager.eadministracio.cat/preview-document/48690b84-b8b2-4f4f-99bb-8dade83bfaad",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/ee30d046-b2bb-47ed-b281-d6851abcb1e3/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 12622,
-   "pagines": 28,
-   "extraccio": "text-natiu",
-   "sha256": "4d733c479700c34ba5c7b7927a5f033bf1290cf42c51bb8f257541b0c1a635a7",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6ac441.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--656c6a",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2494,6 +2456,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--656c6a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6ac441",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25002",
+   "titol": "PLN 2025_6",
+   "url": "https://ager.eadministracio.cat/preview-document/48690b84-b8b2-4f4f-99bb-8dade83bfaad",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/ee30d046-b2bb-47ed-b281-d6851abcb1e3/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12622,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "4d733c479700c34ba5c7b7927a5f033bf1290cf42c51bb8f257541b0c1a635a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6ac441.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--16a888",
@@ -2515,25 +2496,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--16a888.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--662b1d",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "25002",
-   "titol": "Certificat Acord de Ple",
-   "url": "https://ager.eadministracio.cat/preview-document/216d9a54-bcd6-46ae-b156-43c24bb31284",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/647ca1b9-dada-45d9-b0d4-d3cf0c782e19/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1136,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "a8dda1d6334d63a8a70634d85769214f1400fa471697faa630034d68ae887c17",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--662b1d.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--70aa27",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2551,6 +2513,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--70aa27.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--662b1d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25002",
+   "titol": "Certificat Acord de Ple",
+   "url": "https://ager.eadministracio.cat/preview-document/216d9a54-bcd6-46ae-b156-43c24bb31284",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/647ca1b9-dada-45d9-b0d4-d3cf0c782e19/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1136,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "a8dda1d6334d63a8a70634d85769214f1400fa471697faa630034d68ae887c17",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--662b1d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a7f0b1",
@@ -2572,25 +2553,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a7f0b1.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cf6165",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "25002",
-   "titol": "CONVENI 2026-0001 [Anunci aprovació definitiva]",
-   "url": "https://ager.eadministracio.cat/preview-document/98415307-911d-46fc-8eb4-07e319466177",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/ac2d0889-29a8-400f-b0f6-caf6f45e5341/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1379,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "7e1408087f7a8d370241200737f68b9a61e2a1e01093d45e803574002512b804",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cf6165.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--275100",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -2608,6 +2570,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--275100.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cf6165",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25002",
+   "titol": "CONVENI 2026-0001 [Anunci aprovació definitiva]",
+   "url": "https://ager.eadministracio.cat/preview-document/98415307-911d-46fc-8eb4-07e319466177",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/ac2d0889-29a8-400f-b0f6-caf6f45e5341/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1379,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "7e1408087f7a8d370241200737f68b9a61e2a1e01093d45e803574002512b804",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cf6165.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--15b832",
@@ -2629,25 +2610,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--15b832.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5fded2",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "25002",
-   "titol": "Conveni de col·laboració Associació de Jovent d&#039;Àger",
-   "url": "https://ager.eadministracio.cat/preview-document/39c7cdb4-a53e-47f4-8476-c269770ebe68",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/25ea9686-4394-46c9-a54a-e68d0f136115/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1411,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "0c79bdbf45f290685718a5a17be460f8b43999af408a07518c98972e99a2ae54",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5fded2.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--06c802",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -2665,6 +2627,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--06c802.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5fded2",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25002",
+   "titol": "Conveni de col·laboració Associació de Jovent d&#039;Àger",
+   "url": "https://ager.eadministracio.cat/preview-document/39c7cdb4-a53e-47f4-8476-c269770ebe68",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/25ea9686-4394-46c9-a54a-e68d0f136115/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1411,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "0c79bdbf45f290685718a5a17be460f8b43999af408a07518c98972e99a2ae54",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--5fded2.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0d44de",
@@ -2686,25 +2667,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0d44de.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9f60d3",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "25002",
-   "titol": "CONVENI 2025-0002 [Ager.Conveni2025]",
-   "url": "https://ager.eadministracio.cat/preview-document/5a17723b-826d-4fe7-9e79-cd1bef324d04",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/72744edc-b880-4af9-9a90-6705ffc8ac11/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1468,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "6a54d14374247ba22a1157333150f6451b3793e1e7844ad137a3085a119bf0fa",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9f60d3.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--51f148",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
@@ -2722,6 +2684,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--51f148.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9f60d3",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25002",
+   "titol": "CONVENI 2025-0002 [Ager.Conveni2025]",
+   "url": "https://ager.eadministracio.cat/preview-document/5a17723b-826d-4fe7-9e79-cd1bef324d04",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/72744edc-b880-4af9-9a90-6705ffc8ac11/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1468,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6a54d14374247ba22a1157333150f6451b3793e1e7844ad137a3085a119bf0fa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--9f60d3.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--145afd",
@@ -2743,25 +2724,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--145afd.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--1858d8",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25002",
-   "titol": "20260520_Resolució_Decret d&#039;Alcaldia_ Decret de Presidència _DECRET 2026-0196 [Resolució d&#039;Alcaldia]",
-   "url": "https://ager.eadministracio.cat/preview-document/58ee7c34-dcb1-4d55-aec3-05869e3efb30",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/da3a5b6d-c637-474a-aca2-eb78b6ff1fd7/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 428,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "29f5a661a181890d888384e7b13a84fa41ba0503f4009ca228a5df0c71cb5e12",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1858d8.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--2c2833",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2779,6 +2741,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2c2833.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--1858d8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25002",
+   "titol": "20260520_Resolució_Decret d&#039;Alcaldia_ Decret de Presidència _DECRET 2026-0196 [Resolució d&#039;Alcaldia]",
+   "url": "https://ager.eadministracio.cat/preview-document/58ee7c34-dcb1-4d55-aec3-05869e3efb30",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/da3a5b6d-c637-474a-aca2-eb78b6ff1fd7/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 428,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "29f5a661a181890d888384e7b13a84fa41ba0503f4009ca228a5df0c71cb5e12",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1858d8.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--e236be",
@@ -2800,25 +2781,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--e236be.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--d33102",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25002",
-   "titol": "20260706_Uns altres_Memòria_Memòria d&#039;Alcaldia",
-   "url": "https://ager.eadministracio.cat/preview-document/94df454e-b4d3-4d3d-8feb-f78769cf8346",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/748b9b02-2a49-4b19-985f-0ed74060e9b2/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 558,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "18d8e30c8413012904c1cadab192c8c889527e91a6f6b2c6af288397a85420d6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d33102.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--68da8c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2836,6 +2798,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--68da8c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--d33102",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25002",
+   "titol": "20260706_Uns altres_Memòria_Memòria d&#039;Alcaldia",
+   "url": "https://ager.eadministracio.cat/preview-document/94df454e-b4d3-4d3d-8feb-f78769cf8346",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/748b9b02-2a49-4b19-985f-0ed74060e9b2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 558,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "18d8e30c8413012904c1cadab192c8c889527e91a6f6b2c6af288397a85420d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d33102.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--1ab201",
@@ -2857,25 +2838,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1ab201.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--b11166",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25002",
-   "titol": "20260724_Resolució_Decret d&#039;Alcaldia_ Decret de Presidència _DECRET 2026-0263 [Resolucio d&#039;Alcaldia]",
-   "url": "https://ager.eadministracio.cat/preview-document/a9656065-48d1-4040-a11c-c2048fc7454b",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/6c611d23-2504-4f2d-8c3d-a3f253fa21fe/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 870,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "2981ee3a2e8552126b4bc853f6b19296eb36d5e53444961ab32a2f3deca3e3ff",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b11166.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--pressupost--1453b6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2895,23 +2857,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1453b6.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--3de34f",
+   "id": "doc--gestio-economica--pressupost--pressupost--b11166",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25002",
-   "titol": "20261103_Uns altres_Memòria_Memo ria d&#039;Alcaldia",
-   "url": "https://ager.eadministracio.cat/preview-document/df6a213a-415f-4860-82c3-69611bd48a85",
+   "titol": "20260724_Resolució_Decret d&#039;Alcaldia_ Decret de Presidència _DECRET 2026-0263 [Resolucio d&#039;Alcaldia]",
+   "url": "https://ager.eadministracio.cat/preview-document/a9656065-48d1-4040-a11c-c2048fc7454b",
    "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/5f96d7b2-0480-4428-a3c5-6f6d5f78b1ce/",
+   "dins_de": "https://ager.eadministracio.cat/transparency/6c611d23-2504-4f2d-8c3d-a3f253fa21fe/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 878,
+   "paraules": 870,
    "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "523caf75a4d2330ae21bda59711943f33bbf58d035a269ef635a46b9b89a7a93",
+   "sha256": "2981ee3a2e8552126b4bc853f6b19296eb36d5e53444961ab32a2f3deca3e3ff",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3de34f.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--b11166.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--2dd53f",
@@ -2933,6 +2895,25 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2dd53f.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--pressupost--3de34f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25002",
+   "titol": "20261103_Uns altres_Memòria_Memo ria d&#039;Alcaldia",
+   "url": "https://ager.eadministracio.cat/preview-document/df6a213a-415f-4860-82c3-69611bd48a85",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/5f96d7b2-0480-4428-a3c5-6f6d5f78b1ce/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 878,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "523caf75a4d2330ae21bda59711943f33bbf58d035a269ef635a46b9b89a7a93",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--3de34f.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--pressupost--909aca",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
@@ -2950,25 +2931,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--909aca.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--pressupost--66920f",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/pressupost",
-   "ine": "25002",
-   "titol": "Anunci aprovació inicial",
-   "url": "https://ager.eadministracio.cat/preview-document/17c6d449-59f4-4ddf-9be5-51c6024b404a",
-   "data": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/46232fe0-0916-45b4-96e2-49135daec386/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 265,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "fb0700febc129b5fd3f3afb9645eee528ab6fff6cf4e2bf06b261bbcb1434231",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--66920f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--bb6ab3",
@@ -2990,52 +2952,23 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--bb6ab3.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--pressupost--5c1cc8",
+   "id": "doc--gestio-economica--pressupost--pressupost--66920f",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/pressupost",
    "ine": "25002",
-   "titol": "20260723_Uns altres_CTES ANUALS_MEMORIA 2025 (1)",
-   "url": "https://ager.eadministracio.cat/preview-document/c4da9626-cbc7-4b65-84eb-36e4746d7046",
+   "titol": "Anunci aprovació inicial",
+   "url": "https://ager.eadministracio.cat/preview-document/17c6d449-59f4-4ddf-9be5-51c6024b404a",
    "data": null,
-   "pdf": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/570e2b65-05a3-4da8-af0a-8f8618f21790/",
+   "dins_de": "https://ager.eadministracio.cat/transparency/46232fe0-0916-45b4-96e2-49135daec386/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--2cfdc8",
-   "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
-   "ine": "25002",
-   "titol": "Plànol de delimitació de mesures de prevenció d&#039;incendis forestals",
-   "url": "https://ager.eadministracio.cat/preview-document/1973d2f2-5f4a-42c4-bb21-09eb3ffecaa7",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/360132c1-0029-4996-9a17-c105130d7836/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "TimeoutExpired: Command '['tesseract', '/var/folders/4k/423jnkg11lb6bkgmpdgnf_280000gq/T/tmpl5zue66w/p.png', 'stdout', '-l', 'cat', '--psm', '3']' timed out after 180 seconds"
-  },
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f9cc0c",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
-   "ine": "25002",
-   "titol": "Conveni agermanament",
-   "url": "https://ager.eadministracio.cat/preview-document/62c86631-26c7-4d4b-b5d4-0bda90533ab3",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://ager.eadministracio.cat/transparency/df53568f-a9b6-499e-9ba5-835f1fd14c4b/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+   "paraules": 265,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "fb0700febc129b5fd3f3afb9645eee528ab6fff6cf4e2bf06b261bbcb1434231",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--66920f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--0427d6",
@@ -3055,7 +2988,78 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--0427d6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f5c378",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25002",
+   "titol": "20260123_433-22-25 EAE Adequació accés i aparcament de la Pertusa_signat",
+   "url": "https://ager.eadministracio.cat/preview-document/ab0caf1b-ec10-4ed0-bde8-cfc34e083891",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/7554cd63-158a-48c7-9f96-b44aff42a6a4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 19382,
+   "pagines": 39,
+   "extraccio": "text-natiu",
+   "sha256": "ec6013697c472cd6517496435d62b282b3bd2fe7e18dff9f3211f561b8c9f0d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f5c378.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--5c1cc8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25002",
+   "titol": "20260723_Uns altres_CTES ANUALS_MEMORIA 2025 (1)",
+   "url": "https://ager.eadministracio.cat/preview-document/c4da9626-cbc7-4b65-84eb-36e4746d7046",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/570e2b65-05a3-4da8-af0a-8f8618f21790/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--f9cc0c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+   "ine": "25002",
+   "titol": "Conveni agermanament",
+   "url": "https://ager.eadministracio.cat/preview-document/62c86631-26c7-4d4b-b5d4-0bda90533ab3",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/df53568f-a9b6-499e-9ba5-835f1fd14c4b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--2cfdc8",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25002",
+   "titol": "Plànol de delimitació de mesures de prevenció d&#039;incendis forestals",
+   "url": "https://ager.eadministracio.cat/preview-document/1973d2f2-5f4a-42c4-bb21-09eb3ffecaa7",
+   "data": null,
+   "dins_de": "https://ager.eadministracio.cat/transparency/360132c1-0029-4996-9a17-c105130d7836/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 12201,
+   "pagines": 96,
+   "extraccio": "text-natiu",
+   "sha256": "772990abfb594d316638dcc50690552edb72b26a8b87c161631486748b28ffa0",
+   "format": "pdf",
+   "avisos": "Document gran (96 pàgines, plànols o imatges): 51 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--2cfdc8.md"
   }
  ],
- "pendents": 3
+ "pendents": 2
 }

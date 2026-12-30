@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elrourell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 24,
+  "pagines": 32,
   "publicacions": 8,
-  "publicacions_text": 6,
-  "amb_text": 6
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2025,
@@ -32,23 +32,23 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-8c1cca",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "id": "OF-2024-1320d2",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT)",
    "data": "2024-10-31",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09859&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241031&anyp=2024&num=09859&v=i",
+   "fitxer": "documents/OF-2024-1320d2.md",
+   "pagines": 4,
+   "paraules": 1586,
+   "sha256": "55fee43ede7bd93f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18343665",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -57,35 +57,31 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT)"
    }
   },
   {
-   "id": "OF-2024-918106",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT 0)",
+   "id": "OF-2024-a9a2ad",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT)",
    "data": "2024-12-19",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11695&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241219&anyp=2024&num=11695&v=i",
+   "fitxer": "documents/OF-2024-a9a2ad.md",
+   "pagines": 4,
+   "paraules": 1361,
+   "sha256": "79b61ffba11233d5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18343665",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -94,24 +90,20 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la recollida, el tractament i eliminació d'escombraries i altres residus sòlids urbans (BOPT)"
    }
   },
   {
-   "id": "OF-2025-6a6458",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT 0)",
+   "id": "OF-2025-7470ae",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT)",
    "data": "2025-06-05",
    "url": "https://www.dipta.cat/bopt/web/anunci/346491",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/346491",
-   "fitxer": "documents/OF-2025-6a6458.md",
+   "fitxer": "documents/OF-2025-7470ae.md",
    "pagines": 5,
    "paraules": 1606,
    "sha256": "84c9ef36b0216c00",
@@ -134,11 +126,7 @@
     "contingut": "annex",
     "exercici": 2025,
     "fase": "inicial",
-    "detall": "Preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT)"
    }
   },
   {
@@ -176,12 +164,12 @@
    }
   },
   {
-   "id": "OF-2025-b1ada2",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT 0)",
+   "id": "OF-2025-a07f0e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT)",
    "data": "2025-08-07",
    "url": "https://www.dipta.cat/bopt/web/anunci/348979",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/348979",
-   "fitxer": "documents/OF-2025-b1ada2.md",
+   "fitxer": "documents/OF-2025-a07f0e.md",
    "pagines": 4,
    "paraules": 1537,
    "sha256": "a35b5cf2f2e1c343",
@@ -204,11 +192,7 @@
     "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "Preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT)"
    }
   },
   {
@@ -246,12 +230,12 @@
    }
   },
   {
-   "id": "OF-2025-0f878b",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost de l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT 0)",
+   "id": "OF-2025-c1a6df",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Impost de l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT)",
    "data": "2025-10-31",
    "url": "https://www.dipta.cat/bopt/web/anunci/352209",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/352209",
-   "fitxer": "documents/OF-2025-0f878b.md",
+   "fitxer": "documents/OF-2025-c1a6df.md",
    "pagines": 1,
    "paraules": 545,
    "sha256": "2fbeb9c74126f544",
@@ -275,20 +259,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Impost de l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Impost de l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT)"
    }
   },
   {
-   "id": "OF-2025-175baa",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost de l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT 0)",
+   "id": "OF-2025-a37c6d",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Impost de l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT)",
    "data": "2025-12-18",
    "url": "https://www.dipta.cat/bopt/web/anunci/354203",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354203",
-   "fitxer": "documents/OF-2025-175baa.md",
+   "fitxer": "documents/OF-2025-a37c6d.md",
    "pagines": 12,
    "paraules": 5932,
    "sha256": "bec36f6cfcafe7a9",
@@ -312,11 +292,7 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Impost de l'increment de valor dels terrenys de naturalesa urbana (IIVTNU)",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Impost de l'increment de valor dels terrenys de naturalesa urbana (IIVTNU) (BOPT)"
    }
   }
  ]

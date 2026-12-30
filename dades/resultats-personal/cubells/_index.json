@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/cubells/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 17,
   "amb_text": 15,
-  "sense_document": 0,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
+  "errors": 1,
   "pagines": 90,
   "ocr": 0,
   "pendents": 0
@@ -189,12 +189,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-05e93e",
-   "titol": "1 plaça de Secretari interventor — Resolució de la convocatòria (TA 0)",
+   "id": "RP-2019-0cfe80",
+   "titol": "1 plaça de Secretari interventor — Resolució de la convocatòria (TA)",
    "data": "2019-04-04",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=199869&idens=2507910007",
    "pdf": "https://tauler.seu-e.cat/api/documents/02e09eab-c5db-42ee-8ac6-4f62d8a36d7e/info?ens=2507910007",
-   "fitxer": "documents/RP-2019-05e93e.md",
+   "fitxer": "documents/RP-2019-0cfe80.md",
    "pagines": 2,
    "paraules": 596,
    "sha256": "c5104b51443350e3",
@@ -209,12 +209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-72fdb6",
-   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "id": "RP-2019-807d2c",
+   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
    "data": "2019-03-28",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=198644&idens=2507910007",
    "pdf": "https://tauler.seu-e.cat/api/documents/4bfc6c55-57b6-4307-bfe7-2603215c43e1/info?ens=2507910007",
-   "fitxer": "documents/RP-2019-72fdb6.md",
+   "fitxer": "documents/RP-2019-807d2c.md",
    "pagines": 2,
    "paraules": 790,
    "sha256": "d9b3013901d479ab",
@@ -229,12 +229,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-73d7ed",
-   "titol": "1 plaça de Secretari interventor — Modificació — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2019-0a5916",
+   "titol": "1 plaça de Secretari interventor — Modificació — Llista d'admesos i exclosos (TA)",
    "data": "2019-03-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=197403&idens=2507910007",
    "pdf": "https://tauler.seu-e.cat/api/documents/37da3923-9ea5-4218-95a9-bf484ce62080/info?ens=2507910007",
-   "fitxer": "documents/RP-2019-73d7ed.md",
+   "fitxer": "documents/RP-2019-0a5916.md",
    "pagines": 2,
    "paraules": 615,
    "sha256": "4727e58f414ec25b",
@@ -249,12 +249,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2019-3c8ad1",
-   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos (TA 0)",
+   "id": "RP-2019-9ff2a0",
+   "titol": "1 plaça de Secretari interventor — Llista d'admesos i exclosos (TA)",
    "data": "2019-03-07",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=195388&idens=2507910007",
    "pdf": "https://tauler.seu-e.cat/api/documents/a359022b-b65d-4233-95ed-d40fab7c74a3/info?ens=2507910007",
-   "fitxer": "documents/RP-2019-3c8ad1.md",
+   "fitxer": "documents/RP-2019-9ff2a0.md",
    "pagines": 1,
    "paraules": 409,
    "sha256": "08076603130b1d0b",
@@ -349,8 +349,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "RP-2018-3f3b02",
-   "titol": "1 plaça de Tècnic d'educació infantil — Bases específiques. Convocatòria (TA 0)",
+   "id": "RP-2018-336a95",
+   "titol": "1 plaça de Tècnic d'educació infantil — Bases específiques. Convocatòria (TA)",
    "data": "2018-08-20",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=169352&idens=2507910007",
    "pdf": null,
@@ -359,8 +359,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=169352&idens=2507910007",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/palmadebre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 22,
+  "pagines": 35,
   "publicacions": 12,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "publicacions_text": 12,
+  "amb_text": 12
  },
  "exercicis": [
   2025,
@@ -32,23 +32,23 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-c0851b",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa d'escombraries (BOPT 0)",
+   "id": "OF-2024-c6ce76",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa d'escombraries (BOPT)",
    "data": "2024-11-11",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241111&anyp=2024&num=10120&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241111&anyp=2024&num=10120&v=i",
+   "fitxer": "documents/OF-2024-c6ce76.md",
+   "pagines": 1,
+   "paraules": 203,
+   "sha256": "9bdbd51caafb2c23",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18384143",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -61,31 +61,27 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2024-f98724",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost de béns immobles (BOPT 0)",
+   "id": "OF-2024-80846e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost de béns immobles (BOPT)",
    "data": "2024-11-11",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241111&anyp=2024&num=10096&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241111&anyp=2024&num=10096&v=i",
+   "fitxer": "documents/OF-2024-80846e.md",
+   "pagines": 1,
+   "paraules": 199,
+   "sha256": "90b294d422133bff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18384143",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -98,31 +94,27 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Impost de béns immobles",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Impost de béns immobles (BOPT)"
    }
   },
   {
-   "id": "OF-2024-cf9678",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Impost de béns immobles (BOPT 0)",
+   "id": "OF-2024-cff8b8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Impost de béns immobles (BOPT)",
    "data": "2024-12-30",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12313&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12313&v=i",
+   "fitxer": "documents/OF-2024-cff8b8.md",
+   "pagines": 9,
+   "paraules": 6187,
+   "sha256": "3edf6176bb6ca0b3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 9,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18384143",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -131,35 +123,36 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Impost de béns immobles",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Impost de béns immobles (BOPT)"
    }
   },
   {
-   "id": "OF-2024-36918d",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa d'escombraries (BOPT 0)",
+   "id": "OF-2024-2aac93",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa d'escombraries (BOPT)",
    "data": "2024-12-30",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12302&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12302&v=i",
+   "fitxer": "documents/OF-2024-2aac93.md",
+   "pagines": 1,
+   "paraules": 228,
+   "sha256": "0f158bc42ef55460",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18384143",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -172,31 +165,27 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2025-3c8e44",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per l'ús i cessió dels espais públics municipals (BOPT 0)",
+   "id": "OF-2025-382da7",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa per l'ús i cessió dels espais públics municipals (BOPT)",
    "data": "2025-02-11",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250211&anyp=2025&num=00975&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250211&anyp=2025&num=00975&v=i",
+   "fitxer": "documents/OF-2025-382da7.md",
+   "pagines": 1,
+   "paraules": 239,
+   "sha256": "34f424ebcdac2d46",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18384143",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -209,20 +198,16 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa per l'ús i cessió dels espais públics municipals",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per l'ús i cessió dels espais públics municipals (BOPT)"
    }
   },
   {
-   "id": "OF-2025-4bf88c",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per l'ús i cessió dels espais públics municipals (BOPT 0)",
+   "id": "OF-2025-ea9531",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa per l'ús i cessió dels espais públics municipals (BOPT)",
    "data": "2025-04-09",
    "url": "https://www.dipta.cat/bopt/web/anunci/285798",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/285798",
-   "fitxer": "documents/OF-2025-4bf88c.md",
+   "fitxer": "documents/OF-2025-ea9531.md",
    "pagines": 2,
    "paraules": 528,
    "sha256": "e67ca5f23aab9c20",
@@ -246,20 +231,16 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Taxa per l'ús i cessió dels espais públics municipals",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per l'ús i cessió dels espais públics municipals (BOPT)"
    }
   },
   {
-   "id": "OF-2025-5a62c6",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 10, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT 0)",
+   "id": "OF-2025-9be51e",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — OF núm. 10, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT)",
    "data": "2025-08-26",
    "url": "https://www.dipta.cat/bopt/web/anunci/349738",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/349738",
-   "fitxer": "documents/OF-2025-5a62c6.md",
+   "fitxer": "documents/OF-2025-9be51e.md",
    "pagines": 9,
    "paraules": 2828,
    "sha256": "56124cca11dfa03e",
@@ -287,20 +268,16 @@
     },
     "exercici": 2025,
     "fase": "inicial",
-    "detall": "OF núm. 10, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 10, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT)"
    }
   },
   {
-   "id": "OF-2025-39e289",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 10, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT 0)",
+   "id": "OF-2025-7faab1",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 10, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT)",
    "data": "2025-10-17",
    "url": "https://www.dipta.cat/bopt/web/anunci/351653",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351653",
-   "fitxer": "documents/OF-2025-39e289.md",
+   "fitxer": "documents/OF-2025-7faab1.md",
    "pagines": 6,
    "paraules": 2965,
    "sha256": "2bb84d17a06372ce",
@@ -328,20 +305,16 @@
     },
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "OF núm. 10, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 10, preu públic pel servei de recàrrega de vehicles elèctrics en estacions públiques (BOPT)"
    }
   },
   {
-   "id": "OF-2025-aa80c4",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa pels serveis especials de festes locals (BOPT 0)",
+   "id": "OF-2025-146272",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa pels serveis especials de festes locals (BOPT)",
    "data": "2025-10-22",
    "url": "https://www.dipta.cat/bopt/web/anunci/351879",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351879",
-   "fitxer": "documents/OF-2025-aa80c4.md",
+   "fitxer": "documents/OF-2025-146272.md",
    "pagines": 2,
    "paraules": 352,
    "sha256": "998af1a9268be6af",
@@ -365,20 +338,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa pels serveis especials de festes locals",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa pels serveis especials de festes locals (BOPT)"
    }
   },
   {
-   "id": "OF-2025-441720",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa pels serveis especials de festes locals (BOPT 0)",
+   "id": "OF-2025-22a847",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa pels serveis especials de festes locals (BOPT)",
    "data": "2025-12-10",
    "url": "https://www.dipta.cat/bopt/web/anunci/353881",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353881",
-   "fitxer": "documents/OF-2025-441720.md",
+   "fitxer": "documents/OF-2025-22a847.md",
    "pagines": 1,
    "paraules": 236,
    "sha256": "b8bdd2629dfbed01",
@@ -402,20 +371,16 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Taxa pels serveis especials de festes locals",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa pels serveis especials de festes locals (BOPT)"
    }
   },
   {
-   "id": "OF-2026-3079a0",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 6, preus públics, espectacles i activitats d'oci i festius (BOPT 0)",
+   "id": "OF-2026-2a506f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 6, preus públics, espectacles i activitats d'oci i festius (BOPT)",
    "data": "2026-05-08",
    "url": "https://www.dipta.cat/bopt/web/anunci/359141",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/359141",
-   "fitxer": "documents/OF-2026-3079a0.md",
+   "fitxer": "documents/OF-2026-2a506f.md",
    "pagines": 1,
    "paraules": 224,
    "sha256": "ec0ba2eef1e54846",
@@ -438,20 +403,16 @@
     "contingut": "anunci",
     "exercici": 2026,
     "fase": "inicial",
-    "detall": "OF núm. 6, preus públics, espectacles i activitats d'oci i festius",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 6, preus públics, espectacles i activitats d'oci i festius (BOPT)"
    }
   },
   {
-   "id": "OF-2026-305fd6",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 6, preus públics, espectacles i activitats d'oci i festius (BOPT 0)",
+   "id": "OF-2026-e0d03c",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 6, preus públics, espectacles i activitats d'oci i festius (BOPT)",
    "data": "2026-07-01",
    "url": "https://www.dipta.cat/bopt/web/anunci/361702",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/361702",
-   "fitxer": "documents/OF-2026-305fd6.md",
+   "fitxer": "documents/OF-2026-e0d03c.md",
    "pagines": 1,
    "paraules": 207,
    "sha256": "9752e10f49df7dcf",
@@ -474,11 +435,7 @@
     "contingut": "anunci",
     "exercici": 2026,
     "fase": "definitiva",
-    "detall": "OF núm. 6, preus públics, espectacles i activitats d'oci i festius",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 6, preus públics, espectacles i activitats d'oci i festius (BOPT)"
    }
   }
  ]

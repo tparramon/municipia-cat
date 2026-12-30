@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/latorredefontaubella/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 15,
+  "pagines": 145,
   "publicacions": 4,
-  "publicacions_text": 2,
-  "amb_text": 2
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2025,
@@ -32,81 +32,110 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-163eba",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — 5 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'ordenança de contribucions especials (BOPT 0)",
+   "id": "OF-2024-7dfc6b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — 5 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'ordenança de contribucions especials (BOPT)",
    "data": "2024-10-30",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241030&anyp=2024&num=09736&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241030&anyp=2024&num=09736&v=i",
+   "fitxer": "documents/OF-2024-7dfc6b.md",
+   "pagines": 2,
+   "paraules": 438,
+   "sha256": "d63cacdadc5623be",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18332747",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
-    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'ordenança de contribucions especials",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'ordenança de contribucions especials (BOPT)"
    }
   },
   {
-   "id": "OF-2024-b53118",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'ordenança de contribucions especials (BOPT 0)",
+   "id": "OF-2024-75c620",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'ordenança de contribucions especials (BOPT)",
    "data": "2024-12-16",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241216&anyp=2024&num=11343&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241216&anyp=2024&num=11343&v=i",
+   "fitxer": "documents/OF-2024-75c620.md",
+   "pagines": 128,
+   "paraules": 50857,
+   "sha256": "6971cdf9f6dd475d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 128,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18332747",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1.01"
+     ],
+     "IAE": [
+      "1.02"
+     ],
+     "IVTM": [
+      "1.03"
+     ],
+     "ICIO": [
+      "1.04",
+      "4l"
+     ],
+     "IIVTNU": [
+      "1.05",
+      "5d"
+     ],
+     "CE": [
+      "3.01"
+     ],
+     "TX-ESPORTS": [
+      "2.06"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'ordenança de contribucions especials",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "5 ordenances fiscals sobre impostos, 1 sobre taxes, 1 sobre preus públics i l'ordenança de contribucions especials (BOPT)"
    }
   },
   {
-   "id": "OF-2025-a4f981",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1.05, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPT 0)",
+   "id": "OF-2025-aa9f6f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 1.05, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPT)",
    "data": "2025-12-30",
    "url": "https://www.dipta.cat/bopt/web/anunci/354658",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/354658",
-   "fitxer": "documents/OF-2025-a4f981.md",
+   "fitxer": "documents/OF-2025-aa9f6f.md",
    "pagines": 1,
    "paraules": 211,
    "sha256": "aa5a3dbdc2afa590",
@@ -135,20 +164,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 1.05, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 1.05, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPT)"
    }
   },
   {
-   "id": "OF-2026-12d24a",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1.05, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPT 0)",
+   "id": "OF-2026-5668c4",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 1.05, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPT)",
    "data": "2026-04-30",
    "url": "https://www.dipta.cat/bopt/web/anunci/358995",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/358995",
-   "fitxer": "documents/OF-2026-12d24a.md",
+   "fitxer": "documents/OF-2026-5668c4.md",
    "pagines": 14,
    "paraules": 6985,
    "sha256": "e3a3e95c1780a832",
@@ -177,11 +202,7 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 1.05, impost sobre l'increment de valor dels terrenys de naturalesa urbana",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 1.05, impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPT)"
    }
   }
  ]

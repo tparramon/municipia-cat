@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/altaneu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -69,43 +69,6 @@
    }
   },
   {
-   "id": "OF-2025-6c2e10",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost de béns immobles (DOGC 9338)",
-   "data": "2025-01-28",
-   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1004847&type=01&language=ca_ES",
-   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1004847&type=01&language=ca_ES",
-   "fitxer": "documents/OF-2025-6c2e10.md",
-   "pagines": 2,
-   "paraules": 1232,
-   "sha256": "22b9190a13421af3",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18776673",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "exercici": 2025,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "Impost de béns immobles",
-    "butlleti": {
-     "nom": "DOGC",
-     "num": 9338
-    }
-   }
-  },
-  {
    "id": "OF-2025-21f8b5",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 5, taxa per l'aprofitament de les pastures (BOPL 18)",
    "data": "2025-01-28",
@@ -144,6 +107,43 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 18
+    }
+   }
+  },
+  {
+   "id": "OF-2025-6c2e10",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Impost de béns immobles (DOGC 9338)",
+   "data": "2025-01-28",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1004847&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1004847&type=01&language=ca_ES",
+   "fitxer": "documents/OF-2025-6c2e10.md",
+   "pagines": 2,
+   "paraules": 1232,
+   "sha256": "22b9190a13421af3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18776673",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2025,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost de béns immobles",
+    "butlleti": {
+     "nom": "DOGC",
+     "num": 9338
     }
    }
   },

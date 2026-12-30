@@ -17,7 +17,7 @@
    }
   ]
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 20,
@@ -37,25 +37,6 @@
   "pagines_pdf": 24
  },
  "documents": [
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--db11c2",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "43019",
-   "titol": "D59/2016 - GENERA INNOVACIÓ - ASSESSORAMENT ANÀLISI SUBVENCIONS",
-   "url": "https://asco.eadministracio.cat/preview-document/3361d12a-34e1-486a-b984-ca18c7c696a2",
-   "data": null,
-   "dins_de": "https://asco.eadministracio.cat/transparency/e18eb008-2590-4baf-b71a-cdccb0c46763/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 398,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e5ee2c15c4d4ccef222a918dfc73a2a69ff9abc590518e33a44903efe9dac4ea",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--db11c2.md"
-  },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--23e2fd",
    "classe": "document",
@@ -95,23 +76,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e7d333.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bf47df",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--db11c2",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
    "ine": "43019",
-   "titol": "D39/2016 - INMACULADA MEDRANO DEL VAL - Redacció projectes reforma dependències Ajuntament i Adequació espais d&#039;aulari en nau industrial",
-   "url": "https://asco.eadministracio.cat/preview-document/2fb94e14-cbab-4e04-8821-50ce7e65af2a",
+   "titol": "D59/2016 - GENERA INNOVACIÓ - ASSESSORAMENT ANÀLISI SUBVENCIONS",
+   "url": "https://asco.eadministracio.cat/preview-document/3361d12a-34e1-486a-b984-ca18c7c696a2",
    "data": null,
    "dins_de": "https://asco.eadministracio.cat/transparency/e18eb008-2590-4baf-b71a-cdccb0c46763/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 548,
+   "paraules": 398,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "a1ac1525e82b03e0c75d88b581f936dc2cc17c4f7adf0297e9fffd7341b650ae",
+   "sha256": "e5ee2c15c4d4ccef222a918dfc73a2a69ff9abc590518e33a44903efe9dac4ea",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bf47df.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--db11c2.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--a9393f",
@@ -416,6 +397,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bf922e.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bf47df",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant",
+   "ine": "43019",
+   "titol": "D39/2016 - INMACULADA MEDRANO DEL VAL - Redacció projectes reforma dependències Ajuntament i Adequació espais d&#039;aulari en nau industrial",
+   "url": "https://asco.eadministracio.cat/preview-document/2fb94e14-cbab-4e04-8821-50ce7e65af2a",
+   "data": null,
+   "dins_de": "https://asco.eadministracio.cat/transparency/e18eb008-2590-4baf-b71a-cdccb0c46763/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 548,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a1ac1525e82b03e0c75d88b581f936dc2cc17c4f7adf0297e9fffd7341b650ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--bf47df.md"
   }
  ],
  "pendents": 0

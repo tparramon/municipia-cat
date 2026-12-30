@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/elmasroig/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2027
   ],
-  "pagines": 9,
+  "pagines": 14,
   "publicacions": 6,
-  "publicacions_text": 4,
-  "amb_text": 4
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -32,23 +32,23 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-d9a337",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa d'escombraries (BOPT 0)",
+   "id": "OF-2024-2d768c",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa d'escombraries (BOPT)",
    "data": "2024-11-07",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241107&anyp=2024&num=10060&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241107&anyp=2024&num=10060&v=i",
+   "fitxer": "documents/OF-2024-2d768c.md",
+   "pagines": 1,
+   "paraules": 119,
+   "sha256": "11d40a9e41e6d12f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18368519",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -61,31 +61,27 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2024-ebbb0f",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa d'escombraries (BOPT 0)",
+   "id": "OF-2024-963b52",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa d'escombraries (BOPT)",
    "data": "2024-12-30",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12145&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241230&anyp=2024&num=12145&v=i",
+   "fitxer": "documents/OF-2024-963b52.md",
+   "pagines": 4,
+   "paraules": 1239,
+   "sha256": "ca92a560cbf92270",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18368519",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -94,7 +90,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
       "6"
@@ -103,20 +99,16 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 6, taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 6, taxa d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2026-a645ba",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 6, taxa d'escombraries (BOPT 0)",
+   "id": "OF-2026-029ec1",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 6, taxa d'escombraries (BOPT)",
    "data": "2026-10-28",
    "url": "https://www.dipta.cat/bopt/web/anunci/365755",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365755",
-   "fitxer": "documents/OF-2026-a645ba.md",
+   "fitxer": "documents/OF-2026-029ec1.md",
    "pagines": 1,
    "paraules": 117,
    "sha256": "ca170dbb734493da",
@@ -145,20 +137,16 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 6, taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 6, taxa d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2026-193a6b",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per la prestació del centre de serveis d'àmbit rural per a la gent gran (BOPT 0)",
+   "id": "OF-2026-e33123",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per la prestació del centre de serveis d'àmbit rural per a la gent gran (BOPT)",
    "data": "2026-10-28",
    "url": "https://www.dipta.cat/bopt/web/anunci/365836",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/365836",
-   "fitxer": "documents/OF-2026-193a6b.md",
+   "fitxer": "documents/OF-2026-e33123.md",
    "pagines": 1,
    "paraules": 132,
    "sha256": "3ee4bbc0f248fd1e",
@@ -182,20 +170,16 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa per la prestació del centre de serveis d'àmbit rural per a la gent gran",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la prestació del centre de serveis d'àmbit rural per a la gent gran (BOPT)"
    }
   },
   {
-   "id": "OF-2026-9d211c",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 6, taxa d'escombraries (BOPT 0)",
+   "id": "OF-2026-472b06",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 6, taxa d'escombraries (BOPT)",
    "data": "2026-12-14",
    "url": "https://www.dipta.cat/bopt/web/anunci/367576",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367576",
-   "fitxer": "documents/OF-2026-9d211c.md",
+   "fitxer": "documents/OF-2026-472b06.md",
    "pagines": 4,
    "paraules": 1203,
    "sha256": "ef57cf30a5cc79c3",
@@ -224,20 +208,16 @@
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 6, taxa d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 6, taxa d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2026-1ddcc5",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa per la prestació del centre de serveis d'àmbit rural per a la gent gran (BOPT 0)",
+   "id": "OF-2026-a026db",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa per la prestació del centre de serveis d'àmbit rural per a la gent gran (BOPT)",
    "data": "2026-12-14",
    "url": "https://www.dipta.cat/bopt/web/anunci/367587",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/367587",
-   "fitxer": "documents/OF-2026-1ddcc5.md",
+   "fitxer": "documents/OF-2026-a026db.md",
    "pagines": 3,
    "paraules": 1094,
    "sha256": "ffea26d57d793c3a",
@@ -261,11 +241,7 @@
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Taxa per la prestació del centre de serveis d'àmbit rural per a la gent gran",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la prestació del centre de serveis d'àmbit rural per a la gent gran (BOPT)"
    }
   }
  ]

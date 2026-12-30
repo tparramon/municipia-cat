@@ -14,14 +14,14 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/alins/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 19,
   "amb_text": 16,
-  "sense_document": 1,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 2,
+  "errors": 1,
   "pagines": 68,
   "ocr": 0,
   "pendents": 0
@@ -49,12 +49,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2026-72c93c",
-   "titol": "1 plaça de Peó de Brigada Municipal — Llista d'admesos i exclosos — Provisional (TA 0)",
+   "id": "CP-2026-e1f133",
+   "titol": "1 plaça de Peó de Brigada Municipal — Llista d'admesos i exclosos — Provisional (TA)",
    "data": "2026-11-20",
    "url": "https://tauler.seu-e.cat/detall?idEns=2501750006&idEdicte=659883",
    "pdf": "https://tauler.seu-e.cat/api/documents/f49c54a0-89aa-4bdd-bbf3-f37da51e58c0/info?ens=2501750006",
-   "fitxer": "documents/CP-2026-72c93c.md",
+   "fitxer": "documents/CP-2026-e1f133.md",
    "pagines": 2,
    "paraules": 666,
    "sha256": "3958b7aa3d439bf1",
@@ -209,12 +209,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2024-8f2cd5",
-   "titol": "1 plaça de Tècnic per a l'execució del projecte de Repte Demogràfic — Llista d'admesos i exclosos. Tribunal (TA 0)",
+   "id": "CP-2024-278ee0",
+   "titol": "1 plaça de Tècnic per a l'execució del projecte de Repte Demogràfic — Llista d'admesos i exclosos. Tribunal (TA)",
    "data": "2024-03-15",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=486027&idens=2501750006",
    "pdf": "https://tauler.seu-e.cat/api/documents/104fcebf-ca44-4eff-903f-f39d299aef79/info?ens=2501750006",
-   "fitxer": "documents/CP-2024-8f2cd5.md",
+   "fitxer": "documents/CP-2024-278ee0.md",
    "pagines": 2,
    "paraules": 453,
    "sha256": "ef92f9070abf0f18",
@@ -289,8 +289,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2023-4781f6",
-   "titol": "1 plaça d'Administratiu — Resultats (TA 0)",
+   "id": "CP-2023-97a7d5",
+   "titol": "1 plaça d'Administratiu — Resultats (TA)",
    "data": "2023-06-08",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=429275&idens=2501750006",
    "pdf": null,
@@ -299,8 +299,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "error",
-   "error": "L'edicte ja no és visible al tauler (retirat): https://tauler.seu.cat/pagDetall.do?idEdicte=429275&idens=2501750006",
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -309,8 +309,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CP-2023-b6d4eb",
-   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos (TA 0)",
+   "id": "CP-2023-81165c",
+   "titol": "1 plaça d'Administratiu — Llista d'admesos i exclosos (TA)",
    "data": "2023-03-06",
    "url": "https://alins.ddl.net/actualitat/noticies/llista-de-les-persones-aspirants-admeses-i-excloses",
    "pdf": null,

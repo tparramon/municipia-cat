@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/viladasens/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 95,
-  "publicacions": 14,
-  "publicacions_text": 14,
-  "amb_text": 14
+  "pagines": 101,
+  "publicacions": 15,
+  "publicacions_text": 15,
+  "amb_text": 15
  },
  "exercicis": [
   2025,
@@ -523,12 +523,12 @@
    }
   },
   {
-   "id": "OF-2026-6e1498",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa per la recollida d¿escombraries (BOPG 203)",
+   "id": "OF-2026-b1ea44",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 7, taxa per la recollida d'escombraries (BOPG 203)",
    "data": "2026-10-21",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308833.pdf",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/203/202620308833.pdf",
-   "fitxer": "documents/OF-2026-6e1498.md",
+   "fitxer": "documents/OF-2026-b1ea44.md",
    "pagines": 2,
    "paraules": 653,
    "sha256": "97fa67350bf279ad",
@@ -549,10 +549,15 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa per la recollida d¿escombraries",
+    "detall": "OF núm. 7, taxa per la recollida d'escombraries",
     "butlleti": {
      "nom": "BOPG",
      "num": 203
@@ -597,6 +602,48 @@
     "butlleti": {
      "nom": "BOPG",
      "num": 216
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ec7a46",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 7, taxa per la recollida d'escombraries (BOPG 248)",
+   "data": "2026-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011246.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011246.pdf",
+   "fitxer": "documents/OF-2026-ec7a46.md",
+   "pagines": 6,
+   "paraules": 1981,
+   "sha256": "be8f4a537ef8f96e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22361052",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa per la recollida d'escombraries",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
     }
    }
   }

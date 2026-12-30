@@ -14,16 +14,16 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/granyenadesegarra/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 1,
   "exercicis": [
    2027
   ],
-  "pagines": 1,
-  "publicacions": 1,
-  "publicacions_text": 1,
-  "amb_text": 1
+  "pagines": 14,
+  "publicacions": 2,
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2027
@@ -62,6 +62,42 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2026-903d93",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Impost sobre l'increment de valor dels terrenys de naturalesa urbana (BOPL 247)",
+   "data": "2026-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011160.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011160.pdf",
+   "fitxer": "documents/OF-2026-903d93.md",
+   "pagines": 13,
+   "paraules": 6844,
+   "sha256": "9a1149b88de068ed",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461167",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "detall": "Impost sobre l'increment de valor dels terrenys de naturalesa urbana",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
     }
    }
   }

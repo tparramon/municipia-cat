@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/osor/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
@@ -162,78 +162,6 @@
    }
   },
   {
-   "id": "OF-2025-3c538f",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, cursos i tallers organitzats per l'Ajuntament (BOPG 240)",
-   "data": "2025-12-17",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011529.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011529.pdf",
-   "fitxer": "documents/OF-2025-3c538f.md",
-   "pagines": 5,
-   "paraules": 1611,
-   "sha256": "8c50257baa42a587",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 5,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20425100",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "Preus públics, cursos i tallers organitzats per l'Ajuntament",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 240
-    }
-   }
-  },
-  {
-   "id": "OF-2025-fe554f",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, serveis públics (BOPG 240)",
-   "data": "2025-12-17",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011530.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011530.pdf",
-   "fitxer": "documents/OF-2025-fe554f.md",
-   "pagines": 3,
-   "paraules": 1078,
-   "sha256": "6ccac156a5894f32",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 3,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20425100",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "Preus públics, serveis públics",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 240
-    }
-   }
-  },
-  {
    "id": "OF-2025-3e0e21",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 8, taxa del cementiri municipal (BOPG 240)",
    "data": "2025-12-17",
@@ -311,6 +239,78 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 2, impost sobre béns immobles",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2025-3c538f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, cursos i tallers organitzats per l'Ajuntament (BOPG 240)",
+   "data": "2025-12-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011529.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011529.pdf",
+   "fitxer": "documents/OF-2025-3c538f.md",
+   "pagines": 5,
+   "paraules": 1611,
+   "sha256": "8c50257baa42a587",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425100",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, cursos i tallers organitzats per l'Ajuntament",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 240
+    }
+   }
+  },
+  {
+   "id": "OF-2025-fe554f",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preus públics, serveis públics (BOPG 240)",
+   "data": "2025-12-17",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011530.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2025/240/2025240011530.pdf",
+   "fitxer": "documents/OF-2025-fe554f.md",
+   "pagines": 3,
+   "paraules": 1078,
+   "sha256": "6ccac156a5894f32",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20425100",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preus públics, serveis públics",
     "butlleti": {
      "nom": "BOPG",
      "num": 240

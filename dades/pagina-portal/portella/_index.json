@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
   "total": 137,
@@ -2192,6 +2192,20 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--5b8e05",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "ine": "25174",
+   "titol": "Retribucions empleats",
+   "url": "https://seu-e.cat/documents/1057777/0/Retribucions+empleats.doc/1fa1762d-74e8-4d1d-ae4a-1d7d1d27f717",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1057777/0/Retribucions+empleats.doc/1fa1762d-74e8-4d1d-ae4a-1d7d1d27f717 (https://seu-e.cat/documents/1057777/0/Retribucions+empleats.doc/1fa1762d-74e8-4d1d-ae4a-1d7d1d27f717: És un .doc antic i no hi ha cap convertidor instal·lat (antiword, catdoc o libreoffice))"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--64c2c9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2208,20 +2222,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--64c2c9.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics--5b8e05",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-   "ine": "25174",
-   "titol": "Retribucions empleats",
-   "url": "https://seu-e.cat/documents/1057777/0/Retribucions+empleats.doc/1fa1762d-74e8-4d1d-ae4a-1d7d1d27f717",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1057777/0/Retribucions+empleats.doc/1fa1762d-74e8-4d1d-ae4a-1d7d1d27f717 (https://seu-e.cat/documents/1057777/0/Retribucions+empleats.doc/1fa1762d-74e8-4d1d-ae4a-1d7d1d27f717: És un .doc antic i no hi ha cap convertidor instal·lat (antiword, catdoc o libreoffice))"
   }
  ],
  "pendents": 1

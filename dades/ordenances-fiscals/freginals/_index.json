@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/freginals/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2024,
    2026
   ],
-  "pagines": 6,
+  "pagines": 12,
   "publicacions": 4,
-  "publicacions_text": 2,
-  "amb_text": 2
+  "publicacions_text": 4,
+  "amb_text": 4
  },
  "exercicis": [
   2024,
@@ -32,23 +32,23 @@
  ],
  "documents": [
   {
-   "id": "OF-2023-d803cf",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 8, taxa per a la recollida d'escombraries i OF núm.13, taxa pel subministrament d'aigua (BOPT 0)",
+   "id": "OF-2023-b875b9",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació inicial de modificació — OF núm. 8, taxa per a la recollida d'escombraries i OF núm.13, taxa pel subministrament d'aigua (BOPT)",
    "data": "2023-11-06",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231106&anyp=2023&num=09803&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231106&anyp=2023&num=09803&v=i",
+   "fitxer": "documents/OF-2023-b875b9.md",
+   "pagines": 1,
+   "paraules": 310,
+   "sha256": "0b6a33eaf47bb924",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16313628",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -70,31 +70,27 @@
     "exercici": 2024,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 8, taxa per a la recollida d'escombraries i OF núm.13, taxa pel subministrament d'aigua",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 8, taxa per a la recollida d'escombraries i OF núm.13, taxa pel subministrament d'aigua (BOPT)"
    }
   },
   {
-   "id": "OF-2023-891cdd",
-   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 8, taxa per a la recollida d'escombraries i OF núm.13, taxa pel subministrament d'aigua (BOPT 0)",
+   "id": "OF-2023-e9bc5e",
+   "titol": "Ordenances fiscals per a l'any 2024 — Aprovació definitiva de modificació — OF núm. 8, taxa per a la recollida d'escombraries i OF núm.13, taxa pel subministrament d'aigua (BOPT)",
    "data": "2023-12-28",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231228&anyp=2023&num=11644&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20231228&anyp=2023&num=11644&v=i",
+   "fitxer": "documents/OF-2023-e9bc5e.md",
+   "pagines": 5,
+   "paraules": 2091,
+   "sha256": "65be07707170e4eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 5,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/16313628",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -104,7 +100,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
       "8"
@@ -116,20 +112,16 @@
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 8, taxa per a la recollida d'escombraries i OF núm.13, taxa pel subministrament d'aigua",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 8, taxa per a la recollida d'escombraries i OF núm.13, taxa pel subministrament d'aigua (BOPT)"
    }
   },
   {
-   "id": "OF-2026-453092",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 27, taxa per la utilització de la presa d'aigua situada al camí d'accés del cementiri (BOPT 0)",
+   "id": "OF-2026-054cdc",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial — OF núm. 27, taxa per la utilització de la presa d'aigua situada al camí d'accés del cementiri (BOPT)",
    "data": "2026-06-08",
    "url": "https://www.dipta.cat/bopt/web/anunci/360787",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/360787",
-   "fitxer": "documents/OF-2026-453092.md",
+   "fitxer": "documents/OF-2026-054cdc.md",
    "pagines": 1,
    "paraules": 277,
    "sha256": "2d047b99cff6b998",
@@ -161,20 +153,16 @@
     },
     "exercici": 2026,
     "fase": "inicial",
-    "detall": "OF núm. 27, taxa per la utilització de la presa d'aigua situada al camí d'accés del cementiri",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 27, taxa per la utilització de la presa d'aigua situada al camí d'accés del cementiri (BOPT)"
    }
   },
   {
-   "id": "OF-2026-cece07",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 27, taxa per la utilització de la presa d'aigua situada al camí d'accés del cementiri (BOPT 0)",
+   "id": "OF-2026-29a16a",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. 27, taxa per la utilització de la presa d'aigua situada al camí d'accés del cementiri (BOPT)",
    "data": "2026-08-27",
    "url": "https://www.dipta.cat/bopt/web/anunci/363568",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/363568",
-   "fitxer": "documents/OF-2026-cece07.md",
+   "fitxer": "documents/OF-2026-29a16a.md",
    "pagines": 5,
    "paraules": 1946,
    "sha256": "b16e2e04d58d7a32",
@@ -206,11 +194,7 @@
     },
     "exercici": 2026,
     "fase": "definitiva",
-    "detall": "OF núm. 27, taxa per la utilització de la presa d'aigua situada al camí d'accés del cementiri",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 27, taxa per la utilització de la presa d'aigua situada al camí d'accés del cementiri (BOPT)"
    }
   }
  ]

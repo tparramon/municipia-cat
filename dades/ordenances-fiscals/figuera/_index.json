@@ -14,39 +14,39 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/lafiguera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 1,
   "exercicis": [
    2025
   ],
-  "pagines": 0,
+  "pagines": 9,
   "publicacions": 2,
-  "publicacions_text": 0,
-  "amb_text": 0
+  "publicacions_text": 2,
+  "amb_text": 2
  },
  "exercicis": [
   2025
  ],
  "documents": [
   {
-   "id": "OF-2024-337528",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT 0)",
+   "id": "OF-2024-64eca5",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT)",
    "data": "2024-11-07",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241107&anyp=2024&num=09813&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241107&anyp=2024&num=09813&v=i",
+   "fitxer": "documents/OF-2024-64eca5.md",
+   "pagines": 1,
+   "paraules": 300,
+   "sha256": "793fef1b3d4e87b1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18368495",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -64,31 +64,27 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 1, taxa per la prestació del servei de gestió de residus municipals",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT)"
    }
   },
   {
-   "id": "OF-2024-7dfde8",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT 0)",
+   "id": "OF-2024-358cf8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT)",
    "data": "2024-12-27",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11822&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241227&anyp=2024&num=11822&v=i",
+   "fitxer": "documents/OF-2024-358cf8.md",
+   "pagines": 8,
+   "paraules": 3181,
+   "sha256": "919bb9268c917a05",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18368495",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -97,7 +93,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-RESIDUS": [
       "1"
@@ -105,11 +101,7 @@
     },
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "OF núm. 1, taxa per la prestació del servei de gestió de residus municipals",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "OF núm. 1, taxa per la prestació del servei de gestió de residus municipals (BOPT)"
    }
   }
  ]

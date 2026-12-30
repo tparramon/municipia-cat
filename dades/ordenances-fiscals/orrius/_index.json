@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/orrius/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 52,
+  "pagines": 56,
   "publicacions": 10,
-  "publicacions_text": 9,
-  "amb_text": 9
+  "publicacions_text": 10,
+  "amb_text": 10
  },
  "exercicis": [
   2025,
@@ -32,12 +32,12 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-ecd88d",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 10, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "id": "OF-2024-22466f",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 10, taxes per la prestació del servei de gestió de residus municipals (BOPB)",
    "data": "2024-10-18",
    "url": "http://bop.diba.cat/anunci/3685323",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685323",
-   "fitxer": "documents/OF-2024-ecd88d.md",
+   "fitxer": "documents/OF-2024-22466f.md",
    "pagines": 11,
    "paraules": 2955,
    "sha256": "70a0b3848dadf05d",
@@ -66,31 +66,27 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 10, taxes per la prestació del servei de gestió de residus municipals",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 10, taxes per la prestació del servei de gestió de residus municipals (BOPB)"
    }
   },
   {
-   "id": "OF-2024-84df47",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa pel servei de clavegueram (BOPB 0)",
+   "id": "OF-2024-b2aa04",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 11, taxa pel servei de clavegueram (BOPB)",
    "data": "2024-10-18",
    "url": "http://bop.diba.cat/anunci/3685324",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3685324",
+   "fitxer": "documents/OF-2024-b2aa04.md",
+   "pagines": 4,
+   "paraules": 1445,
+   "sha256": "28625517f77b93d0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18254708",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -99,7 +95,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-CLAVEGUERAM": [
       "11"
@@ -108,20 +104,16 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 11, taxa pel servei de clavegueram",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 11, taxa pel servei de clavegueram (BOPB)"
    }
   },
   {
-   "id": "OF-2024-cd51ac",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 10, taxes per la prestació del servei de gestió de residus municipals (BOPB 0)",
+   "id": "OF-2024-aa9da9",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 10, taxes per la prestació del servei de gestió de residus municipals (BOPB)",
    "data": "2024-12-31",
    "url": "http://bop.diba.cat/anunci/3717092",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717092",
-   "fitxer": "documents/OF-2024-cd51ac.md",
+   "fitxer": "documents/OF-2024-aa9da9.md",
    "pagines": 11,
    "paraules": 3173,
    "sha256": "373547f50362182f",
@@ -150,20 +142,16 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 10, taxes per la prestació del servei de gestió de residus municipals",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 10, taxes per la prestació del servei de gestió de residus municipals (BOPB)"
    }
   },
   {
-   "id": "OF-2024-93cf02",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxa pel servei de clavegueram (BOPB 0)",
+   "id": "OF-2024-c0b93b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 11, taxa pel servei de clavegueram (BOPB)",
    "data": "2024-12-31",
    "url": "http://bop.diba.cat/anunci/3717087",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717087",
-   "fitxer": "documents/OF-2024-93cf02.md",
+   "fitxer": "documents/OF-2024-c0b93b.md",
    "pagines": 4,
    "paraules": 1460,
    "sha256": "daf0c9dbee7df76f",
@@ -192,20 +180,16 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 11, taxa pel servei de clavegueram",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 11, taxa pel servei de clavegueram (BOPB)"
    }
   },
   {
-   "id": "OF-2025-7e9832",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 25, dels preus públics de la piscina municipal i la zona esportiva (BOPB 0)",
+   "id": "OF-2025-fee582",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — OF núm. 25, dels preus públics de la piscina municipal i la zona esportiva (BOPB)",
    "data": "2025-06-02",
    "url": "http://bop.diba.cat/anunci/3777344",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3777344",
-   "fitxer": "documents/OF-2025-7e9832.md",
+   "fitxer": "documents/OF-2025-fee582.md",
    "pagines": 6,
    "paraules": 1805,
    "sha256": "d362d87037cb2d3f",
@@ -235,20 +219,16 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 25, dels preus públics de la piscina municipal i la zona esportiva",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 25, dels preus públics de la piscina municipal i la zona esportiva (BOPB)"
    }
   },
   {
-   "id": "OF-2025-3725a9",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxes per expedició de documents administratius (BOPB 0)",
+   "id": "OF-2025-ebccee",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 7, taxes per expedició de documents administratius (BOPB)",
    "data": "2025-11-12",
    "url": "http://bop.diba.cat/anunci/3858040",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3858040",
-   "fitxer": "documents/OF-2025-3725a9.md",
+   "fitxer": "documents/OF-2025-ebccee.md",
    "pagines": 3,
    "paraules": 639,
    "sha256": "ed8546708d0766eb",
@@ -277,20 +257,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 7, taxes per expedició de documents administratius",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 7, taxes per expedició de documents administratius (BOPB)"
    }
   },
   {
-   "id": "OF-2025-51f1f7",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 25, preus públics de la piscina municipal i la zona esportiva (BOPB 0)",
+   "id": "OF-2025-3a7dc9",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 25, preus públics de la piscina municipal i la zona esportiva (BOPB)",
    "data": "2025-11-12",
    "url": "http://bop.diba.cat/anunci/3858050",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3858050",
-   "fitxer": "documents/OF-2025-51f1f7.md",
+   "fitxer": "documents/OF-2025-3a7dc9.md",
    "pagines": 6,
    "paraules": 1762,
    "sha256": "e87799d54867b3c5",
@@ -320,20 +296,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 25, preus públics de la piscina municipal i la zona esportiva",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 25, preus públics de la piscina municipal i la zona esportiva (BOPB)"
    }
   },
   {
-   "id": "OF-2025-695110",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxes per expedició de documents administratius (BOPB 0)",
+   "id": "OF-2025-d5eaa0",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 7, taxes per expedició de documents administratius (BOPB)",
    "data": "2025-12-31",
    "url": "http://bop.diba.cat/anunci/3882253",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3882253",
-   "fitxer": "documents/OF-2025-695110.md",
+   "fitxer": "documents/OF-2025-d5eaa0.md",
    "pagines": 3,
    "paraules": 616,
    "sha256": "0f1be99204942e32",
@@ -362,20 +334,16 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 7, taxes per expedició de documents administratius",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 7, taxes per expedició de documents administratius (BOPB)"
    }
   },
   {
-   "id": "OF-2026-af1726",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 25, preus públics, piscina municipal i zona esportiva (BOPB 0)",
+   "id": "OF-2026-8518bd",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 25, preus públics, piscina municipal i zona esportiva (BOPB)",
    "data": "2026-05-06",
    "url": "http://bop.diba.cat/anunci/3937170",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3937170",
-   "fitxer": "documents/OF-2026-af1726.md",
+   "fitxer": "documents/OF-2026-8518bd.md",
    "pagines": 4,
    "paraules": 1252,
    "sha256": "a33761f405feb5d1",
@@ -399,20 +367,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 25, preus públics, piscina municipal i zona esportiva",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 25, preus públics, piscina municipal i zona esportiva (BOPB)"
    }
   },
   {
-   "id": "OF-2026-7c359c",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 25, preus públics, piscina municipal i zona esportiva (BOPB 0)",
+   "id": "OF-2026-bf15a2",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 25, preus públics, piscina municipal i zona esportiva (BOPB)",
    "data": "2026-06-22",
    "url": "http://bop.diba.cat/anunci/3960810",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3960810",
-   "fitxer": "documents/OF-2026-7c359c.md",
+   "fitxer": "documents/OF-2026-bf15a2.md",
    "pagines": 4,
    "paraules": 1342,
    "sha256": "c08b5342badabe5a",
@@ -436,11 +400,7 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "OF núm. 25, preus públics, piscina municipal i zona esportiva",
-    "butlleti": {
-     "nom": "BOPB",
-     "num": 0
-    }
+    "detall": "OF núm. 25, preus públics, piscina municipal i zona esportiva (BOPB)"
    }
   }
  ]
