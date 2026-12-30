@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/vilaplana/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-29",
+ "revisat": "2026-12-30",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 5,
+  "pagines": 14,
   "publicacions": 7,
-  "publicacions_text": 3,
-  "amb_text": 3
+  "publicacions_text": 7,
+  "amb_text": 7
  },
  "exercicis": [
   2025,
@@ -32,23 +32,23 @@
  ],
  "documents": [
   {
-   "id": "OF-2024-bc032a",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries (BOPT 0)",
+   "id": "OF-2024-992469",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial de modificació — Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries (BOPT)",
    "data": "2024-10-23",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241023&anyp=2024&num=09366&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241023&anyp=2024&num=09366&v=i",
+   "fitxer": "documents/OF-2024-992469.md",
+   "pagines": 4,
+   "paraules": 1454,
+   "sha256": "647b9b0bceff7e28",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 4,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18288065",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -61,11 +61,7 @@
     "exercici": 2025,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries (BOPT)"
    }
   },
   {
@@ -105,23 +101,23 @@
    }
   },
   {
-   "id": "OF-2024-78f537",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries (BOPT 0)",
+   "id": "OF-2024-145d38",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries (BOPT)",
    "data": "2024-12-20",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11850&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20241220&anyp=2024&num=11850&v=i",
+   "fitxer": "documents/OF-2024-145d38.md",
+   "pagines": 1,
+   "paraules": 372,
+   "sha256": "7324526749aea671",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18288065",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -134,31 +130,27 @@
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries (BOPT)"
    }
   },
   {
-   "id": "OF-2025-bc4fb5",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per la utilització de la sala de vetlles municipal (BOPT 0)",
+   "id": "OF-2025-c8958b",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació inicial — Taxa per la utilització de la sala de vetlles municipal (BOPT)",
    "data": "2025-01-08",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250108&anyp=2025&num=00005&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250108&anyp=2025&num=00005&v=i",
+   "fitxer": "documents/OF-2025-c8958b.md",
+   "pagines": 1,
+   "paraules": 367,
+   "sha256": "d67a5f81acc906a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 1,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18288065",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -170,31 +162,27 @@
     "contingut": "anunci",
     "exercici": 2025,
     "fase": "inicial",
-    "detall": "Taxa per la utilització de la sala de vetlles municipal",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la utilització de la sala de vetlles municipal (BOPT)"
    }
   },
   {
-   "id": "OF-2025-6da199",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la utilització de la sala de vetlles municipal (BOPT 0)",
+   "id": "OF-2025-96a391",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — Taxa per la utilització de la sala de vetlles municipal (BOPT)",
    "data": "2025-02-26",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250226&anyp=2025&num=01579&v=i",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "diputaciodetarragona.cat: 21 fallades seguides; no es torna a provar en aquesta tasca",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250226&anyp=2025&num=01579&v=i",
+   "fitxer": "documents/OF-2025-96a391.md",
+   "pagines": 3,
+   "paraules": 1257,
+   "sha256": "7d23d16a2e9fe5c1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 3,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18288065",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -203,23 +191,19 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "exercici": 2025,
     "fase": "definitiva",
-    "detall": "Taxa per la utilització de la sala de vetlles municipal",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa per la utilització de la sala de vetlles municipal (BOPT)"
    }
   },
   {
-   "id": "OF-2025-fd3d55",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries / Article 6 (BOPT 0)",
+   "id": "OF-2025-0bcb59",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries / Article 6 (BOPT)",
    "data": "2025-10-22",
    "url": "https://www.dipta.cat/bopt/web/anunci/351712",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/351712",
-   "fitxer": "documents/OF-2025-fd3d55.md",
+   "fitxer": "documents/OF-2025-0bcb59.md",
    "pagines": 3,
    "paraules": 1120,
    "sha256": "322adddf4436e0cc",
@@ -243,20 +227,16 @@
     "exercici": 2026,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries / Article 6",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries / Article 6 (BOPT)"
    }
   },
   {
-   "id": "OF-2025-a75cca",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries / Article 6 (BOPT 0)",
+   "id": "OF-2025-c99578",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries / Article 6 (BOPT)",
    "data": "2025-12-10",
    "url": "https://www.dipta.cat/bopt/web/anunci/353925",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353925",
-   "fitxer": "documents/OF-2025-a75cca.md",
+   "fitxer": "documents/OF-2025-c99578.md",
    "pagines": 1,
    "paraules": 368,
    "sha256": "2f2c9691c0da8efe",
@@ -280,11 +260,7 @@
     "exercici": 2026,
     "fase": "definitiva",
     "modificacio": true,
-    "detall": "Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries / Article 6",
-    "butlleti": {
-     "nom": "BOPT",
-     "num": 0
-    }
+    "detall": "Taxa pel servei de recepció obligatòria de recollida i tractament d'escombraries / Article 6 (BOPT)"
    }
   }
  ]
