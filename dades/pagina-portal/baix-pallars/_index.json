@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 1321,
@@ -2230,25 +2230,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--212902.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5970d2",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "25039",
-   "titol": "ACTA 06_2017 25102017.pdf",
-   "url": "https://seu-e.cat/documents/1578882/9161405/ACTA+06_2017+25102017.pdf/daba0717-dea0-461c-8b0d-07c86fbd9b29",
-   "data": "2017-10-25",
-   "pdf": "https://seu-e.cat/documents/1578882/9161405/ACTA+06_2017+25102017.pdf/daba0717-dea0-461c-8b0d-07c86fbd9b29",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 8517,
-   "pagines": 20,
-   "extraccio": "ocr",
-   "sha256": "410a905b4a43e9d0ba9ac05545c26f9b577e4c8ccceeef78c607c44b41aa5474",
-   "format": "pdf",
-   "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5970d2.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e537de",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2266,6 +2247,25 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e537de.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5970d2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "25039",
+   "titol": "ACTA 06_2017 25102017.pdf",
+   "url": "https://seu-e.cat/documents/1578882/9161405/ACTA+06_2017+25102017.pdf/daba0717-dea0-461c-8b0d-07c86fbd9b29",
+   "data": "2017-10-25",
+   "pdf": "https://seu-e.cat/documents/1578882/9161405/ACTA+06_2017+25102017.pdf/daba0717-dea0-461c-8b0d-07c86fbd9b29",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 8517,
+   "pagines": 20,
+   "extraccio": "ocr",
+   "sha256": "410a905b4a43e9d0ba9ac05545c26f9b577e4c8ccceeef78c607c44b41aa5474",
+   "format": "pdf",
+   "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5970d2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--685497",
@@ -2306,18 +2306,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c9b477.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7eeb3d",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--65d245",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25039",
-   "titol": "ACTA 02_2017 06042017.pdf",
-   "url": "https://seu-e.cat/documents/1578882/9161405/ACTA+02_2017+06042017.pdf/55a4ea3a-21ce-48e8-8f9b-f8eab67b10fa",
-   "data": "2017-04-06",
-   "pdf": null,
+   "titol": "ACTA 03_2017 01062017.pdf",
+   "url": "https://seu-e.cat/documents/1578882/9161405/ACTA+03_2017+01062017.pdf/38378380-1a6f-4a43-85d4-2d263107e920",
+   "data": "2017-06-01",
+   "pdf": "https://seu-e.cat/documents/1578882/9161405/ACTA+03_2017+01062017.pdf/38378380-1a6f-4a43-85d4-2d263107e920",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1578882/9161405/ACTA+02_2017+06042017.pdf/55a4ea3a-21ce-48e8-8f9b-f8eab67b10fa (https://seu-e.cat/documents/1578882/9161405/ACTA+02_2017+06042017.pdf/55a4ea3a-21ce-48e8-8f9b-f8eab67b10fa: El servidor ha respost buit: https://seu-e.cat/documents/1578882/9161405/ACTA+02_2017+06042017.pdf/55a4ea3a-21ce-48e8-8f)"
+   "paraules": 6516,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "5f2e3cf18d10cb8aabf8df049a8d80b3732a1676c9c8e29dac222b89fc1bb384",
+   "format": "pdf",
+   "avisos": "15 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--65d245.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9ea84f",
@@ -7595,23 +7600,19 @@
    "pdf": "https://seu-e.cat/documents/1578882/9229830/162016.pdf/3c0cc7c0-9fdb-4818-9066-f3f5b53fd831"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--65d245",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--be67f5",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "25039",
-   "titol": "ACTA 03_2017 01062017.pdf",
-   "url": "https://seu-e.cat/documents/1578882/9161405/ACTA+03_2017+01062017.pdf/38378380-1a6f-4a43-85d4-2d263107e920",
-   "data": "2017-06-01",
-   "pdf": "https://seu-e.cat/documents/1578882/9161405/ACTA+03_2017+01062017.pdf/38378380-1a6f-4a43-85d4-2d263107e920",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 6516,
-   "pagines": 16,
-   "extraccio": "mixt",
-   "sha256": "5f2e3cf18d10cb8aabf8df049a8d80b3732a1676c9c8e29dac222b89fc1bb384",
-   "format": "pdf",
-   "avisos": "15 de 16 pagines sense capa de text, llegides amb OCR.",
+   "titol": "172016",
+   "url": "https://seu-e.cat/documents/1578882/9229830/172016.pdf/f85b9c06-fb01-4e70-8c1a-5a010e68d3e2",
+   "pagines": 1,
+   "paraules": 416,
+   "extraccio": "ocr",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--65d245.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--be67f5.md",
+   "pdf": "https://seu-e.cat/documents/1578882/9229830/172016.pdf/f85b9c06-fb01-4e70-8c1a-5a010e68d3e2"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0634d2",
@@ -11586,21 +11587,6 @@
    "pdf": "https://seu-e.cat/documents/1578882/9256454/182018.pdf/55a412a5-96d5-483c-aa1f-27fe0f7b01df"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--be67f5",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "25039",
-   "titol": "172016",
-   "url": "https://seu-e.cat/documents/1578882/9229830/172016.pdf/f85b9c06-fb01-4e70-8c1a-5a010e68d3e2",
-   "pagines": 1,
-   "paraules": 416,
-   "extraccio": "ocr",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--be67f5.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9229830/172016.pdf/f85b9c06-fb01-4e70-8c1a-5a010e68d3e2"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--590908",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -11614,6 +11600,21 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--590908.md",
    "pdf": "https://seu-e.cat/documents/1578882/9256454/192018.pdf/582898f0-974f-48dd-a6f3-7295bca30e6a"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ff2506",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "25039",
+   "titol": "202018",
+   "url": "https://seu-e.cat/documents/1578882/9256454/202018.pdf/2a0ab538-e7aa-45d4-abd9-e5719188b988",
+   "pagines": 2,
+   "paraules": 772,
+   "extraccio": "ocr",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ff2506.md",
+   "pdf": "https://seu-e.cat/documents/1578882/9256454/202018.pdf/2a0ab538-e7aa-45d4-abd9-e5719188b988"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--43c07f",
@@ -12561,19 +12562,19 @@
    "pdf": "https://seu-e.cat/documents/1578882/9256454/832018.pdf/3440c6d9-ac10-4088-a43d-7ce133684800"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ff2506",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--97eab1",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "25039",
-   "titol": "202018",
-   "url": "https://seu-e.cat/documents/1578882/9256454/202018.pdf/2a0ab538-e7aa-45d4-abd9-e5719188b988",
+   "titol": "842018",
+   "url": "https://seu-e.cat/documents/1578882/9256454/842018.pdf/ab60c654-7b66-461b-b9be-c65039f3c0e1",
    "pagines": 2,
-   "paraules": 772,
+   "paraules": 703,
    "extraccio": "ocr",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--ff2506.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9256454/202018.pdf/2a0ab538-e7aa-45d4-abd9-e5719188b988"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--97eab1.md",
+   "pdf": "https://seu-e.cat/documents/1578882/9256454/842018.pdf/ab60c654-7b66-461b-b9be-c65039f3c0e1"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--2c9663",
@@ -13056,19 +13057,19 @@
    "pdf": "https://seu-e.cat/documents/1578882/9256454/1162018.pdf/88fafd30-8967-4c4e-8f70-9e928eaad5fc"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--97eab1",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--febe99",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "25039",
-   "titol": "842018",
-   "url": "https://seu-e.cat/documents/1578882/9256454/842018.pdf/ab60c654-7b66-461b-b9be-c65039f3c0e1",
-   "pagines": 2,
-   "paraules": 703,
-   "extraccio": "ocr",
+   "titol": "1172018",
+   "url": "https://seu-e.cat/documents/1578882/9256454/1172018.pdf/b5e2ce7d-73fe-4e41-b62a-53eb9065895e",
+   "pagines": 12,
+   "paraules": 4324,
+   "extraccio": "mixt",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--97eab1.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9256454/842018.pdf/ab60c654-7b66-461b-b9be-c65039f3c0e1"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--febe99.md",
+   "pdf": "https://seu-e.cat/documents/1578882/9256454/1172018.pdf/b5e2ce7d-73fe-4e41-b62a-53eb9065895e"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--bea21a",
@@ -13311,21 +13312,6 @@
    "pdf": "https://seu-e.cat/documents/1578882/9256454/1332018.pdf/91cc5838-0845-4886-981e-8f2ce37e901d"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--febe99",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "25039",
-   "titol": "1172018",
-   "url": "https://seu-e.cat/documents/1578882/9256454/1172018.pdf/b5e2ce7d-73fe-4e41-b62a-53eb9065895e",
-   "pagines": 12,
-   "paraules": 4324,
-   "extraccio": "mixt",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--febe99.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9256454/1172018.pdf/b5e2ce7d-73fe-4e41-b62a-53eb9065895e"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b1f52d",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -13339,6 +13325,21 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b1f52d.md",
    "pdf": "https://seu-e.cat/documents/1578882/9256454/1342018.pdf/d62adbe2-c4c8-409d-a8e2-3e9f6328daca"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a1f7f9",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "25039",
+   "titol": "1352018",
+   "url": "https://seu-e.cat/documents/1578882/9256454/1352018.pdf/2e425610-ede6-4719-919e-d356f14e9338",
+   "pagines": 4,
+   "paraules": 1006,
+   "extraccio": "mixt",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a1f7f9.md",
+   "pdf": "https://seu-e.cat/documents/1578882/9256454/1352018.pdf/2e425610-ede6-4719-919e-d356f14e9338"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--49fb93",
@@ -13896,19 +13897,19 @@
    "pdf": "https://seu-e.cat/documents/1578882/9341889/192019.pdf/ad676531-6520-4524-86c5-240be103f5f5"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a1f7f9",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--bc5ea0",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "25039",
-   "titol": "1352018",
-   "url": "https://seu-e.cat/documents/1578882/9256454/1352018.pdf/2e425610-ede6-4719-919e-d356f14e9338",
-   "pagines": 4,
-   "paraules": 1006,
-   "extraccio": "mixt",
+   "titol": "202019",
+   "url": "https://seu-e.cat/documents/1578882/9341889/202019.pdf/0188772c-a19e-4366-9df9-6f1b32f7a613",
+   "pagines": 2,
+   "paraules": 698,
+   "extraccio": "ocr",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--a1f7f9.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9256454/1352018.pdf/2e425610-ede6-4719-919e-d356f14e9338"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--bc5ea0.md",
+   "pdf": "https://seu-e.cat/documents/1578882/9341889/202019.pdf/0188772c-a19e-4366-9df9-6f1b32f7a613"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--5cce6e",
@@ -13954,21 +13955,6 @@
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--239615.md",
    "pdf": "https://seu-e.cat/documents/1578882/9341889/232019.pdf/956aa046-1dc6-495c-9e7b-62e54303eef0"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--bc5ea0",
-   "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "25039",
-   "titol": "202019",
-   "url": "https://seu-e.cat/documents/1578882/9341889/202019.pdf/0188772c-a19e-4366-9df9-6f1b32f7a613",
-   "pagines": 2,
-   "paraules": 698,
-   "extraccio": "ocr",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--bc5ea0.md",
-   "pdf": "https://seu-e.cat/documents/1578882/9341889/202019.pdf/0188772c-a19e-4366-9df9-6f1b32f7a613"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--347303",
@@ -17226,6 +17212,21 @@
    "pdf": "https://seu-e.cat/documents/1578882/10323264/1052020.pdf/76d12b16-2f37-42e9-911f-0c1228a37686"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d20945",
+   "classe": "document",
+   "tipus": "pagina-portal",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "25039",
+   "titol": "1062020",
+   "url": "https://seu-e.cat/documents/1578882/10323264/1062020.pdf/60024dd1-09eb-4be9-95fe-8538bafbf997",
+   "pagines": 2,
+   "paraules": 835,
+   "extraccio": "ocr",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d20945.md",
+   "pdf": "https://seu-e.cat/documents/1578882/10323264/1062020.pdf/60024dd1-09eb-4be9-95fe-8538bafbf997"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--b8635f",
    "classe": "document",
    "tipus": "pagina-portal",
@@ -18666,19 +18667,19 @@
    "pdf": "https://seu-e.cat/documents/1578882/12752203/482021.pdf/55ea70ef-9527-49c9-9522-812944fbc33a"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d20945",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--50b7e3",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "25039",
-   "titol": "1062020",
-   "url": "https://seu-e.cat/documents/1578882/10323264/1062020.pdf/60024dd1-09eb-4be9-95fe-8538bafbf997",
+   "titol": "492021",
+   "url": "https://seu-e.cat/documents/1578882/12752203/492021.pdf/1199d58d-5e19-47de-9625-c46eb74c75bd",
    "pagines": 2,
-   "paraules": 835,
-   "extraccio": "ocr",
+   "paraules": 567,
+   "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--d20945.md",
-   "pdf": "https://seu-e.cat/documents/1578882/10323264/1062020.pdf/60024dd1-09eb-4be9-95fe-8538bafbf997"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--50b7e3.md",
+   "pdf": "https://seu-e.cat/documents/1578882/12752203/492021.pdf/1199d58d-5e19-47de-9625-c46eb74c75bd"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--e85368",
@@ -19596,19 +19597,19 @@
    "pdf": "https://seu-e.cat/documents/1578882/12752203/972021.pdf/07e4f9c5-6de5-41ee-b4ac-03f6ceb94d18"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--50b7e3",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--98e615",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "25039",
-   "titol": "492021",
-   "url": "https://seu-e.cat/documents/1578882/12752203/492021.pdf/1199d58d-5e19-47de-9625-c46eb74c75bd",
-   "pagines": 2,
-   "paraules": 567,
+   "titol": "9720211",
+   "url": "https://seu-e.cat/documents/1578882/12752203/9720211.pdf/3a6e73db-f53c-4fc1-b75f-d6dd8f9a8708",
+   "pagines": 4,
+   "paraules": 2416,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--50b7e3.md",
-   "pdf": "https://seu-e.cat/documents/1578882/12752203/492021.pdf/1199d58d-5e19-47de-9625-c46eb74c75bd"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--98e615.md",
+   "pdf": "https://seu-e.cat/documents/1578882/12752203/9720211.pdf/3a6e73db-f53c-4fc1-b75f-d6dd8f9a8708"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--32a7f3",
@@ -19851,19 +19852,19 @@
    "pdf": "https://seu-e.cat/documents/1578882/12752203/1112021.pdf/916e4240-1e9a-4924-976d-18b238f15160"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--98e615",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3dab67",
    "classe": "document",
    "tipus": "pagina-portal",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
    "ine": "25039",
-   "titol": "9720211",
-   "url": "https://seu-e.cat/documents/1578882/12752203/9720211.pdf/3a6e73db-f53c-4fc1-b75f-d6dd8f9a8708",
-   "pagines": 4,
-   "paraules": 2416,
+   "titol": "1122021",
+   "url": "https://seu-e.cat/documents/1578882/12752203/1122021.pdf/381e6e2a-0a9d-4f87-9b7d-7b5aa2cc9a2a",
+   "pagines": 2,
+   "paraules": 455,
    "extraccio": "text-natiu",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--98e615.md",
-   "pdf": "https://seu-e.cat/documents/1578882/12752203/9720211.pdf/3a6e73db-f53c-4fc1-b75f-d6dd8f9a8708"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3dab67.md",
+   "pdf": "https://seu-e.cat/documents/1578882/12752203/1122021.pdf/381e6e2a-0a9d-4f87-9b7d-7b5aa2cc9a2a"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--534487",
@@ -20988,19 +20989,18 @@
    "pdf": "https://seu-e.cat/documents/1578882/8983413/CONVENI+CCPS+XARXA+CAMINS+I+PLA+HIVERNAL+2021_24+SIGNAT/593810f4-1783-42e4-9cdc-6fdce92954f9"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3dab67",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7eeb3d",
    "classe": "document",
-   "tipus": "pagina-portal",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "25039",
-   "titol": "1122021",
-   "url": "https://seu-e.cat/documents/1578882/12752203/1122021.pdf/381e6e2a-0a9d-4f87-9b7d-7b5aa2cc9a2a",
-   "pagines": 2,
-   "paraules": 455,
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--3dab67.md",
-   "pdf": "https://seu-e.cat/documents/1578882/12752203/1122021.pdf/381e6e2a-0a9d-4f87-9b7d-7b5aa2cc9a2a"
+   "titol": "ACTA 02_2017 06042017.pdf",
+   "url": "https://seu-e.cat/documents/1578882/9161405/ACTA+02_2017+06042017.pdf/55a4ea3a-21ce-48e8-8f9b-f8eab67b10fa",
+   "data": "2017-04-06",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1578882/9161405/ACTA+02_2017+06042017.pdf/55a4ea3a-21ce-48e8-8f9b-f8eab67b10fa (https://seu-e.cat/documents/1578882/9161405/ACTA+02_2017+06042017.pdf/55a4ea3a-21ce-48e8-8f9b-f8eab67b10fa: El servidor ha respost buit: https://seu-e.cat/documents/1578882/9161405/ACTA+02_2017+06042017.pdf/55a4ea3a-21ce-48e8-8f)"
   }
  ],
  "pendents": 1
