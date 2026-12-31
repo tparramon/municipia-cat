@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/santapau/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 126,
-  "publicacions": 20,
-  "publicacions_text": 20,
-  "amb_text": 20
+  "pagines": 128,
+  "publicacions": 21,
+  "publicacions_text": 21,
+  "amb_text": 21
  },
  "exercicis": [
   2025,
@@ -707,12 +707,12 @@
    }
   },
   {
-   "id": "OF-2026-acf3c4",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 29, preu públic, serveis municipals de l'oficina de turisme (BOPG 202)",
+   "id": "OF-2026-7f8b18",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 28, preu públic, serveis municipals de l'oficina de turisme (BOPG 202)",
    "data": "2026-10-20",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/202/202620208810.pdf",
    "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/202/202620208810.pdf",
-   "fitxer": "documents/OF-2026-acf3c4.md",
+   "fitxer": "documents/OF-2026-7f8b18.md",
    "pagines": 1,
    "paraules": 240,
    "sha256": "221366456e569061",
@@ -741,7 +741,7 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "OF núm. 29, preu públic, serveis municipals de l'oficina de turisme",
+    "detall": "OF núm. 28, preu públic, serveis municipals de l'oficina de turisme",
     "butlleti": {
      "nom": "BOPG",
      "num": 202
@@ -837,6 +837,43 @@
     "butlleti": {
      "nom": "BOPG",
      "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2026-0909bd",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 28, preu públic, serveis municipals de l'oficina de turisme (BOPG 248)",
+   "data": "2026-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011089.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011089.pdf",
+   "fitxer": "documents/OF-2026-0909bd.md",
+   "pagines": 2,
+   "paraules": 702,
+   "sha256": "ef5ce21917e24b0d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22352908",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 28, preu públic, serveis municipals de l'oficina de turisme",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
     }
    }
   }
