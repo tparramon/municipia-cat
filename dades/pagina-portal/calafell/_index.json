@@ -14,21 +14,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 1839,
+  "total": 1841,
   "pagines": 135,
   "pagines_text": 96,
-  "documents": 1704,
-  "documents_text": 1457,
+  "documents": 1706,
+  "documents_text": 1459,
   "sense_text": 41,
   "errors": 208,
-  "paraules": 18667441,
+  "paraules": 18910864,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 95,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-12-17",
   "seccions_propies_amb_data": 53,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 56751
+  "pagines_pdf": 57367
  },
  "documents": [
   {
@@ -33648,8 +33648,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--c0c10f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--93ec90",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "43037",
+   "titol": "2026 Execució Trimestral - Ejecución Trimestral 2T26",
+   "url": "https://seu-e.cat/documents/3017083/21028233/2026+Execuci%C3%B3+Trimestral+-+Ejecuci%C3%B3n+Trimestral+2T26/9231473b-96c2-4b34-bcd8-639a38da8855",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/3017083/21028233/2026+Execuci%C3%B3+Trimestral+-+Ejecuci%C3%B3n+Trimestral+2T26/9231473b-96c2-4b34-bcd8-639a38da8855",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 123657,
+   "pagines": 234,
+   "extraccio": "text-natiu",
+   "sha256": "3823d98f23821daad88f3f80add696c1722521efcdc2cbc73f345a29d6234184",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--93ec90.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--2d0e4d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "43037",
+   "titol": "2026 Execució Trimestral - Ejecución Trimestral 1T26",
+   "url": "https://seu-e.cat/documents/3017083/21028233/2026+Execuci%C3%B3+Trimestral+-+Ejecuci%C3%B3n+Trimestral+1T26/0f93e73b-b96f-496e-af1a-c9e0f4ea9cfa",
+   "data": "2026",
+   "pdf": "https://seu-e.cat/documents/3017083/21028233/2026+Execuci%C3%B3+Trimestral+-+Ejecuci%C3%B3n+Trimestral+1T26/0f93e73b-b96f-496e-af1a-c9e0f4ea9cfa",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 119766,
+   "pagines": 382,
+   "extraccio": "text-natiu",
+   "sha256": "a3f919772600489b73eb3c61485157104825ab30c318c4e18b074d4080d0b2e4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--2d0e4d.md"
   }
  ],
- "pendents": 2060,
+ "pendents": 2058,
  "en_curs": true
 }
