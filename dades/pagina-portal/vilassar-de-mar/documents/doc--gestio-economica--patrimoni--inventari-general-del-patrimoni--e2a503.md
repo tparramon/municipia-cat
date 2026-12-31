@@ -1,0 +1,856 @@
+---
+id: "doc--gestio-economica--patrimoni--inventari-general-del-patrimoni--e2a503"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+municipi: "08219"
+titol: "Aprovació de l'inventari general de béns i drets de 2017"
+url: "https://seu-e.cat/documents/1648005/4034813/APROVACIO+INVETARI+BENS+I+DRETS+2017/360354da-1bfc-4df3-8133-73189cd10e55"
+data: "2017"
+pdf: "https://seu-e.cat/documents/1648005/4034813/APROVACIO+INVETARI+BENS+I+DRETS+2017/360354da-1bfc-4df3-8133-73189cd10e55"
+pagines: 10
+paraules: 3476
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+DOCUMENT ÒRGAN REFERÈNCIA
+I ANUNCI SECRETARIA 2018/000001/1566
+
+Codi Segur de Verificació: a6800db4-5d53-4c62-8919-827c12247121
+Origen: Administració
+
+Identificador document original: ES L01010014 2018 2003712
+Data d'impressió: 04/01/2019 11:08:46
+
+Pàgina 1 de 1
+
+SIGNATURES
+1.- Butlletí Oficial de la Provincia de Barcelona, 23/02/2018 13:48
+
+Ajuntament de Vilassar de Mar
+
+EDICTE
+
+El Ple de l'Ajuntament, en sessió ordinària del dia 15 de febrer de 2018, va aprovar el
+segiient acord:
+
+1.2. APROVACIÓ DE L'INVENTARI GENERAL DE BÉNS I DRETS DE LA
+CORPORACIÓ
+
+Per part de la Secretaria municipal s'ha preparat la documentació pertinent corresponent
+a l'aprovació inicial de l'inventari general de béns de l'Ajuntament de Vilassar de Mar.
+
+ARA ERENERRACEAEÈ CETA SANER ANGEL
+
+D'acord amb l'article 222.1 del Decret Legislatiu 2/2003, de 28 d'abril, pel que
+s'aprova el Text refós de la Llei municipal i de règim local de Catalunya, disposa que
+els ens locals han de portar un inventari de llurs béns, el qual ha de comprendre els béns
+de domini públic i els patrimonials, els drets i els valors mobiliari.
+
+D'acord amb l'article 222.3 correspon al ple de la corporació l'aprovació, la rectificació
+i la comprovació de l'inventari.
+
+Pel que fa als inventaris dels organismes autònoms i ens locals amb personalitat pròpia
+dependents han de ser aprovats pels seus Òrgans de govern respectius i el seu president
+els ha de trametre al Ple de l'Ajuntament per a la seva aprovació definitiva.
+
+Aquests ens han de fer inventaris separats de llurs béns i drets, la còpia dels quals s'ha
+d'adjuntar com a annex a l'inventari general de l'ens local.
+
+En funció del tot el que s'exposa, es proposa al Ple, els seguents
+ACORDS:
+
+Primer.- Aprovar l'inventari de béns i drets de l'Ajuntament de Vilassar de Mar, els
+resums del qual s'annexen a la present.
+
+Segon.- Trametre copia del mateix al Departament de Governació de la Generalitat de
+Catalunya i a la Subdelegació del Govern.
+
+L'alcalde
+Damià del Clot i Trias
+
+Vilassar de Mar, 23 de febrer de 2018
+
+Aquest document és una còpia simple del document electrònic original. compon l'autenticitat del document a
+https://bpm.vilassardemar.cat/OAC/ValidarDoc.jsp - Utilitzi el Codi Segur de Verificació' que apareix a la capçalera.
+
+AJUNTAMENT DE VILASSAR DE MAR
+
+BOPB cui Orcial de la Província de Barcelona / Data26-2-2018 Í CVE 201808268 Í Pàg.11 ( hipsibop.dbacat Í (E 2retció
+
+<!-- pàgina 3 -->
+
+DOCUMENT ÒRGAN REFERÈNCIA
+ANUNCI SECRETARIA 2018/000001/1566
+Codi Segur de Verificació: fa16e6da-f192-4025-ad32-ba98cbef8e61 SIONATURES :
+
+Origen: dministració Cap signatura aplicada
+
+Identificador document original: ES L01010014 2018 2003722
+Data d'impressió: 04/01/2019 11:09:21
+Pàgina 1 de 5
+
+ANNEX I
+
+ANNEX 1.1 INVENTARI AJUNTAMENT VILASSAR DE MAR
+ANNEX l.2 INVENTARI PATRONAT ESCOLES BRESSOL
+ANNEX 1.3 INVENTARI VILASSAR SOCIETAT MUNICIPAL DE PROMOCIONS URBANES
+
+rovi l'autenticitat del document a
+
+ginal. Compi
+- Utilitzi el 'Codi Segur de Verificació' que apareix a la capçalera.
+
+quest document és una còpia simple del document electrònic ori
+
+https://bpm.vilassardemar.cat/OAC/ValidarDoc.jsp
+
+AJUNTAMENT DE VILASSAR DE MAR
+
+A
+
+<!-- pàgina 4 -->
+
+2018/000001/1566
+
+I REFERÈNCIA
+
+Cap signatura aplicada
+
+ÒRGAN
+SECRETARIA
+BIGNATURES
+
+S L01010014 2018 2003722
+
+ANNEX L.1
+
+Impo i Tot
+
+A L1 ÚS PÚSUC LLA 52 02.592.32758 2.592.32758 —2.582.32758 175.652,61 1.885.138,73 ,000 703.188,65
+A L1 ÚS PÚBLIC LL.B 151 7.780.454,00 7.780.454,00—/7.780.453,00 594,119,16 4.623.849,34 000 3.156.604,65
+A L1 ÚS PÚBUC L1.C 23 62.744,28 62.744,28 62.744,28 4.182,87 27.514,68 000 35.229,60
+AL4 ÚS PÚBUC L4.D 41 —8256.510,29 826.510,28 —826.510,29 45.625,95 352.995,28 000 463.515,01
+A L2 SERVEI PÚBUC l.Z.A "OO 145 26:758.65048 26.758.650,48 23.148.921,85 485.506,77 2.550.508,43 000 24.198.142,05
+À L2 SERVEI PÚBUC 1.2.8 6 — 492.6BB67 492.688,67. — 492.588,67 41.057,37 268.137,48 000 22455119
+A L.2 SERVEI PÚBLIC l.2.C 1120. /4.543.405,66 4.543.405,66.— 4.543.405,65 262.036,53 3.031.876,14 ,0C0 151152952
+A L2 SERVEI PÚBUC 1.2.D 13 —/ 13780448 137.904,48 —137.904,18 245,11 130.551,93 .000 7.352,25
+A l.1 IMMOBLES 10 8,33 8,13 0,00 0,00 0,00 000 8,13
+A lIL.S QUOTES,PARTS ALÍQUOTES I TÍT REPRESENTATIUS DE CAP D'EMP 3. 106.408,78 106.408,78 0,00 0,00 0,00 .0C0 105.408,78
+8 ll.4. IMMOBLES 12 — 26500856 265.008,56. —/216.837,44 4.336,73 48.583,06 .000 215.42559
+C L2 SERVEI PÚBLIC i.2,C 34 D0C 0,00 0,00 0,00 0,00 000 0,09
+E 1.2 SERVEI PÚBUC I.2.A 15 12.772.590,2€ 12.772.590,26 12.278.894,53 212.961,18 1.196.780,51 000 11.575.809,75
+E 1.2 SERVEI PÚBLIC 1.2.C 1 0,00 0,00 0,00 0,00 0,00 .000 0,00
+
+r de Verificació: fa16e6da-f192-4025-ad32-ba98cbef8e61
+
+dministració
+
+ui
+
+Identificador document original: E
+
+Data d'impressió: 04/01/2019 11:09:21
+
+Codi Se
+Origen:
+Pàgina 2 de 5
+
+DOCUMENT
+
+eres
+
+"eJejesdeo ej e xiesede enb ,QI0EDyLSA 8P .Nn685 Ip09, l8 IZiUN - dsl'00QUepMeA/OvOneo "eluepuessejim'vuda//:sduu
+E JUSLUNDOP (9p J830qUS3NE,j IMOIdUIOS "EUIDLO DiUQMDS/JS JUSLUNDOP j8p 8JdLUIS E1dÇo eun Se JUSLUNDOP Jsenby
+7 PP 1OMENEl SVIN 3Q SVSSVIIA 3Q LNSINVLNNPV
+
+LL
+
+EAC
+
+<!-- pàgina 5 -->
+
+REFERÈNCIA
+
+I 2018/000001/1566
+
+Cap signatura aplicada
+
+SIGNATURES
+
+ÒRGAN
+
+SECRETARIA
+
+S L01010014 2018 2003722
+9:21
+
+ginal: E:
+
+8S'Se6'6EL'hL
+00'0 000' 00'0
+00'0 000: 00'0
+00'0 000' 00'0
+8E'vsc'89L 000' 90'Egs'gv
+CL'LLV'8h 000" Q0'O
+Vyy'999 000" eG'LSS'OEL
+8L'80v'90L 000" 00'0
+00'0 000" 89'vev'y
+60'6LE'ZL 000: L8'S0€
+00'0 000: 00'0
+VS'LLv'LL 000" 20'80Z'LZ
+00'8Z6'LOL 000" LL'468'09
+00'0 000: 0L'09L'Z56
+ES'96L'0S 000" L€'9LC'69L
+S9'089'Z 000' 00'9L6'82
+TZ'SE0'ELL 000' 86'ZE6'9LS
+L6'vsz'8 000" dV'OL9'L
+LO'Zv0'E6L 000" SV LZS'Sor
+00'0 000' Lv'SSc L
+9L'LE6'168 000" 60'0LL'OZS
+6L'082'02 000' Lv'Lav 18
+OZ'LOS'S 000" 05'80Y£
+Z6'L9E'0E 000' va SL6'L2
+v6'Svg'zz 000" S0'vay' zo
+El'8pZ'0E 000" 88'9S56'0ZL
+29'9/6 000: 6S'Lly'z
+SL'S06'6 000" EL'PST'LL
+GL'LSS'pZc 000" 8v'LeL'892
+EL'69L'809 000: S6'ZLy'LZE
+09'62Z'sE 000' S9'vLS'LZ
+S8'88L'E0Z 000" EL'8EL'688'L
+99'YO9'SSL'E 000" vE'OVB'EZS'y
+SE 'SpE'SS 000: CE ZES'Ly
+26'90Y'ZL8'L 000: el'L60'L82
+99'OLL'ZL 000" LS'6ES'EL
+L9D'9ES'TEL'6C 000" 0€'859'98t'€
+el'8 000: 00'0
+
+DE'vEv'EOL'h 000" 00'O
+
+IE3O 4 9jge:
+
+BC peg'Sc6 L
+
+L8'E8L'h
+
+L9'269'SLL
+9L'6LL'P69
+
+LE'Sze S
+P6 '09L'P6
+SL'SOL'L
+
+00'0
+
+00'0
+
+00'0
+vb'LES'OLZ
+00'0
+LE'LLE EL
+00'0
+89'ver'y
+06'vZ9'2L
+00'0
+95'619'vv
+LL'828'29L
+OL'09/'ZS6
+06'ZL0'0Z2
+S9'9S9'LE
+0Z'896'629
+80'LE6'SL
+ZS'E9S'8B6S
+Lv'esc'L
+
+S2 40L'CLV'L
+
+92'80L'LOL
+0L'016'8
+9L'EPE'8S
+20'0LZ'Sy
+LO'SOZ'LSL
+Lz'egc'e
+8v'8SL'18
+L9'889'26y
+89'Zv9'62L
+S2'vvL'29
+
+SS'LLE'ZOS'Z
+O0'ESt'O8L'L
+
+19'198'96
+
+S0'86v'62L'Z
+
+4V'OLL'sg
+
+16'v62'6LZ' EE
+
+00'0
+00'0
+IEJO4
+
+OD'O
+
+00'0
+
+00'0
+vv'LE8'9LZ
+L4 4745:
+dE'Lle'Lel
+8L'80y'90L
+89'vep'v
+06'v29'ZL
+00'0
+9S'619'vv
+LL'S28'c9L
+0L'O9L'ZS6
+06/20022
+S9'9S9'LE
+02'896'629
+80'LEG'SL
+TS'E9S'B6S
+LvescL
+S2'LOL'Clv'L
+92'80L'LOL
+OL'OL6'8
+9L'EvE'8S
+Z0'OLZ'Sy
+LO'SOZ'LSL
+Lz'8g€c'€
+8v'esL'L8
+L9'889'26y
+89'2v9'62L
+82'vvL'29
+8S'LZE'Z6S'Z
+OD'VSv'O8L'L
+19'498'96
+S0'86y'62L'Z
+LL'OLL'S8
+
+L6'v6cGLa'EE
+
+eL'8
+DE Pey COL y
+
+JE3OL 9jqEIduoS
+
+00'0
+
+00'0
+
+00'0
+Vb'LES'OLZ
+CL'LLl'8y
+LE'Lla'LEL
+8L'801'90L
+89'ver'v
+06'v29'ZL
+00'0
+9S'GL9'hh
+LL'e28'29L
+0L'O9L'ZS6
+06'210'022
+Ss'9S9'LE
+02896629
+g0'Le6'sL
+ZS'ESS'965
+Lv'esc'L
+S2'LOL'ZLt'L
+92'80L'LOL
+OL'O16'8
+9L'EPE'8S
+C0'OLZ'Sy
+LO'soc'LSL
+lz'88€'€
+8v'8SL'18
+L9'889'26y
+89'2v9'62L — SE
+8Z'vyL'C9 ec
+BS'LZE'Z6S'Z ZS
+O0'VSv'OSL'Z LSL
+19'298'96 9
+S0's6v6ZL'c sp
+dV'OLL'S8 La
+L6'v6S'OLZ'EE vh
+eL'e L
+Sever EoLy SS
+
+Uoduuy
+
+"rnoccooun-
+N
+
+r
+
+SO TGBA GS TRT NO
+
+-
+pai
+P
+
+vovggg
+
+SU0g
+
+OUSILEY I8VIUISON-E0L029
+
+SSUNLINOSA-Z01029
+
+SOISQLSIH SINSINNDOC-LOE0LS
+
+Sdd 130 SI914/03-102008
+
+Sdd 130 SNYSuN SAN3U33.-L01008
+
+LIBINDOV (MHVMLIOS) INVVIVAIDONd-L02009
+
+SNOIOVdIOLLEYd i SNOI99Y-L0L005
+
+TVNOS8YId LVL3NNO3S 30 SINSNSTA I SINèv-C0ZOv€
+S'IVIONSLSISSVODIGAN STI3UVdYV I SdINO3-L0Z0v€
+
+S'IVOISNIN SINSNNYLSNI-COLOYE
+
+S3LOV.d LHOdNS LNSNVdINO3-Z0L0v€
+
+QIOVNIANT-1L LOS "IVANSS '39LVALQ LNSNVLOVEL 3Q dINO3-LOLOPE
+SSIUVUSINOOS3.O SIGITIVO I SHOGINALNOD-POZ0EE
+SOLLSSMOCONLD3T3-Z020€€
+
+S3800VIdODOLO: I VNI9130.0 SdIND3-LOZOEE
+
+(IVUAN39 QISBIANI) VBUN LHVIISOMN-BOLOEE
+
+(VLUNYNO) NLLHOdS3 I8VITISOVN-SOLOEE
+
+(LVLUNYNO) IVHANSO lVIIISOMN-ZOLOEE
+
+S3NI3 I SIXLS3-L0€0Z€
+
+OM8Nd IBAYSS 30 SNOI9VI-1VLSNI-LO20Z€
+
+QIOVOINNNOS I LV13UNOSS 3Q SINSIN3TA-COLOZE
+
+IHOLVSOSVI I VENSSIN 30 STI3HVAV-ZOL0ZE
+
+IVUSN3O VISVNINOVM-LOLOZE
+
+SSTOIHBA-LOLOL€
+
+UVLLLNVNO) QIOVINSOJNIO S3908d 30 SdINOA-vOL00E
+INSIVIVSO19 SI 8VISVINSANI SOLLVINYOZNI SLNSINS T3-E0100€
+VXHVX 30 VOINQULO313-Z0L00€
+
+QISS3O N3 '838 O LNSINYONSSSVO 'O38 N3 SN3S/S S3HOTIUM-EOL0EL
+ANBAd SQ.Q STIMD S3H8O-S0L0ZL
+
+SIVENY SNINVO-POLOZL
+
+SNIQ8VI I SOIASSVd 'SOUVd-EOLOZL
+
+S3OVId I S8SXUVO-ZOLOZL
+
+ANBNd SQ,0 SANSNYIL-LOL0ZL
+
+S8NIT 381V.1 V OLYVES3.0 I SSALLHOdSS SNOIOVI-IVLSNI-COLOLL
+SIBLLNSINSO-ZOL0LL
+
+SIOIIO3-LOLOLL
+
+SINDUSNX S3NONI-Z0100L
+
+SNVS8nN SAN3YHIL-LOL00L
+
+ou
+
+INSINVYLNNCV IHVLNAANI T1VL3Q
+
+dministració
+Identificador document ori
+
+Codi Segur de Verificació: fa16e6da-f192-4025-ad32-ba98cbefge61
+
+Origen: Ei
+Data d'impressió: 04/01/2019 11:0
+
+Pàgina 3 de 5
+
+DOCUMENT
+
+FS
+
+BAR CAEAEAEEAAESAEAARENEEANEUALA ALL
+
+"eJ8jeòdeo ej e xieuede enb ,Qi9€94u8,
+2 JUSLUNDOP (8p 323191U83NE Jj 1AOL
+
+8p J.nbes Ip02, 8 Zn - dSl')OQUEPIeA/OVONED 1eLvopvesselin'vuda//:sdqu
+
+LJ09 'JEUIDLO 2/UQ1398/8 JUSLUNDOP j8P 8JdUIS E1dQo EUn Se JUaLINIOp Jsenby
+
+XSVIN 3Q 8VSSVIIA 3Q LNSINVLNNY
+
+<!-- pàgina 6 -->
+
+REFERÈNCIA
+
+2018/000001/1566
+
+Cap signatura aplicada
+
+SIGNATURES
+
+ÒRGAN
+
+i SECRETARIA
+
+4 2018 2003722
+
+ginal: ES L0101001
+
+ANNEX L2
+INVENTARI PATRONAT ESCOLES BRESSOL
+
+——nii—————É———a—É—É—————É—É—É—ÉLL NEN
+
+SERVEI PÚBJC 100101 TERRENYS URBANS 2 O,0D€ 00€ 0.00€ 0,00€ 0,00 € 0,09€
+SERVEI PÚBUC 110101 EDIFICIS 2 08138,52) 85.128,52€ 89.138,52 € 15.789,58 € 0,00 € 73240,34€
+2 DRETS REALS
+2201 Drets reals
+3 MOBLES
+SERVEI FÚBUC 300104 EQUIPS PROCÈS D'INFORMACIÓ . 6 11497 11497 11497 1169,7 0,00 € 009€
+SERVEI PÚBUC 330102 MOBILIARI GENERAL (QUANTITAT) Ta9 159.271,21 € 150.27121€ 15027121 € 119.86551 € 000€ 30.005,79€
+SERVEI PÚBUC 380105 MOBILIARI ESPORTIU st 25.747,33€ 25.74733€ 25,747,39€ 19.28963 € 000€ 8.458,70€
+SERVEI PÚBUC 330201 EQUIPS D'OFICINA 9 47010 € 47010€ 47010€ 349,97 € 0,00€ 120,13€
+SERVEI PÚBLIC 330202 ELECTRODOMESTICS 28 5184104€ 51.841,04€ 51.B41,04€ 3709794 € 0,00 € 12.94349€
+SERVEI PÚBLIC 340101 EQUIPS D'IMTATGE. SO l ILLUMINACIÓ 12 323799 € 3.237.98€ 3.23798€ 215854 € 000€ 1.079,22€
+4 DRETS PROPIETAT INMATERIAL
+4001 Drets do propletat Inmateria: 0 Q 0 0 0 L
+QUOTES, PARTS ALIQUOTES Í TÍTOLS DE
+5 CAPITAL D'EMPRESES
+5001 Accions I participacions 0 L) 0 L) 9 LJ
+CREDITS I DRETS DE CARACTER
+6 PERSONAL
+5001 Crèdits a llarg termini o 0 LJ 0 0 0
+7 SEMOVENTS
+7004 Semovents 0 0 LJ ) o o
+8 PATRIMONI PÚBLIC DEL SÒL
+8001 Tetrenys del patrimoni púsjc del sèl o L.J o 0 0
+8002 Edificis del patrimoni públic del sèl 6 0 0 C) L) 0
+c BENS DE CARÀCTER HISTORICOARTISTIC
+Ci Caràcter histàzic arlstic G 0 El c c 0
+INVERSIONS DE PERMANÈNCIA BREU A
+1 L'INVENTARI
+1001 Inversions sobre tens no inventariatles c 0 o 3 l'3 0
+I TOTAL 121.555,86 € 321.855.85 € 321.055,56 C —180.299,87 0,00 € 125.555,59 €JA..2 SERVEI PÚBLIC 12.4
+
+ur de Verificació: fa16e6da-f192-4025-ad32-ba98cbef8e61
+
+pressió: 04/01/2019 11:08:21
+
+dministració
+Pàgina 4 de 5
+
+Identificador document ori
+
+Codi Se:
+Origen:
+Data d'im
+
+DOCUMENT
+FS
+
+: - def: — "uuda//:sduu
+eJajeòdeo ej e xieuede enb QIDLOUSA 9p .N59S 1P09, (8 IRUAN - dSTDOQUEPIEA/OVONEO ULLUSPIESSBJLA Ll x
+
+2p 38)194U83NE,J lhOJdU09 'JeUISUO 91U9198/8 JUSLUNDOP j8p 8jduuis eldço eun se Jusuuno0p 3senby
+
+saps en 04 UVIN 3Q 8SVSSVIIA 3Q LNSINVINNCV
+
+LL
+
+<!-- pàgina 7 -->
+
+DOCUMENT ÒRGAN REFERÈNCIA
+ANUNCI SECRETARIA 2018/000001/1566
+Codi Segur de Verificació: fa16e6da-f192-4025-ad32-ba98cbef8e61 SIGNATURES
+
+Origen: Administració
+
+Identificador document original: ES L01010014 2018 2003722
+Data d'impressió: 04/01/2019 11:09:21
+
+Pàgina 5 de
+
+Cap signatura aplicada
+
+1. Inmovilizado Material
+21CCICO02 TERRENY LOCAL QUATRE CAMINS
+211090922 CONTRICCAL QUATRE CASS
+20M0DM. AMOATACLIA LOCAL 4 CAMINS
+
+Voler net
+TAC: MOSIUAN NAU 1
+281ECOCCO SIMORT. ACUM MOBRIAU
+
+LU IGIIOI LG USS PROCES INFORMACIÓ
+201209209 AVORTACUTA, EQ, INFORM
+Voler met
+TLOCCOCO l'URGONETA SEAT INCA 8231650
+IRLECOCCCO AMORT, ACM FUAGONETA INCA
+
+Valor net
+
+2. Inversiones Inmobiliarias
+EDIFICI 2
+221000024 ED: FlEl HZ PINEOES
+221000006 EQUIPAMENTS EDIFICI H2
+202100203 AMORTACUN, EDIFICI H2
+2R2J00205 AOAACUM EQUIPAMENTS EDIFICI
+292102000 Deteriorament valor Mrers.
+220002004 TERRENY H2 PINEDES
+
+Valse Net
+
+EOIFICIHL
+
+221C00003 EDIFIO Hi PINEDES
+223000005 CQUIPAMENTS ED FIC HI
+282100053 AMCRTACUM. EDIFICI EL
+282100025 AM.ACUM. EQUIPAM. EOHFICI H1.
+252100020 Deteriorament valor Ínvers,
+220000003 TERRENY HI PINEDES
+
+Valor Net
+
+Nau ipdustrias
+221002001 OBRA CIVIL NAU 1
+221030022 INSTALLACIONS NAU 4
+282100000 AMORT.ACUM. NAU £
+202100202 AM.ACUM. INSTAL NAU 1
+220000001 TERRENY NAU 1
+Valor Net
+
+1748741 € PPSI-BII.L IMMOBLES
+4394504
+1878271€
+359126 €
+12487410
+12.25305€
+225309€
+006€
+405959€
+soressc
+0,00 €
+ASCC OI C
+3500902€
+900€
+
+11.261.407,70€
+
+1649.006,23 €
+4.650,91 €
+-643.742,78€
+4.229,84€
+26538957 €
+52840718 €
+3.263.402443€ PPSH-BIlI.1 IMMOBLES
+
+5.51438756€
+3.679140€
+-911.809,88 €
+3.6/010€
+38147328 €
+497.€52,18€
+418366536 PPSI-BIi.1 IMMOBLES
+
+1.102.986,17 €
+220.865,27 €
+28).5255€
+-230.865,27 €
+540.065,40€
+1.4003/8,61€. PPSH-BI.1 IMMOBLES
+
+Aparcament Mercat Municipal
+
+MERCAT: 1407.042,81 €
+é 2RZICODOS AH ACUM, APARC, MERCAT MUNI -80.023,67 €
+Es 220000005 TERRENY APARC. MERCAT MURIC S14.192415€
+a 3. 292100303 Deterforament valor Invers. A0VAS2 IA Ç
+E i Valor Net 767.159,56€ AJl.2 SERVEI PÚBLIC L.2.A
+Q
+Eq
+3a Aparcament Vioeaç Casanovas
+8 - 221020037 APARCAMENT V.CASANQVAS (50 4.159.25255€
+35 282100007 AMACUM, APARC. V.CASANOVAS 336272410
+8 Ei 2RT00C00 Detedorament valor lrverc, -2.621379413€
+59 Voler Net 1411504,02€. A.2 SERVEI PÚBLIC L.2.A
+ET
+P
+29 3 Jnversiones financieras a L/P 355.603,23 €
+Efei
+839 DEUTORS PER C CONCESSIÓ
+sé PARADES MERCAT 296.237,59€
+88 260020000 FIANCES A LLARG TERMIA 20471470
+Es 26002000. FIANCES EDINC HL -INST.C 1190653 €
+es 40020COZ FIANCES EDIFICI HZ - ISLC 1750175 €
+s a 280100203 FIANCES PLACES PÀRQUING HI- 129650€
+Ei Li 260200005 Fiances pàtcuing PVC 5.18852€
+Dg
+58
+co 4, Exlstencios 3.388.377,68 € A.l.2 SERVEI PÚSLIC L.2A
+53 310000800 TERRENY MERCAT MUNICIPAL 1.033185,23€
+BI Escata A: Habitatges £ pàrquings t trasters 218.953,00€
+El Es Escala Bi Habitatges t pdquiags trasters 000€
+s7 Escala C: llebitatges 4 pàrquings $ traster 6544914 €.
+es Aparc, Minasràlds 70171 Soterrant-t 1223131€
+ges Asrraments i'Uasters Soterteni-2 168.659,09 €
+80 Oficines (abans municipals) SELSOSRC
+33 As0oto80a MERCAT MUNICIPAL 3224421,566
+Li Pic) Escals A: Habitatges £ pàiquings t Lasters 863.877,24 €
+3 85 Escala : Habitatges £ pàrquings $ trasters a00ç
+NGa Escala C: Habitatges 1 pàrquings t traters 25340525 €
+so Aparc Minusvàtids 70171 Soterrani-1 26333M€
+cas
+é 8 Agarcaments I trasters Soterrani-2 36211885 €
+dg Gficines (asans municpab) L21L585,53€
+BE: 240001600 TARATORI 540940€
+298 3950€0000 DETERIORAMENT VALOR ACABATS 974229,41 €
+des
+pun
+E20
+EES
+li
+Es
+È
+Z
+2
+x
+
+Aquest document és una cò
+
+https://opm.
+
+ANNEX 1,3
+
+INVENTARI VILASSAR SOCIETAT MUNICIPAL DE PROMOCIONS URBANES S.A,
+
+<!-- pàgina 9 -->
+
+REFERÈNCIA
+
+I 2018/000001/1566
+
+Cap signatura aplicada
+
+SECRETARIA
+SIGNATURES
+
+S 101010014 2018 2003729
+
+ANNEX II
+
+dministració
+
+Codi Segur de Verificació: 00de0285-0228-47C0-be27-87e503c5dd3d
+
+Origen: 3
+Data d'impressió: 04/01/2019 11:09:46
+
+Identificador document original: E:
+Pàgina 1 de 2
+
+DOCUMENT
+
+es
+
+"eJejeòdeo el e xieuede anb QI9EDjUSA 8P Jn52S Ip09, (8 ZilAN - dSF'00QLEPIEA/O VONED JEL18pVessejla'vudq//:sduu
+E JUSLUNDOP j9p 3e3193U83NE,j InOJdUJO9 'JeLIDUO 51U91399J8 JUSLUNDOP j8p 8jdulIs E1dQo eun Se JuaLunI0p Jsenby
+
+SVIN 3Q HVSSVIIA 3Q LNSINVLNN CV
+
+<!-- pàgina 10 -->
+
+REFERÈNCIA
+
+———
+
+Cap signatura aplicada
+
+SIGNATURES
+
+ÒRGAN
+
+I SECRETARIA
+
+GE PEC CLLSS
+
+88 652 '6L8'L-
+
+LG E6S'L66'9S
+
+6L'cLc L99'pL
+
+68 SSS'ScL
+
+62'89L'86L2v
+
+IVIOJ
+
+00'0 00'0
+00'0 00'0 00'0 00'0 00'0 00'0 D'Z'1INBDd IXAYSS 713
+SL'608'SLS'TT 00'0 SL'608'SLS'TT 00'0 00'0 SL'608'SLS'TT 2 2180d I3AY3S Z'13
+00'0 00'0 00'0 00'0 00'0 00'0 5'Z'19180d IHAY3S 719
+90'6E9'ST9'6 00'0 90'6E9'ST9'6 9S'ET2'66€'6 00'0 OS'SZv'9TZ SITSOMIAI T'III 8
+8L'80v'90T 00'0 8L'80b'90T 00'0 00'0 8L'80Y'90T NONY SLNVd'S3LONO S'III V
+El 8 00'0 ET 8 00'0 00'0 ET8 SITSOMIAL T'Il V
+S2'TSE'L 000 SC TSE'L 00'0 00'0 SZ'CSE'L d'Z'lIDN8Nd IBANSS TI V
+TS'6CS'TIS'T 00'0 CS'62S'TIS'T 00'0 00'0 CS'OCS'TIS'T D'Z'12M8Nd I3AY3S TI V
+ST'TSS'vZ2 00'0 6T'TSS'vcc 00'0 00'0 6T'TSS'vZ2 8'Z'l 2180d IRAYIS TI V
+ES'LObZTL'LC 8S'6SZ'6L8'T- LL'LSL'T6S'62 EZ'650'89Z'S 68'SSS'SZT SD'ZVT'S6T'h2 VI DNSNd ISAYIS TI V
+TO'STS'E9y 00'0 TO'STS'E9t 00'0 00'0 TO'STS'E9t CT DM8Qd SQ TI V
+09'6ZC S£ 000 09'6Z2'S£ 00/0 00'0 09'6Z2'S€ D'UIIDA8Qd SQ TV
+99'v0S'9ST'£ 00'0 99'v09'9ST'€ 00'0 00'0 99'v09'9ST'€ S'T1INENd SQ TI V
+S8'88T'E0L 00'0 S8'8ST'E0L 00'0 00'0 S8'88T'E0L VT 2M80d SO TV
+1E30.L 81Q83U09 JOjEA oL I830L 1830... I830L
+DIQEJUOS JOJLA DIGBJU09 JOjEA DJG83U09 JOJEA 5IGBJUOS JOJLA
+
+LLOZILIL Y XVIN AQ SOLSNY IVO389V IV dI9INNIN JOSS3Y8
+
+SVSSVTIIA IQ INSINVLNNCY IVLOL JVL3190S S310953
+
+IVQIMOSNOSJ INVLNJIANI IVNOSLYd
+
+S 101010014 2018 2003729
+
+ginal: E:
+
+SVIN 30 ÈVSSVTIA 10 LNAINVLNNCV LVQMOSNO9 INV.LNIANI
+
+Il XINNY
+
+ur de Verificació: 00de0285-0228-47C0-be27-87e503c5dd3d
+
+pressió: 04/01/2019 11:09:46
+
+dministració
+Pàgina 2 de 2
+
+Identificador document ori
+
+DOCUMENT
+ee
+Codi Se
+Origen:
+Data d'im
+
+"ejejedeo ej e xiesede enb Sen 3p 1n685 109, (8 (Zn - dsl'ooquepie/y o vOneD veluep.esselia'vuda//:sduu
+E JUSLUNDOP (9p 3e3toquaINe,j inoJduvo9 'jevióLo D1UQN98/9 JUSLINIOP jep ajdiuis eldço eun se jueuuno0op 3senbv
+SVIN 30 SVSSVIIA 3Q LNSINYLNN CV
+
+ARA LL
+
