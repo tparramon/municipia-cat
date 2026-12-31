@@ -14,20 +14,40 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/riudellotsdelaselva/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
-  "total": 255,
-  "amb_text": 159,
+  "total": 256,
+  "amb_text": 160,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 96,
-  "pagines": 253,
+  "pagines": 256,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-4e950e",
+   "titol": "Pressupost i plantilla per a l'any 2027 — Aprovació definitiva (BOPG 249)",
+   "data": "2026-12-29",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/249/2026249011173.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/249/2026249011173.pdf",
+   "fitxer": "documents/PR-2026-4e950e.md",
+   "pagines": 3,
+   "paraules": 436,
+   "sha256": "39af727f71999fd2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22561515",
+   "revisat_obsolet": null
+  },
   {
    "id": "PR-2026-0f2ab9",
    "titol": "Pressupost i plantilla per a l'any 2027",
@@ -4029,8 +4049,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "PR-2008-71dd37",
-   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial de modificació de crèdit — 1/08 (BOPG 117)",
+   "id": "PR-2008-e9587a",
+   "titol": "Pressupost i plantilla per a l'any 2008 — Aprovació inicial de modificació pressupostària — 1/08 (BOPG 117)",
    "data": "2008-06-17",
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/06/20080617/BOPG_20080617_099_099.pdf",
    "pdf": null,
