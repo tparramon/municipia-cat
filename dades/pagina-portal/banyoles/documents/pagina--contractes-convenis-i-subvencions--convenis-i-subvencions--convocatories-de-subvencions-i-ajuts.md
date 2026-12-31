@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "17015"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/banyoles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-30"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 1879
