@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/pontdemolins/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 209,
-  "publicacions": 5,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "pagines": 321,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -289,7 +289,8 @@
     "contingut": "anunci",
     "numeros": {
      "TX-EQUIPAMENTS": [
-      "7"
+      "7",
+      "13"
      ]
     },
     "exercici": 2027,
@@ -299,6 +300,81 @@
     "butlleti": {
      "nom": "BOPG",
      "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2026-b0d415",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre taxes (7, 8 i 13) (BOPG 248)",
+   "data": "2026-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011295.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011295.pdf",
+   "fitxer": "documents/OF-2026-b0d415.md",
+   "pagines": 112,
+   "paraules": 37877,
+   "sha256": "fd91f69ea644bc6a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 112,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453185",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
+     "TX-CASAMENTS": [
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "7",
+      "13"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre taxes (7, 8 i 13)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
     }
    }
   }
