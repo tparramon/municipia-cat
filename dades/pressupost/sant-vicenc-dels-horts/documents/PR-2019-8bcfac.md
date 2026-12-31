@@ -1,0 +1,29 @@
+---
+id: "PR-2019-8bcfac"
+tipus: "pressupost"
+municipi: "08263"
+titol: "Pressupost i plantilla per a l'any 2019 — Aprovació inicial de modificació pressupostària — 2/19 (BOPB)"
+data: "2019-05-13"
+font:
+  url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&05/022019008206.pdf&1"
+  pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&05/022019008206.pdf&1"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "20488186749b9c35"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/normativa_local/8196931"
+---
+
+<!-- pàgina 1 -->
+
+# **<u>E D I C T E</u>** 
+
+En data 29 d’abril de 2019, el Ple de l’Ajuntament va aprovar inicialment l’expedient número 2 de modificacions pressupostàries mitjançant crèdit extraordinari, finançat amb romanent positiu de l’exercici 2018 per a despeses generals. 
+
+La qual cosa es fa pública, segons senyala l’art. 169.1 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei Reguladora de les Hisendes Locals i l’art. 20.1 del Reial Decret 500/90. La documentació romandrà a la disposició de les persones interessades, durant quinze dies hàbils, comptats des del següent a la publicació d’aquest Edicte en el BOP. 
+
+En el supòsit que no es presentin reclamacions, l'acord inicial esdevindrà definitiu, sense necessitat d'un acord posterior. 
+
+Primer tinent d’Alcaldia Manuel Ortega González Sant Vicenç dels Horts, 2 de maig de 2019
