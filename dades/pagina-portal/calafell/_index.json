@@ -14,21 +14,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 1868,
+  "total": 1869,
   "pagines": 135,
   "pagines_text": 96,
-  "documents": 1733,
-  "documents_text": 1484,
+  "documents": 1734,
+  "documents_text": 1485,
   "sense_text": 41,
   "errors": 209,
-  "paraules": 20048479,
+  "paraules": 20162064,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 95,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-12-17",
   "seccions_propies_amb_data": 53,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 63905
+  "pagines_pdf": 64699
  },
  "documents": [
   {
@@ -34189,8 +34189,27 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--liquidacio-del-pressupost--5a7767.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--liquidacio-del-pressupost--502031",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/liquidacio-del-pressupost",
+   "ine": "43037",
+   "titol": "2024 Liquidació Pressupost - Liquidación Presupuesto",
+   "url": "https://seu-e.cat/documents/3017083/19624935/2024+Liquidaci%C3%B3+Pressupost+-+Liquidaci%C3%B3n+Presupuesto/6c5df0e6-e4bf-4835-a4c1-2e83e55c4b6b",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/3017083/19624935/2024+Liquidaci%C3%B3+Pressupost+-+Liquidaci%C3%B3n+Presupuesto/6c5df0e6-e4bf-4835-a4c1-2e83e55c4b6b",
+   "dins_de": "pagina--gestio-economica--pressupost--liquidacio-del-pressupost",
+   "paraules": 113585,
+   "pagines": 794,
+   "extraccio": "mixt",
+   "sha256": "5fa8d12f60fe9e6e29edbda3ea57b6f97216224b4c6c0f2306536eb2273397e9",
+   "format": "pdf",
+   "avisos": "1 de 794 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--liquidacio-del-pressupost--502031.md"
   }
  ],
- "pendents": 2031,
+ "pendents": 2030,
  "en_curs": true
 }
