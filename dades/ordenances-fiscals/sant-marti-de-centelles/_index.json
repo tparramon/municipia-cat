@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 119,
+  "pagines": 163,
   "publicacions": 15,
-  "publicacions_text": 11,
-  "amb_text": 11
+  "publicacions_text": 12,
+  "amb_text": 12
  },
  "exercicis": [
   2025,
@@ -76,26 +76,103 @@
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 16 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB)",
    "data": "2024-12-20",
    "url": "http://bop.diba.cat/anunci/3712202",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3712202",
+   "fitxer": "documents/OF-2024-a08901.md",
+   "pagines": 120,
+   "paraules": 15926,
+   "sha256": "bb637a914b4bf23b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (120 pàgines). S'ha transcrit el que fa referència a Sant Martí de Centelles (pàg. 1–2, 28–29, 39–40, 45–46, 58–59, 66–67, 72–73, 75–76, 79–80, 82–83, 85–86, 91–92, 94–95, 97–98, 101–104, 106–107, 109–110, 112–119); la resta del número són altres anuncis.",
    "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
+   "finestra": "1–2, 28–29, 39–40, 45–46, 58–59, 66–67, 72–73, 75–76, 79–80, 82–83, 85–86, 91–92, 94–95, 97–98, 101–104, 106–107, 109–110, 112–119",
+   "pagines_text": 44,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/18317134",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS",
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "9"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "16"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "18"
+     ],
+     "TX-RASES": [
+      "13"
+     ],
+     "TX-GRUA": [
+      "24"
+     ],
+     "TX-AUTOTAXI": [
+      "20"
+     ],
+     "TX-CASAMENTS": [
+      "29"
+     ],
+     "TX-EQUIPAMENTS": [
+      "16",
+      "28"
+     ],
+     "TX-ESPECTACLES": [
+      "17"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
