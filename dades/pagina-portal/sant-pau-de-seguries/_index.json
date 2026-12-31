@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 637,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8533a0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17177",
-   "titol": "Enllaç acta",
-   "url": "http://www.santpauseguries.cat/media/sites/172/Acta-05-14-03-2016.pdf",
-   "data": "2016-03-14",
-   "pdf": "http://www.santpauseguries.cat/media/sites/172/Acta-05-14-03-2016.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 2536,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "f82625fcbcaf8d771589498df2b9756c2ac4c2fbc5f1509f47a0f613169f48f2",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8533a0.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bd48a5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2228,22 +2210,40 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bd48a5.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8cca71",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8533a0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17177",
    "titol": "Enllaç acta",
-   "url": "http://www.santpauseguries.cat/media/sites/172/Acta-01-11-01-2016.pdf",
-   "data": "2016-01-11",
-   "pdf": "http://www.santpauseguries.cat/media/sites/172/Acta-01-11-01-2016.pdf",
+   "url": "http://www.santpauseguries.cat/media/sites/172/Acta-05-14-03-2016.pdf",
+   "data": "2016-03-14",
+   "pdf": "http://www.santpauseguries.cat/media/sites/172/Acta-05-14-03-2016.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 8342,
-   "pagines": 15,
+   "paraules": 2536,
+   "pagines": 6,
    "extraccio": "text-natiu",
-   "sha256": "c057f9274a7026a3b62f82b5ee7795afedc37858026780280d835cae8838c18d",
+   "sha256": "f82625fcbcaf8d771589498df2b9756c2ac4c2fbc5f1509f47a0f613169f48f2",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8cca71.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8533a0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1a82f1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17177",
+   "titol": "Enllaç acta",
+   "url": "http://www.santpauseguries.cat/media/sites/172/Acta-03-15-02-2016.pdf",
+   "data": "2016-02-15",
+   "pdf": "http://www.santpauseguries.cat/media/sites/172/Acta-03-15-02-2016.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 6589,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "95c90743b3962eac4ea33ddb5cd2de642abb6c2bb698dbf12ef367991a19627b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1a82f1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dea3d5",
@@ -2264,6 +2264,24 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dea3d5.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8cca71",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17177",
+   "titol": "Enllaç acta",
+   "url": "http://www.santpauseguries.cat/media/sites/172/Acta-01-11-01-2016.pdf",
+   "data": "2016-01-11",
+   "pdf": "http://www.santpauseguries.cat/media/sites/172/Acta-01-11-01-2016.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 8342,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "c057f9274a7026a3b62f82b5ee7795afedc37858026780280d835cae8838c18d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8cca71.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b3fd3",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2280,6 +2298,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5b3fd3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--830a87",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17177",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2026/226ce020-cde4-4fd9-8cf5-97b68652fcc1/ACTAPLE28042026.pdf",
+   "data": "2026-04-28",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2026/226ce020-cde4-4fd9-8cf5-97b68652fcc1/ACTAPLE28042026.pdf",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bcf85c",
+   "paraules": 3111,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "3e0b96924376db595c90a378d3d6c916810d2b9597d688c522a76f730af99db7",
+   "format": "pdf",
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bcf85c)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bcf85c",
@@ -2300,14 +2336,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bcf85c.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--830a87",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cc52b7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17177",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2026/226ce020-cde4-4fd9-8cf5-97b68652fcc1/ACTAPLE28042026.pdf",
-   "data": "2026-04-28",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2026/226ce020-cde4-4fd9-8cf5-97b68652fcc1/ACTAPLE28042026.pdf",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2026/f610d4ea-174a-4298-9b6d-00881531bfbc/ACTAPLE28042026.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2026/f610d4ea-174a-4298-9b6d-00881531bfbc/ACTAPLE28042026.pdf",
    "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bcf85c",
    "paraules": 3111,
    "pagines": 8,
@@ -2336,24 +2372,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--242123.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cc52b7",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17177",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2026/f610d4ea-174a-4298-9b6d-00881531bfbc/ACTAPLE28042026.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2026/f610d4ea-174a-4298-9b6d-00881531bfbc/ACTAPLE28042026.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bcf85c",
-   "paraules": 3111,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "3e0b96924376db595c90a378d3d6c916810d2b9597d688c522a76f730af99db7",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--bcf85c)."
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1546c0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2372,24 +2390,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1546c0.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b8321",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17177",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2026/2df3498e-ab43-4497-ade3-4c4d93a1bcd5/ACTAPLE18022026.pdf",
-   "data": "2026-02-18",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2026/2df3498e-ab43-4497-ade3-4c4d93a1bcd5/ACTAPLE18022026.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4153,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "dc2fa9248ce71be75e8486a50087af9d20a5e8f9c477fcbea830a2ee7b9be648",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b8321.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f82392",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2406,6 +2406,24 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b8321)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b8321",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17177",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2026/2df3498e-ab43-4497-ade3-4c4d93a1bcd5/ACTAPLE18022026.pdf",
+   "data": "2026-02-18",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2026/2df3498e-ab43-4497-ade3-4c4d93a1bcd5/ACTAPLE18022026.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 4153,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "dc2fa9248ce71be75e8486a50087af9d20a5e8f9c477fcbea830a2ee7b9be648",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2b8321.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9a6429",
@@ -2462,22 +2480,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7b73e8.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1a82f1",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--101c67",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17177",
-   "titol": "Enllaç acta",
-   "url": "http://www.santpauseguries.cat/media/sites/172/Acta-03-15-02-2016.pdf",
-   "data": "2016-02-15",
-   "pdf": "http://www.santpauseguries.cat/media/sites/172/Acta-03-15-02-2016.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 6589,
-   "pagines": 12,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2023/114b1878-e932-4d48-b77a-319caa328d5e/ACTA%20N.%2002%20PLE%20324%20ABRIL%20DE%202023.pdf",
+   "data": "2023",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2023/114b1878-e932-4d48-b77a-319caa328d5e/ACTA%20N.%2002%20PLE%20324%20ABRIL%20DE%202023.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 5889,
+   "pagines": 15,
    "extraccio": "text-natiu",
-   "sha256": "95c90743b3962eac4ea33ddb5cd2de642abb6c2bb698dbf12ef367991a19627b",
+   "sha256": "5adb17880c214450cd9df515720820bbf68656d9a1c0cf0b4dd692924594bafd",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1a82f1.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--101c67.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27602c",
@@ -2625,24 +2643,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d40190.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d024b",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17177",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2021/657be801-8262-461a-bc5b-2b1e867d7743/ACTA%20PLE%2011%20D%27OCTUBRE%20DE%202021.pdf",
-   "data": "2021",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2021/657be801-8262-461a-bc5b-2b1e867d7743/ACTA%20PLE%2011%20D%27OCTUBRE%20DE%202021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2701,
-   "pagines": 6,
-   "extraccio": "text-natiu",
-   "sha256": "fa92779ace1ecbee0f7ff53e2caa3b9b000296f00544cd9d981b8754ce74c305",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d024b.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--831eb9",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2659,6 +2659,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--831eb9.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d024b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17177",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2021/657be801-8262-461a-bc5b-2b1e867d7743/ACTA%20PLE%2011%20D%27OCTUBRE%20DE%202021.pdf",
+   "data": "2021",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2021/657be801-8262-461a-bc5b-2b1e867d7743/ACTA%20PLE%2011%20D%27OCTUBRE%20DE%202021.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2701,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "fa92779ace1ecbee0f7ff53e2caa3b9b000296f00544cd9d981b8754ce74c305",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6d024b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b2f971",
@@ -2715,24 +2733,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--65bc33.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8d64a5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17177",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2021/361f3b94-5627-4530-a41b-e978ffdd6441/ACTA%20PLE%2026%20D%27ABRIL%20DE%202021.pdf",
-   "data": "2021",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2021/361f3b94-5627-4530-a41b-e978ffdd6441/ACTA%20PLE%2026%20D%27ABRIL%20DE%202021.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 11929,
-   "pagines": 19,
-   "extraccio": "text-natiu",
-   "sha256": "6b28218885e03507aa91dd7451581dff10338b22a04e86302dea48b9e2c0829a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8d64a5.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--05b381",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2767,6 +2767,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--46074f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8d64a5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17177",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2021/361f3b94-5627-4530-a41b-e978ffdd6441/ACTA%20PLE%2026%20D%27ABRIL%20DE%202021.pdf",
+   "data": "2021",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2021/361f3b94-5627-4530-a41b-e978ffdd6441/ACTA%20PLE%2026%20D%27ABRIL%20DE%202021.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 11929,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "6b28218885e03507aa91dd7451581dff10338b22a04e86302dea48b9e2c0829a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8d64a5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d11b80",
@@ -2805,24 +2823,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b42718.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2a92f1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17177",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2021/4247c600-815d-4091-8890-7bf4b26f11ac/ACTA%20N.%201%2018%20DE%20GENER%20DE%202020.pdf",
-   "data": "2021",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2021/4247c600-815d-4091-8890-7bf4b26f11ac/ACTA%20N.%201%2018%20DE%20GENER%20DE%202020.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 9489,
-   "pagines": 14,
-   "extraccio": "text-natiu",
-   "sha256": "5cf26970f209499a3c11259b0f6e25e90dddd6794491d7c83c72bce0ec364db5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2a92f1.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--452802",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2841,22 +2841,22 @@
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b42718)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b9371a",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2a92f1",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17177",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2020/a5618637-de54-43af-87d0-b794aafd0489/ACTA%20N.%205%20DE%2030%20DE%20NOVEMBRE%20DE%202020.pdf",
-   "data": "2020",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2020/a5618637-de54-43af-87d0-b794aafd0489/ACTA%20N.%205%20DE%2030%20DE%20NOVEMBRE%20DE%202020.pdf",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2021/4247c600-815d-4091-8890-7bf4b26f11ac/ACTA%20N.%201%2018%20DE%20GENER%20DE%202020.pdf",
+   "data": "2021",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2021/4247c600-815d-4091-8890-7bf4b26f11ac/ACTA%20N.%201%2018%20DE%20GENER%20DE%202020.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 6901,
-   "pagines": 10,
+   "paraules": 9489,
+   "pagines": 14,
    "extraccio": "text-natiu",
-   "sha256": "ead8bd7bf29db988d57b4bc06ee4a4e923730c919a038e4e4275d25308c6eb4f",
+   "sha256": "5cf26970f209499a3c11259b0f6e25e90dddd6794491d7c83c72bce0ec364db5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b9371a.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2a92f1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--73dd77",
@@ -2875,6 +2875,24 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b9371a)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b9371a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17177",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2020/a5618637-de54-43af-87d0-b794aafd0489/ACTA%20N.%205%20DE%2030%20DE%20NOVEMBRE%20DE%202020.pdf",
+   "data": "2020",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2020/a5618637-de54-43af-87d0-b794aafd0489/ACTA%20N.%205%20DE%2030%20DE%20NOVEMBRE%20DE%202020.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 6901,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "ead8bd7bf29db988d57b4bc06ee4a4e923730c919a038e4e4275d25308c6eb4f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b9371a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--69b699",
@@ -2913,24 +2931,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--63a8e2.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--23688c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17177",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2020/20fb44bc-4ef7-43dc-8144-edb086be82f5/ACTA%20N.%202%20DE%2020%20ABRIL%20DE%202020.pdf",
-   "data": "2020",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2020/20fb44bc-4ef7-43dc-8144-edb086be82f5/ACTA%20N.%202%20DE%2020%20ABRIL%20DE%202020.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 21184,
-   "pagines": 31,
-   "extraccio": "text-natiu",
-   "sha256": "8aa3bd9c33c50426b7e462f874c12e8518fb254adf972082ecea1fac70c9f943",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--23688c.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--47d666",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2947,6 +2947,24 @@
    "format": "pdf",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2a92f1)."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--23688c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17177",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2020/20fb44bc-4ef7-43dc-8144-edb086be82f5/ACTA%20N.%202%20DE%2020%20ABRIL%20DE%202020.pdf",
+   "data": "2020",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2020/20fb44bc-4ef7-43dc-8144-edb086be82f5/ACTA%20N.%202%20DE%2020%20ABRIL%20DE%202020.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 21184,
+   "pagines": 31,
+   "extraccio": "text-natiu",
+   "sha256": "8aa3bd9c33c50426b7e462f874c12e8518fb254adf972082ecea1fac70c9f943",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--23688c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--56378c",
@@ -3039,24 +3057,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c31edd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dd3287",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17177",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2019/7e63a45a-d2a0-4fb3-8fe6-543d381db4e8/Acta%204-2019%20Aprovada%20i%20signada.pdf",
-   "data": "2019",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2019/7e63a45a-d2a0-4fb3-8fe6-543d381db4e8/Acta%204-2019%20Aprovada%20i%20signada.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 69,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5ad497ad1964a57048a7e07e43e2461e6466739a59074cb1b2a14929df327d1c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dd3287.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cbb0ec",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -3073,6 +3073,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cbb0ec.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dd3287",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17177",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2019/7e63a45a-d2a0-4fb3-8fe6-543d381db4e8/Acta%204-2019%20Aprovada%20i%20signada.pdf",
+   "data": "2019",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2019/7e63a45a-d2a0-4fb3-8fe6-543d381db4e8/Acta%204-2019%20Aprovada%20i%20signada.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 69,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5ad497ad1964a57048a7e07e43e2461e6466739a59074cb1b2a14929df327d1c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dd3287.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--db4bca",
@@ -3561,22 +3579,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ec219b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--101c67",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ffc163",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17177",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2023/114b1878-e932-4d48-b77a-319caa328d5e/ACTA%20N.%2002%20PLE%20324%20ABRIL%20DE%202023.pdf",
-   "data": "2023",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2023/114b1878-e932-4d48-b77a-319caa328d5e/ACTA%20N.%2002%20PLE%20324%20ABRIL%20DE%202023.pdf",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2015/ddff1f12-dba0-4bed-bdb0-7dd50d250d26/Acta%2010%20Ple%2031-08-15%20Mesa%20Eleccions%20Aprovada.pdf",
+   "data": "2015",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2015/ddff1f12-dba0-4bed-bdb0-7dd50d250d26/Acta%2010%20Ple%2031-08-15%20Mesa%20Eleccions%20Aprovada.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 5889,
-   "pagines": 15,
+   "paraules": 541,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "5adb17880c214450cd9df515720820bbf68656d9a1c0cf0b4dd692924594bafd",
+   "sha256": "999f1ae33172e80e8fdc21733dee1ac91fcb10ca3a22d4ada975f0163303ec1e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--101c67.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ffc163.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--320a02",
@@ -3759,22 +3777,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--baf6d6.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ffc163",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c145c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17177",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2015/ddff1f12-dba0-4bed-bdb0-7dd50d250d26/Acta%2010%20Ple%2031-08-15%20Mesa%20Eleccions%20Aprovada.pdf",
-   "data": "2015",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2015/ddff1f12-dba0-4bed-bdb0-7dd50d250d26/Acta%2010%20Ple%2031-08-15%20Mesa%20Eleccions%20Aprovada.pdf",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2014/3abd4a19-2750-4bed-b7a8-8afb3cc8e830/Acta%209%20Ple%20extraordinari%2010-12-2014%20StPau.pdf",
+   "data": "2014-12-10",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2014/3abd4a19-2750-4bed-b7a8-8afb3cc8e830/Acta%209%20Ple%20extraordinari%2010-12-2014%20StPau.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 541,
-   "pagines": 2,
+   "paraules": 2007,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "999f1ae33172e80e8fdc21733dee1ac91fcb10ca3a22d4ada975f0163303ec1e",
+   "sha256": "f165a2f4c056dfc6303ad86eedeb5f1d0c1a79f9f8852dc99c5db9ab24ad4b0a",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ffc163.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c145c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fce6d6",
@@ -4318,24 +4336,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--827292.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--783b83",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17177",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2010/e9671dfd-664c-4b11-90c4-bcf8bc72a7ca/PLE%202010-12-29%20N.08.pdf",
-   "data": "2010-12-29",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2010/e9671dfd-664c-4b11-90c4-bcf8bc72a7ca/PLE%202010-12-29%20N.08.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 836,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "f6067212e5f0f3be1b5a7dfad6e576f0b1af111fe97409784e6feb68fb492bdb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--783b83.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ec3a7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -4352,6 +4352,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ec3a7.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--783b83",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17177",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1717720002/2010/e9671dfd-664c-4b11-90c4-bcf8bc72a7ca/PLE%202010-12-29%20N.08.pdf",
+   "data": "2010-12-29",
+   "pdf": "https://media.seu-e.cat/acteca/1717720002/2010/e9671dfd-664c-4b11-90c4-bcf8bc72a7ca/PLE%202010-12-29%20N.08.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 836,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f6067212e5f0f3be1b5a7dfad6e576f0b1af111fe97409784e6feb68fb492bdb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--783b83.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--27c03a",
@@ -4485,25 +4503,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5ee423.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--51d4b6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPL 72)",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/72/20267202852.pdf",
-   "data": "2026-04-16",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/72/20267202852.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/21013430",
-   "paraules": 766,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "45bbc557ae7228f054dca9bc75c6732328f3562f53a408e080ee2efdc694e62b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--51d4b6.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dda6bd",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -4521,6 +4520,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--dda6bd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--51d4b6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17177",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — 3 padrons fiscals / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPL 72)",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/72/20267202852.pdf",
+   "data": "2026-04-16",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/72/20267202852.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/21013430",
+   "paraules": 766,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "45bbc557ae7228f054dca9bc75c6732328f3562f53a408e080ee2efdc694e62b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--51d4b6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--27faa4",
@@ -5800,25 +5818,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9ce86f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--642abe",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 110)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/110/201811004878.pdf",
-   "data": "2018-06-07",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/110/201811004878.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/7692094",
-   "paraules": 394,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "40f11cb8363dcc441480b7178db05edd540b5f3f24272da29a3b5cb717e2b6ca",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--642abe.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b24d37",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -5836,6 +5835,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b24d37.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--642abe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17177",
+   "titol": "Calendari i padrons fiscals per a l'any 2018 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 110)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2018/110/201811004878.pdf",
+   "data": "2018-06-07",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2018/110/201811004878.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/7692094",
+   "paraules": 394,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "40f11cb8363dcc441480b7178db05edd540b5f3f24272da29a3b5cb717e2b6ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--642abe.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--5f9592",
@@ -6233,21 +6251,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/01/20120125/BOPG_20120125_088_088.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/01/20120125/BOPG_20120125_088_088.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--040ef1",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic (BOPG 65)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120402/BOPG_20120402_101_101.pdf",
-   "data": "2012-04-02",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/399178",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120402/BOPG_20120402_101_101.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120402/BOPG_20120402_101_101.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d63fe",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6265,6 +6268,21 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8d63fe.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--040ef1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17177",
+   "titol": "Calendari i padrons fiscals per a l'any 2012 — Exposició al públic (BOPG 65)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120402/BOPG_20120402_101_101.pdf",
+   "data": "2012-04-02",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/399178",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120402/BOPG_20120402_101_101.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/04/20120402/BOPG_20120402_101_101.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--367756",
@@ -6391,21 +6409,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090319/BOPG_20090319_050_050.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/03/20090319/BOPG_20090319_050_050.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cbf2ee",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2009 — Exposició al públic (BOPG 163)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/08/20090825/BOPG_20090825_067_067.pdf",
-   "data": "2009-08-25",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/328769",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/08/20090825/BOPG_20090825_067_067.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/08/20090825/BOPG_20090825_067_067.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e87b15",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6419,6 +6422,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080319/BOPG_20080319_080_080.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/03/20080319/BOPG_20080319_080_080.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cbf2ee",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17177",
+   "titol": "Calendari i padrons fiscals per a l'any 2009 — Exposició al públic (BOPG 163)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/08/20090825/BOPG_20090825_067_067.pdf",
+   "data": "2009-08-25",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/328769",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/08/20090825/BOPG_20090825_067_067.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/08/20090825/BOPG_20090825_067_067.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9fdf36",
@@ -6481,21 +6499,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/09/20070906/BOPG_20070906_079_079.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/09/20070906/BOPG_20070906_079_079.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--71f476",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consorci servei de Recaptació Cerdanya - Ripollès (BOPG 184)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/09/20070919/BOPG_20070919_029_029.pdf",
-   "data": "2007-09-19",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/262484",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/09/20070919/BOPG_20070919_029_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/09/20070919/BOPG_20070919_029_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d06195",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6526,6 +6529,21 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060321/BOPG_20060321_045_045.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060321/BOPG_20060321_045_045.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--71f476",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17177",
+   "titol": "Calendari i padrons fiscals per a l'any 2007 — Exposició al públic — Anunci emès pel Consorci servei de Recaptació Cerdanya - Ripollès (BOPG 184)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/09/20070919/BOPG_20070919_029_029.pdf",
+   "data": "2007-09-19",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/262484",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/09/20070919/BOPG_20070919_029_029.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/09/20070919/BOPG_20070919_029_029.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--589736",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6541,21 +6559,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060330/BOPG_20060330_063_064.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060330/BOPG_20060330_063_064.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c682ba",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 63)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060330/BOPG_20060330_064_064.pdf",
-   "data": "2006-03-30",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/204088",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060330/BOPG_20060330_064_064.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060330/BOPG_20060330_064_064.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7c521d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6569,6 +6572,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/06/20060607/BOPG_20060607_090_090.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/06/20060607/BOPG_20060607_090_090.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c682ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17177",
+   "titol": "Calendari i padrons fiscals per a l'any 2006 — Exposició al públic — Anunci emès pel Consorci Servei de Recaptació Cerdanya-Ripollès (BOPG 63)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060330/BOPG_20060330_064_064.pdf",
+   "data": "2006-03-30",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/204088",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060330/BOPG_20060330_064_064.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/03/20060330/BOPG_20060330_064_064.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b47f13",
@@ -6631,21 +6649,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/10/20061017/BOPG_20061017_046_046.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2006/10/20061017/BOPG_20061017_046_046.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d07352",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPG 35)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/02/20050221/BOPG_20050221_147_147.pdf",
-   "data": "2005-02-21",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/151500",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/02/20050221/BOPG_20050221_147_147.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/02/20050221/BOPG_20050221_147_147.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--6354c5",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6659,6 +6662,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/04/20050413/BOPG_20050413_045_046.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/04/20050413/BOPG_20050413_045_046.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d07352",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17177",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPG 35)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/02/20050221/BOPG_20050221_147_147.pdf",
+   "data": "2005-02-21",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/151500",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/02/20050221/BOPG_20050221_147_147.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/02/20050221/BOPG_20050221_147_147.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cb3c4c",
@@ -6676,21 +6694,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050704/BOPG_20050704_031_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050704/BOPG_20050704_031_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--975860",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPG 127)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050705/BOPG_20050705_044_044.pdf",
-   "data": "2005-07-05",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/151500",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050705/BOPG_20050705_044_044.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050705/BOPG_20050705_044_044.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--94c288",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6706,19 +6709,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/08/20050829/BOPG_20050829_032_032.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/08/20050829/BOPG_20050829_032_032.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d46cfd",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--975860",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPG 182)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/09/20050922/BOPG_20050922_041_041.pdf",
-   "data": "2005-09-22",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPG 127)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050705/BOPG_20050705_044_044.pdf",
+   "data": "2005-07-05",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/151500",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/09/20050922/BOPG_20050922_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/09/20050922/BOPG_20050922_041_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050705/BOPG_20050705_044_044.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/07/20050705/BOPG_20050705_044_044.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--727a38",
@@ -6734,6 +6737,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/02/20040224/BOPG_20040224_060_060.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/02/20040224/BOPG_20040224_060_060.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d46cfd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17177",
+   "titol": "Calendari i padrons fiscals per a l'any 2005 — Exposició al públic (BOPG 182)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/09/20050922/BOPG_20050922_041_041.pdf",
+   "data": "2005-09-22",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/151500",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/09/20050922/BOPG_20050922_041_041.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/09/20050922/BOPG_20050922_041_041.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--cfe594",
@@ -6766,21 +6784,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/06/20040616/BOPG_20040616_044_044.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/06/20040616/BOPG_20040616_044_044.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a46253",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic (BOPG 126)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040701/BOPG_20040701_076_076.pdf",
-   "data": "2004-07-01",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/106033",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040701/BOPG_20040701_076_076.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040701/BOPG_20040701_076_076.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--4ac4ce",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
@@ -6794,6 +6797,21 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/09/20040913/BOPG_20040913_029_030.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/09/20040913/BOPG_20040913_029_030.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a46253",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "ine": "17177",
+   "titol": "Calendari i padrons fiscals per a l'any 2004 — Exposició al públic (BOPG 126)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040701/BOPG_20040701_076_076.pdf",
+   "data": "2004-07-01",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/106033",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040701/BOPG_20040701_076_076.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/07/20040701/BOPG_20040701_076_076.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7f0262",
@@ -6815,21 +6833,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/09/20040930/BOPG_20040930_046_046.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/09/20040930/BOPG_20040930_046_046.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0cc255",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
-   "ine": "17177",
-   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic (BOPG 60)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030327/BOPG_20030327_047_048.pdf",
-   "data": "2003-03-27",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/66145",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030327/BOPG_20030327_047_048.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030327/BOPG_20030327_047_048.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ce69f1",
@@ -7490,19 +7493,19 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8613e4.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8f4f19",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--0cc255",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17177",
-   "titol": "Pla local d'habitatge — Aprovació definitiva — 2025-2030 (TA 0)",
-   "url": "https://www.ddgi.cat/municipis/SantPaudeSeguries/Pla%20local%20habitatge%202025-2027.pdf",
-   "data": "2025-10-31",
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic (BOPG 60)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030327/BOPG_20030327_047_048.pdf",
+   "data": "2003-03-27",
    "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/20550772",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/66145",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.ddgi.cat/municipis/SantPaudeSeguries/Pla%20local%20habitatge%202025-2027.pdf (https://www.ddgi.cat/municipis/SantPaudeSeguries/Pla%20local%20habitatge%202025-2027.pdf: ddgi.cat: 15 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030327/BOPG_20030327_047_048.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/03/20030327/BOPG_20030327_047_048.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0a85bf",
@@ -7560,6 +7563,21 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--477fed.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8f4f19",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17177",
+   "titol": "Pla local d'habitatge — Aprovació definitiva — 2025-2030 (TA 0)",
+   "url": "https://www.ddgi.cat/municipis/SantPaudeSeguries/Pla%20local%20habitatge%202025-2027.pdf",
+   "data": "2025-10-31",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/20550772",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.ddgi.cat/municipis/SantPaudeSeguries/Pla%20local%20habitatge%202025-2027.pdf (https://www.ddgi.cat/municipis/SantPaudeSeguries/Pla%20local%20habitatge%202025-2027.pdf: ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--385cfd",
@@ -7620,25 +7638,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/05/20110523/BOPG_20110523_075_075.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/05/20110523/BOPG_20110523_075_075.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac15ff",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17177",
-   "titol": "Pla de seguretat viària — Aprovació inicial — 2025-2028 (BOPG 152)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415207134.pdf",
-   "data": "2024-08-07",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415207134.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/367504",
-   "paraules": 132,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "2def8f974c661e16369d450437054952d85bb2bfaaf1097932394d7a8725571f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac15ff.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--be80c1",
@@ -7717,19 +7716,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a2f9b3.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--29579f",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac15ff",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17177",
-   "titol": "Pla de protecció civil — Aprovació inicial — Incendis forestals i Inundacions (BOPG 100)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/05/20090527/BOPG_20090527_055_055.pdf",
-   "data": "2009-05-27",
-   "pdf": null,
+   "titol": "Pla de seguretat viària — Aprovació inicial — 2025-2028 (BOPG 152)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415207134.pdf",
+   "data": "2024-08-07",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/152/202415207134.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/333196",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/05/20090527/BOPG_20090527_055_055.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/05/20090527/BOPG_20090527_055_055.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "fitxa": "https://cido.diba.cat/normativa_local/367504",
+   "paraules": 132,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2def8f974c661e16369d450437054952d85bb2bfaaf1097932394d7a8725571f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac15ff.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6a0bb3",
@@ -7747,19 +7750,19 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090528/09141050.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/05/20090528/09141050.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d5d049",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--29579f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17177",
-   "titol": "Pla de protecció civil — Aprovació definitiva — Incendis forestals i Inundacions (BOPG 138)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090721/BOPG_20090721_036_036.pdf",
-   "data": "2009-07-21",
+   "titol": "Pla de protecció civil — Aprovació inicial — Incendis forestals i Inundacions (BOPG 100)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/05/20090527/BOPG_20090527_055_055.pdf",
+   "data": "2009-05-27",
    "pdf": null,
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
    "fitxa": "https://cido.diba.cat/normativa_local/333196",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090721/BOPG_20090721_036_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090721/BOPG_20090721_036_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/05/20090527/BOPG_20090527_055_055.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/05/20090527/BOPG_20090527_055_055.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--daec40",
@@ -7890,6 +7893,21 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d4b284.md"
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d5d049",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "17177",
+   "titol": "Pla de protecció civil — Aprovació definitiva — Incendis forestals i Inundacions (BOPG 138)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090721/BOPG_20090721_036_036.pdf",
+   "data": "2009-07-21",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/333196",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090721/BOPG_20090721_036_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2009/07/20090721/BOPG_20090721_036_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8a35eb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -7903,21 +7921,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir http://www.santpauseguries.cat/media/sites/172/Ban-calendari-fiscal.pdf (http://www.santpauseguries.cat/media/sites/172/Ban-calendari-fiscal.pdf: HTTP Error 403: Forbidden)"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0342b9",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "17177",
-   "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Reducció del 50% del cànon de l'aigua (TA 0)",
-   "url": "http://www.santpauseguries.cat/media/sites/172/reduccio-50-canon-aigua.pdf",
-   "data": "2020-04-13",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/10001454",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir http://www.santpauseguries.cat/media/sites/172/reduccio-50-canon-aigua.pdf (http://www.santpauseguries.cat/media/sites/172/reduccio-50-canon-aigua.pdf: HTTP Error 403: Forbidden)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--795f0a",
@@ -8546,18 +8549,19 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--fb057b.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--6db6ee",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0342b9",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17177",
-   "titol": "1.3 Protocol assetjament Sant Pau 2010",
-   "url": "https://seu-e.cat/documents/1423534/10862432/1.3+Protocol+assetjament+Sant+Pau+2010/df3c9950-f2fb-4ca7-b64d-92dd3ad96cec",
-   "data": "2010",
+   "titol": "Mesures adoptades per la situació de la crisi sanitària ocasionada per la COVID-19 — Exposició al públic — Reducció del 50% del cànon de l'aigua (TA 0)",
+   "url": "http://www.santpauseguries.cat/media/sites/172/reduccio-50-canon-aigua.pdf",
+   "data": "2020-04-13",
    "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/10001454",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1423534/10862432/1.3+Protocol+assetjament+Sant+Pau+2010/df3c9950-f2fb-4ca7-b64d-92dd3ad96cec"
+   "motiu": "ValueError: No s'ha pogut llegir http://www.santpauseguries.cat/media/sites/172/reduccio-50-canon-aigua.pdf (http://www.santpauseguries.cat/media/sites/172/reduccio-50-canon-aigua.pdf: HTTP Error 403: Forbidden)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--74b35f",
@@ -12018,22 +12022,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--506f34.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c145c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--6db6ee",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
    "ine": "17177",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1717720002/2014/3abd4a19-2750-4bed-b7a8-8afb3cc8e830/Acta%209%20Ple%20extraordinari%2010-12-2014%20StPau.pdf",
-   "data": "2014-12-10",
-   "pdf": "https://media.seu-e.cat/acteca/1717720002/2014/3abd4a19-2750-4bed-b7a8-8afb3cc8e830/Acta%209%20Ple%20extraordinari%2010-12-2014%20StPau.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2007,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f165a2f4c056dfc6303ad86eedeb5f1d0c1a79f9f8852dc99c5db9ab24ad4b0a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c145c.md"
+   "titol": "1.3 Protocol assetjament Sant Pau 2010",
+   "url": "https://seu-e.cat/documents/1423534/10862432/1.3+Protocol+assetjament+Sant+Pau+2010/df3c9950-f2fb-4ca7-b64d-92dd3ad96cec",
+   "data": "2010",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1423534/10862432/1.3+Protocol+assetjament+Sant+Pau+2010/df3c9950-f2fb-4ca7-b64d-92dd3ad96cec"
   }
  ],
  "pendents": 128

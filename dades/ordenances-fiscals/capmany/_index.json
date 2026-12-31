@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/capmany/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 19,
-  "publicacions": 9,
-  "publicacions_text": 9,
-  "amb_text": 9
+  "pagines": 31,
+  "publicacions": 11,
+  "publicacions_text": 11,
+  "amb_text": 11
  },
  "exercicis": [
   2025,
@@ -434,6 +434,98 @@
     "butlleti": {
      "nom": "BOPG",
      "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2026-7b9efe",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 25, recàrrec sobre l'impost sobre les estades en establiments turístics (BOPG 248)",
+   "data": "2026-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011269.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011269.pdf",
+   "fitxer": "documents/OF-2026-7b9efe.md",
+   "pagines": 6,
+   "paraules": 1954,
+   "sha256": "94fd857b852909ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453006",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IEET"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "IEET": [
+      "25"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 25, recàrrec sobre l'impost sobre les estades en establiments turístics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
+    }
+   }
+  },
+  {
+   "id": "OF-2026-85cdf9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 1 sobre taxes (1, 5 i 10) (BOPG 248)",
+   "data": "2026-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011270.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011270.pdf",
+   "fitxer": "documents/OF-2026-85cdf9.md",
+   "pagines": 6,
+   "paraules": 1712,
+   "sha256": "90af36cdfa72ce9f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453006",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "TX-CLAVEGUERAM": [
+      "10"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos i 1 sobre taxes (1, 5 i 10)",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
     }
    }
   }

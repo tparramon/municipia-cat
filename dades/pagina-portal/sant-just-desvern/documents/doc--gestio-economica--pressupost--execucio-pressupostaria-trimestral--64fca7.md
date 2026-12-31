@@ -1,0 +1,73 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--64fca7"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08221"
+titol: "Document"
+url: "https://www.seu-e.cat/documents/27734/7048899/2022_EXECUCIO_PRESSUPOSTARIA+primer+trimestre.pdf/ef0ae7de-34de-440e-9219-694e957f7614"
+pdf: "https://www.seu-e.cat/documents/27734/7048899/2022_EXECUCIO_PRESSUPOSTARIA+primer+trimestre.pdf/ef0ae7de-34de-440e-9219-694e957f7614"
+pagines: 1
+paraules: 626
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 13/10/2022_ 
+
+**AJUNTAMENT DE SANT JUST DESVERN** 
+
+_13:08:11_ 
+
+**ESTAT D´EXECUCIÓ DES DE** 
+
+_1_ 
+
+**31/3/2022** 
+
+PRESSUPOST D´INGRESSOS 
+
+# 2022 
+
+# **1/1/2022 FINS A** 
+
+_Pàg._ 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS||Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES||16.132.000,00||16.132.000,00|1.250.728,45|299.772,53|1.703,93|298.068,60|952.659,85|-14.881.271,55|
+|2|IMPOSTOS INDIRECTES||930.000,00||930.000,00|220.057,09|221.359,48|1.890,58|219.468,90|588,19|-709.942,91|
+|3|TAXES, PREUS PÚBLICS I ALTRES I|NGRESSOS|3.757.898,78||3.757.898,78|590.486,30|505.729,71|19.703,00|486.026,71|104.459,59|-3.167.412,48|
+|4|TRANSFERÈNCIES CORRENTS||6.410.155,31|45.523,82|6.455.679,13|1.908.704,68|1.293.228,29||1.293.228,29|615.476,39|-4.546.974,45|
+|5|INGRESSOS PATRIMONIALS||807.590,00||807.590,00|229.001,42|46.212,79|351,26|45.861,53|183.139,89|-578.588,58|
+|6|ALIENACIÓ D´INVERSIONS REALS||170.000,00||170.000,00||||||-170.000,00|
+|7|TRANSFERÈNCIES DE CAPITAL||1.640.396,46|245.704,84|1.886.101,30|23.207,72||||23.207,72|-1.862.893,58|
+|8|ACTIUS FINANCERS||50.000,00|3.197.185,47|3.247.185,47|6.300,00|500,00||500,00|5.800,00|-3.240.885,47|
+|9|PASSIUS FINANCERS||1.349.000,00||1.349.000,00||||||-1.349.000,00|
+|||Suma total ingressos|31.247.040,55|3.488.414,13|34.735.454,68|4.228.485,66|2.366.802,80|23.648,77|2.343.154,03|1.885.331,63|-30.506.969,02|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2022 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS||Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes<br>|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL||10.795.893,82|36.189,31|10.832.083,13|2.472.436,84|2.460.376,98||2.460.376,98|12.059,86|8.359.646,29|
+|2|DESPESES EN BÉNS CORRENTS|I SERVEIS|13.327.761,31|56.268,93|13.384.030,24|1.009.621,84|29.141,57||29.141,57|980.480,27|12.374.408,40|
+|3|DESPESES FINANCERES||57.691,02||57.691,02|4.136,59|3.139,99||3.139,99|996,60|53.554,43|
+|4|TRANSFERÈNCIES CORRENTS||2.973.765,08|44.640,60|3.018.405,68|67.628,47|35.246,37||35.246,37|32.382,10|2.950.777,21|
+|6|INVERSIONS REALS||3.059.396,46|3.351.315,29|6.410.711,75||||||6.410.711,75|
+|7|TRANSFERÈNCIES DE CAPITAL||146.000,00||146.000,00||||||146.000,00|
+|8|ACTIUS FINANCERS||52.006,00||52.006,00|6.300,00|6.300,00||6.300,00||45.706,00|
+|9|PASSIUS FINANCERS||834.526,86||834.526,86|207.601,81|13.186,72||13.186,72|194.415,09|626.925,05|
+|||**Suma total despeses**|31.247.040,55|3.488.414,13|34.735.454,68|3.767.725,55|2.547.391,63||2.547.391,63|1.220.333,92|30.967.729,13|
+
+
+460.760,11 -180.588,83 23.648,77 -204.237,60 
+
+664.997,71 460.760,11 
+
+**Diferència. . .**
+

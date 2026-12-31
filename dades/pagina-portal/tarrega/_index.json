@@ -14,21 +14,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 2535,
+  "total": 2549,
   "pagines": 135,
   "pagines_text": 58,
-  "documents": 2400,
-  "documents_text": 1598,
+  "documents": 2414,
+  "documents_text": 1607,
   "sense_text": 168,
-  "errors": 523,
-  "paraules": 9824966,
+  "errors": 528,
+  "paraules": 9865180,
   "actualitzat": "2026-12-30",
   "seccions_amb_data": 55,
   "seccions_antigues": 3,
   "actualitzat_propi": "2026-12-18",
   "seccions_propies_amb_data": 23,
   "actualitzat_extern": "2026-12-30",
-  "pagines_pdf": 15404
+  "pagines_pdf": 15500
  },
  "documents": [
   {
@@ -52411,7 +52411,310 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--399723.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--338031",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "Borsa de treball de places de Professor de música de diferents especialitats de l'Escola Municipal de Música — Bases específiques. Convocatòria (BOPL 235)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_235_8088",
+   "data": "2020-12-04",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_235_8088",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10990709",
+   "paraules": 6606,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "caadd2bf312d82874edf77bbf8b301db000c8ac1ab401a0986228dd8bae59939",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--338031.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fab900",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "1 plaça de Tècnic mitjà d'Intervenció — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=281605&idens=2521730008",
+   "data": "2021-01-14",
+   "pdf": "https://tauler.seu-e.cat/api/documents/4ca03167-a220-43e8-938c-cc68c8a4ebf8/info?ens=2521730008",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10517810",
+   "paraules": 1755,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "b235df16e373ea31fc64849218ec47c6e292e5e3ee40352c216f001a8682c1bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fab900.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--f74270",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "Borsa de treball de places de Professor de música de diferents especialitats de l'Escola Municipal de Música — Llista d'admesos i exclosos. Tribunal (TA)",
+   "url": "https://www.tarrega.cat/oferta-publica-docupacio/fitxers/decret-llista-definitiva-aspirants-borsa-professors-de-musica",
+   "data": "2020-12-24",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10990709",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.tarrega.cat/oferta-publica-docupacio/fitxers/decret-llista-definitiva-aspirants-borsa-professors-de-musica"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a6214d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "Borsa de treball de places de Professor de música de diferents especialitats de l'Escola Municipal de Música — Resolució de la convocatòria (TA)",
+   "url": "https://www.tarrega.cat/oferta-publica-docupacio/fitxers/anunci-resultats-proces-selectiu-borsa-professors-de-musica-2020",
+   "data": "2021-01-04",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10990709",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.tarrega.cat/oferta-publica-docupacio/fitxers/anunci-resultats-proces-selectiu-borsa-professors-de-musica-2020"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a78e6a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "1 plaça de Tècnic auxiliar de gestió cultural — Bases específiques. Convocatòria. Temari (BOPL 151)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_151_5019",
+   "data": "2020-08-06",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_151_5019",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10517029",
+   "paraules": 6382,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "5ded96e95b030e7b58ef32dc7ee0f445d5b14c6d1d2358adaf05067f079619d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a78e6a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f14d4",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "1 plaça de Tècnic auxiliar de gestió cultural — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=273509&idens=2521730008",
+   "data": "2020-11-19",
+   "pdf": "https://tauler.seu-e.cat/api/documents/a5851597-3afb-4947-8a9e-c75b0fff95d8/info?ens=2521730008",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10517029",
+   "paraules": 1585,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "905ba5e1f62c3911f7393eeae510bf2aa864a67190b22f47129ec040731ebb94",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6f14d4.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ef8cb9",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "Borsa de treball de places d'Operari de brigada i d'Operari de manteniment de pobles agregats — Bases específiques. Convocatòria (BOPL 48)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_48_1822",
+   "data": "2020-03-10",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_48_1822",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/9910793",
+   "paraules": 6477,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "147f43b724c3f6d449d42e3835ef381baa19880092eee9221c5af29ebb0e93fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--ef8cb9.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--da6788",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "Borsa de treball de places d'Operari de brigada i d'Operari de manteniment de pobles agregats — Llista d'admesos i exclosos. Tribunal (TA)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=260732&idens=2521730008",
+   "data": "2020-08-19",
+   "pdf": "https://tauler.seu-e.cat/api/documents/c43232b0-038a-47d6-9223-80801b4a1519/info?ens=2521730008",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/9910793",
+   "paraules": 1666,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "02dd24b410f7023a93a01c2036a113c6fbff4534cd3f6d5c1ef1e37027f971e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--da6788.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c4947e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "Borsa de treball de places d'Operari de brigada i d'Operari de manteniment de pobles agregats — Llista d'admesos i exclosos. Tribunal (TA)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=270802&idens=2521730008",
+   "data": "2020-11-03",
+   "pdf": "https://tauler.seu-e.cat/api/documents/3617c163-aaa3-4966-9156-3cda4df79bcf/info?ens=2521730008",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/9910793",
+   "paraules": 1954,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "b1ec830cf35a7967a2c9d8e16c1b6864dc93ea46e902610df2f522806548a4bc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--c4947e.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d3b6b0",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "1 plaça de Professor de música, especialitat llenguatge musical — Bases específiques. Convocatòria (BOPL 138)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_138_4471",
+   "data": "2020-07-20",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_138_4471",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10437831",
+   "paraules": 6422,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "aa429e21fcd4a5e36219d089f7a6b23f2917131d79493feb2d1d3f841cd11b67",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d3b6b0.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--0e2893",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "Borsa de treball de places de Professor de música de diferents especialitats de l'Escola Municipal de Música — Llista d'admesos i exclosos. Tribunal (TA)",
+   "url": "https://www.tarrega.cat/oferta-publica-docupacio/fitxers/decret-llista-provisional-aspirants-borsa-professors-de-musica",
+   "data": "2020-12-21",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10990709",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.tarrega.cat/oferta-publica-docupacio/fitxers/decret-llista-provisional-aspirants-borsa-professors-de-musica"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--cdcdc5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "1 plaça de Professor de música, especialitat llenguatge musical — Llista d'admesos i exclosos. Tribunal (TA)",
+   "url": "https://www.tarrega.cat/oferta-publica-docupacio/fitxers/decret-llista-provisional-aspirants-seleccio-professor_a-musica_llenguatge-musical",
+   "data": "2020-09-09",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10437831",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.tarrega.cat/oferta-publica-docupacio/fitxers/decret-llista-provisional-aspirants-seleccio-professor_a-musica_llenguatge-musical"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--040d9e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "1 plaça de Professor de música, especialitat llenguatge musical — Resolució de la convocatòria (TA)",
+   "url": "https://www.tarrega.cat/oferta-publica-docupacio/fitxers/anunci-resultat-seleccio-professor_a-musica",
+   "data": "2020-10-09",
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10437831",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.tarrega.cat/oferta-publica-docupacio/fitxers/anunci-resultat-seleccio-professor_a-musica"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--19daf7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "25217",
+   "titol": "1 plaça de Tècnic superior de cultura — Bases específiques. Convocatòria. Temari (BOPL 117)",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_117_3516",
+   "data": "2020-06-18",
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2020_117_3516",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/10292908",
+   "paraules": 7367,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "b99588442a0f799a98dd0078a92c334c449149fe59ac25946fe2eec2c32213cc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--19daf7.md"
   }
  ],
- "pendents": 805
+ "pendents": 268,
+ "en_curs": true
 }
