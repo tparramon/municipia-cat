@@ -1,0 +1,95 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--despeses-per-programa--0c890c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost/despeses-per-programa"
+municipi: "08252"
+titol: "Informe de sol·licitud de modiifcació de crèdit"
+url: "https://seu-e.cat/documents/28543/20970819/Informe+de+sol%C2%B7licitud+de+modificaci%C3%B3+de+cr%C3%A8dit+MC03_2026.pdf/fd6cc35c-e024-4f7b-9622-faf9ecf705eb"
+pdf: "https://seu-e.cat/documents/28543/20970819/Informe+de+sol%C2%B7licitud+de+modificaci%C3%B3+de+cr%C3%A8dit+MC03_2026.pdf/fd6cc35c-e024-4f7b-9622-faf9ecf705eb"
+pagines: 5
+paraules: 3073
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN Serveis Econòmics SIGNATURES 1.- JOAN FRANCESC MUÑOZ ALTIMIRA - 03/03/2026 2.- NURIA CASTELLA POUGET - 03/03/2026 
+
+DOCUMENT INF - Informe Codi Segur de Verificació: a19c26e5-792a-49ed-b4b9-6bb461c91064 Origen: Administració Identificador document original: ES_L01082520_2026_1812802 Data d'impressió: 20/03/2026 11:52:16 Pàgina 1 de 5 
+
+EXPEDIENT X2026003416 
+
+|1<br>2026<br>100<br>132<br>62903<br>POLICIA LOCAL. MATERIAL PUBLICITARI ESDEVENIMENTS<br>1.045,00 €<br>1.045,00<br>0,00 €|2026<br>100<br>132<br>62902<br>POLICIA LOCAL. DRON<br>7.935,00 €<br>7.935,00<br>0,00 €|2026<br>100<br>132<br>62900<br>SUBMINISTRAMENT ARMAMENT POLICIA<br>6.000,00 €<br>6.000,00<br>0,00 €|2026<br>002<br>491<br>62500<br>RÀDIO. MOBILIARI<br>2.000,00 €<br>2.000,00<br>0,00 €<br>2026<br>002<br>491<br>62600<br>RÀDIO. ADQUISICIÓ EQUIPAMENTS PROCESSOS INFORMACIÓ<br>15.000,00 €<br>15.000,00<br>0,00 €<br>2026<br>002<br>491<br>64100<br>ADQUISICIÓ NOU SOFTWARE RÀDIO<br>4.000,00 €<br>4.000,00<br>0,00 €|Atès que la regidoria-delegada de l’àrea de Serveis econòmics, en el seu afany de reduir l'endeutament previst en l'exercici 2026, i atesa<br>l'existència de Romanent de Tresoreria per a despeses generals suficient, proposa canviar el finançament dels projectes d'inversió que a<br>l'annex d'inversions 2026 es preveuen finançar a través de la concertació de préstecs a llarg termini, per tal que passin a finançar-se amb<br>recursos propis, ja que tots aquests projectes són actuacions que es volen iniciar en aquest exercici i no poden demorar-se fins a la<br>concertació de préstec.<br>La relació de projectes el finançament dels quals consta a l’Annex d’inversions amb préstec, és la següent:<br>**Annex d'inversions 2026**<br>**EXERCICI**<br>**ORGÀNIC**<br>**PROGRAMA**<br>**ECONÒMIC**<br>**DECRIPCIÓ**<br>**IMPORT 2026**<br>**ALTRES (Préstecs)**<br>**TOTAL AJUNTAMENT**|En data 25 de febrer de 2026, l'Ajuntament de Barberà del Vallès va aprovar la liquidació del pressupost 2025 (Decret núm. 2026LLDC000731)<br>en la que es va determinar l'import del Romanent de Tresoreria per a despeses general de 32.474.738,35€, i ajustat per import de<br>**32.169.178,36€**, import que constitueix un recurs per al finançament de modificacions de crèdits al pressupost.|**INFORME TÈCNIC DE SOL·LICITUD MODIFICACIÓ CRÉDITS**<br>ÀREA : SERVEIS ECONÒMICS<br>**ORGÀNIC: 230**<br>**MOTIVACIÓ:**<br>A l'expedient de Pressupost de l'exercici 2026 ja aprovat (X2025008475), s'incorporava l'Annex d'inversions on s’hi relaciona la totalitat de<br>projectes d'inversió que es preveuen executar durant aquest exercici, així com el seu finançament.  A l'esmentat Annex, el total de crèdits de<br>projectes que es preveuen finançar mitjançant la concertació de préstec a llarg termini ascendeix a un total de**6.808.833,26 €**.|
+|---|---|---|---|---|---|---|
+
+<!-- pàgina 2 -->
+
+DOCUMENT INF - Informe Codi Segur de Verificació: a19c26e5-792a-49ed-b4b9-6bb461c91064 Origen: Administració Identificador document original: ES_L01082520_2026_1812802 Data d'impressió: 20/03/2026 11:52:16 Pàgina 2 de 5 
+
+ÒRGAN EXPEDIENT Serveis Econòmics X2026003416 SIGNATURES 1.- JOAN FRANCESC MUÑOZ ALTIMIRA - 03/03/2026 2.- NURIA CASTELLA POUGET - 03/03/2026 
+
+|2|
+|---|
+
+
+|2026<br>2026|2026<br>2026|2026|202|2026|2026|2026||2026<br>2026|2026<br>2026|202|2026<br>2026<br>2026<br>2026<br>2026<br>|2026|2026|2026|2026|2026|2026|2026|202|2026|2026|2026|2026<br>2026|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|440<br><br>440|440<br><br>440|440|440|440|440|440||440<br><br>440|440<br><br>440|440|440<br><br>440<br><br>440<br><br>440<br><br>440<br><br>|430|270|270|270|240|240|220|210|200|150|150|100<br><br>100|
+|933<br>933|933<br>933|920|920|342|336|336||333<br>336|323<br>330|171|150<br>151<br>171<br>171<br>171<br>|171|920|920|920|3322|3322|920|920|920|135|135|133<br>133|
+|63202<br>63203|63200<br>63201|63200|62300|63200|609001|60001||60900<br>60000|63200<br>63200|61903|61900<br>60900<br>61900<br>61901<br>61902<br>|621004|64100|63600|62600|68900|62600|64100|62500|62500|62900|60900|62901<br>62902|
+|OBRES ADEQUACIÓ NORMATIVA  MAGATZEM BRIGADA I OFICINA<br>MAGATZEMER<br>OBRES ADEQUACIÓ I ACCESSIBILITAT BÉNS IMMOBLES MUNICIPALS|PROJECTE I DIRECCIÓ SUBSTITUCIÓ COBERTA NAU DR FLEMING<br>PROJECTE ADEQUACIÓ NORMATIVA MAGATZEM BRIGADA I OFICINA<br>MAGATZEMER<br>|.<br>SERVEIS GENERALS. MANTENIMENT EDIFICIS I CONSTRUCCIONS|SERVEIS GENERALS ADQUISICIÓ DE MAQUINÀRIA|ESPORTS. MANTENIMENT EDIFICIS I CONSTRUCCIONS<br>|CONSERV. I MANT. PATRIMONI HISTÒRIC-ARQUITECTÒNIC|.   .<br>EXCAVACIONS|EXCAVACIONS ARQUEOLÒGIQUES CASTELL DE BARBERÀ CAMPANYA|PROJECTE INSONORITZACIÓ SALA CELLER TORRE D'EN GORGS<br>PROJECTE CONSOLIDACIÓ FOSAT I MURS EXTERIORS CASTELL DE<br>BARBERÀ|ENSENYAMENT. MANTENIMENT EDIFICIS I CONSTRUCCIONS<br>CULTURA. MANTENIMENT EDIFICIS I CONSTRUCCIONS|PARC INFANTIL CAN SERRA|ADQUISICIÓ MAT. INVENT. VIA PUBLICA<br>RAMPA ACCESSIBILITAT ESGLÉSIA (PLAÇA DE  LA VILA)<br>PARC INFANTIL PARC EUROPA<br>PARC INFANTIL PLAÇA UNITAT<br>RETIRADA PEDRES MIRADORS PARC CENTRAL<br>|PARCS I JARDINS. ADQUISICIÓ ARBRAT VIARI|NOVES TECNOLOGIES. ADQUISICIÓ I/O DESENVOLUPAMENT<br>APLICACIONS INFORMÀTIQUES|NOVES TECNOLOGIES. INFORMÀTICA REPOSICIÓ EN<br>INFRAESTRUCTURES I ÚS GENERAL<br>|NOVES TECNOLOGIES. EQUIPAMENT PER A PROCESSOS INFORMACIÓ<br>|ARXIU. BÉNS HISTÒRICS|ARXIU. ADQUISICIÓ IMPRESSORA PLÒTER<br>|. .<br>SISTEMA INFORMÀTIC DE CONTROL DE PRESÈNCIA<br>|ADQUISICIÓ MAT INVENT PER EDIFICIS|ADQUISICIÓ MAT. INVENTARIABLE EDIFICIS|PROTECCIÓ CIVIL. MATERIAL INVENTARIABLE CENTRE D'ACOLLIDA<br>|PROTECCIÓ CIVIL. INVERSIÓ INVENTARIABLE|POLICIA LOCAL. SISTEMA DE CONTROL TRÀNSIT<br>POLICIA LOCAL. RADAR MÒVIL SANCIONADOR<br>|
+|1.000,00 €<br>1.000,00 €|50.000,00 €<br>10.000,00 €|.,<br>60.000,00 €|1000000 €|135.000,00 €|50.000,00 €|100.000,00 €||50.000,00 €<br>30.000,00 €|50.000,00 €<br>50.000,00 €|60.000,00 €|50.000,00 €<br>130.000,00 €<br>300.000,00 €<br>1.000,00 €<br>100.000,00 €<br>|56.347,09 €|199.960,00 €|30.000,00 €|30.000,00 €|1.000,00 €|9.000,00 €|.,<br>17.213,80 €|250000 €|40.000,00 €|6.000,00 €|1.500,00 €|430.892,52 €<br>20.802,85 €|
+|1.000,00<br>1.000,00|50.000,00<br>10.000,00|.,<br>50.000,00|1000000|35.000,00|50.000,00|100.000,00||50.000,00<br>30.000,00|40.000,00<br>40.000,00|60.000,00|40.000,00<br>130.000,00<br>300.000,00<br>1.000,00<br>100.000,00<br>|56.347,09|35.400,00|30.000,00|30.000,00|1.000,00|9.000,00|.,<br>13.110,80|250000|25.000,00|6.000,00|1.500,00|430.892,52<br>20.802,85|
+|0,00 €<br>0,00 €|0,00 €<br>0,00 €|,<br>10.000,00 €|000 €|100.000,00 €|0,00 €|0,00 €||0,00 €<br>0,00 €|10.000,00 €<br>10.000,00 €|0,00 €|10.000,00 €<br>0,00 €<br>0,00 €<br>0,00 €<br>0,00 €<br>|0,00 €|164.560,00 €|0,00 €|0,00 €|0,00 €|0,00 €|,<br>4.103,00 €|000 €|15.000,00 €|0,00 €|0,00 €|0,00 €<br>0,00 €|
+
+<!-- pàgina 3 -->
+
+DOCUMENT INF - Informe Codi Segur de Verificació: a19c26e5-792a-49ed-b4b9-6bb461c91064 Origen: Administració Identificador document original: ES_L01082520_2026_1812802 Data d'impressió: 20/03/2026 11:52:16 Pàgina 3 de 5 
+
+ÒRGAN EXPEDIENT Serveis Econòmics X2026003416 SIGNATURES 1.- JOAN FRANCESC MUÑOZ ALTIMIRA - 03/03/2026 2.- NURIA CASTELLA POUGET - 03/03/2026 
+
+|2026<br>2026|2026<br>2026|2026|2026|2026|2026|2026|2026|202|2026<br>|202|2026<br>2026<br>2026<br>|2026<br>2026|2026<br>2026|2026<br>2026|2026<br>2026<br>2026<br>2026|2026|2026|2026|2026|2026|2026<br>2026<br>|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|531<br><br>531|531<br><br>531|531|531|521|521|521|515|515|514<br><br>|514|460<br><br>511<br><br>513<br><br>|460<br><br>460|460<br><br>460|450<br><br>460|450<br><br>450<br><br>450<br><br>450|440|440|440|440|440|440<br><br>440<br><br>|
+|323<br>323|323<br>323|323|323|323|311|311|334|334|231<br>|231|165<br>231<br>337<br>|160<br>161|160<br>160|425<br>160|170<br>170<br>170<br>170|1532|1532|1532|1532|1532|1522<br>1532<br>|
+|62900<br>63200|62500<br>62501|62201|62200|62200|62500|62300|62600|62500|62600<br>|62500|61901<br>62200<br>62200<br>|62904<br>63200|62902<br>62903|60903<br>62901|60001<br>60003<br>60004<br>61000|61905|61904|61903|61902|61900|63200<br>60900<br>|
+|EDUCACIÓ. ALTRES INVERSIONS<br>MILLORES CONDICIONS TÈRMIQUES LLARS I CENTRES ESCOLARS|MOBILIARI LLARS D'INFANTS PÚBLIQUES.<br>MOBILIARI I EQUIPAMENT CUINA CEIP DEL BOSC|OBRA I SUBMINISTRAMENT CUINA CAN LLOBET|TANQUES ESCOLES|PLA DE BARRIS. CUINA I TALLER ESCOLA CASC ANTIC|SALUT. MOBILIARI|MATERIAL INVENTARIABLE|GENT GRAN. EQUIPS PER A PROCESSOS D'INFORMACIÓ|GENT GRAN. MOBILIARI|POLÍTIQUES DE GÈNERE. EQUIPAMENTS PROCESSOS INFORMACIÓ<br>|POLTIQUES DE GNERE. MOBILIARI|CANVI COLUMNES ENLLUMENAT PÚBLIC<br>INSONORITZACIÓ DESPATXOS SERVEIS SOCIALS<br>PORTES ACÚSTIQUES LA NAU BUCS ASSAIG<br>Í  È|REDACCIÓ I DIRECCIÓ PROJECTE CLAVEGUERAM AV TORRE MATEU<br>PROJECTE I OBRA SUBSTITUCIÓ ELEMENTS ELÈCTRICS ESTACIÓ DE<br>BOMBAMENT|REDACCIÓ I DIRECCIÓ PROJECTE CLAVEGUERAM MOLÍ D'EN PLANES<br>OBRES CLAVEGUERAM CASAL SANTA COLOMA|FOTOVOLTAICA NODUS ADEQUACIÓ AUTOCONSUM COL·LECTIU<br>REDACCIÓ I DIRECCIÓ PROJECTE CLAVEGUERAM PLA DELS<br>AVELLANERS|RETIRADA CANYA AMERICANA<br>ADEQUACIÓ PARCEL·LES D'HORTA<br>OBRA CAMÍ SÈQUIA<br>REFORÇ I MILLORA TANQUES HORTA MUNICIPAL|<br>OBRA REURBANITZACIÓ CR SANTA LEOCÀDIA|RETIRADA ASFALT VERMELL ENRIC GRANADOS|RENOVACIÓ PAVIMENTS I VORERES|AVANTPROJECTE STA MARIA. TRAÇADA RONDA INDÚSTRIA/MONTURIOL<br>|ARRANJAMENT PARCS INFANTILS|OBRA ITE VERGE DE MONTSERRAT<br>CONCURS IDEES, REDACCIÓ I DIRECCIÓ PROJECTE CASC ANTIC<br>|
+|4.000,00 €<br>150.000,00 €|11.000,00 €<br>650.000,00 €|1.000,00 €|250.000,00 €|400.000,00 €|800,00 €|5.000,00 €|1.000,00 €|4.000,00 €|1.000,00 €<br>|2.000,00 €|50.000,00 €<br>75.000,00 €<br>1.000,00 €<br>|50.000,00 €<br>150.000,00 €|200.000,00 €<br>75.000,00 €|50.000,00 €<br>175.000,00 €|1.000,00 €<br>1.000,00 €<br>1.000,00 €<br>25.000,00 €|.,<br>175.000,00 €|100000 €|400.000,00 €|25.000,00 €<br>|50.000,00 €|1.000,00 €<br>140.000,00 €<br>|
+|4.000,00<br>0,00 €<br>150.000,00<br>0,00 €|11.000,00<br>0,00 €<br>650.000,00<br>0,00 €|1.000,00<br>0,00 €|250.000,00<br>0,00 €|400.000,00<br>0,00 €|800,00<br>0,00 €|5.000,00<br>0,00 €|1.000,00<br>0,00 €|4.000,00<br>0,00 €|1.000,00<br>0,00 €<br><br>|2.000,00<br>0,00 €|50.000,00<br>0,00 €<br>75.000,00<br>0,00 €<br>1.000,00<br>0,00 €<br><br>|50.000,00<br>0,00 €<br>120.000,00<br>30.000,00 €|200.000,00<br>0,00 €<br>75.000,00<br>0,00 €|50.000,00<br>0,00 €<br>175.000,00<br>0,00 €|1.000,00<br>0,00 €<br>1.000,00<br>0,00 €<br>1.000,00<br>0,00 €<br>25.000,00<br>0,00 €|.,<br>,<br>0,00<br>175.000,00 €|100000<br>000 €|400.000,00<br>0,00 €|25.000,00<br>0,00 €<br>|40.000,00<br>10.000,00 €|1.000,00<br>0,00 €<br>140.000,00<br>0,00 €<br><br>|
+
+<!-- pàgina 4 -->
+
+DOCUMENT INF - Informe Codi Segur de Verificació: a19c26e5-792a-49ed-b4b9-6bb461c91064 Origen: Administració Identificador document original: ES_L01082520_2026_1812802 Data d'impressió: 20/03/2026 11:52:16 Pàgina 4 de 5 
+
+ÒRGAN EXPEDIENT Serveis Econòmics X2026003416 SIGNATURES 1.- JOAN FRANCESC MUÑOZ ALTIMIRA - 03/03/2026 2.- NURIA CASTELLA POUGET - 03/03/2026 
+
+|2026<br>2026<br>2026<br>2026|2026|2026|2026|2026|202||2026|2026<br>|2026<br>2026|2026|2026<br>2026|2026<br>2026|2026|2026<br>|2026<br>2026|2026|2026<br>|2026|2026<br>|2026|2026|2026|2026<br>2026|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|4<br><br>550<br>342<br>64000<br>PROJECTE COBERTA PISTES BÀSQUET CAN SERRA<br><br>570<br>1522<br>63200<br>REHABILITACIÓ HABITATGE TITULARITAT MUNICIPAL O CEDITS<br><br>600<br>924<br>62500<br>MOBILIARI SALA MARQUESOS<br>**TOTAL CAPÍTOL VI**<br><br>220<br>920<br>78000<br>TRANSFERÈNCIA FONS SOCIAL. REPRESENTANTS PERSONAL|550<br>342<br>64001<br>PROJECTE DE MILLORES I TRASLLAT NECESSARIS DE LES<br>INSTAL·LACIONS IEM MARIA REVERTER I CAN LLOBET|550<br>342<br>63202<br>TANCA PERIMETRAL CAMP DE FUTBOL LA ROMÀNICA|<br><br>550<br>342<br>63201<br>COBERTA PISCINA IEM CAN LLOBET|550<br>342<br>63200<br>CLIMA IEM CAN LLOBET (VESTIDORS I SALA FITNESS)|550<br>342<br>62206<br>PROJECTE I OBRA PORTES VESTIDORS CAMP DE FUTBOL LA ROMNICA|À|550<br>342<br>62204<br>OBRES ESPAI ACTIVACIÓ CAMP DE FUTBOL LA ROMÀNICA|550<br>342<br>62202<br>PORTES I ARMARIS VESTIDORS CAMP DE FÚTOL ANTONI SERRA<br><br><br><br><br>|540<br>3321<br>63200<br>OBRES REFORMA CLIMA BIBLIOTECA ESTEVE PALUZIE<br><br>550<br>340<br>63300<br>ESPORTS MAQUINÀRIA, INSTAL.LACIONS I UTILLATGE|540<br>3321<br>62500<br>BIBLIOTECA. MOBILIARI|<br><br>540<br>333<br>63201<br>PROJECTE I OBRA REPARACIÓ TMC<br><br>540<br>933<br>61900<br>MILLORA CLIMATITZACIÓ CENTRE CÍVIC CA N'AMIGUET|540<br>333<br>62300<br>TMC. INVERSIÓ MAQUINÀRIA, INSTAL·LACIONS I UTILLATGE<br><br>540<br>333<br>62500<br>INVERSIÓ MOBILIARI|540<br>333<br>62202<br>TENDAL CASAL CAN GORGS|540<br>333<br>62201<br>OBRA COBERTA I CLIMA AUDITORI MARIA FELIU<br><br><br><br><br>|540<br>330<br>62300<br>SERVEIS DE CULTURA. INVERSIÓ NOVA ASSOCIADA AL FUNCIONAMENT<br><br>540<br>333<br>62200<br>OBRA MILLORA CLIMA TORRE D'EN GORGS|540<br>323<br>62300<br>UTILLATGE|531<br>323<br>64004<br>PROJECTE PORXO INFANTIL I JARDINERES ESCOLA ELISA BADIA<br><br><br><br><br>PROMOCIÓ CULTURAL. MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES I<br>|531<br>323<br>64003<br>PROJECTES RETIRADA AMIANT ESCOLA ELISA BADIA|<br><br>531<br>323<br>64002<br>PROJECTE CANVI FINESTRES ESCOLA ELISA BADIA 2A FASE<br><br><br><br><br>|531<br>323<br>64001<br>PROJECTE CANVI FINESTRES ESCOLA  PABLO PICASSO|531<br>323<br>64000<br>PROJECTE CUINA CAN LLOBET|531<br>323<br>63203<br>PAVIMENT GIMNÀS ELISA BADIA|531<br>323<br>63201<br>OBRES PISTA ESPORTIVA ELISA BADIA<br><br>531<br>323<br>63202<br>PAVIMENT PB ESCOLA PABLO PICASSO|
+|35.000,00 €<br>20.000,00 €<br>7.000,00 €<br>**8.459.720,31 €**<br>711,60 €|<br>35.000,00 €|1.000,00 €|.,<br>800.000,00 €|100000 €|1.000,00 €||1.000,00 €|70.000,00 €<br>|1.162.224,05 €<br>40.000,00 €|2.500,00 €|.,<br>100.000,00 €<br>50.000,00 €|<br>100.000,00 €<br>150000 €|25.000,00 €|150.000,00 €<br>|7.500,00 €<br>1.000,00 €|5.000,00 €|1.000,00 €<br>|1.000,00 €|.,<br>1.000,00 €<br>|100000 €|30.000,00 €|225.000,00 €|160.000,00 €<br>180.000,00 €|
+|35.000,00<br>0,00 €<br>20.000,00<br>0,00 €<br>7.000,00<br>0,00 €<br>**6.758.833,26**<br>**660.987,05 €**<br>711,60 €|<br>35.000,00<br>0,00 €|1.000,00<br>0,00 €|.,<br>,<br>800.000,00<br>0,00 €|100000<br>000 €|1.000,00<br>0,00 €||1.000,00<br>0,00 €|70.000,00<br>0,00 €<br><br>|0,00<br>122.324,05 €<br>40.000,00<br>0,00 €|2.500,00<br>0,00 €|.,<br>,<br>100.000,00<br>0,00 €<br>50.000,00<br>0,00 €|<br>100.000,00<br>0,00 €<br>150000<br>000 €|25.000,00<br>0,00 €|150.000,00<br>0,00 €<br><br>|7.500,00<br>0,00 €<br>1.000,00<br>0,00 €|5.000,00<br>0,00 €|1.000,00<br>0,00 €<br><br>|1.000,00<br>0,00 €|.,<br>,<br>1.000,00<br>0,00 €<br><br>|100000<br>000 €|30.000,00<br>0,00 €|225.000,00<br>0,00 €|160.000,00<br>0,00 €<br>180.000,00<br>0,00 €|
+
+<!-- pàgina 5 -->
+
+DOCUMENT INF - Informe Codi Segur de Verificació: a19c26e5-792a-49ed-b4b9-6bb461c91064 Origen: Administració Identificador document original: ES_L01082520_2026_1812802 Data d'impressió: 20/03/2026 11:52:16 Pàgina 5 de 5 
+
+EXPEDIENT X2026003416 
+
+|ÒRGAN<br>Serveis Econòmics|
+|---|
+|SIGNATURES<br>1.- JOAN FRANCESC MUÑOZ ALTIMIRA - 03/03/2026<br>2.- NURIA CASTELLA POUGET - 03/03/2026|
+
+
+|5|
+|---|
+
+
+|Ba<br>Ca|Pe<br>Pr|||2026|2026|
+|---|---|---|---|---|---|
+|rberà del Vallès, a data d<br>p de l’Àrea de Serveis E|r tant, es proposa canviar e<br>essupost de l’exercici 2026|||440<br>943<br>76400|410<br>942<br>76400|
+|e la signatura<br>conòmics|l finançament dels crèdits dels projectes anteriors, per<br>per baixes i suplements de crèdit, finançats amb roma|**TOTAL PRÉSTEC**|**TOTAL CAPÍTOL VII**|OBRA AMB. REFUGI CLIMÀTIC ST OLEGUER/RDA CA N'AMIGUET|ÂREA METROPOLITANA. IBI|
+||un import tota<br>nent de tresore||**998.481,36 €**|50.000,00 €|947.769,76 €|
+|Vist-i-plau<br>Regidor de|l de**6.808.833,26 €,** <br>ria per a despeses g|**6.808.833,26 €**|**50.000,00 €**|50.000,00||
+|l’Àrea|i procedir a modificar el<br>enerals.||**948.481,36 €**|0,00 €|947.769,76 €|
+
