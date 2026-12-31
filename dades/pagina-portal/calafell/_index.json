@@ -14,21 +14,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 1841,
+  "total": 1843,
   "pagines": 135,
   "pagines_text": 96,
-  "documents": 1706,
-  "documents_text": 1459,
+  "documents": 1708,
+  "documents_text": 1461,
   "sense_text": 41,
   "errors": 208,
-  "paraules": 18910864,
+  "paraules": 19753139,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 95,
   "seccions_antigues": 0,
   "actualitzat_propi": "2026-12-17",
   "seccions_propies_amb_data": 53,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 57367
+  "pagines_pdf": 63202
  },
  "documents": [
   {
@@ -33684,8 +33684,46 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--2d0e4d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--cd8cb7",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "43037",
+   "titol": "2025 Execució Trimestral - Ejecución Trimestral",
+   "url": "https://seu-e.cat/documents/3017083/19624935/2025+Execuci%C3%B3+Trimestral+-+Ejecuci%C3%B3n+Trimestral/d2619a1b-68bf-45cb-a1a0-3d3133590018",
+   "data": "2025",
+   "pdf": "https://seu-e.cat/documents/3017083/19624935/2025+Execuci%C3%B3+Trimestral+-+Ejecuci%C3%B3n+Trimestral/d2619a1b-68bf-45cb-a1a0-3d3133590018",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 420356,
+   "pagines": 2877,
+   "extraccio": "text-natiu",
+   "sha256": "1f14bdd0026138def33df31af149a3d574a5fa223126e6243e5ea29fe0441a92",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 546 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--cd8cb7.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5622d6",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+   "ine": "43037",
+   "titol": "2024 Execució Trimestral - Ejecución Trimestral",
+   "url": "https://seu-e.cat/documents/3017083/16982090/2024+Execuci%C3%B3+Trimestral+-+Ejecuci%C3%B3n+Trimestral/88ab02ef-1692-467a-8847-630417324868",
+   "data": "2024",
+   "pdf": "https://seu-e.cat/documents/3017083/16982090/2024+Execuci%C3%B3+Trimestral+-+Ejecuci%C3%B3n+Trimestral/88ab02ef-1692-467a-8847-630417324868",
+   "dins_de": "pagina--gestio-economica--pressupost--execucio-pressupostaria-trimestral",
+   "paraules": 421919,
+   "pagines": 2958,
+   "extraccio": "text-natiu",
+   "sha256": "83b2ec5f14d0629f3dda36345dee55cac10659f47f7885ff169c16783831cf2d",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 560 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--5622d6.md"
   }
  ],
- "pendents": 3763,
+ "pendents": 2056,
  "en_curs": true
 }

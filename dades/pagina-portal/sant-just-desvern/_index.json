@@ -14,21 +14,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 1745,
+  "total": 1748,
   "pagines": 135,
   "pagines_text": 75,
-  "documents": 1610,
-  "documents_text": 1290,
+  "documents": 1613,
+  "documents_text": 1292,
   "sense_text": 69,
-  "errors": 296,
-  "paraules": 11072174,
+  "errors": 297,
+  "paraules": 11388292,
   "actualitzat": "2026-12-30",
   "seccions_amb_data": 75,
   "seccions_antigues": 2,
   "actualitzat_propi": "2026-12-22",
   "seccions_propies_amb_data": 44,
   "actualitzat_extern": "2026-12-30",
-  "pagines_pdf": 25020
+  "pagines_pdf": 25905
  },
  "documents": [
   {
@@ -32184,8 +32184,59 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--793ff2.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--67061d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria",
+   "ine": "08221",
+   "titol": "2015",
+   "url": "https://www.seu-e.cat/documents/27734/10341643/Estabilitat+pressupost%C3%A0ria+2015.pdf/bb12254d-46dc-42c8-aff7-d5daaeae1458",
+   "data": "2015",
+   "pdf": "https://www.seu-e.cat/documents/27734/10341643/Estabilitat+pressupost%C3%A0ria+2015.pdf/bb12254d-46dc-42c8-aff7-d5daaeae1458",
+   "dins_de": "pagina--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria",
+   "paraules": 9299,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "f3a0d5ac25468852b29da3d00fc2aeac91cd83e631c36118d90bdf888342d785",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--compliment-dels-objectius-d-estabilitat-pressupostaria--67061d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--compte-general--5bf7e8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/compte-general",
+   "ine": "08221",
+   "titol": "Compte General 2023",
+   "url": "https://www.seu-e.cat/documents/27734/7048899/CompteGeneral/2d7e102e-4863-4303-8d0f-7705752b75eb",
+   "data": "2023",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--compte-general",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://www.seu-e.cat/documents/27734/7048899/CompteGeneral/2d7e102e-4863-4303-8d0f-7705752b75eb"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--compte-general--364aee",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/compte-general",
+   "ine": "08221",
+   "titol": "Compte General 2024",
+   "url": "https://www.seu-e.cat/documents/27734/18565526/COMPTES+ANUALS_2024.pdf/b8b85aa4-2942-4b19-9846-06c7b8161d66",
+   "data": "2024",
+   "pdf": "https://www.seu-e.cat/documents/27734/18565526/COMPTES+ANUALS_2024.pdf/b8b85aa4-2942-4b19-9846-06c7b8161d66",
+   "dins_de": "pagina--gestio-economica--pressupost--compte-general",
+   "paraules": 306819,
+   "pagines": 864,
+   "extraccio": "text-natiu",
+   "sha256": "6fa534152f0fda1cc467cdd903d9eb06aa64995d37c4199cf8f124cb27ed7ef7",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 0 pagines i 21 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--compte-general--364aee.md"
   }
  ],
- "pendents": 1750,
+ "pendents": 1747,
  "en_curs": true
 }
