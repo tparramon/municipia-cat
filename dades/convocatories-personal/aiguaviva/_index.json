@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-31",
  "resum": {
-  "total": 71,
+  "total": 72,
   "amb_text": 50,
   "sense_document": 3,
   "sense_text": 0,
   "pendent_ocr": 1,
-  "errors": 17,
+  "errors": 18,
   "pagines": 297,
   "ocr": 0,
-  "pendents": 1
+  "pendents": 0
  },
- "pendents": 1,
+ "pendents": 0,
  "documents": [
   {
    "id": "CP-2026-d19957",
@@ -1426,6 +1426,26 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7839453",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2015-105603",
+   "titol": "1 plaça de Peó de brigada",
+   "data": "2015-02-10",
+   "url": "http://www.aiguaviva.info/documents/noticia/noticia213.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir http://www.aiguaviva.info/documents/noticia/noticia213.pdf (http://www.aiguaviva.info/documents/noticia/noticia213.pdf: <urlopen error timed out>)",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   },
   {
