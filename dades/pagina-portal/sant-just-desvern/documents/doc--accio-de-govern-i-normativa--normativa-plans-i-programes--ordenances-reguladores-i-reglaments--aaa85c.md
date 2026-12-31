@@ -1,0 +1,42 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aaa85c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08221"
+titol: "Ordenança municipal de civisme i convivència ciutadana — Aprovació inicial (BOPB)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&03/022011007067.pdf"
+data: "2011-03-28"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&03/022011007067.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/379984"
+pagines: 1
+paraules: 323
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Dilluns, 28 de març de 2011 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Sant Just Desvern** 
+
+## _EDICTE_ 
+
+El Ple de l'Ajuntament de Sant Just Desvern, en sessió celebrada en data 24 de febrer de 2011 va adoptar l'acord d'aprovar inicialment l'Ordenança municipal de Civisme i Convivència Ciutadana. 
+
+En compliment del tràmit d'informació pública, l'acord esmentat i el text de l'Ordenança es poden consultar a la Secretaria Municipal durant el termini de 2 mesos des de la publicació d'aquest anunci al Butlletí Oficial de la Província. Aquest mateix anunci es publicarà al Diari Oficial de la Generalitat de Catalunya, al diari el Periòdic de Catalunya i al tauler d'edictes de la Corporació. 
+
+Això no obstant, el termini final d’informació pública coincidirà amb el del diari oficial que es publiqui en darrer terme. 
+
+Les reclamacions i al·legacions es poden presentar davant de l'Ajuntament dintre del mateix termini d'informació pública, per qualsevol dels mitjans que permet la Llei 30/1992, de 26 de novembre, de règim jurídic de les administracions públiques i del procediment administratiu comú. 
+
+Si no s'hi presenta cap reclamació ni al·legació, l'Ordenança municipal de Civisme i Convivència Ciutadana esdevindrà aprovat/ada definitivament, sense cap tràmit ulterior, llevat de la seva publicació, tal com disposen l'article 178.2 c) del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya, l’article 70.2 de la Llei 7/1985, de 2 d'abril, reguladora de les bases de règim local, en concordança amb l'article 66 del Decret 179/1995, de 13 de juny, pel qual s’aprova el Reglament d’obres, activitats i serveis dels ens locals. 
+
+Sant Just Desvern, 10 de març de 2011 L'alcalde, Josep Perpinyà i Palau 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002
+
