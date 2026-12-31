@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/vimbodiipoblet/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 30,
-  "publicacions": 10,
-  "publicacions_text": 10,
-  "amb_text": 10
+  "pagines": 85,
+  "publicacions": 11,
+  "publicacions_text": 11,
+  "amb_text": 11
  },
  "exercicis": [
   2025,
@@ -402,6 +402,65 @@
     "contingut": "anunci",
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 1 sobre taxes i 1 de contribucions especials (BOPT)"
+   }
+  },
+  {
+   "id": "OF-2026-8b0de7",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 1 sobre taxes i 1 de contribucions especials (BOPT)",
+   "data": "2026-12-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/368086",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/368086",
+   "fitxer": "documents/OF-2026-8b0de7.md",
+   "pagines": 55,
+   "paraules": 24790,
+   "sha256": "d1e75b5d39c1211e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 55,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22459282",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "TX-SUBMINISTRAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "17"
+     ],
+     "TX-EQUIPAMENTS": [
+      "17"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "4 ordenances fiscals sobre impostos, 1 sobre taxes i 1 de contribucions especials (BOPT)"
    }
