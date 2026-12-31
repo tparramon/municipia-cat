@@ -1,0 +1,78 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--7c32ed"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "17095"
+titol: "Ajuntament de Lloret de Mar 3r Trimestre exercici 2024"
+url: "https://seu-e.cat/documents/28520/19811947/Ajuntament+de+Lloret+de+Mar+3r+Trimestre+exercici+2024/7d10e2ba-e71e-4c19-ae81-f910d57bfa2e"
+data: "2024"
+pdf: "https://seu-e.cat/documents/28520/19811947/Ajuntament+de+Lloret+de+Mar+3r+Trimestre+exercici+2024/7d10e2ba-e71e-4c19-ae81-f910d57bfa2e"
+pagines: 2
+paraules: 967
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 03/11/2024_ 
+
+_8:58:54_ 
+
+**AJUNTAMENT DE LLORET DE MAR** 
+
+_1_ 
+
+PRESSUPOST DE DESPESES 2024 
+
+_Pàg._ 
+
+# **ESTAT D´EXECUCIÓ DES DE 1/1/2024 FINS A 30/9/2024** 
+
+|Classificació<br>Capítols|DENOMINACIÓ DELS CAPÍTOLS|Crèdits<br>inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de pag.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|**1**|DESPESES DE PERSONAL|22.459.020,00|785.620,70|23.244.640,70|15.755.035,50|15.762.555,10|9.946,36|15.752.608,74|2.426,76|7.489.605,20|
+|**2**|DESPESES BÉNS CORRENTS I SERVEIS|55.165.713,00|2.784.878,00|57.950.591,00|31.806.204,49|29.268.668,68|63.662,44|29.205.006,24|2.601.198,25|26.144.386,51|
+|**3**|DESPESES FINANCERES|1.285.000,00||1.285.000,00|903.922,14|894.058,59|196,98|893.861,61|10.060,53|381.077,86|
+|**4**|TRANSFERÈNCIES CORRENTS|3.526.450,00|278.535,25|3.804.985,25|2.648.796,21|2.229.792,43|800,95|2.228.991,48|419.804,73|1.156.189,04|
+|**5**|FONS DE CONTINGÈNCIA|348.897,00|-176.966,59|171.930,41||||||171.930,41|
+||Total d´operacions corrents:|82.785.080,00|3.672.067,36|86.457.147,36|51.113.958,34|48.155.074,80|74.606,73|48.080.468,07|3.033.490,27|35.343.189,02|
+|**6**|INVERSIONS REALS|7.409.700,00|31.184.726,25|38.594.426,25|7.219.584,35|5.806.263,28||5.806.263,28|1.413.321,07|31.374.841,90|
+|**7**|TRANSFERÈNCIES DE CAPITAL|84.000,00|204.358,12|288.358,12|49.832,28|42.683,28||42.683,28|7.149,00|238.525,84|
+||Total d´operacions de capital:|7.493.700,00|31.389.084,37|38.882.784,37|7.269.416,63|5.848.946,56||5.848.946,56|1.420.470,07|31.613.367,74|
+|**8**|ACTIUS FINANCERS|75.600,00||75.600,00|22.000,00|22.000,00||22.000,00||53.600,00|
+|**9**|PASSIUS FINANCERS|5.006.000,00||5.006.000,00|3.770.951,90|3.770.951,90||3.770.951,90||1.235.048,10|
+||Total d´operacions financeres:|5.081.600,00||5.081.600,00|3.792.951,90|3.792.951,90||3.792.951,90||1.288.648,10|
+||**Suma**|95.360.380,00|35.061.151,73|130.421.531,73|62.176.326,87|57.796.973,26|74.606,73|57.722.366,53|4.453.960,34|68.245.204,86|
+
+<!-- pàgina 2 -->
+
+_03/11/2024_ 
+
+_9:32:03_ 
+
+# **AJUNTAMENT DE LLORET DE MAR** 
+
+PRESSUPOST D´INGRESSOS 
+
+# 2024 
+
+_Data obtenció_ 
+
+_Pàg. 1_ 
+
+# **ESTAT D´EXECUCIÓ DES DE 1/1/2024 FINS A 30/9/2024** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Previsions inicials|Modificacions|Previsions<br>definitives|Drets nets<br>|Der/Prev|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida<br>R|ec/Der|Pendent de cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|**1**|IMPOSTOS DIRECTES|25.690.100,00||25.690.100,00|26.474.681,56|103,05|15.067.718,69|94.015,21|14.973.703,48|56,56|11.500.978,08|784.581,56|
+|**2**|IMPOSTOS INDIRECTES|800.100,00||800.100,00|524.747,79|65,59|390.468,11|44.214,62|346.253,49|65,98|178.494,30|-275.352,21|
+|**3**|TAXES, PREUS PÚBLICS I<br>ALTRES INGRESSOS|44.621.812,00|34.322,29|44.656.134,29|32.831.123,21|73,52|26.616.494,30|143.872,30|26.472.622,00|80,63|6.358.501,21|-11.825.011,08|
+|**4**|TRANSFERÈNCIES CORRENTS|16.743.658,00|933.928,33|17.677.586,33|10.258.190,60|58,03|10.334.210,31|87.374,71|10.246.835,60|99,89|11.355,00|-7.419.395,73|
+|**5**|INGRESSOS PATRIMONIALS|1.730.110,00||1.730.110,00|982.915,08|56,81|936.295,59||936.295,59|95,26|46.619,49|-747.194,92|
+||Total d´operacions corrents:|89.585.780,00|968.250,62|90.554.030,62|71.071.658,24|78,49|53.345.187,00|369.476,84|52.975.710,16|74,54|18.095.948,08|-19.482.372,38|
+|**7**|TRANSFERÈNCIES DE CAPITAL|693.000,00|5.934.516,68|6.627.516,68|2.491.969,50|37,60|2.491.969,50||2.491.969,50<br>|100,00||-4.135.547,18|
+|**8**|ACTIUS FINANCERS|75.600,00|21.548.960,79|21.624.560,79|22.000,00|0,10|15.604,63||15.604,63|70,93|6.395,37|-21.602.560,79|
+|**9**|PASSIUS FINANCERS|5.006.000,00|6.609.423,64|11.615.423,64|5.006.000,00|43,10|5.006.000,00||5.006.000,00<br>|100,00||-6.609.423,64|
+||Total d´operacions de capital:<br>**Suma**|5.774.600,00<br>95.360.380,00|34.092.901,11<br>35.061.151,73|39.867.501,11<br>130.421.531,73|7.519.969,50<br>78.591.627,74|18,86<br>60,26|7.513.574,13<br>60.858.761,13|369.476,84|7.513.574,13<br>60.489.284,29|99,91<br>76,97|6.395,37<br>18.102.343,45|-32.347.531,61<br>-51.829.903,99|
+
