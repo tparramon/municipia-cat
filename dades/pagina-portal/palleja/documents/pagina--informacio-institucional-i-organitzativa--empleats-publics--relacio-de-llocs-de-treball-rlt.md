@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "08157"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/palleja/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-data: "2026-12-29"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 403

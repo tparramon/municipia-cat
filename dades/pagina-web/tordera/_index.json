@@ -18,7 +18,7 @@
    }
   ]
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 3,
@@ -38,6 +38,27 @@
   "pagines_pdf": 82
  },
  "documents": [
+  {
+   "id": "doc--participacio--directori-d-associacions-i-entitats--5a0891",
+   "classe": "document",
+   "seccio": "participacio/directori-d-associacions-i-entitats",
+   "ine": "08284",
+   "titol": "Obligacions legals i documentals de les entitats Diana Pérez (17 de maig de 2025",
+   "url": "https://www.tordera.cat/media/repository/noticies/doc/2025/17_05_25_Obligacions_Jornada_Tordera__definitiu.pdf",
+   "data": "2025",
+   "pdf": "https://www.tordera.cat/media/repository/noticies/doc/2025/17_05_25_Obligacions_Jornada_Tordera__definitiu.pdf",
+   "dins_de": "https://www.tordera.cat/tordera/entitats-i-associacions",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4045,
+   "pagines": 75,
+   "extraccio": "mixt",
+   "sha256": "30c98d4dcb6b8e062e2a1e90802c6a57f74d9613bf70848f8e71bb729652b928",
+   "format": "pdf",
+   "avisos": "15 de 75 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--5a0891.md"
+  },
   {
    "id": "doc--participacio--directori-d-associacions-i-entitats--663d78",
    "classe": "document",
@@ -77,27 +98,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--7d0ba5.md"
-  },
-  {
-   "id": "doc--participacio--directori-d-associacions-i-entitats--5a0891",
-   "classe": "document",
-   "seccio": "participacio/directori-d-associacions-i-entitats",
-   "ine": "08284",
-   "titol": "Obligacions legals i documentals de les entitats Diana Pérez (17 de maig de 2025",
-   "url": "https://www.tordera.cat/media/repository/noticies/doc/2025/17_05_25_Obligacions_Jornada_Tordera__definitiu.pdf",
-   "data": "2025",
-   "pdf": "https://www.tordera.cat/media/repository/noticies/doc/2025/17_05_25_Obligacions_Jornada_Tordera__definitiu.pdf",
-   "dins_de": "https://www.tordera.cat/tordera/entitats-i-associacions",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 4045,
-   "pagines": 75,
-   "extraccio": "mixt",
-   "sha256": "30c98d4dcb6b8e062e2a1e90802c6a57f74d9613bf70848f8e71bb729652b928",
-   "format": "pdf",
-   "avisos": "15 de 75 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--participacio--directori-d-associacions-i-entitats--5a0891.md"
   }
  ],
  "pendents": 0

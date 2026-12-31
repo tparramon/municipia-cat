@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17015"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/banyoles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-30"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 1259
@@ -15,9 +15,9 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Ordenança reguladora de les prestacions patrimonials públiques no tributàries | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8224019) | True |
 | Reglament per a la prestació del servei públic de recàrrega de vehicles elèctrics de titularitat municipal | 2026-12-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22644992) | True |
 | Planejament urbanístic | 2026-12-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6600768) | True |
-| Ordenança reguladora de les prestacions patrimonials públiques no tributàries | 2026-11-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8224019) | True |
 | Pla local d'habitatge | 2026-05-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19973556) | True |
 | Pla de protecció civil | 2025-11-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/418662) | True |
 | Pla especial de protecció del patrimoni | 2025-10-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20483806) | True |

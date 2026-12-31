@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "43004"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/alcanar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-data: "2026-12-28"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 2053
@@ -23,6 +23,7 @@ ANUNCIS RESULTATS DELS PROCESSOS DE SELECCIÓ PROFESSORAT DE L'ESCOLA MUNICIPAL 
 
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
+| 1 plaça de Tècnic auxiliar turisme | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13660527) | 2026-12-29T00:00:00 | 2024-06-05T00:00:00 |
 | Borsa de treball de places de Professor de percussió | 2026-12-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22208804) | 2026-12-18T00:00:00 | 2026-10-02T00:00:00 |
 | Borsa de treball de places d'Interventor | 2026-12-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22353627) | 2026-12-17T00:00:00 | 2026-11-19T00:00:00 |
 | 1 plaça d'Auxiliar administratiu | 2026-12-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19586818) | 2026-12-15T00:00:00 | 2026-10-09T00:00:00 |
@@ -70,7 +71,6 @@ ANUNCIS RESULTATS DELS PROCESSOS DE SELECCIÓ PROFESSORAT DE L'ESCOLA MUNICIPAL 
 | 2 places de Professor de música a l'Escola Municipal de Música d'Alcanar (EMMA) | 2024-10-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13660457) | 2024-10-04T00:00:00 | 2024-05-24T00:00:00 |
 | 4 places d'Administratiu | 2024-10-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13660715) | 2024-10-02T00:00:00 | 2024-04-29T00:00:00 |
 | 6 places de Professor de música a l'Escola Municipal de Música d'Alcanar (EMMA) | 2024-10-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13660382) | 2024-10-01T00:00:00 | 2023-05-24T00:00:00 |
-| 1 plaça de Tècnic auxiliar turisme | 2024-10-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13660527) | 2024-10-01T00:00:00 | 2024-06-05T00:00:00 |
 | 1 plaça d'Auxiliar de biblioteca | 2024-09-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13660477) | 2024-09-30T00:00:00 | 2024-04-29T00:00:00 |
 | 1 plaça d'Arquitecte tècnic | 2024-09-20T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/13660392) | 2024-09-20T00:00:00 | 2024-06-06T00:00:00 |
 | Borsa de treball de places de Professor de sensibilització musical | 2024-07-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17737776) | 2024-07-31T00:00:00 | 2024-07-15T00:00:00 |

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "17015"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/banyoles/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-30"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 704
@@ -77,8 +77,8 @@ Modificacions de crèdit del 2019, del 2020, del 2021, del 2022 i del 2023.
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2027 | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22596816) | True |
 | Pressupost i plantilla per a l'any 2026 | 2026-12-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20694465) | True |
-| Pressupost i plantilla per a l'any 2027 | 2026-12-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22596816) | True |
 | Pressupost i plantilla per a l'any 2025 | 2026-06-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18484774) | True |
 | Pressupost i plantilla per a l'any 2024 | 2025-07-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16460952) | False |
 | Pressupost i plantilla per a l'any 2023 | 2024-07-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14345029) | False |

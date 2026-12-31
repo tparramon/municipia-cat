@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/agend
 municipi: "08208"
 titol: "Agenda d'activitats"
 url: "https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/agenda-d-activitats"
-data: "2026-10-26"
+data: "2026-12-28"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 31
@@ -21,4 +21,4 @@ motor: "6"
 
 Data de pròxima actualització: els tres enllaços remeten a les agendes publicades a la web sesrovires.cat,
 
-que s'actualitzen amb una periodicitat setmanal
+que s'actualitzen amb una periodicitat setmanal.

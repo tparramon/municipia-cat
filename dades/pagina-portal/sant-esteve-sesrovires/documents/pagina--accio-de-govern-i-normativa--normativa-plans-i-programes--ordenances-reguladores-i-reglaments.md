@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08208"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-25"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1272
+paraules: 1286
 extraccio: "html"
 motor: "6"
 ---
@@ -25,6 +25,8 @@ Data de pròxima actualització: anualment
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Ordenança municipal sobre estacionament regulat | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/94231) | True |
+| Ordenança de mobilitat i d'estacionament regulat | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22734601) | True |
 | Reglament orgànic municipal | 2026-09-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/428615) | True |
 | Pla de protecció civil | 2026-08-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7955950) | True |
 | Planejament urbanístic | 2026-07-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7715237) | True |
@@ -34,7 +36,6 @@ Data de pròxima actualització: anualment
 | Reglament del Consell d'infància i adolescència | 2025-10-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19865463) | True |
 | Reglament d'ús del servei públic de punts de recàrrega de vehicles elèctrics i híbrids endollables | 2025-07-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19223390) | True |
 | Plànol de delimitació de mesures de prevenció dels incendis forestals en les urbanitzacions, els nuclis de població, les edificacions i les instal·lacions situats en terrenys forestals | 2025-07-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17377936) | True |
-| Ordenança municipal sobre estacionament regulat | 2025-04-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/94231) | True |
 | Reglament de les instal·lacions esportives municipals | 2025-04-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/205834) | True |
 | Pla d'actuació municipal (PAM) | 2024-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18641256) | True |
 | Pla d'accessibilitat | 2024-11-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19257085) | True |

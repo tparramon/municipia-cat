@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
 municipi: "08208"
 titol: "Incidències de serveis"
 url: "https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/incidencies-de-serveis"
-data: "2026-09-18"
+data: "2026-12-28"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 188
@@ -45,4 +45,4 @@ També es publiquen les incidències en les xarxes socials
 
 [Política de Protecció de dades](https://santestevesesrovires.eadministracio.cat/transparency/7be9e560-cab8-4f47-bcb8-df9f6e7f2728/).
 
-Data de pròxima actualització: en produir-se canvis
+Data de pròxima actualització: en produir-se canvis.

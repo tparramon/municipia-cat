@@ -1964,21 +1964,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 1266,
+  "total": 1268,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1266,
-  "documents_text": 1120,
+  "documents": 1268,
+  "documents_text": 1122,
   "sense_text": 29,
   "errors": 15,
-  "paraules": 14407614,
+  "paraules": 14425574,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 29735
+  "pagines_pdf": 29754
  },
  "documents": [
   {
@@ -28630,10 +28630,48 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7b787a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--8e253a",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08208",
+   "titol": "P0820700C_2016_NOR_BALANC",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/32643a28-2757-455b-9287-1166122bba3e",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0fc00733-ca54-45bb-b197-ba7a1e5b86d2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 677,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ab75e90db06f32afdbff334956436e50cc95abba8a5d1415a4e4286badf04932",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--8e253a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--7ae985",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08208",
+   "titol": "P0820700C_2016_NOR_LIQUIDACIO",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/5d53b421-eb0f-4ff2-9e3b-477144054a16",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0fc00733-ca54-45bb-b197-ba7a1e5b86d2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 17283,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "abc4dd4d3d0c02f7fa58cacab3c834330ddc3314948dc450e02b211b1f5d9833",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7ae985.md"
   }
  ],
- "pendents": 2008,
+ "pendents": 1991,
  "avisos": [
-  "sant-esteve-sesrovires: 1993 dels 2053 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "sant-esteve-sesrovires: 1962 dels 2022 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

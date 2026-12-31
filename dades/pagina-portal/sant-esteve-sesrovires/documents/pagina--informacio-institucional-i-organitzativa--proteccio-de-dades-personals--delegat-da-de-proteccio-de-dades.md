@@ -13,6 +13,6 @@ paraules: 67
 extraccio: "html"
 motor: "6"
 ---
-L'informem que l'Ajuntament compta amb Delegada de Protecció de Dades, amb la qual podrà posar-se en contacte per sol·licitar més informació a l'adreça postal de l'Ajuntament (C/ Major, 8-10, 08635, Sant Esteve Sesrovires) o bé a la següent direcció: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#314254421f41435e45545252585e555055544271425442435e47584354421f525045). També, podrà utilitzar el formulari de contacte amb la Delegada de Protecció de Dades en la següent url: [https://santestevesesrovires.eadministracio.cat](https://santestevesesrovires.eadministracio.cat/).
+L'informem que l'Ajuntament compta amb Delegada de Protecció de Dades, amb la qual podrà posar-se en contacte per sol·licitar més informació a l'adreça postal de l'Ajuntament (C/ Major, 8-10, 08635, Sant Esteve Sesrovires) o bé a la següent direcció: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2a594f59045a58455e4f494943454e4b4e4f596a594f5958455c43584f5904494b5e). També, podrà utilitzar el formulari de contacte amb la Delegada de Protecció de Dades en la següent url: [https://santestevesesrovires.eadministracio.cat](https://santestevesesrovires.eadministracio.cat/).
 
 Data de pròxima actualització: en produir-se canvis
