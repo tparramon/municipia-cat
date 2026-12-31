@@ -14,21 +14,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 1304,
+  "total": 1306,
   "pagines": 135,
   "pagines_text": 66,
-  "documents": 1169,
-  "documents_text": 1044,
+  "documents": 1171,
+  "documents_text": 1046,
   "sense_text": 80,
   "errors": 113,
-  "paraules": 8967365,
+  "paraules": 9558054,
   "actualitzat": "2026-12-18",
   "seccions_amb_data": 63,
   "seccions_antigues": 7,
   "actualitzat_propi": "2026-07-16",
   "seccions_propies_amb_data": 25,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 20568
+  "pagines_pdf": 21211
  },
  "documents": [
   {
@@ -23634,8 +23634,44 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--bd8fdd.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--09c14c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "08263",
+   "titol": "Relació de factures 2017",
+   "url": "https://seu-e.cat/documents/29361/3364997/Relaci%C3%B3+de+factures+2017/012c74a6-4361-44cd-9380-0d4c69f01469",
+   "data": "2017",
+   "pdf": "https://seu-e.cat/documents/29361/3364997/Relaci%C3%B3+de+factures+2017/012c74a6-4361-44cd-9380-0d4c69f01469",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 313775,
+   "pagines": 337,
+   "extraccio": "text-natiu",
+   "sha256": "2ea1c656e9b956ebf8064c163d6fc003e8f6cbc6ee072371106c3c50c7f07637",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--09c14c.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--e15ab7",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
+   "ine": "08263",
+   "titol": "Relació de factures 2016",
+   "url": "https://seu-e.cat/documents/29361/3364997/Relaci%C3%B3+de+factures+2016/03f8b0b7-ae74-4af0-8c82-f8d67fd15bfb",
+   "data": "2016",
+   "pdf": "https://seu-e.cat/documents/29361/3364997/Relaci%C3%B3+de+factures+2016/03f8b0b7-ae74-4af0-8c82-f8d67fd15bfb",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 276914,
+   "pagines": 306,
+   "extraccio": "text-natiu",
+   "sha256": "3e593976dbdac1d83ecf5b26356ecd96e97a013c8d3b09d3772a0c41039825a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--e15ab7.md"
   }
  ],
- "pendents": 1693,
+ "pendents": 1691,
  "en_curs": true
 }
