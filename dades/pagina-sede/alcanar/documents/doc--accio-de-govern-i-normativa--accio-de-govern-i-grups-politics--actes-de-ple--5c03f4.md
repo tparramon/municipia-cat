@@ -1,0 +1,299 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5c03f4"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43004"
+titol: "2011 - 05 - PLE 26-04-2011"
+url: "https://alcanar.eadministracio.cat/preview-document/25aa98e1-19e9-4043-996d-c032da08628b"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJjxHiamFsTamvK4eu8HfT7QytN26c2j8u7GTrk6CUbbe_8iZUDLXCZ36MyNe8ib1qGxBcahb6P1Bdm4H3A-xDMxCzZW0NFNQXSG2VQLKoI0YzC4mVzWvVCGlv-T3KcxGVy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 5
+paraules: 1069
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Núm. 5/2011** 
+
+# **A J U N T A M E N T   D’ A L C A N A R** 
+
+**ACTA DEL PLE DE DATA 26/04/2011** 
+
+Alcanar, **vint-i-sis d’abril de l’any dos mil onze** . Essent les 12:40 hores, es reuneixen al Saló de Sessions d'aquest Ajuntament a l'objecte de celebrar sessió ordinària de 1ª convocatòria, sota la Presidència del Sr. Alcalde, ALFONS MONTSERRAT ESTELLER, i amb l'assistència de l’Interventor de fos, en SEBASTIÀ BATISTE MIRALLES, la Secretària Acctal. na Ma DOLORES RÓO GARCÍA com a fefaent; i amb l’assistència dels regidors següents: 
+
+|En JOSEP Ma SANCHO SUBIRATS<br>|Regidor|
+|---|---|
+|Na Ma MERCÈ FIBLA NOLLA<br>|Regidora|
+|En JOSEP MANEL MARTÍ MONTESINOS|Regidor|
+|Na Ma ISABEL SELMA FONTET|Regidora|
+|En JOSEP BORT ESTELLER<br>|Regidor|
+|En DIEGO ALCOBA FERNÁNDEZ|Regidor|
+|En JOSEP BELTRAN VALLS<br>|Regidor|
+|Na Ma JOSÉ SUBIRATS REVERTER<br>|Regidora|
+|En JOAN MATAMOROS GUIMERÀ|Regidor|
+|No assisteix ni excusa l'absència:||
+|En JOAN BTA. BELTRAN QUERALT|Regidor|
+|En RICARD BORT FIBLA|Regidor|
+|En JOAQUIM LLAGOSTERA CASTELL|Regidor|
+
+
+Obert l'acte de la Presidència, són tractats i debatuts els assumptes inclosos en l'Ordre del Dia, prenent-se els següents 
+
+**<mark>ACORDS:</mark>** 
+
+D’acord amb l’article 26.4 de la LOREG, s’ha d’efectuar el sorteig dels membres de les meses electorals amb motiu de les properes Eleccions Municipals, en sessió pública, per la qual es passa a realitzar el sorteig mitjançant un programa informàtic. 
+
+El sorteig queda de la següent manera. Els resultats s’hauran de notificar individualment i a la Junta Electoral de la Zona als efectes escaients. 
+
+**1. DESIGNACIÓ DELS MEMBRES DE LES MESES ELECTORALS AMB MOTIU DE LES ELECCIONS MUNICIPALS (22 DE MAIG DE 2011).-** 
+
+**DISTRICTE: 1 – SECCIÓ: 1 – MESA: A** 
+
+_TITULARS_ 
+
+|PRESIDENT/A:<br>BELTRAN VILA|,ROSA ISABEL|
+|---|---|
+
+<!-- pàgina 2 -->
+
+|1r VOCAL:|BONET VIZCARRO, FRANCISCA|
+|---|---|
+|2n VOCAL:|ARIASFIBLA,RODOLFO|
+
+
+_SUPLENTS_ 
+
+|DE PRESIDENT/A:|GIL MATEU, MONTSERRAT ASUNCION|
+|---|---|
+|DE PRESIDENT/A:|CARCELLER BELTRAN,MARIA MERCE|
+|DE 1r VOCAL:|FIBLA MONFORT, M. TERESA|
+|DE 1r VOCAL:|ALMODOVAR NAVARRO, CARLES|
+|DE 2n VOCAL:|BELANDO SALMERON,M.CARMEN|
+|DE 2n VOCAL:|BALADA FORES, MONTSERRAT|
+
+
+## **DISTRICTE: 1 – SECCIÓ: 1 – MESA: B** 
+
+_TITULARS:_ 
+
+|PRESIDENT/A:|SEGARRA CAMPRUBI, JOSE RAMON|
+|---|---|
+|1r VOCAL:|MAZA MORENO, SABRINA|
+|2n VOCAL:|MATAMOROSFUSTER,FELICIANO|
+
+
+_SUPLENTS_ 
+
+|DE PRESIDENT/A:|PANISELLO RUBIO, JOSEFA|
+|---|---|
+|DE PRESIDENT/A:|MADRID BORJA, JOSE|
+|DE 1r VOCAL:|SANCHO EJARQUE, MERCE YOLANDA|
+|DE 1r VOCAL:|SANCHOFORNER,MONTSERRAT|
+|DE 2n VOCAL:|SUBIRATS REVERTER, JOAN ANGEL|
+|DE 2n VOCAL:|MARTI BORT, FRANCISCO|
+
+
+## **DISTRICTE: 1 – SECCIÓ: 2 – MESA: A** 
+
+
+|PRESIDENT/A:|CAUDET ROIG, AGUSTIN|
+|---|---|
+|1r VOCAL:|CHILLIDAGRAS,MERCEDES|
+|2n VOCAL:|CASTILLA VALVERDE, SUSANA|
+
+
+_SUPLENTS_ 
+
+|DE PRESIDENT/A:|FIBLA AGUSTIN,XAVIER|
+|---|---|
+|DE PRESIDENT/A:|GIL BALADA, MONTSERRAT|
+|DE 1r VOCAL:|CURTO FIBLA, JUAN MANUEL|
+|DE 1r VOCAL:|BORRASMARGALEF, JOAN|
+|DE 2n VOCAL:|GABARRON ESCARBAJAL, GABRIEL|
+|DE 2n VOCAL:|GONZALEZ MORALES,ANA MARIA|
+
+
+## **DISTRICTE: 1 – SECCIÓ: 2 – MESA: B** 
+
+
+2 
+
+Ajuntament d’Alcanar Acta de Ple núm. 5, de data 26/04/2011
+
+<!-- pàgina 3 -->
+
+|PRESIDENT/A:|SUBIRATS REVERTER, MARIA ROSA|
+|---|---|
+|1r VOCAL:|TARREGASUBIRATS,VICENTE|
+|2n VOCAL:|SANCHO GARCIA, JUAN IGNACIO|
+
+
+_SUPLENTS_ 
+
+|DE PRESIDENT/A:|MARTINEZGIL,ANNA|
+|---|---|
+|DE PRESIDENT/A:|SANCHO BELTRAN, GUADALUPE|
+|DE 1r VOCAL:|QUERALT FIBLA, M. CARMEN|
+|DE 1r VOCAL:|ORTICASTEL,BALMA|
+|DE 2n VOCAL:|REVERTER VALLS, ENRIC|
+|DE 2n VOCAL:|SANCHO GRAU, JOSE|
+
+
+## **DISTRICTE: 1 – SECCIÓ: 3 – MESA: A** 
+
+
+|PRESIDENT/A:|GONZALVO CASTELLS, PAU|
+|---|---|
+|1r VOCAL:|JOSESUBIRATS, JAIME|
+|2n VOCAL:|GARCIA PADROS, MARIA YOLANDA|
+
+
+SUPLENTS 
+
+|DE PRESIDENT/A:|CID EJARQUE, FRANCESC|
+|---|---|
+|DE PRESIDENT/A:|DOMINGUEZ VEGA, CARLOS|
+|DE 1r VOCAL:|FORCADELLJORDAN,MARIA ISABEL|
+|DE 1r VOCAL:|GONZALEZ BROCAL, BASILIO|
+|DE 2n VOCAL:|AUBALAT REVERTER, VICENTE|
+|DE 2n VOCAL:|ALVAROALONSO, CARMEN|
+
+
+## **DISTRICTE: 1 – SECCIÓ: 3 – MESA: B** 
+
+
+|PRESIDENT/A:|PELLICE BONET,VICTOR MANUEL|
+|---|---|
+|1r VOCAL:|PLANES FRANCISCO, FEDERICO|
+|2n VOCAL:|ORCAJO SENDINO, JORGE|
+
+
+SUPLENTS 
+
+|DE PRESIDENT/A:|REQUENA CERVANTES, JAVIER|
+|---|---|
+|DE PRESIDENT/A:|SEBASTIACABALLE,MARGARITA|
+|DE 1r VOCAL:|TAMBO GUARDIA, IGNACIO|
+|DE 1r VOCAL:|MIRO PEPIO, JUAN|
+|DE 2n VOCAL:|REVERTE MATAMOROS, JOSE ANTONIO|
+|DE 2n VOCAL:|ORTIZ RUIZ, ANTONIO JOSE|
+
+
+3
+
+<!-- pàgina 4 -->
+
+## **DISTRICTE: 1 – SECCIÓ: 4 – MESA: A** 
+
+
+|PRESIDENT/A:|ADELLQUEROL,EVA|
+|---|---|
+|1r VOCAL:|DELLA BORT, BELEN|
+|2n VOCAL:|CASTELL GOMBAU, MARIA ROSA|
+
+
+## SUPLENTS 
+
+|DE PRESIDENT/A:|GIMENEZ PEREZ, ADRIAN|
+|---|---|
+|DE PRESIDENT/A:|BELTRANCASTRO, JUAN ANTONIO|
+|DE 1r VOCAL:|GARCIA SANCHEZ, ANGEL|
+|DE 1r VOCAL:|FIBLA SANCHO, SANDRA|
+|DE 2n VOCAL:|CASANOVA TOMAS, CRISTOBAL|
+|DE 2n VOCAL:|BALADA CHIMENO, ISIDRE|
+
+
+## **DISTRICTE: 1 – SECCIÓ: 4 – MESA: B** 
+
+
+|PRESIDENT/A:|PLA GIL, EDUARDO JAVIER|
+|---|---|
+|1r VOCAL:|PALAU SEBASTIA, SILVIA|
+|2n VOCAL:|MITJAVILA ESCOLAR,BEATRIZ|
+
+
+SUPLENTS 
+
+|DE PRESIDENT/A:|SERRANO COLELL, JUAN ANTONIO|
+|---|---|
+|DE PRESIDENT/A:|REVERTER PRADES, OSCAR|
+|DE 1r VOCAL:|LOPEZ CASARRUBIO, DANIEL|
+|DE 1r VOCAL:|REVERTER REVERTER,MARIA VICTORIA|
+|DE 2n VOCAL:|QUERALT ROCA, JUAN JOSE|
+|DE 2n VOCAL:|ZAMORA ROYO, JOAN MANEL|
+
+
+## **DISTRICTE: 2 – SECCIÓ: 1 – MESA: A** 
+
+
+|PRESIDENT/A:|BAYARRI JUAN, FRANCISCA ALIC|
+|---|---|
+|1r VOCAL:|FIBLA FORCADELL, JUDIT|
+|2n VOCAL:|FOLGUERAS BAYARRI, JORDI|
+
+
+SUPLENTS 
+
+|DE PRESIDENT/A:|BELTRAN BELLMUNT,MARIA LUISA|
+|---|---|
+|DE PRESIDENT/A:|ALVAREZ ARAGON, MONTSERRAT|
+|DE 1r VOCAL:|FLORES LOZANO, NURIA|
+|DE 1r VOCAL:|FORCADELLGEIRA,LAIA|
+|DE 2n VOCAL:|BESER GASCON, DAVID|
+|DE 2n VOCAL:|BELTRAN REVERTER, JOSE MARIA|
+
+
+4
+
+<!-- pàgina 5 -->
+
+## **DISTRICTE: 2 – SECCIÓ: 1 – MESA: B** 
+
+
+|PRESIDENT/A:|SANCHEZ ROMERO,MARIA ISABEL|
+|---|---|
+|1r VOCAL:|REDON QUERALT, MARIA CINTA|
+|2n VOCAL:|SANCHEZ NICOLAU, ANDRES|
+
+
+## SUPLENTS 
+
+|DE PRESIDENT/A:|RASQUERA CHILLIDA, MARIA JOSE|
+|---|---|
+|DE PRESIDENT/A:|LLASAT NOLLA, CINTA|
+|DE 1r VOCAL:|TORRES EXPOSITO, MARIANA|
+|DE 1r VOCAL:|SANCHO FOLGUERAS, ROSA|
+|DE 2n VOCAL:|REVERTER VILA,AGUSTIN|
+|DE 2n VOCAL:|TOMAS CAUDET, ANNA|
+
+
+## **DISTRICTE: 2 – SECCIÓ: 2 – MESA: U** 
+
+
+|PRESIDENT/A:|FIBLA BIOSCA, JOAN PERE|
+|---|---|
+|1r VOCAL:|AGUILERA LINARES, FRANCISCA|
+|2n VOCAL:|REVERTER ROIG, CARLOS|
+
+
+SUPLENTS 
+
+|DE PRESIDENT/A:|GARRIGA GARRIT, MILAGROS|
+|---|---|
+|DE PRESIDENT/A:|REDONDOVALLS,YOLANDA|
+|DE 1r VOCAL:|BALADA NOLL, MANUEL|
+|DE 1r VOCAL:|GARRIGA FIBLA, JUANA|
+|DE 2n VOCAL:|MATAMOROS NAVARRO, JOSE ANTONIO|
+|DE 2n VOCAL:|ROMERO BERLANGA, JOSE MANUEL|
+
+
+Per no haver-hi altres assumptes que tractar, per part de la Presidència, es dóna per acabada la sessió a les 13:05 hores, de la qual jo, la Secretària Acctal., en dono fe i n'estenc la present ACTA, d'acord amb el que disposa l'art. 109 del vigent Reglament d'Organització, Funcionament i Règim Jurídic de les Entitats Locals, amb el vistiplau del senyor Alcalde-President. 
+
+Vist i plau, 
+
+L'ALCALDE, LA SECRETARIA ACCTAL., Sgnt.: Alfons Montserrat Esteller Sgnt.: Ma Dolores Róo García 
+
+
+5
+

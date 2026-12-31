@@ -14,19 +14,19 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/santperepescador/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
-  "total": 159,
+  "total": 158,
   "amb_text": 155,
   "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 3,
+  "errors": 2,
   "pagines": 847,
   "ocr": 1,
-  "pendents": 0
+  "pendents": 1
  },
- "pendents": 0,
+ "pendents": 1,
  "documents": [
   {
    "id": "CP-2026-e93aaa",
@@ -3186,26 +3186,6 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/6412866",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CP-2016-ba52ca",
-   "titol": "7 places de Vigilant — Bases específiques. Convocatòria (TA)",
-   "data": "2016-05-31",
-   "url": "http://ca.santpere.cat/upload/doc/doc-761-574d28f4e2b8b.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir http://ca.santpere.cat/upload/doc/doc-761-574d28f4e2b8b.pdf (http://ca.santpere.cat/upload/doc/doc-761-574d28f4e2b8b.pdf: <urlopen error timed out>)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
    "revisat_obsolet": null
   }
  ]
