@@ -1,0 +1,120 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--3732d3"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08263"
+titol: "enllaç"
+url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0846/2023_5_0846_0.pdf"
+data: "2023"
+pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_5_0846/2023_5_0846_0.pdf"
+pagines: 1
+paraules: 981
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+I) Generalitat de Catalunya REF05/Acord
+XL Departament d'Educació Vist i plau del Departament d'Educació
+Núm. de registre 2023158963 data 18/10/2023
+
+Nou Acord: -
+
+Pròrroga núm:
+
+ACORD DE COL-LABORACIÓ PER A LA FORMACIÓ PRÀCTICA EN CENTRES DE TREBALL
+
+PEL CENTRE DOCENT:
+El/La Sr/Sra: JORDI AGUILERA MARTÍN
+
+Codi de Centre: 08032385 Com a Director/a del Centre: INSTITUT MITJANS AUDIOVISUALS
+Municipi/L.ocalitat: BARCELONA Domicili: GRAN VIA DE LES CORTS CATALANES, 173-175 Telèfon: 933100300
+- 08014
+
+PER L'ENTITAT COL'LABORADORA/EMPRESA:
+
+El/La Sr/Sra: PATRICIA HIGUERAS OVEJERO
+
+En concepte de(l): REGIDORA D'EDUCACIÓ
+
+de l'Entitat: AJUNTAMENT DE SANT VICENÇ DELS HORTS (RÀDIO SANT VICENÇ DELS HORTS)
+NIF/CIF: P0826300F Domicili: CARRER BARCELONA 16-18 IR
+
+Codi Postal: 08620 Municipi/Localitat: SANT VICENÇ DELS HORTS
+
+Ambdues parts reconcixen tenir les condicions necessàries per signar aquest acord, segons lu normativa establerta per l'Ordre ENS/241/2015 de 27 de
+juliol de 2015, i declaren que la realització de les pràctiques en cap supòsit implica relació laboral o de servei retribuit entre l'alumne i l'empresa o entitat
+col'laboradora.
+
+Ambdues parts cs comprometen a complir la normativa vigent en matèria de protecció de dades de caràcter personal, i concretament la Llei orgànica 3/2018,
+de 5 de desembre, de Protecció de Dades Personals i garantia dels drets digitals, el Reglament (UE) 2016/679 del Parlament Europeu i del Consell. de 27
+d'abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d'aquestes dades i pel qual
+
+es deroga la Directiva 95/46/CE (Reglament general de protecció de dades) i la Llei orgànica 1/1982, de 5 de maig, de protecció civil del dret a l'honor, a la
+intimitat personal i fimiliar i a la pròpia imatge. així com a la normativa que la pugui modificar o substituir.
+
+El seguiment, vigilància i control de l'execució de l'acord, es durà a terme segons l'article 13 de l'Ordre ENS /241/2013, de 27 de juliol de la formació en
+centres de treball.
+
+La moditicació del contingut de l'acord. en alló no regulat per l'Ordre ENS/241/20135. de 27 de juliol de la formació en centres de treball, cs podrà realitzar per
+voluntat de les parts.
+
+En conseqiiència, ACORDEN
+
+La formalització del segúent document d'acord amb la normativa actualment vigent, i amb les condicions que s'especifiquen.
+
+DADES DE L'ALUMNE/A:
+Cognoms/Nom: BOSCH GUITART. QUIM
+
+Major d'edat: Y Menor d'edat: Í
+
+INSS/Mútua:
+
+Matriculat a: FORMACIÓ PROFESSIONAL Y
+
+Data primera matricula: 2022/2023 Curs/Nivell: 2 Estudi: SO FER AUDIOVISUALS I ESPECTACLES (ISC0)
+
+PERÍODE DE L'ACORD: des de 15/11/2023 fins a 28/06/2024
+
+Vacances en aquest periode: -
+
+Dilluns Dimarts Dimecres Dijous Divendres Dissabte Diumenge"
+Mati 00:00 a 00:00 00:00 a 00:00 00:00 a 00:00 00:00 a 00:00 00:00 a 00:00 00:00 a 00:00 00:01 a U0: 00
+Tarda 16:00 a 20:00 16:00 a 20:00 16:00 a 20:00 16:00 a 20:00 00:00 4 00:00 00:00 a 00:00 Ut: 00 a 00:00
+
+LLOC DE PRÀCTIQUES ITINERANT: -
+
+L'alumne/a està cobert per les assegurances previstes en les instruccions anuals per al desplegament de la formació en centres de treball.
+
+L'empresa, el centre i l'alumne/a acorden que no hi haurà indemnització en cus d'incompliment de les obligacions i compromisos assumits per cadascun d'ells.
+
+El seguiment, vigilància i control de l'execució de l'acord, es durà a terme segons l'article 13 de l'Ordre ENS 2412015, de 27 de juliol de la formació en centres de treball,
+L'empresa es compromet a que el seu personal, compleixi amb la normativa vigent en matèria de protecció del menor, concretument el requisit que determina l'article primer punt
+vuit de la Llei 26/2015, de 28 de juliol, de modificació del sistema de protecció a lu infància i l'adolescència.
+
+El Consell General de Cambres de Catalunya actua com a encarregat del tractament de les dades per compte de la direcció dels centres educatius, en virtut de l'acord d'encàrrec de
+tractament de dudes de caràcter personal signat umb el Departament d'Educació, amb lu finalitat de gestionar l'acció educativa que cs porta a terme durant les pràctiques a l'empresit.
+Podeu consultar la informació addicional i detallada sobre protecció de dades. així com els drets d'accés a les dades, rectificar-les, suprimir-les, oposar-se'n al tractament i soblicitar-
+ne la limitació a través del lloc veb del Departament d'Educació,
+
+L'empresa i l'alumne'a es comprometen a complimentar les eng s que se Hi realitzin durant i/o després el periode de pràctiques i de formació en el centre de treball.
+
+L'alumne/a es compromet a no fer ús de les dades de caràcter personal o confidencial a que tingui accés durant les pràctiques.
+
+Amb la signatura d'aquest document l'alumne autoritza al centre educatiu a proporcionar a les entitats vinculades, si escau, les dades personals necessàries per gestionar i tramitar
+l'acord de col-laboració per a lu formació pràctica en centres de treball.
+
+(D Director, Gerent, Administrador, cte,
+
+t Només en horaris especials i en determinats cicles, i sempre sota l'autorització del Departament d'Educació.
+
+AQUEST ACORD QUEDARÀ AUTOMÀTICAMENT ANUL:LAT SI L'ALUMNE/A DEIXA D'ESTAR MATRICULAT.
+
+NO ÉS VÀLID CAP ACORD AMB ESMENES
+
+Fer tal que aixi consti, s'estén aquest acord i el signen les parts interessades,
+
+1 EU a dirantaria dal erntra 2. El/La representant de 3, L'alumne/a
+l'entitat col-laboradora
+
