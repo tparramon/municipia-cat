@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 185,
@@ -2248,20 +2248,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--1e7432.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--6e908c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
-   "ine": "25906",
-   "titol": "Sentència TSJC 68-2014",
-   "url": "https://seu-e.cat/documents/2773898/5590690/Sent%C3%A8ncia+TSJC+68-2014/dc063e83-80ee-4907-aa90-6c0f7c9c5b9c",
-   "data": "2014",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2773898/5590690/Sent%C3%A8ncia+TSJC+68-2014/dc063e83-80ee-4907-aa90-6c0f7c9c5b9c"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--063ef2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2279,6 +2265,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--063ef2.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--1b8520",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
+   "ine": "25906",
+   "titol": "Projecte bàsic portada aigua Argestues. Normativa-plec cond",
+   "url": "https://seu-e.cat/documents/2773898/0/Projecte+b%C3%A0sic+portada+aigua+Argestues.+Normativa-plec+cond/5b323425-eeba-4788-b4a0-6a19771edfa1",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2773898/0/Projecte+b%C3%A0sic+portada+aigua+Argestues.+Normativa-plec+cond/5b323425-eeba-4788-b4a0-6a19771edfa1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
+   "paraules": 18440,
+   "pagines": 36,
+   "extraccio": "ocr",
+   "sha256": "f3f45d63e5e9856581a641234efd6ae36b65f48e02fb3393c982572ad3a6b02c",
+   "format": "pdf",
+   "avisos": "36 de 36 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--1b8520.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--de08c6",
@@ -2317,25 +2322,6 @@
    "avisos": "20 de 20 pagines sense capa de text, llegides amb OCR.",
    "estat": "duplicat",
    "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--de08c6)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--1b8520",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs",
-   "ine": "25906",
-   "titol": "Projecte bàsic portada aigua Argestues. Normativa-plec cond",
-   "url": "https://seu-e.cat/documents/2773898/0/Projecte+b%C3%A0sic+portada+aigua+Argestues.+Normativa-plec+cond/5b323425-eeba-4788-b4a0-6a19771edfa1",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2773898/0/Projecte+b%C3%A0sic+portada+aigua+Argestues.+Normativa-plec+cond/5b323425-eeba-4788-b4a0-6a19771edfa1",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs",
-   "paraules": 18440,
-   "pagines": 36,
-   "extraccio": "ocr",
-   "sha256": "f3f45d63e5e9856581a641234efd6ae36b65f48e02fb3393c982572ad3a6b02c",
-   "format": "pdf",
-   "avisos": "36 de 36 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--memories-i-documents-dels-projectes-normatius-en-curs--1b8520.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--e8e69e",
@@ -2452,6 +2438,25 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--8f46d6.md"
   },
   {
+   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--3a1045",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
+   "ine": "25906",
+   "titol": "Casa pairal Junyent",
+   "url": "https://seu-e.cat/documents/2773898/0/Casa+pairal+Junyent/805eab0f-c498-411d-b12f-9b955ed168d7",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2773898/0/Casa+pairal+Junyent/805eab0f-c498-411d-b12f-9b955ed168d7",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
+   "paraules": 59,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "815fc48a65535b956f16c23c0ca3d02dee0f7a846f2214cbcc6cbe5575715830",
+   "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--3a1045.md"
+  },
+  {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5c7072",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
@@ -2526,25 +2531,6 @@
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--4d2f25.md"
-  },
-  {
-   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--3a1045",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
-   "ine": "25906",
-   "titol": "Casa pairal Junyent",
-   "url": "https://seu-e.cat/documents/2773898/0/Casa+pairal+Junyent/805eab0f-c498-411d-b12f-9b955ed168d7",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2773898/0/Casa+pairal+Junyent/805eab0f-c498-411d-b12f-9b955ed168d7",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
-   "paraules": 59,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "815fc48a65535b956f16c23c0ca3d02dee0f7a846f2214cbcc6cbe5575715830",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--3a1045.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--78a80d",
@@ -2737,6 +2723,25 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--b5793d.md"
   },
   {
+   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5b20af",
+   "classe": "document",
+   "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
+   "ine": "25906",
+   "titol": "Església Santa Eulàlia",
+   "url": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Santa+Eul%C3%A0lia/819b22a3-0a76-4d4b-85ef-015909a53794",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Santa+Eul%C3%A0lia/819b22a3-0a76-4d4b-85ef-015909a53794",
+   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
+   "paraules": 121,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "71e2284087233dfe6944360d57772de36357936568c3120fc2018257a1389de9",
+   "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5b20af.md"
+  },
+  {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--7a9d72",
    "classe": "document",
    "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
@@ -2849,25 +2854,6 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--9e033b.md"
-  },
-  {
-   "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5b20af",
-   "classe": "document",
-   "seccio": "gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic",
-   "ine": "25906",
-   "titol": "Església Santa Eulàlia",
-   "url": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Santa+Eul%C3%A0lia/819b22a3-0a76-4d4b-85ef-015909a53794",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/2773898/0/Esgl%C3%A9sia+Santa+Eul%C3%A0lia/819b22a3-0a76-4d4b-85ef-015909a53794",
-   "dins_de": "pagina--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic",
-   "paraules": 121,
-   "pagines": 2,
-   "extraccio": "mixt",
-   "sha256": "71e2284087233dfe6944360d57772de36357936568c3120fc2018257a1389de9",
-   "format": "pdf",
-   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--5b20af.md"
   },
   {
    "id": "doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--125270",
@@ -3134,6 +3120,20 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--patrimoni--inventari-de-bens-mobles-de-valor-historic-i-artistic--792184.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants--6e908c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants",
+   "ine": "25906",
+   "titol": "Sentència TSJC 68-2014",
+   "url": "https://seu-e.cat/documents/2773898/5590690/Sent%C3%A8ncia+TSJC+68-2014/dc063e83-80ee-4907-aa90-6c0f7c9c5b9c",
+   "data": "2014",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-administratives-judicials-i-rellevants",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2773898/5590690/Sent%C3%A8ncia+TSJC+68-2014/dc063e83-80ee-4907-aa90-6c0f7c9c5b9c"
   }
  ],
  "pendents": 1

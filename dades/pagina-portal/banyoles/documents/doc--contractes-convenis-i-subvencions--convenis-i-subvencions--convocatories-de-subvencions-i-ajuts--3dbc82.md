@@ -1,0 +1,70 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3dbc82"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "17015"
+titol: "Subvencions per a activitats d'acció social i cooperació — Convocatòria — Exercici 2018 / BDNS: 397596 (BOPG 90)"
+url: "https://ssl4.ddgi.cat/bopV1/pdf/2018/90/20189004151.pdf"
+data: "2018-05-10"
+pdf: "https://ssl4.ddgi.cat/bopV1/pdf/2018/90/20189004151.pdf"
+fitxa: "https://cido.diba.cat/subvencions/6457135"
+pagines: 2
+paraules: 677
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Pàg. 18** 
+
+**Núm. 90 – 10 de maig de 2018** 
+
+# Núm. 4151 
+
+## **AJUntAment de BAnYOLes** 
+
+_Extracte en la BDNS de la convocatòria de subvencions per a activitats d’acció social i cooperació per a l’any 2018_ 
+
+Administració Pública: AJUNTAMENT DE BANYOLES Codi Administració Pública: L01170157 Òrgan: AJUNTAMENT DE BANYOLES Codi Òrgan: L01170157 Id Anunci: 30210 Codi convocatòria: 397596 Ref convocatòria: X2018002082 Des convocatòria: SUBVENCIONS ACTIVITATS D’ACCIÓ SOCIAL I COOPERACIÓ 2018 
+
+De conformitat amb el que preveuen els articles 17.3.b i 20.8.a de la Llei 38/2003, de 17 de novembre, General de Subvencions, es publica l’extracte de la convocatòria el text complet es pot consultar a la base de dades nacional de subvencions: http://www.pap.minhap.gob.es/bdnstrans/index 
+
+Primer.- Beneficiaris Entitats sense finalitat de lucre implantades a Banyoles en actiu, que estiguin degudament inscrites en el Registre Municipal d’Entitats i que tinguin entre les seves finalitats l’objecte d’aquesta convocatòria. 
+
+Segon.- Finalitat 
+
+Les activitats que es consideraran subvencionables seran aquells programes, actuacions o projectes que fomentin les accions comunitàries, d’integració i cohesió socials, així com la cooperació i la solidaritat en països en vies de desenvolupament (en àrees geogràfiques prioritàries), i totes aquelles actuacions que promoguin diferents iniciatives socials i actuacions del tercer sector que complementin o supleixin accions d’interès municipal. 
+
+En concret, les accions subvencionables seran: Programa de promoció dels drets de la dona Impulsar, organitzar i desenvolupar activitats de caire genèric de promoció i atenció de la dona; accions contra els maltractaments cap a les dones i de la lluita enfront de la desigualtat per raó de gènere en l’àmbit del municipi de Banyoles. Programa d’accions per a la integració social i atenció social de collectius desfavorits. 
+
+**Administració Local** Ajuntaments
+
+<!-- pàgina 2 -->
+
+**Pàg. 19** 
+
+**Núm. 90 – 10 de maig de 2018** 
+
+Impulsar, organitzar i desenvolupar activitats de caire genèric per la promoció i sensibilització de col·lectius desafavorits i per a la integració i convivència de les diferents cultures en l’àmbit del municipi de Banyoles. 
+
+Programa d’activitats per a la gent gran i intergeneracionals Impulsar, organitzar i desenvolupar actuacions que fomentin l’atenció de la gent gran, la participació de la comunitat i les relacions intergeneracionals. 
+
+Programa de promoció de les persones amb disminució. Impulsar, organitzar i desenvolupar activitats de lleure destinades a les persones adultes que tinguin algun tipus de disminució psíquica, física o sensorial i que per les seves característiques no puguin gaudir d’activitats de lleure normalitzades. 
+
+Programa de promoció de projectes i activitats en l’àmbit de la cooperació i la solidaritat, en països en vies de desenvolupament. Impulsar, organitzar i desenvolupar projectes i activitats, en l’àmbit de la cooperació al desenvolupament internacional, que potenciïn el codesenvolupament i prioritzin els projectes anuals, és a dir, que no creïn dependència econòmica, tècnica o de qualsevol tipus. Es prioritzaran els projectes de cooperació que es duguin a terme en pobles i col·lectius empobrits econòmicament i socialment, i projectes de codesenvolupament i formació dels col·lectius de persones migrades a la ciutat de Banyoles. Pel que fa a les àrees geogràfiques, es valoraran especialment els projectes abans esmentats dirigits en àrees del Magrib, l’Àfrica Subsahariana, Amèrica Llatina o Àsia. 
+
+Tercer.- Bases reguladores Acord de la Junta de Govern Local de 13 juny 2016 publicada en el BOP de la Província de Girona de 28 de juny del 2016. https://ssl4.ddgi.cat/bopV1/pdf/2016/122/201612205362.pdf 
+
+Quart.- Import Crèdit de la partida 44.23112.48975 per import de 9.000,00 euros per a projectes relatius a programes de cooperació i solidaritat; acció subvencionable e). 
+
+Crèdit de la partida 44.23111.48971 per import de 15.000 € per a la resta de programes d’acció social; accions subvencionables a), b), c) i d). 
+
+Cinquè.- Termini de presentació de sol·licituds Vint dies hàbils a partir de l’endemà de la publicació d’aquest extracte en el BOP. 
+
+Banyoles, 7 de maig de 2018 
+
+Miquel Noguer Planas Alcalde 
+
+**Administració Local** Ajuntaments
+
