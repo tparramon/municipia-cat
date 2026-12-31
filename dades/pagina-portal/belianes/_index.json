@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 139,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--202d3e",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
-   "ine": "25046",
-   "titol": "Registre de factures 2019",
-   "url": "https://seu-e.cat/documents/696867/0/Registre+de+factures+2019/c0e78417-8a93-4a19-9b98-c9128c8bc5b5",
-   "data": "2019",
-   "pdf": "https://seu-e.cat/documents/696867/0/Registre+de+factures+2019/c0e78417-8a93-4a19-9b98-c9128c8bc5b5",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
-   "paraules": 9456,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "40e11cce6d9bb04d961bcb865b4c78ec25ce02319f178cc9cb4393012ee56a8f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--202d3e.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--84ab98",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
@@ -2228,22 +2210,22 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--84ab98.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--bdb259",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--202d3e",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/registre-de-factures",
    "ine": "25046",
-   "titol": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_221_7985",
-   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_221_7985",
-   "data": null,
-   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_221_7985",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
-   "paraules": 1882,
-   "pagines": 4,
+   "titol": "Registre de factures 2019",
+   "url": "https://seu-e.cat/documents/696867/0/Registre+de+factures+2019/c0e78417-8a93-4a19-9b98-c9128c8bc5b5",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/696867/0/Registre+de+factures+2019/c0e78417-8a93-4a19-9b98-c9128c8bc5b5",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures",
+   "paraules": 9456,
+   "pagines": 8,
    "extraccio": "text-natiu",
-   "sha256": "24967821ac1b416d633b80292b27b034415a9adadaf2f836575c9261bbe03fa1",
+   "sha256": "40e11cce6d9bb04d961bcb865b4c78ec25ce02319f178cc9cb4393012ee56a8f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--bdb259.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--registre-de-factures--202d3e.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--d79bf8",
@@ -2266,6 +2248,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--d79bf8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--bdb259",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "ine": "25046",
+   "titol": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_221_7985",
+   "url": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_221_7985",
+   "data": null,
+   "pdf": "https://bop.diputaciolleida.cat/faces/consultaF/servlets/donarEdicte/?id=2017_221_7985",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "paraules": 1882,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "24967821ac1b416d633b80292b27b034415a9adadaf2f836575c9261bbe03fa1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--bdb259.md"
   }
  ],
  "pendents": 0
