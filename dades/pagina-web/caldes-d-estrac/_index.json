@@ -29,21 +29,21 @@
  "revisat": "2026-12-30",
  "motor": "6",
  "resum": {
-  "total": 31,
+  "total": 33,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 31,
-  "documents_text": 22,
+  "documents": 33,
+  "documents_text": 24,
   "sense_text": 8,
   "errors": 0,
-  "paraules": 448041,
+  "paraules": 489007,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1470
+  "pagines_pdf": 1722
  },
  "documents": [
   {
@@ -688,8 +688,48 @@
    "avisos": "1 de 97 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9d8bf3.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2eaf49",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08032",
+   "titol": "Calendaris de Plens 2026",
+   "url": "https://caldetes.cat/ARXIUS/2026/SwMxWWwkKzvjlkYGh4paJmS1bdSt2yACmulpmCoqNstZlcG40u8dKkFyElrDoH_EJ8_Z8v1vKabvW4ub_n_xnGxBcahb6P1Bdm4H3A_xDMyFAVh4ON14IOZo6oatXylX4EQnVKasQQHkMAsZA4kiXdh17ddfua6U6mEBIh4woEM.pdf",
+   "data": "2026",
+   "pdf": "https://caldetes.cat/ARXIUS/2026/SwMxWWwkKzvjlkYGh4paJmS1bdSt2yACmulpmCoqNstZlcG40u8dKkFyElrDoH_EJ8_Z8v1vKabvW4ub_n_xnGxBcahb6P1Bdm4H3A_xDMyFAVh4ON14IOZo6oatXylX4EQnVKasQQHkMAsZA4kiXdh17ddfua6U6mEBIh4woEM.pdf",
+   "dins_de": "https://caldetes.cat/ple_municipal",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 92,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b9524dad708eaff9414d7a68a7637f108bcd2cad345eff494de7da488e6c88bb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2eaf49.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--7d4f1f",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08032",
+   "titol": "Arxiu Acrobat-PDF de 14.42MB",
+   "url": "https://caldetes.cat/ARXIUS/2022/Ajuntament/20210309_Uns_altres_Pressupost_public_PRESSUPOST_PLANTILLA_RLLT_2021_CALDES_D_ESTRAC.APROVAT_DEFINITIVAMENT_pel_Ple_de_01.03.21.pdf",
+   "data": "2021-03-09",
+   "pdf": "https://caldetes.cat/ARXIUS/2022/Ajuntament/20210309_Uns_altres_Pressupost_public_PRESSUPOST_PLANTILLA_RLLT_2021_CALDES_D_ESTRAC.APROVAT_DEFINITIVAMENT_pel_Ple_de_01.03.21.pdf",
+   "dins_de": "https://caldetes.cat/pressupostos",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 40874,
+   "pagines": 251,
+   "extraccio": "mixt",
+   "sha256": "1fdef687ad90aab04e03be9aeb5052689439f86d56e7772095fe522de60494b2",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 150 pagines i 100 mes queden fora (topall de 150 pagines amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7d4f1f.md"
   }
  ],
- "pendents": 2,
- "en_curs": true
+ "pendents": 0
 }
