@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-31",
  "resum": {
-  "total": 116,
+  "total": 117,
   "amb_text": 10,
   "sense_document": 0,
   "sense_text": 0,
-  "pendent_ocr": 106,
+  "pendent_ocr": 107,
   "errors": 0,
-  "pagines": 12782,
+  "pagines": 13052,
   "ocr": 0,
-  "pendents": 124
+  "pendents": 123
  },
- "pendents": 124,
+ "pendents": 123,
  "documents": [
   {
    "id": "AP-2026-978b91",
@@ -2344,6 +2344,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 39,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2019-af7a78",
+   "titol": "Acta del Ple ordinària del 25 de març de 2019",
+   "data": "2019-03-25",
+   "url": "https://media.seu-e.cat/acteca/827040003/2019/f206e9d2-8df8-47ef-b1ee-47dd48a9f721/ACTA%2005%20Ple_25_mar%e7_%202019%20amb%20annexos_signada.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/827040003/2019/f206e9d2-8df8-47ef-b1ee-47dd48a9f721/ACTA%2005%20Ple_25_mar%e7_%202019%20amb%20annexos_signada.pdf",
+   "fitxer": null,
+   "pagines": 270,
+   "paraules": 123293,
+   "sha256": "c54548e9944eca28",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 270,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

@@ -1,0 +1,598 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--430c5c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "08033"
+titol: "Borsa de treball de places de Professor de música de diverses especialitats — Bases específiques. Convocatòria. Temari (DOGC 8177)"
+url: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=877936&type=01&language=ca_ES"
+data: "2020-07-15"
+pdf: "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=877936&type=01&language=ca_ES"
+fitxa: "https://cido.diba.cat/oposicions/10418069"
+pagines: 11
+paraules: 6229
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/11 
+
+Diari Oficial de la Generalitat de Catalunya 
+
+Núm. 8177 - 15.7.2020 
+
+CVE-DOGC-A-20190090-2020 
+
+# **<mark>ANUNCIS DE L'ADMINISTRACIÓ LOCAL</mark>** 
+
+## **AJUNTAMENTS** 
+
+### **AJUNTAMENT DE CALDES DE MONTBUI** 
+
+### **EDICTE sobre aprovació de les bases i convocatòria del procés selectiu per a la constitució d'una borsa de treball de professor/a de música de diverses especialitats.** 
+
+Mitjançant Decret d'Alcaldia número 962/2020 de data 7 de juliol, es va resoldre el següent: 
+
+- « Primer. Aprovar les bases reguladores següents: 
+
+#### 1. Objecte de la convocatòria 
+
+L'objecte d'aquestes bases és la regulació del procés de selecció per a la constitució d'una borsa de treball de professor/a de música per a contractacions temporals i/o nomenaments interins de l'Ajuntament de Caldes de Montbui,mitjançant sistema de concurs-oposició per cobrir possibles vacants, nomenaments, contractacions temporals o per atendre necessitats urgents i inajornables. 
+
+Dita borsa es podrà utilitzar per a la contractació o nomenament per a plans d'ocupació finançats per altres administracions públiques. 
+
+La vigència de la borsa de treball creada mitjançant aquest procés selectiu serà de tres anys, a no ser que en aquest període es dugui a terme una altra convocatòria d'un lloc de tècnic/a auxiliar d'educació infantil, amb caràcter definitiu la qual prevegi la creació d'una borsa de treball, o bé que s'esgoti la borsa de persones disponibles i calgui dur a terme una nova convocatòria durant aquest termini de tres anys. 
+
+#### 2. Característiques de la convocatòria 
+
+El règim jurídic aplicable és el de personal laboral de la plantilla de l'Ajuntament de Caldes de Montbui 
+
+3. Característiques del lloc de treball a proveir 
+
+#### 3.1. Adscripció 
+
+El lloc a proveir de Professor/a de música, en les especialitats de: 
+
+- Llenguatge musical 
+
+- Piano 
+
+- Flauta travessera 
+
+- Violí/viola 
+
+- Clarinet 
+
+- Bateria/percussió 
+
+- Cant 
+
+- Saxo 
+
+- Guitarra 
+
+- Violoncel. 
+
+ISSN 1988-298X 
+
+DL B 38014-2007 
+
+https://www.gencat.cat/dogc
+
+<!-- pàgina 2 -->
+
+2/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+#### 4. Retribucions 
+
+- Base: 1.020,28 
+
+- Complement de Destinació : 420,05 
+
+- Complement Especific : 519,04 
+
+- Subgrup de classificació : Laborals, sense classificació ( A2) 
+
+#### 5. Tipologia de jornada 
+
+És aplicable a aquest lloc de treball la jornada fixada pel vigent Acord de condicions de treball del personal de l'Ajuntament de Caldes de Montbui i la vigent Relació de Llocs de Treball. 
+
+#### Funcions a desenvolupar: 
+
+Les funcions a desenvolupar pel lloc de treball són les relatives a Professor/a de música. 
+
+Funcions bàsiques: 
+
+- Realitzar les diferents tasques fruit d'exercir la docència en el Centre com a professor de música. 
+
+- Impartir les classes assignades com a professor de l'Escola, preparant-les prèviament i posteriorment avaluant l'evolució dels alumnes. 
+
+- Atendre i despatxar amb els pares, alumnes i professorat. 
+
+- Avaluar als alumnes i realitzar els informes periòdics de l'evolució de cada alumne. 
+
+- Participar en mecanismes i òrgans de gestió de l'Escola. (Claustre de professors, juntes d'avaluació, etc.) 
+
+- I, en general, altres de caràcter similar que li siguin atribuïdes. 
+
+6. Requisits dels/de les aspirants 
+
+Per prendre part en el procés selectiu és necessari que els/les aspirants compleixin, en la data de finalització del termini de presentació de les sol·licituds, i durant tot el procés fins a la presa de possessió, els següents requisits: 
+
+(a) Tenir la ciutadania espanyola o de la Comunitat Europea. També podran accedir els ciutadans dels estats als quals, en virtut de tractats internacionals subscrits per la Unió Europea i ratificats per Espanya, els sigui d'aplicació la lliure circulació de treballadors, en els termes en què aquesta es troba definida en el Tractat Constitutiu de la Comunitat Europea. 
+
+D'acord amb allò que estableix l'article 4 del Decret 389/1996, de 2 de desembre, els/les nacionals d'altres Estats membres de la Unió Europea hauran d'acreditar la seva nacionalitat. 
+
+Els/les nacionals d'altres estats membres de la Unió Europea hauran de demostrar coneixements suficients de castellà i Català, exigint-se la superació de proves amb aquesta finalitat. 
+
+En qualsevol cas els ciutadans que no tinguin la nacionalitat espanyola han d'acreditar documentalment la seva nacionalitat. 
+
+(b) Haver complert 16 anys i no excedir l'edat establerta per a la jubilació forçosa. 
+
+(c) Tenir coneixement de la llengua catalana del nivell de Suficiència (C1) de la Direcció General de Política Lingüística o equivalent. Les persones que no presentin el corresponent certificat, ni acreditin trobar-se exempts, hauran de realitzar una prova de caràcter eliminatori per a l'acreditació del coneixement de llengua catalana en el nivell que es requereixi. 
+
+(d) Estar en possessió del títol universitari de professor segons el Decret 2618/66, de 10 de setembre, del Ministeri d'Educació i Ciència o professors habilitats per impartir docència en escoles de música creades o autoritzades a l'empara del Decret 179/1993, de 27 de juliol, per la Generalitat de Catalunya. 
+
+(e) Si es tracta d'un títol obtingut a l'estranger, cal presentar la corresponent homologació del Ministeri
+
+<!-- pàgina 3 -->
+
+3/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+#### d'Educació, Cultura i Esport. 
+
+(f) Habilitació: no haver estat separat/ada mitjançant expedient disciplinari del servei de cap administració pública o dels òrgans constitucionals o estatutaris de les comunitats autònomes, ni trobar-se en inhabilitació absoluta o especial per a ocupacions o càrrecs públics per resolució judicial, per a l'accés al cos o escala de funcionari, en el qual hagués estat separat o inhabilitat. En el cas de ser nacional d'un altre Estat, no trobar-se inhabilitat o en situació equivalent ni haver estat sotmès a sanció disciplinària o equivalent que impedeixi, en el seu Estat, en els mateixos termes l'accés a l'ocupació pública. Els requisits indicats anteriorment s'han de complir el darrer dia del termini de presentació de sol·licituds i s'han de continuar complint fins a la presa de possessió com a funcionaris/àries de carrera, i amb caràcter general no trobar-se incurs en cap de les causes d'incapacitació o inhabilitació previstes en la legislació vigent. 
+
+(g) Posseir la capacitat física i psíquica necessària per a l'exercici de les funcions corresponents. Aquest compliment s'entén referit al fet de no patir cap malaltia o defecte físic que impedeixi l'exercici de les funcions pròpies de la plaça a proveir, i a les condicions que puguin determinar-se en cadascuna de les Bases Específiques de les convocatòries. 
+
+Tots els requisits s'hauran de posseir en la data en que acaba el termini de presentació d'instàncies. 
+
+#### 7. Presentació de sol·licituds 
+
+#### 7.1. Lloc i termini de presentació 
+
+El termini per a la presentació d'instàncies per prendre part en el procés selectiu és de vint dies naturals improrrogables a partir de la darrera publicació de l'anunci d'aquesta convocatòria al Butlletí Oficial de la Província de Barcelona i Diari Oficial de la Generalitat de Catalunya. La convocatòria també s'exposarà al tauler d'edictes electrònics de la Corporació. 
+
+Les sol·licituds es poden presentar de manera electrònica a través de la seu electrònica de l'Ajuntament (www.caldesdemontbui.cat) si es disposa de qualsevol dels mitjans d'identificació requerit. 
+
+Les sol·licituds també es poden presentar al Registre General de l'Ajuntament ubicat a l'Oficina d'Atenció al Ciutadà (Plaça Font del Lleó 11 de Caldes de Montbui) en horari de 8.00 h a 14.00 h de dilluns a divendres . S'haurà d'utilitzar el model normalitzat per a la presentació d'instàncies disponible a la seu electrònica de l'Ajuntament a l'apartat de tràmits. 
+
+També es podrà presentar en qualsevol de les formes previstes a l'article 16.4 de la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques. 
+
+Totes les sol·licituds que es presentin han d'anar adreçades al President de la Corporació i hauran d'indicar necessàriament l'adreça electrònica i un número de telèfon mòbil, a l'efecte de la pràctica de les notificacions electròniques. 
+
+Amb la formalització i presentació de la sol·licitud, les persones aspirants donen el consentiment al tractament de les dades de caràcter personal que són necessàries per prendre part en la convocatòria i per a la resta de tramitació del procés selectiu, d'acord amb la normativa vigent. 
+
+#### 7.2. Documentació a presentar 
+
+La sol·licitud per prendre part a la convocatòria ha d'indicar el número d'expedient administratiu de la convocatòria, manifestant el compliment de tots els requisits exigits per a la participació. 
+
+En el moment de la presentació de la sol·licitud s'haurà d'acreditar estar en possessió del nivell de coneixement de la llengua catalana corresponent. Així mateix, si s'escau, s'acreditaran documentalment els requisits exigits a l'apartat 4 d'aquestes bases. 
+
+Així, la documentació que els/les aspirants han de presentar per a participar en el procés selectiu és la següent: 
+
+a) Instància de sol·licitud de participació en la convocatòria que indiqui el número d'expedient administratiu, manifestant el compliment del tots els requisits exigits per a la participació. 
+
+b) Còpia de la titulació acadèmica requerida a l'apartat 6 d'aquestes bases. 
+
+c) Acreditació dels coneixements i certificats lingüístics del nivell de català exigit a l'apartat 6 d'aquestes bases. 
+
+d) Acreditació de la resta de requisits recollits a l'apartat 6 d'aquestes bases, en cas que sigui necessari.
+
+<!-- pàgina 4 -->
+
+4/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+e) Curriculum Vitae de la persona candidata en el qual s'especifiqui, com a mínim, la següent informació: 
+
+- Dades personals i de contacte 
+
+- Formació acadèmica reglada i formació complementària. 
+
+- Experiència laboral. 
+
+#### f) Fotocòpia del DNI 
+
+g) En cas d'estat inscrit al SOC, el certificat corresponent, a fi i efecte d'estar exempt del pagament de la taxa. 
+
+h) Els justificants que acreditin els mèrits al·legats 
+
+i) Certificació negativa del registre central de delinqüents sexuals emesa dins els termini de presentació de sol·licituds. 
+
+#### 7.3. Drets d'examen 
+
+Les persones aspirants satisfaran els drets d'examen, en la quantia fixada en les ordenances en vigor. L'import de la taxa fixat per a la participació en la present convocatòria (grup A2) és de 23,40 euros, 'acord amb l'ordenança fiscal núm. 17 “taxa per expedició de documents administratius”. 
+
+Aquesta taxa es liquidarà mitjançant carta de pagament que serà lliurada per l'Organisme de Gestió Tributària, un cop realitzada la primera prova del procés selectiu, i que serà notificada personalment a l'adreça facilitada pel candidat/ta. 
+
+Estaran exempts de pagament d'aquesta taxa les persones desocupades que acreditin la seva inscripció al SOC. El Personal de l'Ajuntament farà la comprovació d'aquesta situació respecte a les persones que demanin l'exempció del pagament de la taxa. 
+
+#### 8. Admissió de les persones aspirants 
+
+#### 8.1 Llistat provisional 
+
+Un cop finalitzat el termini de presentació de sol·licituds, i en el termini màxim d'un mes, el President de la Corporació, o la persona en qui delegui, dictarà resolució per aprovar la llista provisional de persones admeses i excloses així com la llista de persones no exemptes de realitzar les proves de coneixement de llengua catalana. 
+
+Aquesta resolució es publicarà a la Seu electrònica de l'Ajuntament a l'apartat de convocatòries públiques, així com el detall de la composició del Tribunal qualificador, el dia, l'hora i el lloc de començament de les proves de català i de la primera prova del procés. Es concedirà un període de deu dies hàbils per a la presentació d'esmenes i possibles reclamacions. 
+
+Les al·legacions presentades es resoldran en el termini dels 30 dies següents a la finalització del termini per a la presentació d'instàncies. Transcorregut aquest termini sense que s'hagi dictat resolució, les al·legacions s'entendran desestimades. 
+
+#### 8.2. Llistat definitiu 
+
+Es dictarà resolució de la llista definitiva de candidats/tes admeses i excloses, resolent les esmenes i/o reclamacions que s'hagin presentat, exposant-se novament a la Seu electrònica de l'Ajuntament a l'apartat de convocatòries públiques. 
+
+Els errors materials de fet i aritmètics en la publicació de les resolucions i anuncis es poden esmenar en qualsevol moment del procés. 
+
+#### 9. Tribunal qualificador 
+
+#### 9.1. Composició del Tribunal 
+
+La composició del tribunal s'ha de regir per la normativa bàsica en matèria de funció pública i en tot cas es vetllarà pel compliment del principi d'imparcialitat i de professionalitat dels seus membres. Es tendirà també, a la paritat entre home i dona. 
+
+La composició del tribunal qualificador es determinarà per resolució de l'alcaldia i es publicarà a la Seu
+
+<!-- pàgina 5 -->
+
+5/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+#### electrònica de l'Ajuntament a l'apartat de convocatòries públiques. 
+
+Als efectes previstos en el Real Decret 462/2002, de 24 de maig, sobre indemnitzacions per raó del servei (BOE 30/05/02), el tribunal qualificador és classifica en la categoria tercera. 
+
+El Tribunal estarà compost per tres funcionaris de carrera o personal laboral fix amb una titulació equivalent o superior a l'exigit per participar en la convocatòria, més el Secretari del Tribunal: 
+
+Els membres del Tribunal seran designats d'acord amb les normes següents: 
+
+#### Presidència: 
+
+Una persona funcionària de carrera / personal laboral fix de l'Ajuntament de Caldes de Montbui amb el mateix grup de titulació o superior que la plaça objecte de la convocatòria (titular i suplent). 
+
+#### Vocals: 
+
+Una persona funcionària de carrera / personal laboral fix de l'Ajuntament de Caldes de Montbui amb amb el mateix grup de titulació o superior que la plaça objecte de la convocatòria (titular i suplent). 
+
+Una persona funcionària de carrera / personal laboral fix designada per l'Escola d'Administració Pública de Catalunya (titular i suplent). 
+
+#### Secretaria: 
+
+Una persona funcionària / personal laboral fix de l'Ajuntament de Caldes de Montbui. El secretari del tribunal tindrà veu, però no tindrà vot (titular i suplent). 
+
+#### 9.2. Actuació del Tribunal 
+
+El Tribunal no es pot constituir ni actuar sense l'assistència de la majoria absoluta dels seus membres, siguin titulars o suplents. 
+
+Les persones membres del tribunal hauran d'abstenir-se, i caldrà que així ho notifiquin a l'òrgan convocant, quan es trobin en alguna de les circumstàncies previstes a l'article 28.2 de la Llei 39/2015, d'1 octubre del procediment administratiu comú de les administracions públiques. Igualment, els aspirants podran recusar els membres del tribunal quan concorrin les circumstàncies previstes. 
+
+El tribunal haurà d'observar l'oportuna confidencialitat i el secret professional en tot el que fa referència a les qüestions tractades en les reunions que es duguin a terme. 
+
+#### 9.3. Possibilitat d'impugnació 
+
+Els actes del Tribunal poden ser impugnats davant l'òrgan convocant mitjançant recurs d'alçada. 
+
+#### 9.4. Assistències extraordinàries 
+
+El tribunal de selecció podrà disposar la incorporació als seus treballs de persones tècniques especialistes a totes o algunes de les proves. Aquestes persones assessores col·laboraran amb l'òrgan de selecció exclusivament en l'exercici de les seves especialitats tècniques. 
+
+Les persones que facin aquesta tasca d'assessorament actuaran amb veu i sense vot per a la valoració de les persones candidates. 
+
+#### 10. Procediment de selecció 
+
+#### 10.1. Fases del procés selectiu 
+
+El procediment de selecció és el de concurs-oposició, més període de pràctiques. 
+
+El procés consta de quatre fases. 
+
+La primera fase, oposició, consta de quatre proves de caràcter obligatori i eliminatori consistents en un exercici de coneixements de la llengua catalana, una prova tipus test sobre el temari general i específic, una prova pràctica i una prova de llengua castellana (només per aquells aspirants que no siguin nacionals espanyols). 
+
+El tribunal qualificador resta facultat per determinar l'ordre de realització de les diferents proves. 
+
+La segona fase, concurs, de caràcter no eliminatori, el tribunal valorarà els mèrits al·legats i acreditats
+
+<!-- pàgina 6 -->
+
+6/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+documentalment pels aspirants, d'acord amb el barem de l'annex III. 
+
+La tercera fase, entrevista curricular, de caràcter no eliminatori. 
+
+Quarta fase, període de pràctiques, de caràcter eliminatori. 
+
+#### 10.2. Contingut de les proves que formen part de la primera fase. Oposició. 
+
+#### 10.2.1. Prova tipus test sobre el temari general i el temari específic 
+
+Consistirà en realitzar una prova tipus test de 40 qüestions, amb respostes alternatives (veritable/fals), proposada pel Tribunal de la Selecció, que reculli els temes relacionats en els annexos I i II d'aquestes bases reguladores. Aquest exercici puntuarà de 0 a 10 punts i caldrà obtenir una puntuació mínima de 5 punts per superar la prova. Cada resposta considerada com a correcta tindrà una puntuació de 0,25 punts, cada resposta considerada com a incorrecta tindrà una puntuació de -0,15 punts i les respostes sense contestar tindrà una puntuació de 0 punts. 
+
+Aquest exercici tindrà una durada màxima d'1 hora i 30 minuts. L'exercici serà eliminatori, i per tant, restaran eliminats del procés selectiu els qui no el superin. 
+
+#### 10.2.2. Prova pràctica 
+
+Consistirà en portar a terme una prova pràctica sobre les tasques del lloc de treball a ocupar, definides en el punt 5 d'aquestes bases reguladores. Aquesta prova puntuarà de 0 a 10 punts i caldrà obtenir una puntuació mínima de 5 punts per superar la prova. El resultat d'aquesta prova serà la mitjana aritmètica de les valoracions de cadascun dels membres amb dret a vot del Tribunal que assisteixin a aquesta prova. Aquest exercici serà eliminatori i per tant restaran eliminats del procés selectiu aquells aspirants que no superin aquest exercici. Aquesta prova serà proposada pel tribunal de la selecció 
+
+Aquest exercici tindrà una durada màxima d'1 hora i 30 minuts. L'exercici serà eliminatori, i per tant, restaran eliminats del procés selectiu els qui no el superin. 
+
+#### 10.2.3 Coneixements de la llengua catalana 
+
+En el cas de que les persones aspirants no puguin acreditar el corresponent certificat de coneixement del nivell requerit de llengua catalana de la Secretaria de Política Lingüística de la Generalitat de Catalunya o qualsevol dels reconeguts oficialment com a equivalents, s'hauran de sotmetre a les proves de coneixement requerides en aquesta convocatòria. 
+
+La qualificació de la prova de coneixement de català serà d'apte o no apte; les persones aspirants que siguin considerades no aptes restaran eliminades del procés. 
+
+Restaran exemptes de realitzar aquesta prova totes les persones aspirants que hagin acreditat estar en possessió del certificat de coneixements de llengua catalana del nivell de Suficiència de Català (C1) de la Secretaria de Política Lingüística. 
+
+No obstant això, estan exemptes de realitzar la prova de coneixements de català les persones aspirants que hagin participat i obtingut la qualificació d'apte en qualsevol procés selectiu de l'administració sempre que el nivell de català sol·licitat sigui el mateix o superior. S'haurà d'acreditar mitjançant certificat del responsable de l'òrgan corresponent de la respectiva administració i caldrà ajuntar-ho en el moment de la presentació de la sol·licitud. 
+
+#### 10.2.4. Prova de castellà 
+
+Només per aquells aspirants que no siguin nacionals espanyols. 
+
+Consistirà en un exercici de Castellà, el qual contindrà proves de caràcter oral i de caràcter escrit. Aquest exercici puntuarà com apte o no apte, restant eliminats/des del procés aquells/es aspirants que siguin considerats/des no aptes. Aquest exercici serà avaluat per un mestre d'ESO , o per un graduat en filologia espanyola. 
+
+#### 10.3. Resultats de les proves de la primera fase d'oposició 
+
+El tribunal podrà acordar la realització successiva de les proves de coneixements teòrics i pràctics, de tal manera que finalitzades les dues proves es procedirà a la correcció de la primera. Només es farà la correcció de la segona prova respecte a aquelles persones candidates que hagin superat la primera d'elles. 
+
+El resultat final de la primera fase d'oposició serà la suma de les puntuacions i qualificacions obtingudes per les persones aspirants en les proves de coneixements teòrics i pràctics.
+
+<!-- pàgina 7 -->
+
+7/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+En aquest moment el Tribunal qualificador ha de fer pública la llista ordenada de persones aspirants amb les puntuacions finals obtingudes i la relació de persones que es declaren aprovades per passar a la següent fase. 
+
+#### 10.4. Contingut de la segona fase. Concurs. 
+
+El tribunal valorarà els mèrits al·legats i acreditats documentalment pels aspirants, d'acord amb el barem de l'annex III. 
+
+#### 10.5. Contingut de la tercera fase. Entrevista curricular. 
+
+Consistirà en mantenir una conversa amb l'aspirant, en la qual es portaran a terme per part del Tribunal preguntes sobre la trajectòria professional de l'aspirant i sobre la seva formació i sobre les funcions a desenvolupar en el lloc de treball. Aquesta entrevista no serà eliminatòria, tindrà una puntuació màxima de 3 punts. El resultat d'aquesta prova serà la mitjana aritmètica de les valoracions de cadascun dels membres del Tribunal amb dret a vot que assisteixin a aquesta prova. 
+
+#### 10.6. Període de pràctiques 
+
+L'aspirant proposat pel Tribunal de la Selecció, serà nomenat en període de pràctiques per un termini de dos mesos. Aquest període de pràctiques és l'última fase del procés selectiu. Durant aquest període, l'aspirant podrà ser cessat per la Presidència de la Corporació per la seva no superació. Les situacions d'incapacitat temporal, maternitat, paternitat, adopció o acolliment, o altres causes que suposin suspensió de la prestació del servei en període de pràctiques, no l'interrompran. A aquest efecte, el cap d'àrea de Serveis Personals haurà de remetre informe al departament de Recursos Humans fent constar si l'aspirant ha superat o no el període de pràctiques, abans que finalitzin els dos mesos; d'igual forma podrà emetre l'informe en qualsevol moment dins del termini dels dos mesos. L'informe del cap, s'haurà de fer tenint en compte i fent esment a criteris objectivables, entre d'altres, l'assoliment de les tasques encomanades, així com l'acompliment dels deures del l'empleat públic definits al Capítol VI, del Títol III, del Reial Decret Legislatiu 5/2015, de 12 d'abril, del Text Refós de l'Estatut Bàsic de l'Empleat Públic. 
+
+#### 11. Disposicions de caràcter general 
+
+Només hi ha una convocatòria per a cada prova, i s'exclou del procés selectiu la persona aspirant que no hi comparegui, independentment de l'eventual justificació de la incompareixença. 
+
+Una vegada iniciat el procés selectiu, les puntuacions obtingudes per les persones aspirants que hagin superat cadascuna de les proves, juntament amb la data, l'hora i el lloc de celebració de la prova següent, s'exposarà el tauler d'edictes electrònic de la corporació i al web corporatiu. 
+
+En qualsevol moment del procés selectiu el Tribunal podrà demanar l'acreditació de totes o algunes de les condicions requerides. Les persones candidates podran ser excloses en qualsevol moment del procés selectiu si es verifica l'incompliment d'alguna de les condicions per poder prendre-hi part. 
+
+#### 12. Publicació de resultats i presentació de documents per les persones seleccionades 
+
+#### 12.1. Funcionament de la borsa de treball i proposta de nomenament de candidat/ata 
+
+Una vegada realitzada la qualificació de les proves i finalitzat el procés selectiu, el tribunal qualificador fa pública la relació de persones aprovades per ordre de puntuació final i ordenant les persones aspirants segons la seva especialitat i eleva la proposta de nomenament a l'òrgan convocant. 
+
+En cas d'empat en la puntuació total de dos o més aspirants, a fi de desfer l'empat, prevaldrà la suma de la puntuació obtinguda en la prova escrita sobre el temari general i temari específic. Si així no fos possible es farà prevaldre la puntuació obtinguda en la prova pràctica, si així no fos possible es farà prevaldre l'experiència professional, si així no fos possible es farà prevaldre la formació, si així no fos possible es farà prevaldre l'entrevista, si fins i tot així el desempat no fos possible, es farà prevaldre el vot de qualitat del president/a del Tribunal de la Selecció. 
+
+Els/les aspirants que hagin superat el procés selectiu formaran part de la borsa de treball de l'Ajuntament de Caldes de Montbui i podran ser cridats per l'Ajuntament d'acord amb l'ordre de qualificació, per a la seva contractació en règim laboral temporal per a llocs de treball de la mateixa categoria, en el termini de tres anys, a comptar des del dia següent de la publicació de la llista definitiva d'aprovats. 
+
+La crida haurà de respectar necessàriament l'ordre de la borsa de treball, de tal manera que s'oferirà el contracte a la primera persona aspirant amb disponibilitat d'incorporació. L'ordre de crida només s'interromprà
+
+<!-- pàgina 8 -->
+
+8/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+en el cas que la persona aspirant estigui ocupant una vacant en la corporació, en aquest cas s'oferirà a la següent i així successivament. 
+
+L'oferta de contractació s'efectuarà de forma preferent per correu electrònic, en aquest cas s'enviarà una oferta, en la qual es sol·licitarà justificant de recepció, es detallaran les característiques de l'oferta i es donarà un termini de 48 hores per a la seva resposta. L' esmentada oferta impresa s'incorporarà a l'expedient, tant en el cas que hi consti el justificat de recepció de la persona interessada, com en el cas que intentat aquest no s'hagi produït cap efecte. 
+
+L'Ajuntament podrà no efectuar la corresponent crida quan es tracti de contractacions pels que calgui una selecció o requisits personals diferents. 
+
+Contra aquest resultat, pot interposar-se recurs d'alçada davant l'Alcalde-President de la Corporació en el termini i amb l'efecte previst a la Llei de Procediment administratiu comú de les administracions públiques. 
+
+#### 12.2. Documentació a presentar 
+
+a) La persona o persones aspirants que hagin superat el procés selectiu, hauran de presentar al Departament de Recursos Humans de la Corporació, en el termini de vint dies naturals a comptar des de l'endemà de l'exposició de la llista de persones aprovades al tauler d'edictes de l'Ajuntament, i sense requeriment previ, el DNI original, els documents originals acreditatius de les condicions de capacitat i dels requisits exigits per a prendre part del procés selectiu , així com els documents originals dels mèrits al·legats. Els aspirants que no presentin la documentació en el termini esmentat seran exclosos de la borsa de treball. 
+
+b) Els aspirants que siguin cridats a ocupar el lloc de treball hauran d'aportar un certificat mèdic oficial conforme és apte per desenvolupar les tasques del lloc de treball. 
+
+#### 13. Supòsits d'exclusió i renúncia 
+
+Les persones aspirants que, dins el termini fixat, excepte els casos de força major, no aportin la documentació requerida o es comprovi que no compleixen algun dels requisits exigits en aquestes bases, no poden ser nomenades i s'anul·laran les seves actuacions, sens perjudici de la responsabilitat en què hagin pogut incórrer. 
+
+Tant en el supòsit d'exclusió com en el de renúncia de la persona aspirant proposada, l'Alcalde-President de la Corporació ha de formular una proposta a favor de la persona aspirant aprovada que hagi obtingut la següent puntuació més alta en el procés selectiu. 
+
+#### 14. Contractació i període de practiques 
+
+Les persones que no superin el període de pràctiques perdran el dret a ser contractades, havent de cridar la següent persona seguint l'ordre de publicació de resultats. 
+
+#### 15. Incompatibilitat 
+
+En l'exercici de les funcions atribuïdes al lloc de treball al qual l'aspirant ha estat destinat/ada, que poden ser exercides en qualsevol dependència de l'Ajuntament, li serà aplicable a empleat/ada laboral, la normativa vigent sobre el règim d'incompatibilitats en el sector públic, en compliment de la qual l'aspirant, abans d'incorporar se al servei de l'Ajuntament, haurà d'efectuar una declaració d'activitats i, si s'escau, sol·licitar la compatibilitat amb el formulari que li facilitarà l'Ajuntament, o exercir, altrament, l'opció prevista a l'article 10 de la Llei 53/1984 de 26 de desembre, a l'article 337 del Decret 214/1990. 
+
+Pel que fa a la determinació i adscripció al lloc de treball, règim d'horari i jornada, la persona contractada s'atindrà als acords i resolucions que adoptin els òrgans corresponents de l'Ajuntament. 
+
+#### 16. Règim de recursos i al·legacions 
+
+Contra les resolucions i els actes de tràmit del Tribunal Qualificador, si aquests últims decideixen directe o indirectament el fons de l'assumpte, determinen la impossibilitat de continuar el procés selectiu, o produeixen indefensió o perjudici irreparable a drets i interessos legítims, els interessats podran interposar en el termini d'un mes a comptar a partir de l'endemà de la seva publicació o notificació, recurs d'alçada davant de l'Alcalde. 
+
+Contra les llistes definitives d'admesos/es i exclosos/es, la contractació del personal laboral i, podran interposar
+
+<!-- pàgina 9 -->
+
+9/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+potestativament recurs de reposició, davant del mateix òrgan que va dictar l'acte, en el termini d'un mes comptat des de la data de notificació de la present resolució. Si es fa això, no podrà interposar se recurs contenciós administratiu fins que aquell sigui resolt expressament hagi produït la seva desestimació per silenci. Transcorregut un mes sense que es notifiqui la seva resolució, s'entendrà el recurs desestimat per silenci administratiu i es podrà interposar recurs contenciós administratiu, en el termini de 2 mesos a comptar de la data de notificació expressa o en el termini de sis mesos comptats des del següent o aquell en que es produeixi l'acte presumpte. 
+
+Contra les resolucions per les quals es declara no superat el període de prova, de conformitat amb allò que estableix l'article 52 de la Llei 7/1985, de 2 d'abril, pel qual s'aprova la Llei de bases de règim local, l'article 172.2 del Decret legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el text refós de la Llei municipal i de règim local de Catalunya, es podrà interposar demanda davant del jutjat o sala competent de l'ordre social en el termini de vint dies hàbils a comptar des de la seva notificació tal com preveu l'article 69 de la Llei 36/2011, 10 d'octubre, reguladora de la jurisdicció social. Tot això, sense perjudici de poder interposar l'interessat/ada qualsevol altra reclamació que estimi procedent. 
+
+Per contra, el recurs contenciós administratiu podrà interposar se directament davant l'ordre jurisdiccional Contenciós Administratiu. El termini per imposar aquest recurs serà de dos mesos comptats des del dia següent al de la notificació de la present resolució, sens perjudici que pugui exercitar se, en el seu cas, qualsevol altre recurs que s'estimi procedent. 
+
+Els actes i resolucions dels Tribunals Qualificadors, en tant que es tracta d'òrgans col·legiats dependents de l'Alcaldia, s'ajustaran als criteris que s'estableixen als articles 121 i 122 de la Llei 39/2015. 
+
+En allò que no estigui previst en les bases, es procedirà segons el que determini la Llei 7/1985, de 2 d'abril, reguladora de les bases del règim local; el Reial Decret Legislatiu 781/1986, de 18 d'abril, pel qual s'aprova el Text refós de les disposicions vigents en matèria de Règim Local; el Text refós de la Llei Municipal i de Règim Local de Catalunya, aprovat pel Decret Legislatiu 2/2003, de 28 d'abril; el Reial Decret Legislatiu 5/2015, de 30 d'octubre, pel qual s'aprova el text refós de la Llei de l'Estatut bàsic de l'empleat públic; el Decret legislatiu 1/1997, de 31 d'octubre, que aprova la refosa dels textos vigents a Catalunya en matèria de funció pública; i el Decret 214/90, de 30 de juliol, pel qual s'aprova el Reglament de Personal al Servei de les Entitats Locals. 
+
+Aquestes bases i la convocatòria de les proves selectives podran ser impugnades pels qui es considerin persones interessades, mitjançant la interposició d'un recurs contenciós administratiu, en el termini de dos mesos a comptar a partir de l'endemà de la seva publicació. 
+
+Alternativament i de forma potestativa, es pot interposar un recurs de reposició davant de l'Alcalde, en el termini d'un mes a comptar a partir de l'endemà de la seva publicació 
+
+Segon. Publicar les bases reguladores i la convocatòria de la selecció al BOP de Barcelona, al DOGC i tauler d'edictes de l'Ajuntament de Caldes de Montbui. Les bases reguladores i la seva convocatòria, i tots els seus actes derivats també es podran consultar a la web de l'Ajuntament de Caldes de Montbui, www.caldesdemontbui.cat; no obstant això, quant a drets, obligacions i terminis, només tindran efectes les publicacions i/o notificacions oficials. 
+
+#### ANNEX I 
+
+#### TEMARI GENERAL 
+
+1. La Constitució Espanyola de 1978. Estructura i principis generals. 
+
+2. Drets i deures fonamentals dels espanyols. 
+
+3. Organització territorial de l'Estat. Les comunitats autònomes i els seus estatuts. 
+
+4. L'Estatut d'Autonomia de Catalunya. La Generalitat de Catalunya i els seus òrgans de govern. 
+
+5. El municipi. Organització municipal. Òrgans necessaris. Òrgans complementaris. 
+
+6. La protecció de dades de tipus personal.
+
+<!-- pàgina 10 -->
+
+10/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+7. La funció pública. Drets i deures del personal al servei de l'administració: Adquisició o pèrdua a la condició de funcionari. El sistema retributiu. Situacions administratives. Règim d'incompatibilitats. 
+
+8. El pressupost municipal. 
+
+#### ANNEX II 
+
+#### TEMARI ESPECÍFIC 
+
+1. El marc legal de l'ensenyament musical a l'Estat. 
+
+2. Oferta formativa en una escola de música. Proposta per a l'Escola Municipal. 
+
+3. Principals mètodes d'iniciació a la música. 
+
+4. L'escola de música com a eina per a la dinamització de la vida cultural local. 
+
+5. Objectius i continguts de l'instrument que s'ha d'impartir. 
+
+6. Línies bàsiques per a l'elaboració d'una programació de curs. 
+
+7. L'avaluació. Objectius, metodologia i criteris d'avaluació de l'instrument que s'ha d'impartir. 
+
+8. L'acció tutorial a l'escola de música. 
+
+9. Línies bàsiques del treball en equip del professorat a l'escola de música. 
+
+10. Principis pedagògics i línies d'actuació de l'instrument que ha d'impartir l'aspirant en alumnes d'Iniciació. 
+
+11. Principis pedagògics i línies d'actuació de l'instrument que ha d'impartir l'aspirant en alumnes de nivell Elemental i Mitjà. 
+
+12. La música com a part del desenvolupament integral del nen. Valor formatiu de la música. 
+
+13. La classe de conjunt instrumental. Objectius i continguts. 
+
+14. La classe individual i col·lectiva. Avantatges i inconvenients. 
+
+15. Utilització i aplicació de les noves tecnologies com a complement per a l'ensenyament de l'instrument. 
+
+16. Criteris per a l'elecció de l'instrument principal. 
+
+#### ANNEX III 
+
+Fase de concurs 
+
+#### Experiència professional 
+
+Experiència professional a l'administració pública o al sector privat, com a personal laboral o funcionari o funcionari interí, en un lloc d'igual o similar categoria i en funcions anàlogues a la de la plaça a cobrir, a raó de 0,10 punts per mes treballat fins un màxim de 7 punts. 
+
+L'experiència professional s'haurà de justificar documentalment, mitjançant fotocòpies, d'alguna de les formes següents: 
+
+a) Contractes de treball més certificat de vida laboral expedit per la Seguretat Social, en el sector privat. 
+
+b) Certificació de serveis prestats a l'administració pública, segons model aprovat per la Llei 70/1978, de 26 de desembre, de reconeixement de serveis previs a l'Administració Pública. 
+
+#### Formació
+
+<!-- pàgina 11 -->
+
+11/11 
+
+
+CVE-DOGC-A-20190090-2020 
+
+Formació, fins un màxim de 3 punts, en: 
+
+Programació, direcció, avaluació d'activitats i projectes d'educació. 
+
+Pedagogia . 
+
+Gestió de la qualitat del servei. 
+
+#### Organització del treball 
+
+Formació específica en els àmbits de la docència per a l'administració municipal i/o al sector privat. 
+
+Informàtica: processador de textos, base de dades, full de càlcul, etc. 
+
+Per cursos d'assistència: 
+
+- Per cursos de fins a 20,00 hores: 0,10 punts per curs. 
+
+- Per cursos de 21,00 a 40,00 hores: 0,20 punts per curs. 
+
+- Per cursos de més de 40,00 hores: 0,30 punts per curs. 
+
+Per cursos d'assistència amb aprofitament: 
+
+- Per cursos fins a 20,00 hores: 0,30 punts per curs. 
+
+- Per cursos de 21,00 a 40,00 hores: 0,40 punts per curs. 
+
+- Per cursos de més de 40,00 hores: 0,50 punts per curs. 
+
+Per cursos on calgui la superació d'una prova per a obtenir la titulació. 
+
+- Per cursos fins a 20,00 hores: 0,50 punts per curs. 
+
+- Per cursos de 21,00 a 40,00 hores: 0,60 punts per curs. 
+
+- Per cursos de més de 40,00 hores: 0,70 punts per curs. 
+
+Mestratges, postgraus o titulacions superiors a l'exigida, en l'àmbit de l'educació, un punt per cadascun d'ells, amb una puntuació màxima d'un punt. 
+
+Els aspirants han d'acreditar documentalment la durada, en hores, dels cursos al·legats. Si no ho fan així és computaran com cursos de durada inferior a 25 hores. 
+
+La puntuació total de la fase de concurs no pot ser, en cap cas, superior als 10 punts. 
+
+Caldes de Montbui, 8 de juliol de 2020 
+
+Isidre Pineda Moncusí 
+
+Alcalde 
+
+(20.190.090)
+

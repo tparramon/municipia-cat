@@ -1,0 +1,490 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1dfe29"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08076"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació — Catàleg de llocs de treball (BOPB)"
+url: "http://bop.diba.cat/anunci/3385570"
+data: "2023-01-26"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3385570"
+fitxa: "https://cido.diba.cat/normativa_local/14298247"
+pagines: 12
+paraules: 6722
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# ANUNCI AJUNTAMENT D’ESPARREGUERA 
+
+Mitjançant acord de Ple, en la sessió ordinària núm. 0001-2023 celebrada en data 18 de gener de 2023, va aprovar entre d’altres, la adequació del Catàleg de Llocs de treball 2023, atenent l’increment de les retribucions del 2;5% per a l’any 2023 del personal de l’Ajuntament d’Esparreguera, en virtut de la Llei 31/2022, de Pressupostos General de l’Estat, quedant el mateix de la següent manera: 
+
+|**Denominació**<br>**Àmbit de Govern**|**VJ**|**SG**|<br>**NCD**|<br>**CE**|**TB**|**TB***|**TL**|**FP**<br>**M**|**I**<br>**FVCE**<br>**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|
+|2001 Secretari/ària|FHN|A1|30|54.351,21|87.155,83||HN|CO|<br>-|
+|2002 Interventor/a|FHN|A1|30|54.351,21|87.155,83||HN|CO|<br>-|
+|5232 Cap de servei<br>de Planificació i Bon<br>Govern|F|A1|24|25.332,15|51.861,97||LC|CE|-|
+|5258 Cap de servei<br>de Secretaria|F|A1|24|25.332,15|51.861,97||LC|CE|-|
+|2004<br>Cap<br>Servei<br>Sistemes Informació|L/F|A2|24|25.332,15|49.804,91||LC|CE|-|
+|4107 Topògraf/a|F|A2|20|9.178,84|31.322,56||LB|CG|<br>-|
+|2019 Tècnic/a en<br>Gestió Documental|L/F|A1|22|9.178,84|34.520,34||LB|CG|<br>-|
+|2018 Assessor<br>Jurídic|F|A1|22|18.526,07|43.867,57||LB|CG|<br>-|
+|5244 Assessor<br>Jurídic|F|A1|22|18.162,82|43.504,32||LB|CG|<br>-|
+|4011 Assessor/a<br>jurídic|F|A1|22|18.162,82|43.504,32||LB|CG|<br>-|
+|5247 Cap de servei<br>d’intervenció,<br>pressupost i control<br>financer|F|A1|24|25.332,15|51.861,97||LC|CE|-|
+|5261 Assessor/a<br>Jurídic|F|A1|22|18.162,82|43.504,32||LC|CE|-|
+|5225 Tècnic/a<br>superior economista|F|A1|22|18.162,82|43.504,32||LB|CG|<br>-|
+|2041 Tresorer/a|FHN|A1|30|34.267,26|67.071,88||HN|CO|<br>-|
+|5228 Cap Secció de<br>Comunicació|L/F|A1|24|19.815,72|46.345,54||LC|CE|-|
+|5268 TS<br>Comunicació|L/F|A1|22|9.178,84|34.520,34||LB|CG|<br>-|
+|5269 TM<br>Comunicació|F|A2|20|9.178,84|31.322,56||LB|CG|<br>DEC|
+|5014 TM<br>Comunicació|F|A2|20|9.178,84|31.322,56||LB|CG|<br>DEC|
+|1009 TM<br>Comunicació|F|A2|20|9.178,84|31.322,56||LB|CG|<br>DEC|
+|2005 Cap de Servei<br>de RH i Org.|F|A2|24|29.297,85|53.770,61||LC|CE|-|
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 2 -->
+
+|**Denominació**<br>|**VJ**|**SG**|**NCD**|<br>**CE**|**TB**|**TB***<br>**TL**|**FP**<br>**M**|**I**<br>**FVCE**|**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|
+|3000 Inspector/a<br>Policia Local|F|A2|24|36.871,90|61.344,66|LC|CE|-|X|
+|2015 Cap de Secció<br>deDespeses|F|A2|22|15.161,33|38.445,77|LC|CE|-||
+|2043 Tècnic/a Gestió<br>RH|F|A2|20|9.178,84|31.322,56|LB|CG|<br>-||
+|5223 Tècnic/a Gestió<br>RH|F|A2|20|9.178,84|31.322,56|LB|CG|<br>-||
+|2049 Tècnic/a Gestió<br>RH|F|A2|20|9.178,84|31.322,56|LB|CG|<br>-||
+|5254 Tècnic<br>informàtic|L/F|A2|20|9.178,84|31.322,56|LB|CG|<br>DPE||
+|5270 Tècnic<br>informàtic|L/F|A2|20|9.178,84|31.322,56|LB|CG|||
+|5217 Cap de Secció<br>d'Ingressos|F|C1|22|15.161,33|34.935,85|LC|CE|-||
+|2048 Cap d'U.A. De<br>Secretaria|F|C1|20|14.489,71|33.123,51|LC|CE|-||
+|2011 Cap d'U.A. de<br>Serveis Jurídics|F|C1|20|14.489,71|33.123,51|LC|CE|-||
+|2044 Cap d'U.A. de<br>Personal|F|C1|20|14.489,71|33.123,51|LC|CE|-||
+|1005 Cap d'U.A.<br>d'Alcaldia|F|C1|20|14.489,71|33.123,51|LC|CE|-||
+|2012 Cap Oficina<br>Atenció Ciutadana|F|C1|20|14.489,71|33.123,51|LC|CE|-||
+|3045 Sergent|F|C1|18|29.505,18|47.408,88|LC|CG|<br>-|X|
+|3001 Sergent|F|C1|18|29.505,18|47.408,88|LC|CG|<br>-|X|
+|3037 Caporal|F|C1|16|24.544,68|41.718,70|LC|CG|<br>-|X|
+|3036 Caporal|F|C1|16|24.544,68|41.718,70|LC|CG|<br>-|X|
+|3004 Caporal|F|C1|16|24.544,68|41.718,70|LC|CG|<br>-|X|
+|3003 Caporal|F|C1|16|24.544,68|41.718,70|LC|CG|<br>-|X|
+|3002 Caporal|F|C1|16|24.544,68|41.718,70|LC|CG|<br>-|X|
+|5050 Tècnic/a Aux.<br>de Comunicació|L/F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+|5248 Tècnic/a Axu.<br>de Comunicació|F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+|1003 Tècnic/a de<br>gestió de serveis<br>generals|F|A2|20|9.178,84|31.322,56|LB|CG|<br>-||
+|5123 Administratiu/va|F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+|1006 Administratiu/va|F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+|2045 Administratiu/va|F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+|5274 Administratiu/va|F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+|2026 Administratiu/va|F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+|5219 Administratiu/va|F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+|2046 Tècnic/a<br>auxiliar informàtic/a|L/F|C1|14|9.178,84|25.622,48|LB|CG|<br>DPE||
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 3 -->
+
+|**Denominació**<br>|**VJ**|**SG**|**NCD**|**CE**|**TB**|**TB***<br>**TL**|**FP**<br>**M**|**I**<br>**FVCE**|**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|
+|3048 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3044 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3042 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3041 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3040 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3039 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3038 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3035 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3034 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3033 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3032 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3020 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3019 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3018 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3017 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3016 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3015 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3014 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3013 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3012 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3011 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3010 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3009 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3008 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|3006 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|5272 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|5273 Agent Policia<br>Local|F|C1|14|19.677,89|36.121,53|LB|CG|<br>-|X|
+|1013 Tècnic/a aux.<br>de Comunicació|L/F|C1|12|3.807,82|19.520,52|LB|CG|<br>DPE||
+|5237 Tècnic/a aux.<br>de Comunicació|L/F|C1|12|3.807,82|19.520,52|LB|CG|<br>-||
+|1014 Auxiliar de<br>comunicació|L/F|C2|12|3.807,82|17.770,90|LB|CG|<br>-||
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 4 -->
+
+|**Denominació**<br>|**VJ**|**SG**|**NCD**|**CE**|**TB**|**TB***<br>**TL**|**FP**<br>**M**|**I**<br>**FVCE**<br>**LOPJM**|
+|---|---|---|---|---|---|---|---|---|
+|1012 Auxiliar de<br>comunicació|L/F|C2|12|4.929,93|18.893,01|LB|CG|-|
+|2037 Auxiliar de<br>Comunicació|F|C2|12|7.501,87|21.464,95|LB|CG|DC|
+|3049 Oficial<br>conductor/a|L|C2|12|5.808,12|19.771,20|LB|CG|DPE|
+|3025 Oficial<br>conductor/a|L|C2|12|5.808,12|19.771,20|LB|CG|DPE|
+|3031 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|3030 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|5031 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|4012 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2052 Auxiliar de<br>gestió|L/F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2040 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2039 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|5051 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2050 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2024 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2020 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|5111 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2047 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2028 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2017 Aux. Tècnic<br>Informàtic/a|L/F|C2|12|7.501,87|21.464,95|LB|CG|-|
+|2025 Auxiliar de<br>gestió|F|C2|12|7.501,73|21.464,81|LB|CG|-|
+|5199 Auxiliar de<br>gestió|L/F|C2|12|7.501,73|21.464,81|LB|CG|-|
+|4020 Auxiliar de<br>gestió OAC|F|C2|12|10.461,33|24.424,41|LB|CG|-|
+|2033 Auxiliar de<br>gestió OAC|F|C2|12|10.461,33|24.424,41|LB|CG|-|
+|2032 Auxiliar de<br>gestió OAC|F|C2|12|10.461,33|24.424,41|LB|CG|-|
+|2031 Auxiliar de<br>gestió OAC|F|C2|12|10.461,33|24.424,41|LB|CG|-|
+|2027 Auxiliar de<br>gestió OAC|F|C2|12|10.461,33|24.424,41|LB|CG|-|
+|2036 Conserge|L|E|10|5.166,65|17.586,61|LB|CG|-|
+|5252 Conserge<br>|L|E|10|5.166,65|17.586,61|LB|CG|-|
+|**Àmbit de les**<br>**Persones**|||||||||
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 5 -->
+
+|**Denominació**<br>|**VJ**|**SG**<br>|**NCD**|**CE**|**TB**|**TB***|**TL**|**FP**<br>**M**|**I**<br>**FVC**|**E**<br>**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|---|
+|5218 Cap d'Àrea<br>Serveis Personals|F|A1/A2|26|34.267,26|62.672,10|60.615,04|LC|LD|-||
+|5135 Cap de Secció<br>d'Esports|L/F|A2|24|16.911,76|41.384,52||LC|CE|-|X|
+|5230 Cap de Servei|||||||||||
+|de Dinamització i<br>Participació<br>Ciutadana<br>|L/F|A1/A2|24|25.332,15|51.861,97|49.804,91|LC|LD|-||
+|5012 Cap de Servei<br>a la Diversitat i Cicle<br>de Vida<br>|L/F|A1/A2|24|25.332,12|51.861,94|49.804,91|LC|LD|-||
+|5250 Tècnic/a de<br>Serveis a les<br>Persones|F|A2|18|9.178,84|30.592,46||LB|CG|<br>-|X|
+|5278 Tècnic/a de<br>Serveis a les<br>Persones|F|A2|18|9.178,84|30.592,46||LB|CG|<br>-|X|
+|5239 Director/a<br>EscolaMúsica|L|A1/A2|22|10.179,44|35.520,94|33.463,88|LC|CE|-|X|
+|5007 Director/a<br>TOCC|L|A1|22|13.883,59|39.225,09||LC|CE|-|X|
+|5079 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5078 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5077 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5075 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5074 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5073 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5071 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5069 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5064 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5068 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5067 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5066 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5065 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5063 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5062 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5061 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5059 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5058 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X<br>|
+|5057 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|<br>X|
+|5056 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5055 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5054 Professor/a|L|A1/A2|20|4.960,06|29.160,84|27.103,78|LB|CG|<br>-|X|
+|5006 Cap Servei de<br>Serveis Socials|L/F|A1/A2|24|25.332,15|51.861,97|49.804,91|LC|CE|-|X|
+|5141 TM d'Esports|L/F|A2|18|9.178,84|30.592,46||LB|CG|<br>-|X|
+|5276 TM d'Esports|L/F|A2|18|9.178,84|30.592,46||LB|CG|<br>-|X|
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 6 -->
+
+|**Denominació**<br>|**VJ**|**SG**|**NCD**|**CE**|**TB**|**TB***<br>**TL**|**FP**<br>**M**|**I**<br>**FVC**|**E**<br>**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|
+|5108 Director/a<br>Centre Obert|L/F|A2|20|11.488,22|33.631,94|LC|CE|-|X|
+|5089 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5088 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5087 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5086 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5085 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5110 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5102 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5101 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5099 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5097 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5279 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5280 Mestre/a|L|A2|18|5.485,08|26.898,70|LB|CG|<br>-|X|
+|5127 Treballador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5121 Tècnic/a de<br>serveis a les<br>persones|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5115 Educador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5114 Treballador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5048 Tècnic de<br>Serveis a les<br>Persones<br>|L/F|A2|18|9.178,84|30.592,46|LB|CE|-|X|
+|5265 Tècnic/a de<br>serveis a les<br>persones|F|A1|22|9.178,84|34.520,34|LB|CG||X|
+|5266 Tècnic/a de<br>serveis a les<br>persones|F|A2|18|9.178,84|30.592,46|LB|CG||X|
+|5025 Educador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5024 Treballador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5023 Treballador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5033 Treballador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5241 Treballador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5275 Treballador/a<br>Social|F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5155 Treballador/a<br>Social|F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5021 Educador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5020 Educador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5019 Educador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5267 Educador/a<br>social|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 7 -->
+
+|**Denominació**<br>|**VJ**|**SG**|**NCD**|**CE**|**TB**|**TB***<br>**TL**|**FP**<br>**M**|**I**<br>**FVC**|**E**<br>**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|
+|5129 Tècnic/a de<br>serveis a les<br>persones<br>|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X<br>|
+|5122 Tècnic/a de<br>serveis a les<br>persones<br>|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5049 Tècnic/a de<br>serveis a les<br>persones<br>|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5084 Director/a<br>Escola Bressol|L|A2|18|11.488,22|32.901,84|LC|CE|-|X|
+|5238 Director/a<br>EscolaBressol|L|A2|18|11.488,22|32.901,84|LC|CE|-|X|
+|5214 Tècnic/a de<br>serveis a les<br>persones|L/F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5256 Tècnic/a de<br>serveis a les<br>persones|F|A2|18|9.178,84|30.592,46|LB|CG|<br>-|X|
+|5264 Cap d'U.A de<br>Persones|F|C1|20|14.489,71|33.123,51|LC|CG|<br>-||
+|5235 Cap d'U.A. de<br>Serveis Socials|F|C1|20|14.489,71|33.123,51|LC|CE|-||
+|5034 Cap de<br>taller/administriu/a|L/F|C1|16|7.501,87|24.675,89|LS|CE|-|X|
+|5041 Monitor/a|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5040 Monitor/a|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5039 Monitor/a|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5038 Monitor/a|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5037 Monitor/a|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5036 Monitor/a|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5035 Monitor/a|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5242 Integrador/a<br>social|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5106 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5094 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5093 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5091 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5090 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5105 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5104 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5103 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5100 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5092 Tècnic/a Aux.<br>d'educació|L|C1|14|5.046,05|21.489,69|LB|CG|<br>-|X|
+|5082 Administratiu/va|F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+|2038 Administratiu/va|F|C1|14|9.178,84|25.622,48|LB|CG|<br>-||
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 8 -->
+
+|**Denominació**<br>|**VJ**|**SG**|**NCD**|**CE**|**TB**|**TB***<br>**TL**|**FP**<br>**M**|**I**<br>**FVCE**|**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|
+|5229 Tècnic/a<br>auxiliar de persones|L/F|C1|14|9.178,84|25.622,48|LB|CG|-|X|
+|5134 Tècnic/a Aux.<br>Biblioteca|F|C1|14|9.178,84|25.622,48|LB|CG|-|X|
+|5133 Tècnic/a Aux.<br>Biblioteca|F|C1|14|9.178,84|25.622,48|LB|CG|-|X|
+|5132 Tècnic/a Aux.<br>Biblioteca|F|C1|14|9.178,84|25.622,48|LB|CG|-|X|
+|5070 Tècnic/a Aux.<br>Biblioteca|L/F|C1|14|9.178,84|25.622,48|LB|CG|-|X|
+|1004 Tècnic/a<br>auxiliar de persones|F|C1|14|9.178,84|25.622,48|LB|CG|DC||
+|2008 Auxiliar de<br>gestió|L/F|C2|12|7.501,87|21.464,95|LB|CG|-||
+|5028 Treballador/a<br>familiar|L|C2|12|5.046,05|19.009,13|LB|CG|-||
+|5027 Treballador/a<br>familiar|L|C2|12|5.046,05|19.009,13|LB|CG|-||
+|5119 Aux. monitor/a|L|C2|12|5.046,05|19.009,13|LB|CG|-|X|
+|5043 Aux. monitor/a|L|C2|12|5.046,05|19.009,13|LB|CG|-|X|
+|5042 Aux. monitor/a|L|C2|12|5.046,05|19.009,13|LB|CG|-|X|
+|5030 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-||
+|5029 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-||
+|2034 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-||
+|5124 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-||
+|5032 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|X|
+|2029 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|X|
+|2023 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-||
+|<br>5136 Auxiliar de<br>gestió|L/F|C2|12|7.501,87|21.464,95|LB|CG|-||
+|5240 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|X|
+|2042 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|X|
+|5262 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-|X|
+|4069 Auxiliar de<br>gestió|F|C2|12|7.501,87|21.464,95|LB|CG|-||
+|<br>5131 Auxiliar tècnic/a<br>de persones|L/F|C2|12|7.826,86|21.789,94|LB|CG|-|X|
+|2022 Inspector/a de<br>mercat (*)|L|C2|12|3.473,20|17.436,28|LB|CG|DPE||
+|5139 Recepcionista|L/F|E|12|5.255,17|18.405,09|LB|CG|-|X|
+|5138 Recepcionista|L/F|E|12|5.255,17|18.405,09|LB|CG|-|X|
+|5137 Recepcionista|L/F|E|12|5.255,17|18.405,09|LB|CG|-|X|
+|5148 Conserge|L|E|10|5.166,65|17.586,61|LB|CG|-|X|
+|5083 Conserge|F/L|E|10|5.166,65|17.586,61|LB|CG|-|X|
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 9 -->
+
+|**Denominació**|**VJ**|**SG**|**NCD**|<br>**CE**|**TB**|**TB***|**TL**|**FP**|**MI**<br>**FVC**|**E**<br>**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|---|
+|5157 Conserge|L|E|10|5.166,65|17.586,61||LB|CG|<br>-|X|
+|5118 Conserge|L|E|10|5.166,65|17.586,61||LB|CG|<br>-|X|
+|5117 Conserge|L|E|10|5.166,65|17.586,61||LB|CG|<br>-|X|
+|5052 Conserge|L|E|10|5.166,65|17.586,61||LB|CG|<br>-|X|
+|5018 Conserge|L|E|10|5.166,65|17.586,61||LB|CG|<br>-|X|
+|5017 Conserge|L|E|10|5.166,65|17.586,61||LB|CG|<br>-|X|
+|5016 Conserge|L|E|10|5.166,65|17.586,61||LB|CG|<br>-|X|
+|5015 Conserge|L|E|10|5.166,65|17.586,61||LB|CG|<br>-|X|
+|4060 Conserge|L|E|10|5.166,65|17.586,61||LB|CG|<br>-|X|
+|**Àmbit del Territori**|||||||||||
+|4102 Cap d'Àrea de<br>Territori i<br>Sostenibilitat|F|A1/A2|26|34.267,26|62.672,10|60.615,04|LC|CE|X<br>-||
+|5259 Cap de secció<br>tècnic/a de Territori i<br>Sostenibilitat<br>|F|A1/A2|24|19.528,54|46.058,36|44.001,30|LC|CE|X||
+|5260 Cap de servei<br>de Territori i<br>sostenibilitat|F|A1/A2|24|25.332,15|51.861,94|49.804,91|LC|CE|X||
+|5224 Assessor<br>Jurídic|F|A1|22|17.899,59|43.241,09||LB|CG|<br>-||
+|4113 Enginyer/a|F|A1|22|17.899,59|43.241,09||LB|CG|<br>-||
+|5234 Enginyer/a|F|A1|22|17.899,59|43.241,09||LB|CG|<br>-||
+|4106 Arquitecte|F|A1|22|17.899,59|43.241,09||LB|CG|<br>-||
+|4013 Arquitecte|F|A1|22|17.899,59|43.241,09||LB|CG|<br>-||
+|5249 Assessor<br>Jurídic|F|A1|22|17.899,59|43.241,09||LB|CG|<br>-||
+|5253 Enginyer/a<br>Tècnic/a|F|A2|20|9.045,81|31.189,53||LB|CG|<br>-||
+|4021 Arquitecte<br>Tècnic|F|A2|20|9.045,81|31.189,53||LB|CG|<br>-||
+|4019 Arquitecte<br>Tècnic|F|A2|20|9.045,81|31.189,53||LB|CG|<br>-||
+|4100 TM Territori i<br>Sostenibilitat<br>|F|A2|18|9.045,81|30.459,43||LB|CG|<br>-||
+|5153 Cap<br>d'Instal·lacions<br>d'Equipaments|L/F|C1|16|8.326,99|25.501,01||LC|CE|-|X|
+|4008 Cap Unitat<br>Operativa de Serveis<br>|L/F|C1|16|15.646,66|32.820,68||LC|CE|-||
+|5226 Cap Unitat<br>Operativa<br>d'Equipaments|F|C1|16|15.646,66|32.820,68||LC|CE|-||
+|<br>5263 Cap d'U.A. de<br>Territori i<br>Sostenibilitat|F|C1|20|14.279,72|32.913,52||LC|CE|-||
+|4025 Delineant|F|C1|14|9.045,78|25.489,42||LB|CG|<br>-||
+|5221 Administratiu/va|F|C1|14|9.045,78|25.489,42||LB|CG|<br>-||
+|4108 Tècnic/a aux.<br>d’equipaments|F|C1|14|9.045,78|25.489,42||LB|CG|<br>-||
+|5158 Encarregat/da<br>manteniment|L|C2|14|8.485,07|23.179,09||LS|CE|DC|X|
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 10 -->
+
+|**Denominació**<br>|**VJ**|**SG**|**NCD**|**CE**|**TB**|**TB***<br>**TL**|**FP**<br>**M**|**I**<br>**FVCE**|**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|
+|5154 Encarregat/da<br>manteniment|L|C2|14|8.485,07|23.179,09|LS|CE||X|
+|5246 Encarregat/da<br>manteniment|L|C2|14|8.485,07|23.179,09|LS|CE|DPE|X|
+|4030 Encarregat/da<br>de la Brigada<br>d’Obres|L/F|C2|16|15.646,66|31.071,06|LC|CG|<br>DPE||
+|3026 Oficial<br>encarregat/da|L|C2|13|6.919,06|21.247,54|LB|CG|<br>-||
+|5271 Oficial<br>encarregat/da|L/F|C2|13|6.919,06|21.247,54|LB|CG|||
+|4049 Oficial 1a.|L|C2|12|5.723,95|19.687,03|LB|CG|<br>-||
+|4038 Oficial 1a.|L|C2|12|5.723,95|19.687,03|LB|CG|<br>-||
+|4031 Oficial 1a.<br>Electricista|L|C2|12|5.723,95|19.687,03|LB|CG|<br>DC||
+|4050 Oficial 1a.|L|C2|12|5.723,95|19.687,03|LB|CG|<br>-||
+|4022 Auxiliar de<br>gestió|F|C2|12|7.393,15|21.356,23|LB|CG|<br>-||
+|4015 Auxiliar de<br>gestió|F|C2|12|7.393,15|21.356,23|LB|CG|<br>-||
+|4105 Auxiliar de<br>gestió|F|C2|12|7.393,15|21.356,23|LB|CG|<br>-||
+|4023 Auxiliar de<br>gestió|F|C2|12|7.393,15|21.356,23|LB|CG|<br>-||
+|5046 Auxiliar de<br>gestió|F|C2|12|7.393,15|21.356,23|LB|CG|<br>-||
+|4018 Auxiliar de<br>gestió|F|C2|12|7.393,15|21.356,23|LB|CG|<br>-||
+|4255 Auxiliar de<br>gestió|F|C2|12|7.393,15|21.356,23|LB|CG|<br>-||
+|4033 Oficial 2a.<br>Electricista|L|C2|11|4.668,32|18.266,00|LB|CG|<br>DC||
+|4053 Oficial 2a.|L|C2|11|4.668,32|18.266,00|LB|CG|<br>-||
+|4052 Oficial 2a.|L|C2|11|4.668,32|18.266,00|LB|CG|<br>-||
+|3021 Inspector/a via<br>pública|L/F|C2|10|7.063,08|20.296,20|LB|CG|<br>-||
+|4109 Operari/a esp.<br>neteja viària|L|E|12|6.520,64|19.670,56|LB|CG|<br>DPE||
+|4062 Operari/a esp.<br>neteja viària|L|E|12|6.520,64|19.670,56|LB|CG|<br>-||
+|4061 Operari/a esp.<br>neteja viària|L|E|12|6.520,64|19.670,56|LB|CG|<br>-||
+|4071 Operari/a<br>neteja viària|L|E|11|2.990,05|15.774,57|LB|CG|<br>-||
+|4070 Operari/a<br>neteja viària|L|E|11|2.990,05|15.774,57|LB|CG|<br>-||
+|4067 Operari/a<br>neteja viària|L|E|11|2.990,05|15.774,57|LB|CG|<br>-||
+|4066 Operari/a<br>neteja viària|L|E|11|2.990,05|15.774,57|LB|CG|<br>-||
+|<br>4064 Operari/a<br>neteja viària|L|E|11|2.990,05|15.774,57|LB|CG|<br>DPE||
+|4065 Operari/a<br>neteja viària|L|E|11|2.990,05|15.774,57|LB|CG|||
+|4101 Operari/a<br>especialista|L|E|11|4.347,77|17.132,29|LB|CG|<br>-||
+|4047 Operari/a<br>especialista|L|E|11|4.347,77|17.132,29|LB|CG|<br>-||
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 11 -->
+
+|**Denominació**|**VJ**|**SG**|**NCD**|**CE**|**TB**|**TB***|**TL**|**FP**<br>**M**|**I**<br>**FVCE**|**LOPJM**|
+|---|---|---|---|---|---|---|---|---|---|---|
+|4043 Operari/a<br>especialista|L|E|11|4.347,77|17.132,29||LB|CG|<br>-||
+|4041 Operari/a<br>especialista|L|E|11|4.347,77|17.132,29||LB|CG|<br>-||
+|4029 Operari/a<br>especialista|L|E|11|4.347,77|17.132,29||LB|CG|<br>-||
+|4028 Operari/a<br>especialista|L|E|11|4.347,77|17.132,29||LB|CG|<br>-||
+|4055 Operari/a<br>especialista|L|E|11|4.347,77|17.132,29||LB|CG|<br>-||
+|4092 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4091 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4090 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4089 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4088 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4085 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4084 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4083 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4082 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4081 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4080 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4079 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4078 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4077 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4076 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+|4087 Netejador/a|L|E|10|3.718,24|16.138,20||LB|CG|<br>-||
+
+
+Abreviatures 
+
+VJ : Vinculació Jurídica: 
+
+- <u>FHN: Funcionaris amb habilitació nacional</u> 
+
+- <u>F: Funcionaris de carrera</u> 
+
+- <u>L: Personal Laboral</u> 
+
+SG : Grup i SubGrup de Classificació segons article 76 EBEP en funció del títol exigit per accedir als cossos o escales del Grup 
+
+- Grup A, dividit en dos Subgrups A1 i A2, per als quals s’exigeix estar en possessió del títol universitari de Grau 
+
+- Grup B, per al qual s’exigirà estar en possessió del títol de Tècnic Superior. 
+
+- Grup C, dividit en dos SubGrups C1, per al qual s’exigeix el títol de batxiller o tècnic, i C2, per al qual s’exigeix títol de graduat en educació secundària obligatòria. 
+
+- Grup AP, o d’agrupacions professionals, per al qual no s’exigeix estar en possessió de cap titulació prevista en el sistema educatiu. 
+
+NCD : Nivell de complement de destinació, segons article 3 del RD 861/1986, de 25 d’abril, pel qual s’estableix el règim de retribucions dels funcionaris d’Administració Local. 
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
+<!-- pàgina 12 -->
+
+CE : Import del Complement Específic en import anual, amb la reducció establerta per Reial Decret-llei 8/2010, de 20 de maig, pel qual s’adopten mesures extraordinàries per a la reducció del dèficit públic. 
+
+TB/TB*: Import total anual brut. 
+
+TL : Tipus de lloc, a efectes de la seva provisió, segons disposen els articles 62 del Decret Legislatiu 1/1997, i 59 del Reial Decret 364/1995, pel qual s’aprova el Reglament de Provisió de Llocs de Treball de l’Administració General de l’Estat. 
+
+- <u>LS: Lloc singularitzat, que exigeix tècniques o responsabilitats especials o les condicions</u> d’ocupació del qual té peculiaritats pròpies. 
+
+- <u>LC: Lloc de comandament.</u> 
+
+- <u>LB: Lloc base: Llocs no són singularitzats ni de comandament que tenen una finalitat i unes</u> funcions essencials homogènies i que es descriuen de manera genèrica. 
+
+FP : Forma de provisió (sistema de cobertura dels llocs de treball amb el personal més idoni que ja ha accedit a la condició d’empleat de l’Administració Pública) 
+
+- <u>CG: Concurs genèric de mèrits i capacitats: Sistema normal de provisió pel qual es convoquen</u> diversos llocs de treball que tenen una finalitat i unes funcions essencials homogènies i que es descriuen de manera genèrica 
+
+- <u>CE: Concurs específic: Sistema de provisió de llocs singularitzats o de comandament.</u> 
+
+- <u>LD: Lliure designació: Sistema de provisió de llocs singularitzats o de comandament on així es</u> determini motivadament. 
+
+MI: Identifica aquells llocs de treball, els quals la seva forma de provisió resta oberta a la mobilitat interadministrativa. 
+
+FVCE : Factors Variables del Complement Específic. 
+
+- <u>DC: Disponibilitat Completa.</u> 
+
+- <u>DPE: Disponibilitat per Períodes Específics.</u> 
+
+- <u>DEPL: Disponibilitat Especial Policia Local.</u> 
+
+LOPJM : Llei Orgànica de protecció jurídica del menor 
+
+Contra aquest acord, podeu interposar directament recurs contenciós-administratiu davant dels Jutjats contenciosos-administratius de Barcelona o, a la vostra elecció, de la circumscripció en la qual es trobi el vostre domicili, en el termini de dos mesos comptats a partir del dia següent a la publicació. 
+
+Esparreguera, 23 gener de 2023 
+
+Eduard Rivas Mateo ALCALDE 
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat
+
