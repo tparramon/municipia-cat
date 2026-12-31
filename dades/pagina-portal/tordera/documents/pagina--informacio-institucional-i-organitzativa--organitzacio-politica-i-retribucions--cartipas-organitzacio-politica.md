@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08284"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/tordera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-29"
+data: "2026-12-30"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 526
@@ -55,6 +55,6 @@ Així en el Ple d'organització del cartipàs municipal pel mandat 2023-2027, en
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Cartipàs municipal per al mandat 2023-2027 | 2026-11-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15730095) | True |
+| Cartipàs municipal per al mandat 2023-2027 | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15730095) | True |
 | Cartipàs municipal per al mandat 2019-2023 | 2023-05-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/9063938) | False |
 | Cartipàs municipal per al mandat 2015-2019 | 2018-06-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6147305) | False |
