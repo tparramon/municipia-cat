@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 216,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3f9d31",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17145",
-   "titol": "Acords de la Junta de Govern Local 2023",
-   "url": "https://www.seu-e.cat/documents/28164/18537937/JGL+2023.xlsx/57be8290-d54f-45fb-a9bb-bf6f221af4c7",
-   "data": "2023",
-   "pdf": "https://www.seu-e.cat/documents/28164/18537937/JGL+2023.xlsx/57be8290-d54f-45fb-a9bb-bf6f221af4c7",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 2226,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "c9f01c7ba54e6abf0d29a0d5bec233e518e68172b58488d2bdb105eb01dbd766",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3f9d31.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--63e59f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
@@ -2226,24 +2208,6 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--63e59f.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cb4269",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
-   "ine": "17145",
-   "titol": "Acords de la Junta de Govern Local 2021",
-   "url": "https://www.seu-e.cat/documents/28164/18537937/JGL+2021.xlsx/1450acb3-ebe3-4055-a2a3-aac7ef215792",
-   "data": "2021",
-   "pdf": "https://www.seu-e.cat/documents/28164/18537937/JGL+2021.xlsx/1450acb3-ebe3-4055-a2a3-aac7ef215792",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
-   "paraules": 1881,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "c36f50efd91eaf85ce3e3722ade183c64b537caef5092a3eb1b28fbe56adec11",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cb4269.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cb0bae",
@@ -2264,32 +2228,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cb0bae.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio--49554d",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3f9d31",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
    "ine": "17145",
-   "titol": "FULLETÓ WHATS-1.jpg",
-   "url": "https://seu-e.cat/documents/28164/9422323/FULLET%C3%93+WHATS-1.jpg/10d8f3c0-8cbe-416c-b64f-83aa4bc2b2bb",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28164/9422323/FULLET%C3%93+WHATS-1.jpg/10d8f3c0-8cbe-416c-b64f-83aa4bc2b2bb"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio--5f5d69",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
-   "ine": "17145",
-   "titol": "FULLETÓ WHATS-2.jpg",
-   "url": "https://seu-e.cat/documents/28164/9422323/FULLET%C3%93+WHATS-2.jpg/4d81f40b-73c9-4f03-b96b-48c4c8d68b78",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28164/9422323/FULLET%C3%93+WHATS-2.jpg/4d81f40b-73c9-4f03-b96b-48c4c8d68b78"
+   "titol": "Acords de la Junta de Govern Local 2023",
+   "url": "https://www.seu-e.cat/documents/28164/18537937/JGL+2023.xlsx/57be8290-d54f-45fb-a9bb-bf6f221af4c7",
+   "data": "2023",
+   "pdf": "https://www.seu-e.cat/documents/28164/18537937/JGL+2023.xlsx/57be8290-d54f-45fb-a9bb-bf6f221af4c7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 2226,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "c9f01c7ba54e6abf0d29a0d5bec233e518e68172b58488d2bdb105eb01dbd766",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3f9d31.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--380003",
@@ -2308,6 +2262,38 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--380003.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cb4269",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+   "ine": "17145",
+   "titol": "Acords de la Junta de Govern Local 2021",
+   "url": "https://www.seu-e.cat/documents/28164/18537937/JGL+2021.xlsx/1450acb3-ebe3-4055-a2a3-aac7ef215792",
+   "data": "2021",
+   "pdf": "https://www.seu-e.cat/documents/28164/18537937/JGL+2021.xlsx/1450acb3-ebe3-4055-a2a3-aac7ef215792",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern",
+   "paraules": 1881,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "c36f50efd91eaf85ce3e3722ade183c64b537caef5092a3eb1b28fbe56adec11",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cb4269.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio--49554d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
+   "ine": "17145",
+   "titol": "FULLETÓ WHATS-1.jpg",
+   "url": "https://seu-e.cat/documents/28164/9422323/FULLET%C3%93+WHATS-1.jpg/10d8f3c0-8cbe-416c-b64f-83aa4bc2b2bb",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28164/9422323/FULLET%C3%93+WHATS-1.jpg/10d8f3c0-8cbe-416c-b64f-83aa4bc2b2bb"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--f7b128",
@@ -2346,24 +2332,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--885eae.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0a6697",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
-   "ine": "17145",
-   "titol": "Llibre de decrets 2021",
-   "url": "https://www.seu-e.cat/documents/28164/18522739/LLIBRE+DE+DECRETS+2021.xlsx/b345a154-5049-487b-9ab4-9f26bbd8f1e9",
-   "data": "2021",
-   "pdf": "https://www.seu-e.cat/documents/28164/18522739/LLIBRE+DE+DECRETS+2021.xlsx/b345a154-5049-487b-9ab4-9f26bbd8f1e9",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
-   "paraules": 7179,
-   "pagines": null,
-   "extraccio": "xlsx",
-   "sha256": "c52345a10e078e469fc4c150c0975c3813a80e670eaaa91194683881d5d0f1a0",
-   "format": "xlsx",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0a6697.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0c3efa",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
@@ -2380,6 +2348,24 @@
    "format": "xlsx",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0c3efa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0a6697",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+   "ine": "17145",
+   "titol": "Llibre de decrets 2021",
+   "url": "https://www.seu-e.cat/documents/28164/18522739/LLIBRE+DE+DECRETS+2021.xlsx/b345a154-5049-487b-9ab4-9f26bbd8f1e9",
+   "data": "2021",
+   "pdf": "https://www.seu-e.cat/documents/28164/18522739/LLIBRE+DE+DECRETS+2021.xlsx/b345a154-5049-487b-9ab4-9f26bbd8f1e9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets",
+   "paraules": 7179,
+   "pagines": null,
+   "extraccio": "xlsx",
+   "sha256": "c52345a10e078e469fc4c150c0975c3813a80e670eaaa91194683881d5d0f1a0",
+   "format": "xlsx",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--0a6697.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--resolucions-i-decrets--c495f7",
@@ -2905,20 +2891,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--d58ae1.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--4b2a2e",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
-   "ine": "17145",
-   "titol": "Relació llocs de treball",
-   "url": "https://seu-e.cat/documents/28164/9421703/Relaci%C3%B3+llocs+de+treball/8e8bbd05-9539-4104-9006-dfc766e56626",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28164/9421703/Relaci%C3%B3+llocs+de+treball/8e8bbd05-9539-4104-9006-dfc766e56626"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--7c00a8",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
@@ -2935,6 +2907,20 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical--7c00a8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--4b2a2e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "17145",
+   "titol": "Relació llocs de treball",
+   "url": "https://seu-e.cat/documents/28164/9421703/Relaci%C3%B3+llocs+de+treball/8e8bbd05-9539-4104-9006-dfc766e56626",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28164/9421703/Relaci%C3%B3+llocs+de+treball/8e8bbd05-9539-4104-9006-dfc766e56626"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--215850",
@@ -3773,6 +3759,20 @@
    "format": "docx",
    "estat": "extret",
    "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--2d70f0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio--5f5d69",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
+   "ine": "17145",
+   "titol": "FULLETÓ WHATS-2.jpg",
+   "url": "https://seu-e.cat/documents/28164/9422323/FULLET%C3%93+WHATS-2.jpg/4d81f40b-73c9-4f03-b96b-48c4c8d68b78",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--noticies-i-opinions-sobre-les-actuacions-de-govern-i-de-l-oposicio",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/28164/9422323/FULLET%C3%93+WHATS-2.jpg/4d81f40b-73c9-4f03-b96b-48c4c8d68b78"
   }
  ],
  "pendents": 3
