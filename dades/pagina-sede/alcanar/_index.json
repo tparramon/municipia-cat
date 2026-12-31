@@ -1420,21 +1420,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 1154,
+  "total": 1156,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1154,
-  "documents_text": 896,
+  "documents": 1156,
+  "documents_text": 898,
   "sense_text": 1,
   "errors": 35,
-  "paraules": 15569911,
+  "paraules": 15610532,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 32060
+  "pagines_pdf": 32134
  },
  "documents": [
   {
@@ -23162,10 +23162,43 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aa914e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eef49b",
+   "classe": "document",
+   "tipus": "pagina-sede",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43004",
+   "titol": "2009 - 03 - Ple 30-04-2009",
+   "url": "https://alcanar.eadministracio.cat/preview-document/390e02ed-d08f-411c-baaf-7ba30bf3999b",
+   "pagines": 36,
+   "paraules": 16673,
+   "extraccio": "mixt",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--eef49b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--23c09f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43004",
+   "titol": "2009 - 07 - Ple 10-07-2009",
+   "url": "https://alcanar.eadministracio.cat/preview-document/7cadd424-f852-4e33-9e80-60508c31e685",
+   "data": null,
+   "dins_de": "https://alcanar.eadministracio.cat/transparency/a263fa23-d22b-43ea-8c9e-4f51f85de506/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 23948,
+   "pagines": 38,
+   "extraccio": "text-natiu",
+   "sha256": "af9f5ae21e51596fc863b9a211473a422dc1963a6ca95230f46b316c1acdedb6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--23c09f.md"
   }
  ],
- "pendents": 1034,
+ "pendents": 1032,
  "avisos": [
-  "alcanar: 1019 dels 1079 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "alcanar: 975 dels 1035 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }

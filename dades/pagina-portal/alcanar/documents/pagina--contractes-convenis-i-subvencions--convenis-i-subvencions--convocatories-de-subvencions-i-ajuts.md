@@ -6,18 +6,18 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43004"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/alcanar/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-26"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 2970
+paraules: 2969
 extraccio: "html"
 motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
+| Ajuts econòmics per a serveis de primera infància i suport a les famílies, curs 2025-2026 | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22025052) | Ajut | Resolt |
 | Subvencions a entitats esportives, exercici 2026 | 2026-12-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22120865) | Subvenció | Resolt |
 | Subvencions a esportistes locals per a l'any 2026 | 2026-10-27T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22120903) | Subvenció | Termini tancat |
-| Ajuts econòmics per a serveis de primera infància i suport a les famílies, curs 2025-2026 | 2026-10-07T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22025052) | Ajut | Termini tancat |
 | Ajuts econòmics per a entitats culturals i socials, exercici 2026 | 2026-10-06T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21631092) | Ajut | Termini tancat |
 | Ajuts econòmics, de caràcter individual, per al transport per estudis post-obligatoris, curs 2025-2026 | 2026-10-05T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21631101) | Ajut | Termini tancat |
 | Subvencions per als Treballs de Recerca i investigació realitzats per alumnes de 2n de batxillerat del municipi, any 2026 | 2026-09-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21791486) | Subvenció | Termini tancat |

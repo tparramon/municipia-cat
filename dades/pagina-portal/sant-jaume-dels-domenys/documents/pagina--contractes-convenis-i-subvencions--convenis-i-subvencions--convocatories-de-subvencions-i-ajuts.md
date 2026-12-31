@@ -6,15 +6,24 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43137"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/santjaumedelsdomenys/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 2227
+paraules: 2421
 extraccio: "html"
 motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
+| Subvencions per a promoure la construcció, rehabilitació i adquisició d'habitatges per a joves, any 2027 | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22708350) | Subvenció | Pendent de termini |
+| Subvencions per a promoure la millora i embelliment dels habitatges, any 2027 | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22708399) | Subvenció | Pendent de termini |
+| Subvencions per a persones empadronades majors de 65 anys i/o pensionistes, any 2027 | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22708425) | Subvenció | Pendent de termini |
+| Subvencions per al transport escolar intramunicipal, any 2027 | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22708441) | Subvenció | Pendent de termini |
+| Prestacions d'urgència social, any 2027 | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22708500) | Ajut | Pendent de termini |
+| Pla estratègic de Subvencions | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22708263) | Subvenció | Pendent de convocatòria |
+| Subvencions per a l'adquisició de llibres de text, any 2027 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22708303) | Subvenció | Pendent de termini |
+| Subvencions per a promoure diferents activitats, any 2027 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22708376) | Subvenció | Pendent de termini |
+| Subvencions a entitats i associacions sense ànim de lucre, any 2027 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22708478) | Subvenció | Pendent de termini |
 | Participació a la rua de Carnaval 2027 | 2026-10-26T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22381997) | Premi | Termini tancat |
 | Subvencions per a l'adquisició de llibres de text, any 2026 | 2026-02-05T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21034817) | Subvenció | Termini tancat |
 | Subvencions a entitats i associacions sense ànim de lucre, any 2026 | 2026-02-05T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21034841) | Subvenció | Termini tancat |

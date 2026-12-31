@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/bon-govern-i-integritat-public
 municipi: "08208"
 titol: "Registre de grups d'interès"
 url: "https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/registre-de-grups-d-interes"
-data: "2026-09-18"
+data: "2026-12-28"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 147
@@ -23,4 +23,4 @@ Des d'aquest mateix espai, és possible actualitzar les dades, cancel·lar-les i
 
 Per cercar els grups d'interès inscrits, la normativa vigent de transparència i consultar les preguntes més freqüents [podeu accedir a aquest enllaç](https://governobert.gencat.cat/ca/transparencia/grups-interes).
 
-Data de pròxima actualització: en produir-se canvis
+Data de pròxima actualització: en produir-se canvis.

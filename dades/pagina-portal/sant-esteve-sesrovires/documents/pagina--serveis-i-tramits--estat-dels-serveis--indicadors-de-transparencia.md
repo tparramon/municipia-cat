@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
 municipi: "08208"
 titol: "Indicadors de transparència"
 url: "https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia/serveis-i-tramits/estat-dels-serveis/indicadors-de-transparencia"
-data: "2026-09-18"
+data: "2026-12-28"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 116
@@ -31,4 +31,4 @@ D'altra banda, el mapa InfoParticipa, aplicant criteris propis, també avalua el
 
 - Any 2020: 68,75%
 
-Data de pròxima actualització: anual
+Data de pròxima actualització: anual.

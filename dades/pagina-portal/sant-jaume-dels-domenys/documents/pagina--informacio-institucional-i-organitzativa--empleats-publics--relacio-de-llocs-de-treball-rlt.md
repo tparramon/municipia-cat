@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "43137"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/santjaumedelsdomenys/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 418
@@ -15,7 +15,7 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Pressupost i plantilla per a l'any 2027 | 2026-12-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22589228) | True |
+| Pressupost i plantilla per a l'any 2027 | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22589228) | True |
 | Pressupost i plantilla per a l'any 2026 | 2026-10-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21202165) | True |
 | Pressupost i plantilla per a l'any 2025 | 2026-07-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18959743) | True |
 | Pla economicofinancer | 2025-08-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19958192) | True |

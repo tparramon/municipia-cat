@@ -77,8 +77,8 @@ motor: "6"
 | 2019-04-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4304770005/2019/0373ecce-ce38-4882-a78c-e4be6ad768df/ACTA%2004-19%20%20%20%20%2029-04-19%20ex%20elecc.pdf) | 0373ecce-ce38-4882-a78c-e4be6ad768df |
 | 2019-04-01T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4304770005/2019/be38932d-6fa3-4c5b-b7be-cb35a687df4a/ACTA%2003-19%20%20%20%20%2001-04-19%20ex%20elecc.pdf) | be38932d-6fa3-4c5b-b7be-cb35a687df4a |
 | 2019-03-14T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4304770005/2019/927aa932-96d8-4e50-b496-f1b2d9abf92f/ACTA%2002-19%20%20%20%20%2014-03-19.pdf) | 927aa932-96d8-4e50-b496-f1b2d9abf92f |
-| 2019-01-31T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4304770005/2019/a8431478-ae76-4d80-b4ee-acf6d9dc7968/ACTA%2001-19%20%20%20%20%2031-01-19.pdf) | a8431478-ae76-4d80-b4ee-acf6d9dc7968 |
 | 2019-01-31T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4304770005/2019/a5cb8b1e-8c6a-4bda-ab81-c5f15f2c735d/ACTA%2001-19%20%20%20%20%2031-01-19.pdf) | a5cb8b1e-8c6a-4bda-ab81-c5f15f2c735d |
+| 2019-01-31T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4304770005/2019/a8431478-ae76-4d80-b4ee-acf6d9dc7968/ACTA%2001-19%20%20%20%20%2031-01-19.pdf) | a8431478-ae76-4d80-b4ee-acf6d9dc7968 |
 | 2018-12-27T00:00:00 | Urgent | [enllaç](https://media.seu-e.cat/acteca/4304770005/2018/62cbed56-8242-4160-8ddc-f20d2b264ade/ACTA%2013%20%20%20%2027-12-18%20ex%20i%20urg.pdf) | 62cbed56-8242-4160-8ddc-f20d2b264ade |
 | 2018-12-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4304770005/2018/e3a25f8e-69d8-4a28-bb9e-a898128b4e48/ACTA%2012%20%20%20%2027-12-18%20ex.pdf) | e3a25f8e-69d8-4a28-bb9e-a898128b4e48 |
 | 2018-11-22T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4304770005/2018/65e98455-56b8-4dfd-8deb-c0e90d3236f4/ACTA%2011%20%20%20%2022-11-18.pdf) | 65e98455-56b8-4dfd-8deb-c0e90d3236f4 |

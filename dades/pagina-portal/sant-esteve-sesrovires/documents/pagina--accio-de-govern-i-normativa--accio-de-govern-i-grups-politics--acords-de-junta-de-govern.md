@@ -9,7 +9,7 @@ url: "https://seu-e.cat/ca/web/santestevesesrovires/govern-obert-i-transparencia
 data: "2026-09-24"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 1762
+paraules: 1812
 extraccio: "html"
 motor: "6"
 ---
@@ -19,6 +19,11 @@ Data de pròxima actualització: setmanal (excepte agost i Nadal)
 
 | Data acord | Tipus | Enllaç acta | Codi acta |
 | --- | --- | --- | --- |
+| 03-12-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29383/21804997/2026_12_03_Relaci%C3%B3+acords+JGL/7f5bd923-51ef-42d5-b803-b426be4e0956) | JUNTA/2026/43 |
+| 26-11-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29383/21804997/2026_11_26_Relaci%C3%B3+acords+JGL/c2f99bea-5bf1-48eb-b42f-e824730361ee) | JUNTA/2026/42 |
+| 19-11-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29383/21804997/2026_11_19_Relaci%C3%B3+acords+JGL/712715d9-bbdd-4ee8-93bd-177dd5f9678d) | JUNTA/2026/41 |
+| 12-11-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29383/21804997/2026_11_12_Relaci%C3%B3+acords+JGL/42442706-7d31-4bcf-be15-b65bf64fb122) | JUNTA/2026/40 |
+| 05-11-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29383/21804997/2026_11_05_Relaci%C3%B3+acords+JGL+20261105/d9d5dfcc-001c-4a0d-a488-40cd788a85f6) | JUNTA/2026/39 |
 | 29-10-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29383/21804997/2026_10_29_Relaci%C3%B3+acords+JGL/d5a80fc4-1821-4350-86e4-08ccbf6d2291) | JUNTA/2026/38 |
 | 22-10-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29383/21804997/2026_10_22_Relaci%C3%B3+acords+JGL/11fb712d-a742-4f44-81aa-d9184ecd2f80) | JUNTA/2026/37 |
 | 15-10-2026 | Ordinària | [Enllaç acta](https://seu-e.cat/documents/29383/21804997/2026_10_15_Relaci%C3%B3+acords+JGL/08c21c0c-aac0-4247-b726-ef171e902dec) | JUNTA/2026/36 |
