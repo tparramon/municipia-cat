@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/avinyonetdepuigventos/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 4,
   "exercicis": [
@@ -316,41 +316,6 @@
    }
   },
   {
-   "id": "OF-2007-2db1f1",
-   "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació (BOPG 127)",
-   "data": "2007-06-27",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070627/BOPG_20070627_042_042.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070627/BOPG_20070627_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070627/BOPG_20070627_042_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
-    "fase": "definitiva",
-    "modificacio": true,
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 127
-    }
-   }
-  },
-  {
    "id": "OF-2007-935aab",
    "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació (DOGC 4913)",
    "data": "2007-06-27",
@@ -382,6 +347,41 @@
     "butlleti": {
      "nom": "DOGC",
      "num": 4913
+    }
+   }
+  },
+  {
+   "id": "OF-2007-2db1f1",
+   "titol": "Reglament general dels Preus públics municipals — Aprovació definitiva de modificació (BOPG 127)",
+   "data": "2007-06-27",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070627/BOPG_20070627_042_042.pdf",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070627/BOPG_20070627_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2007/06/20070627/BOPG_20070627_042_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta t",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "fase": "definitiva",
+    "modificacio": true,
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 127
     }
    }
   },
@@ -791,43 +791,6 @@
    }
   },
   {
-   "id": "OF-2026-f10501",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Impost de construccions, instal·lacions i obres / Article 4 (BOPG 219)",
-   "data": "2026-11-13",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909727.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909727.pdf",
-   "fitxer": "documents/OF-2026-f10501.md",
-   "pagines": 1,
-   "paraules": 231,
-   "sha256": "9c488e2812f90df7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22489182",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "exercici": 2027,
-    "fase": "inicial",
-    "modificacio": true,
-    "detall": "Impost de construccions, instal·lacions i obres / Article 4",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 219
-    }
-   }
-  },
-  {
    "id": "OF-2026-c6cfe5",
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Preu públics per l'assistència al casal municipal d'estiu (BOPG 219)",
    "data": "2026-11-13",
@@ -858,6 +821,43 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "Preu públics per l'assistència al casal municipal d'estiu",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 219
+    }
+   }
+  },
+  {
+   "id": "OF-2026-f10501",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Impost de construccions, instal·lacions i obres / Article 4 (BOPG 219)",
+   "data": "2026-11-13",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909727.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/219/202621909727.pdf",
+   "fitxer": "documents/OF-2026-f10501.md",
+   "pagines": 1,
+   "paraules": 231,
+   "sha256": "9c488e2812f90df7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22489182",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Impost de construccions, instal·lacions i obres / Article 4",
     "butlleti": {
      "nom": "BOPG",
      "num": 219

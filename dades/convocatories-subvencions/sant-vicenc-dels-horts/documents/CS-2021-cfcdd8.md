@@ -1,0 +1,274 @@
+---
+id: "CS-2021-cfcdd8"
+tipus: "convocatories-subvencions"
+municipi: "08263"
+titol: "Concurs Literari Narcís Lunes i Boloix per a l'any 2021 (edició infantil i juvenil) — Aprovació inicial. Convocatòria (BOPB)"
+data: "2021-04-07"
+font:
+  url: "http://bop.diba.cat/anunci/3034794"
+  pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3034794"
+  format: "pdf"
+  finestra: null
+  pagines_text: 8
+  pagines: 8
+  sha256: "9f4161eb0aa7fd82"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/subvencions/11530507"
+---
+
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+La Junta de Govern d’aquest Ajuntament, de data 25 de març de 2021, es va adoptar l’acord pel qual s’aproven  les bases reguladores específiques i la convocatòria de la 35a edició infantil i juvenil del Certamen literari Narcís Lunes i Boloix 2021, per l’any 2021. 
+
+# **BASES DE LA CONVOCATÒRIA DEL CONCURS LITERARI NARCÍS LUNES I BOLOIX – EDICIÓ INFANTIL I JUVENIL PER A L’ANY 2021** 
+
+# **Primer.- Objecte** 
+
+La Regidoria d’Educació de l’Ajuntament de Sant Vicenç dels Horts convoca la 35ª edició infantil i juvenil del Concurs Literari Narcís Lunes i Boloix, per tal de potenciar la creativitat i la participació dels infants i joves del nostre municipi en l’àmbit de la creació literària per a l’any 2021. 
+
+El concurs es realitzarà durant els mesos d’abril i maig del 2021. 
+
+# **Segon.- Participants** 
+
+Poden participar-hi l’alumnat de les escoles de Sant Vicenç dels Horts i el qui, tot i estar escolaritzat en un altre municipi, viu a Sant Vicenç dels Horts. 
+
+Els participants, d’acord amb les categories, podran tenir des de 7 anys fins a 18 anys. 
+
+No s’hi poden presentar obres d’autors que hagin estat guanyadores dins la mateixa categoria a l’edició anterior. 
+
+Cada concursant podrà presentar una única proposta per cadascuna de les modalitats. 
+
+No es poden presentar a aquest concurs els membres del Jurat ni els seus parents fins el 2n grau de consanguinitat o d’afinitat. També s’aplicaran les incompatibilitats previstes legalment, en cas de parentiu el membre del jurat s’haurà d’abstenir de formar-ne part. 
+
+Les modalitats són poesia i narrativa. 
+
+S’agrupen en les categories següents: 
+
+1. 3r i 4t de primària. 
+
+2. 5è i 6è de primària. 
+
+3. 1r i 2n d’ESO. 
+
+4. 3r i 4t d’ESO. 
+
+5. 1r i 2n curs de batxillerat i cicles formatius fins als 18 anys. 
+
+1
+
+<!-- pàgina 2 -->
+
+El/la participant ha d’acreditar la seva identitat amb el NIF i en el cas de menors d’edat, amb el del seu tutor o tutors legals, o el CIF de la persona jurídica, juntament amb els documents que acreditin la presentació que ostenti, els quals es demanaran, si cal, amb aquesta finalitat. 
+
+# **Tercer.- Règim Jurídic** 
+
+Aquesta convocatòria es regirà per les seves bases i, en tot allò que aquestes no preveguin, per la Llei 7/1985 de 2 d’abril reguladora de les bases de Règim Local, i la Llei 39/2015 d’1 d’octubre del procediment administratiu comú de les administracions públiques, article 26 i concordants de la Llei 9/2017 de Contractes del Sector Públic i article 21 de les Bases Generals de Subvencions de l’Ajuntament de Sant Vicenç dels Horts. 
+
+# **Quart.- Inscripció i terminis d’admissió** 
+
+Per dur a terme la inscripció caldrà emplenar un formulari d’inscripció, que es pot descarregar de la pàgina web <u>www.svh.cat (web de l’Ajuntament de Sant Vicenç</u> dels Horts) i junt al formulari caldrà presentar els treballs en format PDF. 
+
+Cada escola de primària o secundària ha de seleccionar prèviament sis obres per grup de classe: tres de poesia i tres de prosa. 
+
+L’escola ha d’agrupar els treballs segons la modalitat (poesia i prosa) i la categoria (segons el grup classe que es presenta) en format PDF, i adjuntar-lo al registre d’entrada. 
+
+Qui visqui a Sant Vicenç dels Horts i vagi a una escola o institut que es troba en un altre municipi pot lliurar les obres a títol individual. En aquest cas, també caldrà presentar-ho en format PDF. 
+
+Les sol·licituds s’hauran de fer: 
+
+- En el cas de **centres educatius o entitats** : mitjançant el registre electrònic general de l’Ajuntament de Sant Vicenç dels Horts. 
+
+- En el cas de **persones a títol individual** : mitjançant el registre electrònic general de l’Ajuntament de Sant Vicenç dels Horts o presencialment al  SIAC (Servei Integral d’Atenció al Ciutadà). L’oficina del SIAC és a l’edifici de Can Comamala (carrer Jacint Verdaguer, 105-113) i cal demanar cita prèvia trucant al 900 111 656 o bé al 93 626 06 61. L’horari del SIAC és  de 9h a 14 h, de dilluns a divendres i de 16.30h a 18 h, de dilluns a dijous. 
+
+El termini de presentació de sol·licituds, juntament amb la documentació exigida, serà a comptar des de l’endemà de la data de publicació d’aquesta convocatòria al Diari Oficial (BOPB) i Base de Datos Nacional de Subvenciones: 
+
+2
+
+<!-- pàgina 3 -->
+
+(http://www.pap.hacienda.gob.es/bdnstrans/es/index), pàgina web i tauler d’anuncis de l’aprovació de la convocatòria pública i fins al 21 d’abril de 2021. Cas que les publicacions sortissin en diferents dates començarà a comptar des de la darrera publicació. 
+
+Així mateix, també es podran presentar sol·licituds en la resta de formes i condicions que estableix l’article 16 de la llei 39/2015, d’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
+
+Tot el procés d’inscripció s’ha de completar dins del termini de presentació. No seran admeses les inscripcions que es realitzin fora del termini indicat. 
+
+No es requereix documentació administrativa a adjuntar amb la proposta, amb independència dels posteriors requeriments de justificar estar al corrent de les seves obligacions laborals i tributàries. 
+
+# **Cinquè.Publicitat de les bases, resolució al·legacions i termini convocatòria.** 
+
+L’acord d’aprovació d’aquestes bases i la convocatòria corresponent es publicaran, conjuntament amb el text de les Bases Específiques, al Butlletí Oficial de la Província, a la Base de Datos Nacional de subvenciones, a la pàgina web i al tauler d’anuncis de l’Ajuntament, a fi que s’hi puguin presentar fins el 21 d’abril de 2021 les al·legacions i/o reclamacions que es considerin pertinents. 
+
+Aquestes bases es consideraran fermes,  el termini indicat anteriorment, no s’han presentat al·legacions i/o reclamacions a les mateixes. 
+
+Cas que es presentin al·legacions o reclamacions que comportin la modificació substancial de les bases, el termini de convocatòria per presentar instàncies restarà suspès fins a la data de publicació al BOPB, Base de Datos Nacional de Subvenciones, a la pàgina web i al tauler d’anuncis de l’Ajuntament de les noves bases modificades. Cas que les al·legacions o reclamacions no s’estimin o no comportin modificació substancial, es resoldran en el tràmit de resolució provisional de la concessió de les subvencions i no comportaran suspensió de la convocatòria. 
+
+# **Sisè.- Temàtica i requisits de les obres** 
+
+Les obres tindran una temàtica lliure, han de ser originals i estar escrites en català. 
+
+Només s’accepta una obra per participant i modalitat. 
+
+L’extensió màxima dels treballs de prosa i de poesia és de 3 fulls DIN A4 per una sola cara. Han d’estar escrits preferentment amb ordinador, amb lletra arial de cos 12 i a un espai i mig. Els treballs tècnics i científics queden exclosos del certamen. 
+
+3
+
+<!-- pàgina 4 -->
+
+En el cas de les escoles i instituts s’han d’agrupar els treballs en format PDF per modalitat (poesia i prosa) i categoria (segons el grup classe que es presenta), i adjuntar els documents al registre d’entrada. En el document PDF adjunt, cada obra ha de tenir un títol i un pseudònim per tal d’identificar-les. A més, al registre d’entrada s’ha d’adjuntar l’annex 1, on s’indicarà el nom de l’escola, institut o entitat, la modalitat i la categoria amb la qual es presenta i la relació de les obres presentades per grup classe, el pseudònim i el nom de l’infant o jove per tal d’identificar-lo. 
+
+Els noms dels documents dels treballs en format PDF hauran de seguir la següent nomenclatura:  el nom de l’escola, la modalitat (poesia o prosa) i la categoria (1, 2, 3, 4, 5 i 6): 
+
+_Nomdel’escola_Poesia_3_ (si, per exemple, es presenten treballs de poesia de la tercera categoria (de 1r i 2n d’ESO). 
+
+En cas que es presentin treballs individualment, el nom del document PDF ha de seguir la següent nomenclatura: el pseudònim, el títol, la modalitat (poesia o prosa) i la categoria (1, 2, 3, 4, 5 i 6): 
+
+_Pseudònim_Prosa_1_ (si, per exemple, es presenta un treball de prosa de la primera categoria (si el participant està cursant 3r o 4t de Primària). 
+
+Les obres han de ser originals i els concursants que les presentin han de tenir-ne la majoria dels drets i responsabilitzar-se de qualsevol reclamació per autoria o plagi. 
+
+# **Setè.- Jurat** 
+
+El Secretari/Secretària del concurs realitzarà les actuacions necessàries per a la constitució del Jurat i fixarà la data de celebració de les sessions d’avaluació. 
+
+Perquè el Jurat pugui realitzar la seva feina serà necessària la presència en totes les sessions d’avaluació, de la meitat més un de tots els seus membres amb vot. 
+
+Abans de l’acta de constitució del Jurat, els seus membres declararan sobre la no existència d’incompatibilitats amb cap dels inscrits en el concurs, així com de no conèixer cap de les propostes presentades. Cas de tenir alguna incompatibilitat, el membre del jurat afectat per aquesta haurà de deixar el jurat, actuant el president amb vot de qualitat en cas d’empat de vots. 
+
+La proposta de veredicte serà decidida pel Jurat per majoria simple, podent ser declarat desert. 
+
+El veredicte serà inapel·lable i es farà constar en un acte públic. El Jurat resoldrà qualsevol imprevist que sorgeixi durant el desenvolupament del concurs. 
+
+4
+
+<!-- pàgina 5 -->
+
+L’alcalde de Sant Vicenç dels Horts presidirà el Jurat. El Jurat estarà composat per 3 membres, que seran persones vinculades al municipi i al món de les lletres i l’educació: 
+
+- Roc Escala Sabat, catedràtic de llengues clàssiques. 
+
+- Josefina Guerrero López, responsable del Servei Local de Català de Sant Vicenç dels Horts. 
+
+- Laura Gómez de Cadiñanos Miñarro de la Llibreria Marta. 
+
+Hi assistirà, amb veu però sense vot, un/a funcionari/ària de la corporació, que farà de secretari/ària i aixecarà acta de les sessions. 
+
+Les funcions i actuacions del Jurat seran: 
+
+- L’anàlisi de la documentació i l’admissió definitiva dels finalistes i dels treballs 
+
+- La proposta de resolució definitiva que haurà de ser raonada 
+
+- Les decisions s’adoptaran per majoria simple dels seus membres 
+
+- El secretari de la comissió  extendrà l’acta de totes les seves actuacions 
+
+# **Vuitè.- Criteris de valoració** 
+
+El jurat valorarà les propostes tenint en compte els següents criteris: 
+
+- La qualitat de l’obra i l’originalitat 
+
+- La contribució cultural al municipi 
+
+- La integració en el teixit cultural 
+
+El Jurat determinarà el guanyador entre tots els artistes seleccionats. 
+
+# **Novè.- Condicions i prohibicions** 
+
+No s’admetran treballs el contingut dels quals atemptin o vulnerin drets humans, fomenti la violència, o la discriminació per raó de sexe, raça o qualsevol altre tipus de discriminació. 
+
+El disseny ha de ser original o inèdit, no hagin sigut presentats en altres concursos i que no suposin en tot o una part, còpia o plagi d’obres publicades pròpies o d’altres professionals o artistes. 
+
+El fet de participar en el concurs implica el coneixement i la plena acceptació d’aquestes bases i de les decisions del Jurat. 
+
+Els autors conservaran la propietat intel·lectual dels treballs presentats, encara que cediran a l’Ajuntament de Sant Vicenç dels Horts gratuïtament els drets d’explotació, consistents en la reproducció, distribució i comunicació pública, els quals es realitzaran sempre amb el coneixement de la seva condició d’autor excepte manifestació en contra. Els autors no premiats cediran a l’Ajuntament de 
+
+5
+
+<!-- pàgina 6 -->
+
+forma gratuïta, els drets d’explotació de les obres, consistents en la reproducció, distribució i comunicació pública, els quals es realitzaran sempre amb el reconeixement de la seva condició d’autor excepte manifestació en contra, romanent en l’anonimat aquells concursant no premiats que ho haguessin sol·licitat. 
+
+Els participants seleccionats autoritzen l’organització a usar extractes de les obres, així com tot el material promocional (díptic, dossier de premsa, cartells i fotos), per difondre’l a qualsevol mitjà de comunicació nacional o internacional (TV, premsa o Internet) amb la finalitat de promocionar el concurs, i l’organització del concurs es compromet a vetllar perquè les obres presentades no es copiïn ni es difonguin totalment mentre estiguin en el seu poder. L’organització pot demanar-ne material promocional a fi d’exhibir-lo. 
+
+En aquest cas, es recorda al participant que ha de respectar el que preveu la Llei Orgànica 1/1982, de 5 de maig, de protecció civil del dret a l’honor, a la intimitat personal i familiar i a la pròpia imatge, així com la Llei Orgànica 3/2018, de 5 de desembre, de Protecció de Dades Personals i garantia dels drets digitals. 
+
+Els participants són responsables de possibles reclamacions de drets de tercers en les obres presentades, així com de l’incompliment de qualsevol garantia en matèria de drets de la propietat intel·lectual. 
+
+Qualsevol incidència no prevista en aquestes bases la resoldrà el Jurat. 
+
+# **Desè.- Premis** 
+
+Per a cada una de les categories (prosa i poesia) s’atorgaran dos premis, un per a l’obra guanyadora i l’altre per a l’obra finalista. 
+
+Els premis per a les persones guanyadores del 1r, 2n i 3r grup consistiran en vals de compra per a material escolar i llibres, per un import de 60 € i per un import de 40 € per a les persones finalistes. 
+
+Les persones guanyadores del 4t i del 5è grup rebran un val de 125 €  i les finalistes, un de 75 €, també per a la compra de material escolar, llibres o música. 
+
+El jurat pot atorgar, si ho considera convenient, fins a un màxim de dos accèssits o mencions especials d’un import no superior als 75 € cadascun. 
+
+|||GUANYADOR/A|FINALISTA|
+|---|---|---|---|
+|1r GRUP|POESIA|Valde 60 €|Valde40 €|
+|3r i 4t dePrimària|PROSA|Val de 60 €|Val de 40 €|
+|2n GRUP|POESIA|Val de 60 €|Val de 40 €|
+|5è i 6è de Primària|PROSA|Valde 60 €|Valde40 €|
+|3r GRUP|POESIA|Val de 60 €|Val de 40 €|
+|1r i 2n d’ESO|PROSA|Valde 60 €|Valde40 €|
+
+
+6
+
+<!-- pàgina 7 -->
+
+|4t GRUP|POESIA|Valde125 €|Valde75 €|
+|---|---|---|---|
+|3r i 4t d’ESO|PROSA|Val de 125 €|Val de 75 €|
+|5è GRUP|POESIA|Val de 125 €|Val de 75 €|
+|Batxillerats i CF|PROSA|Valde125 €|Valde75 €|
+|Accèssit||Val màxim 75 €||
+|Accèssit||Val màxim 75 €||
+
+
+Aquests premis estaran subjectes a les retencions fiscals que corresponguin d’acord amb la normativa fiscal aplicable. Qualsevol circumstància que modifiqui el règim general de retencions haurà de ser acreditada per la persona interessada. 
+
+El lliurament dels premis tindrà lloc el divendres 28 de maig de 2021. La Regidoria d’Educació es posarà en contacte amb les persones finalistes amb prou temps per tal de confirmar el lloc de l’acte i per facilitar la confirmació de l’assistència. 
+
+# **Onzè.- Protecció de dades de caràcter personal** 
+
+D’acord amb allò que disposa la Llei orgànica 3/2018, de 5 de desembre de Protecció de Dades Personals i garantia dels drets digitals, i al que estableix el Reglament (UE) 2016/679, del Parlament Europeu i del Consell, de 27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades, en tot allò no regulat per la Llei orgànica 3/2018, s’informa als sol·licitants que les dades facilitades seran incloses en un fitxer propietat de l’Ajuntament de Sant Vicenç dels Horts, amb la finalitat única i exclusiva de gestionar i tramitar el procediment de concessió de subvencions establerts en aquestes bases, d’acord amb els principis de seguretat i confidencialitat de les dades que la normativa sobre protecció de dades estableix. 
+
+Així mateix, s’informa a les entitats sol·licitants de la possibilitat d’exercir els drets d’accés, rectificació, supressió, portabilitat, limitació o oposició al tractament mitjançant comunicació escrita adreçada a: educatiuentorn@svh.cat 
+
+A més, si considereu que els vostres drets no s’han atès adequadament, teniu dret a presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades. 
+
+Els noms dels guanyadors es podran utilitzar per a la difusió del concurs en qualsevol mitjà. 
+
+Amb la finalitat de donar visibilitat a l’esdeveniment, l’Ajuntament de Sant Vicenç dels Horts, pot enregistrar i fer fotografies dels diferents actes relacionats amb el concurs. Tots els participant accepten la utilització de la seva imatge en els mitjans audiovisuals per al cas que es faci difusió pública d’aquests enregistraments. 
+
+# **Dotzè.- Publicitat de la convocatòria** 
+
+7
+
+<!-- pàgina 8 -->
+
+Les presents bases es publicaran íntegrament al BOPB Base de Datos Nacional de Subvenciones i al web municipal, i també seran difoses entre els centres educatius del municipi. 
+
+# **Tretzè.- Acceptació de les bases** 
+
+La presentació de les obres en aquesta convocatòria implica l’acceptació d’aquestes bases i del que el Jurat determini lliurement en tot allò no contemplat en els mateixes. 
+
+# **Catorzè.- Resolució** 
+
+El termini per a la resolució d’aquesta convocatòria és de sis mesos com a màxim, a comptar des de la finalització del termini de lliurament de sol·licituds. 
+
+I, perquè consti, lliuro i signo aquest edicte 
+
+Patricia Higueras Ovejero Regidora d’Educació 
+
+Sant Vicenç dels Horts, 29 de març de 2021 
+
+8
