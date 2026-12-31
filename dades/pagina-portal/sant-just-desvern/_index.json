@@ -14,21 +14,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 1279,
+  "total": 1282,
   "pagines": 135,
   "pagines_text": 75,
-  "documents": 1144,
-  "documents_text": 863,
-  "sense_text": 63,
+  "documents": 1147,
+  "documents_text": 865,
+  "sense_text": 64,
   "errors": 267,
-  "paraules": 9755146,
+  "paraules": 9769869,
   "actualitzat": "2026-12-30",
   "seccions_amb_data": 75,
   "seccions_antigues": 2,
   "actualitzat_propi": "2026-12-22",
   "seccions_propies_amb_data": 44,
   "actualitzat_extern": "2026-12-30",
-  "pagines_pdf": 21584
+  "pagines_pdf": 21652
  },
  "documents": [
   {
@@ -23589,7 +23589,63 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--c04183.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--8e4906",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "08221",
+   "titol": "III: DOCUMENT DE SÍNTESI",
+   "url": "https://www.seu-e.cat/documents/27734/1200629/Doc+III+PAESC+S%C3%ADntesi+PAESC.pdf/f5455df0-ace2-4953-80a5-ed8b64af92e1",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/27734/1200629/Doc+III+PAESC+S%C3%ADntesi+PAESC.pdf/f5455df0-ace2-4953-80a5-ed8b64af92e1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 10078,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "4e3747a4536acd6641d7998c1f3a2735f7a7cf23e61fc7bf09798688f3f7a3d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--8e4906.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--c8d92b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "08221",
+   "titol": "IV: ANNEXOS",
+   "url": "https://www.seu-e.cat/documents/27734/1200629/Doc+IV+ANNEXOS.pdf/d3590df5-0f9e-4be3-8e82-fc9acf5385c9",
+   "data": null,
+   "pdf": "https://www.seu-e.cat/documents/27734/1200629/Doc+IV+ANNEXOS.pdf/d3590df5-0f9e-4be3-8e82-fc9acf5385c9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 4645,
+   "pagines": 25,
+   "extraccio": "text-natiu",
+   "sha256": "0b87151fe6d6d96f2f79cc54961027bf27e86b785a82db497fa3db55835d63b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--c8d92b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--67fc58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "08221",
+   "titol": "Pla Estratègic d'equipaments (Part 1 de 3)",
+   "url": "https://seu-e.cat/documents/27734/1200629/Pla+Estrat%C3%A8gic+d%E2%80%99equipaments+Part+1+de+3/33111625-9b27-4d57-9cf4-7dc4e9addb3a",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/27734/1200629/Pla+Estrat%C3%A8gic+d%E2%80%99equipaments+Part+1+de+3/33111625-9b27-4d57-9cf4-7dc4e9addb3a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
+   "paraules": 0,
+   "pagines": 100,
+   "extraccio": "text-natiu",
+   "sha256": "50d5c91ed6be8db1b829221ca581d01c04f455ad1b6d3ff4a1b29f10d3b0d7ab",
+   "format": "pdf",
+   "avisos": "Document gran (100 pàgines, plànols o imatges): 100 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
   }
  ],
- "pendents": 2483
+ "pendents": 2213,
+ "en_curs": true
 }
