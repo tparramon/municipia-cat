@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 546,
@@ -5009,22 +5009,23 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--14998a.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a3ae5c",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ed8b86",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
    "ine": "17144",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1714470005/2025/b11c000f-a305-49b0-967c-4eb1a5fa88e9/Acta%20Ple%2006.2025%20de%2024%20de%20juliol.pdf",
-   "data": "2025",
-   "pdf": "https://media.seu-e.cat/acteca/1714470005/2025/b11c000f-a305-49b0-967c-4eb1a5fa88e9/Acta%20Ple%2006.2025%20de%2024%20de%20juliol.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 1412,
-   "pagines": 4,
+   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — 7 padrons fiscals (BOPG 155)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/155/201515508208.pdf",
+   "data": "2015-08-12",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/155/201515508208.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
+   "fitxa": "https://cido.diba.cat/normativa_local/6151302",
+   "paraules": 249,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "66a30ada4c6dedec74b7c254185adf33c54fde2be35e059fbd6651aff866495b",
+   "sha256": "067cc1bc0af240a8d172659ba76a9ebe6aa7d290608475e1939ada161385a6fa",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a3ae5c.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ed8b86.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--84123c",
@@ -5952,19 +5953,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--14b846.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2f2d52",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a3ae5c",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17144",
-   "titol": "Pla de protecció civil — Aprovació definitiva — Document únic de protecció civil municipal (DUPROCIM) (TA 0)",
-   "url": "https://www.ddgi.cat/municipis/Regencos/Document%20t%C3%A8cnic/DUPROCIM%20Regenc%C3%B3s.pdf",
-   "data": "2017-10-22",
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "fitxa": "https://cido.diba.cat/normativa_local/249174",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.ddgi.cat/municipis/Regencos/Document%20t%C3%A8cnic/DUPROCIM%20Regenc%C3%B3s.pdf (https://www.ddgi.cat/municipis/Regencos/Document%20t%C3%A8cnic/DUPROCIM%20Regenc%C3%B3s.pdf: <urlopen error [Errno 61] Connection refused>)"
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1714470005/2025/b11c000f-a305-49b0-967c-4eb1a5fa88e9/Acta%20Ple%2006.2025%20de%2024%20de%20juliol.pdf",
+   "data": "2025",
+   "pdf": "https://media.seu-e.cat/acteca/1714470005/2025/b11c000f-a305-49b0-967c-4eb1a5fa88e9/Acta%20Ple%2006.2025%20de%2024%20de%20juliol.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 1412,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "66a30ada4c6dedec74b7c254185adf33c54fde2be35e059fbd6651aff866495b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a3ae5c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--40e600",
@@ -8366,23 +8370,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--89dedd.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ed8b86",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--38b74e",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17144",
-   "titol": "Calendari i padrons fiscals per a l'any 2015 — Exposició al públic — 7 padrons fiscals (BOPG 155)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2015/155/201515508208.pdf",
-   "data": "2015-08-12",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2015/155/201515508208.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals",
-   "fitxa": "https://cido.diba.cat/normativa_local/6151302",
-   "paraules": 249,
+   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPG 55)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/55/20165502119.pdf",
+   "data": "2016-03-21",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/55/20165502119.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6335332",
+   "paraules": 102,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "067cc1bc0af240a8d172659ba76a9ebe6aa7d290608475e1939ada161385a6fa",
+   "sha256": "06289c1adeb33a35e79ef2d6eefcc383d23c67652559452c5813aa1c8cb48b77",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ed8b86.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--38b74e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--014aec",
@@ -8409,14 +8418,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--014aec.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--38b74e",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a8421b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17144",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPG 55)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/55/20165502119.pdf",
-   "data": "2016-03-21",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/55/20165502119.pdf",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva (BOPG 78)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/78/20167803211.pdf",
+   "data": "2016-04-25",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/78/20167803211.pdf",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -8424,13 +8433,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/6335332",
-   "paraules": 102,
-   "pagines": 1,
+   "paraules": 340,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "06289c1adeb33a35e79ef2d6eefcc383d23c67652559452c5813aa1c8cb48b77",
+   "sha256": "8a0a7875936c07e648d1714e1b6380699da743b2334f62a3c5080c243f3bf49f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--38b74e.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a8421b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6ca65d",
@@ -10635,28 +10644,19 @@
    "fitxer": "documents/doc--serveis-i-tramits--tramits--instancia-generica--eb881b.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a8421b",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2f2d52",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "17144",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva (BOPG 78)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2016/78/20167803211.pdf",
-   "data": "2016-04-25",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2016/78/20167803211.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6335332",
-   "paraules": 340,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "8a0a7875936c07e648d1714e1b6380699da743b2334f62a3c5080c243f3bf49f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a8421b.md"
+   "titol": "Pla de protecció civil — Aprovació definitiva — Document únic de protecció civil municipal (DUPROCIM) (TA 0)",
+   "url": "https://www.ddgi.cat/municipis/Regencos/Document%20t%C3%A8cnic/DUPROCIM%20Regenc%C3%B3s.pdf",
+   "data": "2017-10-22",
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "fitxa": "https://cido.diba.cat/normativa_local/249174",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.ddgi.cat/municipis/Regencos/Document%20t%C3%A8cnic/DUPROCIM%20Regenc%C3%B3s.pdf (https://www.ddgi.cat/municipis/Regencos/Document%20t%C3%A8cnic/DUPROCIM%20Regenc%C3%B3s.pdf: <urlopen error [Errno 61] Connection refused>)"
   }
  ],
  "pendents": 61

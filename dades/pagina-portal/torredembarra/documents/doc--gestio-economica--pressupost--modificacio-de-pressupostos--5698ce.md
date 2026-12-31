@@ -1,0 +1,162 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5698ce"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43153"
+titol: "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 5/23 (BOPT)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230421&anyp=2023&num=03383&v=i"
+data: "2023-04-21"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20230421&anyp=2023&num=03383&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/14485952"
+pagines: 4
+paraules: 1140
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+En data 27 de març de 2023 es va publicar al BOP l’edicte d’aprovació inicial de la modificació pressupostària 5/2023. 
+
+Durant els quinze dies d’exposició pública, no s’ha presentat cap reclamació o al·legació, per la qual cosa la modificació pressupostària 5/2023 ha esdevingut definitiva, segons allò que disposa l’article 169 del RDL 2/2004 de 5 de març, que aprova el text refós de la Llei reguladora de les hisendes locals. 
+
+De conformitat amb la normativa vigent, es publica l’expedient de modificació de crèdit  5/2023 del Pressupost  de la Corporació: 
+
+# **<mark>CRÈDIT EXTRAORDINARI</mark>** 
+
+
+<!-- Start of picture text -->
+Des p eses<br>Org Prog Eco Cap Descripció aplicació pressupostària Import<br>19 924 48902 4 SUBVENCIÓ ASSOCIACIÓ URB. MARÍTIMA RESIDENCIAL 3.000 , 00<br>19 924 48903 4 SUBVENCIÓ ASSOCIACIÓ VEÏNS SANT JORDI 2.905 , 00<br>TOTAL DESPESES  5.905 , 00<br>In g ressos  ( Finan ç ament )<br>Eco Cap Descripció aplicació pressupostària Import<br>870000 8 ROMANENT DE TRESORERIA DESP GRALS 5.905 , 00<br>TOTAL INGRESSOS  5.905 , 00<br>Des p eses<br>Org Prog Eco Cap Descripció aplicació pressupostària Import<br>18 336 689000 6 RESTAURACIÓ BÉNS MOBLES PATRIMONIALS 5.000 , 00<br>TOTAL DESPESES  5.000 , 00<br>In g ressos  ( Finan ç ament )<br>Org Prog Eco Cap Descripció aplicació pressupostària Import<br>8 338 629000 6 ELEMENTS CARROSSES REIS D'ORIENT 5.000 , 00<br>TOTAL INGRESSOS  5.000 , 00<br><!-- End of picture text -->
+
+<mark>Càrrec:</mark> ALCALDE 
+
+<mark>Document signat per:</mark> 
+
+<mark>Data / hora:</mark> 
+
+Eduard Rovira Gual 
+
+20/04/2023 11:29
+
+<!-- pàgina 2 -->
+
+# **<mark>SUPLEMENT DE CRÈDIT</mark>** 
+
+|**Despes**|**es**|||||||
+|---|---|---|---|---|---|---|---|
+|**Org**|**Prog**|**Eco**|**Cap**|**Descr**|**ipció aplicació pressupostària**||**Import**|
+|4|130|20200|2|ARREN|DAMENTS SEU POLICIA LOCAL(CRTA DE LA RIER|A)|530.064,90|
+||||||TOT|AL DESPESES|**530.064,90**|
+|**Ingress**|**os(Finanç**|**ament)**|**Eco**|**Cap**|**Descripció aplicació pressupostària**|**Import**||
+||||870000|8|ROMANENT DE TRESORERIA DESP GRALS|530.064,90||
+||||||TOTAL INGRESSOS|**530.064,90**||
+
+
+|**Despes**<br>|**es**<br>|||||
+|---|---|---|---|---|---|
+|**Org**|**Prog**|**Eco**|**Cap**|**Descripció aplicació pressupostària**|**Import**|
+|2|920|22000|2|MATERIAL OFICINA|8.000,00|
+|2|920|22002|2|MATERIAL INFORMÀTIC NO INVENTARIABLE|1.000,00|
+|2|920|22604|2|DEFENSA JURÍDICA|30.000,00|
+|2|9120|22601|2|ATENCIONS PROTOCOL·LÀRIES|10.000,00|
+|2|9120|22699|2|DESPESES AGERMANAMENT VILLARS|1.790,00|
+|2|9200|22699|2|REPORTATGES I MATERIAL FOTOGRÀFIC AJUNTAMENT|8.000,00|
+|2|9202|20500|2|LLOGUER I MANT EQUIPS IMPRESSIÓ DIGITAL|28.000,00|
+|2|9202|21600|2|MANT EQUIPS I PROG INFORMÀTICS I SIST ACCÉS|22.608,67|
+|2|9202|22709|2|SERVEIS INFORMÀTICS EXTERNS|80.000,00|
+|2|9203|22607|2|PROCESSOS I TRIBUNALS SELECCIÓ DE PERSONAL|7.000,00|
+|3|165|21000|2|MANTENIMENT D'ENLLUMENAT PÚBLIC|69.000,00|
+|3|171|22709|2|MANTENIMENT DE ZONES VERDES I PARCS INFANTILS|25.000,00|
+|3|172|20300|2|LLOGUER EQUIPS HIGIÈNICS I SANITARIS PLATGES|4.000,00|
+|3|1532|20300|2|LLOGUER DE MAQUINÀRIA I EINES|8.000,00|
+|3|1532|21000|2|CONSERVACIÓ DE VIES PÚBLIQUES I MOBILIARI URBÀ|15.000,00|
+|3|1532|21001|2|CONSERVACIÓ D'ALTRES INSTAL·LACIONS|5.000,00|
+|4|130|22699|2|BECARIS POLICIA|1.000,00|
+|4|132|21401|2|CONSERVACIÓ I MANT EMBARCACIÓ POLICIA LOCAL|4.000,00|
+|4|132|21600|2|REPARACIÓ I MANT EQUIPS DE TRANSMISSIÓ I CONTROL|5.000,00|
+|4|132|22699|2|ALTRES DESPESES DE LA POLICIA LOCAL|10.000,00|
+
+
+<mark>Càrrec:</mark> 
+
+<mark>Document signat per:</mark> Eduard Rovira Gual 
+
+
+ALCALDE 
+
+20/04/2023 11:29
+
+<!-- pàgina 3 -->
+
+|4|132|624000|6|VEHICLES POLICIA LOCAL|15.000,00|
+|---|---|---|---|---|---|
+|4|132|634000|6|EMBARCACIÓ POLICIA LOCAL|6.000,00|
+|5|432|22608|2|ASSISTÈNCIA A FIRES|5.500,00|
+|5|432|22699|2|MATERIAL I SERVEIS PER A PROMOCIÓ TURÍSTICA|83.562,50|
+|6|170|21001|2|CONSERVACIÓ MUNTANYANS I HORTS ECOLÒGICS|2.000,00|
+|6|170|22699|2|DESPESES REGIDORIA DE SOSTENIBILITAT|19.741,50|
+|6|171|22709|2|MANT JARDINERIA REGIDORIA SOSTENIBILITAT|18.213,48|
+|6|1623|22700|2|DEIXALLERIA FIXA I VOLUMINOSOS|40.452,00|
+|7|011|31000|3|INTERESSOS OPERACIONS CRÈDIT LLARG I CURT TERMINI|24.000,00|
+|8|330|22602|2|PUBLICITAT I DIFUSIÓ REGIDORIA DE CULTURA|5.000,00|
+|8|330|22609|2|ACTIVITATS CULTURALS REGIDORIA DE CULTURA|28.000,00|
+|8|334|22609|2|PUBLICACIONS DE CULTURA|5.000,00|
+|8|334|22697|2|BICENTENARI MAÑÉ I FLAQUER|6.000,00|
+|8|334|22699|2|CARTELL DE PREMIS|3.500,00|
+|10|151|22706|2|ESTUDIS I TREBALLS TÈCNICS REG. URBANISME I OBRA PÚBLICA|18.000,00|
+|10|323|21207|2|CONSERVACIÓ ESCOLES A.ROIG-M.VENT-ANTINA|10.000,00|
+|13|231|46500|4|CONVENIS CONSELL COMARCAL DEL TARRAGONÈS|65.300,00|
+|14|337|22699|2|DESPESES REGIDORIA DE JOVENTUT|6.700,00|
+|15|341|22699|2|ACTIVITATS ESPORTIVES I ALTRES SERVEIS REG ESPORTS|36.822,00|
+|15|342|21200|2|CONSERVACIÓ INSTAL·LACIONS ESPORTIVES MPALS|20.000,00|
+|15|342|21201|2|CONSERVACIÓ I MANT PISCINES MPALS|35.580,00|
+|15|342|22700|2|NETEJA INSTAL·LACIONS ESPORTIVES|3.117,79|
+|15|342|22709|2|GESTIÓ INSTAL·LACIONS ESPORTIVES|22.985,22|
+|16|431|22699|2|DESPESES REGIDORIA DE COMERÇ|11.534,68|
+|16|433|22699|2|INDÚSTRIA I ACTIVITATS|15.000,00|
+|16|920|22501|2|PLA USOS TEMPORADA|3.147,80|
+|18|336|22706|2|DIGITALITZACIÓ DE FONS DOCUMENTALS|882,00|
+|18|3322|22706|2|GESTIÓ I TRACTAMENT DE FONS DOCUMENTALS ARXIU|1.300,00|
+|20|491|22698|2|BECARIS ONA LA TORRE|1.800,00|
+|20|491|22699|2|DESPESES ONA LA TORRE|14.995,00|
+|21|133|20300|2|LLOGUER DE MAQUINÀRIA EXPENEDORA ZONA BLAVA|26.000,00|
+|21|135|21200|2|SERVEI MANTENIMENT SISTEMES D'ACCÉS|8.000,00|
+|21|135|22699|2|ALTRES DESPESES DE PROTECCIÓ CIVIL|9.000,00|
+|21|1522|21200|2|ALARMES,EXTINTORS I SEGURETAT EDIFICIS MUNICIPALS|30.000,00|
+
+
+<mark>Càrrec:</mark> 
+
+
+20/04/2023 11:29
+
+<!-- pàgina 4 -->
+
+|22|311|22706|2|SERVEIS EXTERNS PER AL BENESTAR ANIMAL|2.000,00|
+|---|---|---|---|---|---|
+|23|330|22699|2|BECARIS BIBLIOTECA|4.890,00|
+|24|338|22609|2|FESTES POPULARS|120.000,00|
+|25|163|22700|2|SERVEI DE NETEJA VIÀRIA|36.000,00|
+|25|1621|22700|2|SERVEI DE RECOLLIDA,TRANSPORT I ELIMINACIÓ DE LA BROSSA|370.000,00|
+|25|1621|227061|2|ALTRES SERVEIS REGIDORIA DE RESIDUS|22.000,00|
+|||||TOTAL DESPESES|**1.499.422,64**|
+
+
+|**Ingressos(Finançament)**||||
+|---|---|---|---|
+|**Eco**|**Cap**|**Descripció aplicació pressupostària**|**Import**|
+|870000|8|ROMANENT DE TRESORERIA DESP GRALS|1.499.422,64|
+|||TOTAL INGRESSOS|**1.499.422,64**|
+
+
+Torredembarra, a data de la signatura electrònica. 
+
+L’ alcalde. 
+
+<mark>Càrrec:</mark> 
+
+
+20/04/2023 11:29
+

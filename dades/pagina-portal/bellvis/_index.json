@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 188,
@@ -3037,24 +3037,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5dbf8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "25052",
-   "titol": "Reglament piscines muncipals__",
-   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+piscines+muncipals__/8eb67a98-a673-4452-9795-0e9ce80b463b",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+piscines+muncipals__/8eb67a98-a673-4452-9795-0e9ce80b463b",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
-   "paraules": 3433,
-   "pagines": 13,
-   "extraccio": "text-natiu",
-   "sha256": "0477ca8546ce741f46c670a54b2dbdc2e932c61cb0c60d5046e29e068b4b1fe6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5dbf8.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -3071,6 +3053,24 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edc417.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5dbf8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "25052",
+   "titol": "Reglament piscines muncipals__",
+   "url": "https://seu-e.cat/documents/3084397/6333184/Reglament+piscines+muncipals__/8eb67a98-a673-4452-9795-0e9ce80b463b",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3084397/6333184/Reglament+piscines+muncipals__/8eb67a98-a673-4452-9795-0e9ce80b463b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "paraules": 3433,
+   "pagines": 13,
+   "extraccio": "text-natiu",
+   "sha256": "0477ca8546ce741f46c670a54b2dbdc2e932c61cb0c60d5046e29e068b4b1fe6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5dbf8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8f4d6a",
@@ -3420,20 +3420,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--77821e.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--db9899",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "25052",
-   "titol": "VOLUM VI",
-   "url": "https://seu-e.cat/documents/3084397/19325431/VOLUM+VI/26c3e1e5-66b8-4ab2-9f8d-0456e6b15b95",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3084397/19325431/VOLUM+VI/26c3e1e5-66b8-4ab2-9f8d-0456e6b15b95"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f274ef",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -3525,6 +3511,20 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--418f8e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--db9899",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
+   "ine": "25052",
+   "titol": "VOLUM VI",
+   "url": "https://seu-e.cat/documents/3084397/19325431/VOLUM+VI/26c3e1e5-66b8-4ab2-9f8d-0456e6b15b95",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/3084397/19325431/VOLUM+VI/26c3e1e5-66b8-4ab2-9f8d-0456e6b15b95"
   }
  ],
  "pendents": 1

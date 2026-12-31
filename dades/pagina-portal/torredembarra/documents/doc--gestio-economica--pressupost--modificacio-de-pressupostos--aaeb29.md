@@ -1,0 +1,44 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--aaeb29"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43153"
+titol: "Pressupost i plantilla per a l'any 2024 — Aprovació inicial de modificació pressupostària — 7/24 (BOPT)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240506&anyp=2024&num=03901&v=i"
+data: "2024-05-06"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240506&anyp=2024&num=03901&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/16868569"
+pagines: 1
+paraules: 159
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Inicials: msp/bru AG4-2024-0080_ 
+
+# **ANUNCI** 
+
+L'Ajuntament en Ple, a la sessió celebrada el dia 25 d’ abril de 2024, ha aprovat inicialment l’expedient de modificació de crèdit 7/2024. 
+
+L’ expedient esmentat resta sotmès a exposició pública per un termini de quinze dies, a comptar des del dia següent al de la seva publicació en el BOP de Tarragona, durant el qual podrà ser examinat i es podran presentar les reclamacions que s’estimin escaients. 
+
+Cas de no presentar-se'n cap, s'entendrà aprovat definitivament d'acord amb el que assenyala l'article 169 del RDL 2/2004 que aprova el Text Refós de la Llei Reguladora de les Hisendes Locals. 
+
+Torredembarra, en la data de la signatura electrònica 
+
+L’ alcalde, 
+
+Plaça del Castell, 8  43830 Torredembarra. Tel. 977640025. Fax 977643229 
+
+<mark>Càrrec:</mark> 
+
+<mark>Document signat per:</mark> Eduard Rovira Gual 
+
+<mark>Data / hora:</mark> 
+
+ALCALDE 
+
+30/04/2024 13:02
+

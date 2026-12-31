@@ -1,0 +1,64 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--02b6e5"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08157"
+titol: "04.1 Resum liquidació Pressupost 2020"
+url: "https://palleja.eadministracio.cat/preview-document/b71ca167-154f-4ff3-897a-005babca3d9c"
+pdf: "https://palleja.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJsSvnVBNfpLn72bn128gw2XKErryslx29RdecWn1sGou95yaYAknLBK9sJWTwM19HGxBcahb6P1Bdm4H3A-xDMzt8wq56o0FaMyKoK6_o5cph4--a-D7buvJoDdrjh_Z5kI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 631
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció23/04/2021_ 
+
+_1:28:24PM_ 
+
+**Ajuntament de Pallejà** 
+
+_1_ 
+
+PRESSUPOST D´INGRESSOS 
+
+# 2020 
+
+_Pàg._ 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES|7.533.000,00||7.533.000,00|6.877.299,78|6.417.212,03|189.359,87|6.227.852,16|649.447,62|-655.700,22|
+|2|IMPOSTOS INDIRECTES|407.460,00||407.460,00|220.041,07|201.026,41|50.585,53|150.440,88|69.600,19|-187.418,93|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS|1.411.383,22||1.411.383,22|1.265.028,67|987.004,29|25.489,37|961.514,92|303.513,75|-146.354,55|
+|4|TRANSFERÈNCIES CORRENTS|3.206.459,36|249.907,90|3.456.367,26|3.884.945,23|3.352.500,49|20.845,50|3.331.654,99|553.290,24|428.577,97|
+|5|INGRESSOS PATRIMONIALS|123.694,42||123.694,42|81.290,17|68.548,56||68.548,56|12.741,61|-42.404,25|
+|7|TRANSFERÈNCIES DE CAPITAL|3,00|1.011.595,18|1.011.598,18|298.830,46|298.830,46||298.830,46||-712.767,72|
+|8|ACTIUS FINANCERS||1.816.210,51|1.816.210,51||||||-1.816.210,51|
+|9|PASSIUS FINANCERS|450.000,00|6.857,06|456.857,06|190.045,14|190.045,14||190.045,14||-266.811,92|
+||Suma total ingressos|13.132.000,00|3.084.570,65|16.216.570,65|12.817.480,52|11.515.167,38|286.280,27|11.228.887,11|1.588.593,41|-3.399.090,13|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2020 
+
+# **ESTAT D´EXECUCIÓ** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL|4.141.384,33|15.969,50|4.157.353,83|4.015.356,56|4.027.976,35|19.646,04|4.008.330,31|7.026,25|141.997,27|
+|2|DESPESES CORRENTS EN BÉNS I SERVEIS|5.164.554,48|369.080,91|5.533.635,39|4.484.738,80|4.296.722,57|1.496,15|4.295.226,42|189.512,38|1.048.896,59|
+|3|DESPESES FINANCERES|166.500,00||166.500,00|139.671,07|139.622,32|1,57|139.620,75|50,32|26.828,93|
+|4|TRANSFERÈNCIES CORRENTS|1.473.691,77|109.981,06|1.583.672,83|1.316.360,00|767.984,02|87,25|767.896,77|548.463,23|267.312,83|
+|5|FONDO DE CONTINGENCIA Y OTROS<br>IMPREVISTOS|120.000,00|-115.492,58|4.507,42||||||4.507,42|
+|6|INVERSIONS REALS|351.570,55|1.697.020,08|2.048.590,63|935.669,13|633.327,57||633.327,57|302.341,56|1.112.921,50|
+|7|TRANSFERÈNCIES DE CAPITAL|192.002,00||192.002,00||||||192.002,00|
+|9|PASSIUS FINANCERS|1.522.296,87|1.008.011,68|2.530.308,55|2.529.870,34|2.518.290,29||2.518.290,29|11.580,05|438,21|
+||**Suma total despeses**|13.132.000,00|3.084.570,65|16.216.570,65|13.421.665,90|12.383.923,12|21.231,01|12.362.692,11|1.058.973,79|2.794.904,75|
+||**Diferència. . .**||||-604.185,38|-868.755,74|265.049,26|-1.133.805,00|529.619,62|-604.185,38|
+

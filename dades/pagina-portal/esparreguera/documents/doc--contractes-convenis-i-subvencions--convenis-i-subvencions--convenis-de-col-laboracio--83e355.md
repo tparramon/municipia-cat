@@ -1,0 +1,255 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--83e355"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08076"
+titol: "enllaç"
+url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1264/2022_11_1264_0.pdf"
+data: "2022"
+pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2022/2022_11_1264/2022_11_1264_0.pdf"
+pagines: 8
+paraules: 3448
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Signat electrònicament per Signat electrònicament per . Eduard Rivas Mateo . Data: Data: 22/07/2022 09:34:56 19/07/2022 09:34:22 CEST 
+
+CONVENI DE COL·LABORACIÓ ENTRE L’AJUNTAMENT D’ESPARREGUERA, I L’ASSOCIACIÓ CLUB CULTURAL GASTRONÒMIC SENTITS EN EL MARC DEL CICLE ANUAL DE FIRES GASTRONÒMIQUES “1a FIRA DE LA CERVESA ARTESANA” I “8a FIRA DEL VI I DE LA GASTRONOMIA” 
+
+Esparreguera, 15 de juliol de 2022 
+
+# REUNITS: 
+
+D’una banda , el senyor Jaume Llorens Solé, amb DNI en qualitat de President de l’associació CLUB CULTURAL GASTRONOMIC SENTITS,  amb seu al Camí Olana, S.N. (08292) d’Esparreguera,  i amb CIF , en nom i representació d’aquesta entitat. 
+
+De l’altra, el senyor Eduard Rivas Mateo, alcalde de l’Ajuntament d’Esparreguera actuant en nom i representació d’aquesta Corporació (d’ara endavant: l’Ajuntament) d’acord amb les atribucions que li confereixen els arts. 21.1 b) de la Llei 7/1985, de 2 d’abril, reguladora de les bases del Règim Local (LRBRL, 53.1 a) del Text refós de la Llei municipal i de règim local de Catalunya (TRLMRLC), aprovat pel Decret Legislatiu 2/2003, de 28 d’abril, i assistit pel secretari de la Corporació, Sr. , de conformitat amb allò que disposa l’art. 3 i) del Reial Decret Legislatiu 128/2018, de 16 de març, pel què es regula el règim jurídic dels funcionaris d’Administració Local amb habilitació de caràcter nacional. 
+
+# MANIFESTEN 
+
+PRIMER.- Que l’associació Club Cultural Gastronòmic Sentits, és una entitat sense afany de lucre que té com a finalitats: 
+
+- Formar, assessorar, desenvolupar i divulgar tècniques culinàries, vinícoles, hortícoles i avícoles, així com recursos culturals i d’oci propis (musicals, artístics, teatrals, audiovisuals i esportius). 
+
+- Potenciar, promocionar i difondre la riquesa culinària, vinícola i culturals catalanes, així com assessorar-se i formar-se de les riqueses d’altres regions i països. 
+
+- Potenciar, desenvolupar i donar a conèixer un sistema d’equilibri sostenible, ecològic, de proximitat i respectuós amb el medi ambient. 
+
+- Organitzar  xerrades, conferències, ponències formatives, exposicions, excursions i esdeveniments gastronòmics, musicals, teatrals, audiovisuals, artístics i esportius. 
+
+- Crear una bodega vinícola, amb elaboració de vins i caves propis, així com un hort i un galliner ecològic per tal d’aprofitar els seus recursos. 
+
+- Propiciar i estimular les relacions d’amistat entre els membres de l’Associació i tothom que hi participi, potenciant el bon ambient i el companyerisme. 
+
+- Totes aquelles que ajudin a dur a terme els fins proposats, conforme amb les lleis i els seus estatuts, així com aquelles promogudes pels seus socis.
+
+<!-- pàgina 2 -->
+
+SEGON.- Que l’associació Club Cultural Gastronòmic Sentits, en coherència amb els valors que defensa, organitza el cicle de fires gastronòmiques “1a FIRA DE LA CERVESA ARTESANA”, prevista pel dia 23 de juliol de 2022 i la “8a EDICIÓ DE LA FIRA DEL VI I DE LA GASTRONOMIA” prevista pel dia 15 d’octubre de 2022. Aquestes fires tenen com a objectius: 
+
+- Prioritzar iniciatives que comportin l’aportació de valor afegit, així com el foment de la comercialització dels productes del nostre territori fent ressò de la importància del sector artesanals i de proximitat. 
+
+- Donar resposta a la necessitat d’executar actuacions transversals de dinamització comercial. 
+
+- Vetllar per apropar els comercials i productors esparreguerins als consumidors del municipi amb l’objectiu d’afavorir el comerç de proximitat i els productes artesans generant activitat econòmica endògena. 
+
+- Difondre les empreses d’Esparreguera i proximitat vinculades als sectors de les begudes, l’alimentació i la restauració. 
+
+- Promoure l’oferta gastronòmica de la resta de restauració del municipi que no participa directament a la fira com expositor. 
+
+- Oferir una oferta lúdica adreçada a la ciutadania per a promoure la seva participació en el marc de la fira i potenciar les visites d’habitats de poblacions veïnes a la nostra vila. 
+
+TERCER.- Que l’associació Club Cultural Gastronòmic Sentits a través d’entrada electrònica amb número de registre E/8669-2022 i data 30/05/2022 va presentar una instància general sol·licitant la col·laboració de l’ajuntament d’Esparreguera per a l’organització i desenvolupament d’aquest esdeveniment. 
+
+QUART.- Que l’Ajuntament d’Esparreguera valora positivament les tasques realitzades per aquesta entitat, en tant en quant promouen activitats culturals i gastronòmiques d’interès general. Per aquest motiu, l’Ajuntament d’Esparreguera té la intenció de col·laborar en la realització d’aquest cicle de fires gastronòmiques, entenent que la relació amb l’associació Club Cultural Gastronòmica Sentits s’avé a les competències que  li son pròpies segons l’establert a 
+
+- a) Article 84 apartat i) de l’Estatut d’Autonomia de Catalunya, aprovat per Llei orgànica 6/2006, de 19 de juliol. 
+
+- b) A _rticles 7, 25 apartats h), m)  i 27 de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases de Règim Local_ 
+
+- c) Articles 47 i següents de la Llei 40/2015, d’1 d’octubre de Règim Jurídic del sector públic, relativa a la regulació dels  convenis. 
+
+CINQUÈ.- Que en el decurs d’aquest cicle de fires, és previst realitzar un seguit d’activitats ratificades per les parts consistents en: 
+
+- a) Fira de la Cervesa Artesana: 
+
+- Espectacle de dinamització (actuació teatral) 
+
+- Tast de brotxetes produïdes per restauradors d’Esparreguera, degustació de cerveses artesanes procedents de productors d’Esparreguera i d’arreu  del territori català
+
+<!-- pàgina 3 -->
+
+- Actuació musical 
+
+- b) Fira del Vi i de la Gastronomia: 
+
+   - Tast de vermuts i cervesa artesana d’Esparreguera 
+
+- 3r  concurs de tast per parelles de vins i begudes amb participació oberta 
+
+   - Espectacle de dinamització 
+
+- Tast de brotxetes produïdes per restaurants d’Esparreguera, degustació de vins i caves procedents de diferents bodegues i cellers del territori català 
+
+- Actuació musical. 
+
+Aquestes activitats queden regulades al present conveni establint-se un mecanisme de seguiment, vigilància i control de la seva execució que preservaran l’acompliment de les mesures en matèria de salut pública per a la contenció del brot epidèmic de la pandèmia de COVID-19 al territori de Catalunya, vigents en el moment de celebració de la Fira. 
+
+Per a la preparació i desenvolupament de les dues fires s’estableixen les següents accions: 
+
+- Convocatòria de trobades des de 23 de març fins al dia 31 de desembre de 2022. 
+
+- Aquestes trobades seran mensuals i caldrà que, com a mínim, hi participi el membre representants de l’associació Club Cultural Gastronòmica Sentits, directament encarregat de la fira objecte de celebració. 
+
+- Que les comunicacions seran electròniques i aniran adreçades de manera conjunta a tots els participants perquè en quedi constància i registre de tramesa i recepció. 
+
+- Que es controli el muntatge, desmuntatge i l’abastament del material posat a disposició el dia previ a cada fira. 
+
+- Que, durant tota la jornada de cada una de les fires, es controli i reguli la càrrega i descarrega de material així com i la circulació dels vehicles a la plaça del Centre i els seus accessos posant-hi especial atenció a evitar la circulació que travessi la zona de jocs infantils. 
+
+- Si durant el procés d’organització per causes alienes, les activitats es veuen modificades, aquestes modificacions seran avaluades i comunicades a totes les parts per arribar a un consens de resolució i per adaptar l’activitat en aquestes. 
+
+# CLÀUSULES 
+
+# PRIMERA.- Objecte del conveni 
+
+L’objecte d’aquest Conveni és establir els termes de la col·laboració entre  l’Ajuntament d’Esparreguera i l’associació Club Cultural Gastronòmic Sentits com a entitat organitzadora del cicle de fires 2022 consistent en la realització de la “1a Fira de la Cervesa artesana” el proper 23 de juliol de 2022 i la  “8a Fira del vi i de la Gastronomia d’Esparreguera” del proper 15 d’octubre de 2022 per tal de desenvolupar l’esdeveniment, atès l’interès comú existent per a fomentar l’artesania alimentària, l’hostaleria del municipi i els productes de proximitat.
+
+<!-- pàgina 4 -->
+
+# SEGONA.- Compromisos per part de l’associació Club Cultural Gastronòmic Sentits 
+
+L’associació Club Cultural Gastronòmic Sentits es compromet a: 
+
+- Responsabilitzar-se de l’execució de les activitats vinculades a la  “1a Fira de la Cervesa artesana”  i a la  “8a Fira del vi i de la Gastronomia d’Esparreguera, així com dels acords que puguin derivar-se amb tercers. 
+
+- Contractar els serveis i subministraments necessaris per a l’execució de les activitats previstes a cadascuna de les activitats que no es puguin executar ni amb recursos propis de l’empresa col·laboradora ni amb aquells que proveeixi l’Ajuntament. 
+
+- - Pactar amb l’Ajuntament d’Esparreguera el calendari i continguts de les fires així com les mesures d’adaptació davant d’imprevistos. 
+
+- Establir un sistema de selecció dels expositors de les dues fires que afavoreixi la lliure concurrència, establint un període de presentació de candidatures i uns barems de valoració, que hauran de ser prèviament pactats amb l’Ajuntament, i que respectin el mix gastronòmic pactat per les parts. 
+
+- Gestionar la ubicació dels expositors (Bodegues, cellers, cervesers i restaurants) i la distribució del material de les dues fires a la Plaça del Centre, prèvia validació de l’Ajuntament. 
+
+- - Gestionar els beneficis obtinguts per la venda de tiquets per tal de contribuir a la disposició  variada i complementaria dels productes que s’hi exposaran. 
+
+- Facilitar la documentació necessària a l’Ajuntament d’Esparreguera amb la finalitat d’aconseguir els objectius de l’esdeveniment. 
+
+- Utilitzar, en exclusiva, el logotip o marca de l’associació Club Cultural Gastronòmic Sentits, o la creada específicament per la Fira, com a suport publicitari d’ambdues fires en el material d’utillatge i marxandatge. Així mateix, el logotip de l’Ajuntament d’Esparreguera haurà de figurar, com a entitat col·laboradora, en els diferents materials que s’utilitzin per al desenvolupament les fires. Com així el Logotip de la Diputació de Barcelona. 
+
+- Les parts es comprometen a donar-se la informació necessària per dur a terme les fires, facilitant-se els mitjans logístics, d’operativa i treballs necessaris per al seguiment i desenvolupament de les accions. El muntatge dels elements logístics (per exemple tanques als accessos, al control accés compra tiquets...; o les taules i cadires posades a disposició), haurà d’anar a càrrec de l’entitat organitzadora. 
+
+- Informar amb temps a l’Ajuntament d’Esparreguera (o a l’empresa en la que aquest delegi la gestió, si fos el cas), com a entitat col·laboradora, del procés i del material que emprarà per a la correcta gestió del mateix així com de qualsevol novetat o variació de la col·laboració respecte als objectius i plantejaments inicials. 
+
+- Facilitar les necessitats de potència elèctrica necessària per cadascun dels expositors  i actes que se celebrin, no podent excedir dels límits marcats per l’Ajuntament al respecte. 
+
+- Complir les corresponents mesures en matèria de seguretat,  vinculades a la utilització d’aparells que així ho requereixi la normativa vigent (graelles, forns,...) per part dels paradistes i facilitar a l’Ajuntament d’Esparreguera la documentació d’autorització o realitzar la sol·licitud que s’escaigui. 
+
+- Deixar les instal·lacions que se cedeixin, en el mateix estat de conservació que en el moment de la posada a disposició per part de l’Ajuntament a l’entitat.
+
+<!-- pàgina 5 -->
+
+- C <mark>ontractar una pòlissa d'assegurança que cobreixi les responsabilitats derivades de l'organització de l'activitat.</mark> 
+
+- Informar de les despeses a liquidar per fer possible aquestes actuacions un cop finalitzades les dues fires, a través d’un quadre comptable justificatiu en què es detallin les despeses i  els ingressos derivats de l’esdeveniment. 
+
+- En cas que es produeixin beneficis, l’Associació cultural gastronòmica sentits es compromet a revertir aquests segons l’estipulat a l’article 2 apartat 3 dels seus estatuts. 
+
+- En cas de ser necessari, complir amb totes les mesures establertes per a la contenció del brot epidèmic de la pandèmia de COVID-19 al territori de Catalunya, vigents en el moment de celebració de la Fira. 
+
+# TERCERA.- Compromisos per part de l’Ajuntament d’Esparreguera: 
+
+L’Ajuntament d’Esparreguera es compromet a: 
+
+- Assessorar i acompanyar l’associació Club Cultural Gastronòmica Sentits en l’execució i desenvolupament de les fires des de la regidoria de Promoció Econòmica. Aquest seguiment es realitzarà a través de reunions periòdiques mensuals. 
+
+- Fer difusió de les activitats a través cartells, xarxes socials o altres mitjans de comunicació de que disposi. Així com posar a disposició de l’entitat els logotips de la organització, perquè els incloguin en les accions de difusió i publicitat que duguin a terme. 
+
+- Vetllar pel consum responsable en l’àmbit de les begudes alcohòliques. 
+
+- Exclusivament en el cas de la Fira del Vi i de la Gastronomia, posar a disposició dels paradistes carpes amb sistema lumínic incorporat i identificació dels expositors, inclòs el muntatge i desmuntatge. 
+
+- Posar a disposició dels paradistes d’ambdues fires (restauració i begudes) així com als participants de  les activitats que se celebrin i així ho requereixin, el subministrament elèctric necessari. 
+
+- Posar a disposició infraestructures i mitjans tals com taules i cadires per als expositors i els bujols de reciclatge (cartró, plàstic i orgànic) i així com el subministrament d’aigua i electricitat de les activitats que es desenvolupin. 
+
+- Disposar en diferents punts de la plaça de bujols per a la recollida de residus (orgànics, paper i cartró, plàstic i vidre) que es generen durant la fira. 
+
+- Autoritzar l’ús de la Plaça del Centre del municipi per al desenvolupament de les dues fires, així com posar a disposició els seus lavabos i el magatzem (on es dipositaran material complementari, glaçons, tines, entre d’altre) segons la sol·licitud formal presentada per l’entitat. 
+
+- Amenitzar la jornada amb una actuació musical per cadascuna de les fires, així com sol·licitar la col·laboració d’alguna entitat municipal o privada perquè hi contribueixi amb aquest objectiu. 
+
+- Prèviament a la celebració de les fires, adequar i netejar la ubicació, així com les infraestructures posades a disposició. 
+
+L’Ajuntament en cap cas es fa responsable dels danys que es puguin causar a tercers persones durant les actuacions proposades per l’associació Club Cultural Gastronòmic Sentits en el context de les Fires.
+
+<!-- pàgina 6 -->
+
+# QUARTA.- Seguiment de les activitats 
+
+Als efectes d’assolir els objectius previstos en el conveni, els responsables de cadascuna de les parts que signen el conveni faran el seguiment de les actuacions derivades de l’execució del seu contingut. Per part de l’Ajuntament d’Esparreguera es designa com a interlocutora a la tècnica d’empresa o persona en qui es delegui, i l’associació Club Cultural Gastronòmic Sentits designa com a responsable al seu president, o persona en qui delegui. 
+
+Les parts es reuniran sempre que una de les parts ho sol·liciti i, com a mínim, un cop a la finalització de l’activitat objecte d’aquest conveni. 
+
+# CINQUENA.- Règim Econòmic 
+
+L’Ajuntament d’Esparreguera no efectuarà cap aportació econòmica a l’associació Club Cultural gastronòmic Sentits per a la realització de  les actuacions proposades, ja sigui individualment o amb tercers. 
+
+L’associació Club Cultural Gastronòmic Sentits aportarà la liquidació de les despeses i els ingressos derivats de l’organització de la Fira de la cervesa artesana i de la Fira del vi i de la gastronomia 2022 abans que finalitzi l’any (data màxima de presentació 31/12/2022). En aquest document (Memòria econòmica de l’actuació) es farà constar llistat de les despeses (tals com les corresponents a benzina, transport, recollida copes, compra de tiquets degustació, compra de paper màquines registradores, lloguer de màquines registradores, glaçons bodegues i cellers, material per al desenvolupament dels concursos, compra copes,...) que hauran de ser demostrades a petició de la corporació. De la mateixa manera, es sol·licitarà, el llistat dels ingressos (tiquets degustació bodegues i cellers i tiquets degustació de restauració). 
+
+En cas que es produeixin beneficis, l’associació Club Cultural Gastronòmic Sentits es compromet a revertir aquests segons l’estipulat a l’article 2 apartat 3 dels seu estatuts. 
+
+# SISENA.- Tractament de les dades de caràcter personal 
+
+Les parts es comprometen a complir la normativa vigent en matèria de protecció de dades personals i concretament la Llei orgànica 3/2018, de 5 de desembre, de protecció de dades persona i garantia dels drets digitals, el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades i pel qual es deroga la Directiva 95/46/CE (Reglament general de protecció de dades) 
+
+De la mateix manera es comprometen a guardar estricta confidencialitat i sigil respecte de les dades personals de les quals tinguin coneixement per raó de l’execució del present conveni, obligació que subsistirà encara desprès de la finalització d’aquest conveni, de conformitat amb el que disposa la normativa vigent en matèria de protecció de dades personals.
+
+<!-- pàgina 7 -->
+
+Les parts únicament tractaran les dades personals dels interlocutors que formen part del conveni. Aquestes dades personals, d’utilització exclusivament professional, seran tractades d’acord amb la legislació vigent en protecció de dades personals. Aquestes dades seran conservades desprès de la finalització del conveni com a part del procediment administratiu. Per accedir, rectificar, suprimir i exercir la resta dels seus drets a les adreces postals indicades al conveni o mitjançant instància a la Seu Electrònica de cada entitat. Per a més informació consultar les polítiques de privacitat de les entitats. 
+
+# SETENA.- Vigència, interpretació del conveni i règim de modificació 
+
+La vigència del present conveni s’estén des del 23 de juliol de 2022 i  fins el 31 de desembre de 2022 als efectes de dur a terme les accions d’avaluació, tancament i resolució d’incidències derivades de les pròpies Fires (el termini de presentació de l’informe econòmic que es sol·licita a l’entitat finalitza el 31/12/2022). 
+
+Atesa la naturalesa administrativa d’aquest conveni, l’Ajuntament ostenta les prerrogatives d’interpretar-lo i resoldre els dubtes que plantegi el seu compliment. No obstant, ambdues parts es comprometen a exhaurir les possibilitats de negociació en via administrativa per tractar de resoldre, de mutu acord, els dubtes i controvèrsies que es puguin suscitar en l’aplicació i la interpretació del conveni. 
+
+En cas que sorgeixin discrepàncies en la interpretació o execució del present conveni seran resoltes pels òrgans de govern de les parts signatàries i, en darrera instància, atesa la naturalesa administrativa del present conveni, seran resoltes pel jutjat de l’ordre jurisdiccional administratiu que correspongui. 
+
+En qualsevol cas, la modificació dels termes del conveni requerirà acord unànime de les parts, d’acord amb allò previst a l’article 49.g) de la Llei 40/2015, de règim jurídic del sector públic. 
+
+L’incompliment del present conveni per qualsevol de les parts signatàries pot donar lloc a la seva resolució. La resolució del conveni i qualsevol altre litigi o controvèrsia que se susciti, requereix que la part interessada o que es consideri lesionada formuli una sol·licitud en aquest sentit davant l’altra part. La desestimació expressa o presumpta d’aquesta sol·licitud serà susceptible de recurs contenciós administratiu. 
+
+# VUITENA.- Causes de resolució del conveni 
+
+El present conveni es podrà extingir per les causes següents: 
+
+- Per l’incompliment d’obligacions que per a cada part dimanen d’aquest conveni, sense  perjudici de les responsabilitat en que es pugui incórrer. 
+
+   - Pel transcurs del termini de vigència inicialment previst. 
+
+   - Per resolució, d’acord amb el pacte anterior. 
+
+   - Per mutu acord de les parts signatàries.
+
+<!-- pàgina 8 -->
+
+# NOVENA – Naturalesa del Conveni 
+
+El present conveni tindrà caràcter administratiu i obligarà les parts signatàries de conformitat amb les previsions acordades i, en allò no previst especialment, es regirà per les previsions sobre relacions interadministratives, per les normes comunies de la Llei 39/2015, d’1 d’octubre del procediment administratiu comú de les administracions públiques i, per allò previst a la Llei 40/2015, d’1 d’octubre de règim jurídic del sector púbic i per la resta de normativa que sigui materialment aplicable a l’objecte del conveni. 
+
+# DESENA.- Jurisdicció competent 
+
+La naturalesa administrativa del present conveni fa que siguin competents per resoldre en darrera instància els conflictes i les incidències que puguin suscitar-se, els òrgans de l’ordre jurisdiccional contenciós administratiu. 
+
+I en prova de conformitat de tot el que s’ha convingut les parts signen el present conveni, per duplicat exemplar i a un sol efecte, en el lloc i data al capdamunt indicats 
+
+JAIME LLORENS Firmado digitalmente por JAIME LLORENS SOLE SOLE - DNI Fecha: 2022.07.15 09:09:12 +02'00' ___________________________________ _________________________________ Eduard Rivas Mateo Jaume Llorens Solé Alcalde-President de President de l’Associació cultural l’Ajuntament d’Esparreguera gastronòmica Sentits 
+
+En dono fe 
+
+___________________________________ El secretari de L’ Ajuntament d’Esparreguera
+

@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/castellardelaribera/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2027
   ],
-  "pagines": 23,
-  "publicacions": 7,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "pagines": 31,
+  "publicacions": 8,
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2025,
@@ -252,12 +252,12 @@
    }
   },
   {
-   "id": "OF-2026-c0cee6",
-   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa de recollida d'escombraries (BOPL 212)",
+   "id": "OF-2026-c83387",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — Taxa pel servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 212)",
    "data": "2026-11-05",
    "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/212/202621209254.pdf",
    "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/212/202621209254.pdf",
-   "fitxer": "documents/OF-2026-c0cee6.md",
+   "fitxer": "documents/OF-2026-c83387.md",
    "pagines": 1,
    "paraules": 308,
    "sha256": "db48ce8d21f72009",
@@ -281,10 +281,47 @@
     "exercici": 2027,
     "fase": "inicial",
     "modificacio": true,
-    "detall": "Taxa de recollida d'escombraries",
+    "detall": "Taxa pel servei de recollida domiciliària d'escombraries o residus sòlids urbans",
     "butlleti": {
      "nom": "BOPL",
      "num": 212
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5e4313",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Taxa pel servei de recollida domiciliària d'escombraries o residus sòlids urbans (BOPL 247)",
+   "data": "2026-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011163.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011163.pdf",
+   "fitxer": "documents/OF-2026-5e4313.md",
+   "pagines": 8,
+   "paraules": 3783,
+   "sha256": "1640e908743a8f1a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22443904",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Taxa pel servei de recollida domiciliària d'escombraries o residus sòlids urbans",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
     }
    }
   }

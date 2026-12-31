@@ -1,0 +1,250 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--0553fc"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08263"
+titol: "enllaç"
+url: "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1364/2023_11_1364_0.pdf"
+data: "2023"
+pdf: "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_1364/2023_11_1364_0.pdf"
+pagines: 5
+paraules: 2297
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+NIF: P0826300F
+
+dd MJUNTAMENTY Plaça de la Vila, 4 / 08620 Sant Vicenç dels Horts
+Nj 93 656 15 54 ( 902 54 54 00
+a Sant Vicenç dels Horts ajuntamentesvh.cat / vvi.svh.cat
+
+CONVENI DE COL:LABORACIÓ PER A LA CESSIÓ DE DISPOSITIUS INFORMÀTICS EN EL
+MARC DEL PLA APROP AMB (PROJECTE DE MILLORA DIGITAL - CONNECTABIT)
+Exp PROG2020000003
+
+REUNITS
+
+D'una banda, la senyora Patricia Higueras Ovejero, sisena tinenta d'Alcaldia responsable de la
+regidoria d'Educació de l'Ajuntament de Sant Vicenç dels Horts (en endavant, l'Ajuntament), en virtut
+del Decret d'Alcaldia núm. 2022LLDR000253 de 14 de febrer de 2022, publicat en el BOP de 18 de
+febrer de 2022 en nom i representació de l'Ajuntament de Sant Vicenç dels Horts, amb domicili a ta
+Plaça de la Vila núm. 1, assistida pel Secretari accidental Sr.
+
+De l'altra la senyora Eva Haro Jerez, amb DNI núm en la seva qualitat de Presidenta de
+l'AFA de l'escola Joan Juncadella, NIF. G58132960, amb domicili a efectes de notificacions a
+Carretera Sant Boi, 51-55, 08620 Sant Vicenç dels Horts, en virtut de les facultats que li confereixen
+els seus Estatuts.
+
+Ambdues parts es reconeixen la capacitat legal necessària per convenir i obligar-se, de comú acord
+
+EXPOSEN
+
+l.- La pandèmia provocada pel COVID-19 va fer evident la bretxa digital ja present a la nostra societat
+i en especial en l'àmbit educatiu, on es va fer palès l'escletxa en l'accés, ús i qualitat d'ús de les
+noves tecnologies, posant en evidència la necessitat de dispositius informàtics i de formació en l'àmbit
+de les TIC de les famílies per poder fer seguiment de les tasques escolars.
+
+Durant aquest temps, l'ús d'eines TIC, plataformes digitals i espais virtuals han esdevingut un canal
+habitual de comunicació amb les famílies i de desenvolupament de tasques escolars a casa. La
+manca de dispositius informàtics a moltes llars (bretxa d'accés) i de coneixement per part de les
+families sobre l'ús de les noves tecnologies (bretxa d'ús i qualitat d'ús de les noves tecnologies),
+dificulta la comunicació escola-família i el seguiment de les tasques escolars per part dels infants.
+
+Il.- En data 9 d'octubre de 2020 el Consell Metropolità de l'Àrea Metropolitana de Barcelona va
+aprovar el Pla metropolità de suport a la cohesió social, l'economia de proximitat i la coproducció de
+serveis, motivat per la situació socioeconòmica derivada de la COVID-19. En el marc d'aquest Pla es
+va crear un fons expressament dissenyat per donar suport als ajuntaments en el desenvolupament de
+projectes i es va articular en una convocatòria oberta, destinada a l'execució de projectes d'iniciativa
+municipal que s'ajustessin als criteris fixats a les bases reguladores.
+
+El pla volia donar resposta als reptes que havia plantejat la Covid-19 i tenia per objectiu dur a terme
+actuacions destinades al suport i l'impuls de la cohesió social, el reforç educatiu, la cura de persones
+de col-lectius vulnerables, la dinamització del comerç local i els professionals autònoms, la reactivació
+dels teixits socials i econòmics locals en general i de l'economia verda i circular en particutar, i les
+polítiques d'igualtat i de potenciació del talent femení.
+
+Ill.- En el marc d'aquest Pla, a la Junta de Govern Local de data 23 de desembre de 2021 es va
+aprovar el "Projecte de millora de l'educació digital", en la línia de treball "Connectabit", que permetia
+presentar projectes d'informació i lluita contra la bretxa digital, que colpeix especialment les persones
+de perfils vulnerables (en col-laboració amb entitats socials i centres educatius locals), així com accés
+a eines i suport tècnic i econòmic al teixit associatiu del municipi per a temes de relacionats amb la
+digitalització.
+
+<!-- pàgina 2 -->
+
+q lAJUNTAMENY ça de Via 98020 Sant Vicenç de Hort
+DR) ,
+ba Sant Vicenç dels Horts ajuntamentEsvn.cat l vy.svh.cat
+
+IV.- Mitjançant finançament rebut per al desenvolupament del projecte es va fer la compra de 76
+unitats d'ordinadors portàtils (model Asus P1511CJABR667R), amb la voluntat de cedir-los a les
+associacions de famílies i entitats socioeducatives del municipi, per tal que en puguin fer ús les
+families sòcies i usuàries amb fills i filles en edat escolar i contribuir així a pal-liar els efectes de la
+bretxa digital en l'accés a les noves tecnologies.
+
+V- Per acord del Ple Municipal de data 19 de gener de 2023, s'acordà l'aprovació inicial de la cessió
+dels seguents ordinadors, de titularitat municipal, a l'AFA de l'escola Joan Juncadella, en base a les
+condicions recollides en el present conveni.
+
+Import unitari .
+(sense iva): Unitats Preu total (sense iva)
+Ordinadors portàtils model Asus
+P1511CJA-BR667R 958,00 € 7 3.906,00 €
+
+No havent-se presentat cap al-legació ni reclamació durant el període d'exposició publica, la cessió va
+quedar aprovada difinitivament en data 15 de març de 2023
+
+VI.- Que els esmentats equips informàtics no són d'utilitat per l'Ajuntament de Sant Vicenç dels Horts i
+s'ha considerat la conveniència de posar-los a disposició de les associacions de famílies i entitats
+socioeducatives del municipi.
+
+VII.- Que l'objecte social de les associacions de famílies és, d'acord amb la Llei 12/2009, del 10 de
+juliol, d'educació, facilitar la participació de les mares i els pares en les activitats del centre.
+
+VIII.- Que és voluntat de l'associació fer ús d'aquests bens per a ús propi i/o per posar-los a disposició
+de les famílies sòcies o usuàries per a la realització d'actuacions vinculades amb les tasques escolars
+dels infants, la comunicació família-escola, la formació de les famílies i l'assistència a trobades o
+reunions viríuals relacionades amb l'escolarització del fill o filla o la formació en termes de parentalitat
+positiva. El seu ús serà dintre del Programa "Connectabit" del Pla ApropAMB, que té com a objectiu la
+lluita contra la bretxa digital dels col-lectius vulnerables.
+
+Per tot l'exposat les parts, manifesten la seva conformitat a formalitzar el present document de cessió
+i acorden sotmetre'l als seglients
+
+PACTES
+
+Primer.- És objecte del present conveni la cessió gratuita dels 7 ordinadors descrits en el punt V de la
+part expositiva, per part de l'Ajuntament de Sant Vicenç dels Horts a favor de l'AFA de l'escola Joan
+Juncadella, representada per la senyora Eva Haro Jerez, amb DNI núm , per a contribuir a
+palliar els efectes de la bretxa digital en les famílies pel que fa a l'accés a les noves tecnologies,
+objectiu del Programa "Connecabit" del Pla ApropAMB.
+
+L'Ajuntament podrà controlar en tot moment l'adequació a la finalitat pactada i la conservació acurada
+dels béns. Els dispositius, de propietat municipal, es cedeixen de manera gratuita a l'AFA de l'Escola
+Joan Juncadella, que haurà de vetllar per al seu bon ús i l'ús per al fi pel qual han estat cedits, així
+com per la conservació acurada dels bens.
+
+<!-- pàgina 3 -->
+
+ds AJUNTAMENT Plaça de la Vila, 4 j 08620 Sant Vore des tos
+vé i
+3: Sant Vicenç dels Horts ajuntamentesvh.cat l vyny.svh.cat
+
+Segon.- Els ordinadors es cedeixen amb configuració i programari de fàbrica, sense cap manipulació
+per part de l'Ajuntament.
+
+Tercer.- L'AFA de l'escola Joan Juncadella no podrà alienar ni cedir a tercers l'ús del citat material i
+haurà de dedicar-ho exclusivament per a ús propi i/o per posar-los a disposició de les famílies sòcies
+o usuàries per a la realització d'actuacions vinculades a pal-liar els efectes de la bretxa digital,
+especialment dels col-lectius vulnerables. Podran deixar-los de manera puntual a les famílies sòcies.
+Les famílies sòcies podran fer ús, de forma temporal, dels ordinadors per a la realització d'actuacions
+vinculades amb les tasques escolars dels infants, la comunicació família- escola, la formació de les
+famílies i l'assistència a trobades o reunions virtuals relacionades amb l'escolarització del fill o filla o
+la formació en termes de parentalitat positiva sempre i quan aquestes estiguin dintre del programa.
+L'associació serà l'encarrega de la gestió d'aquest ús i haurà de vetllar per tal que es compleixi la
+finalitat pel qual ha estat prestat el dispositiu.
+
+Quart.- L'AFA de l'escola Joan Juncadella assumirà les despeses de manteniment, conservació i
+possibles reparacions que necessiti el material cedit, durant tota la vigència de la cessió.
+
+Cinquè.- L'AFA de l'escola Joan Juncadella respondrà dels danys i perjudicis directes o indirectes o
+qualsevol altre reclamació derivats de la incorrecta utilització d'aquest material, per la qual cosa
+restarà obligada a constituir la corresponent pòlissa de responsabilitat civil.
+
+Sisè.- L'AFA de l'escola Joan Juncadella declara que no té deutes pendents amb l'Ajuntament, la
+Seguretat Social, Agència Tributària i qualsevol altra Administració Pública i autoritza de forma
+expressa a l'Ajuntament de Sant Vicenç dels Horts perquè pugui obtenir directament, davant de les
+Administracions competents, els certificats acreditatius del compliment de les obligacions amb la
+Seguretat Social, administració tributaria i qualsevol altra administració pública. Aquesta obligació es
+mantindrà durant el temps que duri la cessió.
+
+Setè. - La vigència d'aquesta cessió serà de 4 anys, amb possibilitat de pròrroga per un màxim de 4
+anys més.
+
+Vuitè.- En cas d'incompliment de les obligacions o compromisos assumits per part d'alguna de les
+parts signants, la part que es consideri lesionada notificarà a la part incomplidora un requeriment
+perquè compleixi en un termini de 5 dies on constin les obligacions o compromisos que es
+consideren incomplerts. Aquest requeriment serà comunicat a la comissió de seguiment descrita al
+pacte onzè.
+
+Si transcorregut el termini indicat en el requeriment continués l'incompliment, la part que hagi fet el
+requeriment notificarà a l'altra part la concurrència de la causa de resolució i s'entendrà resolta la
+cessió del material.
+
+Les consequències per incompliment de les obligacions i compromisos assumits per cada part no
+meritaran, indemnitzacions per danys i perjudicis per cap de les dues parts.
+
+Novè.- Es procedirà a la reversió automàtica per part de l'Ajuntament del material cedit, sense que en
+cap cas el cessionari tingui dret a percebre cap mena d'indemnització, per les causes seguents:
+
+a) Per raons d'interès públic
+b) Perla no utilització del material per la finalitat per la que s'ha cedit.
+
+c) Per realització del seu objecte o expiració del seu termini.
+
+<!-- pàgina 4 -->
+
+dE MUNTAMENY Plaça de la Vila, 1. / 08620 Sant Vicenç dels Horts
+vs , 93 656 15 51 / 902 54. 51 00
+pi Sant Vicenç dels Horts ajuntamentesvh.cat J vv. svh,cat
+
+ga
+
+d) Per mutu acord de les parts, que s'instrumentarà per escrit.
+e) Per renúncia del cessionari
+
+f) Per incompliment de qualsevol de les parts de les obligacions o compromisos assumits en el
+present acord.
+
+g) Per impossibilitat sobrevinguda, legal o material, de donar compliment als pactes.
+h) Per decisió judicial declaratòria de la nul-litat de l'acord.
+
+i) Elfet d'incórrer el cessionari en una de les causes de prohibició per a contractar amb
+l'Administració Pública.
+
+jj) Per desaparició de l'entitat a qui s'ha cedit el material.
+h) Per a qualsevol altre causa admissible en dret.
+
+Desè.- Es podrà modificar el present acord quan hi hagi raons d'interès públic.
+
+En cas que les modificacions alteri el contingut del present conveni caldrà mutu acord d'ambdues
+parts, que haurà de ser expressat en un document que s'adjuntarà al present conveni i en formarà
+part a tots els efectes.
+
+Onzè.- Es nomena una Comissió de seguiment del present conveni, la qual estarà formada per:
+
+- Representant de l'associació: president/presidenta o persona en qui delegui
+- Tècnics municipals d'educació
+
+Aquesta comissió vetllarà pel compliment de les obligacions recollides en el present document, així
+com de seguiment de la finalitat objecte de la cessió dels equips i resoldrà els problemes
+d'interpretació i compliment que puguin plantejar-se respecte el mateix.
+
+L'esmentada comissió es reunirà com a mínim un cop a l'any i elaborarà una memòria de l'ús que
+s'ha fet dels ordinador.
+
+Dotzè.- El present conveni tindrà caràcter administratiu i obligarà a les entitats signatàries de
+conformitat amb les previsions acordades i, en allò no previst específicament, es regirà pel que
+disposa el Reglament de Patrimoni dels Ens Locals aprovat mitjançant Decret 336/1988, de 17
+d'octubre, la legislació bàsica en matèria de procediment administratiu i règim jurídic de les
+administracions públiques, per tot allò establert al capitol ll del Títol IX de la Llei 26/2010, de 3
+d'agost, de règim jurídic i de procediment de les administracions públiques de Catalunya, Llei
+39/2015, de procediment administratiu comú de les administracions públiques, Llei 40/2015, d'1
+d'octubre, de règim jurídic del sector públic i de forma subsidiària la Llei 7/1985, de 2 d'abril,
+reguladora de les Bases de Règim Local, el Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova
+el Text refós de la Llei municipal i de règim local de Catalunya, així com la resta de la normativa que
+sigui materialment aplicable a l'objecte del conveni.
+
+Tretze.- Al tenir el present conveni naturalesa administrativa, les discrepàncies que puguin sorgir de
+la seva execució seran resoltes de mutu acord de les parts.
+
+<!-- pàgina 5 -->
+
+<!-- Start of picture text -->
+Patricia Higueras  Firmado digitalmente por Patricia Higueras<br>Ovejero - DNI  Ovejero - DNI<br>(TCAT)<br>Fecha: 2023.11.17<br>(TCAT) 09:38:45 +01'00'<br><!-- End of picture text -->
+
+Secretari accidental 2023.11.17 12:19:06 +01'00'
+

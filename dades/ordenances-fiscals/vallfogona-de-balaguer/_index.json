@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/vallfogonadebalaguer/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 72,
-  "publicacions": 23,
-  "publicacions_text": 23,
-  "amb_text": 23
+  "pagines": 95,
+  "publicacions": 26,
+  "publicacions_text": 26,
+  "amb_text": 26
  },
  "exercicis": [
   2025,
@@ -294,6 +294,47 @@
    }
   },
   {
+   "id": "OF-2024-164ff8",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 8, taxa pel servei de recollida de residus (BOPL 234)",
+   "data": "2024-12-04",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/234/202423409938.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/234/202423409938.pdf",
+   "fitxer": "documents/OF-2024-164ff8.md",
+   "pagines": 6,
+   "paraules": 2325,
+   "sha256": "1d53386dec72de7c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/17993055",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "detall": "OF núm. 8, taxa pel servei de recollida de residus",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 234
+    }
+   }
+  },
+  {
    "id": "OF-2024-ea51b2",
    "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 20, taxa per al servei de subministrament d'aigua potable, dret d'escomesa, instal·lació de comptadors i regulació de la seva gestió i ús (BOPL 234)",
    "data": "2024-12-04",
@@ -329,47 +370,6 @@
     "fase": "definitiva",
     "modificacio": true,
     "detall": "OF núm. 20, taxa per al servei de subministrament d'aigua potable, dret d'escomesa, instal·lació de comptadors i regulació de la seva gestió i ús",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 234
-    }
-   }
-  },
-  {
-   "id": "OF-2024-164ff8",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva — OF núm. 8, taxa pel servei de recollida de residus (BOPL 234)",
-   "data": "2024-12-04",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/234/202423409938.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2024/234/202423409938.pdf",
-   "fitxer": "documents/OF-2024-164ff8.md",
-   "pagines": 6,
-   "paraules": 2325,
-   "sha256": "1d53386dec72de7c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 6,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/17993055",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-RESIDUS": [
-      "8"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "definitiva",
-    "detall": "OF núm. 8, taxa pel servei de recollida de residus",
     "butlleti": {
      "nom": "BOPL",
      "num": 234
@@ -1004,6 +1004,132 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2026-a45944",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 8, taxa per la prestació del servei de gestió de residus municipals (BOPL 247)",
+   "data": "2026-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011101.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011101.pdf",
+   "fitxer": "documents/OF-2026-a45944.md",
+   "pagines": 11,
+   "paraules": 4230,
+   "sha256": "adbf9a144a3746ce",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461524",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "8"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 8, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2026-644d69",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 42, taxa per l'expedició de documents, certificats i tramitació d'expedients urbanístics (BOPL 247)",
+   "data": "2026-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011103.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011103.pdf",
+   "fitxer": "documents/OF-2026-644d69.md",
+   "pagines": 6,
+   "paraules": 2067,
+   "sha256": "8634fdaa46008b95",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461524",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "42"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 42, taxa per l'expedició de documents, certificats i tramitació d'expedients urbanístics",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
+    }
+   }
+  },
+  {
+   "id": "OF-2026-c432dd",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 5, taxa per expedició de documents administratius (BOPL 247)",
+   "data": "2026-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011104.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011104.pdf",
+   "fitxer": "documents/OF-2026-c432dd.md",
+   "pagines": 6,
+   "paraules": 1934,
+   "sha256": "640b927f77aa4707",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22461524",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "5"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 5, taxa per expedició de documents administratius",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
     }
    }
   }

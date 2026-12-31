@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 247,
-  "publicacions": 16,
-  "publicacions_text": 15,
-  "amb_text": 15
+  "pagines": 267,
+  "publicacions": 17,
+  "publicacions_text": 16,
+  "amb_text": 16
  },
  "exercicis": [
   2025,
@@ -308,12 +308,12 @@
    }
   },
   {
-   "id": "OF-2026-f2558a",
-   "titol": "Ordenances fiscals per a l'any 2027 — Exposició al públic — 1 ordenança fiscal sobre impostos, 1 sobre taxes i 1 de contribucions especials (BOPB)",
+   "id": "OF-2026-f366bb",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i 1 l'Ordenança de contribucions especials (3, 6 i 9) (BOPB)",
    "data": "2026-11-06",
    "url": "http://bop.diba.cat/anunci/4011930",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4011930",
-   "fitxer": "documents/OF-2026-f2558a.md",
+   "fitxer": "documents/OF-2026-f366bb.md",
    "pagines": 1,
    "paraules": 428,
    "sha256": "f4eafd37035f8b70",
@@ -348,8 +348,55 @@
      ]
     },
     "exercici": 2027,
-    "fase": "exposicio",
-    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i 1 de contribucions especials (BOPB)"
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i 1 l'Ordenança de contribucions especials (3, 6 i 9) (BOPB)"
+   }
+  },
+  {
+   "id": "OF-2026-b53ca0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i 1 l'Ordenança de contribucions especials (3, 6 i 9) (BOPB)",
+   "data": "2026-12-28",
+   "url": "http://bop.diba.cat/anunci/4032201",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032201",
+   "fitxer": "documents/OF-2026-b53ca0.md",
+   "pagines": 20,
+   "paraules": 10627,
+   "sha256": "8ef2d687038b209c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453326",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "CE",
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i 1 l'Ordenança de contribucions especials (3, 6 i 9) (BOPB)"
    }
   },
   {

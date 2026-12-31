@@ -1,0 +1,28 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e5a1bd"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43037"
+titol: "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 5650/2020 (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200709&anyp=2020&num=04211&v=i"
+data: "2020-07-09"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200709&anyp=2020&num=04211&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/9698519/pressupost-i-plantilla-per-a-lany-2020-ajuntament-de-calafell"
+pagines: 1
+paraules: 140
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# AJUNTAMENT DE CALAFELL 
+
+# Edicte 
+
+Aprovat inicialment pel Ple de l'Ajuntament en sessió celebrada el dia 30 de juny de 2020, l'expedient  de modificació de crèdits número 5650/2020 de crèdit extraordinari finançat amb baixes en el Pressupost municipal vigent, s'exposa al públic a la Intervenció d'aquest Ajuntament, per quinze dies hàbils, a partir del següent al de la publicació d'aquest edicte en el Butlletí Oficial de la Província, durant els quals els interessats podran examinar-lo i presentar reclamacions davant el Ple, de conformitat amb allò que disposen els articles 169 i 177.2 del Reial Decret Legislatiu 2/2004, de 5 de març, pel que s'aprova el text refós de la Llei Reguladora de les Hisendes Locals. 
+
+Calafell, 30 de juny de 2020 
+
+Regidor de Serveis Interns Francisco Javier Estepa Ocaña
+

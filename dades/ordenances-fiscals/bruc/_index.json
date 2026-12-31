@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 518,
+  "pagines": 526,
   "publicacions": 76,
-  "publicacions_text": 75,
-  "amb_text": 75
+  "publicacions_text": 76,
+  "amb_text": 76
  },
  "exercicis": [
   2025,
@@ -1381,38 +1381,6 @@
    }
   },
   {
-   "id": "OF-2025-3a6359",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic, venda de llibres, publicacions i material institucional (BOPB)",
-   "data": "2025-12-29",
-   "url": "http://bop.diba.cat/anunci/3880993",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880993",
-   "fitxer": "documents/OF-2025-3a6359.md",
-   "pagines": 10,
-   "paraules": 3200,
-   "sha256": "f63ad5bfee8577b7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 10,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20576041",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "PP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "Preu públic, venda de llibres, publicacions i material institucional (BOPB)"
-   }
-  },
-  {
    "id": "OF-2025-e1ce4b",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 00, general de gestió, inspecció i recaptació dels ingressos de dret públic municipals (BOPB)",
    "data": "2025-12-29",
@@ -1911,6 +1879,38 @@
    }
   },
   {
+   "id": "OF-2025-3a6359",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic, venda de llibres, publicacions i material institucional (BOPB)",
+   "data": "2025-12-29",
+   "url": "http://bop.diba.cat/anunci/3880993",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3880993",
+   "fitxer": "documents/OF-2025-3a6359.md",
+   "pagines": 10,
+   "paraules": 3200,
+   "sha256": "f63ad5bfee8577b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20576041",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic, venda de llibres, publicacions i material institucional (BOPB)"
+   }
+  },
+  {
    "id": "OF-2026-dbdf23",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva de modificació — OF núm. 03, impost sobre vehicles de tracció mecànica (BOPB)",
    "data": "2026-01-29",
@@ -2298,19 +2298,19 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 16, taxa per expedició de documents administratius (BOPB)",
    "data": "2026-11-10",
    "url": "http://bop.diba.cat/anunci/4013348",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4013348",
+   "fitxer": "documents/OF-2026-fe9a03.md",
+   "pagines": 8,
+   "paraules": 2354,
+   "sha256": "5558e05898ebcee5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22469715",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -2319,7 +2319,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-DOCUMENTS": [
       "16"

@@ -1,0 +1,152 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics--063f64"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/resolucions-sobre-el-regim-dincompatibilitats-dels-empleats-publics"
+municipi: "08238"
+titol: "Acord del ple de 25 de novembre de 2021 de Carla Elias Salcedo"
+url: "https://seu-e.cat/documents/28476/12293202/Acord+del+ple+de+25+de+novembre+de+2021+de+Carla+Elias+Salcedo/c47e6908-5c0e-416a-a59b-34bb3016cea7"
+data: "2021"
+pdf: "https://seu-e.cat/documents/28476/12293202/Acord+del+ple+de+25+de+novembre+de+2021+de+Carla+Elias+Salcedo/c47e6908-5c0e-416a-a59b-34bb3016cea7"
+pagines: 5
+paraules: 2113
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ref. Exp.: 219/2021/SQRRHH 
+
+
+# **Certificat d’acord de Ple** 
+
+PERE GALLEGO CAÑIZARES, secretari accidental de l’Ajuntament de Sant Quirze del Vallès, 
+
+# **CERTIFICO** 
+
+Que la sessió Ordinària de Ple que va tenir lloc el dia 25/11/2021 , va adoptar l’acord que literalment transcriu a continuació: 
+
+# **ANTECEDENTS** 
+
+La Sra. Carla Elias Salcedo, funcionaria interina, tècnica mig categoria A2, en pràctiques, per  l’execució del programa “IMPULS AL PLA LOCAL D’HABITATGE I SUPORT A LES POLÍTIQUES URBANES D’HABITATGE” de l’ajuntament de Sant Quirze del Vallès, sol·licita, mitjançant instància (RGE 2021012263, de data 5-08-2021), la compatibilitat per a l’activitat professional de guarda de vigilant de seguretat en règim de contractació per compte aliena mitjançant un contracte indefinit a temps parcial amb l’empresa Seguritas Seguridad España, SA-, amb una dedicació de 48 hores al mes, en caps de setmana, realitzades, per tant, fora de la jornada laboral assignada al lloc de treball. 
+
+# **FONAMENTS DE DRET** 
+
+- Llei 53/1984, de 26 de desembre, d’incompatibilitats del personal al servei de les administracions públiques (LI). 
+
+- Reial Decret 2568/1986, de 28 de novembre, pel qual s’aprova el Reglament d’organització, funcionament i règim jurídic de les entitats locals (art. 50.9). 
+
+- Llei 21/1987, de 26 de novembre, d’incompatibilitats del personal al servei de l’Administració de la Generalitat de Catalunya. 
+
+- Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del personal al servei de les entitats locals (art. 321 a 344). 
+
+- Art. 52.2.j del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós  de la Llei municipal i de règim local de Catalunya, en relació a les atribucions del Ple per aprovar els acords de condicions del personal al servei de l’Ajuntament. 
+
+El règim d’incompatibilitats del personal al servei de les entitats locals ve regulat, amb caràcter general en la Llei 53/1984, de 26 de desembre, d’incompatibilitats del personal al Servei de les administracions públiques, i en la Llei 21/1987, de 16 de novembre, 
+
+Document signat electrònicament. Codi Segur de Verificació (CSV):  14154576577216633422. Autenticitat verificable a <u>https://seu.santquirzevalles.cat/verificaciocsv</u> 
+
+1/5
+
+<!-- pàgina 2 -->
+
+d’incompatibilitats del personal al servei de l’Administració de la Generalitat de Catalunya, de conformitat amb allò que estableix l’article 321 del Decret 214/1990, de 30 de juliol, pel qual s’aprova el Reglament del personal al servei de les entitats locals, vist que el contingut de la Llei 53/1984, de 26 de desembre, té la consideració de bases del règim estatutari de la funció pública, dictat en virtut de l'article 149.1.18 de la Constitució, tal com preveu la disposició final -LIPAP-. 
+
+La Llei 53/1984, de 26 de desembre, d’incompatibilitats del personal al servei de les administracions públiques parteix, segons l’Exposició de Motius, com a principi fonamental, de la dedicació del personal al servei de les Administracions Públiques a un únic lloc de treball, sense més excepcions que les que siguin acordes amb el servei públic. 
+
+El règim jurídic en matèria d’incompatibilitats en l’àmbit de les corporacions locals catalanes es regeix, en primer lloc, per la normativa estatal, això és la Llei 53/1984, de 26 de desembre; i en segon terme, per la normativa autonòmica, la Llei 21/1987, de 26 de novembre i el Decret 214/1990, de 30 de juliol, pel personal al servei de les entitats locals. La regulació respecte a les incompatibilitats té el seu origen en el respecte a l'exercici d'activitats privades, sempre que aquestes no puguin impedir o deteriorar l'estricte compliment dels deures de l'empleat públic o comprometre la seva imparcialitat o independència (L53/1984 art.1.3). Per tant, parteix d'un principi general de compatibilitat per a les activitats privades i estableix els requisits i limitacions per a l'exercici d'aquestes activitats. És per això que a l'hora de compatibilitzar l'exercici d'activitats privades s'utilitza el terme "reconèixer" en lloc “d’autoritzar", que és el terme utilitzat per a les compatibilitats d'activitats públiques. A més, estableix el tipus d'activitats per a les quals no es pot reconèixer la compatibilitat perquè el seu exercici pot implicar, en general, algun conflicte amb el càrrec públic, independentment de si això ocorre en cada cas concret. Per a l'exercici d'activitats laborals, professionals, comercials o industrials alienes a les Administracions Públiques és necessari sol·licitar i obtenir prèviament el corresponent reconeixement de compatibilitat. 
+
+De conformitat amb allò que estableix els articles 329 i següents del Decret 214/1990, de 30 de juliol: 
+
+_“Article 329. 1. Es pot declarar la compatibilitat de l'exercici d'un lloc de treball a l'Administració o de l'exercici d'activitats públiques amb les activitats privades en els supòsits següents:_ 
+
+_a) Si s'ocupa un sol lloc de treball en l'entitat local en règim de jornada ordinària, sempre que la suma de jornades de l'activitat pública principal i l'activitat privada no superi la jornada ordinària de l'Administració incrementada en un 50%._ 
+
+_b) Si el càrrec ocupat en l'entitat local requereix la presència efectiva de l'interessat en aquesta durant un horari igual o superior a la meitat de la jornada ordinària, només quan aquest càrrec tingui la consideració de prestació a temps parcial._ 
+
+_c) Si és autoritzada la compatibilitat d'un segon lloc o activitat i superen entre els dos la jornada màxima que tingui establerta l'entitat local._ 
+
+_- 2. Sens perjudici del que disposa el punt anterior, en cap cas la suma de jornades de l'activitat pública principal i de l'activitat privada no pot superar la jornada ordinària que tingui establerta l'entitat local, incrementada en un 50%.”_ 
+
+2/5
+
+<!-- pàgina 3 -->
+
+_Article 330. No obstant el que disposa l'article anterior, no és possible el reconeixement de compatibilitat amb activitats privades, incloses les de caràcter professional, en els supòsits següents:_ 
+
+_a) Quan el resultat de l'activitat professional hagi de ser sotmès a autorització, llicència, permís, ajuda financera o control de l'entitat local en què presti serveis el personal._ 
+
+_b) Quan l'activitat professional es relacioni directament amb la que realitza en la unitat o servei a què estigui adscrit el personal._ 
+
+_c) Quan l'activitat professional requereixi o pugui requerir la coincidència d'horari o la presència física del personal amb el que tingui atribuït en l'entitat local._ 
+
+_d) La pertinença a consells d'administració o òrgans rectors d'empreses o entitats privades si l'activitat d'aquestes està directament relacionada amb les que realitzi en la dependència, servei o organisme en què presti els seus serveis en l'entitat local._ 
+
+_e) La realització d'activitats privades, incloses les de caràcter professional, ja sigui pel seu compte o sota la dependència o al servei d'entitats o de particulars, en els assumptes en què intervingui o hagi intervingut en els dos darrers anys o en les que hagi d'intervenir per raó del lloc públic._ 
+
+_f) L'exercici de càrrecs de tot ordre en empreses o en societats concessionàries, contractistes d'obres, serveis o subministraments, arrendatàries o administradores de monopolis o amb participació o aval de l'entitat local, sigui quina sigui la configuració jurídica d'aquelles._ 
+
+_g) La participació superior al 10% del capital de les empreses o societats a què es refereix l'apartat f)._ 
+
+_h) Les activitats de gestoria, mediació, representació i defensa d'interessos de particulars davant l'entitat local o dels seus organismes._ 
+
+_“Article 343 1- Els reconeixements de compatibilitat no poden modificar la jornada de treball ni l'horari de l'interessat, i resten automàticament sense efecte en cas de canvi de lloc en el sector públic o de modificació de les condicions del lloc de treball._ 
+
+_2. Així mateix, l'autorització de compatibilitat està condicionada a l'estricte compliment de la jornada i l'horari en els llocs de caràcter públic“._ 
+
+En aquest cas, la sol·licitant de la compatibilitat no percep cap complement que expressament inclogui el factor d’incompatibilitat, en els termes que determina la doctrina del Tribunal Suprem sobre compatibilitats dels empleats públics per realitzar activitats privades: 
+
+_1. L'assignació d'un complement específic per una raó concreta ha d'identificar la seva raó de ser en la corresponent Relació de Llocs de Treball per ser qualificada com a factor d'incompatibilitat._ 
+
+_2. Ha de consta en les nòmines o certificat de l'administració, que inclou la recepció d'un complement per dedicació, que pretén premiar la dedicació especial dels treballadors que ocupen llocs de treball que tinguin assignats complements de treball i permanència (segons conveni col·lectiu o pacte entre les parts)._ 
+
+En conclusió, per tal que el personal al servei de l’Ajuntament de Sant Quirze del Vallès, pugui compatibilitzar el seu càrrec amb l’exercici de l’activitat privada fora de l’horari laboral que actualment manté a l’Ajuntament de Sant Quirze del Vallès i fora del municipi de Sant Quirze del Vallès, han de concórrer les següents circumstàncies: 
+
+Document signat electrònicament. Codi Segur de Verificació (CSV):  14154576577216633422. Autenticitat verificable a <u>https://seu.santquirzevalles.cat/verificaciocsv</u> 
+
+3/5
+
+<!-- pàgina 4 -->
+
+a) La compatibilitat per realitzar les activitats sol·licitades no podrà modificar ni afectar la jornada de treball ni l’horari de l’interessat ni justificar cap retard, negligència o descuit en l’escomesa de les seves funcions. 
+
+b) Les activitats privades que realitzi no podran impedir o menystenir l’estricte compliment dels seus deures o comprometre la seva imparcialitat o independència. 
+
+c) Les activitats privades que realitzi no podran superar en còmput setmanal la meitat de la jornada ordinària del lloc de treball a l’Ajuntament. 
+
+d) No podrà desenvolupar activitats privades en els assumptes en què intervingui o hagi intervingut en els dos darrers anys o en els que hagi d’intervenir per raó del lloc públic. e) No es trobi en situació de reducció de jornada, de conformitat amb l’article 23 de la Llei 8/2006, de 5 de juliol, de mesures de conciliació de la vida personal, familiar i laboral del personal al servei de les administracions públiques de Catalunya, que declara que queda suspesa d’ofici la compatibilitat fins a la finalització del termini de reducció. 
+
+# **DISPOSICIÓ** 
+
+S’adopta l’acord següent: 
+
+**Primer.-** Reconèixer a la Sra. Carla Elias Salcedo la compatibilitat per a l’activitat laboral privada de vigilant de seguretat, per compte aliena en l’empresa Seguritas Seguridad España, SA-, amb total respecte a la normativa sobre incompatibilitats, la qual cosa comportarà que haurà d’exercir la seva activitat professional sense incórrer en cap de les prohibicions generals o de les específiques enumerades següents: 
+
+- La compatibilitat per realitzar les activitats sol·licitades no podrà modificar ni afectar la jornada de treball ni l’horari de l’interessat ni justificar cap retard, negligència o descuit en l’escomesa de les seves funcions. 
+
+- Les activitats privades que realitzi no podran impedir o menyscabar l’estricte compliment dels seus deures o comprometre la seva imparcialitat o independència. 
+
+- Les activitats privades que realitzi no podran superar en còmput setmanal la meitat de la jornada ordinària del lloc de treball a l’Ajuntament. 
+
+- No podrà desenvolupar activitats privades en els assumptes en què intervingui o hagi intervingut en els dos darrers anys o en els que hagi d’intervenir per raó del lloc públic. 
+
+**Segon.-** Els/les empleades autoritzats estan obligats a posar en coneixement d’aquest Ajuntament els nous contractes que puguin subscriure, així com qualsevol modificació al règim de cotitzacions. 
+
+**Tercer.** S’ha de fer avinent al treballador/a que l’incompliment de les normes sobre compatibilitat comportaran la responsabilitat disciplinària corresponent en funció de la infracció comesa. 
+
+**Quart.-** Notificar el present acord a la persona interessada i comunicar-ho als representants sindicals. 
+
+4/5
+
+<!-- pàgina 5 -->
+
+I, perquè consti, lliuro aquest certificat, estès a l’empara del què disposa l’article 206 del RD 2568/1986, de 28 de novembre, d’ordre i amb el vistiplau de l’alcaldessa, Sra. Elisabeth Oliveras i Jorba. 
+
+Vist i plau, 
+
+Pedro A. Gallego Cañizares `Elisabeth Oliveras Jorba` Secretari accidental `Alcaldessa` Ajuntament de Sant Quirze del Vallès `Ajuntament de Sant Quirze del Vallès` Signat el 26/11/2021 a les 11:24:24 `Signat el 26/11/2021 a les 13:06:36` 
+
+Document signat electrònicament. Codi Segur de Verificació (CSV):  14154576577216633422. Autenticitat verificable a <u>https://seu.santquirzevalles.cat/verificaciocsv</u> 
+
+5/5
+

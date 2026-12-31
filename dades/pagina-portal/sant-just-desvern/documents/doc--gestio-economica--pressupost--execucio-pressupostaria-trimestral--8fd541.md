@@ -1,0 +1,67 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--8fd541"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "08221"
+titol: "Document"
+url: "https://seu-e.cat/documents/27734/20248717/2T_2026.pdf/eb74288c-2eb7-49b2-b323-d086d96d81ce"
+pdf: "https://seu-e.cat/documents/27734/20248717/2T_2026.pdf/eb74288c-2eb7-49b2-b323-d086d96d81ce"
+pagines: 1
+paraules: 652
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 11/12/2026_ 
+
+_9:13:18_ 
+
+_Pàg. 1_ 
+
+# **AJUNTAMENT DE SANT JUST DESVERN** 
+
+# PRESSUPOST D´INGRESSOS 
+
+# 2026 
+
+# **ESTAT D´EXECUCIÓ DES DE 1/1/2026 FINS A** 
+
+# **30/6/2026** 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS||Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES||15.867.900,00||15.867.900,00|14.431.664,42|2.119.657,14|41.303,32|2.078.353,82|12.353.310,60|-1.436.235,58|
+|2|IMPOSTOS INDIRECTES||1.909.000,00||1.909.000,00|930.989,75|933.369,97|2.380,22|930.989,75||-978.010,25|
+|3|TAXES, PREUS PÚBLICS I ALTRES I|NGRESSOS|5.433.100,00||5.433.100,00|3.648.020,79|1.914.523,59|9.369,64|1.905.153,95|1.742.866,84|-1.785.079,21|
+|4|TRANSFERÈNCIES CORRENTS||9.120.900,00|426.542,15|9.547.442,15|3.724.520,49|2.754.430,51||2.754.430,51|970.089,98|-5.822.921,66|
+|5|INGRESSOS PATRIMONIALS||853.400,00||853.400,00|368.404,11|156.067,48|362,67|155.704,81|212.699,30|-484.995,89|
+|6|ALIENACIÓ D´INVERSIONS REALS|||||||||||
+|7|TRANSFERÈNCIES DE CAPITAL||167.400,00|1.741.655,41|1.909.055,41|958.096,45|84.116,45||84.116,45|873.980,00|-950.958,96|
+|8|ACTIUS FINANCERS||50.000,00|11.792.739,70|11.842.739,70|13.500,00|1.944,44||1.944,44|11.555,56|-11.829.239,70|
+|9|PASSIUS FINANCERS||4.000.000,00||4.000.000,00||||||-4.000.000,00|
+|||Suma total ingressos|37.401.700,00|13.960.937,26|51.362.637,26|24.075.196,01|7.964.109,58|53.415,85|7.910.693,73|16.164.502,28|-27.287.441,25|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2026 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS||Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes<br>|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL||13.188.000,00|309.123,28|13.497.123,28|6.802.973,56|6.801.167,91|224,88|6.800.943,03|2.030,53|6.694.149,72|
+|2|DESPESES EN BÉNS CORRENTS|I SERVEIS|14.991.500,00|916.120,37|15.907.620,37|4.674.613,33|2.585.691,81||2.585.691,81|2.088.921,52|11.233.007,04|
+|3|DESPESES FINANCERES||99.000,00||99.000,00|27.050,01|801,51||801,51|26.248,50|71.949,99|
+|4|TRANSFERÈNCIES CORRENTS||3.368.400,00|180.844,19|3.549.244,19|282.072,70|156.558,30||156.558,30|125.514,40|3.267.171,49|
+|6|INVERSIONS REALS||5.217.400,00|11.351.959,21|16.569.359,21|1.882.634,55|316.382,23||316.382,23|1.566.252,32|14.686.724,66|
+|7|TRANSFERÈNCIES DE CAPITAL|||1.202.890,21|1.202.890,21||||||1.202.890,21|
+|8|ACTIUS FINANCERS||50.000,00||50.000,00|9.500,00|9.500,00||9.500,00||40.500,00|
+|9|PASSIUS FINANCERS||487.400,00||487.400,00|443.647,23||||443.647,23|43.752,77|
+|||**Suma total despeses**|37.401.700,00|13.960.937,26|51.362.637,26|14.122.491,38|9.870.101,76|224,88|9.869.876,88|4.252.614,50|37.240.145,88|
+
+
+9.952.704,63 -1.905.992,18 53.190,97 -1.959.183,15 11.911.887,78 9.952.704,63 
+
+**Diferència. . .**
+

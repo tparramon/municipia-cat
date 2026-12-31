@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 411,
-  "publicacions": 19,
-  "publicacions_text": 19,
-  "amb_text": 19
+  "pagines": 508,
+  "publicacions": 20,
+  "publicacions_text": 20,
+  "amb_text": 20
  },
  "exercicis": [
   2024,
@@ -487,6 +487,73 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "OF núm. 21, taxa pel subministrament d'aigua potable (BOPB)"
+   }
+  },
+  {
+   "id": "OF-2026-3b5c8d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 4 ordenances fiscals sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança de contribucions especials (BOPB)",
+   "data": "2026-12-28",
+   "url": "http://bop.diba.cat/anunci/4033377",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4033377",
+   "fitxer": "documents/OF-2026-3b5c8d.md",
+   "pagines": 97,
+   "paraules": 42178,
+   "sha256": "ef41d7f4247bd050",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (97 pàgines). S'ha transcrit el que fa referència a Bagà (pàg. 1–97); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–97",
+   "pagines_text": 97,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22452934",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "CE",
+     "TX-CLAVEGUERAM",
+     "TX-URBANISME",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "CE": [
+      "24"
+     ],
+     "TX-CLAVEGUERAM": [
+      "19"
+     ],
+     "TX-URBANISME": [
+      "14"
+     ],
+     "TX-RASES": [
+      "8"
+     ],
+     "TX-GRUA": [
+      "23"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "4 ordenances fiscals sobre impostos, 5 sobre taxes, 1 sobre preus públics i l'Ordenança de contribucions especials (BOPB)"
    }
   },
   {

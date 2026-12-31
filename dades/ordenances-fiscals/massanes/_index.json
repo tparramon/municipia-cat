@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/massanes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2027
   ],
-  "pagines": 37,
-  "publicacions": 8,
-  "publicacions_text": 8,
-  "amb_text": 8
+  "pagines": 89,
+  "publicacions": 9,
+  "publicacions_text": 9,
+  "amb_text": 9
  },
  "exercicis": [
   2025,
@@ -70,90 +70,6 @@
     "butlleti": {
      "nom": "BOPG",
      "num": 209
-    }
-   }
-  },
-  {
-   "id": "OF-2024-6a990a",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7.2, taxa per a utilització privativa de l'aprofitament especial de domini públic (BOPG 243)",
-   "data": "2024-12-19",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011135.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011135.pdf",
-   "fitxer": "documents/OF-2024-6a990a.md",
-   "pagines": 5,
-   "paraules": 1988,
-   "sha256": "88efd2e9d6a2ecb9",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 5,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18332817",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "TX-OVP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "annex",
-    "numeros": {
-     "TX-OVP-GENERAL": [
-      "7.2"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "OF núm. 7.2, taxa per a utilització privativa de l'aprofitament especial de domini públic",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 243
-    }
-   }
-  },
-  {
-   "id": "OF-2024-ac4edd",
-   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa per la prestació del servei de gestió de residus municipals (BOPG 243)",
-   "data": "2024-12-19",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011134.pdf",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011134.pdf",
-   "fitxer": "documents/OF-2024-ac4edd.md",
-   "pagines": 8,
-   "paraules": 3955,
-   "sha256": "179bafde48df4a5b",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 8,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18332817",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "annex",
-    "numeros": {
-     "TX-RESIDUS": [
-      "6"
-     ]
-    },
-    "exercici": 2025,
-    "fase": "definitiva",
-    "modificacio": true,
-    "detall": "OF núm. 6, taxa per la prestació del servei de gestió de residus municipals",
-    "butlleti": {
-     "nom": "BOPG",
-     "num": 243
     }
    }
   },
@@ -238,6 +154,90 @@
     "butlleti": {
      "nom": "DOGC",
      "num": 9314
+    }
+   }
+  },
+  {
+   "id": "OF-2024-6a990a",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 7.2, taxa per a utilització privativa de l'aprofitament especial de domini públic (BOPG 243)",
+   "data": "2024-12-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011135.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011135.pdf",
+   "fitxer": "documents/OF-2024-6a990a.md",
+   "pagines": 5,
+   "paraules": 1988,
+   "sha256": "88efd2e9d6a2ecb9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332817",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "7.2"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7.2, taxa per a utilització privativa de l'aprofitament especial de domini públic",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 243
+    }
+   }
+  },
+  {
+   "id": "OF-2024-ac4edd",
+   "titol": "Ordenances fiscals per a l'any 2025 — Aprovació definitiva de modificació — OF núm. 6, taxa per la prestació del servei de gestió de residus municipals (BOPG 243)",
+   "data": "2024-12-19",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011134.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2024/243/2024243011134.pdf",
+   "fitxer": "documents/OF-2024-ac4edd.md",
+   "pagines": 8,
+   "paraules": 3955,
+   "sha256": "179bafde48df4a5b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18332817",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 6, taxa per la prestació del servei de gestió de residus municipals",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 243
     }
    }
   },
@@ -369,6 +369,68 @@
     "butlleti": {
      "nom": "BOPG",
      "num": 214
+    }
+   }
+  },
+  {
+   "id": "OF-2026-2ed64a",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de preus públics (BOPG 248)",
+   "data": "2026-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011278.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011278.pdf",
+   "fitxer": "documents/OF-2026-2ed64a.md",
+   "pagines": 52,
+   "paraules": 19287,
+   "sha256": "6a6bdfd985774483",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 52,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453119",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-ESPECTACLES",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "6"
+     ],
+     "TX-ESPECTACLES": [
+      "17"
+     ],
+     "PP-EQUIPAMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "3 ordenances fiscals sobre impostos, 3 sobre taxes i l'Ordenança general de preus públics",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
     }
    }
   }

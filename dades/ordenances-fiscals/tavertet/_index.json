@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 127,
-  "publicacions": 11,
-  "publicacions_text": 9,
-  "amb_text": 9
+  "pagines": 156,
+  "publicacions": 12,
+  "publicacions_text": 10,
+  "amb_text": 10
  },
  "exercicis": [
   2025,
@@ -68,9 +68,9 @@
      "TX-ESTACIONAMENT",
      "TX-ESPORTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "IVTM": [
@@ -130,9 +130,9 @@
      "TX-ESTACIONAMENT",
      "TX-ESPORTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "annex",
     "numeros": {
      "IVTM": [
@@ -282,6 +282,104 @@
     "contingut": "resum",
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "2 ordenances fiscals sobre impostos, 1 sobre taxes i 1 sobre preus públics (BOPB)"
+   }
+  },
+  {
+   "id": "OF-2026-3f73b5",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos, 1 sobre taxes i 1 sobre preus públics (BOPB)",
+   "data": "2026-12-28",
+   "url": "http://bop.diba.cat/anunci/4032228",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4032228",
+   "fitxer": "documents/OF-2026-3f73b5.md",
+   "pagines": 29,
+   "paraules": 15991,
+   "sha256": "fb5c2ecde60c08b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 29,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22453332",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "13",
+      "28"
+     ],
+     "TX-AIGUA": [
+      "14",
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "9"
+     ],
+     "TX-URBANISME": [
+      "10",
+      "20"
+     ],
+     "TX-PARADES": [
+      "7"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "6"
+     ],
+     "TX-GRUA": [
+      "15"
+     ],
+     "TX-ESTACIONAMENT": [
+      "8"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ],
+     "TX-ENSENYAMENT": [
+      "17"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "2 ordenances fiscals sobre impostos, 1 sobre taxes i 1 sobre preus públics (BOPB)"
    }

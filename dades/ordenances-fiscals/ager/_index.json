@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/ager/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -147,42 +147,6 @@
    }
   },
   {
-   "id": "OF-2026-ea2660",
-   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. XX, taxa per la prestació del servei de gestió de residus municipal (BOPL 65)",
-   "data": "2026-04-07",
-   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/65/20266502452.pdf",
-   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/65/20266502452.pdf",
-   "fitxer": "documents/OF-2026-ea2660.md",
-   "pagines": 12,
-   "paraules": 4034,
-   "sha256": "68349ab5d4999b9e",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 12,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/21046476",
-   "revisat_obsolet": null,
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "anunci",
-    "exercici": 2026,
-    "fase": "definitiva",
-    "detall": "OF núm. XX, taxa per la prestació del servei de gestió de residus municipal",
-    "butlleti": {
-     "nom": "BOPL",
-     "num": 65
-    }
-   }
-  },
-  {
    "id": "OF-2026-0f9b2a",
    "titol": "Ordenances fiscals per a l'any 2026 — Aprovació inicial de modificació — OF núm. 38, taxa per la utilització privativa o aprofitament especial del domini públic local de les instal·lacions de transport elèctric, gas, aigua i hidrocarburs (BOPL 65)",
    "data": "2026-04-07",
@@ -222,6 +186,42 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "OF núm. 38, taxa per la utilització privativa o aprofitament especial del domini públic local de les instal·lacions de transport elèctric, gas, aigua i hidrocarburs",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 65
+    }
+   }
+  },
+  {
+   "id": "OF-2026-ea2660",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — OF núm. XX, taxa per la prestació del servei de gestió de residus municipal (BOPL 65)",
+   "data": "2026-04-07",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/65/20266502452.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/65/20266502452.pdf",
+   "fitxer": "documents/OF-2026-ea2660.md",
+   "pagines": 12,
+   "paraules": 4034,
+   "sha256": "68349ab5d4999b9e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/21046476",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "OF núm. XX, taxa per la prestació del servei de gestió de residus municipal",
     "butlleti": {
      "nom": "BOPL",
      "num": 65

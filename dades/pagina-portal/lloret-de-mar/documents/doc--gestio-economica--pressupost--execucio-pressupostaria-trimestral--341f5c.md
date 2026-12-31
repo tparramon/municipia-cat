@@ -1,0 +1,84 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--341f5c"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "17095"
+titol: "Ajuntament de Lloret de Mar 4t Trimestre exercici 2021"
+url: "https://seu-e.cat/documents/28520/19811947/Ajuntament+de+Lloret+de+Mar+4t+Trimestre+exercici+2021/cf04d3bc-cfd3-475d-9940-12a442c868a5"
+data: "2021"
+pdf: "https://seu-e.cat/documents/28520/19811947/Ajuntament+de+Lloret+de+Mar+4t+Trimestre+exercici+2021/cf04d3bc-cfd3-475d-9940-12a442c868a5"
+pagines: 1
+paraules: 719
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 29/03/2022_ 
+
+_9:25:45_ 
+
+**AJUNTAMENT DE LLORET DE MAR** 
+
+# PRESSUPOST D´INGRESSOS 
+
+2021 
+
+# **ESTAT D´EXECUCIÓ DES DE** 
+
+# **1/1/2021** 
+
+# **FINS A** 
+
+**31/12/2021** 
+
+_Pàg._ 
+
+_1_ 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES|24.312.000,00||24.312.000,00|24.060.094,21|20.040.889,27|175.819,87|19.865.069,40|4.195.024,81|-251.905,79|
+|2|IMPOSTOS INDIRECTES|500.010,00||500.010,00|683.304,19|556.216,23|21.196,50|535.019,73|148.284,46|183.294,19|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS|26.900.040,00|4.646.214,67|31.546.254,67|30.914.052,20|26.559.858,35|243.768,36|26.316.089,99|4.597.962,21|-632.202,47|
+|4|TRANSFERÈNCIES CORRENTS|12.828.695,00|914.525,25|13.743.220,25|15.048.762,15|14.642.198,77|138.079,39|14.504.119,38|544.642,77|1.305.541,90|
+|5|INGRESSOS PATRIMONIALS|1.414.720,00||1.414.720,00|1.299.199,08|1.149.387,15||1.149.387,15|149.811,93|-115.520,92|
+|6|ALIENACIÓ D´INVERSIONS REALS|10,00||10,00||||||-10,00|
+|7|TRANSFERÈNCIES DE CAPITAL|3.748.373,00|4.423,00|3.752.796,00|4.803.189,24|3.961.738,15||3.961.738,15|841.451,09|1.050.393,24|
+|8|ACTIUS FINANCERS|75.060,00|14.871.096,27|14.946.156,27|41.637,00|41.637,00||41.637,00||-14.904.519,27|
+|9|PASSIUS FINANCERS|4.613.000,00||4.613.000,00|4.613.000,00|4.613.000,00||4.613.000,00|||
+||Suma total ingressos|74.391.908,00|20.436.259,19|94.828.167,19|81.463.238,07|71.564.924,92|578.864,12|70.986.060,80|10.477.177,27|-13.364.929,12|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2021 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS||Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL||19.254.578,00|530.732,77|19.785.310,77|19.527.025,01|19.188.895,32|7.874,36|19.181.020,96|346.004,05|258.285,76|
+|2|DESPESES BÉNS CORRENTS I SERVEIS||38.172.462,00|5.589.234,56|43.761.696,56|39.199.406,35|30.329.956,50|41.224,37|30.288.732,13|8.910.674,22|4.562.290,21|
+|3|DESPESES FINANCERES||428.000,00|-48.028,64|379.971,36|216.726,42|211.002,56|354,79|210.647,77|6.078,65|163.244,94|
+|4|TRANSFERÈNCIES CORRENTS||3.487.425,00|1.421.166,47|4.908.591,47|3.647.527,86|3.158.216,29|3.211,75|3.155.004,54|492.523,32|1.261.063,61|
+|6|INVERSIONS REALS||8.274.383,00|12.788.511,95|21.062.894,95|7.222.099,32|5.874.509,92|1.564,79|5.872.945,13|1.349.154,19|13.840.795,63|
+|7|TRANSFERÈNCIES DE CAPITAL||87.000,00|153.613,44|240.613,44|51.296,58|50.789,58||50.789,58|507,00|189.316,86|
+|8|ACTIUS FINANCERS||75.060,00|1.028,64|76.088,64|41.637,00|41.637,00||41.637,00||34.451,64|
+|9|PASSIUS FINANCERS||4.613.000,00||4.613.000,00|4.484.827,54|4.484.827,54||4.484.827,54||128.172,46|
+|||**Suma total despeses**|74.391.908,00|20.436.259,19|94.828.167,19|74.390.546,08|63.339.834,71|54.230,06|63.285.604,65|11.104.941,43|20.437.621,11|
+
+
+7.072.691,99 
+
+8.225.090,21 
+
+524.634,06 
+
+7.700.456,15 
+
+-627.764,16 
+
+7.072.691,99 
+
+**Diferència. . .**
+

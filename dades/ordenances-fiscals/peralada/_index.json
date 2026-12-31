@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/peralada/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 39,
-  "publicacions": 22,
-  "publicacions_text": 22,
-  "amb_text": 22
+  "pagines": 40,
+  "publicacions": 23,
+  "publicacions_text": 23,
+  "amb_text": 23
  },
  "exercicis": [
   2025,
@@ -842,6 +842,43 @@
     "butlleti": {
      "nom": "BOPG",
      "num": 224
+    }
+   }
+  },
+  {
+   "id": "OF-2026-35e51c",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — Preus públics per la venda d'entrades i/o tiquets per assistir als actes organitzats per l'Ajuntament i per l'ús i/o prestació de serveis a l'Oficina de Turisme Sant Domènec (BOPG 248)",
+   "data": "2026-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011116.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011116.pdf",
+   "fitxer": "documents/OF-2026-35e51c.md",
+   "pagines": 1,
+   "paraules": 248,
+   "sha256": "557175271d9bb0a8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22250772",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Preus públics per la venda d'entrades i/o tiquets per assistir als actes organitzats per l'Ajuntament i per l'ús i/o prestació de serveis a l'Oficina de Turisme Sant Domènec",
+    "butlleti": {
+     "nom": "BOPG",
+     "num": 248
     }
    }
   }

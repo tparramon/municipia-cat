@@ -1,0 +1,177 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--845ae4"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
+municipi: "17015"
+titol: "1 plaça de Tècnic mitja contractació — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)"
+url: "https://tauler.seu.cat/pagDetall.do?idEdicte=1701570005_10422&idens=1701570005"
+data: "2023-06-19"
+pdf: "https://tauler.seu-e.cat/api/documents/d80f5dcc-cd31-4bf2-ad03-0a220f8294ee/info?ens=1701570005"
+fitxa: "https://cido.diba.cat/oposicions/15139751"
+pagines: 5
+paraules: 1739
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<u>EDICTE</u>** 
+
+Es  fa  públic  que  l’Alcaldia  d’aquesta  Corporació  ha  emès  la  resolució  núm. 2023DECR002105, de data 27 d’abril de 2023, que es transcriu: 
+
+Antecedents: 
+
+1. Per acord de la Junta de Govern Local de la Corporació de data 6 de març de 2023, es van aprovar les Bases generals que han de regir les proves selectives per a la provisió en propietat de places que figuren a l’Oferta Pública d’Ocupació 2023 corresponents a la taxa de reposició ordinària, així com les bases específiques i la convocatòria del procés de selecció per a la provisió en propietat <u>d’una plaça de Tècnic/a mig de contractació,</u> de règim funcionari, i inclosa a l’Oferta Pública d’Ocupació de l’exercici 2023. 
+
+2. Aquestes bases generals i específiques es van publicar a l’e-Tauler i a la Seu Electrònica de l’Ajuntament de Banyoles i en el Butlletí Oficial de la Província núm. 51 (edicte núm. 1828), de data 14 de març de 2023. També un anunci extractat en el Diari Oficial de Catalunya núm. 8881 del dia 23 de juny de 2023 i en el Butlletí Oficial de l’Estat núm. 73 del dia 27 de març de 2023. 
+
+3. El termini de presentació de sol·licituds de participació en el procés de selecció per a la provisió definitiva d’una plaça de tècnic/a mig de contractació, es va iniciar el dia 28 de març i va finalitzar el dia 17 d’abril de 2023. 
+
+Fonaments de dret: 
+
+La legislació aplicable està continguda principalment en la següent normativa: 
+
+- I. L’article 55 del Real Decret Legislatiu 5/2015, del TREBEP disposa que les administracions públiques seleccionaran el seu personal funcionari i laboral mitjançant el procediments que garanteixin els principis constitucionals de Igualtat, mèrit i capacitat, a més dels de publicitat en de les convocatòries i de les seves bases, transparència, imparcialitat i professionalitat dels òrgans de selecció i independència i discrecionalitat tècnica d’aquest. 
+
+- II. D’acord amb l’article 76 del Decret 214/1990, de 30 de juliol, pel qual s’aprova el reglament del personal al servei de les Entitats locals, el procediment de selecció s’ha d’iniciar amb la convocatòria que correspon fer al president de la Corporació i s’ha de publicar al DOGC i al BOP de la província conjuntament amb les bases. 
+
+- III. La base quarta de les bases generals que regeixen el procés de selecció disposa que un cop finalitzat el termini de presentació de sol·licituds la Presidència de la Corporació dictarà una resolució, en el termini màxim d’un mes, per la qual es declararà aprovada la relació aspirants admesos i exclosos. En la mateixa resolució s’establirà la designació nominal del tribunal, i s’anunciarà el lloc, la data i l’hora per a realització dels exercicis, i l’ordre d’actuació dels aspirants. Dita resolució es publicarà al BOP i al tauler electrònic d’edictes de la Corporació.
+
+<!-- pàgina 2 -->
+
+Les successives publicacions dels actes de tràmit d’aquesta convocatòria (resolucions del tribunal qualificador i resultats definitius) es publicaran exclusivament al tauler electrònic d’edictes, disponible a la seu electrònica de l’Ajuntament de Banyoles, i aquesta publicació tindrà els efectes de la notificació. 
+
+D’acord amb les competències que li atorga l’article 53.1 del DL 2/2003, de 28 d’abril, pel qual s’aprova el text refós de la Llei Municipal i de Règim Local de Catalunya, aquesta Alcaldia-Presidència. 
+
+## **<u>DECRETA:</u>** 
+
+**Primer.-** Declarar aprovada la relació definitiva d’aspirants admesos i exclosos de la convocatòria per a la provisió definitiva **<u>d’una plaça de Tècnic/a mig de contractació,</u>** que està formada pels següents candidats: 
+
+## <u>Aspirants admesos:</u> 
+
+|**Núm.**|**Entrada**|**Nom**|**Identificació**|
+|---|---|---|---|
+|1|E2023005918|Lopez Martin, Sara|***3790**|
+|2|E2023006330|Carreté Mestre, Ariadna|***6452**|
+|3|E2023006332|Gallart Garangou, Xavier|***7146**|
+|4|E2023006941|Espinos Gonzalez, Estel|***3224**|
+|5|E2023007038|Coll Nogue, Ferran|***9823**|
+|6|E2023007163|Tschierschke Salleras, Ona|***7503**|
+|7|E2023007472|Vilarrasa Pujo, Maria Dolos|***3425**|
+|8|E2023007616|Bassagañas Perez, Sílvia|***3296**|
+
+
+## <u>Aspirants exclosos:</u> 
+
+Cap 
+
+**Segon.-** L’aspirant <u>admesa que no ha acreditat el certificat de nivell C1 de català</u> equivalent o superior i per tant ha de realitzar la prova de coneixements de Català, és la següent: 
+
+|**Núm.**|**Entrada**|**Nom**|**Identificació**|
+|---|---|---|---|
+|8|E2023007616|BassagañasPerez, Sílvia|***3296**|
+
+
+**Tercer.-** Els aspirants admesos a la convocatòria per a la provisió definitiva d’una plaça de Tècnic/a mig de contractació han acreditat tenir nacionalitat espanyola, per tant no s’haurà de realitzar la prova. 
+
+**Quart.-** Nomenar el tribunal qualificador que, de conformitat amb la base cinquena de les bases generals esmentades, estarà integrat pels membres següents: 
+
+## <u>President</u> 
+
+La Secretària o la Interventora de la Corporació o persona en qui delegui.
+
+<!-- pàgina 3 -->
+
+Titular: Sra. Rosa Maria Melero Agea Suplent: Sra. Anna Puig Puigcorbé 
+
+## <u>Vocals</u> 
+
+A) Un/a representant de l’Escola d’Administració Pública de Catalunya, a proposta de la mateixa escola. 
+
+Titular: Sr. Vicenç Gil Terradellas Ajuntament de Sant Joan les Fonts 
+
+Suplent: Sr. Marc Poveda Mayans Ajuntament de Santa Pau 
+
+B) Dos tècnics experts, que poden ser o no de la mateixa corporació, amb titulació o especialització o igual o superior a l’exigida per a l’accés a la plaça convocada 
+
+Titular: Sra. Mireia Llorens Ruiz Suplent: Sra. Jaume Solà Molinàs 
+
+Titular: Sra. Cristina Palomino Pellicer Suplent: Sra. Cristina Sabrià Pacreu 
+
+## <u>Secretari/a del Tribunal</u> 
+
+La cap de Recursos humans de la Corporació o persona d’aquesta en qui delegui, amb veu i vot. 
+
+Titular: Sra. Carme Vila Pujol Suplent: Sra. Elisabeth Obiols Àlvarez 
+
+Els membres del Tribunal Qualificador hauran d’abstenir-se de formar-ne part  quan concorrin les circumstàncies previstes a l’article 23 de la Llei 40/2015, d’1 d’octubre, del Règim Jurídic del Sector Públic. 
+
+Els aspirants podran recusar els membres del Tribunal d’acord amb el que disposa l’article 24 de l’esmentada Llei. 
+
+**Cinquè.-** Fixar com a **data** de les proves selectives **<u>els dies 7, 11 i 14 de juliol de 2023.</u>** L’ordre de realització de les proves serà el següent: 
+
+## **A)** **<u>Fase d’oposició:</u>** 
+
+La fase d’oposició consta de quadre proves. 
+
+## **<u>Primer exercici.</u>** 
+
+Consistirà en respondre, per escrit, en el termini màxim de 60 minuts, un tema, a escollir entre dos, de la part general, extrets a sorteig, entre els que figuren en el programa general. **La puntuació màxima d’aquest exercici serà de 10 punts.**
+
+<!-- pàgina 4 -->
+
+Data: **7 de juliol de 2023** Hora d’inici: **09:30 hores** Lloc: Sala La Cúpula Adreça: c/ Pere Alsius, 12 3r de Banyoles 
+
+## **<u>Segon exercici.</u>** 
+
+Consistirà en respondre, per escrit, en el termini màxim de 60 minuts, un tema de la part específica, a escollir entre dos, extrets a sorteig, entre els que figuren en el programa específic. **La puntuació màxima d’aquest exercici serà de 10 punts.** 
+
+Data: **11 de juliol de 2023** Hora d’inici: **09:30 hores** Lloc: Sala La Cúpula Adreça: c/ Pere Alsius, 12 3r de Banyoles 
+
+## **<u>Tercer exercici:</u>** 
+
+De tipus pràctic, consistent en la resolució, en el període màxim de 120 minuts, dels supòsits pràctics plantejats pel tribunal i relacionats amb les funcions de la plaça convocada. **La puntuació màxima d’aquest exercici serà de 10 punts.** 
+
+|Data:|**14 de juliol de 2023**|
+|---|---|
+|Hora d’inici:|**09:30 hores**|
+|Lloc:|Sala La Cúpula|
+|Adreça:|c/ Pere Alsius, 12 3r de Banyoles|
+
+
+## **<u>Quart exercici:</u>** 
+
+<u>Prova de coneixements de català. (de caràcter obligatori i eliminatori)</u> 
+
+Els aspirants hauran d’acreditar els coneixements mitjançant la realització d’una prova de nivell en que s’avaluarà el coneixements del nivell C1, mitjançant proves disposades per l’òrgan de selecció amb l’assessorament de tècnics competents en matèria de normalització lingüística. La prova serà eliminatòria i qualificada d’APTE O NO APTE. Els aspirants declarats no aptes seran exclosos del concurs-oposició. 
+
+|Data:|**14 de juliol de 2023.**|
+|---|---|
+|Hora d’inici:|**12:00 hores**|
+|Lloc:|Sala La Biblioteca de l’Ajuntament de Banyoles|
+|Adreça:|Passeig Indústria, 25 de Banyoles|
+
+
+<u>Prova de coneixements de castellà. Els aspirants admesos a la convocatòria han</u> acreditat tenir nacionalitat espanyola i per tant no s’haurà de realitzar la prova. 
+
+## **B)** **<u>Fase de concurs:</u>** a determinar. 
+
+La valoració dels mèrits dels aspirants degudament acreditats i avaluats es farà d’acord amb l’establert a la base 3.2 de les bases generals i la base 5.2 de l’Annex 6.
+
+<!-- pàgina 5 -->
+
+**Sisè.-** Convocar **<u>als membres del Tribunal Qualificador</u>** per a la constitució de l’esmentat Tribunal, **<u>els dies 7, 11 i 14 de juliol de 2023 a les 09:00 h del matí</u>** <u>, a la</u> **Sala La Cúpula, c/ Pere Alsius, 12 3r de Banyoles** . 
+
+**Setè.-** Convocar **<u>als aspirants admesos el dia 7 de juliol de 2023 a les 09:30 h del matí</u>** <u>, a la</u> **Sala La Cúpula, c/ Pere Alsius, 12 3r de Banyoles,** per a la realització del primer exercici. 
+
+**Vuitè.-** Convocar **<u>als aspirants admesos,</u>** que hagin superat el primer exercici, **<u>el dia 11 de juliol de 2023 a les 9:30 h del matí</u>** <u>, a la</u> **Sala La Cúpula, c/ Pere Alsius, 12 3r de Banyoles,** per a la realització del segon exercici. 
+
+**Novè.-** Convocar **<u>als aspirants admesos,</u>** que hagin superat el segon exercici, **<u>el dia 14 de juliol de 2023 a les 9:30 h del matí</u>** <u>, a la</u> **Sala La Cúpula, c/ Pere Alsius, 12 3r de Banyoles,** per a la realització del tercer exercici. 
+
+**Desè.-** Convocar **<u>a l’aspirant admesa, Sra. Sílvia Bassagañas Perez amb número d’identificació ***3296**, el dia 14 de juliol de 2023 a les 12:00 h del matí, a la Sala La Biblioteca, Passeig Indústria, 25 de Banyoles,</u>** per a la realització del quart exercici, prova de coneixements de català. 
+
+En el supòsit que es presentin reclamacions a la llista d’admesos i exclosos, que fossin acceptades i s’hagués d’elaborar una nova llista d’admesos, podrà fixar-se una nova data a la resolució que aprovés la llista definitiva d’admesos i exclosos o confirmar-se la data acordada. 
+
+L’Alcalde,
+

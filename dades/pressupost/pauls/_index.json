@@ -14,20 +14,40 @@
   "seccio": "gestio-economica/pressupost/pressupost",
   "portal": "https://seu-e.cat/ca/web/pauls/govern-obert-i-transparencia/gestio-economica/pressupost/pressupost"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
-  "total": 104,
-  "amb_text": 102,
+  "total": 105,
+  "amb_text": 103,
   "sense_document": 0,
   "sense_text": 1,
   "pendent_ocr": 0,
   "errors": 1,
-  "pagines": 129,
-  "ocr": 49,
+  "pagines": 131,
+  "ocr": 50,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
+  {
+   "id": "PR-2026-a28e65",
+   "titol": "Pressupost i plantilla per a l'any 2026 — Aprovació definitiva de modificació pressupostària — 2/26 (BOPT)",
+   "data": "2026-12-29",
+   "url": "https://www.dipta.cat/bopt/web/anunci/368129",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/368129",
+   "fitxer": "documents/PR-2026-a28e65.md",
+   "pagines": 2,
+   "paraules": 435,
+   "sha256": "902d2440ebd6925d",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20806495",
+   "revisat_obsolet": null
+  },
   {
    "id": "PR-2026-6da2f7",
    "titol": "Pressupost i plantilla per a l'any 2027",
@@ -2049,8 +2069,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "PR-2002-f933bd",
-   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de romanent de crèdit — 1/02 (BOPT 103)",
+   "id": "PR-2002-3e9f48",
+   "titol": "Pressupost i plantilla per a l'any 2002 — Aprovació inicial de suplement de crèdit — 1/02 (BOPT 103)",
    "data": "2002-05-04",
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2002/05/20020504/BOPT_20020504_017_017.pdf",
    "pdf": null,

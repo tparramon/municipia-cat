@@ -12213,5 +12213,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--895fff.md"
   }
  ],
- "pendents": 65
+ "pendents": 0,
+ "avisos": [
+  "https://www.tarrega.cat/convocatories-de-personal/contractacions-temporals-i-borses: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/convocatories-de-personal/contractacions-temporals-i-borses: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/destaquem/pressupost-municipal: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/destaquem/pressupost-municipal: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/finances/liquidacio-pressupost-municipal: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/finances/liquidacio-pressupost-municipal: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/ordenances-i-reglaments/ordenances-en-tramit: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/ordenances-i-reglaments/ordenances-en-tramit: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/convocatories-de-personal: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/convocatories-de-personal: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/ordenances-i-reglaments: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/ordenances-i-reglaments: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/urbanisme: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/urbanisme: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/convocatories-de-personal/oferta-publica-docupacio-per-estabilitzacio: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/convocatories-de-personal/oferta-publica-docupacio-per-estabilitzacio: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/convocatories-de-personal/provisio-de-llocs-de-treball: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/convocatories-de-personal/provisio-de-llocs-de-treball: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/convocatories-de-personal/proces-selectiu-de-funcionaritzacio: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/convocatories-de-personal/proces-selectiu-de-funcionaritzacio: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.tarrega.cat/ordenances-i-reglaments/accio-social: RuntimeError: No s'ha pogut llegir https://www.tarrega.cat/ordenances-i-reglaments/accio-social: tarrega.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
+ ]
 }

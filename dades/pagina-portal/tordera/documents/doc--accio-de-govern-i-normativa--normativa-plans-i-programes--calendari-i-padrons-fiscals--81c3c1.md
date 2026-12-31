@@ -1,0 +1,264 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--81c3c1"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
+municipi: "08284"
+titol: "el calendari fiscal 2026 en pdf aquí"
+url: "https://seu-e.cat/documents/1437609/21935877/Calendari+fiscal+2026.pdf/7129abd2-c60a-4d8e-8eda-8e8679091584"
+data: "2026"
+pdf: "https://seu-e.cat/documents/1437609/21935877/Calendari+fiscal+2026.pdf/7129abd2-c60a-4d8e-8eda-8e8679091584"
+pagines: 3
+paraules: 738
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+21/10/26 12:21
+
+Calendari fiscal
+
+o
+
+Diputació
+Barcelona
+
+Organisme de Gestió Tributària
+Seu electrònica
+
+Calendari fiscal - TORDERA
+
+Els tributs que l'ORGT recapta per a aquest ajuntament són els seguents:
+
+IMPOST SOBRE BÉNS IMMOBLES
+URBANS - NO DOMICILIATS
+
+IMPOST SOBRE BÉNS IMMOBLES
+URBANS - 1A FRACCIÓ -
+DOMICILIATS
+
+IMPOST SOBRE BÉNS IMMOBLES
+URBANS - 2A FRACCIÓ -
+DOMICILIATS
+
+IMPOST SOBRE BÉNS IMMOBLES
+URBANS - 3A FRACCIÓ -
+DOMICILIATS
+
+IMPOST SOBRE BÉNS IMMOBLES
+URBANS - 4A FRACCIÓ -
+DOMICILIATS
+
+IMPOST SOBRE BÉNS IMMOBLES
+RÚSTICS
+
+IMPOST SOBRE BÉNS IMMOBLES
+RÚSTICS CONSTRUITS
+
+IMPOST SOBRE VEHICLES DE
+TRACCIÓ MECÀNICA
+
+IMPOST SOBRE ACTIVITATS
+ECONÒMIQUES
+
+TAXA PER GESTIÓ DE RESIDUS
+DOMÈSTICS - NO DOMICILIATS
+
+TAXA PER GESTIÓ DE RESIDUS
+DOMÈSTICS - 1A FRACCIÓ -
+DOMICILIATS
+
+TAXA PER GESTIÓ DE RESIDUS
+DOMÈSTICS - 2A FRACCIÓ -
+DOMICILIATS
+
+TAXA PER GESTIÓ DE RESIDUS
+DOMÈSTICS - 3A FRACCIÓ -
+DOMICILIATS
+
+del 04/05/2026 al 06/07/2026 -
+
+04/05/2026
+
+01/07/2026
+
+01/09/2026
+
+02/11/2026
+
+del 01/07/2026 al 04/09/2026 -
+
+del 01/07/2026 al 04/09/2026 -
+
+del 02/03/2026 al 05/05/2026 -
+
+del 16/09/2026 al 18/11/2026 -
+
+del 03/08/2026 al 05/10/2026 -
+
+03/08/2026
+
+01/10/2026
+
+01/12/2026
+
+Domiciliats:01/07/2026
+
+Domiciliats:01/09/2026
+
+Domiciliats:01/09/2026
+
+Domiciliats:04/05/2026
+
+NN
+Domiciliats:02/11/2026
+a 1
+
+Domiciliats:01/10/2026
+
+https://orgt.diba.cat/ca/Informacio/calendari/calendariPrint2idTramitz5304ab54-6e35-468d-bdc1-6efd42ecb/a5 1/3
+
+<!-- pàgina 2 -->
+
+21/10/26 12:21
+
+TAXA PER GESTIÓ DE RESIDUS
+COMERCIALS - NO DOMICILIATS
+
+TAXA PER GESTIÓ DE RESIDUS
+COMERCIALS - 1A FRACCIÓ -
+DOMICILIATS
+
+TAXA PER GESTIÓ DE RESIDUS
+COMERCIALS - 2A FRACCIÓ -
+DOMICILIATS
+
+TAXA PER GESTIÓ DE RESIDUS
+COMERCIALS - 3A FRACCIÓ -
+DOMICILIATS
+
+TAXA SERVEI DE CEMENTIRI
+MUNICIPAL
+
+TAXA PER ENTRADA DE VEHICLES-
+GUALS
+
+TAXA CEMENTIRI L'ESTANY
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-OCTUBRE
+- 2025
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-
+NOVEMBRE
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-
+DESEMBRE
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-GENER
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-FEBRER
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-MARÇ
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-ABRIL
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-MAIG
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-JUNY
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-JULIOL
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-AGOST
+
+Calendari fiscal
+del 03/08/2026 al 05/10/2026 - Domiciliats:01/10/2026
+
+03/08/2026
+
+01/10/2026
+
+01/12/2026
+
+del 02/09/2026 al 05/11/2026 - Domiciliats:02/11/2026
+del 02/09/2026 al 05/11/2026 - Domiciliats:02/11/2026
+
+del 02/09/2026 al 05/11/2026 - Domiciliats:02/11/2026
+
+del 24/12/2025 al 26/02/2026 - Domiciliats:02/01/2026
+
+del 26/01/2026 al 26/03/2026 - Domiciliats:02/02/2026
+
+del 24/02/2026 al 24/04/2026 - Domiciliats:02/03/2026
+
+del 26/03/2026 al 26/05/2026 - Domiciliats:01/04/2026
+
+del 24/04/2026 al 26/06/2026 - Domiciliats:04/05/2026
+
+del 22/05/2026 al 24/07/2026 - Domiciliats:01/06/2026
+
+del 26/06/2026 al 26/08/2026 - Domiciliats:01/07/2026
+
+del 24/07/2026 al 25/09/2026 - Domiciliats:03/08/2026
+
+del 26/08/2026 al 26/10/2026 - Domiciliats:01/09/2026
+
+del 25/09/2026 al 26/11/2026 - Domiciliats:01/10/2026
+
+del 23/10/2026 al 24/12/2026 - Domiciliats:02/11/2026
+
+https://orgt.diba.cat/ca/Informacio/calendari/calendariPrint2idTramitz5304ab54-6e35-468d-bdc1-6efd42ecb/a5
+
+2/3
+
+<!-- pàgina 3 -->
+
+21/10/26 12:21
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-
+SETEMBRE
+
+PP PER PRESTACIÓ DEL SERVEI
+D'ATENCIÓ DOMICILIÀRIA-OCTUBRE
+
+PREU PÚBLIC SERVEI PREVENCIÓ
+INCENDIS FORESTALS
+
+TAXA MERCAT SETMANAL - 1R
+SEMESTRE
+
+TAXA MERCAT SETMANAL - 2N
+SEMESTRE
+
+TAXA ESCOMBRARIES MERCAT-
+MERCAT SETMANAL
+
+Calendari fiscal
+
+del 26/11/2026 al 26/01/2027 - Domiciliats:01/12/2026
+
+del 24/12/2026 al 26/02/2027 - Domiciliats:04/01/2027
+
+del 26/06/2026 al 26/08/2026 - Domiciliats:01/07/2026
+
+del 04/05/2026 al 06/07/2026 - Domiciliats:01/07/2026
+
+del 02/09/2026 al 05/11/2026 - Domiciliats:02/11/2026
+
+del 04/05/2026 al 06/07/2026 - Domiciliats:01/07/2026
+
+https://orgt.diba.cat/ca/Informacio/calendari/calendariPrint2idTramitz5304ab54-6e35-468d-bdc1-6efd42ecb/a5
+
+3/3
+

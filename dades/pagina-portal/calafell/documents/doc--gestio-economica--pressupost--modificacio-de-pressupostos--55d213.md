@@ -1,0 +1,68 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--55d213"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43037"
+titol: "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació — Plantilla (BOPT 0)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240712&anyp=2024&num=06026&v=i"
+data: "2024-07-12"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240712&anyp=2024&num=06026&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/16619733"
+pagines: 2
+paraules: 318
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# AJUNTAMENT DE CALAFELL 
+
+# ANUNCI 
+
+La modificació núm. 01/2024 de l’actual de la plantilla del personal de l’Ajuntament de Calafell de l’any 2024, aprovada inicialment pel Ple de la Corporació en sessió de data 31 de maig de 2024, publicada al Butlletí Oficial de la Província de Tarragona de 6 de juny de 2024, ha quedat aprovada definitivament per no haver estat presentada cap al·legació, pel que fa a les següents places: 
+
+- Amortització de la plaça de personal funcionari següent: 
+
+# **Personal funcionari** 
+
+|**Denominació plaça**|**Subescala - Classe**|**Grup**|**Núm.**<br>**Places**<br>**2024**|**Definit.(1)**<br>**2024**|**Vacants**<br>**(2) 2024**|
+|---|---|---|---|---|---|
+|**Administració especial**||||||
+|Tècnic/a|Técnica|A1|1|0|1|
+
+
+- Creació de les places de personal funcionari següents: 
+
+- una plaça de Lletrat/da, escala d’administració especial, subescala tècnica superior, Grup A, Subgrup  A1. 
+
+- quatres places d’Auxiliar administratiu/va, escala d’administració general, subescala auxiliar, Grup C, Subgrup C2. 
+
+Per tant la plantilla es modifica en el següent sentit: 
+
+# **Personal funcionari** 
+
+|**Denominació plaça**|**Subescala - Classe**|**Grup**|**Núm.**<br>**Places**<br>**2024**|**Definit. (1)**<br>**2024**|**Vacants**<br>**(2)**<br>**2024**|
+|---|---|---|---|---|---|
+|**Administració general**||||||
+
+
+> Per a descarregar una còpia d'aquest document consulti la següent pàgina web <mark>SERV</mark> Codi Segur de Validació cb0cf970f8184657b121df3f203de5ae001 <mark>EIS</mark> Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades AOC Origen: Origen administració    Estat d'elaboració: Original
+
+<!-- pàgina 2 -->
+
+|Auxiliar administratiu/va|Auxiliar|C2|69|18|51|
+|---|---|---|---|---|---|
+|**Administració especial**||||||
+|Lletrat/da|Tècnica -Superior|A1|2|1|1|
+
+
+La qual cosa es fa pública per a coneixement general. 
+
+Calafell, a la data de la signatura electrònica. 
+
+El secretari Alexandre Pallarès Cervilla 
+
+
+Per a descarregar una còpia d'aquest document consulti la següent pàgina web Codi Segur de Validació cb0cf970f8184657b121df3f203de5ae001 Url de validació http://seu.calafell.cat/absis/idi/arx/idiarxabsaweb/asp/verificadorfirma.asp Metadades Origen: Origen administració    Estat d'elaboració: Original
+

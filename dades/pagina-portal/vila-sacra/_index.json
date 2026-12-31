@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 142,
@@ -2192,6 +2192,24 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--e95469",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
+   "ine": "17230",
+   "titol": "APROVACIÓ PAESC DE PLANA D'EMPORDÀ",
+   "url": "https://seu-e.cat/documents/773393/0/APROVACI%C3%93+PAESC+DE+PLANA+D%27EMPORD%C3%80/7b817c9e-87a7-4223-aa8c-7c472e1f2ebc",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/773393/0/APROVACI%C3%93+PAESC+DE+PLANA+D%27EMPORD%C3%80/7b817c9e-87a7-4223-aa8c-7c472e1f2ebc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
+   "paraules": 890,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "50dd6b735fc5a352eb5c30943749b8f1dc749d201fd4056a665d19461ba3c799",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--e95469.md"
+  },
+  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7b482d",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -2290,38 +2308,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--e95469",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/estudis-d-impacte-ambiental-i-paisatgistic",
-   "ine": "17230",
-   "titol": "APROVACIÓ PAESC DE PLANA D'EMPORDÀ",
-   "url": "https://seu-e.cat/documents/773393/0/APROVACI%C3%93+PAESC+DE+PLANA+D%27EMPORD%C3%80/7b817c9e-87a7-4223-aa8c-7c472e1f2ebc",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/773393/0/APROVACI%C3%93+PAESC+DE+PLANA+D%27EMPORD%C3%80/7b817c9e-87a7-4223-aa8c-7c472e1f2ebc",
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic",
-   "paraules": 890,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "50dd6b735fc5a352eb5c30943749b8f1dc749d201fd4056a665d19461ba3c799",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--estudis-d-impacte-ambiental-i-paisatgistic--e95469.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--37b2a0",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
-   "ine": "17230",
-   "titol": "El Quintà.rar",
-   "url": "https://seu-e.cat/documents/773393/6764979/El+Quint%C3%A0.rar/454093b7-44bd-4736-9539-29cc5805d71e",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/773393/6764979/El+Quint%C3%A0.rar/454093b7-44bd-4736-9539-29cc5805d71e"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--a8ddfe",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
@@ -2334,6 +2320,24 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/773393/6765809/Mas+Moner.rar/80b6ec75-bda8-4e25-8bd3-78d31cdeb48f"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--369b2a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "ine": "17230",
+   "titol": "plantilla de personal 2016",
+   "url": "https://seu-e.cat/documents/773393/0/plantilla+de+personal+2016/fd9db89e-f339-41ac-be13-e5715a7670c6",
+   "data": "2016",
+   "pdf": "https://seu-e.cat/documents/773393/0/plantilla+de+personal+2016/fd9db89e-f339-41ac-be13-e5715a7670c6",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
+   "paraules": 102,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "16d8eb8ae5517507ffd886f0ca892f5cbf613dc8a07d1344af350b8fad504867",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--369b2a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--f3df50",
@@ -2372,22 +2376,18 @@
    "motiu": "Ja transcrit a pagina-sede (doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--270270)."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--369b2a",
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--37b2a0",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme",
    "ine": "17230",
-   "titol": "plantilla de personal 2016",
-   "url": "https://seu-e.cat/documents/773393/0/plantilla+de+personal+2016/fd9db89e-f339-41ac-be13-e5715a7670c6",
-   "data": "2016",
-   "pdf": "https://seu-e.cat/documents/773393/0/plantilla+de+personal+2016/fd9db89e-f339-41ac-be13-e5715a7670c6",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt",
-   "paraules": 102,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "16d8eb8ae5517507ffd886f0ca892f5cbf613dc8a07d1344af350b8fad504867",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--relacio-de-llocs-de-treball-rlt--369b2a.md"
+   "titol": "El Quintà.rar",
+   "url": "https://seu-e.cat/documents/773393/6764979/El+Quint%C3%A0.rar/454093b7-44bd-4736-9539-29cc5805d71e",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/773393/6764979/El+Quint%C3%A0.rar/454093b7-44bd-4736-9539-29cc5805d71e"
   }
  ],
  "pendents": 2

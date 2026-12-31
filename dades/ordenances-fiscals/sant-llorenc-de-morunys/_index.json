@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/santllorencdemorunys/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 13,
-  "publicacions": 5,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "pagines": 22,
+  "publicacions": 6,
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -252,6 +252,52 @@
     "butlleti": {
      "nom": "BOPL",
      "num": 215
+    }
+   }
+  },
+  {
+   "id": "OF-2026-5bc3f0",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — OF núm. 7, taxa pel servei de recollida d'escombraries i OF núm. 10, taxa pel servei de bany, dutxes, piscines, instal·lacions esportives i altres serveis semblants (BOPL 247)",
+   "data": "2026-12-28",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011182.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/247/2026247011182.pdf",
+   "fitxer": "documents/OF-2026-5bc3f0.md",
+   "pagines": 9,
+   "paraules": 2701,
+   "sha256": "f42fa143c889d5a2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22469629",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "annex",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "10"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "OF núm. 7, taxa pel servei de recollida d'escombraries i OF núm. 10, taxa pel servei de bany, dutxes, piscines, instal·lacions esportives i altres serveis semblants",
+    "butlleti": {
+     "nom": "BOPL",
+     "num": 247
     }
    }
   }

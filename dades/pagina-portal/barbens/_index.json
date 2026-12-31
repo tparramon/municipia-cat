@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 143,
@@ -2229,35 +2229,6 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0b5784.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e377f",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "25041",
-   "titol": "Ordenança fiscal núm. 8 Taxa de cementiri municipal",
-   "url": "https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
-   "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "resum",
-    "numeros": {
-     "TX-CEMENTIRI": [
-      "8"
-     ]
-    },
-    "detall": "Ordenança fiscal núm. 8 Taxa de cementiri municipal"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf55e7",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
@@ -2312,20 +2283,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--57da84.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--55d73f",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
-   "ine": "25041",
-   "titol": "Cartipàs municipal",
-   "url": "https://seu-e.cat/documents/2807370/0/Cartip%C3%A0s+municipal/6d344cdd-addb-488b-8531-235cca326352",
-   "data": null,
-   "pdf": null,
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/0/Cartip%C3%A0s+municipal/6d344cdd-addb-488b-8531-235cca326352"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3e4782",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
@@ -2342,6 +2299,49 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--3e4782.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--55d73f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "25041",
+   "titol": "Cartipàs municipal",
+   "url": "https://seu-e.cat/documents/2807370/0/Cartip%C3%A0s+municipal/6d344cdd-addb-488b-8531-235cca326352",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/0/Cartip%C3%A0s+municipal/6d344cdd-addb-488b-8531-235cca326352"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e377f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25041",
+   "titol": "Ordenança fiscal núm. 8 Taxa de cementiri municipal",
+   "url": "https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/2807370/11218630/Ordenan%C3%A7a+fiscal+n%C3%BAm.+8+Taxa+de+cementiri+municipal/cbb510ec-cadd-494b-9a5a-ceb9e2256b8d",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "resum",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 8 Taxa de cementiri municipal"
+   }
   }
  ],
  "pendents": 2

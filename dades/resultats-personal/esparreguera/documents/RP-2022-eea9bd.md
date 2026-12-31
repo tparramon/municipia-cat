@@ -1,0 +1,43 @@
+---
+id: "RP-2022-eea9bd"
+tipus: "resultats-personal"
+municipi: "08076"
+titol: "Borsa de treball de places de Tècnic mitjà de gestió de Recursos Humans — Llista d'admesos i exclosos (TA)"
+data: "2022-04-12"
+font:
+  url: "https://tauler.seu.cat/pagDetall.do?idEdicte=354512&idens=807650006"
+  pdf: "https://tauler.seu-e.cat/api/documents/7ddc98f7-ab36-4309-aaec-262f7ad263b0/info?ens=807650006"
+  format: "pdf"
+  finestra: null
+  pagines_text: 1
+  pagines: 1
+  sha256: "d534de307195bbb2"
+  extraccio: "text-natiu"
+  fitxa: "https://cido.diba.cat/oposicions/12976546"
+---
+
+<!-- pàgina 1 -->
+
+Signat electrònicament per Francesc Fernández Ferran . Data: 07/04/2022 06:25:56 
+
+Signat electrònicament per Eduard Rivas Mateo . Data: 07/04/2022 12:43:16 CEST 
+
+
+_Expedient:_ 1464-1128/2022 Selecció de personal per concurs-oposició _Assumpte:_ BORSA DE TREBALL DE PERSONAL TÈCNIC MIG DE GESTIÓ DE RECURSOS HUMANS 2022 
+
+# CERTIFICAT EXPOSICIÓ PÚBLICA 
+
+FRANCESC FERNÁNDEZ FERRAN, SECRETARI DE L’AJUNTAMENT D’ESPARREGUERA, 
+
+CERTIFICO: Que segons es desprèn de l’informe emès per funcionaria adscrita al Departament de Recursos Humans i Organització en data sis d´Abril de dos-mil vint-i-dos, resulta: 
+
+_“Que l´_ _<mark>ANUNCI DE LLISTA PROVISIONAL DE PERSONES ADMESES I EXCLOSES DEL PROCÉS SELECTIU PER A LA CONSTITUCIÓ DE LA BORSA DE TREBALL DE TÈCNIC/A MIG/TJA DE GESTIÓ DE RECURSOS HUMANS</mark> , ha estat exposat al públic des del 31 de març del 2022 al 5 d ´Abril de 2022 sense que s´hagin presentat al·legacions.”_ 
+
+I perquè consti, que contra aquesta resolució no es pot interposar recurs, per tractar-se d’un acte administratiu de tràmit no qualificat, lliuro aquesta certificació d’ordre i amb el vistiplau del Sr. Alcalde, Eduard Rivas Mateo, en data sis d´Abril de dos-mil vint-i-dos. 
+
+Eduard Rivas Mateo L´Alcalde 
+
+Francesc Fernández Ferrán El Secretari 
+
+
+Plaça de l’Ajuntament,1 • 08292 ESPARREGUERA (Barcelona) • Tel. 93 777 18 01 • Fax 93 777 59 04 • esparreguera@esparreguera.cat • www.esparreguera.cat

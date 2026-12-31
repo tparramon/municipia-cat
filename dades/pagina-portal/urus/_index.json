@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 779,
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--04decb",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "17206",
-   "titol": "acta 07062021",
-   "url": "https://seu-e.cat/documents/1761372/4894220/acta+07062021/8b2bad90-8555-4934-b536-e8ac9572f06a",
-   "data": "2021-06-07",
-   "pdf": "https://seu-e.cat/documents/1761372/4894220/acta+07062021/8b2bad90-8555-4934-b536-e8ac9572f06a",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 4188,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "3a645dbd6b4a896704a2a9294ba8ffb8bfc4d4acb88b5b852ffb487181c3b996",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--04decb.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b80d1f",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2228,18 +2210,40 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b80d1f.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f04f32",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--04decb",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17206",
-   "titol": "acta 120421",
-   "url": "https://seu-e.cat/documents/1761372/4894220/acta+120421/5e3b04e0-08a7-4e14-9b39-543e8d285a3f",
-   "data": "2021-04-12",
-   "pdf": null,
+   "titol": "acta 07062021",
+   "url": "https://seu-e.cat/documents/1761372/4894220/acta+07062021/8b2bad90-8555-4934-b536-e8ac9572f06a",
+   "data": "2021-06-07",
+   "pdf": "https://seu-e.cat/documents/1761372/4894220/acta+07062021/8b2bad90-8555-4934-b536-e8ac9572f06a",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1761372/4894220/acta+120421/5e3b04e0-08a7-4e14-9b39-543e8d285a3f"
+   "paraules": 4188,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "3a645dbd6b4a896704a2a9294ba8ffb8bfc4d4acb88b5b852ffb487181c3b996",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--04decb.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--881df8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "17206",
+   "titol": "ACTA 3_2018.pdf",
+   "url": "https://seu-e.cat/documents/1761372/4894220/ACTA+3_2018.pdf/758b142b-739f-4cd2-b687-eeb126ed19ae",
+   "data": "2018-06-05",
+   "pdf": "https://seu-e.cat/documents/1761372/4894220/ACTA+3_2018.pdf/758b142b-739f-4cd2-b687-eeb126ed19ae",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 2538,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "976e50260c1ed9dc5de437aeef45e4adc1e05a2037e5c0614bcbdfe39002af8f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--881df8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4f61ae",
@@ -2480,22 +2484,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6963c9.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--881df8",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8540e6",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17206",
-   "titol": "ACTA 3_2018.pdf",
-   "url": "https://seu-e.cat/documents/1761372/4894220/ACTA+3_2018.pdf/758b142b-739f-4cd2-b687-eeb126ed19ae",
-   "data": "2018-06-05",
-   "pdf": "https://seu-e.cat/documents/1761372/4894220/ACTA+3_2018.pdf/758b142b-739f-4cd2-b687-eeb126ed19ae",
+   "titol": "20160202O.pdf",
+   "url": "https://seu-e.cat/documents/1761372/0/20160202O.pdf/ec5c36ff-4e9e-44ef-b5c0-17dfae87ca7c",
+   "data": "2016-02-02",
+   "pdf": "https://seu-e.cat/documents/1761372/0/20160202O.pdf/ec5c36ff-4e9e-44ef-b5c0-17dfae87ca7c",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 2538,
-   "pagines": 8,
+   "paraules": 902,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "976e50260c1ed9dc5de437aeef45e4adc1e05a2037e5c0614bcbdfe39002af8f",
+   "sha256": "68fab92afd6d0aed0ad8c879e925dfb9facd695e025dbdb1a2b0f8011d9883f0",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--881df8.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8540e6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--209e44",
@@ -3723,22 +3727,22 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--69a266.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8540e6",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f09bd0",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17206",
-   "titol": "20160202O.pdf",
-   "url": "https://seu-e.cat/documents/1761372/0/20160202O.pdf/ec5c36ff-4e9e-44ef-b5c0-17dfae87ca7c",
-   "data": "2016-02-02",
-   "pdf": "https://seu-e.cat/documents/1761372/0/20160202O.pdf/ec5c36ff-4e9e-44ef-b5c0-17dfae87ca7c",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/1720600000/2019/3bf81daf-676a-44f0-ad44-3c801d3d61c2/acta%206.pdf",
+   "data": "2019",
+   "pdf": "https://media.seu-e.cat/acteca/1720600000/2019/3bf81daf-676a-44f0-ad44-3c801d3d61c2/acta%206.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 902,
-   "pagines": 3,
+   "paraules": 299,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "68fab92afd6d0aed0ad8c879e925dfb9facd695e025dbdb1a2b0f8011d9883f0",
+   "sha256": "dc7c30fad5266cfc9da8b5b8b7f75294d42469074b7cc9244eb84b37b9f81079",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8540e6.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f09bd0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ae703",
@@ -8917,22 +8921,32 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f09bd0",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ece805",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "17206",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/1720600000/2019/3bf81daf-676a-44f0-ad44-3c801d3d61c2/acta%206.pdf",
-   "data": "2019",
-   "pdf": "https://media.seu-e.cat/acteca/1720600000/2019/3bf81daf-676a-44f0-ad44-3c801d3d61c2/acta%206.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 299,
-   "pagines": 1,
+   "titol": "OF. 13 ORDENANÇA FISCAL REGULADORA DE LA TAXA DE CEMENTIRI MUNICIPAL",
+   "url": "https://seu-e.cat/documents/1761372/13057437/OF.+13%09ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+DE+CEMENTIRI+MUNICIPAL/c3fb4438-b58c-4702-a023-6f16292b3d36",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/1761372/13057437/OF.+13%09ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+DE+CEMENTIRI+MUNICIPAL/c3fb4438-b58c-4702-a023-6f16292b3d36",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
+   "paraules": 902,
+   "pagines": 5,
    "extraccio": "text-natiu",
-   "sha256": "dc7c30fad5266cfc9da8b5b8b7f75294d42469074b7cc9244eb84b37b9f81079",
+   "sha256": "f20de661e15b63250c64537d01ddda26cd58b3b68ca134338e2176d3bd59bd36",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f09bd0.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ece805.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "OF. 13 ORDENANÇA FISCAL REGULADORA DE LA TAXA DE CEMENTIRI MUNICIPAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8368a3",
@@ -9951,18 +9965,18 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--1d3e47.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--4230fc",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f04f32",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "17206",
-   "titol": "Contractes_2020",
-   "url": "https://seu-e.cat/documents/1761372/11484966/Contractes_2020/3bac691c-7fa0-415e-9e93-e91f4d2086b9",
-   "data": null,
+   "titol": "acta 120421",
+   "url": "https://seu-e.cat/documents/1761372/4894220/acta+120421/5e3b04e0-08a7-4e14-9b39-543e8d285a3f",
+   "data": "2021-04-12",
    "pdf": null,
-   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1761372/11484966/Contractes_2020/3bac691c-7fa0-415e-9e93-e91f4d2086b9"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1761372/4894220/acta+120421/5e3b04e0-08a7-4e14-9b39-543e8d285a3f"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--02ab59",
@@ -10020,18 +10034,18 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--compte-general--4ce435.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--compte-general--042d76",
+   "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--4230fc",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/compte-general",
+   "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
    "ine": "17206",
-   "titol": "Documents memòria Annex I",
-   "url": "https://seu-e.cat/documents/1761372/21363160/Documents+mem%C3%B2ria+Annex+I/eea2f1c4-d5b2-4e95-90e4-70132dd14388",
+   "titol": "Contractes_2020",
+   "url": "https://seu-e.cat/documents/1761372/11484966/Contractes_2020/3bac691c-7fa0-415e-9e93-e91f4d2086b9",
    "data": null,
    "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--compte-general",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1761372/21363160/Documents+mem%C3%B2ria+Annex+I/eea2f1c4-d5b2-4e95-90e4-70132dd14388 (https://seu-e.cat/documents/1761372/21363160/Documents+mem%C3%B2ria+Annex+I/eea2f1c4-d5b2-4e95-90e4-70132dd14388: ZIP que no sabem llegir a https://seu-e.cat/documents/1761372/21363160/Documents+mem%C3%B2ria+Annex+I/eea2f1c4-d5b2-4e95)"
+   "motiu": "ValueError: Cap document a https://seu-e.cat/documents/1761372/11484966/Contractes_2020/3bac691c-7fa0-415e-9e93-e91f4d2086b9"
   },
   {
    "id": "doc--gestio-economica--pressupost--compte-general--3fb596",
@@ -12500,32 +12514,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0c97fb.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ece805",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e1434",
    "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "17206",
-   "titol": "OF. 13 ORDENANÇA FISCAL REGULADORA DE LA TAXA DE CEMENTIRI MUNICIPAL",
-   "url": "https://seu-e.cat/documents/1761372/13057437/OF.+13%09ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+DE+CEMENTIRI+MUNICIPAL/c3fb4438-b58c-4702-a023-6f16292b3d36",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/1761372/13057437/OF.+13%09ORDENAN%C3%87A+FISCAL+REGULADORA+DE+LA+TAXA+DE+CEMENTIRI+MUNICIPAL/c3fb4438-b58c-4702-a023-6f16292b3d36",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
-   "paraules": 902,
-   "pagines": 5,
+   "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPG 103)",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305695.pdf",
+   "data": "2014-05-30",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305695.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/421653",
+   "paraules": 132,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "f20de661e15b63250c64537d01ddda26cd58b3b68ca134338e2176d3bd59bd36",
+   "sha256": "f5bead08ed61e65c30b11856d503927c1a71f7d0b268bea6bd809cf976d19f03",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ece805.md",
-   "classificacio": {
-    "codis": [
-     "TX-CEMENTIRI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "detall": "OF. 13 ORDENANÇA FISCAL REGULADORA DE LA TAXA DE CEMENTIRI MUNICIPAL"
-   }
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e1434.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--79b3dc",
@@ -14584,28 +14594,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e62118.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e1434",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--276a3d",
    "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "17206",
-   "titol": "Pressupost i plantilla per a l'any 2013 — Informació pública del compte general (BOPG 103)",
-   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305695.pdf",
-   "data": "2014-05-30",
-   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2014/103/201410305695.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1720600000_442447&idens=1720600000",
+   "data": "2024-03-18",
+   "pdf": "https://tauler.seu-e.cat/api/documents/f9f7d0fe-2471-48f8-a69e-ba7b73fbac27/info?ens=1720600000",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/421653",
-   "paraules": 132,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/oposicions/16862085",
+   "paraules": 1069,
+   "pagines": 4,
    "extraccio": "text-natiu",
-   "sha256": "f5bead08ed61e65c30b11856d503927c1a71f7d0b268bea6bd809cf976d19f03",
+   "sha256": "1a1c34c064f46cd1752827f531a5f92fe100bdb99e759b152a2553a07a9a3fdc",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e1434.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--276a3d.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--73960c",
@@ -15310,27 +15319,18 @@
    "fitxer": "documents/doc--participacio--processos-participatius-en-tramit--5c257d.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--276a3d",
+   "id": "doc--gestio-economica--pressupost--compte-general--042d76",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "seccio": "gestio-economica/pressupost/compte-general",
    "ine": "17206",
-   "titol": "Borsa de treball de places d'Administratiu — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA 0)",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1720600000_442447&idens=1720600000",
-   "data": "2024-03-18",
-   "pdf": "https://tauler.seu-e.cat/api/documents/f9f7d0fe-2471-48f8-a69e-ba7b73fbac27/info?ens=1720600000",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/16862085",
-   "paraules": 1069,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "1a1c34c064f46cd1752827f531a5f92fe100bdb99e759b152a2553a07a9a3fdc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--276a3d.md"
+   "titol": "Documents memòria Annex I",
+   "url": "https://seu-e.cat/documents/1761372/21363160/Documents+mem%C3%B2ria+Annex+I/eea2f1c4-d5b2-4e95-90e4-70132dd14388",
+   "data": null,
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--compte-general",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://seu-e.cat/documents/1761372/21363160/Documents+mem%C3%B2ria+Annex+I/eea2f1c4-d5b2-4e95-90e4-70132dd14388 (https://seu-e.cat/documents/1761372/21363160/Documents+mem%C3%B2ria+Annex+I/eea2f1c4-d5b2-4e95-90e4-70132dd14388: ZIP que no sabem llegir a https://seu-e.cat/documents/1761372/21363160/Documents+mem%C3%B2ria+Annex+I/eea2f1c4-d5b2-4e95)"
   }
  ],
  "pendents": 75

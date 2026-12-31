@@ -1,0 +1,50 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--146230"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "43037"
+titol: "Reglament del fons de productivitat — Aprovació definitiva de modificació — Article 7, A.a i B.a (BOPT 167)"
+url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180829&anyp=2018&num=07445&v=i"
+data: "2018-08-29"
+pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20180829&anyp=2018&num=07445&v=i"
+fitxa: "https://cido.diba.cat/normativa_local/418360"
+pagines: 1
+paraules: 252
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**BUTLLETÍ OFICIAL DE LA PROVÍNCIA DE TARRAGONA** 
+
+Dimecres, 29 d'agost de 2018 - Número 167 
+
+# **Administració Local** 
+
+# **2018-07445** 
+
+# **Ajuntament de Calafell** 
+
+# ANUNCI 
+
+En data 4 de juny de 2018, el Ple de la Corporació, en sessió ordinària, va aprovar inicialment la modifi cació dels apartats A.a) i B.a) de l’article 7 del Reglament regulador del fons de productivitat de l’Ajuntament de Calafell, que tindran la redacció següent: 
+
+# Article 7.A.a): 
+
+“a) En cas de noves incorporacions a l’Ajuntament de Calafell, excepte que siguin personal laboral fi x o funcionaris de carrera d’altres ajuntaments, haver prestat serveis en aquesta Corporació un mínim de 6 mesos consecutius. En aquests casos, es tindrà dret a l’abonament del complement el setè mes de treball.” 
+
+# Article 7.B.a): 
+
+“a) En cas de noves incorporacions a l’Ajuntament de Calafell, excepte que siguin personal laboral fi x o funcionaris de carrera d’altres ajuntaments, haver prestat serveis en aquesta Corporació un mínim de 6 mesos consecutius en l’any que es valora. En aquests casos, es tindrà dret a l’abonament del complement proporcional al temps treballat durant l’any que es valora” 
+
+Un cop transcorregut el termini d’informació pública, no consta que s’hagi formulat cap al·legació ni reclamació i, per tant l’acord ha esdevingut defi nitiu. 
+
+La secretària accidental, Àgueda Subirana Àlvarez Calafell, 17 d’agost de 2018 
+
+BOP de Tarragona DL: T.610-1977 
+
+https://www.dipta.cat/ebop/ 
+
+1
+

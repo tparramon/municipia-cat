@@ -1,0 +1,46 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e0b567"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08284"
+titol: "Reglament municipal d'ús de la llengua catalana (RULC) — Aprovació inicial de modificació (BOPB)"
+url: "http://bop.diba.cat/anunci/3597263"
+data: "2024-03-14"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3597263"
+fitxa: "https://cido.diba.cat/normativa_local/17058501"
+pagines: 1
+paraules: 427
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Serveis Personals - Cultura** 
+
+
+Núm. Expedient: 2024/1407 
+
+# **EDICTE relatiu a l’aprovació inicial de la modificació del Reglament municipal d’ús de la llengua catalana** **<mark>(</mark> RULC** **<mark>)</mark>** 
+
+El Ple de la Corporació, en sessió de data 29 de febrer de 2024, va aprovar inicialment la modificació del reglament municipal d’ús de la llengua catalana (RULC). 
+
+Als efectes previstos a l’article 178.1 del DL 2/2003, de 28 d’abril, pel qual s’aprova el Text refós de la Llei municipal i de règim local de Catalunya, l’expedient se sotmet a informació pública pel termini de trenta dies hàbils, mitjançant anunci publicat en el BOPB, en el DOGC i al tauler d’edictes de la Corporació i a la pàgina web municipal, per tal que es pugui examinar l’expedient i formular les reclamacions i suggeriments que s’estimin pertinents. 
+
+En cas que no es presentin reclamacions o suggeriments durant l’esmentat termini, l’acord d’aprovació inicial  s’entendrà  elevat a definitiu, sense necessitat d’un nou acord exprés, i, en aquest cas, s’efectuarà la corresponent remissió del Reglament a l’Administració de l’Estat i de la Generalitat de Catalunya, en el termini de 15 dies hàbils, i es publicarà el seu text íntegre al Butlletí Oficial de la Província de Barcelona, al Tauler d’Anuncis de la Corporació i al web municipal, així com també es publicarà un anunci al Diari Oficial de la Generalitat de Catalunya indicant la referència del Butlletí Oficial de la Província de Barcelona en que s’hagi publicat el seu text íntegre. 
+
+En cas que durant el termini d’informació pública es presentin al·legacions i/o suggeriments, el Ple de la Corporació els haurà de resoldre i aprovar definitivament l’expedient. 
+
+<mark>L'expedient</mark> es <mark>podrà consultar</mark> de <mark>forma telemàtica,</mark> a <mark>través</mark> de l’ <mark>E-Tauler, accessible des</mark> la <mark>pàgina web municipal (www.tordera.cat) o d</mark> e <mark>l</mark> a <mark>Seu Electrònica (https://www.seue.cat/ca/web/tordera/)</mark> . 
+
+El que es publica per a general coneixement, a Tordera, a data de signatura electrònica 
+
+Així ho disposa i signa Elisabet Megias Pinós, l’alcaldessa-presidenta, davant meu, Marta Portella Nogué, la secretària. 
+
+_Document signat electrònicament_ 
+
+
+1 / 1 
+
+> Per descarregar una còpia d'aquest document consulti la següent pàgina web: Ajunta Codi Segur de Validació ment de 1948412ef0274cd08aee81137ba461ec001 Url de validació Tordera https://oac.tordera.cat/verificadorfirma Metadades Origen: Origen administració    Estat d'elaboració: Original
+

@@ -1,0 +1,295 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7308c6"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08118"
+titol: "Pressupost i plantilla per a l'any 2017 — Aprovació definitiva (BOPB 0)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021935.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9"
+data: "2016-12-22"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016021935.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9"
+fitxa: "https://cido.diba.cat/normativa_local/6654439"
+pagines: 5
+paraules: 3554
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Dijous, 22 de desembre de 2016 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament del Masnou** 
+
+## _EDICTE_ 
+
+El Pressupost general de l'any 2017 es va aprovar, inicialment, per l'Ajuntament en sessió plenària extraordinària del dia 27 d'octubre de 2016. Ha estat exposat al públic mitjançant edicte al _Butlletí Oficial de la Província de Barcelona_ de data 8 de novembre de 2016 i a l'e-tauler de la corporació a partir del 8 de novembre de 2016 així com al portal de transparència de l'Ajuntament (www.elmasnou.cat/transparència) exposat a durant quinze dies. 
+
+Durant el termini d'exposició al públic de l'expedient del pressupost general, per a l'exercici 2017, juntament amb les bases ‘execució i subvencions nominatives, la plantilla, el catàleg i la relació de llocs de treball de l'exercici 2017, no s'han presentat al·legacions per la qual cosa i d'acord amb les disposicions vigents, es considera definitivament aprovat; i segons regeix l'article 169.3 del Reial Decret Legislatiu 2/2004, de 5 de març, del text refós de la Llei 39/88, Reguladora de les Hisendes Locals, es publicat el resum del qual és el següent: 
+
+## PRESSUPOST DE DESPESES. 
+
+|Capítol|Descripció||Crèdits inicials|
+|---|---|---|---|
+|1|DESPESES DE PERSONAL<br>||9.537.762,00|
+|2|DESPESES CORRENTS EN BÉNS I SERVEIS||7.814.529,00|
+|3|DESPESES FINANCERES<br>||151.900,00|
+|4|TRANSFERÈNCIES CORRENTS<br>||1.468.360,00|
+|5|FONS DE CONTINGÈNCIA I ALTRES IMPREVISTOS||402.000,00|
+|||Operacions Corrents|19.374.551,00|
+|6|INVERSIONS REALS||2.740.000,00|
+|9|PASSIUS FINANCERS||2.080.000,00|
+|||Operacions de Capital|4.820.000,00|
+|||TOTAL GENERAL|24.194.551,00|
+
+
+## PRESSUPOST D'INGRESSOS. 
+
+|Capítol|Descripció||Previsions inicials|
+|---|---|---|---|
+|1|IMPOSTOS DIRECTES||11.045.500,00|
+|2|IMPOSTOS INDIRECTES<br>||150.000,00|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS<br>||3.941.051,00|
+|4|TRANSFERÈNCIES CORRENTS||5.990.000,00|
+|5|INGRESSOS PATRIMONIALS||418.000,00|
+|||Operacions Corrents|21.544.551,00|
+|7|TRANSFERÈNCIES DE CAPITAL||650.000,00|
+|9|PASSIUS FINANCERS||2.000.000,00|
+|||Operacions de Capital|2.650.000,00|
+|||TOTAL GENERAL|24.194.551,00|
+
+
+PLANTILLA DE FUNCIONARIS DE L'AJUNTAMENT DEL MASNOU A INCLOURE EN EL PRESSUPOST DE L'ANY 2017. 
+
+|Escala|Subescala|Classe o<br>categoria|Denominació plaça|Núm.<br>Places|Grup|Vacants|
+|---|---|---|---|---|---|---|
+|Habiliats estatals||Superior|Secretari|1|A1|1|
+|||Superior|Interventor|1|A1|-|
+|||Superior|Tresorer|1|A1|1|
+|Administració general|Tècnica||Tècnic d'Administració General|1|A1|-|
+||Gestió||Tècnic de Gestió|8|A2|3|
+||Administrativa||Administratius|27|C1|4<br>(1)|
+||Auxiliar||Aux. Administratius|23|C2|3<br>(2)|
+||Subalterns||Subalterns|1|AP|-|
+|Administració especial|Tècnica|Tècnic superior|Arquitecte|2|A1|-|
+||||Economista|1|A1|-|
+
+
+1
+
+<!-- pàgina 2 -->
+
+|Escala|Subescala|Classe o<br>categoria|Denominació plaça|Núm.<br>Places|Grup|Vacants|
+|---|---|---|---|---|---|---|
+||||Enginyer|1|A1|-|
+|||Tècnic Mitjà|Aparellador|1|A2|-|
+||||Educador Social|3|A2|3|
+||||Enginyer tècnic|2|A2|1<br>(3)|
+||||Medi Ambient|1|A2|-|
+||||Salut Pública|1|A2|-|
+||||Treballador Social|5|A2|5|
+|||Tècnic auxiliar|Delineant|2|C1|1|
+||||Tècnic auxiliar Informàtica|2|C1|-|
+|Administració especial|Serveis especials|Comeses especials|Tècnic superior gestió|1|A1|-|
+||||Tècnic gestió|4|A2|4|
+||||Tècnic auxiliar inspecció|3|C1|1|
+||Serveis especials|Policia Local|Inspector Policia Local|1|A2|-|
+||||Sots-inspector Policia Local|1|C1|-|
+||||Sergents|3|C1|1<br>(4)|
+||||Caporals Policia Local|8|C2|-|
+||||Agents Policia Local|27|C2|2|
+
+
+Observacions: 
+
+(1) Quan es cobreixin les vacants s'amortitzaran tres places d'auxiliar administratiu. 
+
+(2) Quan es cobreixi una de les vacants s'amortitzarà la plaça subaltern. 
+
+(3) Quan es cobreixi aquesta vacant, s'amortizarà una plaça de tècnic auxiliar informàtica. 
+
+(4) Quan es cobreixi aquesta vacant, s'amortitzarà una plaça de caporal. 
+
+PLANTILLA DE PERSONAL LABORAL DE L'AJUNTAMENT DEL MASNOU A INCLOURE EN EL PRESSUPOST DE L'ANY 2017. 
+
+|DENOMINACIÓ PLACES|GRUP|PLACES|VACANTS|
+|---|---|---|---|
+|Tècnics mitjans|A2|35|15<br>(1)|
+|Personal qualificat|C1|16|9<br>(2)|
+|Personal qualificat|C2|7|7|
+|Personal qualificat d'oficis|C2|24|18|
+|Auxiliars|C2|1|1|
+|Subalterns|AP|16|7|
+|Personal d'oficis no qualificat|AP|9|7|
+|Personal de neteja|AP|9|7|
+
+
+(1) S'amortitzaran deu places quan es realitzi el procés de funcionarització. 
+
+(2) S'amortitzaran dues places quan es realitzi el procés de funcionarització. 
+
+RELACIÓ DE PERSONAL EVENTUAL DE L'AJUNTAMENT DEL MASNOU A INCLOURE EN EL PRESSUPOST DE L'ANY 2017. 
+
+|AREA|LLOC DE TREBALL|PLACES|
+|---|---|---|
+|GABINET ALCALDIA|Capdelgabinet de l'alcaldia|1|
+|TOTAL||1|
+
+
+RELACIÓ DE PERSONAL DIRECTIU PROFESSIONAL DE L'AJUNTAMENT DEL MASNOU A INCOURE EN EL PRESSUPOST 2017. 
+
+||DENOMINA|CIÓ<br>|NOMBRE<br>VACANTS|NIVELL|GRUP|RÈ|GIM||
+|---|---|---|---|---|---|---|---|---|
+|RELACIÓ|Gerent<br>DE LLOCS|DE TREBAL|1<br>-<br>L PRESSUPOST 2017.|30|A1|F|||
+|Àrea||Codi|Denominació|CD|CE|Provisió|G|D<br>V|
+|ALCALDIA||01.01.04|AUXILIAR ADMINISTRATIU QUALIFICA|T II<br>16|853,49|ADSCRIPCIO|C2|1<br>0|
+|ALCALDIA||01.01.11|ADMINISTRATIU/VA|17|950,65|ADSCRIPCIO|C1|2<br>0|
+|ALCALDIA||01.01.14|TECNIC/A AUXILIAR MANTENIMENT|17|950,65|CONCURS|C1|1<br>1|
+|ALCALDIA||01.01.30|TECNIC/A PROJECTES|20|1198,6|CONCURS|C1|1<br>0|
+
+
+2
+
+<!-- pàgina 3 -->
+
+|Àrea<br>ALCALDIA|Codi<br>010152|Denominació<br>TECNIC/A TURISME I PATRIMONI|CD<br>20|CE<br>77732|Provisió<br>CONCURS|G<br>A2|D<br>V<br>1<br>1|
+|---|---|---|---|---|---|---|---|
+|ALCALDIA|..<br>01.01.56|<br>TECNIC/A AUXILIAR COMERÇ|17|,<br>771,86|CONCURS|C1|1<br>0|
+|ALCALDIA<br>COMUNITAT I PERSONES|01.01.57<br>010102|ADMINISTRATIU/VA ALCALDIA I PROTOCOL<br>AUXILIAR ADMINISTRATIU/VA|17<br>12|950,65<br>5605|ADSCRIPCIO<br>ADSCRIPCIO|C1<br>C2|1<br>1<br>2<br>1|
+|<br>COMUNITAT I PERSONES|..<br>010104|<br>AUXILIAR ADMINISTRATIU QUALIFICAT II|16|,<br>85349|ADSCRIPCIO|C2|4<br>0|
+|<br>COMUNITAT I PERSONES|..<br>01.01.05|<br>INSPECTOR SALUT PUBLICA I CONSUM|16|,<br>629,78|CONCURS|C1|1<br>0|
+|COMUNITAT I PERSONES<br>COMUNITAT I PERSONES|01.01.11<br>010123|ADMINISTRATIU/VA<br>TECNIC/A SALUT PUBLICA|17<br>20|950,65<br>58662|ADSCRIPCIO<br>CONCURS|C1<br>A2|2<br>0<br>1<br>0|
+|<br>COMUNITAT I PERSONES<br>SERVEIS GENERALS|..<br>01.01.48<br>01.01.02|<br>CAP AREA COMUNITAT I PERSONES<br>AUXILIAR ADMINISTRATIU/VA|28<br>12|,<br>1882,6<br>560,5|CONCURS<br>ADSCRIPCIO|A1<br>C2|1<br>0<br>5<br>3|
+|SERVEIS GENERALS|01.01.02|AUXILIAR ADMINISTRATIU/VA|12|560,5|ADSCRIPCIO|C2|1<br>1|
+|SERVEIS GENERALS|010104|AUXILIAR ADMINISTRATIU QUALIFICAT II|16|85349|ADSCRIPCIO|C2|5<br>0|
+|<br>SERVEIS GENERALS<br>|..<br>01.01.06<br>|<br>AGENT DE LA POLICIA LOCAL<br>|12<br>|,<br>1050,8<br>|ADSCRIPCIO<br>|C1<br>|3<br>2<br><br>|
+|SERVEIS GENERALS<br>SERVEIS GENERALS|01.01.07<br>01.01.08|AGENT QUALIFICAT<br>GESTOR/A OAC|14<br>16|1053,6<br>670,96|ADSCRIPCIO<br>CONCURS|C1<br>C1|6<br>1<br>4<br>0|
+|SERVEIS GENERALS<br>|01.01.09<br>|AGENT RESPONSABLE DE PATRULLA<br>|14<br>|1101,7<br>|ADSCRIPCIO<br>|C1<br>|6<br>0<br><br>|
+|SERVEIS GENERALS<br>SERVEIS GENERALS|01.01.10<br>01.01.11|AGENT RESPONSABLE DE TORN<br>ADMINISTRATIU/VA|14<br>17|1149,9<br>950,65|ADSCRIPCIO<br>ADSCRIPCIO|C1<br>C1|3<br>0<br>1<br>0|
+|SERVEIS GENERALS|01.01.13|TECNIC/A AUXILIAR ADMINISTRACIO|17|77186|CONCURS|C1|1<br>1|
+|||<br>ELECTRONICA||,||||
+|SERVEIS GENERALS|01.01.15|TECNIC/A AUXILIAR RECURSOS HUMANS I<br>ORGANITZACIÓ|17|950,65|CONCURS|C1|4<br>2|
+|SERVEIS GENERALS<br>|01.01.16<br>|TECNIC/A AUXILIAR RENDES<br>|17<br>|950,65<br>|CONCURS<br>|C1<br>|2<br>0<br><br>|
+|SERVEIS GENERALS<br>SERVEIS GENERALS|01.01.17<br>01.01.18|TECNIC/A AUXILIAR SERVEIS GENERALS<br>TECNIC/A AUXILIAR TRESORERIA|17<br>17|771,86<br>771,86|CONCURS<br>CONCURS|C1<br>C1|2<br>1<br>1<br>0|
+|SERVEIS GENERALS|01.01.19|TECNIC/A AUXILIAR INFORMATICA|17|77186|CONCURS|C1|1<br>0|
+|<br>SERVEIS GENERALS<br>|01.01.21<br>|<br>AGENT RESPONSABLE DE TORN QUALIFICAT<br>|14<br>|,<br>1198<br>|ADSCRIPCIO<br>|C1<br>|9<br>0<br><br>|
+|SERVEIS GENERALS|01.01.22|TECNIC/A GESTIO ECONOMICA|20|586,62|CONCURS|A2|1<br>1|
+|SERVEIS GENERALS|01.01.24|TECNIC/A SERVEIS GENERALS|18|822,68|CONCURS|A2|1<br>1|
+|SERVEIS GENERALS|010125|CAPORAL POLICIA LOCAL|16|13453|ADSCRIPCIO|C1|6<br>0|
+|<br>SERVEIS GENERALS|..<br>01.01.26|<br>CAP DE SALA|16|,<br>1465,7|LLIURE<br>|C1|2<br>0|
+|SERVEIS GENERALS|01.01.28|TECNIC/A ADJUNT COMPTABILITAT|18|1037,4|DESIGNACIO<br>CONCURS|C1|1<br>0|
+|SERVEIS GENERALS<br>|01.01.31<br>|TECNIC/A RECURSOS HUMANS I ORGANITZACIO<br>|18<br>|1003,3<br>|CONCURS<br>|A2<br>|1<br>1<br><br>|
+|SERVEIS GENERALS<br>|01.01.32<br>|SERGENT<br>|18<br>|1520,9<br>|ADSCRIPCIO<br>|C1<br>|3<br>1<br><br>|
+|SERVEIS GENERALS<br>SERVEIS GENERALS|01.01.34<br>01.01.35|RESPONSABLE OAC<br>RESPONSABLE RENDES|20<br>20|1672,7<br>1672,7|CONCURS<br>CONCURS|C1<br>C1|1<br>0<br>1<br>0|
+|SERVEIS GENERALS|010136|TECNIC/A GESTIO AREA SERVEIS GENERALS|22|13611|CONCURS|A2|1<br>0|
+|<br>SERVEIS GENERALS|..<br>01.01.38|<br>TECNIC/A SUPERIOR EN DRET SERVEIS<br>GENERALS|24|,<br>870,41|CONCURS|A1|1<br>1|
+|SERVEIS GENERALS|01.01.39|SOTS-INSPECTOR|19|19798|ADSCRIPCIO|C1|1<br>0|
+|<br>SERVEIS GENERALS|010143|RESPONSABLE DE COMPTABILITAT|22|,<br>16997|CONCURS|A2|1<br>0|
+|<br>SERVEIS GENERALS|..<br>01.01.44|<br>RESPONSABLE SISTEMES D'INFORMACIO I<br>PROCESSOS|22|,<br>1699,7|CONCURS|A2|1<br>0|
+|SERVEIS GENERALS|01.01.45|RESPONSABLE RECURSOS HUMANS I<br>ORGANITZACIO|22|1699,7|CONCURS|A2|1<br>0|
+|SERVEIS GENERALS|01.01.46|CAP UNITAT POLICIA LOCAL|22|2488,3|CONCURS|A2|1<br>0|
+|SERVEIS GENERALS<br>SERVEIS GENERALS<br>|01.01.47<br>01.01.49<br>|TRESORER/A<br>INTERVENTOR/A<br>|26<br>30<br>|1659,8<br>3054,2<br>|CONCURS<br>CONCURS<br>|A1<br>A1<br>|1<br>0<br>1<br>1<br><br>|
+|SERVEIS GENERALS<br>|01.01.50<br>|SECRETARI/A<br>|30<br>|3054,2<br>|CONCURS<br>|A1<br>|1<br>1<br><br>|
+|SERVEIS GENERALS|01.01.53|TECNIC/A ADMINISTRACIO DE SISTEMES|20|957,91|CONCURS|A2|1<br>1|
+|TERRITORI<br>TERRITORI|01.01.02<br>010104|AUXILIAR ADMINISTRATIU/VA<br>AUXILIAR ADMINISTRATIU QUALIFICAT II|12<br>16|560,5<br>85349|ADSCRIPCIO<br>ADSCRIPCIO|C2<br>C2|2<br>1<br>3<br>0|
+|TERRITORI|..<br>01.01.11|<br>ADMINISTRATIU/VA|17|,<br>950,65|ADSCRIPCIO|C1|1<br>0|
+|TERRITORI<br>TERRITORI|01.01.12<br>010127|DELINEANT<br>CAP DEPARTAMENT ADMINISTRATIU|17<br>18|771,86<br>10374|CONCURS<br>CONCURS|C1<br>C1|1<br>0<br>2<br>0|
+|TERRITORI<br>|..<br>01.01.29<br>|<br>TECNIC/A MEDI AMBIENT<br>|18<br>|,<br>796,68<br>|CONCURS<br>|A2<br>|1<br>0<br><br>|
+|TERRITORI<br>TERRITORI|01.01.33<br>01.01.37|APARELLADOR<br>TECNIC/A GESTIO AREA TERRITORI|20<br>22|1432<br>1361,1|CONCURS<br>CONCURS|A2<br>A2|1<br>0<br>1<br>0|
+|TERRITORI|010140|ARQUITECTE|24|14573|CONCURS|A1|2<br>1|
+|TERRITORI|..<br>01.01.41|CAP UNITAT URBANISME ACTIVITATS OBRES I<br>|22|,<br>1699,7|CONCURS|A2|1<br>0|
+|TERRITORI|01.01.42|PROJECTES<br>ENGINYER/A|24|1457,3|CONCURS|A1|1<br>0|
+|TERRITORI<br>TERRITORI|01.01.51<br>01.01.54|INSPECTOR/A OBRES<br>INSPECTOR/A VIA PUBLICA|16<br>16|629,78<br>792,68|CONCURS<br>CONCURS|C1<br>C1|1<br>0<br>1<br>1|
+|TERRITORI|01.01.55|TECNIC/A MOBILITAT I VIA PUBLICA|20|777,32|CONCURS|A2|1<br>1|
+|TERRITORI|010158|TECNIC/A AUXILIAR MOBILITAT I VIA PUBLICA|17|95065|CONCURS|C1|1<br>1|
+|TERRITORI<br>|..<br>01.01.59<br>|<br>RESPONSABLE MOBILITAT I VIA PUBLICA<br>|18<br>|,<br>1477,3<br>|CONCURS<br>|A2<br>|1<br>1<br><br>|
+|ALCALDIA|01.02.29|ARXIVER/A|16|732,55|CONCURS|A2|1<br>0|
+|ALCALDIA|01.02.32|TECNIC/A OCUPACIO|18|631,99|CONCURS|A2|1<br>0|
+|ALCALDIA<br>|01.02.48<br>|TECNIC/A NORMALITZACIO LINGÜISTICA<br>Ó|16<br>|677,29<br>|CONCURS<br>|A2<br>|1<br>0<br><br>|
+|ALCALDIA<br>ALCALDIA|01.02.58<br>01.02.60|TECNIC/A PROMOCI ECONOMICA<br>TECNIC/A PATRIMONI CULTURAL|18<br>20|631,99<br>777,32|CONCURS<br>CONCURS|A2<br>A2|2<br>2<br>1<br>0|
+|ALCALDIA<br>ALCALDIA<br>|01.02.65<br>01.02.75<br>|TECNIC/A COMUNICACIO<br>RESPONSABLE DE QUALITAT DE SERVEIS<br>|20<br>20<br>|867,62<br>2053,4<br>|CONCURS<br>CONCURS<br>|A2<br>C1<br>|2<br>1<br>1<br>1<br><br>|
+|ALCALDIA<br>COMUNITAT I PERSONES|01.02.79<br>01.02.05|AUXILIAR ADMINISTRATIU QUALIFICAT II<br>ORDENANÇA|16<br>9|853,49<br>517,43|ADSCRIPCIO<br>ADSCRIPCIO|C2<br>AP|1<br>1<br>3<br>1|
+
+
+3
+
+<!-- pàgina 4 -->
+
+|Àrea<br>|Codi<br>|Denominació<br>|CD<br>|CE<br>|Provisió<br>|G<br>|D<br>V<br><br>|
+|---|---|---|---|---|---|---|---|
+|COMUNITAT I PERSONES<br>COMUNITAT I PERSONES<br>|01.02.09<br>01.02.14<br>|OFICIAL 2A MANTENIDOR ESPORTS<br>MONITOR/A SOCORRISTA<br>|10<br>12<br>|536,98<br>585,56<br>|CONCURS<br>ADSCRIPCIO<br>|C2<br>C2<br>|1<br>0<br>5<br>5<br><br>|
+|COMUNITAT I PERSONES<br>COMUNITAT I PERSONES|01.02.14<br>01.02.19|MONITOR/A SOCORRISTA<br>OFICIAL 1A POLIVALENT|12<br>16|585,56<br>55597|ADSCRIPCIO<br>CONCURS|C2<br>C2|1<br>1<br>2<br>2|
+|<br>COMUNITAT I PERSONES<br>|01.02.21<br>|<br>MONITOR/A COORDINADOR/A<br>|12<br>|,<br>718,51<br>|CONCURS<br>|C2<br>|1<br>1<br><br>|
+|COMUNITAT I PERSONES|01.02.23|CAP EQUIP MANTENIMENT|17|718|CONCURS|C2|1<br>0|
+|COMUNITAT I PERSONES|01.02.30|EDUCADOR/A SOCIAL - DIRECTOR/A CENTRE<br>OBERT|18|508,46|CONCURS|A2|1<br>0|
+|COMUNITAT I PERSONES|01.02.31|EDUCADOR/A SOCIAL CENTRE OBERT|18|687,24|CONCURS|A2|1<br>1|
+|COMUNITAT I PERSONES<br>|01.02.33<br>|PROFESSOR/A ESCOLA PERMANENT ADULTS<br>|16<br>|732,55<br>|CONCURS<br>|A2<br>|2<br>1<br><br>|
+|COMUNITAT I PERSONES<br>COMUNITAT I PERSONES|01.02.33<br>010235|PROFESSOR/A ESCOLA PERMANENT ADULTS<br>TECNIC/A AUXILIAR BIBLIOTECA|16<br>17|732,55<br>77186|CONCURS<br>CONCURS|A2<br>C1|1<br>1<br>4<br>1|
+|<br>COMUNITAT I PERSONES|..<br>01.02.37|<br>TECNIC/A AUXILIAR COMUNITAT I PERSONES|17|,<br>950,65|CONCURS|C1|3<br>2|
+|COMUNITAT I PERSONES|01.02.43|TECNIC/A AUXILIAR ESPORTS|17|771,86|CONCURS|C1|1<br>0|
+|COMUNITAT I PERSONES|01.02.46|BIBLIOTECARI/A|20|732,18|CONCURS|A2|1<br>0|
+|COMUNITAT I PERSONES<br>|01.02.47<br>|COORDINADOR/A CFAM<br>|16<br>|868<br>|CONCURS<br>|A2<br>|1<br>0<br><br>|
+|COMUNITAT I PERSONES|01.02.49|EDUCADOR/A SOCIAL|18|822,68|CONCURS|A2|3<br>0|
+|COMUNITAT I PERSONES<br>|01.02.51<br>|TECNIC/A COMUNITAT I PERSONES<br>|20<br>|777,32<br>|CONCURS<br>|A2<br>|1<br>1<br><br>|
+|COMUNITAT I PERSONES|01.02.52|TECNIC/A CULTURA|20|777,32|CONCURS|A2|1<br>1|
+|COMUNITAT I PERSONES|010253|TECNIC/A ACCIO SOCIAL|20|1018|CONCURS|C1|1<br>1|
+|<br>COMUNITAT I PERSONES|..<br>01.02.54|<br>TECNIC/A IGUALTAT|20|777,32|CONCURS|A2|1<br>1|
+|COMUNITAT I PERSONES<br>|01.02.59<br>|TECNIC/A ENSENYAMENT<br>|18<br>|822,68<br>|CONCURS<br>|A2<br>|1<br>1<br><br>|
+|COMUNITAT I PERSONES|01.02.61|TECNIC/A ESPORTS|20|777,32|CONCURS|A2|1<br>1|
+|COMUNITAT I PERSONES|010262|TECNIC/A HABITATGE|20|58662|CONCURS|A2|1<br>0|
+|<br>COMUNITAT I PERSONES|..<br>01.02.63|<br>TREBALLADOR/A SOCIAL|18|,<br>822,68|CONCURS|A2|4<br>0|
+|COMUNITAT I PERSONES<br>|01.02.64<br>|DIRECTOR/A BIBLIOTECA<br>|22<br>|751,63<br>|CONCURS<br>|A2<br>|1<br>1<br><br>|
+|COMUNITAT I PERSONES|01.02.69|CAP ACCIO CULTURAL|20|1432|CONCURS|A2|1<br>0|
+|COMUNITAT I PERSONES<br>|01.02.71<br>|CAP ACCIO SOCIAL<br>|18<br>|1477,3<br>|CONCURS<br>|A2<br>|1<br>0<br><br>|
+|COMUNITAT I PERSONES|01.02.72|RESPONSABLE DE CONSUM|20|1424,4|CONCURS|C1|1<br>1|
+|SERVEIS GENERALS<br>|01.02.05<br>|ORDENANÇA<br>|9<br>|517,43<br>|ADSCRIPCIO<br>|AP<br>|7<br>3<br><br>|
+|SERVEIS GENERALS|01.02.07|VIGILANT/A CIVIC/A|9|517,43|ADSCRIPCIO|AP|3<br>1|
+|SERVEIS GENERALS<br>SERVEIS GENERALS|01.02.13<br>01.02.28|CAP ORDENANCES<br>GESTOR/A OAC|9<br>16|666,04<br>670,96|CONCURS<br>CONCURS|AP<br>C1|1<br>0<br>1<br>1|
+|SERVEIS GENERALS|010267|TECNIC/A TRESORERIA|18|12753|CONCURS|C1|1<br>1|
+|<br>TERRITORI|..<br>01.02.01|<br>OPERARI/ARIA NETEJA|9|,<br>398,69|ADSCRIPCIO|AP|9<br>7|
+|TERRITORI<br>TERRITORI|01.02.02<br>01.02.03|OPERARI/ARIA BRIGADA<br>OPERARI/ARIA BRIGADA ESPECIALITZAT|9<br>9|458,96<br>464,15|CONCURS<br>CONCURS|AP<br>AP|5<br>5<br>1<br>1|
+|TERRITORI<br>|01.02.05<br>|ORDENANÇA<br>|9<br>|517,43<br>|ADSCRIPCIO<br>|AP<br>|5<br>4<br><br>|
+|TERRITORI|01.02.08|OFICIAL 2A JARDINER|10|536,98|CONCURS|C2|1<br>1|
+|TERRITORI<br>TERRITORI|01.02.10<br>01.02.11|OFICIAL 2A MECÀNIC-MANYÀ<br>OFICIAL 2A PINTOR|10<br>10|536,98<br>536,98|CONCURS<br>CONCURS|C2<br>C2|1<br>1<br>1<br>0|
+|TERRITORI|010212|XOFER 2A|10|53698|ADSCRIPCIO|C2|2<br>2|
+|TERRITORI|..<br>01.02.15|<br>OFICIAL 1A ELECTRICISTA|14|,<br>601,33|CONCURS|C2|1<br>1|
+|TERRITORI|01.02.16|OFICIAL 1A FUSTER|14|601,33|CONCURS|C2|2<br>2|
+|TERRITORI|01.02.17|OFICIAL 1A LAMPISTA|14|601,33|CONCURS|C2|1<br>0|
+|TERRITORI<br>|01.02.18<br>|OFICIAL 1A PALETA<br>|14<br>|601,33<br>|CONCURS<br>|C2<br>|1<br>0<br><br>|
+|TERRITORI|01.02.20|XOFER 1A|14|601,33|CONCURS|C2|2<br>1|
+|TERRITORI|01.02.23|CAP EQUIP MANTENIMENT|17|718|CONCURS|C2|3<br>3|
+|TERRITORI|01.02.24|ENCARREGAT/ADA DE NETEJA|14|785,99|CONCURS|C2|1<br>1|
+|TERRITORI|01.02.25|VIGILANT MANTENIMENT|17|718|CONCURS|C2|2<br>2|
+|TERRITORI|01.02.26|XOFER/A 1A COORDINADOR/A|15|763,34|CONCURS|C2|1<br>1|
+|TERRITORI|01.02.39|TECNIC/A AUXILIAR PAISATGE|17|950,65|CONCURS|C1|1<br>0|
+|TERRITORI|01.02.45|TECNIC/A PLANOL DE LA CIUTAT|17|950,65|CONCURS|C1|1<br>0|
+|TERRITORI|010255|TECNIC/A MANTENIMENT I VIA PUBLICA|20|77732|CONCURS|A2|1<br>1|
+|TERRITORI|..<br>01.02.68|<br>TECNIC/A MANTENIMENT I EQUIPAMENTS|20|,<br>957,91|CONCURS|A2|1<br>1|
+|||MUNICIPALS||||||
+|TERRITORI|01.02.70|RESPONSABLE ENLLUMENAT PUBLIC|14|1847|CONCURS|C2|1<br>1|
+|TERRITORI|01.02.76|CAP UNITAT DE MANTENIMENT, SERVEIS I MEDI<br>AMBIENT|<br>22|1790|CONCURS|A2|1<br>1|
+|TERRITORI|01.02.78|ADMINISTRATIU|17|771,86|ADSCRIPCIO|C1|1<br>1|
+|TERRITORI|01.02.81|TECNIC/A MANTENIMENT I SERVEIS|20|957,91|CONCURS|A2|1<br>1|
+|ALCALDIA|01.03.01|CAP GABINET ALCALDIA|22|1593,5|LLIURE<br>DESIGNACIO|A2|1<br>0|
+|ALCALDIA|010401|GERENT|30|21234|LLIURE|A1|1<br>0|
+||..|||,|<br>DESIGNACIO|||
+
+
+CD = Complement de destinació. CE = Complement específic. G = Grup de classificació. D = Dotacions. V = Vacants. 
+
+
+4
+
+<!-- pàgina 5 -->
+
+Contra l'acord definitiu d'aprovació del Pressupost es podrà interposar directament recurs Contenciós-administratiu, davant del Tribunal Superior de Justícia, en el termini de dos mesos a partir de la present publicació, sense que suspengui l'execució del present Pressupost, d'acord amb l'article 171 del Reial Decret Legislatiu 2/2004, de 5 de març, del text refós de la Llei 39/88, Reguladora de les Hisendes Locals. 
+
+El Masnou, 1 de desembre de 2016 L'alcalde, Jaume Oliveras i Maristany 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002 
+
+5
+
