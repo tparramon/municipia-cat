@@ -14,20 +14,40 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/vilajuiga/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-28",
+ "revisat": "2026-12-31",
  "resum": {
-  "total": 24,
-  "amb_text": 20,
+  "total": 25,
+  "amb_text": 21,
   "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 2,
-  "pagines": 59,
+  "pagines": 60,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
+  {
+   "id": "CS-2026-53ae01",
+   "titol": "Subvencions a entitats esportives del municipi, any 2026 — Convocatòria — BDNS: 950628 (BOPG 250)",
+   "data": "2026-12-30",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/250/2026250011483.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/250/2026250011483.pdf",
+   "fitxer": "documents/CS-2026-53ae01.md",
+   "pagines": 1,
+   "paraules": 308,
+   "sha256": "9f050398e11a253d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21145566",
+   "revisat_obsolet": null
+  },
   {
    "id": "CS-2026-167ac1",
    "titol": "Pla estratègic de subvencions — Modificació — 2026-2028 / Article 8, 16 i Annex (BOPG 246)",
@@ -149,12 +169,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2024-01b345",
-   "titol": "Ajuts per a l'adquisició de llibres de text i material escolar, curs 2024-2025 — Aprovació inicial de modificació (TA 0)",
+   "id": "CS-2024-145df6",
+   "titol": "Ajuts per a l'adquisició de llibres de text i material escolar, curs 2024-2025 — Aprovació inicial de modificació (TA)",
    "data": "2024-10-04",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=1722350006_504247&idens=1722350006",
    "pdf": "https://tauler.seu-e.cat/api/documents/b225ae09-3da9-4a61-b410-465863771917/info?ens=1722350006",
-   "fitxer": "documents/CS-2024-01b345.md",
+   "fitxer": "documents/CS-2024-145df6.md",
    "pagines": 6,
    "paraules": 2409,
    "sha256": "6f51f66793839356",
@@ -229,8 +249,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2023-bc89ec",
-   "titol": "Pla estratègic de subvencions — Aprovació inicial — 2023-2025 (TA 0)",
+   "id": "CS-2023-554f99",
+   "titol": "Pla estratègic de subvencions — Aprovació inicial — 2023-2025 (TA)",
    "data": "2023-03-01",
    "url": "https://docs.gestionaweb.cat/2063/pla-estrategic-de-subvencions-periode-2023-2025-2026635.pdf",
    "pdf": null,
@@ -369,8 +389,8 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-9e6c40",
-   "titol": "Ajuts per a l'adquisició de llibres de text i material escolar i bonificació de la matrícula de la llar d'infants els Nins, any 2023 — Aprovació inicial (TA 0)",
+   "id": "CS-2021-89e65a",
+   "titol": "Ajuts per a l'adquisició de llibres de text i material escolar i bonificació de la matrícula de la llar d'infants els Nins, any 2023 — Aprovació inicial (TA)",
    "data": "2021-05-26",
    "url": "https://www.vilajuiga.cat/ca/noticies/aprovacio-inicial-bases-reguladores-ajudes-llibres-i-material-escolar/",
    "pdf": null,
@@ -389,12 +409,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-271d27",
-   "titol": "Ajuts per a l'adquisició de llibres de text i material escolar i bonificació de la matrícula de la llar d'infants els Nins, any 2023 — Aprovació inicial (TA 0)",
+   "id": "CS-2021-a098cd",
+   "titol": "Ajuts per a l'adquisició de llibres de text i material escolar i bonificació de la matrícula de la llar d'infants els Nins, any 2023 — Aprovació inicial (TA)",
    "data": "2021-05-26",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=302783&idens=1722350006",
    "pdf": "https://tauler.seu-e.cat/api/documents/319088f7-2564-43d9-9fb6-48cf30570dbf/info?ens=1722350006",
-   "fitxer": "documents/CS-2021-271d27.md",
+   "fitxer": "documents/CS-2021-a098cd.md",
    "pagines": 6,
    "paraules": 2076,
    "sha256": "91b7f325c86c2fc6",
@@ -489,12 +509,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2019-19977d",
-   "titol": "Subvencions a entitats esportives del municipi, any 2024 — Aprovació inicial (TA 0)",
+   "id": "CS-2019-f3f331",
+   "titol": "Subvencions a entitats esportives del municipi, any 2024 — Aprovació inicial (TA)",
    "data": "2019-11-27",
    "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=230618&idens=1722350006",
    "pdf": "https://tauler.seu-e.cat/api/documents/c83d1c0a-0cf4-44e0-b858-107bff728e84/info?ens=1722350006",
-   "fitxer": "documents/CS-2019-19977d.md",
+   "fitxer": "documents/CS-2019-f3f331.md",
    "pagines": 5,
    "paraules": 1921,
    "sha256": "336976363551a4ce",
