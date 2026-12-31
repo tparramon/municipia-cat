@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08157"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/palleja/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-29"
+data: "2026-12-31"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 1791
@@ -138,8 +138,8 @@ motor: "6"
 | 2016-11-24T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2016/376b4cba-f9b9-4173-9628-b240f5c05bf9/20170324_ACTES%20DEL%20PLE%202016.008%20(24.11.2016)-%20SECRETARIA%20GRAL.-.pdf) | 376b4cba-f9b9-4173-9628-b240f5c05bf9 |
 | 2016-11-24T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2016/bf5a3237-a084-4e46-ac45-a73b9f01feb6/ACTA%20PLE%2024.11.2016%20-%20signada%20per%20Secret%e0ria%20accidental.pdf) | bf5a3237-a084-4e46-ac45-a73b9f01feb6 |
 | 2016-10-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2016/b1c5e9d5-f85c-4c89-954d-6cf30b4001aa/ACTA%20PLE%2027.10.2016.pdf) | b1c5e9d5-f85c-4c89-954d-6cf30b4001aa |
-| 2016-09-29T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2016/63a8bbb8-b61d-4b44-ab13-bf85c4adb588/ACTA%20PLE%2029.09.2016%20-%20signada%20per%20Secret%e0ria%20accidental.pdf) | 63a8bbb8-b61d-4b44-ab13-bf85c4adb588 |
 | 2016-09-29T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2016/5faac9a5-2e27-41a9-9c18-bedf5f76b7fa/20170324_ACTES%20DEL%20PLE%202016.006%20(29.09.2016)-%20SECRETARIA%20GRAL.-.pdf) | 5faac9a5-2e27-41a9-9c18-bedf5f76b7fa |
+| 2016-09-29T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2016/63a8bbb8-b61d-4b44-ab13-bf85c4adb588/ACTA%20PLE%2029.09.2016%20-%20signada%20per%20Secret%e0ria%20accidental.pdf) | 63a8bbb8-b61d-4b44-ab13-bf85c4adb588 |
 | 2016-07-28T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2016/ef8a2794-1345-48a3-84da-4c19b7e56b94/ACTA%20PLE%2028.07.2016.doc) | ef8a2794-1345-48a3-84da-4c19b7e56b94 |
 | 2016-05-30T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2016/4e72e5e8-49f3-4342-bef7-e4dc5fadf11e/ACTA%20PLE%2030.05.2016.doc) | 4e72e5e8-49f3-4342-bef7-e4dc5fadf11e |
 | 2016-05-26T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2016/4c8e14b9-ee4c-4305-917c-dc1c2a888fd0/ACTA%20PLE%2026.05.2016.doc) | 4c8e14b9-ee4c-4305-917c-dc1c2a888fd0 |
@@ -160,8 +160,8 @@ motor: "6"
 | 2015-03-26T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2015/be1b9c38-a6e8-4e96-b596-094def063cd8/ACTA%20PLE%2026.03.2015.doc) | be1b9c38-a6e8-4e96-b596-094def063cd8 |
 | 2015-01-29T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2015/91d7f505-95a5-4cc4-a8fc-3a96aa46abcb/ACTES%20PLE%2029.01.2015.doc) | 91d7f505-95a5-4cc4-a8fc-3a96aa46abcb |
 | 2014-12-22T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2014/c82239d6-3af5-469a-be5e-b315bf0bd14f/ACTA%20PLE%2022.12.2014.doc) | c82239d6-3af5-469a-be5e-b315bf0bd14f |
-| 2014-11-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2014/09364253-5e71-4c96-98b6-faf65e4a59ad/ACTA%20PLE%2027.11.2014.1.PART.doc) | 09364253-5e71-4c96-98b6-faf65e4a59ad |
 | 2014-11-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2014/0fbf4dba-b8c8-4e26-851a-083a14e7a92e/ACTA%20PLE%2027.11.2014.2.PART(%faltima).doc) | 0fbf4dba-b8c8-4e26-851a-083a14e7a92e |
+| 2014-11-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2014/09364253-5e71-4c96-98b6-faf65e4a59ad/ACTA%20PLE%2027.11.2014.1.PART.doc) | 09364253-5e71-4c96-98b6-faf65e4a59ad |
 | 2014-11-19T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2014/86c68b34-78c9-4144-8108-7fcfa3d330e4/ACTA%20PLE%2019.11.2014.doc) | 86c68b34-78c9-4144-8108-7fcfa3d330e4 |
 | 2014-10-23T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2014/4aa85106-385e-4114-b702-c73125ff148a/ACTA%20PLE%2023.10.%202014.doc) | 4aa85106-385e-4114-b702-c73125ff148a |
 | 2014-09-25T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815740003/2014/2d3bd6db-08f3-4c58-abad-96a66290eaeb/ACTA%20PLE%2025.09.2014.doc) | 2d3bd6db-08f3-4c58-abad-96a66290eaeb |
