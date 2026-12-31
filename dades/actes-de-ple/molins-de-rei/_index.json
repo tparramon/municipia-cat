@@ -14,19 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
   "portal": "https://seu-e.cat/ca/web/molinsderei/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
-  "total": 110,
-  "amb_text": 109,
+  "total": 111,
+  "amb_text": 110,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 8079,
+  "pagines": 8130,
   "ocr": 0,
-  "pendents": 159
+  "pendents": 158
  },
- "pendents": 159,
+ "pendents": 158,
  "documents": [
   {
    "id": "AP-2026-90b7fa",
@@ -2224,6 +2224,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 35,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2019-a8f8ed",
+   "titol": "Acta del Ple ordinària del 28 de novembre de 2019",
+   "data": "2019-11-28",
+   "url": "https://media.seu-e.cat/acteca/812340003/2019/0599d196-de0b-432e-88f9-b18b53fdbde8/23%202019%20esb%20Ple%20ord%2028%2011%20-%20s%20int.pdf%20creator.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/812340003/2019/0599d196-de0b-432e-88f9-b18b53fdbde8/23%202019%20esb%20Ple%20ord%2028%2011%20-%20s%20int.pdf%20creator.pdf",
+   "fitxer": "documents/AP-2019-a8f8ed.md",
+   "pagines": 51,
+   "paraules": 22427,
+   "sha256": "f67903d3bfc53762",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 51,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null

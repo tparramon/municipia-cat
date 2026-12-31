@@ -1,0 +1,34 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4dae44"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08118"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació — Plantilla (BOPB 0)"
+url: "http://bop.diba.cat/anunci/3851544"
+data: "2025-11-11"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3851544"
+fitxa: "https://cido.diba.cat/normativa_local/18464264"
+pagines: 1
+paraules: 325
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# EDICTE 
+
+En data 9 d’octubre de 2025 es va publicar al BOP l’edicte d’aprovació inicial de la modificació de la plantilla de l’exercici 2025 per a la seva exposició pública pel termini de quinze dies hàbils, en els termes establerts en l’article 169.1 del Reial Decret Legislatiu 2/2004, de 5 de març pel qual s’aprova el Text refós de la Llei Reguladora d’Hisendes Locals, durant el qual no s’han produït al·legacions ni suggeriments. 
+
+La modificació de la plantilla es considera aprovada definitivament, per la qual cosa i segons regeix l'article 169.3 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el text refós de la Llei reguladora de les Hisendes Locals; l'article 127 del Real Decret Legislatiu 781/1986, de 18 d'abril, pel qual s'aprova el text refós de les disposicions vigents en matèria de règim local; l'article 28 del Decret 214/1990, de 30 de juliol, pel qual s'aprova el reglament del personal al servei de les entitats locals, i l'article 283.4 del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local de Catalunya, es publica la modificació de la plantilla en el sentit d’incorporar en la plantilla de personal funcionari una plaça de subaltern (1.8.4) de l’escala administració general, i amortitzar una plaça d’agrupacions professionals (2.10.28) de la plantilla de personal laboral. 
+
+Contra l'aprovació definitiva de la plantilla que posa fi a la via administrativa, es pot interposar recurs contenciós administratiu davant la Sala Contenciosa Administrativa de Tribunal Superior de Justícia de Catalunya. 
+
+El Masnou, a la data de la signatura electrònica 
+
+[Firma01-01] 
+
+**L'alcalde JAUME OLIVERAS MARISTANY 03/11/2025** 
+
+Núm. expedient: X2025005783 Codi de verificació electrònic: **b1472c02-1a68-4edd-8e06-2474168f62a8**
+
