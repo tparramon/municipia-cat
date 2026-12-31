@@ -1,0 +1,169 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--f461cc"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08208"
+titol: "Estabilitat pressupostària 2n. trimestre 2023"
+url: "https://santestevesesrovires.eadministracio.cat/preview-document/5e5d1cc0-808e-40d3-afe8-354070e06ec9"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJpI9R5jYwAncq8znERDbF5QEFsiGQshaYafkPwjrBCgx-BXHFGy2e7dYOqz_xvnomWxBcahb6P1Bdm4H3A-xDMyFrsFtxxbE8pUFrzff0xHO2Ft8oMCIRYT8bNMFP_mkvILYmu4YggO-ZW7JZ4D-eN4.pdf"
+pagines: 2
+paraules: 734
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Firefox
+
+1 del
+
+09-08-208-AA-000 - Sant Esteve Sesrovires
+Entidad seleccionada: 09-08-208-AA-000 - Sant Esteve Sesrovires
+
+https://serviciostelematicosext.hacienda.gob.es/SGCIEF/Trimestrales/Ej2023/F. 3 2/PintarFormulario
+
+EJECUCIONES TRIMESTRALES DE LAS ENTIDADES LOCALES
+
+Nombre Usuario: Vera Benjumea, Isabel
+
+Ejercicio: 2023
+
+P. A. E
+
+Periodo: Trimestre 2
+
+Salir Ayuda
+
+Enviar Incidencia
+
+Cambio ejercicio/periodo
+
+F.3.2 - Resultado Estabilidad Presupuestaria Grupo ADMIN PUB
+
+(En el caso de que la Entidad este sometida a Contabilidad Empresarial el Ingreso y Gasto no Financiero ya es directamente el computable a efectos del Sistema Europeo de Cuentas) - no aplican ajustes
+
+Unidad: euros
+
+Entidad
+
+Ingreso no financiero (U
+
+Gasto no financiero (1
+
+Ajuste S.Europeo Cuentas
+
+Ajustes propia Entidad (2)
+
+Ajustes por Operaciones
+Internas
+
+Capac./Nec. Financ.
+Entidad
+
+09-08-208-AA-000 Sant Esteve Sesrovires
+
+17.527.342,02
+
+14.673.506,43
+
+1.036.179,69
+
+0,00
+
+3.890.015,28
+
+(1) Si entidad tiene presupuesto limitativo - corresponderà con los gastos e ingresos no financieros de la estimación de derechos/obligaciones reconocidos netos a 31/12/2023 (Cap. 1 a 7).
+
+Si entidad con contabilidad Empresarial - corresponderó con los gastos e ingresos no financieros (ajustados al SEC).
+
+2)5olo aparecerú cumplimentado en el caso de Entidad con presupuesto limitativo.
+
+Capacidad / Necesidad Financiación de la Corporación Local: 3.890.015,28 €
+
+Con los objetivos aplicados desde la entrada en vigor de la LO 2/2012 la CORPORACIÓN LOCAL CUMPLE CON EL OBJETIVO DE
+
+ESTABILIDAD PRESUPUESTARIA
+
+Este cumplimiento es meramente informativo al prorrogarse la suspensión de las reglas fiscales para 2023
+
+Observaciones y/o consideraciones al Cumplimiento/Incumplimiento del Objetivo de Estabilidad Presupuestaria del Grupo de Entidades que estàn dentro del Sector Administraciones Públicas de la Corporación Local
+
+Accesibilidad
+
+1.0.0 - 1.1.7 - n2
+
+Ú Volver 63 l Ú Exportar Excel Mi l Ú Exportar XML BB Ú
+
+CSS 4 I xHTML XY El vVAIL-AA
+
+12/12/2023, 15:25
+
+<!-- pàgina 2 -->
+
+Firefox https://serviciostelematicosext.hacienda.gob.es/SGCIEF/Trimestrales/Ej2023/F. 3 4/PintarFormulario
+
+EJECUCIONES TRIMESTRALES DE LAS ENTIDADES LOCALES
+
+09-08-208-AA-000 - Sant Esteve Sesrovires Nombre Usuario: Vera Benjumea, Isabel
+Entidad seleccionada: 09-08-208-AA-000 - Sant Esteve Sesrovires Ejercicio: 2023
+
+P. A.: E
+Periodo: Trimestre 2
+
+Salir Ayuda
+
+Cambio ejercicio/periodo
+
+Enviar Incidencia
+
+F.3.4 - Endeudamiento a efectos del Protocolo de Déficit Excesivo (Deuda PDE)
+
+Unidad: euros
+
+Deuda viva PDE al final del período
+
+Factoring
+sin
+Operaciones ..
+. . . recurso JReestructuración
+Operaciones / Operaciones con Institutos
+. .. Deuda con , o. o. conforme de deuda Total Deuda
+Operaciones J Emisiones con con o. . Autonómicos Otras . Asociaciones . , Otras .
+. Lo. o. . . Administraciones . . Arrendamiento mn ala comercial según . viva PDE al
+Entidad / de crédito a Jde deuda al Confirming l Entidades de l Entidades de . de Finanzas J operaciones . . público LL ... operaciones .
+La. La. publicas solo La. financiero . Decisión Decisión de final del
+corto plazo J C/P y L/P crédito crédito no 1 no de crédito privadas de deuda .
+. . FFEELL (V L de Eurostat 31 de período
+residentes J residentes clasificados Lo.
+Eurostat julio de 2012
+como AAPP o.
+31 de julio
+de 2012
+09-08-208-
+AA-000 Sant
+Est 0,00 0,00 0,00 0,00 0,00 9.892.656,01 0,00 0,00 0,00 0,00 0,00 0,00). /241.273,55) 10.133.929,56
+steve
+
+Sesrovires
+Total
+Corporación 0,00 0,00 0,00 0,00 0,00 9.892.656,01 0,00 0,00 0,00 0,00 0,00 0,00) 241.273,55) 10.133.929,56
+Local
+
+Total Deuda viva PDE: 10.133.929,56 €
+
+Observaciones y/o consideraciones al Nivel de Deuda previsto a 31-12-2023 de la Corporación Local
+
+(1) En las deudas con las Administraciones Públicas únicamente se incluiràn los préstamos con el Fondo de Financiación a Entidades Locales, que incluye el Fondo de Impulso Económico, el Fondo de Ordenación y el Fondo en
+
+liquidación para la financiación de los Pagos a Proveedores de EELL, en este último tanto si se han instrumentado a través de una operación de endeudamiento, como a través de la participación en los tributos del Estado
+(PTE).
+
+Ú Volver 63 l Ú Exportar Excel l Ú Exportar XML E3 Ú
+
+Accesibilidad 1.0.0 - 1.1.7 - n2
+
+CSS 4 I xHTML XY El vVAIL-AA
+
+1 del 12/12/2023, 15:25
+
