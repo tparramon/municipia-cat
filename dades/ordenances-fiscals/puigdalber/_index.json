@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 221,
-  "publicacions": 17,
-  "publicacions_text": 16,
-  "amb_text": 16
+  "pagines": 241,
+  "publicacions": 19,
+  "publicacions_text": 18,
+  "amb_text": 18
  },
  "exercicis": [
   2025,
@@ -384,6 +384,86 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)"
+   }
+  },
+  {
+   "id": "OF-2026-c8b40d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació inicial de modificació — OF núm. 10, taxa per serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPB)",
+   "data": "2026-12-28",
+   "url": "http://bop.diba.cat/anunci/4033641",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4033641",
+   "fitxer": "documents/OF-2026-c8b40d.md",
+   "pagines": 1,
+   "paraules": 400,
+   "sha256": "a0c1b70a355f0b1e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437613",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "OF núm. 10, taxa per serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local (BOPB)"
+   }
+  },
+  {
+   "id": "OF-2026-5450ef",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)",
+   "data": "2026-12-28",
+   "url": "http://bop.diba.cat/anunci/4033822",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4033822",
+   "fitxer": "documents/OF-2026-5450ef.md",
+   "pagines": 19,
+   "paraules": 9845,
+   "sha256": "ccf16578d740885d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 19,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22437613",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "24"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)"
    }
