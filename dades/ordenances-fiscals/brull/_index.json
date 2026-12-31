@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 208,
-  "publicacions": 10,
-  "publicacions_text": 9,
-  "amb_text": 9
+  "pagines": 259,
+  "publicacions": 11,
+  "publicacions_text": 10,
+  "amb_text": 10
  },
  "exercicis": [
   2025,
@@ -256,6 +256,49 @@
     },
     "exercici": 2027,
     "fase": "inicial",
+    "modificacio": true,
+    "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)"
+   }
+  },
+  {
+   "id": "OF-2026-2bc76d",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)",
+   "data": "2026-12-28",
+   "url": "http://bop.diba.cat/anunci/4033860",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4033860",
+   "fitxer": "documents/OF-2026-2bc76d.md",
+   "pagines": 51,
+   "paraules": 26717,
+   "sha256": "b475ac99489b7061",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (51 pàgines). S'ha transcrit el que fa referència a Brull (pàg. 1–51); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–51",
+   "pagines_text": 51,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22444953",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-PARADES": [
+      "15"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
     "modificacio": true,
     "detall": "1 ordenança fiscal sobre impostos, 1 sobre taxes i l'Ordenança general de gestió, inspecció i recaptació (BOPB)"
    }
