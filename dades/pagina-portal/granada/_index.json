@@ -11,7 +11,7 @@
   "plataforma": "seu-e",
   "tipus": "pagina-portal"
  },
- "revisat": "2026-12-30",
+ "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
   "total": 701,
@@ -7544,7 +7544,7 @@
    "fitxa": "https://cido.diba.cat/normativa_local/19075887",
    "estat": "error",
    "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf (https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf: ajtransparencia.com: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+   "motiu": "ValueError: No s'ha pogut llegir https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf (https://www.ajtransparencia.com/lagranada/wp-content/uploads/Acci%C3%B3_Govern/Estrat%C3%A8gies_i_plans/DOCUMENT-IV-s%C3%ADntesi.pdf: <urlopen error timed out>)"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4c74e8",
@@ -13302,5 +13302,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--536da5.md"
   }
  ],
- "pendents": 129
+ "pendents": 254,
+ "en_curs": true
 }
