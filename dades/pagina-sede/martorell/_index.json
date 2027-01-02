@@ -920,21 +920,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 373,
+  "total": 432,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 373,
-  "documents_text": 333,
+  "documents": 432,
+  "documents_text": 392,
   "sense_text": 1,
   "errors": 35,
-  "paraules": 1681547,
+  "paraules": 1831441,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 5124
+  "pagines_pdf": 5547
  },
  "documents": [
   {
@@ -4623,18 +4623,24 @@
    "fitxer": "documents/doc--gestio-economica--patrimoni--informacio-relativa-a-la-gestio-del-patrimoni--0d2404.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ded91a",
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--adf1f7",
    "classe": "document",
-   "tipus": "pagina-sede",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
    "ine": "08114",
-   "titol": "Membres_òrgansgovern_Gessòl",
-   "url": "https://martorell.eadministracio.cat/preview-document/f220f2f1-98e3-48ca-8d7d-2fe962210c5f",
-   "pagines": 1,
-   "paraules": 340,
-   "extraccio": "text-natiu",
+   "titol": "Memòria Policia Local_2021",
+   "url": "https://martorell.eadministracio.cat/preview-document/100794bb-c9df-481e-ab2e-6d4bfb7e6e0a",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/bd35a826-44a6-4245-9f8a-96378e5abb47/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4578,
+   "pagines": 44,
+   "extraccio": "mixt",
+   "sha256": "9748a3b2c57241f26376013c9586f2e341b4656e6f1ef09026e57957204faea6",
+   "format": "pdf",
+   "avisos": "27 de 44 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ded91a.md"
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--adf1f7.md"
   },
   {
    "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--f74d8f",
@@ -5399,23 +5405,18 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--00801e.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--218111",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ded91a",
    "classe": "document",
+   "tipus": "pagina-sede",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08114",
-   "titol": "Si busques resultats diferents, no facis sempre el mateix. Desembre 2020",
-   "url": "https://martorell.eadministracio.cat/preview-document/780793cf-3102-412b-8d06-87e7dd80c838",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/c8893b53-49b5-48a1-93ea-93785255b230/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 413,
+   "titol": "Membres_òrgansgovern_Gessòl",
+   "url": "https://martorell.eadministracio.cat/preview-document/f220f2f1-98e3-48ca-8d7d-2fe962210c5f",
    "pagines": 1,
+   "paraules": 340,
    "extraccio": "text-natiu",
-   "sha256": "7fca0b310f0323dfa3d9f9fd5d6bbcbd477562e3616f051f0f970d7742cf87db",
-   "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--218111.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--ded91a.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--262785",
@@ -5437,23 +5438,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--262785.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--541937",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--218111",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08114",
-   "titol": "Som i serem els ecologistes de Martorell. Abril 2021",
-   "url": "https://martorell.eadministracio.cat/preview-document/318eccb5-4f41-49f4-adeb-d15b125b6c89",
+   "titol": "Si busques resultats diferents, no facis sempre el mateix. Desembre 2020",
+   "url": "https://martorell.eadministracio.cat/preview-document/780793cf-3102-412b-8d06-87e7dd80c838",
    "data": null,
    "dins_de": "https://martorell.eadministracio.cat/transparency/c8893b53-49b5-48a1-93ea-93785255b230/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 397,
+   "paraules": 413,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "0a8fb689a6efbca9f4735a7d747b1566364743612fc23ff5e47bb809c00509aa",
+   "sha256": "7fca0b310f0323dfa3d9f9fd5d6bbcbd477562e3616f051f0f970d7742cf87db",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--541937.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--218111.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--565d0f",
@@ -5570,23 +5571,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--fd9d22.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3e3f43",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--541937",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "08114",
-   "titol": "Fer_politica_no_es_fer_campanya_Març_2022",
-   "url": "https://martorell.eadministracio.cat/preview-document/f818e297-8c35-4c6b-9c53-0a211886b406",
+   "titol": "Som i serem els ecologistes de Martorell. Abril 2021",
+   "url": "https://martorell.eadministracio.cat/preview-document/318eccb5-4f41-49f4-adeb-d15b125b6c89",
    "data": null,
    "dins_de": "https://martorell.eadministracio.cat/transparency/c8893b53-49b5-48a1-93ea-93785255b230/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 435,
+   "paraules": 397,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "54efa62c6aef21157c6127f107750e17b75415432ba9f2067f6341829be4aad0",
+   "sha256": "0a8fb689a6efbca9f4735a7d747b1566364743612fc23ff5e47bb809c00509aa",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3e3f43.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--541937.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--797019",
@@ -6597,24 +6598,2734 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f21eb9.md"
   },
   {
-   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--adf1f7",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d117d5",
    "classe": "document",
-   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
    "ine": "08114",
-   "titol": "Memòria Policia Local_2021",
-   "url": "https://martorell.eadministracio.cat/preview-document/100794bb-c9df-481e-ab2e-6d4bfb7e6e0a",
+   "titol": "Acord Govern Generalitat_09_01_2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/eaba2fde-dedc-4073-ab44-3e4d67844fc2",
    "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/bd35a826-44a6-4245-9f8a-96378e5abb47/",
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e54236f1-d7bd-4108-9488-ccd651511255/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 4578,
-   "pagines": 44,
-   "extraccio": "mixt",
-   "sha256": "9748a3b2c57241f26376013c9586f2e341b4656e6f1ef09026e57957204faea6",
+   "paraules": 1419,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "2553414f81e80e8a069d05f5e288b87ed33a680edaadd38e7cc81cdfddb518b4",
    "format": "pdf",
-   "avisos": "27 de 44 pagines sense capa de text, llegides amb OCR.",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--adf1f7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d117d5.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a75986",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Acord_GOV_224_2025_23setembre",
+   "url": "https://martorell.eadministracio.cat/preview-document/e7c95b5d-6db0-4656-b0c0-e590bd370ae2",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e54236f1-d7bd-4108-9488-ccd651511255/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1131,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "3ed2521c8d9bdfb534a34950266880527642781f66ac8213c3c7a4da42d77dbe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a75986.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba3e45",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Informe_dissolucio_CFPA",
+   "url": "https://martorell.eadministracio.cat/preview-document/5899ca16-22da-44ca-8609-7b5a2e9c6f43",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e54236f1-d7bd-4108-9488-ccd651511255/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1288,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "18e29ee3e3ced34b8c0f9726d465a4b1c116fc7955b9c007579e81c6ad6ba1fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba3e45.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0cfd44",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Certificat d&#039;acord d&#039;aprovació inicial de dissolució del Consorci",
+   "url": "https://martorell.eadministracio.cat/preview-document/b585cf98-579c-4502-9417-ff9bdb929b88",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e54236f1-d7bd-4108-9488-ccd651511255/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1602,
+   "pagines": 5,
+   "extraccio": "mixt",
+   "sha256": "fd13ab55a2b903c395d34fc6820cbe5e46e53f01c307078223affc0be8b48191",
+   "format": "pdf",
+   "avisos": "1 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0cfd44.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c16ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Sol·icitud de ratificació de la modificació dels estatuts del Consorci per a la Normalització Lingüística",
+   "url": "https://martorell.eadministracio.cat/preview-document/8b6c82ed-26c4-41e2-af06-a79753d7889d",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/0cf2d802-a72c-40d2-ab9a-6b1ec26985f4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 479,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "afd99161ccc44f317015c3fd0bd47ad5a1ece5402069bd1683786d89cfacad60",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c16ce.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--457c00",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Text_modificació_Estatuts_CPNL",
+   "url": "https://martorell.eadministracio.cat/preview-document/a91a41d2-b6c4-48e5-9b73-9685a6d53d7b",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/0cf2d802-a72c-40d2-ab9a-6b1ec26985f4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 7806,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "88e4318ed6a1e61b564f4ee3550037cd42f90470a39e3f3cd1e05bc6d173f069",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--457c00.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5abf97",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Informe_secretaria",
+   "url": "https://martorell.eadministracio.cat/preview-document/10cc39b2-8df9-44fb-b38d-d93bb307a156",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/0cf2d802-a72c-40d2-ab9a-6b1ec26985f4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1331,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "7d52daa91708144e9bae904b0ba56dc2a2d393dea6e8b39bd1ecf238d9e3d168",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5abf97.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c48a8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://martorell.eadministracio.cat/preview-document/9acc7cad-0467-4a63-9bef-84685e93128c",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/0cf2d802-a72c-40d2-ab9a-6b1ec26985f4/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1542,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "f516b68f33744d091d75bf7d25a92a5223b043b9d6256c28e13da0e3d60aca6b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c48a8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--58d4b6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Informe_OF19_exclusio_casals",
+   "url": "https://martorell.eadministracio.cat/preview-document/83ab68e4-0d72-4806-8d1e-2ebff9643a89",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 508,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6cae368742bd89b822250be80a3271aa3f62e02e2abcb11aa695d17bb4d9ccef",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--58d4b6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68869a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "Informe tècnic-econòmic modificació Ordenança fiscal 12 (residus sòlids)_tresorera",
+   "url": "https://martorell.eadministracio.cat/preview-document/bbf6a240-e1a5-40a7-b975-2997cbcf0cc1",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3375,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "f20bda278be19f32624d6641619f3f230ea09fa9e4a87a9c066226d5a600fb51",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68869a.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Informe tècnic-econòmic modificació Ordenança fiscal 12 (residus sòlids)_tresorera"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e0cf8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Informe_OF7_escaneig de documents",
+   "url": "https://martorell.eadministracio.cat/preview-document/9b0a2a7b-f2f3-4050-80fc-80dd25072ede",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1885,
+   "pagines": 6,
+   "extraccio": "mixt",
+   "sha256": "0bf0bd3e244351e12a81817be07fab38ee956fed0e3d9ff7701aa5e2406c20d1",
+   "format": "pdf",
+   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e0cf8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39ef54",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Informe_conjunt_modif_OOFF27",
+   "url": "https://martorell.eadministracio.cat/preview-document/846ac49e-c399-49e3-aa8c-2bec98d15601",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 794,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "9081c6a1d933b3cb9036bc8d9a7bc70db09d7d5fc6336f0f0e87d68ecd4b93ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39ef54.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--27d9dc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "08114",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://martorell.eadministracio.cat/preview-document/9a0f4ed4-f5ef-4d20-82de-3790a7b47c78",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3626,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "5dea0cba4bdb94e14d04d5a89b798e31e61abcd952e3d7217d6d1ffb29a5b559",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--27d9dc.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ef858",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "Informe tècnic-econòmic modificació Ordenança fiscal 16 (aparcament Mercat Municipal)",
+   "url": "https://martorell.eadministracio.cat/preview-document/3e0a4f75-9dc0-4354-926b-8919e50bf13c",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/1fa74623-8afb-455a-ba67-c09a9f605a9c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1162,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "dddc6dada7bf834863992c223ea8e53e76e4792777d5a4df3afdc6fe93da23c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ef858.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "16"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Informe tècnic-econòmic modificació Ordenança fiscal 16 (aparcament Mercat Municipal)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--211984",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "Informe_conjunt_intervenció_tresoreria_secretaria",
+   "url": "https://martorell.eadministracio.cat/preview-document/e857702c-2715-4238-a091-2c083fd7f2b5",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/1fa74623-8afb-455a-ba67-c09a9f605a9c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 861,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2257378afdb610a35132bf3fc166598f156e855d224ea3f49c8d069a31ac0dcc",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--211984.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES",
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "16"
+     ]
+    },
+    "detall": "Informe_conjunt_intervenció_tresoreria_secretaria"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--012d45",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "Certificat d&#039;acord",
+   "url": "https://martorell.eadministracio.cat/preview-document/311d0a89-811e-4562-a1bc-f1dde1951c98",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/1fa74623-8afb-455a-ba67-c09a9f605a9c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1677,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c20680e8066e0e6f6c6a1de50b7a3a95e84852350edfe6ad7860fef08c4d19a5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--012d45.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "16"
+     ]
+    },
+    "detall": "Certificat d'acord"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1af8cf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "00. INDEX 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/fc0f485c-7455-47e2-8258-b4e19aeee4a7",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 415,
+   "pagines": 3,
+   "extraccio": "mixt",
+   "sha256": "aa486b2aecbbcb19a8eb3eeec0c756c4e173351d3d512096afe3821cbed9704d",
+   "format": "pdf",
+   "avisos": "1 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1af8cf.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "28"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "00. INDEX 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb6659",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "1 IBI 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/5789e339-7bb8-45c4-af1b-a07a3ef8b074",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2620,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "c2b53ffe73c57398980e5585fb6d8b6962ab42582a378dd840a7db957b58808a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb6659.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "1 IBI 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b16491",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "2 IVTM 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/34275806-a7cc-4af4-9173-9e6b93b0bd97",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4195,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "521e4603bc4c3adc8bd8e1a16dbd1861671e3fd4a35ac249a6a107e710f47e8e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b16491.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "2 IVTM 2025"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3e3f43",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08114",
+   "titol": "Fer_politica_no_es_fer_campanya_Març_2022",
+   "url": "https://martorell.eadministracio.cat/preview-document/f818e297-8c35-4c6b-9c53-0a211886b406",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/c8893b53-49b5-48a1-93ea-93785255b230/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 435,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "54efa62c6aef21157c6127f107750e17b75415432ba9f2067f6341829be4aad0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3e3f43.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76e435",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "4.ICIO 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/b4a8760c-840a-4832-9324-e06424742167",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5148,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "84ae2d05bdd10e427618bf52f403fbebc43c9729825df4c43c2aae790f69bdab",
+   "format": "pdf",
+   "avisos": "1 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76e435.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "4.ICIO 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--457cd4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "5.PLUSVALUA 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/27f31d5b-dfb3-4b3c-bf64-b85cbbd8b00c",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6704,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "e2896421da166ddf400f6a33bf2221dcc8cf1892f5559db73b3220db5da2fc33",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--457cd4.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "5.PLUSVALUA 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d75768",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "6.CONTRIBUCIONS ESPECIALS 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/2f3f9c46-5169-45a1-b42a-e2ad721e3e3a",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3710,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "81d04552aa2cde09b69be8f8f12a887aa9ff748969556c80b1ff05204d4c00a6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d75768.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "6.CONTRIBUCIONS ESPECIALS 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0f533",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "7.TAXA EXPEDICIÓ DOCUMENTS 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/45c0cbac-8975-48e8-b147-48e3d8f171ac",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1644,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d352998ed1533f915fa86d4dd8d58e756fe55e1aa6b0f4488379fe504d5383a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0f533.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "7.TAXA EXPEDICIÓ DOCUMENTS 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d5aea8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08114",
+   "titol": "1 7-25-ID (G4881-25) Projecte",
+   "url": "https://martorell.eadministracio.cat/preview-document/b7dfc6d7-696d-40fb-bcab-2ad13e51c160",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/9e300dfb-3d13-4973-87fa-ddca594c9fd0/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 0,
+   "pagines": 74,
+   "extraccio": "text-natiu",
+   "sha256": "be36fd70293b8ad09600e3c7fc8f60beb75c5f559a110683cede58cb4200c05c",
+   "format": "pdf",
+   "avisos": "Document gran (74 pàgines, plànols o imatges): 74 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63bc07",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "3 IAE 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/f57283bd-214a-4c8d-ae7b-280267600782",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2774,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "91297179d951dff9c02924ec8ac99178bd784333cc10e850ad605b7ab71c8d16",
+   "format": "pdf",
+   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63bc07.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "3 IAE 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc4f10",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "8.TAXA PER LA LLICENCIA D&#039;AUTOTAXIS I ALTRES VEHICLES DE LLOGUER 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/72657252-9253-4e40-9838-dd86994bfc56",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 912,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "fbade0a87d373e0031f383221d74432ce36454c52b3823cef36a07af6b80d18d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc4f10.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "8.TAXA PER LA LLICENCIA D'AUTOTAXIS I ALTRES VEHICLES DE LLOGUER 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7453d4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "9.TAXA PER LLICÈNCIES URBANÍSTIQUES 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/7e8fda9b-4851-419b-bfc6-15f95621fc0a",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2651,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "54e1cb6fe0d3e4dd2408232860ec172f4d34c3843ea9a8da4c8105623c615185",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7453d4.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "9.TAXA PER LLICÈNCIES URBANÍSTIQUES 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ec9ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "10.ACTIVITATS 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/964384cb-0c36-487b-aafd-f6f23994d023",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2562,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "364153be1bde185bdc19fe83b92158a4c2600860a37cce2d031b5862d5fa0f3d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ec9ec.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "10.ACTIVITATS 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3fce0b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "11.CEMENTIRI 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/9bb31810-9bd9-42ce-99ce-392a3fed060d",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1427,
+   "pagines": 5,
+   "extraccio": "mixt",
+   "sha256": "257f0abdf7b635c30dad94552641833b4e5ddc7d67d314917d0a7aeafb150a22",
+   "format": "pdf",
+   "avisos": "1 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3fce0b.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "11.CEMENTIRI 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ce641",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "12. TAXA RESIDUS SÒLIDS 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/d29c731e-af68-4106-bfd5-21e677705240",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3006,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "eed1cfb2b08f8f10f98cf83d681e32ebe667734bb6070119eaecc09a66aa255f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ce641.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "12. TAXA RESIDUS SÒLIDS 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0920ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "13.RETIRADA VEHICLES 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/23a7141c-e4a9-43d4-9a4d-28e523f99e05",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 710,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ae93bfa42f58a613ea20bc56251ac8e48db4f8957c7464ec5b7c7445b4af8c55",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0920ca.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "13"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "13.RETIRADA VEHICLES 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10fae9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "14.TAXA ALTRES SERVEIS FUNERARIS 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/a56b6b4e-f15f-4253-bf6d-afe4379078f6",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1731,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "965be1d52d5ff7e479668a2212dc34d2ce2483ad53d118e8ea1a75161a8263f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--10fae9.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "14.TAXA ALTRES SERVEIS FUNERARIS 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--92ca19",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "17.FIRA 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/25ab4456-73ef-4350-9a96-0b7544c1d10d",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1263,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "78643b148fc29b672df3f0ad3fbdf09c92387ca5007a6356eb6c02724ae35a67",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--92ca19.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "17.FIRA 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0b072",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "15.TAXA SERVEI ATENCIO PERSONES 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/b45354fb-af64-43b0-90ad-638b65e63039",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6850,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "38b90e81e893a6d4e27f5a622c3a66ae8846306997d180f7da6cdac2746463cd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0b072.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2025,
+    "detall": "15.TAXA SERVEI ATENCIO PERSONES 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef8f1a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "16.TAXA EST.VEHICLES PK BIBLIOTECA 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/d86e4a44-fa1f-4b45-8fb9-138887d3363b",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 841,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "021533c395a11e3a89b67b30f94a1caca0fe31d127c096c10d8567bef958a224",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef8f1a.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "16"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "16.TAXA EST.VEHICLES PK BIBLIOTECA 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc789c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "18.ANIMALS DE COMPANYIA 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/6a55d720-7626-45df-b3cd-f17db36710e8",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 948,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a3b87fac522f792608d4f845e715179f9d6f40b38438d8086c3acd420a1efec9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc789c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "18"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "18.ANIMALS DE COMPANYIA 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fc06d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "19.DRETS D&#039;EXAMEN 2025",
+   "url": "https://martorell.eadministracio.cat/preview-document/49b8e0af-1e75-453a-bb87-994a4599b21e",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 747,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3fb8f7fe36f148a3f26e72b023e9a7ed699f9ce5b3445e089aa9e643c485bc7a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2fc06d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "19.DRETS D'EXAMEN 2025"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86ead2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "00.INDEX 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/3841620f-e015-4932-b9e5-4584ced39ad3",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 402,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "81dbf09c2360e8b22e5e0a731195b6f440569e712a73eb45b379f3eec74f1edc",
+   "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86ead2.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "28"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "00.INDEX 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a58359",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "1.IBI 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/97d10a0b-28c6-44d4-85bd-9dd2d77310ba",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2313,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "bea00c2397e02ccf571a722cd7824995780718b38d11994921336542287d6f75",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a58359.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "1.IBI 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d69723",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "3 IAE 2024_RECTIFICADA",
+   "url": "https://martorell.eadministracio.cat/preview-document/98c6c572-c2bf-41a4-96ad-91a7db8d5591",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2714,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "339a9cf653f1bc5d1c5fade685b5d74f338aba8cedd35749392acaebf6927bd4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d69723.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "3 IAE 2024_RECTIFICADA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac6066",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "2 IVTM 2024_RECTIFICADA",
+   "url": "https://martorell.eadministracio.cat/preview-document/4610a142-17d8-4192-b0ca-34634700ba91",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4171,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "ef3c631e57cb1af83d22060ce12cbd82f2f6367874700c43d047a1d2f9eb3310",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ac6066.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "2 IVTM 2024_RECTIFICADA"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--affd30",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "5.PLUSVALUA 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/9fc953ff-ebf4-4a25-bc19-f62a570b52b5",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6685,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "3eef93ec73b82a4cfb1963d0a2ea20a578aae615aac1edcfa6c61dd9fc35033f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--affd30.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "5.PLUSVALUA 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--afcfa7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "4.ICIO 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/164ec4ba-4146-44fb-aff4-df4c0e5dc135",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5240,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "76af5f80a9b9d800ad9d944857aaa948dda35c156d400fb5cd05bbb12ab30171",
+   "format": "pdf",
+   "avisos": "1 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--afcfa7.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "4.ICIO 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01aa27",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "7.TAXA EXPEDICIÓ DOCUMENTS 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/926c709c-5508-48c5-814e-193440244aec",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1541,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "6480af22a97d1fb8b15e639599cd99897e5197f3735c95994e381e0231fdc60c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--01aa27.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "7.TAXA EXPEDICIÓ DOCUMENTS 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9feb8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "6.CONTRIBUCIONS ESPECIALS 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/215748e4-9c3a-4361-b18b-cd6f152bf25b",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3690,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "78cf784676bc9994268940370aa3b8b5522e336b986698a8e821991123b4215c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9feb8.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "6.CONTRIBUCIONS ESPECIALS 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1123e5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "8.TAXA PER LA LLICENCIA D&#039;AUTOTAXIS I ALTRES VEHICLES DE LLOGUER 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/35084298-7b09-4296-839a-814664ec3265",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 911,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ea1586642ac7f6fe05db7147bc34317319c2fb0c8ffb0066190ed8488a600581",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1123e5.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "8"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "8.TAXA PER LA LLICENCIA D'AUTOTAXIS I ALTRES VEHICLES DE LLOGUER 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--580a22",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "9.TAXA PER LLICÈNCIES URBANÍSTIQUES 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/08540731-3126-4ad6-a622-9224767a22a2",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2643,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "a74509ec3bb8f49a67a59f9106e067a2c239dcfe5f56a220325ffdb9fb6e0c6f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--580a22.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "9.TAXA PER LLICÈNCIES URBANÍSTIQUES 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7f304",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "10.ACTIVITATS 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/8a607955-6f2a-41ba-ad47-b35a7e5afe3b",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2535,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "763465b80aa46f16302ac174bec4beec0d402fb16e1e99335d9e86d42f7dba3d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7f304.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "10.ACTIVITATS 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3bfae8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "11.CEMENTIRI 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/6c4fea45-2b04-4ef3-8d81-e7f7a0d945ba",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1426,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "9056b232aba872162177c42cd59df400222b7f654038c978278d0062e9115436",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3bfae8.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "11.CEMENTIRI 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--502685",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "13.RETIRADA VEHICLES 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/7e9e6995-d489-4445-ac87-9d219aa744c0",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 710,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "032db236a0051c902b194a98d200b352721e2506fa4178ecff1b2d476d1792d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--502685.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "13"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "13.RETIRADA VEHICLES 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fb3829",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "12.TAXA RESIDUS SÒLIDS 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/fbb3eb65-d5be-47f7-8894-a6e60cd8d5d8",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3002,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "963cac329b59a88eb13d31e5bb9b211a329a42d789bf74980d299b4bad175245",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fb3829.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "12.TAXA RESIDUS SÒLIDS 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a39d32",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "14.TAXA ALTRES SERVEIS FUNERARIS 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/89d4ee0f-d996-4372-9407-127c229fb4c9",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1732,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "f36b8622777acd4d5e17ab9817f7961b0bdfb207e02855ccd7f305326d568d7a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a39d32.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "14.TAXA ALTRES SERVEIS FUNERARIS 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6724fd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "16.TAXA EST.VEHICLES PK BIBLIOTECA 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/457c3c6d-23f9-4a3c-b88f-d969fa65f330",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 834,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "bd7000d0bf5313a40e37480ba859239e02005ce306905fee72c440ae06c58bd1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6724fd.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "16"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "16.TAXA EST.VEHICLES PK BIBLIOTECA 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1a106",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "17.FIRA 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/e8f6f78c-bbcf-4bdd-9a3b-69c0a051a6b4",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1262,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "96046c2586e0af5689ba47b135d39b43303907a7263f37de70b61eefe4eae6ca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d1a106.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "17.FIRA 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--027340",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "15.TAXA SERVEI ATENCIO PERSONES 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/f41dc255-6a65-45b6-889a-3c42cf6f8ebd",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6829,
+   "pagines": 22,
+   "extraccio": "text-natiu",
+   "sha256": "f091ed3af502d3056e0d6acc70b116377c30dc4e5da4457b6f811dce17c3d120",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--027340.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2024,
+    "detall": "15.TAXA SERVEI ATENCIO PERSONES 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6449ae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "18.ANIMALS DE COMPANYIA 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/ab219c33-daa4-45a5-88d0-5c220f799ce1",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 948,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "f2e77eed80291f89f63bf999a902425402bc7c0e352436ac4e03e284ec32f4ec",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6449ae.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "18"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "18.ANIMALS DE COMPANYIA 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5a2dc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "19.DRETS D&#039;EXAMEN 2024",
+   "url": "https://martorell.eadministracio.cat/preview-document/97718c6c-04c4-45c2-a221-5c196b733f5a",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/e49b69e4-c3fe-4574-8536-0443ae8565e8/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 747,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7d950c2a8ae2d094991d1e38edc3b4a866673f108d7983eb06d29e9a87f3effe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5a2dc.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "19.DRETS D'EXAMEN 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--14a0d8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "00. INDEX 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/d811ddc2-39c1-4c4f-b4e4-3edad9b70fca",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 335,
+   "pagines": 2,
+   "extraccio": "mixt",
+   "sha256": "7351be806d0cef3567a24e492dfed4ec7809f53a8cd4b8ccc21696a6b91bee54",
+   "format": "pdf",
+   "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--14a0d8.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "28"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "00. INDEX 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff84a3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "1 IBI 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/8d9b5b50-526f-43ee-aa60-96327fc820a0",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2298,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "987e499d6d402cd6b081501f94e8227d61fb294347c94e2a4cca46c3e544b24d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff84a3.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "1 IBI 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--081dd4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "2.IVTM 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/318a58e1-c344-4d30-bc09-acde94df95e9",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4148,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "7c41ab64901d024ed1741f1402c92c4c46ad033f60e12aa64a62d9e1aa3dbf05",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--081dd4.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "2.IVTM 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c0cd59",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "3. IAE 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/f19a6b8c-7636-4934-bd58-8efbeee657c7",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2747,
+   "pagines": 10,
+   "extraccio": "mixt",
+   "sha256": "1401110f597707db46f6398140e7bdc74ab91847c01697abe893661d18d2668a",
+   "format": "pdf",
+   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c0cd59.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "3. IAE 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b637cb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "4.ICIO 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/c2408a96-6039-4fb3-81a3-0f1480a6905d",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5238,
+   "pagines": 16,
+   "extraccio": "mixt",
+   "sha256": "0f5240a20a12f80a1b9778dc3157eb963ad93837ad62934ce6dc615ad2405140",
+   "format": "pdf",
+   "avisos": "1 de 16 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b637cb.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "4.ICIO 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--919f39",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "5.PLUSVALUA 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/b74212fd-f0b8-4d4d-93b9-a5f674cdaa39",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6680,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "107427121304db565cebdf3cf67319a27cf8e0120f3bf0da73fe139860f18837",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--919f39.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "5.PLUSVALUA 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ba3a6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "7.TAXA EXPEDICIÓ DOCUMENTS 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/945a0790-00a3-45dd-9cf8-a3ac3bdf5e48",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1539,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ddd9d1b3757395837b041c3583723967a153b1474072956aadda3bc7e97218fe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5ba3a6.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "7.TAXA EXPEDICIÓ DOCUMENTS 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--48ac37",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "6.CONTRIBUCIONS ESPECIALS 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/4591b1d5-c91b-4493-8783-efdbb29fb5f0",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3690,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "ef27c2460c8c0c2e0dd6412e37b18c95b42568e57005accde547c42eb541360c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--48ac37.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "6.CONTRIBUCIONS ESPECIALS 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4efb3b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "8.TAXA PER LA LLICENCIA D&#039;AUTOTAXIS I ALTRES VEHICLES DE LLOGUER 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/e3cdce71-d986-4c18-b296-904f47353479",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 911,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a77fd5be7ac5e3a926893ce19401095cba7207b1217155eb0dae305d88a99562",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4efb3b.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "8"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "8.TAXA PER LA LLICENCIA D'AUTOTAXIS I ALTRES VEHICLES DE LLOGUER 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe9ef9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "10.ACTIVITATS 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/20b741c1-aa16-490a-a138-b1b0f279fa12",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2529,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "92ba369b572ed3309ff30834177c619ac60a5ef20dfc8f55daf8e86ef9046f2a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe9ef9.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "10.ACTIVITATS 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a51a34",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "9.TAXA PER LLICÈNCIES URBANÍSTIQUES 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/11b82560-16ca-4a76-853a-9f84c5c57375",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2644,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "5664aefba28a2a098813ccc7157885ae3c8f18b30e204582f7ca9687b36b2a6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a51a34.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "9"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "9.TAXA PER LLICÈNCIES URBANÍSTIQUES 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68c4d7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "12. TAXA RESIDUS SÒLIDS 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/65bcfe78-7bca-4562-8949-ad026722af5c",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2980,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "44e2f73595f3725997726daea8f1a60a7c3f79a89d0f6faf12d52e1ca16c66e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68c4d7.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "12. TAXA RESIDUS SÒLIDS 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--05e7d8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "11.CEMENTIRI 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/f3a7669d-dccd-45ae-9aef-a628f0d99e5a",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1441,
+   "pagines": 5,
+   "extraccio": "mixt",
+   "sha256": "f6cbd58f1fa6db4b389269c600b65abbc46b7391a7eaedd8b07a623dc344160a",
+   "format": "pdf",
+   "avisos": "1 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--05e7d8.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "11"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "11.CEMENTIRI 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f77cd1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "13.RETIRADA VEHICLES 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/b6ebcb96-4d56-4731-8361-cf6d7faa3418",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 710,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "66842f6c336b9ccbbcac09e08f4ecbb0663e81fae713f88316a81e0410ee41b4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f77cd1.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "13"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "13.RETIRADA VEHICLES 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e6ebc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "14.TAXA ALTRES SERVEIS FUNERARIS 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/bb43a639-c1b5-4534-bf08-ad193a4030f1",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1707,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "eae36527a743ec36df0f863ea4dca0dfa0a4eba7cbac9f8c4d9b225e5249989a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0e6ebc.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "14"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "14.TAXA ALTRES SERVEIS FUNERARIS 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--908c20",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "16.TAXA EST.VEHICLES PK BIBLIOTECA 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/ac8c3819-6d97-4974-b26a-f1abc3f2b60a",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 834,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "5cec022c287b630d3fede43d224a079bbd8513348657dc97d104059449ca0129",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--908c20.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "16"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "16.TAXA EST.VEHICLES PK BIBLIOTECA 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--333ceb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "17.FIRA 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/af98ccae-382c-4058-8982-56b371399cda",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1336,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9b97be6d3302accae1602129258e6f204c73d13b4fc84a7ac454c7bb511b6ada",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--333ceb.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "17.FIRA 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95f0bf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "15.TAXA SERVEI ATENCIO PERSONES 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/89de0b66-a75c-4aed-a0bd-9724b255e636",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 6892,
+   "pagines": 22,
+   "extraccio": "mixt",
+   "sha256": "d9228df8a363eb548fdfdfb8d16ffbd10e9728a7f1703fed4907d4c9bd872d7e",
+   "format": "pdf",
+   "avisos": "1 de 22 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95f0bf.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "exercici": 2023,
+    "detall": "15.TAXA SERVEI ATENCIO PERSONES 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58e41d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "18.ANIMALS DE COMPANYIA 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/b0ca99d9-52cd-4bec-a899-95c1b5adcb87",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 948,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "444b39e770979d1a12605ac844a3f5a51af4f97d48cecaf361b036f82342bde1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58e41d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ANIMALS": [
+      "18"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "18.ANIMALS DE COMPANYIA 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6faac3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "19.DRETS D&#039;EXAMEN 2023",
+   "url": "https://martorell.eadministracio.cat/preview-document/97d5e3aa-0bd0-4f4e-be03-186433cc1ab3",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/89a38c3d-248e-49ad-a055-089abfe28b90/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 741,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "aa4ce5721ba338303d8fc0a88fa64db9b8d7dacece8d6cc5dc269c4f5c0f6f78",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6faac3.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "19"
+     ]
+    },
+    "exercici": 2023,
+    "detall": "19.DRETS D'EXAMEN 2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--778e18",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "1 IBI 2026",
+   "url": "https://martorell.eadministracio.cat/preview-document/3166cd29-fa39-4711-92af-dbae484b3643",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/8c244146-4057-46f6-84c9-1fae96634429/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2638,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "a44ac98d04745380a7a4d1aa6fd5645bc9a4574692a16e463cfe1b1bd24f348b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--778e18.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "1 IBI 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91ef68",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "00. INDEX 2026",
+   "url": "https://martorell.eadministracio.cat/preview-document/2d74e5d8-30e2-44a1-9f97-401fc2d6ff9d",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/8c244146-4057-46f6-84c9-1fae96634429/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 416,
+   "pagines": 3,
+   "extraccio": "mixt",
+   "sha256": "8fc2c5d2bd66bb97c772fcb91e034e15b113328b57a32370887084140860a70e",
+   "format": "pdf",
+   "avisos": "1 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--91ef68.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "28"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "00. INDEX 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--de6909",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "3 IAE 2026",
+   "url": "https://martorell.eadministracio.cat/preview-document/274ad0b8-2210-44b4-902a-f4d391f49ff1",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/8c244146-4057-46f6-84c9-1fae96634429/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2764,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "64a8d613ef31c7988d402006d8624df28a67265a3ba7a017470bd69805c2fee0",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--de6909.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "3"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "3 IAE 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe7517",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "2 IVTM 2026",
+   "url": "https://martorell.eadministracio.cat/preview-document/e9b0e89a-7d8c-4fa3-82f3-ab0e9452f7d4",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/8c244146-4057-46f6-84c9-1fae96634429/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4162,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "ab0fc9936ea219bd938d1397bf8daf02986ab5fe42cca29535af07a77c48393c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fe7517.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "2 IVTM 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51d55e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "4.ICIO 2026",
+   "url": "https://martorell.eadministracio.cat/preview-document/4d046aaf-9748-4b22-8c92-feb49fefc804",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/8c244146-4057-46f6-84c9-1fae96634429/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5152,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "c19dfea6044145b9f6ff6f27bd372a5b494e427c6d8c8efedc575a9c78919d8e",
+   "format": "pdf",
+   "avisos": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51d55e.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "4.ICIO 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--392ae5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08114",
+   "titol": "6.CONTRIBUCIONS ESPECIALS 2026",
+   "url": "https://martorell.eadministracio.cat/preview-document/c50170a5-5adc-4264-b1eb-6ede41aee1a4",
+   "data": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/8c244146-4057-46f6-84c9-1fae96634429/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3710,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "783dc9825938984e176f04b2ac0b4180f8e05f990d524b79f34037e919791777",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--392ae5.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "6.CONTRIBUCIONS ESPECIALS 2026"
+   }
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--243785",
@@ -6647,26 +9358,6 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d5aea8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
-   "ine": "08114",
-   "titol": "1 7-25-ID (G4881-25) Projecte",
-   "url": "https://martorell.eadministracio.cat/preview-document/b7dfc6d7-696d-40fb-bcab-2ad13e51c160",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/9e300dfb-3d13-4973-87fa-ddca594c9fd0/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 0,
-   "pagines": 74,
-   "extraccio": "text-natiu",
-   "sha256": "be36fd70293b8ad09600e3c7fc8f60beb75c5f559a110683cede58cb4200c05c",
-   "format": "pdf",
-   "avisos": "Document gran (74 pàgines, plànols o imatges): 74 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--9e33fe",
@@ -6765,22 +9456,6 @@
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dd0f0b",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "08114",
-   "titol": "Servei i Proximitat - Setembre 2019",
-   "url": "https://martorell.eadministracio.cat/preview-document/fdc57a70-ae11-4226-8684-486e86388436",
-   "data": null,
-   "pdf": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/d66ad9de-972e-4f7d-b1ae-37f4198a5640/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
-  },
-  {
    "id": "doc--participacio--processos-participatius-en-tramit--387bc5",
    "classe": "document",
    "seccio": "participacio/processos-participatius-en-tramit",
@@ -6790,6 +9465,22 @@
    "data": null,
    "pdf": null,
    "dins_de": "https://martorell.eadministracio.cat/transparency/f597542b-3e41-43fc-9348-dca50be492cd/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--dd0f0b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "08114",
+   "titol": "Servei i Proximitat - Setembre 2019",
+   "url": "https://martorell.eadministracio.cat/preview-document/fdc57a70-ae11-4226-8684-486e86388436",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://martorell.eadministracio.cat/transparency/d66ad9de-972e-4f7d-b1ae-37f4198a5640/",
    "tipus": "pagina-sede",
    "node": "sede",
    "estat": "error",
@@ -7205,580 +9896,23 @@
    "motiu": "ValueError: El visor no porta cap PDF a dins (token caducat)."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a75986",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Acord_GOV_224_2025_23setembre",
-   "url": "https://martorell.eadministracio.cat/preview-document/e7c95b5d-6db0-4656-b0c0-e590bd370ae2",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/e54236f1-d7bd-4108-9488-ccd651511255/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1131,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "3ed2521c8d9bdfb534a34950266880527642781f66ac8213c3c7a4da42d77dbe",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a75986.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba3e45",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Informe_dissolucio_CFPA",
-   "url": "https://martorell.eadministracio.cat/preview-document/5899ca16-22da-44ca-8609-7b5a2e9c6f43",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/e54236f1-d7bd-4108-9488-ccd651511255/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1288,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "18e29ee3e3ced34b8c0f9726d465a4b1c116fc7955b9c007579e81c6ad6ba1fe",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ba3e45.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d117d5",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Acord Govern Generalitat_09_01_2024",
-   "url": "https://martorell.eadministracio.cat/preview-document/eaba2fde-dedc-4073-ab44-3e4d67844fc2",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/e54236f1-d7bd-4108-9488-ccd651511255/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1419,
-   "pagines": 4,
-   "extraccio": "ocr",
-   "sha256": "2553414f81e80e8a069d05f5e288b87ed33a680edaadd38e7cc81cdfddb518b4",
-   "format": "pdf",
-   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d117d5.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0cfd44",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Certificat d&#039;acord d&#039;aprovació inicial de dissolució del Consorci",
-   "url": "https://martorell.eadministracio.cat/preview-document/b585cf98-579c-4502-9417-ff9bdb929b88",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/e54236f1-d7bd-4108-9488-ccd651511255/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1602,
-   "pagines": 5,
-   "extraccio": "mixt",
-   "sha256": "fd13ab55a2b903c395d34fc6820cbe5e46e53f01c307078223affc0be8b48191",
-   "format": "pdf",
-   "avisos": "1 de 5 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0cfd44.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c16ce",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Sol·icitud de ratificació de la modificació dels estatuts del Consorci per a la Normalització Lingüística",
-   "url": "https://martorell.eadministracio.cat/preview-document/8b6c82ed-26c4-41e2-af06-a79753d7889d",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/0cf2d802-a72c-40d2-ab9a-6b1ec26985f4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 479,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "afd99161ccc44f317015c3fd0bd47ad5a1ece5402069bd1683786d89cfacad60",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6c16ce.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5abf97",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Informe_secretaria",
-   "url": "https://martorell.eadministracio.cat/preview-document/10cc39b2-8df9-44fb-b38d-d93bb307a156",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/0cf2d802-a72c-40d2-ab9a-6b1ec26985f4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1331,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "7d52daa91708144e9bae904b0ba56dc2a2d393dea6e8b39bd1ecf238d9e3d168",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5abf97.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c48a8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://martorell.eadministracio.cat/preview-document/9acc7cad-0467-4a63-9bef-84685e93128c",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/0cf2d802-a72c-40d2-ab9a-6b1ec26985f4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1542,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "f516b68f33744d091d75bf7d25a92a5223b043b9d6256c28e13da0e3d60aca6b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7c48a8.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--457c00",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Text_modificació_Estatuts_CPNL",
-   "url": "https://martorell.eadministracio.cat/preview-document/a91a41d2-b6c4-48e5-9b73-9685a6d53d7b",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/0cf2d802-a72c-40d2-ab9a-6b1ec26985f4/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 7806,
-   "pagines": 18,
-   "extraccio": "text-natiu",
-   "sha256": "88e4318ed6a1e61b564f4ee3550037cd42f90470a39e3f3cd1e05bc6d173f069",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--457c00.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--58d4b6",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Informe_OF19_exclusio_casals",
-   "url": "https://martorell.eadministracio.cat/preview-document/83ab68e4-0d72-4806-8d1e-2ebff9643a89",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 508,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "6cae368742bd89b822250be80a3271aa3f62e02e2abcb11aa695d17bb4d9ccef",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--58d4b6.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68869a",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf2dd2",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08114",
-   "titol": "Informe tècnic-econòmic modificació Ordenança fiscal 12 (residus sòlids)_tresorera",
-   "url": "https://martorell.eadministracio.cat/preview-document/bbf6a240-e1a5-40a7-b975-2997cbcf0cc1",
+   "titol": "5.PLUSVALUA 2026",
+   "url": "https://martorell.eadministracio.cat/preview-document/af0005a4-0c03-4768-b2e2-3e5b276fe6a5",
    "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
+   "dins_de": "https://martorell.eadministracio.cat/transparency/8c244146-4057-46f6-84c9-1fae96634429/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 3375,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "f20bda278be19f32624d6641619f3f230ea09fa9e4a87a9c066226d5a600fb51",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68869a.md",
-   "classificacio": {
-    "codis": [
-     "TX-RESIDUS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-RESIDUS": [
-      "12"
-     ]
-    },
-    "fase": "modificacio",
-    "modificacio": true,
-    "detall": "Informe tècnic-econòmic modificació Ordenança fiscal 12 (residus sòlids)_tresorera"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e0cf8",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Informe_OF7_escaneig de documents",
-   "url": "https://martorell.eadministracio.cat/preview-document/9b0a2a7b-f2f3-4050-80fc-80dd25072ede",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1885,
-   "pagines": 6,
-   "extraccio": "mixt",
-   "sha256": "0bf0bd3e244351e12a81817be07fab38ee956fed0e3d9ff7701aa5e2406c20d1",
-   "format": "pdf",
-   "avisos": "1 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9e0cf8.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39ef54",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Informe_conjunt_modif_OOFF27",
-   "url": "https://martorell.eadministracio.cat/preview-document/846ac49e-c399-49e3-aa8c-2bec98d15601",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 794,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "9081c6a1d933b3cb9036bc8d9a7bc70db09d7d5fc6336f0f0e87d68ecd4b93ae",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--39ef54.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ef858",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "Informe tècnic-econòmic modificació Ordenança fiscal 16 (aparcament Mercat Municipal)",
-   "url": "https://martorell.eadministracio.cat/preview-document/3e0a4f75-9dc0-4354-926b-8919e50bf13c",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/1fa74623-8afb-455a-ba67-c09a9f605a9c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1162,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "dddc6dada7bf834863992c223ea8e53e76e4792777d5a4df3afdc6fe93da23c5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2ef858.md",
-   "classificacio": {
-    "codis": [
-     "TX-PARADES",
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-PARADES": [
-      "16"
-     ],
-     "TX-ESTACIONAMENT": [
-      "16"
-     ]
-    },
-    "fase": "modificacio",
-    "modificacio": true,
-    "detall": "Informe tècnic-econòmic modificació Ordenança fiscal 16 (aparcament Mercat Municipal)"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--211984",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "Informe_conjunt_intervenció_tresoreria_secretaria",
-   "url": "https://martorell.eadministracio.cat/preview-document/e857702c-2715-4238-a091-2c083fd7f2b5",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/1fa74623-8afb-455a-ba67-c09a9f605a9c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 861,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "2257378afdb610a35132bf3fc166598f156e855d224ea3f49c8d069a31ac0dcc",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--211984.md",
-   "classificacio": {
-    "codis": [
-     "TX-PARADES",
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "TX-PARADES": [
-      "16"
-     ],
-     "TX-ESTACIONAMENT": [
-      "16"
-     ]
-    },
-    "detall": "Informe_conjunt_intervenció_tresoreria_secretaria"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--27d9dc",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "08114",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://martorell.eadministracio.cat/preview-document/9a0f4ed4-f5ef-4d20-82de-3790a7b47c78",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/34e5cd7a-3878-4095-9f3b-4b93866e8150/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3626,
-   "pagines": 11,
-   "extraccio": "text-natiu",
-   "sha256": "5dea0cba4bdb94e14d04d5a89b798e31e61abcd952e3d7217d6d1ffb29a5b559",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--27d9dc.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--012d45",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "Certificat d&#039;acord",
-   "url": "https://martorell.eadministracio.cat/preview-document/311d0a89-811e-4562-a1bc-f1dde1951c98",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/1fa74623-8afb-455a-ba67-c09a9f605a9c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1677,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "c20680e8066e0e6f6c6a1de50b7a3a95e84852350edfe6ad7860fef08c4d19a5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--012d45.md",
-   "classificacio": {
-    "codis": [
-     "TX-ESTACIONAMENT"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.85,
-    "contingut": "base",
-    "numeros": {
-     "TX-ESTACIONAMENT": [
-      "16"
-     ]
-    },
-    "detall": "Certificat d'acord"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1af8cf",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "00. INDEX 2025",
-   "url": "https://martorell.eadministracio.cat/preview-document/fc0f485c-7455-47e2-8258-b4e19aeee4a7",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 415,
-   "pagines": 3,
-   "extraccio": "mixt",
-   "sha256": "aa486b2aecbbcb19a8eb3eeec0c756c4e173351d3d512096afe3821cbed9704d",
-   "format": "pdf",
-   "avisos": "1 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1af8cf.md",
-   "classificacio": {
-    "codis": [
-     "TX-GENERAL"
-    ],
-    "metode": "regla-cos",
-    "versio_cataleg": 2,
-    "confianca": 0.7,
-    "contingut": "base",
-    "numeros": {
-     "TX-GENERAL": [
-      "28"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "00. INDEX 2025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb6659",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "1 IBI 2025",
-   "url": "https://martorell.eadministracio.cat/preview-document/5789e339-7bb8-45c4-af1b-a07a3ef8b074",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2620,
-   "pagines": 7,
-   "extraccio": "text-natiu",
-   "sha256": "c2b53ffe73c57398980e5585fb6d8b6962ab42582a378dd840a7db957b58808a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb6659.md",
-   "classificacio": {
-    "codis": [
-     "IBI"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IBI": [
-      "1"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "1 IBI 2025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b16491",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "2 IVTM 2025",
-   "url": "https://martorell.eadministracio.cat/preview-document/34275806-a7cc-4af4-9173-9e6b93b0bd97",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 4195,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "521e4603bc4c3adc8bd8e1a16dbd1861671e3fd4a35ac249a6a107e710f47e8e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b16491.md",
-   "classificacio": {
-    "codis": [
-     "IVTM"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IVTM": [
-      "2"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "2 IVTM 2025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63bc07",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "3 IAE 2025",
-   "url": "https://martorell.eadministracio.cat/preview-document/f57283bd-214a-4c8d-ae7b-280267600782",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 2774,
-   "pagines": 10,
-   "extraccio": "mixt",
-   "sha256": "91297179d951dff9c02924ec8ac99178bd784333cc10e850ad605b7ab71c8d16",
-   "format": "pdf",
-   "avisos": "1 de 10 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63bc07.md",
-   "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IAE": [
-      "3"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "3 IAE 2025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76e435",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "4.ICIO 2025",
-   "url": "https://martorell.eadministracio.cat/preview-document/b4a8760c-840a-4832-9324-e06424742167",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 5148,
-   "pagines": 16,
-   "extraccio": "mixt",
-   "sha256": "84ae2d05bdd10e427618bf52f403fbebc43c9729825df4c43c2aae790f69bdab",
-   "format": "pdf",
-   "avisos": "1 de 16 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76e435.md",
-   "classificacio": {
-    "codis": [
-     "ICIO"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "ICIO": [
-      "4"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "4.ICIO 2025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--457cd4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "5.PLUSVALUA 2025",
-   "url": "https://martorell.eadministracio.cat/preview-document/27f31d5b-dfb3-4b3c-bf64-b85cbbd8b00c",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 6704,
+   "paraules": 6721,
    "pagines": 14,
    "extraccio": "text-natiu",
-   "sha256": "e2896421da166ddf400f6a33bf2221dcc8cf1892f5559db73b3220db5da2fc33",
+   "sha256": "f59085aa820525aa6fe423cf3b102b335b20c7ba935b6ea550a7a4e1ad918b99",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--457cd4.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cf2dd2.md",
    "classificacio": {
     "codis": [
      "IIVTNU"
@@ -7792,83 +9926,13 @@
       "5"
      ]
     },
-    "exercici": 2025,
-    "detall": "5.PLUSVALUA 2025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d75768",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "6.CONTRIBUCIONS ESPECIALS 2025",
-   "url": "https://martorell.eadministracio.cat/preview-document/2f3f9c46-5169-45a1-b42a-e2ad721e3e3a",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 3710,
-   "pagines": 9,
-   "extraccio": "text-natiu",
-   "sha256": "81d04552aa2cde09b69be8f8f12a887aa9ff748969556c80b1ff05204d4c00a6",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d75768.md",
-   "classificacio": {
-    "codis": [
-     "CE"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "CE": [
-      "6"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "6.CONTRIBUCIONS ESPECIALS 2025"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0f533",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08114",
-   "titol": "7.TAXA EXPEDICIÓ DOCUMENTS 2025",
-   "url": "https://martorell.eadministracio.cat/preview-document/45c0cbac-8975-48e8-b147-48e3d8f171ac",
-   "data": null,
-   "dins_de": "https://martorell.eadministracio.cat/transparency/4edc5113-5edc-4985-bc32-aec2aff4be4c/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 1644,
-   "pagines": 4,
-   "extraccio": "text-natiu",
-   "sha256": "d352998ed1533f915fa86d4dd8d58e756fe55e1aa6b0f4488379fe504d5383a4",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d0f533.md",
-   "classificacio": {
-    "codis": [
-     "TX-DOCUMENTS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-DOCUMENTS": [
-      "7"
-     ]
-    },
-    "exercici": 2025,
-    "detall": "7.TAXA EXPEDICIÓ DOCUMENTS 2025"
+    "exercici": 2026,
+    "detall": "5.PLUSVALUA 2026"
    }
   }
  ],
- "pendents": 1001,
+ "pendents": 942,
  "avisos": [
-  "martorell: 966 dels 1026 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
+  "martorell: 907 dels 967 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
 }
