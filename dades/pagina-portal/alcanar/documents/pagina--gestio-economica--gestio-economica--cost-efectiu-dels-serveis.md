@@ -6,7 +6,7 @@ seccio: "gestio-economica/gestio-economica/cost-efectiu-dels-serveis"
 municipi: "43004"
 titol: "Cost efectiu dels serveis"
 url: "https://seu-e.cat/ca/web/alcanar/govern-obert-i-transparencia/gestio-economica/gestio-economica/cost-efectiu-dels-serveis"
-data: "2026-12-02"
+data: "2027-01-02"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 3561
@@ -25,28 +25,16 @@ motor: "6"
 | 2025 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 428997.03 |
 | 2025 | Protección civil | Gestión directa por la entidad local | 0.0 |
 | 2025 | Tratamiento de residuos | Gestión consorciada | 0.0 |
-| 2025 | Biblioteca pública | Gestión directa por la entidad local | 223468.75 |
-| 2025 | Parque público | Gestión directa por la entidad local | 66943.05 |
-| 2025 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 73974.56 |
-| 2025 | Acceso a los núcleos de población | Gestión directa por la entidad local | 143124.03 |
-| 2025 | Alcantarillado | Gestión directa por la entidad local | 23300.95 |
-| 2025 | Abastecimiento domiciliario de agua potable | Gestión indirecta por sociedad de economía mixta | 114317.46 |
-| 2025 | Limpieza viaria | Gestión directa por la entidad local | 143356.42 |
-| 2025 | Recogida de residuos | Gestión consorciada | 0.0 |
-| 2025 | Cementerio | Gestión directa por la entidad local | 41567.62 |
 | 2025 | Alumbrado público | Gestión directa por la entidad local | 10776.13 |
-| 2024 | Alumbrado público | Gestión directa por la entidad local | 8987.51 |
-| 2024 | Cementerio | Gestión directa por la entidad local | 36757.81 |
-| 2024 | Recogida de residuos | Gestión consorciada | 0.0 |
-| 2024 | Limpieza viaria | Gestión directa por la entidad local | 112378.1 |
-| 2024 | Abastecimiento domiciliario de agua potable | Gestión indirecta por sociedad de economía mixta | 132905.51 |
-| 2024 | Alcantarillado | Gestión directa por la entidad local | 5764.31 |
-| 2024 | Acceso a los núcleos de población | Gestión directa por la entidad local | 0.0 |
-| 2024 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 0.0 |
-| 2024 | Parque público | Gestión directa por la entidad local | 84705.38 |
-| 2024 | Biblioteca pública | Gestión directa por la entidad local | 160399.46 |
-| 2024 | Tratamiento de residuos | Gestión consorciada | 0.0 |
-| 2024 | Protección civil | Gestión directa por la entidad local | 0.0 |
+| 2025 | Cementerio | Gestión directa por la entidad local | 41567.62 |
+| 2025 | Recogida de residuos | Gestión consorciada | 0.0 |
+| 2025 | Limpieza viaria | Gestión directa por la entidad local | 143356.42 |
+| 2025 | Abastecimiento domiciliario de agua potable | Gestión indirecta por sociedad de economía mixta | 114317.46 |
+| 2025 | Alcantarillado | Gestión directa por la entidad local | 23300.95 |
+| 2025 | Acceso a los núcleos de población | Gestión directa por la entidad local | 143124.03 |
+| 2025 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 73974.56 |
+| 2025 | Parque público | Gestión directa por la entidad local | 66943.05 |
+| 2025 | Biblioteca pública | Gestión directa por la entidad local | 223468.75 |
 | 2024 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 102707.96 |
 | 2024 | Prevención y extinción de incendios | No se presta el servicio | 0.0 |
 | 2024 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 67816.25 |
@@ -55,6 +43,18 @@ motor: "6"
 | 2024 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
 | 2024 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 84705.38 |
 | 2024 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión directa por la entidad local | 0.0 |
+| 2024 | Protección civil | Gestión directa por la entidad local | 0.0 |
+| 2024 | Tratamiento de residuos | Gestión consorciada | 0.0 |
+| 2024 | Biblioteca pública | Gestión directa por la entidad local | 160399.46 |
+| 2024 | Parque público | Gestión directa por la entidad local | 84705.38 |
+| 2024 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 0.0 |
+| 2024 | Acceso a los núcleos de población | Gestión directa por la entidad local | 0.0 |
+| 2024 | Alcantarillado | Gestión directa por la entidad local | 5764.31 |
+| 2024 | Abastecimiento domiciliario de agua potable | Gestión indirecta por sociedad de economía mixta | 132905.51 |
+| 2024 | Limpieza viaria | Gestión directa por la entidad local | 112378.1 |
+| 2024 | Recogida de residuos | Gestión consorciada | 0.0 |
+| 2024 | Cementerio | Gestión directa por la entidad local | 36757.81 |
+| 2024 | Alumbrado público | Gestión directa por la entidad local | 8987.51 |
 | 2023 | Alumbrado público | Gestión directa por la entidad local | 10657.81 |
 | 2023 | Cementerio | Gestión directa por la entidad local | 36895.27 |
 | 2023 | Recogida de residuos | Gestión consorciada | 0.0 |
@@ -135,14 +135,6 @@ motor: "6"
 | 2020 | Recogida de residuos | Gestión consorciada | 0.0 |
 | 2020 | Cementerio | Gestión directa por la entidad local | 64718.11 |
 | 2020 | Alumbrado público | Gestión directa por la entidad local | 18132.49 |
-| 2019 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
-| 2019 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 106452.02 |
-| 2019 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión directa por la entidad local | 0.0 |
-| 2019 | Medio ambiente urbano | Gestión directa por la entidad local | 539.87 |
-| 2019 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
-| 2019 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 97409.97 |
-| 2019 | Prevención y extinción de incendios | No se presta el servicio | 0.0 |
-| 2019 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 0.0 |
 | 2019 | Alumbrado público | Gestión directa por la entidad local | 372725.11 |
 | 2019 | Cementerio | Gestión directa por la entidad local | 89366.39 |
 | 2019 | Recogida de residuos | Gestión consorciada | 0.0 |
@@ -155,6 +147,14 @@ motor: "6"
 | 2019 | Biblioteca pública | Gestión directa por la entidad local | 311383.86 |
 | 2019 | Tratamiento de residuos | Gestión consorciada | 0.0 |
 | 2019 | Protección civil | Gestión directa por la entidad local | 0.0 |
+| 2019 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 0.0 |
+| 2019 | Prevención y extinción de incendios | No se presta el servicio | 0.0 |
+| 2019 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 97409.97 |
+| 2019 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
+| 2019 | Medio ambiente urbano | Gestión directa por la entidad local | 539.87 |
+| 2019 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
+| 2019 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 106452.02 |
+| 2019 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión directa por la entidad local | 0.0 |
 | 2018 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión directa por la entidad local | 0.0 |
 | 2018 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 157454.95 |
 | 2018 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
@@ -175,43 +175,43 @@ motor: "6"
 | 2018 | Recogida de residuos | Gestión consorciada | 0.0 |
 | 2018 | Cementerio | Gestión directa por la entidad local | 71497.4 |
 | 2018 | Alumbrado público | Gestión directa por la entidad local | 363112.49 |
-| 2017 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
-| 2017 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión directa por la entidad local | 0.0 |
-| 2017 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 0.0 |
-| 2017 | Medio ambiente urbano | Gestión directa por la entidad local | 0.0 |
-| 2017 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
-| 2017 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 167427.76 |
-| 2017 | Prevención y extinción de incendios | No se presta el servicio | 0.0 |
-| 2017 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 119508.71 |
-| 2017 | Protección civil | No se presta el servicio | 0.0 |
-| 2017 | Tratamiento de residuos | Otro tipo de gestión (**) | 0.0 |
-| 2017 | Biblioteca pública | Gestión directa por la entidad local | 223188.55 |
-| 2017 | Parque público | Gestión directa por la entidad local | 129836.26 |
-| 2017 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 0.0 |
-| 2017 | Acceso a los núcleos de población | Gestión directa por la entidad local | 0.0 |
-| 2017 | Alcantarillado | Gestión directa por la entidad local | 0.0 |
-| 2017 | Abastecimiento domiciliario de agua potable | Otro tipo de gestión (**) | 9767.23 |
-| 2017 | Limpieza viaria | Gestión directa por la entidad local | 65002.07 |
-| 2017 | Recogida de residuos | Gestión consorciada | 0.0 |
-| 2017 | Cementerio | Gestión directa por la entidad local | 64315.31 |
 | 2017 | Alumbrado público | Gestión directa por la entidad local | 296803.25 |
-| 2016 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 3012.48 |
-| 2016 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión directa por la entidad local | 0.0 |
-| 2016 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 109699.18 |
-| 2016 | Medio ambiente urbano | Gestión directa por la entidad local | 3012.48 |
-| 2016 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
-| 2016 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 156642.79 |
-| 2016 | Prevención y extinción de incendios | No se presta el servicio | 0.0 |
-| 2016 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 124771.99 |
-| 2016 | Protección civil | No se presta el servicio | 0.0 |
-| 2016 | Tratamiento de residuos | Otro tipo de gestión (**) | 359255.73 |
-| 2016 | Biblioteca pública | Gestión directa por la entidad local | 190395.27 |
-| 2016 | Parque público | Gestión directa por la entidad local | 109699.18 |
-| 2016 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 23954.3 |
-| 2016 | Acceso a los núcleos de población | Gestión directa por la entidad local | 0.0 |
-| 2016 | Alcantarillado | Gestión directa por la entidad local | 0.0 |
-| 2016 | Abastecimiento domiciliario de agua potable | Otro tipo de gestión (**) | 13335.08 |
-| 2016 | Limpieza viaria | Gestión directa por la entidad local | 58506.66 |
-| 2016 | Recogida de residuos | Gestión consorciada | 0.0 |
-| 2016 | Cementerio | Gestión directa por la entidad local | 53660.05 |
+| 2017 | Cementerio | Gestión directa por la entidad local | 64315.31 |
+| 2017 | Recogida de residuos | Gestión consorciada | 0.0 |
+| 2017 | Limpieza viaria | Gestión directa por la entidad local | 65002.07 |
+| 2017 | Abastecimiento domiciliario de agua potable | Otro tipo de gestión (**) | 9767.23 |
+| 2017 | Alcantarillado | Gestión directa por la entidad local | 0.0 |
+| 2017 | Acceso a los núcleos de población | Gestión directa por la entidad local | 0.0 |
+| 2017 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 0.0 |
+| 2017 | Parque público | Gestión directa por la entidad local | 129836.26 |
+| 2017 | Biblioteca pública | Gestión directa por la entidad local | 223188.55 |
+| 2017 | Tratamiento de residuos | Otro tipo de gestión (**) | 0.0 |
+| 2017 | Protección civil | No se presta el servicio | 0.0 |
+| 2017 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 119508.71 |
+| 2017 | Prevención y extinción de incendios | No se presta el servicio | 0.0 |
+| 2017 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 167427.76 |
+| 2017 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
+| 2017 | Medio ambiente urbano | Gestión directa por la entidad local | 0.0 |
+| 2017 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 0.0 |
+| 2017 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión directa por la entidad local | 0.0 |
+| 2017 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
 | 2016 | Alumbrado público | Gestión directa por la entidad local | 257901.93 |
+| 2016 | Cementerio | Gestión directa por la entidad local | 53660.05 |
+| 2016 | Recogida de residuos | Gestión consorciada | 0.0 |
+| 2016 | Limpieza viaria | Gestión directa por la entidad local | 58506.66 |
+| 2016 | Abastecimiento domiciliario de agua potable | Otro tipo de gestión (**) | 13335.08 |
+| 2016 | Alcantarillado | Gestión directa por la entidad local | 0.0 |
+| 2016 | Acceso a los núcleos de población | Gestión directa por la entidad local | 0.0 |
+| 2016 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 23954.3 |
+| 2016 | Parque público | Gestión directa por la entidad local | 109699.18 |
+| 2016 | Biblioteca pública | Gestión directa por la entidad local | 190395.27 |
+| 2016 | Tratamiento de residuos | Otro tipo de gestión (**) | 359255.73 |
+| 2016 | Protección civil | No se presta el servicio | 0.0 |
+| 2016 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 124771.99 |
+| 2016 | Prevención y extinción de incendios | No se presta el servicio | 0.0 |
+| 2016 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 156642.79 |
+| 2016 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
+| 2016 | Medio ambiente urbano | Gestión directa por la entidad local | 3012.48 |
+| 2016 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 109699.18 |
+| 2016 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión directa por la entidad local | 0.0 |
+| 2016 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 3012.48 |

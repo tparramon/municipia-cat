@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organ
 municipi: "43037"
 titol: "Organismes dels que forma part"
 url: "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
-data: "2026-11-17"
+data: "2026-12-18"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 294

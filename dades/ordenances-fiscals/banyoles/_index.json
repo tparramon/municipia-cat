@@ -14,7 +14,7 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/banyoles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-31",
+ "revisat": "2027-01-02",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +22,10 @@
    2026,
    2027
   ],
-  "pagines": 50,
+  "pagines": 71,
   "publicacions": 6,
-  "publicacions_text": 5,
-  "amb_text": 5
+  "publicacions_text": 6,
+  "amb_text": 6
  },
  "exercicis": [
   2025,
@@ -176,6 +176,7 @@
       "6.7"
      ],
      "TX-AUTOTAXI": [
+      "6.3",
       "11.12"
      ],
      "TX-EQUIPAMENTS": [
@@ -291,6 +292,7 @@
      "TX-PARADES",
      "TX-RASES",
      "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
@@ -334,6 +336,9 @@
      ],
      "TX-RASES": [
       "11.6"
+     ],
+     "TX-AUTOTAXI": [
+      "6.3"
      ],
      "TX-EQUIPAMENTS": [
       "11"
@@ -412,26 +417,74 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 2 ordenances fiscals sobre impostos i 5 sobre taxes (BOPG 248)",
    "data": "2026-12-28",
    "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011290.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011290.pdf (https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011290.pdf: ssl4.ddgi.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011290.pdf",
+   "fitxer": "documents/OF-2026-fb4d71.md",
+   "pagines": 21,
+   "paraules": 7417,
+   "sha256": "631b2297ad8e40ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 21,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22452952",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "7"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "6.1"
+     ],
+     "TX-URBANISME": [
+      "6.5"
+     ],
+     "TX-TAULES": [
+      "11.3"
+     ],
+     "TX-PARADES": [
+      "11.1",
+      "11.4"
+     ],
+     "TX-RASES": [
+      "11.6"
+     ],
+     "TX-AUTOTAXI": [
+      "6.3"
+     ],
+     "TX-EQUIPAMENTS": [
+      "11"
+     ]
+    },
     "exercici": 2027,
     "fase": "definitiva",
     "modificacio": true,

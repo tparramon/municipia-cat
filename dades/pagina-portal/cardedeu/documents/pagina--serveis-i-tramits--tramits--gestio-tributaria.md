@@ -25,4 +25,4 @@ Horari, de dilluns a divendres de 8:30h a 14h
 
 Telèfon, 93 472 91 32
 
-Adreça de correu electrònica, [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#d5baa7b2a1fbb6b4a7b1b0b1b0a095b1bcb7b4fbb6b4a1)
+Adreça de correu electrònica, [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c8a7baafbce6aba9baacadacadbd88aca1aaa9e6aba9bc)

@@ -14,15 +14,15 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/esparreguera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-31",
+ "revisat": "2027-01-02",
  "resum": {
-  "total": 1036,
-  "amb_text": 792,
+  "total": 1037,
+  "amb_text": 793,
   "sense_document": 130,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 114,
-  "pagines": 4566,
+  "pagines": 4592,
   "ocr": 7,
   "pendents": 0
  },
@@ -10926,6 +10926,26 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/14563749",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2023-ee265e",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic",
+   "data": "2023-02-17",
+   "url": "https://cido.diba.cat/oposicions/14477326",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3357918",
+   "fitxer": "documents/RP-2023-ee265e.md",
+   "pagines": 26,
+   "paraules": 11658,
+   "sha256": "b32b11e412b62781",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 26,
+   "motor": "3",
+   "fitxa": null,
    "revisat_obsolet": null
   },
   {

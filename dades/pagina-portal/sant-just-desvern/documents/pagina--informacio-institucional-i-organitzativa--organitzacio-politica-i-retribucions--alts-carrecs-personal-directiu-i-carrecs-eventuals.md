@@ -23,7 +23,7 @@ Es considera personal eventual aquells empleats/des públics que ocupen llocs de
 
 El nombre màxim de personal eventual es regula a l’article 104.bis de la Llei 7/1985, de 2 d’abril, reguladora de les bases del règim local. Actualment no hi ha cap nomenament.
 
--Gerent, José Manuel Fernández Villaverde [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#cdaba8bfa3aca3a9a8b7bba78dbeaca3b9a7b8beb9e3aeacb9)
+-Gerent, José Manuel Fernández Villaverde [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#c7a1a2b5a9a6a9a3a2bdb1ad87b4a6a9b3adb2b4b3e9a4a6b3)
 
 [.declaració de bens patrimonials](https://www.seu-e.cat/documents/27734/2402507/JOSE+MANUEL+FERNANDEZ+VILLAVERDE+PORTAL+TRANSPAR%C3%88NCIA.pdf/553f56e0-8a4c-4212-891a-8508f9a44b3b)
 
@@ -31,7 +31,7 @@ El nombre màxim de personal eventual es regula a l’article 104.bis de la Llei
 
 [.currículum](https://www.seu-e.cat/documents/27734/13894956/CV+Jose+m.Fernandez+Villaverde.pdf/6ce523ac-ab45-479f-836c-bfd7c1c79d81)
 
--Cap de l’àrea de Serveis a la Persona, Berta Martí Jiménez [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#b0ddd1c2c4d9dad2f0c3d1dec4dac5c3c49ed3d1c4)
+-Cap de l’àrea de Serveis a la Persona, Berta Martí Jiménez [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#026f6370766b68604271636c76687771762c616376)
 
 [.declaració de bens patrimonials ](https://www.seu-e.cat/documents/27734/2402507/Berta+Portal+transpar%C3%A8ncia..pdf/30f13bc2-f26b-4406-ad19-f05fce7cee2a)
 
@@ -39,7 +39,7 @@ El nombre màxim de personal eventual es regula a l’article 104.bis de la Llei
 
 [.currículum ](https://www.seu-e.cat/documents/27734/13894956/CV+Berta+Mart%C3%AD.pdf/8ab3483a-1f85-4250-b502-16ed8588c970)
 
--Directora de Servei. Cap de l’àrea de Territori, Belen Delgado Carasa [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4c2829202b2d28232f2e0c3f2d223826393f38622f2d38)
+-Directora de Servei. Cap de l’àrea de Territori, Belen Delgado Carasa [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#9efafbf2f9fffaf1fdfcdeedfff0eaf4ebedeab0fdffea)
 
 [.currículum ](https://www.seu-e.cat/documents/27734/13894956/CV+Belen+Delgado.pdf/0cfbf6ba-d574-4cdc-8094-a6151ba6bcf1)
 

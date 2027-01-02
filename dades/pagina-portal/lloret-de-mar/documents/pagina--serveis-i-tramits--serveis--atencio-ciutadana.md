@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "17095"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
-data: "2026-12-15"
+data: "2026-12-23"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 410

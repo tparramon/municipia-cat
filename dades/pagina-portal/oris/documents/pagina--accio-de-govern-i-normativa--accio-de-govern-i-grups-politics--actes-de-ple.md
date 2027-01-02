@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08150"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/oris/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-31"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 1341
@@ -55,8 +55,8 @@ motor: "6"
 | 2023-09-26T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815090004/2023/09782b00-672a-40aa-8ac6-c5c671ce09ff/ACTA%20DEL%20PLE%202023-0011%20[ACTA%2011-2023].pdf) | 09782b00-672a-40aa-8ac6-c5c671ce09ff |
 | 2023-09-07T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815090004/2023/7489f602-79bf-41b8-8634-68d5cd54a06e/ACTA%20DEL%20PLE%202023-0010%20[ACTA%2010-2023].pdf) | 7489f602-79bf-41b8-8634-68d5cd54a06e |
 | 2023-07-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/815090004/2023/017cb623-451a-45b8-ab38-91fb626cdd87/ACTA%209-2023.pdf) | 017cb623-451a-45b8-ab38-91fb626cdd87 |
-| 2023-06-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815090004/2023/5a0428a4-88bb-4dc2-a18c-188566b3114a/ACTA%207-2023.pdf) | 5a0428a4-88bb-4dc2-a18c-188566b3114a |
 | 2023-06-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815090004/2023/591de62e-50bf-4c71-9fda-4c1adddac676/ACTA%208-2023.pdf) | 591de62e-50bf-4c71-9fda-4c1adddac676 |
+| 2023-06-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815090004/2023/5a0428a4-88bb-4dc2-a18c-188566b3114a/ACTA%207-2023.pdf) | 5a0428a4-88bb-4dc2-a18c-188566b3114a |
 | 2023-06-17T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815090004/2023/d6be728a-41fd-48ad-9ca1-eb8e958a182b/ACTA%206-2023.pdf) | d6be728a-41fd-48ad-9ca1-eb8e958a182b |
 | 2023-06-13T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815090004/2023/9b4a6496-c2f6-4b0d-839c-be86a7af3e8d/ACTA%205-2023.pdf) | 9b4a6496-c2f6-4b0d-839c-be86a7af3e8d |
 | 2023-05-02T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/815090004/2023/24b22f94-efb4-4a43-96b2-5e87e23cf36e/ACTA%204-2023.pdf) | 24b22f94-efb4-4a43-96b2-5e87e23cf36e |

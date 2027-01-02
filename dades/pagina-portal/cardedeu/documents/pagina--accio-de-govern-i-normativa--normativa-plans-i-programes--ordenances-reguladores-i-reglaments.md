@@ -6,16 +6,17 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08046"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/cardedeu/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1778
+paraules: 1776
 extraccio: "html"
 motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Ordenança de la gestió dels residus municipals | 2026-12-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22642699) | True |
+| Instrument de planificació plurianual | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16625039) | True |
+| Ordenança de la gestió dels residus municipals | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22642699) | True |
 | Pla d'educació ambiental | 2026-12-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22645580) | True |
 | Reglament del règim de funcionament dels casals i els espais municipals de gent gran | 2026-12-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22619730) | True |
 | Protocol intern per a la prevenció, la detecció, actuació, seguiment i resolució de situacions d'assetjament psicològic laboral, ciberassetjament laboral, assetjament sexual, assetjament per raó de sexe, per orientació sexual, identitat de gènere, expressió de gènere i altres discriminacions a la feina | 2026-11-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22552269) | True |
@@ -24,7 +25,6 @@ motor: "6"
 | Planejament urbanístic | 2026-10-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6999265) | True |
 | Pla local de salut | 2026-08-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19022320) | True |
 | Pla estratègic de subvencions | 2026-08-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18947533) | True |
-| Instrument de planificació plurianual | 2026-07-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16625039) | True |
 | Agenda Urbana | 2026-07-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21864867) | True |
 | Reglament de la Comissió Ciutadana de Gent Gran | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13234552) | True |
 | Pla estratègic del Museu Arxiu Tomàs Balvey (MATBC) | 2026-06-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21775593) | True |
@@ -32,7 +32,7 @@ motor: "6"
 | Plànol de delimitació de mesures de prevenció d'incendis forestals a les urbanitzacions, els nuclis de població, les edificacions i les instal·lacions | 2026-04-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14338019) | True |
 | Reglament del servei públic municipal de subministrament d'aigua potable | 2026-03-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20585163) | True |
 | Pla especial i catàleg del patrimoni arquitectònic i urbanístic referent a la modificació de la fitxa del bé E-21 Casa Josep Tey | 2025-08-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19976070) | True |
-| Pla de comunicació de l'Ajuntament | 2025-05-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19543542) | True |
+| Pla de comunicació | 2025-05-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19543542) | True |
 | Reglament de la Comissió Ciutadana de Salut | 2025-04-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18926642) | True |
 | Pla local d'habitatge | 2024-12-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/360043) | True |
 | Pla d'acció per a l'energia sostenible i el clima (PAESC) | 2024-08-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16846793) | True |

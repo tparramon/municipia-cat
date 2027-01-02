@@ -1,0 +1,72 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--3f9bce"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+municipi: "08022"
+titol: "2026.02.26 Contractació per substitució de plaça vacant com a personal laboral temporal a jornada parcial d'oficial 2a obres instal·lacions esportives."
+url: "https://www.ajberga.cat/media/repository/Nomenaments_i_contractacions_RRHH/2026/Contractacions_temporals_2026/2026.02.26_EDICTE_Contractacio_temporal_parcial_oficial_2a_inst_esp_Sinuhe.pdf"
+data: "2026"
+pdf: "https://www.ajberga.cat/media/repository/Nomenaments_i_contractacions_RRHH/2026/Contractacions_temporals_2026/2026.02.26_EDICTE_Contractacio_temporal_parcial_oficial_2a_inst_esp_Sinuhe.pdf"
+pagines: 2
+paraules: 703
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **<mark>EDICTE</mark>** 
+
+**Assumpte:** Contractació per substitució de plaça vacant del Sr. Sinuhé Sánchez Cerdà, com a personal laboral temporal per ocupar una plaça a jornada parcial d’oficial 2a obres, amb adscripció al lloc de treball d’oficial 2a instal·lacions esportives, fins a la seva cobertura definitiva reglamentària. 
+
+### **Núm. Exp.: 1309/2026 Servei: Recursos Humans** 
+
+Es fa públic que l’alcalde en data 25/02/2026 ha aprovat el decret 2026/0299, la part dispositiva del qual es transcriu a continuació: 
+
+
+**Primer** .- Aprovar la contractació del Sr. Sinuhé Sánchez Cerdà, com a personal laboral, mitjançant un contracte temporal a jornada parcial, amb codi de contracte 510, per al desenvolupament de les funcions previstes a la fitxa del lloc de treball d’oficial 2a d’instal·lacions esportives (amb codi RLT ST-MTA05), de la plantilla del personal laboral, amb efectes del dia 27 de febrer de 2026 i fins a la cobertura definitiva o amortització de la plaça o lloc de treball, o com a màxim fins el 26 d’agost de 2028. 
+
+**Segon** .- Comunicar al Sr. Sánchez que la manca d’incorporació a la data prevista comportarà la pèrdua de tots els drets, llevat dels casos de força major degudament comprovats i estimats. 
+
+**Tercer** .- Comunicar al Sr. Sánchez que en cas de desenvolupar o voler exercir una segona activitat, hauran de presentar una declaració d’activitats sol·licitant la corresponent autorització de compatibilitat, o en el seu cas exercint la corresponent opció per un dels llocs de treball. 
+
+**Quart.-.** - Autoritzar i disposar el següent increment de despesa total sobre l’autorització inicial de nòmines per a l’exercici 2026: 
+
+|**Concepte**|**Despesa**|**Partides**|**Nº AD previ**|
+|---|---|---|---|
+|RETRIBUCIONS BÀSIQUES PERS. LABORAL|11.049,58 €|249.200.113.000|920260000391|
+|QUOTA EMPRESA SEG. SOCIAL.|3.486,14 €|249.200.116.000||
+
+
+**Cinquè.-** Notificar la present Resolució al Sr. Sànchez, a la tècnica auxiliar d’esports, la Sra. Font, al Comitè d’Empresa i als Serveis TIC; als efectes legals, informatius i de gestió escaients. 
+
+**Sisè.-** Publicar la present Resolució al Butlletí Oficial de la Província de Barcelona, al Diari Oficial de la Generalitat de Catalunya, a la pàgina web de l’Ajuntament de Berga i al portal de transparència. 
+
+## **<mark>RECURSOS/AL·LEGACIONS</mark>** 
+
+Contra aquest acte que exhaureix la via administrativa podeu interposar recurs potestatiu de reposició davant l’Alcaldia d’aquesta Corporació, de conformitat amb els articles 123 i 124 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques i en el termini màxim d’un mes a comptar des de l’endemà de la seva notificació, o, en el seu cas, publicació. 
+
+El termini màxim per a dictar i notificar la resolució d’aquest recurs serà d’un mes a comptar des del dia següent a la data de presentació del mateix en el registre corresponent. Contra la resolució d’aquest recurs o la desestimació presumpta del mateix, no es pot interposar-se 
+
+
+1 
+
+**Ajuntament de Berga** 
+
+Plaça Sant Pere 1, Berga. 08600 (Barcelona). Tel. 938214333. Fax: 938214335
+
+<!-- pàgina 2 -->
+
+de nou el mateix recurs. La qual cosa es notifica pel vostre coneixement i efectes oportuns, tot advertint-vos que contra aquesta resolució, que exhaureix la via administrativa, podeu interposar demanda davant dels Jutjats del Social en el termini de dos mesos comptadors des de la data de la notificació de la present resolució, d’acord amb l’article 69 de la Llei 36 /2011, de 10 d’octubre, reguladora de la Jurisdicció Social. 
+
+En el supòsit que ens trobéssim davant d’accions derivades d’acomiadament o altres accions subjectes a terminis de caducitat com vacances, mobilitat geogràfica, modificació substancial condicions treball, suspensió o reducció jornada, conciliació, i altres segons preveu la Llei 36/2011, el termini d'interposició de la demanda és de vint dies hàbils o l'especial que sigui aplicable, comptats a partir del dia següent a aquell en què s'hagués produït l'acte o la notificació de la resolució impugnada, o des que s'hagi d'entendre esgotada la via administrativa en els altres casos. 
+
+Berga, datat i signat electrònicament. 
+
+
+2 
+
+**Ajuntament de Berga** 
+
+Plaça Sant Pere 1, Berga. 08600 (Barcelona). Tel. 938214333. Fax: 938214335
+

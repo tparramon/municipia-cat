@@ -1,0 +1,36 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--09624d"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08284"
+titol: "Pressupost i plantilla per a l'any 2016 — Aprovació inicial (BOPB)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028371.pdf&1"
+data: "2016-01-07"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022015028371.pdf&1"
+fitxa: "https://cido.diba.cat/normativa_local/6268485"
+pagines: 1
+paraules: 205
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Dijous, 7 de gener de 2016 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Tordera** 
+
+## _EDICTE_ 
+
+L'Ajuntament ple en sessió celebrada el dia 23 de desembre de 2015, va aprovar inicialment el pressupost municipal de la Corporació per l'exercici econòmic 2016, juntament amb el de l'Ens Autònom Ràdio, així com la plantilla que comprèn tots els llocs de treball reservats a funcionaris, personal laboral i personal eventual. 
+
+De conformitat amb allò que es disposa a l'article 169.1 del R.D. Legislatiu 2/2004, de 5 de març, pel qual s'aprova el text refós de la Llei reguladora de les hisendes locals, l'esmentat pressupost i plantilla es sotmet a informació pública pel termini de quinze dies, a la secretaria de l'Ajuntament, amb l'objecte de que els interessats que reuneixen les condicions que es determinen a l'article 170.1 de l'esmentada llei, puguin presentar reclamacions pels motius a què es fa esment en el mateix article 170.1, amb el benentès que de no formular-se'n es considerarà definitivament aprovat el pressupost referenciat. 
+
+Tordera, 24 de desembre de 2015 L'alcalde, Joan Carles Garcia i Cañizares 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002
+

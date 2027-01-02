@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08221"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/santjustdesvern/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-31"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 3002
@@ -16,7 +16,7 @@ motor: "6"
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
 | Adjudicació d'habitatges de lloguer amb protecció oficial de gestió pública | 2026-11-16T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21760381) | Ajut | Pendent de convocatòria |
-| Ajuts destinats a lluitar contra l'exclusió social relatius a l'impost de béns immobles que grava l'habitatge habitual, exercici 2026 | 2026-10-30T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22387117) | Ajut | Termini obert |
+| Ajuts destinats a lluitar contra l'exclusió social relatius a l'impost de béns immobles que grava l'habitatge habitual, exercici 2026 | 2026-10-30T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22387117) | Ajut | Termini tancat |
 | Subvencions a esportistes que participen en competicions esportives oficials i a les escoles o centres de dansa, any 2026 | 2026-09-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21211568) | Subvenció | Termini tancat |
 | Ajuts econòmics a menors i adolescents empadronats o escolaritzats a Sant Just Desvern per a la realització d'activitats culturals, lúdiques, esportives i de suport educatiu fora de l'horari escolar al municipi, curs 2026-2027 | 2026-09-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22159999) | Ajut | Termini tancat |
 | Adjudicació d'habitatges de lloguer per a persones en risc d'exclusió social, per al foment d'un parc d'habitatge social en règim de lloguer al municipi | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19800354) | Ajut | Resolt |

@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "17095"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-17"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 7505
@@ -15,7 +15,7 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
-| Subvencions pel tractament de façanes del Barri Antic, de les Tres Creus i dels Pescadors | 2026-11-19T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17074124) | Subvenció | Pendent de convocatòria |
+| Subvencions pel tractament de façanes del Barri Antic, de les Tres Creus i dels Pescadors | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17074124) | Subvenció | Pendent de convocatòria |
 | Subvencions a les entitats ciutadanes sense afany de lucre, que realitzin activitats destinades a persones amb diversitat funcional, per a la realització d'activitats d'interès públic o social, exercici 2026 | 2026-11-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22436300) | Subvenció | Pendent de termini |
 | Subvencions per a la compra de bicicletes urbanes per a promoure la mobilitat sostenible al municipi, exercici 2026 | 2026-11-04T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22436496) | Subvenció | Termini tancat |
 | Subvencions per donar suport a la organització, gestió i explotació de la Fira de Nadal 2026-2027 | 2026-09-25T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22232091) | Subvenció | Termini tancat |

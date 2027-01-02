@@ -21,7 +21,7 @@ Carrer de les Flors, 2
 
 Tel. 93 771 47 61
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#82e3efebeeeee0e7c2f1e7f1f0edf4ebf0e7f1ace1e3f6)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f998949095959b9cb98a9c8a8b968f908b9c8ad79a988d)
 
 Sant Esteve Sesrovires
 

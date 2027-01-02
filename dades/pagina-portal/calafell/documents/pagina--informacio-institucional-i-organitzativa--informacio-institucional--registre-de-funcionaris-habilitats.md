@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/regis
 municipi: "43037"
 titol: "Registre de funcionaris habilitats"
 url: "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 142

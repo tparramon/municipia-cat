@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43137"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/santjaumedelsdomenys/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-31"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 1323
@@ -92,8 +92,8 @@ motor: "6"
 | 2019-07-31T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4313780001/2019/655797c2-9005-4919-8ba3-037aa9fd1c8f/ACTA%20PLE%20EXTRAORDINARI%2031%20DE%20JULIOL%20DE%202019.pdf) | 655797c2-9005-4919-8ba3-037aa9fd1c8f |
 | 2019-07-10T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4313780001/2019/fed366f8-a46e-4250-9634-9b237fb8432f/ACTA%20PLE%20ORGANITZACI%d3%20AJUNTAMENT%2010%20DE%20JULIOL%20DE%202019.pdf) | fed366f8-a46e-4250-9634-9b237fb8432f |
 | 2019-06-15T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4313780001/2019/1a1ae9f3-eac9-4cfb-ad97-c9f14d8cbae2/ACTA%20DEL%20PLE%20ORDINARI%20CONSTITUCI%d3%20AJUNTAMENTS].pdf) | 1a1ae9f3-eac9-4cfb-ad97-c9f14d8cbae2 |
-| 2019-06-10T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4313780001/2019/3e35fd05-9224-449e-9dc8-202ebb198d53/ACTA%20DE%20JUNTA%20DE%20GOVERN%202019-0010%20[ACTA%20JGL%2010-06-2019].pdf) | 3e35fd05-9224-449e-9dc8-202ebb198d53 |
 | 2019-06-10T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4313780001/2019/30b16916-d5d0-48ea-b6b3-47b1fa5d647c/ACTA%20DEL%20PLE%202019-0011%20[ACTA%20PLE%20EXTRAORDINARI%2010-06-2019].pdf) | 30b16916-d5d0-48ea-b6b3-47b1fa5d647c |
+| 2019-06-10T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4313780001/2019/3e35fd05-9224-449e-9dc8-202ebb198d53/ACTA%20DE%20JUNTA%20DE%20GOVERN%202019-0010%20[ACTA%20JGL%2010-06-2019].pdf) | 3e35fd05-9224-449e-9dc8-202ebb198d53 |
 | 2019-05-20T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4313780001/2019/0df6a14f-8c5d-4773-9db3-6aee5d264fc9/ACTA%20DEL%20PLE%202019-0009%20[ACTA%20PLE%20EXTRAORDINARI%2020-05-2019].pdf) | 0df6a14f-8c5d-4773-9db3-6aee5d264fc9 |
 | 2019-04-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4313780001/2019/1fe7c4c7-bef2-496a-8707-de56f1ae2100/ACTA%20DEL%20PLE%202019-0008%20[ACTA%20PLE%20EXTRAORDINARI%2029-04-2019].pdf) | 1fe7c4c7-bef2-496a-8707-de56f1ae2100 |
 | 2019-04-15T00:00:00 | Urgent | [enllaç](https://media.seu-e.cat/acteca/4313780001/2019/1043c849-a7e3-4084-ade0-e511fb34774b/ACTA%20DEL%20PLE%202019-0007%20[ACTA%20PLE%20EXTRAORDINARI%20URGENT%2015-04-2019].pdf) | 1043c849-a7e3-4084-ade0-e511fb34774b |

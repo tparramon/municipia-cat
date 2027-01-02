@@ -1,0 +1,344 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6c198e"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08161"
+titol: "Acta de la sessió"
+url: "https://www.viladepiera.cat/media/repository/pdf/plens/2024/2024/ple_municipal_15-05-24_anonimitzat.pdf"
+data: "2024"
+pdf: "https://www.viladepiera.cat/media/repository/pdf/plens/2024/2024/ple_municipal_15-05-24_anonimitzat.pdf"
+pagines: 7
+paraules: 1134
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de la
+
+Vila de Piera
+
+ACTA PLE MUNICIPAL AJUNTAMENT DE PIERA
+
+En el Saló de Sessions de la Casa Consistorial de PIERA (Barcelona), a les 8:35 hores del dia 15
+de maig de 2024 , es va reunir l'Ajuntament en Ple en sessió Extraordinària i primera convocatòria.
+Assistents:
+M. DEL CARMEN GONZALEZ ANJAUMA
+IBAN PUJOL MARIED
+GEMMA MILLAN GIBERT
+YOLANDA CASTELLANOS RUIZ
+JORGE JAVIER BERNUES JORBA
+NEUS NUNEZ BOSCH
+RAQUEL CALSINA GALAN
+JOSEP LLOPART GARDELA
+MIRIAM CARRERAS MORAGREGA
+JORDI PAU CARDUS
+JOSEP MARC ROMEU TORRES
+JORDI MADRID ROCA
+FRANCISCO JAVIER RODRIGUEZ LLAMAS
+ANTONIO GONZALEZ LOPEZ
+FRANCISCO IBANEZ LOPEZ,
+assistint també la Secretària de la Corporació NURIA HORCAJO MARTINEZ
+
+S'han excusat d'assistir-hi
+SUSANA JORNALE VILLARROYA
+ANGEL SABATE SOLA
+
+Oberta la sessió passant cinc minuts de les vuit hores, es dóna lectura al primer punt de l'ordre del
+dia:
+
+1.- Sorteig dels membres del les Meses Electorals per a les Eleccions al Parlament Europeu
+del dia 9 de juny de 2024.
+
+Ajuntament de la Vila de Piera
+carrer de la Plaça, 16-18 / 08784 Piera / 93 778 82 00 / e-seuQajpiera.cat / viladepiera.cat
+
+<!-- pàgina 2 -->
+
+Es procedeix a fer el sorteig per assignar els membres que formaran part de les meses electorals
+per a les eleccions al Parlament Europeu del dia 9 de juny de 2024, donant-se el seguent resultat:
+
+Districte 1 Secció 1 Mesa U
+PRESIDENT: GUEVARA MASCARAY, LILA PILAR
+
+ter. Suplent: DOBBOUZ EL BOUHALI, HAFSA
+
+20n. Suplent: TORTOSA ALMIRON, LAURA
+
+PRIMER VOCAL: LOPEZ RODRIGUEZ, JOSE ANTONIO
+er. Suplent: MARTINEZ ANDRADES, ANA ROSA
+
+20n. Suplent: ORTEGA FERNANDEZ, ROBERTO
+SEGON VOCAL: CARRERAS MIRET, PERE
+
+ter. Suplent: LORA RODRIGUEZ, ELENA
+
+20n. Suplent: CALERO ARRIBAS, SEBASTIAN
+
+Districte 1 Socció 2 Mesa A
+PRESIDENT: COLLADO MEDINA, EDER
+
+ter. Suplent: BERNAD MARTINEZ, MANEL
+
+2on. Suplent: BLANCO VENTURA, DANIEL
+
+PRIMER VOCAL: AHROUCH TANOUTI, IBRAHIM
+1or. Suplent: CRUZ OLIVA, NIL
+
+20n. Suplent: CALCATO GARCIA, ELISABET
+SEGON VOCAL: CARALT DIAZ, MARC
+
+ter. Suplent: CAELLES CARMONA, IXER
+
+2on. Suplent: CARRERAS VELEZ, MARIA VICTORIA
+
+Districte 1 Secció 2 Mesa B
+PRESIDENT: HIJOS MARCH, CONCEPCION
+
+ter. Suplent: GUSTEMS MOLINS, MARIA ANGELS
+20n. Suplent: GONZALEZ ARIAS, J. MARIO
+PRIMER VOCAL: XAROSTSIX PALIANINA, NATALIA
+ter. Suplent: GALLEGO GONZALEZ, ANA ISABEL
+2on. Suplent: MONLEON GRAMUNT, TANIA
+SEGON VOCAL: JAENADA GAJO. VICTOR
+
+ter. Suplent: MARTINEZ SAEZ, MARTA
+
+20n. Suplent: GARCIA VARGAS, M. ANTONIA
+
+Districto 1 Socció 2 Mosa Ç
+PRESIDENT: TAVERA MEDINA, YOLEINY
+
+10r. Suplent: UJALDON VENTURA, LAIA
+
+<!-- pàgina 3 -->
+
+2on. Suplent: PEREZ ROMERO, NOEMI
+
+PRIMER VOCAL: PARDILLO MOLINA, IVAN
+
+ter. Suplent: ROMERO RIBAS, JOEL
+
+2on. Suplent: ORTEGA TARRIO, FRANCISCO JAVIER
+SEGON VOCAL: VIDAL CAMPANYA, ANNA
+
+1er. Suplent: RUBIO JIMENEZ, NOA
+
+2on. Suplent: NAVARRO VELASCO, LEONOR MARIA
+
+1 Mesa A
+PRESIDENT: ALCON GARCIA, JORGE
+ter. Suplent: FERNANDEZ PERALTA, DAMIAN FERNANDO
+20n. Suplent: BONAFONT GARCIA, ALBERT
+PRIMER VOCAL: BENDAGOR AMEUR, YAMNA
+ter. Suplent: BENSIALI CAPELLAS, LEILA
+20on. Suplent: CID SELAS, ANTONIO
+SEGON VOCAL: BENSIALI CAPELLAS, NAOUFEL
+ter. Suplent: DABASTOS ANGLADE, NATALIA
+20n. Suplent: BORT RAMIREZ. SALVADOR
+
+Districte 1 Socció 3 Mosa B
+PRESIDENT: MATA VAQUE, CLAUDIA
+
+ter. Suplent: SARMIENTO SANCHEZ, MIGUEL ANGEL
+20n. Suplent: RODRIGO MEDINA, MARIA SARA
+PRIMER VOCAL: LAGUNAS CALVO, JORDI
+
+ter. Suplent: PENA VILALTA, LAURA
+
+2on. Suplent: PAGES ALVAREZ, ElLEEN MARIAN
+SEGON VOCAL: TRUJILLO ROSA, MARIA JOSE
+
+ter. Suplent: PEREZ HERNANDEZ, ANGEL
+
+20n. Suplent: MATA MOREILLO, POL
+
+Districte 1 Secció 4 mesa A
+PRESIDENT: RODRIGUEZ SANCHEZ, ANNIA
+1er. Suplent: GRAU GARCIA, PAULA
+
+<!-- pàgina 4 -->
+
+20n. Suplent: RIERA PAZO, ADELAIDA
+
+PRIMER VOCAL: DURAN PASCUALH, LUIS
+
+ter. Suplent: TORRENS PUNSOLA, MARC
+
+20n. Suplent: FERRER GARRICH, JOSEP MARIA
+SEGON VOCAL: SANCHEZ COBO, JAVIER
+
+ter. Suplent: RAFOLS BAYOT, ALEIX
+
+20n. Suplent: FERRE TORRES, DAVID
+
+Districte 1 Socció 4 Mosa B
+PRESIDENT: BOCERO PACHON, MIGUEL
+
+ter. Suplent: BELLERINO PLAZA, ARANTXA
+
+20n. Suplent: GOMEZ SOLERA, JOSE MARIA
+
+PRIMER VOCAL: DOMINGO COLOM, JOAN
+
+1er. Suplent: CATARINEU CABRA, ANNA
+
+20on. Suplent: GRANADOS PUERTO, JOSE
+
+SEGON VOCAL: AGUT MONGE, LUISA
+
+ter. Suplent: ESTESO ARANDA, JAIME
+
+20n. Suplent: GAVILANES GAVILANES, CESAR ENRIQUE
+
+Districte 1 Secció 4 Mesa C
+
+PRESIDENT: ROJO UTRILLA, JANIRA
+
+ter. Suplent: MORENO MARQUEZ, SEBASTIAN FRANCISCO
+20n. Suplent: SANCHEZ GARCIA. REVIN
+
+PRIMER VOCAL: SOSA SOSA. MARCELO
+
+ter. Suplent: VILLANUEVA BLANCO, ABRAHAM
+
+20n. Suplent: PEREZ GILA, MONTSERRAT
+
+SEGON VOCAL: VALLEJO RODRIGUEZ, STEVEN
+
+ter. Suplent: SEGU MORER, CHRISTIAN
+
+20n. Suplent: NAVEA VAZQUEZ, ANGELA
+
+Districte 1 Sescció 5 Mesa A
+
+PRESIDENT: HIERRO ALVAREZ, CARLOS
+ter. Suplent: FERREIRA CAMPOS, FABIANA
+20n. Suplent: FONTANA CASSADO. ITZIAR
+PRIMER VOCAL: HARO BREIZ, SUSANA
+ter. Suplent: DIAZ MARTIN, SERGIO
+
+20n. Suplent: AGUILERA, CHIACHIO, MARIA
+SEGON VOCAL: BONDIA MARTI, PAU
+
+<!-- pàgina 5 -->
+
+ter. Suplent: DIAZ MARIN, ANTONIA
+20n. Suplent: ARANAZ LLACUNA, ELISABET
+
+Districto 1 Socció S Mosa B
+
+PRESIDENT: TORRES FARRES, JACOB
+
+1er. Suplent: LEON ZAVALETA, JOSEU ALBERTO
+
+20n. Suplent: SOTERAS ESTEVE, XENIA
+
+PRIMER VOCAL: VILCHES BARBANCHO, MARIA ESTHER
+ter. Suplent: SALINERO CERRATO, JULIAN
+
+2on. Suplent: VIDAL MERINO, TERESA
+
+SEGON VOCAL: MUNTANE ARANAZ, JORDI
+
+ter. Suplent: REOLID CARRASCO, MONICA
+
+2on. Suplent: PUYO DELGADO. ANTONIO
+
+Districte 1 Secció 6 Mesa A
+PRESIDENT: ALCIVAR VERA, CARMELO OSVVALDO
+
+er. Suplent: GODOY FUENTE DE LA. SEREZADE
+20n. Suplent: CORBACHO ANGLADA, DIEGO
+PRIMER VOCAL: FIGUERAS PUIGGROS, ANDREU
+ter. Suplent: BOZZO YUSTE, JAIME
+
+20n. Suplent: GARRIDO MENDEZ, RAFAEL
+SEGON VOCAL: FLORES LOPEZ, JUDITH MARIA
+1er. Suplent: FRANCHO MONTANO, VANESA
+
+2on. Suplent: DIOS DE JIMENEZ, ALEX
+
+1 Mesa B
+PRESIDENT: LOPEZ DIEZ, ANTONIA-MARTA
+ter. Suplent: OLMEDO ESTEPA, LAURA
+20n. Suplent: SABERBEIN SILVA, JACQUELIN
+PRIMER VOCAL: VINAS CREUS, NOEMI
+ter. Suplent: RUIZ MORANTE, MANUEL
+20n. Suplent: SANCHEZ DIAZ, GLORIA
+SEGON VOCAL: SILVESTRE GONZALEZ, YOLANDA
+
+<!-- pàgina 6 -->
+
+1er. Suplent: LOPEZ NUNEZ, DANIEL
+
+20n. Suplent: SANCHEZ CARCELEN, MARTIN
+Districte 1 Secció 7 Mesa U
+
+PRESIDENT: SANTANDER BALTASAR. MARIONA
+1er. Suplent: BALCELLS VALDIVIA, MOISES
+20n. Suplent: CAMPOS ABAD, ANNE
+
+PRIMER VOCAL: MARTINEZ MANZANO, LAIA
+ter. Suplent: BIOSCA FERNANDEZ, SONIA
+20n. Suplent: VIVO LUQUE, NORMA
+
+SEGON VOCAL: RUIZ BORRERO, ZORAIDA
+1er. Suplent: GARCIA BERBOTTO, JONATHAN
+20n. Suplent: GANEZ FERNANDEZ, JOAQUIN
+
+Districte 1 Secció 8 Mesa A
+
+PRESIDENT: ESTEVEZ SANTAMARTA, CARLOS
+1er. Suplent: GARCIA, CANER, ALEXANDRE
+2on. Suplent: GARIJO RAMOS, MARTA
+
+PRIMER VOCAL: ARROYO LOPEZ, ROCIO
+
+ter. Suplent: BAENA BALLESTA, DANIEL
+
+2on. Suplent: ALVAREZ CORRAL. PALMIRA
+
+SEGON VOCAL: CARRERA RODRIGUEZ, MARIA ESTHER
+
+1er. Suplent: GUTIERREZ ARTERO, ANDRES
+2on. Suplent: ARENAS CECILIA, AURELIA
+
+Districte 1 Secció 8 Mesa B
+PRESIDENT: MERCHAN ROVIRA, MIRIAM
+
+4er. Suplent: MONTALBAN ROCA, ENRIQUE
+2on. Suplent: ORTIZ PRIETO, SANDRA
+PRIMER VOCAL: NAVERO CHACON, VANESA
+1or. Suplent: TELLEZ NAVERO, ARIADNA
+20n. Suplent: PATON VIZCAINO. OSCAR
+SEGON VOCAL: SANZ PEDRENO, ANNA
+
+ter. Suplent: PEREZ BUNALES, MANUEL
+
+2on. Suplent: SERRAN PEREZ, RAUL
+
+Districte 1 Secció 9 Mesa U
+PRESIDENT: GARCIA MORAIS, NILO
+
+ter. Suplent: GUSTEMS BOSCH, JUDIT
+
+<!-- pàgina 7 -->
+
+2on. Suplent: SANTIAGO RODRIGUEZ, LAURA
+
+PRIMER VOCAL: TOLEDO MARTINEZ, MARIA MERCEDES
+ter. Suplent: VICENTE VERA. PATRICIA
+
+20n. Suplent: CASADO RUZAFA, RAUL
+
+SEGON VOCAL: PINA LOPEZ, ISABEL MARIA
+
+ter. Suplent: PRIETO SANCOSMED, JAVIER
+
+2on. Suplent: TORRES CARDENAS, EVELYN NICOLE
+
+La Sra. Alcaldessa dona per finalitzada la sessió a les 8:47 hores, de la que jo, la Secretària,
+certífico.
+

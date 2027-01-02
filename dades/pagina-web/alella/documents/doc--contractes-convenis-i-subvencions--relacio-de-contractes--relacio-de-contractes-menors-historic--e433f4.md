@@ -1,0 +1,36 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--relacio-de-contractes-menors-historic--e433f4"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+municipi: "08003"
+titol: "Menors_2ntrimContractes menors 2n trimestre 2018"
+url: "https://alella.cat/ARXIUS/noindex/tauleranuncis2018/Contractes_menors_2018/Menor_2n_trim.xlsx"
+data: "2018"
+pdf: "https://alella.cat/ARXIUS/noindex/tauleranuncis2018/Contractes_menors_2018/Menor_2n_trim.xlsx"
+pagines: 1
+paraules: 228
+extraccio: "xlsx"
+motor: "6"
+---
+DATA | IMPORT TOTAL | TIPUS DE CONTRACTE | PROVEÏDOR | NIF | OBJECTE | DURADA
+
+43271 | 7312.03 | Subministrament | ALVIN NETWORKS SL | B60152105 | EQUIPAMENT INFORMÀTIC | 2 dies
+
+43272 | 12142.58 | Subministrament | COOLTRA MOTOS SL | B64146632 | ADQUISICIÓ MOTO AMB MATRÍCULA 5883KKZ - Zero FX ZF7.2 - 538XXCZ4XJCC09578 | 21 dies
+
+43249 | 13281.4 | Subministrament | CORMA SCCL | F08668824 | PARTERRES I TALUSSOS CAN CALDERÓ. 233 PLANTES VARIADES I 277 PLANTES ARBUSTIVES. EIXAMPLE | 15 dies
+
+43265 | 9438 | Serveis | EDITORIAL ARANZADI SL | A81962201 | RENOVACIO DE L'ARANZADI FUSIÓ AJUNTAMENT D'ALELLA 18 | 1 dia
+
+43210 | 13166.6 | Serveis | FERRER & OJEDA CONSULTORES EN SEGUROS ASOCIADOS | B58265240 | CATALANA OCCIDENTE:8-06493267 DANYS - EDIFICIS DE L'AJUNTAMENT | 35 dies
+
+43280 | 8094.9 | Serveis | FUTUR ECOLOGIC SL | B58194671 | TREBALLS DE TRACTAMENT DE VEGETACIÓ URB. DE CAN MAGAROLA,CAN COMULADA I COMA FOSCA I NOVA ALELLA-CAL BARÓ | 7 dies
+
+43244 | 7436.26 | Obres | G&G CONTRUCCIONS I REHABILITACIONS 2017 SL | B66983685 | OBRES ALLARGAR EL MUR DE LA ZONA VERDA DE CAN CALDERO PQ ES MOLT VERTICAL I DESGAST FA QUE LA TERRA CAIGUI VORERA | 56 dies
+
+43244 | 33407.5 | Obres | G&G CONTRUCCIONS I REHABILITACIONS 2017 SL | B66983685 | ADEQUACIÓ ZONA VERDA CARRER ROST-FERRAN FABRA | 56 dies
+
+43263 | 26648.68 | Obres | G&G CONTRUCCIONS I REHABILITACIONS 2017 SL | B66983685 | REMODELACIÓ MAGATZEM CAN LLEONART | 6 mesos
+
+43194 | 9101.92 | Subministrament | GUIRAO MARIN JOSE (MONDECOR) | xxxxx364V | SUBMINISTRAMENT I COL.LOCACIÓ DE PARQUET LAMINAT:BIBLIOTECA | 30 dies

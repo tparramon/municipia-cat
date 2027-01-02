@@ -119,7 +119,7 @@ Atenció, de dilluns a divendres de 9h a 14h
 
 Telèfon: 93 472 91 88 / 674 787 377
 
-e mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#305f4257441e43441e5a45434470545952511e535144)
+e mail: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5e312c392a702d2a70342b2d2a1e3a373c3f703d3f2a)
 
 web: [www.diba.cat](http://www.diba.cat)
 

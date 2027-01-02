@@ -1,0 +1,804 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--324b4f"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08157"
+titol: "03 liqgaseco_x"
+url: "https://palleja.eadministracio.cat/preview-document/b95a19a6-dbfd-4952-b971-e200dfa94376"
+pdf: "https://palleja.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJmUZnxP_-WiKV9nc3QPmihXfABEXTQumEICLPpf0ePklpwQ_qt5asgKzif7cemrnY2xBcahb6P1Bdm4H3A-xDMw068xcPRzORO9Sd1wsoZS2efGySvHOi-I6TOnM5c0jOjyNrX-KGTqRjFIlPmKZ0WM.pdf"
+pagines: 21
+paraules: 7391
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_12/05/2025_ 
+
+_2:50:06PM_ 
+
+**Ajuntament de Pallejà** 
+
+_1_ 
+
+_Data obtenció_ 
+
+# **(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|10|Òrgan|s de govern i personal directiu||||||||||
+||100|Retribucions bàsiques i altres remu<br>dels membres|neracions|||||||||
+||10000|Retribucions bàsiques||209.050,76||209.050,76|178.100,08|178.100,08|178.100,08||30.950,68|
+||||Total Concepte|209.050,76||209.050,76|178.100,08|178.100,08|178.100,08||30.950,68|
+||||Total Article|209.050,76||209.050,76|178.100,08|178.100,08|178.100,08||30.950,68|
+|11|Person|al eventual||||||||||
+||110|Retribucions bàsiques i altres remu<br>delpersonal ev|neracions|||||||||
+||11000|Retribucions bàsiques||14.729,82||14.729,82|11.783,72|11.783,72|11.783,72||2.946,10|
+||11001|Retribucions complementàries||17.859,55||17.859,55|19.239,96|19.239,96|19.239,96||-1.380,41|
+||11002|Altres remuneracions||1,00||1,00|||||1,00|
+||||Total Concepte|32.590,37||32.590,37|31.023,68|31.023,68|31.023,68||1.566,69|
+||||Total Article|32.590,37||32.590,37|31.023,68|31.023,68|31.023,68||1.566,69|
+|12|Person|al Funcionari||||||||||
+||120|Retribucions bàsiques||||||||||
+||12000|Sous del Grup A1||107.626,12|-3.646,00|103.980,12|67.169,88|67.169,88|67.169,88||36.810,24|
+||12001|Sous del Grup A2||93.090,79|-9.639,28|83.451,51|79.947,56|79.947,56|79.947,56||3.503,95|
+||12003|Sous del Grup C1||237.653,68||237.653,68|210.660,86|210.660,86|210.660,86||26.992,82|
+||12004|Sous del Grup C2||40.288,24||40.288,24|37.918,05|37.918,05|37.918,05||2.370,19|
+||12005|Sous del Grup E||9.230,67||9.230,67|9.933,03|9.933,03|9.933,03||-702,36|
+||12006|Triennis||60.824,12||60.824,12|65.023,58|65.023,58|65.023,58||-4.199,46|
+||||Total Concepte|548.713,62|-13.285,28|535.428,34|470.652,96|470.652,96|470.652,96||64.775,38|
+||121|Retribucions complementàries||||||||||
+||12100|Complement de destinació||267.070,00|-3.036,23|264.033,77|221.316,43|221.316,43|221.316,43||42.717,34|
+||12101|Complement específic||682.804,44|-25.561,84|657.242,60|606.250,76|606.250,76|606.250,76||50.991,84|
+
+<!-- pàgina 2 -->
+
+_Data obtenció 12/05/2025_ 
+
+
+_2_ 
+
+# **Ajuntament de Pallejà** 
+
+# **(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||12103|Altres complements||200,00||200,00|1.087,54|1.087,54|1.087,54||-887,54|
+||||Total Concepte|950.074,44|-28.598,07|921.476,37|828.654,73|828.654,73|828.654,73||92.821,64|
+||122|Retribucions en espècie||||||||||
+||12200|RETRIBUCIONS EN ESPÈCIE||1,00||1,00|46,91|46,91|46,91||-45,91|
+||||Total Concepte|1,00||1,00|46,91|46,91|46,91||-45,91|
+||||Total Article|1.498.789,06|-41.883,35|1.456.905,71|1.299.354,60|1.299.354,60|1.299.354,60||157.551,11|
+|13|Person|al Laboral||||||||||
+||130|Laboral Fix||||||||||
+||13000|Retribucions bàsiques||529.000,08|12.527,00|541.527,08|531.728,72|531.728,72|531.728,72||9.798,36|
+||13001|Hores extraordinàries||13.050,00||13.050,00|10.429,55|10.429,55|10.429,55||2.620,45|
+||13002|Altres remuneracions||200,00||200,00|948,96|948,96|948,96||-748,96|
+||||Total Concepte|542.250,08|12.527,00|554.777,08|543.107,23|543.107,23|543.107,23||11.669,85|
+||131|Laboral temporal||||||||||
+||13100|LABORAL TEMPORAL.||1.328.073,70|195.896,28|1.523.969,98|1.416.749,14|1.416.749,14|1.398.555,23|18.193,91|107.220,84|
+||13101|Laboral temporal||11.600,00||11.600,00|9.138,81|9.138,81|9.138,81||2.461,19|
+||13102|Altres remuneracions||200,00||200,00|944,62|944,62|944,62||-744,62|
+||||Total Concepte|1.339.873,70|195.896,28|1.535.769,98|1.426.832,57|1.426.832,57|1.408.638,66|18.193,91|108.937,41|
+||132|Retribucions en espècie||||||||||
+||13200|Retribucions en espècie||1,00||1,00|23,47|23,47|23,47||-22,47|
+||||Total Concepte|1,00||1,00|23,47|23,47|23,47||-22,47|
+||||Total Article|1.882.124,78|208.423,28|2.090.548,06|1.969.963,27|1.969.963,27|1.951.769,36|18.193,91|120.584,79|
+|14|Altre p|ersonal||||||||||
+||143|Altre personal||||||||||
+||14300|Altre personal||377.030,04|-10.301,59|366.728,45|346.202,16|346.202,16|346.202,16||20.526,29|
+
+<!-- pàgina 3 -->
+
+_12/05/2025_ 
+
+
+# **Ajuntament de Pallejà** 
+
+# **(2024)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+_3_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||14301|Gratificacions||6.000,00||6.000,00|2.032,11|2.032,11|2.032,11||3.967,89|
+||||Total Concepte|383.030,04|-10.301,59|372.728,45|348.234,27|348.234,27|348.234,27||24.494,18|
+||||Total Article|383.030,04|-10.301,59|372.728,45|348.234,27|348.234,27|348.234,27||24.494,18|
+|15|Incenti|us al rendiment||||||||||
+||150|Productivitat||||||||||
+||15000|RETRIBUCIONS PER PRODUCTIVI|TAT.|118.195,00||118.195,00|89.378,70|89.378,70|89.378,70||28.816,30|
+||15001|Productivitat||62.179,98||62.179,98|57.466,46|57.466,46|57.466,46||4.713,52|
+||||Total Concepte|180.374,98||180.374,98|146.845,16|146.845,16|146.845,16||33.529,82|
+||151|Gratificacions||||||||||
+||15100|GRATIFICACIONS.||91.000,00|20.000,00|111.000,00|98.530,69|98.530,69|98.530,69||12.469,31|
+||||Total Concepte|91.000,00|20.000,00|111.000,00|98.530,69|98.530,69|98.530,69||12.469,31|
+||||Total Article|271.374,98|20.000,00|291.374,98|245.375,85|245.375,85|245.375,85||45.999,13|
+|16|Quotes<br>l'ocupa|, prestacions i despeses socials a càrre<br>do|c de|||||||||
+||160|Quotes socials||||||||||
+||16000|Seguretat Social||1.242.757,07|81.217,97|1.323.975,04|1.184.492,15|1.184.492,15|1.184.492,15||139.482,89|
+||16008|Assistència medicofarmacèutica||12.000,00|12.000,00|24.000,00|12.906,71|10.034,53|10.034,53||13.965,47|
+||||Total Concepte|1.254.757,07|93.217,97|1.347.975,04|1.197.398,86|1.194.526,68|1.194.526,68||153.448,36|
+||162|Despeses socials del personal||||||||||
+||16200|Formació i perfeccionament del perso|nal|6.000,00|2.000,00|8.000,00|7.717,57|2.834,30|2.834,30||5.165,70|
+||16204|Acció social||18.000,00||18.000,00|14.839,90|14.839,90|14.839,90||3.160,10|
+||16205|Assegurances||9.000,00||9.000,00|8.884,12|8.884,12|8.884,12||115,88|
+||16209|D'altres despeses socials||1,00||1,00|||||1,00|
+||||Total Concepte|33.001,00|2.000,00|35.001,00|31.441,59|26.558,32|26.558,32||8.442,68|
+||||Total Article|1.287.758,07|95.217,97|1.382.976,04|1.228.840,45|1.221.085,00|1.221.085,00||161.891,04|
+
+<!-- pàgina 4 -->
+
+**Ajuntament de Pallejà** 
+
+_Data obtenció 12/05/2025 2:50:06PM_ 
+
+# **(2024)** 
+
+_Pàg. 4_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE||INICIALS<br>CRÈDI|MODIFICACIONS<br>TS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||Total Capítol|5.564.718,06|271.456,31|5.836.174,37|5.300.892,20|5.293.136,75|5.274.942,84|18.193,91|543.037,62|
+
+<!-- pàgina 5 -->
+
+_Data obtenció_ 
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_5_ 
+
+**(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|20|Arrend|aments i cànons|||||||||
+||203|Arrendaments de maquinària, instal·lacions i<br>utillatge|||||||||
+||20300|Arrendaments de maquinària, instal·lacions i<br>utillatge|29.100,00|4.886,72|33.986,72|26.726,75|21.342,03|21.342,03||12.644,69|
+|||Total Concepte|29.100,00|4.886,72|33.986,72|26.726,75|21.342,03|21.342,03||12.644,69|
+||204|Arrendaments de material de transport|||||||||
+||20400|ARRENDAMENTS DE MATERIAL DE<br>TRANSPORT|40.000,00||40.000,00|35.529,71|32.047,61|32.047,61||7.952,39|
+|||Total Concepte|40.000,00||40.000,00|35.529,71|32.047,61|32.047,61||7.952,39|
+||205|Arrendaments de mobiliari i estris|||||||||
+||20500|ARRENDAMENTS DE MOBILIARI I ESTRIS|30.000,00||30.000,00|31.299,24|31.299,21|31.299,21||-1.299,21|
+|||Total Concepte|30.000,00||30.000,00|31.299,24|31.299,21|31.299,21||-1.299,21|
+||206|Arrendaments d'equips per a processos<br>d'informació|||||||||
+||20600|RENTING SISTEMES TELECOMUNICACIONS|46.000,00|-6.000,00|40.000,00|31.388,31|28.518,60|28.518,60||11.481,40|
+|||Total Concepte|46.000,00|-6.000,00|40.000,00|31.388,31|28.518,60|28.518,60||11.481,40|
+||208|Arrendaments d'altre immobilitzat material|||||||||
+||20800|ARRENDAMENTS D'ALTRE IMMOBILITZAT<br>MATERIAL.|28.200,00|-25.000,00|3.200,00|||||3.200,00|
+|||Total Concepte|28.200,00|-25.000,00|3.200,00|||||3.200,00|
+|||Total Article|173.300,00|-26.113,28|147.186,72|124.944,01|113.207,45|113.207,45||33.979,27|
+|21|Repara|cions, manteniment i conservació|||||||||
+||210|Infraestructures i béns naturals|||||||||
+||21000|INFRAESTRUCTURES I BENS NATURALS|440.001,00|10.347,09|450.348,09|467.766,77|452.187,18|452.187,18||-1.839,09|
+||21001|INFRAESTRUCTURES I BENS NATURALS|33.500,00||33.500,00|31.761,75|31.761,75|31.761,75||1.738,25|
+||212|Total Concepte<br>Edificis i altres construccions|473.501,00|10.347,09|483.848,09|499.528,52|483.948,93|483.948,93||-100,84|
+
+<!-- pàgina 6 -->
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_6_ 
+
+**(2024)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||21200|EDIFICIS I ALTRES CONSTRUCCIONS|324.529,00|71.653,98|396.182,98|395.916,06|367.561,54|367.499,86|61,68|28.621,44|
+|||Total Concepte|324.529,00|71.653,98|396.182,98|395.916,06|367.561,54|367.499,86|61,68|28.621,44|
+||213|Maquinària, instal·lacions tècniques i utillatge|||||||||
+||21300|MAQUINARIA, INSTAL·LACIONS TECNIQUES<br>I ESTRIS|13.300,00|20.005,56|33.305,56|19.636,73|17.950,54|17.950,54||15.355,02|
+|||Total Concepte|13.300,00|20.005,56|33.305,56|19.636,73|17.950,54|17.950,54||15.355,02|
+||214|Elements de transport|||||||||
+||21400|ELEMENTS DE TRANSPORT|16.200,00||16.200,00|13.269,20|11.799,19|11.799,19||4.400,81|
+|||Total Concepte|16.200,00||16.200,00|13.269,20|11.799,19|11.799,19||4.400,81|
+||215|Mobiliari|||||||||
+||21500|Mobiliari|5.000,00||5.000,00|3.755,50|3.755,50|3.755,50||1.244,50|
+|||Total Concepte|5.000,00||5.000,00|3.755,50|3.755,50|3.755,50||1.244,50|
+||216|Equips per a processos d'informació|||||||||
+||21600|EQUIPAMENTS PER PROCESOS<br>DE'INFORMACIO|135.600,00|8.746,23|144.346,23|124.792,17|119.210,77|119.210,77||25.135,46|
+|||Total Concepte|135.600,00|8.746,23|144.346,23|124.792,17|119.210,77|119.210,77||25.135,46|
+||219|Altre immobilitzat material|||||||||
+||21900|Altre immobilitzat material|15.000,00||15.000,00|8.975,96|8.975,96|8.975,96||6.024,04|
+|||Total Concepte|15.000,00||15.000,00|8.975,96|8.975,96|8.975,96||6.024,04|
+|||Total Article|983.130,00|110.752,86|1.093.882,86|1.065.874,14|1.013.202,43|1.013.140,75|61,68|80.680,43|
+|22|Materia|l, subministraments i altres|||||||||
+||220|Material d'oficina|||||||||
+||22000|Ordinari no inventariable|15.001,00||15.001,00|12.141,81|10.374,05|10.374,05||4.626,95|
+||22001|Premsa, revistes, llibres i altres publicacions|6.700,00||6.700,00|6.389,72|6.389,72|6.389,72||310,28|
+||221|Total Concepte<br>Subministraments|21.701,00||21.701,00|18.531,53|16.763,77|16.763,77||4.937,23|
+
+<!-- pàgina 7 -->
+
+_Data obtenció_ 
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_7_ 
+
+**(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||22100|Energia elèctrica||760.000,00||760.000,00|471.312,62|471.312,62|436.102,99|35.209,63|288.687,38|
+||22101|Aigua||115.000,00||115.000,00|90.933,93|90.933,93|90.933,93||24.066,07|
+||22102|Gas||170.000,00||170.000,00|93.989,57|93.989,57|93.989,57||76.010,43|
+||22103|Combustibles i carburants||26.200,00|-4.003,50|22.196,50|18.171,34|13.068,34|13.068,34||9.128,16|
+||22104|Vestuari||37.001,00|2.000,00|39.001,00|27.967,88|27.967,68|27.967,68||11.033,32|
+||22105|Productes alimentaris||7.000,00||7.000,00|1.590,51|1.589,89|1.589,89||5.410,11|
+||22110|Productes de neteja i sanejament||23.000,00|-1.600,00|21.400,00|23.523,10|19.926,50|19.926,50||1.473,50|
+||22199|Altres subministraments||5.000,00|894,13|5.894,13|6.695,97|6.314,46|6.314,46||-420,33|
+||||Total Concepte|1.143.201,00|-2.709,37|1.140.491,63|734.184,92|725.102,99|689.893,36|35.209,63|415.388,64|
+||222|Comunicacions||||||||||
+||22200|Serveis de telecomunicacions||52.000,00|7.431,77|59.431,77|58.722,67|54.186,95|54.186,95||5.244,82|
+||22201|Postals||20.000,00||20.000,00|15.583,67|12.722,05|12.722,05||7.277,95|
+||||Total Concepte|72.000,00|7.431,77|79.431,77|74.306,34|66.909,00|66.909,00||12.522,77|
+||223|Transports||||||||||
+||22300|TRANSPORTS||1.000,00||1.000,00|473,91|165,90|165,90||834,10|
+||||Total Concepte|1.000,00||1.000,00|473,91|165,90|165,90||834,10|
+||224|Primes d'assegurances||||||||||
+||22400|PRIMES D'ASSEGURANÇES||82.890,00||82.890,00|83.144,10|83.144,10|83.144,10||-254,10|
+||||Total Concepte|82.890,00||82.890,00|83.144,10|83.144,10|83.144,10||-254,10|
+||225|Tributs||||||||||
+||22500|Tributs estatals||13.500,00||13.500,00|11.324,43|11.324,43|11.324,43||2.175,57|
+||||Total Concepte|13.500,00||13.500,00|11.324,43|11.324,43|11.324,43||2.175,57|
+||226|Despeses diverses||||||||||
+||22601|Atencions protocol·làries i representa|tives|5.000,00||5.000,00|6.524,07|5.892,81|5.892,81||-892,81|
+||22602|Publicitat i propaganda||31.500,00|363,00|31.863,00|38.263,59|37.507,33|37.507,33||-5.644,33|
+
+<!-- pàgina 8 -->
+
+_Data obtenció_ 
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_8_ 
+
+**(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||22603|Publicació en Diaris Oficials||8.500,00||8.500,00|6.750,05|6.750,05|6.522,80|227,25|1.749,95|
+||22604|Jurídics, contenciosos||100.000,00|25.386,47|125.386,47|71.951,44|42.772,29|42.122,29|650,00|82.614,18|
+||22606|Reunions, conferències i cursos||23.500,00|113.369,50|136.869,50|104.280,82|103.920,82|103.920,82||32.948,68|
+||22609|Activitats culturals i esportives||176.600,00|28.307,38|204.907,38|204.211,88|200.931,36|200.931,36||3.976,02|
+||22697|Despeses diverses||8.000,00||8.000,00|6.499,29|4.486,85|4.486,85||3.513,15|
+||22698|Despeses diverses||1.000,00||1.000,00|||||1.000,00|
+||22699|Altres despeses diverses||390.669,00|63.559,40|454.228,40|379.097,49|364.236,97|363.946,57|290,40|89.991,43|
+||||Total Concepte|744.769,00|230.985,75|975.754,75|817.578,63|766.498,48|765.330,83|1.167,65|209.256,27|
+||227|Treballs realitzats per altres empreses i<br>professionals||||||||||
+||22700|Neteja i lavabo||2.057.512,00|76.862,60|2.134.374,60|2.077.127,81|2.057.828,68|2.057.828,68||76.545,92|
+||22705|Processos electorals||1.000,00|5.590,00|6.590,00|5.590,00|5.590,00|5.590,00||1.000,00|
+||22706|Estudis i treballs tècnics||150.000,00|32.486,50|182.486,50|207.979,28|180.153,09|180.153,09||2.333,41|
+||22708|Serveis de recaptació a favor de l'entita|t|150.000,00||150.000,00|145.937,13|145.937,13|145.937,13||4.062,87|
+||22799|Altres treballs realitzats per altres empr<br>professiona|eses i|793.500,00|-59.730,52|733.769,48|598.820,90|594.339,86|586.639,86|7.700,00|139.429,62|
+||||Total Concepte|3.152.012,00|55.208,58|3.207.220,58|3.035.455,12|2.983.848,76|2.976.148,76|7.700,00|223.371,82|
+||||Total Article|5.231.073,00|290.916,73|5.521.989,73|4.774.998,98|4.653.757,43|4.609.680,15|44.077,28|868.232,30|
+|23|Indemn|itzacions per raó del servei||||||||||
+||230|Dietes||||||||||
+||23000|Dels membres dels òrgans de govern||600,00||600,00|317,85|317,85|317,85||282,15|
+||23020|Del personal no directiu||1.000,00||1.000,00|194,30|194,30|194,30||805,70|
+||||Total Concepte|1.600,00||1.600,00|512,15|512,15|512,15||1.087,85|
+||231|Locomoció||||||||||
+||23100|Dels membres dels òrgans de govern||600,00||600,00|158,22|158,22|158,22||441,78|
+||23120|Del personal no directiu||3.000,00||3.000,00|1.575,30|1.575,30|1.575,30||1.424,70|
+
+<!-- pàgina 9 -->
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_9_ 
+
+_Data obtenció_ 
+
+# **(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||||Total Concepte|3.600,00||3.600,00|1.733,52|1.733,52|1.733,52||1.866,48|
+||233|Indemnitzacions per raó del servei||||||||||
+||23300|ALTRES INDEMNITZACIONS||92.300,00||92.300,00|84.362,50|84.362,50|84.362,50||7.937,50|
+||23320|ALTRES INDEMNITZACIONS.||8.000,00||8.000,00|2.211,15|2.211,15|2.211,15||5.788,85|
+||||Total Concepte|100.300,00||100.300,00|86.573,65|86.573,65|86.573,65||13.726,35|
+||||Total Article|105.500,00||105.500,00|88.819,32|88.819,32|88.819,32||16.680,68|
+||||Total Capítol|6.493.003,00|375.556,31|6.868.559,31|6.054.636,45|5.868.986,63|5.824.847,67|44.138,96|999.572,68|
+
+<!-- pàgina 10 -->
+
+_Data obtenció 12/05/2025 2:50:06PM_ 
+
+_10_ 
+
+# **Ajuntament de Pallejà** 
+
+# **(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 3 DESPESES FINANCERES** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|31|De pré|stecs i altres operacions financeres en eur|os|||||||||
+||310|Interessos||||||||||
+||31000|INTERESSOS BANCARIS||145.500,00|-687,96|144.812,04|129.543,30|129.543,30|129.543,30||15.268,74|
+||||Total Concepte|145.500,00|-687,96|144.812,04|129.543,30|129.543,30|129.543,30||15.268,74|
+||311|Despeses de formalització, modificació<br>cancel·lació|i|||||||||
+||31100|DESPESES DE FORMALITZACIO,<br>CANCEL·LACIO I MODIFICACIO||10.000,00||10.000,00|2.837,23|2.837,23|2.837,23||7.162,77|
+||||Total Concepte|10.000,00||10.000,00|2.837,23|2.837,23|2.837,23||7.162,77|
+||||Total Article|155.500,00|-687,96|154.812,04|132.380,53|132.380,53|132.380,53||22.431,51|
+||||Total Capítol|155.500,00|-687,96|154.812,04|132.380,53|132.380,53|132.380,53||22.431,51|
+
+<!-- pàgina 11 -->
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_11_ 
+
+**(2024)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|42|A l'Adm|inistració de l'Estat||||||||||
+||420|A l'Administració General de l'Estat||||||||||
+||42000|A l'Administració General de l'Estat||1.000,00||1.000,00|||||1.000,00|
+||||Total Concepte|1.000,00||1.000,00|||||1.000,00|
+||||Total Article|1.000,00||1.000,00|||||1.000,00|
+|46|A Entit|ats Locals||||||||||
+||461|A Diputacions, Consells o Cabildos in<br>650.651 Trans|sulars|||||||||
+||46100|A Diputacions, Consells o Cabildos in<br>650.651 Trans|sulars|22.000,00||22.000,00|23.520,15|23.520,15|23.520,15||-1.520,15|
+||||Total Concepte|22.000,00||22.000,00|23.520,15|23.520,15|23.520,15||-1.520,15|
+||462|A Ajuntaments||||||||||
+||46200|A Ajuntaments||552,00|4.680,00|5.232,00|550,00|550,00|550,00||4.682,00|
+||||Total Concepte|552,00|4.680,00|5.232,00|550,00|550,00|550,00||4.682,00|
+||464|A Àrees Metropolitanes||||||||||
+||46400|A AREES METROPOLITANES||604.142,87|-367,50|603.775,37|575.377,04|575.377,04|85.414,00|489.963,04|28.398,33|
+||46402|A ÀREES METROPOLITANES.||276.400,00|97.598,70|373.998,70|373.998,70|373.998,70|373.998,70|||
+||||Total Concepte|880.542,87|97.231,20|977.774,07|949.375,74|949.375,74|459.412,70|489.963,04|28.398,33|
+||465|A Comarques||||||||||
+||46500|A COMARQUES||120.216,40|-46.493,30|73.723,10|35.061,38|35.061,38|35.061,38||38.661,72|
+||||Total Concepte|120.216,40|-46.493,30|73.723,10|35.061,38|35.061,38|35.061,38||38.661,72|
+||466|A altres entitats que agrupin municipi|s|||||||||
+||46600|A ALTRES ENTITATS QUE AGRUPI<br>MUNICIPIS.|N|11.000,00||11.000,00|7.122,69|7.122,69|7.122,69||3.877,31|
+||||Total Concepte|11.000,00||11.000,00|7.122,69|7.122,69|7.122,69||3.877,31|
+||467|A Consorcis||||||||||
+
+<!-- pàgina 12 -->
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_12_ 
+
+_Data obtenció_ 
+
+# **(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||46700|A CONSORCIS.|3.301,00||3.301,00|3.287,00|3.287,00|3.287,00||14,00|
+|||Total Concepte|3.301,00||3.301,00|3.287,00|3.287,00|3.287,00||14,00|
+|||Total Article|1.037.612,27|55.417,90|1.093.030,17|1.018.916,96|1.018.916,96|528.953,92|489.963,04|74.113,21|
+|47|A Emp|reses privades|||||||||
+||472|Subvencions per reduir el preu a pagar pels<br>consumiu|||||||||
+||47200|SUBV PER A REDUIR EL PREU A PAGAR<br>PELS CONSUMIDORS.|100.000,00|-4.912,20|95.087,80|68.345,26|68.345,26|20.750,79|47.594,47|26.742,54|
+|||Total Concepte|100.000,00|-4.912,20|95.087,80|68.345,26|68.345,26|20.750,79|47.594,47|26.742,54|
+||479|Altres subvencions a empreses privades|||||||||
+||47900|SUBVENCIÓ LLAR D'INFANTS QUITXALLA SL|22.265,58||22.265,58|22.265,58|22.265,58|22.265,58|||
+||47901|SUBVENCIÓ LLAR D'INFANTS EL GUIRIGALL<br>SL|192.000,00||192.000,00|193.163,64|193.163,64|193.163,64||-1.163,64|
+|||Total Concepte|214.265,58||214.265,58|215.429,22|215.429,22|215.429,22||-1.163,64|
+|||Total Article|314.265,58|-4.912,20|309.353,38|283.774,48|283.774,48|236.180,01|47.594,47|25.578,90|
+|48|A famíl|ies i institucions sense ànim de lucre|||||||||
+||480|A famílies i institucions sense ànim de lucre|||||||||
+||48000|A FAMILIES I INSTITUCIONS SENSE ANIMS<br>DE LUCRE.|114.600,00|16.600,00|131.200,00|92.557,52|92.557,52|92.557,52||38.642,48|
+||48001|A FAMÍLIES I INSTITUCIONS SENSE ÀNIM DE<br>LUCRE|1,00||1,00|||||1,00|
+||48002|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|75.904,00|-4.000,00|71.904,00|68.400,00|68.400,00|48.400,00|20.000,00|3.504,00|
+||48003|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|120.500,00|-1.185,80|119.314,20|96.690,00|96.690,00|96.690,00||22.624,20|
+||48004|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|15.001,00|5.082,00|20.083,00|16.836,09|16.836,09|16.836,09||3.246,91|
+||48005|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|19.002,00||19.002,00|19.000,00|19.000,00|19.000,00||2,00|
+||48006|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|7.000,00||7.000,00|7.000,00|7.000,00|7.000,00|||
+
+<!-- pàgina 13 -->
+
+_Data obtenció_ 
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_13_ 
+
+**(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||48007|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|19.010,00||19.010,00|19.007,74|19.007,74|19.007,74||2,26|
+||48008|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|3.300,00||3.300,00|3.300,00|3.300,00|3.300,00|||
+||48009|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.500,00||1.500,00|||||1.500,00|
+||48010|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|5.000,00||5.000,00|5.000,00|5.000,00|5.000,00|||
+||48011|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+||48012|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+||48013|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|3.000,00||3.000,00|3.000,00|3.000,00|3.000,00|||
+||48014|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|1,00||1,00|||||1,00|
+||48015|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|3.500,00|-459,95|3.040,05|||||3.040,05|
+||48016|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|39.000,00||39.000,00|39.000,00|39.000,00|4.000,00|35.000,00||
+||48018|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|500,00||500,00|500,00|500,00|500,00|||
+||48019|A FAMILIES I INSTITUCIONS SENSE ÀNIM DE<br>LUCRE|3.900,00||3.900,00|400,00|400,00|400,00||3.500,00|
+||48020|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+||48021|A FAMILIES E INSTITUCIONS SENSE ANIM<br>DE LUCRE|4.000,00|-2.575,00|1.425,00|1.425,00|1.425,00|1.425,00|||
+||48022|A famílies i institucions sense ànim de lucre|1,00||1,00|||||1,00|
+||48026|A famílies i institucions sense ànim de lucre|600,00|-600,00|||||||
+||48027|ASSOCIACIÓ MUSICAL I CULTURAL<br>PALLEJAZZ|5.500,00|-5.500,00|||||||
+||48028|CASTELLERS DE L'ADROC|1.500,00||1.500,00|1.500,00|1.500,00|1.500,00|||
+||48029|SUBVENCIÓ ASSOCIACIÓ MERCAT<br>MUNICIPAL|7.500,00||7.500,00|7.500,00|7.500,00|7.500,00|||
+|||Total Concepte|453.820,00|7.361,25|461.181,25|385.116,35|385.116,35|330.116,35|55.000,00|76.064,90|
+|||Total Article|453.820,00|7.361,25|461.181,25|385.116,35|385.116,35|330.116,35|55.000,00|76.064,90|
+
+<!-- pàgina 14 -->
+
+_12/05/2025 2:50:06PM Pàg. 14_ 
+
+**Ajuntament de Pallejà** 
+
+_Data obtenció_ 
+
+# **(2024)** 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE||INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||Total Capítol|1.806.697,85|57.866,95|1.864.564,80|1.687.807,79|1.687.807,79|1.095.250,28|592.557,51|176.757,01|
+
+<!-- pàgina 15 -->
+
+**Ajuntament de Pallejà** 
+
+_Data obtenció 12/05/2025 2:50:06PM_ 
+
+# **(2024)** 
+
+_Pàg. 15_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 5 FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS** 
+
+|ARTICLE|CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|50|FONS DE CONTINGÈNCIA||||||||||
+||500<br>FONS DE CONTINGÈNCIA||||||||||
+||50000<br>FONS DE CONTINGÈNCIA||155.000,00|-124.816,12|30.183,88|||||30.183,88|
+|||Total Concepte|155.000,00|-124.816,12|30.183,88|||||30.183,88|
+|||Total Article|155.000,00|-124.816,12|30.183,88|||||30.183,88|
+|||Total Capítol|155.000,00|-124.816,12|30.183,88|||||30.183,88|
+
+<!-- pàgina 16 -->
+
+_Data obtenció_ 
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_16_ 
+
+# **(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|60|Inversi|ó nova en infraestructures i béns destinats a l'ús|||||||||
+||600|Inversions en terrenys|||||||||
+||60000|INVERSIONS EN TERRENYS<br>INFRASTRUCTURES I BÉNS DESTINATS A<br>ÚS|5.000,00||5.000,00|||||5.000,00|
+|||Total Concepte|5.000,00||5.000,00|||||5.000,00|
+||609|Altres inversions noves en infraestructures i<br>béns destin|||||||||
+||60900|INVERSIÓ NOVES INFRASTRUCTURES<br>BÀSIQUES I VIES PÚBLIQUES||326,97|326,97|0,01||||326,97|
+|||Total Concepte||326,97|326,97|0,01||||326,97|
+|||Total Article|5.000,00|326,97|5.326,97|0,01||||5.326,97|
+|61|Inversi<br>destina|ons de reposició en infraestructures i béns<br>ts|||||||||
+||619|Altres inversions de reposició en infraestructures<br>i béns|||||||||
+||61900|ALTRES INVERSIONS DE REPOSICIÓ|184.506,00|1.347.499,54|1.532.005,54|985.081,56|418.044,99|341.236,49|76.808,50|1.113.960,55|
+|||Total Concepte|184.506,00|1.347.499,54|1.532.005,54|985.081,56|418.044,99|341.236,49|76.808,50|1.113.960,55|
+|||Total Article|184.506,00|1.347.499,54|1.532.005,54|985.081,56|418.044,99|341.236,49|76.808,50|1.113.960,55|
+|62|Inversi|ó nova associada al funcionament operatiu dels|||||||||
+||621|Terrenys i béns naturals|||||||||
+||62100|Terrenys i béns naturals|1,00||1,00|||||1,00|
+|||Total Concepte|1,00||1,00|||||1,00|
+||622|Edificis i altres construccions|||||||||
+||62200|CONSTRUCCIO DE NINXOLS||1.232,53|1.232,53|||||1.232,53|
+|||Total Concepte||1.232,53|1.232,53|||||1.232,53|
+||623|Maquinària, instal·lacions tècniques i utillatge|||||||||
+||62300|MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES<br>I UTILLATGE|7.800,00|24.456,24|32.256,24|28.583,70|28.583,70|28.583,70||3.672,54|
+
+<!-- pàgina 17 -->
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_17_ 
+
+_Data obtenció_ 
+
+# **(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||||Total Concepte|7.800,00|24.456,24|32.256,24|28.583,70|28.583,70|28.583,70||3.672,54|
+||624|Elements de transport||||||||||
+||62400|Elements de transport||8.000,00||8.000,00|||||8.000,00|
+||||Total Concepte|8.000,00||8.000,00|||||8.000,00|
+||625|Mobiliari||||||||||
+||62500|MOBILIARI.||49.503,00|61.217,73|110.720,73|53.045,14|53.045,14|53.045,14||57.675,59|
+||62501|MOBILIARI.||1,00|800,00|801,00|721,00|721,00|721,00||80,00|
+||||Total Concepte|49.504,00|62.017,73|111.521,73|53.766,14|53.766,14|53.766,14||57.755,59|
+||626|Equips per a processos d'informació||||||||||
+||62600|EQUIPS PER A PROCESSOS D'INF|ORMACIÓ|3.002,00|20,38|3.022,38|2.173,08|2.173,08|2.173,08||849,30|
+||||Total Concepte|3.002,00|20,38|3.022,38|2.173,08|2.173,08|2.173,08||849,30|
+||629|Altres inversions noves associades al<br>funcionament operatiu||||||||||
+||62900|MATERIAL INVENTARIABLE||5.002,00|40.544,97|45.546,97|19.478,81|19.478,81|19.478,81||26.068,16|
+||||Total Concepte|5.002,00|40.544,97|45.546,97|19.478,81|19.478,81|19.478,81||26.068,16|
+||||Total Article|73.309,00|128.271,85|201.580,85|104.001,73|104.001,73|104.001,73||97.579,12|
+|63|Inversi|ó de reposició associada al funcionamen|t operatiu|||||||||
+||632|Edificis i altres construccions||||||||||
+||63200|MILLORES INSTAL.LACIONS||6.208,00|855.813,44|862.021,44|515.050,07|514.417,05|423.428,41|90.988,64|347.604,39|
+||||Total Concepte|6.208,00|855.813,44|862.021,44|515.050,07|514.417,05|423.428,41|90.988,64|347.604,39|
+||||Total Article|6.208,00|855.813,44|862.021,44|515.050,07|514.417,05|423.428,41|90.988,64|347.604,39|
+|64|Despe|ses en inversions de caràcter immaterial||||||||||
+||641|Despeses en aplicacions informàtique|s|||||||||
+||64100|Despeses en aplicacions informàtique|s|2,00||2,00|||||2,00|
+||||Total Concepte|2,00||2,00|||||2,00|
+
+<!-- pàgina 18 -->
+
+# **Ajuntament de Pallejà** 
+
+# **(2024)** 
+
+_Data obtenció 12/05/2025 2:50:06PM_ 
+
+_Pàg. 18_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+|**Capítol:**|**6**|**INVERSIONS REALS**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE||CONCEPTE<br>SUBCONCEPTE||INICIALS<br>CRÈDI|MODIFICACIONS<br>TS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+||||Total Article|2,00||2,00|||||2,00|
+|68|Desp|eses en inversions de béns patrimonials||||||||||
+||681|Terrenys i béns naturals||||||||||
+||6810|0<br>DESPESES D'URBANITZACIÓ||1,00||1,00|||||1,00|
+||||Total Concepte|1,00||1,00|||||1,00|
+||||Total Article|1,00||1,00|||||1,00|
+||||Total Capítol|269.026,00|2.331.911,80|2.600.937,80|1.604.133,37|1.036.463,77|868.666,63|167.797,14|1.564.474,03|
+
+<!-- pàgina 19 -->
+
+_12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_19_ 
+
+_Data obtenció_ 
+
+# **(2024)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 7 TRANSFERÈNCIES DE CAPITAL** 
+
+|||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS||OBLIGACIONS||OBLIGACIONS<br>||
+|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE||||||DESPESES<br>|<br>RECONEGUDES|PAGAMENTS|PENDENTS DE<br>|ROMANENTS<br>|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|76|A Entit|ats Locals|||||||||
+||764|A Àrees Metropolitanes|||||||||
+||76400|A Àrees Metropolitanes|542.398,00|563.242,69|1.105.640,69|12.333,12|12.333,12|12.333,12||1.093.307,57|
+|||Total Concepte|542.398,00|563.242,69|1.105.640,69|12.333,12|12.333,12|12.333,12||1.093.307,57|
+|||Total Article|542.398,00|563.242,69|1.105.640,69|12.333,12|12.333,12|12.333,12||1.093.307,57|
+|78|A famíl|ies i institucions sense ànim de lucre|||||||||
+||780|A famílies i institucions sense ànim de lucre|||||||||
+||78000|TRANSFERÈNCIES DE CAPITAL<br>INSTITUCIONS SENSE ÀNIM DE LUCRE||4.000,00|4.000,00|4.000,00|4.000,00|4.000,00|||
+||78001|TRANSFERÈNCIES DE CAPITAL<br>INSTITUCIONS SENSE ÀNIM DE LUCRE||4.000,00|4.000,00|4.000,00|4.000,00|4.000,00|||
+||78002|TRANSFERÈNCIES DE CAPITAL<br>INSTITUCIONS SENSE ÀNIM DE LUCRE||4.000,00|4.000,00|3.950,00|3.950,00|3.950,00||50,00|
+||78003|TRANSFERÈNCIES DE CAPITAL<br>INSTITUCIONS SENSE ÀNIM DE LUCRE||2.000,00|2.000,00|2.000,00|2.000,00|2.000,00|||
+||78004|A famílies i institucions sense ànim de lucre||2.000,00|2.000,00|2.000,00|2.000,00|2.000,00|||
+|||Total Concepte||16.000,00|16.000,00|15.950,00|15.950,00|15.950,00||50,00|
+|||Total Article||16.000,00|16.000,00|15.950,00|15.950,00|15.950,00||50,00|
+|||Total Capítol|542.398,00|579.242,69|1.121.640,69|28.283,12|28.283,12|28.283,12||1.093.357,57|
+
+<!-- pàgina 20 -->
+
+_Data obtenció 12/05/2025_ 
+
+
+**Ajuntament de Pallejà** 
+
+_Pàg. 20_ 
+
+# **(2024)** 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 8 ACTIUS FINANCERS** 
+
+|ARTICLE|CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|85|Adquisició d'accions i participacions del secto|r públic|||||||||
+||850<br>Adquisició d'accions i participacions<br>públic|del sector|||||||||
+||85090<br>Resta d'adquisicions d'accions||12.000,00|367,50|12.367,50|12.367,50|12.367,50|12.367,50|||
+|||Total Concepte|12.000,00|367,50|12.367,50|12.367,50|12.367,50|12.367,50|||
+|||Total Article|12.000,00|367,50|12.367,50|12.367,50|12.367,50|12.367,50|||
+|||Total Capítol|12.000,00|367,50|12.367,50|12.367,50|12.367,50|12.367,50|||
+
+<!-- pàgina 21 -->
+
+_Data obtenció_ 
+
+_12/05/2025 2:50:06PM_ 
+
+**Ajuntament de Pallejà** 
+
+# **(2024)** 
+
+_Pàg._ 
+
+_21_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 9 PASSIUS FINANCERS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|91|Amortit|zació de préstecs i de||||||||||
+||911|Amortització de préstecs a llarg termini<br>sector|d'ens del|||||||||
+||91100|AMORTIZACIO PRESTECS A LLARG<br>TERMINI-DIPUTACIO||434.154,13|574,86|434.728,99|434.728,99|434.728,99|434.728,99|||
+||||Total Concepte|434.154,13|574,86|434.728,99|434.728,99|434.728,99|434.728,99|||
+||913|Amortització de préstecs a llarg termini<br>fora de|d'ens de|||||||||
+||91300|AMORTITZACIO PRESTECS A LLARG<br>TERMINI||366.371,17|23.754,33|390.125,50|390.125,50|390.125,50|390.125,50|||
+||||Total Concepte|366.371,17|23.754,33|390.125,50|390.125,50|390.125,50|390.125,50|||
+||||Total Article|800.525,30|24.329,19|824.854,49|824.854,49|824.854,49|824.854,49|||
+||||Total Capítol|800.525,30|24.329,19|824.854,49|824.854,49|824.854,49|824.854,49|||
+||||Total|15.798.868,21|3.515.226,67|19.314.094,88|15.645.355,45|14.884.280,58|14.061.593,06|822.687,52|4.429.814,30|
+

@@ -1,0 +1,310 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ee27c9"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "43004"
+titol: "2006 - 04 - Ple 01-06-2006"
+url: "https://alcanar.eadministracio.cat/preview-document/2b5a3d0d-cade-4700-b9f4-1acfb0c41420"
+pdf: "https://alcanar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJruIE-8NDHFYSw1E9JadJS_OsLTonJbrf0lcfFdX-JavBNKrprgfBPMPt_xyc1bG02xBcahb6P1Bdm4H3A-xDMyqOQ2GGzsAm50RmH3_4_E4sqwOM4e0suvbxNN3KTR7NTlGFD4yCwBXVUrkUfVfpUM.pdf"
+pagines: 5
+paraules: 1153
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Núm.  4/2006** 
+
+# **A J U N T A M E N T   D’ A L C A N A R** 
+
+**ACTA DEL PLE DE DATA 1/06/2006** 
+
+Alcanar, **u de juny de l’any dos mil sis** . Essent les 13’35 hores del migdia, es reuneixen al Saló de Sessions d'aquest Ajuntament a l'objecte de celebrar sessió extraordinària-urgent en 2ª convocatòria, sota la Presidència del Sr. Alcalde en RICARD BORT FIBLA, i amb l'assistència de la Secretària Acctal. na VERÒNICA LLORCA SANZ com a fefaent; i dels regidors següents: 
+
+|En XAVIER ULLDEMOLINS REVERTER<br>En DIEGO ALCOBA FERNÁNDEZ|Regidor<br>Regidor|
+|---|---|
+|En JOAN BTA. BELTRAN QUERALT<br>N’ AGUSTÍ J. FORÉS PLA|Regidor<br>Regidor|
+|N’ ALFONS MONTSERRAT I ESTELLER|Regidor|
+|En JOAN A. ESTELLER SANCHO|Regidor|
+|En JOSEP BORT ESTELLER|Regidor|
+|En JOSEP BELTRAN VALLS|Regidor|
+|No assisteixen i excusen l'absència:||
+|En JOSEP M. SANCHO i SUBIRATS<br>|Regidor|
+|N’  ÒSCAR BEL CANO<br>|Regidor|
+|N’  ENRIC SANCHO MONTANÉ|Regidor|
+|N’ ANTONI CASTRO RUIZ|Regidor|
+
+
+Obert l'acte de la Presidència, són tractats i debatuts els assumptes inclosos en l'Ordre del Dia, prenent-se els següents 
+
+## **ACORDS:** 
+
+## **1.- RATIFICACIÓ DE LA URGÈNCIA DE LA SESSIÓ.-** 
+
+Es ratifica la urgència de la sessió, amb l’abstenció del portaveu de CiU. 
+
+## **2.- CONVOCATÒRIA REFERÈNDUM ESTATUT D’AUTONOMIA DE CATALUNYA: SORTEIG MEMBRES MESES ELECTORALS (18/06/2006).-**
+
+<!-- pàgina 2 -->
+
+Essent les 13'45h. s'incorporen a la sessió els Srs. Joan Bta. Beltran Queralt i Agustí Forés
+Pla (ApAL).
+
+D'acord amb l'article 26.4 de la LOREG, s'ha d'efectuar el sorteig dels membres de les
+meses electorals en sessió plenària, per la qual cosa es passa a realitzar el sorteig mitjançant
+un programa informàtic.
+
+l'o SECCIÓ 01 - MESA U - DISTRICTE CENSAL 01 — Baixos Ajuntament (C/ Generalitat, 10)
+
+v TITULARS: COGNOMS I NOM
+
+PRESIDENT/A: FERRE MILLAN, TERESA MONTSERRAT
+
+ir VOCAL: SANCHO BELTRAN, JOSE AGUSTIN
+2n VOCAL: ORTEGA GIMENEZ, LUIS
+v SUPLENTS:
+
+DE PRESIDENT/A: ALVAREDO ALFARA, ROSA ESMERALDA
+DE PRESIDENT/A: ESTELLER SUBIRATS, AMANDA
+
+DE 1r VOCAL: MONFORT CALLARISA, JOAN JORDI
+
+DE 1r VOCAL: REVERTER SANCHO, ROSA
+
+DE 2n VOCAL: BORT SANCHO, M CINTA
+
+DE 2n VOCAL: AGUIRRE GUTIERREZ, PILAR
+
+SECCIÓ 02 - MESA A - DISTRICTE 01 — Antic convent - (C/ Càlig, 30) Ú
+
+v TITULARS: COGNOMS I NOM
+
+PRESIDENT/A: CALBET BAUBI, LOURDES
+
+ir VOCAL: FIBLA FERRER, ALBA
+2n VOCAL: FIBLA SANCHO, JUAN MIGUEL
+v SUPLENTS:
+
+DE PRESIDENT/A: BLAYA SANCHO, MATILDE
+
+DE PRESIDENT/A: ESTELLER GIL, INMACULADA
+
+DE 1r VOCAL: AGUSTIN NOLLA, VICTOR
+
+DE 1r VOCAL: BLANCO MEMORABLE, SANTIAGO PABLO
+DE 2n VOCAL: BARRERA FORCADELL, JUAN BAUTISTA
+DE 2n VOCAL: GARRIDO CAUSAPE, ANNA
+
+SECCIÓ 02 - MESA B - DISTRICTE 01 Antic convent - (C/ Càlig, 30) Ú
+
+v TITULARS: COGNOMS I NOM
+
+PRESIDENT/A: OMS QUERALT, EVA MARIA
+ir VOCAL: MARTI FIBLA, LAIA
+
+Pàg. 2 de 5
+
+Ajuntament d'Alcanar
+Ple núm. 4, de data 1/06/2006
+
+<!-- pàgina 3 -->
+
+2n VOCAL: VAREA MESTRE, MARIA TERESA
+v SUPLENTS:
+
+DE PRESIDENT/A: SEGARRA FORNES, JUAN JOSE
+DE PRESIDENT/A: VALLS BALADA, JOAQUIN
+
+DE 1r VOCAL: SANCHO QUERALT, FRANCISCA
+ENCARNACIO
+DE 1r VOCAL: REVERTER SANCHO, M. JOSE
+
+DE 2n VOCAL: ROIG REVERTER, MARIA CARMEN
+DE 2n VOCAL: SANCHO ESTELLER, VANESA
+
+SECCIÓ 03 - MESA A - DISTRICTE 01 - PB-AJUNT. - C/ Joan Miró, 15 —- LCA
+
+v TITULARS: COGNOMS I NOM
+
+PRESIDENT/A: CARDONA RUFO, LEONARD
+
+ir VOCAL: GIL REVERTER, ROSA MARIA
+2n VOCAL: ALBARRACIN GONZALEZ, VANESSA
+v SUPLENTS:
+
+DE PRESIDENT/A: —AGUSTIN BOIX, JOSE ANTONIO
+DE PRESIDENT/A: —GOMBAU CANO, LARA
+
+DE 1r VOCAL: CABALLE DOMENECH, MATEU
+DE 1r VOCAL: ALFAFAR SANCHO, LAURA
+
+DE 2n VOCAL: AUBALAT MATAMOROS, NOELIA
+DE 2n VOCAL: COSTA REIG, ALBERTO
+
+SECCIÓ 03 - MESA B - DISTRICTE 01 - PB-AJUNT. - C/ Joan Miró, 15 - LCA
+
+v TITULARS: COGNOMS I NOM
+
+PRESIDENT/A: RUIZ MIRALLES, JOSE
+
+ir VOCAL: TOMAS GILABERT, JUAN FRANCISCO
+2n VOCAL: SOLA SOLA, CONCEPCION
+
+v SUPLENTS:
+
+DE PRESIDENT/A: —MAIZTEGUI ROMERO, ELIAN BELEN
+DE PRESIDENT/A: —MILLAN SILES, CARMEN
+
+DE 1r VOCAL: SEGURA CURTO, MARIA JOSEFA
+DE 1r VOCAL: PLA GIL, JOSE AGUSTIN
+DE 2n VOCAL: MATAMOROS BORRAS, MARIA CINTA
+DE 2n VOCAL: SOLER GOMEZ, MARIA ISABEL
+àg. 3 de
+
+<!-- pàgina 4 -->
+
+SECCIÓ 04 - MESA U - DISTRICTE 01 - Edifici Serveis Agraris - Av. Catalunya, 62
+
+v TITULARS:
+
+PRESIDENT/A:
+1r VOCAL:
+2n VOCAL:
+
+v SUPLENTS:
+
+DE PRESIDENT/A:
+DE PRESIDENT/A:
+DE 1r VOCAL:
+DE 1r VOCAL:
+DE 2n VOCAL:
+DE 2n VOCAL:
+
+COGNOMS I NOM
+
+PLA GIL, EDUARDO JAVIER
+BOSCA GURREA, PAULA
+FORCADELL ESTELLER, FRANCISCO JAVIE
+
+CRESPO MORAN, AMELIA ESTHER
+SANCHO VALLS, JOAQUIN
+
+IMBERNON LLADO, MARIA ROSA
+BALADA VALLS, MARIA TERESA
+GARCIA SANCHEZ, SILVIA
+
+SAGRISTA CURTO, EVA CONSOLACION
+
+SECCIÓ 01 - MESA A - DISTRICTE 02 -
+
+Biblioteca Pública (C/ Loreto, s/núm)
+
+v TITULARS:
+
+PRESIDENT/A:
+1r VOCAL:
+2n VOCAL:
+
+v SUPLENTS:
+
+DE PRESIDENT/A:
+DE 1r VOCAL:
+DE 1r VOCAL:
+DE 2n VOCAL:
+DE 2n VOCAL:
+
+COGNOMS I NOM
+
+BAYARRI JUAN, FRANCISCA ALIC
+GROOT DE FIBLA, JESSICA
+FERRE GASPARIN, FRANCISCA
+
+ESCRIHUELA REVERTER, M. JOSE
+GONZALEZ GRANELL, SONIA
+BORT GEIRA, MARIA CINTA
+ALFARA SEGARRA, JUAN RAMON
+BORT SUBIRATS, ENRIQUE
+
+SECCIÓ 01 - MESA B - DISTRICTE 02 -
+
+Biblioteca Pública (C/ Loreto, s/núm)
+
+v TITULARS:
+
+PRESIDENT/A:
+1r VOCAL:
+2n VOCAL:
+
+v SUPLENTS:
+
+DE PRESIDENT/A:
+DE PRESIDENT/A:
+DE 1r VOCAL:
+DE 1r VOCAL:
+DE 2n VOCAL:
+DE 2n VOCAL:
+
+COGNOMS I NOM
+
+MARTINEZ CASANY, JOSE MARIA
+SOROLLA SANCHEZ, JUAN RAMON
+SIMO QUERALT, MARIA SEIBOL
+
+SANCHO SANCHO, MONTSERRAT
+TERUEL OLMOS, JAVIER
+REVERTER SANCHO, MELANI
+SANCHO BORT, M.' MERCEDES
+MORENO URGILLES, JOSEP
+SANCHO SANCHO, JOSEP
+
+<!-- pàgina 5 -->
+
+SECCIÓ 02 - MESA U - DISTRICTE 02 - Biblioteca Pública (C/ Loreto, s/núm) Ú
+
+v TITULARS: COGNOMS I NOM
+
+PRESIDENT/A: CID MTNEZ-AGUADO, MARIA MERCE
+ir VOCAL: REVERTE ESPO, RAMON
+
+2n VOCAL: FIBLA SUBIRATS, MARIO
+
+v SUPLENTS:
+
+DE PRESIDENT/A: PLA REVERTER, MARIA INMACULADA
+DE PRESIDENT/A: ROCA CARLES, ELISEO
+
+DE 1r VOCAL: MATAMOROS REVERTER, PROVIDENCIA
+DE 1r VOCAL: BORT FORCADELL, JOSE MARIA
+
+DE 2n VOCAL: REVERTER REVERTER, FRANCISCA
+
+DE 2n VOCAL: BELTRAN REVERTER, ANNA
+
+SECCIÓ 03 - MESA U - DISTRICTE 02 - Biblioteca Pública (C/ Loreto, s/núm) Ú
+
+v TITULARS: COGNOMS I NOM
+
+PRESIDENT/A: FIBLA REVERTER, MARIA HELENA
+ir VOCAL: GONZALEZ SANCHEZ, ALEJANDRA
+2n VOCAL: GUIMERA SANCHO, ANA MARIA
+v SUPLENTS:
+
+DE PRESIDENT/A: — VECIANA OLIVE, MARIA CARMEN
+DE PRESIDENT/A: FABREGAT BORT, MARIA NURIA
+
+DE 1r VOCAL: FORCADELL MESTRE, JUAN AGUSTIN
+DE 1r VOCAL: ROSILLO ANTEQUERA, JERONIMO
+
+DE 2n VOCAL: MATAMOROS ALARCON, MARIA ISABEL
+DE 2n VOCAL: ALFARA FIBLA, JUAN ANTONIO
+
+Per no haver-hi altres assumptes que tractar, per part de la Presidència, es dóna per
+acabada la sessió a les 14'50 hores, de la qual jo, la Secretària Acctal., en dono fe i n'estenc la
+present ACTA, d'acord amb el que disposa l'art. 109 del vigent Reglament d'Organització,
+Funcionament i Règim Jurídic de les Entitats Locals, amb el vistiplau del senyor Alcalde-President.
+
+Vist i plau,
+L'ALCALDE, LA SECRETARIA ACCTAL.,
+Sgnt.: Ricard Bort Fibla Sgnt.: Verònica Llorca Sanz
+

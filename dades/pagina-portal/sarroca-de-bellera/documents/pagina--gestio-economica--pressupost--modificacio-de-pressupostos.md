@@ -9,12 +9,13 @@ url: "https://seu-e.cat/ca/web/sarrocadebellera/govern-obert-i-transparencia/ges
 data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 415
+paraules: 430
 extraccio: "html"
 motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2027 | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22741320) | True |
 | Pressupost i plantilla per a l'any 2025 | 2026-07-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18968279) | True |
 | Pressupost i plantilla per a l'any 2026 | 2026-02-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20832676) | True |
 | Pla economicofinancer | 2025-07-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6805854) | True |

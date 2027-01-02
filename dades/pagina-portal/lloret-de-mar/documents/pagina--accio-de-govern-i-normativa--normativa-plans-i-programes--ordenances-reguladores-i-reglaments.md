@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "17095"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-17"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 1268
@@ -17,7 +17,8 @@ Durant el termini d’[exposició pública](https://seu.lloret.cat/pressupostPub
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Reglament de l'espai i el servei de cotreball (coworking) Smart Center | 2026-12-15T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22654729) | True |
+| Ordenança de civisme i convivència ciutadana | 2026-12-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/402082) | True |
+| Reglament de l'espai i el servei de cotreball (coworking) Smart Center | 2026-12-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22654729) | True |
 | Pla de protecció civil | 2026-11-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/197640) | True |
 | Planejament urbanístic | 2026-11-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6690763) | True |
 | Ordenança reguladora de les prestacions patrimonials públiques no tributàries | 2026-10-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/11986495) | True |
@@ -34,7 +35,6 @@ Durant el termini d’[exposició pública](https://seu.lloret.cat/pressupostPub
 | Pla d'acció d'energia sostenible (PAES) | 2024-11-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6443962) | True |
 | Pla d'acció per a l'energia sostenible i el clima (PAESC) | 2024-11-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16164791) | True |
 | Ordenança municipal reguladora del sanejament temporal en noves construccions i les existents en urbanitzacions amb dèficits urbanístics | 2024-08-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18003942) | True |
-| Ordenança de civisme i convivència ciutadana | 2024-06-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/402082) | True |
 | Ordenança municipal reguladora de les mesures aplicables a l'abastament d'aigua potable i als usos de l'aigua en situació de sequera | 2024-06-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16877701) | True |
 | Reglament de prestació de serveis en la modalitat de teletreball | 2024-06-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17535557) | True |
 | Pla d'emergència municipal en situacions de sequera | 2024-03-08T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17023495) | True |

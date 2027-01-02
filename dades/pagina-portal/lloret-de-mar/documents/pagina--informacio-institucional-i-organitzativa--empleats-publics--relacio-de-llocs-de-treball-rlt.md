@@ -6,13 +6,21 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "17095"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 408
+paraules: 545
 extraccio: "html"
 motor: "6"
 ---
+L'Ajuntament de Lloret de Mar ha iniciat els treballs per a l'elaboració de la Relació de Llocs de Treball (RLT), instrument d'ordenació de l'organització dels recursos humans municipals que permet identificar i estructurar els diferents llocs de treball, així com definir-ne les característiques i els requisits.
+
+En el marc d'aquest procés, s'ha constituït una comissió tècnica de seguiment per impulsar i coordinar els treballs necessaris per a la seva elaboració.
+
+Atès que el procés es troba actualment en curs, es posa a disposició de la ciutadania la documentació relativa a la seva constitució i desenvolupament. En aquest sentit, es publica el [Decret de constitució de la Comissió Tècnica de Seguiment de la Relació de Llocs de Treball.](https://seu-e.cat/documents/28520/22019854/Decret+Constituci%C3%B3+Comissi%C3%B3+T%C3%A8cnica+RLT.pdf/0ff2b4f3-0c0e-449c-b56f-b9582d10bfb3)
+
+Un cop finalitzats els treballs i aprovada la Relació de Llocs de Treball, se'n publicarà el contingut en aquest apartat.
+
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
 | Pressupost i plantilla per a l'any 2026 | 2026-12-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21075739) | True |

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/regis
 municipi: "08046"
 titol: "Registre de funcionaris habilitats"
 url: "https://seu-e.cat/ca/web/cardedeu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/registre-de-funcionaris-habilitats"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 58

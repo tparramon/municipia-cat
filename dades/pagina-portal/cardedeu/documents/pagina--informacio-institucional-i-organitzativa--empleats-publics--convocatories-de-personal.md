@@ -6,17 +6,26 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08046"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/cardedeu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 4557
+paraules: 4658
 extraccio: "html"
 motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
+| Borsa de treball de places de Tècnic DEL - Agent d'Ocupació i Desenvolupament Local (AODL) | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22642676) | 2026-12-29T00:00:00 | 2026-12-20T00:00:00 |
+| 5 places d'Agent | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21917163) | 2026-12-23T00:00:00 |  |
+| 3 places d'Auxiliar administratiu | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21917170) | 2026-12-23T00:00:00 |  |
+| 1 plaça de Tècnic de medi ambient | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22709051) | 2026-12-23T00:00:00 |  |
+| 1 plaça de Responsable d'unitat Administrativa | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22709061) | 2026-12-23T00:00:00 |  |
+| 1 plaça d'Arquitecte | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22709082) | 2026-12-23T00:00:00 |  |
+| 1 plaça d'Auxiliar tècnic - Zelador | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22709091) | 2026-12-23T00:00:00 |  |
+| 2 places d'Educador social | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22709100) | 2026-12-23T00:00:00 |  |
+| 1 plaça de Tècnic auxiliar - Dinamitzador comunitari | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22709110) | 2026-12-23T00:00:00 |  |
+| 1 plaça de Monitor | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22709117) | 2026-12-23T00:00:00 |  |
 | 1 plaça d'Enginyer Tècnic Industrial | 2026-12-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16708549) | 2026-12-10T00:00:00 | 2026-11-09T00:00:00 |
-| Borsa de treball de places de Tècnic DEL - Agent d'Ocupació i Desenvolupament Local (AODL) | 2026-12-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22642676) | 2026-12-10T00:00:00 | 2026-12-20T00:00:00 |
 | 3 places de Conserge | 2026-11-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/17850592) | 2026-11-19T00:00:00 | 2026-09-21T00:00:00 |
 | 1 plaça d'Auxiliar administratiu (torn de nit) | 2026-11-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16708613) | 2026-11-04T00:00:00 | 2025-07-04T00:00:00 |
 | 1 plaça d'Auxiliar administratiu (jornada partida) | 2026-11-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19892589) | 2026-11-04T00:00:00 | 2025-09-18T00:00:00 |
@@ -24,9 +33,7 @@ motor: "6"
 | 2 places d'Agent de Policia local | 2026-10-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16708630) | 2026-10-21T00:00:00 | 2026-07-20T00:00:00 |
 | Borsa de treball de places de Monitor de casal d'estiu 2026 | 2026-09-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21520306) | 2026-09-23T00:00:00 | 2026-05-14T00:00:00 |
 | 1 plaça de Tècnic de desenvolupament comunitari | 2026-07-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20831441) | 2026-07-30T00:00:00 | 2026-04-21T00:00:00 |
-| 1 plaça d'Agent | 2026-07-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21917163) | 2026-07-13T00:00:00 |  |
 | 1 plaça d'Administratiu | 2026-07-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21917167) | 2026-07-13T00:00:00 |  |
-| 1 plaça d'Auxiliar administratiu | 2026-07-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21917170) | 2026-07-13T00:00:00 |  |
 | 1 plaça de Tècnic superior | 2026-07-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21917173) | 2026-07-13T00:00:00 |  |
 | 1 plaça de Tècnic auxiliar | 2026-07-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21917176) | 2026-07-13T00:00:00 |  |
 | 3 places d'Operari | 2026-07-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21917193) | 2026-07-13T00:00:00 |  |

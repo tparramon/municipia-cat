@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43047"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/constanti/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-31"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 4376
@@ -17,7 +17,7 @@ motor: "6"
 | --- | --- | --- | --- | --- |
 | 2 Premis per a estudis superiors, curs 2025-2026 | 2026-10-26T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22381914) | Beca | Termini tancat |
 | Pla estratègic de subvencions | 2026-10-16T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22337847) | Subvenció | Pendent de convocatòria |
-| Subvencions destinades a la concessió d'incentius a les empreses i nous emprenedors per a la promoció de l'ocupació, any 2026 | 2026-07-08T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21890759) | Subvenció | Termini obert |
+| Subvencions destinades a la concessió d'incentius a les empreses i nous emprenedors per a la promoció de l'ocupació, any 2026 | 2026-07-08T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21890759) | Subvenció | Termini tancat |
 | Subvencions destinades a la rehabilitació de façanes "Constantí Posa't Bonic" 2026 | 2026-07-06T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21874640) | Subvenció | Termini obert |
 | Subvencions destinades a la rehabilitació de façanes "Constantí Posa't Bonic" 2025 | 2026-06-03T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19572361) | Subvenció | Resolt |
 | Subvencions destinades a la concessió d'incentius a les empreses i nous emprenedors per a la promoció de l'ocupació, any 2025 | 2025-11-05T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/20560063) | Subvenció | Termini tancat |

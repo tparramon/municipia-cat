@@ -6,7 +6,7 @@ seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidor
 municipi: "43047"
 titol: "Període Mitjà de Pagament a Proveïdors (PMP)"
 url: "https://seu-e.cat/ca/web/constanti/govern-obert-i-transparencia/gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
-data: "2026-12-02"
+data: "2027-01-01"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 468

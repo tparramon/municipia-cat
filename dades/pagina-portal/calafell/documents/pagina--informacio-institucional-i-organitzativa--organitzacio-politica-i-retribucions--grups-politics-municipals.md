@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "43037"
 titol: "Grups polítics/municipals"
 url: "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
-data: "2026-12-18"
+data: "2026-12-30"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 687

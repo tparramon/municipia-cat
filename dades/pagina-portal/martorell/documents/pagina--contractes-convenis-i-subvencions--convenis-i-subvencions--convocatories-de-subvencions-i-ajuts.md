@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08114"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/martorell/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-29"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 9254
@@ -17,7 +17,7 @@ motor: "6"
 | --- | --- | --- | --- | --- |
 | Subvencions per fomentar la realització efectiva del dret a l'habitatge de les persones residents al municipi | 2026-09-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/8683707) | Ajut | Termini obert |
 | Adjudicació d'habitatges per emergències econòmiques i socials | 2026-06-19T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21790840) | Ajut | Pendent de convocatòria |
-| Subvencions per a l'impuls de l'activitat econòmica al municipi, any 2026 | 2026-02-02T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21013088) | Subvenció | Termini obert |
+| Subvencions per a l'impuls de l'activitat econòmica al municipi, any 2026 | 2026-02-02T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21013088) | Subvenció | Termini tancat |
 | Subvencions per a l'impuls de l'activitat econòmica al municipi, any 2025 | 2025-09-04T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19695080) | Subvenció | Termini tancat |
 | Subvencions per a l'impuls de l'activitat econòmica al municipi, any 2024 | 2024-08-14T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17672243) | Subvenció | Termini obert |
 | Subvencions destinades a empreses i autònoms per a la instal·lació de la seva activitat als barris del nucli antic | 2024-08-14T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/17672254) | Subvenció | Termini obert |

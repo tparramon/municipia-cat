@@ -6,7 +6,7 @@ seccio: "gestio-economica/gestio-economica/cost-efectiu-dels-serveis"
 municipi: "08150"
 titol: "Cost efectiu dels serveis"
 url: "https://seu-e.cat/ca/web/oris/govern-obert-i-transparencia/gestio-economica/gestio-economica/cost-efectiu-dels-serveis"
-data: "2026-12-02"
+data: "2027-01-02"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 3292
@@ -51,50 +51,50 @@ motor: "6"
 | 2024 | Prevención y extinción de incendios | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
 | 2024 | Instalaciones deportivas de uso público | No se presta el servicio | 0.0 |
 | 2024 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
-| 2024 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada | 0.0 |
-| 2024 | Medio ambiente urbano: Parques y jardines públicos | No se presta el servicio | 0.0 |
-| 2024 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 17251.37 |
 | 2024 | Medio ambiente urbano | No se presta el servicio | 0.0 |
-| 2023 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada | 0.0 |
-| 2023 | Medio ambiente urbano: Parques y jardines públicos | No se presta el servicio | 0.0 |
-| 2023 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 16588.4 |
-| 2023 | Medio ambiente urbano | No se presta el servicio | 0.0 |
-| 2023 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
-| 2023 | Instalaciones deportivas de uso público | No se presta el servicio | 0.0 |
-| 2023 | Prevención y extinción de incendios | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2023 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2023 | Protección civil | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2023 | Tratamiento de residuos | Gestión consorciada | 0.0 |
-| 2023 | Biblioteca pública | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2023 | Parque público | No se presta el servicio | 0.0 |
-| 2023 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 0.0 |
-| 2023 | Acceso a los núcleos de población | Gestión directa por la entidad local | 56350.39 |
-| 2023 | Alcantarillado | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2023 | Abastecimiento domiciliario de agua potable | Gestión directa por la entidad local | 142797.7 |
-| 2023 | Limpieza viaria | Gestión directa por la entidad local | 1394.25 |
-| 2023 | Recogida de residuos | Gestión directa por la entidad local | 32659.92 |
-| 2023 | Cementerio | Otro tipo de gestión (**) | 0.0 |
+| 2024 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 17251.37 |
+| 2024 | Medio ambiente urbano: Parques y jardines públicos | No se presta el servicio | 0.0 |
+| 2024 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada | 0.0 |
 | 2023 | Alumbrado público | Gestión directa por la entidad local | 10201.11 |
-| 2022 | Alumbrado público | Gestión directa por la entidad local | 19842.27 |
-| 2022 | Cementerio | Otro tipo de gestión (**) | 0.0 |
-| 2022 | Recogida de residuos | Gestión directa por la entidad local | 21792.84 |
-| 2022 | Limpieza viaria | Gestión directa por la entidad local | 1094.5 |
-| 2022 | Abastecimiento domiciliario de agua potable | Gestión directa por la entidad local | 166045.85 |
-| 2022 | Alcantarillado | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2022 | Acceso a los núcleos de población | Gestión directa por la entidad local | 36558.57 |
-| 2022 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 0.0 |
-| 2022 | Parque público | No se presta el servicio | 0.0 |
-| 2022 | Biblioteca pública | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2022 | Tratamiento de residuos | Gestión consorciada | 0.0 |
-| 2022 | Protección civil | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2022 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2022 | Prevención y extinción de incendios | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
-| 2022 | Instalaciones deportivas de uso público | No se presta el servicio | 0.0 |
-| 2022 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
-| 2022 | Medio ambiente urbano | No se presta el servicio | 0.0 |
-| 2022 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 18435.01 |
-| 2022 | Medio ambiente urbano: Parques y jardines públicos | No se presta el servicio | 0.0 |
+| 2023 | Cementerio | Otro tipo de gestión (**) | 0.0 |
+| 2023 | Recogida de residuos | Gestión directa por la entidad local | 32659.92 |
+| 2023 | Limpieza viaria | Gestión directa por la entidad local | 1394.25 |
+| 2023 | Abastecimiento domiciliario de agua potable | Gestión directa por la entidad local | 142797.7 |
+| 2023 | Alcantarillado | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2023 | Acceso a los núcleos de población | Gestión directa por la entidad local | 56350.39 |
+| 2023 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 0.0 |
+| 2023 | Parque público | No se presta el servicio | 0.0 |
+| 2023 | Biblioteca pública | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2023 | Tratamiento de residuos | Gestión consorciada | 0.0 |
+| 2023 | Protección civil | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2023 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2023 | Prevención y extinción de incendios | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2023 | Instalaciones deportivas de uso público | No se presta el servicio | 0.0 |
+| 2023 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
+| 2023 | Medio ambiente urbano | No se presta el servicio | 0.0 |
+| 2023 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 16588.4 |
+| 2023 | Medio ambiente urbano: Parques y jardines públicos | No se presta el servicio | 0.0 |
+| 2023 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada | 0.0 |
 | 2022 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada | 0.0 |
+| 2022 | Medio ambiente urbano: Parques y jardines públicos | No se presta el servicio | 0.0 |
+| 2022 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 18435.01 |
+| 2022 | Medio ambiente urbano | No se presta el servicio | 0.0 |
+| 2022 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
+| 2022 | Instalaciones deportivas de uso público | No se presta el servicio | 0.0 |
+| 2022 | Prevención y extinción de incendios | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2022 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2022 | Protección civil | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2022 | Tratamiento de residuos | Gestión consorciada | 0.0 |
+| 2022 | Biblioteca pública | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2022 | Parque público | No se presta el servicio | 0.0 |
+| 2022 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 0.0 |
+| 2022 | Acceso a los núcleos de población | Gestión directa por la entidad local | 36558.57 |
+| 2022 | Alcantarillado | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2022 | Abastecimiento domiciliario de agua potable | Gestión directa por la entidad local | 166045.85 |
+| 2022 | Limpieza viaria | Gestión directa por la entidad local | 1094.5 |
+| 2022 | Recogida de residuos | Gestión directa por la entidad local | 21792.84 |
+| 2022 | Cementerio | Otro tipo de gestión (**) | 0.0 |
+| 2022 | Alumbrado público | Gestión directa por la entidad local | 19842.27 |
 | 2021 | Alumbrado público | Gestión directa por la entidad local | 4319.44 |
 | 2021 | Cementerio | Otro tipo de gestión (**) | 0.01 |
 | 2021 | Recogida de residuos | Gestión directa por la entidad local | 24096.58 |

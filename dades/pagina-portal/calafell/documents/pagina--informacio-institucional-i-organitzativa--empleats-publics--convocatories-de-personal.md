@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43037"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 6453
@@ -21,17 +21,17 @@ Convocatòries de personal
 
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
+| 1 plaça d'Auxiliar de turisme | 2026-12-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21213849) | 2026-12-30T00:00:00 | 2026-06-02T00:00:00 |
+| Borsa de treball de places de Monitor | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22112269) | 2026-12-22T00:00:00 | 2026-09-17T00:00:00 |
 | Borsa de treball de places de monitor i dinamitzador de joventut | 2026-12-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22469132) | 2026-12-16T00:00:00 | 2026-11-30T00:00:00 |
 | Borsa de treball de places de Tècnic d'esports | 2026-12-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21154866) | 2026-12-15T00:00:00 | 2026-03-18T00:00:00 |
 | 1 plaça de Lletrat | 2026-12-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20869320) | 2026-12-02T00:00:00 | 2026-08-10T00:00:00 |
-| Borsa de treball de places de Monitor | 2026-11-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22112269) | 2026-11-27T00:00:00 | 2026-09-17T00:00:00 |
 | 1 plaça de Bibliotecari | 2026-11-26T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/20869271) | 2026-11-26T00:00:00 | 2026-08-10T00:00:00 |
 | 2 places de Tècnic mitjà de treball i desenvolupament econòmic, social i cultural | 2026-11-26T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21700548) | 2026-11-26T00:00:00 | 2026-07-27T00:00:00 |
 | 7 places d'Agent de la Policia Local | 2026-11-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16708485) | 2026-11-23T00:00:00 | 2026-04-20T00:00:00 |
 | 1 plaça de Tècnic mitjà de gestió documental | 2026-11-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21412577) | 2026-11-09T00:00:00 | 2026-07-07T00:00:00 |
 | 1 plaça de Sergent | 2026-10-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22397008) | 2026-10-29T00:00:00 |  |
 | 1 plaça de Treballador social | 2026-10-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16708544) | 2026-10-27T00:00:00 | 2026-06-08T00:00:00 |
-| 1 plaça d'Auxiliar de turisme | 2026-10-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21213849) | 2026-10-22T00:00:00 | 2026-06-02T00:00:00 |
 | 1 plaça de Tècnic mitjà de promoció econòmica | 2026-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16708564) | 2026-09-25T00:00:00 | 2026-07-01T00:00:00 |
 | 2 places d'Auxiliar dinamitzador | 2026-09-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16708477) | 2026-09-15T00:00:00 | 2026-10-14T00:00:00 |
 | 2 places de Monitor | 2026-09-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/16708588) | 2026-09-15T00:00:00 | 2026-06-02T00:00:00 |

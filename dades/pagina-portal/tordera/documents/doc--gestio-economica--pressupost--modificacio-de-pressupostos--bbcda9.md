@@ -1,0 +1,36 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bbcda9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08284"
+titol: "Pressupost i plantilla per a l'any 2010 — Aprovació inicial de modificació pressupostària — 17/10 (BOPB)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010034922.pdf"
+data: "2010-12-10"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010034922.pdf"
+fitxa: "https://cido.diba.cat/normativa_local/356289"
+pagines: 1
+paraules: 171
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Divendres, 10 de desembre de 2010 
+
+
+# **ADMINISTRACIÓ LOCAL** 
+
+# **Ajuntament de Tordera** 
+
+## _EDICTE_ 
+
+L’Ajuntament Ple, en sessió ordinària celebrada el 25 de novembre de 2010, va aprovar inicialment l’expedient de modificació de crèdits núm. 17/2010, del pressupost de la corporació corresponent a l’exercici de 2010. 
+
+De conformitat amb el que preveu l’article 177.2 del RDL 2/2004, de 5 de març, pel que s’aprova el Text refós de la Llei reguladora de les hisendes locals, l’expedient es sotmet a informació pública pel termini de quinze dies hàbils, comptats des de l’endemà de la publicació del present edicte al Butlletí Oficial de la Província, als efectes d’examen i, si s’escau, presentació de reclamacions, significant que, cas de no produir-se aquestes, l’expedient de modificació pressupostària s’elevarà a definitiva sense necessitat d’adoptar ulterior acord. 
+
+Tordera, 26 de novembre de 2010 L’alcalde, Joan Carles Garcia i Cañizares 
+
+
+https://bop.diba.cat    ●    bop@diba.cat    ●    DL: B-41698-2002
+

@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "08046"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/cardedeu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-15"
+data: "2026-12-23"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 282

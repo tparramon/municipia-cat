@@ -1,0 +1,71 @@
+---
+id: "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--7404d9"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/licitacions-en-tramit-perfil-de-contractant"
+municipi: "08022"
+titol: "Contractació operari instal. esp. en subst. del titular (correcció error)"
+url: "https://www.ajberga.cat/media/repository/documents_oficials/contractes_nomenaments_temporals/edicte_per_publicar_a_la_web._correcci__error_data_final_contracte.pdf"
+pdf: "https://www.ajberga.cat/media/repository/documents_oficials/contractes_nomenaments_temporals/edicte_per_publicar_a_la_web._correcci__error_data_final_contracte.pdf"
+pagines: 2
+paraules: 662
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**AJUNTAMENT DE BERGA** 
+
+
+# **EDICTE** 
+
+Núm. Exp. Llib.: RH _Expedients RH AJB 2019/186 Num. Exp. Gen.: 2019/1633 
+
+# **PROCEDIMENT** 
+
+# SUBSTITUCIÓ DANIEL MENDOZA 
+
+Contractació Operari instal·lacions esportives en substitució del titular. Correcció error data final contracte de treball. 
+
+Expedient: RH AJB 2019/186  (General 2019/1633) Servei: Recursos Humans 
+
+Es fa públic que l’alcaldessa en data 17/12/2019 ha aprovat el Decret 2019/912, la part dispositiva del qual es transcriu a continuació: 
+
+**Primer.** - Corregir l’error que consta a la part dispositiva segona del Decret de l’Alcaldia núm. 2019/750, en el sentit següent: 
+
+On diu: 
+
+**Segon** .- Aprovar la contractació temporal del Sr. Ramon Sanjuan Vilajoana amb DNI *****417V, en la modalitat de contracte laboral d’interinitat a jornada complerta en substitució del titular el Sr. Daniel Mendoza Carrillo, amb efectes del dia 15 de novembre i fins el dia 30 de desembre de 2019. [...] 
+
+Ha de dir: 
+
+**Segon** .- Aprovar la contractació temporal del Sr. Ramon Sanjuan Vilajoana amb DNI *****417V, en la modalitat de contracte laboral d’interinitat a jornada complerta en substitució del titular el Sr. Daniel Mendoza Carrillo, amb efectes del dia 15 de novembre i fins el dia **31 de desembre de 2019** . 
+
+**Segon** .- Notificar la present resolució a l’interessat, al Coordinador de les instal·lacions esportives, els Serveis TIC i al Comitè d’Empresa. 
+
+**Tercer** .- Publicar aquesta resolució al Butlletí Oficial de la Província de Barcelona, al Diari Oficial de la Generalitat de Catalunya, a la web municipal i al portal de transparència. 
+
+## **Quart** .- Peu de recursos. 
+
+La qual cosa es notifica pel vostre coneixement i efectes oportuns, tot advertint-vos que contra aquesta resolució, que exhaureix la via administrativa, podeu interposar demanda davant dels Jutjats del Social en el termini de dos mesos comptadors des de la data de la notificació de la present resolució, d’acord amb l’article 69 de la Llei 36/2011, de 10 d’octubre, reguladora de la Jurisdicció Social. 
+
+En el supòsit que ens trobéssim davant d’accions derivades d’acomiadament o altres accions subjectes a terminis de caducitat com vacances, mobilitat geogràfica, modificació substancial condicions treball, suspensió  o reducció jornada, conciliació, i altres segons preveu la Llei 36/2011, el termini d'interposició de la demanda és de vint dies hàbils o l'especial que sigui aplicable, comptats a partir del dia següent a aquell en què  s'hagués produït l'acte o la notificació de la resolució impugnada, o des que s'hagi d'entendre esgotada la via  administrativa en els altres casos, si bé la interposició de la reclamació prèvia suspèn el termini de caducitat, en els termes de l'article 73. S'exceptuen del requisit de reclamació prèvia els processos relatius a la impugnació de l'acomiadament col·lectiu pels representants dels treballadors, gaudi de vacances, matèria electoral, mobilitat geogràfica, modificació substancial de les condicions de treball, suspensió del contracte i 
+
+> **Per descarregar una còpia d'aquest document consulti la següent pàgina web** <mark>Administ</mark> 
+
+> **Codi Segur de Validació** <mark>ració</mark> **d9dcf36c37bd40a68c16d127e0e0ba02001 Url de validació** <mark>electròni</mark> _https://seu.ajberga.cat/absis/idi/arx/idiarxabsaweb/catala/asp/verificadorfirma.asp_ **Metadades** ca **Origen: Origen administració    Estat d'elaboració: Original** 
+
+
+_https://seu.ajberga.cat/absis/idi/arx/idiarxabsaweb/catala/asp/verificadorfirma.asp_ **Origen: Origen administració    Estat d'elaboració: Original**
+
+<!-- pàgina 2 -->
+
+**AJUNTAMENT DE BERGA** 
+
+
+reducció de jornada per causes econòmiques, tècniques, organitzatives o de producció o derivades de força major, drets de conciliació de la vida personal, familiar i laboral als quals es refereix l'article 139, procediments d'ofici, conflictes col·lectius, impugnació de convenis col·lectius, impugnació d'estatuts els sindicats o de la seva modificació, tutela de drets fonamentals i llibertats públiques, sent en aquests últims potestatiu, i reclamacions contra el Fons de Garantia Salarial, a l'empara del que preveu l'article 33 del Text refós de la Llei de l'Estatut dels Treballadors. 
+
+Berga, datat i signat electrònicament. 
+
+L’alcaldessa, Montserrat Venturós Villalba
+

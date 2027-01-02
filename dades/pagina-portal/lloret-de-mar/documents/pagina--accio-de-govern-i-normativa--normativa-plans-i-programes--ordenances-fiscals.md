@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "17095"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 67
@@ -17,6 +17,6 @@ Consulta o descarrega les [Ordenances Fiscals 2026](https://seu-e.cat/documents/
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Ordenances fiscals per a l'any 2027 | 2026-10-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22330455) | True |
+| Ordenances fiscals per a l'any 2027 | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22330455) | True |
 | Ordenances fiscals per a l'any 2026 | 2026-10-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20565391) | True |
 | Ordenances fiscals per a l'any 2025 | 2025-12-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18342994) | True |

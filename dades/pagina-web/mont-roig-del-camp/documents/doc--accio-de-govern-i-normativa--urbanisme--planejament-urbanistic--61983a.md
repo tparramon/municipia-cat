@@ -1,0 +1,78 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--61983a"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "43092"
+titol: "Plànol I.8 Reportatge fotogràfic del centre històric del poble (18/08/04)"
+url: "http://mont-roig.cat/wp-content/uploads/I.8.pdf"
+pdf: "http://mont-roig.cat/wp-content/uploads/I.8.pdf"
+pagines: 1
+paraules: 327
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+CIVAIOR IO
+
+D16 C DAMUNT 39
+
+4
+
+045 ,
+
+C DEL PARE PERE BORONAT DES L mo COSTA ENTRE C/D'AMUNT IC/ SANT ANTONI CC DAMUNT 0 OT I DAMUT (2 0 o D19 Ci SANT ANTONI
+
+059
+
+D21 Ci SANT ANTONISS, D2l CI SANTANTONISS —— D22 Ci MARE DE DEU DELAROCASS D23 C MARE DE DEU DELAROCAS7 C/ DEL PARE PERE BORONAT DE C/ MARE DE DEU DELAROCAB5 as D28 C/ MARE DE DEU DELAROCA7T MA PLAÇA MARE DE DEU u TT ANTON 29)
+C/ MARE DE DEU DELARO: M D30 FONT C/ DEL BISBE MACIÀ
+
+080
+
+02 C/ DEL BISBEMACÀA 17 DEL BISBE ACÍ DM C/ DEL BISSEMACÀ 2 MACIÀ 18 O35 C/ JOSEP MARIA GRAU CRERA 11 O38 C/ JOSEP MARIA GRAU ICIRERA09, cc s c s DA C/DE JOANGREFOLL 18
+
+Dar CICAVARL OA Dat CI REIAL OD 3 Dar EINOU
+L
+I.
+
+124
+
+Oor C/ DE FRANCESC RBAIMESTRE 09
+
+133
+
+DB0 FONT DE LA SABATERA. AVGUDA DE REUS 02. B11 AVINGUDA DE REUSOG és el 5 DB8 AVINGUDA DE REUS 13. DB4 AVINGUDA DE REUS 17
+
+Me Ce fs
+CANTONADACI VAREDEDEUDELAROCADES Da D0/PLAÇADEMRAMARIÓ— DBEC/DE FRANCESC REAIVESTREIS AVE O09 C/DE FRANCESC REAIVESTRE2E z 0 se é z , orc bEtarairia DE OE LA FONT EL
+
+73
+Va
+
+161
+
+B16 CDE LES POBL A S POBLES / AVDA CATALUNYA EI CIDELIDUSTRADs BS TORRE DELS CARLINS CIDAMUNT Z5A
+
+AJUNTAMENT DE MONT-ROIG DEL CAMP
+PLA D'ORDENACIÓ URBANÍSTICA MUNICIPAL
+
+ger UE RECULL LES PRESCRIPCIONS DE L'ACORD D'APROVACIÓ DEFINITIVA
+DELA iÓ TERRITORIAL D'URBANISME DE TARRAGONA DE DATA 30/11/2008)
+PLÀNOL D'INFORMACIÓ:
+
+1.8 REPORTATGE FOTOGRÀFIC DEL CENTRE HISTÒRIC DEL POBLE
+
+Equip redactor: Estanislau Roca i Blanch - Dr. Arquitecte, director de l'equip.
+
+Tere Moreno i Lorena P.
+Glòria Bardaji i Eva Gi
+
+Jordi Flos i Bassols
+Ramon A Reni
+
+Tècnic Municipal: Jofre Roca i Calaf - Arquitecte
+
+DEL POBLE DES DE NORD-LLEVANT l SUD-LLEVANT AVE NADOtNANT LA SICIUNE
+
