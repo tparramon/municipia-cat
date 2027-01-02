@@ -6,18 +6,20 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08096"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-17"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 18223
+paraules: 18221
 extraccio: "html"
 motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
+| Subvencions per a l'escolarització dels alumnes de l'Escola Municipal de Música Josep M. Ruera i del Conservatori de Granollers, curs 2026-2027 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22200217) | Subvenció | Resolt |
+| Subvencions per a l'escolarització d'infants a les escoles bressol municipals, curs 2026-2027 | 2026-12-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21949742) | Subvenció | Termini obert |
+| Subvencions a la creació d'empreses, any 2026 | 2026-12-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21145084) | Subvenció | Resolt |
 | Subvencions al pagament del lloguer, any 2025, amb càrrec al pressupost 2027 | 2026-12-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22304095) | Subvenció | Termini obert |
 | Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, any 2025, amb càrrec al pressupost 2027 | 2026-12-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22304177) | Subvenció | Termini obert |
-| Subvencions a la creació d'empreses, any 2026 | 2026-12-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21145084) | Subvenció | Termini tancat |
 | Subvencions per fer front a despeses de l'habitatge habitual, per a persones propietàries en situació d'escassa capacitat econòmica i vulnerabilitat, any 2026 | 2026-12-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21666140) | Subvenció | Resolt |
 | Subvencions per l'obtenció del segell de qualitat de les entitats esportives, any 2026 | 2026-10-27T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22387376) | Subvenció | Pendent de convocatòria |
 | Subvencions per a la igualtat d'oportunitats educatives adreçades als centres docents sostinguts amb fons públics d'educació primària, curs 2026-2027, any 2026 | 2026-10-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21855370) | Subvenció | Termini tancat |
@@ -28,9 +30,7 @@ motor: "6"
 | Subvencions per a projectes i activitats educatives de les associacions de famílies dels centres concertats, curs 2026-2027 | 2026-09-28T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22239106) | Subvenció | Pendent de convocatòria |
 | Subvencions per facilitar l'accés a la pràctica esportiva, curs 2026-2027 | 2026-09-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22214720) | Subvenció | Termini tancat |
 | Subvencions per a finançar projectes i activitats que fomentin la visibilització del col·lectiu LGBTI+, any 2026 | 2026-09-21T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21741559) | Subvenció | Termini tancat |
-| Subvencions per a l'escolarització dels alumnes de l'Escola Municipal de Música Josep M. Ruera i del Conservatori de Granollers, curs 2026-2027 | 2026-09-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22200217) | Subvenció | Termini tancat |
 | Subvencions per a projectes de sensibilització, any 2026 | 2026-09-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21707903) | Subvenció | Termini tancat |
-| Subvencions per a l'escolarització d'infants a les escoles bressol municipals, curs 2026-2027 | 2026-09-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21949742) | Subvenció | Termini obert |
 | Subvencions de cooperació internacional, any 2026 | 2026-09-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22180521) | Subvenció | Termini tancat |
 | Beques Memorial Josep Homs, curs 2025-2026 | 2026-06-19T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21513833) | Beca | Termini tancat |
 | Subvencions en matèria de rehabilitació residencial com a complement del Pla de Recuperació, Transformació i Resiliència, any 2026 | 2026-06-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21758990) | Subvenció | Termini tancat |

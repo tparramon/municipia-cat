@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "43100"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/elspallaresos/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 1395
@@ -15,9 +15,9 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
+| 1 plaça d'Administratiu | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22249978) | 2026-12-24T00:00:00 | 2026-12-07T00:00:00 |
 | 3 places de Vigilant municipal | 2026-12-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22230746) | 2026-12-16T00:00:00 | 2026-11-02T00:00:00 |
 | Borsa de treball de places de Personal de brigada de manteniment d'edificis, instal·lacions i serveis municipals i jardineria | 2026-11-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22382305) | 2026-11-18T00:00:00 | 2026-11-02T00:00:00 |
-| 1 plaça d'Administratiu | 2026-11-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22249978) | 2026-11-16T00:00:00 | 2026-12-07T00:00:00 |
 | 1 plaça de Tècnic de biblioteca | 2026-11-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21627581) | 2026-11-13T00:00:00 | 2026-08-24T00:00:00 |
 | Borsa de treball de places d'Auxiliar administratiu | 2026-07-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21620197) | 2026-07-16T00:00:00 | 2026-06-04T00:00:00 |
 | Borsa de treball de places de Conserge de l'Escola de Sant Sebastià | 2026-06-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21530692) | 2026-06-04T00:00:00 | 2026-05-20T00:00:00 |

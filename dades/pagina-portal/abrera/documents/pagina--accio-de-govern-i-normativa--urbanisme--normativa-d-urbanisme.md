@@ -10,7 +10,7 @@ data: "2024-06-25"
 pagines: 1
 paraules: 90
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Normativa | Data de publicació | Enllaç | Documents | Més informació |
 | --- | --- | --- | --- | --- |

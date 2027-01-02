@@ -6,11 +6,11 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707890004/2018/93421daa-5730-499c-aad3-f9937fc2f800/20180221_Acta_Esborrany%20d%27actaEXP.%201.pdf"
-data: "2018"
+data: "2018-02-21"
 pdf: "https://media.seu-e.cat/acteca/1707890004/2018/93421daa-5730-499c-aad3-f9937fc2f800/20180221_Acta_Esborrany%20d%27actaEXP.%201.pdf"
 pagines: 8
-paraules: 3193
-extraccio: "text-natiu"
+paraules: 3206
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -262,51 +262,79 @@ motor: "6"
 
 <!-- pàgina 5 -->
 
-|**Ajuntament de Ger**|
-|---|
+-—
 
+es,
 
-|TERCER.- Pla tècnic d’aprofitaments|
-|---|
-|Els serveis tècnics de la Direcció General del Medi Natural i Biodiversitat redactaran<br>cada temporada el Pla tècnic d’aprofitament cinegètic el qual servirà de base per a<br>l’adjudicació de la subhasta i que serà aprovat anualment per la Junta Consultiva de<br>la Reserva.|
-|QUART.- Obligacions<br> Funcions de LA RESERVA|
-|Facilitar qualsevol informació que consideri necessària per a la verificació de la<br>correcta execució de la subhasta.|
-|Supervisar l’execució del contracte.|
-|Assistir i cooperar tècnicament amb els municipis per al control de l’execució del<br>contracte ja sigui de forma directa o per encàrrec a un tercer.|
-|Expedir els permisos de caça als adjudicataris en els termes establerts al Plec.|
+Ajuntament de Ger
 
+TERCER.- Pla tècnic d'aprofitaments
 
-|Funcions del CONSELL|
-|---|
-|Assumir la gestió del procediment de licitació conjunta de tots els propietaris|
-|participants en el conveni, del contracte en nom de la resta de poders adjudicadors que en|
-|formen part, amb base a l’article 36.2 de la Llei 7/1985 i de l’article 38 de la Directiva|
-|2014/24/UE i per tal d’aconseguir generar economies d’escala que permetin una millor relació<br>qualitat-preu en la prestació contractada.|
-|Finalitzada la subhasta el Consell publicarà els resultats a la pàgina web en el que|
-|consta les dades identificatives dels adjudicataris de la subhasta i els preus. Pel que fa als<br>permisos deserts el Consell els vendrà pel preu de sortida.|
+Els serveis tècnics de la Direcció General del Medi Natural i Biodiversitat redactaran
+cada temporada el Pla tècnic d'aprofitament cinegètic el qual servirà de base per a
+l'adjudicació de la subhasta i que serà aprovat anualment per la Junta Consultiva de
+la Reserva.
 
+QUART.- Obligacions
+Funcions de LA RESERVA
 
-|El Consell s’obliga a reintegrar al número de compte designat per l’Ajuntament|
-|---|
-|els imports rebuts per l’actuació objecte del present conveni.|
-|Formalitzar addendes de desenvolupament del present conveni, quan s’estimi|
-|necessari, per a un correcte desenvolupament d’aquest.|
+e Facilitar qualsevol informació que consideri necessària per a la verificació de la
+correcta execució de la subhasta.
 
+e Supervisar l'execució del contracte.
 
-|CINQUÈ .- Responsable/s del contracte|
-|---|
-|Als efectes de l’article 52 del Text Refós de la Llei de Contractes del Sector Públic , el<br>Consell Comarcal de la Cerdanya designa com a persona responsable del contracte el gerent,<br>que exercirà les funcions de coordinació operativa del servei en el seu àmbit de intervenció<br>territorial.|
-|Tanmateix, el Consell designarà al plec de clàusules administratives particulars com a<br>responsable del contracte al gerent, amb l’objectiu de vetllar per la correcta execució de la<br>prestació contractada i adoptar les decisions i dictar les instruccions necessàries per a aquesta<br>finalitat.|
-|SISÈ.- Termini de vigència<br> La vigència del present conveni s’iniciarà en el moment de la seva signatura i<br>s’estendrà fins a la finalització.|
-|En cas que se superi el termini de vigència de 4 anys previst a l’article 49.h de la Llei<br>40/2015, de 1 d’octubre, de Règim jurídic del sector públic, abans de la finalització<br>del termini els signants podran acordar la seva pròrroga, que en cap cas es podrà<br>estendre més de 4 anys addicionals.|
+e Assistir i cooperar tècnicament amb els municipis per al control de l'execució del
+contracte ja sigui de forma directa o per encàrrec a un tercer.
 
+e Expedir els permisos de caça als adjudicataris en els termes establerts al Plec.
 
-|SETÈ.- Mecanismes de coordinació i seguiment|
-|---|
+Funcions del CONSELL
 
+e Assumir la gestió del procediment de licitació conjunta de tots els propietaris
+participants en el conveni, del contracte en nom de la resta de poders adjudicadors que en
+formen part, amb base a l'article 36.2 de la Llei 7/1985 i de l'article 38 de la Directiva
+2014/24/UE i per tal d'aconseguir generar economies d'escala que permetin una millor relació
+qualitat-preu en la prestació contractada.
 
-|Codi Validació: 7YYYQ4WMW44AXE7XRER5P73KJ | Verificació: http://ajger.eadministracio.cat/<br>Document signat electrònicament des de la plataforma esPublico Gestiona | Pàgina 5 de 8|
-|---|
+e Finalitzada la subhasta el Consell publicarà els resultats a la pàgina vveb en el que
+consta les dades identificatives dels adjudicataris de la subhasta i els preus. Pel que fa als
+permisos deserts el Consell els vendrà pel preu de sortida.
+
+e El Consell s'obliga a reintegrar al número de compte designat per l'Ajuntament
+els imports rebuts per l'actuació objecte del present conveni.
+e Formalitzar addendes de desenvolupament del present conveni, quan s'estimi
+
+necessari, per a un correcte desenvolupament d'aquest.
+
+CINQUÈ .- Responsable/s del contracte
+
+Als efectes de l'article 52 del Text Refós de la Llei de Contractes del Sector Públic , el
+Consell Comarcal de la Cerdanya designa com a persona responsable del contracte el gerent,
+que exercirà les funcions de coordinació operativa del servei en el seu àmbit de intervenció
+territorial.
+
+Tanmateix, el Consell designarà al plec de clàusules administratives particulars com a
+responsable del contracte al gerent, amb l'objectiu de vetllar per la correcta execució de la
+prestació contractada i adoptar les decisions i dictar les instruccions necessàries per a aquesta
+finalitat.
+
+SISÈ.- Termini de vigència
+
+La vigència del present conveni s'iniciarà en el moment de la seva signatura i
+s'estendrà fins a la finalització.
+
+En cas que se superi el termini de vigència de 4 anys previst a l'article 49.h de la Llei
+40/2015, de 1 d'octubre, de Règim jurídic del sector públic, abans de la finalització
+del termini els signants podran acordar la seva pròrroga, que en cap cas es podrà
+estendre més de 4 anys addicionals.
+
+SETÈ.- Mecanismes de coordinació i seguiment
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+Codi Validació: 7YYY Q4VVMVV4A4AXE7XRER5P73RJ J Verificació: http://ajger.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 5 de 8
 
 <!-- pàgina 6 -->
 

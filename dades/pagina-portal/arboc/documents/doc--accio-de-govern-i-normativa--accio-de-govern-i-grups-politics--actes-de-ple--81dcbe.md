@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2011/4341b544-c865-41c0-af7d-4de
 data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2011/4341b544-c865-41c0-af7d-4dec5167c427/3%20acta%20Ple%203-11%20de%2031-03-11.pdf"
 pagines: 21
-paraules: 8727
-extraccio: "text-natiu"
+paraules: 8735
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -66,6 +66,10 @@ Per l ’Alcaldia Presidència es declara oberta la sessió i es passa a despatx
 - **9** .- EXP.NÚM. 20110253: ADHESIO AL CONVENI MARC DE COL·LABORACIÓ ENTRE L'AGÈNCIA DE RESIDUS DE CATALUNYA I LES ENTITATS GESTORES DELS SISTEMES INTEGRATS DE GESTIO (SIG) DE RESIDUS DE PILES I D'ACUMULADORS 
 
 - **10** .- PRECS I PREGUNTES.
+
+<!-- pàgina 3 -->
+
+Ajuntament de l'Arboç VE DENEDES
 
 <!-- pàgina 4 -->
 

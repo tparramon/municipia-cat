@@ -6,16 +6,16 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43100"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/elspallaresos/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 875
+paraules: 874
 extraccio: "html"
 motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Ordenança municipal de circulació | 2026-11-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12326437) | True |
+| Ordenança de circulació | 2026-12-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12326437) | True |
 | Ordenança reguladora de les prestacions patrimonials públiques no tributàries | 2026-10-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8217560) | True |
 | Planejament urbanístic | 2026-09-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/7305489) | True |
 | Protocol municipal per a la gestió d'animals de companyia extraviats i abandonats | 2025-10-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20368542) | True |

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-pad
 municipi: "43111"
 titol: "Calendari i padrons fiscals"
 url: "https://seu-e.cat/ca/web/poblademontornes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
-data: "2026-12-24"
+data: "2027-01-01"
 font_ens: "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
 pagines: 1
 paraules: 306

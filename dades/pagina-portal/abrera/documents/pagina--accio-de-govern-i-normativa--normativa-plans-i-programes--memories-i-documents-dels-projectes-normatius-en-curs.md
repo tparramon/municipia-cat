@@ -10,7 +10,7 @@ data: "2026-07-24"
 pagines: 1
 paraules: 455
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Núm expedient | Títol projecte | Descripció | Documents | Prioritat |
 | --- | --- | --- | --- | --- |

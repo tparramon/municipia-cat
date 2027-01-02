@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2011/6e114a88-78b9-45fd-b24b-303
 data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2011/6e114a88-78b9-45fd-b24b-303ee5538386/11%20acta%20Ple%20de%2027-10-11%20signada.pdf"
 pagines: 23
-paraules: 10649
-extraccio: "text-natiu"
+paraules: 10663
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -733,4 +733,17 @@ La Sra. Vallverdú suposa que és la ingenuïtat del novato.
 Sotmès el dictamen a votació, es aprovat amb sis vots en contra, quatre dels regidors del grup municipal de CiU i dos dels regidors del grup municipal d’ ERC, i set vots a favor, un de la regidora del grup municipal del PP i sis dels regidors del grup municipal del PSC, incloent -hi aquest el de l ’ AlcaldePresident. 
 
 I no havent- hi més assumptes a tractar, s’aixeca la sessió, a indicació de l’ alcaldia, i s ’estén la present acta de la qual jo, el secretari-interventor, en dono fe.
+
+<!-- pàgina 23 -->
+
+L'Alcalde
+
+Joan Sans i Freixas V/
+
+xai
+
+D
+
+VEGUERIAPENEDÈS
+MUNICIPI ADHERIT
 

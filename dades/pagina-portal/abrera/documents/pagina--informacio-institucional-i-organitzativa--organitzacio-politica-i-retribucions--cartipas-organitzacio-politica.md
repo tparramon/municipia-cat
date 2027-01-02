@@ -6,12 +6,12 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08001"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-11"
+data: "2026-12-30"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 300
+paraules: 360
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Resum | Data publicació | Enllaç | Documents | Més informació |
 | --- | --- | --- | --- | --- |
@@ -24,3 +24,9 @@ motor: "5"
 | Decret organització del govern municipal |  |  | [Decret organització del govern municipal](https://seu-e.cat/documents/10672388/17651541/Decret+organitzaci%C3%B3+del+govern+municipal/aaa3865a-8cf6-4d3b-8747-a9dfc6515b21) |  |
 | Decret de constitució i composició de la Junta de Govern Local |  |  | [Decret de constitució i composició de la Junta de Govern Local](https://seu-e.cat/documents/10672388/17651541/Decret+de+constituci%C3%B3+i+composici%C3%B3+de+la+Junta+de+Govern+Local/3c70267e-9225-4a5b-97d9-a7099e0a1fbc) |  |
 | Decret nomenament dels tinents i tinentes d'alcalde |  |  | [Decret nomenament de tinents i tinentes d'alcalde](https://seu-e.cat/documents/10672388/17651541/Decret+nomenament+de+tinents+i+tinentes+d%27alcalde/2fe77af1-4137-43de-ad96-b4cf44037696) |  |
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Cartipàs municipal per al mandat 2023-2027 | 2026-04-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15709226) | True |
+| Cartipàs municipal per al mandat 2019-2023 | 2022-10-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/8994307) | False |
+| Cartipàs municipal per al mandat 2015-2019 | 2018-10-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6133470) | False |

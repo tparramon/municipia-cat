@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retrib
 municipi: "08096"
 titol: "Cartipàs: organització política"
 url: "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica"
-data: "2026-12-18"
+data: "2026-12-30"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 75

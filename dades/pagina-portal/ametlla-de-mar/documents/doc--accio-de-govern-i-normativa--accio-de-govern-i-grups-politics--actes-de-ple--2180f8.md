@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301360009/2026/5bc5829f-ded7-48bd-b390-db7
 data: "2026"
 pdf: "https://media.seu-e.cat/acteca/4301360009/2026/5bc5829f-ded7-48bd-b390-db7b92f68c57/ACTA%20DEL%20PLE%202026-0001%20[Acta%20Ple%201_2026%20de%2029_01_2026].pdf"
 pagines: 77
-paraules: 32444
-extraccio: "text-natiu"
+paraules: 32714
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -1658,7 +1658,76 @@ L’opinió de les persones treballadores a través del qüestionari de percepci
 
 <!-- pàgina 45 -->
 
-9
+AJUNTAMENT DE L'AMETLLA DE MAR
+
+Coneixes l'existència del protocol per la prevenció i abordatge de l'assetjament sexual i assetjament
+per raó de sexe de l'Ajuntament7
+69 respostes
+
+— BP (39,1 86)
+
+NO 42 (60.9 6)
+
+En cas afirmatiu, coneixes el seu contingut7
+52 respostes
+
+si 15 (28,8 96)
+
+NO —37 (71,2 26)
+
+A la feina, he observat comentaris sexistes, Igtbifòbics, aproximacions físiques no desitjades,
+mirades, gestos i/o assetjaments psicològics
+
+63 respostes
+
+Ell
+NO
+
+SO jr2,a 30)
+
+NO HO SÉ
+
+20 50 40 50
+
+Número: 2026-0001 Data: 15/04/2026
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 45 de 77
+
+Ll
+El
+ES
+E3
+g
+S
+g
+ó
+5
+a
+I
+o
+ra
+o
+3
+SI
+6)
+El
+xX
+6
+X
+N
+Z
+5
+sl
+El
+ps)
+S
+5
+El
+8)
+
+Verificació: https://ametllamar.eadministracio.cat/
 
 <!-- pàgina 46 -->
 
@@ -2551,115 +2620,209 @@ Per part de la representació de l’Ajuntament de L’Ametlla de Mar:
 
 <!-- pàgina 73 -->
 
-###### **Procediment de modificació i resolució de discrepàncies** 
+sr
 
-- Segons model: 
+t AJUNTAMENT DE L'AMETLLA DE MAR
 
-- Descripció del procediment de modificació i resolució de discrepàncies. 
+Procediment de modificació i resolució de discrepàncies
 
-|1.<br>Data.........................................Emplenat per ...............................................................................................|
-|---|
+Segons model:
 
+Descripció del procediment de modificació i resolució de discrepàncies.
 
-### ANNEXOS 
+1. OO Data.............eeaaaaanannnnineninnnnennne
 
-|1.**AVALUACIÓ DELS RESULTATS**|
-|---|
+Emplenat per
 
+ANNEXOS
 
-|•<br>_Grau de compliment dels objectius_||||
-|---|---|---|---|
-|**Objec u general**||||
-|COMPLERT<br>ALT|MIG|BAIX|RES|
+1. AVALUACIÓ DELS RESULTATS
 
+e — Grau de compliment dels objectius
+
+Objectiu general
+
+COMPLERT
+
+ALT
+
+MIG
+
+BAIX
+
+RES
 
 37
 
+Número: 2026-0001 Data: 15/04/2026
+
+ACTA DEL PLE
+
+Codi Validació: 3NZR5X6HQ25GF6HPVV5Q9Q434E
+
+Verificació: https://ametllamar.eadministracio.cat/
+dl Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 73 de 77
+
 <!-- pàgina 74 -->
 
-|**Objec u concret 1**|||||
-|---|---|---|---|---|
-|COMPLERT|ALT|MIG|BAIX|RES|
-|**Objec u concret 2**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
-|**Objec u concret 3**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
-|**Objec u concret 4**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
+sr
+t AJUNTAMENT DE L'AMETLLA DE MAR
 
+Objectiu concret 1
 
-|•<br>_Grau d’execució de les accions_|
-|---|
+COMPLERT ALT MIG BAIX RES
+Objectiu concret 2
+COMPLERT ALT MIG BAIX RES
+Objectiu concret 3
+COMPLERT ALT MIG BAIX RES
+Objectiu concret 4
+COMPLERT ALT MIG BAIX RES
+e — Grau d'execució de les accions
+Acció 1
+COMPLERT ALT MIG BAIX RES
+Acció 2
+COMPLERT ALT MIG BAIX RES
+Acció 3
+COMPLERT ALT MIG BAIX RES
+Acció 4
+COMPLERT ALT MIG BAIX RES
+Acció 5
+COMPLERT ALT MIG BAIX RES
+Acció 6
+COMPLERT ALT MIG BAIX RES
+Acció 7
+COMPLERT ALT MIG BAIX RES
+Acció 8
+COMPLERT ALT MIG BAIX RES
+e — Grau d'execució del Pla
+COMPLERT ALT MIG BAIX RES
 
+2. AVALUACIÓ DEL PROCÉS
 
-|**Acció 1**|
-|---|
-
-
-|COMPLERT|ALT|MIG|BAIX|RES|
-|---|---|---|---|---|
-|**Acció 2**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
-|**Acció 3**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
-|**Acció 4**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
-|**Acció 5**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
-|**Acció 6**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
-|**Acció 7**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
-|**Acció 8**|||||
-|COMPLERT|ALT|MIG|BAIX|RES|
-
-
-|•<br>_Grau d’execució del Pla_||||
-|---|---|---|---|
-|COMPLERT<br>ALT|MIG|BAIX|RES|
-
-
-|**2. AVALUACIÓ DEL PROCÉS**|
-|---|
-
-
-|•<br>_DIFICULTATS I OBSTACLES_|
-|---|
-
+e — DIFICULTATS l OBSTACLES
 
 38
 
+Número: 2026-0001 Data: 15/04/2026
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 74 de 77
+
+Ll
+Ed
+se)
+x
+6)
+o
+6)
+to
+Es
+a
+hd
+o
+LL
+o
+to
+N
+6)
+I
+o
+xX
+to
+X
+N
+z
+n
+o
+
+5)
+
+io
+po)
+Eu)
+s
+bel
+
+El
+6)
+
+Verificació: https://ametllamar.eadministracio.cat/
+
 <!-- pàgina 75 -->
 
-- _SOLUCIONS ADOPTABLES_ 
+sr
+t AJUNTAMENT DE L'AMETLLA DE MAR
 
-- _MODIFICACIONS_ 
+e o SOLUCIONS ADOPTABLES
 
-###### **3. AVALUACIÓ DE L’IMPACTE** 
+e o MODIFICACIONS
 
-||**Menys**<br>**0%**|**del**|**Entre**<br>**11% i 25%**|**Entre**<br>**26% i 50%**|**Més**<br>**50%**|**del**|**0%**|
-|---|---|---|---|---|---|---|---|
-|Increment en la promoció de dones||||||||
-|Increment de l’ús de mesures de conciliació||||||||
-|Increment en el nombre de consultes i<br>suggeriments en igualtat||||||||
-|Increment del nombre d’actuacions de<br>promoció de la igualtat desenvolupades||||||||
-|Increment<br>de<br>l’ús<br>de<br>llenguatge<br>i<br>comunicació no sexista i/o androcèntrica||||||||
-|Increment de les valoracions posi ves de la<br>plan lla sobre la igualtat entre dones i<br>homes||||||||
-|Increment de la perspec va de gènere a les<br>polí ques i actuacions municipals||||||||
-|Increment<br>del<br>pressupost<br>dedicat<br>a<br>polí ques d’igualtat entre dones i homes||||||||
-|Increment de la sa sfacció quant als<br>beneficis socials atorgats per l’organització||||||||
-|Increment de les avaluacions sobre riscos<br>psicosocials del Servei de Prevenció||||||||
+3. AVALUACIÓ DE L'IMPACTE
 
+Menys
+096
 
-|**CONCLUSIONS**|
-|---|
+del
 
+Entre
 
-|**AVALUACIÓ DEL PROCÉS D’IMPLEMENTACIÓ**|
-|---|
+1106 i 2596
 
+Entre
+
+2604 i 5006
+
+Més
+5096
+
+del
+
+096
+
+Increment en la promoció de dones
+
+Increment de l'ús de mesures de conciliació
+
+Increment en el nombre de consultes i
+suggeriments en igualtat
+
+Increment del nombre d'actuacions de
+promoció de la igualtat desenvolupades
+
+Increment de l'ús de llenguatge i
+comunicació no sexista i/o androcèntrica
+
+Increment de les valoracions positives de la
+plantilla sobre la igualtat entre dones i
+homes
+
+Increment de la perspectiva de gènere a les
+polítiques i actuacions municipals
+
+Increment del pressupost dedicat a
+polítiques d'igualtat entre dones i homes
+
+Increment de la satisfacció quant als
+beneficis socials atorgats per l'organització
+
+Increment de les avaluacions sobre riscos
+psicosocials del Servei de Prevenció
+
+CONCLUSIONS
+
+AVALUACIÓ DEL PROCÉS D'IMPLEMENTACIÓ
 
 39
+
+Número: 2026-0001 Data: 15/04/2026
+
+ACTA DEL PLE
+
+Codi Validació: 3NZR5X6HQ25GF6HPVV5Q9Q434E
+
+Verificació: https://ametllamar.eadministracio.cat/
+dl Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 75 de 77
 
 <!-- pàgina 76 -->
 

@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "25232"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/torres-de-segre/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-25"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 393

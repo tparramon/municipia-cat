@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2010/36dce158-c099-42b1-b77a-ca0
 data: "2010"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2010/36dce158-c099-42b1-b77a-ca0dfa827554/PLE%2020-10%20DE%2030.11.10.pdf"
 pagines: 34
-paraules: 9456
-extraccio: "text-natiu"
+paraules: 13272
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -873,4 +873,485 @@ Es fa un breu recés i es reprèn altre cop la sessió.
 El Sr. Sans diu que s'han produït retalls suficients dels servei d'aigua, i que la situació econòmica de la gent no és la més propícia com per apujar els preus 
 
 El S Al ld l'i t d l 2 2 % é j di l i ò i t
+
+<!-- pàgina 26 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+d'aquesta sol-licitud, amb el vist-i-plau del Secretari interventor de l'Ajuntament de l'Arboç,
+se'ls hi va augmentar el IRPF a un 10.60 20 i com a consequència també se'ls hi va
+augmentar la quantitat bruta sobre la que s'aplica aquesta retenció amb efectes retroactius
+des del l'1 de gener del 2009.
+
+Els regidors que cobren per indemnització se'ls hi fa una retenció del 1720, per aquest motiu,
+la retenció que apliquem a aquests regidors que cobren en nòmina és del 17 repartida entre
+el 10.60 20 d'IRPF, i un 6.4 90 per cotització a la seguretat social, formació i atur.
+
+Degut a aquesta regularització del IRPF que es va fer el mes de setembre de 2009 i
+l'augment del brut mensual amb efectes retroactius des del 1 de gener del 2009 hi ha
+diferències entre les retribucions aprovades i les percebudes per a l'any 2009.
+
+El Sr. Joan Manel Flores Prenda i la Sra. Josefina Santa Susagna Uro tenien aprovada una
+retribució neta anual de 8243.28 € i van cobrar 8/59.21 €, és a dir, hi ha una diferència de
+515,93 €.
+
+Vist tots aquests antecedents, es necessari que el Ple de la Corporació procedeixi a la
+regularització de les retribucions aprovades per aquest òrgan, atès que els imports realment
+percebuts pels regidors indicats sobrepassen a l'import aprovat pel Ple en cada un dels
+exercicis esmentats
+
+Vist el que disposa l'article /5 de la Llei //1985, de 2 d'abril, Reguladora de les Bases del
+Règim Local, en la nova redacció donada per la Llei 11/1999, de 21 d'abril, en concordança
+amb l'article 166 del Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova la Llei Municipal
+i de Règim Local de Catalunya i amb l'article 13 del Reglament d'Organització, Funcionament
+i Règim Jurídic de les Entitats Locals, aprovat per Decret 2568/1986, de 28 de novembre, els
+membres de les Corporacions Locals, tenen el dret de percebre retribucions per l'exercici
+dels seus càrrec, quan els desenvolupin en règim de dedicació parcial o exclusiva, així com a
+percebre indemnitzacions en la quantia i condicions que estableixi el Ple de la Corporació, en
+concepte d'assistències per la concurrència efectiva a les sessions dels òrgans col-legiats
+dels quals formen part, inclosos els Organismes Autònoms, i indemnitzacions per les
+despeses ocasionades per l'exercici del càrrec, quan siguin efectius, i prèvia justificació
+documental.
+
+Per tot això, aquesta Alcaldia, en ús de les atribucions que legalment té conferides, proposa
+al Ple de l'Ajuntament l'adopció dels seguents
+
+ACORDS
+
+Primer.-  Regularitzar el seguent règim de retribucions percebudes pel Primer Tinent
+d'Alcalde durant els exercici 2008 i 2009, d'acord amb els seguents imports:
+
+Exercici 2008 €nets/anuals/persona
+Carles Ribé i Solé 11./13.12€
+Joan 9vManel Flores /./27.24 €
+Dronda
+
+<!-- pàgina 27 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+lIGINCA
+
+Josefina Santa 1.(21.24 €
+sSusagna Uro
+
+Exercici 2009 €nets/anuals/persona
+Joan —yManel Flores 8./59.21 €
+Prenda
+
+Josefina Santa 8./59.21 €
+Susagna Uro
+
+Segon.- Notificar aquest acord als Portaveus dels diferents Grups Polítics Municipals, als
+Regidors afectats, al Departament de Recursos Humans i al Departament d'Intervenció.
+
+El Sr. Alcalde proposa de regularitzar la devolució el proper mes de gener.
+
+El Sr. Sans va demanar com havien quedat les bases d'execució, i va comprovar que els
+límits retributius s'havien superat en alguns casos. Diu que el canvi de tributació del 2 al
+1090, no es contempla a les bases d'execució del 2009. No entén per què en un període és
+un 2 90 i en un altre un 1096.
+
+El Sr. Secretari, amb la vènia de l'Alcaldia, explica que s'actualitza segons nòmina aliena,
+igual que altres casos, import net aprovat pel Ple.
+
+El Sr. Sans pregunta sobre els diferencials de setembre de 2009 i agost de 2009, que
+entenen que és la setmana de l'Alcalde i el 1r. Tinent d'Alcalde, i s'hi afegeixen les
+substitucions, i no és procedent perquè es cobra per assistència, no per nòmina.
+
+El Sr. Plana respon que la retribució és pel càrrec, no la persona, i és independent de si es
+cobra per assistència o per indemnització.
+
+Sotmès el dictamen a votació, es aprovat per unanimitat dels membres presents.
+
+19.- —EXP.NÚM. 20100399: RATIFICAR RECTIFICACIÓ D'ERRADES MATERIALS DE
+L'ACORD DEL PLE DE DATA 28 D'OCTUBRE DEL CONVENI SUBVENCIONAL
+ENTRE EL DEPARTAMENT D'EDUCACIÓ I L'AJUNTAMENT DE L'ARBOÇ.
+
+Dictamen de la Comissió Informativa de data 22 de novembre 2010, que es va emetre favorablement amb cinc abstencions dels regidors del grup municipal del PSC, i sis vots a favor,
+quatre dels regidors del de CiU i dos dels regidors del d'ERC.
+
+dé3a
+
+On diu:
+
+"Primer: Aprovar el conveni subvencional a subscriure amb el Departament d'Educació de la
+Generalitat de Catalunya per executar les obres d'adequació de la instal-lació de la calefacció
+a les plantes primera i segona del CEIP Sant Julià, que transcrit literalment es com segueix:
+
+(..)
+
+<!-- pàgina 28 -->
+
+Es Q
+Ajuntament de l'Arboç VE ae És
+Quart: Facultar l'alcaldia a subscriure aquest conveni de col-laboració econòmica, de
+conformitat amb l'article 21.1.b de la Llei 7/1985 de 2 d'abril, reguladora de les bases del
+règim local, i l'article 53.1 del Text refós de la Llei municipal i de règim local de Catalunya,
+aprovat pel Decret legislatiu 2/2003, de 28 d'abril.
+
+(..) 7
+
+Ha de dir:
+
+primer: Aprovar l'esborrany del conveni subvencional a subscriure amb el Departament
+d'Educació de la Generalitat de Catalunya per al finançament de les obres d'adequació de la
+instal-lació de la calefacció a les plantes primera i segona del CEIP Sant Julià, que transcrit
+literalment es com segueix: (...)
+
+Quart: Facultar l'alcaldia a subscriure aquest conveni subvencional, de conformitat amb
+l'article 21.1.b de la Llei 7/1985 de 2 d'abril, reguladora de les bases del règim local, i l'article
+53.1 del Text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret
+legislatiu 2/2003, de 28 d'abril.
+
+(..) 7
+
+APROVAR EL CONVENI SUBVENCIONAL ENTRE EL DEPARTAMENT D'EDUCACIÓ
+L'AJUNTAMENT DE L'ARBOÇ PER EL FINANÇAMENTE DE LES OBRES D'ADEQUACIÓ DE
+LA INSTAL.LACIÓ DE LA CALEFACCIÓ A CENTRES EDUCATIUS D'AQUESTA LOCALITAT.
+
+S'han d' adequar les instal-lacions de la calefacció al CEIP Sant Julià de l'Arboç a les
+necessitats actuals per poder donar un bon servei i funcionament.
+
+En data 30 de juny de 2010 es van finalitzar les obres de rehabilitació de la calefacció del
+CEIP Sant Julià, corresponents a la planta baixa.
+
+Per tal de continuar amb l'adequació de la calefacció de la 1a i 2a planta del centre és
+necessari subscriure un conveni entre el Departament d'Educació i l'Ajuntament de l'Arboç
+pel seu finançament.
+
+Vist l'article 4 de la Llei 30/1992, de 26 de novembre, de Règim Jurídic de les Administracions
+Públiques i del Procediment Administratiu Comú, el qual disposa que en les relacions entre
+les Administracions Publiques aquestes hauran d'actuar tenint en compte la cooperació i
+assistència activa per l'eficàcia en l'exercici de les seves competències.
+
+Per tot l'anterior es proposa al Ple els seguents
+
+ACORDS:
+
+Primer: :Aprovar l'esborrany del conveni subvencional a subscriure amb el Departament
+d'Educació de la Generalitat de Catalunya per al finançament de les obres d'adequació de
+la instal-lació de la calefacció a les plantes primera i segona del CEIP Sant Julià, que
+transcrit literalment es com segueix:
+
+"Conveni subvencional entre l'Administració de la Generalitat de Catalunya, mitjançant
+
+<!-- pàgina 29 -->
+
+Es Q
+Ajuntament de l'Arboç VE ENEpES
+el Departament d'Educació, i l'Ajuntament de L'Arboç (Baix Penedès) per a la realització
+de les obres d'adequació de la instal-lació de la calefacció a les plantes primera i
+
+segona del centre d'aquesta localitat
+
+Tarragona, (data)
+
+Reunits
+
+D'una part el senyor Vicent Villena Serrano, director dels Serveis Territorials del Departament
+d'Educació de la Generalitat de Catalunya, fent ús de les facultats que li han estat delegades
+per la Resolució EDU/3630/2009, de 14 de desembre (DOGC núm. 5531, de 22.12.2009), de
+delegació de competències de la persona titular del Departament d'Educació en les persones
+titulars de la direcció dels serveis territorials.
+
+De l'altra, lIl-lustríssim senyor Carles Ribé Solé, alcalde president de l'Ajuntament de L'Arboç,
+en virtut de les facultats que li són reconegudes per l'article 53.1 del Text refós de la Llei
+municipal i de règim local de Catalunya, aprovat pel Decret legislatiu 2/2003, de 28 d'abril.
+
+Actuant tots dos d'acord amb el que disposa l'article 191.1 del Text refós de la Llei municipal i
+de règim local de Catalunya,
+
+Exposen
+
+Que a la localitat de L'Arboç es fan necessàries les obres d'adequació de la instal-lació de la
+calefacció a l'Escola Sant Julià, per tal d'atendre les necessitats del centre.
+
+Vist que l'article 159.3.d de la Llei 12/2009, de 10 de juliol, d'educació preveu que correspon
+als municipis cooperar amb l'Administració de la Generalitat en la creació, la construcció i el
+manteniment dels centres educatius públics.
+
+Que la cooperació entre el Departament d'Educació i els ajuntaments està prevista per la
+disposició addicional 15 de la Llei orgànica 2/2006, de 3 de maig, d'educació i per l'article
+66.3.0 del Text refós de la Llei municipal i de règim local de Catalunya.
+
+Els articles 90.3.c i 94.2 del Text refós de la Llei de finances públiques de Catalunya, aprovat
+pel Decret legislatiu 3/2002, de 24 de desembre, preveuen que la concurrència no és
+preceptiva en la concessió de subvencions quan per l'especificitat i les característiques del
+beneficiari no sigui possible.
+
+En consegúència,
+Acorden
+
+La col-laboració d'ambdues parts per a la realització de les obres esmentades, d'acord amb
+les seguents:
+
+Clàusules
+
+Primera - Objecte del conveni subvencional
+
+<!-- pàgina 30 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+Aquest conveni té per objecte la subvenció de la realització de les obres d'adequació de la
+instal-lació de la calefacció de les plantes primera i segona a l'Escola Sant Julià amb les
+especificacions que resulten d'aquestes clàusules i dels annexos que en formen part.
+
+Segona - Finançament
+
+L'import màxim previst de les obres és de 34.800 € (IVA inclòs), dels quals la Generalitat de
+Catalunya, per mitjà del Departament d'Educació, aportarà la quantitat 34.800 € (IVA inclòs),
+disposant de prou consignació pressupostària amb càrrec a la posició pressupostària
+D//60000100/4210/0000 del centre gestor EN0308 del pressupost vigent.
+
+L'Ajuntament de L'Arboç es farà càrrec de les despeses de projecte i direcció i assumirà les
+que corresponguin per impostos i taxes municipals, consignant en la partida pressupostària
+adequada les quantitats necessàries per atendre les despeses que es pugin originar amb
+motiu d'aquest conveni subvencional, havent-hi conformitat expressa en l'Acord del Ple de
+l'Ajuntament que consta com a annex número 1.
+
+L'aportació del Departament d'Educació es tramitarà fraccionadament d'acord amb les
+certificacions d'obra presentades per l'Ajuntament de L'Arboç. El termini màxim de justificació
+serà fins al desembre de 2010. El personal tècnic del Departament d'Educació verificarà que
+l'obra sigui completa, capaç de prestar serveis amb un funcionament correcte de les
+instal-lacions, amb els permisos d'ús necessaris i ajustada al projecte supervisat pel
+Departament d'Educació.
+
+Les ordres de pagament hauran d'anar acompanyades d'un certificat emès per aquest tècnic o
+tècnica, segons el model que s'acompanya com a annex número 2.
+
+La corporació local haurà d'aportar la declaració relativa a la remuneració que percep el seu
+personal directiu d'acord amb el que preveu l'article 92.2 i) del Text refós de la Llei de
+finances públiques de Catalunya aprovat pel Decret legislatiu 3/2002, de 24 de desembre. Es
+podrà substituir la concreció expressa de les remuneracions del personal directiu per una
+referència expressa al lloc on aquestes retribucions s'han fet públiques.
+
+Per a la tramitació del darrer pagament cal haver realitzat la totalitat de l'objecte d'aquest
+conveni subvencional, d'acord amb el Text refós de la Llei de finances públiques de
+Catalunya, aprovat pel Decret legislatiu 3/2002, de 24 de desembre.
+
+Aquest conveni subvencional està sotmès als requisits establerts pel capítol IX del Text refós
+de la Llei de finances públiques de Catalunya i allò establert per la Llei 38/2003, de 17 de
+novembre, general de subvencions, així com el seu reglament.
+
+Tercera - Redacció, aprovació i supervisió dels projectes
+
+a) Correspon a l'Ajuntament revisar i aprovar el projecte objecte d'aquest conveni
+subvencional redactat pels serveis tècnics municipals.
+
+b) Correspon al Departament d'Educació emetre l'informe tècnic, de l'avantprojecte i projecte
+per la Secció d'Obres i Manteniment o la Secció de Supervisió de Projectes, segons el que
+correspongui, d'acord amb les condicions exigides per la legislació vigent, de caràcter general
+
+<!-- pàgina 31 -->
+
+je D
+Ajuntament de l'Arboç VE ENEpES
+i específic, per a les construccions escolars, així com els criteris per a la construcció de nous
+edificis destinats a centres educatius públics dependents del Departament d'Educació i les
+que correspongui al projecte amb caràcter particular, especialment pel que fa al programa de
+necessitats.
+
+Quarta - Contractació, recepció i liquidació de les obres
+L'Ajuntament de L'Arboç ha dut a terme les obres durant l'any 2010.
+
+La contractació, recepció i liquidació de les obres, si escau, l'ha dut a terme l'Ajuntament de
+L'Arboç, i en tot moment s'ha ajustat a allò que es disposa la Llei 30/2007, de 30 d'octubre, de
+contractes del sector públic.
+
+Cinquena - Direcció tècnica de les obres
+
+Els responsables tècnics de la direcció de les obres han estat l'arquitecte i l'arquitecte tècnic
+que hagi designat l'Ajuntament, i la seva actuació s'ha d'ajustar en tot moment a la normativa
+vigent, particularment en tot el que es relaciona amb la seguretat.
+
+Sisena - Vigilància, inspecció i control de les obres
+
+Correspon al Departament d'Educació de la Generalitat de Catalunya comprovar que es
+compleixen les clàusules d'aquest conveni subvencional, i verificar que les obres corresponen
+al projecte que hagi informat tècnicament, sense que això comporti assumir cap tipus de
+responsabilitat derivada de l'execució de les obres. Aquestes funcions s'exerciran mitjançant
+el tècnic que designi el Departament a tal efecte, i l'Ajuntament es compromet a facilitar-li la
+seva funció i a facilitar tota la informació que li sigui requerida a efectes de control.
+
+L'Administració de la Generalitat i els ens que conformen el seu sector públic, en els termes
+establerts per la Llei de finances públiques podran portar a terme actuacions de control i
+requerir informació al destinatari o destinatària final del fons, fins i tot en els supòsits en què
+aquest no sigui el beneficiari inicial de la subvenció d'acord amb el que preveu l'article 90 bis
+de la Llei de finances públiques.
+
+Setena - Propietat i ús de les instal-lacions
+
+La propietat de les obres realitzades serà de l'Ajuntament de L'Arboç, i se'n cedirà l'ús a la
+Generalitat de Catalunya per a l'activitat escolar que li és inherent, segons queda reflectit en
+el corresponent acord del Ple de l'Ajuntament.
+
+Vuitena - Conservació i manteniment de l'edifici
+
+La conservació, el manteniment i la vigilància de les obres realitzades correspon a
+l'Ajuntament de L'Arboç, un cop finalitzades.
+
+Novena - Vigència del conveni subvencional
+Aquest conveni serà vigent des de la data en què se signa fins al 31 de desembre de 2010.
+
+Desena - Incompliment de les clàusules del conveni subvencional
+
+<!-- pàgina 32 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+La seva resolució es produirà per alguna de les causes seguents:
+
+- el mutu acord de les parts manifestat per escrit,
+
+- l'incompliment manifest dels seus pactes,
+
+- la denúncia expressa per una de les parts, degudament justificada, sempre que sigui
+acceptada per l'altra part. En cas que hi hagi perjudicis econòmics, s'hauran de compensar
+degudament.
+
+L'ús dels recursos per a una altra finalitat que no sigui la que s'especifica en el projecte
+informat tècnicament, sense coneixement previ i conformitat expressa del Departament
+d'Educació, o l'execució de les obres sense tenir en compte les clàusules establertes, seran
+motiu d'anul-lació per part del Departament d'Educació de l'aportació corresponent, i
+l'Ajuntament haurà d'assumir tots els compromisos i responsabilitats adquirits i haurà de
+tornar al Tresor de la Generalitat de Catalunya les quantitats abonades.
+
+L'incompliment de l'objecte de la subvenció per causes directament imputables als
+beneficiaris, així com la resta de les causes previstes per l'article 99 del Text refós de la Llei
+de finances públiques de Catalunya, i per l'article 37 de la Llei 38/2003, de 17 de novembre,
+general de subvencions, podrà donar lloc a la revocació de la subvenció.
+
+Onzena - Questions litigioses
+
+Les questions litigioses sorgides sobre la interpretació, la modificació, la resolució i els
+efectes d'aquest conveni, seran resoltes pel conseller d'Educació. Contra els seus actes, que
+posen fi a la via administrativa, podrà interposar-se recurs contenciós administratiu davant la
+Sala contenciosa administrativa del Tribunal Superior de Justícia de Catalunya, de conformitat
+amb el que disposa l'article 46.1 de la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció
+contenciosa administrativa.
+
+I, en prova de tot el que s'ha acordat, signen aquest conveni subvencional per duplicat al lloc i
+data indicats al començament.
+
+Pel Departament d'Educació
+de la Generalitat de Catalunya
+p. d. (Resolució 3630/2009,
+
+DOGC de 22.12.2009) Per l'Ajuntament de L'Arboç
+El director dels Serveis Territorials L'alcalde
+Vicent Villena Serrano Carles Ribé i Solé 0
+
+Segon: Cedir l'ús de la construcció realitzada al Departament d'Educació de la Generalitat
+de Catalunya per ser destinat a activitat escolar.
+
+Tercer: Comprometre's a atendre les despeses que s'originin amb motiu d'aquest conveni
+subvencional.
+
+Quart: Facultar l'alcaldia a subscriure aquest conveni subvencional, de conformitat amb
+
+Varticla 21 1 h da la l'lai 7/1OQRR Ha 2 d'ahril ramiiladoara da loc hacoc dal rànmim Inral i l'artirla
+
+<!-- pàgina 33 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+CAL LI lo. T.M IA EI I MM la CAMI, dr Dl el dr TS SAT Mel Led LU CAL Cl CAI LI
+53.1 del Text refós de la Llei municipal i de règim local de Catalunya, aprovat pel Decret
+legislatiu 2/2003, de 28 d'abril.
+
+Cinquè.- Notificar el seguent acord al Departament d'Eduació, així com comunicar-ho al
+Departament d'Intervenció i Serveis Tècnics.
+
+El Ple de l'Ajuntament ho acorda per unanimitat dels membres presents.
+
+20.--PRECS Il PREGUNTES
+
+El Sr. Alcalde manifesta que s'ha procedit a eliminar els arbres del c. Francesc Macià, per tal
+de recuperar la seva vorera. Quant al pg. Panxita, se suprimiran els arbres i es col.locaran
+voreres normals, després de fer una visita amb una tècnica especialista de Ventall.
+
+El Sr. Sans fa un prec demanant que s'hi posi un altre tipus d'arbre que no perjudiqui.
+
+El Sr. Alcalde respon que es tracta d'un tram de vorera d'1,5 m al pg Panxita.
+
+El Sr. Sans manifesta que per la Junta de Govern s'ha modificat un punt per error, referent a
+l'exp- 472/10, quan és un punt que va aprovar el Ple, i que fa referència al número de policia
+i al nom de pge. del Pi del Ple.
+
+El Sr. Plana respon que el número de policia és competència de Junta de Govern Local i el
+nom de la via pge. del Pi.
+
+El Sr. Alcalde diu que ho comprovarà, i, si cal, es passarà.
+
+El Sr. Sans diu que si les contribucions especials per l'obra de l'entorns de l'església s'han
+començat a facturar.
+
+El Sr. Alcalde respon que cap el desembre o gener.
+El Sr. Sans pregunta com està el tema de la deixalleria de Sant Jaume.
+
+El Sr. Alcalde respon que hi ha un Ajuntament que es despenja per motius econòmics i el
+concurs haurà de quedar desert.
+
+El Sr. Sans vol saber el motiu de la denegació de la subvenció de l'Agència Catalana de
+Residus, que era la 2a. per consolidació.
+
+El Sr. Alcalde respon que per manca de pressupost.
+
+El Sr. Sans pregunta pels elements prefabricats al mig del camp.
+
+El Sr. Alcalde respon que estan controlats per la disciplina urbanística.
+El Sr. Sans pregunta pels tancaments de finques.
+
+El Sr. Alcalde diu que depèn perquè s'ha de protegir l'entorn, i que algunes barraques són
+
+<!-- pàgina 34 -->
+
+TES ser
+
+ES l
+Ajuntament de l'Arboç VEGUERIAPENEDÈS
+legals i d'altres no.
+El Sr. Sans pregunta per les denúncies de 90 E per residus.
+El Sr. Alcalde respon que són correctes.
+
+El Sr. Sans pregunta per la reducció d'hores de personal.
+
+El Sr. Alcalde li respon que hi han tres persones a les que se'ls hi ha reduit la jornada el 50
+90.
+
+El Sr. Sans pregunta si hi haurà alguna altra mesura.
+
+El Sr. Alcalde respon que de moment no.
+
+El Sr. Sans diu que va presentar un escrit en data 3 de novembre passat, amb una fotografia
+on posava de manifest que la rampa d'accés del c. R. de Casanova era massa inclinada i no
+ha rebut encara cap resposta.
+
+El Sr. Alcalde respon que ja ho mirarà.
+
+El Sr. Sans diu de rectificar el núm. pge. Pi II/II (acta Junta de Govern Local núm. 43/10)
+
+El Sr. Sans diu que veu que el Sr. Francisco Martín rep els correus amb les actes de la Junta
+de Govern Local i del Ple, juntament amb els regidors.
+
+El Sr. Alcalde respon que ja ho mirarà.
+
+El Sr. Alcalde informa als assistents que el proper Ple serà el del pressupost al desembre.
+
+l no havent-hi més assumptes a tractar, s'aixeca la sessió, a indicació de l'alcaldia, i s'estén la
+present acta de la qual jo, el secretari-interventor, en dono fe.
+
+Davant meu,
+L'Alcalde
+Carles Ribé i Solé
+
+El Secretari-Interventor
+Alfonso Suàrez i Pliego
 

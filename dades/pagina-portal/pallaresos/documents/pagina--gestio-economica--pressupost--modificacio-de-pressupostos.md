@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "43100"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/elspallaresos/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 418

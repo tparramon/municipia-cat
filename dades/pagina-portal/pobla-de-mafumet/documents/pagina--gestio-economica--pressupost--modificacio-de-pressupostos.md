@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "43109"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/lapoblademafumet/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 416
@@ -19,7 +19,7 @@ Modificació de crèdit 3/2023
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Pressupost i plantilla per a l'any 2027 | 2026-11-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22579705) | True |
+| Pressupost i plantilla per a l'any 2027 | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22579705) | True |
 | Pressupost i plantilla per a l'any 2026 | 2026-08-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20720672) | True |
 | Pressupost i plantilla per a l'any 2025 | 2026-08-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18598080) | True |
 | Pressupost i plantilla per a l'any 2024 | 2025-09-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16566811) | False |

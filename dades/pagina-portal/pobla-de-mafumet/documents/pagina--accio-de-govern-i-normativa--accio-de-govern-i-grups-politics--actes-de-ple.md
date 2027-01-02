@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43109"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/lapoblademafumet/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-19"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 1908
@@ -21,8 +21,8 @@ motor: "6"
 | 2026-05-25T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4310930008/2026/b8a766bb-723d-4dd2-837c-30d9ab115df4/7%20Ple%20extraordinari%2025.05.2026.pdf) | b8a766bb-723d-4dd2-837c-30d9ab115df4 |
 | 2026-05-18T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4310930008/2026/97f700ee-177b-4370-abe4-756a492ba77c/6%20Ple%20extraordinari%2018.05.2026.pdf) | 97f700ee-177b-4370-abe4-756a492ba77c |
 | 2026-05-08T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4310930008/2026/0e827243-99dc-40fa-8260-36295c2f7322/5%20Ple%20extraordinari%2008.05.2026.pdf) | 0e827243-99dc-40fa-8260-36295c2f7322 |
-| 2026-04-24T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4310930008/2026/65a5f10b-abe6-42b8-988f-ced15098b62a/Certificat_acord.pdf) | 65a5f10b-abe6-42b8-988f-ced15098b62a |
 | 2026-04-24T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4310930008/2026/5ed9a123-0435-4411-9781-33be9b96f883/4%20Ple%20ordinari%2024.04.2026%20[1-17].pdf) | 5ed9a123-0435-4411-9781-33be9b96f883 |
+| 2026-04-24T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4310930008/2026/65a5f10b-abe6-42b8-988f-ced15098b62a/Certificat_acord.pdf) | 65a5f10b-abe6-42b8-988f-ced15098b62a |
 | 2026-03-30T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4310930008/2026/2f129797-6032-499e-adca-d7d6e3117dd1/5.%20JGL%2030.03.2026.pdf) | 2f129797-6032-499e-adca-d7d6e3117dd1 |
 | 2026-02-19T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4310930008/2026/a968f0db-03b5-4bd5-9ae1-a4c8033e7248/3.%20JGL%2019.02.2026.pdf) | a968f0db-03b5-4bd5-9ae1-a4c8033e7248 |
 | 2026-02-19T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4310930008/2026/2650cf7a-1089-4dd0-a2d0-090e39e17470/3%20Ple%20extraordinari%2019.02.2026.pdf) | 2650cf7a-1089-4dd0-a2d0-090e39e17470 |

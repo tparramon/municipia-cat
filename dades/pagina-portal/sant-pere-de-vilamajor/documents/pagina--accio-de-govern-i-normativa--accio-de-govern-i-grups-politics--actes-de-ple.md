@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08234"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/santperedevilamajor/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-26"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 1962
@@ -72,8 +72,8 @@ motor: "6"
 | 2022-11-28T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/823460009/2022/c0358c51-bf2b-446f-b486-0f97a4c5da0b/ACTA%20PLE%2028%20de%20novembre%20de%202022.pdf) | c0358c51-bf2b-446f-b486-0f97a4c5da0b |
 | 2022-10-07T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/823460009/2022/d7f3b481-a08e-4796-ac86-3fdac4f8bb78/ACTA%20PLE%207%20d%27octubre%20de%202022.pdf) | d7f3b481-a08e-4796-ac86-3fdac4f8bb78 |
 | 2022-09-26T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/823460009/2022/f09acc55-00ca-46fb-befe-9cc5d7f5497c/ACTA%20PLE%2026%20de%20setembre%20de%202022.pdf) | f09acc55-00ca-46fb-befe-9cc5d7f5497c |
-| 2022-07-25T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/823460009/2022/178b1e5e-db57-42c5-bde2-3d0de01b843d/ACTA%20DEL%20PLE%202022-0008%20[ACTA%20PLE%2025%20de%20juliol%20de%202022].pdf) | 178b1e5e-db57-42c5-bde2-3d0de01b843d |
 | 2022-07-25T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/823460009/2022/26113dc9-4339-49c4-8c1c-51da7d84bb4e/ACTA%20DE%20JUNTA%20DE%20GOVERN%202022-0014%20[ACTA%20Junta%20de%20Govern%2025%20de%20juliol%20de%202022].pdf) | 26113dc9-4339-49c4-8c1c-51da7d84bb4e |
+| 2022-07-25T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/823460009/2022/178b1e5e-db57-42c5-bde2-3d0de01b843d/ACTA%20DEL%20PLE%202022-0008%20[ACTA%20PLE%2025%20de%20juliol%20de%202022].pdf) | 178b1e5e-db57-42c5-bde2-3d0de01b843d |
 | 2022-06-23T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/823460009/2022/6b457b71-038c-4d4f-91b4-4b29f0793e5d/ACTA%20DEL%20PLE%202022-0004%20[ACTA%20Ple%20Extraordinari%2023%20de%20juny%20de%202022].pdf) | 6b457b71-038c-4d4f-91b4-4b29f0793e5d |
 | 2022-06-23T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/823460009/2022/26eb5652-0be8-46bd-9bde-ecb2864cb1a1/ACTA%20DEL%20PLE%202022-0007%20[ACTA%20PLE%20Extraordinari%2023%20de%20juny%20de%202022].pdf) | 26eb5652-0be8-46bd-9bde-ecb2864cb1a1 |
 | 2022-05-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/823460009/2022/a12e7644-c330-4116-abe2-08c69dd3cc31/ACTA%20DEL%20PLE%202022-0005%20[ACTA%20PLE%2030%20de%20maig%20de%202022].pdf) | a12e7644-c330-4116-abe2-08c69dd3cc31 |

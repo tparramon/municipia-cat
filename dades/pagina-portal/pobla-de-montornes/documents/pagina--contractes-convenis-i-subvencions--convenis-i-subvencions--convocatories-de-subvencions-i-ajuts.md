@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43111"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/poblademontornes/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-26"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 349

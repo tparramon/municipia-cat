@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 29
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Podeu veure les retribucions dels empleats públics en el següent document adjunt:
 

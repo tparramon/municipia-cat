@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 63
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Podeu trobar la informació relativa a la gestió del patrimoni en els següents documents:
 

@@ -1,0 +1,384 @@
+---
+id: "doc--gestio-economica--pressupost--modificacio-de-pressupostos--2a686a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+municipi: "08001"
+titol: "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 6/18 (BOPB)"
+url: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&07/022018015628.pdf&1"
+data: "2018-07-26"
+pdf: "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&07/022018015628.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19"
+fitxa: "https://cido.diba.cat/normativa_local/7451052"
+pagines: 16
+paraules: 4093
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ANUNCI** 
+
+El Ple d’Abrera, en sessió ordinària celebrada el dia 19 de juliol de 2018, ha aprovat la modificació del pressupost núm. 6 i amb número d’expedient **3798/2018** , consistent en suplement de crèdit, crèdit extraordinari i transferència de crèdits finançats amb romanent de tresoreria per a despeses generals i amb transferències de crèdit entre aplicacions pressupostàries de diferent àrea de despesa segons les especificacions següents: 
+
+**“Primer** .- Aprovar inicialment la modificació del pressupost núm. 6 de suplement de crèdit, crèdit extraordinari i transferència de crèdits finançats amb romanent de tresoreria per a despeses generals, segons les especificacions següents: 
+
+**DOCUMENT MC: A -  TIPUS DE MODIFICACIÓ: SUPLEMENT DE CRÈDITS** 
+
+|**Ap**<br>**press**|**licació**<br>**upostària**|**Denominació**|**Crèdits inicials**|**Modificacion**<br>**s de crèdit**|**Modificacions**<br>**proposades**|**Crèdit definitiu**|
+|---|---|---|---|---|---|---|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>FUNC. GRUP A2. POLICIA<br>LOCAL|||||
+|132|12001||22.162,73 €|0,00 €|**138,52 €**|22.301,25 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>FUNCIONARI GRUP<br>C1.P.L.|||||
+|132|12003||224.062,52 €|0,00 €|**1.400,39 €**|225.462,91 €|
+|||TRIENNIS PERSONAL<br>FUNCIONARI. POLICIA<br>LOCAL|||||
+|132|12006||28.235,09 €|0,00 €|**176,47 €**|28.411,56 €|
+|||RETRIB.COMPL.<br>PERSONAL<br>FUNCIONARI.COMPLEME<br>NT DE DESTI P.L.|||||
+|132|12100||118.246,43 €|0,00 €|**739,04 €**|118.985,47€|
+|||RETRIB.COMPL.PERSON<br>AL<br>FUNCIONARI.COMPLEME<br>NT ESPECÍFIC P.L.|||||
+|132|12101||321.375,22 €|0,00 €|**2.008,60 €**|323.383,82 €|
+|132|15000|PRODUCTIVITAT POLICIA<br>LOCAL|132.793,46 €|0,00 €|**829,96 €**|133.623,42 €|
+|132|15100|GRATIFICACIONS PER<br>SERVEIS<br>EXTRAORDINARIS.<br>POLICIA LOCAL|15.000,00 €|0,00 €|**93,75 €**|15.093,75 €|
+
+<!-- pàgina 2 -->
+
+|||SEGURETAT SOCIAL<br>PERSONAL FUNCIONARI.<br>POLICIA LOCAL|||||
+|---|---|---|---|---|---|---|
+|132|16000||200.096,05 €|0,00 €|**1.250,60 €**|201.346,65 €|
+|135|13001|HORES<br>EXTRAORDINÀRIES.<br>PROTECCIÓ CIVIL<br>|600,00 €|0,00 €|**3,75 €**|603,75 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL<br>TEMP.PROTECCIÓ CIVIL|||||
+|135|13100||54.500,82€|0,00 €|**340,63 €**|54.841,45 €|
+|||SEGURETAT SOCIAL<br>PERSONAL LABORA.<br>PROTECCIÓ CIVIL|||||
+|135|16000||18.312,76 €|0,00 €|**114,45 €**|18.427,21 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERS. FUNC.<br>GRUP A2. SERV.URBA. I<br>MANT|||||
+|150|12001||21.054,60 €|-7.756,96 €|**83,11 €**|13.380,75 €|
+|||TRIENNIS PERSONAL<br>FUNCIONARI<br>SERV.URBANS I MANT.|||||
+|150|12006||1.929,10 €|0,00 €|**12,06 €**|1.941,16 €|
+|||RETRI.COMPL.PERSONA<br>L COMPL.DESTÍ<br>SERV.URB.I MANT.|||||
+|150|12100||10.042,39 €|-3.699,83 €|**39,64 €**|6.382,20 €|
+|||RETRIB.COMPL.PERSON<br>AL.COMPLEMENT<br>ESPECÍFIC SERV.URB.I<br>MANTEN|||||
+|150|12101||23.548,40 €|-5.444,72 €|**113,15 €**|18.216,83 €|
+|||RETRIBUCIONS<br>BÀSIQUES<br>PERS.LAB.FIXE.SERV.UR<br>B.,MANT.|||||
+|150|13000||171.548,80 €|0,00 €|**1.072,18 €**|172.620,98 €|
+|||HORES<br>EXTRAORDINÀRIES.SER<br>VEIS URBANS,<br>MANTENIMENT I<br>CONSERV.|||||
+|150|13001||15.000,00 €|0,00 €|**93,75 €**|15.093,75 €|
+
+<!-- pàgina 3 -->
+
+|150|13100|RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL<br>TEMP.SERV.URBANS,MA<br>N<br>|209.466,74 €|0,00 €|**1.309,17 €**|210.775,91 €|
+|---|---|---|---|---|---|---|
+|150|15000|PRODUCTIVITAT.<br>SERVEIS URBANS, MANT<br>I CONSERV<br>|52.510,42 €|0,00 €|**328,19 €**|52.838,61 €|
+|||SEGURETAT SOCIAL<br>SERVEIS URBANS,<br>MANTEN. I<br>CONSERVACIÓ I URB|||||
+|150|16000||134.866,51 €|-5.577,50 €|**808,06 €**|130.097,07 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>FUNCIONARI. GRUP A1<br>URBANISME|||||
+|151|12000||27.724,14 €|0,00 €|**173,28 €**|27.897,42 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>FUNCION. GRUP<br>A2.URBANISME|||||
+|151|12001||26.595,28 €|0,00 €|**166,22 €**|26.761,50 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>FUNCION. GRUP<br>C1.URBANISME|||||
+|151|12003||31.778,10 €|0,00 €|**198,61 €**|31.976,71 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>FUNCION. GRUP<br>C2.URBANISME|||||
+|151|12004||8.632,58 €|0,00 €|**53,95 €**|8.686,53 €|
+|||TRIENNIS PERSONAL<br>FUNCIONARI.<br>URBANISME|||||
+|151|12006||21.941,45 €|0,00 €|**137,13 €**|22.078,58 €|
+|||RETRIB.COMPL.PESONA<br>L FUNCIONARI<br>COMPLEMENT DE DESTÍ<br>URBANIS.|||||
+|151|12100|RETRIB.COMPL.PESONA<br>L FUNCIONARI<br>COMPLEMENT<br>ESPECÍFIC. URB.|46.345,93 €|0,00 €|**289,66 €**|46.635,59 €|
+|151|12101||90.956,45 €|0,00 €|**568,48 €**|91.524,93 €|
+
+<!-- pàgina 4 -->
+
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL<br>FIXE.URBANISME|||||
+|---|---|---|---|---|---|---|
+|151|13000||36.180,06 €|0,00 €|**226,13 €**|36.406,19 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL<br>TEMP.URBANISME|||||
+|151|13100||80.543,57 €|0,00 €|**503,40 €**|81.046,97 €|
+|151|15000|PRODUCTIVITAT.<br>URBANISME<br>|12.518,52€|0,00 €|**78,24 €**|12.596,76 €|
+|||GRATIFICACIONS PER<br>SERVEIS<br>EXTRAORDINARIS.<br>URBANISME|||||
+|151|15100||2.000,00 €|0,00 €|**12,50 €**|2.012,50 €|
+|||SEGURETAT SOCIAL<br>PERSONAL FUNCIONARI<br>I LABORAL URBANISME|||||
+|151|16000||112.035,59 €|0,00 €|**700,22 €**|112.735,81€|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>FUNCIONARI GRUP A1<br>MEDI AMB.|||||
+|170|12000||15.122,26 €|0,00 €|**94,51 €**|15.216,77 €|
+|||TRIENNIS PERSONAL<br>FUNCIONARI. MEDI<br>AMBIENT|||||
+|170|12006||534,48 €|0,00 €|**3,34 €**|537,82€|
+|||RETRIBUCIONS<br>COMPLEMENTÀRIES<br>DESTÍ MEDI AMBIENT|||||
+|170|12100||7.354,06 €|0,00 €|**45,96 €**|7.400,02 €|
+|||RETRIBUCIONS<br>COMPLEMENTÀRIES<br>ESPECÍFIC. MEDI<br>AMBIENT|||||
+|170|12101||8.126,86 €|0,00 €|**50,79 €**|8.177,65 €|
+|170|13001|HORES<br>EXTRAORDINÀRIES.<br>MEDI AMBIENT|1.000,00 €|0,00 €|**6,25 €**|1.006,25 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL TEMP.MEDI<br>AMBIENT|||||
+|170|13100||49.094,81 €|0,00 €|**306,84 €**|49.401,65 €|
+
+<!-- pàgina 5 -->
+
+|170|15000|PRODUCTIVITAT MEDI<br>AMBIENT|2.356,80 €|0,00 €|**14,73 €**|2.371,53 €|
+|---|---|---|---|---|---|---|
+|||SEGURETAT SOCIAL<br>PERSONAL LABORAL<br>MEDI AMBIENT|||||
+|170|16000||27.001,09 €|0,00 €|**168,76 €**|27.169,85 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>FUNCION.GRUP<br>C2.ACCIÓ SOCIAL|||||
+|231|12004||8.632,62 €|0,00 €|**53,95 €**|8.686,57 €|
+|||TRIENNIS PERSONAL<br>FUNCIONARI. ACCIÓ<br>SOCIAL DONES I<br>IGUALTAT|||||
+|231|12006||3.869,60 €|0,00 €|**24,19 €**|3.893,79 €|
+|||RETRIB.COMPL.PERSON<br>AL<br>FUNC.COMPL.DESTÍ.ACC<br>IÓ SOC.DONES I IGU.|||||
+|231|12100||3.751,44€|0,00 €|**23,45 €**|3.774,89 €|
+|||RETRIBUCIONS<br>COMPLE.PERS.FUNCION<br>ARI.COMPL.ESPEC.ACCI<br>Ó S.DONE|||||
+|231|12101||7.580,86 €|0,00 €|**47,38 €**|7.628,24 €|
+|||RETRIB.BÀSIQUES<br>PERSON.LABOR.FIXE<br>ACCIÓ SOCIAL.DONES I<br>IGUAL|||||
+|231|13000||84.931,70 €|0,00 €|**530,82 €**|85.462,52 €|
+|||HORES<br>EXTRAORDINÀRIES.ACCI<br>Ó SOCIAL, DONES I<br>IGUALTAT|||||
+|231|13001||1.000,00 €|0,00 €|**6,25 €**|1.006,25 €|
+|||RETRIB.COMPLEMENT.P<br>ERS.LAB.<br>ALTR.COMP.ACCIÓ<br>SOCIAL.DONES IGU|||||
+|231|13002||604,92 €||**3,78 €**|608,70 €|
+|||RETRIB. BÀSIQUES<br>PERSONAL LABORAL<br>ACCIÓ SOC.DONES I<br>IGUALTAT|||||
+|231|13100||232.148,48 €|0,00 €|**1.450,93 €**|233.599,41 €|
+
+<!-- pàgina 6 -->
+
+|||PRODUCTIVITAT ACCIÓ<br>SOCIAL,DONES I<br>IGUALTAT|||||
+|---|---|---|---|---|---|---|
+|231|15000||4.603,80 €|0,00 €|**28,77 €**|4.632,57 €|
+|||SEGURETAT SOCIAL<br>PERSON. LABO.ACCIO<br>SOCIAL DONES I<br>IGUALTAT|||||
+|231|16000||109.565,47 €|0,00 €|**684,78 €**|110.250,25 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL<br>TEMP.PROMOC.ECONÒM<br>IC|||||
+|241|13100||109.549,07 €|0,00 €|**684,68 €**|110.233,75 €|
+|||PRODUCTIVITAT.<br>PROMOCIÓ ECONÒMICA|||||
+|241|15000||2.994,27 €|0,00 €|**18,71 €**|3.012,98 €|
+|||SEGURETAT SOCIAL<br>PERSONAL LABORAL.<br>PROMOCIÓ ECONÒMICA|||||
+|241|16000||36.869,74 €|0,00 €|**230,44 €**|37.100,18 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>FUNCIONARI. GRUP A2<br>SANITAT|||||
+|311|12001||13.297,64€|0,00 €|**83,11 €**|13.380,75 €|
+|||RETRIB.COMPLE.<br>PERSONAL FUNCIONARI.<br>COMLE. DE DESTÍ.<br>SANITAT|||||
+|311|12100||6.342,56 €|0,00 €|**39,64 €**|6.382,20 €|
+|||RETRIB.COMPLE.<br>PERSONAL FUNC.<br>COMPLE.ESPECÍFIC.<br>SANITAT|||||
+|311|12101||7.255,50 €|0,00 €|**45,35 €**|7.300,85 €|
+|||GRATIF,<br>EXTRAORDINÀRIES PER<br>SERVEIS EXTRAORD.<br>SANITAT|||||
+|311|15100||300,00 €|0,00 €|**1,88 €**|301,88 €|
+|311|16000|SEGURETAT SOCIAL<br>PERSONAL<br>LABORAL.SANITAT|8.350,08 €|0,00 €|**52,19 €**|8.402,27 €|
+
+<!-- pàgina 7 -->
+
+|320|13001|HORES<br>EXTRAORDINÀRIES PER<br>SERVEIS<br>EXTRAORDINARIS.ENSE<br>NYAMENT|400,00 €|0,00 €|**2,50 €**|402,50 €|
+|---|---|---|---|---|---|---|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL<br>TEMP.ENSENYAMENT|||||
+|320|13100||116.188,91 €|0,00 €|**726,18 €**|116.915,09 €|
+|||SEGURETAT SOCIAL<br>PERSONAL<br>LABORAL.ENSENYAMEN<br>T|||||
+|320|16000||37.992,03 €|0,00 €|**237,45 €**|38.229,48 €|
+|||HORES<br>EXTRAORDINÀRIES.ESC<br>OLA DE MÚSICA|||||
+|326|13001||300,00 €|0,00 €|**1,88 €**|301,88 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL TEMP.ESCOLA<br>DE MÚSIC|||||
+|326|13100||150.860,22 €|0,00 €|**942,88 €**|151.803,10 €|
+|||PRODUCTIVITAT.ESCOLA<br>DE MÚSICA|||||
+|326|15000||2.509,32€|0,00 €|**15,68 €**|2.525,00 €|
+|||SEGURETAT SOCIAL<br>PERSONAL<br>LABORAL.ESCOLA DE<br>MÚSICA|||||
+|326|16000||50.241,29 €|0,00 €|**314,01 €**|50.555,30 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERS.<br>FUNC.GRUP<br>C2.CULTURA I RÀDIO|||||
+|330|12004||8.632,62 €|0,00 €|**53,95 €**|8.686,57 €|
+|||TRIENNIS PERSONAL<br>FUNCIONARI.CULTURA I<br>RÀDIO ABRERA|||||
+|330|12006||2.266,37€|0,00 €|**14,16 €**|2.280,53 €|
+|||RETRIB.COMPL.PERSON<br>AL<br>FUNC.COMPL.DESTÍ.CUL<br>TURA I RÀDIO ABRER|||||
+|330|12100||3.751,44 €|0,00 €|**23,45 €**|3.774,89 €|
+
+<!-- pàgina 8 -->
+
+|330|12101|RETRIB.COMPLE.<br>PERSONAL FUNCI.<br>COMPLE.ESPEC.CULTUR<br>A I RÀDIO<br>|7.580,86 €|0,00 €|**47,38 €**|7.628,24 €|
+|---|---|---|---|---|---|---|
+|||HORES<br>EXTRAORDINÀRIES.CUL<br>TURA I RÀDIO ABRERA|||||
+|330|13001||200,00 €|0,00 €|**1,25 €**|201,25 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL<br>TEMP.CULTURA I RÀDIO|||||
+|330|13100||151.561,94 €|16.901,51 €|**1.052,90 €**|169.516,35 €|
+|||PRODUCTIVITAT.CULTUR<br>A I RÀDIO ABRERA|||||
+|330|15000||8.750,64 €|0,00 €|**54,69 €**|8.805,33 €|
+|330|16000|SEGURETAT SOCIAL<br>PERSONAL<br>LABORAL.CULTURA I<br>RÀDIO ABRERA|57.925,88 €|5.577,50 €|**396,90 €**|63.900,28 €|
+|337|13001|HORES<br>EXTRAORDINÀRIES.JOV<br>ENTUT<br>|300,00 €|0,00 €|**1,88 €**|301,88 €|
+|||RETRIBUCIONES<br>BÀSIQUES PERSONAL<br>LABORAL<br>TEMP.JOVENTUT|||||
+|337|13100||35.973,07 €|0,00 €|**224,83 €**|36.197,90 €|
+|337|16000|SEGURETAT SOCIAL<br>PERSONAL<br>LABORAL.JOVENTUT|11.804,06 €|0,00 €|**73,78 €**|11.877,84 €|
+|||RETRIBUCIONS<br>BÀSIQUES PERS.<br>FUNCI.GRUP C2.<br>ESPORTS|||||
+|340|12004||2.764,44€|11.981,66 €|**92,16 €**|14.838,26 €|
+|||RETRIB.COMPL.PERSON<br>AL FUNC.COMPL.DESTÍ.<br>ESPORTS|||||
+|340|12100||994,05 €|4.302,77 €|**33,11 €**|5.329,93 €|
+|||RETRIB.COMPLE.<br>PERSONAL FUNCI.<br>COMPLE.ESPEC.ESPORT<br>S|||||
+|340|12101||2.333,64 €|10.101,34 €|**77,72 €**|12.512,70 €|
+|340|13000|RETRIBUCIONS<br>BÀSIQUES<br>PERS.LABOR.FIXE.ESPO<br>RTS|80.900,26 €|0,00 €|**505,63 €**|81.405,89 €|
+
+<!-- pàgina 9 -->
+
+|340|13001|HORES<br>EXTRAORDINÀRIES.ESP<br>ORTS<br>|6.100,00 €|0,00 €|**38,13 €**|6.138,13 €|
+|---|---|---|---|---|---|---|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORAL<br>TEMP.ESPORTS|||||
+|340|13100|PRODUCTIVITAT|455.720,98 €|0,00 €|**2.848,26 €**|458.569,24 €|
+|340|15000|.<br>ESPORTS|16.611,00 €|0,00 €|**103,82 €**|16.714,82 €|
+|340|16000|SEGURETAT SOCIAL<br>PERSONAL<br>LABORAL.ESPORTS<br>|185.470,67 €|8.707,28 €|**1.213,61 €**|195.391,56 €|
+|||RETRIBUCIONS<br>BÀSIQUES I ALTRES<br>REMUNERIONS.ALTS<br>CÀRRECS|||||
+|912|10000||207.023,53 €|0,00 €|**1.293,90 €**|208.317,43 €|
+|||RETRIBUCIONS<br>BÀSIQUES I ALTRES<br>REMUNE.PERSONAL<br>EVENTUAL|||||
+|912|11000||47.883,93 €|0,00 €|**299,27 €**|48.183,20 €|
+|||QUOTES SOCIALS ALTS<br>CÀRRECS,PERSONAL<br>EVENTUAL I MUFACE|||||
+|912|16000||65.958,52 €|0,00 €|**412,24 €**|66.370,76 €|
+|||RETRIBUCIONS<br>BÀSIQUES<br>PERS.FUNCIONARI GRUP<br>A1.ADM.GENERAL|||||
+|920|12000||60.489,04€|0,00 €|**378,06 €**|60.867,10 €|
+|||RETRIBUCIONS<br>BÀSIQUES<br>PERS.FUNCIONARI GRUP<br>A2.ADM.GENERAL|||||
+|920|12001||45.433,60 €|0,00 €|**283,96 €**|45.717,56 €|
+|||RETRIBUCIONS<br>BÀSIQUES<br>PERS.FUNCIONARI GRUP<br>C1.ADM.GENERAL|||||
+|920|12003||15.358,44 €|0,00 €|**95,99 €**|15.454,43 €|
+
+<!-- pàgina 10 -->
+
+|||RETRIBUCIONS<br>BÀSIQUES|||||
+|---|---|---|---|---|---|---|
+|||<br>PERS.FUNCIONARI GRUP<br>C2.ADM.GENERAL|||||
+|920|12004||78.241,50 €|0,00 €|**489,01 €**|78.730,51 €|
+|||TRIENNIS PERSONAL<br>FUNCIONARI.ADMINISTR<br>ACIÓ GENERAL|||||
+|920|12006||31.605,49 €||**197,53 €**|31.803,02 €|
+|||RETRIBUCIONS<br>COMPL.PERSONAL<br>FUNCIONARI.COMPL.DES<br>TÍ.ADM.GRAL|||||
+|920|12100||98.852,49 €|0,00 €|**617,83 €**|99.470,32€|
+|||RETRIB.COMPL.PERSON<br>AL FUNC.COMPLEMENT<br>ESPECÍFIC.ADM.GRAL|||||
+|920|12101||203.362,93 €|0,00 €|**1.271,02 €**|204.633,95 €|
+|||RETRIBUCIONES<br>BÀSIQUES PERSONAL<br>LABORAL<br>TEMP.ADMINIS.GENERAL|||||
+|920|13100||39.929,02 €|0,00 €|**249,56 €**|40.178,58 €|
+|||RETRIBUCIONS ALTRE<br>TIPUS PERSONAL|||||
+|920|14300||6.000,00 €|0,00 €|**37,50 €**|6.037,50 €|
+|||PRODUCTIVITAT.ADMINI<br>STRACIÓ GENERAL|||||
+|920|15000||41.811,34 €|0,00 €|**261,32 €**|42.072,66 €|
+|||GRATIFICACIONS PER<br>SERVEIS<br>EXTRAORDINARIS.ADM.<br>GRAL.|||||
+|920|15100||6.100,00 €|0,00 €|**38,13 €**|6.138,13 €|
+|||SEGURETAT SOCIAL<br>PERSONAL<br>FUNCIONARI.ADM.<br>GENERAL|||||
+|920|16000||157.792,88 €|0,00 €|**986,21 €**|158.779,09 €|
+|||RETRIBUCIONS<br>BÀSIQUES<br>PERS.FUNC.GRUP<br>A2.OFIC.ATENCIÓ<br>CIUTADÀ|||||
+|925|12001||13.297,64 €|0,00 €|**83,11 €**|13.380,75 €|
+
+<!-- pàgina 11 -->
+
+|925|12004|RETRIBUCIONS<br>BÀSIQUES<br>PERS.FUNC.GRUP<br>C2.OFIC.ATENCIÓ<br>CIUTADÀ<br>|34.530,48 €|0,00 €|**215,82 €**|34.746,30 €|
+|---|---|---|---|---|---|---|
+|||TRIENNIS PERSONAL<br>FUNCIONARI.OFICINA<br>ATENCIÓ CIUTADÀ|||||
+|925|12006||5.564,74€|0,00 €|**34,78 €**|5.599,52€|
+|||RETRIB.<br>COMPLEM.PERSONAL<br>FUNC.COMPLE.DESTÍ.AT<br>ENCIÓ CIUTADÀ|||||
+|925|12100||19.082,70 €||**119,27 €**|19.201,97€|
+|||RETRIB.<br>COMPLEM.PERSONAL<br>FUNC.COMPLE.ESPEC.A<br>TENCIÓ CIUTADÀ|||||
+|925|12101||40.252,54 €|0,00 €|**251,58 €**|40.504,12 €|
+|||PRODUCTIVITAT.OFICINA<br>ATENCIÓ CIUTADÀ|||||
+|925|15000||22.662,48 €|0,00 €|**141,64 €**|22.804,12 €|
+|||SEGURETAT SOCIAL<br>PERSONAL<br>FUNCIONARI.OFICINA<br>ATENCIÓ CIUTADÀ|||||
+|925|16000||44.678,89 €|0,00€|**249,24 €**|44.928,13 €|
+|||RETRIBUCIONES<br>BÀSIQUES PERSONAL<br>LABORAL TEMP.ALTRES<br>SER.COMU|||||
+|929|13100||180.734,00 €|0,00 €|**1.129,59 €**|181.863,59 €|
+|||RETRIBUCIONS<br>BÀSIQUES<br>PERSON.LABORAL<br>TEMP.PLA D'OCUPACIÓ.|||||
+|929|13102||377.862,59 €|0,00 €|**2.361,64 €**|380.224,23 €|
+|||SEGURETAT SOCIAL<br>PERSONAL<br>LABORAL.ALTRES SER.<br>COMUNITARIS|||||
+|929|16000||59.642,22 €|0,00 €|**372,76 €**|60.014,98 €|
+
+<!-- pàgina 12 -->
+
+|929|16002|SEGURETAT SOCIAL<br>PERSONAL<br>LABORAL.PLA<br>D'OCUPACIÓ|124.694,66 €|0,00 €|**779,34 €**|125.474,00 €|
+|---|---|---|---|---|---|---|
+|||RETRIBUCIONS<br>BÀSIQUES PERSONAL<br>LABORA FIXE.<br>BIBLIOTECA|||||
+|3321|13000||20.389,86 €|0,00 €|**127,44 €**|20.517,30 €|
+|||RETRIBUCIONES<br>BÀSIQUES PERSONAL<br>LABORAL TEMP.<br>BIBLIOTECA|||||
+|3321|13100||59.628,39 €|0,00 €|**372,68 €**|60.001,07€|
+|3321|15000|PRODUCTIVITAT.<br>BIBLIOTECA|4.250,52€|0,00 €|**26,57 €**|4.277,09 €|
+|||SEGURETAT SOCIAL<br>PERSONAL LABORAL.<br>BIBLIOTECA|||||
+|3321|16000||27.722,99 €|0,00 €|**173,27 €**|27.896,26 €|
+|920|16205|ASSEGURANCES<br>PERSONAL|25.780,34€|0,00 €|**3.000,00 €**|28.780,34€|
+|<br>**C**|<br>**apítol I –**|**TOTAL**<br>**Despeses de personal**|**6.589.593,26 €**|**35.093,05 €**|**44.213,22 €**|**6.668.899,53 €**|
+
+
+|**A**<br>**pres**|**plicació**<br>**supostària**|**Denominació**|**Crèdits inicials**|**Modificacion**<br>**s de crèdit**|**Modificacions**<br>**proposades**|**Crèdit definitiu**|
+|---|---|---|---|---|---|---|
+|231|21200|REPARAC.MANTENIM. I<br>CONSERV.EDIFICIS I<br>INST.SERVEIS SOC.|7.913,28 €|532,91€|**5.000,00 €**|13.446,19 €|
+|231|22610|DESPESES ACTIV. I<br>FUNC. DONES I<br>IGUALTAT<br>|14.000,00 €|36.606,60 €|**32.900,00 €**|83.506,60 €|
+|231|22611|PROMOCIÓ AUTONOMIA<br>DE LA PERSONA|21.034,40 €|0,00 €|**8.200,00 €**|29.234,40 €|
+|231|22612|DESPESES DIVERSES<br>ACTIV. I FUNC.<br>ASSISTÈNCIA SOCIAL<br>PRIMÀRIA|189.224,83 €|16.000,00 €|**5.804,77 €**|211.029,60 €|
+|320|21200|REPARAC.MANTENIM. I<br>CONSERV.EDIFICIS I<br>INST.ENSENYAMENT|300.000,00 €|187,30 €|**35.000,00 €**|335.187,30 €|
+|330|21200|REPARAC.MANTENIM. I<br>CONSERV.EDIFICIS I<br>INST.CUTURA|33.300,22 €|0,00 €|**5.000,00 €**|38.300,22 €|
+|330|22699|DESPESES DIVERSES<br>ACTV. I FUNC.CULTURA|210.593,46 €|25.391,50 €|**35.935,34 €**|271.920,30 €|
+|337|21201|REPARAC.MANTENIM. I<br>CONSERV.EDIFICIS I<br>INST.CENT.POLIVALENT|15.000,00 €|0,00 €|**15.000,00 €**|30.000,00€|
+|337|22699|DESPESES DIVERSES<br>ACTV. I FUNCIONAMENT<br>JOVENTUT|128.966,79 €|200,40 €|**30.000,00 €**|159.167,19 €|
+|340|22699|DESPESES DIVERSES<br>ACTV. I FUNCIONAMENT<br>ESPORTS|40.000,00 €|0,00 €|**9.000,00 €**|49.000,00 €|
+|342|21200|REPARAC.MANTENIM. I<br>CONSERV.EDIFICIS I<br>INSTAL.LAC. ESPORTS|60.000,00 €|0,00 €|**20.000,00 €**|80.000,00 €|
+
+<!-- pàgina 13 -->
+
+|491|22602|BUTLLETÍ MUNICIPAL<br>D'INFORMACIÓ.AGENDA I<br>DESPESES COMUNICACI|59.000,00 €|10.000,00 €|**20.000,00 €**|89.000,00 €|
+|---|---|---|---|---|---|---|
+|912|22601|ATENCIONS<br>PROTOCOL·LÀRIES I<br>REPRESENTATIVES|23.200,00 €|0,00 €|**3.000,00 €**|26.200,00 €|
+|920|21200|REPARAC.MANTENIM. I<br>CONSERV.EDIFICIS I<br>INT.EDIFICIIS OFICIAL|41.867,72€|7.220,94€|**5.000,00 €**|54.088,66 €|
+|920|21400|REP.MANT. I<br>CONSRV.PARCMÒBIL|25.400,00 €|33,19 €|**5.000,00 €**|30.433,19 €|
+|920|22104|VESTUARI I EFECTES<br>PERSONALS|67.000,00 €|1.156,88 €|**3.000,00 €**|71.156,88 €|
+|920|22699|DESPESES DIVERSES<br>ACTV. I FUNC.<br>ADM.GENERAL|3.200,00 €|0,00 €|**4.000,00 €**|7.200,00 €|
+|929|22103|SUBMINISTRAMENTS DE<br>COMBUSTIBLES I<br>CARBURANTS DE<br>VEHICLES|25.000,00 €|0,00 €|**5.000,00 €**|30.000,00 €|
+|929|22199|SUBMINISTRAMENTS<br>VARIS.SERVEIS<br>URBANS,MANTENIMENT I<br>CONSERV.|15.000,00 €|0,00 €|**10.000,00 €**|25.000,00 €|
+|2311|21201|REPARAC.MANTENIM. I<br>CONSERV.EDIFICIS I<br>INST.CASAL D'AVIS|9.217,16 €|0,00 €|**5.500,00 €**|14.717,16 €|
+|2311|22699|FUNCIONAMENT CASAL<br>D'AVIS|72.010,90 €|363,00 €|**5.000,00 €**|77.373,90 €|
+|**TOTAL**<br>**servei**|**Cap. II D**<br>**s**|**espeses corrents en béns i**|**1.360.928,76 €**|**97.692,72 €**|**267.340,11 €**|**1.725.961,59 €**|
+|**TOTAL**|**SUPLEM**|**ENT DE CRÈDIT**|||**311.553,33 €**||
+
+
+## **DOCUMENT MC: B -  TIPUS DE MODIFICACIÓ: CRÈDIT EXTRAORDINARI** 
+
+|**APLICACIÓ**<br>**PRESSUPOSTÀRIA**|**DENOMINACIÓ**|**Crèdit inicial**|**Modificacions**<br>**de crèdit**|**Modificació**<br>**proposada**|**Crèdit definitiu**|
+|---|---|---|---|---|---|
+|231/48008|SUBVENCIÓ<br>NOMINATIVA<br>ASSOCIACI|0,00 €|0,00 €|**2.500,00 €**|2.500,00 €|
+|2311/48003|SUBVENCIÓ<br>EXTRAORDINÀRIA<br>CASAL D’AVIS<br>ABRERA|0,00 €|0,00 €|**3.000,00 €**|3.000,00 €|
+|**TOTAL CAP. IV – Transf**|**erències corrents**|**0,00 €**|**0,00 €**|**5.500,00  €**|**273.500 €**|
+|**TOTAL CRÈDIT EXTRA**|**ORDINARI**|||**5.500,00 €**||
+
+
+**MC: A i B – IMPORT A FINANÇAR** :  Aquesta modificació es finança: **317.053,33 €** amb Romanent de Tresoreria per a despeses generals. 
+
+## **DOCUMENT MC: C -  TIPUS DE MODIFICACIÓ: TRANSFERÈNCIA DE CRÈDIT** 
+
+|**Pro.**|**Eco.**|**Descripció**|**Crèdits**<br>**inicials**|**Modificacion**<br>**s de crèdit**|**Transferènci**<br>**espositives**|**Transferèncie**<br>**s negatives**|**Crèdit**<br>**definitiu**|
+|---|---|---|---|---|---|---|---|
+||62400<br>(2018/2/INVE|MATERIAL<br>DE||||||
+|920|R/12)|TRANSPORT|11.127,99 €|202.403,84 €|**0,00 €**|**-8.000,00 €**|205.531,83 €|
+
+<!-- pàgina 14 -->
+
+|132|63200<br>(2018/2/INVE<br>R/101)|INV.<br>REP.EDF.I<br>INSTAL·LAC.<br>POLICIA<br>LOCAL|5.600,00 €|9.300,00 €|**8.000,00 €**|**0,00 €**|22.900,00 €|
+|---|---|---|---|---|---|---|---|
+|241|22699|DESEPESES<br>DIVERSES<br>ACTIV. I<br>FUNC.PROM<br>C.ECONOMI<br>CA I<br>CONSUM|104.000,00 €|90.376,50 €|**0,00 €**|**-4.740,78 €**|189.635,72€|
+|4312|48900|SUBVENCIÓ<br>ABRERA<br>COMERÇ|3.225,24 €|0,00 €|**4.740,78 €**|**0,00 €**|7.966,02 €|
+|1621|22700|NETEJA  VIA<br>PUBLICA I<br>RECOLLIDA<br>RESIDUS<br>MUNICIPALS|489.000,00 €|0,00 €|**0,00 €**|**-11.064,66 €**|477.935,34 €|
+|330|22699|DESPESES<br>DIVERSES<br>ACTV. I<br>FUNC.<br>CULTURA|210.593,46 €|25.391,50 €|**11.064,66 €**|**0,00 €**|247.049,62 €|
+|170|60900<br>(2018/2/INVE<br>R/1)|INVERSIONS<br>MEDI<br>AMBIENT<br>(PAES)|12.000,00 €|24.241,88 €|**0,00 €**|**-12.000,00 €**|24.241,88 €|
+|311|62500<br>(2018/2/INVE<br>R/43)|INVERSIÓ<br>REP.EDIF. I<br>INSTAL·LACI<br>ONS<br>SANITAT|60.000,00 €|1.200,00 €|**12.000,00 €**|**0,00 €**|73.200,00 €|
+|170|63200<br>(2018/2/INVE<br>R/49)|INV.<br>REPOS.EDF.<br>I<br>INSTAL·LAC.<br>MEDI<br>AMBIENT|12.000,00 €|0,00 €|**0,00 €**|**-3.692,00 €**|8.308,00 €|
+|311|62500<br>(2018/2/INVE<br>R/43)|INVERSIÓ<br>REP.EDIF. I<br>INSTAL·LACI<br>ONS<br>SANITAT|60.000,00 €|1.200,00 €|**3.692,00 €**|**0,00 €**|64.892,00 €|
+|1621|22700|NETEJA  VIA<br>PUBLICA I<br>RECOLLIDA<br>RESIDUS<br>MUNICIPALS|489.000,00 €|0,00 €|**0,00 €**|**-3.243,34 €**|485.756,66 €|
+
+<!-- pàgina 15 -->
+
+|330|63200<br>(2018/2/INVE<br>R/99)|INV. REP.<br>EDF. I<br>INSTAL·LAC.<br>CULTURA|78.862,57€|34.974,62€|**3.243,34 €**|**0,00 €**|117.080,53 €|
+|---|---|---|---|---|---|---|---|
+|171|61900<br>(2018/2/INVE<br>R/2)|REHABILITA<br>CIÓ DE<br>PARCS I<br>JARDINS|681.114,00 €|93.968,66 €|**0,00 €**|**-150.000,00 €**|625.082,66 €|
+|3231|22699|DESPESES<br>DIVERSES<br>ACTIV. I<br>FUNCIONAM<br>ENT<br>INFÀNCIA|60.540,00 €|0,00 €|**150.000,00 €**|**0,00 €**|210.540,00 €|
+|161|63900<br>(2018/2/INVE<br>R/69)|INVERSIÓ<br>EN XARXES<br>D'AIGÜES|0,00 €|200.000,00 €|**0,00 €**|**-65.000,00 €**|135.000,00 €|
+|3231|22699|DESPESES<br>DIVERSES<br>ACTIV. I<br>FUNCIONAM<br>ENT<br>INFÀNCIA|60.540,00 €|0,00 €|**65.000,00 €**|**0,00 €**|125.540,00 €|
+|161|63900<br>(2018/2/INVE<br>R/69)|INVERSIÓ<br>EN XARXES<br>D'AIGÜES|0,00 €|200.000,00 €|**0,00 €**|**-40.000,00 €**|160.000,00 €|
+|337|22699|DESPESES<br>DIVERSES<br>ACTV. I<br>FUNCIONAM<br>ENT<br>JOVENTUT|128.966,79 €|200,40 €|**40.000,00 €**|**0,00 €**|169.167,19 €|
+|161|63900<br>(2018/2/INVE<br>R/69)|INVERSIÓ<br>EN XARXES<br>D'AIGÜES|0,00 €|200.000,00 €|**0,00 €**|**-45.000,00 €**|155.000,00 €|
+|330|22699|DESPESES<br>DIVERSES<br>ACTV. I<br>FUNC.<br>CULTURA|210.593,46 €|25.391,50 €|**45.000,00 €**|**0,00 €**|280.984,96 €|
+|**TOTAL**|**TRANSFERÈNC**|**IES DE CRÈDIT**|**S**||**342.740,78 €**|**-342.740,78 €**||
+
+
+**MC: C – IMPORT A FINANÇAR** : Aquesta modificació es finança: **342.740,78 €** amb transferència de crèdit entre aplicacions pressupostaries de diferent àrea de despesa. 
+
+**Recursos de finançament:** Amb romanent de tresoreria per a despeses generals i amb transferència de crèdit entre aplicacions pressupostàries de diferent àrea de despesa.
+
+<!-- pàgina 16 -->
+
+**Segon.-** Donar d’alta les següents aplicacions pressupostàries: 
+
+|**A**<br>**PRES**|**PLICACIÓ**<br>**SUPOSTÀRIA**|**DENOMINACIÓ DE L'APLICACIÓ PRESSUPOSTÀRIA**|
+|---|---|---|
+|2311|48003|SUBVENCIÓ EXTRAORDINÀRIA CASAL D’AVIS  ABRERA|
+|231|48008|SUBVENCIÓNOMINTIVA  ASSOCIACIÓMALALTSALZHEIMER|
+
+
+**Tercer.-** Aprovar la modificació de l’annex d’inversions del pressupost de l’exercici 2018 que s’annexa al present acord.” 
+
+L’expedient resta exposat al públic per un termini de 15 dies, comptats a partir del dia següent al de la publicació d’aquest anunci al Butlletí Oficial de la Província, durant els quals els interessats el poden examinar i presentar-hi reclamacions davant el ple. Passats els 15 dies, si no hi ha hagut reclamacions, l’acord es considerarà definitivament aprovat. 
+
+Abrera, a 20 de juliol de 2018 
+
+Jesús Naharro Rodríguez Alcalde
+

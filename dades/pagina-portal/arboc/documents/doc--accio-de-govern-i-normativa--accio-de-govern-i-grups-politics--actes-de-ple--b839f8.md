@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2010/d6f32ff2-4f79-459e-adc9-3ea
 data: "2010"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2010/d6f32ff2-4f79-459e-adc9-3ead30f0eb83/Ple%2021%20de%2023-12-10.pdf"
 pagines: 41
-paraules: 10001
-extraccio: "text-natiu"
+paraules: 17944
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -734,4 +734,926 @@ No obstant això, l'Ajuntament de l’Arboç, en fase d'Informació Pública de 
 Ara, es dóna la circumstància que la pròpia Declaració d'Impacte Ambiental, en l'estudi i anàlisi que va fer de cadascuna de les opcions, va venir a qualificar com “ **d'afecció molt severa per al medi ambient** ” , l'opció B4, motiu pel qual havia d'haver quedat descartada definitivament, no obstant això, sense cap tipus de suport tècnic i sense raó alguna, la Declaració d'Impacte Ambiental va aprovar com a opció de traçat més recomanable, una solució combinada de la B2 i la B4, denominada en la DIA com a B2/B4, opció que mai ha estat sotmesa a tràmit d'Informació Pública i que, en un punt kilomètric triat a l'atzar, doncs no existeix cap mena de justificació, passa de l'opció B2 a la B4, sent aquesta última qualificada per la pròpia DIA com la més perniciosa i de més sever impacte al medi ambient de les estudiades. 
 
 A causa de l'anterior, i tot i que l'Estudi Informatiu de la "Autovia A-7. Carretera N-340. PPKK. 1172 al 1220,50. Tram: inici de Variant d'Altafulla i Torredembarra- Variant de Santa Margarida i els Monjos- final Variant de Vilafranca del Penedès", es troba aprovat definitivament per resolució del 17 de desembre de 2009, es vol recordar que el dia 6 de març de 2010, l'Ajuntament de l’Arboç, juntament amb altres ajuntaments de la zona, va interposar Recurs Contenciós - Administratiu contra la Resolució de la Secretaria d'Estat d'Infraestructures del Ministeri de Foment de data 17 de desembre de 2009 i el dia 3 de setembre de 2010 va formalitzar la demanda en aquest recurs, sol·licitant la nul·litat d'aquesta resolució, en tenir aquesta com a fonament la Resolució de la Secretaria d'Estat de Canvi Climàtic que va venir a aprovar, de forma absolutament arbitrària, la Declaració d'Impacte Ambiental, recollint aquesta com a opció de traçat aprovat per al Tram B, una solució mixta, B2/B4, mai sotmesa a tràmit informatiu, mancada del preceptiu i previ estudi mediombiental i que va arribar a ser definida per la pròpia Secretaria com la d'afecció més
+
+<!-- pàgina 26 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+1/2005 de 26 de juliol, que va ser substituit pel Decret Legislatiu de la Comunitat Autònoma
+de Catalunya 1/2010, de 3 d'agost, pel qual s'aprova el text refós de la Llei d'urbanisme. Així
+mateix el PDU s'empara en el Decret 305/2006, de 18 de juliol, pel qual s'aprova el
+Reglament de la Llei d'urbanisme.
+
+Dins dels objectius per a la revisió del Pla d'Ordenació Urbanística Municipal de l'Arboç,
+quant a la classificació del Sòl, es troben el de mantenir el Sòl no urbanitzable com a tal,
+possibilitant la potenciació dels usos que li són propis, fent-los compatibles amb l'ús
+majoritàriament agrícola intensiu i el valor ecològic i paisatgístic que li són propis. Així mateix
+admetre les necessàries requalificacions de sòl no urbanitzable sempre que siguin
+integrables des d'un punt de vista ecològic i paisatgístic i redundin en clares millores de
+l'estructura general i orgànica del municipi o es produeixin sobre territoris notablement
+afectats per l'edificació i propers al nucli urbà, en concret... l'ampliació del sector industrial
+"Carretera de Banyeres" cap al Nord-Oest.
+
+Dins dels nous creixements previstos, el POUM de l'Arboç contempla el "Sector F.
+Terracuques", de 93.860 m2 l'objectiu del qual és implementar un sector industrial quin
+desenvolupament li permetrà completar el polígon 10, dotant al municipi de llocs de treball i
+al mateix temps obtenir equipaments en el sub àmbit Sud.
+
+DE la mateixa manera, es té previst el creixement del "Polígon 10 Carretera de Banyeres"
+amb una superfície de 63.210 m2 com de creixement industrial previst i en fase d'execució,
+que es troba regulat per un Pla Especial de Reforma Interior (PERI) (aprovat per la Comissió
+d'Urbanisme de Tarragona el 2 de febrer de 2006 i publicat en el DOGC del 23/05/2006, exp.
+2003/007460/T) i que té per objectiu l'ordenació i la consolidació del sector industrial. El
+projecte de reparcel-lació d'aquest sector es troba aprovat definitivament per l'Ajuntament de
+l'Arboç.
+
+Ara, el Pla Director Urbanístic pel Desenvolupament d'infraestructures viàries, ferroviàries i
+logístiques al Penedès té prevista l'afectació de la totalitat de les superfícies descrites
+anteriorment per destinar-les com a terminal intermodal. Ja el conseller de Política Territorial i
+Obres Públiques va a acordar la suspensió de la tramitació dels instruments urbanístics i de
+les llicències de:
+
+- La Tramitació dels plans urbanístics derivats i de projectes de gestió urbanística
+d'urbanització del sector de sòl urbanitzable F "Terracuca" de 9,38 ha.
+
+- La tramitació dels projectes de gestió, urbanització, així com l'atorgament de llicències de
+parcel-lació de terrenys, edificació, reforma, rehabilitació o enderrocament de construccions,
+instal-lació o ampliació d'activitats o usos en l'àmbit del sòl urbà "Polígon 10, carretera de
+Banyeres", de 6,32 ha.
+
+Així mateix, el Pla Director Urbanístic pel Desenvolupament d'Infraestructures viàries,
+ferroviàries i logístiques al Penedès esmenta que l'afectació dels Sectors F i Polígon 10 es
+podrà realitzar de forma sequencial mitjançant l'establiment de diferents fases d'actuació ja
+que en la primera fase és possible executar l'enllaç ferroviari i la construcció d'una terminal
+ferroviària amb una longitud de 550 metres amb una afectació mínima sobre les edificacions
+existents. En les fases posteriors, l'afectació sobre el conjunt d'edificacions actuals serà una
+necessitat tècnicament ineludible. La temporalitat de l'actuació, derivada en el temps a una
+segona fase, ha de permetre una transitorietat per a les actuals activitats i edificacions, que
+en el marc temporal del desenvolupament del Centre Intermodal de Penedès, podrà disposar
+
+<!-- pàgina 27 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+d'un espai potencial de reubicació d'aquestes activitats sobre els sòls a desenvolupar,
+sempre que els usos i necessitats d'aquests reallotjaments siguin compatibles amb les
+determinacions normatives que emanés de la redacció dels instruments de planejament
+derivats que s'han de desenvolupar a partir de l'aprovació definitiva del Pla Director.
+L'Ajuntament vol fer èmfasi en relació amb aquest punt, ja que el Pla Director Urbanístic pel
+Desenvolupament d'Infraestructures viàries, ferroviàries i logístiques al Penedès contempla
+l'execució del terminal intermodal en el Sector F. Terracuques, classificat com a Sòl
+Urbanitzable Delimitat i al Polígon 10 Carretera de Banyeres, classificat com a Sòl Urbà no
+Consolidat i amb superfícies de 9,38 ha i 6,32 respectivament i en el cas del Poligon 10,
+regulat per un Pla Especial de Reforma Interior (PERI) aprovat definitivament per la Comissió
+d'Urbanisme de Tarragona el 2 de febrer de 2006 i publicat en el DOGC del 23/05/2006, exp.
+2003/007460/T. i el projecte del qual de reparcel-lació es troba aprovat definitivament per
+l'Ajuntament de l'Arboç.
+
+Pel que jurídicament caldrà realitzar un estudi sobre les competències que té la Generalitat
+de Catalunya per executar determinacions que requereixin canvis en la classificació de sòl
+pertanyents al municipi de l'Arboç. (Veure Plànols al final de l'Informe).
+
+D'altra banda, el Pla d'Ordenació Urbanística Municipal de l'Arboç, aprovat per la Comissió
+Territorial d'Urbanisme de Tarragona, inclou, a petició de la mateixa Comissió, l'àmbit definit
+en el Pla Territorial Parcial de Camp de Tarragona una superfície de sòl classificada com a
+Sòl de Potencial Interès Estratègic i el qual és molt inferior a l'inclòs ara en el document
+aprovat inicialment Pla Director Urbanístic pel Desenvolupament d'Infraestructures viàries,
+ferroviàries i logístiques al Penedès.
+
+4.4.- En relació amb l'impacte socioeconòmic a la zona
+
+El Document aprovat inicialment esmenta que els usos principals de les finques incloses dins
+de l'àmbit són agrícoles amb un predomini de la vinya i la presència d'alguns cultius arboris i
+herbacis de secà. Una altra part es troba ocupada per masses boscoses al llarg de la riera de
+Marmellar i alguns boscos i herbacis naturals dispersos. En concret de les 404.5/ ha de
+l'àmbit d'estudi, un 4190 de la superfície (165.01 ha) és de vinyes. El document també es
+refereix al fet que l'impacte sobre els espais agrícoles serà lleu i compatible amb els canvis
+d'ús de sòl i que la superfície agrícola que es perd, no produirà consequències importants ni
+en el paisatge de la vinya, ni en la producció de vins de (DO Penedès).
+
+Sobre aquest tema, cal assenyalar que el nucli urbà de l'Arboç ha crescut d'una forma
+compacta i concèntrica. Actualment el terme municipal disposa d'una superfície total no
+urbanitzable 11./95.215 m2, la qual cosa suposa un 82,190 de la superfície total. Aquestes
+zones es destinen principalment al cultiu de la vinya (DO Penedès).
+
+Penedès és la DO de cultiu més gran de la regió amb 26.000 hectàrees de raim, que malgrat
+tenir vinyes negres es caracteritza i es coneix més per les seves vinyes blanques. La DO
+Penedès s'especialitza en l'elaboració de vins blancs frescos de graduació moderna i que
+eventualment poden servir per a l'elaboració d'excel-lents vins espumosos. Aquesta és una
+de les zones més importants en la producció de caves a Espanya i al món i, encara que no
+tan coneguts, també ho és en la producció de vi d'agulla, una espècie de vi escumós,
+diferent al cava i la champafia.
+
+Segons el POUM de l'Arboç, un dels objectius del Pla és el de mantenir el sòl no
+urbanitzable com a tal, possibilitant la potenciació dels usos que li són propis, fent-los
+
+<!-- pàgina 28 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+compatibles amb l'ús majoritàriament agrícola intensiu i el valor ecològic i paisatgístic que li
+és propi. En concret mantenir els plans de cultiu de la vinya i la protecció de l'espai de
+protecció de la riera de Marmellar.
+
+L'execució de la Plataforma Logística, suposarà pèrdues i fragmentació de terrenys dedicats
+al cultiu de la vinya.
+
+El Departament d'Agricultura, Alimentació i Acció Rural de la Generalitat de Catalunya, va
+presentar en el seu moment al-legacions referents al document complementari de l'Estudi
+Informatiu de la N-340 de Cadis a Barcelona. Autovia Tram: Inici variant d'Altafulla i
+Torredembarra - final variant de Villafranca del Penedès, on es conclou, pel que fa a
+l'agricultura de la regió, que
+
+"Un cop analitzades i valorades les diferents alternatives de traçat per al tram B, es considera
+que les tres alternatives exposades en el present estudi complementari suposen totes elles un
+greu impacte en el mitjà agrari, principalment en el vinyer que caracteritza el paisatge de
+l'àrea afectada, sent molt difícil seleccionar a una d'elles. El traçat de l'alterativa B4,
+completament nou, suposa la fragmentació d'un gran nombre de finques agrícoles en els 20,4
+Rm de longitud, amb la corresponents limitacions d'accés posteriors. L'alternativa B2 és la que
+més aprofita el traç actual de la N-340, en 9.3 hm, encara que el seu traçat en els municipis
+de Bellvei, La Gornal i l'Arboç també implica la fragmentació d'importants explotacions de
+vinyer. Finalment l'alternativa B5 com a combinació d'ambdues tampoc presenta cap
+millorança respecte les anteriors. Per tot això des del punt de vista agrari, cap d'elles
+constitueix per complet la millor opció per a aquest tram d'autovia. Es proposa l'estudi d'una
+solució que es fonamenti en els dos vials principals que ja disposa l'àrea d'actuació,
+l'autopista AP-/ i la C-32, sense necessitat de crear un nou traçat que impliqui la greu
+afectació en el sòl d'alt valor agrari. "
+
+Quant a l'impacte poblacional, val la pena destacar que el municipi de l'Arboç és la capital de
+l'Àrea Bàsica Territorial del Baix Penedès Interior, i sent la localitat més important de totes les
+afectades per l'actuació, serà la que sense cap dubte absorbeixi la major part de l'impacte
+poblacional ocasionat per la implantació de la plataforma logística, estimat en una mitjana de
+6.000 nous llocs de treball. Això suposa duplicar pràcticament la població resident
+actualment en l'Arboç xifrada en 5./62 habitants.
+
+Pel que es conclou que l'execució del Pla Director Urbanístic pel Desenvolupament
+d'Infraestructures "viàries, ferroviàries i logístiques al Penedès, suposarà una greu afectació
+per als terrenys d'alt valor agrari, així com un impacte poblacional que resultaria inadmissible
+i insostenible per al terme municipal i per a les seves infraestructures.
+
+4.5.- En relació amb el paisatge
+
+En aquest punt, cap indicar, que existeixen dos espais situats a cada costat de la vall del
+Baix Penedès que formen part de la Xarxa Natura 2000. Aquests són la Serralada Prelitoral
+(Montmell - Ancos - Montagut) i la Serralada Litoral Catalana, que inclou l'embassament de
+Foix. L'únic recorregut ecològic existent per a la connexió d'aquests dos espais naturals es
+veuria interromput per la implantació de la plataforma logística, tal com queda justificat i
+reflectit en "Estudi de la connectivitat ecològica en l'àmbit de la vall del Baix Penedès",
+realitzat per la consultora de serveis globals mediambientals SGM.
+
+Dine Ha l'amartat Ha RCamceihilitat Amhiantal i Oritarió A mhiantale Ecnmanrifire l'Infarma da
+
+<!-- pàgina 29 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+LUIS UT 1 auvartat Us VEGIN DI LtAL AIT LLA lo LLEI AIS LIC SD, LUIS US
+
+Sostenibilitat Ambiental, es refereix al fet que s'ha de tenir present que l'àmbit del Pla
+Director Urbanístic es troba immers dins de l'entramat d'obstacles lineals que impedeixen la
+lliure mobilitat de la fauna, i que resulta especialment rellevant que el part d'estructures
+susceptibles de funcionar com a passos de fauna mostra dèficits importants.
+
+Com a mesures d'atenuació, l'informe de sostenibilitat esmenta que el planejament ha de
+preveure la necessitat d'adoptar mesures adequades per aconseguir que l'efecte barrera
+sigui el menor possible. Així mateix s'ha d'assumir la responsabilitat de tractar de recuperar
+part de la permeabilitat perduda dins de l'àmbit de l'ordenació, per la qual cosa la principal
+directriu a aplicar és la realització d'un disseny específicament adaptat a obres de drenatge i
+passos inferiors associats a terraplens i infraestructures lineals.
+
+Quant a aquest punt, no es pot negar que la implantació de totes les infraestructures
+projectades, transformarà el paisatge de la Plana. A causa que la major part de la zona és
+catalogada com d'espais agrícoles d'interès, el territori difícilment podria suportar la
+implantació d'una altra infraestructura lineal sense que es produissin greus problemes de
+disgregació, tall de comunicacions, riscos d'inundació, interferència de serveis, i tot tipus
+d'efectes no desitjables, derivats principalment de "l'efecte barrera" provocat pel nou
+corredor. Pel que les mesures d'atenuació hauran de ser consensuades entre totes les parts,
+amb la finalitat d'arribar a un acord que garanteixi l'execució de les mesures necessàries per
+al manteniment de la permeabilitat territorial.
+
+4.6.- En relació amb el proveiment d'aigua i protecció dels aquifers
+
+Un dels objectius ambientals del Pla Director pel que fa al cicle de l'aigua és el de
+compatibilitzar el planejament amb el cicle natural de l'aigua i racionalitzar l'ús d'aquest
+recurs en el marc d'un model territorial eficient.
+
+Un dels objectius prioritaris és el d'ajustar la demanda d'aigua a les possibilitats de
+proveiment reals. El Pla Director contempla que la demanda serà garantida gràcies a que es
+contempla un sistema de subministrament flexible, en el qual es conjuguen tres fonts de
+proveiment de característiques molt diferents, entre les quals es troben la xarxa de
+proveiment municipal, l'aprofitament de les aigues pluvials i els aquífers locals.
+
+Des del punt de vista de l'Ajuntament de l'Arboç, la realitat és ben diferent ja que les tres
+fonts de proveiment que contempla el Pla Director presenten les seguents singularitats:
+
+Xarxa de Proveiment Municipal: L'Informe de Sostenibilitat Ambiental del Pla Director
+Urbanístic pel Desenvolupament d'Infraestructures viàries, ferroviàries i logístiques al
+Penedès inclou l'aportació de la xarxa de subministrament municipal de l'Arboç (pàgines 229
+i 245). No obstant això, l'Ajuntament l'Arboç no ha rebut fins a la data cap consulta sobre la
+disponibilitat de subministrament d'aigua per a usos industrials o logístics.
+
+Actualment, i d'acord amb el Pla d'Ordenació Urbanística Municipal del l'Arboç, la xarxa de
+distribució d'aigua potable del municipi, no té la capacitat suficient per suportar noves
+demandes ja que el municipi de l'Arboç disposa d'una única canonada de subministrament,
+la qual es proveeix des d'un dipòsit propietat del Consorci d'Aigues de Tarragona que a l'hora
+és el responsable de les canonades que proveeixen aigua des de l'Ebre. En temporada
+estival, la demanda d'aigua és tan gran, que el municipi ha de proveir-se addicionalment
+d'aigua procedent dels aquifers naturals de la zona, per la qual cosa no es pot contemplar
+
+MA A varva do mrevvaimant ma do mar coa io imorfiniant mar mrmrair Inc HdamanAdme antiiala
+
+<!-- pàgina 30 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+que UlIIA AQGIAC UG ElUVCIUICIUL que uU vv IE CD INIDUIITICI IL vv—I pvIluvUn IG SD UCINICIITUY GS AL LUuaIa
+en període estival, hagi de suportar noves demandes degudes a les activitats logístiques del
+centre.
+
+Aprofitament d'aigues pluvials: Aquesta font de proveiment és propícia per a usos que no
+requereixin d'aigua potable, com a sistemes d'extinció d'incendis, cisternes, etc, però per si
+sola no es pot parlar d'una font que pugui garantir el subministrament d'aigua per al centre
+logístic i haurà de recolzar-se en altres fonts de proveiment.
+
+Aquífers locals: La creació del centre logístic tindrà efectes negatius sobre els aquífers locals
+denominats "Sorres de Santa Oliva" pertanyent a unitat hidrogeològica protegida Aquifer del
+Baix Penedès i "Garraf". La creació del centre logístic comportarà una pèrdua d'infiltració en
+el subsòl i sobre la base de les característiques de l'aquífer "Sorres de Santa Oliva", una
+pèrdua de la seva capacitat de recàrrega.
+
+L'Informe de Sostenibilitat no es refereix a la viabilitat d'obtenir la concessió administrativa de
+la Confederació Hidrogràfica de l'Ebre necessària per dur a terme l'explotació d'aquest
+aquífer, que constituiria un ús privatiu de l'aigua, segons l'establert en el Text Refós de la Llei
+d'Aigues. L'article 59 d'aquesta llei, estableix que "Les concessions s'atorgaran tenint en
+compte l'explotació racional conjunta dels recursos superficials i subterranis, sense que el títol
+concessional garanteixi la disponibilitat dels cabals concedits". Diu a més que "Tota concessió
+s'atorgarà segons les previsions dels Planes Hidrològics, amb caràcter temporal i termini no
+superior a setanta-cinc anys. El seu atorgament serà discrecional, però tota resolució serà
+motivada i adoptada en funció de l'interès públic. 2
+
+Es conclou que si bé el Pla Director assegura que la demanda serà garantida gràcies a què
+es contempla un sistema de subministrament flexible, tenint en compte tres fonts de
+proveiment, entre les quals es troben la xarxa de proveiment municipal, l'aprofitament de les
+aigues pluvials i els aquifers locals, la realitat és molt diferent i segons el parer de
+l'Ajuntament el proveiment d'aigua potable no està ni molt menys garantit ja que:
+
+a. D'una banda l'Ajuntament no ha estat informat ni consultat sobre la disponibilitat de
+subministrament d'aigua per a usos industrials o logístics.
+
+b. La Xarxa de proveiment d'aigua potable de l'Arboç és clarament insuficient per
+suportar les noves demandes degudes a les activitats logístiques del centre.
+
+C. Si bé és cert que es poden aprofitar les aigues pluvials com a font de proveiment per
+a USOS que no requereixin d'aigua potable, no es pot parlar d'una font que pugui garantir el
+subministrament d'aigua per al centre logístic sense tenir el suport d'altres fonts de
+proveiment.
+
+d. L'Informe de Sostenibilitat no es refereix a la viabilitat d'obtenir la concessió
+administrativa de la Confederació Hidrogràfica de l'Ebre necessària per dur a terme
+l'explotació dels aquífers de la zona.
+
+4.8.- Absència d'un Estudi econòmic Detallat.
+
+El document aprovat inicialment Pla Director Urbanístic pel Desenvolupament
+d'Infraestructures viàries, ferroviàries logístiques al Penedès presenta un capítol de Bases
+Tècnica i Econòmiques, dins del qual no s'inclou un Estudi Econòmic detallat que inclogui
+
+<!-- pàgina 31 -->
+
+IE VEGUERIAPENEDÈS
+
+Ajuntament de l'Arboç MUNICIPI ADHERIT
+
+l'agenda I l'avaluació economica I TInancera de les actuacions a desenvolupar.
+
+Per tant, un aspecte fonamental en la redacció d'un Pla d'aquestes característiques, és la
+realització d'estudis econòmics detallats que incloguin les despeses, terminis d'execució, les
+garanties que assegurin l'actuació, els compromisos de finançament, etc. En el capítol de
+Bases Tècnica i Econòmiques no es troba cap d'aquestes dades, o apareix molt poc detallat.
+
+5.- GRAU DE SATISFACCIÓ ACTUAL.
+
+De l'anàlisi del document aprovat inicialment "PLA DIRECTOR URBANÍSTIC PER AL
+DESNVOLUPAMENT D'INFRAESTRUCTURES VIARIES, FERROVIARIES Il LOGISTIQUES
+AL PENEDES", es pot resumir en el seguent:
+
+PRIMER: El, Pla Director Urbanístic pel Desenvolupament d'Infraestructures viàries,
+
+ferroviàries i logístiques al Penedès até una de les Al-legacions Municipals presentades
+en el seu moment per l'Ajuntament de l'Arboç:
+
+a) Respecte al paisatge i a l'afecte barrera, l'informe de sostenibilitat esmenta que el
+planejament ha de preveure la necessitat d'adoptar mesures adequades per aconseguir que
+l'efecte barrera sigui el menor possible i d'assumir la responsabilitat de tractar de recuperar
+part de la permeabilitat perduda dins de l'àmbit de l'ordenació, fet que ha de ser consensuat
+entre totes les parts afectades, amb la finalitat d'arribar a un acord que garanteixi l'execució
+de les mesures necessàries per al manteniment de la permeabilitat territorial.
+
+SEGON: El, Pla Director Urbanístic pel Desenvolupament d'Infraestructures viàries,
+ferroviàries i logístiques al Penedès omet les seguents Al-legacions Municipals
+presentades en el seu moment per l'Ajuntament de l'Arboç:
+
+a) Respecte a l'absència de justificació sobre la ubicació de les instal-lacions, no existeix
+cap tipus d'anàlisi multicriteri o estudi comparatiu per justificar l'elecció de la Ubicació
+proposada per a la implantació de la plataforma logística.
+
+b) Respecte a la Xarxa Viària de la Plataforma Logística intermodal, es conclou que a
+dia d'avui la connexió amb l'Autovia A-/ no està garantida i la seva viabilitat futura és més
+que discutible, ja que tot i que l'Estudi Informatiu de la "Autovia A-/. Carretera N-340. "PPRR.
+11/72 al 1220,50. Tram: inici de Variant d'Altafulla i Torredembarra - Variant de Santa
+Margarida i els Monjos - final Variant de Vilafranca del Penedès" es troba aprovat
+definitivament, l'Ajuntament de l'Arboç, juntament amb altres ajuntaments de la zona, va
+interposar Recurs Contenciós-Administratiu contra la Resolució de la Secretaria d'Estat
+d'Infraestructures del Ministeri de Foment de data 1/ de desembre de 2009 i el dia 3 de
+setembre de 2010 va formalitzar la demanda en aquest recurs, sol-licitant la nul-litat
+d'aquesta resolució, en tenir aquesta com a fonament la Resolució de la Secretaria d'Estat de
+Canvi Climàtic que va venir a aprovar, de forma absolutament arbitrària, la Declaració
+d'impacte Ambiental, recollint aquesta com a opció de traçat aprovat per al Tram B, una
+solució mixta, B2/B4, mai sotmesa a tràmit informatiu, mancat del preceptiu i previ estudi
+mediambiental i que va arribar a ser definida per la pròpia Secretaria com la d'afecció més
+greu i d'efectes més severs per a la protecció i conservació del medi ambient.
+
+C) En relació amb el Pla d'Ordenament Urbanístic Municipal de l'Arboç aprovat per la
+Comissió — Territorial d'Urbanisme de 9yTarragona, el Pla Director Urbanístic — pel
+Desenvolupament d'Infraestructures viàries, ferroviàries i logístiques al Penedès contempla
+
+<!-- pàgina 32 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+l'execució del terminal intermodal en Sòl Urbà Delimitat en el Sector F. Terracuques, i en Sòl
+Urbà no Consolidat el Polígon 10 Carretera de Banyeres el qual es troba regulat per un Pla
+Especial de Reforma Interior (PERI) aprovat per la Comissió d'Urbanisme de Tarragona i el
+projecte de reparcel-lació del qual es troba aprovat definitivament per l'Ajuntament de l'Arboç.
+
+d) En relació amb l'impacte socioeconòmic a la zona, es conclou que per a establiment
+de la plataforma logística, hauran de ser expropiades gran quantitat de parcel-les dedicades
+al cultiu de vinyes, amb la greu afecció d'espais agrícoles d'interès. Així mateix l'enorme
+impacte social i poblacional haurà de ser absorbit inevitablement pel municipi de l'Arboç, la
+qual cosa suposa un impacte inadmissible per a aquest terme municipal.
+
+1) En relació amb el proveiment d'aigua i protecció dels aquífers. En aquest sentit vol
+recordar-se que l'Ajuntament no ha estat informat ni consultat sobre la disponibilitat de
+subministrament d'aigua per a usos industrials o logístics, que la xarxa de proveiment d'aigua
+potable de l'Arboç no presenta capacitat suficient per suportar noves demandes degudes a
+les activitats logístiques del centre, que l'aprofitament d'aigues pluvials com a font de
+proveiment solament es podrà realitzar per a usos que no requereixin aigua potable i que no
+existeix cap mena de garantia per a l'atorgament de les concessions oportunes per a
+l'explotació de nous pous.
+
+3) En relació amb les bases econòmiques, el document aprovat inicialment Pla Director
+Urbanístic pel Desenvolupament d'Infraestructures viàries, ferroviàries i logístiques al
+Penedès no presenta un Estudi Econòmic detallat que inclogui l'agenda i l'avaluació
+econòmica i financera de les actuacions a desenvolupar.
+
+6.- NECESSITAT DE MANTENIR LES RECLAMACIONS SOBRE LES AL-LEGACIONS
+PRESENTADES.
+
+Després de l'anàlisi detallada dels antecedents citats, aquest tècnic pot emetre les seguents
+conclusions:
+
+1. Les al-legacions presentades per l'Ajuntament de l'Arboç són consequents amb la
+legislació i normativa d'aplicació, a fi de què s'evitin perjudicis que no es té el deure jurídic de
+suportar, tenint en compte:
+
+a. Respectar els interessos generals del municipi.
+
+b. Harmonitzar primordialment l'interès públic i general de la infraestructura amb el
+propi interès de l'Ajuntament de l'Arboç.
+
+C. Garantir a cada moment l'adequat respecte al medi ambient.
+
+2. El document aprovat inicialment, Pla Director Urbanístic pel Desenvolupament
+d'Infraestructures viàries, ferroviàries i logístiques al Penedès no recull positivament totes les
+al-legacions municipals presentades per l'Ajuntament de l'Arboç el març de 2009.
+
+Les al-legacions cursades durant el tràmit d'informació pública, per la seva importància, van
+haver d'haver estat totes incloses en el document aprovat inicialment Pla Director Urbanístic
+pel Desenvolupament d'Infraestructures viàries, ferroviàries i logístiques al Penedès.
+Aquestes al-legacions són de fonamental importància i es refereixen a l'absència de
+justificació sobre la ubicació de les instal-lacions, a la connexió viària de la Plataforma
+
+<!-- pàgina 33 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+Logística intermodal, al Pla d'Ordenament Urbanístic Municipal de l'Arboç aprovat
+definitivament, a l'impacte socioeconòmic a la zona, al proveiment d'aigua i protecció dels
+aquífers i l'absència d'un estudi econòmic financer detallat.
+
+Per tot això es valora de forma negativa per als interessos del municipi de l'Arboç, el
+document aprovat inicialment del Pla Director Urbanístic pel Desenvolupament
+d'Infraestructures viàries, ferroviàries i logístiques al Penedès, per haver omès cinc de les
+al-legacions fonamentals tramitades a aquest efecte i que es refereixen a l'absència de
+justificació sobre la ubicació de les instal-lacions, a la connexió viària de la Plataforma
+Logística intermodal, al Pla d'Ordenament Urbanístic Municipal de l'Arboç, a l'impacte
+socioeconòmic a la zona i al proveiment d'aigua i protecció dels aquífers.
+
+7.- CONCLUSIONS.
+
+Com a conclusió pot afirmar-se que existeixen multitud d'aspectes relacionats amb la
+implantació de la plataforma logística a la comarca del Baix Penedès que posen en dubte la
+viabilitat de la ubicació d'aquest centre integral de mercaderies a la zona proposada:
+
+a) Respecte a l'absència de justificació sobre la ubicació de les instal-lacions, no existeix
+cap tipus d'anàlisi multicriteri o estudi comparatiu per justificar l'elecció de la ubicació
+proposada per a la implantació de la plataforma logística.
+
+b) Respecte a la Xarxa Viària de la Plataforma Logística intermodal, l'Ajuntament de
+l'Arboç, juntament amb altres ajuntaments de la zona, va interposar Recurs Contenciós-
+Administratiu contra la Resolució de la Secretaria d'Estat d'Infraestructures del Ministeri de
+Foment de data 1/ de desembre de 2009 i el dia 3 de setembre de 2010 va formalitzar la
+demanda en aquest recurs, sol-licitant la nul-litat d'aquesta resolució, en tenir aquesta com a
+fonament la Resolució de la Secretaria d'Estat de Canvi Climàtic que va venir a aprovar la
+DIA.
+
+C) En relació amb el Pla d'Ordenament Urbanístic Municipal de l'Arboç aprovat per la
+Comissió Territorial d'Urbanisme de 0yTarragona, el Pla Director Urbanístic pel
+Desenvolupament d'Infraestructures viàries, ferroviàries i logístiques al Penedès contempla
+l'execució del terminal intermodal en els Sectors F. Terracuques (Sòl Urbanitzable Delimitat),
+i al Polígon 10 Carretera de Banyeres (Sòl Urbà no Consolidat) regulat per un Pla Especial
+de Reforma Interior (PERI) aprovat definitivament per la Comissió d'Urbanisme de Tarragona i
+el projecte de reparcel-lació del qual es troba aprovat per l'Ajuntament de L'Arboç.
+
+d) En relació amb l'impacte socioeconòmic a la zona, l'enorme impacte social i
+poblacional haurà de ser absorbit inevitablement pel municipi de l'Arboç, la qual cosa suposa
+un impacte inadmissible per a aquest terme municipal.
+
+1) En relació amb el proveiment d'aigua i protecció dels aquífers. L'Ajuntament no ha
+estat informat ni consultat sobre la disponibilitat de subministrament d'aigua per a usos
+industrials o logístics, a més la xarxa de proveiment d'aigua potable de l'Arboç no presenta
+capacitat suficient per suportar noves demandes degudes a les activitats logístiques del
+centre i no existeix cap mena de garantia per a l'atorgament de les concessions oportunes
+per a l'explotació de nous pous.
+
+ij) L'absència d'un estudi econòmic financer detallat.
+
+8.- RECOMANACIONS TÈCNIQUES.
+Després de realitzar l'anàlisi del document aprovat inicialment, Pla Director Urbanístic pel
+
+Desenvolunament d'Infraestructures viàries ferroviàries i locístiques al Penedès
+
+<!-- pàgina 34 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+—é—É—é—énr  ——p rr és r— m—————————— —érr—— ar ———é————
+
+— may ——————————————
+
+- — . . —
+particularitzant en els apartats referits concretament a les al-legacions de l'Ajuntament de
+l'Arboç, i després d'analitzar les conclusions obtingudes d'aquesta anàlisi, el tècnic que
+subscriu aquest informe recomana a l'Ajuntament de l'Arboç, que, pel que fa a les sol-licituds
+relacionades amb l'absència de justificació sobre la ubicació de les instal-lacions, la connexió
+viària de la Plataforma Logística intermodal, el Pla d'Ordenament Urbanístic Municipal de
+L'Arboç, l'impacte socioeconòmic a la zona i el proveiment d'aigua i protecció dels aquifers, i
+atès que aquestes sol-licituds estan sobradament justificades i raonades tant en l'informe
+d'al-legacions presentat sobre el document d'avanç del Pla, com en el present informe
+d'al-legacions sobre el Pla inicialment aprovat, persisteixi en elles, remetent aquest informe
+d'al-legacions a l'Administració en el qual s'exposa una problemàtica que no deixa de ser
+fonamental per als interessos del municipi i recomanant en tot caso l'assessorament jurídic
+abans de prendre qualsevol decisió.
+
+10.- PLÀNOLS EN ANNEX. "
+Per tot l'anterior, es proposa al Ple:
+
+Primer.- Ratificar les al-legacions a l'aprovació inicial del Pla Director Urbanístic per al
+desenvolupament de infrastructures viàries, ferroviàries i logístiques a les comarques del Baix
+Penedès i Alt Penedès, presentades al Departament de Política Territorial i Obres Públiques,
+Direcció General d'Urbanisme de la Generalitat de Catalunya, en data 4 de novembre de
+2010.
+
+Segon. Trametre aquesta resolució a la Direcció General d'Urbanisme de Catalunya als
+efectes pertinents.
+
+Sotmès el dictamen a votació, es aprovat amb tres abstencions dels regidors del grup
+municipal del PSC, i sis vots a favor, quatre dels regidors del de CiU i dos dels regidors del
+d'ERC, incloent-hi aquest el de l'Alcalde-President.
+
+6.- EXP.NÚM. , 20100749: APROVACIÓ MODIFICACIÓ DE CRÈDIT 08/10.
+TRANSFERÈNCIA ENTRE APLIC. PRESSUPOSTÀRIES
+
+Dictamen de la Comissió Informativa de data 20 de desembre 2010, que es va emetre
+favorablement amb cinc abstencions dels regidors del grup municipal del PSC, i sis vots a
+favor, quatre dels regidors del de CiU i dos dels regidors del d'ERC.
+
+Atès que s'ha de modificar el pressupost vigent per tal d'habilitar crèdit suficient per poder
+dur a terme diverses actuacions per les quals no hi ha consignació pressupostària.
+
+D'acord amb la providència de l'Alcaldia de data 2/ de setembre de 2010, en la qual s'acorda
+incoar expedient de modificació de crèdit i vist l'informe d'intervenció de data 18 de novembre
+de 2010, el qual es transcriu a continuació:
+
+"Assumpte: Modificació de crèdit 08/10. Transferència entre aplicacions pressupostàries de
+diferent grup de programa.
+
+Alfonso Suàrez Pliego, Secretari-lnterventor, en exercici de la funció pública que li reserva el
+RD 11/74/87, de 22 d'octubre, informa del seguent:
+
+<!-- pàgina 35 -->
+
+o
+
+. 5 VEGUERIAPENEDÈS
+Ajuntament de l'Arboç MUNICIPI ADHERIT
+
+ANTECEDENTS
+
+Atès que s'ha de procedir a la realització de diverses despeses d'inversió no contemplades al
+pressupost vigent, ja que es tracta d'actuacions incentivades per resolucions d'atorgament de
+subvencions destinades a sufragar part de l'esmentada despesa, fet que dóna lloc a la
+necessitat de realitzar una modificació de crèdit per consignar crèdit en les aplicacions
+pressupostàries corresponents per poder fer front a la part finançada amb fons propis.
+
+LEGISLACIÓ APLICABLE
+
+- Articles 169,1/0, 171, 1/9 i 180 del Reial Decret Legislatiu 2/2004, de 5 de març, pel
+qual s'aprova el Text refós de la Llei Reguladora de las Hisendes Locals.
+
+- Articles 34, 38, 40, 41 i 42 del Reial Decret 500/1990, de 20 d'abril.
+
+- Articles 7 i 8 Bases d'Execució del Pressupost, aprovades pel Ple de la Corporació en
+data 23 de desembre de 2009, correspon la competència per aprovar la modificació del
+pressupost per generació de crèdits a l'Alcalde.
+
+CONCLUSIONS
+
+Es considera convenient procedir a la modificació del pressupost de 2010, per un import
+global de 25.414,86 € en el seguent sentit:
+
+Modificació de despeses - Increment:
+
+Aplicació Crèdits
+Pressupostària Concepte Modificació qeetai
+2010 Definitius
+01.1510.60100 Inv. Entorn església 4.203, 16 1.365. 392,06
+Inv. En maquinària,
+instal-lacions — tècniques i
+04.2311.62300 utillatge 173,00 173,00
+Inv. En maquinària,
+instal-lacions —tècniques i
+05. 1650.63200 utillatge 9. 100,00 30.039, 48
+inv. Reposició en edificis i
+05. 1690. 63200 altres construccions 39/2,2/ 372,27
+Inv. En maquinària,
+instal-lacions —tècniques i
+06.3210.62301 utillatge 3.893, 14 73.493, 14
+inv. Reposició en edificis i
+06.3300. 63200 altres construccions 1.673,29 1.673,29
+TOTAL INCREMENT 25.414,86
+Modificació de despeses - Disminució:
+Aplicació Sau
+cm Concepte Modificació Credits
+Definitius
+2010
+Inversió en terrenys - llla l
+05.4500.60001 Priorat 25.414 86 132.631./8
+
+<!-- pàgina 36 -->
+
+o
+
+. 5 VEGUERIAPENEDÈS
+Ajuntament de l'Arboç MUNICIPI ADHERIT
+
+—. —a - q—— LT Ta —
+
+25.414,86
+
+TOTAL DISMINUCIÓ
+
+La present modificació no afecta al principi d'estabilitat pressupostària que estableix el Reial
+Decret Legislatiu 2/2007, de 28 de desembre, pel qual s'aprova el Text refós de la Llei
+General d'Estabilitat Pressupostària. "
+
+Per tot això RESOLC:
+
+Primer.- Aprovar la modificació del pressupost de l'Ajuntament de l'exercici 2010, mitjançant
+transferència entre aplicacions pressupostàries de diferent grup de funció.
+
+Segon.- Publicar el present acord de conformitat amb l'article 38 del Reial Decret 500/1990,
+de 20 d'abril, en relació amb l'art. 169.1 del RDL 2/2004, de 5 de març, pel qual s'aprova el
+text Refós de la Llei Reguladora de les Hisendes Locals, al BOPT, durant el termini de 15
+dies per la seva exposició pública i possible presentació de reclamacions i en el benentès
+que de no presentar-se'n cap, l'acord esdevindrà definitiu sense que calgui una ulterior
+resolució.
+
+Sotmès el dictamen a votació, es aprovat amb tres abstencions dels regidors del grup
+municipal del PSC, i sis vots a favor, quatre dels regidors del de CiU i dos dels regidors del
+d'ERC, incloent-hi aquest el de l'Alcalde-President.
+
+7.- EXP.NÚM. , 20100908: APROVACIÓ MODIFICACIÓ DE CRÈDIT 14/10.
+TRANSFERÈNCIA ENTRE APLIC. PRESSUPOSTÀRIES
+
+Dictamen de la Comissió Informativa de data 20 de desembre 2010, que es va emetre
+favorablement amb cinc abstencions dels regidors del grup municipal del PSC, i sis vots a
+favor, quatre dels regidors del de CiU i dos dels regidors del d'ERC.
+
+Atès que s'ha de modificar el pressupost vigent per tal d'habilitar crèdit suficient per poder
+dur a terme diverses actuacions per les quals no hi ha consignació pressupostària.
+
+D'acord amb la providència de l'Alcaldia de data 13 de desembre de 2010, en la qual
+s'acorda incoar expedient de modificació de crèdit i vist l'informe d'intervenció de data 22 de
+novembre de 2010, el qual es transcriu a continuació:
+
+"Assumpte: Modificació de crèdit 14/10. Transferència entre aplicacions pressupostàries de
+diferent grup de programa.
+
+Alfonso Suàrez Pliego, Secretari-lnterventor, en exercici de la funció pública que li reserva el
+RD 1174/87, de 22 d'octubre, informa del seguent:
+
+ANTECEDENTS
+
+Atès que s'ha de procedir a la modificació del pressupost per tal d'atendre despeses corrents,
+imputables al present exercici, corresponent al funcionament ordinari dels serveis prestats per
+l'Ajuntament i donat que existeixen crèdits disponibles a altres aplicacions pressupostàries
+que, considerant l'estat d'execució del pressupost a 30 de novembre de 2010, no s'esgotaran
+
+Mirant Vavarriri vvirant
+
+<!-- pàgina 37 -->
+
+o
+
+. VEGUERIAPENEDÈS
+Ajuntament de l'Arboç MUNICIPI ADHERIT
+
+ULL TE CGACGIUIUI VIYUIL.
+
+LEGISLACIÓ APLICABLE
+
+- Articles 169,170, 171, 179 i 180 del Reial Decret Legislatiu 2/2004, de 5 de març, pel
+qual s'aprova el Text refós de la Llei Reguladora de las Hisendes Locals.
+
+- Articles 34, 38, 40, 41 i 42 del Reial Decret 500/1990, de 20 d'abril.
+
+- Articles 7 i 8 Bases d'Execució del Pressupost, aprovades pel Ple de la Corporació en
+data 23 de desembre de 2009, correspon la competència per aprovar la modificació del
+pressupost per generació de crèdits a l'Alcalde.
+
+CONCLUSIONS
+
+Es considera convenient procedir a la modificació del pressupost de 2010, per un import
+global de 138.136,3/€ en el seguent sentit:
+
+Modificació de despeses - Increment:
+
+Aplicació i Crèdits
+
+Pressupostària Concepte Modificació dits
+
+2010 Definitius
+
+01.1510.22706 Estudis i treballs tècnics 209,10 3.209, 10
+Atencions —protocolàries — i
+
+01.9120.22601 representatives 1.030, 00 10.528,00
+Indemnitzacions — — Dietes
+
+01.9120.23000 càrrecs electes 7.451,56 52.51/,56
+Manteniment maquinària,
+
+01.9200. 21300 instal.lacions i utillatges 43,01 1.877,01
+Material d'oficina no
+
+01.9200. 22000 inventariable 36,51 4.430,51
+Premsa, revistes, llibres i
+
+01.9200. 22001 altres publicacions 506, 40 22.996, 40
+Subministres energia
+
+071.9200. 22100 elèctrica 1.518,61 12.864,61
+
+01.9200. 22200 Comunicacions telefòniques 889, 0/7 23.581, /4
+
+071.9200. 22400 Primes d'assegurances 1.168,63 24.536,63
+
+01.9200. 22604 Despeses diverses - jurídics 63,11 85.//5,11
+Indemnitzacions - Locomoció
+
+01.9200. 23101 personal 763,93 2.477,93
+Altres transferències a
+
+02. 3410. 48900 famílies i institucions 89.91821 186.448,81
+
+02. 4320. 22602 Publicitat i propaganda 1.842,60 2./48,60
+Arrendament de material de
+
+05. 4500. 20400 transport 1.868,55 5.168,55
+
+05. 4500. 21000 Manteniment 2.876,87 31.925,67
+Reparació ji o manteniment
+
+05. 4500. 21500 mobiliari 106, 20 1.640, 20
+Subministres energia
+
+05.4500. 22100 elèctrica 17.239,71 89./2/,71
+
+NA 4ANN 227NA Eetimis i trahalle tàrnire 2 8292 AN 27 NRA AN
+
+<!-- pàgina 38 -->
+
+o
+
+. 5 VEGUERIAPENEDÈS
+Ajuntament de l'Arboç MUNICIPI ADHERIT
+
+06.9240. 46500 Transferències correnís al 7.080,00 10.884,00
+Consell Comarcal
+TOTAL INCREMENT 138.136,37
+
+Modificació de despeses - Disminució:
+
+Aplicació
+
+Pressupostària Concepte Modificació Crèdits
+Definitius
+2010
+Interessos — préstec llarg
+07.017.37000 termini 115.644, 74 162.133,26
+02.2410.13100 Personal laboral eventual 22.491,63 0, 00
+TOTAL DISMINUCIÓ 138. 136,37
+
+La present modificació no afecta al principi d'estabilitat pressupostària que estableix el Reial
+Decret Legislatiu 2/2007, de 28 de desembre, pel qual s'aprova el Text refós de la Llei
+General d'Estabilitat Pressupostària. "
+
+Per tot això RESOLC:
+
+Primer.- Aprovar la modificació del pressupost de l'Ajuntament de l'exercici 2010, mitjançant
+transferència entre aplicacions pressupostàries de diferent grup de programa.
+
+Segon.- Publicar el present acord de conformitat amb l'article 38 del Reial Decret 500/1990,
+de 20 d'abril, en relació amb l'art. 169.1 del RDL 2/2004, de 5 de març, pel qual s'aprova el
+text Refós de la Llei Reguladora de les Hisendes Locals, al BOPT, durant el termini de 15
+dies per la seva exposició pública i possible presentació de reclamacions i en el benentès
+que de no presentar-se'n cap, l'acord esdevindrà definitiu sense que calgui una ulterior
+resolució.
+
+Sotmès el dictamen a votació, es aprovat amb tres abstencions dels regidors del grup
+municipal del PSC, i sis vots a favor, quatre dels regidors del de CiU i dos dels regidors del
+d'ERC, incloent-hi aquest el de l'Alcalde-President.
+
+8.- EXP.NÚM. 20100836: APROVACIÓ PRESSUPOST 2011
+
+Dictamen de la Comissió Informativa de data 20 de desembre 2010, que es va emetre
+favorablement amb cinc abstencions dels regidors del grup municipal del PSC, i sis vots a
+favor, quatre dels regidors del de CiU i dos dels regidors del d'ERC.
+
+Atès l'article 168 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text
+refós de la Llei reguladora de les hisendes locals, i una vegada acomplerts els requisits
+legals que hi resulten, amb la realització dels documents necessaris i els informes
+preceptius.
+
+Per part d'aquesta Alcaldia-Presidència es presenta al Ple de la Corporació, el pressupost
+per a l'exercici 2011, amb la plantilla de personal funcionari i laboral de la Corporació, les
+
+<!-- pàgina 39 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+bases d'execució, els annexos d'inversió junt amb el pressupost de la Fundació Privada
+Municipal del Museu de Puntes al Coixí, tenint en compte que la gestió del servei de
+la Fundació Púbica Municipal Sant Antoni Abat, es troba cedida a la Fundació Santa Tecla i
+no té repercussió pressupostària sobre l'ens depenent municipal.
+
+Proposant al Ple l'adopció dels seguents acords:
+
+Primer.- Aprovar inicialment el Pressupost General de l'Ajuntament de l'Arboç junt amb les
+Bases d'execució per a l'exercici de l'any 2011, format per :
+
+- El Pressupost de l'Ajuntament amb una previsió d'ingressos de 6.326.9/3,86 € i de
+despeses de 6.326.97/3,86 €, juntament amb les Bases d'Execució.
+
+- El pressupost de la Fundació Privada Municipal del Museu de Puntes al Coixí amb una
+previsió d'ingressos de 67.883,88 € i despeses de 6/.883,88 €.
+
+Segon.- Exposar-lo al públic durant quinze dies hàbils a l'efecte que els interessats puguin
+examinar-lo i formular-hi les al-legacions que tinguin per convenients davant del Ple de
+l'Ajuntament. En el cas que no es presenti cap en aquest termini es considerarà aprovat
+definitivament sense necessitat de nou pronunciament.
+
+Tercer.- Aprovar la Plantilla de Personal de la Corporació per a l'exercici de l'any 2011, i
+exposar-la al públic conjuntament amb el Pressupost, una vegada que aquest estigui aprovat
+definitivament.
+
+Quart.- Una vegada aprovat definitivament el pressupost ordenar la seva publicació al BOPT,
+resumit per capítols i trametre còpia de l'expedient a la Delegació territorial del Govern de la
+Generalitat a Tarragona i a la Delegació d'Hisenda a Tarragona.
+
+Pel Sr. Sans es posa de manifest que veu que a nivell d'ingressos hi ha una apujada prevista
+en l'impost directe de 380.000 €.
+
+La Sra. Blasón respon que hi ha un 2,4 90 que és l'IPC en els impostos: contribucions
+especials, en l'IBI , un increment en els de característiques especials, el l'IAE increment
+coeficient sit, i en l'IBI d'urbans una mica per sota dels drets recuneguts aquest any.
+
+El Sr. Sans manifesta que es veu una reducció en l'alienació d'inversions.
+
+La Sra. Blasón respon que en principi no es compta amb cap venda, i si se n'aconsegueix
+alguna, hi haurà un major ingrés.
+
+El Sr. Sans constata que en despeses de personal és on hi ha una major part de la baixada.
+
+La Sra. Blasón respon que és en compliment del RD-L 8/10, on es redueixen un 5 20 els
+sous, més 3 reduccions de jornada, 1 amortització d'una plaça i 1 càrrec de confiança.
+
+El Sr. Sans constata que ingressos ordinaris també s'han reduits respecte 2010
+
+La Sra. Blasón respon que ve de la reducció de l'ICIÓ perquè en la liquidació del 2010 s'ha
+vist reduida respecte del pressupost, i per aquest any s'ha posat el mateix que en la
+liquidació del 2010, els ingressos indirectes estan per sobre, el capitol 4 per sota per
+
+<!-- pàgina 40 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+diferència al FNC, les subvecions a entitats també està més baixa per reducció de les
+subvencions.
+
+El Sr. Sans diu que referent a l'estabilitat pressupostària, aquest diferencial entre el capítol
+1./ ingressos i el capítol 1.7 despeses, és inferior a la previsió del Pla.
+
+La Sra. Blasón diu que el que s'ha fet és posar-ho el més aproximat a la realitat, d'acord amb
+les dades d'aquest any, quedant el capítol I per sobre pla de sanejament, el capítol II per
+sota, i així en conjunt es compliria.
+
+El Sr. Sans pregunta Si això no suposarà una modificació pla de sanejament.
+
+La Sra. Blasón respon que depèn, que és estimatori, també hi ha menys despesa en funció
+d'ingressos reals, complint aquesta previsió resultant s'aconseguiria estalvi net positiu i sortir
+del Pla de Sanejament.
+
+El Sr. Sans diu que estat del deute a 31.12.10 7.579.000 € i que el rati és 14999.
+
+El Sr. Sans pregunta per què en la Fundació Sant Antoni Abat, no hi ha moviment i que hi
+havia un patrimoni.
+
+La Sra. Blasón respon que no hi ha activitat. Que qualsevol moviment seria per eixugar
+el deute que la Fundació té amb l'Ajuntament.
+
+El Sr. Sans pregunta quines són les inversions previstes2
+
+El Sr. Alcalde respon que les que hi han al quadre:
+Entorn de l'església
+cCntre polivalent. Fase Il 1.a: subvencions LPGE 200.000 €
+Zona verda de Puigmoltó
+
+Estalvi energètic enllumenat
+
+El Sr. Sans diu que veu diferència del 2010 a 2011, per alienació de solars en ingressos i
+que en despeses el deute públic s'ha incrementat.
+
+La Sra. Blasón respon que la reducció del 5 90 del personal del 2010 i del 2011 està destinat
+a amortitzar préstec segons RD-L 8/10.
+
+El Sr. Sans pregunta si es manté el Fons social.
+La Sra. Bisçon respon que en principi Sí.
+El Sr. Sans posa de manifest que les dietes dels càrrecs electes han augmentat.
+
+La Sra. Blasón respon que s'han augmentat d'acord amb el cartipàs municipal i que són les
+retribucions regidors.
+
+El Sr. Sans diu que pel que fa a les Bases Exececució, en l'art. 24 càrrecs electes tornen a
+dir el de cada any, que estan fixats en net, quan haurien de ser en brut, o com a mínim,
+posar-hi l'IRPF al costat, perquè si no no se sap el brut no se sap quin serà el de cadascú.
+
+<!-- pàgina 41 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+El Sr. Sans diu que veu reducció de 90.000 € en la Festa Major.
+El Sr. Serres respon que s'ha d'aguantar.
+
+El Sr. Sans diu que donen el vot de confiança a l'Equip de Govern per l'esforç fet, donada la
+dificultat del moment.
+
+Sotmès el dictamen a votació, es aprovat amb tres abstencions dels regidors del grup
+municipal del PSC, i sis vots a favor, quatre dels regidors del de CiU i dos dels regidors del
+d'ERC, incloent-hi aquest el de l'Alcalde-President.
+
+El Sr. Alcalde agraeix l'esforç fet pels Departament d' Intervenció i de Secretaria per quadrar
+el pressupost i quedant-se moltes tardes a l'efecte.
+
+l no havent-hi més assumptes a tractar, s'aixeca la sessió, a indicació de l'alcaldia, i s'estén la
+present acta de la qual jo, el secretari-interventor, en dono fe.
+
+Davant meu,
+L'Alcalde
+Carles Ribé i Solé
+
+El Secretari-Interventor
+Alfonso Suàrez i Pliego
 

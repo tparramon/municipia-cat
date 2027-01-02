@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301360009/2024/a64c485e-3e64-4e54-9c4f-87a
 data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4301360009/2024/a64c485e-3e64-4e54-9c4f-87a9797a6d02/Acta%20PLE%209_2024%20de%2030_09_2024.pdf"
 pagines: 48
-paraules: 27889
-extraccio: "text-natiu"
+paraules: 27893
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -937,41 +937,112 @@ Les actuacions de les inversions del programa de Transició Ecològica estan ind
 
 <!-- pàgina 41 -->
 
-# **Ajuntament de l'Ametlla de Mar** 
+t
 
-En el mateix annex es relacionen les assistències tècniques que l’ens local té previst sol·licitar a la Diputació de Tarragona per impulsar les inversions que, si escau, es preveuen prestar per part de la Diputació de Tarragona sense perjudici que se’n puguin sol·licitar d’altres per executar les actuacions previstes al conveni. 
+Ajuntament de l'Ametlla de Mar
+En el mateix annex es relacionen les assistències tècniques que l'ens local té previst
+sol-licitar a la Diputació de Tarragona per impulsar les inversions que, si escau, es preveuen
+prestar per part de la Diputació de Tarragona sense perjudici que se'n puguin sol-licitar
+d'altres per executar les actuacions previstes al conveni.
 
-VIII. Amb l’aprovació i formalització d’aquest conveni finalitza el procediment de concertació, amb l’establiment dels respectius drets i obligacions de les parts en el marc del Pla ImpulsDipta. 
+VIII. Amb l'aprovació i formalització d'aquest conveni finalitza el procediment de
+concertació, amb l'establiment dels respectius drets i obligacions de les parts en el marc
+del Pla ImpulsDipta.
 
-A la vista d’aquests antecedents, és d’interès d’ambdues parts, subscriure aquest conveni i acordar les següents 
+A la vista d'aquests antecedents, és d'interès d'ambdues parts, subscriure aquest conveni i
+acordar les seguents
 
-### **CLAUSULES** 
+CLAUSULES
 
-### **Primera. Objecte del Conveni** 
+Primera. Objecte del Conveni
 
-L’objecte del conveni és l’aplicació i desenvolupament del Pla ImpulsDipta – Pla de cooperació mitjançant concertació, quadrienni 2024-2027, fruit de la negociació i del consens assolit entre la Diputació de Tarragona i l’Ajuntament, a través de la corresponent mesa de concertació. 
+L'objecte del conveni és l'aplicació i desenvolupament del Pla ImpulsDipta — Pla de
+cooperació mitjançant concertació, quadrienni 2024-2027, fruit de la negociació i del
+consens assolit entre la Diputació de Tarragona i l'Ajuntament, a través de la corresponent
+mesa de concertació.
 
-### **Segona. Obligacions de la Diputació de Tarragona** 
+Segona. Obligacions de la Diputació de Tarragona
 
-2.1. La Diputació de Tarragona dota pressupostàriament les aplicacions necessàries per a fer efectiva l’anualitat 2024 del present conveni de concertació i es compromet a dotar la consignació prevista per a les anualitats següents. Tanmateix, els imports corresponents a les anualitats 2025, 2026 i 2027 se subordinen al crèdit que per a cada exercici autoritzin els corresponents pressupostos de la Diputació de Tarragona. 
+2.1. La Diputació de Tarragona dota pressupostàriament les aplicacions necessàries per
+a fer efectiva l'anualitat 2024 del present conveni de concertació i es compromet a dotar
+la consignació prevista per a les anualitats seguents. Tanmateix, els imports
+corresponents a les anualitats 2025, 2026 i 2027 se subordinen al crèdit que per a cada
+exercici autoritzin els corresponents pressupostos de la Diputació de Tarragona.
 
-Per a l’exercici 2024, la Diputació de Tarragona imputa les despeses planificades a les aplicacions pressupostàries següents: 
+Per a l'exercici 2024, la Diputació de Tarragona imputa les despeses planificades a les
+aplicacions pressupostàries seguents:
 
-|2024.1010.334.46224 -|Concertació ajuntaments 2024. Programa cultura.<br>|
-|---|---|
-|2024.1010.334.46824 -|Concertació EMDS 2024. Programa cultura.<br>|
-|2024.1010.311.46224 -|Concertació ajuntaments 2024. Programa salut<br>pública.<br>|
-|2024.1010.311.46824 -|Concertació EMDS 2024. Programa salut pública.<br>|
-|2024.1010.172.46224 -<br>|Concertació ajuntaments 2024. Programa transició<br>ecològica – despeses corrents.<br><br><br><br><br><br>|
-|2024.1010.172.46824 -|Concertació<br>EMDS<br>2024.<br>Programa<br>transició<br>ecològica – despeses corrents.<br>QX<br>/<br>|
-|2024.1010.172.762024 -|Concertació<br>ajuntaments<br>2024.<br>Programa<br>de<br>transició ecològica – inversions.<br>26XGGDJ<br>stracio.cat<br>|
-|2024.1010.172.76824 -|Concertació EMDS 2024. Programa de transició<br>ecològica – inversions.<br>WTYRY62<br>ar.eadmini<br>|
-|2024.1010.942.762024 -|Concertació<br>ajuntaments<br>2024.<br>Programa<br>d’inversions.<br>J9JKEPTJ<br>//ametllam<br>|
-|2024.1010.942.76824<br>-|Concertació EMDS 2024. Programa d’inversions.<br>ció: 6<br>https:<br>|
-|2024.1010.942.46224<br>-<br>a|Concertació ajuntaments 2024. Programa suport<br>l funcionament.<br>Codi Valida<br>Verificació:<br>|
+e 2024.1010.334.46224
+e 2024.1010.334.46824
 
+Concertació EMDS 2024. Programa cultura.
 
-**Ajuntament de l'Ametlla de Mar**
+e 2024.1010.311.46224 - Concertació ajuntaments 2024. Programa salut
+
+pública.
+e 2024.1010.311.46824
+e 2024.1010.172.46224
+
+ecològica — despeses corrents.
+e 2024.1010.1/2.46824
+
+ecològica — despeses corrents.
+
+e 2024.1010.172./62024 - Concertació 0ajuntaments 2024. Programa
+
+transició ecològica — inversions.
+
+e 2024.1010.172./6824 - Concertació EMDS 2024. Programa de transici
+
+ecològica — inversions.
+
+" 2024.1010.942.762024 - Concertació ajuntaments —2024. —Progra
+
+d'inversions.
+
+e 2024.1010.942./6824 - Concertació EMDS 2024. Programa d'inversions.
+e 2024.1010.942.46224 - Concertació ajuntaments 2024. Programa supor:
+
+al funcionament.
+
+Ajuntament de l'Ametlla de Mar
+Sant Joan n. 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+
+Concertació EMDS 2024. Programa salut pública.
+Concertació ajuntaments 2024. Programa transició
+
+Concertació EMDS 2024. Programa transició
+
+Número: 2024-0009 Data: 29/10/2024
+
+ACTA DEL PLE
+
+Concertació ajuntaments 2024. Programa cultura.
+
+Brrexcansox
+
+R
+Verificació: https://ametiàmar.eadministracio.6At/
+
+EÈNVIY
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 41 de 48
+
+ui
+X
+n
+o
+url
+o
+o
+És
+
+o)
+S
+bel
+
+el
+6)
 
 <!-- pàgina 42 -->
 

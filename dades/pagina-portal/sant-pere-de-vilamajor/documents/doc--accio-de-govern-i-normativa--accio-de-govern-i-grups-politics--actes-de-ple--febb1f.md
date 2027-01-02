@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2024/f204e5a9-1610-44d4-8567-8b70
 data: "2024"
 pdf: "https://media.seu-e.cat/acteca/823460009/2024/f204e5a9-1610-44d4-8567-8b7085e4edf2/ACTA%20DEL%20PLE%202024-0008%20[ACTA%20PLE%2031%20de%20maig%20de%202024].pdf"
 pagines: 86
-paraules: 38805
-extraccio: "text-natiu"
+paraules: 39159
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -2108,11 +2108,109 @@ _Es defineix el grau de tràfic com el percentatge de trucades que resten en cua
 
 <!-- pàgina 38 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+pC0C/60/8T :2)ea 8000-hC0C :0J9LUNN
+
+dld I14Q VIOV
+
+98 9p 8Ç EuiSEd / euo1ns859 051qndse euvoyeje/d el 8p Sep justueoiUQ309/9 JLUBIS JUSLUNIOQ
+RED'OlLNSIUIUpLS'1OfELULI1A//:SARU :019C51)U9A
+AdOAPCV IIN.LEHZXSVA 4 AHNLMING :919EPIJEA IPOS
 
 <!-- pàgina 39 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+sra
+
+Ma
+he
+
+—
+
+Ajuntament de Sant Pere de Vilamajor
+
+mossos d'esquadra
+
+El Canals de Coordinació entre Vigilants Municipals i la Policia de la Generalitat — Mossos d'esquadra. mus
+
+Manual de les Comunicacions
+
+Les dotacions dels vigilants municipals tindran a com indicatiu el nom de la seva localitat per exemple:
+
+SEVA
+
+En el cas que hi hagi més d'un vigilant en servei es poden numerar lliurement
+3. Pautes en les comunicacions
+
+Les comunicacions dins de cada organització seguiran les instruccions operatives respectives i seran realit-
+zades amb la corresponent sala de comandament.
+
+Els responsables de la PG-ME i del Cos de Vigilants Municipals de Catalunya vetllaran pel correcte ús dels
+canals de coordinació i designaran el/s responsable/s de les comunicacions.
+
+Tots els membres del Cos de Vigilants Municipals i de la PG-ME que fecin ús dels canals de coordinació:
+0 Vetllaran pel seu correcte ús en els comunicacions.
+
+0 Faran únicament comunicacions policials.
+
+0 Es responsabilitzaran de la formació continua del seu personal.
+
+0 S'identificaran de manera clara i concisa amb els noms d'indicatius assignats.
+
+0 S'han d'utilitzar:
+
+. Els codis de comunicacions: xifres de dos dígits indicatives de funcions, situacions o resultats
+d'actuacions
+
+. Els indicatius homologats, representatius de les diferents dotacions policials
+. El codi fonètic intemacional
+Q Les comunicacions, indicacions i ordres que es transmetin per xarxa:
+a S'han de fer sempre en català
+. S'ha d'utilitzar un llenguatge impersonal i el tractament de vostè
+
+. S'ha de respectar un ordre de prioritat i la jerarquia pròpia dels cossos policials
+
+(ll Pages
+
+Número: 2024-0008 Data: 18/09/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 39 de 86
+
+LL
+0)
+Y
+xx
+3
+z
+É
+on
+La
+X
+Ei
+LL
+nm
+LL
+I
+Z
+E
+xX
+5
+o
+o
+
+5)
+
+io
+he)
+S
+he
+
+Q
+6
+
+Verificació: https://vilamajor.eadministracio.cat/
 
 <!-- pàgina 40 -->
 

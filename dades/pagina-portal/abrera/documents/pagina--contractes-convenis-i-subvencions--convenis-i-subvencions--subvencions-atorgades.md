@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 2856
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Pla estratègic subvencions 2024 a 2027](https://seu-e.cat/documents/10672388/15778487/Pla+estrat%C3%A8gic+subvencions+2024+a+2027/e9ffb119-69e6-437f-aa02-ed75aa30c380)
 

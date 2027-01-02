@@ -4,52 +4,75 @@ tipus: "pagina-portal"
 classe: "document"
 seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "43126"
-titol: "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva de modificació pressupostària — 4/19 (BOPT 0)"
+titol: "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva de modificació pressupostària — 4/19 (BOPT)"
 url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190516&anyp=2019&num=04362&v=i"
 data: "2019-05-16"
 pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20190516&anyp=2019&num=04362&v=i"
 fitxa: "https://cido.diba.cat/normativa_local/8329567"
 pagines: 1
-paraules: 307
-extraccio: "text-natiu"
+paraules: 358
+extraccio: "ocr"
 motor: "6"
 ---
 <!-- pàgina 1 -->
 
-# **AJUNTAMENT DE LA RIERA DE GAIÀ** 
+ts
 
-# **ANUNCI D’APROVACIÓ DEFINITIVA** 
+3
 
-El Ple de l’Aju ta e t de la Rie a de Gaià, e sessió o di à ia de data de a ç de va ap ova i i ial e t l’e pedie t de odifi a ió de èdit / pe incorporació de romanent de èdit d’e e i is a te io s i ai a pe a ul·la ió de crèdits _,_ el qual es va exposar al públic segons anunci inserit al BOP del dia 5 d’a il del 2019 CVE 2019-03096. 
+AJUNTAMENT DE LA RIERA DE GAIÀ
+ANUNCI D'APROVACIÓ DEFINITIVA
 
-<mark>Have t t a s o egut el te i i legal d’e posi ió de ui ze dies se se ue e a uest Aju ta e t s’i te posessi  e la a io s, e  o se üè ia, sego s els a o ds d’ap ova ió i i ial, s’eleve a defi itius pu li a t-se uns resums a nivell de capítols.</mark> 
+El Ple de l'Ajuntament de la Riera de Gaià, en sessió ordinària de data 20 de març de
+2019 va aprovar inicialment l'expedient de modificació de crèdit 4/2019 per
+incorporació de romanent de crèdit d'exercicis anteriors i baixa per anul-lació de
+crèdits, el qual es va exposar al públic segons anunci inserit al BOP del dia 5 d'abril del
 
-||**DES**|**PESES**||
-|---|---|---|---|
-|**capítol**|**crèdits inicials**|**modificacions de**<br>**crèdit**|**crèdits definitius**|
-|1| . , €| . , €|** . , €**|
-|2| . , €||** . , €**|
-|3| . , €||** . , €**|
-|4| . , €||** . , €**|
-|5|||** , €**|
-|6| . , €| . , €|** . , €**|
-|7|||** , €**|
-|8|||** , €**|
-|9|||** , €**|
-|**TOTAL**|** . . , €**|** . , €**|** . . , €**|
-||**INGR**|**ESSOS**<br>||
-|**capítol**|**previsions inicials**|**modificacions de**<br>**crèdit**|**previsions**<br>**definitives**|
-|1| . , €||** . , €**|
-|2| . , €||** . , €**|
-|3| . , €||** . , €**|
-|4| . , €||** . , €**|
-|5| . , €||** . , €**|
-|6| , €||** , €**|
-|7| . , €|- . , €|** . , €**|
-|8|| . , €|** . , €**|
-|9|||** , €**|
-|**TOTAL**|** . . , €**|** . , €**|** . . , €**|
+2019 CVE 2019-03096.
 
+Havent transcorregut el termini legal d'exposició de quinze dies sense que en aquest
+Ajuntament s'interposessin reclamacions,
 
-Co t a l’ap ova ió defi itiva, les pe so es legiti ades pod a i te posa  e u s contenciós administratiu davant la Sala Contenciosa Administrativa del Tribunal Supe io de Justí ia de Catalu a, e el te i i de dos esos des de l’e de à de la pu li a ió d’a uest a u i. La Riera de Gaià 6 de maig de 2019. L’Al alde Jaume Casas i Sordé
+en consequència, segons els acords
+
+d'aprovació inicial, s'eleven a definitius publicant-se uns resums a nivell de capítols.
+
+DESPESES
+modificacions de
+capítol crèdits inicials crèdit crèdits definitius
+1 409.825,83 € 8.800,00 € 418.625,83 €
+2 823.059,78 € 823.059,78 €
+3 3.502,00 € 3.502,00 €
+4 196.650,00 € 196.650,00 €
+5 0,00 €
+6 371.050,88 € 13.456,26 € 384.507,14 €
+7 0,00 €
+8 0,00 €
+9 0,00 €
+TOTAL 1.804.088,49 € 22.256,26 € 1.826.344,75 €
+INGRESSOS
+modificacions de previsions
+capítol previsions inicials crèdit definitives
+1 593.205,79 € 593.205,79 €
+2 15.000,00 € 15.000,00 €
+3 392.322,00 € 392.322,00 €
+4 450.498,68 € 450.498,68 €
+5 3.078,96 € 3.078,96 €
+6 2,00 € 2,00 €
+7 349.981,06 € -6.059,51 € 343.921,55 €
+8 28.315,/7 € 28.315,77 €
+9 0,00 €
+TOTAL 1.804.088,49 € 22.256,26 € 1.826.344,75 €
+
+Contra l'aprovació definitiva, les persones legitimades podran interposar recurs
+contenciós administratiu davant la Sala Contenciosa Administrativa del Tribunal
+Superior de Justícia de Catalunya, en el termini de dos mesos des de l'endemà de la
+
+publicació d'aquest anunci.
+La Riera de Gaià 6 de maig de 2019.
+
+L'Alcalde
+Jaume Casas i Sordé
+
+GBOP T Butlletí Oficial de la Província de Tarragona J Data 16-05-2019/ CVE 2019-04362 J.— Pàg. 1-1 / https://dipta.cat/ebop/ A DiputacióTarragona
 

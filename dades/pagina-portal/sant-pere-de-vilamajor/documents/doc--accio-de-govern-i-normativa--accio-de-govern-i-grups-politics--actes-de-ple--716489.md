@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2019/37d51696-c470-44fb-a492-568c
 data: "2019"
 pdf: "https://media.seu-e.cat/acteca/823460009/2019/37d51696-c470-44fb-a492-568c9e950991/2-%20ACTA%20PLE%2028%20de%20mar%e7%20de%202019.pdf"
 pagines: 37
-paraules: 19693
-extraccio: "text-natiu"
+paraules: 19706
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -773,240 +773,151 @@ La Comissió de Seguiment haurà d’informar de la proposta de resolució a l�
 
 <!-- pàgina 11 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|emprendre.|
-|---|
+emprendre.
+Per tant, la resolució implica:
+e Garantir que ha finalitzat l'assetjament sobre aquesta persona.
+e Informar de la decisió: comunicar per escrit a la persona assetjada i a la persona que ha
+comès l'ofensa què ha ocorregut i com s'ha resolt el problema.
 
+Sisè: Expedient disciplinari
+En els casos pertinents es podrà sol.licitar l'obertura d'un expedient disciplinari per la comissió
+d'una falta molt greu, greu, o lleu d'acord amb els fets provats.
+Setè: Atenció a la persona assetjada
+Si es confirma la situació d'assetjament, l'Ajuntament facilitarà a la persona assetjada suport
+mèdic i psicològic en cas que aquesta així ho sol-liciti.
+Vuitè: Seguiment
+La Comissió haurà de supervisar la situació posterior per assegurar-se que l'assetjament ha
+cessat.
+6. GARANTIES DEL PROCÉS I TERMINIS
+Totes les queixes i denúncies internes seràn tractades amb rigor, rapidesa, imparcialitat i
+confidencialment.
+La persona que presenta una queixa o una denuncia té el dret a:
+e Tenir garanties que aquesta es gestiona amb rapidesa.
+e Fer-se acompanyar per algú de la seva confiança al llarg de tot el procés.
+e Rebre informació de l'evolució de la denuncia.
+e Rebre informació de les accions correctores que en resultaran.
+e Rebre un tractament just.
+La persona acusada d'assetjament té dret a:
+e Estar informada de la queixa/denuncia.
+e Rebre una còpia de la denuncia i respondre.
+e Fer-se acompanyar per algú de la seva confiança al llarg de tot el procés.
+e Rebre informació de l'evolució de la denuncia.
+e Rebre un tractament just.
+7. SANCIONS Il ACCIONS CORRECTIVES
+L'assetjament sexual, l'assetjament per raó de sexe i assetjament psicològic es tractaran com a
+una infracció disciplinària.
+e L'assetjament sexual d'intercanvi o vertical es considera com una falta molt greu.
+e L'assetjament sexual ambiental i l'assetjament per raó de sexe podrà ser valorat com a
+falta greu o molt greu, segons les circumstàncies del cas.
+Tal i com marca l'Estatut dels Treballadors són motiu d'acomiadament disciplinari, entre d'altres,
+"l'assetjament per raó d'origen racial o ètnic, religió o conviccions, discapacitat, edat o orientació
+sexual i l'assetjament sexual o per raó de sexe a l'empresari o a les persones que treballen a
+l'empresa" (art. 54.20).
+Així mateix, la Llei sobre Infraccions i Sancions de l'Ordre Social tipifica com a infracció molt greu
+l'assetjament sexual (art. 8.13) i com a infracció molt greu l'assetjament per raó de sexe (art.
+8.13 bis).
+Les conductes de represalia contra una persona que ha fet una denuncia d'assetjament sexual o
+d'assetjament per raó de sexe o ha col.laborat en la investigació constitueixen una greu infracció
+disciplinària.
+ANNEX I
+CIRCULAR INFORMATIVA
+Assetjament en l'àmbit laboral Ajuntament de Sant Pere de Vilamajor
+1. Què és l'assetjament en l'àmbit laboral2
+L'assetjament dins l'àmbit laboral es pot manifestar en una gran varietat de formes i pot
+afectar tant dones com homes. Pot produir-se entre companys/es (assetjament
+horitzontal), d'un comandament a una persona subordinada (assetjament vertical
+descendent), i per part d'una persona subordinada a un comandament (assetjament
 
-|Per tant, la resolució implica:|
-|---|
+MEALEALAULA RES PE saoseca
 
-
-|<br>Garantir que ha finalitzat|l’assetjament sobre aquesta persona.|
-|---|---|
-
-
-|<br>Informar de la decisió: comunicar per escrit a la persona assetjada i a la persona que ha|
-|---|
-|comès l’ofensa què ha ocorregut i com s’ha resolt el problema.|
-
-
-|Sisè: Expedient disciplinari<br>En els casos pertinents es podrà so|
-|---|
-|d'una falta molt greu, greu, o lleu d'a<br>Setè: Atenció a la persona assetjada|
-
-
-|En els casos pertinents es podrà sol·licitar l'obertura d'un expedient disciplinari per la comissió|
-|---|
-|d'una falta molt greu, greu, o lleu d'acord amb els fets provats.|
-
-
-Si es confirma la situació d’assetjament, l’Ajuntament facilitarà a la persona assetjada suport mèdic i psicològic en cas que aquesta així ho sol·liciti. 
-
-|Vuitè: Seguiment||
-|---|---|
-|<br>La Comissió haurà de supervisar la situació|posterior per assegurar-se que l’assetjament ha|
-|cessat.||
-
-
-|6. GARANTIES DEL PROCÉS I TERMINIS|
-|---|
-
-
-- Totes les queixes i denúncies internes serán tractades amb rigor, rapidesa, imparcialitat i confidencialment. 
-
-La persona que presenta una queixa o una denuncia té el dret a: 
-
-|<br>Tenir garanties que aquesta es gestiona amb rapidesa.|
-|---|
-
-
-|<br>Fer-se acompanyar per algú de la seva confiança al llarg de tot el procés.|
-|---|
-
-
-|<br>Rebre informació de|l’evolució de la denuncia.|
-|---|---|
-
-
-|<br>Rebre informació de les accions correctores que en resultaran.|
-|---|
-
-
-|<br>Rebre un|tractament just.|
-|---|---|
-
-
-|La persona acusada d’assetjament té dret a:|
-|---|
-
-
-|<br>Estar|informada de la queixa/denuncia.|
-|---|---|
-
-
-|<br>Rebre una còpia de|la denuncia i respondre.|
-|---|---|
-
-
-|<br>Fer-se acompanyar per algú de la seva confiança al llarg de tot el procés.|
-|---|
-
-
-|<br>Rebre informació de|l’evolució de la denuncia.|
-|---|---|
-
-
-- Rebre un tractament just. 
-
-|7. SANCIONS I ACCIONS CORRECTIVES|
-|---|
-
-
-|L’assetjament sexual, l’assetjament per raó de sexe i assetjament psicològic es tractaran com a<br>una infracció disciplinària.|
-|---|
-
-
-|<br>L’assetjament sexual d’intercanvi o vertical es considera com una falta molt greu.|
-|---|
-
-
-|<br>L’assetjament sexual ambiental i l’assetjament per raó de sexe podrà ser valorat com a<br>falta greu o molt greu, segons les circumstàncies del cas.|
-|---|
-
-
-|Tal i com marca l’Estatut dels Treballadors són motiu d’acomiadament disciplinari, entre d’altres,|
-|---|
-|“l’assetjament per raó d’origen racial o ètnic, religió o conviccions, discapacitat, edat o orientació<br>sexual i l’assetjament sexual o per raó de sexe a l’empresari o a les persones que treballen a|
-|l’empresa” (art. 54.2g).|
-
-
-|Així mateix, la Llei sobre Infraccions i Sancions de l’Ordre Social tipifica com a infracció molt greu|
-|---|
-|l’assetjament sexual (art. 8.13) i com a infracció molt greu l’assetjament per raó de sexe (art.<br>8.13 bis).|
-
-
-|Les conductes de represalia contra una persona que ha fet una denuncia d’assetjament sexual o|
-|---|
-|d’assetjament per raó de sexe o ha col.laborat en la investigació constitueixen una greu infracció<br>disciplinària.|
-
-
-|ANNEX I|
-|---|
-|CIRCULAR INFORMATIVA|
-|Assetjament en l’àmbit laboral Ajuntament de Sant Pere de Vilamajor|
-
-
-|1. Què és l’assetjament en l’àmbit laboral?|
-|---|
-
-
-|L’assetjament dins l’àmbit laboral es pot manifestar en una gran varietat de formes i pot|
-|---|
-|afectar tant dones com homes. Pot produir-se entre companys/es (assetjament|
-|horitzontal); d’un comandament a una persona subordinada (assetjament vertical|
-|descendent); i per part d’una persona subordinada a un comandament (assetjament|
+Codi Validació: 7SM9X6LJMVV7/4DGS2GDS9C74A43 / Verificació: http://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 11 de 37
 
 <!-- pàgina 12 -->
 
-|**Ajuntament de Sant Pere de Vilamajor**|
-|---|
+Ajuntament de Sant Pere de Vilamajor
 
+vertical ascendent).
 
-|vertical ascendent).|
-|---|
+2. Tipus d'assetjament:
 
+3.
 
-|2. Tipus d’assetjament:|
-|---|
+a. L'assetjament per raó de sexe és la situació on es produeix un comportament no
+desitjat relacionat amb el sexe d'una persona.
 
+b. L'assetjament sexual és la situació en la qual es produeix un comportament no
+desitjat d'índole sexual.
 
-|a. L’assetjament per raó de sexe és la situació on es produeix un comportament no<br>desitjat relacionat amb el sexe d’una persona.|
-|---|
+c. L'assetjament psicològic és la pràctica continuada de violència psicològica, també
+anomenada mobbing.
+Què no és assetjament2
 
+Quan es busca millorar el treball.
 
-|b. L’assetjament sexual és la<br>desitjat d’índole sexual.|situació en la qual es produeix un comportament no|
-|---|---|
+Autoritarisme excessiu.
 
+Aquella activitat laboral que per si mateixa comporta un aillament de la persona
+treballadora.
 
-|c. L’assetjament psicològic és la pràctica continuada de violència psicològica, també<br>anomenada mobbing.|
-|---|
+Falta de comunicació.
 
+Friccions o tensions puntuals
 
-|3. Què no és assetjament?|
-|---|
-|Quan es busca millorar el treball.|
-|Autoritarisme excessiu.|
+4. Actuacions de l'Ajuntament per la prevenció de l'assetjament en l'àmbit laboral:
 
+Declaració institucional on es manifesta la negativa de tolerar qualsevol comportament o
+conducta d'assetjament, defensant el dret de tot el personal a ésser tractat amb dignitat i
+on s'indica de forma explícita que els comportaments d'assetjament no es permetran.
+Desenvolupament d'un protocol d'actuació que identifica les situacions d'assetjament i
+informa del procediment a seguir per la víctima davant una Situació d'aquest tipus,
+assegurant la serietat i la confidencialitat, així com la protecció davant de possibles
+represàlies.
 
-|Aquella activitat laboral que per si mateixa comporta un aïllament de la persona<br>treballadora.|
-|---|
+En aquest protocol s'ha creat la figura de la persona de referència, que és aquella
+persona que ha estat designada per part de l'Ajuntament per rebre les denúncies del
+personal sobre qualsevol posible situación d'assetjament en l'àmbit laboral.
 
+Programa d'informació i formació dirigida al personal sobre els aspectes d'assetjament
+en l'àmbit laboral.
 
-|Falta de comunicació.|
-|---|
+Establiment de normes aplicadores de sanció.
 
+5. Què fer Si et trobes en una situació d'assetjament
 
-|Friccions o tensions puntuals|
-|---|
+Si consideres que estàs patint una situació d'assetjament has d'informar de la situació a
+la persona de referència que estableix aquest protocol.
 
+Ella t'informarà sobre els teus drets i obligacions i les diferents opcions per procedir amb
+la resolució del problema.
 
-|4. Actuacions de l’Ajuntament per la prevenció de l’assetjament en l’àmbit laboral:|
-|---|
-|<br>Declaració institucional on es manifesta la negativa de tolerar qualsevol comportament o|
-|conducta d'assetjament, defensant el dret de tot el personal a ésser tractat amb dignitat i|
-|on s'indica de forma explícita que els comportaments d'assetjament no es permetran.|
+La denúncia haurà de dirigir-se a la persona de referència per escrit. Aquesta, realitzarà
+els tràmits oportuns, i, Si s'escau, activarà el protocol prèvia autorització signada de la
+persona denunciant, garantint la confidencialitat en tot moment.
 
+Les persones de referència a l'Ajuntament de Sant Pere de Vilamajor seran:
 
-|<br>Desenvolupament d’un protocol d'actuació que identifica les situacions d'assetjament i<br>informa del procediment a seguir per la víctima davant una situació d'aquest tipus,<br>assegurant la serietat i la confidencialitat, així com la protecció davant de possibles<br>represàlies.|
-|---|
+Nom, cognom i àrea
 
+Regidor de l'Àrea d'Igualtat o Serveis Socials.
 
-|<br>En aquest protocol s'ha creat la figura de la persona de referència, que és aquella|
-|---|
-|persona que ha estat designada per part de l’Ajuntament per rebre les denúncies del|
-|personal sobre qualsevol posible situación d’assetjament en l’àmbit laboral.|
+Delegats Sindicals de l'Ajuntament
 
+ANNEX II
+DENÚNCIA PER SITUACIÓ D'ASSETJAMENT
 
-|<br>Programa d'informació i formació dirigida al personal sobre els aspectes d’assetjament|
-|---|
-|en l’àmbit laboral.|
-|<br>Establiment de normes aplicadores de sanció.|
+Nom i cognoms de la persona denunciant
 
+MEALEALAULA RES PE saoseca
 
-|5. Què fer si et trobes en una situació d’assetjament?|
-|---|
-|Si consideres que estàs patint una situació d’assetjament has d’informar de la situació a<br>la persona de referència que estableix aquest protocol.<br> Ella t’informarà sobre els teus drets i obligacions i les diferents opcions per procedir amb<br>la resolució del problema.|
+Nom i cognoms i posició laboral de la pressumpta persona assetjada
 
+Descripció dels fets
 
-|La denúncia haurà de dirigir-se a la persona de referència per escrit. Aquesta, realitzarà|
-|---|
-|els tràmits oportuns, i, si s’escau, activarà el protocol prèvia autorització signada de la<br>persona denunciant, garantint la confidencialitat en tot moment.<br>|
-|Les persones de referència a l’Ajuntament de Sant Pere de Vilamajor seran:|
-|Nom, cognom i àrea|
-
-
-|Regidor de l’Àrea d’Igualtat o Serveis Socials.|
-|---|
-|Delegats Sindicals de l’Ajuntament|
-
-
-|ANNEX II|
-|---|
-|DENÚNCIA PER SITUACIÓ D’ASSETJAMENT|
-
-
-|Nom i cognoms de la persona denunciant|
-|---|
-
-
-|Nom i cognoms i posició laboral de la pressumpta persona assetjada|
-|---|
-
-
-|Descripció dels fets|
-|---|
+Codi Validació: 7SM9X6LJMVV7/4DGS2GDS9C74A43 J Verificació: http://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 12 de 37
 
 <!-- pàgina 13 -->
 

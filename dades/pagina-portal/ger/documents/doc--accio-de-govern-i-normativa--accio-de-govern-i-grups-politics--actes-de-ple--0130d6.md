@@ -6,11 +6,11 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707890004/2019/3dd40464-0b51-4fbd-8746-95cfd9c6fe47/20190626_ACTA%20DEL%20PLE%202019-0005%20[Esborrany%20d%27acta].pdf"
-data: "2019"
+data: "2019-06-26"
 pdf: "https://media.seu-e.cat/acteca/1707890004/2019/3dd40464-0b51-4fbd-8746-95cfd9c6fe47/20190626_ACTA%20DEL%20PLE%202019-0005%20[Esborrany%20d%27acta].pdf"
 pagines: 15
-paraules: 2612
-extraccio: "text-natiu"
+paraules: 2798
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -256,7 +256,20 @@ PRIMER.- Determinar la composició de la comissió especial de comptes, que esta
 
 <!-- pàgina 5 -->
 
-# **Ajuntament de Ger**
+-—
+
+Ajuntament de Ger
+
+En aquest acte, el sr. Alcalde dicta el Decret de l'Alcaldia núm. 94/2019, de 20 de juny, de nomenament dels memb
+Junta de Govern Local, quin contintu és el segient:
+
+ELLA RR DES PLE ren
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+Codi Validació: 64QY4Y QSMSJNLXHR3XDDFNHLD / Verificació: http://ajger.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 5 de 15
 
 <!-- pàgina 6 -->
 
@@ -272,7 +285,18 @@ PRIMER.- Determinar la composició de la comissió especial de comptes, que esta
 
 <!-- pàgina 7 -->
 
-# **Ajuntament de Ger**
+GL 8p / euifed J euonse59 oo1gndse euuoyeyeld el 8p sep jusvueoiUQN09J9 JLUBIS JUSLUNIOQ
+Reo'ovensiu1upes 196/e//:d14 :019E91U9A J Q'IHN4QOXEMHXINCSNSOAVADY9 :09EPUEA IPOJ
+
+Ge B8dV59V MHXALALALXLALALA
+
+Ajuntament de Ger
+
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
+
+El Ple es dona per assabentat.
 
 <!-- pàgina 8 -->
 
@@ -307,7 +331,16 @@ PRIMER.- Determinar la composició de la comissió especial de comptes, que esta
 
 <!-- pàgina 12 -->
 
-# **Ajuntament de Ger**
+GL 8p ZL euibed J euonse5 oolgndse euvoyejeid el 8p sep jusvueoiuQN09/9 JLUBIS JUSLUNIOQ
+Res'opensiunupes 196/e//:d14 :019E91U9A J Q'IHN4QOXEMHX INT SNSDAVYADY9 :0I9EPUEN IPOJ
+
+Ge B8dV59V MHXALALALXLALALA
+
+Ajuntament de Ger
+
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
 
 <!-- pàgina 13 -->
 

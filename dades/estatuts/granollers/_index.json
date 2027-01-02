@@ -14,15 +14,15 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts",
   "portal": "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2027-01-02",
  "resum": {
-  "total": 36,
-  "amb_text": 36,
+  "total": 41,
+  "amb_text": 41,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 69,
+  "pagines": 83,
   "ocr": 18,
   "pendents": 0
  },
@@ -45,7 +45,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/136858"
+   "fitxa": "https://cido.diba.cat/normativa_local/136858",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-0fab71",
@@ -64,7 +65,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6361495"
+   "fitxa": "https://cido.diba.cat/normativa_local/6361495",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "ET-2016-35ce03",
+   "titol": "Estatuts de Roca Umbert, Fàbrica de les Arts, SL — Aprovació definitiva. Canvi de nom — Text íntegre (BOPB)",
+   "data": "2016-06-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016010682.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016010682.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/ET-2016-35ce03.md",
+   "pagines": 10,
+   "paraules": 5756,
+   "sha256": "47d1adcea138bd39",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6361495",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-dbaad3",
@@ -83,7 +105,29 @@
    "finestra": null,
    "pagines_text": 10,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6361495"
+   "fitxa": "https://cido.diba.cat/normativa_local/6361495",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "ET-2016-08eec2",
+   "titol": "Estatuts de Roca Umbert, Fàbrica de les Arts, SL — Aprovació definitiva. Canvi de nom (BOPB)",
+   "data": "2016-06-08",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016009278.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016009278.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/ET-2016-08eec2.md",
+   "pagines": 1,
+   "paraules": 286,
+   "sha256": "cf5c6f0de19261b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6361495",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-ea43ce",
@@ -102,7 +146,29 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6361495"
+   "fitxa": "https://cido.diba.cat/normativa_local/6361495",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "ET-2016-83c703",
+   "titol": "Estatuts de Roca Umbert, Fàbrica de les Arts, SL — Aprovació inicial. Canvi de nom (BOPB)",
+   "data": "2016-05-09",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016007336.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016007336.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/ET-2016-83c703.md",
+   "pagines": 1,
+   "paraules": 272,
+   "sha256": "d20b1262018e3bb0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6361495",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-c9096e",
@@ -121,15 +187,17 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6361495"
+   "fitxa": "https://cido.diba.cat/normativa_local/6361495",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
-   "id": "ET-2016-acd015",
-   "titol": "Estatuts de Granollers Mercat — Correcció d'errades — Anunci 22/01/2013 (BOPB 0)",
+   "id": "ET-2016-6e8a3a",
+   "titol": "Estatuts de Granollers Mercat — Correcció d'errades — Anunci 22/01/2013 (BOPB)",
    "data": "2016-05-05",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016006915.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016006915.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "fitxer": "documents/ET-2016-acd015.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016006915.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016006915.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/ET-2016-6e8a3a.md",
    "pagines": 1,
    "paraules": 192,
    "sha256": "7a9d13eb22a92cb8",
@@ -140,7 +208,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/136858"
+   "fitxa": "https://cido.diba.cat/normativa_local/136858",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "ET-2016-c7ab89",
+   "titol": "Estatuts de Roca Umbert, Fàbrica de les Arts, SL — Aprovació inicial. Canvi de nom (BOPB)",
+   "data": "2016-04-14",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&04/022016005411.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&04/022016005411.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/ET-2016-c7ab89.md",
+   "pagines": 1,
+   "paraules": 279,
+   "sha256": "f360dfffb2d1533e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6361495",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2016-1c18e5",
@@ -159,15 +248,17 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6361495"
+   "fitxa": "https://cido.diba.cat/normativa_local/6361495",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
-   "id": "ET-2016-5e0a1c",
-   "titol": "Estatuts de Granollers Mercat — Aprovació definitiva de modificació — Article 26 (BOPB 0)",
+   "id": "ET-2016-921c4b",
+   "titol": "Estatuts de Granollers Mercat — Aprovació definitiva de modificació — Article 26 (BOPB)",
    "data": "2016-03-11",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003483.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003483.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "fitxer": "documents/ET-2016-5e0a1c.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003483.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&03/022016003483.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/ET-2016-921c4b.md",
    "pagines": 1,
    "paraules": 501,
    "sha256": "4a7d0611aa111e9f",
@@ -178,15 +269,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/136858"
+   "fitxa": "https://cido.diba.cat/normativa_local/136858",
+   "revisat_obsolet": null
   },
   {
-   "id": "ET-2016-b8e291",
-   "titol": "Estatuts de Granollers Mercat — Aprovació inicial de modificació (BOPB 0)",
+   "id": "ET-2016-a8e549",
+   "titol": "Estatuts de Granollers Mercat — Aprovació inicial de modificació (BOPB)",
    "data": "2016-01-21",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000186.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000186.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "fitxer": "documents/ET-2016-b8e291.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000186.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&01/022016000186.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/ET-2016-a8e549.md",
    "pagines": 1,
    "paraules": 315,
    "sha256": "7c39011cd050ab5b",
@@ -197,7 +289,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/136858"
+   "fitxa": "https://cido.diba.cat/normativa_local/136858",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2015-cf68cb",
@@ -216,7 +309,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6124481"
+   "fitxa": "https://cido.diba.cat/normativa_local/6124481",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "ET-2015-099ada",
+   "titol": "Estatuts de Granollers Promocions, SA — Aprovació inicial de modificació (BOPB)",
+   "data": "2015-07-14",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018171.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&07/022015018171.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/ET-2015-099ada.md",
+   "pagines": 1,
+   "paraules": 313,
+   "sha256": "0cbd31852382a072",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/6124481",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2015-1cf71d",
@@ -235,15 +349,17 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6124481"
+   "fitxa": "https://cido.diba.cat/normativa_local/6124481",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
-   "id": "ET-2013-5250b6",
-   "titol": "Estatuts de Granollers Mercat — Aprovació inicial de modificació (BOPB 0)",
+   "id": "ET-2013-1ce716",
+   "titol": "Estatuts de Granollers Mercat — Aprovació inicial de modificació (BOPB)",
    "data": "2013-01-22",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000586.pdf&ec7fc53234a6d3b9219d40a12fd93257cdc0de3c78ba0f65f1027926f4e811be",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000586.pdf&ec7fc53234a6d3b9219d40a12fd93257cdc0de3c78ba0f65f1027926f4e811be",
-   "fitxer": "documents/ET-2013-5250b6.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000586.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&01/022013000586.pdf&d3b6a66ed0d0e4398200188c7244e614ccf15466492025cd3e1c48d06db5d1a1",
+   "fitxer": "documents/ET-2013-1ce716.md",
    "pagines": 1,
    "paraules": 202,
    "sha256": "7da5fa8c3e76af85",
@@ -254,7 +370,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/136858"
+   "fitxa": "https://cido.diba.cat/normativa_local/136858",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2012-eab1d7",
@@ -273,15 +390,16 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/415557"
+   "fitxa": "https://cido.diba.cat/normativa_local/415557",
+   "revisat_obsolet": null
   },
   {
-   "id": "ET-2012-953be9",
-   "titol": "Estatuts del Consell Escolar Municipal — Aprovació inicial de modificació (BOPB 0)",
+   "id": "ET-2012-a435dd",
+   "titol": "Estatuts del Consell Escolar Municipal — Aprovació inicial de modificació (BOPB)",
    "data": "2012-09-19",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&09/022012020772.pdf&b20646aae875cf628f0f5c0f0096c0bfabccbc1887766c2e5148e6b69d2e2725",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&09/022012020772.pdf&b20646aae875cf628f0f5c0f0096c0bfabccbc1887766c2e5148e6b69d2e2725",
-   "fitxer": "documents/ET-2012-953be9.md",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&09/022012020772.pdf",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&09/022012020772.pdf&50da5e18a87264522341db3c5ac615dbc256f0e9fff7e286ea21c39c8fef564b",
+   "fitxer": "documents/ET-2012-a435dd.md",
    "pagines": 1,
    "paraules": 282,
    "sha256": "4b31173429816ac8",
@@ -292,7 +410,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/415557"
+   "fitxa": "https://cido.diba.cat/normativa_local/415557",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2009-4a63ff",
@@ -311,7 +430,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/202108"
+   "fitxa": "https://cido.diba.cat/normativa_local/202108",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2009-091216",
@@ -330,7 +450,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/327653"
+   "fitxa": "https://cido.diba.cat/normativa_local/327653",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2009-9662dd",
@@ -349,7 +470,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/327653"
+   "fitxa": "https://cido.diba.cat/normativa_local/327653",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2008-08f807",
@@ -368,7 +490,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/202108"
+   "fitxa": "https://cido.diba.cat/normativa_local/202108",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2006-9f673f",
@@ -387,7 +510,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/202108"
+   "fitxa": "https://cido.diba.cat/normativa_local/202108",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2006-10bbfd",
@@ -406,7 +530,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/202108"
+   "fitxa": "https://cido.diba.cat/normativa_local/202108",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2005-a48a18",
@@ -425,7 +550,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/136858"
+   "fitxa": "https://cido.diba.cat/normativa_local/136858",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2004-0d8662",
@@ -444,7 +570,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/136858"
+   "fitxa": "https://cido.diba.cat/normativa_local/136858",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2004-fc0a4d",
@@ -463,7 +590,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/70660"
+   "fitxa": "https://cido.diba.cat/normativa_local/70660",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2003-d96caf",
@@ -482,7 +610,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/70660"
+   "fitxa": "https://cido.diba.cat/normativa_local/70660",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2002-90fa43",
@@ -501,7 +630,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/25138"
+   "fitxa": "https://cido.diba.cat/normativa_local/25138",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2002-5c0c27",
@@ -520,7 +650,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/25138"
+   "fitxa": "https://cido.diba.cat/normativa_local/25138",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-e47f30",
@@ -539,7 +670,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/5500"
+   "fitxa": "https://cido.diba.cat/normativa_local/5500",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-f90a9d",
@@ -558,7 +690,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7173453"
+   "fitxa": "https://cido.diba.cat/normativa_local/7173453",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-c2f9f9",
@@ -577,7 +710,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7173453"
+   "fitxa": "https://cido.diba.cat/normativa_local/7173453",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-924449",
@@ -596,7 +730,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4787"
+   "fitxa": "https://cido.diba.cat/normativa_local/4787",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-8d46c5",
@@ -615,7 +750,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4788"
+   "fitxa": "https://cido.diba.cat/normativa_local/4788",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2001-271060",
@@ -634,7 +770,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4787"
+   "fitxa": "https://cido.diba.cat/normativa_local/4787",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2000-4550d1",
@@ -653,7 +790,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4780"
+   "fitxa": "https://cido.diba.cat/normativa_local/4780",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-2000-7e1f14",
@@ -672,7 +810,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/4780"
+   "fitxa": "https://cido.diba.cat/normativa_local/4780",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-1998-3ad691",
@@ -691,7 +830,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73852"
+   "fitxa": "https://cido.diba.cat/normativa_local/73852",
+   "revisat_obsolet": null
   },
   {
    "id": "ET-1998-785556",
@@ -710,7 +850,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/73852"
+   "fitxa": "https://cido.diba.cat/normativa_local/73852",
+   "revisat_obsolet": null
   }
  ]
 }

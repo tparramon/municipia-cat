@@ -1,0 +1,362 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--427832"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08110"
+titol: "Pressupost despeses resum per capítols"
+url: "https://www.ajmalgrat.cat/media/repository/documents_oficials/pressupostos/pressupostos_2022/per_classificacio_organica_resum_per_capitols.pdf"
+pdf: "https://www.ajmalgrat.cat/media/repository/documents_oficials/pressupostos/pressupostos_2022/per_classificacio_organica_resum_per_capitols.pdf"
+pagines: 20
+paraules: 1176
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+_Data obtenció 25/11/2021 10:18:58 Pàg. 1_ 
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**10**<br>ALCALDIA - ÒRGANS DE GOVERN||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|555.125,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|41.200,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|45.625,00|
+||_Total Orgànica. . . . ._|641.950,00|
+
+<!-- pàgina 2 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**11**<br>SERVEIS GENERALS||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|968.400,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|559.875,00|
+|**6**|INVERSIONS REALS.|388.275,00|
+|**8**|ACTIUS FINANCERS.|36.000,00|
+||_Total Orgànica. . . . ._|1.952.550,00|
+
+<!-- pàgina 3 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**12**<br>SERVEIS ECONÒMICS||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|480.000,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|414.650,00|
+|**3**|DESPESES FINANCERES.|24.000,00|
+||_Total Orgànica. . . . ._|918.650,00|
+
+<!-- pàgina 4 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**14**<br>INSERCIÓ LABORAL, IGUALTAT, LGTBI i BARRIS||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|167.675,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|107.075,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|1.000,00|
+||_Total Orgànica. . . . ._|275.750,00|
+
+<!-- pàgina 5 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**15**<br>PARTICIPACIÓ CIUTADANA I COMUNICACIÓ||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|153.900,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|86.675,00|
+|**6**|INVERSIONS REALS.|100.000,00|
+||_Total Orgànica. . . . ._|340.575,00|
+
+<!-- pàgina 6 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**21**<br>URBANISME||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|551.325,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|82.525,00|
+|**6**|INVERSIONS REALS.|1.500.850,00|
+||_Total Orgànica. . . . ._|2.134.700,00|
+
+<!-- pàgina 7 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**22**<br>HABITATGE I PROJECTES URBANS||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|152.400,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|1.100,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|27.100,00|
+||_Total Orgànica. . . . ._|180.600,00|
+
+<!-- pàgina 8 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**23**<br>MEDI AMBIENT||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|83.125,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|1.961.500,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|20.100,00|
+|**6**|INVERSIONS REALS.|120.150,00|
+||_Total Orgànica. . . . ._|2.184.875,00|
+
+<!-- pàgina 9 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**30**<br>CULTURA||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|285.900,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|435.575,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|44.775,00|
+|**6**|INVERSIONS REALS.|1.180.375,00|
+|**7**|TRANSFERÈNCIES DE CAPITAL.|10.000,00|
+||_Total Orgànica. . . . ._|1.956.625,00|
+
+<!-- pàgina 10 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**31**<br>PATRIMONI ARXIU I PUBLICACIONS||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|137.000,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|74.400,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|3.000,00|
+||_Total Orgànica. . . . ._|214.400,00|
+
+<!-- pàgina 11 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**40**<br>ESPORTS||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|245.075,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|319.675,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|45.100,00|
+|**6**|INVERSIONS REALS.||
+||_Total Orgànica. . . . ._|609.850,00|
+
+<!-- pàgina 12 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**50**<br>JOVENTUT||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|35.800,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|91.025,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|17.000,00|
+|**6**|INVERSIONS REALS.|200.000,00|
+||_Total Orgànica. . . . ._|343.825,00|
+
+<!-- pàgina 13 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**65**<br>SERVEIS A LA PERSONA||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|210.950,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|50.000,00|
+||_Total Orgànica. . . . ._|260.950,00|
+
+<!-- pàgina 14 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**70**<br>ACCIÓ SOCIAL I CIUTADANIA||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|426.700,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|735.425,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|154.500,00|
+||_Total Orgànica. . . . ._|1.316.625,00|
+
+<!-- pàgina 15 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**74**<br>SOLIDARITAT-IGUALTAT DE GÈNERE-GENT GRA||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|50.350,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|32.500,00|
+||_Total Orgànica. . . . ._|82.850,00|
+
+<!-- pàgina 16 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**76**<br>EDUCACIÓ||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|380.800,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|654.650,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|11.500,00|
+|**6**|INVERSIONS REALS.|30.200,00|
+||_Total Orgànica. . . . ._|1.077.150,00|
+
+<!-- pàgina 17 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**80**<br>SERVEIS EN EL TERRITORI||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|1.656.625,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|2.325.325,00|
+|**6**|INVERSIONS REALS.|660.000,00|
+||_Total Orgànica. . . . ._|4.641.950,00|
+
+<!-- pàgina 18 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**90**<br>SEGURETAT CIUTADANA||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|3.597.500,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|562.525,00|
+|**6**|INVERSIONS REALS.|45.300,00|
+||_Total Orgànica. . . . ._|4.205.325,00|
+
+<!-- pàgina 19 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**91**<br>COMERÇ I TURISME||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**1**|DESPESES DE PERSONAL.|190.500,00|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|195.450,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|45.500,00|
+|**6**|INVERSIONS REALS.||
+|**7**|TRANSFERÈNCIES DE CAPITAL.|19.925,00|
+||_Total Orgànica. . . . ._|451.375,00|
+
+<!-- pàgina 20 -->
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+
+**PRESSUPOST DE DESPESES 2022** (AVANTPROJECTE) 
+
+# **Resum per CAPÍTOLS** 
+
+|Cl. Orgànica|**96**<br>SANITAT||
+|---|---|---|
+|CAPÍTOL|DENOMINACIÓ ECONÒMICA|CRÈDITS INICIALS|
+|**2**|DESPESES CORRENTS EN BÉNS I SERVEIS.|124.500,00|
+|**4**|TRANSFERÈNCIES CORRENTS.|900,00|
+||_Total Orgànica. . . . ._|125.400,00|
+||_Total general_|23.915.975,00|
+

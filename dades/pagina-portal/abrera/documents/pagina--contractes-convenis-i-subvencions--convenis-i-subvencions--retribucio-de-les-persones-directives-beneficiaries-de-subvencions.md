@@ -11,6 +11,6 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 27
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 No consta que existeixi retribució de persones directives en aquelles persones jurídiques que són beneficiàries de subvencions i/o ajuts públics per un import superior a 10.000 euros.

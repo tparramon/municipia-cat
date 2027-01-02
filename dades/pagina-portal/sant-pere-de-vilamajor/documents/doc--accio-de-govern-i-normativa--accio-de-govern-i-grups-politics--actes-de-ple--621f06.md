@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2020/0e83883b-f149-4a37-b3e0-8050
 data: "2020"
 pdf: "https://media.seu-e.cat/acteca/823460009/2020/0e83883b-f149-4a37-b3e0-80503af667c4/ACTA%20DEL%20PLE%202020-0009%2030%20de%20novembre%20de%202020.pdf"
 pagines: 147
-paraules: 59875
-extraccio: "text-natiu"
+paraules: 62314
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -2376,59 +2376,623 @@ Una vegada firmat aquest fitxer es generarà una certificació que identifica el
 
 <!-- pàgina 40 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+indemnització
+Organisme Càrrec Retribució — per assistències
+SI / NO SI / NO
+SI / NO SI / NO
+SI / NO Si / NO
+Si / NO SI/ NO
+SI / NO SI/ NO
+SI / NO SI/ NO
+SI NO SI/ NO
+SI NO SI/ NO
+SI / NO SI/ NO
+Si / NO SI/ NO
+SI/ NO SI/ NO
+Si / NO SI / NO
+SI / NO Si / NO
+SI/ NO Si/ NO
+EJ Res a declarar en aquest epígraf
+3.2 Altres activitats públiques
+3.2.1 Llocs, professions o activitats
+Administració, organisme o Denominació lloc Forma de
+empresa pública Localitat o Càrrec retribució
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+L.J Res a declarar en aquest epígraf
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 40 de 147
 
 <!-- pàgina 41 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Registre d'Interessos
+Secretaria General
+
+3.2.2 Càrrecs en cambres o col-legis professionals
+
+Corporació Localitat Càrrec Retribució Dietal
+I indemnització
+SI/ NO SI/ NO
+SI/ NO Si / NO
+SI / NO SI/ NO
+Li Res a declarar en aquest epígraf
+3.2.3 Percepció de pensions de drets passius o de la Seguretat Social
+Organisme Pagador Concepte
+LI Res a declarar en aquest epígraf
+3.2.4 Altres càrrecs institucionals
+. dieta/
+Organiinstitució càrrec retribució indemnització
+SI / NO Si / NO
+Si / NO SI / NO
+SI / NO SI / NO
+Si / NO SI / NO
+SI/ NO SI / NO
+SI/ NO SI/ NO
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 41 de 147
 
 <!-- pàgina 42 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+L.J Res a declarar en aquest epigraf
+
+3.3 Activitats privades
+
+3.3.1 Activitats per compte propi
+
+Empresa Domicili social Localitat Descripció NIF
+activitat
+LL Res a declarar en aquest epigraf
+3.3.2 Activitats per compte d'altri
+Empresa Domicili social Localitat Descripció NIF
+activitat
+
+LJ Res a declarar en aquest epigraf
+
+3.3.3 Exercici de càrrecs amb funcions de direcció, representació o assessorament de
+
+societats mercantils i civils, fundacions i consorcis amb finalitat lucrativa
+
+Societat, fundació o
+consorci
+
+Domicili social
+
+Activitat privada de
+la societat:
+
+Càrrec
+desenvolupat
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 42 de 147
 
 <!-- pàgina 43 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Registre d'interessos
+Secretaria General
+
+L.J Res a declarar en aquest epígraf
+
+3.3.4 Càrrecs i/o participació superior al 1090 en el capital del/de la declarant, cònjuge o
+persona vinculada amb anàloga relació de convivència afectiva i descendents sobre els que
+s'exerceixi la representació legal, en empreses d'obres, serveis o subministraments,
+qualsevol que sigui la seva naturalesa, concertades amb el sector públic estatal, autonòmic o
+
+local
+
+Empresa Participació
+
+NIF
+
+Titular
+
+Parentiu
+
+Ll) Res a declarar en aquest epigraf
+
+3.4 Qualsevol altra remuneració amb càrrec als pressupostos de les administracions
+
+públiques, els seus organismes o empreses
+
+BELAÀAAEALEEAÀALRAALLLUAÓ EA DES EE
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS J Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 43 de 147
 
 <!-- pàgina 44 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Na mt
+
+Ajuntament de Sant Pere de Vilamajor
+
+4) Observacions, aclariments o ampliació de dades
+
+(localitat i data)
+
+Davant meu:
+El/La Declarant, El/La Secretari/a general
+(nom i cognoms) (nom i cognoms)
+
+D'acord amb el que disposa l'article 5 de la Llei Orgànica 15/1999, de 13 de desembre, de
+Protecció de dades de caràcter personal, us informem que les vostres dades de caràcter
+personal s'incorporaran al fitxer Registre de béns i activitats, del que és responsable
+l'Ajuntament de Sant Pere de Vilamajor i seran objecte de tractament per gestionar i controlar
+les activitats, bens i drets patrimonials dels càrrecs electes i membres no electes de la Junta de
+Govern Local, inscrits en el Registre de béns i activitats, en l'àmbit de les seves funcions, no
+seran cedides a persones físiques i jurídiques públiques o privades sense el vostre
+consentiment o si no ho autoritza una llei.
+
+Podeu exercir els drets d'accés, rectificació, cancel-lació i oposició a través de la plataforma E-
+tram de la pàgina vveb de l'Ajuntament, mitjançant un correu electrònic signat electrònicament,
+presencialment l Oficina d' Atenció al Ciutadà al C/ Nou, 26 de Sant Pere de Vilamajor o en
+qualsevol dels llocs establerts en l'article 38.4 de la Llei 30/1992, de 26 de novembre, de règim
+jurídic de les administracions públiques i del procediment administratiu comú.
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 44 de 147
 
 <!-- pàgina 45 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Registre d'interessos
+Secretaria General
+
+ANNEX II
+
+REGISTRE D'INTERESSOS. SECCIÓ 22 BÉNS PATRIMONIALS
+
+(DECLARACIÓ DE BÈNS I PATRIMONI)
+
+MEMBRES ELECTES:
+
+NOM i COSNOMS .........oeuoouuauauaanaanananamaammanaaanraananansaeamnanaiaminaaianyntonsenenenranmmtniatntnersenaeitnn
+
+Ajuntament .........eueneseeniaienianiieeiereiieieieiinn Càrrec: Alcalde/ssa EL 1/ Regidor/a LI
+Partit Judicial ......................022o00222rèeraaaraaenaanmminamrsaeraiaammnaniaianeninaaatameraemataeaeiaeentmeniaeienrenn
+Data presa possessió / cessament / fi mandat............................ Mandat ........eeeeeeeeo area
+TIPUS DECLARACIÓ :
+
+Presa de possessió / accés càrrec Ll Cessament /fimandato càrrec Li. — variació Li
+
+En compliment del que disposa l'article 75.7 de la Llei reguladora de les bases del règim local, i l'article
+163 del Text refós de la llei municipal i de règim local de Catalunya, aprovat per Decret Legislatiu 2/2003,
+de 28 d'abril, en relació a l'art. 8.1.h) de la Llei estatal 19/2013, de 9 de desembre, i a l'art. 56 de la llei
+autonòmica 19/2014, de 29 de desembre, ambdues de transparència, accés a la informació pública i bon
+govern, formulo ia seguent
+
+DECLARACIÓ:
+
+A. BÉNS IMMOBLES: (Pisos, cases, locals, aparcaments, terrenys, sòl agrícola, i anàlegs)
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 45 de 147
 
 <!-- pàgina 46 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Tipus Ubicació Coeficient Càrregues o Valor cadastral o
+de bé propietat gravàmens — Titol Data/any Valor escripturat
+(població i adreça) adquisició — adquisició
+(especificar) (especificar)
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+L.i Res a declarar en aquest epígraf
+
+B. BÉNS MOBLES:
+
+B.1 VEHICLES
+
+Marca i Model Matrícula Any d'adquisició
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 46 de 147
 
 <!-- pàgina 47 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Registre d'interessos
+Secretaria General
+
+Ll Res a declarar en aquest epígraf
+
+B.2 VALORS REPRESENTATIUS DE LA CESSIÓ A TERCERS DE CAPITALS PROPIS
+(Deute Públic, obligacions, bons, certificats de dipòsits, pagarés i altres valors equivalents)
+
+Descripció
+
+Valoració
+
+Total
+
+Ll Res a declarar en aquest epígraf
+
+B.3 VALORS REPRESENTATIUS DE LA PARTICIPACIÓ EN FONS PROPIS DE QUALSEVOL TIPUS
+
+D'ENTITAT (accions i participacions)
+
+Descripció
+
+Valoració o nombre de títols
+
+(especificar)
+
+Total
+
+El Res a declarar en aquest epigraf
+
+B.4 DIPÒSITS EN COMPTE CORRENT O D'ESTALVI, A LA VISTA O A TERMINI, COMPTES
+
+FINANCERS I ALTRES IMPOSICIONS EN COMPTE
+
+Entitat dipositària
+
+o Titularitat
+
+Saldo actual o saldo
+mitjà
+(especificar)
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 47 de 147
 
 <!-- pàgina 48 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Total
+
+Ll Res a declarar en aquest epígraf
+
+B.5 ALTRES BÉNS I DRETS DE VALOR UNITARI SUPERIOR A 18.000 EUROS
+(embarcacions, aeronaus, joies, objectes d'art, antiguitats, drets de propietat intel-lectual o industrial, etc.)
+
+Import / valor total ..................4.eeaaaaca ea
+
+Especificar:
+
+LI Res a declarar en aquest epígraf
+
+C. ALTRES MANIFESTACIONS RELATIVES A LA MEVA SITUACIÓ PATRIMONIAL/
+OBSERVACIONS
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 48 de 147
 
 <!-- pàgina 49 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Registre d'Interessos
+Secretaria General
+
+REFERÈNCIA A LA LIQUIDACIÓ DELS IMPOSTOS SOBRE LA RENDA, DEL PATRIMONI I SOCIETATS "
+
+Als efectes de l'Impost sobre la Renda de les Persones Físiques, declaro:
+Ll haver procedit a la liquidació per l'impost sobre la Renda de les persones físiques corresponent al
+passat exercici, cosa que SI/NO acredito mitjançant fotocòpia del document d'ingrés o devolució (model
+100) o certificació expedida per l'Agència Tributària.
+
+(1 no haver presentat la declaració corresponent al darrer exercici per no estar obligat/da a fer-ho.
+
+Als efectes de l'impost sobre el Patrimoni, declaro :
+
+EL haver procedit a la liguidació per l'impost corresponent al passat exercici, cosa que acredito aportant
+fotocòpia del document d'ingrés model 714 o certificació expedida per l'Agència Tributària.
+
+LJ no haver presentat la declaració corresponent al darrer exercici per no estar obligat/da a fer-ho.
+
+Als efectes de l'Impost sobre Societats :
+
+Cl aporto comprovant de la liquidació de l'Impost corresponent al passat exercici, respecte de les
+societats on posseeixo més del 5094 del capital o tinc majoria de vot en la presa de decisions.
+
+E1 declaro que no tinc participació en societats que ultrapassi el 5024 del capital social, ni tinc majoria de
+vot en la presa de decisions en cap societat.
+
+Altres declaracions d'impostos exigibles sobre la Renda i/o Patrimoni :
+
+" Si la declaració és conjunta dissociar o treure la informació del cònjuge de manera que només siguin
+llegibles les dades de la persona que declara.
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 49 de 147
 
 <!-- pàgina 50 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+(localitat i data)
+
+Davant meu:
+El/La Declarant, El/La Secretari/a general
+(nom i cognoms) (nom i cognoms)
+
+D'acord amb el que disposa l'article 5 de la Llei Orgànica 15/1999, de 13 de desembre, de Protecció de
+dades de caràcter personal, us informem que les vostres dades de caràcter personat s'incorporaran al
+fitxer Registre de béns i activitats, del que és responsable l'Ajuntament de Sant Pere de Vilamajor i
+seran objecte de tractament per gestionar i controlar les activitats, bens i drets patrimonials dels càrrecs
+electes i membres no electes de la Junta de Govern Local, inscrits en el Registre de béns i activitats, en
+l'àmbit de les seves funcions: no seran cedides a persones físiques i jurídiques públiques o privades
+sense el vostre consentiment o Si no ho autoritza una llei.
+
+Podeu exercir els drets d'accés, rectificació, cancel-lació i oposició a través de la plataforma E-tram de la
+pàgina vveb de l'Ajuntament, mitjançant un correu electrònic signat electrònicament, presencialment l
+Oficina d' Atenció al Ciutadà al C/ Nou, 26 de Sant Pere de Vilamajor o en qualsevol dels llocs establerts
+en l'article 38.4 de la Llei 30/1992, de 26 de novembre, de règim juridic de les administracions públiques i
+del procediment administratiu comú.
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 50 de 147
 
 <!-- pàgina 51 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Registre d'interessos
+Secretaria General
+
+ANNEX ll
+
+REGISTRE D'INTERESSOS. — SECCIÓ 28 BÉNS PATRIMONIALS
+(Declaració a efectes de la seva publicació al Portal de Transparència o Seu Electrònica)
+
+Data presentació ................oeeooeeaea ira Núm. Registre d'InteressoS .............eseseseneeea
+
+MEMBRES ELECTES:
+
+NOm i COGNOMS .........ouaoeonennuraaaaaaanananinamanenenanenenanynseseaamntamanananannaramsemaaiaammtammmeamienenenennins
+
+Ajuntament ......eieiieeiianiarainarinaranreneraremnrenereneninannane Càrrec: Alcalde/ssa L.j / Regidor/a L1
+Partit Judicial ......................u2eueeaauair cana anenaamanananaraenmnsaaananaanansaananmraninamanaraamarinmmtaemmnsneetarimenan
+Data presa possessió / cessament /fi mandat ........................... Mandat L...aeeeimmmesenenaenerarenanenen
+
+TIPUS DECLARACIÓ :
+
+Presa de possessió / accés càrrec Ll) Cessament /fi mandato càrrec Ll.— variació LJ
+
+En compliment del que disposa l'art. 8.1.h) de la Llei estatal 19/2013, de 9 de desembre, i l'art. 56 de la llei
+autonòmica 19/2014, de 29 de desembre, ambdues de transparència, accés a la informació pública i bon
+govern, en relació a l'article 75.7 de la Llei reguladora de les bases del règim local, i a l'article 163 del Text
+refós de la llei municipal i de règim local de Catalunya, aprovat per Decret Legislatiu 2/2003, de 28 d'abril,
+formulo ia seguent
+
+DECLARACIÓ:
+
+1.- Que en la data que s'indica he formulat declaració relativa a la meva situació patrimonial.
+
+2.. Que, en relació amb la declaració corresponent sobre els béns i drets patrimonials que conformen el
+meu patrimoni, i per tal de facilitar la publicació de les dades declarades, i deixar constància al meu
+
+expedient en el Registre d'Interessos, acompanyo aquesta declaració específica, referida a la informació
+continguda a la dita declaració.
+
+A. BÉNS IMMOBLES: (Pisos, cases, locals, aparcaments, terrenys, sòl agrícola, i anàlegs)
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 51 de 147
 
 <!-- pàgina 52 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+Na mt
+
+Ajuntament de Sant Pere de Vilamajor
+
+Tipus
+de bé
+
+Municipi
+
+Coeficient
+propietat
+
+Càrregues o
+gravàmens — Títol
+
+adquisició
+(especificar)
+
+Data/any
+adquisició
+
+Valor cadastral o
+Valor escripturat
+
+(especificar)
+
+Ll Res a declarar en aquest epigraf
+
+B. BÉNS MOBLES:
+
+B.1
+
+VEHICLES
+
+Marca i Model
+
+Any d'adquisició
+
+Ll Res a declarar en aquest epigraf
+
+B.2 VALORS REPRESENTATIUS DE LA CESSIÓ A TERCERS DE CAPITALS PROPIS
+
+(Deute Públic, obligacions, bons, certificats de dipòsits, pagarés i altres valors equivalents)
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+AENA ACA,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 52 de 147
 
 <!-- pàgina 53 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Registre d'interessos
+
+Secretaria General
+
+import / valor total ...................e2eeeerien
+El Res a declarar en aquest epígraf
+
+B.3 VALORS REPRESENTATIUS DE LA PARTICIPACIÓ EN FONS PROPIS DE QUALSEVOL TIPUS
+D'ENTITAT (accions i participacions)
+
+import / valor total ........................o02eeee2eee
+Ll Res a declarar en aquest epígraf
+
+B.4 DIPÒSITS EN COMPTE CORRENT O D'ESTALVI, A LA VISTA O A TERMINI, COMPTES
+FINANCERS I ALTRES IMPOSICIONS EN COMPTE
+
+Import / valor total .................e.ee.eeenereeaeea
+L.J Res a declarar en aquest epígraf
+
+B.5 ALTRES BÉNS i DRETS DE VALOR UNITARI SUPERIOR A 18.000 EUROS
+(embarcacions, aeronaus, joies, objectes d'art, antiguitats, drets de propietat intel-lectual o industrial, etc.)
+
+Import / valor total ...................2eae aa
+Ll Res a declarar en aquest epigraf
+
+C. ALTRES MANIFESTACIONS RELATIVES A LA MEVA SITUACIÓ PATRIMONIAL/
+OBSERVACIONS
+
+(i He fet la liquidació de la renda - IRPF (exercici anterior) L.J He aportat justificant
+
+Li Aporto comprovant liquidació impost Societats amb participació de més del 5094 (exercici anterior)
+
+(localitat i data)
+
+Davant meu:
+El/La Declarant, El/La Secretari/a general
+(nom i cognoms) (nom i cognoms)
+
+EL PLE
+0009 Data: 08/02/2021
+
+D
+20
+
+RELAAÀACAEAEEAUALRACALLLUU I RE,
+
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 53 de 147
 
 <!-- pàgina 54 -->
 
@@ -3836,61 +4400,58 @@ _Els propietaris o els titulars de solars estan obligats a mantenir-los al seu c
 
 <!-- pàgina 88 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+—
 
-| _Han_ _de_ _neutralitzar_ _tots_ _els_ _objectes_ _que_ _es_ _trobin_ _a_ _l’aire_ _lliure_ _i_ _presentin_ _concavitats_|
-|---|
-|_on_ _es_ _pugui_ _acumular_ _aigua._ _En_ _primer_ _lloc_ _cal_ _buidar-los;_ _per_ _aconseguir_ _un_ _efecte_|
-|_definitiu_ _cal,_ _segons_ _les_ _possibilitats,_ _eliminar-los_ _definitivament,_ _invertir-los,_ _foradar-ne_|
-|_el_ _fons_ _o_ _bé_ _traslladar-los_ _a_ _un_ _lloc_ _cobert._|
+Ajuntament de Sant Pere de Vilamajor
 
+Han de neutralitzar tots els objectes que es trobin a l'aire lliure i presentin concavitats
+on es pugui acumular aigua. En primer lloc cal buidar-los, per aconseguir un efecte
+definitiu cal, segons les possibilitats, eliminar-los definitivament, invertir-los, foradar-ne
+el fons o bé traslladar-los a un lloc cobert.
 
-| _Els_ _plats_ _de_ _test_ _s'han_ _de_ _retirar_ _i,_ _quan_ _això_ _sigui_ _impossible,_ _cal_ _vetllar_ _perquè_ _es_|
-|---|
-|_mantinguin_ _secs;_ _alternativament,_ _s’han_ _de_ _fer_ _servir_ _mètodes_ _hidropònics_ _o_ _irrigadors_|
-|_automàtics de circuit_ _tancat._|
+Els plats de test s'han de retirar i, quan això sigui impossible, cal vetllar perquè es
+mantinguin secs, alternativament, s'han de fer servir mètodes hidropònics o irrigadors
+automàtics de circuit tancat.
 
+En el cas dels elements fixes i els objectes que no es puguin retirar, cal revisar-los
+dos cops per setmana i eliminar qualsevol acumulació d'aigua. Si és possible, cal
+evitar que es tornin a omplir. Si això tampoc no és possible, cal que els recipients es
+mantinguin tapats, mitjançant una tapa hermètica o una tela mosquitera prima (malla
+de 2 mm de mida màxima).
 
-| _En_ _el_ _cas_ _dels_ _elements_ _fixes_ _i_ _els_ _objectes_ _que_ _no_ _es_ _puguin_ _retirar,_ _cal_ _revisar-los_|
-|---|
-|_dos cops_ _per_ _setmana_ _i_ _eliminar_ _qualsevol_ _acumulació_ _d’aigua._ _Si_ _és_ _possible,_ _cal_<br>_evitar_ _que es_ _tornin_ _a_ _omplir._ _Si_ _això_ _tampoc_ _no_ _és_ _possible,_ _cal_ _que_ _els_ _recipients_ _es_<br>_mantinguin tapats,_ _mitjançant_ _una_ _tapa_ _hermètica_ _o_ _una_ _tela_ _mosquitera_ _prima_ _(malla_<br>_de_ _2_ _mm_ _de mida_ _màxima)._|
+Quan sigui imprescindible tenir aigua en recipients destapats (per exemple, en
+bevedors per a animals), cal que aquesta aigua es renovi dos cops per setmana, com
+a mínim.
 
+Les piscines han de ser mantingudes tot l'any amb el tractament desinfectant habitual.
+Això garanteix l'absència de mosquits així com d'altres organismes indesitjables.
+Quan estiguin buides, s'han de mantenir completament eixutes, i això cal controlar-ho
+després de les pluges, perquè una piscina amb pocs centímetres d'aigua al fons té
+més risc, pel que fa a la generació de mosquits, que una piscina totalment plena.
 
-| _Quan_ _sigui_ _imprescindible_ <br>_bevedors_ _per_ _a_ _animals),_ _cal_ <br>_a mínim._|_tenir_ _aigua_ _en_ _recipients_ _destapats_ _(per_ _exemple,_ _en_<br> _que_ _aquesta_ _aigua_ _es_ _renovi_ _dos_ _cops_ _per_ _setmana,_ _com_|
-|---|---|
+Els gestors de manteniment dels edificis han de tenir cura dels dipòsits d'aigua de les
+instal-lacions de climatització comunitàries, així com dels col:lectors d'aigúes dels
+edificis, com ara canaleres de teulada o sifons de pati.
 
+Els gestors de finques on, per la seva activitat comercial o industrial, s'acumulin
+objectes de qualsevol tipus que puguin omplir-se d'aigua són responsables d'evitar
+que hi apareguin larves de mosquits seguint els principis exposats de buidar-los,
+tapar-los, invertir-los i/o foradar-los.
 
-| _Les piscines han de ser mantingudes tot l’any amb el tractament_ _desinfectant habitual._|
-|---|
-|_Això garanteix l’absència de mosquits així com d’altres organismes indesitjables._|
-|_Quan_ _estiguin_ _buides,_ _s’han_ _de_ _mantenir_ _completament_ _eixutes,_ _i_ _això_ _cal controlar-ho_|
-|_després_ _de_ _les_ _pluges,_ _perquè_ _una_ _piscina_ _amb_ _pocs_ _centímetres_ _d’aigua_ _al fons_ _té_|
-|_més_ _risc,_ _pel_ _que_ _fa_ _a_ _la_ _generació_ _de_ _mosquits,_ _que_ _una_ _piscina_ _totalment_ _plena._|
+Cal evitar l'acumulació d'aigua als forats dels troncs dels arbres situats a l'àmbit privat,
+cosa que es pot aconseguir de manera definitiva omplint-los amb àrids inerts, com ara
+sorra.
 
+Els propietaris o gestors d'horts o solars buits han de complir amb una atenció
+especial els preceptes exposats anteriorment, especialment pel que fa als bidons de
+gran capacitat, que es poden convertir en importants punts de cria per als mosquits i,
+específicament, el mosquit tigre. En cas que n'hi hagi, aquests bidons s'han de tancar
 
-| _Els_ _gestors_ _de_ _manteniment_ _dels_ _edificis_ _han_ _de_ _tenir_ _cura_ _dels_ _dipòsits_ _d’aigua_ _de_ _les_|
-|---|
-|_instal·lacions de climatització comunitàries, així com dels col·lectors d’aigües dels_|
-|_edificis,_ _com_ _ara_ _canaleres_ _de_ _teulada_ _o_ _sifons_ _de_ _pati._|
+RAEE CTA DES PEE sor
 
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
 
-| _Els_ _gestors_ _de_ _finques_ _on,_ _per_ _la_ _seva_ _activitat_ _comercial_ _o_ _industrial,_ _s’acumulin_|
-|---|
-|_objectes_ _de_ _qualsevol_ _tipus_ _que_ _puguin_ _omplir-se_ _d'aigua_ _són_ _responsables_ _d’evitar_|
-|_que hi_ _apareguin_ _larves_ _de_ _mosquits_ _seguint_ _els_ _principis_ _exposats_ _de_ _buidar-los,_<br>_tapar-los, invertir-los i/o_ _foradar-los._|
-
-
-| _Cal_ _evitar_ _l’acumulació_ _d’aigua_ _als_ _forats_ _dels_ _troncs_ _dels_ _arbres_ _situats_ _a_ _l’àmbit privat,_|
-|---|
-|_cosa que es pot aconseguir de manera definitiva omplint-los amb àrids_ _inerts, com ara_|
-|_sorra._|
-
-
-| _Els_ _propietaris_ _o_ _gestors_ _d'horts_ _o_ _solars_ _buits_ _han_ _de_ _complir_ _amb_ _una_ _atenció_|
-|---|
-|_especial els_ _preceptes_ _exposats_ _anteriorment,_ _especialment_ _pel_ _que_ _fa_ _als_ _bidons_ _de_|
-|_gran capacitat, que es poden convertir en importants punts de cria per als mosquits i,_|
-|_específicament,_ _el_ _mosquit_ _tigre._ _En_ _cas_ _que_ _n'hi_ _hagi,_ _aquests_ _bidons_ _s'han_ _de_ _tancar_|
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 88 de 147
 
 <!-- pàgina 89 -->
 
@@ -3935,55 +4496,69 @@ _Els propietaris o els titulars de solars estan obligats a mantenir-los al seu c
 
 <!-- pàgina 90 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+a mt
 
-|_La_ _mateixa_ _condició_ _s’aplica_ _als_ _pneumàtics_ _que_ _hi_ _pugui_ _haver_ _a_ _les_ _deixalleries_ _o_ _en_<br>_altres_ _magatzems_|
-|---|
+Si
 
+Ajuntament de Sant Pere de Vilamajor
 
-|_En_ _dipòsits_ _específics_ _de_ _pneumàtics_ <br>_seguretat_ _addicional:_|_usats_ _cal_ _mantenir_ _aquestes mesures de_|
-|---|---|
+La mateixa condició s'aplica als pneumàtics que hi pugui haver a les deixalleries o en
+altres magatzems
 
+En dipòsits específics de pneumàtics usats cal mantenir aquestes mesures de
+seguretat addicional:
 
-| _Desbrossar mensualment_ _la_ _vegetació_ _herbàcia_ _i_ _arbustiva_ _de_ _la_ _perifèria_ _del_<br>_solar_ _on s’emmagatzemen les_ _rodes._|
-|---|
+Desbrossar mensualment la vegetació herbàcia i arbustiva de la perifèria del
+solar on s'emmagatzemen les rodes.
 
+Apilar les rodes en columna vertical, mai en pilots aleatoris.
+Cobrir les columnes verticals amb lona impermeable.
 
-| _Apilar_ _les_ _rodes_ _en_ _columna_ _vertical,_ _mai_ _en_ _pilots_ _aleatoris._|
-|---|
+Garantir una bona rotació dels pneumàtics i prioritzar la destrucció ràpida dels
+pneumàtics provinents de zones afectades i la trituració dels PFU al més aviat
+possible.
 
+Quan els PFU s'hagin de transportar a altres indrets, s'ha d'intentar fer durant
+els mesos de fred, ja que, en cas contrari, es podrien transportar mosquits
+adults i, per tant, se n'afavoriria la dispersió.
 
-| _Cobrir les_ _columnes_ _verticals_ _amb lona_ _impermeable._|
-|---|
+Eliminar els pneumàtics sense valor comercial.
 
+e Escoles i altres equipaments:
 
-- _~~Ga~~ rantir una bona rotació dels pneumàtics i prioritzar la destrucció ràpida dels pneumàtics provinents de zones afectades i la trituració dels PFU al més aviat possible._ 
+e Els elements de joc no han de tenir aigua estancada, especialment en
 
-| _Quan_ _els_ _PFU_ _s’hagin_ _de_ _transportar_ _a_ _altres_ _indrets,_ _s'ha_ _d’intentar_ _fer_ _durant_|
-|---|
-|_els mesos_ _de_ _fred,_ _ja_ _que,_ _en_ _cas_ _contrari,_ _es_ _podrien_ _transportar_ _mosquits_|
-|_adults_ _i,_ _per_ _tant, se n’afavoriria la_ _dispersió._|
+èpoques de vacances, en què hi pot romandre més temps.
 
+En cas que hi hagi pneumàtics destinats al joc, s'han de mantenir,
+preferentment mitjançant perforació o bé col-locant-los semi-soterrats en
+posició vertical. Els que no estiguin immobilitzats s'han de desar sota cobert
+en els períodes en què no s'utilitzin.
 
-- _Eliminar els pneumàtics sense valor comercial._ 
+Tenint en compte la presència habitual d'altres activitats i instal-lacions de risc,
+com ara horts educatius amb bidons, fonts d'aigua potable, evaporadors
+d'aparells d'aire condicionat, brossa, canaleres de teulada o embornals de
+patí, cambres sanitàries inundades o forats d'arbres, els responsables de
+manteniment dels centres han de prendre les mesures preventives per tal d'evitar que al
+període estival proliferi el mosquit tigre en aquests punts i així garantir-ne l'absència en el
+moment en què es reinicii el curs escolar.
 
-| _Escoles i altres_ _equipaments_<br>_:_|
-|---|
+e Jnstal-lacions agrícoles i ramaderes
 
+Les granges solen usar els PFU com a element per fixar les lones i els plàstics protectors per
+a l'emmagatzematge del farratge per al bestiar. Cal substituir els PFU per altres elements que
+puguin complir la mateixa funció, i aquests PFU s'han de portar a les instal-lacions
+específiques de recollida d'aquest residu industrial. En el període de temps anterior a la
+reforma o la substitució dels PFU, les instal-lacions han de ser controlades per equips tècnics
+qualificats si hi ha poblacions larvàries de mosquits que es desenvolupen dins dels PFU.
 
-| _Els_ _elements_ _de_ _joc_ _no_ _han_ _de_ <br>_èpoques_ _de vacances,_ _en_ _què_ _hi_ _pot_|_tenir_ _aigua_ _estancada,_ _especialment_ _en_<br> _romandre_ _més_ _temps._|
-|---|---|
+e Espais considerats patrimoni natural i de la biodiversitat
 
+RAEE CTA DES PEE sor
 
-   - _En cas que hi hagi pneumàtics destinats al joc, s'han de mantenir, preferentment mitjançant perforació o bé col·locant-los semi-soterrats en posició vertical. Els que no estiguin immobilitzats s’han de desar sota cobert en els períodes en què no s’utilitzin._ 
+Codi Validació: 92XVVRNYEE5P6HJLL296DHGAZS / Verificació: https://vilamajor.eadministracio.cat/
 
-   - _Tenint en compte la presència habitual d’altres activitats i instal·lacions de risc, com ara horts educatius amb bidons, fonts d’aigua potable, evaporadors d’aparells d’aire condicionat, brossa, canaleres de teulada o embornals de pati, cambres sanitàries inundades o forats d’arbres, els responsables de manteniment dels centres han de prendre les mesures preventives per tal d’evitar que al període estival proliferi el mosquit tigre en aquests punts i així garantir-ne l’absència en el moment en què es reiniciï el curs escolar._ 
-
-- _Instal·lacions agrícoles i ramaderes_ 
-
-_Les granges solen usar els PFU com a element per fixar les lones i els plàstics protectors per a l'emmagatzematge del farratge per al bestiar. Cal substituir els PFU per altres elements que puguin complir la mateixa funció, i aquests PFU s’han de portar a les instal·lacions específiques de recollida d’aquest residu industrial. En el període de temps anterior a la reforma o la substitució dels PFU, les instal·lacions han de ser controlades per equips tècnics qualificats si hi ha poblacions larvàries de mosquits que es desenvolupen dins dels PFU._ 
-
-- _Espais considerats patrimoni natural i de la biodiversitat_
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 90 de 147
 
 <!-- pàgina 91 -->
 

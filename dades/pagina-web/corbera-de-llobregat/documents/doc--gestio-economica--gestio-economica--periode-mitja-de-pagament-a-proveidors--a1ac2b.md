@@ -1,0 +1,52 @@
+---
+id: "doc--gestio-economica--gestio-economica--periode-mitja-de-pagament-a-proveidors--a1ac2b"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+municipi: "08072"
+titol: "Full de càlcul Excel 1r trrimestre 2026"
+url: "https://www.corberadellobregat.cat/media/repository/documents_oficials/PMP/2026_Primer_trimestre_09-08-072-AA-000.xlsx"
+data: "2026"
+pdf: "https://www.corberadellobregat.cat/media/repository/documents_oficials/PMP/2026_Primer_trimestre_09-08-072-AA-000.xlsx"
+pagines: 1
+paraules: 114
+extraccio: "xlsx"
+motor: "6"
+---
+Corbera de Llobregat
+
+PERIODO MEDIO DE PAGO GLOBAL A PROVEEDORES TRIMESTRAL
+
+TRIMESTRE PRIMER TRIMESTRE
+
+AÑO 2026
+
+En días
+
+Periodo Medio de Pago Global a Proveedores Trimestral
+
+Corbera de Llobregat | | | | | 31.94
+
+Entidades que no han remitido sus datos a tiempo para la elaboración del informe:
+
+NINGUNA.
+
+Corbera de Llobregat
+
+PERIODO MEDIO DE PAGO A PROVEEDORES TRIMESTRAL
+
+DETALLE POR ENTIDADES
+
+TRIMESTRE PRIMER TRIMESTRE
+
+AÑO 2026
+
+En días
+
+Código de Entidad | Entidad | Ratio de Operaciones Pagadas | | Ratio de Operaciones Pendientes de Pago | | Periodo Medio de Pago Trimestral
+
+09-08-072-AA-000 | Corbera de Llobregat | 25.71 | | 39.87 | | 31.94
+
+Entidades que no han remitido sus datos a tiempo para la elaboración del informe:
+
+NINGUNA.

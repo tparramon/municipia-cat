@@ -14,17 +14,19 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals",
   "portal": "https://seu-e.cat/ca/web/molletdelvalles/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
  },
- "revisat": "2026-12-19",
+ "revisat": "2027-01-02",
  "resum": {
-  "total": 258,
-  "amb_text": 256,
-  "sense_document": 2,
+  "total": 358,
+  "amb_text": 354,
+  "sense_document": 3,
   "sense_text": 0,
-  "pendent_ocr": 0,
+  "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 3675,
-  "ocr": 46
+  "pagines": 3928,
+  "ocr": 46,
+  "pendents": 96
  },
+ "pendents": 96,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -43,7 +45,28 @@
    "finestra": null,
    "pagines_text": 334,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22460350"
+   "fitxa": "https://cido.diba.cat/normativa_local/22460350",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-11c6fe",
+   "titol": "Calendari i padrons fiscals per a l'any 2027 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2026-11-09",
+   "url": "http://bop.diba.cat/anunci/4011708",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-edc824",
@@ -62,7 +85,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/22460350"
+   "fitxa": "https://cido.diba.cat/normativa_local/22460350",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-ba9d04",
@@ -81,7 +105,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-e8b764",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa pel subministrament d'aigua, 2n trimestre (BOPB)",
+   "data": "2026-07-27",
+   "url": "http://bop.diba.cat/anunci/3975573",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3975573",
+   "fitxer": "documents/CF-2026-e8b764.md",
+   "pagines": 2,
+   "paraules": 704,
+   "sha256": "d869f013feefe8cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-7863cf",
@@ -100,7 +145,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-7816c7",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2026-05-04",
+   "url": "http://bop.diba.cat/anunci/3931757",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3931757",
+   "fitxer": "documents/CF-2026-7816c7.md",
+   "pagines": 4,
+   "paraules": 854,
+   "sha256": "9f7cf47efae37d63",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-56c79d",
@@ -119,7 +185,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-26234a",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa pel subministrament d'aigua, 1r trimestre (BOPB)",
+   "data": "2026-04-24",
+   "url": "http://bop.diba.cat/anunci/3932069",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3932069",
+   "fitxer": "documents/CF-2026-26234a.md",
+   "pagines": 2,
+   "paraules": 705,
+   "sha256": "4e0c7e5bda0d4927",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-955ae7",
@@ -138,7 +225,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-1abfa6",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2026-03-30",
+   "url": "http://bop.diba.cat/anunci/3910925",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3910925",
+   "fitxer": "documents/CF-2026-1abfa6.md",
+   "pagines": 5,
+   "paraules": 1362,
+   "sha256": "3d213094e91878bc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-7624db",
@@ -157,7 +265,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-834588",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per ocupació de la via pública amb taules i cadires (BOPB)",
+   "data": "2026-03-02",
+   "url": "http://bop.diba.cat/anunci/3896790",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3896790",
+   "fitxer": "documents/CF-2026-834588.md",
+   "pagines": 2,
+   "paraules": 663,
+   "sha256": "f3e0887a6297370b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-2ea8c5",
@@ -176,7 +305,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-5db6aa",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de les taxes per ocupació de la via pública amb parades de venda i per recollida de residus municipals al mercat setmanal (BOPB)",
+   "data": "2026-02-09",
+   "url": "http://bop.diba.cat/anunci/3896448",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3896448",
+   "fitxer": "documents/CF-2026-5db6aa.md",
+   "pagines": 2,
+   "paraules": 643,
+   "sha256": "7379186990269657",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-3e3cb3",
@@ -195,7 +345,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-0bdea7",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Correcció d'errades — Anunci 27/11/2025 (BOPB)",
+   "data": "2026-02-09",
+   "url": "http://bop.diba.cat/anunci/3896443",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3896443",
+   "fitxer": "documents/CF-2026-0bdea7.md",
+   "pagines": 4,
+   "paraules": 1656,
+   "sha256": "926cdddf802865fe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-629859",
@@ -214,7 +385,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2026-3ea115",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Padró de la taxa per entrada i sortida de vehicles a través de les voreres (guals i contraguals) (BOPB)",
+   "data": "2026-02-02",
+   "url": "http://bop.diba.cat/anunci/3887708",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3887708",
+   "fitxer": "documents/CF-2026-3ea115.md",
+   "pagines": 2,
+   "paraules": 626,
+   "sha256": "feb07d112a491502",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-4c9d25",
@@ -233,7 +425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2026-6b4ac8",
@@ -252,7 +445,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-4834d1",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2025-12-12",
+   "url": "http://bop.diba.cat/anunci/3872372",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3872372",
+   "fitxer": "documents/CF-2025-4834d1.md",
+   "pagines": 271,
+   "paraules": 1043,
+   "sha256": "31bf398a3595eaa2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (271 pàgines). S'ha transcrit el que fa referència a Mollet del Vallès (pàg. 122–123); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "122–123",
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-66b3e1",
@@ -271,7 +485,28 @@
    "finestra": null,
    "pagines_text": 271,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-f2bfe7",
+   "titol": "Calendari i padrons fiscals per a l'any 2026 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2025-11-27",
+   "url": "http://bop.diba.cat/anunci/3865457",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3865457",
+   "fitxer": "documents/CF-2025-f2bfe7.md",
+   "pagines": 5,
+   "paraules": 1979,
+   "sha256": "4968b0eb434f4bc6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-447ba0",
@@ -290,7 +525,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/20698716"
+   "fitxa": "https://cido.diba.cat/normativa_local/20698716",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-7e8783",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa pel subministrament d'aigua, 3er trimestre (BOPB)",
+   "data": "2025-10-27",
+   "url": "http://bop.diba.cat/anunci/3841284",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3841284",
+   "fitxer": "documents/CF-2025-7e8783.md",
+   "pagines": 2,
+   "paraules": 598,
+   "sha256": "72d681db8874e312",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-e87f3c",
@@ -309,7 +565,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-7766fd",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa pel subministrament d'aigua, 2n trimestre (BOPB)",
+   "data": "2025-07-16",
+   "url": "http://bop.diba.cat/anunci/3795520",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3795520",
+   "fitxer": "documents/CF-2025-7766fd.md",
+   "pagines": 2,
+   "paraules": 587,
+   "sha256": "69f926cefce94a68",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-fd65b3",
@@ -328,7 +605,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-d64b28",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2025-05-06",
+   "url": "http://bop.diba.cat/anunci/3765197",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3765197",
+   "fitxer": "documents/CF-2025-d64b28.md",
+   "pagines": 3,
+   "paraules": 871,
+   "sha256": "7a80d92ba43ace75",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-538b51",
@@ -347,7 +645,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-eb70fc",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Matrícula de les quotes nacionals de l'IAE / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2025-04-29",
+   "url": "http://bop.diba.cat/anunci/3757374",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3757374",
+   "fitxer": "documents/CF-2025-eb70fc.md",
+   "pagines": 4,
+   "paraules": 824,
+   "sha256": "c0cb43affabbd214",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-0ef92c",
@@ -366,7 +685,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-646b92",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa pel subministrament d'aigua, 1er trimestre (BOPB)",
+   "data": "2025-04-11",
+   "url": "http://bop.diba.cat/anunci/3757552",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3757552",
+   "fitxer": "documents/CF-2025-646b92.md",
+   "pagines": 2,
+   "paraules": 593,
+   "sha256": "ab3932e705506d8b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-c6546e",
@@ -385,7 +725,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-19c9fd",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Matrícula de les quotes municipals de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2025-03-28",
+   "url": "http://bop.diba.cat/anunci/3743867",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3743867",
+   "fitxer": "documents/CF-2025-19c9fd.md",
+   "pagines": 5,
+   "paraules": 1346,
+   "sha256": "4741b444ab38306c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-ca088f",
@@ -404,7 +765,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-4cadef",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa (BOPB)",
+   "data": "2025-03-03",
+   "url": "http://bop.diba.cat/anunci/3731735",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3731735",
+   "fitxer": "documents/CF-2025-4cadef.md",
+   "pagines": 1,
+   "paraules": 463,
+   "sha256": "235c69842e96449a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-b0efa4",
@@ -423,7 +805,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-f8e0b9",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró del mercat setmanal (BOPB)",
+   "data": "2025-02-21",
+   "url": "http://bop.diba.cat/anunci/3735852",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3735852",
+   "fitxer": "documents/CF-2025-f8e0b9.md",
+   "pagines": 2,
+   "paraules": 549,
+   "sha256": "507b7b6cb363cb4e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-5e9027",
@@ -442,7 +845,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-ac46a8",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Padró de la taxa per entrada i sortida de vehicles a través de les voreres (guals i contraguals) (BOPB)",
+   "data": "2025-02-03",
+   "url": "http://bop.diba.cat/anunci/3721512",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3721512",
+   "fitxer": "documents/CF-2025-ac46a8.md",
+   "pagines": 1,
+   "paraules": 471,
+   "sha256": "7d7719b709489ca8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-29d8cf",
@@ -461,7 +885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-b559f6",
@@ -480,7 +905,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2025-cbbf3d",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2025-01-02",
+   "url": "https://bop.diba.cat/anunci/3717311/",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3717311",
+   "fitxer": "documents/CF-2025-cbbf3d.md",
+   "pagines": 4,
+   "paraules": 1488,
+   "sha256": "94ce587bb919e555",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2025-daa921",
@@ -499,7 +945,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-6498db",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Correcció d'errades — Anunci 13/12/2024 (BOPB)",
+   "data": "2024-12-18",
+   "url": "http://bop.diba.cat/anunci/3711266",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3711266",
+   "fitxer": "documents/CF-2024-6498db.md",
+   "pagines": 3,
+   "paraules": 1274,
+   "sha256": "c26e98b080620e41",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-850e68",
@@ -518,7 +985,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-e1f246",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2024-12-13",
+   "url": "http://bop.diba.cat/anunci/3709215",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3709215",
+   "fitxer": "documents/CF-2024-e1f246.md",
+   "pagines": 4,
+   "paraules": 1756,
+   "sha256": "7dc6a97b1db1dea7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-8a0028",
@@ -537,7 +1025,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-e29e05",
+   "titol": "Calendari i padrons fiscals per a l'any 2025 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2024-12-10",
+   "url": "http://bop.diba.cat/anunci/3707343",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3707343",
+   "fitxer": "documents/CF-2024-e29e05.md",
+   "pagines": 3,
+   "paraules": 892,
+   "sha256": "6c755aa53e9400a0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-821b01",
@@ -556,7 +1065,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/18562526"
+   "fitxa": "https://cido.diba.cat/normativa_local/18562526",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-5feb7d",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa de subministrament d'aigua, 3r trimestre (BOPB)",
+   "data": "2024-10-30",
+   "url": "http://bop.diba.cat/anunci/3691255",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3691255",
+   "fitxer": "documents/CF-2024-5feb7d.md",
+   "pagines": 2,
+   "paraules": 829,
+   "sha256": "0606802f8d27af7f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-ed0b66",
@@ -575,7 +1105,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-9b886f",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Matrícula de quotes nacionals de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2024-05-02",
+   "url": "http://bop.diba.cat/anunci/3614895",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3614895",
+   "fitxer": "documents/CF-2024-9b886f.md",
+   "pagines": 4,
+   "paraules": 822,
+   "sha256": "629871cb0fba8570",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-b01954",
@@ -594,7 +1145,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-8fb74a",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa de subministrament d'aigua, 1r trimestre (BOPB)",
+   "data": "2024-04-11",
+   "url": "http://bop.diba.cat/anunci/3612193",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3612193",
+   "fitxer": "documents/CF-2024-8fb74a.md",
+   "pagines": 2,
+   "paraules": 587,
+   "sha256": "ac7dbfe1afe0ef61",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-2541be",
@@ -613,7 +1185,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-8daa97",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa de residus municipals (BOPB)",
+   "data": "2024-04-02",
+   "url": "http://bop.diba.cat/anunci/3607158",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3607158",
+   "fitxer": "documents/CF-2024-8daa97.md",
+   "pagines": 1,
+   "paraules": 581,
+   "sha256": "0d333f781c433a50",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-634c58",
@@ -632,7 +1225,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-dedf2e",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Matrícula de quotes municipals de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2024-03-28",
+   "url": "http://bop.diba.cat/anunci/3602827",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3602827",
+   "fitxer": "documents/CF-2024-dedf2e.md",
+   "pagines": 5,
+   "paraules": 1353,
+   "sha256": "28243148101fdec2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-3fd8ff",
@@ -651,7 +1265,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-cd4d7f",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa (BOPB)",
+   "data": "2024-03-01",
+   "url": "http://bop.diba.cat/anuncio/3589781",
+   "pdf": "https://bop.diba.cat/anuncio/descargar-pdf/3589781",
+   "fitxer": "documents/CF-2024-cd4d7f.md",
+   "pagines": 1,
+   "paraules": 460,
+   "sha256": "89827e46da7ea1ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-799bea",
@@ -670,7 +1305,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-0ce6a6",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró del mercat setmanal (BOPB)",
+   "data": "2024-02-15",
+   "url": "http://bop.diba.cat/anunci/3588548",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3588548",
+   "fitxer": "documents/CF-2024-0ce6a6.md",
+   "pagines": 2,
+   "paraules": 555,
+   "sha256": "c30f896019cc3d66",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-8701ef",
@@ -689,7 +1345,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2024-3bcffa",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Padró de la taxa per entrada i sortida de vehicles a través de les voreres (guals i contraguals) (BOPB)",
+   "data": "2024-02-01",
+   "url": "http://bop.diba.cat/anunci/3579720",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3579720",
+   "fitxer": "documents/CF-2024-3bcffa.md",
+   "pagines": 1,
+   "paraules": 482,
+   "sha256": "4af7662275bebe7f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-5279ff",
@@ -708,7 +1385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2024-7e0fd0",
@@ -727,7 +1405,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-0d91d3",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2023-12-11",
+   "url": "http://bop.diba.cat/anunci/3561744",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3561744",
+   "fitxer": "documents/CF-2023-0d91d3.md",
+   "pagines": 284,
+   "paraules": 973,
+   "sha256": "2ee47abcffe665a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (284 pàgines). S'ha transcrit el que fa referència a Mollet del Vallès (pàg. 130–131); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "130–131",
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-d64a98",
@@ -746,7 +1445,28 @@
    "finestra": null,
    "pagines_text": 284,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-d3d6a4",
+   "titol": "Calendari i padrons fiscals per a l'any 2024 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2023-11-27",
+   "url": "http://bop.diba.cat/anunci/3557463",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3557463",
+   "fitxer": "documents/CF-2023-d3d6a4.md",
+   "pagines": 5,
+   "paraules": 2040,
+   "sha256": "385dd15b176d61d1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-17311d",
@@ -765,7 +1485,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/16443774"
+   "fitxa": "https://cido.diba.cat/normativa_local/16443774",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-c12181",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padrons de les taxes pel subministrament d'aigua i per la recollida de residus municipals, 3r trimestre (BOPB)",
+   "data": "2023-10-26",
+   "url": "http://bop.diba.cat/anunci/3545801",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3545801",
+   "fitxer": "documents/CF-2023-c12181.md",
+   "pagines": 2,
+   "paraules": 738,
+   "sha256": "d4f18986d4413bd5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-25e388",
@@ -784,7 +1525,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-eb8cf8",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padrons de les taxes pel subministrament d'aigua i per la recollida de residus municipals, 2n trimestre (BOPB)",
+   "data": "2023-07-20",
+   "url": "http://bop.diba.cat/anunci/3494399",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3494399",
+   "fitxer": "documents/CF-2023-eb8cf8.md",
+   "pagines": 2,
+   "paraules": 738,
+   "sha256": "57dfb34326e919b6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-953915",
@@ -803,7 +1565,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-ce33aa",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques, quotes nacionals / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2023-06-12",
+   "url": "http://bop.diba.cat/anunci/3451862",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3451862",
+   "fitxer": "documents/CF-2023-ce33aa.md",
+   "pagines": 4,
+   "paraules": 806,
+   "sha256": "0e0d4cf06330b27f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-e2aca6",
@@ -822,7 +1605,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-ca91eb",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa per la recollida de residus municipals (BOPB)",
+   "data": "2023-04-18",
+   "url": "http://bop.diba.cat/anunci/3423965",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3423965",
+   "fitxer": "documents/CF-2023-ca91eb.md",
+   "pagines": 2,
+   "paraules": 743,
+   "sha256": "39af063549a79678",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-782777",
@@ -841,7 +1645,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-fcc126",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padrons de les taxes pel subministrament d'aigua i per la recollida de residus municipals, 1r trimestre (BOPB)",
+   "data": "2023-04-18",
+   "url": "http://bop.diba.cat/anunci/3423966",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3423966",
+   "fitxer": "documents/CF-2023-fcc126.md",
+   "pagines": 2,
+   "paraules": 738,
+   "sha256": "9f4eb76dcfed5c20",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-bac65c",
@@ -860,7 +1685,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-a00c24",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Matrícula de quotes municipals de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2023-03-30",
+   "url": "http://bop.diba.cat/anunci/3409248",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3409248",
+   "fitxer": "documents/CF-2023-a00c24.md",
+   "pagines": 5,
+   "paraules": 1329,
+   "sha256": "05959879dd35a3cb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-743f83",
@@ -879,7 +1725,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-3dce56",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa (BOPB)",
+   "data": "2023-03-01",
+   "url": "http://bop.diba.cat/anunci/3395802",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3395802",
+   "fitxer": "documents/CF-2023-3dce56.md",
+   "pagines": 2,
+   "paraules": 652,
+   "sha256": "8fb453872ebda36e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-7309c1",
@@ -898,7 +1765,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-19b833",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padrons de la taxa per ocupació i aprofitament especial de terrenys d'ús públic del mercat setmanal i per recollida de residus municipals al mercat setmanal (BOPB)",
+   "data": "2023-02-06",
+   "url": "http://bop.diba.cat/anunci/3390005",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3390005",
+   "fitxer": "documents/CF-2023-19b833.md",
+   "pagines": 2,
+   "paraules": 656,
+   "sha256": "0340a7d2d0f9b983",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-342a06",
@@ -917,7 +1805,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2023-d93570",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Padró de la taxa per les entrades de vehicles a través de les voreres (guals i contraguals) (BOPB)",
+   "data": "2023-02-01",
+   "url": "http://bop.diba.cat/anunci/3382096",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3382096",
+   "fitxer": "documents/CF-2023-d93570.md",
+   "pagines": 1,
+   "paraules": 432,
+   "sha256": "5fb52e7d8c5da23f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-e37747",
@@ -936,7 +1845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2023-05715a",
@@ -955,7 +1865,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-2fbe00",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2022-12-22",
+   "url": "http://bop.diba.cat/anunci/3360834",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3360834",
+   "fitxer": "documents/CF-2022-2fbe00.md",
+   "pagines": 5,
+   "paraules": 1948,
+   "sha256": "bf6c72a9acff6faf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-2a8169",
@@ -974,7 +1905,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-bae7ac",
+   "titol": "Calendari i padrons fiscals per a l'any 2023 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2022-12-12",
+   "url": "https://bop.diba.cat/anunci/3350410/aprovacio-del-calendari-fiscal-per-a-l-exercici-2023-i-anunci-de-cobranca-i-exposicio-publica-de-padrons-dels-ajuntaments-i-altres-ens-publics-que-tenen-delegades-funcions-de-recaptacio-tributaria-en-la-diputacio-de-barcelona-diputacio-de-barcelona-organisme-de-gestio-tributaria",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3350410",
+   "fitxer": "documents/CF-2022-bae7ac.md",
+   "pagines": 264,
+   "paraules": 997,
+   "sha256": "ee5b1e4578a1e107",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (264 pàgines). S'ha transcrit el que fa referència a Mollet del Vallès (pàg. 119–120); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "119–120",
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-a07da8",
@@ -993,7 +1945,28 @@
    "finestra": null,
    "pagines_text": 264,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/14761293"
+   "fitxa": "https://cido.diba.cat/normativa_local/14761293",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-cb32db",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la prestació patrimonial pública no tributària pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 3r trimestre (BOPB)",
+   "data": "2022-10-19",
+   "url": "http://bop.diba.cat/anunci/3323935",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3323935",
+   "fitxer": "documents/CF-2022-cb32db.md",
+   "pagines": 2,
+   "paraules": 750,
+   "sha256": "516dbce9051fdc88",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-ba95b3",
@@ -1012,7 +1985,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-7b682b",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la prestació patrimonial pública no tributària pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 2n trimestre (BOPB)",
+   "data": "2022-07-20",
+   "url": "http://bop.diba.cat/anunci/3275191",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3275191",
+   "fitxer": "documents/CF-2022-7b682b.md",
+   "pagines": 2,
+   "paraules": 515,
+   "sha256": "3efe100b0e6af501",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-6b35af",
@@ -1031,7 +2025,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-3815f2",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques, quota nacional / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2022-06-15",
+   "url": "http://bop.diba.cat/anunci/3252520",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3252520",
+   "fitxer": "documents/CF-2022-3815f2.md",
+   "pagines": 4,
+   "paraules": 816,
+   "sha256": "a63aacaba951009f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-0b0b34",
@@ -1050,7 +2065,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-0ff3f7",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la taxa per la recollida de residus municipals (BOPB)",
+   "data": "2022-04-28",
+   "url": "http://bop.diba.cat/anunci/3228381",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3228381",
+   "fitxer": "documents/CF-2022-0ff3f7.md",
+   "pagines": 2,
+   "paraules": 520,
+   "sha256": "08322ebc9ede9abe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-f11916",
@@ -1069,7 +2105,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-9efe01",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la prestació patrimonial pública no tributària pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 1r trimestre (BOPB)",
+   "data": "2022-04-28",
+   "url": "http://bop.diba.cat/anunci/3228384",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3228384",
+   "fitxer": "documents/CF-2022-9efe01.md",
+   "pagines": 2,
+   "paraules": 515,
+   "sha256": "41b7c7fb94a36722",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-48c9c0",
@@ -1088,7 +2145,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-825ae8",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2022-03-31",
+   "url": "https://bop.diba.cat/anunci/3205669/exposicio-publica-de-la-matricula-de-l-impost-sobre-activitats-economiques-per-a-l-any-2022-diputacio-de-barcelona-organisme-de-gestio-tributaria",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3205669",
+   "fitxer": "documents/CF-2022-825ae8.md",
+   "pagines": 6,
+   "paraules": 1298,
+   "sha256": "59663cce8047c0b4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-4a95a0",
@@ -1107,7 +2185,28 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-e85c20",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa (BOPB)",
+   "data": "2022-03-01",
+   "url": "http://bop.diba.cat/anunci/3193402",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3193402",
+   "fitxer": "documents/CF-2022-e85c20.md",
+   "pagines": 1,
+   "paraules": 537,
+   "sha256": "43505fbf172927ae",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-4e120e",
@@ -1126,7 +2225,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-80e404",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Correcció d'errades — Anunci 19/11/2021 / Calendari fiscal (BOPB)",
+   "data": "2022-02-16",
+   "url": "http://bop.diba.cat/anunci/3191122",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3191122",
+   "fitxer": "documents/CF-2022-80e404.md",
+   "pagines": 2,
+   "paraules": 476,
+   "sha256": "96bcec1f7ca0ea12",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-9ecc96",
@@ -1145,7 +2265,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-a0dc41",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la taxa per a les entrades de vehicles a través de les voreres (guals i contraguals) (BOPB)",
+   "data": "2022-02-01",
+   "url": "http://bop.diba.cat/anunci/3181423",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3181423",
+   "fitxer": "documents/CF-2022-a0dc41.md",
+   "pagines": 1,
+   "paraules": 432,
+   "sha256": "b8b0b37a76a201cc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-89ad28",
@@ -1164,7 +2305,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2022-387832",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Padró de la taxa per ocupació i aprofitament especial de terrenys d'ús públic del Mercat setmanal i de recollida de residus municipals al Mercat setmanal (BOPB)",
+   "data": "2022-01-26",
+   "url": "http://bop.diba.cat/anunci/3180521",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3180521",
+   "fitxer": "documents/CF-2022-387832.md",
+   "pagines": 1,
+   "paraules": 428,
+   "sha256": "6738d07689d8bac4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-7eaebf",
@@ -1183,7 +2345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2022-f629df",
@@ -1202,7 +2365,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-1acc27",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2021-12-10",
+   "url": "http://bop.diba.cat/anunci/3160123",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3160123",
+   "fitxer": "documents/CF-2021-1acc27.md",
+   "pagines": 271,
+   "paraules": 931,
+   "sha256": "f48aa08a96ceb23b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (271 pàgines). S'ha transcrit el que fa referència a Mollet del Vallès (pàg. 126–127); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "126–127",
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-1f82a7",
@@ -1221,7 +2405,28 @@
    "finestra": null,
    "pagines_text": 271,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-73f2da",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Correcció d'errades — Anunci 19/11/2021 / Impost sobre béns immobles de naturalesa urbana i de característiques especials (IBI) (BOPB)",
+   "data": "2021-11-24",
+   "url": "http://bop.diba.cat/anunci/3154574",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3154574",
+   "fitxer": "documents/CF-2021-73f2da.md",
+   "pagines": 1,
+   "paraules": 232,
+   "sha256": "9536b0232cf76e0b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-8051aa",
@@ -1240,7 +2445,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-9b3e6e",
+   "titol": "Calendari i padrons fiscals per a l'any 2022 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2021-11-19",
+   "url": "http://bop.diba.cat/anunci/3153034",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3153034",
+   "fitxer": "documents/CF-2021-9b3e6e.md",
+   "pagines": 5,
+   "paraules": 1487,
+   "sha256": "3cae038cc76554a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-88b56b",
@@ -1259,7 +2485,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/12526423"
+   "fitxa": "https://cido.diba.cat/normativa_local/12526423",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-1896fb",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa pel subministrament d'aigua i per la recollida de residus municipals, 3r trimestre (BOPB)",
+   "data": "2021-10-27",
+   "url": "http://bop.diba.cat/anunci/3140961",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3140961",
+   "fitxer": "documents/CF-2021-1896fb.md",
+   "pagines": 2,
+   "paraules": 724,
+   "sha256": "ae17f40b96dc1240",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-993d3e",
@@ -1278,7 +2525,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-4b70bf",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa (BOPB)",
+   "data": "2021-09-01",
+   "url": "http://bop.diba.cat/anunci/3107117",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3107117",
+   "fitxer": "documents/CF-2021-4b70bf.md",
+   "pagines": 1,
+   "paraules": 533,
+   "sha256": "3b9f72a28af935a5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-bea61f",
@@ -1297,7 +2565,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-999e0b",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa pel subministrament d'aigua i per la recollida de residus municipals, 2n trimestre (BOPB)",
+   "data": "2021-07-21",
+   "url": "http://bop.diba.cat/anunci/3104350",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3104350",
+   "fitxer": "documents/CF-2021-999e0b.md",
+   "pagines": 2,
+   "paraules": 756,
+   "sha256": "e2deb8c7d6485388",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-e24523",
@@ -1316,7 +2605,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-937f34",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Matrícula de l'Impost sobre activitats econòmiques, quota nacional / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2021-06-14",
+   "url": "https://bop.diba.cat/anunci/3076921/exposicio-publica-de-la-matricula-de-quotes-nacionals-de-l-impost-sobre-activitats-economiques-de-l-any-2021-i-de-quotes-municipals-de-l-hospitalet-de-llobregat-del-mateix-concepte-i-exercici-diputacio-de-barcelona-organisme-de-gestio-tributaria",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3076921",
+   "fitxer": "documents/CF-2021-937f34.md",
+   "pagines": 4,
+   "paraules": 808,
+   "sha256": "04aeaf56da9d366a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-f7333e",
@@ -1335,7 +2645,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-70f9e8",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa per la recollida de residus municipals (BOPB)",
+   "data": "2021-04-27",
+   "url": "http://bop.diba.cat/anunci/3052488",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3052488",
+   "fitxer": "documents/CF-2021-70f9e8.md",
+   "pagines": 2,
+   "paraules": 548,
+   "sha256": "ed0b1853f3c1c65d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-234588",
@@ -1354,7 +2685,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-952d2a",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la prestació patrimonial pública no tributària pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 1r trimestre (BOPB)",
+   "data": "2021-04-27",
+   "url": "http://bop.diba.cat/anunci/3052463",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3052463",
+   "fitxer": "documents/CF-2021-952d2a.md",
+   "pagines": 2,
+   "paraules": 536,
+   "sha256": "38cb135802eb1993",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-9cee43",
@@ -1373,7 +2725,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-c860f0",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2021-03-29",
+   "url": "https://bop.diba.cat/anunci/3023420/exposicio-publica-de-la-matricula-de-l-impost-sobre-activitats-economiques-per-a-l-any-2021-diputacio-de-barcelona-organisme-de-gestio-tributaria",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3023420",
+   "fitxer": "documents/CF-2021-c860f0.md",
+   "pagines": 4,
+   "paraules": 1223,
+   "sha256": "d54cf72a1f8d4051",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-0848dd",
@@ -1392,7 +2765,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-7e4255",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Correcció d'errades — Calendari fiscal de la taxa per ocupació de la via pública amb taules i cadires (BOPB)",
+   "data": "2021-03-01",
+   "url": "http://bop.diba.cat/anunci/3014132",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3014132",
+   "fitxer": "documents/CF-2021-7e4255.md",
+   "pagines": 1,
+   "paraules": 309,
+   "sha256": "725f4aeed043f7da",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-13fc48",
@@ -1411,7 +2805,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-6a8c6d",
@@ -1430,7 +2825,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-89d06b",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Correcció d'errades — 27/11/2020 (BOPB)",
+   "data": "2021-02-09",
+   "url": "http://bop.diba.cat/anunci/2997855/correccio-d-errors-del-calendari-del-contribuent-de-2021-d-exposicio-publica-dels-padrons-i-de-cobranca-del-mercat-setmanal-ajuntament-de-mollet-del-valles",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/2997855",
+   "fitxer": null,
+   "pagines": 2,
+   "paraules": 344,
+   "sha256": "54191f6766bb191d",
+   "extraccio": "text-natiu",
+   "estat": "pendent-ocr",
+   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-006a38",
@@ -1449,7 +2865,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-a586d3",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa per ocupació i aprofitament especial de terrenys d'ús públic del mercat setmanal i de la taxa per recollida de residus municipals al mercat (BOPB)",
+   "data": "2021-02-02",
+   "url": "https://bop.diba.cat/anunci/2990425",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/2990425",
+   "fitxer": "documents/CF-2021-a586d3.md",
+   "pagines": 1,
+   "paraules": 427,
+   "sha256": "a6a5fb1c6e4a6520",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-a0b7f7",
@@ -1468,7 +2905,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-9f9605",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Padró de la taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena (guals) (BOPB)",
+   "data": "2021-02-01",
+   "url": "https://bop.diba.cat/anunci/2989648",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/2989648",
+   "fitxer": "documents/CF-2021-9f9605.md",
+   "pagines": 2,
+   "paraules": 676,
+   "sha256": "adcfb6af8621b10a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-520cd2",
@@ -1487,7 +2945,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2021-a07494",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de la prestació patrimonial pública no tributaria pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 4t trimestre (BOPB)",
+   "data": "2021-02-01",
+   "url": "https://bop.diba.cat/anunci/2989652",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/2989652",
+   "fitxer": "documents/CF-2021-a07494.md",
+   "pagines": 2,
+   "paraules": 651,
+   "sha256": "149f427e0277859f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2021-6cce75",
@@ -1506,7 +2985,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-7d5ef6",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Correcció d'errades — Anunci 23/04/2020 / Calendari fiscal (BOPB)",
+   "data": "2020-12-28",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020020893.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020020893.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-7d5ef6.md",
+   "pagines": 1,
+   "paraules": 290,
+   "sha256": "a26e6de52db2f974",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-c77957",
@@ -1525,7 +3025,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-8193ac",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2020-12-10",
+   "url": "https://bop.diba.cat/temp/12_022020019584.pdf",
+   "pdf": "https://bop.diba.cat/temp/12_022020019584.pdf",
+   "fitxer": "documents/CF-2020-8193ac.md",
+   "pagines": 266,
+   "paraules": 994,
+   "sha256": "dda18551bebf22d1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (266 pàgines). S'ha transcrit el que fa referència a Mollet del Vallès (pàg. 120–121); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "120–121",
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-b3465f",
@@ -1544,7 +3065,28 @@
    "finestra": null,
    "pagines_text": 266,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-0490e2",
+   "titol": "Calendari i padrons fiscals per a l'any 2021 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2020-11-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018749.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018749.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-0490e2.md",
+   "pagines": 5,
+   "paraules": 1986,
+   "sha256": "d329c6a49e2ee574",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-dd4c39",
@@ -1563,7 +3105,28 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/10960852"
+   "fitxa": "https://cido.diba.cat/normativa_local/10960852",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-843a74",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de la prestació patrimonial pública no tributària pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 3r trimestre (BOPB)",
+   "data": "2020-10-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020016070.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020016070.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-843a74.md",
+   "pagines": 2,
+   "paraules": 755,
+   "sha256": "9ecf0f2d4c2fcc90",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-4c99ae",
@@ -1582,7 +3145,28 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-cc7cd4",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Matrícula de l'impost sobre activitats econòmiques, quota nacional / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2020-06-08",
+   "url": "https://bop.diba.cat/temp/06_022020006797.pdf",
+   "pdf": "https://bop.diba.cat/temp/06_022020006797.pdf",
+   "fitxer": "documents/CF-2020-cc7cd4.md",
+   "pagines": 3,
+   "paraules": 728,
+   "sha256": "756320d32c6962ef",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-e02833",
@@ -1601,7 +3185,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-b995df",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de la prestació patrimonial pública no tributària pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 1r trimestre (BOPB)",
+   "data": "2020-04-29",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020005233.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020005233.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-b995df.md",
+   "pagines": 1,
+   "paraules": 504,
+   "sha256": "be2e88027901c916",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-7f04d4",
@@ -1620,7 +3225,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-afa2ae",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2020-04-24",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020005176.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020005176.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-afa2ae.md",
+   "pagines": 3,
+   "paraules": 1114,
+   "sha256": "17289d3831d133de",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-6370fb",
@@ -1639,7 +3265,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-0a2926",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal (BOPB)",
+   "data": "2020-04-23",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020005126.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&04/022020005126.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-0a2926.md",
+   "pagines": 3,
+   "paraules": 886,
+   "sha256": "d39b1c426bc91f6d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-2ec6b2",
@@ -1658,7 +3305,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-60ca19",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal (TA)",
+   "data": "2020-04-21",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=245775&idens=812490004",
+   "pdf": "https://tauler.seu-e.cat/api/documents/98fd7425-f94e-4e5e-8cff-ee0da180f722/info?ens=812490004",
+   "fitxer": "documents/CF-2020-60ca19.md",
+   "pagines": 3,
+   "paraules": 888,
+   "sha256": "fa2f9f81d30255eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-08f448",
@@ -1677,7 +3345,28 @@
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
-   "fitxa": null
+   "fitxa": null,
+   "revisat_obsolet": "2027-01-02"
+  },
+  {
+   "id": "CF-2020-9db8b9",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Matrícula de l'Impost sobre activitats econòmiques / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2020-03-31",
+   "url": "https://bop.diba.cat/temp/03_022020004449.pdf",
+   "pdf": "https://bop.diba.cat/temp/03_022020004449.pdf",
+   "fitxer": "documents/CF-2020-9db8b9.md",
+   "pagines": 4,
+   "paraules": 1272,
+   "sha256": "8d0e680c0451fc37",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-a66bd8",
@@ -1696,7 +3385,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-a73291",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Correcció d'errades — Anunci 25/03/2020 / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2020-03-27",
+   "url": "https://bop.diba.cat/temp/03_022020004535.pdf",
+   "pdf": "https://bop.diba.cat/temp/03_022020004535.pdf",
+   "fitxer": "documents/CF-2020-a73291.md",
+   "pagines": 8,
+   "paraules": 4025,
+   "sha256": "a47ed8a2d8b1a762",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-955b52",
@@ -1715,7 +3425,28 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-7f69a7",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Modificació — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2020-03-25",
+   "url": "https://bop.diba.cat/temp/03_022020004477.pdf",
+   "pdf": "https://bop.diba.cat/temp/03_022020004477.pdf",
+   "fitxer": "documents/CF-2020-7f69a7.md",
+   "pagines": 33,
+   "paraules": 3830,
+   "sha256": "4ce376ca25c33d04",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (33 pàgines). S'ha transcrit el que fa referència a Mollet del Vallès (pàg. 1–2, 6–7, 12–13, 18–19, 27–28); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–2, 6–7, 12–13, 18–19, 27–28",
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-c1431f",
@@ -1734,7 +3465,28 @@
    "finestra": null,
    "pagines_text": 33,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-1f6188",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de la taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa (BOPB)",
+   "data": "2020-02-28",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/022020002947.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/022020002947.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-1f6188.md",
+   "pagines": 1,
+   "paraules": 533,
+   "sha256": "cf4785676f4a7220",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-a6f0a9",
@@ -1753,7 +3505,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-695ce3",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró del mercat municipal (BOPB)",
+   "data": "2020-02-13",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/022020002150.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/022020002150.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-695ce3.md",
+   "pagines": 1,
+   "paraules": 427,
+   "sha256": "d990f79954b119eb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-7c4147",
@@ -1772,7 +3545,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-082d48",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de la taxa per les entrades de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena (guals) (BOPB)",
+   "data": "2020-01-28",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020001044.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020001044.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-082d48.md",
+   "pagines": 1,
+   "paraules": 450,
+   "sha256": "ea83d4fce69a91c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-c41a34",
@@ -1791,7 +3585,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2020-b9916b",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Padró de la taxa per ocupació i aprofitament especial de terrenys d'ús públic del Mercat setmanal i de recollida de residus municipals al Mercat setmanal (BOPB)",
+   "data": "2020-01-22",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000820.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000820.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2020-b9916b.md",
+   "pagines": 1,
+   "paraules": 427,
+   "sha256": "a59b5b5b12a847fc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-3d52be",
@@ -1810,7 +3625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2020-87afdf",
@@ -1829,7 +3645,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-c74033",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2019-12-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019021581.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-c74033.md",
+   "pagines": 262,
+   "paraules": 976,
+   "sha256": "cb0e58b1c461fc58",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (262 pàgines). S'ha transcrit el que fa referència a Mollet del Vallès (pàg. 117–118); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "117–118",
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-e4994c",
@@ -1848,7 +3685,28 @@
    "finestra": null,
    "pagines_text": 262,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-96a48f",
+   "titol": "Calendari i padrons fiscals per a l'any 2020 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2019-11-18",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&11/022019020090.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&11/022019020090.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-96a48f.md",
+   "pagines": 4,
+   "paraules": 1476,
+   "sha256": "4fcad07d8444fe9c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-05f0fa",
@@ -1867,7 +3725,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/9415434"
+   "fitxa": "https://cido.diba.cat/normativa_local/9415434",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-739788",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padrons de la taxa pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 3r trimestre (BOPB)",
+   "data": "2019-10-25",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019018419.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019018419.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-739788.md",
+   "pagines": 1,
+   "paraules": 547,
+   "sha256": "7ec097d579f12f48",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-835b30",
@@ -1886,7 +3765,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-cc9370",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padrons de la taxa pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 2n trimestre (BOPB)",
+   "data": "2019-07-30",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019013815.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019013815.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-cc9370.md",
+   "pagines": 1,
+   "paraules": 546,
+   "sha256": "e6131c0823e4db10",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-0bfc75",
@@ -1905,7 +3805,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-cabff3",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Matrícula de l'Impost sobre activitats econòmiques, quota nacional / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2019-05-10",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2019&05/022019007480.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2019&05/022019007480.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-cabff3.md",
+   "pagines": 3,
+   "paraules": 711,
+   "sha256": "5e9a80aeca3dcb88",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-89bb1b",
@@ -1924,7 +3845,28 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-d27279",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padrons de la taxa pel subministrament d'aigua i de la taxa per la recollida de residus municipals, 1r trimestre (BOPB)",
+   "data": "2019-04-24",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019007209.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&04/022019007209.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-d27279.md",
+   "pagines": 1,
+   "paraules": 545,
+   "sha256": "8572d2369d1cf8c3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-c2d8de",
@@ -1943,7 +3885,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-79cc1a",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Matrícula de l'Impost sobre activitats econòmiques, quota municipal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2019-03-28",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2019&03/022019004418.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2019&03/022019004418.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-79cc1a.md",
+   "pagines": 4,
+   "paraules": 1208,
+   "sha256": "931e120c45f46f84",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-8a1f6a",
@@ -1962,7 +3925,28 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-8a87a8",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de la taxa per ocupació de terrenys d'ús públic amb taules i cadires amb finalitat lucrativa (BOPB)",
+   "data": "2019-03-01",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019001257.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&03/022019001257.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-8a87a8.md",
+   "pagines": 1,
+   "paraules": 509,
+   "sha256": "2fcc53a1e57b7acb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-f900f0",
@@ -1981,7 +3965,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-3616a3",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Anunci 20/11/2018 (BOPB)",
+   "data": "2019-02-07",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&02/022019001691.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&02/022019001691.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-3616a3.md",
+   "pagines": 1,
+   "paraules": 225,
+   "sha256": "48c797404e371045",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-548e9f",
@@ -2000,7 +4005,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-e23231",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de guals (BOPB)",
+   "data": "2019-02-01",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&02/022019000673.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&02/022019000673.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-e23231.md",
+   "pagines": 1,
+   "paraules": 566,
+   "sha256": "c9cb9de0d0f68477",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-6450cc",
@@ -2019,7 +4045,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-17330a",
@@ -2038,7 +4065,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-456c5b",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de la taxa per ocupació i aprofitament especial de terrenys d'ús públic del mercat setmanal i per recollida de residus municipals al mercat setmanal (BOPB)",
+   "data": "2019-01-25",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019001197.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019001197.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-456c5b.md",
+   "pagines": 1,
+   "paraules": 431,
+   "sha256": "67af3ccc6a3bbd34",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-097825",
@@ -2057,7 +4105,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2019-66ee60",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró de la taxa per la prestació dels serveis del mercat municipal (BOPB)",
+   "data": "2019-01-25",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019001192.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019001192.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2019-66ee60.md",
+   "pagines": 1,
+   "paraules": 340,
+   "sha256": "9d3dda57db530f99",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2019-79cc7c",
@@ -2076,7 +4145,28 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2018-b011bc",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal / Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB)",
+   "data": "2018-12-11",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2018&12/022018024161.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2018-b011bc.md",
+   "pagines": 247,
+   "paraules": 1007,
+   "sha256": "6ed03e06afcadf71",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (247 pàgines). S'ha transcrit el que fa referència a Mollet del Vallès (pàg. 113–114); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "113–114",
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-58ae34",
@@ -2095,7 +4185,28 @@
    "finestra": null,
    "pagines_text": 247,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2018-4d1a65",
+   "titol": "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Calendari fiscal (BOPB)",
+   "data": "2018-11-20",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018022537.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&11/022018022537.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CF-2018-4d1a65.md",
+   "pagines": 5,
+   "paraules": 1572,
+   "sha256": "4fc7e49f603fa097",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-c6bb78",
@@ -2114,7 +4225,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/8259920"
+   "fitxa": "https://cido.diba.cat/normativa_local/8259920",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-2c686c",
@@ -2133,7 +4245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-1258ad",
@@ -2152,7 +4265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-ec66a1",
@@ -2171,7 +4285,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-e2e3de",
@@ -2190,7 +4305,8 @@
    "finestra": null,
    "pagines_text": 8,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-660e3a",
@@ -2209,7 +4325,8 @@
    "finestra": null,
    "pagines_text": 12,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-73e53f",
@@ -2228,7 +4345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-7ba73b",
@@ -2247,7 +4365,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-67fce6",
@@ -2266,7 +4385,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-a2ea4c",
@@ -2285,7 +4405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-8eca81",
@@ -2304,7 +4425,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-991329",
@@ -2323,7 +4445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-69d066",
@@ -2342,7 +4465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2018-c303f8",
@@ -2361,7 +4485,8 @@
    "finestra": null,
    "pagines_text": 5,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-8c2d8b",
@@ -2380,7 +4505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-3219f0",
@@ -2399,7 +4525,8 @@
    "finestra": null,
    "pagines_text": 184,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/7495761"
+   "fitxa": "https://cido.diba.cat/normativa_local/7495761",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-4b3745",
@@ -2418,7 +4545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-391a06",
@@ -2437,7 +4565,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-a8ac36",
@@ -2456,7 +4585,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-670245",
@@ -2475,7 +4605,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-b398a3",
@@ -2494,7 +4625,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-2260b0",
@@ -2513,7 +4645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-7fa152",
@@ -2532,7 +4665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-210d6e",
@@ -2551,7 +4685,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-8d2cc1",
@@ -2570,7 +4705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-14ebf4",
@@ -2589,7 +4725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-94add0",
@@ -2608,7 +4745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-464e6e",
@@ -2627,7 +4765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2017-75623d",
@@ -2646,7 +4785,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-a0fc4b",
@@ -2665,7 +4805,8 @@
    "finestra": null,
    "pagines_text": 234,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6772767"
+   "fitxa": "https://cido.diba.cat/normativa_local/6772767",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-92d51e",
@@ -2684,7 +4825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-86c33c",
@@ -2703,7 +4845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-749219",
@@ -2722,7 +4865,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-203b48",
@@ -2741,7 +4885,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-37a22f",
@@ -2760,7 +4905,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-8ac19f",
@@ -2779,7 +4925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-585bb9",
@@ -2798,7 +4945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-12f43e",
@@ -2817,7 +4965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-d7e763",
@@ -2836,7 +4985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-ece05f",
@@ -2855,7 +5005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-a34554",
@@ -2874,7 +5025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2016-642a7c",
@@ -2893,7 +5045,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-a1e26f",
@@ -2912,7 +5065,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-d5b6b2",
@@ -2931,7 +5085,8 @@
    "finestra": null,
    "pagines_text": 98,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/6264232"
+   "fitxa": "https://cido.diba.cat/normativa_local/6264232",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-0dd56c",
@@ -2950,7 +5105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-e96d6f",
@@ -2969,7 +5125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-f4e0d7",
@@ -2988,7 +5145,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-9b825e",
@@ -3007,7 +5165,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-e58614",
@@ -3026,7 +5185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-3e2641",
@@ -3045,7 +5205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-b4970d",
@@ -3064,7 +5225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-e875d6",
@@ -3083,7 +5245,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-4b77c6",
@@ -3102,7 +5265,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2015-3d262d",
@@ -3121,7 +5285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-29b74d",
@@ -3140,7 +5305,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-8c08fb",
@@ -3159,7 +5325,8 @@
    "finestra": null,
    "pagines_text": 72,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/1694013"
+   "fitxa": "https://cido.diba.cat/normativa_local/1694013",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-a1b4f0",
@@ -3178,7 +5345,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-9ffd5c",
@@ -3197,7 +5365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-a7c313",
@@ -3216,7 +5385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-5d517a",
@@ -3235,7 +5405,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-c2ad28",
@@ -3254,7 +5425,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-9886be",
@@ -3273,7 +5445,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-ef93b5",
@@ -3292,7 +5465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-ad8184",
@@ -3311,7 +5485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-be9b5e",
@@ -3330,7 +5505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-8916cd",
@@ -3349,7 +5525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2014-93f43d",
@@ -3368,7 +5545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-129f10",
@@ -3387,7 +5565,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-78acbd",
@@ -3406,7 +5585,8 @@
    "finestra": null,
    "pagines_text": 91,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/445385"
+   "fitxa": "https://cido.diba.cat/normativa_local/445385",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-8c9f2a",
@@ -3425,7 +5605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-1e4b55",
@@ -3444,7 +5625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-0204c2",
@@ -3463,7 +5645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-f48cc9",
@@ -3482,7 +5665,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-556d06",
@@ -3501,7 +5685,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-3499fe",
@@ -3520,7 +5705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-ad22a1",
@@ -3539,7 +5725,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-ce513b",
@@ -3558,7 +5745,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-7a4030",
@@ -3577,7 +5765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2013-322f32",
@@ -3596,7 +5785,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-26c1d7",
@@ -3615,7 +5805,8 @@
    "finestra": null,
    "pagines_text": 84,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-cc7786",
@@ -3634,7 +5825,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/421098"
+   "fitxa": "https://cido.diba.cat/normativa_local/421098",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-7cd4d4",
@@ -3653,7 +5845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-5e5cf6",
@@ -3672,7 +5865,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-17bb99",
@@ -3691,7 +5885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-ee4fb1",
@@ -3710,7 +5905,8 @@
    "finestra": null,
    "pagines_text": 4,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-48bcc3",
@@ -3729,7 +5925,8 @@
    "finestra": null,
    "pagines_text": 6,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-cd7344",
@@ -3748,7 +5945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-070453",
@@ -3767,7 +5965,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-fa3303",
@@ -3786,7 +5985,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-ef34b0",
@@ -3805,7 +6005,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2012-e243f0",
@@ -3824,7 +6025,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-455450",
@@ -3843,7 +6045,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-ce6b81",
@@ -3862,7 +6065,8 @@
    "finestra": null,
    "pagines_text": 69,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/394798"
+   "fitxa": "https://cido.diba.cat/normativa_local/394798",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-d93325",
@@ -3881,7 +6085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-c7c409",
@@ -3900,7 +6105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-27e4d9",
@@ -3919,7 +6125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-204cf9",
@@ -3938,7 +6145,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-2f3e91",
@@ -3957,7 +6165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-2f8fe6",
@@ -3976,7 +6185,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-d99eaf",
@@ -3995,7 +6205,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/350359"
+   "fitxa": "https://cido.diba.cat/normativa_local/350359",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2011-39c562",
@@ -4014,7 +6225,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-281eb4",
@@ -4033,7 +6245,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-8490b3",
@@ -4052,7 +6265,8 @@
    "finestra": null,
    "pagines_text": 86,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/371934"
+   "fitxa": "https://cido.diba.cat/normativa_local/371934",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-b63a5c",
@@ -4071,7 +6285,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/350359"
+   "fitxa": "https://cido.diba.cat/normativa_local/350359",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-26fecb",
@@ -4090,7 +6305,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/350359"
+   "fitxa": "https://cido.diba.cat/normativa_local/350359",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-ba9c18",
@@ -4109,7 +6325,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/350359"
+   "fitxa": "https://cido.diba.cat/normativa_local/350359",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-b2c77f",
@@ -4128,7 +6345,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/350359"
+   "fitxa": "https://cido.diba.cat/normativa_local/350359",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-4b7339",
@@ -4147,7 +6365,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/350359"
+   "fitxa": "https://cido.diba.cat/normativa_local/350359",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-376246",
@@ -4166,7 +6385,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/350359"
+   "fitxa": "https://cido.diba.cat/normativa_local/350359",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2010-b016de",
@@ -4185,7 +6405,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/325908"
+   "fitxa": "https://cido.diba.cat/normativa_local/325908",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-90f758",
@@ -4204,7 +6425,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/350359"
+   "fitxa": "https://cido.diba.cat/normativa_local/350359",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-5e82cc",
@@ -4223,7 +6445,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/325908"
+   "fitxa": "https://cido.diba.cat/normativa_local/325908",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-ede1ba",
@@ -4242,7 +6465,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/325908"
+   "fitxa": "https://cido.diba.cat/normativa_local/325908",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-9072ce",
@@ -4261,7 +6485,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/325908"
+   "fitxa": "https://cido.diba.cat/normativa_local/325908",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-05bd9a",
@@ -4280,7 +6505,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/325908"
+   "fitxa": "https://cido.diba.cat/normativa_local/325908",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-e05aeb",
@@ -4299,7 +6525,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/325908"
+   "fitxa": "https://cido.diba.cat/normativa_local/325908",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2009-44bc04",
@@ -4318,7 +6545,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/325908"
+   "fitxa": "https://cido.diba.cat/normativa_local/325908",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2008-49b66f",
@@ -4337,7 +6565,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/325908"
+   "fitxa": "https://cido.diba.cat/normativa_local/325908",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2008-5867cf",
@@ -4356,7 +6585,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-95891c",
@@ -4375,7 +6605,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-28e819",
@@ -4394,7 +6625,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-2cc281",
@@ -4413,7 +6645,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-94d364",
@@ -4432,7 +6665,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-87fd30",
@@ -4451,7 +6685,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-176061",
@@ -4470,7 +6705,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2007-e082e1",
@@ -4489,7 +6725,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-762365",
@@ -4508,7 +6745,8 @@
    "finestra": null,
    "pagines_text": 18,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-0cd266",
@@ -4527,7 +6765,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-8674f5",
@@ -4546,7 +6785,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/220877"
+   "fitxa": "https://cido.diba.cat/normativa_local/220877",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-0114a6",
@@ -4565,7 +6805,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-f5b612",
@@ -4584,7 +6825,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-17f214",
@@ -4603,7 +6845,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-c4f548",
@@ -4622,7 +6865,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-0ce525",
@@ -4641,7 +6885,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-dfc06b",
@@ -4660,7 +6905,8 @@
    "finestra": null,
    "pagines_text": 3,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-07bca7",
@@ -4679,7 +6925,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-46a5cd",
@@ -4698,7 +6945,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2006-81baa9",
@@ -4717,7 +6965,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-d53674",
@@ -4736,7 +6985,8 @@
    "finestra": null,
    "pagines_text": 11,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-141b0a",
@@ -4755,7 +7005,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/179391"
+   "fitxa": "https://cido.diba.cat/normativa_local/179391",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-12b1b6",
@@ -4774,7 +7025,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/39628"
+   "fitxa": "https://cido.diba.cat/normativa_local/39628",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-27e9e4",
@@ -4793,7 +7045,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/39628"
+   "fitxa": "https://cido.diba.cat/normativa_local/39628",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-2d5325",
@@ -4812,7 +7065,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/39628"
+   "fitxa": "https://cido.diba.cat/normativa_local/39628",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-ecbc26",
@@ -4831,7 +7085,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/39628"
+   "fitxa": "https://cido.diba.cat/normativa_local/39628",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-e09188",
@@ -4850,7 +7105,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/39628"
+   "fitxa": "https://cido.diba.cat/normativa_local/39628",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-8eb93e",
@@ -4869,7 +7125,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/39628"
+   "fitxa": "https://cido.diba.cat/normativa_local/39628",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-55027d",
@@ -4888,7 +7145,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/39628"
+   "fitxa": "https://cido.diba.cat/normativa_local/39628",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-1346b0",
@@ -4907,7 +7165,8 @@
    "finestra": null,
    "pagines_text": 1,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/39628"
+   "fitxa": "https://cido.diba.cat/normativa_local/39628",
+   "revisat_obsolet": null
   },
   {
    "id": "CF-2005-4ae180",
@@ -4926,7 +7185,8 @@
    "finestra": null,
    "pagines_text": 2,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/normativa_local/39628"
+   "fitxa": "https://cido.diba.cat/normativa_local/39628",
+   "revisat_obsolet": null
   }
  ]
 }

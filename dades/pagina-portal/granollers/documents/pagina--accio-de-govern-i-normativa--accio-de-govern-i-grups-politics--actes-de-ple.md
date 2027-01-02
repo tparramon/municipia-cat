@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08096"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-18"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 1925
@@ -47,8 +47,8 @@ motor: "6"
 | 2024-04-16T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/809610007/2024/fa73a674-fd9a-488e-863a-34121c241dfd/Acta%20Ple%2016-04-2024.pdf) | fa73a674-fd9a-488e-863a-34121c241dfd |
 | 2024-03-26T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/809610007/2024/81f62393-d90f-4b7b-b75b-30fa3847c093/Acta%20Ple%2026-03-2024.pdf) | 81f62393-d90f-4b7b-b75b-30fa3847c093 |
 | 2024-02-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/809610007/2024/48284c82-668c-4029-92b3-026dda9a0b92/Acta%20PLE%2027-02-2024.pdf) | 48284c82-668c-4029-92b3-026dda9a0b92 |
-| 2024-01-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/809610007/2024/4637fa7b-5586-49fe-bdc1-b4a04b0be98d/Acta%20PLE%2019-12-2023.pdf) | 4637fa7b-5586-49fe-bdc1-b4a04b0be98d |
 | 2024-01-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/809610007/2024/5289a696-743f-4823-b10c-29a20a49326b/Acta%20PLE%2030-01-2024.pdf) | 5289a696-743f-4823-b10c-29a20a49326b |
+| 2024-01-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/809610007/2024/4637fa7b-5586-49fe-bdc1-b4a04b0be98d/Acta%20PLE%2019-12-2023.pdf) | 4637fa7b-5586-49fe-bdc1-b4a04b0be98d |
 | 2023-11-28T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/809610007/2023/f1ef9ca0-6bf6-44e9-990c-ae92a6e8b411/Acta%20Ple%2028-11-2023.pdf) | f1ef9ca0-6bf6-44e9-990c-ae92a6e8b411 |
 | 2023-11-13T00:00:00 | Urgent | [enllaç](https://media.seu-e.cat/acteca/809610007/2023/796c2865-dfc6-4341-b26d-1b54f5203886/Acta%20Ple%2013-11-2023.pdf) | 796c2865-dfc6-4341-b26d-1b54f5203886 |
 | 2023-10-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/809610007/2023/3a271470-60a1-424c-9571-03295a707bc6/Acta%20Ple%2030-10-2023.pdf) | 3a271470-60a1-424c-9571-03295a707bc6 |

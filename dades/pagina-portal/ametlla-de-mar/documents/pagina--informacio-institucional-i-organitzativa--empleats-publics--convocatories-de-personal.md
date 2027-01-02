@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43013"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/ametllademar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-24"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 2071
@@ -15,12 +15,12 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
-| 6 places d'Agent de la Policia Local | 2026-12-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22329601) | 2026-12-09T00:00:00 | 2027-01-11T00:00:00 |
-| Borsa de treball de places d'Oficial 1a de la brigada d'obres i serveis | 2026-11-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410596) | 2026-11-10T00:00:00 | 2026-11-30T00:00:00 |
-| Borsa de treball de places de Personal de neteja | 2026-11-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410603) | 2026-11-10T00:00:00 | 2026-11-30T00:00:00 |
-| Borsa de treball de places de Peó de la brigada d'obres i serveis | 2026-11-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410606) | 2026-11-10T00:00:00 | 2026-11-30T00:00:00 |
-| Borsa de treball de places de Peó especialista de la brigada d'obres i serveis | 2026-11-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410609) | 2026-11-10T00:00:00 | 2026-11-30T00:00:00 |
-| Borsa de treball de places d'Oficial 2a de la brigada d'obres i serveis | 2026-11-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410612) | 2026-11-10T00:00:00 | 2026-11-30T00:00:00 |
+| 6 places d'Agent de la Policia Local | 2026-12-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22329601) | 2026-12-31T00:00:00 | 2027-02-01T00:00:00 |
+| Borsa de treball de places d'Oficial 1a de la brigada d'obres i serveis | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410596) | 2026-12-29T00:00:00 | 2026-11-30T00:00:00 |
+| Borsa de treball de places de Personal de neteja | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410603) | 2026-12-29T00:00:00 | 2026-11-30T00:00:00 |
+| Borsa de treball de places de Peó de la brigada d'obres i serveis | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410606) | 2026-12-29T00:00:00 | 2026-11-30T00:00:00 |
+| Borsa de treball de places de Peó especialista de la brigada d'obres i serveis | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410609) | 2026-12-29T00:00:00 | 2026-11-30T00:00:00 |
+| Borsa de treball de places d'Oficial 2a de la brigada d'obres i serveis | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22410612) | 2026-12-29T00:00:00 | 2026-11-30T00:00:00 |
 | 2 places d'Auxiliar biblioteca | 2026-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22329607) | 2026-10-19T00:00:00 |  |
 | 1 plaça de Director de Biblioteca | 2026-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22329610) | 2026-10-19T00:00:00 |  |
 | 1 plaça d'Educador infantil Llar d'Infants | 2026-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22329613) | 2026-10-19T00:00:00 |  |

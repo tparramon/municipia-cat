@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2021/8f17c21f-aa40-4d25-b81d-ec3d
 data: "2021"
 pdf: "https://media.seu-e.cat/acteca/823460009/2021/8f17c21f-aa40-4d25-b81d-ec3daf152edd/ACTA%20DEL%20PLE%202021-0006%207%20de%20juny%20de%202021.pdf"
 pagines: 46
-paraules: 20606
-extraccio: "text-natiu"
+paraules: 20858
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -86,86 +86,82 @@ Una vegada verificada pel Secretari la constitució vàlida de l’òrgan, el Pr
 
 <!-- pàgina 3 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Na i
 
-## ANTECEDENTS DE FET 
+Si
 
-|PRIMER. Davant l'existència de despeses que no poden demorar-se fins a l'exercici següent|
-|---|
-|pels quals el crèdit consignat al vigent Pressupost de la Corporació és insuficient i no<br>ampliable, i atès que es disposa de romanent líquid de Tresoreria segons els estats financers i<br>comptables resultants de la liquidació de l'exercici anterior, per l'Alcaldia es va proposar la<br>concessió d'un suplement de crèdit finançat amb càrrec al romanent líquid de Tresoreria.|
-|SEGON. Amb data 21 de maig de 2021, es va emetre Memòria de l'Alcalde en la qual|
-|s'especificaven la modalitat de modificació del crèdit, el finançament de l'operació i la seva<br>justificació.|
+Ajuntament de Sant Pere de Vilamajor
 
+ANTECEDENTS DE FET
 
-TERCER. Amb data 28 de maig de 2021, es va emetre informe de Secretaria sobre la Legislació aplicable i el procediment a seguir. 
+PRIMER. Davant l'existència de despeses que no poden demorar-se fins a l'exercici seguent
+pels quals el crèdit consignat al vigent Pressupost de la Corporació és insuficient i no
+ampliable, i atès que es disposa de romanent líquid de Tresoreria segons els estats financers i
+comptables resultants de la liquidació de l'exercici anterior, per l'Alcaldia es va proposar la
+concessió d'un suplement de crèdit finançat amb càrrec al romanent líquid de Tresoreria.
+SEGON. Amb data 21 de maig de 2021, es va emetre Memòria de l'Alcalde en la qual
+s'especificaven la modalitat de modificació del crèdit, el finançament de l'operació i la seva
+justificació.
 
-|QUART. Amb data 28 de maig de 2021, es va emetre informe d'Intervenció pel qual es va|
-|---|
-|informar FAVORABLEMENT de la proposta.<br>CINQUÈ: vistos informes de les necessitats dels tècnics de les àrees.<br>|
-|LEGISLACIÓ APLICABLE|
+TERCER. Amb data 28 de maig de 2021, es va emetre informe de Secretaria sobre la
+Legislació aplicable i el procediment a seguir.
 
+QUART. Amb data 28 de maig de 2021, es va emetre informe d'Intervenció pel qual es va
+informar FAVORABLEMENT de la proposta.
 
-|La Legislació aplicable a l'assumpte és la següent:|
-|---|
+CINQUE: vistos informes de les necessitats dels tècnics de les àrees.
 
+LEGISLACIÓ APLICABLE
 
-|Els articles 169, 170, 172 i 177 del Text Refós de la Llei Reguladora de les Hisendes|
-|---|
-|Locals, aprovat per Reial decret Legislatiu 2/2004, de 5 de març.|
+La Legislació aplicable a l'assumpte és la seguent:
 
+e Els articles 169, 170, 172 i 177 del Text Refós de la Llei Reguladora de les Hisendes
+Locals, aprovat per Reial decret Legislatiu 2/2004, de 5 de març.
 
-|Els articles 34 a 38 del Reial decret 500/1990, de 20 d'abril, pel qual es desenvolupa el|
-|---|
-|Capítol I, del Títol VI, de la Llei 39/1988, de 28 de desembre, Reguladora de les|
-|Hisendes Locals, en matèria de pressupostos.|
+e Els articles 34 a 38 del Reial decret 500/1990, de 20 d'abril, pel qual es desenvolupa el
+Capítol I, del Títol VI, de la Llei 39/1988, de 28 de desembre, Reguladora de les
+Hisendes Locals, en matèria de pressupostos.
 
+e Els articles 3, 4, 11, 12, 13, 21 i 23 de la Llei Orgànica 2/2012, de 27 d'abril,
+d'Estabilitat Pressupostària i Sostenibilitat Financera.
 
-|Els articles 3, 4, 11, 12,|13, 21 i 23 de la Llei Orgànica 2/2012, de 27 d'abril,|
-|---|---|
-|d'Estabilitat Pressupostària|i Sostenibilitat Financera.|
+e L'article 16.2 del Reglament de Desenvolupament de la Llei 18/2001, de 12 de
+desembre, d'Estabilitat Pressupostària, en la seva Aplicació a les Entitats Locals,
+aprovat per Reial decret 1463/2007, de 2 de novembre.
 
+e El Reglament (UE) Núm. 549/2013 del Parlament Europeu i del Consell, de 21 de maig
+de 2013, relatiu al Sistema Europeu de Comptes Nacionals i Regionals de la Unió
+Europea (SEC-10).
 
-|L'article 16.2 del Reglament de Desenvolupament de la Llei 18/2001, de 12 de|
-|---|
-|<br>desembre, d'Estabilitat Pressupostària, en la seva Aplicació a les Entitats Locals,|
-|aprovat per Reial decret 1463/2007, de 2 de novembre.|
+e L'article 22.2.e) de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim
+Local.
 
+e L'Ordre EHA/3565/2008, de 3 de desembre, per la qual s'aprova l'estructura de
+pressupostos de les entitats locals.
 
-|El Reglament (UE) Núm. 549/2013 del Parlament Europeu i del Consell, de 21 de maig|
-|---|
-|de 2013, relatiu al Sistema Europeu de Comptes Nacionals i Regionals de la Unió|
-|Europea (SEC-10).|
+e L'Ordre HAP/2105/2012, d'1 d'octubre, per la qual es desenvolupen les obligacions de
+subministrament d'informació previstes en la Llei Orgànica 2/2012, de 27 d'abril,
+d'Estabilitat Pressupostària i Sostenibilitat Financera.
 
+e L'article 28.j) de la Llei 19/2013, de 9 de desembre, de transparència, accés a la
+informació pública i bon govern.
 
-|L'article 22.2.e) de la Llei 7/1985,<br>Local.|de 2 d'abril, Reguladora de les Bases del Règim|
-|---|---|
+e L'article 4.1.0).2n. del Reial decret 1128/2018, de 16 de març, pel qual es regula el
+règim jurídic dels funcionaris d'Administració Local amb habilitació de caràcter
+nacional.
 
+e La Base 12 de les Bases d'execució del Pressupost.
 
-|L'Ordre EHA/3565/2008, de 3 de<br>pressupostos de les entitats locals.|desembre, per la qual s'aprova l'estructura de|
-|---|---|
+Vist quant antecedeix, es considera que l'expedient ha seguit la tramitació establerta en la
+Legislació aplicable, procedint la seva aprovació inicial pel Ple, de conformitat amb el que es
+disposa en l'article 177.2 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat
+per Reial decret 2/2004, de 5 de març i en l'article 22.2.e) de la Llei 7/1985, de 2 d'abril,
+Reguladora de les Bases del Règim Local.
 
+RAMRLLEEAARAEEAAALUELUMA MI EA DE EE
 
-|L'Ordre HAP/2105/2012, d'1 d'octubre, per la qual es desenvolupen les obligacions de|
-|---|
-|subministrament d'informació previstes en la Llei Orgànica 2/2012, de 27 d'abril,|
-|d'Estabilitat Pressupostària i Sostenibilitat Financera.|
-
-
-|L'article 28.j) de l|a Llei 19/2013, de 9 de desembre, de transparència, accés a la|
-|---|---|
-|informació pública|i bon govern.|
-
-
-|L'article 4.1.b)|.2n. del Reial decret 128/2018, de 16 de març, pel qual es regula el|
-|---|---|
-|règim jurídic<br>nacional.|dels funcionaris d'Administració Local amb habilitació de caràcter|
-
-
-|La Base 12 de les Bases d'execució del Pressupost.|
-|---|
-
-
-Vist quant antecedeix, es considera que l'expedient ha seguit la tramitació establerta en la Legislació aplicable, procedint la seva aprovació inicial pel Ple, de conformitat amb el que es disposa en l'article 177.2 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat per Reial decret 2/2004, de 5 de març i en l'article 22.2.e) de la Llei 7/1985, de 2 d'abril, Reguladora de les Bases del Règim Local.
+Codi Validació: 7DRYHGN93NRCHYGJMDLPRSTGZ J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 3 de 46
 
 <!-- pàgina 4 -->
 
@@ -400,129 +396,152 @@ SEGON. Exposar aquest expedient al públic mitjançant anunci inserit en el Butl
 
 <!-- pàgina 8 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+a mt
 
-|_de la previsió de l’evolució de la xarxa Rescat que puguin afectar el que es preveu en_<br>_aquest conveni, amb prou antelació._|
-|---|
+Si
 
+Ajuntament de Sant Pere de Vilamajor
 
--  _Oferir a l’Ajuntament un Servei Integral d’Explotació de la xarxa Rescat que, mitjançant el Centre d’Operacions Rescat (en endavant, COR), proporcioni a l’Ajuntament, entre d’altres, un servei per atendre les incidències que puguin afectar el funcionament de la xarxa Rescat i dels seus terminals, utilitzant els recursos necessaris per resoldre-les._ 
+de la previsió de l'evolució de la xarxa Rescat que puguin afectar el que es preveu en
+aquest conveni, amb prou antelació.
 
--  _Renovar els terminals cedits quan es consideri necessari excepte en cas de pèrdua, sostracció o avaria o deteriorament del terminal quan, a criteri del Departament d’Interior, això s’hagi produït per un ús indegut._ 
+e Oferir a l'Ajuntament un Servei Integral d'Explotació de la xarxa Rescat que, mitjançant el
+Centre d'Operacions Rescat (en endavant, COR), proporcioni a l'Ajuntament, entre
+d'altres, un servei per atendre les incidències que puguin afectar el funcionament de la
+xarxa Rescat i dels seus terminals, utilitzant els recursos necessaris per resoldre-les.
 
-|_3. Obligacions de l’Ajuntament_|
-|---|
+e Renovar els terminals cedits quan es consideri necessari excepte en cas de pèrdua,
+sostracció o avaria o deteriorament del terminal quan, a criteri del Departament d'Interior,
+això s'hagi produit per un ús indegut.
 
+3. Obligacions de l'Ajuntament
+L'Ajuntament s'obliga a:
 
-|_L’Ajuntament s’obliga a:_|
-|---|
+e Utilitzar adequadament els sistemes de comunicacions, respectant les normes d'ús i les
+condicions tècniques que siguin aplicables. A tal efecte haurà de:
 
+e Adaptar l'ús de la xarxa a les instruccions rebudes, en qualsevol moment, des de la direcció
+de la xarxa Rescat i des de la DGPC.
 
--  _Utilitzar adequadament els sistemes de comunicacions, respectant les normes d’ús i les condicions tècniques que siguin aplicables. A tal efecte haurà de:_ 
+e Seguir les instruccions de la direcció de la xarxa Rescat per garantir la seguretat i l'ús
+eficient de la xarxa.
 
--  _Adaptar l’ús de la xarxa a les instruccions rebudes, en qualsevol moment, des de la direcció de la xarxa Rescat i des de la DGPC._ 
+e Assegurar que els terminals de la xarxa siguin utilitzats per a la coordinació en matèria de
+protecció civil, obligant-se de manera explícita que usuaris amb altres funcions no utilitzin
+els terminals donats d'alta a la xarxa Rescat, tret que aquest ús sigui expressament
+autoritzat pel Departament.
 
--  _Seguir les instruccions de la direcció de la xarxa Rescat per garantir la seguretat i l’ús eficient de la xarxa._ 
+e Autoritzar gratuitament la instal-lació d'equipament tècnic de Rescat en espai municipal, si el
+funcionament òptim de la xarxa ho requereix. Aquesta autorització es formalitzarà
+mitjançant el conveni de col-laboració corresponent per a la instal-lació d'aquest
+equipament, que s'haurà de subscriure en el termini màxim de quatre mesos des de la data
+de comunicació de la necessitat per part de la Generalitat.
 
--  _Assegurar que els terminals de la xarxa siguin utilitzats per a la coordinació en matèria de protecció civil, obligant-se de manera explícita que usuaris amb altres funcions no utilitzin els terminals donats d’alta a la xarxa Rescat, tret que aquest ús sigui expressament autoritzat pel Departament._ 
+e Assumir el compromís que tots els equips i accessoris cedits de la xarxa Rescat només
+seran mantinguts pel COR, el qual gestionarà directament amb les empreses
+subministradores la reparació dels equips avariats i s'encarregarà de totes les gestions per
+resoldre les incidències que afectin els equips terminals (excepte material fungible). Per tal
+de facilitar aquesta gestió i poder oferir un servei àgil i eficient amb uns temps de resposta
+adequats, el COR, quan rebi un equip avariat de l'Ajuntament, en facilitarà provisionalment
+un altre d'operatiu de la mateixa marca i model amb la mateixa configuració, la mateixa
+programació i la mateixa identitat. Una vegada s'hagi reparat el terminal de l'Ajuntament, el
+COR el retornarà a l'Ajuntament i recollirà el terminal provisional.
 
--  _Autoritzar gratuïtament la instal·lació d’equipament tècnic de Rescat en espai municipal, si el funcionament òptim de la xarxa ho requereix. Aquesta autorització es formalitzarà mitjançant el conveni de col·laboració corresponent per a la instal·lació d’aquest equipament, que s’haurà de subscriure en el termini màxim de quatre mesos des de la data de comunicació de la necessitat per part de la Generalitat._ 
+e Permetre la instal-lació a les seves dependències dels equips de la Xarxa d'Alarmes i
+Comunicacions (XAC) que preveu l'article 22 de la Llei 4/1997, de 20 de maig, de protecció
+civil de Catalunya, en els termes previstos a l'article 21 del Reial decret legislatiu 2/2004, de
+5 de març, pel qual s'aprova el text refós de la Llei reguladora de les hisendes locals per
+serveis de protecció civil.
 
--  _Assumir el compromís que tots els equips i accessoris cedits de la xarxa Rescat només seran mantinguts pel COR, el qual gestionarà directament amb les empreses subministradores la reparació dels equips avariats i s’encarregarà de totes les gestions per resoldre les incidències que afectin els equips terminals (excepte material fungible). Per tal de facilitar aquesta gestió i poder oferir un servei àgil i eficient amb uns temps de resposta adequats, el COR, quan rebi un equip avariat de l’Ajuntament, en facilitarà provisionalment un altre d’operatiu de la mateixa marca i model amb la mateixa configuració, la mateixa programació i la mateixa identitat. Una vegada s’hagi reparat el terminal de l’Ajuntament, el COR el retornarà a l’Ajuntament i recollirà el terminal provisional._ 
+e Informar el CECAT dels contactes municipals en matèria de protecció civil i de les seves
+dades per a l'intercanvi d'informació en situacions de risc i d'emergència en cas d'activació
 
--  _Permetre la instal·lació a les seves dependències dels equips de la Xarxa d’Alarmes i Comunicacions (XAC) que preveu l’article 22  de la Llei 4/1997, de 20 de maig, de protecció civil de Catalunya, en els termes previstos a l’article 21 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el text refós de la Llei reguladora de les hisendes locals per serveis de protecció civil._ 
+ÀMERLAALEEREREU LLULL ACA DEL RE
 
--  _Informar el CECAT dels contactes municipals en matèria de protecció civil i de les seves dades per a l’intercanvi d’informació en situacions de risc i d’emergència en cas d’activació_
+Codi Validació: 7DRYHGN93NRCHYGJMDLPRSTGZ J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 8 de 46
 
 <!-- pàgina 9 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Na i
 
-|_d’algun pla d’emergència de protecció civil (alcalde, CRA, tècnic de protecció civil...), en_|
-|---|
-|_aquells casos en què es produeixi alguna renovació de l’equip municipal relacionada amb_|
-|_els responsables de protecció civil del municipi, o d’aquests mateixos._|
+Si
 
+Ajuntament de Sant Pere de Vilamajor
 
-|_Fer-se càrrec del cost del material fungible de substitució (fundes, crancs, bateries, antenes,_<br>_etc.) associat als terminals cedits._|
-|---|
+d'algun pla d'emergència de protecció civil (alcalde, CRA, tècnic de protecció civil...), en
+aquells casos en què es produeixi alguna renovació de l'equip municipal relacionada amb
+els responsables de protecció civil del municipi, o d'aquests mateixos.
 
+e Fer-se càrrec del cost del material fungible de substitució (fundes, crancs, bateries, antenes,
+elc.) associat als terminals cedits.
 
-|_Fer-se càrrec del cost de reposició dels terminals que s’hagin extraviat o sostret o hagin_|
-|---|
-|_quedat inutilitzats per motius que, a criteri del Departament d’Interior, puguin ser imputables_<br>_a un ús inadequat._|
+e Fer-se càrrec del cost de reposició dels terminals que s'hagin extraviat o sostret o hagin
+quedat inutilitzats per motius que, a criteri del Departament d'Interior, puguin ser imputables
+a un ús inadequat.
 
+e Autoritzar el Departament d'Interior a incorporar i emmagatzemar el posicionament dels
+terminals al seu Sistema d'Informació Geogràfica.
 
-|_Autoritzar el Departament d’Interior a incorporar i emmagatzemar el posicionament dels_|
-|---|
-|_terminals al seu Sistema d’Informació Geogràfica._|
+e Utilitzar el terminals cedits per activar comunicacions en els casos segúents:
 
+e Participar en les proves mensuals de comunicació realitzades des del CECAT.
 
-|_Utilitzar el terminals cedits per activar comunicacions en els casos següents:_|
-|---|
+e intercanviar informació en situacions de risc greu o emergència, especialment en situació
+d'activació de plans de protecció civil.
 
+e En general, tots aquells supòsits inclosos en els protocols de protecció civil de l'annex 2.
 
-|_Participar en les proves mensuals de comunicació realitzades des del CECAT._|
-|---|
+e Facilitar la recollida de terminals per dur a terme manteniments i actualitzacions de
+programaris, quan així sigui notificat per la Direcció General de Protecció Civil o per l'Oficina
+Rescat
 
+5. La durada del conveni proposada és de quatre anys i en qualsevol moment abans
+que finalitzi, les parts poden acordar-ne pròrroga de mutu acord per un període de fins a
+quatre anys addicionals o bé l'extinció, tal com estableix l'art. 49 h) 2n de la Llei 40/2015, d'1
+d'octubre, de règim jurídic del sector públic.
 
-|_Intercanviar informació en situacions de risc greu o emergència, especialment en situació_|
-|---|
-|_d’activació de plans de protecció civil._|
+Vist l'informe favorable de l'enginyer tècnic municipal, de data 14 de maig de 2021, signat
+electrònicament.
 
+Vist l'informe de la secretària interventora accidental núm. 119/2021, de data 18 de maig de
+2021, signat electrònicament.
 
-|_En general, tots aquells supòsits inclosos en els protocols de protecció civil de l’annex 2._|
-|---|
+Fonaments de dret:
 
+1. Llei 4/1997, de 20 de maig, de protecció civil de Catalunya ha establert el marc regulador
 
-|_Facilitar la recollida de terminals_|_per dur a terme manteniments i actualitzacions de_|
-|---|---|
-|_programaris, quan així sigui notificat_<br>_Rescat_|_per la Direcció General de Protecció Civil o per l’Oficina_|
+de les accions destinades a protegir les persones, els béns i el medi ambient davant de
+situacions de greu risc col-lectiu, de catàstrofes i de calamitats públiques.
 
+2. Article 3 d'aquesta llei, el Departament d'Interior és l'òrgan responsable de la programació
+en matèria de protecció civil que té com a finalitats bàsiques, entre d'altres, la previsió dels
+riscos greus, la planificació de les respostes davant les situacions de greu risc col-lectiu i les
+emergències, i també l'estructura de coordinació, les comunicacions, el comandament i el
+control dels diferents organismes i entitats que actuen en aquestes respostes.
 
-|5.            La durada del conveni proposada és de quatre anys i en qualsevol moment abans|
-|---|
-|que finalitzi, les parts poden acordar-ne pròrroga de mutu acord per un període de fins a|
-|quatre anys addicionals o bé l’extinció, tal com estableix l’art. 49 h) 2n de la Llei 40/2015, d’1|
-|d’octubre, de règim jurídic del sector públic.|
+3. Article 32.1 del Decret 320/2011, de 19 d'abril, de reestructuració del Departament d'Interior
+estableix que la Direcció General de Protecció Civil (en endavant, DGPC) exerceix, entre
+d'altres, la funció de desenvolupar el sistema de Protecció Civil a Catalunya, els recursos i
+estructures associades i els dispositius necessaris per coordinar-los, i també la d'organitzar,
+coordinar i supervisar el Centre de Coordinació Operativa de Catalunya (en endavant,
+CECAT).
 
+4. El CECAT, d'acord amb el que preveu l'article 1.2 del Decret 246/1992, de 26 d'octubre, de
+creació del CECAT, té com a missió fonamental la informació, la comunicació, la coordinació,
+el suport i l'optimització dels esforços, accions i actuacions de tots els organismes, tant
+públics com privats, que puguin intervenir en cas d'emergència en l'àmbit de Catalunya.
 
-|Vist l’informe favorable de l’enginyer tècnic municipal, de data 14 de maig de 2021, signat<br>electrònicament.|
-|---|
+EL PLE
+0006 Data: 27/07/2021
 
+D
+21
 
-|Vist l’informe de la secretària interventora accidental núm. 119/2021, de data 18 de maig de|
-|---|
-|2021, signat electrònicament.|
+RAMERALAAEAEARAEAEA CALA LL ACA,
 
-
-|Fonaments de dret:|
-|---|
-
-
-|1. Llei 4/1997, de 20 de maig, de protecció civil de Catalunya ha establert el marc regulador<br>de les accions destinades a protegir les persones, els béns i el medi ambient davant de|
-|---|
-|situacions de greu risc col·lectiu, de catàstrofes i de calamitats públiques.|
-
-
-|2. Article 3 d’aquesta llei, el Departament d’Interior és l'òrgan responsable de la programació<br>en matèria de protecció civil que té com a finalitats bàsiques, entre d’altres, la previsió dels|
-|---|
-|riscos greus, la planificació de les respostes davant les situacions de greu risc col·lectiu i les<br>emergències, i també l’estructura de coordinació, les comunicacions, el comandament i el|
-|control dels diferents organismes i entitats que actuen en aquestes respostes.|
-
-
-|3. Article 32.1 del Decret 320/2011, de 19 d’abril, de reestructuració del Departament d’Interior|
-|---|
-|estableix que la Direcció General de Protecció Civil (en endavant, DGPC) exerceix, entre|
-|d’altres, la funció de desenvolupar el sistema de Protecció Civil a Catalunya, els recursos i<br>estructures associades i els dispositius necessaris per coordinar-los, i també la d’organitzar,<br>coordinar i supervisar el Centre de Coordinació Operativa de Catalunya (en endavant,|
-|CECAT).|
-
-
-|4. El CECAT, d’acord amb el que preveu l’article 1.2 del Decret 246/1992, de 26 d’octubre, de|
-|---|
-|creació del CECAT, té com a missió fonamental la informació, la comunicació, la coordinació,|
-|el suport i l’optimització dels esforços, accions i actuacions de tots els organismes, tant|
-|públics com privats, que puguin intervenir en cas d’emergència en l’àmbit de Catalunya.|
+Codi Validació: 7DRYHGN93NRCHYGJMDLPRSTGZ J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 9 de 46
 
 <!-- pàgina 10 -->
 
@@ -746,188 +765,161 @@ convenis que no tinguin determinat un període de vigència o aquest sigui per u
 
 <!-- pàgina 13 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|públic fan necessari modificar l’instrument de col·laboració entre les parts intervinents.|
-|---|
-|13. La Llei 40/2015, d’1 d’octubre, de règim jurídic del sector públic, a la disposició addicional<br>vuitena, estableix que els convenis vigents subscrits per qualsevol Administració pública o|
-|qualsevol dels seus organismes o entitats vinculats o dependents s’han d’adaptar al que s’hi<br>preveu en el termini de tres anys a comptar de l’entrada en vigor d’aquesta llei. Pel que fa als|
-|convenis que no tinguin determinat un període de vigència o aquest sigui per un temps<br>indefinit, el període de vigència passa a ser de quatre anys a comptar de l’entrada en vigor de|
-|la llei esmentada.|
+públic fan necessari modificar l'instrument de col-laboració entre les parts intervinents.
 
+13. La Llei 40/2015, d'1 d'octubre, de règim jurídic del sector públic, a la disposició addicional
+vuitena, estableix que els convenis vigents subscrits per qualsevol Administració pública o
+qualsevol dels seus organismes o entitats vinculats o dependents s'han d'adaptar al que s'hi
+preveu en el termini de tres anys a comptar de l'entrada en vigor d'aquesta llei. Pel que fa als
+convenis que no tinguin determinat un període de vigència o aquest sigui per un temps
+indefinit, el període de vigència passa a ser de quatre anys a comptar de l'entrada en vigor de
+la llei esmentada.
 
-|14. Atès que la vigència del conveni de col·laboració establert entre les parts, en data 25 de|
-|---|
-|juliol de 2008, es veu afectada pel que preveu la Llei 40/2015, d’1 d’octubre, de règim jurídic|
-|del sector públic, s’ha d’establir un nou conveni d’adhesió d’aquesta corporació local.|
-|I, en virtut d’això, les parts decideixen subscriure el present conveni de col·laboració per a|
-|l’adhesió de l’Ajuntament de Sant Pere de Vilamajor a la xarxa Rescat.|
+14. Atès que la vigència del conveni de col-laboració establert entre les parts, en data 25 de
+juliol de 2008, es veu afectada pel que preveu la Llei 40/2015, d'1 d'octubre, de règim jurídic
+del sector públic, s'ha d'establir un nou conveni d'adhesió d'aquesta corporació local.
 
+l, en virtut d'això, les parts decideixen subscriure el present conveni de col-laboració per a
+l'adhesió de l'Ajuntament de Sant Pere de Vilamajor a la xarxa Rescat.
 
-|_PACTES_|
-|---|
+PACTES
 
+1. Objecte i finalitat del conveni
 
-|_1. Objecte i finalitat del conveni_|
-|---|
+L'objecte d'aquest conveni és regular les condicions generals d'adhesió de l'Ajuntament de
+Sant Pere de Vilamajor a la xarxa Rescat, amb la finalitat de cobrir les necessitats de
+comunicació entre el CECAT i les administracions locals que s'hi adhereixin per a una
+adequada coordinació en matèria de protecció civil.
 
+2. Obligacions del Departament
 
-|L’objecte d’aquest conveni és regular les condicions generals d’adhesió de l’Ajuntament de|
-|---|
-|Sant Pere de Vilamajor a la xarxa Rescat, amb la finalitat de cobrir les necessitats de|
-|comunicació entre el CECAT i les administracions locals que s’hi adhereixin per a una|
-|adequada coordinació en matèria de protecció civil.|
+El Departament s'obliga a:
 
+e Garantir la continuitat i l'evolució de la xarxa Rescat els propers anys, i la disponibilitat per a
+l'Ajuntament, sempre que les condicions econòmiques de la Generalitat ho permetin.
 
-|_2. Obligacions del Departament_|
-|---|
+e Assegurar que els costos d'inversió en infraestructura de la xarxa Rescat són assumits per la
+Generalitat de Catalunya, per la qual cosa no es repercutiran a l'Ajuntament.
 
+e Cedir a l'Ajuntament de manera gratuita i temporal el dret d'ús de dos terminals portàtils amb els
+accessoris necessaris per a la coordinació en matèria de protecció civil entre el Departament i
+l'Ajuntament.
 
-|El Departament s’obliga a:|
-|---|
+e Informar l'Ajuntament dels contractes d'explotació i/o assistència tècnica de la xarxa Rescat i de la
+previsió de l'evolució de la xarxa Rescat que puguin afectar el que es preveu en aquest conveni, amb
+prou antelació.
 
+e Oferir a l'Ajuntament un Servei Integral d'Explotació de la xarxa Rescat que, mitjançant el Centre
+d'Operacions Rescat (en endavant, COR), proporcioni a l'Ajuntament, entre d'altres, un servei per
+atendre les incidències que puguin afectar el funcionament de la xarxa Rescat i dels seus terminals,
+utilitzant els recursos necessaris per resoldre-les.
 
-|_Garantir la continuïtat i l’evolució de la xarxa Rescat els propers anys, i la disponibilitat per a_|
-|---|
-|_l’Ajuntament, sempre que les condicions econòmiques de la Generalitat ho permetin._|
+e Renovar els terminals cedits quan es consideri necessari excepte en cas de pèrdua, sostracció o
+avaria o deteriorament del terminal quan, a criteri del Departament d'Interior, això s'hagi produit per
+un ús indegut.
 
+3. Obligacions de l'Ajuntament
 
-|_Assegurar que els costos d’inversió en infraestructura de la xarxa Rescat són assumits per la_|
-|---|
-|_Generalitat de Catalunya, per la qual cosa no es repercutiran a l’Ajuntament._|
+L'Ajuntament s'obliga a:
+e Utilitzar adequadament els sistemes de comunicacions, respectant les normes d'ús i les condicions
 
+tècniques que siguin aplicables. A tal efecte haurà de:
+— Adaptar l'ús de la xarxa a les instruccions rebudes, en qualsevol moment, des de la direcció de la
+xarxa Rescat i des de la DGPC.
+— Seguir les instruccions de la direcció de la xarxa Rescat per garantir la seguretat i l'ús eficient de
+la xarxa.
+e Assegurar que els terminals de la xarxa siguin utilitzats per a la coordinació en matèria de protecció
 
-|_Cedir a l’Ajuntament de manera gratuïta i temporal el dret d’ús de dos terminals portàtils amb els_|
-|---|
-|_accessoris necessaris per a la coordinació en matèria de protecció civil entre el Departament i_<br>_l’Ajuntament._|
+EL PLE
+0006 Data: 27/07/2021
 
+D
+21
 
-|_Informar l’Ajuntament dels contractes d’explotació i/o assistència tècnica de la xarxa Rescat i de la_|
-|---|
-|_previsió de l’evolució de la xarxa Rescat que puguin afectar el que es preveu en aquest conveni, amb_<br>_prou antelació._|
+RAMRÀLLEEAAERAEEAAÀNLCLAÀALU I RE,
 
-
-|_Oferir a l’Ajuntament un Servei Integral d’Explotació de la xarxa Rescat que, mitjançant el Centre_|
-|---|
-|_d’Operacions Rescat (en endavant, COR), proporcioni a l’Ajuntament, entre d’altres, un servei per_|
-|_atendre les incidències que puguin afectar el funcionament de la xarxa Rescat i dels seus terminals,_|
-|_utilitzant els recursos necessaris per resoldre-les._|
-
-
-|_Renovar els terminals cedits quan es consideri necessari excepte en cas de pèrdua, sostracció o_|
-|---|
-|_avaria o deteriorament del terminal quan, a criteri del Departament d’Interior, això s’hagi produït per_<br>_un ús indegut._|
-
-
-|_3. Obligacions de l’Ajuntament_|
-|---|
-
-
-|L’Ajuntament s’obliga a:|
-|---|
-
-
-|_Utilitzar adequadament els sistemes de comunicacions, respectant les normes d’ús i les condicions_<br>_tècniques que siguin aplicables. A tal efecte haurà de:_|
-|---|
-
-
-|−_Adaptar l’ús de la xarxa a les instruccions rebudes, en qualsevol moment, des de la direcció de la_|
-|---|
-|_xarxa Rescat i des de la DGPC._|
-
-
-|−_Seguir les instruccions de la direcció de la xarxa Rescat per garantir la seguretat i l’ús eficient de_|
-|---|
-|_la xarxa._|
-
-
-|_Assegurar que els terminals de la xarxa siguin utilitzats per a la coordinació en matèria de protecció_|
-|---|
+Codi Validació: 7DRYHGN93NRCHYGJMDLPRSTGZ J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 13 de 46
 
 <!-- pàgina 14 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|_civil, obligant-se de manera explícita que usuaris amb altres funcions no utilitzin els terminals donats_|
-|---|
-|_d’alta a la xarxa Rescat, tret que aquest ús sigui expressament autoritzat pel Departament._|
+civil, obligant-se de manera explícita que usuaris amb altres funcions no utilitzin els terminals donats
+d'alta a la xarxa Rescat, tret que aquest ús sigui expressament autoritzat pel Departament.
 
+e Autoritzar gratuitament la instal-lació d'equipament tècnic de Rescat en espai municipal, si el
+funcionament òptim de la xarxa ho requereix. Aquesta autorització es formalitzarà mitjançant el
+conveni de col-laboració corresponent per a la instal-lació d'aquest equipament, que s'haurà de
+subscriure en el termini màxim de quatre mesos des de la data de comunicació de la necessitat per
+part de la Generalitat.
 
-|_Autoritzar gratuïtament la instal·lació d’equipament tècnic de Rescat en espai municipal, si el_|
-|---|
-|_funcionament òptim de la xarxa ho requereix. Aquesta autorització es formalitzarà mitjançant el_|
-|_conveni de col·laboració corresponent per a la instal·lació d’aquest equipament, que s’haurà de_<br>_subscriure en el termini màxim de quatre mesos des de la data de comunicació de la necessitat per_<br>_part de la Generalitat._|
+e Assumir el compromís que tots els equips i accessoris cedits de la xarxa Rescat només seran
+mantinguts pel COR, el qual gestionarà directament amb les empreses subministradores la reparació
+dels equips avariats i s'encarregarà de totes les gestions per resoldre les incidències que afectin els
+equips terminals (excepte material fungible). Per tal de facilitar aquesta gestió i poder oferir un servei
+àgil i eficient amb uns temps de resposta adequats, el COR, quan rebi un equip avariat de
+l'Ajuntament, en facilitarà provisionalment un altre d'operatiu de la mateixa marca i model amb la
+mateixa configuració, la mateixa programació i la mateixa identitat. Una vegada s'hagi reparat el
+terminal de l'Ajuntament, el COR el retornarà a l'Ajuntament i recollirà el terminal provisional.
 
+e Permetre la instal-lació a les seves dependències dels equips de la Xarxa d'Alarmes i Comunicacions
+(XAC) que preveu l'article 22 de la Llei 4/1997, de 20 de maig, de protecció civil de Catalunya, en els
+termes previstos a l'article 21 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s'aprova el
+text refós de la Llei reguladora de les hisendes locals per serveis de protecció civil.
 
-|_Assumir el compromís que tots els equips i accessoris cedits de la xarxa Rescat només seran_<br>_mantinguts pel COR, el qual gestionarà directament amb les empreses subministradores la reparació_<br>_dels equips avariats i s’encarregarà de totes les gestions per resoldre les incidències que afectin els_<br>_equips terminals (excepte material fungible). Per tal de facilitar aquesta gestió i poder oferir un servei_|
-|---|
-|_àgil i eficient amb uns temps de resposta adequats, el COR, quan rebi un equip avariat de_|
-|_l’Ajuntament, en facilitarà provisionalment un altre d’operatiu de la mateixa marca i model amb la_|
-|_mateixa configuració, la mateixa programació i la mateixa identitat. Una vegada s’hagi reparat el_|
-|_terminal de l’Ajuntament, el COR el retornarà a l’Ajuntament i recollirà el terminal provisional._|
+e Informar el CECAT dels contactes municipals en matèria de protecció civil i de les seves dades per a
+l'intercanvi d'informació en situacions de risc i d'emergència en cas d'activació d'algun pla
+d'emergència de protecció civil (alcalde, CRA, tècnic de protecció civil...), en aquells casos en què es
+produeixi alguna renovació de l'equip municipal relacionada amb els responsables de protecció civil
+del municipi, o d'aquests mateixos.
 
+e Fer-se càrrec del cost del material fungible de substitució (fundes, crancs, bateries, antenes, etc.)
+associat als terminals cedits.
 
-|_Permetre la instal·lació a les seves dependències dels equips de la Xarxa d’Alarmes i Comunicacions_|
-|---|
-|_(XAC) que preveu l’article 22  de la Llei 4/1997, de 20 de maig, de protecció civil de Catalunya, en els_|
-|_termes previstos a l’article 21 del Reial decret legislatiu 2/2004, de 5 de març, pel qual s’aprova el_|
-|_text refós de la Llei reguladora de les hisendes locals per serveis de protecció civil._|
+e Fer-se càrrec del cost de reposició dels terminals que s'hagin extraviat o sostret o hagin quedat
+inutilitzats per motius que, a criteri del Departament d'Interior, puguin ser imputables a un ús
+inadequat.
 
+e Autoritzar el Departament d'Interior a incorporar i emmagatzemar el posicionament dels terminals al
+seu Sistema d'Informació Geogràfica.
 
-|_Informar el CECAT dels contactes municipals en matèria de protecció civil i de les seves dades per a_<br>_l’intercanvi d’informació en situacions de risc i d’emergència en cas d’activació d’algun pla_|
-|---|
-|_d’emergència de protecció civil (alcalde, CRA, tècnic de protecció civil...), en aquells casos en què es_<br>_produeixi alguna renovació de l’equip municipal relacionada amb els responsables de protecció civil_<br>_del municipi, o d’aquests mateixos._|
+e Utilitzar el terminals cedits per activar comunicacions en els casos seguents:
 
+— Participar en les proves mensuals de comunicació realitzades des del CECAT.
 
-|_Fer-se càrrec del cost del material fungible de substitució (fundes, crancs, bateries, antenes, etc.)_|
-|---|
-|_associat als terminals cedits._|
+— —lntercanviar informació en situacions de risc greu o emergència, especialment en situació
+d'activació de plans de protecció civil.
 
+— En general, tots aquells supòsits inclosos en els protocols de protecció civil de l'annex 2.
 
-|_Fer-se càrrec del cost de reposició dels_|_terminals que s’hagin extraviat o sostret o hagin quedat_|
-|---|---|
-|_inutilitzats per motius que, a criteri del_<br>_inadequat._|_Departament d’Interior, puguin ser imputables a un ús_|
+e Facilitar la recollida de terminals per dur a terme manteniments i actualitzacions de programaris, quan
+així sigui notificat per la Direcció General de Protecció Civil o per l'Oficina Rescat.
 
+4. Clàusula de reciprocitat de la informació
 
-|_Autoritzar el Departament d’Interior a incorporar i emmagatzemar el posicionament dels terminals al_|
-|---|
-|_seu Sistema d’Informació Geogràfica._|
+El Departament i l'Ajuntament es comprometen mútuament a la reciprocitat de la informació
+sobre emergències policials i de protecció civil en el marc de la Junta Local de Seguretat,
+d'acord amb els principis recollits a l'article 21 de la Llei 4/2003, de 7 d'abril, d'ordenació del
+sistema de seguretat pública de Catalunya, a l'efecte de donar compliment al que preveuen
+els articles 22 i 23 d'aquesta llei, relatius a la informació estadística i a l'elaboració d'informes
+de seguretat.
 
+5. Adquisició de terminals
+Amb la signatura d'aquest conveni, l'Ajuntament es compromet a adquirir els terminals i
 
-|_Utilitzar el terminals cedits per activar comunicacions en els casos següents:_|
-|---|
+EL PLE
+0006 Data: 27/07/2021
 
+D
+21
 
-|−_Participar en les proves mensuals de comunicació realitzades des del CECAT._|
-|---|
+RAMRÀLLEEAAERAEEAAÀNLCLAÀALU I RE,
 
-
-|−_Intercanviar informació en situacions de risc greu o emergència, especialment en situació_|
-|---|
-|_d’activació de plans de protecció civil._|
-
-
-|−_En general, tots aquells supòsits inclosos en els protocols de protecció civil de l’annex 2._|
-|---|
-
-
-|_Facilitar la recollida de terminals per dur a terme manteniments i actualitzacions de programaris, quan_|
-|---|
-|_així sigui notificat per la Direcció General de Protecció Civil o per l’Oficina Rescat._|
-
-
-|_4. Clàusula de reciprocitat de la informació_|
-|---|
-
-
-El Departament i l’Ajuntament es comprometen mútuament a la reciprocitat de la informació sobre emergències policials i de protecció civil en el marc de la Junta Local de Seguretat, d’acord amb els principis recollits a l’article 21 de la Llei 4/2003, de 7 d’abril, d’ordenació del sistema de seguretat pública de Catalunya, a l’efecte de donar compliment al que preveuen els articles 22 i 23 d’aquesta llei, relatius a la informació estadística i a l’elaboració d’informes de seguretat. 
-
-|_5. Adquisició de terminals_|
-|---|
-
-
-|Amb la signatura d’aquest conveni, l’Ajuntament es compromet a adquirir els terminals i|
-|---|
+Codi Validació: 7DRYHGN93NRCHYGJMDLPRSTGZ J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 14 de 46
 
 <!-- pàgina 15 -->
 
@@ -1024,74 +1016,94 @@ El Departament i l’Ajuntament es comprometen mútuament a la reciprocitat de l
 
 <!-- pàgina 16 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|Formen part d’aquest conveni els annexos següents:|
-|---|
-|_Annex 1: “Condicions tècniques del servei de radiocomunicacions”_|
-|_Annex 2: “Protocol de comunicacions en l’àmbit de protecció civil”_|
+Formen part d'aquest conveni els annexos seguents:
+e Annex 1: "Condicions tècniques del servei de radiocomunicacions"
 
+e Annex 2: "Protocol de comunicacions en l'àmbit de protecció civil"
 
-|_12. Vigència del conveni, pròrrogues i resolució_|
-|---|
-|L’adhesió de l’Ajuntament a la xarxa Rescat serà vigent a partir de la signatura del conveni i<br>operativa a partir de l’activació dels terminals corresponents.|
-|Aquest conveni té una vigència de quatre anys i en qualsevol moment abans que finalitzi les<br>parts poden acordar-ne la pròrroga de mutu acord per un període de fins a quatre anys<br>addicionals o bé l’extinció, tal com estableix l’article 49 h) 2n de la Llei 40/2015, d’1 d’octubre,<br>de règim jurídic del sector públic.|
+12. Vigència del conveni, pròrrogues i resolució
 
+L'adhesió de l'Ajuntament a la xarxa Rescat serà vigent a partir de la signatura del conveni i
+operativa a partir de l'activació dels terminals corresponents.
 
-|No obstant això, aquest conveni es pot resoldre per alguna de les causes següents:|
-|---|
-|_El transcurs del termini de vigència del conveni sense que se n’hagi acordat la pròrroga._|
-|_El mutu acord de les parts._|
-|_L’incompliment de les clàusules del conveni._|
-|_La impossibilitat sobrevinguda, legal o material, de donar compliment a l’objecte del conveni._|
+Aquest conveni té una vigència de quatre anys i en qualsevol moment abans que finalitzi les
+parts poden acordar-ne la pròrroga de mutu acord per un període de fins a quatre anys
+addicionals o bé l'extinció, tal com estableix l'article 49 h) 2n de la Llei 40/2015, d'1 d'octubre,
+de règim jurídic del sector públic.
 
+No obstant això, aquest conveni es pot resoldre per alguna de les causes segúents:
 
-|_13. Règim jurídic i litigis_|
-|---|
+e El transcurs del termini de vigència del conveni sense que se n'hagi acordat la pròrroga.
 
+e El mutu acord de les parts.
 
-|Les parts sotmetran a la consideració del Consell Rector de la Xarxa Rescat els conflictes que<br>puguin sorgir de la interpretació, el compliment, l’extinció, la resolució i els efectes d’aquest<br>conveni. En tot cas, per raó de la naturalesa jurídica administrativa d’aquest conveni, les parts<br>se sotmeten a la jurisdicció contenciosa administrativa per resoldre els conflictes esmentats.|
-|---|
-|I, com a prova de conformitat amb tot el que s’exposa i s’acorda, les parts signen aquest<br>conveni.|
+e L'incompliment de les clàusules del conveni.
 
+e La impossibilitat sobrevinguda, legal o material, de donar compliment a l'objecte del conveni.
 
-|Sant Pere de Vilamajor, signat electrònicament|
-|---|
-|<br>Secretària general del                    Alcaldessa de l’Ajuntament de Sant Pere de Vilamajor|
-|<br>Departament d’Interior                   Pamela Isús Saurí|
-|<br>Elisabeth Abad Giralt|
+13. Règim jurídic i litigis
 
+Les parts sotmetran a la consideració del Consell Rector de la Xarxa Rescat els conflictes que
+puguin sorgir de la interpretació, el compliment, l'extinció, la resolució i els efectes d'aquest
+conveni. En tot cas, per raó de la naturalesa jurídica administrativa d'aquest conveni, les parts
+se sotmeten a la jurisdicció contenciosa administrativa per resoldre els conflictes esmentats.
 
-|_Annex 1_|
-|---|
+l, com a prova de conformitat amb tot el que s'exposa i s'acorda, les parts signen aquest
+conveni.
 
+Sant Pere de Vilamajor, signat electrònicament
 
-|_Condicions tècniques del servei de radiocomunicacions_<br>|
-|---|
-|_Índex_|
+Secretària general del Alcaldessa de l'Ajuntament de Sant Pere de Vilamajor
+Departament d'Interior Pamela Isús Saurí
 
+Elisabeth Abad Giralt
 
-|_1. Objecte. 12_|
-|---|
-|_2. Condicions de servei de la xarxa. 12_|
-|_2.1 Condicions generals de servei 12_|
-|_2.2 Paràmetres de configuració de la xarxa. 12_|
+Annex 1
 
+Condicions tècniques del servei de radiocomunicacions
+Índex
 
-|_2.2.1 Pla de numeració. 12_<br>|
-|---|
-|_2.2.2 Organitzacions i suborganitzacions. 12_|
-|_2.2.3 Paràmetres de configuració de les organitzacions. 13_|
-|_2.2.4 Serveis de dades: missatges d’estat i SDS.. 13_|
-|_2.2.5 Paràmetres de configuració dels serveis de dades. 14_|
-|_2.2.6 Trucada individual 14_|
-|_2.2.7 Trucada d’emergència. 14_|
-|_2.2.8 Paràmetres de configuració de les trucades entrants i sortints de l’usuari 14_|
-|_2.2.9 Trucada de grup: grups de treball 14_|
-|_2.2.10 Paràmetres de configuració de la trucada de grup. 15_|
-|_2.2.11 Paràmetres de configuració de seguretat 15_|
-|_2.2.12 Paràmetres de configuració de senyalització. 15_|
-|_2.2.13 Paràmetres de configuració del GPS.. 16_|
+1. Objecte. 12
+
+2. Condicions de servei de la xarxa. 12
+
+2.1 Condicions generals de servei 12
+
+2.2 Paràmetres de configuració de la xarxa. 12
+
+2.2.1 Pla de numeració. 12
+
+2.2.2 Organitzacions i suborganitzacions. 12
+
+2.2.3 Paràmetres de configuració de les organitzacions. 13
+2.2.4 Serveis de dades: missatges d'estat i SDS.. 13
+
+2.2.5 Paràmetres de configuració dels serveis de dades. 14
+2.2.6 Trucada individual 14
+
+2.2.( Trucada d'emergència. 14
+
+2.2.8 Paràmetres de configuració de les trucades entrants i sortints de l'usuari 14
+2.2.9 Trucada de grup: grups de treball 14
+
+2.2.10 Paràmetres de configuració de la trucada de grup. 15
+2.2.11 Paràmetres de configuració de seguretat 15
+
+2.2.12 Paràmetres de configuració de senyalització. 15
+2.2.18 Paràmetres de configuració del GPS.. 16
+
+EL PLE
+0006 Data: 27/07/2021
+
+D
+21
+
+RAMRÀLLEEAAERAEEAAÀNLCLAÀALU I RE,
+
+Codi Validació: 7DRYHGN93NRCHYGJMDLPRSTGZ J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 16 de 46
 
 <!-- pàgina 17 -->
 
@@ -1308,96 +1320,99 @@ Els ajuntaments disposaran d’un grup de treball propi per a les tasques habitu
 
 <!-- pàgina 20 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-### _2.2.13 Paràmetres de configuració del GPS_ 
+2.2.18 Paràmetres de configuració del GPS
 
-|||La configuració del mòdul GPS dels<br>terminals<br>es<br>farà<br>segons<br>la|
-|---|---|---|
-|_Default GPS report_||configuració següent:|
-|_Type_|_ETSI LIP Short_||
-|_State_|_Enabled_||
-|_Interval_|_3 minuts_||
-|_Distance (Portàtil)_|_0,1 km_||
-|_Distance (Mòbil)_|_0,3 km_||
-|_Maximum time between wakeup_|_5 minuts_||
+La configuració del mòdul GPS dels
 
+terminals
+Default GPS report
+Type ETSI LIP Short
+State Enabled
+Interval 9 minuts
+Distance (Portàtil) 0,1 Rm
+Distance (Mòbil) 0,8 Rm
+Maximum time betveen vvaheup 5 minuts
 
-|El destí de GPS està configurat per fer l’enviament a:|
-|---|
+El destí de GPS està configurat per fer l'enviament a:
 
+Destí enviaments
 
-|_Destí enviaments_|
-|---|
-|_GPS Status Destination 1_<br>_119001_|
-|_GPS Command_<br>_119001_|
-|_GPS Assistance_<br>_119001_|
+GPS Status Destination 1 119001
+GPS Command 119001
+GPS Assistance 119001
 
+2.83 Condicions de cobertura
 
-|_2.3 Condicions de cobertura_|
-|---|
+es
 
+farà
 
-El municipi disposarà de la xarxa Rescat amb els mateixos nivells de cobertura, qualitat i disponibilitat que les definides per a la resta d’usuaris del servei de la Generalitat de Catalunya. 
+configuració seguent:
 
-En el cas que l’Ajuntament requereixi altres serveis que pugui incloure la xarxa Rescat, però que no es presten amb caràcter general, com les cobertures d’interiors d’edificis, aquests aniran a càrrec de l’Ajuntament i hauran de ser validats per l’Oficina Rescat. _2.4 Condicions del servei de gestió integral de la xarxa Rescat_ 
+segons
 
-Els serveis oferts tenen compromisos de qualitat (Acord de Nivell de Servei). Aquest ANS està suportat contractualment amb el prestador del servei COR (Centre d’Operacions Rescat), amb penalitzacions en cas d’incompliment. 
+la
 
-|_2.4.1 Serveis de gestió integral de la xarxa Rescat_|
-|---|
+El municipi disposarà de la xarxa Rescat amb els mateixos nivells de cobertura, qualitat i
+disponibilitat que les definides per a la resta d'usuaris del servei de la Generalitat de
 
+Catalunya.
 
-El Servei de Gestió Integral de la Xarxa Rescat ofereix els serveis següents:  _Atenció telefònica 24 hores els 7 dies de la setmana_ 
+En el cas que l'Ajuntament requereixi altres serveis que pugui incloure la xarxa Rescat, però
+que no es presten amb caràcter general, com les cobertures d'interiors d'edificis, aquests
+aniran a càrrec de l'Ajuntament i hauran de ser validats per l'Oficina Rescat.
 
-|_Resolució de dubtes d’ús de terminals i programari_|
-|---|
-|_Gestió d’adquisició de terminals (portàtils, mòbils i fixos)_|
+2.4 Condicions del servei de gestió integral de la xarxa Rescat
 
+Els serveis oferts tenen compromisos de qualitat (Acord de Nivell de Servei). Aquest ANS està
+suportat contractualment amb el prestador del servei COR (Centre d'Operacions Rescat), amb
 
-|_Gestió d’instal·lació i configuració de terminals mòbils i fixos_|
-|---|
+penalitzacions en cas d'incompliment.
 
+2.4.1 Serveis de gestió integral de la xarxa Rescat
 
-|_Configuracions massives de terminals_|
-|---|
+El Servei de Gestió Integral de la Xarxa Rescat ofereix els serveis seguents:
 
+e Atenció telefònica 24 hores els 7 dies de la setmana
 
-|_Configuracions de grups d’usuaris_|
-|---|
+e Resolució de dubtes d'ús de terminals i programari
 
+e Gestió d'adquisició de terminals (portàtils, mòbils i fixos)
 
-|_Configuracions de seguretat_|
-|---|
+e Gestió d'instal:lació i configuració de terminals mòbils i fixos
+e Configuracions massives de terminals
 
+e Configuracions de grups d'usuaris
 
-|_Gestió de tot tipus d’incidències_|
-|---|
+e Configuracions de seguretat
 
+e Gestió de tot tipus d'incidències
 
-|_Atenció a consultes sobre l’estat d’incidències obertes_|
-|---|
+e Atenció a consultes sobre l'estat d'incidències obertes
 
+e Notificacions proactives d'incidències de xarxa
 
-|_Notificacions proactives d’incidències de xarxa_|
-|---|
+e Notificacions de treballs programats que afecten els serveis Rescat
+e Recepció de suggeriments
 
+e Formació bàsica d'integració de flotes
 
-|_Notificacions de treballs programats que afecten els serveis Rescat_|
-|---|
+e Formació avançada per a usuaris experimentats
 
+e Portal veb
 
-|_Recepció de suggeriments_|
-|---|
-|_Formació bàsica d’integració de flotes_|
+EL PLE
+0006 Data: 27/07/2021
 
+D
+21
 
-|_Formació avançada per a usuaris experimentats_|
-|---|
+RAMRÀLLEEAAERAEEAAÀNLCLAÀALU I RE,
 
-
-|_Portal web_|
-|---|
+Codi Validació: 7DRYHGN93NRCHYGJMDLPRSTGZ J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 20 de 46
 
 <!-- pàgina 21 -->
 
@@ -1498,226 +1513,145 @@ El Servei de Gestió Integral de la Xarxa Rescat ofereix els serveis següents: 
 
 <!-- pàgina 22 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|_Annex 2_|
-|---|
+Annex 2
+Protocol de comunicacions en l'àmbit de Protecció Civil
+1. Informació i dades a transmetre en les comunicacions
 
+1.1. Comunicacions de l'Ajuntament al CECAT
 
-|_Protocol de comunicacions en l’àmbit de Protecció Civil_|
-|---|
+Aquestes comunicacions poden ser telefòniques, a través de la xarxa Rescat o bé per correu
+electrònic.
 
+1.1.1. Tipologia d'informació i situacions
+L'Ajuntament haurà de comunicar en temps real al CECAT les informacions i situacions de
+què tingui coneixement que s'estan produint de les tipologies seguents:
+e Situacions de risc greu o emergència. En especial, en situació de prealerta o activació del pla de
+protecció civil de la Generalitat corresponent que afecti el municipi:
+— Fenòmens meteorològics greus:
 
-|_1. Informació i dades a transmetre en les comunicacions_|
-|---|
+u- Nevades
+n- —Calamarsa
+u- Pluges intenses o abundants amb acumulació d'aigua
+u- — Ventades
+u- —Onatge
+— Fenòmens geològics:
+u- —Despreniments i esllavissades
+u- —Allaus
+u- — Percepció de moviments sísmics
 
+— dDesbordament de rius o rieres 0 crescudes sobtades d'aquests
 
-|_1.1. Comunicacions de l’Ajuntament al CECAT_|
-|---|
+— Inundacions d'habitatges, elements vulnerables com hospitals, escoles, residències de gent gran,
+etc., o d'infraestructures com vies de tren, carreteres, etc.
 
+— Columnes de fum o possibles incendis, amb prioritat els forestals a l'estiu o en períodes de risc
+declarats
 
-- Aquestes comunicacions poden ser telefòniques, a través de la xarxa Rescat o bé per correu electrònic. 
+— Accidents amb mercaderies perilloses en indústries o en el seu transport
+— Accidents amb víctimes múltiples o rellevants
 
-|_1.1.1. Tipologia d’informació i situacions_|
-|---|
+— — Incidències generalitzades del subministrament o serveis bàsics (aigua, gas, electricitat i
+telecomunicacions)
 
+— Abocaments o contaminació d'aigúes
 
-L’Ajuntament haurà de comunicar en temps real al CECAT les informacions i situacions de què tingui coneixement que s’estan produint de les tipologies següents: 
+— Altres situacions destacables d'afectació col'lectiva de què tinguin coneixement
 
--  _Situacions de risc greu o emergència. En especial, en situació de prealerta o activació del pla de protecció civil de la Generalitat corresponent que afecti el municipi:_ 
+e Peticions de suport d'altres operatius que no depenen del municipi en el marc de situacions de risc
+greu o d'emergència (p. ex., Bombers, Mossos d'Esquadra, SEM, Agents Rurals, etc.)
 
-|−_Fenòmens meteorològics greus:_|
-|---|
+1.1.2. Consideracions
 
+e Es prioritzarà i agilitzarà en tot moment la informació al CECAT en temps real de les situacions de risc,
+sinistre o emergència greus.
 
-|_Nevades_|
-|---|
+e En cap cas les comunicacions per emissora amb el CECAT substituiran la trucada al 112 per a la
+demanda d'ajuda externa.
 
+e Caldrà participar a les proves periòdiques de comunicacions Rescat que s'estableixin d'acord amb els
+criteris de la Direcció General de Protecció Civil.
 
-|_Calamarsa_|
-|---|
+1.2. Comunicacions del CECAT a l'Ajuntament
 
+EL PLE
+0006 Data: 27/07/2021
 
-|_Pluges intenses o abundants amb acumulació d’aigua_|
-|---|
+D
+21
 
+RAMRÀLLEEAAERAEEAAÀNLCLAÀALU I RE,
 
-|_Ventades_|
-|---|
-
-
-|_Onatge_|
-|---|
-
-
-|−_Fenòmens geològics:_|
-|---|
-
-
-|_Despreniments i esllavissades_|
-|---|
-
-
-|_Allaus_|
-|---|
-
-
-|_Percepció de moviments sísmics_|
-|---|
-
-
-|−_Desbordament de rius o rieres o crescudes sobtades d’aquests_|
-|---|
-
-
-|−_Inundacions d’habitatges, elements vulnerables com hospitals, escoles, residències de gent gran,_|
-|---|
-|_etc., o d’infraestructures com vies de tren, carreteres, etc._|
-
-
-|−_Columnes de fum o possibles incendis, amb prioritat els forestals a l’estiu o en períodes de risc_<br>_declarats_|
-|---|
-
-
-|−_Accidents amb mercaderies perilloses en indústries o en el seu transport_|
-|---|
-
-
-|−_Accidents amb víctimes múltiples o rellevants_|
-|---|
-
-
-|−_Incidències generalitzades del_|_subministrament o serveis bàsics (aigua, gas, electricitat i_|
-|---|---|
-|_telecomunicacions)_||
-
-
-|−_Abocaments o contaminació d’aigües_|
-|---|
-
-
-|−_Altres situacions destacables d’afectació col·lectiva de què tinguin coneixement_|
-|---|
-
-
-|_Peticions de suport d’altres operatius que no depenen del municipi en el marc de situacions de risc_|
-|---|
-|_greu o d’emergència (p. ex., Bombers, Mossos d’Esquadra, SEM, Agents Rurals, etc.)_|
-
-
-|_1.1.2. Consideracions_|
-|---|
-
-
-|_Es prioritzarà i agilitzarà en tot moment la informació al CECAT en temps real de les situacions de risc,_|
-|---|
-|_sinistre o emergència greus._|
-
-
-|_En cap cas les comunicacions per emissora amb el CECAT substituiran la trucada al 112 per a la_|
-|---|
-|_demanda d’ajuda externa._|
-
-
-|_Caldrà participar a les proves periòdiques de comunicacions Rescat que s’estableixin d’acord amb els_|
-|---|
-|_criteris de la Direcció General de Protecció Civil._|
-
-
-|_1.2. Comunicacions del CECAT a l’Ajuntament_|
-|---|
+Codi Validació: 7DRYHGN93NRCHYGJMDLPRSTGZ J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 22 de 46
 
 <!-- pàgina 23 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|El CECAT comunicarà a l’Ajuntament:|
-|---|
+El CECAT comunicarà a l'Ajuntament:
 
+e Les activacions de plans de protecció civil de la Generalitat per emergències que afectin de forma
+concreta el municipi.
 
-|_Les activacions de plans de protecció civil de la Generalitat per emergències que afectin de forma_|
-|---|
-|_concreta el municipi._|
+e Els episodis de risc greu, les incidències rellevants o les emergències que puguin afectar el municipi
+quan l'Ajuntament estigui duent a terme serveis preventius que hagi notificat al CECAT.
 
+e Qualsevol novetat en relació amb situacions de risc greu o emergència que estigui sent objecte de
+seguiment conjuntament amb l'Ajuntament.
 
-|_Els episodis de risc greu, les incidències rellevants o les emergències que puguin afectar el municipi_|
-|---|
-|_quan l’Ajuntament estigui duent a terme serveis preventius que hagi notificat al CECAT._|
+1.3. Demandes de dades
+El CECAT i l'Ajuntament es podran sol:licitar mútuament dades o informació respecte de
+situacions de risc greu o emergències en curs o previstes.
 
+2. Canals de comunicació
+Els equips terminals Rescat de l'Ajuntament tindran activat el canal municipal, que serà el d'ús
+habitual, i també podran fer la trucada directa al CECAT. També tindran activat el canal
+comarcal, que serà el canal habitual de comunicació amb el CECAT.
+En el cas que, extraordinàriament, amb motiu d'emergències o dispositius preventius,
+l'Ajuntament o el CECAT requereixin l'ús d'altres canals, les peticions i autoritzacions també
+es tramitaran a través del CECAT.
+A més de les comunicacions verbals, el CECAT també podrà fer ús de l'enviament de
+missatges de text SDS en els casos en què la informació afecti un àmbit territorial extens.
+Per comunicar-se amb el CECAT s'utilitzaran els sistemes de comunicació habituals
+seguents:
+e Trucada telefònica al CECAT al 93 551 72 85
+e Correu electrònic del CECAT cecatdgencat.cat o adreça alternativa indicada pel CECAT, en els casos
+segúents:
+— Quan la quantitat o el tipus d'informació a comunicar ho requereixi (p. ex., llistes de persones, de
+carreteres o de serveis bàsics afectats).
 
-|_Qualsevol novetat en relació amb situacions de risc greu o emergència que estigui sent objecte de_|
-|---|
-|_seguiment conjuntament amb l’Ajuntament._|
+— Imatges i fotografies.
 
+e Comunicació a través de la xarxa Rescat
 
-|_1.3. Demandes de dades_|
-|---|
+Des dels municipis s'informarà a través de Rescat o trucada telefònica al CECAT que es fa un
+enviament de correu electrònic, sempre que es tracti d'informació urgent o sensible en relació
+amb una situació de risc o d'emergència.
 
+SEGON. - Facultar a l'alcaldessa perquè signi el contingut d'aquest conveni.
 
-|El CECAT i l’Ajuntament es podran sol·licitar mútuament dades o informació respecte de<br>situacions de risc greu o emergències en curs o previstes.|
-|---|
+TERCER.- Publicar el present conveni de col-laboració al Portal de Transparència de
+l'Ajuntament de Sant Pere de Vilamajor i trametre'l al Registre Públic de Convenis de la
 
+Generalitat.
 
-|_2. Canals de comunicació_|
-|---|
+QUART.- Notificar aquest acord als interessats.
 
+El debat relatiu a aquest punt es troba enregistrat a la videoacta.
 
-|Els equips terminals Rescat de l’Ajuntament tindran activat el canal municipal, que serà el d’ús|
-|---|
-|habitual, i també podran fer la trucada directa al CECAT. També tindran activat el canal|
-|comarcal, que serà el canal habitual de comunicació amb el CECAT.|
+Expedient 1168/2021. Aprovar la proposa de dies de Festa Local exercici 2022
 
+Favorable Tipus de votació:
+Unanimitat/Assentiment
 
-|En el cas que, extraordinàriament, amb motiu d’emergències o dispositius preventius,|
-|---|
-|l’Ajuntament o el CECAT requereixin l’ús d’altres canals, les peticions i autoritzacions també<br>es tramitaran a través del CECAT.|
+Vist que el Departament de Treball, Afers Socials i Famílies de la Generalitat de Catalunya,
 
+RAMRLLEEAARAEEAAALUELUMA MI EA DE EE
 
-|A més de les comunicacions verbals, el CECAT també podrà fer ús de l’enviament de<br>missatges de text SDS en els casos en què la informació afecti un àmbit territorial extens.|
-|---|
-|Per comunicar-se amb el CECAT s’utilitzaran els sistemes de comunicació habituals<br>següents:|
-
-
-|_Trucada telefònica al CECAT al 93 551 72 85_|
-|---|
-
-
-|_Correu electrònic del CECAT cecat@gencat.cat o adreça alternativa indicada pel CECAT, en els casos_|
-|---|
-|_següents:_|
-
-
-|−_Quan la quantitat o el tipus d’informació a comunicar ho requereixi (p. ex., llistes de persones, de_|
-|---|
-|_carreteres o de serveis bàsics afectats)._|
-
-
-|−_Imatges i fotografies._|
-|---|
-
-
-|_Comunicació a través de la xarxa Rescat_|
-|---|
-
-
-Des dels municipis s’informarà a través de Rescat o trucada telefònica al CECAT que es fa un enviament de correu electrònic, sempre que es tracti d’informació urgent o sensible en relació amb una situació de risc o d’emergència. 
-
-SEGON.- Facultar a l’alcaldessa perquè signi el contingut d’aquest conveni. 
-
-TERCER.- Publicar el present conveni de col·laboració al Portal de Transparència de l’Ajuntament de Sant Pere de Vilamajor i trametre’l al Registre Públic de Convenis de la Generalitat. 
-
-QUART.- Notificar aquest acord als interessats. 
-
-**_El debat relatiu a aquest punt es troba enregistrat a la videoacta._** 
-
-|**Expedient 1168/2021. Aprovar la proposa de dies de Festa Local exercici 2022**|
-|---|
-|**Favorable**<br>**Tipus de votació:**|
-|Unanimitat/Assentiment|
-
-
-|Vist que el Departament de Treball, Afers Socials i|Famílies de la Generalitat de Catalunya,|
-|---|---|
+Codi Validació: 7DRYHGN93NRCHYGJMDLPRSTGZ J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 23 de 46
 
 <!-- pàgina 24 -->
 

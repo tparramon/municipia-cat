@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2019/cde52093-a08f-4dbf-bb87-a060
 data: "2019-11-25"
 pdf: "https://media.seu-e.cat/acteca/823460009/2019/cde52093-a08f-4dbf-bb87-a060fcccf1d5/ACTA%20DEL%20PLE%202019-0015%20[25112019].pdf"
 pagines: 30
-paraules: 14093
-extraccio: "text-natiu"
+paraules: 14125
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -141,47 +141,67 @@ Es proposa al Ple la incorporació a l'ordre del dia de la moció en defensa de 
 
 <!-- pàgina 4 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|A favor: 6, En con|tra: 0, Abstencions: 3, Absents: 0|
-|---|---|
-|A favor|ANTONIO MARIA CARBONELL BRUFAU<br>CARLA BLASCO ELVIRA<br>DOLORES LOPEZ AVALOS<br>JOAN GARCIA MEDRANO<br>MIQUEL ANGEL VILLAMUERA GONZALEZ<br>PAMELA ISUS SAURI|
-|En contra|---|
-|Abstencions|EMILIO DOMINGUEZ NUÑO<br>PAU JANE JANE<br>DAVID IBAÑEZ SILES|
-|Absents|---|
+A favor: 6, En contra: 0, Abstencions: 3, Absents: O
 
+A favor ANTONIO MARIA CARBONELL BRUFAU
+CARLA BLASCO ELVIRA
+DOLORES LOPEZ AVALOS
+JOAN GARCIA MEDRANO
+MIQUEL ANGEL VILLAMUERA GONZALEZ
+PAMELA ISUS SAURI
 
-|Exp. 2438/2019|
-|---|
+En contra a
+Abstencions EMILIO DOMINGUEZ NUNO
+PAU JANE JANE
+DAVID IBANEZ SILES
+Absents a
 
+Exp. 2438/2019
+Assumpte: Ajust projectes d'exercicis tancats.
 
-|Assumpte: Ajust projectes d’exercicis tancats.|
-|---|
+ANTECEDENTS:
 
+Durant l'any 2015 es van crear Projectes ficticis, algun estava sobre finançat, per què els
+ingressos es van rebre quan la despesa ja havia finalitzat i el projecte es va donar per tancat
+abans de rebre el finançament.
 
-## ANTECEDENTS: 
+Per tant es van trobar amb un finançament que es va deixar per a projectes futurs.
 
-Durant l’any 2015 es van crear Projectes ficticis, algun estava sobre finançat, per què els ingressos  es van rebre quan la despesa ja havia finalitzat i el projecte es va donar per tancat abans de rebre el finançament. 
+el LIC 2015-8-ADMIN-1 en aquest es van Traspassar ingressos per un total de
 
-Per tant es van trobar amb un finançament que es va deixar per a projectes futurs. 
+81.987,82 €:
+le) Préstec rebut de la Diputació de Barcelona destinat a Parcs i Jardins per
+l'exercici 2014 per un import de 35.652,86 €.
+0) Préstec Caixa Crèdit Diputació del 2014, destinat a l'enllumenat del Camí
+Farinera de 46.334,96 €.
 
-- 2015-8-ADMIN-1  en aquest es van Traspassar ingressos per un total de 81.987,82 €: 
+el III 2015-8-EQUIP-1 l'Any 2015 es va crear un projecte FICTICI Per la
+Climatització del Local de la Fàbrica. en aquest es va traspassar el sobre finançament
+del projecte 2014-2-obres-4 procedent d'una subvenció rebuda de la Diputació de
+Barcelona l'any 2014 per un import de 43.255,90 €.
 
-   - Préstec rebut de la Diputació de Barcelona  destinat a Parcs i Jardins per l’exercici 2014 per un import de 35.652,86 €. 
+el LI 2016/2/equip/2 L'any 2016 es va crear un altra projecte pel mateix concepte:
+Climatització Local Social la Fàbrica. On es van gastar 43.255,90 €.
 
-   - Préstec Caixa Crèdit Diputació del 2014, destinat a l’enllumenat del Camí Farinera de 46.334,96 €. 
+el III 2017/8/ficti/d. L'any 2017 es va rebre una subvenció de La Diputació de
+Barcelona per 43.255,90 i es va crear aquest nou projecte per Climatització Fabrica.
 
-- 2015-8-EQUIP-1 l’ Any 2015 es va crear un projecte FICTICI Per la Climatització del Local de la Fàbrica. en aquest es va traspassar el sobre finançament del projecte 2014-2-obres-4 procedent d’una subvenció rebuda de la Diputació de Barcelona l’any 2014 per un import  de 43.255,90 €. 
+Vist l'informe de la tècnica econòmica de data 19 de novembre de 2019,
 
-- 2016/2/equip/2 L’any 2016 es va crear un altra projecte pel mateix concepte: Climatització Local Social la Fàbrica. On es van gastar 43.255,90 €. 
+NORMATIVA:
 
-- 2017/8/ficti/1 L’any 2017 es va rebre una subvenció de La Diputació de Barcelona  per 43.255,90 i es va crear aquest nou projecte  per Climatització Fabrica. 
+La nova Instrucció de Comptabilitat Local (ICAL) regula i defineix, en el model normal de
+comptabilitat els projectes de despesa com aquella unitat de despesa pressupostària
+perfectament identificable, l'execució de la qual es realitzi amb càrrec a crèdits d'una o més
+aplicacions pressupostàries i s'estengui a un o més exercicis, requerint aquesta un seguiment
 
-Vist l’informe de la tècnica econòmica de data 19 de novembre de 2019, 
+BANC ARLAEACEECAIU RETA DES RE ao
 
-## NORMATIVA: 
+Codi Validació: 73GJDZ49GT PR44H9GVVYHAR2CH / Verificació: http://vilamajor.eadministracio.cat/
 
-La nova Instrucció de Comptabilitat Local (ICAL) regula i defineix, en el model normal de comptabilitat els projectes de despesa com aquella unitat de despesa pressupostària perfectament identificable, l’execució de la qual es realitzi amb càrrec a crèdits d’una o més aplicacions pressupostàries i s’estengui a un o més exercicis, requerint aquesta un seguiment
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 4 de 30
 
 <!-- pàgina 5 -->
 

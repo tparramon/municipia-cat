@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2018/a18a6c16-eb19-4475-9157-cf0a
 data: "2018-11-29"
 pdf: "https://media.seu-e.cat/acteca/823460009/2018/a18a6c16-eb19-4475-9157-cf0ab584dfcb/9%20ACTA%20DEL%20PLE%2029112018.pdf"
 pagines: 86
-paraules: 49354
-extraccio: "text-natiu"
+paraules: 49419
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -152,7 +152,14 @@ PRIMER. Aprovar inicialment el Pressupost General d'aquest Ajuntament, per a l'e
 
 <!-- pàgina 5 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+98 9p G euifed / euonse5 oo1gndse euuoyeje/d el 8p sep jusvueoIUQN99/9 JLUBIS JUSLUNIYOQ
+RED'010LNSIULUpLS UOfLLULILA//:NU :QIDEDUSA J SIDQLIN LV MHSCHQAVMI9LANL :019EPUEN IPOJ
+
+mea l 11 Ha 19V l Il I I I I I I I I l I I I I / I I I I I Il I I II I
+
+dld I4Q VIOV
+
+Ajuntament de Sant Pere de Vilamajor
 
 <!-- pàgina 6 -->
 
@@ -1523,85 +1530,71 @@ _Es considerarà escomesa en desús i es procedirà a la posada fora de servei d
 
 <!-- pàgina 24 -->
 
-## **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|<br>_Reial Decret 889/2006 de 21 de juliol, pel que es regula el control metrològic de_|
-|---|
-|_l'Estat sobre instruments de mesura (trasllada la Directiva 2004/22/CE del_|
-|_Parlament Europeu i del Consell, de 31 de març de 2004, relativa als instruments_<br>_de mesura) (només per a comptadors amb certificat de conformitat a partir del_<br>_30/10/2006)._|
+e Reial Decret 889/2006 de 21 de juliol, pel que es regula el control metrològic de
+l'Estat sobre instruments de mesura (trasllada la Directiva 2004/22/CE del
+Parlament Europeu i del Consell, de 31 de març de 2004, relativa als instruments
+de mesura) (només per a comptadors amb certificat de conformitat a partir del
+30/10/2006).
 
+e Reial Decret 1616/1985 d'11 de setembre, pel qual s'estableix el control metrològic
 
-|<br>_Reial Decret 1616/1985 d'11 de setembre, pel qual s'estableix el control metrològic_|
-|---|
-|_que realitza l'Administració de l'Estat (sol per a comptadors amb aprovació de_<br>_model fins al 30/10/2006)._|
+que realitza l'Administració de l'Estat (Sol per a comptadors amb aprovació de
+model fins al 30/10/2006).
 
+e Reial Decret 914/2002 de 6 de setembre pel qual s'estableix el Registre de Control
+Metrològic.
 
-|<br>_Reial Decret 914/2002 de 6 de setembre pel qual s’estableix el Registre de Control_|
-|---|
-|_Metrològic._|
+e Reial Decret 597/1988 de 10 de juny, pel qual es regula el Control Metrològic CEE
+(sol per a comptadors amb aprovació de model fins al 30/10/2006).
 
+e Ordre de 28 de desembre de 1988, per la que es regulen els comptadors d'aigua
 
-|<br>_Reial Decret 597/1988 de 10 de juny, pel qual es regula el Control Metrològic CEE_|
-|---|
-|_(sol per a comptadors amb aprovació de model fins al 30/10/2006)._|
+freda (Directiva 7/5/38/CEE) (sol per a comptadors amb aprovació de model fins al
+30/10/2006).
 
+e Orden de 9 de diciembre de 1975 por la que se aprueban las Normas Bàsicas para
 
-|<br>_Ordre de 28 de desembre de 1988, per la que es regulen els comptadors d'aigua_|
-|---|
-|_freda (Directiva 75/33/CEE) (sol per a comptadors amb aprovació de model fins al_<br>_30/10/2006)._|
+las Instalaciones Interiores de Suministro de Agua. (BOE no 52 de 13 de Enero de
+1976)
 
+e Reial Decret 314/06 Codi Tècnic de l'Edificació DB-HS 4 Subministrament d'aigua.
 
-|<br>_Orden de 9 de diciembre de 1975 por la que se aprueban las Normas Básicas para_|
-|---|
-|_las Instalaciones Interiores de Suministro de Agua. (BOE nº 52 de 13 de Enero de_<br>_1976)_|
+e O la normativa que sigui de vigent aplicació en cada moment, en substitució de la
+que s'esmenta en el present article.
+Article 36
+Emplaçament del comptador:
 
+e Comptador únic:
 
-|<br>_Reial Decret 314/06 Codi_|_Tècnic de l'Edificació DB-HS 4 Subministrament d'aigua._|
-|---|---|
+S'instal-larà juntament amb les seves claus de registre i clau general de pas en un armari,
+exclusivament destinat a aquest fi, emplaçat a la planta baixa de l'immoble al costat del
+portal d'entrada i encastat al mur de façana o tancament de la propietat que es pretén
+abastir i, en qualsevol cas, amb accés directe des de la via pública.
 
+Excepcionalment, en cas degudament justificat, podrà instal-lar-se el comptador únic i les
+seves claus de maniobra en una càmera sota el nivell del sòl, que ha de tenir accés
+directe des del carrer i situat el més pròxim possible a la façana o tancament de la
+propietat.
 
-|<br>_O la normativa que sigui de vigent aplicació en cada moment, en substitució de la_<br>_que s’esmenta en el present article._|
-|---|
+L'armari o la càmera d'allotjament del comptador estarà perfectament impermeabilitzat i
+disposarà de desguàs directe al clavegueram, capaç d'evacuar el cabal màxim d'aigua
+que aporti l'escomesa en la qual s'instal-li. Així mateix, han d'estar dotats d'una porta i
+d'un pany.
 
+Les característiques d'aquest armari respondran a tipus i models oficialment aprovats i
+homologats per l'Ajuntament o pel gestor del servei.
 
-|_Article 36_|
-|---|
+e Bateries de comptadors divisionaris:
+Les bateries de comptadors divisionaris s'instal-laran en zones d'ús comú de l'edifici, de
+fàcil i lliure accés, en els locals o armaris exclusivament destinats a aquesta finalitat, les
 
+URL ACA DE RE aa
 
-|_Emplaçament del comptador:_|
-|---|
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 24 de 86
 
-
-- _Comptador únic:_ 
-
-|_S'instal·larà juntament amb les seves claus de registre i clau general de pas en un armari,_|
-|---|
-|_exclusivament destinat a aquest fi, emplaçat a la planta baixa de l'immoble al costat del_|
-|_portal d'entrada i encastat al mur de façana o tancament de la propietat que es pretén_|
-|_abastir i, en qualsevol cas, amb accés directe des de la via pública._|
-
-
-|_Excepcionalment, en cas degudament justificat, podrà instal·lar-se el comptador únic i les_<br>|
-|---|
-|_seves claus de maniobra en una càmera sota el nivell del sòl, que ha de tenir accés_|
-|_directe des del carrer i situat el més pròxim possible a la façana o tancament de la_<br>_propietat._|
-
-
-|_L'armari o la càmera d'allotjament del comptador estarà perfectament impermeabilitzat i_|
-|---|
-|_disposarà de desguàs directe al clavegueram, capaç d'evacuar el cabal màxim d'aigua_|
-|_que aporti l'escomesa en la qual s'instal·li. Així mateix, han d'estar dotats d'una porta i_<br>_d’un pany._|
-
-
-_Les característiques d'aquest armari respondran a tipus i models oficialment aprovats i homologats per l'Ajuntament o pel gestor del servei._ 
-
-|<br>_Bateries_|_de comptadors divisionaris:_|
-|---|---|
-
-
-|_Les bateries de comptadors divisionaris s’instal·laran en zones d'ús comú de l'edifici, de_|
-|---|
-|_fàcil i lliure accés, en els locals o armaris exclusivament destinats a aquesta finalitat, les_|
+Codi Validació: 7RY 76LVVAFDH25RVVJATLMTDCES / Verificació: http://vilamajor.eadministracio.cat/
 
 <!-- pàgina 25 -->
 
@@ -3426,103 +3419,72 @@ _e) Quan l'abonat no permeti l'entrada en el local vinculat al subministrament c
 
 <!-- pàgina 47 -->
 
-## **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|_requeriment._|
-|---|
+requeriment.
+i) No reparar les fuites detectades a les instal-lacions pròpies.
+j) Utilitzar aigues de les fonts públiques per a usos industrials, comercials, agrícoles o per
+al reg d'horts o jardins.
+R) En casos de períodes d'excepció i/o d'emergència per casos de escassetat de recursos
+hídrics i/o sequera declarats per una administración d'àmbit superior es considerarà infracció
+lleu els seguents supòsits:
 
+e Rentar vehicles.
 
-|_i) No reparar les fuites detectades a les instal·lacions pròpies._|
-|---|
+e Regar jardins i zones assimilades d'una superfície de fins a 500 metres quadrats.
+e Omplir piscines d'una superfície màxima de 60 metres quadrats.
 
+e El consum excessiu d'aigua en cas d'estar limitat per a ús domèstic.
 
-|_j) Utilitzar aigües de les fonts públiques per a usos industrials, comercials, agrícoles o per_<br>_al reg d’horts o jardins._|
-|---|
+e El consum excessiu d'aigua en cas d'estar limitat per a altres usos, sempre que no se
+superi
+e en més d'un 1096 el límit fixat.
 
+e L'ús d'aigua potable en instal-lacions de refrigeració i condicionament sense un
+sistema de
 
-|_k) En casos de períodes d’excepció i/o d’emergència per casos de escassetat de recursos_|
-|---|
-|_hídrics i/o sequera declarats per una administración d’àmbit superior es considerarà infracció_<br>_lleu els següents supòsits:_|
+e recuperació de circuit tancat.
+3. Té la consideració d'infracció greu qualsevol dels seguents comportaments:
 
+a) No respectar els precintes colloctas pel gestor del servei o dels organismes
+competents de l'Administració o manipular les instal-lacions del servei.
+b) La manipulació de l'aparell de mesura o qualsevol altra actuació no compresa en la
+lletra anterior que coporti la utilització fraudulenta del servei.
+C) Dificultar les tasques dels inspectors del servei, ja sigui impedint, dificultant o restringint
+les visites o bé, amenaçant o intimidant a aquest personal.
+d) La reiteració de tres infraccions lleus en un any.
+e) En casos de períodes d'excepció i/o d'emergència per casos de escassetat de recursos
+hídrics i/o sequera declarats per una administración d'àmbit superior es considerarà infracció
+greu els seguents supòsits:
 
-|<br>_Rentar vehicles._|
-|---|
+e Regar jardins d'una superfície superior a 500 metres quadrats i inferior a 2.000 metres
+quadrats.
 
+e Omplir piscines d'una superfície entre 60 metres quadrats i 200 metres quadrats.
 
-|<br>_Regar jardins i zones assimilades d'una superfície de fins a 500 metres quadrats._|
-|---|
+e El consum excessiu d'aigua en cas d'estar limitat per a usos diferents del domèstic,
+sempre que s'excedeixi entre un 1006 i un 2599 el límit fixat.
 
+e La reincidència per haver comès en el termini de dos mesos més d'una actuació
+sancionador com a lleu per resolució definitiva en via administrativa.
 
-- _Omplir piscines d'una superfície màxima de 60 metres quadrats._ 
+4. Té la consideració d'infracció molt greu qualsevol dels seguents comportaments:
 
-|<br>_El consum excessiu d'aigua en cas d'estar limitat per a ús domèstic._|
-|---|
+a) Qualsevol de les conductes descrites en els apartats precedents quan causi danys
+greus i rellevants a les intal-lacions d'aquest servei o altres també municipals o a la via
+pública.
 
+b) La reiteració de tres infraccions greus en un any.
 
-- _El consum excessiu d'aigua en cas d'estar limitat per a altres usos, sempre que no se superi_ 
+c) En casos de períodes d'excepció i/o d'emergència per casos de escassetat de recursos
+hídrics i/o sequera declarats per una administración d'àmbit superior es considerarà
+infracció greu els seguents supòsits:
 
-|<br>_en més d’un 10% el límit fixat._|
-|---|
+MARIA ACADE RE asoross
 
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 47 de 86
 
-|<br>_L’ús d’aigua potable en_<br>_sistema de_|_instal·lacions de refrigeració i condicionament sense un_|
-|---|---|
-
-
-- _recuperació de circuit tancat._ 
-
-|_3. Té la consideració d’infracció greu qualsevol dels següents comportaments:_|
-|---|
-
-
-|_a) No respectar els precintes col·loctas pel gestor del servei o dels organismes_|
-|---|
-|_competents de l’Administració o manipular les instal·lacions del servei._|
-
-
-|_b) La manipulació de l’aparell de mesura o qualsevol altra actuació no compresa en la_|
-|---|
-|_lletra anterior que coporti la utilització fraudulenta del servei._|
-
-
-|_c) Dificultar les tasques dels inspectors del servei, ja sigui impedint, dificultant o restringint_<br>_les visites o bé, amenaçant o intimidant a aquest personal._|
-|---|
-
-
-|_d) La reiteració de tres infraccions lleus en un any._|
-|---|
-
-
-|_e) En casos de períodes d’excepció i/o d’emergència per casos de escassetat de recursos_|
-|---|
-|_hídrics i/o sequera declarats per una administración d’àmbit superior es considerarà infracció_<br>_greu els següents supòsits:_|
-
-
-- _Regar jardins d'una superfície superior a 500 metres quadrats i inferior a 2.000 metres quadrats._ 
-
-|<br>_Omplir piscines d'una superfície entre 60 metres quadrats i 200 metres quadrats._|
-|---|
-
-
-   - _El consum excessiu d'aigua en cas d'estar limitat per a usos diferents del domèstic, sempre que s'excedeixi entre un 10% i un 25% el límit fixat._ 
-
-   - _La reincidència per haver comès en el termini de dos mesos més d’una actuació sancionador com a lleu per resolució definitiva en via administrativa._ 
-
-_4. Té la consideració d’infracció molt greu qualsevol dels següents comportaments:_ 
-
-|_a) Qualsevol de les conductes descrites en els apartats precedents quan causi danys_|
-|---|
-|_greus i rellevants a les intal·lacions d’aquest servei o altres també municipals o a la via_<br>_pública._|
-
-
-|_b) La reiteració de tres infraccions greus en un any._|
-|---|
-
-
-|_c) En casos de períodes d’excepció i/o d’emergència per casos de escassetat de recursos_|
-|---|
-|_hídrics i/o sequera declarats per una administración d’àmbit superior es considerarà_|
-|_infracció greu els següents supòsits:_|
+Codi Validació: 7RY 76LVVAFDH25RVVJATLMTDCES / Verificació: http://vilamajor.eadministracio.cat/
 
 <!-- pàgina 48 -->
 

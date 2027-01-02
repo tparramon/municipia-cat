@@ -6,11 +6,11 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43016"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4301670005/2023/4e6f5b7a-b2cb-4741-b8e0-05431cc3c723/20241029_Acta_Acta%20ple_ACTA%20DEL%20PLE%202023-010%20[Acta%20Ple%20extraordinari%20de%203%20d%27agost%20%20de%202023].pdf"
-data: "2023"
+data: "2024-10-29"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2023/4e6f5b7a-b2cb-4741-b8e0-05431cc3c723/20241029_Acta_Acta%20ple_ACTA%20DEL%20PLE%202023-010%20[Acta%20Ple%20extraordinari%20de%203%20d%27agost%20%20de%202023].pdf"
 pagines: 66
-paraules: 19061
-extraccio: "text-natiu"
+paraules: 19191
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -708,51 +708,216 @@ Forma de retribució<br>Activitats per compte d'altri<br>Empresa<br>Descripció 
 
 <!-- pàgina 29 -->
 
-**Informació** Si voleu consultar la informació complerta sobre **addicional** protecció de dades podeu accedir-hi des del catàleg de serveis. 
+Ajuntament de l'Arboç
 
-**Alcaldia de l’Ajuntament de/d’...................** 
+Informació Si voleu consultar la informació complerta sobre
+addicional protecció de dades podeu accedir-hi des del catàleg de
+serveis.
 
-...................................... (Lloc i data) 
+Alcaldia de l'Ajuntament de/d'...................
 
-Signatura / Signatura electrònica 
+DA (Lloc i data)
 
-**Informació sobre protecció de dades** _(a publicar en la carpeta ciutadana)_  NIF / DNI / Passaport / NIE  Adreça postal i / o electrònica  Telèfon **Dades tractades**  Nom i cognoms 
+Signatura / Signatura electrònica
 
-- Signatura 
+Informació sobre protecció de dades (a publicar en la carpeta
+ciutadana)
 
-- Activitats i negocis 
+NIF / DNI / Passaport / NIE
+Adreça postal i / o electrònica
+Telèfon
 
-- Retribucions 
+Nom i cognoms
 
-Les dades seran tractades amb la finalitat de **Amb quina** tenir el registre de les activitats i béns dels **finalitat recollim** càrrecs electes de l’Ajuntament. Identificació, **les teves dades?** seguiment i control de possibles incompatibilitats. 
+Signatura
 
-També podran ser tractades amb finalitats d'arxiu en interès públic, finalitats de recerca científica o històrica o finalitats estadístiques. 
+Activitats i negocis
+Retribucions
 
-No es prendran decisions automatitzades sobre la base d’aquest perfil. Per aquest tractament la persona interessada està obligada a facilitar les dades atès que en cas **Obligatorietat** contrari no es podria donar compliment a la finalitat corresponent. 
+Dades tractades
 
-|**Quina**<br>**és**<br>**la**|Llei 7/1985, de 2 d’abril, reguladora de les|
-|---|---|
-|**legitimació per al**|bases del règim local (LRBRL)|
-|**tractament**<br>**de**|Decret legislatiu 2/2003, de 28 d'abril, pel|
-|**les**<br>**vostres**|qual s'aprova el Text refós de la Llei|
-|**dades?**|municipal i de règim local de Catalunya<br>(TRLMRLC)|
+Les dades seran tractades amb la finalitat de
+Amb quina tenir el registre de les activitats i béns dels
+finalitat recollim càrrecs electes de l'Ajuntament. Identificació,
+les teves dades2 seguiment i control de possibles incompatibilitats.
 
+També podran ser tractades amb finalitats d'arxiu
+en interès públic, finalitats de recerca científica o
+històrica o finalitats estadístiques.
 
-**Ajuntament de L'Arboç** C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+No es prendran decisions automatitzades sobre la
+base d'aquest perfil.
+
+Per aquest tractament la persona interessada
+està obligada a facilitar les dades atès que en cas
+contrari no es podria donar compliment a la
+finalitat corresponent.
+
+Obligatorietat
+
+Quina és la e Llei 7/1985, de 2 d'abril, reguladora de les
+
+legitimació per al bases del règim local (LRBRL)
+
+tractament de e Decret legislatiu 2/2003, de 28 d'abril, pel
+
+les vostres qual s'aprova el Text refós de la Llei
+
+dades2 municipal i de règim local de Catalunya
+(TRLMRLC)
+
+Ajuntament de L'Arboç
+C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+
+Número: 2023-0013 Data: 12/01/2024
+
+ACTA DEL PLE
+
+-
+o
+-
+6)
+El
+xX
+ri
+pa)
+E
+z
+Z
+N
+2
+a
+I
+n
+z
+o
+Es
+6)
+É
+s
+£
+El
+o
+o
+
+5)
+
+io
+I
+o
+S
+bel
+
+El
+6)
+
+Verificació: https://arbocenc.eadministracio.cat/
 
 <!-- pàgina 30 -->
 
-||Reial decret 2568/1986, de 28 de<br>novembre, pel qual s’aprova el Reglament<br>d’organització funcionament i règim jurídic<br>de les entitats locals.<br>Llei 19/2014, del 29 de desembre, de<br>transparència, accés a la informació pública<br>i bon govern (LTBG)<br>Decret 8/2021, de 9 de febrer, sobre la<br>transparència i el dret d'accés a la<br>informació pública<br>Reial decret 128/2018, de 16 de març, pel<br>qual es regula el règim jurídic dels<br>funcionaris d’Administració local amb<br>habilitació de caràcter nacional.|
-|---|---|
-||La manca d’aportació de les referides dades<br>tindrà els efectes de no poder gestionar la vostra<br>sol·licitud.|
-||Aquest Ajuntament podrà verificar l’exactitud de<br>les dades declarades per la persona interessada<br>en virtut de la potestat de verificació atribuïda<br>per la DA vuitena de la LOPDGDD.|
-||Ajuntament de l’Arboç|
-|**Qui**<br>**és**<br>**Responsable?**|**el**<br>Adreça:<br>Telèfon:<br>Correu electrònic:<br>Delegat de protecció de dades: Enric Casellas i<br>Tetas<br>Correu electrònic: Telèfon:<br>Adreça:|
-|**A**<br>**qui**<br>**destinataris**<br>**comunicaran l**<br>**vostres dades?**|**ns**<br>**es**<br>**es**<br>Administracions públiques quan es pugui realitzar<br>la comunicació de dades conforme a l'article 6 del<br>RGPD relatiu a la legitimació del tractament i<br>d’acord amb l’article 28 de la Llei 39/2015. Portal<br>transparència d’acord amb el que preveu la Llei<br>19/2014 del 29 de desembre, de transparència,<br>accés a la informació pública i bon govern.|
-|**Transferències**<br>**internacionals**|<br>No es preveuen|
+Ajuntament de l'Arboç
 
+e Reial decret 2568/1986, de 28 de
+novembre, pel qual s'aprova el Reglament
+d'organització funcionament i règim jurídic
+de les entitats locals.
 
-**Ajuntament de L'Arboç** C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+e Llei 19/2014, del 29 de desembre, de
+transparència, accés a la informació pública
+i bon govern (LTBG)
+
+e Decret 8/2021, de 9 de febrer, sobre la
+transparència i el dret d'accés a la
+informació pública
+
+e Reial decret 128/2018, de 16 de març, pel
+qual es regula el règim jurídic dels
+funcionaris — d'Administració —local amb
+habilitació de caràcter nacional.
+
+La manca d'aportació de les referides dades
+tindrà els efectes de no poder gestionar la vostra
+sol-licitud.
+
+Aquest Ajuntament podrà verificar l'exactitud de
+les dades declarades per la persona interessada
+en virtut de la potestat de verificació atribuida
+per la DA vuitena de la LOPDGDD.
+
+Ajuntament de l'Arboç
+
+Adreça:
+Telèfon:
+Qui és el Correu electrònic:
+Responsable2
+Delegat de protecció de dades: Enric Casellas i
+Tetas
+Correu electrònic: Telèfon:
+Adreça:
+
+Administracions públiques quan es pugui realitzar
+la comunicació de dades conforme a l'article 6 del
+RGPD relatiu a la legitimació del tractament i
+d'acord amb l'article 28 de la Llei 39/2015. Portal
+transparència d'acord amb el que preveu la Llei
+19/2014 del 29 de desembre, de transparència,
+accés a la informació pública i bon govern.
+
+A quins
+destinataris es
+comunicaran les
+vostres dades2
+
+Transferències — No €s preveuen
+
+internacionals
+
+Ajuntament de L'Arboç
+C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+
+Número: 2023-0013 Data: 12/01/2024
+
+ACTA DEL PLE
+
+-
+o
+-
+6)
+El
+xX
+ri
+pa)
+E
+z
+Z
+N
+2
+a
+I
+n
+z
+o
+Es
+6)
+É
+s
+£
+El
+o
+o
+
+5)
+
+io
+I
+o
+S
+bel
+
+El
+6)
+
+Verificació: https://arbocenc.eadministracio.cat/
 
 <!-- pàgina 31 -->
 
@@ -814,41 +979,225 @@ gravàmens<br>: import<br>pendent  (d<br>e la part de  e la part de<br>de la  la
 
 <!-- pàgina 36 -->
 
-**Informació** Si voleu consultar la informació complerta sobre **addicional** protecció de dades podeu accedir-hi des del catàleg de serveis. 
+Ajuntament de l'Arboç
 
-**Alcaldia de l’Ajuntament de/d’...................** 
+Informació —7ySi voleu consultar la informació complerta sobre
+addicional protecció de dades podeu accedir-hi des del catàleg de
+serveis.
 
-- ...................................... (Lloc i data) Signatura / Signatura electrònica **Informació sobre protecció de dades** _(a publicar en la carpeta ciutadana)_  NIF / DNI / Passaport / NIE  Adreça postal i / o electrònica  Telèfon  Nom i cognoms  Signatura  Propietats 
+Alcaldia de l'Ajuntament de/d'...................
 
-- **Dades tractades**  Ingressos, rendes 
+DA (Lloc i data)
 
-   - Inversions, patrimoni 
+Signatura / Signatura electrònica
 
-   - Crèdits, préstecs, avals 
+Informació sobre protecció de dades (a publicar en la carpeta
+ciutadana)
 
-   - Dades bancàries 
+NIF / DNI / Passaport / NIE
+Adreça postal i / o electrònica
+Telèfon
 
-   - Assegurances 
+Nom i cognoms
 
-   - Plans de pensions, jubilació 
+Signatura
 
-   - Hipoteques 
+Propietats
 
-Les dades seran tractades amb la finalitat de **Amb quina** tenir el registre de les activitats i béns dels **finalitat recollim** càrrecs electes de l’Ajuntament. Identificació, **les teves dades?** seguiment i control de possibles incompatibilitats. També podran ser tractades amb finalitats d'arxiu en interès públic, finalitats de recerca científica o històrica o finalitats estadístiques. No es prendran decisions automatitzades sobre la base d’aquest perfil. Per aquest tractament la persona interessada està obligada a facilitar les dades atès que en cas **Obligatorietat** contrari no es podria donar compliment a la finalitat corresponent. 
+Ingressos, rendes
+Inversions, patrimoni
+Crèdits, préstecs, avals
+Dades bancàries
+Assegurances
 
+Plans de pensions, jubilació
+Hipoteques
 
-**Ajuntament de L'Arboç** C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+Dades tractades
+
+Les dades seran tractades amb la finalitat de
+Amb quina tenir el registre de les activitats i béns dels
+finalitat recollim càrrecs electes de l'Ajuntament. Identificació,
+les teves dades2 seguiment i control de possibles incompatibilitats.
+
+També podran ser tractades amb finalitats d'arxiu
+en interès públic, finalitats de recerca científica o
+històrica o finalitats estadístiques.
+
+No es prendran decisions automatitzades sobre la
+base d'aquest perfil.
+
+Per aquest tractament la persona interessada
+està obligada a facilitar les dades atès que en cas
+contrari no es podria donar compliment a la
+finalitat corresponent.
+
+Obligatorietat
+
+Ajuntament de L'Arboç
+C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+
+-
+o
+-
+6)
+El
+xX
+ri
+pa)
+E
+z
+Z
+N
+2
+a
+I
+n
+z
+o
+Es
+6)
+É
+s
+£
+El
+o
+o
+
+5)
+
+io
+I
+o
+S
+bel
+
+El
+6)
+
+ACTA DEL PLE
+
+Número: 2023-0013 Data: 12/01/2024
 
 <!-- pàgina 37 -->
 
-|**Quina**<br>**és**<br>**legitimació per**<br>**tractament**<br>**les**<br>**vostr**<br>**dades?**|**la**<br>**al**<br>**de**<br>**es**|<br> <br> <br> <br>Llei 7/1985, de 2 d’abril, reguladora de les<br>bases del règim local (LRBRL)<br>Decret legislatiu 2/2003, de 28 d'abril, pel<br>qual s'aprova el Text refós de la Llei<br>municipal i de règim local de Catalunya<br>(TRLMRLC)<br>Reial decret 2568/1986, de 28 de<br>novembre, pel qual s’aprova el Reglament<br>d’organització funcionament i règim jurídic<br>de les entitats locals.<br>Llei 19/2014, del 29 de desembre, de<br>transparència, accés a la informació pública<br>i bon govern (LTBG)<br>Decret 8/2021, de 9 de febrer, sobre la<br>transparència i el dret d'accés a la<br>informació pública<br>Reial decret 128/2018, de 16 de març, pel<br>qual es regula el règim jurídic dels<br>funcionaris d’Administració local amb<br>habilitació de caràcter nacional.|
-|---|---|---|
-|||La manca d’aportació de les referides dades<br>tindrà els efectes de no poder gestionar la vostra<br>sol·licitud.<br>Aquest Ajuntament podrà verificar l’exactitud de<br>les dades declarades per la persona interessada<br>en virtut de la potestat de verificació atribuïda<br>per la DA vuitena de la LOPDGDD.|
-|**Qui**<br>**és**<br>**Responsable?**|**el**|<br>Ajuntament de l’Arboç_._<br>Adreça:<br>Telèfon:<br>Correu electrònic:<br>Delegat de protecció de dades: Enric Casellas i<br>Tetas<br>Correu electrònic: Telèfon:<br>Adreça:|
-|**A**<br>**qui**<br>**destinataris**<br>**comunicaran l**<br>**vostres dades?**|**ns**<br>**es**<br>**es**|<br> <br> <br>Administracions públiques quan es pugui realitzar<br>la comunicació de dades conforme a l'article 6 del<br>RGPD relatiu a la legitimació del tractament i<br>d’acord amb l’article 28 de la Llei 39/2015. Portal<br>transparència d’acord amb elquepreveu la Llei|
+Ajuntament de l'Arboç
 
+Quina és la
+legitimació per al
+tractament de
+les vostres
+dades2
 
-**Ajuntament de L'Arboç** C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+Qui és el
+Responsable2
+A quins
+
+destinataris es
+comunicaran les
+vostres dades2
+
+e Llei 7/1985, de 2 d'abril, reguladora de les
+bases del règim local (LRBRL)
+
+e Decret legislatiu 2/2003, de 28 d'abril, pel
+qual s'aprova el Text refós de la Llei
+municipal i de règim local de Catalunya
+(TRLMRLC)
+
+e Reial decret 2568/1986, de 28 de
+novembre, pel qual s'aprova el Reglament
+d'organització funcionament i règim jurídic
+de les entitats locals.
+
+e Llei 19/2014, del 29 de desembre, de
+transparència, accés a la informació pública
+i bon govern (LTBG)
+
+e Decret 8/2021, de 9 de febrer, sobre la
+transparència i el dret d'accés a la
+informació pública
+
+e Reial decret 128/2018, de 16 de març, pel
+qual es regula el règim jurídic dels
+funcionaris — d'Administració —local amb
+habilitació de caràcter nacional.
+
+La manca d'aportació de les referides dades
+tindrà els efectes de no poder gestionar la vostra
+sol-licitud.
+
+Aquest Ajuntament podrà verificar l'exactitud de
+les dades declarades per la persona interessada
+en virtut de la potestat de verificació atribuida
+per la DA vuitena de la LOPDGDD.
+
+Ajuntament de l'Arboç.
+
+Adreça:
+Telèfon:
+Correu electrònic:
+
+Delegat de protecció de dades: Enric Casellas i
+Tetas
+
+Correu electrònic: Telèfon:
+
+Adreça:
+
+Administracions públiques quan es pugui realitzar
+la comunicació de dades conforme a l'article 6 del
+RGPD relatiu a la legitimació del tractament i
+d'acord amb l'article 28 de la Llei 39/2015. Portal
+transparència d'acord amb el que preveu la Llei
+
+Ajuntament de L'Arboç
+
+C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+
+Número: 2023-0013 Data: 12/01/2024
+
+ACTA DEL PLE
+
+-
+o
+-
+6)
+El
+xX
+ri
+pa)
+E
+z
+Z
+N
+2
+a
+I
+n
+z
+o
+Es
+6)
+É
+s
+£
+El
+o
+o
+
+5)
+
+io
+I
+o
+S
+bel
+
+El
+6)
+
+Verificació: https://arbocenc.eadministracio.cat/
 
 <!-- pàgina 38 -->
 
@@ -918,42 +1267,214 @@ Activitats per compte propi<br>Empresa<br>Descripció<br>activitat<br>Forma de<b
 
 <!-- pàgina 44 -->
 
-||de ...|
-|---|---|
-|**Finalitat**|Les dades seran tractades amb la finalitat de<br>compliment de la normativa de transparència i seran<br>publicades al portal de transparència de l’ajuntament.<br>També podran ser tractades amb finalitats d'arxiu en<br>interès públic, finalitats de recerca científica o històrica<br>o finalitats estadístiques.|
-|**Verificació**<br>**de dades**|Aquest Ajuntament podrà verificar l’exactitud de les<br>dades declarades per la persona interessada en virtut<br>de la potestat de verificació atribuïda per la DA vuitena<br>de la Llei orgànica 3/2018, de 5 de desembre, de<br>protecció de dades personals i garantia dels drets<br>digitals.|
-|**Drets**|Podeu exercir en qualsevol moment els drets d’accés,<br>rectificació i supressió, quan correspongui, de les<br>vostres dades i els de limitació, oposició al seu<br>tractament i si s’escau el de portabilitat.|
-|**Informació**<br>**addicional**|Si voleu consultar la informació complerta sobre<br>protecció de dades podeu accedir-hi des del catàleg de<br>serveis.|
+Ajuntament de l'Arboç
 
+de ...
 
-## **Informació sobre protecció de dades** 
+Finalitat Les dades seran tractades amb la finalitat de
+compliment de la normativa de transparència i seran
+publicades al portal de transparència de l'ajuntament.
+També podran ser tractades amb finalitats d'arxiu en
+interès públic, finalitats de recerca científica o històrica
+O finalitats estadístiques.
 
-   - Nom i cognoms 
+Verificació —Ò Aquest Ajuntament podrà verificar l'exactitud de les
 
-   - Propietats 
+de dades dades declarades per la persona interessada en virtut
+de la potestat de verificació atribuida per la DA vuitena
+de la Llei orgànica 3/2018, de 5 de desembre, de
+protecció de dades personals i garantia dels drets
+digitals.
 
-- Ingressos, rendes 
+Drets Podeu exercir en qualsevol moment els drets d'accés,
+rectificació i supressió, quan correspongui, de les
+vostres dades i els de limitació, oposició al seu
+tractament i si s'escau el de portabilitat.
 
-- Inversions, patrimoni  Crèdits, préstecs, avals 
+Informació —7ySi voleu consultar la informació complerta sobre
+addicional protecció de dades podeu accedir-hi des del catàleg de
+serveis.
 
-- **Dades tractades**  Dades bancàries  Assegurances  Dades de nòmina  Plans de pensions, jubilació  Hipoteques  Activitats i negocis 
+Informació sobre protecció de dades
 
-- Les dades seran tractades amb la finalitat de de 
+Nom i cognoms
+Propietats
 
-- **Amb quina** compliment de la normativa de transparència i **finalitat recollim** seran publicades al portal de transparència de **les teves dades?** l’ajuntament. 
+Ingressos, rendes
+Inversions, patrimoni
+Crèdits, préstecs, avals
+Dades bancàries
+Assegurances
 
+Dades de nòmina
 
-**Ajuntament de L'Arboç** C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+Plans de pensions, jubilació
+Hipoteques
+
+Activitats i negocis
+
+Dades tractades
+
+Les dades seran tractades amb la finalitat de de
+Amb quina compliment de la normativa de transparència i
+finalitat recollim seran publicades al portal de transparència de
+les teves dades2 l'ajuntament.
+
+Ajuntament de L'Arboç
+C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+
+-
+o
+-
+6)
+El
+xX
+ri
+pa)
+E
+z
+Z
+N
+2
+a
+I
+n
+z
+o
+Es
+6)
+É
+s
+£
+El
+o
+o
+
+5)
+
+io
+I
+o
+S
+bel
+
+El
+6)
+
+ACTA DEL PLE
+
+Número: 2023-0013 Data: 12/01/2024
 
 <!-- pàgina 45 -->
 
-||També podran ser tractades amb finalitats d'arxiu<br>en interès públic, finalitats de recerca científica o<br>històrica o finalitats estadístiques.<br>No es prendran decisions automatitzades sobre la<br>base d’aquest perfil.|
-|---|---|
-|**Obligatorietat**|Per aquest tractament la persona interessada<br>està obligada a facilitar les dades atès que en cas<br>contrari no es podria donar compliment a la<br>finalitat corresponent.<br>Art. 75.7 i DA 15a.2 de la Llei 7/1985, de 2<br>d’abril, reguladora de les bases del règim<br>local (LRBRL)<br>Art. 163 del Decret legislatiu 2/2003, de 28<br>d'abril, pel qual s'aprova el Text refós de la<br>Llei municipal i de règim local de Catalunya<br>(TRLMRLC)<br>Art. 30 i següents del Reial decret<br>2568/1986, de 28 de novembre, pel qual<br>s’aprova el Reglament d’organització<br>funcionament i règim jurídic de les entitats<br>locals.|
-|**Quina**<br>**és**<br>**la**<br>**legitimació per al**<br>**tractament**<br>**de**<br>**les**<br>**vostres**<br>**dades?**|<br> <br> <br> <br>Art. 9 de la Llei 19/2014, del 29 de<br>desembre, de transparència, accés a la<br>informació pública i bon govern (LTBG)<br>Art. 32 Decret 8/2021, de 9 de febrer, sobre<br>la transparència i el dret d'accés a la<br>informació pública<br>Art. 3 Reial decret 128/2018, de 16 de<br>març, pel qual es regula el règim jurídic dels<br>funcionaris d’Administració local amb<br>habilitació de caràcter nacional.<br>La manca d’aportació de les referides dades<br>tindrà els efectes de no poder gestionar la vostra<br>sol·licitud.<br>Aquest Ajuntament podrà verificar l’exactitud de<br>les dades declarades per la persona interessada<br>en virtut de la potestat de verificació atribuïda<br>per la DA vuitena de la LOPDGDD.<br>Ajuntament de l’Arboç_._|
+Ajuntament de l'Arboç
 
+Obligatorietat
 
-**Ajuntament de L'Arboç** C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+Quina és la
+legitimació per al
+tractament de
+les vostres
+dades2
+
+També podran ser tractades amb finalitats d'arxiu
+en interès públic, finalitats de recerca científica o
+històrica o finalitats estadístiques.
+
+No es prendran decisions automatitzades sobre la
+base d'aquest perfil.
+
+Per aquest tractament la persona interessada
+està obligada a facilitar les dades atès que en cas
+contrari no es podria donar compliment a la
+finalitat corresponent.
+
+e Art. 75.7 i DA 152.2 de la Llei 7/1985, de 2
+d'abril, reguladora de les bases del règim
+local (LRBRL)
+
+e Art. 163 del Decret legislatiu 2/2003, de 28
+d'abril, pel qual s'aprova el Text refós de la
+Llei municipal i de règim local de Catalunya
+(TRLMRLC)
+
+e Art. 30 i seguents del Reial decret
+2568/1986, de 28 de novembre, pel qual
+s'aprova —el —0v—Reglament d'organització
+funcionament i règim jurídic de les entitats
+locals.
+
+e Art. 9 de la Llei 19/2014, del 29 de
+desembre, de transparència, accés a la
+informació pública i bon govern (LTBG)
+
+e Art. 32 Decret 8/2021, de 9 de febrer, sobre
+la transparència i el dret d'accés a la
+informació pública
+
+e Art. 3 Reial decret 128/2018, de 16 de
+març, pel qual es regula el règim jurídic dels
+funcionaris — d'Administració —local amb
+habilitació de caràcter nacional.
+
+La manca d'aportació de les referides dades
+tindrà els efectes de no poder gestionar la vostra
+sol-licitud.
+
+Aquest Ajuntament podrà verificar l'exactitud de
+les dades declarades per la persona interessada
+en virtut de la potestat de verificació atribuida
+per la DA vuitena de la LOPDGDD.
+
+Ajuntament de l'Arboç.
+
+Ajuntament de L'Arboç
+
+C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+
+Número: 2023-0013 Data: 12/01/2024
+
+ACTA DEL PLE
+
+-
+o
+-
+6)
+El
+xX
+ri
+pa)
+E
+z
+Z
+N
+2
+a
+I
+n
+z
+o
+Es
+6)
+É
+s
+£
+El
+o
+o
+
+5)
+
+io
+I
+o
+S
+bel
+
+El
+6)
+
+Verificació: https://arbocenc.eadministracio.cat/
 
 <!-- pàgina 46 -->
 

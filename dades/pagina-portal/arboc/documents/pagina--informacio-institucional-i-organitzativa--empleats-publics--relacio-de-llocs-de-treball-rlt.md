@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "43016"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/arboc/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-data: "2026-12-25"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 401
+paraules: 416
 extraccio: "html"
 motor: "6"
 ---
@@ -17,6 +17,7 @@ motor: "6"
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2027 | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22728174) | True |
 | Pressupost i plantilla per a l'any 2026 | 2026-11-12T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20868838) | True |
 | Pressupost i plantilla per a l'any 2025 | 2026-09-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18676165) | True |
 | Pressupost i plantilla per a l'any 2024 | 2025-06-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16652543) | False |

@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-pad
 municipi: "25232"
 titol: "Calendari i padrons fiscals"
 url: "https://seu-e.cat/ca/web/torres-de-segre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
-data: "2026-12-24"
+data: "2027-01-01"
 font_ens: "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
 pagines: 1
 paraules: 418
@@ -15,7 +15,7 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Calendari i padrons fiscals per a l'any 2026 | 2026-11-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21085314) | True |
+| Calendari i padrons fiscals per a l'any 2026 | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21085314) | True |
 | Calendari i padrons fiscals per a l'any 2025 | 2026-02-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18917239) | True |
 | Calendari i padrons fiscals per a l'any 2024 | 2025-09-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16637642) | False |
 | Calendari i padrons fiscals per a l'any 2023 | 2023-12-11T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14736247) | False |

@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2020/95f62dab-a705-42ea-8a6b-d425
 data: "2020"
 pdf: "https://media.seu-e.cat/acteca/823460009/2020/95f62dab-a705-42ea-8a6b-d425910a2e18/ACTA%20DEL%20PLE%202020-0003%2025%20de%20maig%20de%202020.pdf"
 pagines: 85
-paraules: 44304
-extraccio: "text-natiu"
+paraules: 45163
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -4297,17 +4297,248 @@ En compliment de l’art. 193.4 del Text Refós de la Llei Reguladora de les His
 
 <!-- pàgina 62 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Enviar Incidencia
 
+F.3.2 Informe lizad luación — ltado Estabilidad ia Grupo Ad: ación Pública
+
+(En el caso de que la Entidad este a G el Ingreso y Gasto no ya es el a efectos del Sistema Europeo de
+Cuentas) - no aplican ajustes
+
+l09-08-234-AA-000 Sant Pere de Vilamajor 4.686.790,89 5.169.115,40 -100.662,45 0,00 -582.986,
+c i il Fil iación de la C ión Local -582.986,96
+Objetivo en 2019 de F iación de la Ce ió en el Plan ómico F 3.054.492,98
+
+LA CORPORACIÓN LOCAL NO CUMPLE CON EL OBJETIVO DE ESTABILIDAD PRESUPUESTARIA
+
+Observaciones y/o i il al Ci limi: imii del Objetivo de ili ia del Grupo de
+que estàn dentro del Sector ini i Públicas de la Ci ón Local
+
+Situación de la entrega: Cumplida obligación
+
+Enviar Incidencia
+
+09-08-234-AA-000/. Sant Pere de Vilamajor
+
+F.3.3 Informe ac lizado de c limi de la Regla del Gasto
+
+Liquidación 2019
+
+(09-08-234-AA-000 Sant Pere de Vilamajor 3.655.061,97 0,00 3.753.748,64 0,00 0,00 3.753.748,64
+Total de gasto computable 3.655.061,97 0,00 —3.753.748,64 0,00 0,00 —3.753.748,64
+
+Diferencia entre el "Límite de la Regla del Gasto" y el "Gasto computable Liq.2019" (GC2019) (5)-(6) ——1.098.345,69
+9/0 incremento gasto computable 2019 s/ 2018 32,75
+
+éèTienen la Corporación Local un Plan Económico Financiero (PEF) vigente en 20192 Si
+Límite de la regla del gasto del PEF vigente en 2019 (7) 3.118.637,33
+Diferencia entre el "límite de la regla del gasto PEF vigente en 2019" y el "Gasto computable Lig.2019" (GC2019) (7)-(6) -1.733.457,00
+
+LA CORPORACIÓN NO CUMPLE CON EL LÍMITE ESTABLECIDO EN EL PLAN ECONÓMICO FINANCIERO (PEF) VIGENTE EN EL
+EJERCICIO. Ú
+
+Ob: i y/o del Objetivo de Pr ia del Grupo de
+
+al Cumplimi ti
+que estàn dentro del Sector i Públicas de la Corporación Local
 
 62
 
+28/07/2020
+
+2020-0003 Data
+
+7
+
+Numero
+
+ACTA DEL PLE
+
+major.eadministracio.cat/
+
+el
+co
+o
+ho)
+N
+Le)
+lo
+Ei
+o
+Ú
+a.
+log
+cc
+5
+2
+n
+o
+o)
+el
+S
+si
+5
+a.
+n
+o
+lo
+È
+5
+S
+io
+fs
+Es)
+o
+m—É—É
+— LS
+—
+— ls)
+m———É
+o
+ho)
+m——— -—t
+—L S D
+— (LL —
+— LS
+m—É—É Le
+— je
+—L — O
+mt Ao
+— i D
+— NP
+mn
+— se
+— SO
+—n ny
+—— 0 Le
+—— LS L
+È
+—b cE
+5)
+o
+al
+
 <!-- pàgina 63 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Enviar Incidencia
 
+F.3.4 Informe del nivel de deuda viva a 31/12/2019 actualizado
+
+Deuda viva PDE al final del período
+
+l09-08-234-AA-000 Sant Pere de
+Vilamajor
+
+0,00 0,00 998.430,95 0,00 0,00 0,00 323.787,13 0,00 0,C
+
+Total Corporación Local 0,00 0,00. —998.430,95 0,00 0,00 0,00 —323.787,13 0,00 0,0
+
+Total Deuda viva PDE 1.322.218,08
+
+Observaciones y/o consideraciones al Nivel de Deuda previsto al final del periodo de la Corporación Local:
+
+(1) En las deudas con las Administraciones Públicas únicamente se incluiràn los préstamos con el Fondo de Financiación a Entidades Locales, que incluye el Fondo de Impulso Económico, el Fondo de Ordenación y el Fondo en 4
+financiación de los Pagos a Proveedores de EELL, en este último tanto si se han instrumentado través de una operación de endeudamiento, como a través de la participación en los tributos del Estado (PTE).
+
+Li 2
+
+Enviar Incidencia
+
+F.3.5 Comunicación de datos y firma de de luació imi de objeti: Ley organica 2/2012.
+
+Comunico la actualización y datos de ejecución del Presupuesto y/o de los estados financieros de las entidades que
+forman parte del Sector Administraciones Públicas de esta Cor ón Local cor al ejercicio 2019.
+
+Así mismo c los datos cor al Informe de Evaluación de cumplimiento de objetivos que
+contempla la Ley Organica 2/2012, y que suponen que el Presupuesto en ejecución de las Entidades que forman
+parte del sector Administraciones Públicas de esta Corporación:
+
+No le el objetivo de il d ia. que el Plan ómico Fii
+aprobado.
+
+La Corporación no cumple con el límite blecido en el Plan ÓI F iero (PEF)
+en el ejercicio.
+
+Observaciones de la Intervención a la información que se comunica:
+
+Por favor, ús de que ha ii de de 2019 pulsando "Actualizar datos" en el resumen de li i ió ómica de cada uno d
+
+CD Em
 
 63
+
+28/07/2020
+
+2020-0003 Data
+
+7
+
+Numero
+
+ACTA DEL PLE
+
+major.eadministracio.cat/
+
+el
+co
+o
+ho)
+1sel
+Le)
+lo
+Ei
+o
+-Ú
+a.
+lo
+cc
+dc)
+2
+le)
+o
+o)
+el
+Es)
+si
+5
+a.
+n
+o
+lo
+È
+5
+S
+io
+fs
+Es)
+o
+m—É—É
+— L L
+—
+— ls)
+m——É
+o
+ho)
+m——— -—t
+— (SS D
+— (LL —
+— Ll 5
+m—É—É Le
+— je
+—L — O
+me Ao
+— HD
+— NP
+mn
+— se
+— SO
+—nn
+—— 0 Le
+— LS L
+È
+—b cE
+51
+o
+al
 
 <!-- pàgina 64 -->
 

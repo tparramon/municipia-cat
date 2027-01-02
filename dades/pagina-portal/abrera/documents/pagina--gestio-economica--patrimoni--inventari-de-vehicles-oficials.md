@@ -10,7 +10,7 @@ data: "2024-06-21"
 pagines: 1
 paraules: 273
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 | Descripció | Marca | Model | Tipus | Any d'adquisició | Quantitat | Prioritat |
 | --- | --- | --- | --- | --- | --- | --- |

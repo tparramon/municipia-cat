@@ -6,11 +6,11 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707890004/2022/6b0d8867-f163-4599-ae97-b3b4d8dd6198/20220413_Acta_ACTA%20DEL%20PLE%202022-0004%20[Esborrany%20d%27acta].pdf"
-data: "2022"
+data: "2022-04-13"
 pdf: "https://media.seu-e.cat/acteca/1707890004/2022/6b0d8867-f163-4599-ae97-b3b4d8dd6198/20220413_Acta_ACTA%20DEL%20PLE%202022-0004%20[Esborrany%20d%27acta].pdf"
 pagines: 6
-paraules: 1671
-extraccio: "text-natiu"
+paraules: 1958
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -153,5 +153,90 @@ _III.                                     Des dels seus inicis, i a fi d’estab
 
 <!-- pàgina 6 -->
 
-# **Ajuntament de Ger**
+Ajuntament de Ger
+
+IV.
+
+Ajuntaments beneficiaris, el consell i la Generalitat de Catalunya els que financien el servei.
+
+D'acord amb l'annex 1 del conveni aprovat pel ple de data 15 de juliol de 2020 el repartiment es va calcular
+número de llicències atorgades en l'any anterior i el número d'hores de dedicació.
+
+Donat que el Consell Comarcal no pot mantenir el cost d'un tècnic funcionari, són els
+
+Tot i que en un principi van manifestar el seu interès en el servei, finalment els Ajuntaments de Meranges,
+
+Martinet, Prullans i Riu de Cerdanya no han signat conveni. Aquest fet, i que per al càlcul de les despeses és mi
+fer-ho tenint en compte el número de dedicació i no el número de llicències, fa que s'hagi de modificar l'annex 1, i
+va aprovar es va considerar provisional i subjecte a les variacions que durant el primer any s'observessin en l'e
+
+servei.
+
+Per tant es proposa la modificació de l'annex 1 del conveni alterant les aportacions dels Ajuntaments en base
+
+d'hores de dedicació de la tècnica comarcal.
+
+ANY 2022 — PROPOSTA
+
+REPARTIMENT DE COSTOS DEL
+
+Ajuntament
+
+Alp
+
+IBolvir
+
+Das
+
+Ger
+
+Guils de Cerdanya
+
+illes de Cerdanya
+
+Meranges
+I 8
+
+ÍMontellà i Martinet
+
+(Prullans
+
+(Riu de Cerdanya
+
+lUrús
+
+Total
+
+Despeses anuals
+
+Cost Salarial Patronal
+
+56.
+
+Despeses d'estructura
+
+IDespeses de
+desplaçament
+
+Aportació Consell
+Comarcal
+
+Subvenció Habitatge
+
+Total
+
+5096 Dedicació
+
+8I8lola
+
+1056 Llicències
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+BELLA EATAACIAEL HA RETA DE RE o
+
+Codi Validació: 99ENZQN4Z5Z6TSYFPAZ3AXPM5 / Verificació: https://ajger.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 6
 

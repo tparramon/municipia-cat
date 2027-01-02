@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2021/efb2525c-6ad5-4033-a0fe-0869
 data: "2021"
 pdf: "https://media.seu-e.cat/acteca/823460009/2021/efb2525c-6ad5-4033-a0fe-08693b0edfb0/ACTA%20DEL%20PLE%202021-0005%2021%20d%27abril%20de%202021.pdf"
 pagines: 64
-paraules: 21784
-extraccio: "text-natiu"
+paraules: 22799
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -2735,7 +2735,55 @@ Registre d’Interessos Secretaria General
 
 <!-- pàgina 53 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+Na mt
+
+Ajuntament de Sant Pere de Vilamajor
+
+B.2 VALORS REPRESENTATIUS DE LA CESSIÓ A TERCERS DE CAPITALS PROPIS
+(Deute Públic, obligacions, bons, certificats de dipòsits, pagarés i altres valors equivalents)
+
+Descripció
+
+Valoració
+
+Total
+
+Li Res a declarar en aquest epígraf
+
+B.3 VALORS REPRESENTATIUS DE LA PARTICIPACIÓ EN FONS PROPIS DE QUALSEVOL TIPUS
+
+D'ENTITAT (accions i participacions)
+
+Descripció Valoració o nombre de títols
+
+(especificar)
+
+EL PLE
+0005 Data: 08/06/2021
+
+Total
+
+D
+21
+
+Li Res a declarar en aquest epígraf
+
+B.4 DIPÒSITS EN COMPTE CORRENT O D'ESTALVI, A LA VISTA O A TERMINI, COMPTES
+
+FINANCERS I ALTRES IMPOSICIONS EN COMPTE
+
+Entitat dipositària 6 Titularitat
+
+Saldo actual o saldo
+mitjà
+(especificar)
+
+Total
+
+BELRAAELAELEREEÀCA EE A RR,
+
+Codi Validació: 64THZHHFRDNJRNZVVRSRQYNCTR l Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 53 de 64
 
 <!-- pàgina 54 -->
 
@@ -2748,7 +2796,50 @@ Registre d’Interessos Secretaria General
 
 <!-- pàgina 55 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+Als efectes de l'Impost sobre la Renda de les Persones Físiques, declaro:
+Cl haver procedit a la liquidació per l'impost sobre la Renda de les persones físiques corresponent al
+passat exercici, cosa que SI/NO acredito mitjançant fotocòpia del document d'ingrés o devolució (model
+100) o certificació expedida per l'Agència Tributària.
+1 no haver presentat la declaració corresponent al darrer exercici per no estar obligat/da a fer-ho.
+
+Als efectes de l'impost sobre el Patrimoni, declaro :
+
+L 1 haver procedit a la liquidació per l'impost corresponent al passat exercici, cosa que acredito aportant
+fotocòpia del document d'ingrés model 714 o certificació expedida per l'Agència Tributària.
+
+LJ no haver presentat la declaració corresponent al darrer exercici per no estar obligat/da a fer-ho.
+
+Als efectes de l'impost sobre Societats :
+
+CJ aporto comprovant de la liquidació de l'Impost corresponent al passat exercici, respecte de les
+societats on posseeixo més del 5094 del capital o tinc majoria de vot en la presa de decisions.
+
+Li declaro que no tinc participació en societats que ultrapassi el 5099 del capital social, ni tinc majoria de
+vot en la presa de decisions en cap societat.
+
+Altres declaracions d'impostos exigibles sobre la Renda i/o Patrimoni :
+
+t Si la declaració és conjunta dissociar o treure la informació del cònjuge de manera que només siguin
+llegibles les dades de la persona que declara.
+
+(localitat i data)
+
+Davant meu:
+El/La Declarant, El/La Secretari/a general
+(nom i cognoms) (nom i cognoms)
+
+EL PLE
+0005 Data: 08/06/2021
+
+D
+21
+
+BELRAAELAELEREEÀCA EE A RR,
+
+Codi Validació: 64THZHHFRDNJRNZVVRSRQYNCTR l Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 55 de 64
 
 <!-- pàgina 56 -->
 
@@ -2765,7 +2856,45 @@ Registre d’Interessos Secretaria General
 
 <!-- pàgina 57 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+TIPUS DECLARACIÓ :
+
+Presa de possessió / accés càrrec Li. Cessament / fi mandat o càrrec Ll variació LI
+
+En compliment del que disposa l'art. 8.1.h) de la Llei estatal 19/2013, de 9 de desembre, i l'art. 56 de la llei
+autonòmica 19/2014, de 29 de desembre, ambdues de transparència, accés a la informació pública i bon
+govern, en relació a l'article 75.7 de la Llei reguladora de les bases del règim local, i a l'article 163 del Text
+refós de la llei municipal i de règim local de Catalunya, aprovat per Decret Legislatiu 2/2003, de 28 d'abril,
+formulo la segúent
+
+DECLARACIÓ:
+
+1.- Que en la data que s'indica he formulat declaració relativa a la meva situació patrimonial.
+
+2.- Que, en relació amb la declaració corresponent sobre els béns i drets patrimonials que conformen el
+meu patrimoni, i per tal de facilitar la publicació de les dades declarades, i deixar constància al meu
+
+expedient en el Registre d'Interessos, acompanyo aquesta declaració específica, referida a la informació
+continguda a la dita declaració.
+
+A. BÉNS IMMOBLES: (Pisos, cases, locals, aparcaments, terrenys, sòl agrícola, i anàlegs)
+
+Tipus Municipi Coeficient Càrregues o Valor cadastral o
+de bé propietat gravàmens — Títol Data/any Valor escripturat
+adquisició — adquisició
+(especificar) (especificar)
+
+EL PLE
+0005 Data: 08/06/2021
+
+D
+21
+
+BELRAAELAELEREEÀCA EE A RR,
+
+Codi Validació: 64THZHHFRDNJRNZVVRSRQYNCTR l Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 57 de 64
 
 <!-- pàgina 58 -->
 
@@ -2776,7 +2905,52 @@ Registre d’Interessos Secretaria General
 
 <!-- pàgina 59 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+B.5 ALTRES BÉNS i DRETS DE VALOR UNITARI SUPERIOR A 18.000 EUROS
+(embarcacions, aeronaus, joies, objectes d'art, antiguitats, drets de propietat intel-lectual o industrial, etc.)
+
+Import / valor total .......................eeeeeeeeea
+
+Ll Res a declarar en aquest epigraf
+
+C. ALTRES MANIFESTACIONS RELATIVES A LA MEVA SITUACIÓ PATRIMONIAL/
+OBSERVACIONS
+
+Li He fet la liquidació de la renda - IRPF (exercici anterior) L.J He aportat justificant
+
+Li Aporto comprovant liquidació impost Societats amb participació de més del 5094 (exercici anterior)
+
+(localitat i data)
+
+Davant meu:
+El/La Declarant, El/La Secretari/a general
+(nom i cognoms) (nom i cognoms)
+
+D'acord amb el que disposa l'article 5 de la Llei Orgànica 15/1999, de 13 de desembre, de Protecció de
+dades de caràcter personal, us informem que les vostres dades de caràcter personal s'incorporaran al
+fitxer Registre de béns i activitats, del que és responsable l'Ajuntament de Sant Pere de Vilamajor i
+seran objecte de tractament per gestionar i controlar les activitats, bens i drets patrimonials dels càrrecs
+electes i membres no electes de ja Junta de Govern Local, inscrits en el Registre de béns i activitats, en
+l'àmbit de les seves funcions: no seran cedides a persones físiques i jurídiques públiques o privades
+sense el vostre consentiment o si no ho autoritza una llei.
+
+Podeu exercir els drets d'accés, rectificació, cancel-lació i oposició a través de la plataforma E-tram de la
+pàgina vveb de l'Ajuntament, mitjançant un correu electrònic signat electrònicament, presencialment l
+Oficina d' Atenció al Ciutadà al C/ Nou, 26 de Sant Pere de Vilamajor o en qualsevol dels llocs establerts
+en l'article 38.4 de la Llei 30/1992, de 26 de novembre, de règim jurídic de les administracions públiques i
+del procediment administratiu comú.
+
+EL PLE
+0005 Data: 08/06/2021
+
+D
+21
+
+BELRAAELAELEREEÀCA EE A RR,
+
+Codi Validació: 64THZHHFRDNJRNZVVRSRQYNCTR J Verificació: https://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 59 de 64
 
 <!-- pàgina 60 -->
 

@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2012/4eb4ecbe-9ec1-4001-af2e-577
 data: "2012"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2012/4eb4ecbe-9ec1-4001-af2e-577a80220862/Ple%205-12%20de%2027-10-12.pdf"
 pagines: 34
-paraules: 11442
-extraccio: "text-natiu"
+paraules: 16525
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -924,41 +924,713 @@ Titular del fitxer
 
 <!-- pàgina 25 -->
 
-**Pàgina 25 / 34**
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+4. Existència d'un registre d'incidències en què es faci constar el tipus d'incidència, el moment en què
+s'ha produit, la persona que fa la notificació, a qui es comunica i els efectes que se n'han derivat.
+
+5. El responsable del fitxer s'ha d'encarregar que hi hagi una relació actualitzada d'usuaris que tinguin
+accés autoritzat al sistema d'informació.
+
+6. Els suports informàtics que continguin dades de caràcter personal han de ser inventariats i
+emmagatzemats en un lloc d'accés restringit al personal autoritzat.
+
+T. La sortida de suports informàtics que continguin dades de caràcter personal fora de l'edifici on
+estigui ubicat el fitxer ha de ser autoritzada pel responsable del fitxer.
+
+8. El responsable del fitxer ha de designar un o més responsables de seguretat encarregats de
+coordinar i controlar les mesures de seguretat.
+
+9. Com a mínim cada dos anys els Sistemes d'informació i instal-lacions de tractament de dades
+s'han de sotmetre a una auditoria interna o externa.
+
+10. El responsable de seguretat ha d'analitzar els informes d'auditoria i elevar-ne les conclusions al
+responsable del fitxer.
+
+11. El responsable del fitxer ha d'establir un mecanisme que permeti la identificació i verificació
+d'autorització dels usuaris que intentin accedir al sistema d'informació.
+
+12. Només el personal autoritzat pot tenir accés als locals on estiguin ubicats els fitxers.
+
+13. S'ha d'establir un sistema de registre d'entrada i de sortida de suports informàtics.
+
+14. Les proves prèvies a la implementació o modificació dels sistemes d'informació que tractin fitxers
+amb dades de caràcter personal no s'han de fer amb dades reals.
+
+15. La distribució de suports i la transmissió de dades s'han de fer amb dades xifrades.
+
+16. Hi ha d'haver un registre d'accessos dels quals s'han de guardar, com a mínim, la identificació de
+l'usuari, la data i hora en què s'ha fet, el fitxer al qual s'ha accedit, el tipus d'accés i si ha estat autoritzat o
+denegat.
+
+17. Les còpies de seguretat han de conservar-se en un lloc diferent dels locals en què es trobin els
+equips informàtics.
+
+Conceptes bàsics i definicions :
+
+El responsable de seguretat és l'encarregat de coordinar i controlar les mesures de seguretat que són
+d'aplicació als fitxers. Té atribuides entre d'altres funcions:
+
+Vetllar pel compliment de les normes de seguretat contingudes en el document de seguretat.
+
+1. Recopilar i descriure les mesures , les normes, els procediments, les regles i els estàndards de
+seguretat adoptats.
+2. Establir i comprovar l'aplicació del procediment de notificació, tractament i registre d'incidències.
+3. Elaborar i mantenir actualitzada la llista d'usuaris que tinguin accés autoritzat al sistema informàtic,
+amb l'especificació del nivell d'accés que té cada persona usuària.
+4. Establir i comprovar l'aplicació del procediment d'identificació i autenticació de persones usuàries.
+5. Establir i comprovar l'aplicació del procediment d'assignació, distribució i emmagatzematge de
+contrasenyes.
+6. Comprovar el manteniment de la confidencialitat de les contrasenyes dels usuaris/àries.
+7. Establir i comprovar l'aplicació del procediment del canvi periòdic de les contrasenyes des
+usuaris/àries.
+8. Establir i comprovar l'aplicació d'un sistema que limiti l'accés dels usuaris/àries únicament a aquelles
+dades i recursos que necessitin per al desenvolupament de les seves funcions.
+9. Establir i comprovar l'aplicació dels mecanismes necessaris per a evitar que un usuari pugui accedir
+a dades o recursos amb drets diferents dels autoritzats.
+10. Concedir, alterar o anular l'accés autoritzat a les dades i recursos, d'acord amb els criteris establerts
+pel responsable del fitxer.
+11. Vetllar, coordinar i controlar el compliment de les normes de seguretat, i comunicar les infraccions
+comeses.
+12. Coordinar i controlar la realització d'una auditoria interna o externa sobre el Sistema d'informació i
+les instal-lacions en què es duu a terme el tractament de les dades personals, que verifiqui el
+compliment del Reglament de seguretat de la LOPD i dels procediments i les instruccions vigents en
+
+matèria de ceonureatat de dadoc
+
+Acta de la Sessió Pàgina 25 / 34
 
 <!-- pàgina 26 -->
 
-**Pàgina 26 / 34**
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+IA LL I MS DUI LL Us dd
+
+13. Establir i comprovar l'aplicació dels controls periòdics per verificar el compliment del que disposa el
+document de seguretat.
+
+14. Comprovar que, en el registre d'accessos, de cada accés es guarda com a mínim la identificació de
+l'usuari/ària, la data i l'hora en què s'efectua l'accés, el fitxer al qual s'ha accedit, el tipus d'accés i si
+aquest ha estat autoritzat o denegat.
+
+Responsable del fitxer: persona física o jurídica, de naturalesa pública o privada, o Òrgan administratiu,
+que decideix sobre la finalitat, el contingut i l'ús del tractament.
+
+Tractament de dades: operacions i procediments tècnics, de caràcter automatitzat o no, que permeten la
+recollida, gravació, elaboració, modificació, bloqueig i cancel-lació així com les cessions de dades que
+resultin de comunicacions, consultes, interconnexions i transferències.
+
+Fitxer: qualsevol conjunt organitzat de dades de caràcter personal que permeti l'accés a les dades
+d'acord amb uns criteris determinats, Sigui quina sigui la forma o la modalitat de la seva creació,
+emmagatzematge, organització i accés.
+
+Dades de caràcter personal: qualsevol informació numèrica, alfabètica, gràfica, fotogràfica, acústica o
+de qualsevol altre tipus que concerneix persones físiques identificades o identificables.
+
+Usuari/ària: persona autoritzada per accedir a les dades o recursos del sistema d'informació.
+ANNEX ll. QUADRE DE COMANDAMENT INTEGRAL (QCI)
+
+El quadre de comandament integral (QCI) és una eina de gestió que facilita la presa de decisions d'una
+manera àgil i senzilla, recull un conjunt de indicadors que en una organització permeten analitzar des
+d'una vessant operativa les decisions que es poden prendre i analitzar Si aquestes estan en coherència
+amb l'estratègia de l'organització.
+
+El SIPCAT recull total un conjunt de 55 indicadors classificats en :
+
+INDICADORS GENERALS D'ENTORN
+Policies per Rm2
+Nombre d'habitants per policia
+
+INDICADORS DIMENSIÓ ECONÒMICA
+
+Despesa del servei de la PL respecte el total de la despesa municipal
+
+Despesa del servei de la PL per habitant
+
+Despesa de cada policia per any
+
+Percentatge d'autofinançament del servei
+
+Despesa en formació per efectiu
+
+Despesa de cada policia local respecte el total d'hores anuals treballades
+Despesa per consulta
+
+Documents registrats (entrada i sortida) en funció de la despesa de la Policia Local
+
+INDICADORS DIMENSIÓ VALORS ORGANITZATIUS
+
+PERSONES
+
+Treballadors de la policia local per mil habitants
+
+Policies per mil habitants
+
+Percentatge de treballadors de la policia local sobre el total de treballadors municipals
+Percentatge de policies destinats a tasques administratives
+
+Percentatge de policies sobre els treballadors de la policia
+
+Percentatge d'hores no treballades
+
+Import hores no treballades
+
+Nombre d'efectius que es podrien contractar amb la despesa d'hores no treballades
+Hores de formació per policia
+
+Percentatge de policies que han rebut formació
+
+RECURSOS
+
+Acta de la Sessió Pàgina 26 / 34
 
 <!-- pàgina 27 -->
 
-**Pàgina 27 / 34**
+Ajuntament de l'Arboç VE DENEDES
+
+Nombre de vehicles policials per mil habitants
+
+INDICADORS DIMENSIÓ USUARIS/CLIENTS
+
+Trucades telefòniques anuals per mil habitants
+
+Trucades telefòniques en funció del nombre de treballadors de la Policia Local
+Serveis a requeriments efectuats per mil habitants
+
+Serveis per iniciativa pròpia realitzats per mil habitants
+
+Total serveis realitzats per mil habitants
+
+Total serveis realitzats per policia
+
+Nombre de documents registrats per mil habitants
+
+Nombre de queixes per mil habitants
+
+Nombre total de fets instruits per cada miler d'habitants
+
+Nombre de fets instrults en funció del nombre de treballadors de la Policia Local
+
+POLICIA ADMINISTRATIVA
+
+Nombre d'actes administratives per cada miler d'habitants
+Nombre de denúncies per cada miler d'habitants
+
+Serveis per molèsties veinals per miler d'habitants
+
+POLICIA ASSITENCIAL
+
+Requeriments assistencials per miler d'habitants
+
+Serveis d'atenció a víctimes realitzats per miler d'habitants
+Actuacions amb menors per miler d'habitants
+
+TRÀNSIT
+
+Denúncies municipals de trànsit per cada miler d'habitants
+
+Denúncies del SCT per cada miler d'habitants
+
+Total accidents per cada miler d'habitants
+
+Atestats de trànsit per cada miler d'habitants
+
+Total accidents amb ferits per cada miler d'habitants
+
+Total de serveis de grua per cada miler d'habitants
+
+Nombre de controls d' alcoholèmia efectuats per cada miler d'habitants
+Nombre d'alcoholèmies efectuades en funció del nombre d'accidents
+Alcoholèmies realitzades per mil habitants
+
+Percentatge de positius sobre el total d'alcoholèmies realitzades
+Percentatge de positius sobre el total de proves de drogues efectuades
+Nombre de propostes de retirades de carnet per cada miler d'habitants
+Nombre de vehicles retirats per cada miler d'habitants
+
+Nombre de vehicles immobilitzats per cada mil d'habitants
+
+Nombre de gestions i tramitacions de vehicles abandonats per cada miler d'habitants
+
+SEGURETAT CIUTADANA
+
+Nombre de detencions per cada miler habitants
+
+Nombre de detencions per policia
+
+Total de serveis àmbit de seguretat ciutadana per miler d'habitants
+
+El propi programari preveu la possibilitat de que s'elaborin altres indicadors en funció de les necessitats
+de cada cos policial.
+
+La totalitat d'aquest indicadors poden ser visualitzats temporalment (per mesos, trimestres, semestres i
+anys) i geogràficament.
+
+ANNEX III. REGISTRE DELS MEMBRES DELS COSSOS DE LES POLICIES LOCALS DE
+CATALUNYA
+
+El fitxer dels membres dels cossos de les policies locals de Catalunya que contenen dades de caràcter
+personal gestionats per la Secretaria de Seguretat d'acord amb l'Ordre IRP/435/2009, de 2 d'octubre,
+seran alimentats de les dades subministrades directament pels ajuntaments i per les persones
+interessades.
+
+Acta de la Sessió Pàgina 27 / 34
 
 <!-- pàgina 28 -->
 
-**Pàgina 28 / 34**
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+Al TIL Us "JULIA LA UNS P UNITA UA UNS UN Ll IU Ne a Led A rr de Dl lt MA
+
+desembre, de Protecció de dades de caràcter personal, de la Llei 32/2010, de 1 d'octubre, de l'Autoritat
+Catalana de Protecció de Dades de caràcter personal.
+
+Les dades que contindrà aquest fitxer són les seguents:
+Dades de caràcter identificatiu:
+
+- nom i cognoms
+
+- lloc i data de naixement
+
+- imatge
+
+- DNI
+
+- targeta d'identificació professional.
+
+Dades acadèmiques, professionals i d'ocupació laboral:
+
+- coneixements
+
+- Cursos
+
+- titulacions acadèmiques
+
+- cursos de llengua catalana
+
+- experiència professional
+
+- recompenses i distincions
+
+- data d'ingrés al cos
+
+- data de presa de possessió
+
+- data de cessament
+
+- data de reingrés
+
+- data de jubilació
+
+- data de pas a la segona activitat
+- canvis de situació administrativa
+- pèrdua de la condició de funcionari.
+
+Dades de l'Ajuntament i del cos de la policia local:
+
+- ajuntament
+
+- adreça
+
+- telèfon i fax de l'ajuntament i la policia local
+
+- correu electrònic corporatiu de la policia local
+- correu electrònic del cap de la policia local
+
+- escala i categoria professional
+
+- el cap de la policia local.
+
+ADDENDA AL CONVENI DE CESSIÓ D'ÚS DEL PROGRAMARI DE GESTIÓ I SUPORT ALS
+PROCESSOS DE LES POLICIES LOCALS DENOMINAT SIPCAT ENTRE EL DEPARTAMENT
+D'INTERIOR Il L'AJUNTAMENT DE L'ARBOÇ EN RELACIÓ A L'ACTUALITZACIÓ DELS COSTOS
+MERITATS PER L'AJUNTAMENT PER LA CONNEXIÓ DE LA POLICIA LOCAL AL SIP
+
+D'acord amb l'epígraf final de la clàusula setena "condicions econòmiques" del present conveni de cessió
+d'ús del programari de gestió i suport als processos de les policies locals denominat
+SIPCAT , "L'Ajuntament es compromet a estar al corrent de pagament de les obligacions econòmiques
+contretes amb el Departament d'Interior, i especialment les que afectin a les quotes d'alta i mensuals
+contretes per la connexió al SIP".
+
+El conveni de connexió al Sistema d'informació policial (SIP) entre l'Ajuntament i la Direcció General de
+la Policia, estableix a la clàusula sisena i al seu annex 1 com a condicions econòmiques que les
+quantitats a satisfer per cada ajuntament s'estableixen en funció del nombre de canals d'accessos que es
+connectin en el conjunt de les policies locals de Catalunya, d'acord amb la taula seguent:
+
+Acta de la Sessió Pàgina 28 / 34
 
 <!-- pàgina 29 -->
 
-**Pàgina 29 / 34**
+qu en
+
+VEGUERIAPENEDÈS
+
+Ajuntament de l'Arboç MUNICIPI ADHERIT
+NOMBRE DE CONNEXIONS QUOTA D'ALTA QUOTA MENSUAL
+
+Fins a 20 404,03 EUROS 280,83 EUROS
+
+De 21a 30 390,51 EUROS 223,2 EUROS
+
+De 31 a 60 376,98 EUROS 171,32 EUROS
+
+De 61 a 100 371,58 EUROS 145,99 EUROS
+
+D'acord amb aquest marc econòmic les obligacions econòmiques que meritades per l'Ajuntament a data
+d'avui no han estat satisfetes ascendeixen a 3503./6 euros, que l'Ajuntament reconeix.
+
+Des del 21 de novembre de 2006 en que es va connectar la policia local de l'Ajuntament al SIP,
+s'han instruit per la policia local els seguents atestats per il-lícits penals.
+
+ANY 2007 2008 2009 2010 2011 Març 2012
+ATESTATS 230 428 460 378 388 92
+
+La quantificació dels treballs desenvolupats per la policia local i la seva contribució a enfortir el sistema
+públic de seguretat, es perfectament identificable i mesurable, i d'acord amb els informes d'activitat de la
+DSIP de la DGP determinen l'efectiva prestació de servei per la policia local que ha desenvolupat una
+tasca d'atenció al ciutadà en la recollida de denúncies i confecció d'atestats que ha implicat assumir un
+cost en la connexió directament vinculat a la satisfacció del servei.
+
+Es voluntat del Departament d'Interior actualitzar les obligacions econòmiques resultants de la connexió
+al SIP reconegudes per l'Ajuntament considerant-les compensades perla prestació efectiva d'un servei
+que ha enfortit el sistema públic de seguretat en favor de la ciutadania i/o per raó del canvi de model
+tecnològic de connexió al SIP els costos del qual el Departament considera que són assumibles sense
+participació de l'Ajuntament ".
+
+En vistes de l'anterior, en data 9 d'agost de 2012, des del Departament de Secretaria, es va trametre un
+mail a la Sra. Encarnación Garcia Rosado, Cap del Servei de Suport al Sistema de Seguretat de la
+Subdirecció General de Coordinació de Policia de Catalunya, del Departament d'Interior, en el que
+s'adjuntava un ofici en petició d'aclariments referent al "Conveni de cessió d'ús del programari de gestió i
+suport als processos de les policies locals denominat SipCat entre el Departament d'Interior i
+l'Ajuntament de l'Arboç". Aquest ofici transcrit literalment diu:
+
+"Segons conversa mantinguda amb vostè en relació a la signatura del Conveni entre l'ajuntament de
+l'Arboç i el Departament d' Interior de cessió d'ús del programari de gestió i suport als processos de les
+policies locals denominat, SIPCAT, per tal que en l'ordre del dia del ple i en l'acord plenari, es pogueren
+introduir els aclariments que li sol-licito a continuació, demano que mels aclareixi segons els termes
+seguents.
+
+1.- Si amb la signatura del present conveni, el deute existent d'aquesta administració en relació al
+conveni de col-laboració signat al 2006 entre l'ajuntament i aquest departament, relacionat amb les
+connexions al SIP, queda saldat, ja que per a més seguretat jurídica i econòmica caldria introduir en la
+part expositiva de l'acord plenari que resta sense efecte l'article sisè del conveni " sobre les connexions
+al sistema d'informació policial entre la Direcció General de Seguretat Ciutadana i l'Ajuntament de
+l'Arboç", exp. 400/06, on s'estableix el pagament semestral de 6/5.94 euros per part d'aquest
+ajuntament i un pagament únic de 51/.5/ euros un mes després de la signatura del conveni.
+
+2.- Si és factible la modificació expressa de l'addenda del conveni de " gestió i suport als processos de
+les policies locals, SIPCAT, on s'esmenti no genèrica, si no especificament, que el deute de 3.503. /6
+
+Acta de la Sessió Pàgina 29 / 34
 
 <!-- pàgina 30 -->
 
-**Pàgina 30 / 34**
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+euros queda saldat, en la seva totalitat, a la signatura del conveni que ens ocupa.
+
+Finalment comentar — li que la seva resposta per via email resultaria aconsellable que constés a
+l'expedient i a la proposta de l'alcaldia plenària dins la part expositiva. "
+
+En data 1/ d'aquest mes de setembre, es va rebre al Departament de Secretaria, un mail de la
+Sra. Encarna García Rosado, el qual referent a la nostra anterior petició, transcrit literalment diu:
+
+"En relació a la vostra sol-licitud en què demaneu una sèrie d'aclariments o puntualitzacions referents
+al Conveni,entre l'ajuntament de l'Arboç i el Departament d'Interior, de cessió d'ús del programari de
+gestió i suport als processos de les policies locals denominat SIPCAT, us faig avinent les seguents
+consideracions:
+
+- El conveni de cessió d'ús del programari de gestió i suport als processos de les policies locals
+denominat SIPCAT és un conveni que ha estat tramitat com a model per a tots els ajuntaments perquè
+signin igual i les questiones que indiqueu ja queden clares en la redacció de l'esmentat conveni,
+comptant amb els informes pertinents sobre aquests extrems. Consegúuentment considerem que no és
+necessària la modificació del conveni.
+
+- Des d'aquesta Administració us podem informar i aclarir que efectivament, d'una banda, la
+clàusula /a. ja assenyala expressament que "a partir de la signatura d'aquest conveni, atesa la nova
+plataforma de connexió al SIP es deixaran de meritar les quotes mensuals...", i per tant deixa de tenir
+virtualitat "econòmica" o efectes l'article que preveia que s'havien de pagar determinades quantitats per
+les connexions.
+
+- Quant a la compensació de deutes, s'indica en el paràgraf final de l'Addenda la voluntat
+d'aquesta Administració de "considerar compensades" les obligacions econòmiques resultants de la
+connexió al SIP que ha estat reconegudes anteriorment, essent la compensació, d'acord amb el dret
+Civil, un mecanisme extintiu de les obligacions per ambdues parts, alhora que la citada clàusula /a.
+remet a aquesta Addenda: "...s'entendran actualitzades d'acord amb l'addenda annexa al present
+conveni" i l'addenda es titula com d'actualització dels costos meritats per la connexió al SIP.
+
+- Respecte de l'especificació de la quantia concreta, aquesta ja consta a l'addenda (3.503,/6
+euros).
+
+Espero que quedin resolts els dubtes plantejats i restant a l'espera de qualsevol altra aclariment o
+petició. "
+
+En vistes de l'anterior, proposo al Ple de l'Ajuntament l'adopció del seguents ACORDS
+
+Primer.- Aprovar el "Conveni de col.laboració entre l'Ajuntament de l'Arboç i el Departament d'Interior de
+la Generalitat de Catalunya, de cessió d'ús del programari de gestió i suport als processos de les
+policies locals, denominat SIPCAT", amb els termes de la proposta 20120311, transcrita literalment
+anteriorme
+
+ní.
+
+Segon.- Notificar el present acord al Departament d'Interior de la Generalitat de Catalunnya, als efectes
+pertinents.
+
+Resultat de la votació
+
+Sotmès el dictamen a votació s'aprova per unanimitat.
+
+9.- EXP.NÚM. 20120419: MODIFICACIÓ DE CRÈDIT 07/12. TRANSFERÈNCIA ENTRE
+DIFERENTS GRUPS DE FUNCIO
+
+Dictamen de la Comissió Informativa que es va emetre en data 27 de setembre de 2012.
+
+Acta de la Sessió Pàgina 30 / 34
 
 <!-- pàgina 31 -->
 
-**Pàgina 31 / 34**
+ES ser
+Ajuntament de l'Arboç VE DENEDES
+El Ple de la corporació en sessió extraordinaria celebrada el dia 15 de desembre de 2011, va aprovar
+deixar sense efecte-suspendre les quanties en concepte de fons social-ajuts sol-licitades a partir de l'1
+
+d'octubre de 2011.
+
+Atès que es vol aprovar l'atorgament del fons social del personal laboral i funcionari endarrerit
+corresponent a:
+
+- Les subsanacions del 1r semestres del 2010, segons Junta de Govern Local de data 25 de novembre
+de 2010.
+
+- Fon Social 2n semestre 2010
+
+- Fons Social 2011
+
+Atès que a consequència de les reduccions laborals establertes tant per aquesta Corporació com per
+l'Administració de l'Estat, s'originarà una minoració en l'aplicació on s'imputa les despeses de les quotes
+de la Seguretat Social a càrrec de l'empresa.
+
+Per aquest motiu, es proposa la reducció de l'aplicació 01.9200.16000 relativa a les quotes de la
+Seguretat Social amb la corresponent dotació a les aplicacions 01.2210.16204 i 01.2210.16206 de
+prestacions econòmiques a favor d'empleats funcionaris i laborals, respectivament.
+
+La modificació en la minoració de l'aplicació de la seguretat social que es pretén, es deguda a l'excès en
+les previsions inicials en les despeses laborals sense tenir en compte les reduccions aprovades
+posteriorment i que, vist l'estat d'execució del pressupost no s'esgotarien.
+
+Vist l'informe emès per la Intervenció Municipal sobre el règim jurídic i competencial per l'aprovació i
+subsegúuent entrada en vigor de la present modificació.
+
+Aquesta Regidoria proposa al Ple de la Corporació l'adopció dels seguents acords:
+
+Primer.- Aprovar la modificació de crèdits per transferències entre aplicacions de diferent grup de
+programa en el seguent sentit:
+
+Augment:
+IRaRIA inniA Crèdit C.
+Aplicació Descripció Inical Augementg csultant
+
+01.2210.16204
+
+Altres prestacions econòmiques a favor d'empleats — Acció Socialg 724345 7.243.15
+
+personal Funcionari
+01/2210 16206 tres prestacions econòmiques a favor d'empleats — Acció Social
+" 7 personal Laboral
+
+11.953,05 11.953,05
+
+TOTAL AUGMENT DE CRÈDIT 19.196,20
+Disminució:
+
+Aplicació Descripció Crèdit Definitiu Disminució C. Resultant
+01.9200.16000 Seguretat Social 602.182,85 19.196,20 621.379,05
+TOTAL DISMINUCIÓ DE CRÈDIT 19196,20 €
+
+Segon.- Publicar el present acord de conformitat amb l'article 38 del Reial Decret 500/1990, de 20
+d'abril, en relació amb l'art. 169.1 del RDL 2/2004, de 5 de març, pel qual s'aprova el text Refós de la Llei
+Reguladora de les Hisendes Locals, al BOPT, durant el termini de 15 dies per la seva exposició pública i
+possible presentació de reclamacions i en el benentès que de no presentar-se'n cap, l'acord esdevindrà
+definitiu sense que calgui una ulterior resolució
+
+Acta de la Sessió Pàgina 31 / 34
 
 <!-- pàgina 32 -->
 
-**Pàgina 32 / 34**
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+Resultat de la votació
+
+Sotmès el dictamen a votació s'aprova per unanimitat.
+
+10.- PRECS I PREGUNTES
+
+Al Sr. alcalde dóna per obert el torn de precs i preguntes.
+
+El Sr. Plana pregunta quants agents de la policia local estan treballant hores d'ara i es troben en
+situació d'alta a la Seguretat Social.
+
+El Sr. alcalde respon que son onze, però en la plantilla original eren tretze i que en aquests moments n'hi
+han dos policies locals en comissió de servei.
+
+El Sr. Ribé pregunta que al ple de maig es va apujar la taxa de la piscina coberta , Si s'ha gestionat i
+s'està cobrant el nou preu, pel que el Sr. Raja contesta afirmativament.
+
+El Sr. Serres manifesta que sobre la informació rebuda sobre els costos de les festes hi ha dubte sobre
+els cost de grup XARANGA , i pregunta si ha hagut subvenció de la Generalitat perquè al ple es va dir
+que hi havien 3.000 euros per La Carretillada, des del Departament. de Cultura i en canvi tal subvenció
+prové del Departament de Joventut. També pregunta si també s'ha restablert la porta podrida de Cal
+Freixes, i si hi ha novetats sobre la servitud de pas.
+
+El Sr. Plana diu que el tema de la servitud reclama promptitud en la seva resolució, no pot estar
+l'expedient eternament, i que cal vetllar pel patrimoni municipal i per l'interès general per sobre del
+particular.
+
+El Sr. alcalde contesta a l'anterior, que la informació rebuda dels costos de les festes, pot haver una
+mala interpretació perquè una cosa es el que s'ha pagat i una altra cosa el que hi ha a la memòria. El
+sistema d'informar sobre les festes es fa com es feia abans.
+
+Continua dient que el tema jurídic sobre la servitud ho contestarà el secretari i que en tot cas, se li va
+donar permís per fer la porta més gran i això ha pogut suposar un reconeixement d'accés.
+
+El Sr. secretari diu que ha tingut trobada amb dos advocades que han presentat una documentació
+insuficient , no contrastada ni verificada respecte a l eventual dret de servitud, demanant les advocades
+mes temps per verificar i documentar l'eventual dret, però l'expedient s'ha de tancar preservant el
+patrimoni municipal.
+
+El Sr. Serres pregunta si hi ha termini d'acabament de les obres de l'escola de musica i si podria veure
+les obres fetes.
+
+El Sr. alcalde contesta que es podria acabar a finals de novembre i el Sr. Raja contesta afirmativament
+respecte la possibilitat de visitar-les.
+
+El Sr. Ribé diu que la parcel-la de Puig Moltó ja està netejada però queda el tema de l'accés des de la
+CN-340.
+
+El Sr. alcalde diu que hi ha una solució donat que prevaleix el senyal vertical a l'horitzontal, i cal seguir el
+
+Acta de la Sessió Pàgina 32 / 34
 
 <!-- pàgina 33 -->
 
-**Pàgina 33 / 34**
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+criteri de la policia local.
+
+La Sra. Navarro pregunta sobre el problema del carrer Rafael de Casanova, el Sr. Alcalde contesta que
+hi ha reunió programada pel proper 18 d'octubre.
+
+El Sr. Ribé pregunta sobre la cadena que tanca un Camí de La Llacuneta, que és públic, i també sobre el
+nombre de matrícules o inscripcions de l'Escola Bressol.
+
+El Sr. alcalde diu que des de Serveis Tècnics informen que es de domini públic i que s'ha notificat la
+retirada de la cadena, i en cas de no complir-lo ho farem nosaltres.
+
+Pel que fa a les inscripcions de l'escola Bressol, tenint en compte els moviments d'última hora hi ha
+aproximadament entre /1 o 73 inscripcions.
+
+El Sr. Plana pregunta si és cert que l'ajuntament no va donar permís a les festes a un grup musical de
+l'Arboç que volia actuar de forma gratuita. El Sr. alcalde respon que es demanava 400 euros per l'equip
+de so més muntatge de l'escenari, i tenint en compte la reducció de costos es va desestimar la pretensió.
+
+La Sra. Cecília pregunta com es va substituir la jubilació del Sr. Navarro.
+
+El Sr. alcalde respon que transitòriament es substitueix , durant el matí amb el conserge del poliesportiu
+Julià Suau i per la tarda amb el Sr. Rico de la brigada municipal.
+
+La resta de tasques com, jardineria i manteniment des de la brigada, i des de l'empresa Ventall, es podrà
+donar suport, tot això serà provisional fins que es tramiti el concurs per cobrir la plaça. Cal tenir en
+compte les limitacions de RD 20/2012 que no permet ni ampliacions ni substitucions , cal potenciar la
+polivalència i plurifuncionalitat dels treballadors que tenim.
+
+El Sr. Plana diu que discrepa d'aquesta solució temporal perquè es més cara per exemple, la jardineria
+es paga a banda i, el Sr. Suau deixa de fer hores al poliesportiu. Per eficàcia caldria una dedicació
+exclusiva perquè la contractació del conserge de l'escola és competència municipal.
+
+La Sra. Cecília expressa la seva preocupació en cada ple pel que respecte a :
+
+a) Ònombre quantios de queixes del servei escombreries
+
+b) la brutícia dels carrers
+
+C) el pudor del clavegueram sobre tot quan plou
+
+d) la poca pedagogia sobre el reciclatge
+
+e) la baixa qualitat de les bosses de recollida
+
+ij) ila pudor dels contenidors
+
+g) la no selecció de l'ús dels diferents contenidors , vidre, paper, etc.
+
+Pregunta si existeix periodicitat per netejar l'interior dels contenidors i qui, substitueix a el Sr. Julià que ja
+està jubilat i feia la neteja de carrer.
+
+També pregunta si s'ha fet campanya sobre la recollida d'excrements dels gossos al carrer77
+
+El Sr. Raja contesta dient que te raó en tot el que diu, però una cosa és les obligacions de l'empresa i
+una altra cosa és la correcció cívica que ha de tenir la gent del poble. El contracte s'ha de revisar el
+proper mes d'abril sobre la qualitat del servei.
+
+La tasca que feia el Sr. Julià la fan altres persones.
+
+El Sr. alcalde diu que respecte la campanya de gossos s'ha notificat a tots els propietaris . La futura
+
+ordenança , caldrà reforçar la neteja de via pública i s'avisarà a l'empresa per millorar el servei del
+clavegueram , i neteja de contenidors.
+
+Acta de la Sessió Pàgina 33 / 34
 
 <!-- pàgina 34 -->
 
-**Pàgina 34 / 34**
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+La Sra. Cecília diu que en temes de salut i higiene no es pot fer retallades, per exemple, pregunta si s'ha
+fet alguna actuació sobre la desratització .
+
+El Sr. alcalde respon que si s'han fet actuacions.
+
+El Sr. Ribé diu que ha desaparegut el cartell de la Plaça Badalota, on s'indicava erròniament el telèfon de
+la policia, i pregunta també al Sr. alcalde si s'ha cedit el camp de futbol vell de terra, a l'ajuntament de
+Sant Jaume dels Domenys, sense cap cobrament de taxa, i sense pagament de manteniments d'aigua i
+llum.
+
+El Sr. alcalde contesta dient que la retirada del cartell informatiu serà per la seva reposició , que es
+miraran les futures ordenances, per incloure, si s'escau, el camp de futbol vell de terra, però que fins ara
+no s'ha cobrat mai cap taxa, tot i que, si han hagut contribucions de pagament de manteniment, sempre
+hi ha deferència en altres administracions, com quan demanem nosaltres escenaris.
+
+El Sr. Plana diu que moltes ordenances fiscals no es compleixen , i Si hi ha un conveni de cessió a
+l'ajuntament de Sant Jaume, caldria que passés pel Ple, per altra banda, cap ciutadà que jo conegui,
+truca a la policia al telèfon que constava a la senyal, que caldria passar casa a casa per informar al
+respecte.
+
+Cal fer balanç d'executivitat del pressupost d'enguany per saber l'estat execució d'ingressos i despeses.
+
+El Sr. alcalde contesta dient que properament s'aprovaran les ordenances fiscals , i no te constància de
+l'incompliment de les mateixes, els números de telèfon de la policia i resta de telèfon dels serveis públics
+consten al butlletí mensual, continua dient que s'acusa rebut de la seva petició sobre la informació
+requerida pel que fa al l'estat d'execució del pressupost d'enguany, però desconec quan es trigarà des
+del departament d' Intervenció a donar les dades reclamades, donat les baixes produides al departament
+i numero de temes pendents.
+
+l no havent-hi més assumptes a tractar, s'aixeca la sessió, a indicació de l'alcaldia, i s'estén la present
+acta de la qual jo, el secretari-interventor, en dono fe.
+
+Davant meu,
+L'Alcalde
+Joan Sans i Freixas
+
+Secretari-Interventor
+José Félix Velasco Martínez
+
+Acta de la Sessió Pàgina 34 / 34
 

@@ -6,11 +6,11 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707890004/2019/6e36a06a-0b5b-44db-a755-79e877ceb091/20190603_ACTA%20DEL%20PLE%202019-0004%20[Esborrany%20d%27acta].pdf"
-data: "2019"
+data: "2019-06-03"
 pdf: "https://media.seu-e.cat/acteca/1707890004/2019/6e36a06a-0b5b-44db-a755-79e877ceb091/20190603_ACTA%20DEL%20PLE%202019-0004%20[Esborrany%20d%27acta].pdf"
 pagines: 10
-paraules: 899
-extraccio: "text-natiu"
+paraules: 1118
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -153,27 +153,57 @@ El Ple es dona per assabentat i ratifica el contingut d'aquells Decrets que aix�
 
 <!-- pàgina 4 -->
 
-# **Ajuntament de Ger**
+OL 9P p LuiBEd J euonseS oorandse evvo0ye3eld el 8p sep jusuueoIUQN98/9 JLUSISs JUSLuNDOQ
+Re9'olvensiuIupes'19Dfe//:A3U :019E04U9A l 9 do VHNdSrdCHDSDQIMYADVVP :0I0LPIEA IPOD
+
+me B8dv59V MMA XEMA LA
+
+Ajuntament de Ger
+
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
 
 <!-- pàgina 5 -->
 
-# **Ajuntament de Ger**
+OL 8p G LuiBed J euonse5 ooijandse evvo0ye3eld el 8p sep jusuueoIUQ198/9 JCUSISs JUSLuNDOQ
+neS'olvensiulupes'19Dfe//:A3U :019E04U2A l 9 dC VHNdSrdCHDSDQIPYADVVP :0IDLPIEA IPOD
+
+me 84 v59V MAX XARXA LA
 
 <!-- pàgina 6 -->
 
-# **Ajuntament de Ger**
+OL 8p 9 LuIBEed J euonseS oorandse evvo0yeyejd el 8p sep jusvueDIUQN98/9 JCUSISs JUSLuNDOQ
+ReS'olvensiuIupes'19Dfe//:A3U :019C94U2A l od VHNdSrdCHDSDQIPYADVPP :0I0LPIEA IPOD
+
+me 84 v59Y MAX XEMA LA
 
 <!-- pàgina 7 -->
 
-# **Ajuntament de Ger**
+OL 8p / LuiBed J euonseS ooiandse evvJo0yejejd el 8p sep )usvueoIUQN98/9 JCUSISs JUSLuINDOQ
+ne9'olvensiulupes'19Dfe//:A3U :019E04U2A ( od VHNdSrdCHDSDQIVYADVPP :0I0LPIEA IPOD
+
+me B8dv59V MAX XARXA LLA
 
 <!-- pàgina 8 -->
 
-# **Ajuntament de Ger**
+El Ple es dona per
+assabentat del contingut del Decret de la Liquidació, exercici 2018.
+
+TAmbé es fa especial menció al Decret 68/2019, quin contingut és el segiient:
+
+LI I ll ACTA DEL PLE 03/06/2019
+
+
+Codi Validació: 444GYR4EDCSCR3PJSPRRA2P6R l Verificació: http://ajger.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 8 de 10
 
 <!-- pàgina 9 -->
 
-# **Ajuntament de Ger**
+OL 8p 6 ELuiBEed J euonseS oorjandse evvo0ye3eld el 8p sep jusvueoIUQ198/9 JCUSISs JUSLuNDOQ
+neo'olvensiulupes'19Dfe//:A3U :019E94U2A l od VHNdSrdCHDSDQIYAOVvP :0I0LPIEA IPOD
+
+me 84 v59V MMA XARXA LLA
 
 <!-- pàgina 10 -->
 

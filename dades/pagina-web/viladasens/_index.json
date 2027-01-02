@@ -1,0 +1,510 @@
+{
+ "municipi": {
+  "ine": "17216",
+  "nom": "Viladasens",
+  "comarca": "Gironès",
+  "provincia": "Girona",
+  "web": "https://viladasens.org",
+  "slug_portal": "viladasens"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
+    "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=1123"
+   }
+  ]
+ },
+ "revisat": "2027-01-02",
+ "motor": "6",
+ "resum": {
+  "total": 15,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 15,
+  "documents_text": 15,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 22802,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 103
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b0abe3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de l'impost sobre activitats econòmiques",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=32",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=32",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 210,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "207c2b84e13ce3cc34da9785c24e4e6280241f5ddd2309134948b2124c97c0fa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b0abe3.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "11"
+     ]
+    },
+    "detall": "Ordenança fiscal de l'impost sobre activitats econòmiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99f5f0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de l'impost sobre instal·lacions, construccions i obres",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=34",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=34",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 277,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7a459ce52f3630448bdcee63d78858a8787d2fe3de7c353ea1d0a472d2d9e0c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--99f5f0.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança fiscal de l'impost sobre instal·lacions, construccions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9fb912",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de l'impost sobre vehicles de tracció mecànica",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=3&idDocument=1612",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=1612",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 2206,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "b18e92fddff2375bd26263492fc275cbf5f271b19c88a2b9860f21425ed7d566",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9fb912.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança fiscal de l'impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c137fb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de la taxa del servei de clavegueram",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=3&idDocument=1616",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=1616",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 1162,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "188bc917ebe6a062e43d442e4de4cb03016318f6c77ec5ca2584b854a189a457",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c137fb.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "9"
+     ]
+    },
+    "detall": "Ordenança fiscal de la taxa del servei de clavegueram"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4565d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de l'impost sobre béns immobles",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=3&idDocument=1613",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=1613",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 3792,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "603a70bcb551da18dd5a7021a49bf8e64cb0e58db01b1eed06f87b455af4c74a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4565d0.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ]
+    },
+    "detall": "Ordenança fiscal de l'impost sobre béns immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--519ddc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de l'impost sobre l'increment del valor dels terrenys de naturalesa urbana",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=3&idDocument=1112",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=1112",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 5679,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "b23f02a277595cb9c966bdb319551e8edb939b8cdeec3361eb082c1704d12fcd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--519ddc.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Ordenança fiscal de l'impost sobre l'increment del valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebc10d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de taxes jurídico administratives",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=26",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=26",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 36,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "04e0fc75e0aeac005c14a057c1c205499ca2181802e82c20147d0e48c3b487f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebc10d.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "Ordenança fiscal de taxes jurídico administratives"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--afaa8e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de la taxa del servei de recollida d'escombraries",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=3&idDocument=1614",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=1614",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 1289,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0281176331c5d24a34408101198d754f07f358af78feb5e518b527398b34eba1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--afaa8e.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "7"
+     ]
+    },
+    "detall": "Ordenança fiscal de la taxa del servei de recollida d'escombraries"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--75514f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de preus públics",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=27",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=27",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 36,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "edc7ce533b6e42096b764c8b05dc8d47e8e9c6e7c80ab0872378d335e557ded2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--75514f.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "detall": "Ordenança fiscal de preus públics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b290ff",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de la taxa del servei de cementiri",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=3&idDocument=1615",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=1615",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 747,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f9907d4544c9700ff44b8fa2185369679f7a44ff84697b890b1a398ddd3b8b63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b290ff.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "10"
+     ]
+    },
+    "detall": "Ordenança fiscal de la taxa del servei de cementiri"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7cdfe0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de la taxa per la cessió temporal de quotes de participació en les instal·lacions fotovoltaiques municipals",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=3&idDocument=1609",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=1609",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 1206,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "a9cc011fd7b39f101903283c4f783dce5c06730d99da18b2a5a5611efced8782",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7cdfe0.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Ordenança fiscal de la taxa per la cessió temporal de quotes de participació en les instal·lacions fotovoltaiques municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e0d6f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança fiscal de contribucions especials",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=25",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=25",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 108,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "00905b9eed43891991012f0c9ca7d3a0d62c466298a6d35c3faf13945f80fbe5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9e0d6f.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "detall": "Ordenança fiscal de contribucions especials"
+   }
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--3ea750",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
+   "ine": "17216",
+   "titol": "Registre d'activitats de tractament",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=3&idDocument=1483",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=1483",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=1123",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 5443,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "828282d97475354ab915c21af55a156ec11bd2d1408c64c8f2fdebd8d95b2579",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--3ea750.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--a5ee89",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals",
+   "ine": "17216",
+   "titol": "Resolució de l'alcaldia referent l'aprovació del registre d'activitats de tractament",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=3&idDocument=1484",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=1484",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=1123",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 435,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e5faaa2c152b3c56a6df643f5b8c816b7fa0c12b7863311ba21e1f75c4755b48",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--proteccio-de-dades-personals--registre-de-les-activitats-de-tractament-de-dades-personals--a5ee89.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af2f79",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17216",
+   "titol": "Ordenança d'inspecció",
+   "url": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=28",
+   "data": null,
+   "pdf": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=4&idDocument=28",
+   "dins_de": "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294",
+   "tipus": "pagina-web",
+   "node": "sede",
+   "paraules": 176,
+   "pagines": 21,
+   "extraccio": "text-natiu",
+   "sha256": "28233ccb22d04e4e8350763ad0888218dd07fc1e509b5dbb21912c1c0357375a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af2f79.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Ordenança d'inspecció"
+   }
+  }
+ ],
+ "pendents": 0
+}

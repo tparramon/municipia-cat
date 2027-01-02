@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08096"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 6974
+paraules: 6985
 extraccio: "html"
 motor: "6"
 ---
@@ -17,11 +17,14 @@ motor: "6"
 
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
+| 1 plaça de Tècnic mitjà de recursos humans | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22714387) | 2026-12-24T00:00:00 | 2026-12-30T00:00:00 |
+| 1 plaça de Tècnic mitjà de prevenció de riscos laborals | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22714470) | 2026-12-24T00:00:00 | 2026-12-30T00:00:00 |
+| 3 places d'Enginyer tècnic d'obra pública (ETOP) | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21389435) | 2026-12-23T00:00:00 | 2026-08-06T00:00:00 |
+| 1 plaça de Monitor d'esports a l'Àrea d'Educació i Cohesió | 2026-12-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22545315) | 2026-12-21T00:00:00 | 2027-01-07T00:00:00 |
+| 2 places d'Agent de la Policia Local | 2026-12-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22594675) | 2026-12-21T00:00:00 | 2027-01-07T00:00:00 |
 | Borsa de treball de places de Mestre d'escola bressol | 2026-12-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22609843) | 2026-12-10T00:00:00 | 2026-12-15T00:00:00 |
 | Borsa de treball de places de Tècnic en educació infantil | 2026-12-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22609851) | 2026-12-10T00:00:00 | 2026-12-15T00:00:00 |
 | Borsa de treball de places de Professor de música, especialitat de guitarra | 2026-12-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22633047) | 2026-12-10T00:00:00 | 2026-12-15T00:00:00 |
-| 1 plaça de Monitor d'esports a l'Àrea d'Educació i Cohesió | 2026-12-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22545315) | 2026-12-04T00:00:00 |  |
-| 2 places d'Agent de la Policia Local | 2026-12-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22594675) | 2026-12-02T00:00:00 |  |
 | 1 plaça de Tècnic mitjà de prevenció | 2026-12-02T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22594698) | 2026-12-02T00:00:00 | 2026-12-17T00:00:00 |
 | 13 places d'Auxiliar Administratiu | 2026-12-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21716504) | 2026-12-01T00:00:00 |  |
 | 9 places d'Educador | 2026-12-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21716507) | 2026-12-01T00:00:00 |  |
@@ -41,7 +44,6 @@ motor: "6"
 | 1 plaça de Professor tècnic d'educació secundària, especialitat en mecànica dins del cicle CFGM de xarxes i estacions d'aigües, a l'Escola Municipal del Treball | 2026-11-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22468532) | 2026-11-10T00:00:00 | 2026-11-13T00:00:00 |
 | 2 places de Professor d'educació secundària, especialitat en mecànica i coneixements de torn, fressa i soldadura, a l'Escola Municipal del Treball | 2026-11-10T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22468536) | 2026-11-10T00:00:00 | 2026-11-13T00:00:00 |
 | 1 plaça d'Enginyer tècnic | 2026-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21389412) | 2026-10-19T00:00:00 | 2026-08-06T00:00:00 |
-| 3 places d'Enginyer tècnic d'obra pública (ETOP) | 2026-10-06T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21389435) | 2026-10-06T00:00:00 | 2026-08-06T00:00:00 |
 | Borsa de treball de places de Tècnic del grup A (ampliació) | 2026-09-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19317491) | 2026-09-28T00:00:00 | 2025-05-07T00:00:00 |
 | 1 plaça de Cap de secció de sistemes de la informació | 2026-09-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22111949) | 2026-09-23T00:00:00 | 2026-09-02T00:00:00 |
 | 1 plaça d'Oficial lampisteria-electricitat | 2026-08-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22112056) | 2026-08-28T00:00:00 | 2026-09-02T00:00:00 |
@@ -415,7 +417,5 @@ motor: "6"
 | Borsa de treball de places de Treballador social | 2020-07-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/9662974) | 2020-07-23T00:00:00 | 2020-02-10T00:00:00 |
 | 3 places d'Arquitecte tècnic | 2020-04-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/8532451) | 2020-04-29T00:00:00 |  |
 | 1 plaça de Tècnic d'administració general | 2020-04-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10050629) | 2020-04-29T00:00:00 |  |
-| 1 plaça d'Ordenança | 2020-04-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10050632) | 2020-04-29T00:00:00 |  |
-| 1 plaça de Tècnic mitjà de serveis personals | 2020-04-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/10050635) | 2020-04-29T00:00:00 |  |
 
 (Només les 400 primeres files; el conjunt complet és a la font.)

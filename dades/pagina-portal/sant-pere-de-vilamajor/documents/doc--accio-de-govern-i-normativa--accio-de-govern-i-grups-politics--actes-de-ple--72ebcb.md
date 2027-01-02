@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2019/d318105a-a50e-4646-afa9-f98f
 data: "2019-07-22"
 pdf: "https://media.seu-e.cat/acteca/823460009/2019/d318105a-a50e-4646-afa9-f98fb0a38553/ACTA%20DEL%20PLE%202019-0011%20[22072019].pdf"
 pagines: 49
-paraules: 27365
-extraccio: "text-natiu"
+paraules: 27461
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -425,92 +425,82 @@ SEGON. Notificar a les Administracions Públiques interessades i a les Entitats,
 
 <!-- pàgina 9 -->
 
-| _Decret 305/2006, de 18 de juliol,_|_pel qual s’aprova el Reglament de la Llei_|
-|---|---|
-|_d’Urbanisme de Catalunya._||
+Ajuntament de
+Sant Pere de Vilamajor
 
+e Decret 305/2006, de 18 de juliol, pel qual s'aprova el Reglament de la Llei
+d'Urbanisme de Catalunya.
 
-| _Decret 64/2014, de 13 de maig, pel qual s’aprova el Reglament sobre protecció de la_<br>_legalitat urbanística._|
-|---|
+e Decret 64/2014, de 13 de maig, pel qual s'aprova el Reglament sobre protecció de la
+legalitat urbanística.
 
+e Decret de 8 de febrer de 1946, pel que s'aprova la nova redacció oficial de la Llei
+Hipotecaria.
 
-| _Decret de 8 de febrer de 1946, pel que s’aprova la nova redacció oficial de la Llei_<br>_Hipotecaria._|
-|---|
+e Decret de 14 de febrer de 1947, pel que s'aprova el Reglament Hipotecari.
 
+e Llei 5/2006, de 10 de maig, del Llibre Cinquè del Codi Civil de Catalunya, relatiu als
+drets reals.
 
-| _Decret de 14 de febrer de 1947, pel que s’aprova el Reglament Hipotecari._|
-|---|
+e Llei 6/1990, de 16 de març, dels censos.
+e Llei 33/2003, de 3 de novembre, de Patrimoni de les Administracions Públiques.
 
+e Decret 336/1988, de 17 d'octubre, pel que s'aprova el Reglament del Patrimoni dels
+Ens Locals.
 
-| _Llei 5/2006,_<br>_drets reals._|_de 10 de maig, del Llibre Cinquè del Codi Civil de Catalunya, relatiu als_|
-|---|---|
+e Real Decret 2566/1986,d e 28 de novembre, pel qual s'aprova el Reglament
+d'Organització, Funcionament i Règim Jurídic de les Entitats Locals.
 
+e Decret Legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text Refós de la Llei
+Municipal i de Règim Local de Catalunya.
 
-| _Llei 6/1990, de 16 de març, dels censos._|
-|---|
+e Llei 7/1985, de 2 d'abril, Reguladora de les Bases de Règim Local.
 
+e Llei 39/2015, d'1 d'octubre, de Procediment Administratiu Comú de les
+Administracions Públiques.
 
-| _Llei 33/2003, de 3 de novembre, de Patrimoni de les Administracions Públiques._|
-|---|
+e Llei 40/2015, d'1 d'octubre, de Règim Jurídic del Sector Públic.
 
+e Llei 26/2010, de 3 d'agost, de Règim Jurídic i de Procediment de les Administracions
+Públiques de Catalunya.
 
-| _Decret 336/1988, de 17 d’octubre, pel que s’aprova el Reglament del Patrimoni dels_<br>_Ens Locals._|
-|---|
+e Pla d'Ordenació Urbanística Municipal de Sant Pere de Vilamajor, publicat en el
+DOGC núm. 6066, en data 16 de febrer de 2012.
 
+lll.- INFORME.
 
-| _Real Decret 2568/1986,d e 28 de_|_novembre, pel qual s’aprova el Reglament_|
-|---|---|
-|_d’Organització, Funcionament i Règim_|_Jurídic de les Entitats Locals._|
+S'elabora el present informe donada la petició de l'alcaldia de saber la situació civil-real en
+que es troba un bé de titularitat municipal, i més concretament en relació a la pretensió del Sr.
+F. P. P. de poder dur a terme la construcció d'un pis que sigui de la seva propietat en la
+primera planta de la finca situada en el carrer Sant Nonet núm. 24 d'aquest terme municipal de
+Sant Pere de Vilamajor, propietat de l'ajuntament.
 
+Segons es desprèn dels antecedents obrants en els arxius municipals, la finca ubicada en el
+carrer Sant Nonet núm. 22-24 és propietat de l'ajuntament de Sant Pere de Vilamajor i és la
+finca registral núm. 620 inscrita en el Registre de la Propietat núm. 3 de Granollers, amb una
+superfície de 189,73 metres quadrets, tot i que en la seva primera inscripció apareix com a
+finca de 180 metres quadrats.
 
-| _Decret Legislatiu 2/2003,_|_de 28 d’abril, pel qual s’aprova el Text Refós de la Llei_|
-|---|---|
-|_Municipal i de Règim Local_|_de Catalunya._|
+Aquesta finca es va immatricular en nom de l'Estat Espanyol segons inscripció de data 21
+d'abril de 1958, transmetent-se posteriorment a la "Hermandad Sindical de Labradores y
+Ganaderos", essent aquesta succeida en el seu moment per part de la "Camara Agrària Local
+de Sant Pedro de Vilamajor", qui en el seu moment va transmetre la finca a l'Associació de
+Pagesos de Sant Pere de Vilamajor" que en liquidar-se va transmetre la titularitat del bé a
+l'ajuntament de Sant Pere de Vilamajor qui n'és l'actual propietari per just títol.
 
+El Sr. F.P.P., empara el seu dret en un acord adoptat pel plenari municipal en data 2 d'abril de
+2009, de ratificació de la compareixença feta per ell mateix davant del que era Excel-lentíssim
+Alcalde-President del municipi, el Sr. J.M.L.S. en data 16 de febrer de 2009 en el que es
+comprometia a no reclamar la propietat de la finca situada en el carrer sant nonet núm. 24 a
+canvi de que l'ajuntament li concedís el dret a edificar un pis sobre la finca esmentada,
+acordant-se també la clausura del dret de pas i d'obertura de finestra i porta que dona al pati
+posterior.
 
-| _Llei 7/1985, de 2 d’abril, Reguladora de les Bases de Règim Local._|
-|---|
+BALALRAELALAESLAAAAAÀLEAEAA ALL RETA DES RE en
 
+Codi Validació: 55E63CSXVVYPXGX62MSETZESAT / Verificació: http://vilamajor.eadministracio.cat/
 
-| _Llei_|_39/2015,_|_d’1_<br>_d’octubre,_|_de_|_Procediment Administratiu_|_Comú_|_de_|_les_|
-|---|---|---|---|---|---|---|---|
-|_Adm_|_inistracions_|_Públiques._||||||
-
-
-| _Llei 40/2015, d’1 d’octubre, de Règim Jurídic del Sector Públic._|
-|---|
-
-
-| _Llei 26/2010, de 3 d’agost, de Règim Jurídic i de Procediment de les Administracions_|
-|---|
-|_Públiques de Catalunya._|
-| _Pla d’Ordenació Urbanística Municipal de Sant Pere de Vilamajor, publicat en el_|
-|_DOGC núm. 6068, en data 16 de febrer de 2012._|
-
-
-|_III.- INFORME._|
-|---|
-
-
-|_S’elabora el present informe donada la petició de l’alcaldia de saber la situació civil-real en_<br>_que es troba un bé de titularitat municipal, i més concretament en relació a la pretensió del Sr._<br>_F. P. P. de poder dur a terme laconstrucció d’un pis que sigui de la seva propietat en la_|
-|---|
-|_primera planta de la finca situada en el carrer Sant Nonet núm. 24_<br> _d’aquest terme municipal de_<br>_Sant Pere de Vilamajor, propietat de l’ajuntament._|
-
-
-|_Segons es desprèn dels antecedents obrants en els arxius municipals, la finca ubicada en el_<br>_carrer Sant Nonet núm. 22-24 és propietat de l’ajuntament de Sant Pere de Vilamajor i és la_|
-|---|
-|_finca registral núm. 620 inscrita en el Registre de la Propietat núm. 3 de Granollers, amb una_|
-|_superfície de 189,73 metres quadrets, tot i que en la seva primera inscripció apareix com a_|
-|_finca de 180 metres quadrats._|
-
-
-|_Aquesta finca es va immatricular en nom de l’Estat Espanyol segons inscripció de data 21_<br>_d’abril de 1958, transmetent-se posteriorment a la “Hermandad Sindical de Labradores y_<br>|
-|---|
-|_Ganaderos”, essent aquesta succeïda en el seu moment per part de la “Camara Agrária Local_<br>_de Sant Pedro de Vilamajor”, qui en el seu moment va transmetre la finca a l’”Associació de_|
-|_Pagesos de Sant Pere de Vilamajor” que en liquidar-se va transmetre la titularitat del bé a_|
-|_l’ajuntament de Sant Pere de Vilamajor qui n’és l’actual propietari per just títol._<br>_El Sr. F.P.P., empara el seu dret en un acord adoptat pel plenari municipal en data 2 d’abril de_|
-|_2009, de ratificació de la compareixença feta per ell mateix davant del que era Excel·lentíssim_<br>_Alcalde-President del municipi, el Sr. J.M.L.S. en data 16 de febrer de 2009 en el que es_<br>|
-|_comprometia a no reclamar la propietat de la finca situada en el carrer sant nonet núm. 24 a_<br>_canvi de que l’ajuntament li concedís el dret a edificar un pis sobre la finca esmentada,_<br>_acordant-se també la clausura del dret de pas i d’obertura de finestra i porta que dona al pati_<br>_posterior._|
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 9 de 49
 
 <!-- pàgina 10 -->
 
@@ -2256,4 +2246,33 @@ Atès que a l’article 4.3 de la Llei 15/2015, de 5 de juliol, de modificació 
 |PROPOSTA JGL 2019-0068 [|25/03/2019|Albert, S.L. i Parera Font S.C.P., i Ramaderia Ayats SL --<br>550 CULTURA # -- Expedient 624/2019 -- Contracte menor -<br>contractació monitors per la realització dels tallers del|
 |PROPOSTA JGL 2019-0067 [|25/03/2019|Centre Cívic El Pi Novell programació primavera /estiu<br>Expedient 436/2019 Declaracions responsables o|
 |PROPOSTA JGL 2019-0066<br>PROPOSTA JGL 2019-0064|25/03/2019<br>25/03/2019|comunicacions urbanístiques<br>Expedient 599/2019 Aprovació treballs d'arranjament<br>avaria carrer Lleida|
+
+<!-- pàgina 49 -->
+
+Ajuntament de
+Sant Pere de Vilamajor
+
+El Sr. David Ibànez Siles s'incorpora al Ple durant el punt de Precs i Preguntes.
+
+C) PRECS I PREGUNTES
+
+El debat relatiu a aquest punt es troba enregistrat a la videoacta.
+
+DOCUMENT SIGNAT ELECTRÒNICAMENT
+
+Cfilau, 74 - CP. 08454
+
+Sant Pere de Vilamajor
+
+Teh. 938 440 QGOQU - lax. 838 457 053
+ajuntamentesvilumajoreat
+vnyervilamajoi.cat
+
+MIF PO82340065
+
+BARRERA AA LI RETA DE RE ren
+
+Codi Validació: 55E63CSXVVYPXGX62MSET2ESAT / Verificació: http://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 49 de 49
 

@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2011/510f81eb-5ca6-424c-8ee4-3fa
 data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2011/510f81eb-5ca6-424c-8ee4-3fa3db82e77a/6%20acta%20Ple%206-11%20d%20%2711-06-11.pdf"
 pagines: 8
-paraules: 2896
-extraccio: "text-natiu"
+paraules: 2904
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -38,6 +38,10 @@ Per l ’Alcaldia Presidència es declara oberta la sessió i es passa a despatx
 **1** .- CONSTITUCIÓ DE LA CORPORACIÓ I ELECCIÓ DE L'ALCALDE 
 
 Pàgina 1 de 8
+
+<!-- pàgina 2 -->
+
+Ajuntament de l'Arboç VE DENEDES
 
 <!-- pàgina 3 -->
 

@@ -13,5 +13,5 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Ordenances fiscals per a l'any 2026 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20401152) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20401152) | True |
 | Ordenances fiscals per a l'any 2025 | 2025-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18332770) | True |

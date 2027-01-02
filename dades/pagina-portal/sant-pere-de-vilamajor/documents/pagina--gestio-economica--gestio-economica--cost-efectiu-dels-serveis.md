@@ -6,7 +6,7 @@ seccio: "gestio-economica/gestio-economica/cost-efectiu-dels-serveis"
 municipi: "08234"
 titol: "Cost efectiu dels serveis"
 url: "https://seu-e.cat/ca/web/santperedevilamajor/govern-obert-i-transparencia/gestio-economica/gestio-economica/cost-efectiu-dels-serveis"
-data: "2026-12-02"
+data: "2027-01-02"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
 paraules: 3978
@@ -15,18 +15,6 @@ motor: "6"
 ---
 | ANY | DESCRIPCIO_SERVEI | TIPUS_GESTIO | COST_EFECTIU |
 | --- | --- | --- | --- |
-| 2025 | Alumbrado público | Gestión directa por la entidad local | 203421.65 |
-| 2025 | Cementerio | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
-| 2025 | Recogida de residuos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 462871.65 |
-| 2025 | Limpieza viaria | Gestión directa por la entidad local | 133771.15 |
-| 2025 | Abastecimiento domiciliario de agua potable | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
-| 2025 | Alcantarillado | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
-| 2025 | Acceso a los núcleos de población | Gestión directa por la entidad local | 17382.85 |
-| 2025 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 222686.35 |
-| 2025 | Parque público | Gestión directa por la entidad local | 86343.65 |
-| 2025 | Biblioteca pública | No se presta el servicio | 0.0 |
-| 2025 | Tratamiento de residuos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 137348.09 |
-| 2025 | Protección civil | No se presta el servicio | 0.0 |
 | 2025 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 122387.93 |
 | 2025 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 16271.66 |
 | 2025 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 15290.77 |
@@ -35,6 +23,18 @@ motor: "6"
 | 2025 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 45201.97 |
 | 2025 | Prevención y extinción de incendios | Gestión directa por la entidad local | 185502.91 |
 | 2025 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 364100.07 |
+| 2025 | Protección civil | No se presta el servicio | 0.0 |
+| 2025 | Tratamiento de residuos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 137348.09 |
+| 2025 | Biblioteca pública | No se presta el servicio | 0.0 |
+| 2025 | Parque público | Gestión directa por la entidad local | 86343.65 |
+| 2025 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 222686.35 |
+| 2025 | Acceso a los núcleos de población | Gestión directa por la entidad local | 17382.85 |
+| 2025 | Alcantarillado | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
+| 2025 | Abastecimiento domiciliario de agua potable | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
+| 2025 | Limpieza viaria | Gestión directa por la entidad local | 133771.15 |
+| 2025 | Recogida de residuos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 462871.65 |
+| 2025 | Cementerio | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
+| 2025 | Alumbrado público | Gestión directa por la entidad local | 203421.65 |
 | 2024 | Alumbrado público | Gestión directa por la entidad local | 181750.48 |
 | 2024 | Cementerio | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 4059.21 |
 | 2024 | Recogida de residuos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
@@ -49,32 +49,32 @@ motor: "6"
 | 2024 | Protección civil | No se presta el servicio | 0.0 |
 | 2024 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
 | 2024 | Prevención y extinción de incendios | Gestión directa por la entidad local | 124458.62 |
+| 2024 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 16195.73 |
+| 2024 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
 | 2024 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 97209.51 |
 | 2024 | Transporte colectivo urbano de viajeros | Gestión por convenio de colaboración interadministrativo | 65508.6 |
 | 2024 | Medio ambiente urbano | Gestión directa por la entidad local | 20269.38 |
 | 2024 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
-| 2024 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 16195.73 |
-| 2024 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal | 0.0 |
+| 2023 | Tratamiento de residuos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 126401.86 |
+| 2023 | Protección civil | No se presta el servicio | 0.0 |
+| 2023 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 63739.75 |
+| 2023 | Prevención y extinción de incendios | Gestión directa por la entidad local | 101501.22 |
+| 2023 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 106665.15 |
+| 2023 | Transporte colectivo urbano de viajeros | Gestión por convenio de colaboración interadministrativo | 58019.62 |
+| 2023 | Medio ambiente urbano | Gestión directa por la entidad local | 1600.68 |
+| 2023 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
+| 2023 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 0.0 |
+| 2023 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 134634.48 |
+| 2023 | Biblioteca pública | No se presta el servicio | 0.0 |
+| 2023 | Parque público | Gestión directa por la entidad local | 48108.32 |
+| 2023 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 290317.81 |
+| 2023 | Acceso a los núcleos de población | Gestión directa por la entidad local | 118125.37 |
+| 2023 | Alcantarillado | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
+| 2023 | Abastecimiento domiciliario de agua potable | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
+| 2023 | Limpieza viaria | Gestión directa por la entidad local | 22959.96 |
+| 2023 | Recogida de residuos | Otro tipo de gestión (**) | 312481.14 |
 | 2023 | Cementerio | Gestión directa por la entidad local | 1221.74 |
 | 2023 | Alumbrado público | Gestión directa por la entidad local | 279807.46 |
-| 2023 | Recogida de residuos | Otro tipo de gestión (**) | 312481.14 |
-| 2023 | Limpieza viaria | Gestión directa por la entidad local | 22959.96 |
-| 2023 | Abastecimiento domiciliario de agua potable | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
-| 2023 | Alcantarillado | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 0.0 |
-| 2023 | Acceso a los núcleos de población | Gestión directa por la entidad local | 118125.37 |
-| 2023 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 290317.81 |
-| 2023 | Parque público | Gestión directa por la entidad local | 48108.32 |
-| 2023 | Biblioteca pública | No se presta el servicio | 0.0 |
-| 2023 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 134634.48 |
-| 2023 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 0.0 |
-| 2023 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
-| 2023 | Medio ambiente urbano | Gestión directa por la entidad local | 1600.68 |
-| 2023 | Transporte colectivo urbano de viajeros | Gestión por convenio de colaboración interadministrativo | 58019.62 |
-| 2023 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 106665.15 |
-| 2023 | Prevención y extinción de incendios | Gestión directa por la entidad local | 101501.22 |
-| 2023 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 63739.75 |
-| 2023 | Protección civil | No se presta el servicio | 0.0 |
-| 2023 | Tratamiento de residuos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 126401.86 |
 | 2022 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 144488.69 |
 | 2022 | Medio ambiente urbano: Parques y jardines públicos | No se presta el servicio | 0.0 |
 | 2022 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | No se presta el servicio | 0.0 |
@@ -115,13 +115,6 @@ motor: "6"
 | 2021 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | No se presta el servicio | 0.0 |
 | 2021 | Medio ambiente urbano: Parques y jardines públicos | No se presta el servicio | 0.0 |
 | 2021 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 131199.4 |
-| 2020 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 121505.58 |
-| 2020 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por organismo autónomo de la entidad local | 0.0 |
-| 2020 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | No se presta el servicio | 0.0 |
-| 2020 | Medio ambiente urbano | No se presta el servicio | 0.0 |
-| 2020 | Transporte colectivo urbano de viajeros | Gestión por convenio de colaboración interadministrativo | 57308.5 |
-| 2020 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 49698.21 |
-| 2020 | Prevención y extinción de incendios | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 47733.05 |
 | 2020 | Alumbrado público | Gestión directa por la entidad local | 267295.54 |
 | 2020 | Cementerio | Gestión directa por la entidad local | 8549.84 |
 | 2020 | Recogida de residuos | Gestión directa por la entidad local | 292994.97 |
@@ -133,28 +126,35 @@ motor: "6"
 | 2020 | Parque público | Gestión directa por la entidad local | 193400.84 |
 | 2020 | Biblioteca pública | No se presta el servicio | 0.0 |
 | 2020 | Tratamiento de residuos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 136004.73 |
-| 2020 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 170268.49 |
 | 2020 | Protección civil | No se presta el servicio | 0.0 |
+| 2020 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 170268.49 |
+| 2020 | Prevención y extinción de incendios | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 47733.05 |
+| 2020 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 49698.21 |
+| 2020 | Transporte colectivo urbano de viajeros | Gestión por convenio de colaboración interadministrativo | 57308.5 |
+| 2020 | Medio ambiente urbano | No se presta el servicio | 0.0 |
+| 2020 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | No se presta el servicio | 0.0 |
+| 2020 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por organismo autónomo de la entidad local | 0.0 |
+| 2020 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión mancomunada/comarcal/por la Diputación/otro tipo de agrupación municipal + otra forma de gestión (*) | 121505.58 |
 | 2019 | Alumbrado público | Gestión directa por la entidad local | 190162.85 |
-| 2019 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada + otra forma de gestión (*) | 118135.65 |
-| 2019 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 0.0 |
-| 2019 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 8995.45 |
-| 2019 | Medio ambiente urbano | Gestión directa por la entidad local | 8995.45 |
-| 2019 | Transporte colectivo urbano de viajeros | Otro tipo de gestión (**) | 63623.21 |
-| 2019 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 0.0 |
-| 2019 | Prevención y extinción de incendios | Gestión directa por la entidad local | 30672.36 |
-| 2019 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 369208.69 |
-| 2019 | Protección civil | No se presta el servicio | 0.0 |
-| 2019 | Tratamiento de residuos | Gestión indirecta por concierto | 99584.57 |
-| 2019 | Biblioteca pública | No se presta el servicio | 0.0 |
-| 2019 | Parque público | Gestión directa por la entidad local | 44764.1 |
-| 2019 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 746134.64 |
-| 2019 | Acceso a los núcleos de población | Gestión directa por la entidad local | 49610.0 |
-| 2019 | Alcantarillado | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 1.0 |
-| 2019 | Abastecimiento domiciliario de agua potable | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 1.0 |
-| 2019 | Limpieza viaria | Gestión directa por la entidad local | 30452.64 |
-| 2019 | Recogida de residuos | Otro tipo de gestión (**) | 319585.83 |
 | 2019 | Cementerio | Gestión directa por la entidad local | 1.0 |
+| 2019 | Recogida de residuos | Otro tipo de gestión (**) | 319585.83 |
+| 2019 | Limpieza viaria | Gestión directa por la entidad local | 30452.64 |
+| 2019 | Abastecimiento domiciliario de agua potable | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 1.0 |
+| 2019 | Alcantarillado | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 1.0 |
+| 2019 | Acceso a los núcleos de población | Gestión directa por la entidad local | 49610.0 |
+| 2019 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 746134.64 |
+| 2019 | Parque público | Gestión directa por la entidad local | 44764.1 |
+| 2019 | Biblioteca pública | No se presta el servicio | 0.0 |
+| 2019 | Tratamiento de residuos | Gestión indirecta por concierto | 99584.57 |
+| 2019 | Protección civil | No se presta el servicio | 0.0 |
+| 2019 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 369208.69 |
+| 2019 | Prevención y extinción de incendios | Gestión directa por la entidad local | 30672.36 |
+| 2019 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 0.0 |
+| 2019 | Transporte colectivo urbano de viajeros | Otro tipo de gestión (**) | 63623.21 |
+| 2019 | Medio ambiente urbano | Gestión directa por la entidad local | 8995.45 |
+| 2019 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 8995.45 |
+| 2019 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 0.0 |
+| 2019 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada + otra forma de gestión (*) | 118135.65 |
 | 2018 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada | 0.0 |
 | 2018 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 26132.64 |
 | 2018 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
@@ -175,6 +175,16 @@ motor: "6"
 | 2018 | Recogida de residuos | Otro tipo de gestión (**) | 256574.71 |
 | 2018 | Cementerio | Gestión directa por la entidad local | 1.0 |
 | 2018 | Alumbrado público | Gestión directa por la entidad local | 149158.11 |
+| 2017 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
+| 2017 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada | 0.0 |
+| 2017 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 25877.15 |
+| 2017 | Medio ambiente urbano | Gestión directa por la entidad local | 0.0 |
+| 2017 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
+| 2017 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 0.0 |
+| 2017 | Prevención y extinción de incendios | Gestión directa por la entidad local | 36902.11 |
+| 2017 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 54573.57 |
+| 2017 | Protección civil | No se presta el servicio | 0.0 |
+| 2017 | Tratamiento de residuos | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 99034.1 |
 | 2017 | Alumbrado público | Gestión directa por la entidad local | 147764.85 |
 | 2017 | Cementerio | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 1.0 |
 | 2017 | Recogida de residuos | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 242969.28 |
@@ -185,16 +195,6 @@ motor: "6"
 | 2017 | Pavimentación de las vías públicas | Gestión directa por la entidad local | 85365.81 |
 | 2017 | Parque público | Gestión directa por la entidad local | 0.0 |
 | 2017 | Biblioteca pública | No se presta el servicio | 0.0 |
-| 2017 | Tratamiento de residuos | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 99034.1 |
-| 2017 | Protección civil | No se presta el servicio | 0.0 |
-| 2017 | Evaluación e información de situaciones de necesidad social y la atención inmediata a personas en situación o riesgo de exclusión social | Gestión por convenio de colaboración interadministrativo | 54573.57 |
-| 2017 | Prevención y extinción de incendios | Gestión directa por la entidad local | 36902.11 |
-| 2017 | Instalaciones deportivas de uso público | Gestión directa por la entidad local | 0.0 |
-| 2017 | Transporte colectivo urbano de viajeros | No se presta el servicio | 0.0 |
-| 2017 | Medio ambiente urbano | Gestión directa por la entidad local | 0.0 |
-| 2017 | Medio ambiente urbano: Parques y jardines públicos | Gestión directa por la entidad local | 25877.15 |
-| 2017 | Medio ambiente urbano: Gestión de los residuos sólidos urbanos | Gestión consorciada | 0.0 |
-| 2017 | Medio ambiente urbano: Protección contra la contaminación acústica, lumínica y atmosférica en las zonas urbanas | Gestión directa por la entidad local | 0.0 |
 | 2016 | Alumbrado público | Gestión directa por la entidad local | 149007.34 |
 | 2016 | Cementerio | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 1.0 |
 | 2016 | Recogida de residuos | Gestión indirecta mediante concesión, gestionando el concesionario el servicio a su riesgo y ventura | 277989.94 |

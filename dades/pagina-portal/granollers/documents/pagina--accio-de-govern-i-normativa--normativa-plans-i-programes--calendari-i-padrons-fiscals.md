@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-pad
 municipi: "08096"
 titol: "Calendari i padrons fiscals"
 url: "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
-data: "2026-12-18"
+data: "2027-01-01"
 font_ens: "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
 pagines: 1
 paraules: 418
@@ -15,7 +15,7 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Calendari i padrons fiscals per a l'any 2026 | 2026-12-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20851497) | True |
+| Calendari i padrons fiscals per a l'any 2026 | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20851497) | True |
 | Calendari i padrons fiscals per a l'any 2025 | 2026-04-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18667965) | True |
 | Calendari i padrons fiscals per a l'any 2024 | 2025-03-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16615562) | False |
 | Calendari i padrons fiscals per a l'any 2023 | 2024-02-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14650332) | False |

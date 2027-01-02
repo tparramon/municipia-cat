@@ -19,7 +19,7 @@ Consultor/ Auditor / Delegat de Protecció de Dades
 
 DPD - APLICACIONS, SOLUCIONS I SERVEIS, S.L.
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bcd8ccd9fcdad0d5c492dfddc8)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#8febffeacfe9e3e6f7a1eceefb)
 
 Tel. 973 710 989
 

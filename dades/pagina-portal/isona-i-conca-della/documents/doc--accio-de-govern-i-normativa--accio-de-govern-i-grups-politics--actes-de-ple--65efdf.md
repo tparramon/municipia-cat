@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/2511550006/2024/a2ca7e53-1685-424a-8741-ab1
 data: "2024"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2024/a2ca7e53-1685-424a-8741-ab14200c0e27/ACTA_PLE_2024_0004.pdf"
 pagines: 24
-paraules: 9538
-extraccio: "text-natiu"
+paraules: 9584
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -31,9 +31,6 @@ Per la Senyora Alcaldessa es dona la benvinguda als presents, demana disculpes p
 Ajuntament d' Isona i Conca Dellà Plaça del Bisbe Badia, 1, Isona. 25650 (Lleida). Tel. 973664008. Fax: 973664228
 
 <!-- pàgina 2 -->
-
-Ajuntament d' Isona i Conca Dellà 
-
 
 seguit s’inicia l’acte del plenari d’acord amb l’ordre del dia previst en la convocatòria. 
 
@@ -149,9 +146,6 @@ Intervencions: Per part de la Senyora Alcaldessa es dona compte del contingut de
 
 <!-- pàgina 5 -->
 
-Ajuntament d' Isona i Conca Dellà 
-
-
 ### contra factura. 
 
 Per part del Senyor Josep Mª Mestre es demana si s’ha quantificat el servei en funció dels equipaments que s’hauran de netejar. Per part de la Senyora Alcaldessa és manifesta que sí i així consta en la memòria que incorpora l’expedient. 
@@ -185,9 +179,6 @@ Mitjançant anunci publicat en el Butlletí Oficial de la Província de Lleida, 
 De conformitat amb el contingut de la certificació lliurada per la secretaria municipal, en el termini d'exposició al públic d'aquest Compte, no s'han presentat al·legacions.
 
 <!-- pàgina 6 -->
-
-Ajuntament d' Isona i Conca Dellà 
-
 
 Consta informat el present punt en la comissió informativa general, prèvia al plenari, de data vint-i-nou de juliol de 2024. 
 
@@ -227,9 +218,6 @@ Consta informat el present punt en la comissió informativa general, prèvia al 
 
 <!-- pàgina 7 -->
 
-Ajuntament d' Isona i Conca Dellà 
-
-
 — L'Ordre EHA 3565/2008, de 3 de desembre, per la qual s'aprova l'estructura dels pressupostos de les entitats locals. 
 
 — L'article 4.2.b) del Reial decret 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris d'Administració Local amb habilitació de caràcter nacional. 
@@ -253,9 +241,6 @@ Segon. Remetre el Compte General aprovat juntament amb tota la documentació que
 Intervencions: Per part de la Senyora Alcaldessa és dona compte del contingut de l’acord, l’expedient porta causa  de l’aprovació de l’informe del compte general que ja vàrem informar en la comissió de comptes, es tracta de procediments reglats que al final fiscalitzen tant el tribunal de comptes com la sindicatura. La Senyora Amorós fa confiança a l’explicació donada per la Senyora Abella tot indicant que l’Ajuntament d’Isona i Conca Dellà sempre ha estat molt estricte en l’àmbit tècnic en el compliment d’aquests tràmits. La Senyora Alcaldessa posa a votació el contingut de l’acord.
 
 <!-- pàgina 8 -->
-
-Ajuntament d' Isona i Conca Dellà 
-
 
 Votació: El Plenari de l’Ajuntament d’Isona i Conca Dellà acorda per unanimitat   dels vuit regidors i regidores  presents en aquest acte dels nou que formen el plenari el següent: 
 
@@ -295,74 +280,191 @@ Consta informat el present punt en la comissió informativa general, prèvia al 
 
 <!-- pàgina 9 -->
 
-Ajuntament d' Isona i Conca Dellà 
+es dicten instruccions tècniques als Ajuntaments sobre la gestió del Padró municipal.
+Proposta d'acord:
 
+Primer. Acordar definitivament el canvi de denominació de la via pública descrita en
+els antecedents d'acord amb el que es detalla a continuació:
 
-es dicten instruccions tècniques als Ajuntaments sobre la gestió del Padró municipal. Proposta d’acord: 
+e FIGUEROLA D'ORCAU: Noms dels carrers a corregir,
 
-Primer. Acordar definitivament el canvi de denominació de la via pública descrita en els antecedents d’acord amb el que es detalla a continuació: 
+Raval del farrer per: Raval del Ferrer
+Carrer del mesón per: Carrer de l'Hostal.
+Carrer de l'estany ell per: Carrer de l'estany vell.
 
- <u>FIGUEROLA D’ORCAU: Noms dels carrers a corregir,</u> 
+e EFIGUEROLA D'ORCAU: Noms dels carrers a incorporar.
 
-Raval del farrer                   per:         Raval del Ferrer Carrer del mesón                per:         Carrer de l’Hostal. Carrer de l’estany ell           per:         Carrer de l’estany vell. 
+Plaça del fossar.
 
- <u>FIGUEROLA D’ORCAU:</u> Noms dels carrers a incorporar. 
+Camí de les circues.
 
-Plaça del fossar. Camí de les circues. Camí de les bassades. Carrer de Lluís Companys. Camí de les eres. Carrer de la pinyera. 
+Camí de les bassades.
+Carrer de Lluís Companys.
+Camí de les eres.
 
- <u>CONQUES:</u> Noms del carrer a corregir. 
+Carrer de la pinyera.
 
-Carrer vergada                     per:        Carrer del Bergada. 
+e CONQUES: Noms del carrer a corregir.
+Carrer vergada per: Carrer del Bergada.
+e CONQUES: Noms dels carrers a incorporar.
 
- <u>CONQUES:</u> Noms dels carrers a incorporar. 
+Carrer del Mont.
 
-Carrer del Mont. 
+Segon. Publicar el present Acord en el Butlletí Oficial de la Província, a la seu
+electrònica d'aquest Ajuntament htíp:/isona.eadministracio.catl, i en el Tauler
+d'anuncis, a l'efecte del seu general coneixement.
 
-Segon. Publicar el present Acord en el Butlletí Oficial de la Província, a la seu electrònica d'aquest Ajuntament [http://isona.eadministracio.cat], i en el Tauler d'anuncis, a l'efecte del seu general coneixement. 
+Tercer. Notificar a les Administracions Públiques interessades i a les Entitats,
+empreses i Organismes que prestin en el Municipi serveis destinats a la col:lectivitat
+-INE, servei postal, companyia elèctrica, etc.-
 
-Tercer. Notificar a les Administracions Públiques interessades i a les Entitats, empreses i Organismes que prestin en el Municipi serveis destinats a la col·lectivitat -INE, servei postal, companyia elèctrica, etc.- 
+Intervencions: Per part de la Senyora Alcaldessa es dona compte del contingut de
+l'acord, s'han seguit els tràmits d'exposició pública, sense que s'hagi presentat cap
+al:-legació o correcció a la proposta de canvi o correcció dels moms dels carrers, per
+la qual cosa és procedeix prendre un acord definitiu per tal de validar la proposta.
 
-Intervencions: Per part de la Senyora Alcaldessa es dona compte del contingut de l’acord, s’han seguit els tràmits d’exposició pública, sense que s’hagi presentat cap al·legació o correcció a la proposta de canvi o correcció dels moms dels carrers, per la qual cosa és procedeix prendre un acord definitiu per tal de validar la proposta. 
+Per la Senyora Alcaldessa es posa a votació la proposta d'acord.
 
-Per la Senyora Alcaldessa es posa a votació la proposta d’acord. 
-
-Votació: El Plenari de l’Ajuntament d’Isona i Conca Dellà acorda per unanimitat   dels vuit regidors i regidores  presents en aquest acte dels nou que formen el plenari el següent: 
+Votació: El Plenari de l'Ajuntament d'Isona i Conca Dellà acorda per unanimitat dels
+vuit regidors i regidores presents en aquest acte dels nou que formen el plenari el
+seguent:
 
 Acord:
 
+Plaça del Bisbe Badia, 1, Isona. 25650 (Lleida). Tel. 973664008. Fax: 973664228
+
+Número: 2024-0004 Data: 09/10/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 9 de 24
+
+8)
+zZ
+x
+a)
+z
+6)
+-
+xX
+6)
+o
+z
+z
+Li
+Lo
+-
+XX
+X
+a
+o
+71
+dx
+0)
+X
+Q
+o
+pe)
+5)
+io)
+S
+o)
+s
+boi
+o
+8)
+
+Es)
+o
+2
+5)
+ol
+z
+2
+S
+E
+9)
+lo
+o
+lo
+È
+5
+2
+5
+Q
+ES
+Les
+o
+5)
+io
+pol
+ES
+o
+5
+
 <!-- pàgina 10 -->
 
-# Ajuntament d' Isona i Conca Dellà 
+Primer. Acordar definitivament el canvi de denominació de la via pública descrita en
+els antecedents d'acord amb el que es detalla a continuació:
 
-Primer. Acordar definitivament el canvi de denominació de la via pública descrita en els antecedents d’acord amb el que es detalla a continuació: 
+e —FIGUEROLA D'ORCAU: Noms dels carrers a corregir
 
- <u>FIGUEROLA D’ORCAU: Noms dels carrers a corregir</u> Raval del farrer                   per:         Raval del Ferrer Carrer del mesón                per:         Carrer de l’Hostal. Carrer de l’estany ell           per:         Carrer de l’estany vell. 
+Raval del farrer per: Raval del Ferrer
+Carrer del mesón per: Carrer de l'Hostal.
+Carrer de l'estany ell per: Carrer de l'estany vell.
 
- <u>FIGUEROLA D’ORCAU:</u> Noms dels carrers a incorporar. Plaça del fossar. Camí de les circues. Camí de les bassades. Carrer de Lluís Companys. Camí de les eres. Carrer de la pinyera. 
+e FIGUEROLA D'ORCAU: Noms dels carrers a incorporar.
+Plaça del fossar.
+Camí de les circues.
+Camí de les bassades.
+Carrer de Lluís Companys.
+Camí de les eres.
+Carrer de la pinyera.
 
- <u>CONQUES:</u> Noms del carrer a corregir Carrer vergada                     per:        Carrer del Bergada. 
+e CONQUES: Noms del carrer a corregir
+Carrer vergada per: Carrer del Bergada.
 
- <u>CONQUES:</u> Noms dels carrers a incorporar. 
+e CONQUES: Noms dels carrers a incorporar.
+Carrer del Mont.
 
-Carrer del Mont. 
+Segon. Publicar el present Acord en el Butlletí Oficial de la Província, a la seu
+electrònica d'aquest Ajuntament htíp:/isona.eadministracio.catl, i en el Tauler
+d'anuncis, a l'efecte del seu general coneixement.
 
-Segon. Publicar el present Acord en el Butlletí Oficial de la Província, a la seu electrònica d'aquest Ajuntament [http://isona.eadministracio.cat], i en el Tauler d'anuncis, a l'efecte del seu general coneixement. 
+Tercer. Notificar a les Administracions Públiques interessades i a les Entitats,
+empreses i Organismes que prestin en el Municipi serveis destinats a la col'lectivitat
+-INE, servei postal, companyia elèctrica, etc.
 
-Tercer. Notificar a les Administracions Públiques interessades i a les Entitats, empreses i Organismes que prestin en el Municipi serveis destinats a la col·lectivitat -INE, servei postal, companyia elèctrica, etc. 
+Cinquè.- Proposta d'aprovació, si escau, de les festes locals del municipi d'Isona i
+Conca Dellà per l'exercici de 2025
 
-Cinquè.- Proposta d’aprovació, si escau, de les festes locals del municipi d’Isona i Conca Dellà per l’exercici de 2025 
+Expedient: 398/2024.
 
-Expedient: 398/2024. 
+Considerant que, per provisió d'Alcaldia de data 18 de juliol 2024, es va sol:licitar
+informe de Secretaria en relació amb el procediment i la Legislació aplicable per a la
+proposta de dies de festes locals.
 
-Considerant que, per provisió d'Alcaldia de data 18 de juliol 2024, es va sol·licitar informe de Secretaria en relació amb el procediment i la Legislació aplicable per a la proposta de dies de festes locals. 
+Considerant aquest informe, que va ser emès en data 19 de juliol de 2024, realitzada
+la tramitació legalment establerta i vista la competència del Ple sobre regulació de la
+jornada de treball, jornades especials i descansos.
 
-Considerant aquest informe, que va ser emès en data 19 de juliol de 2024, realitzada la tramitació legalment establerta i vista la competència del Ple sobre regulació de la jornada de treball, jornades especials i descansos. 
+Consta informat el present punt en la comissió informativa general, prèvia al plenari,
+de data vint-i-nou de juliol de 2024.
 
-Consta informat el present punt en la comissió informativa general, prèvia al plenari, de data vint-i-nou de juliol de 2024. 
+Normativa d'aplicació:
+La Legislació aplicable és la seguent:
 
-Normativa d’aplicació: 
+Plaça del Bisbe Badia, 1, Isona. 25650 (Lleida). Tel. 973664008. Fax: 973664228
 
-La Legislació aplicable és la següent:
+Número: 2024-0004 Data: 09/10/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 10 de 24
+
+Codi Validació: 9DXGAS6RR4LSENN6GQXTQMLXNQ
+
+- Verificació: https://isona.eadministracio.cat/
 
 <!-- pàgina 11 -->
 
@@ -490,9 +592,6 @@ IMPORT A FACTURAR PER L’ADJUDICATARI EN LA CERTIFICACIÓ Nº 2 106.581,53 € 
 
 <!-- pàgina 14 -->
 
-Ajuntament d' Isona i Conca Dellà 
-
-
 (CENT SIS MIL CINC-CENTS VUITANTA-UN EUROS AMB CINQUANTATRES CÈNTIMS ) 
 
 ### Normativa d’aplicació: 
@@ -524,8 +623,6 @@ Votació: El Plenari de l’Ajuntament d’Isona i Conca Dellà acorda per unani
 Acord:
 
 <!-- pàgina 15 -->
-
-Ajuntament d' Isona i Conca Dellà 
 
 <u>)</u> 
 
@@ -642,9 +739,6 @@ Cinquè.- Notificar el present acord a l’interessat.
 
 <!-- pàgina 18 -->
 
-Ajuntament d' Isona i Conca Dellà 
-
-
 ### B) ACTIVITAT DE CONTROL: 
 
 Únic.- Compte de la relació de les resolucions d’Alcaldia de la número  328 de 23 de maig de 2024 al 463 de 18 de juliol de 2024. 
@@ -749,9 +843,6 @@ VUITÈ . El «període mitjà de pagament» de l'Ajuntament, tal com s'indica en
 
 <!-- pàgina 21 -->
 
-Ajuntament d' Isona i Conca Dellà 
-
-
 ###  PERÍODE MITJÀ DE PAGAMENT: 3,44 
 
 El període mitjà de pagament a proveïdors global és de 3,44 dies, inferior al termini màxim de pagament legalment establert de conformitat amb la normativa de morositat. 
@@ -778,9 +869,6 @@ Per part de la Senyora Alcaldessa es recorda que l’informe es centra en la dem
 
 <!-- pàgina 22 -->
 
-Ajuntament d' Isona i Conca Dellà 
-
-
 Senyor Aranda cal informar que els serveis tècnics han practicat una visita al lloc en concret i s’ha presentat un informe respecte del punt on és manifesta que els propietaris hauran de fer algunes actuacions però que en cap cas és una finca que tingui que ser motiu de ruïna. 
 
 La senyora Alcaldessa precisa respecte de la diferència entra la ruïna imminent i la ruïna ordinària, que bàsicament neix d’un informe tècnic que determina la naturalesa de l’expedient que caldrà utilitzar. 
@@ -800,9 +888,6 @@ La Senyora Amorós indica que hi ha diferents persones interessades en la plaça
 La Senyora Abella indica que el sistema de selecció originari es va fer a través del Servei d’Ocupació de Catalunya -SOC-, La persona seleccionada provés del SOC, que és una persona i una família arrelada al municipi i que, tot i que el concurs serà objectiu i en règim d’igualtat no s’amaga que, tant per les circumstàncies ja detallades, com pel fet que coneix el funcionament dels serveis, seria útil i pràctic per
 
 <!-- pàgina 23 -->
-
-Ajuntament d' Isona i Conca Dellà 
-
 
 ### l’ajuntament la seva continuïtat. 
 
@@ -825,9 +910,6 @@ Quart.- La Senyora Amorós pregunta respecte de la situació del gos tancat a Ca
 Cinquè.- La Senyora Amorós pregunta respecte de la modificació del POUM que vàreu manifestar es realitzaria durant aquesta legislatura. La Senyora Abella manifesta que s’ha tingut una reunió amb la directora dels serveis territorials d’urbanisme del Pirineu i l’Aran, a La Seu d’Urgell, reunió a la qual hi van assistir els dos tinents d’Alcalde, el tècnic municipal i ella mateixa com a Alcaldessa. Plantejada la situació urbanística del municipi, en concret la necessitat de donar sortida a
 
 <!-- pàgina 24 -->
-
-Ajuntament d' Isona i Conca Dellà 
-
 
 concretes situacions com són el nombre de plans d’actuació que el planejament actual contempla i que no s’han desenvolupat, la situació específica de Figuerola d’Orcau a la zona de les eres. 
 
