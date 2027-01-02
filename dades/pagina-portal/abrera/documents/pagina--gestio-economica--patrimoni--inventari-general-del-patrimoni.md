@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 56
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Podeu veure els llibres corresponents a l'inventari general de l'Ajuntament d'Abrera en els següents documents:
 

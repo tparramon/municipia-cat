@@ -9,9 +9,9 @@ url: "https://seu-e.cat/ca/web/abrera/govern-obert-i-transparencia/informacio-in
 data: "2024-06-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 723
+paraules: 809
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Relació de representants en els diferents organismes dels que forma part l'Ajuntament d'Abrera
 
@@ -59,3 +59,8 @@ Relació de representants en els diferents organismes dels que forma part l'Ajun
 | Consell escolar de l’Escola Josefina Ibáñez | Consell escolar |  |  |  |
 | Consell escolar de l’Escola Francesc Platon Sartí | Consell escolar |  |  |  |
 | Consell escolar de l’Escola Bressol Municipal Món Petit | Consell escolar |  |  |  |
+
+| NOM_ENS_ON_PARTICIPA | TIPUS_ENS_ON_PARTICIPA | TIPUS_RELACIO | TIPUS_RELACIO_CURT | CODI_TIPUS_RELACIO | CODI_ENS_ON_PARTICIPA | CODI_ENS_PARE | NOM_ENS_PARE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Consorci Localret | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9812140003 | 800180001 | Ajuntament d'Abrera |
+| Consorci de Turisme del Baix Llobregat | Consorcis | Municipi participa en consorci | participa en consorci: | 9 | 9815560009 | 800180001 | Ajuntament d'Abrera |

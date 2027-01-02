@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 81
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 - [Descarrega Quadre de classificació](https://seu-e.cat/documents/10672388/13185229/Quadre+de+classificaci%C3%B3/7ed38270-2be9-413b-8aa3-17ec4cff7ab0)
 

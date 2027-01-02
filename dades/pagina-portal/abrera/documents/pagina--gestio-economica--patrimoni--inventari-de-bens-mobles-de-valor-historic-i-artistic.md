@@ -11,7 +11,7 @@ font_ens: "Propi ens"
 pagines: 1
 paraules: 26
 extraccio: "html"
-motor: "5"
+motor: "6"
 ---
 Podeu veure l'inventari de béns mobles de valor històric i artístic en el següent document:
 
