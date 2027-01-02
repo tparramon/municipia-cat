@@ -83,7 +83,7 @@ c/Doctor Klein, 28 (08440 Cardedeu)
 
 tel. 93 844 40 04
 
-c/e [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#aec1cfcdeecdcfdccacbcacbdb80cdcfda)
+c/e [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#1e717f7d5e7d7f6c7a7b7a7b6b307d7f6a)
 
 Qui el pot demanar
 

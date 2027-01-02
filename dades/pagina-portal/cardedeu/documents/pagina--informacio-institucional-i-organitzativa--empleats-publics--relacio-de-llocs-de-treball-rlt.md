@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-ll
 municipi: "08046"
 titol: "Relació de llocs de treball (RLT)"
 url: "https://seu-e.cat/ca/web/cardedeu/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-data: "2026-12-19"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 648
+paraules: 663
 extraccio: "html"
 motor: "6"
 ---
@@ -47,8 +47,9 @@ Complement retributiu condicions particulars d'alguns llocs de treball en atenci
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2027 | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22714556) | True |
+| Instrument de planificació plurianual | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16625039) | True |
 | Pressupost i plantilla per a l'any 2026 | 2026-12-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20832570) | True |
-| Instrument de planificació plurianual | 2026-07-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16625039) | True |
 | Pressupost i plantilla per a l'any 2025 | 2026-07-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18655136) | True |
 | Pressupost i plantilla per a l'any 2024 | 2025-06-25T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16615315) | False |
 | Pressupost i plantilla per a l'any 2023 | 2024-06-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14185893) | False |

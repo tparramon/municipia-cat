@@ -16,8 +16,8 @@
  },
  "revisat": "2027-01-02",
  "resum": {
-  "total": 16,
-  "amb_text": 13,
+  "total": 17,
+  "amb_text": 14,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 3,
@@ -347,6 +347,24 @@
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2025-e9591a",
+   "titol": "Acta del Ple ordinària del 19 de setembre de 2025",
+   "data": "2025-09-19",
+   "url": "https://media.seu-e.cat/acteca/4312330008/2025/256c0f91-5d08-42e2-a870-33958c06d8aa/20251029-Copia_Acta-Copia_Ple_MunicipalORD_acta-1215.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/4312330008/2025/256c0f91-5d08-42e2-a870-33958c06d8aa/20251029-Copia_Acta-Copia_Ple_MunicipalORD_acta-1215.pdf",
+   "fitxer": "documents/AP-2025-e9591a.md",
+   "pagines": 39,
+   "paraules": 18818,
+   "sha256": "abec0985b3c8920a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 39,
+   "fitxa": null
   }
  ]
 }

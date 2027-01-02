@@ -37,7 +37,7 @@ Identificació del responsable
 | Responsable | Ajuntament de Cardedeu |
 | Adreça | Plaça de Sant Joan, 1 – 08440 Cardedeu |
 | Telèfon | 938 444 004 |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7000021f04151313191f14111415033013110214151415055e131104) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3c4c4e5348595f5f5553585d58594f7c5f5d4e5859585949125f5d48) |
 
 Identificació del Delegat de Protecció de Dades (DPD)
 
@@ -46,7 +46,7 @@ Identificació del Delegat de Protecció de Dades (DPD)
 | Delegat | Diputació de Barcelona |
 | Adreça | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona |
 | Telèfon | 934 726 500 |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#016571652f626073656465647441656863602f626075) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f1958195df9290839594959484b195989390df929085) |
 
 Relació de les activitats de tractament en qualitat de responsable
 
@@ -135,7 +135,7 @@ Identificació del responsable
 | Responsable | Ajuntament de Cardedeu |
 | Adreça | Plaça de Sant Joan, 1 – 08440 Cardedeu |
 | Telèfon | 938 444 004 |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#7000021f04151313191f14111415033013110214151415055e131104) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#3c4c4e5348595f5f5553585d58594f7c5f5d4e5859585949125f5d48) |
 
 Identificació del Delegat de Protecció de Dades (DPD)
 
@@ -144,7 +144,7 @@ Identificació del Delegat de Protecció de Dades (DPD)
 | Delegat | Diputació de Barcelona |
 | Adreça | DSTSC-SAMSE Recinte Mundet-Migjorn Bloc B (2a planta) Pg. de la Vall d’Hebron, 171 08035 Barcelona |
 | Telèfon | 934 726 500 |
-| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#016571652f626073656465647441656863602f626075) |
+| Correu electrònic | [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#f1958195df9290839594959484b195989390df929085) |
 
 Relació de les activitats de tractament en qualitat de responsable
 

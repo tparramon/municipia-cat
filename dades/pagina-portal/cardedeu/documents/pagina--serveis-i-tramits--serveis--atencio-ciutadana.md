@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08046"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/cardedeu/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
-data: "2026-12-15"
+data: "2026-12-21"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 595
@@ -25,7 +25,7 @@ Carrer del Dr. Klein, 28
 
 Cardedeu · 08440
 
-a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#83ece2e0c3e0e2f1e7e6e7e6f6ade0e2f7)
+a/e: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#4f202e2c0f2c2e3d2b2a2b2a3a612c2e3b)
 
 Telèfon: 93 844 40 04
 
