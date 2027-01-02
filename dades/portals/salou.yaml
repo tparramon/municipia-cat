@@ -1,0 +1,436 @@
+# Graf de fonts de Salou (Tarragonès).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Mapat el 2027-01-02 a partir de les adreces revisades a mà i comprovades amb el
+# crawler de la ingesta.
+---
+esquema: 1
+ine: "43905"
+nom: "Salou"
+comarca: "Tarragonès"
+revisat: "2027-01-02"
+
+base: "cataleg"
+
+nodes:
+  - id: "transparencia"
+    tipus: "web-municipal"
+    url: "https://transparencia.salou.cat"
+    nota: "Portal de transparència propi."
+  - id: "seu"
+    tipus: "sede"
+    url: "https://seu.salou.cat"
+    nota: "Seu electrònica amb el tauler d'anuncis."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.salou.cat"
+    nota: "Web municipal."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "53 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/mocions"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "107 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "66 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/pressupost"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-patronat-de-turisme-de-salou"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "22 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/execucio-trimestral-del-pressupost"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "94 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/execucio-trimestral-del-pressupost-patronat-de-turisme"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "46 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/compte-general"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/comptes-anuals-1"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "70 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/compte-general"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/comptes-anuals-patronat-de-turisme-de-salou"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "18 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/modificacions-pressupostaries-aprovades-pel-ple"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "37 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/modificacions-pressupostaries-aprovades-pel-consell-rector-patronat-de-turisme"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "12 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/informe-economic-financer-compliment-objectius-estabilitat-pressupostaria"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "9 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/campanyes-de-publicitat-institucional"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "37 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/periode-mitja-de-pagament"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "95 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/gestio-economica/auditories-de-comptes"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/informes-dauditories-de-comptes-patronat-de-turisme"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "6 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/gestio-economica/indicadors-de-gestio-economica"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/representacio-grafica-indicadors-de-gestio-economica"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "7 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "gestio-economica/patrimoni/inventari-general-del-patrimoni"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/inventari-general-patrimoni"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "19 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/relacio-de-convenis-suscrits-1"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "188 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/subvencions-i-ajudes-publiques-concedides-1"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "50 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/contractacio-de-serveis/informacio-trimestral-sobre-contractes-menors-1"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "46 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/contractacio-de-serveis/llistat-de-contractes-formalitzats-i-les-seves-modificacions"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "11 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/criteris-interpretatius-de-contractacio"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/contractacio-de-serveis/regulacio-de-la-contractacio"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "8 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/retribucions-dels-carrecs-electes"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "29 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/carrecs-de-confianca"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "29 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/declaracions-anuals-de-bens-i-activitats-dels-representants-locals"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "3 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/organigrama-municipal-1"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "43 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/relacio-de-llocs-de-treball-i-plantilla"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "28 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/convenis-i-acords-laborals"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "19 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/retribucions-dels-empleats-publics"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "15 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/plans-i-programes"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "12 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/plans-normatius"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "8 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/normativa"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "8 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/directrius-sentencies-instruccions-acords-circulars-o-respostes-a-consultes-plantejades-que-suposin-una-interpretacio-de-dret"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "38 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/relacio-amb-la-ciutadania/acces-a-la-informacio-publica"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "39 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/relacio-amb-la-ciutadania/servei-de-queixes-suggeriments-i-propostes"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "6 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/relacio-amb-la-ciutadania/enquestes-de-satisfaccio"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "6 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/consorci-intermunicipal-de-vila-seca-i-de-salou-crt/pla-director-urbanistic"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "68 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/consorci-intermunicipal-de-vila-seca-i-de-salou-crt/informacio-economico-financera"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "61 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/consorci-intermunicipal-de-vila-seca-i-de-salou-crt/acords-de-la-junta-de-direccio-del-consorci"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "34 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets"
+    node: "transparencia"
+    metode: "crawl-web"
+    profunditat: 0
+    fulles: true
+    url: "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/decrets"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "2817 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "seu"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://seu.salou.cat/siac/Tablon.aspx"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "17 documents trobats amb el crawler el 2027-01-02."
+
+notes: >
+  Cada secció del portal de transparència mostra tot el seu arbre en una sola
+  pàgina i els enllaços finals donen el fitxer directament, sense extensió: per
+  això les arengades porten `fulles: true` i profunditat 0. Cal el motor amb la
+  PR 89 de municipia-cat-ops.

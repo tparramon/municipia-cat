@@ -6,7 +6,7 @@ esquema: 1
 ine: "08202"
 nom: "Sant Celoni"
 comarca: "Vallès Oriental"
-revisat: "2026-12-25"
+revisat: "2027-01-02"
 
 base: "cataleg"
 
@@ -24,9 +24,208 @@ nodes:
     url: "https://dadesobertes.seu-e.cat"
     nota: "Catàleg CKAN de l'AOC."
 
-arengades: []
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/9707"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "16 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/35202"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "16 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/31758"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "16 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/29651"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "14 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/27948"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "11 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/26355"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "11 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/24316"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "10 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/22106"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "16 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/19990"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "14 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/18029"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "26 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/15761"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "20 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/13680"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "24 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/12203"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "20 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/11312"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "16 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/8786"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "18 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/7311"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "25 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/5401"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "20 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/4949"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "18 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/4948"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "16 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/4950"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "15 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/4951"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "11 documents trobats amb el crawler el 2027-01-02."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://santceloni.cat/4952"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "11 documents trobats amb el crawler el 2027-01-02."
 
 notes: >
   Generat automàticament simulant el rastreig del web municipal amb el crawler de
   la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
-  el web canvia d'estructura; `revisat` força una nova passada web.
+  el web canvia d'estructura; `revisat` força una nova passada web. Les
+  pàgines dels plens, una per any, es van afegir a mà el 2027-01-02; cada gener cal
+  afegir la de l'any nou.

@@ -6,7 +6,7 @@ esquema: 1
 ine: "08112"
 nom: "Manlleu"
 comarca: "Osona"
-revisat: "2026-12-18"
+revisat: "2027-01-02"
 
 base: "cataleg"
 
@@ -23,8 +23,21 @@ nodes:
     tipus: "dataset-aoc"
     url: "https://dadesobertes.seu-e.cat"
     nota: "Catàleg CKAN de l'AOC."
+  - id: "seu"
+    tipus: "sede"
+    url: "https://tramits.manlleu.cat"
+    nota: "Seu electrònica (Sedipualba) amb el tauler d'anuncis."
 
 arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "seu"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://tramits.manlleu.cat/tablondeanuncios/"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "35 documents trobats amb el crawler el 2027-01-02."
+
   - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
     node: "web"
     metode: "crawl-web"
@@ -78,15 +91,6 @@ arengades:
     confianca: "verificat"
     comprovat: "2026-12-18"
     nota: "2 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
-
-  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 0
-    url: "https://www.manlleu.cat/banner_stats?id_ba=23"
-    confianca: "verificat"
-    comprovat: "2026-12-18"
-    nota: "4 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-18)."
 
 notes: >
   Generat automàticament simulant el rastreig del web municipal amb el crawler de
