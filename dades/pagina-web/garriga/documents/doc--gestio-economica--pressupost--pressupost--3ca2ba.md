@@ -1,0 +1,2100 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--3ca2ba"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08088"
+titol: "Estat de liquidació del pressupost d'ingressos i despeses"
+url: "https://www.lagarriga.cat/media/repository/documents/informacio-oficial/dades-economicofinanceres/2015/comptes-anuals/1601170725_p0808700i-2015-nor-liquidacio.pdf"
+data: "2015"
+pdf: "https://www.lagarriga.cat/media/repository/documents/informacio-oficial/dades-economicofinanceres/2015/comptes-anuals/1601170725_p0808700i-2015-nor-liquidacio.pdf"
+pagines: 41
+paraules: 31447
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+_1_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|100|15100|60900|ALP.Expropiació.Can Terrers.finca 1096 RP2<br>Granollers|150.000,00||150.000,00|123.275,23|123.275,23|123.275,23||26.724,77|
+|100|15320|60900|ALP.Expropiació Can Terrers.Finca 1096<br>RP2 Granollers|||||||||
+|100|16100|60900|ALP.Xarxa d'aigua.Inversions||66.514,16|66.514,16|59.895,00|59.895,00|59.895,00||6.619,16|
+|100|16100|62900|ALP.Inversions generals|||||||||
+|100|23100|16204|ALP.Acció Social.P.Funcionari|8.344,52||8.344,52|8.344,52|8.344,52||8.344,52||
+|100|23100|16304|ALP.Acció Social.P.Laboral|15.457,88||15.457,88|15.457,88|15.457,88||15.457,88||
+|100|45900|62900|ALP.Inversions generals||448.406,96|448.406,96|26.176,55|20.849,51|20.849,51||427.557,45|
+|100|49100|46700|ALP.Consorci TDT.Aportació|70.000,00||70.000,00|69.444,68|69.444,68|63.657,66|5.787,02|555,32|
+|100|49100|48000|ALP.OAMC.Aportació|146.005,77|2.350,00|148.355,77|146.005,77|146.005,77|133.838,65|12.167,12|2.350,00|
+|100|91200|10000|ALP.Alts càrrecs.Retribucions bàsiques|122.980,06|3.997,93|126.977,99|126.977,99|126.977,99|126.977,99|||
+|100|91200|16000|ALP.Òrgans de Govern.Seguretat Social|37.709,76||37.709,76|37.341,44|37.341,44|34.396,47|2.944,97|368,32|
+|100|91200|22105|ALP.Productes alimentosos.|||||||||
+|100|91200|22601|ALP.Despeses protocolàries i de<br>representació|3.500,00|616,00|4.116,00|3.653,15|3.608,22|2.896,88|711,34|507,78|
+|100|91200|23000|ALP.Òrgans col·legiats.Dietes i assistències|50.000,00|1.593,52|51.593,52|51.593,52|51.593,52|51.582,42|11,10||
+|100|91200|48000|ALP.Grups municipals.Aportacions|32.000,00||32.000,00|30.021,90|30.021,90|27.278,82|2.743,08|1.978,10|
+|100|92000|16200|ALP.Formació Personal.P.Funcionari|8.344,52||8.344,52|6.125,95|5.705,95|3.919,50|1.786,45|2.638,57|
+|100|92000|16300|ALP.Formació Personal.P.Laboral|15.457,88||15.457,88|4.049,47|4.046,21|3.996,21|50,00|11.411,67|
+|100|92000|22605|ALP.Comitè Unitari.Despeses|500,00||500,00|||||500,00|
+|100|92000|62900|ALP.Inversions generals|180.866,52|-6.302,97|174.563,55|172.438,57|172.438,28|172.438,28||2.125,27|
+|100|92001|22605|ALP.Síndic/a de la Garriga|1,00||1,00|||||1,00|
+|100|92200|22605|ALP.Quotes entitats municipalistes|||||||||
+|100|92200|46600|ALP.Quotes entitats municipalistes||9.000,00|9.000,00|4.241,04|4.241,04|4.241,04||4.758,96|
+|100|92900|22605|ALP.Quotes entitats municipalistes i<br>consorcis|9.000,00|-9.000,00|||||||
+|100|92900|46500|ALP.CCVO.Cooperació<br>supramunicipal.Conveni|4.650,97||4.650,97|||||4.650,97|
+|100|92900|48000|ALP.Associació Amics Montseny.Aportació|90,15||90,15|||||90,15|
+|100|92900|48006|ALP.Santuari<br>Puiggraciós.Conservació.Subvenció|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|100|92900|48007|ALP.Aportacions.Parròquia Sant<br>Esteve/Consv.la Doma|1.000,00||1.000,00|||||1.000,00|
+|101|13500|21000|GOV.PC.Revisió-Manteniment hidrants<br>contra incendis|1.700,00||1.700,00|1.624,86|1.624,86|1.624,86||75,14|
+|101|13500|21400|GOV.PC.Manteniment vehicles|3.000,00|550,00|3.550,00|3.542,34|3.542,34|3.542,34||7,66|
+|101|13500|22103|GOV.PC.Combustible|1.000,00|371,94|1.371,94|1.371,94|773,25|640,11|133,14|598,69|
+|101|13500|22111|GOV.PC.Material equipaments|500,00||500,00|160,08|160,08||160,08|339,92|
+||||**Suma**|863.109,03|518.097,54|1.381.206,57|892.741,88|886.347,67|836.050,97|50.296,70|494.858,90|
+
+<!-- pàgina 2 -->
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+_2_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|101|13500|22700|GOV.PC.Neteja franja de seguretat<br>urbanitzacions|9.400,00||9.400,00|8.954,00|8.954,00|8.954,00||446,00|
+|101|13500|48000|GOV.PC.Agrupació defensa forestal|10.000,00||10.000,00|10.000,00|10.000,00|10.000,00|||
+|101|13500|48007|GOV.PC.Associació de voluntaris de<br>protecció civil|3.000,00|850,00|3.850,00|3.850,00|3.850,00|3.850,00|||
+|101|13500|48008|GOV.PC.Associació forestal de la Garriga|850,00|-850,00|||||||
+|101|13500|48009|GOV.PC.Manteniment parc bombers el<br>figaró.Aportació|5.000,00||5.000,00|||||5.000,00|
+|101|13501|21400|GOV.PC.PVI.Manteniment vehicle<br>vig.comp.incendi|50,00|-50,00|||||||
+|101|13501|22103|GOV.PC.PVI.Combustible vig.comp.incendis|500,00|-500,00|||||||
+|101|15320|12099|GOV.P.Funcionari.Nadal 2012.Paga<br>extraordinària|||||||||
+|101|15320|13000|GOV.P.Laboral.R.Bàsiques.Grup C1|9.884,84||9.884,84|9.884,84|9.884,84|9.884,84|||
+|101|15320|13002|GOV.P.Laboral.R.Bàsiques.Triennis|1.700,66||1.700,66|1.700,66|1.700,66|1.700,66|||
+|101|15320|13003|GOV.P.Laboral.R.Complementàries.CD|4.584,16||4.584,16|4.584,16|4.584,16|4.584,16|||
+|101|15320|13004|GOV.P.Laboral.R.Complementàries.CE|10.427,48||10.427,48|10.427,48|10.427,48|10.427,48|||
+|101|15320|16000|GOV.P.Laboral.Seguretat Social|8.210,00|61,36|8.271,36|8.271,36|8.271,36|7.583,78|687,58||
+|101|15320|16099|GOV.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+|102|13000|12004|SEG.P.Funcionari.R.Bàsiques.Grup C2|9.884,84||9.884,84|9.884,84|4.588,79|4.588,79||5.296,05|
+|102|13000|12006|SEG.P.Funcionari.R.Bàsiques.Triennis|1.444,72||1.444,72|1.444,72|548,25|548,25||896,47|
+|102|13000|12100|SEG.P.Funcionari.R.Complementàries.CD|4.584,16||4.584,16|4.584,16|2.510,36|2.510,36||2.073,80|
+|102|13000|12101|SEG.P.Funcionari.R.Complementàries.CE|9.738,54||9.738,54|9.738,54|5.439,42|5.439,42||4.299,12|
+|102|13000|15000|SEG.P.Funcionari.Inc.Rend.C.Productivitat|9.150,26||9.150,26|9.150,26|7.964,14|7.964,14||1.186,12|
+|102|13000|16000|SEG.P.Funcionari.Seguretat Social|8.600,00|-3.836,21|4.763,79|4.763,79|4.763,79|4.763,79|||
+|102|13200|12001|SEG.P.Funcionari.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|102|13200|12004|SEG.P.Funcionari.R.Bàsiques.Grup C2|217.843,08|-2.243,70|215.599,38|215.599,38|215.599,38|215.599,38|||
+|102|13200|12006|SEG.P.Funcionari.R.Bàsiques.Triennis|38.984,28|9.143,81|48.128,09|48.128,09|48.128,09|48.128,09|||
+|102|13200|12099|SEG.P.Funcionari.Nadal 2012.Paga<br>extraordinària||15.556,52|15.556,52|15.556,52|15.556,52|15.556,52|||
+|102|13200|12100|SEG.P.Funcionari.R.Complementàries.CD|126.768,18|-7.142,48|119.625,70|119.625,70|119.625,70|119.625,70|||
+|102|13200|12101|SEG.P.Funcionari.R.Complementàries.CE|305.175,78|-8.883,63|296.292,15|296.292,15|296.292,15|296.292,15|||
+|102|13200|12103|SEG.P.Funcionari.R.Complementàries.Altres<br>complements|45.965,08|-2.958,11|43.006,97|43.006,97|43.006,97|43.006,97|||
+|102|13200|15000|SEG.P.Funcionari.Inc.Rend.C.Productivitat|82.441,80|-3.895,36|78.546,44|78.546,44|78.546,44|78.546,44|||
+|102|13200|15100|SEG.P.Funcionari.Inc.Rend.Hores<br>extraordinàries|15.000,00|-2.506,64|12.493,36|12.493,36|12.493,36|11.758,57|734,79||
+|102|13200|15101|SEG.P.Funcionari.Inc.Rend.Complement<br>Nocturnitat|12.000,00|-89,09|11.910,91|11.910,91|11.910,91|9.969,46|1.941,45||
+||||**Suma**|1.827.203,41|510.754,01|2.337.957,42|1.844.046,73|1.823.900,96|1.770.240,44|53.660,52|514.056,46|
+
+<!-- pàgina 3 -->
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_3_ 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|102|13200|15102|SEG.P.Funcionari.Inc.Rend.Dietes|14.000,00|-1.649,60|12.350,40|12.350,40|12.350,40|11.487,36|863,04||
+|102|13200|15103|SEG.P.Funcionari.Inc.Rend.Paga Festivitat|26.766,18|-908,72|25.857,46|25.857,46|25.857,46|25.857,46|||
+|102|13200|16000|SEG.P.Funcionari.Seguretat Social|264.000,00|-4.659,07|259.340,93|259.340,93|259.340,93|236.657,46|22.683,47||
+|102|13200|16099|SEG.Funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+|102|13200|20400|SEG.Renting turisme policia|40.500,00||40.500,00|40.284,58|35.389,27|33.255,79|2.133,48|5.110,73|
+|102|13200|21300|SEG.Reparació i manteniment material|5.000,00||5.000,00|2.753,23|2.753,23|1.721,32|1.031,91|2.246,77|
+|102|13200|21400|SEG.Reparació i manteniment vehicles|3.000,00||3.000,00|3.206,32|3.206,32|3.045,02|161,30|-206,32|
+|102|13200|22001|SEG.Premsa, revistes, llibres i altres<br>publicacions.|1.000,00||1.000,00|988,75|988,75|988,75||11,25|
+|102|13200|22103|SEG.Combustibles i carburants|12.500,00|2.279,38|14.779,38|14.779,38|10.401,20|8.890,16|1.511,04|4.378,18|
+|102|13200|22104|SEG.Vestuari i<br>complements.Subministrament|11.200,00||11.200,00|11.200,00|11.191,82|9.210,89|1.980,93|8,18|
+|102|13200|22199|SEG.Altres subministraments|4.000,00||4.000,00|5.040,53|5.040,53|2.443,36|2.597,17|-1.040,53|
+|102|13200|22203|SEG.RESCAT, SIPCAT i SIP|6.500,00|537,57|7.037,57|6.988,41|6.988,41|6.450,84|537,57|49,16|
+|102|13200|22611|SEG.Permisos de conduir.Renovació|450,00||450,00|573,00|573,00|573,00||-123,00|
+|102|13200|22612|SEG.Retirada vehicles|5.000,00||5.000,00|2.745,49|2.745,49|2.351,03|394,46|2.254,51|
+|102|13200|62900|SEG.Armilles antitall i antibales||14.485,00|14.485,00|14.483,70||||14.485,00|
+|103|92000|12000|FHE.SEI.SEC.R.Bàsiques.Grup A1|29.354,64|-14.677,32|14.677,32|14.677,32|14.677,32|14.677,32|||
+|103|92000|12006|FHE.SEI.SEC.R.Bàsiques.Triennis|5.644,20||5.644,20|5.644,20|5.644,20|5.644,20|||
+|103|92000|12099|FHE.SEI.SEC.P.Funcionari.Nadal 2012.Paga<br>extraordinària||1.059,34|1.059,34|1.059,34|1.059,34|1.059,34|||
+|103|92000|12100|FHE.SEI.SEC.R.Complementàries.CD|19.549,60|-9.774,80|9.774,80|9.774,80|9.774,80|9.774,80|||
+|103|92000|12101|FHE.SEI.SEC.R.Complementàries.CE|54.183,22|-21.238,56|32.944,66|32.944,66|32.944,66|32.944,66|||
+|103|92000|15000|FHE.SEI.SEC.P.Funcionari.I..C.Productivitat|600,00|-448,00|152,00|152,00|152,00|152,00|||
+|103|92000|16000|FHE.SEI.SEC.Seguretat Social|26.500,00|-11.346,81|15.153,19|13.987,56|13.987,56|12.821,93|1.165,63|1.165,63|
+|103|92000|16099|FHE.SEI.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+|103|93100|12000|FHE.HIS.R.Bàsiques.Grup A1|14.677,32|-297,21|14.380,11|14.380,11|14.380,11|14.380,11|||
+|103|93100|12006|FHE.HIS.R.Bàsiques.Triennis|1.200,12|-925,02|275,10|275,10|275,10|275,10|||
+|103|93100|12099|FHE.HIS.P.Funcionari.Nadal 2012.Paga<br>extraordinària||1.003,22|1.003,22|1.003,22|1.003,22|1.003,22|||
+|103|93100|12100|FHE.HIS.R.Complementàries.CD|9.774,80|-259,88|9.514,92|9.514,92|9.514,92|9.514,92|||
+|103|93100|12101|FHE.HIS.R.Complementàries.CE|32.944,66|78,78|33.023,44|33.023,44|33.023,44|33.023,44|||
+|103|93100|15000|FHE.HIS.P.Funcionari.Inc.Rend.C.Productivit<br>at|600,00|2.974,24|3.574,24|3.968,24|3.574,24|1.972,85|1.601,39||
+|103|93100|16000|FHE.HIS.Seguretat Social|13.900,00|-2.701,53|11.198,47|11.198,47|11.198,47|10.266,31|932,16||
+|103|93100|16099|FHE.HIS.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+||||**Suma**|2.430.048,15|464.285,02|2.894.333,17|2.396.242,29|2.351.937,15|2.260.683,08|91.254,07|542.396,02|
+
+<!-- pàgina 4 -->
+
+_Data obtenció_ 
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_4_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|201<br>32000|12000|ENS.P.Funcionari.R.Bàsiques.Grup A1|14.677,32||14.677,32|14.677,32|14.677,32|14.677,32|||
+|201<br>32000|12006|ENS.P.Funcionari.R.Bàsiques.Triennis|3.950,94||3.950,94|3.950,94|3.950,94|3.950,94|||
+|201<br>32000|12099|ENS.P.Funcionari.Nadal 2012.Paga<br>extraordinària||627,79|627,79|627,79|627,79|627,79|||
+|201<br>32000|12100|ENS.P.Funcionari.R.Complementàries.CD|9.774,80||9.774,80|9.774,80|9.774,80|9.774,80|||
+|201<br>32000|12101|ENS.P.Funcionari.R.Complementàries.CE|11.393,06||11.393,06|11.393,06|11.393,06|11.393,06|||
+|201<br>32000|13000|ENS.GIR.P.Laboral.R.Bàsiques.Grup E|7.678,58||7.678,58|7.678,58|7.678,58|7.678,58|||
+|201<br>32000|13002|ENS.GIR.P.Laboral.R.Bàsiques.Triennis|942,90||942,90|942,90|942,90|942,90|||
+|201<br>32000|13003|ENS.GIR.P.Laboral.R.Complementàries.CD|3.012,66||3.012,66|3.012,66|3.012,66|3.012,66|||
+|201<br>32000|13004|ENS.GIR.P.Laboral.R.Complementàries.CE|7.160,58||7.160,58|7.160,58|7.160,58|7.160,58|||
+|201<br>32000|13005|ENS.GIR.P.Laboral.R.Complementàries.Altre<br>s complements|531,02||531,02|531,02|531,02|531,02|||
+|201<br>32000|15000|ENS.P.Funcionari.Inc.Rend.C.Productivitat|11.648,76|-64,72|11.584,04|11.584,04|11.584,04|11.584,04|||
+|201<br>32000|16000|ENS.P.Funcionari.Seguretat Social|11.200,00|-14,08|11.185,92|11.185,92|11.185,92|10.253,76|932,16||
+|201<br>32000|16099|ENS.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+|201<br>32000|22610|ENS.ACT.Activitats culturals escoles|20.000,00|2.760,00|22.760,00|22.248,60|22.248,60|20.798,00|1.450,60|511,40|
+|201<br>32000|22611|ENS.ACT.Casals i prequercus|1,00||1,00|||||1,00|
+|201<br>32000|22612|ENS.ACT.Teatre|6.000,00||6.000,00|5.790,00|5.790,00|5.385,00|405,00|210,00|
+|201<br>32000|22614|ENS.ACT.Activitats àrea|2.000,00||2.000,00|954,88|954,88|954,88||1.045,12|
+|201<br>32000|22616|Projecte Itaca||2.480,00|2.480,00|1.860,00|1.860,00|1.860,00||620,00|
+|201<br>32000|22640|Projecte Itaca|||||||||
+|201<br>32000|42300|ENS.ACT.Projecte Ítaca|2.480,00|-2.480,00|||||||
+|201<br>32000|46700|ENS.Consorci normalització lingüistica|23.500,00||23.500,00|23.500,00|23.500,00|23.500,00|||
+|201<br>32000|48000|ENS.Subvenció adults.Beques|1,00|800,00|801,00|||||801,00|
+|201<br>32000|48001|ENS.Subvenc.entitats d'educació.FU Martí<br>l'Humà|24.000,00||24.000,00|24.000,00|24.000,00|24.000,00|||
+|201<br>32000|48006|ENS.Convenis AMPA's programa de natació<br>escolar P4|14.000,00||14.000,00|8.849,40|8.849,40|8.849,40||5.150,60|
+|201<br>32000|48007|ENS.Conveni Puiggraciós|2.500,00||2.500,00|2.500,00|2.500,00|2.500,00|||
+|201<br>32000|62300|ENS. Adquisició material alumnes||2.200,00|2.200,00|2.194,21|2.194,21||2.194,21|5,79|
+|201<br>32000|62600|ENS.Inversió nova en equips per a<br>processos d'informació||2.768,57|2.768,57|2.475,91|2.475,91||2.475,91|292,66|
+|201<br>32000|62900|ENS.Altres inversions noves per<br>funcionament dels serveis||259,00|259,00|259,00|259,00||259,00||
+|201<br>32000|63600|ENS. Reposició equips per processos de la<br>informació||94,00|94,00|94,00|94,00||94,00||
+|201<br>32001|13000|ENS.PIN.P.Laboral.R.Bàsiques.Grup E|7.678,58||7.678,58|7.678,58|7.678,58|7.678,58|||
+|201<br>32001|13002|ENS.PIN.P.Laboral.R.Bàsiques.Triennis|377,16||377,16|377,16|377,16|377,16|||
+|||**Suma**|2.614.556,51|473.715,58|3.088.272,09|2.581.543,64|2.537.238,50|2.438.173,55|99.064,95|551.033,59|
+
+<!-- pàgina 5 -->
+
+_Data obtenció_ 
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_5_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICAC<br>|IÓ<br>|DESCRIPCIÓ|CRÈDI|TS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|201<br>32001|13003|ENS.PIN.P.Laboral.R.Complementàries.CD|3.012,66||3.012,66|3.012,66|3.012,66|3.012,66|||
+|201<br>32001|13004|ENS.PIN.P.Laboral.R.Complemantàries.CE|7.160,58||7.160,58|7.160,58|7.160,58|7.160,58|||
+|201<br>32001|13005|ENS.PIN.P.Laboral.R.Complementàries.Altre<br>s complements|531,02||531,02|531,02|531,02|531,02|||
+|201<br>32001|16000|ENS.PIN.P.Laboral.Seguretat Social|6.000,00|41,06|6.041,06|6.041,06|6.041,06|5.547,83|493,23||
+|201<br>32002|13000|ENS.PUI.P.Laboral.R.Bàsiques.grup E|7.678,58||7.678,58|7.678,58|7.678,58|7.678,58|||
+|201<br>32002|13002|ENS.PUI.P.Laboral.R.Bàsiques.Triennis|942,90||942,90|942,90|942,90|942,90|||
+|201<br>32002|13003|ENS.PUI.P.Laboral.R.Complementàries.CD|3.012,66||3.012,66|3.012,66|3.012,66|3.012,66|||
+|201<br>32002|13004|ENS.PUI.P.Laboral.R.Complementàries.CE|7.160,58||7.160,58|7.160,58|7.160,58|7.160,58|||
+|201<br>32002|13005|ENS.PUI.P.Laboral.R.Complementàries.Altre<br>s complements|622,30||622,30|622,30|622,30|622,30|||
+|201<br>32003|13000|<br>ENS.TAG.P.Laboral.R.Bàsiques.Grup E|7.678,58||7.678,58|7.678,58|7.678,58|7.678,58|||
+|201<br>32003|13002|ENS.TAG.P.Laboral.R.Bàsiques.Triennis|754,32||754,32|754,32|754,32|754,32|||
+|201<br>32003|13003|ENS.TAG.P.Laboral.R.Complementàries.CD|3.012,66||3.012,66|3.012,66|3.012,66|3.012,66|||
+|201<br>32003|13004|ENS.TAG.P.Laboral.R.Complementàries.CE|7.160,58||7.160,58|7.160,58|7.160,58|7.160,58|||
+|201<br>32003|13005|ENS.TAG.P.Laboral.R.Complementàries.Altr<br>es complements|531,02||531,02|531,02|531,02|531,02|||
+|201<br>32005|13000|ENS.EME.P.Laboral.R.Bàsiques.Grup A2|18.412,44|-291,06|18.121,38|18.121,38|18.121,38|18.121,38|||
+|201<br>32005|13002|ENS.EME.P.Laboral.R.Básiques.Triennis|6.205,08|-707,30|5.497,78|5.497,78|5.497,78|5.497,78|||
+|201<br>32005|13003|ENS.EME.P.Laboral.R.Complementàries.CD|22.763,68|-2.987,58|19.776,10|19.776,10|19.776,10|19.776,10|||
+|201<br>32005|13004|ENS.EME.P.Laboral.R.Complementàries.CE|50.355,34|-1.611,56|48.743,78|48.743,78|48.743,78|48.743,78|||
+|201<br>32005|13005|ENS.EME.P.Laboral.R.Complementàries.Altr<br>es complements|531,02||531,02|531,02|531,02|531,02|||
+|201<br>32005|13006|<br>ENS.EME.P.Laboral.R.Bàsiques.Grup C1|9.884,84|-2.994,87|6.889,97|6.889,97|6.889,97|6.889,97|||
+|201<br>32005|13007|ENS.EME.P.Laboral.R.Bàsiques.Grup C2|25.135,74|-3.621,28|21.514,46|21.514,46|21.514,46|21.514,46|||
+|201<br>32005|16000|ENS.EME.P.Laboral.Seguretat Social|39.000,00|-2.417,23|36.582,77|36.582,77|36.582,77|33.172,13|3.410,64||
+|201<br>32006|13000|ENS.EMM.P.Laboral.R.Bàsiques.Grup C2|8.378,58||8.378,58|8.378,58|8.378,58|8.378,58|||
+|201<br>32006|13002|ENS.EMM.P.Laboral.R.Bàsiques.Triennis|1.820,58|-40,41|1.780,17|1.780,17|1.780,17|1.780,17|||
+|201<br>32006|13003|ENS.EMM.P.Laboral.R.Complementàries.CD|9.666,30|-172,14|9.494,16|9.494,16|9.494,16|9.494,16|||
+|201<br>32006|13004|ENS.EMM.P.Laboral.R.Complementàries.CE|22.724,66|217,03|22.941,69|22.941,69|22.941,69|22.941,69|||
+|201<br>32006|13005|ENS.EMM.P.Laboral.R.Complementàries.Altr<br>es Complements|1.062,04|-30,34|1.031,70|1.031,70|1.031,70|1.031,70|||
+|201<br>32006|13006|<br>ENS.EMM.P.Laboral.R.Bàsiques.Grup E|15.357,16|-438,77|14.918,39|14.918,39|14.918,39|14.918,39|||
+|201<br>32006|16000|ENS.EMM.P.Laboral.Seguretat Social|16.000,00|3.034,65|19.034,65|19.034,65|19.034,65|17.473,48|1.561,17||
+|201<br>32007|16000|ENS.TAG.P.Laboral.Seguretat Social|6.050,00|121,72|6.171,72|6.171,72|6.171,72|5.663,78|507,94||
+|201<br>32098|16000|ENS.PUI.P.Laboral.Seguretat Social|6.250,00|66,31|6.316,31|6.316,31|6.316,31|5.805,24|511,07||
+|201<br>32099|16000|ENS.GIR.P.Laboral.Seguretat Social|6.110,00|634,27|6.744,27|6.231,36|6.231,36|5.718,45|512,91|512,91|
+|||**Suma**|2.935.522,41|462.518,08|3.398.040,49|2.890.799,13|2.846.493,99|2.740.432,08|106.061,91|551.546,50|
+
+<!-- pàgina 6 -->
+
+_Data obtenció_ 
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_6_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|201<br>32100|13000|ENS.PUI.P.Laboral.R.Bàsiques.Grup A2|6.453,26|-719,23|5.734,03|5.734,03|5.734,03|5.734,03|||
+|201<br>32100|13002|ENS.PUI.P.Laboral.R.Bàsiques.Triennis|771,51|-111,18|660,33|679,84|679,84|679,84||-19,51|
+|201<br>32100|13003|ENS.PUI.P.Laboral.R.Complementàries.CD|2.763,60|-296,10|2.467,50|2.467,50|2.467,50|2.467,50|||
+|201<br>32100|13004|ENS.PUI.P.Laboral.R.Complementàries.CE|4.479,30|1.272,34|5.751,64|5.751,64|5.751,64|5.751,64|||
+|201<br>32100|16000|ENS.PUI.P.Laboral.Seguretat Social|4.900,00|-844,73|4.055,27|4.055,27|4.055,27|3.649,56|405,71||
+|201<br>32100|22100|ENS.ESC.Puiggraciós.Energia elèctrica|||||||||
+|201<br>32101|13000|ENS.TAG.P.Laboral.R.Bàsiques.Grup A2|6.453,26||6.453,26|6.453,26|6.453,26|6.453,26|||
+|201<br>32101|13002|ENS.TAG.P.Laboral.R.Bàsiques.Triennis|1.005,42|-4,71|1.000,71|1.000,71|1.000,71|1.000,71|||
+|201<br>32101|13003|ENS.TAG.P.Laboral.R.Complementàries.CD|2.763,60||2.763,60|2.763,60|2.763,60|2.763,60|||
+|201<br>32101|13004|ENS.TAG.P.Laboral.R.Complementàries.CE|4.479,30||4.479,30|4.479,30|4.479,30|4.479,30|||
+|201<br>32101|16000|ENS.TAG.P.Laboral.Seguretat Social|4.650,00|-15,15|4.634,85|4.634,85|4.634,85|4.244,00|390,85||
+|201<br>32101|22102|ENS.ESC.Tagamanent.Subminitrament gas|||||||||
+|201<br>32101|22200|ENS.ESC.Tagamanent.Comunicacions<br>telefòniques|||||||||
+|201<br>32102|13000|ENS.PIN.P.Laboral.R.Bàsiques.Grup A2|6.453,26|-303,68|6.149,58|6.149,58|6.149,58|6.149,58|||
+|201<br>32102|13002|ENS.PIN.P.Laboral.R.bàsiques.Triennis|1.707,33|-86,95|1.620,38|1.620,38|1.620,38|1.620,38|||
+|201<br>32102|13003|ENS.PIN.P.Laboral.R.Complementàries.CD|2.763,60|-125,02|2.638,58|2.638,58|2.638,58|2.638,58|||
+|201<br>32102|13004|ENS.PIN.P.Laboral.R.Complementàries.CE|4.479,30|510,97|4.990,27|4.990,27|4.990,27|4.990,27|||
+|201<br>32102|16000|ENS.PIN.P.Laboral.Seguretat Social|4.950,00|15,49|4.965,49|4.965,48|4.965,48|4.547,57|417,91|0,01|
+|201<br>32102|22100|ENS.ESC.Pinetons.Energia elèctrica|||||||||
+|201<br>32102|22102|ENS.ESC.Pinetons.Subministre gas|||||||||
+|201<br>32102|22200|ENS.ESC.Pinetons.Comunicacions<br>telefòniques|||||||||
+|201<br>32103|13000|ENS.GIR.P.Laboral.R.Bàsiques.Grup A2|6.453,26|-85,48|6.367,78|6.367,78|6.367,78|6.367,78|||
+|201<br>32103|13002|ENS.GIR.P.Laboral.R.Bàsiques.Triennis|467,94|-6,21|461,73|461,73|461,73|461,73|||
+|201<br>32103|13003|ENS.GIR.P.Laboral.R.Complementàries.CD|2.763,60|-48,26|2.715,34|2.715,34|2.715,34|2.715,34|||
+|201<br>32103|13004|ENS.GIR.P.Laboral.R.Complementàries.CE|4.479,30|-78,21|4.401,09|4.401,09|4.401,09|4.401,09|||
+|201<br>32103|16000|ENS.GIR.P.Laboral.Seguretat Social|4.650,00|178,65|4.828,65|4.828,65|4.828,65|4.435,84|392,81||
+|201<br>32103|22102|ENS.ESC.Giroi.Subministre gas|||||||||
+|201<br>32103|22200|ENS.ESC.Giroi.Comunicacions telefòniques|||||||||
+|201<br>32104|22711|ENS.EBM.Ajuts escolarització Escola<br>Bressol|1,00||1,00|||||1,00|
+|201<br>32104|22798|ENS.EBM.Quotes escola bressol|292.000,00||292.000,00|292.000,00|247.911,48|229.280,37|18.631,11|44.088,52|
+|201<br>32104|22799|ENS.EBM.Despesa concessió Escola<br>Bressol|249.375,00||249.375,00|248.481,25|165.453,35|154.508,69|10.944,66|83.921,65|
+|201<br>32104|48002|ENS.EBM.Menjador.Ajuts famílies|5.300,00|81,00|5.381,00|2.194,65|2.194,65||2.194,65|3.186,35|
+|201<br>32302|22199|ENS.Altres subministraments.|||||||||
+|||**Suma**|3.560.085,25|461.851,62|4.021.936,87|3.510.633,91|3.339.212,35|3.199.772,74|139.439,61|682.724,52|
+
+<!-- pàgina 7 -->
+
+_Data obtenció_ 
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_7_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈDI|TS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|201<br>32600|13002|ENS.EME.P.Laboral.R.Bàsiques.Triennis|3.101,73||3.101,73|3.101,73|3.101,73|3.101,73|||
+|201<br>32600|13003|ENS.EME.P.Laboral.R.Complementaàries.C<br>D|11.054,12||11.054,12|11.054,12|11.054,12|11.054,12|||
+|201<br>32600|13004|ENS.EME.P.Laboral.R.Complementàries.CE|17.524,64||17.524,64|17.524,64|17.524,64|17.524,64|||
+|201<br>32600|13006|ENS.EME.P.Laboral.R.Bàsiques.Grup A2|25.813,04||25.813,04|25.813,04|25.813,04|25.813,04|||
+|201<br>32600|16000|ENS.EME.P.Laboral.Seguretat Social|18.800,00|181,30|18.981,30|18.981,30|18.981,30|17.398,56|1.582,74||
+|201<br>32600|20200|ENS.EME.Lloguer|11.000,00||11.000,00|10.858,23|10.858,23|10.858,23||141,77|
+|201<br>32600|21300|ENS.EME.Maquinària.Manteniment|1.000,00||1.000,00|1.727,99|1.727,99|1.672,26|55,73|-727,99|
+|201<br>32600|22000|ENS.EME.Material ordinari no inventariable|600,00||600,00|563,29|563,29|563,29||36,71|
+|201<br>32600|22400|ENS.EME.Primes assegurances|700,00||700,00|560,54|560,54|560,54||139,46|
+|201<br>32600|22606|ENS.EME.Organtizació cursos|30.000,00||30.000,00|28.643,88|27.292,67|20.509,75|6.782,92|2.707,33|
+|201<br>32600|22610|ENS.EME.Foment de l'ocupació|40.000,00||40.000,00|32.217,84|30.047,51|24.699,13|5.348,38|9.952,49|
+|201<br>32600|22611|ENS.EME.Projecte ACADA|5.000,00||5.000,00|4.239,96|4.205,49|3.208,71|996,78|794,51|
+|201<br>32600|22612|ENS.EME.Intercanvi alumnes ACADA<br>França|9.000,00|-800,00|8.200,00|3.407,00|3.407,00|3.407,00||4.793,00|
+|201<br>32600|22706|ENS.EME.Aplicació ISO|1.500,00||1.500,00|1.161,60|1.161,60|1.161,60||338,40|
+|201<br>32600|48000|ENS.Tarifació social|1,00||1,00|||||1,00|
+|201<br>32601|13000|ENS.EMAD.P.Laboral.R.Bàsiques.Grup A1|86.820,43|-2.331,74|84.488,69|84.488,69|84.488,69|84.488,69|||
+|201<br>32601|13002|ENS.EMAD.P.Laboral.R.Bàsiques.Triennis|22.717,43|-1.540,28|21.177,15|21.177,15|21.177,15|21.177,15|||
+|201<br>32601|13003|ENS.EMAD.P.Laboral.R.Complementàries.C<br>D|74.779,93|-1.647,59|73.132,34|73.132,34|73.132,34|73.132,34|||
+|201<br>32601|13004|ENS.EMAD.P.Laboral.R.Complementàries.C<br>E|103.173,33|12.907,56|116.080,89|116.080,89|116.080,89|116.080,89|||
+|201<br>32601|13005|ENS.EMAD.P.Laboral.R.Complementàries.Al<br>tres complements|2.462,15|1,33|2.463,48|2.463,48|2.463,48|2.463,48|||
+|201<br>32601|13006|<br>ENS.EMAD.P.Laboral.R.Bàsiques.Grup A2|36.783,55|-2.618,68|34.164,87|34.164,87|34.164,87|34.164,87|||
+|201<br>32601|13007|ENS.EMAD.P.Laboral.R.Bàsiques.Grup C1|39.982,20|44,16|40.026,36|40.026,36|40.026,36|40.026,36|||
+|201<br>32601|15001|ENS.EMAD.P.Laboral.Inc.Rend.C.Productivit<br>t|9.690,00|-351,28|9.338,72|9.338,72|9.338,72|9.338,72|||
+|201<br>32601|16000|a<br>ENS.EMAD.P.Laboral.Seguretat Social|110.000,00|2.482,51|112.482,51|112.482,51|112.482,51|102.485,24|9.997,27||
+|201<br>32601|20200|ENS.EMAD.Lloguer|11.000,00||11.000,00|10.858,23|10.858,23|10.858,23||141,77|
+|201<br>32601|21600|ENS.EMAD.Reparacions, manteniment<br>equips|500,00||500,00|908,11|908,11|272,86|635,25|-408,11|
+|201<br>32601|22000|ENS.EMAD.Material ordinari no inventariable|1.500,00||1.500,00|1.251,87|1.251,87|1.251,87||248,13|
+|201<br>32601|22007|ENS.EMAD.CF.Disseny gràfic.Material<br>alumnes|4.500,00|-3.121,57|1.378,43|1.328,66|1.328,66|1.328,66||49,77|
+|201<br>32601|22008|ENS.EMAD.CF.Fusta.Material alumnes|4.000,00|-2.200,00|1.800,00|1.492,88|1.492,88|1.402,88|90,00|307,12|
+|201<br>32601|22102|ENS.EMAD.Subministre gas|||||||||
+|201<br>32601|22104|Vestuari.||||116,99|116,99|116,99||-116,99|
+|||**Suma**|4.243.088,80|462.857,34|4.705.946,14|4.179.800,82|4.004.823,25|3.839.894,57|164.928,68|701.122,89|
+
+<!-- pàgina 8 -->
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_8_ 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|201<br>32601|22199|ENS.EMAD.Altres subministraments|||||||||
+|201<br>32601|22200|ENS.EMAD.Comuniccions telefòniques|||||||||
+|201<br>32601|22400|ENS.EMAD.Primes assegurances|700,00||700,00|672,71|672,71|672,71||27,29|
+|201<br>32601|22606|ENS.EMAD.Actes i<br>conferències.Organització|1.000,00||1.000,00|716,37|716,37|463,20|253,17|283,63|
+|201<br>32601|22608|ENS.EMAD.Cursos.Organització|27.500,00||27.500,00|28.009,50|25.210,30|20.606,17|4.604,13|2.289,70|
+|201<br>32602|13000|ENS.EMM.P.Laboral.R.Bàsiques.Grup A1|91.292,93|-3.988,65|87.304,28|87.304,28|87.304,28|87.304,28|||
+|201<br>32602|13002|ENS.EMM.P.Laboral.R.Bàsiques.Triennis|28.504,80|-443,75|28.061,05|28.061,05|28.061,05|28.061,05|||
+|201<br>32602|13003|ENS.EMM.P.Laboral.R.Complementaàries.C<br>D|70.650,40|-1.636,42|69.013,98|69.013,98|69.013,98|69.013,98|||
+|201<br>32602|13004|ENS.EMM.P.Laboral.R.Complementàries.CE|75.592,51|3.904,35|79.496,86|79.496,86|79.496,86|79.496,86|||
+|201<br>32602|13005|ENS.EMM.P.Laboral.R.Complementàries.Altr<br>es complements|641,48||641,48|641,48|641,48|641,48|||
+|201<br>32602|13006|ENS.EMM.P.Laboral.R.Bàsiques.Grup A2|61.306,02|866,57|62.172,59|62.172,59|62.172,59|62.172,59|||
+|201<br>32602|15001|ENS.EMM.P.Laboral.Inc.Rend.CP|8.322,00|1.061,97|9.383,97|9.554,97|9.554,97|9.554,97||-171,00|
+|201<br>32602|16000|ENS.EMM.P.Laboral.Seguretat Social|108.000,00|-348,16|107.651,84|107.651,84|107.651,84|98.286,48|9.365,36||
+|201<br>32602|21300|ENS.EMM.Maquinària.Manteniment|1.000,00||1.000,00|2.394,59|2.394,59|2.176,79|217,80|-1.394,59|
+|201<br>32602|22000|ENS.EMM.Material fungible específic|1.300,00||1.300,00|1.218,18|1.218,18|1.140,33|77,85|81,82|
+|201<br>32602|22102|ENS.EMM.Subministre gas|||||||||
+|201<br>32602|22200|ENS.EMM.Comunicacions telefòniques|||||||||
+|201<br>32602|22601|ENS.EMM.Atencions protocol·làries i<br>representatives.||||157,19|157,19|157,19||-157,19|
+|201<br>32602|22606|ENS.EMM.Organització cursos|10.000,00||10.000,00|1.686,24|1.686,24|792,00|894,24|8.313,76|
+|201<br>32602|22609|ENS.EMM.Orquestra|1.500,00||1.500,00|1.351,95|1.351,95|849,75|502,20|148,05|
+|201<br>32602|22610|ENS.EMM.Organització activitats|6.000,00||6.000,00|4.480,26|4.480,26|2.975,26|1.505,00|1.519,74|
+|202<br>31100|12003|SAL.P.Funcionari.R.Bàsiques.Subgrup C1|||||||||
+|202<br>31100|12006|SAl.P.Funcionari.R.Bàsiques.Triennis|||||||||
+|202<br>31100|12100|SAL.P.Funcionari.R.Complementàries.CD|||||||||
+|202<br>31100|13000|SAL.P.Laboral.R.Bàsiques.Grup A2|6.453,26||6.453,26|6.453,26|6.453,26|6.453,26|||
+|202<br>31100|13002|SAL.P.Laboral.R.Bàsiques.Triennis|701,91|0,05|701,96|701,96|701,96|701,96|||
+|202<br>31100|13003|SAL.P.Laboral.R.Complementàries.CD|2.763,60||2.763,60|2.763,60|2.763,60|2.763,60|||
+|202<br>31100|13004|SAL.P.Laboral.R.Complementàries.CE|4.557,42||4.557,42|4.557,42|4.557,42|4.557,42|||
+|202<br>31100|13005|SAL.P.Laboral.R.Complementàries.Altres<br>complements|1.165,36||1.165,36|1.165,36|1.165,36|1.165,36|||
+|202<br>31100|22606|SAL.Reunions, conferències i cursos.||||1.126,51|1.126,51|1.126,51||-1.126,51|
+|202<br>31100|22608|SAL.PROM.Promoció salut|12.000,00||12.000,00|9.103,01|9.103,01|7.328,61|1.774,40|2.896,99|
+|202<br>31100|48006|SAL.Oncovallès|1.500,00||1.500,00|1.500,00|1.500,00|1.500,00|||
+|||**Suma**|4.765.540,49|462.273,30|5.227.813,79|4.691.755,98|4.513.979,21|4.329.856,38|184.122,83|713.834,58|
+
+<!-- pàgina 9 -->
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_9_ 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|202<br>31100|48007|SAL.Subvencions|1.500,00||1.500,00|1.500,00|1.500,00|1.500,00|||
+|202<br>31100|48008|SAL.Associació el Far|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|202<br>31100|48009|SAL.Progat|1.500,00||1.500,00|1.500,00|1.500,00|1.500,00|||
+|202<br>31100|62300|SAL.Cardioprotecció<br>municipal.Desfibirl·ladors.Adquisició||6.900,00|6.900,00|6.894,58|6.894,58||6.894,58|5,42|
+|202<br>31101|16000|SAL.P.Laboral.Seguretat Social|5.200,00|5,60|5.205,60|5.205,60|5.205,60|4.771,80|433,80||
+|202<br>31101|22608|SAL.PROT.Recollida animals abandonats|6.000,00|2.240,32|8.240,32|6.651,50|6.651,50|4.931,50|1.720,00|1.588,82|
+|202<br>31101|22609|SAL.PROT.Animals periurbans|6.000,00||6.000,00|6.164,32|6.164,32|3.778,20|2.386,12|-164,32|
+|202<br>31101|22610|SAL.PROT.Control legionel·losi|5.000,00||5.000,00|2.946,15|2.946,15|2.946,15||2.053,85|
+|202<br>31101|22700|SAL.PROT.Tractament plagues|15.000,00||15.000,00|1.238,32|1.238,32|1.238,32||13.761,68|
+|203<br>33000|12003|CUT.P.Funcionari.R.Bàsiques.Grup C1|9.884,84|-2.304,06|7.580,78|7.580,78|7.580,78|7.580,78|||
+|203<br>33000|12006|CUT.P.Funcionari.R.Bàsiques.Triennis|722,36|-168,38|553,98|553,98|553,98|553,98|||
+|203<br>33000|12099|CUT.P.Funcionari.Nadal 2012.Paga<br>extraordinària||438,84|438,84|438,84|438,84|438,84|||
+|203<br>33000|12100|CUT.P.Funcionari.R.Complementàries.CD|4.270,14|-976,03|3.294,11|3.294,11|3.294,11|3.294,11|||
+|203<br>33000|12101|CUT.P.Funcionari.R.Complementàries.CE|9.738,54|2.901,73|12.640,27|12.640,27|12.640,27|12.640,27|||
+|203<br>33000|13000|CUT.P.Laboral.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|203<br>33000|13002|CUT.P.Laboral.R.Bàsiques.Triennis|2.179,38||2.179,38|2.179,38|2.179,38|2.179,38|||
+|203<br>33000|13003|CUT.P.Laboral.R.Complementàries.CD|8.539,72||8.539,72|8.539,72|8.539,72|8.539,72|||
+|203<br>33000|13004|CUT.P.Laboral.R.Complementàries.CE|16.113,58||16.113,58|16.113,58|16.113,58|16.113,58|||
+|203<br>33000|13005|CUT.P.Laboral.R.Complementàries.Altres<br>complements|1.017,94||1.017,94|1.017,94|1.017,94|1.017,94|||
+|203<br>33000|13006|CUT.P.Laboral.R.Bàsiques.Grup E|7.678,58||7.678,58|7.678,58|7.678,58|7.678,58|||
+|203<br>33000|15001|CUT.P.Laboral.Inc.Rend.C.Productivitat|3.990,00|1.392,38|5.382,38|5.488,88|5.488,88|5.333,63|155,25|-106,50|
+|203<br>33000|16000|CUT.P.Funcionari.Seguretat Social|6.210,00|-1.017,50|5.192,50|5.192,50|5.192,50|5.192,50|||
+|203<br>33000|22000|CUT.Ordinari no inventariable.|200,00||200,00|||||200,00|
+|203<br>33000|48006|CUT.Subvencions a entitats|20.000,00|-1.190,32|18.809,68|16.207,67|16.207,67|6.775,68|9.431,99|2.602,01|
+|203<br>33000|48007|CUT.Geganters|4.700,00||4.700,00|4.700,00|4.700,00|4.700,00|||
+|203<br>33000|48008|CUT.Associació Corpus|24.000,00||24.000,00|24.000,00|24.000,00|24.000,00|||
+|203<br>33000|48009|CUT.Amics del Jazz|3.000,00||3.000,00|3.000,00|3.000,00|3.000,00|||
+|203<br>33000|48011|CUT.Caramelles|500,00||500,00|500,00|500,00|500,00|||
+|203<br>33000|48012|CUT.Conveni Gatzara Terra de sons|2.500,00||2.500,00|2.500,00|2.500,00|2.500,00|||
+|203<br>33000|48013|CUT.Conveni Tres Tombs|4.000,00||4.000,00|4.000,00|4.000,00|4.000,00|||
+|203<br>33000|48014|CUT.Subvenció Societat Coral l'Aliança|||||||||
+|203<br>33000|48015|CUT.Subvenció Escolania Parroquial|||||||||
+|203<br>33000|48016|CUT.Conveni Fundació Pau Casals||300,00|300,00|||||300,00|
+|||**Suma**|4.949.892,09|470.795,88|5.420.687,97|4.864.389,20|4.686.612,43|4.481.467,86|205.144,57|734.075,54|
+
+<!-- pàgina 10 -->
+
+_Data obtenció_ 
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_10_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|203<br>33001|16000|CUT.P.Laboral.Seguretat Social|22.850,00|-3.407,67|19.442,33|17.979,85|17.979,85|16.517,29|1.462,56|1.462,48|
+|203<br>33210|12001|CUT.BIB.P.Funcionari.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|203<br>33210|12006|CUT.BIB.P.Funcionari.R.Bàsiques.Triennis|2.339,70||2.339,70|2.339,70|2.339,70|2.339,70|||
+|203<br>33210|12099|CUT.BIB.P.Funcionari.Nadal 2012.Paga<br>extraordinària||530,63|530,63|530,63|530,63|530,63|||
+|203<br>33210|12100|CUT.BIB.P.Funcionari.R.Complementàries.C<br>D|5.841,50||5.841,50|5.841,50|5.841,50|5.841,50|||
+|203<br>33210|12101|CUT.BIB.P.Funcionari.R.Complementàries.C<br>E|10.805,62||10.805,62|10.805,62|10.805,62|10.805,62|||
+|203<br>33210|13000|CUT.BIB.P.Laboral.R.Bàsiques.Grup C1|29.654,52|-7.000,41|22.654,11|22.654,11|22.654,11|22.654,11|||
+|203<br>33210|13002|CUT.BIB.P.Laboral.R.Bàsiques.Triennis|3.972,98|-544,91|3.428,07|3.428,07|3.428,07|3.428,07|||
+|203<br>33210|13003|CUT.BIB.P.Laboral.R.Complementàries.CD|12.810,42|-3.019,48|9.790,94|9.790,94|9.790,94|9.790,94|||
+|203<br>33210|13004|CUT.BIB.P.Laboral.R.Complementàries.CE|28.982,52|-6.525,34|22.457,18|22.457,18|22.457,18|22.457,18|||
+|203<br>33210|15000|Productivitat.|||||||||
+|203<br>33210|16000|CUT.BIB.P.Funcionari.Seguretat Social|8.700,00|0,24|8.700,24|8.700,24|8.700,24|7.975,22|725,02||
+|203<br>33210|16099|CUT.BIB.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+|203<br>33210|22000|CUT.Biblioteca.Material conservació fons|1.000,00||1.000,00|901,48|901,48|605,19|296,29|98,52|
+|203<br>33210|22003|CUT.Biblioteca.Fons documental|8.000,00||8.000,00|7.978,13|7.978,13|5.237,33|2.740,80|21,87|
+|203<br>33210|22609|CUT.Biblioteca.Programació activitats|5.000,00||5.000,00|4.758,42|4.758,42|4.173,49|584,93|241,58|
+|203<br>33210|22610|CUT.Biblioteca.SGAE|500,00||500,00|||||500,00|
+|203<br>33211|16000|CUT.BIB.P.Laboral.Seguretat Social|22.800,00|-2.734,00|20.066,00|20.066,00|20.066,00|18.443,47|1.622,53||
+|203<br>33300|13000|CUT.TM.P.Laboral.R.Bàsiques.Grup C2|8.378,58||8.378,58|8.378,58|8.378,58|8.378,58|||
+|203<br>33300|13002|CUT.TM.P.Laboral.R.bàsiques.Triennis|750,78||750,78|750,78|750,78|750,78|||
+|203<br>33300|13003|CUT.TM.P.Laboral.R.Complementàries.CD|4.270,14||4.270,14|4.270,14|4.270,14|4.270,14|||
+|203<br>33300|13004|CUT.TM.P.Laboral.R.Complementàries.CE|10.513,30||10.513,30|10.513,30|10.513,30|10.513,30|||
+|203<br>33300|13005|CUT.TM.P.Laboral.R.Complementàries.Altre<br>s complements|976,78||976,78|976,78|976,78|976,78|||
+|203<br>33300|15001|<br>CUT.TM.P.Laboral.Inc.Rend.CP|2.938,08||2.938,08|2.938,08|2.938,08|2.938,08|||
+|203<br>33300|16000|CUT.TM.P.Laboral.Seguretat Social|10.500,00|222,94|10.722,94|10.722,94|10.722,94|9.845,33|877,61||
+|203<br>33300|16099|CUT.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS||110,64|110,64|110,64||||110,64|
+|203<br>33300|21300|CUT.Teatre municipal.Manteniment escènic|3.000,00|-1.250,00|1.750,00|692,75|692,75|579,95|112,80|1.057,25|
+|203<br>33300|22000|CUT.Teatre municipal.Material ordinari no<br>inventariable|200,00|1.200,00|1.400,00|876,58|876,58|876,58||523,42|
+|203<br>33300|22100|CUT.Teatre municipal.Energia elèctrica|||||||||
+|203<br>33300|22104|CUT.Teatre municipal.Vestuari.Manteniment|250,00||250,00|238,20|86,95||86,95|163,05|
+|203<br>33300|22609|CUT.Teatre municipal.Despeses SGAE|3.500,00|4.300,00|7.800,00|5.090,33|5.090,33|4.610,65|479,68|2.709,67|
+|||**Suma**|5.171.333,53|452.678,52|5.624.012,05|5.061.086,69|4.883.048,03|4.668.914,29|214.133,74|740.964,02|
+
+<!-- pàgina 11 -->
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+_11_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|203<br>33300|22610|CUT.Teatre municipal.Servei suport tècnic|2.500,00||2.500,00|328,72|328,72|328,72||2.171,28|
+|203<br>33300|22611|CUT.Teatre municipal.Programació actes|32.000,00|1.250,00|33.250,00|32.157,59|32.157,59|30.769,28|1.388,31|1.092,41|
+|203<br>33300|22612|CUT.Teatre municipal.Servei suport logística|1.000,00||1.000,00|1.365,71|1.365,71|691,47|674,24|-365,71|
+|203<br>33300|22613|CUT.Teatre municipal.Servei catering|500,00||500,00|709,19|709,19|558,54|150,65|-209,19|
+|203<br>33300|22614|CUT.Teatre municipal.Lloguer material tècnic|4.500,00||4.500,00|5.200,00|5.200,00|5.200,00||-700,00|
+|203<br>33300|22699|CUT.Teatre municipal.Taquillatges|4.000,00||4.000,00|4.000,00|4.000,00|4.000,00|||
+|203<br>33300|48006|CUT.Fundació Maurí|5.100,00||5.100,00|5.100,00|5.100,00|5.100,00|||
+|203<br>33300|48007|CUT.Fundació Fornells Pla-Conxa Cisquella|7.650,00||7.650,00|7.650,00|7.650,00|7.650,00|||
+|203<br>33300|48008|CUT.Teatre municipal.Convenis|5.000,00||5.000,00|710,70|710,70|311,99|398,71|4.289,30|
+|203<br>33300|48009|CUT.Teatre municipal.Conveni<br>Assoc.Cult.Fem Pastorets|11.500,00||11.500,00|3.030,19|3.030,19|3.030,19||8.469,81|
+|203<br>33301|22609|CUT.Sales exposicions.Programació|700,00||700,00|292,03|292,03|292,03||407,97|
+|203<br>33302|22100|CUT.Can Luna.Energía elèctrica|||||||||
+|203<br>33302|22200|CUT.Teatre municipal.Comunicacions<br>telefòniques|||||||||
+|203<br>33400|22609|CUT.Activitats culturals i esportives||||6.000,00|6.000,00|6.000,00||-6.000,00|
+|203<br>33400|22610|CUT.Llibre Cingles de Bertí|500,00|-500,00|||||||
+|203<br>33400|22611|CUT.Llibre Montseny de Nit|500,00|-500,00|||||||
+|203<br>33400|22612|CUT.CD.Sardanes|6.000,00||6.000,00|||||6.000,00|
+|203<br>33400|48000|CUT.BECA.Premi Joan Costa|1.300,00||1.300,00|||||1.300,00|
+|203<br>33400|62900|CUT.Adquisició de càmera de fotografia i<br>video||430,82|430,82|||||430,82|
+|203<br>33700|48000|CUT.Cine club.Mostra de cinema|1.500,00|1.500,00|3.000,00|3.000,00|3.000,00|3.000,00|||
+|203<br>33800|22610|CUT.ACT.Carnestoltes|5.000,00||5.000,00|4.971,58|4.971,58|4.971,58||28,42|
+|203<br>33800|22611|CUT.ACT.Sant Joan|300,00||300,00|206,00|206,00|206,00||94,00|
+|203<br>33800|22612|CUT.ACT.Sant Jordi|1.500,00|-725,15|774,85|774,85|774,85|774,85|||
+|203<br>33800|22613|CUT.ACT.Premi Joan Costa|200,00||200,00|142,00|142,00|142,00||58,00|
+|203<br>33800|22614|CUT.ACT.Caremelles.Coproducció|400,00||400,00|290,70|290,70|290,70||109,30|
+|203<br>33800|22615|CUT.ACT.Actes carrer.SGAE|1.000,00||1.000,00|14,59|14,59|14,59||985,41|
+|203<br>33800|22616|CUT.ACT.Dia de la dansa|1.000,00||1.000,00|735,00|735,00|735,00||265,00|
+|203<br>33800|22617|CUT.ACT.Festival titelles carrer|1.500,00||1.500,00|1.500,00|1.500,00|1.500,00|||
+|203<br>33800|22618|CUT.ACT.Concert Amics de la Ràdio|6.000,00|-3.500,00|2.500,00|2.734,60|2.734,60|2.734,60||-234,60|
+|203<br>33800|22700|CUT.ACT.Neteja viària festes populars|2.300,00||2.300,00|2.150,10|2.150,10|2.150,10||149,90|
+|203<br>33800|22710|CUT.ACT.Suport tècnic execució|2.500,00|-1.300,00|1.200,00|834,15|834,15|834,15||365,85|
+|203<br>33800|22711|CUT.ACT.Ambulància|500,00||500,00|500,00|500,00|500,00|||
+|203<br>33800|48000|CUT.Diables|1.500,00||1.500,00|1.500,00|1.500,00|1.500,00|||
+|||**Suma**|5.279.283,53|449.334,19|5.728.617,72|5.146.984,39|4.968.945,73|4.752.200,08|216.745,65|759.671,99|
+
+<!-- pàgina 12 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_12_ 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|204<br>33600|13000|PAI.P.Laboral.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|204<br>33600|13002|PAI.P.Laboral.R.Bàsiques.Triennis|1.403,82||1.403,82|1.403,82|1.403,82|1.403,82|||
+|204<br>33600|13003|PAI.P.Laboral.R.Complementàries.CD|5.527,06||5.527,06|5.527,06|5.527,06|5.527,06|||
+|204<br>33600|13004|PAI.P.Laboral.R.Complemtàries.CE|9.114,70||9.114,70|9.114,70|9.114,70|9.114,70|||
+|204<br>33600|16000|PAI.P.Laboral.Seguretat Social|9.600,00|87,74|9.687,74|9.687,74|9.687,74|8.895,62|792,12||
+|204<br>33600|21000|PAI.PAT.Vil.la Romana Can Terrers.<br>Restauració i museïtzació|2.000,00||2.000,00|1.996,50|1.996,50|1.996,50||3,50|
+|204<br>33600|21001|PAI.PAT.Manten. senyalització itineraris i<br>espais museïtzats|3.000,00|-63,16|2.936,84|1.631,08|1.631,08|415,03|1.216,05|1.305,76|
+|204<br>33600|21300|<br>PAI.PAT.La Doma.Alarma.Manteniment|800,00||800,00|||||800,00|
+|204<br>33600|22601|PAI.PAT.Atencions protocol·làries i<br>representatives.||||94,32|94,32|94,32||-94,32|
+|204<br>33600|22606|PAT.Reunions, conferències i cursos.|||||||||
+|204<br>33600|22609|PAI.PAT.Activitats culturals i esportives|||||||||
+|204<br>33600|22610|PAI.PAT.Recuperació memòria història i<br>reconeixements|4.000,00||4.000,00|2.894,34|2.894,34|2.281,27|613,07|1.105,66|
+|204<br>33600|22611|PAI.PAT.Centre visitants|15.000,00|831,84|15.831,84|15.956,84|15.956,76|14.696,35|1.260,41|-124,92|
+|204<br>33600|22612|PAI.PAT.Projecte bianual investigació<br>històrica|2.750,00||2.750,00|2.750,00|2.750,00||2.750,00||
+|204<br>33600|22614|PAI.PAT.Projecte d'apadrinament patrimonial|1.000,00||1.000,00|992,20|992,20|992,20||7,80|
+|204<br>33600|22616|PAI.PAT.Col·laboració edició llibres la<br>Garriga|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|204<br>33600|22617|PAI.PAT.Traduccions web|2.000,00||2.000,00|||||2.000,00|
+|204<br>33600|22618|PAI.PAT.Desenvolupament resultats<br>enquesta turisme patrimoni|2.000,00||2.000,00|721,00|721,00|721,00||1.279,00|
+|204<br>33600|22624|<br>PAI.PAT.Aniversari bombardeig|1.500,00||1.500,00|1.519,10|1.519,10|1.519,10||-19,10|
+|204<br>33600|22626|PAI.PAT.Jornades europees Patrimoni|800,00||800,00|743,40|743,40|743,40||56,60|
+|204<br>33600|22627|PAI.PAT.Festa Modernista|6.000,00||6.000,00|4.522,30|4.522,30|4.522,30||1.477,70|
+|204<br>33600|22629|PAI.PAT.Onze de setembre|1.000,00||1.000,00|57,02|57,02|57,02||942,98|
+|204<br>33600|22630|PAI.PAT.Cicle xerrades temes garriguencs|550,00||550,00|352,94|352,94|176,47|176,47|197,06|
+|204<br>33600|22632|PAI.PAT.Projecte La Garriga Rural|3.000,00||3.000,00|2.215,98|2.215,98|1.901,78|314,20|784,02|
+|204<br>33600|22633|PAI.PAT.Visites guiades|1.000,00|-106,69|893,31|||||893,31|
+|204<br>33600|22699|PAI.PAT.Curs interpretació patrimoni|1.815,00||1.815,00|1.500,00|1.500,00|1.500,00||315,00|
+|204<br>33600|22707|PAI.PAT.Estudis i treballs tècnics||||1.917,85|1.917,85|1.917,85||-1.917,85|
+|204<br>33600|22799|PAT.Altres treballs realitzats per altres<br>empreses i profes.|||||||||
+|204<br>33600|48007|<br>PAI.PAT.Sub.Casa Passeig 39.Conv.Visit.G.<br>Vila Termal i d'e.|350,00||350,00|330,23|330,23|330,23||19,77|
+|204<br>33600|48008|PAI.PAT.Subvencions convenis visites<br>guiades|1.100,00|-1.100,00|||||||
+|||**Suma**|5.368.500,63|448.983,92|5.817.484,55|5.226.819,33|5.048.780,59|4.824.912,62|223.867,97|768.703,96|
+
+<!-- pàgina 13 -->
+
+_Data obtenció_ 
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_13_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|204<br>33600|48009|PAI.PAT.Subvencions.Cas Passeig<br>97.Conveni visites guiades||550,00|550,00|488,49|488,49|488,49||61,51|
+|204<br>33600|48010|PAI.PAT.Subvencions alarma La Doma 2014||613,16|613,16|613,16|613,16|613,16|||
+|204<br>33600|48011|PAI.PAP.Projecte bianual investigació<br>històrica.Conveni ICAC|||||||||
+|204<br>33600|63700|PAI.PAT.Refugi antiaeri<br>estació.Museografia.Adequació|4.000,00||4.000,00|||||4.000,00|
+|204<br>33601|21200|PAI.PAT.Refugi antiaeri estació.Manteniment|1.500,00||1.500,00|1.340,01|1.340,01|1.340,01||159,99|
+|204<br>33604|22615|PAI.PAT.Camp d'aviació i web.Manteniment|500,00||500,00|532,40|532,40||532,40|-32,40|
+|204<br>43200|62200|Creació Pàrquing autocaravanes||36.300,00|36.300,00|||||36.300,00|
+|205<br>34000|13000|ESP.P.Laboral.R.Bàsiques.Grup A2|12.906,52|-95,90|12.810,62|12.810,62|12.810,62|12.810,62|||
+|205<br>34000|13002|ESP.P.Laboral.R.Bàsiques.Triennis|11.680,64|862,43|12.543,07|12.543,07|12.543,07|12.543,07|||
+|205<br>34000|13003|ESP.P.Laboral.R.Complementàries.CD|36.247,33|-58,94|36.188,39|36.188,39|36.188,39|36.188,39|||
+|205<br>34000|13004|ESP.P.Laboral.R.Complementàries.CE|80.849,44|955,01|81.804,45|81.804,45|81.804,45|81.804,45|||
+|205<br>34000|13005|ESP.P.Laboral.R.Complementàries.Altres<br>complements|15.646,85|-289,34|15.357,51|15.357,51|15.357,51|15.357,51|||
+|205<br>34000|13006|ESP.P.Laboral.R.bàsiques.grup C1|9.884,84|-96,00|9.788,84|9.788,84|9.788,84|9.788,84|||
+|205<br>34000|13007|ESP.P.Laboral.R.Bàsiques.Grup C2|15.081,44|-39,95|15.041,49|15.041,49|15.041,49|15.041,49|||
+|205<br>34000|13008|ESP.P.Laboral.R.Bàsiques.Grup E|49.910,77|106,19|50.016,96|50.016,96|50.016,96|50.016,96|||
+|205<br>34000|15001|ESP.P.Laboral.Inc.Rend.CP|4.546,20|-28,04|4.518,16|4.518,16|4.518,16|4.518,16|||
+|205<br>34000|16000|ESP.P.Laboral.Seguretat Social|80.000,00|-2.691,70|77.308,30|77.308,30|77.308,30|70.398,29|6.910,01||
+|205<br>34000|22104|ESP.Despeses vàries.Uniformes personal<br>esports|1.100,00||1.100,00|771,13|105,63|105,63||994,37|
+|205<br>34000|22109|ESP.Material esportiu|4.000,00|3.300,00|7.300,00|6.049,84|6.049,17|5.161,22|887,95|1.250,83|
+|205<br>34000|22110|ESP.Instal·lacions esportives.Productes<br>neteja|500,00||500,00|137,90|137,90|137,90||362,10|
+|205<br>34000|22199|ESP.Altres subministraments||||1.992,65|1.992,65|1.992,65||-1.992,65|
+|205<br>34000|22400|ESP.Primes assegurances administració||||975,86|975,86|975,86||-975,86|
+|205<br>34000|22601|ESP.Despeses vàries.At.protocol·làries i<br>representatives.||||3.586,45|3.586,45|3.586,45||-3.586,45|
+|205<br>34000|22602|ESP.Despeses vàries.Trofeus i publicitat|6.000,00||6.000,00|1.059,78|1.059,78|1.059,78||4.940,22|
+|205<br>34000|22709|ESP.Despeses vàries.Col·laboracions<br>externres|7.700,00||7.700,00|5.904,47|5.904,47|5.532,22|372,25|1.795,53|
+|205<br>34000|22710|ESP.Piscina<br>descoberta.Concessionari.Equilibri financer|25.097,05||25.097,05|25.097,05|25.097,05|25.097,05|||
+|205<br>34000|22799|<br>ESP.Despeses vàries.Treballs realitzats<br>empreses i profes.||||1.461,85|1.461,85|1.116,85|345,00|-1.461,85|
+|205<br>34000|48006|<br>ESP.Subvencions entitats i activitats<br>esportives|40.000,00||40.000,00|37.550,27|37.550,27|30.080,23|7.470,04|2.449,73|
+|205<br>34000|48007|ESP.Mitja Marató Granollers-la Garriga|3.500,00||3.500,00|3.500,00|3.500,00|3.500,00|||
+|||**Suma**|5.779.151,71|488.370,84|6.267.522,55|5.633.258,43|5.454.553,52|5.214.167,90|240.385,62|812.969,03|
+
+<!-- pàgina 14 -->
+
+_Data obtenció_ 
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+# **(2015)** 
+
+_Pàg._ 
+
+_14_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|205<br>34000|48008|ESP.Esport escolar|14.000,00||14.000,00|13.999,99|13.999,99|6.837,01|7.162,98|0,01|
+|205<br>34000|63300|ESP.Install·lacions maquinària.Reposició|||||||||
+|205<br>34100|22601|ESP.Esport escolar.At.protocol.i<br>representatives||||2.000,00|1.999,60||1.999,60|-1.999,60|
+|205<br>34100|22609|ESP.Esport escolar.Festa cloenda|4.000,00|1.650,00|5.650,00|4.240,52|4.240,52|4.180,67|59,85|1.409,48|
+|205<br>34100|22610|ESP.Esport escolar.Material equipaments|3.000,00||3.000,00|921,54|921,54|921,54||2.078,46|
+|205<br>34100|22612|ESP.Esport escolar.Desplaçaments|500,00|1.650,00|2.150,00|1.237,50|1.237,50|1.237,50||912,50|
+|205<br>34100|22614|ESP.Esport escolar.Dinamitzadors esport<br>escolar|5.500,00|-700,00|4.800,00|45,00|45,00|45,00||4.755,00|
+|205<br>34100|22615|ESP.Esport escolar.Comitè tècnic|5.088,00||5.088,00|||||5.088,00|
+|205<br>34100|22799|ESP.Esport escolar.Treballs altres<br>empreses/professionals||||9.290,00|9.290,00|8.396,00|894,00|-9.290,00|
+|205<br>34101|22400|ESP.Activitats esportives.Primes<br>assegurances administració||||1.017,50|1.017,50|1.017,50||-1.017,50|
+|205<br>34101|22601|ESP.Activitats esportives.At. protoc.i<br>representatives.||||3.025,25|2.861,77|2.861,77||-2.861,77|
+|205<br>34101|22602|ESP.Activitats esportives.Publicitat i<br>propaganda.||||605,00|605,00||605,00|-605,00|
+|205<br>34101|22609|ESP.Activitats esportives.Ambulàncies|3.000,00||3.000,00|2.584,79|2.584,79|1.761,79|823,00|415,21|
+|205<br>34101|22610|ESP.Activitats esportives.Cursa popular i<br>altres|3.000,00|-1.050,00|1.950,00|462,50|462,50|396,00|66,50|1.487,50|
+|205<br>34101|22611|ESP.Activitats esportives.Megafonia|4.000,00||4.000,00|2.390,88|2.390,88|2.088,38|302,50|1.609,12|
+|205<br>34101|22612|ESP.Activitats esportives.Quercus|7.500,00||7.500,00|25,70|25,70|25,70||7.474,30|
+|205<br>34101|22613|ESP.Activitats esportives.Gimnàstica<br>adults.AVISPORT|7.200,00||7.200,00|5.099,81|5.099,81|4.799,83|299,98|2.100,19|
+|205<br>34101|22614|ESP.Activitats esportives.Futbol sala<br>Lleure-Lliga hivern|11.500,00||11.500,00|||||11.500,00|
+|205<br>34101|22615|ESP.Activitats esportives.Futbol sala<br>Lleure-Torneig F-7|3.000,00||3.000,00|||||3.000,00|
+|205<br>34101|22616|ESP.Activitats esportives.Futbol sala<br>Lleure-Lliga estiu|3.710,00||3.710,00|||||3.710,00|
+|205<br>34101|22799|ESP.Activitats esportives.Treballs realitzats<br>per empreses||||20.304,13|17.132,47|16.318,82|813,65|-17.132,47|
+|205<br>34200|63300|ESP.Pista num. 2.Motorització cistelles||24.970,72|24.970,72|24.902,41|24.902,41|24.902,41||68,31|
+|205<br>34202|22100|ESP.Poliesportiu Can Violó.Energia elèctrica|||||||||
+|205<br>34204|21300|ESP.Camp m.esports.Treballs jardineria i<br>manteniment|2.000,00||2.000,00|1.883,53|1.883,53|1.883,53||116,47|
+|206<br>31100|22199|DJP.JOV.Altres subministraments.||||9,54|9,54|9,54||-9,54|
+|206<br>31100|22608|DJP.JOV.Pla salut jove C-17|13.179,00||13.179,00|13.011,45|13.011,45|13.009,84|1,61|167,55|
+|206<br>33400|22606|DJP.JOV.Cursos,tallers i activitats|5.000,00||5.000,00|3.745,33|3.745,33|1.621,55|2.123,78|1.254,67|
+|206<br>33700|13000|DJP.P.Laboral.R.Bàsiques.Grup A2|25.813,04|-383,59|25.429,45|25.429,45|25.429,45|25.429,45|||
+|||**Suma**|5.900.141,75|514.507,97|6.414.649,72|5.769.490,25|5.587.449,80|5.331.911,73|255.538,07|827.199,92|
+
+<!-- pàgina 15 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+_15_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|206<br>33700|13002|DJP.P.Laboral.R.Bàsiques.Triennis|5.857,17|-1.155,52|4.701,65|4.701,65|4.701,65|4.701,65|||
+|206<br>33700|13003|DJP.P.Laboral.R.Complementàries.CD|24.953,46|-5.841,47|19.111,99|19.111,99|19.111,99|19.111,99|||
+|206<br>33700|13004|DJP.P.Laboral.R.Complementàries.CE|47.534,90|-3.109,26|44.425,64|44.425,64|44.425,64|44.425,64|||
+|206<br>33700|13006|DJP.P.Laboral.R.Bàsiques.Grup C1|29.654,52|-12.046,14|17.608,38|17.608,38|17.608,38|17.608,38|||
+|206<br>33700|16000|DJP.P.Laboral.Seguretat Social|39.600,00|10.033,21|49.633,21|36.037,59|36.037,59|32.987,11|3.050,48|13.595,62|
+|206<br>33700|22100|Energia elèctrica.||||717,71|717,71|717,71||-717,71|
+|206<br>33700|22199|DJP.JOV.Altres subministraments.||||16,00|16,00|16,00||-16,00|
+|206<br>33700|22400|Primes assegurances administració||||100,00|100,00||100,00|-100,00|
+|206<br>33700|22609|DJP.JOV.Programa oci nocturn|20.000,00||20.000,00|14.624,41|13.623,78|12.982,21|641,57|6.376,22|
+|206<br>33700|22610|DJP.JOV.SEJ|4.000,00||4.000,00|3.732,29|3.732,29|2.537,14|1.195,15|267,71|
+|206<br>33700|22612|DJP.JOV.Carnets alberguistes|300,00||300,00|||||300,00|
+|206<br>33700|22613|DJP.JOV.Cap d'any|12.500,00||12.500,00|12.581,53|12.431,53|12.310,53|121,00|68,47|
+|206<br>33700|22699|DJP.JOV.SGAE|||||||||
+|206<br>33700|22700|DJP. Neteja||||373,29|373,29|373,29||-373,29|
+|206<br>33700|22750|DJP.JOV.Sonorització i il.luminació||||2.057,00|2.057,00|2.057,00||-2.057,00|
+|206<br>33700|22799|Altres treballs realitzats per altres empreses i<br>profes.||||400,03|400,03|400,03||-400,03|
+|206<br>33700|48007|DJV.JOV.Conveni La Bordalla|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|206<br>33700|48008|DJP.JOV.Grups i entitats de joves|6.000,00||6.000,00|2.958,06|2.958,06||2.958,06|3.041,94|
+|206<br>33700|48009|DJP.JOV.Conveni Agrupament Escolta|1.500,00||1.500,00|1.500,00|1.500,00|1.500,00|||
+|206<br>33700|62500|DJP.PAR.Adquisició estanteries equipament<br>Torre del Fanal||972,15|972,15|972,15|972,15||972,15||
+|206<br>33701|22100|DJP.JOV.Casal de Joves.electricitat|||||||||
+|206<br>33701|22200|DJP.JOV.Casal de joves.Telèfon|||||||||
+|206<br>33702|22100|DIP.PAR.Torre del fanal.Energia elèctrica|||||||||
+|206<br>33800|22602|Publicitat i propaganda.||||620,00|620,00|620,00||-620,00|
+|206<br>33800|22609|DJP.PAR.Festa Major|90.000,00|40.000,00|130.000,00|126.952,22|126.913,60|126.026,45|887,15|3.086,40|
+|206<br>33800|22610|DIP.PAR.Campament reial|8.000,00||8.000,00|7.874,35|7.874,35|7.874,35||125,65|
+|206<br>33800|22611|DIP.PAR.Cap d'any infantil|2.500,00||2.500,00|2.062,90|2.062,90||2.062,90|437,10|
+|206<br>33800|22620|DIP.PAR.Nadal i Reis|19.500,00|-665,50|18.834,50|18.789,61|18.537,61|17.001,19|1.536,42|296,89|
+|206<br>33800|62400|DJP.PAR.Adquisició remolc Cavalcada Reis||665,50|665,50|665,50|665,50|665,50|||
+|206<br>33801|20500|Festes de Nadal.Lloguer de mobiliari.|||||||||
+|206<br>33801|22199|DJP.Dinamització cultural. Material|||||||||
+|206<br>33801|22601|Atencions protocol·làries i representatives.|||||||||
+|206<br>33801|22799|CUT.Altres treballs realitzats per altres<br>empreses i profes.|||||||||
+|||**Suma**|6.214.041,80|543.360,94|6.757.402,74|6.090.372,55|5.906.890,85|5.637.827,90|269.062,95|850.511,89|
+
+<!-- pàgina 16 -->
+
+_Data obtenció_ 
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_16_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|206<br>33801|26000|DJP. Festes de Nadal entitats|||||||||
+|206<br>33802|22799|JOV.Altres treballs realitzats per altres<br>empreses i profes.|||||||||
+|206<br>92400|13000|DJP.PAR.P.Laboral.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|206<br>92400|13002|DJP.PAR.P.Laboral.R.Bàsiques.Triennis|1.299,51||1.299,51|1.299,51|1.299,51|1.299,51|||
+|206<br>92400|13003|DJP.PAR.P.Laboral.R.Complementàries.CD|5.527,06||5.527,06|5.527,06|5.527,06|5.527,06|||
+|206<br>92400|13004|DJP.PAR.P.Laboral.R.Complementàries.CE|10.805,62||10.805,62|10.805,62|10.805,62|10.805,62|||
+|206<br>92400|16000|DJP.PAR.P.Laboral.Seguretat Social|10.120,00|243,09|10.363,09|10.363,09|10.363,09|9.513,81|849,28||
+|206<br>92400|22400|Primes assegurances administració||||100,01|100,01|100,01||-100,01|
+|206<br>92400|22606|PAR.Reunions, conferències i cursos.||||121,00|121,00|121,00||-121,00|
+|206<br>92400|22609|DJP.PAR.Suport activitats al carrer|2.000,00||2.000,00|5.942,77|5.942,77|1.853,40|4.089,37|-3.942,77|
+|206<br>92400|22612|DJP.PAR.Fira d'entitats|7.000,00||7.000,00|||||7.000,00|
+|206<br>92400|22613|DJP.PAR.Foment de la participació|7.000,00|-1.500,00|5.500,00|1.050,00|1.050,00||1.050,00|4.450,00|
+|206<br>92400|22615|DJP.PAR.Consell Infants|2.500,00||2.500,00|1.089,33|1.089,33|1.089,33||1.410,67|
+|206<br>92400|22619|DJP.PAR.Foment de l'asociacionisme|500,00||500,00|226,02|226,02|226,02||273,98|
+|206<br>92400|22620|DIP.PAR.Nadal i Reis||||1.621,40|||||
+|206<br>92400|22699|DIP.PAR.Emprenedoria jove|5.000,00||5.000,00|2.963,95|2.963,95|1.761,25|1.202,70|2.036,05|
+|206<br>92400|48007|DJP.PAR.Serrat d'Ocata|300,00||300,00|||||300,00|
+|206<br>92400|48009|DJP.PAR.La Garriga Societat Civil|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|206<br>92400|48010|DJP.PAR.Casal Popular de la garriga.Torre<br>del Fanal|6.640,00||6.640,00|6.640,00|6.640,00|6.640,00|||
+|206<br>92400|48011|DJP.PAR.Subvencions entitats.Barri de Sant<br>Ramon|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|206<br>92400|48012|DJP.PAR.Subvencions entitats. Barri de Dalt|2.500,00||2.500,00|2.500,00|2.500,00|2.500,00|||
+|206<br>92400|48013|DJP.PAR.Subvencions entitats.Barri de<br>Santa Rita|1.550,00||1.550,00|1.550,00|1.550,00|1.550,00|||
+|206<br>92400|48014|DJP.PAR.Subvencions entitats.Barri de<br>Montserrat|2.200,00||2.200,00|2.200,00|2.200,00|2.200,00|||
+|206<br>92400|48015|DJP.PAR.Subvencions entitats.Relats de<br>l'Alzina|800,00||800,00|||||800,00|
+|207<br>15220|63900|ALP.DIBA.Gent Gran.Programa<br>arrenjaments habitatges|3.000,00|1.000,00|4.000,00|3.940,64|3.940,64|3.940,64||59,36|
+|207<br>23100|12003|<br>POS.UBAPS.P.Funcionari.R.Bàsiques.Grup<br>C1|9.884,84||9.884,84|9.884,84|9.884,84|9.884,84|||
+|207<br>23100|12004|POS.UBASP.P.Funcionari.R.Bàsiques.Grup<br>C2|8.378,58||8.378,58|8.378,58|8.378,58|8.378,58|||
+|207<br>23100|12006|POS.UBAPS.P.Funcionari.R.Bàsiques.Trien<br>nis|1.902,66|4,76|1.907,42|1.907,42|1.907,42|1.907,42|||
+|207<br>23100|12099|POS.UBASP.P.Funcionari.Nadal 2012.Paga<br>extraordinària||405,31|405,31|405,31|405,31|405,31|||
+|||**Suma**|6.318.856,59|543.514,10|6.862.370,69|6.184.795,62|5.999.692,52|5.723.438,22|276.254,30|862.678,17|
+
+<!-- pàgina 17 -->
+
+_Data obtenció_ 
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_17_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|207<br>23100|12100|POS.UBAPS.P.Funcionari.R.Complementàri<br>es.CD|7.911,12||7.911,12|7.911,12|7.911,12|7.911,12|||
+|207<br>23100|12101|POS.UBASP.P.Funcionari.R.Complementàri<br>es.CE|18.146,24|1,04|18.147,28|18.147,28|18.147,28|18.147,28|||
+|207<br>23100|13000|ACP.POI.P.Laboral.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|207<br>23100|13002|ACP.POI.P.Laboral.R.Bàsiques.Triennis|1.403,82||1.403,82|1.403,82|1.403,82|1.403,82|||
+|207<br>23100|13003|ACP.POI.P.Laboral.R.Complementàries.CD|5.527,06||5.527,06|5.527,06|5.527,06|5.527,06|||
+|207<br>23100|13004|ACP.POI.P.Laboral.R.Complementàries.CE|10.088,26||10.088,26|10.088,26|10.088,26|10.088,26|||
+|207<br>23100|16000|POS.UBASP.P.Funcionari.Seguretat Social|12.730,00|131,11|12.861,11|12.861,12|12.861,12|11.786,64|1.074,48|-0,01|
+|207<br>23100|16099|POS.UBASP.P.Funconari.Nadal 2012.Paga<br>extraordinària.SS||102,12|102,12|102,12||||102,12|
+|207<br>23100|22000|ACP.POS.ASS.Material acció social|4.000,00||4.000,00|290,45|257,82|222,50|35,32|3.742,18|
+|207<br>23100|22110|ACP.POS.ASS.Productes de neteja i lavabo.||||69,60|69,60|69,60||-69,60|
+|207<br>23100|22300|ACP.POS.ASS.Transport acció social|2.500,00||2.500,00|2.307,40|2.307,40|2.307,40||192,60|
+|207<br>23100|22610|ACP.POS.Persones amb<br>discapacitat.Teràpia|1.800,00||1.800,00|214,50|214,50|214,50||1.585,50|
+|207<br>23100|22611|ACP.POI.DIV.Programa Igualtat home-dona|3.000,00||3.000,00|2.550,45|2.550,45|978,20|1.572,25|449,55|
+|207<br>23100|22612|ACP.POI.Programa de Cooperació i<br>Solidaritat|3.500,00||3.500,00|4.166,09|4.166,09|1.915,19|2.250,90|-666,09|
+|207<br>23100|22613|ACP.POS.ASS.Asil Hospital-Residència<br>Pilar.Nadal i Reis|1.000,00||1.000,00|983,65|983,65||983,65|16,35|
+|207<br>23100|22614|ACP.POS.ASS.Activitats lleure infància|5.000,00||5.000,00|||||5.000,00|
+|207<br>23100|22699|ACP.POS.ASS.Casal d'estiu|2.000,00||2.000,00|1.000,00|1.000,00|1.000,00||1.000,00|
+|207<br>23100|22709|ACP.POI.DIV.Programa atenció persones<br>amb discapacitats|2.000,00||2.000,00|||||2.000,00|
+|207<br>23100|48000|<br>ACP.BEF.ASS.Atenció a les persones|75.000,00||75.000,00|74.993,33|74.993,33|74.993,33||6,67|
+|207<br>23100|48003|ACP.POS.Ajuts menjador ajuntament|||||||||
+|207<br>23100|48006|ACP.BEF.ASS.Càrites Parroquial.Banc<br>Aliments|1,00|9.000,00|9.001,00|9.000,00|9.000,00|9.000,00||1,00|
+|207<br>23101|13000|ACP.ACS.SSS.P.Laboral.R.Bàsiques.Grup<br>A2|55.756,17|-4.329,79|51.426,38|51.426,38|51.426,38|51.426,38|||
+|207<br>23101|13002|ACP.ACS.SSS.P.Laboral.R.Bàsiques.Trienni<br>s|6.937,25|-104,28|6.832,97|6.832,97|6.713,69|6.713,69||119,28|
+|207<br>23101|13003|ACP.ACS.SSS.P.Laboral.R.Complementàrie<br>s.CD|27.517,88|-1.184,40|26.333,48|26.333,48|25.647,29|25.647,29||686,19|
+|207<br>23101|13004|ACP.ACS.SSS.P.Laboral.R.Complementàrie<br>s.CE|50.037,40|-2.161,80|47.875,60|47.875,60|46.922,74|46.922,74||952,86|
+|207<br>23101|13005|ACP.ACS.SSS.P.Laboral.R.Complementàrie<br>s.Altres complements|820,96||820,96|820,96|815,10|815,10||5,86|
+|207<br>23101|13006|<br>ACP.ACS.SSS.P.Laboral.R.Bàsiques.Grup<br>C2|8.378,58||8.378,58|8.378,58|8.318,66|8.318,66||59,92|
+|207<br>23101|16000|ACP.ACS.SSS.P.Laboral.Seguretat Social|47.000,00||47.000,00|45.670,27|45.670,27|41.859,50|3.810,77|1.329,73|
+|||**Suma**|6.683.818,85|544.968,10|7.228.786,95|6.536.656,63|6.349.594,67|6.063.613,00|285.981,67|879.192,28|
+
+<!-- pàgina 18 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_18_ 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|207<br>23101|22100|ACP.POS.Casal d'avis.Llum|||||||||
+|207<br>23101|22102|ACP.POS.Casa d'avis.Calefacció|||||||||
+|207<br>23101|22110|ACP.POS.Casal d'avis.Neteja|2.200,00||2.200,00|346,14|346,14|346,14||1.853,86|
+|207<br>23101|22612|ACP.POI.DIV.Programa diversitat i<br>ciutadania|2.000,00||2.000,00|1.000,27|1.000,27|1.000,27||999,73|
+|207<br>23101|22613|ACP.POI.DIV.Atenció a dones violència de<br>gènere|8.000,00||8.000,00|6.400,00|5.762,00|5.382,00|380,00|2.238,00|
+|207<br>23101|22614|ACP.POS.ASS.CCVO.Conveni polítiques<br>socials.|4.000,00||4.000,00|5.274,54|5.274,54||5.274,54|-1.274,54|
+|207<br>23101|22615|ACP.POI.Servei intermediació hipotecària|3.500,00||3.500,00|726,00|726,00||726,00|2.774,00|
+|207<br>23101|48001|ACP.POS.Contingència d'emergència|35.000,00||35.000,00|24.261,22|23.771,22|22.801,22|970,00|11.228,78|
+|207<br>23101|48002|ACP.POS.SS.Menjadors escolars|50.000,00|13.987,20|63.987,20|46.913,42|46.913,42|46.913,42||17.073,78|
+|207<br>23101|48003|ACP.POS.Ajuts menjador ajuntament|50.000,00||50.000,00|43.223,03|41.514,25|23.549,15|17.965,10|8.485,75|
+|207<br>23101|48004|ACP.POS.Ajuts Casal Estiu|5.000,00||5.000,00|4.894,00|4.894,00|4.894,00||106,00|
+|207<br>23101|48007|ACP.POS.Associació Gent Gran de la<br>Garriga.Neteja|9.600,00||9.600,00|9.259,08|9.259,08|8.487,49|771,59|340,92|
+|207<br>23101|48008|ACP.POS.ASS.Creu Roja.Kits suport social|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|207<br>23101|48009|ACP.POS.ASS.Material escolar i llibres|15.000,00||15.000,00|14.545,00|14.545,00|14.545,00||455,00|
+|207<br>23101|48010|ACP.POS.ASS.IBI.Bossa subvenció|8.000,00||8.000,00|4.696,04|4.696,04||4.696,04|3.303,96|
+|207<br>23102|16000|ACP.POI.P.Laboral.Seguretat social|10.100,00||10.100,00|10.063,31|10.063,31|9.223,59|839,72|36,69|
+|207<br>23102|22609|ACP.POS.ASS.Activitats gent gran|7.000,00||7.000,00|9.160,44|9.160,44|9.110,24|50,20|-2.160,44|
+|207<br>23102|22612|ACP.POS.ASS.SAD.Atenció domiciliària|40.462,00||40.462,00|13.743,96|8.525,40||8.525,40|31.936,60|
+|207<br>23102|22613|ACP.POS.ASS.SAD.Ajuntament|3.000,00||3.000,00|2.206,60|2.206,60|1.907,40|299,20|793,40|
+|207<br>23102|22614|ACP.POS.ASS.Teleassistència.Servei|35.000,00||35.000,00|31.081,87|25.996,16|21.439,03|4.557,13|9.003,84|
+|207<br>23102|22615|ACP.POS.IRIS.Conveni|1.500,00||1.500,00|1.442,40|1.442,40|1.322,20|120,20|57,60|
+|207<br>23102|48007|ACP.POI.ENT.Associació Dofins|3.500,00||3.500,00|3.500,00|3.500,00|3.500,00|||
+|207<br>23102|48008|ACP.POI.ENT.Associació dones d'Ara|500,00||500,00|500,00|500,00|500,00|||
+|207<br>23102|48009|ACP.POI.Fons de solidaritat 0,80%|76.583,29|-10.100,00|66.483,29|66.483,27|66.483,27|66.483,27||0,02|
+|207<br>23102|48010|ACP.POI.ENT.Associació Les Noies|500,00||500,00|500,00|500,00|500,00|||
+|207<br>23102|48011|ACP.POI.Quota anual Fons Català de<br>Cooperació||1.100,00|1.100,00|1.100,00|1.100,00||1.100,00||
+|207<br>23102|48012|ACP.POI.Subvenció campanya refugiats|||||||||
+|209<br>33800|20300|Reis.Lloguer equips.|||||||||
+|209<br>33800|22601|Atencions protocol·làries i representatives.|||||||||
+|209<br>33800|22711|Ambulància|||||||||
+|209<br>33800|22799|Reis .Professionals i Empreses|||||||||
+|209<br>33800|26000|Reis. Treballs realitzats per entitats.|||||||||
+|||**Suma**|7.056.264,14|549.955,30|7.606.219,44|6.839.977,22|6.639.774,21|6.307.517,42|332.256,79|966.445,23|
+
+<!-- pàgina 19 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_19_ 
+
+_Data obtenció_ 
+
+**(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈDI|TS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|301|01100|31000|HIS.Pòlisses de crèdit curt termini|18.840,00||18.840,00|||||18.840,00|
+|301|01100|31002|HIS.Deute.BBVA.0402672700|4.096,90||4.096,90|861,84|861,84|861,84||3.235,06|
+|301|01100|31003|HIS.Deute.BBVA.0812923503|7.587,89||7.587,89|2.040,13|2.040,13|2.040,13||5.547,76|
+|301|01100|31004|HIS.Deute.BBVA.9546046216|2.806,00||2.806,00|2.288,21|2.288,21|2.288,21||517,79|
+|301|01100|31005|HIS.Deute.SAB.7405408069|3.655,24||3.655,24|1.425,13|1.425,13|1.425,13||2.230,11|
+|301|01100|31006|HIS.Deute.SAB.7405408168|1.239,16||1.239,16|483,13|483,13|483,13||756,03|
+|301|01100|31007|HIS.Deute.CAT.9616634368|1.827,68||1.827,68|644,09|644,09|644,09||1.183,59|
+|301|01100|31008|HIS.Deute.CAT.9616678335|1.715,04||1.715,04|43,80|43,80|43,80||1.671,24|
+|301|01100|31011|HIS.Deute.CAT.9616664169|317,68||317,68|35,24|35,24|35,24||282,44|
+|301|01100|31012|HIS.Deute.CAT.9616684676|2.622,25||2.622,25|271,77|271,77|271,77||2.350,48|
+|301|01100|31014|HIS.Deute.CAT.9616671780|903,64||903,64|96,60|96,60|96,60||807,04|
+|301|01100|31015|HIS.Deute.cat.9616676763|1.421,81||1.421,81|137,35|137,35|137,35||1.284,46|
+|301|01100|31016|HIS.Deute.SAN.1030606505|7.479,65||7.479,65|822,66|822,66|822,66||6.656,99|
+|301|01100|31017|HIS.Deute.SAB.807250802104|4.399,98||4.399,98|3.379,60|3.379,60|3.379,60||1.020,38|
+|301|01100|31900|HIS.Deute.Altres despeses financeres|10.000,00||10.000,00|1.537,82|1.537,82|1.537,82||8.462,18|
+|301|01100|35900|HIS.Serveis bancaris.Comissions|1.000,00||1.000,00|180,07|180,07|180,07||819,93|
+|301|01100|91100|HIS.Diba.CCCL.2005|12.300,00||12.300,00|12.300,00|12.300,00|12.300,00|||
+|301|01100|91101|HIS.DIBA.CCCL.2007|15.000,00||15.000,00|15.000,00|15.000,00|15.000,00|||
+|301|01100|91102|HIS.DIBA.CCCL.40/2014|12.439,93||12.439,93|12.439,93|12.439,93|12.439,93|||
+|301|01100|91103|HIS.DIBA.CCCL.41/2014|4.775,62||4.775,62|4.775,62|4.775,62|4.775,62|||
+|301|01100|91301|HIS.Deute.SAB.7405408069|91.667,20||91.667,20|91.667,20|91.667,20|91.667,20|||
+|301|01100|91302|HIS.Deute.SAB.7405408168|31.076,36||31.076,36|31.076,36|31.076,36|31.076,36|||
+|301|01100|91303|HIS.Deute.SAN.1030606505|102.636,68||102.636,68|102.636,64|102.636,64|102.636,64||0,04|
+|301|01100|91304|HIS.Deute.BBVA.0402672700|99.318,80||99.318,80|99.318,80|99.318,80|99.318,80|||
+|301|01100|91306|HIS.Deute.BBVA.0812923503|46.250,00|15.808,00|62.058,00|62.058,00|62.058,00|62.058,00|||
+|301|01100|91308|HIS.Deute.CAT.9616664169|25.671,16||25.671,16|25.671,14|25.671,14|25.671,14||0,02|
+|301|01100|91309|HIS.Deute.CAT.9616634368|40.335,00||40.335,00|40.334,97|40.334,97|40.334,97||0,03|
+|301|01100|91310|HIS.Deute.CAT.9616671780|43.812,24||43.812,24|43.812,26|43.812,26|43.812,26||-0,02|
+|301|01100|91312|HIS.Deute.CAT.9616676763|45.370,64||45.370,64|45.370,66|45.370,66|45.370,66||-0,02|
+|301|01100|91313|HIS.Deute.CAT.9616678335|50.816,12||50.816,12|50.816,09|50.816,09|50.816,09||0,03|
+|301|01100|91315|HIS.Deute.CAT.9616684676|57.790,52||57.790,52|57.790,52|57.790,52|57.790,52|||
+|301|01100|91316|HIS.Deute.SAB.807250802104|209.522,89||209.522,89|209.522,88|209.522,88|209.522,88||0,01|
+|301|01100|91317|HIS.Deute.BBVA.9546046216|105.886,67||105.886,67|105.886,67|105.886,67|105.886,67|||
+|301|93100|12000|HIS.P.Funcionari.R.Bàsiques.Grup A1|14.677,32||14.677,32|14.677,32|14.677,32|14.677,32|||
+|301|93100|12003|HIS.P.Funcionari.R.Bàsiques.Grup C1|39.539,36||39.539,36|39.539,36|32.099,15|32.099,15||7.440,21|
+||||**Sum**|8.175.063,57<br>**a**|565.763,30|8.740.826,87|7.918.919,08|7.711.275,86|7.379.019,07|332.256,79|1.029.551,01|
+
+<!-- pàgina 20 -->
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_20_ 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|301<br>93100|12006|HIS.P.Funcionari.R.Bàsiques.Triennis|15.790,87||15.790,87|15.790,87|14.055,03|14.055,03||1.735,84|
+|301<br>93100|12099|HIS.P.Funcionari.Nadal 2012.Paga<br>extraordinària||2.783,74|2.783,74|2.783,74|2.783,74|2.783,74|||
+|301<br>93100|12100|HIS.P.Funcionari.R.Complementàries.CD|28.112,28||28.112,28|28.112,28|25.184,91|25.184,91||2.927,37|
+|301<br>93100|12101|HIS.P.Funcionari.R.Complementàries.CE|54.179,58|11.618,30|65.797,88|65.797,88|65.797,88|65.797,88|||
+|301<br>93100|12103|HIS.P.Funcionari.R.Complementàries.Altres<br>complements|7.936,04||7.936,04|7.936,04|7.936,04|7.936,04|||
+|301<br>93100|15000|HIS.P.Funcionari.IR.Productivitat|||||||||
+|301<br>93100|16000|HIS.P.Funcionari.Seguretat Social|44.000,00||44.000,00|28.157,43|28.157,43|26.222,92|1.934,51|15.842,57|
+|301<br>93100|16099|HIS.P.funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+|301<br>93100|22001|HIS.Premsa,revistes,llibres i altres|500,00||500,00|5.989,50||||500,00|
+|301<br>93100|22199|HIS.Altres subministraments|||||||||
+|301<br>93100|22706|HIS.Estudis i treballs tècnics||||4.719,00|4.719,00||4.719,00|-4.719,00|
+|301<br>93200|22708|HIS.DIBA.ORGT.Tributs i preus<br>públics.Servei recaptació|250.000,00|-91.584,48|158.415,52|105.827,54|105.827,54|105.827,54||52.587,98|
+|301<br>93201|22708|<br>HIS.SOREA.Clavegueram.Servei recaptació|2.000,00||2.000,00|1.197,75|1.197,75|1.197,75||802,25|
+|301<br>93400|83001|Bestretes reintegrables.Eduardo García<br>Jurado|||||||||
+|301<br>93400|83002|Bestretes reintegrables.Ernes García de la<br>Cruz|||||||||
+|301<br>93400|83003|Bestretes reintegrables.Joan Rodriguez<br>Baños|||||||||
+|301<br>93400|83004|Bestreta reintegrable.Iolanda Mercadé Puvill||400,00|400,00|||||400,00|
+|301<br>93400|83005|Bestreta reintegrable.Jordi Camp Permanyer||1.125,00|1.125,00|||||1.125,00|
+|301<br>93400|83006|Bestreta reintegrable.Xavier Martínez Tibau||1.666,70|1.666,70|||||1.666,70|
+|301<br>93400|83007|Bestretes reintegrables.Joan Rodríguez<br>Baños||1.500,00|1.500,00|||||1.500,00|
+|302<br>41000|48006|SEI.Fundació P.Agrària|8.524,00||8.524,00|8.524,00|8.524,00|8.524,00|||
+|302<br>92000|12000|SEI.P.Funcionari.R.Bàsiques.Grup A1|29.354,64||29.354,64|29.354,64|29.021,93|29.021,93||332,71|
+|302<br>92000|12001|SEI.P.Funcionari.R.Bàsiques.Grup A2|12.906,52|-4.208,02|8.698,50|8.698,50|8.698,50|8.698,50|||
+|302<br>92000|12003|SEI.P.Funcionari.R.Bàsiques.Grup C1|59.309,04|-11.634,42|47.674,62|47.674,62|47.167,46|47.167,46||507,16|
+|302<br>92000|12004|SEI.P.Funcionari.R.Bàsiques.Grup C2|8.378,58|8.378,58|16.757,16|16.757,16|16.757,16|16.757,16|||
+|302<br>92000|12006|SEI.P.Funcionari.R.bàsiques.Triennis|21.655,27|-556,16|21.099,11|21.099,11|18.844,90|18.844,90||2.254,21|
+|302<br>92000|12099|SEI.P.Funcionari.Nadal 2012.Paga<br>extraordinària||4.052,14|4.052,14|4.052,14|4.052,14|4.052,14|||
+|302<br>92000|12100|SEI.P.Funcionari.R.Complementàries.CD|53.902,24|-2.602,32|51.299,92|51.299,92|47.932,60|47.932,60||3.367,32|
+|302<br>92000|12101|SEI.P.Funcionari.R.Complementàries.CE|121.066,74|-6.726,44|114.340,30|114.340,30|111.305,20|111.305,20||3.035,10|
+|302<br>92000|13002|SEI.P.Laboral.R.Bàsiques.Triennis|3.027,48||3.027,48|3.027,48|3.027,48|3.027,48|||
+|||**Suma**|8.895.706,85|479.975,92|9.375.682,77|8.490.058,98|8.262.266,55|7.923.356,25|338.910,30|1.113.416,22|
+
+<!-- pàgina 21 -->
+
+_Data obtenció_ 
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_21_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|302<br>92000|13003|SEI.P.Laboral.R.Complementàries.CD|6.653,64||6.653,64|6.653,64|6.653,64|6.653,64|||
+|302<br>92000|13004|SEI.P.Laboral.R.Complementàries.CE|13.943,44||13.943,44|13.943,44|13.943,44|13.943,44|||
+|302<br>92000|13005|SEI.P.Laboral.R.Complementàries.Altres<br>complements|989,38||989,38|989,38|989,38|989,38|||
+|302<br>92000|13006|SEI.P.Laboral.R.Bàsiques.Grup C2|8.378,58||8.378,58|8.378,58|8.378,58|8.378,58|||
+|302<br>92000|13007|SEI.P.Laboral.R.Bàsiques.Grup E|7.678,58||7.678,58|7.678,58|7.678,58|7.678,58|||
+|302<br>92000|15000|SEI.P.Funcionari.Inc.Rend.C.Productivitat|3.600,00|2.803,36|6.403,36|6.403,36|6.403,36|6.403,36|||
+|302<br>92000|15001|SEI.P.Laboral.Inc.Rendiment.CP|1.974,96||1.974,96|1.974,96|1.974,96|1.974,96|||
+|302<br>92000|15100|SEI.P.Funcionari.Inc.Rend.Hores<br>extraordinàries|15.000,00|10.887,62|25.887,62|25.592,24|24.698,91|23.537,34|1.161,57|1.188,71|
+|302<br>92000|16000|SEI.P.Funcionari.Seguretat Social|95.000,00||95.000,00|76.933,60|76.933,60|70.282,54|6.651,06|18.066,40|
+|302<br>92000|16099|SEI.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS||433,08|433,08|433,08||||433,08|
+|302<br>92000|21200|SEI.SEC.CC.Comunicat propietaris P.Can<br>Dachs|1.500,00|324,34|1.824,34|1.446,04|1.446,04|1.446,04||378,30|
+|302<br>92000|22000|SEI.SEC.CC.Material ordinari no<br>inventariable|22.000,00|2.700,00|24.700,00|27.216,57|26.210,99|24.706,20|1.504,79|-1.510,99|
+|302<br>92000|22001|SEI.SEC.CC.Premsa,revistes i anuncis|3.000,00||3.000,00|1.912,73|1.811,09|1.716,42|94,67|1.188,91|
+|302<br>92000|22003|SEI.SEC.Disseny|20.000,00||20.000,00|20.845,23|15.304,69|14.699,69|605,00|4.695,31|
+|302<br>92000|22004|SEI.SEC.CC.Anuncis a repercutir|1,00||1,00|1.451,29|1.451,29|1.451,29||-1.450,29|
+|302<br>92000|22005|SEI.SEC.Base de dades jurídiques|9.500,00|853,07|10.353,07|10.345,80|10.345,80|10.345,80||7,27|
+|302<br>92000|22201|SEI.SEC.Despeses serveis.Correus i<br>missatgers|17.550,00||17.550,00|15.370,87|15.370,87|12.650,61|2.720,26|2.179,13|
+|302<br>92000|22400|SEI.SEC.Despeses serveis.Primes asseg.<br>admin.|46.300,00||46.300,00|39.634,34|39.634,34|39.634,34||6.665,66|
+|302<br>92000|22401|SEI.SEC.Vehicles.Primes assegurances|8.400,00||8.400,00|5.192,88|5.192,88|5.192,88||3.207,12|
+|302<br>92000|22500|SEI.SEC.Tributs|100,00||100,00|100,00|100,00|100,00|||
+|302<br>92000|22602|SEI.SEC.Impremta|25.000,00|941,00|25.941,00|25.941,00|24.273,02|20.377,44|3.895,58|1.667,98|
+|302<br>92000|22603|SEI.SEC.CC.Publicacions diaris oficials|7.000,00||7.000,00|8.968,27|8.968,27|8.548,27|420,00|-1.968,27|
+|302<br>92000|22604|SEI.SEC.Desp.serveis.interven.i repres.<br>jurídiques|6.000,00|-667,09|5.332,91|1.270,51|1.270,51|1.270,51||4.062,40|
+|302<br>92000|22610|SEI.SEC.Indemnitzacions danys via pública i<br>altres|4.000,00|-324,34|3.675,66|561,96|561,96|561,96||3.113,70|
+|302<br>92000|22699|SEI.SEC.Conveni Xarxa d'Arxius Diputació|12.500,00||12.500,00|12.500,00|12.500,00|12.500,00|||
+|302<br>92000|22700|SEI.SEC.Neteja instal·lacions|434.164,15||434.164,15|423.035,94|387.810,11|352.584,28|35.225,83|46.354,04|
+|302<br>92000|22707|SEI.SEC.Servei de consultoria,assistència i<br>serveis|1.500,00|4.000,00|5.500,00|5.000,00|4.000,00||4.000,00|1.500,00|
+|302<br>92000|22709|SEI.SEC.Inventari.Elaboració|4.000,00|1.991,50|5.991,50|5.447,42|5.447,42|4.055,92|1.391,50|544,08|
+|302<br>92001|22612|SEI.SEC.Jutjat de Pau.Despeses<br>funcionament|4.000,00||4.000,00|62,78|62,78|62,78||3.937,22|
+|||**Suma**|9.675.440,58|503.918,46|10.179.359,04|9.245.343,47|8.971.683,06|8.575.102,50|396.580,56|1.207.675,98|
+
+<!-- pàgina 22 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_22_ 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|302<br>92002|22604|SEI.RRHH.Gestoria|9.600,00||9.600,00|9.220,20|9.220,20|9.220,20||379,80|
+|302<br>92002|22699|SEI.RRHH.Proves psicotècniques ISPC|400,00||400,00|164,00|164,00|164,00||236,00|
+|302<br>92002|22706|SEI.RRHH.Riscos laborals.Avaluació i<br>prevenció|15.000,00||15.000,00|13.942,60|13.942,60|13.942,60||1.057,40|
+|302<br>92002|22707|SEI.RRHH.Millores proposades del Pla de<br>PRL|5.000,00|4.719,00|9.719,00|9.622,74|4.782,74|63,74|4.719,00|4.936,26|
+|302<br>92002|23020|SEI.RRHH.Dietes personal municipal|3.000,00||3.000,00|1.320,90|1.320,90|1.261,15|59,75|1.679,10|
+|302<br>92002|23120|SEI.RRHH.Despeses locomoció|3.000,00|3.306,59|6.306,59|6.241,00|6.241,00|5.993,56|247,44|65,59|
+|302<br>92002|23300|SEI.RRHH.Indemnitz.assist.processos<br>selectius|2.000,00||2.000,00|679,42|679,42|570,74|108,68|1.320,58|
+|302<br>92003|14300|SEI.Altre personal.Substitucions|68.800,00|63.570,53|132.370,53|131.720,50|129.881,29|129.881,29||2.489,24|
+|302<br>92003|16000|SEI.Altre Personal.Substitucions.Seguretat<br>Social|30.000,00|13.204,49|43.204,49|42.407,94|42.407,94|36.676,00|5.731,94|796,55|
+|302<br>92004|16000|SEI.P.Laboral.Seguretat Social|9.700,00||9.700,00|9.612,86|9.612,86|8.820,43|792,43|87,14|
+|302<br>92500|12003|SEI.P.Funcionari.R.Bàsiques.Grup C1|29.654,52||29.654,52|29.654,52|24.167,98|24.167,98||5.486,54|
+|302<br>92500|12006|SEI.P.Funcionari.R.Bàsiques.Triennis|6.114,60||6.114,60|6.114,60|4.856,87|4.856,87||1.257,73|
+|302<br>92500|12099|SEI.P.Funcionari.Nadal 2012.Paga<br>extraordinària||949,68|949,68|949,68|949,68|949,68|||
+|302<br>92500|12100|SEI.P.Funcionari.R.Complementàries.CD|12.810,42||12.810,42|12.810,42|10.939,60|10.939,60||1.870,82|
+|302<br>92500|12101|SEI.P.Funcionari.R.Complementàries.CE|29.215,62|8.304,42|37.520,04|37.520,04|37.520,04|37.520,04|||
+|302<br>92500|13000|SEI.P.Laboral.R.Bàsiques.Subgrup C2|||||||||
+|302<br>92500|13002|SEI.P.laboral.R.Bàsiques.Triennis|||||||||
+|302<br>92500|13003|SEI.P.laboral.RC.CD|||||||||
+|302<br>92500|16000|SEI.P.Funcionari.Seguretat Social|14.000,00||14.000,00|12.996,68|12.996,68|11.340,43|1.656,25|1.003,32|
+|302<br>92500|16099|SEI.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS||121,56|121,56|121,56||||121,56|
+|302<br>92500|22699|SEI.SEC.Conveni Unió de consumidors|4.765,00||4.765,00|4.670,90|4.670,90|4.670,90||94,10|
+|303<br>92000|22200|TIC.CC.Comunicacions telefòniques|||||||||
+|303<br>92600|12004|SOC.TIC.P.Funcionari.R.Bàsiques.Grup C2|8.378,58||8.378,58|8.378,58|6.702,86|6.702,86||1.675,72|
+|303<br>92600|12006|SOC.TIC.P.Funcionari.R.Bàsiques.Triennis|250,26||250,26|250,26|200,20|200,20||50,06|
+|303<br>92600|12099|SOC.TIC.P.Funcionari.Nadal 2012.Paga<br>extraordinària||387,76|387,76|387,76|387,76|387,76|||
+|303<br>92600|12100|SOC.TIC.P.Funcionari.R.Complementàries.C<br>D|3.640,98||3.640,98|3.640,98|2.912,84|2.912,84||728,14|
+|303<br>92600|12101|SOC.TIC.P.Funcionari.R.Complementàries.C<br>E|8.403,50||8.403,50|8.403,50|6.722,80|6.722,80||1.680,70|
+|303<br>92600|13000|SOC.TIC.P.Laboral.R.Bàsiques.Grup A2|25.813,04|-9.040,56|16.772,48|16.772,48|14.952,34|14.952,34||1.820,14|
+|303<br>92600|13002|SOC.TIC.P.Laboral.R.Bàsiques.Triennis|3.302,40||3.302,40|3.302,40|2.705,69|2.705,69||596,71|
+|303<br>92600|13003|SOC.TIC.P.Laboral.R.Complementàries.CD|12.664,82||12.664,82|11.054,12|10.397,02|10.397,02||2.267,80|
+|||**Suma**|9.980.954,32|589.441,93|10.570.396,25|9.627.304,11|9.331.019,27|8.921.123,22|409.896,05|1.239.376,98|
+
+<!-- pàgina 23 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_23_ 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|303<br>92600|13004|SOC.TIC.P.Laboral.R.Complementàries.CE|24.906,14|5.363,81|30.269,95|30.269,95|30.269,95|30.269,95|||
+|303<br>92600|13006|SOC.TIC.P.Laboral.R.Bàsiques.Grup A1.<br>Promoció interna|1.800,84|9.040,56|10.841,40|7.912,12|7.912,12|7.912,12||2.929,28|
+|303<br>92600|16000|SOC.TIC.P.Funcionari.Seguretat Social|6.347,00||6.347,00|5.183,00|5.183,00|4.746,17|436,83|1.164,00|
+|303<br>92600|16001|SOC.TIC.P.Laboral.Seguretat Social|21.600,00||21.600,00|16.820,07|16.820,07|16.209,02|611,05|4.779,93|
+|303<br>92600|16099|SOC.TIC.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS||119,04|119,04|119,04||||119,04|
+|303<br>92600|20600|SOC.TIC.Renting maquinari|22.400,00|888,36|23.288,36|21.259,96|19.068,90|16.877,84|2.191,06|4.219,46|
+|303<br>92600|21600|SOC.TIC.Manteniment equips processos<br>informàtics|9.600,00|-888,36|8.711,64|7.574,61|7.574,61|7.145,42|429,19|1.137,03|
+|303<br>92600|21601|SOC.TIC.Manteniment maquinària,<br>instal.lacions tècniques|2.800,00||2.800,00|2.739,44|2.739,44|2.739,44||60,56|
+|303<br>92600|22000|SOC.TIC.Material oficina.Consumibles|15.200,00||15.200,00|12.097,21|12.097,21|8.047,33|4.049,88|3.102,79|
+|303<br>92600|22002|SOC.TIC.Material informàtic no inventariable|7.700,00|6.000,00|13.700,00|5.424,37|5.424,37|4.280,48|1.143,89|8.275,63|
+|303<br>92600|22200|SOC.TIC.Comunicacions telefòniques|79.500,00|-1.700,00|77.800,00|54.045,52|54.045,52|43.237,70|10.807,82|23.754,48|
+|303<br>92600|22699|SOC.TIC.Consorcis|1.800,00||1.800,00|1.753,95|1.753,95|1.753,95||46,05|
+|303<br>92600|22706|SOC.TIC.Estudis i treballs tècnics informàtics|103.979,00||103.979,00|105.745,08|105.745,08|97.174,65|8.570,43|-1.766,08|
+|303<br>92600|22707|SOC.TIC.Estudis i treballs tècnics programari<br>de gestió|31.500,00||31.500,00|36.471,22|36.471,22|34.331,19|2.140,03|-4.971,22|
+|303<br>92600|63300|SOC.TIC.ENS(EMAD-EME-EMM).Millores|4.050,00|15.000,00|19.050,00|17.481,07|17.481,07|17.481,07||1.568,93|
+|303<br>92600|63600|SOC.TIC.Ordinadors i altre<br>maquinari.Adquisició|30.000,00|12.700,00|42.700,00|41.817,40|41.750,17|40.467,64|1.282,53|949,83|
+|303<br>92600|63700|SOC.TIC.Dependències<br>municipals.Interconnexió.Millora|13.000,00||13.000,00|12.907,35|12.808,37|12.808,37||191,63|
+|303<br>92600|64100|SOC.TIC.Office.Actualització|10.000,00||10.000,00|10.000,00|10.000,00|10.000,00|||
+|303<br>92600|64101|SOC.TIC.Programari.Adquisició|4.000,00|8.000,00|12.000,00|227,75|227,75||227,75|11.772,25|
+|304<br>24100|13000|PCT.TRE.P.Laboral.R.Bàsiques.Grup A2|25.813,04||25.813,04|25.813,04|25.749,11|25.749,11||63,93|
+|304<br>24100|13002|PCT.TRE.P.Laboral.R.Bàsiques.Triennis|3.743,52||3.743,52|3.743,52|3.734,25|3.734,25||9,27|
+|304<br>24100|13003|PCT.TRE.P.Laboral.R.Complementàries.CD|11.054,12||11.054,12|11.054,12|11.027,80|11.027,80||26,32|
+|304<br>24100|13004|PCT.TRE.P.Laboral.R.Complementàries.CE|18.229,40|28,06|18.257,46|18.257,46|18.257,46|18.257,46|||
+|304<br>24100|13100|PCT.TRE.P.Laboral.Eventual.Plans<br>Ocupació|110.000,00|158.961,94|268.961,94|266.203,61|226.808,63|226.808,63||42.153,31|
+|304<br>24100|16000|PCT.TRE.P.Laboral.Seguretat Social|18.600,00|58,64|18.658,64|18.658,64|18.658,64|17.111,60|1.547,04||
+|304<br>24100|22610|TRE.Nous projectes|8.000,00||8.000,00|4.080,00|4.080,00||4.080,00|3.920,00|
+|304<br>24100|22611|TRE.Foment ocupació|8.000,00||8.000,00|7.310,00|7.310,00|7.310,00||690,00|
+|304<br>24101|16000|PCT.TRE.P.Laboral.Eventual.Plans<br>Ocupació.Seguretat Social|40.000,00|52.000,00|92.000,00|80.842,75|80.842,75|72.510,03|8.332,72|11.157,25|
+|304<br>24102|22709|<br>TRE.Plans Extraordinaris Ocupació|5.000,00||5.000,00|1.979,07|1.979,07||1.979,07|3.020,93|
+|304<br>24104|22699|TRE.Gencat.Projectes innovadors|||||||||
+|||**Suma**|10.619.577,38|855.013,98|11.474.591,36|10.455.095,43|10.116.839,78|9.659.114,44|457.725,34|1.357.751,58|
+
+<!-- pàgina 24 -->
+
+_Data obtenció_ 
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_24_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|304<br>24105|22699|TRE.DIBA.Accions catàleg 2014|||||||||
+|304<br>24106|22699|TRE.Gencat.Treball i Formació|3.000,00||3.000,00|1.670,40|1.670,40|1.670,40||1.329,60|
+|304<br>24107|22699|TRE.Gencat.Programes col·laboració<br>social.Formació|1.200,00||1.200,00|||||1.200,00|
+|304<br>43000|13000|PCT.P.Laboral.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|304<br>43000|13002|PCT.P.Laboral.R.Bàsiques.Triennis|1.403,82||1.403,82|1.403,82|1.403,82|1.403,82|||
+|304<br>43000|13003|PCT.P.laboral.R.Complementàries.CD|5.527,06||5.527,06|5.527,06|5.527,06|5.527,06|||
+|304<br>43000|13004|PCT.P.Laboral.R.Complementàries.CE|9.114,70||9.114,70|9.114,70|9.114,70|9.114,70|||
+|304<br>43000|16000|PCT.P.Laboral.Seguretat Social|9.500,00|1.659,65|11.159,65|9.569,45|9.569,45|8.771,37|798,08|1.590,20|
+|304<br>43000|21500|PCT.TUR.Manteniment cases miniatura|1.500,00||1.500,00|1.488,30|1.488,30|1.488,30||11,70|
+|304<br>43000|22000|PCT.TUR.Promoció.Material|1.000,00||1.000,00|||||1.000,00|
+|304<br>43000|22100|PCT.TUR.Can Raspall.Subministres|||||||||
+|304<br>43000|22606|PCT.TUR.Termalisme.Campanya|1.000,00||1.000,00|||||1.000,00|
+|304<br>43000|22608|PCT.TUR.Fires|500,00||500,00|859,08|859,08|859,08||-359,08|
+|304<br>43000|22609|PCT.TUR.Corpus.Campanya|11.500,00|-302,50|11.197,50|10.970,34|10.970,34|9.110,40|1.859,94|227,16|
+|304<br>43000|46700|PCT.TUR.Consorcis i Convenis|3.850,66||3.850,66|3.450,66|2.000,00|2.000,00||1.850,66|
+|304<br>43000|63201|PCT.TUR.Can Raspall.Centre Visistants|||||||||
+|304<br>43001|13000|PCT.TUR.P.Laboral.R.Bàsiques.Grup C1|9.884,84||9.884,84|9.884,84|9.884,84|9.884,84|||
+|304<br>43001|13002|PCT.TUR.P.Laboral.R.Bàsiques.Triennis|1.501,56||1.501,56|1.501,56|1.501,56|1.501,56|||
+|304<br>43001|13003|PCT.TUR.P.Laboral.R.Complementàries.CD|4.584,16||4.584,16|4.584,16|4.584,16|4.584,16|||
+|304<br>43001|13004|PCT.TUR.P.Laboral.R.Complementàries.CE|10.427,48||10.427,48|10.427,48|10.427,48|10.427,48|||
+|304<br>43001|16000|PCT.TUR.P.Laboral.Seguretat Social|8.700,00|837,36|9.537,36|8.813,77|8.813,77|8.090,18|723,59|723,59|
+|304<br>43110|22299|PCT.COI.Altres despeses en comunicacions.||||165,00|165,00|165,00||-165,00|
+|304<br>43110|22601|PCT.COI.Atencions protocol·làries i<br>representatives.||||136,74|136,74|136,74||-136,74|
+|304<br>43110|22602|PCT.COI.Publicitat i propaganda.||||2.802,02|2.802,02|2.729,42|72,60|-2.802,02|
+|304<br>43110|22606|PCT.COI.Reunions, conferències i cursos.||||1.258,00|1.258,00|1.258,00||-1.258,00|
+|304<br>43110|22608|PCT.COI.Campanya Nadal|8.000,00|302,50|8.302,50|11.205,65|582,50|280,00|302,50|7.720,00|
+|304<br>43110|22610|PCT.COI.Dinamització comercial|14.000,00||14.000,00|15.251,29|15.251,29|11.191,29|4.060,00|-1.251,29|
+|304<br>43110|22611|PCT.COI.Catalunya Emprèn|8.000,00||8.000,00|5.196,60|5.196,60|5.196,60||2.803,40|
+|304<br>43110|22612|PCT.COI.Promoció mercat no sedentari|400,00||400,00|447,70|447,70||447,70|-47,70|
+|304<br>43110|22613|PCT.COI.Fira botifarra|15.000,00||15.000,00|19.946,23|19.929,81|19.929,81||-4.929,81|
+|304<br>43110|22614|PCT.COI.Nadal.Llums|12.000,00|3.524,51|15.524,51|16.359,97||||15.524,51|
+|304<br>43110|22616|PCT.COI.Promoció i desenvolupament<br>econòmic|14.000,00||14.000,00|1.246,76|1.246,76|1.246,76||12.753,24|
+|304<br>43110|48006|PCT.COI.ASIC/Aprop SQ.Subvenció|8.000,00||8.000,00|8.000,00|8.000,00||8.000,00||
+|||**Suma**|10.796.078,18|861.035,50|11.657.113,68|10.629.283,53|10.262.577,68|9.788.587,93|473.989,75|1.394.536,00|
+
+<!-- pàgina 25 -->
+
+_10/10/2016 8:41:49AM_ 
+
+# **Ajuntament de La Garriga** 
+
+# **(2015)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+_25_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|304<br>43300|47000|PCT.COI.Ajusts emprenedors i empreses<br>contractació|15.000,00||15.000,00|||||15.000,00|
+|401<br>15000|12003|URB.P.Funcionari.R.Bàsiques.Grup C1|9.884,84|-4.431,02|5.453,82|5.453,82|5.161,58|5.161,58||292,24|
+|401<br>15000|12006|URB.P.funcionari.R.Bàsiques.Triennis|1.551,48|-228,03|1.323,45|1.323,45|790,01|790,01||533,44|
+|401<br>15000|12099|URB.P.Funcionari.Nadal 2012.Paga<br>extraordinària||2.217,46|2.217,46|2.217,46|2.217,46|2.217,46|||
+|401<br>15000|12100|URB.P.Funcionari.R.Complementàries.CD|4.270,14|-1.123,77|3.146,37|3.146,37|2.262,90|2.262,90||883,47|
+|401<br>15000|12101|URB.P.Funcionari.R.Complementàries.CE|9.738,54|-2.596,94|7.141,60|7.141,60|6.694,82|6.694,82||446,78|
+|401<br>15000|13000|URB.P.Laboral.R.Bàsiques.Subgrup C2|||||||||
+|401<br>15000|13002|URB.P.laboral.R.Bàsiques.Triennis|||||||||
+|401<br>15000|13003|URB.P.Laboral.R.Complementàries.CD|||||||||
+|401<br>15000|13004|URB.P.Laboral.R.Complementàries.CE|||||||||
+|401<br>15000|16000|URB.P.Funcionari.Seguretat Social|7.600,00||7.600,00|5.103,76|5.103,76|5.103,76||2.496,24|
+|401<br>15000|16099|URB.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+|401<br>15000|48017|URB.Subvenció Ventades||5.000,00|5.000,00|||||5.000,00|
+|401<br>15100|12000|URB.P.Funcionari.R.Bàsiques.Grup A1|14.677,32||14.677,32|14.677,32|14.677,32|14.677,32|||
+|401<br>15100|12001|URB.P.Funcionari.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|401<br>15100|12003|URB.P.Funcionari.R.Bàsiques.Grup C1|8.567,19||8.567,19|8.567,19|8.157,84|8.157,84||409,35|
+|401<br>15100|12006|URB.P.Funcionari.R.Bàsiques.Triennis|8.192,36||8.192,36|8.192,36|8.013,79|8.013,79||178,57|
+|401<br>15100|12100|URB.P.Funcionari.R.Complementàries.CD|17.388,87||17.388,87|17.388,87|17.212,62|17.212,62||176,25|
+|401<br>15100|12101|URB.P.Funcionari.R.Complementàries.CE|37.562,21|1.424,28|38.986,49|38.986,49|38.986,49|38.986,49|||
+|401<br>15100|13000|URB.P.Laboral.R.Bàsiques.Grup A1|14.677,32||14.677,32|14.677,32|14.533,23|14.533,23||144,09|
+|401<br>15100|13002|URB.P.Laboral.R.Bàsiques.Triennis|4.086,79||4.086,79|4.086,79|3.876,35|3.876,35||210,44|
+|401<br>15100|13003|URB.P.Laboral.R.Complementàries.CD|12.664,82||12.664,82|12.664,82|12.598,71|12.598,71||66,11|
+|401<br>15100|13004|URB.P.Laboral.R.Complementàries.CE|29.189,16||29.189,16|29.189,16|29.029,17|29.029,17||159,99|
+|401<br>15100|13005|URH.P.Laboral.Inc.Rend.C.Productivitat|1.800,00||1.800,00|1.800,00|1.800,00|1.800,00|||
+|401<br>15100|13006|URB.P.Laboral.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|401<br>15100|15000|URH.P.Funcionari.Inc.Rend.C.Productivitat|1.800,00|1.400,00|3.200,00|3.200,00|3.200,00|3.200,00|||
+|401<br>15100|16000|URB.P.Funcionari.Seguretat Social|26.900,00||26.900,00|26.457,11|26.457,11|24.218,35|2.238,76|442,89|
+|401<br>15100|20200|URB.HAB.Polítiques d'habitatge|10.000,00||10.000,00|||||10.000,00|
+|401<br>15100|22100|URB.Cases dels mestres.Energía elèctrica|||||||||
+|401<br>15100|22102|URB.Cases dels mestres.Gas|||||||||
+|401<br>15100|22700|Neteja habitatges||||153,67|153,67||153,67|-153,67|
+|401<br>15100|22706|URB.Els Tremolencs.Estudis i treballs<br>tècnics|||||||||
+|401<br>15101|16000|URB.P.Laboral.Seguretat Social|24.850,00||24.850,00|16.192,94|16.192,94|14.116,52|2.076,42|8.657,06|
+|||**Suma**|11.082.292,26|862.697,48|11.944.989,74|10.875.717,07|10.505.510,49|10.027.051,89|478.458,60|1.439.479,25|
+
+<!-- pàgina 26 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+_26_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|401|15210|22706|URB.HAB.Projecte habitatge social|47.380,00|-19.000,00|28.380,00|6.924,83|6.924,83||6.924,83|21.455,17|
+|401|15210|48001|URB.HAB.Foment del lloguer d'habitatges|15.000,00||15.000,00|||||15.000,00|
+|401|15212|61900|URB.Església la doma.Rehabilitació coberta||10.468,00|10.468,00|||||10.468,00|
+|401|15220|48000|URB.HAB.Foment de la rehabilitació<br>d'habitatges|10.000,00|-1.000,00|9.000,00|||||9.000,00|
+|401|15220|61900|URB.Església la Doma.Rehabilitació coberta|41.872,00||41.872,00|41.872,00|4.931,70||4.931,70|36.940,30|
+|401|15320|21000|URB.Junta de compensació.Can<br>Terrés.Manteniment vials|||||||||
+|402|13200|20400|Arrendaments de material de transport.|||||||||
+|402|16210|22610|MED.GR.Servei de deixalleria i tractament de<br>residus|75.200,00||75.200,00|68.891,40|68.891,40|68.690,32|201,08|6.308,60|
+|402|16210|22611|MED.GR.Servei de recollida selectiva i<br>tractament de residus|60.400,00||60.400,00|42.201,60|42.201,60|42.078,40|123,20|18.198,40|
+|402|16210|22612|MED.GR.Tractament de la fracció orgànica|52.000,00||52.000,00|48.843,52|44.686,81|40.570,50|4.116,31|7.313,19|
+|402|16210|22613|MED.GR.Tractament de la fracció rebuig<br>(abocador)|280.000,00||280.000,00|261.568,33|240.781,25|220.313,03|20.468,22|39.218,75|
+|402|16210|22614|MED.GR.Quota adhesió Consorci Gestió<br>Residus Vallès Oriental|50.400,00||50.400,00|46.120,32|46.120,32|45.985,68|134,64|4.279,68|
+|402|16210|22700|MED.Servei de gestió de residus municipals|552.000,00||552.000,00|548.785,21|497.260,25|448.412,01|48.848,24|54.739,75|
+|402|16210|22709|MED.Recollida porta a porta paper/cartró<br>comercial|30.450,00||30.450,00|26.824,55|23.029,38|20.935,80|2.093,58|7.420,62|
+|402|17000|12003|MED.P.Funcionari.R.Bàsiques.Grup C1|9.884,84|2.485,49|12.370,33|12.370,33|12.370,33|12.370,33|||
+|402|17000|12006|MED.P.Funcionari.R.Bàsiques.Triennis|1.365,79|379,02|1.744,81|1.744,81|1.744,81|1.744,81|||
+|402|17000|12099|MED.P.Funcionari.Nadal 2012.Paga<br>extraordinària||450,96|450,96|450,96|450,96|450,96|||
+|402|17000|12100|MED.P.Funcionari.R.Complementàries.CD|4.270,14|1.219,76|5.489,90|5.489,90|5.489,90|5.489,90|||
+|402|17000|12101|MED.P.Funcionari.R.Complementàries.CE|9.738,54|2.448,24|12.186,78|12.186,78|12.186,78|12.186,78|||
+|402|17000|13000|MED.P.Laboral.R.Bàsiques.Grup A2|12.906,52||12.906,52|12.906,52|12.906,52|12.906,52|||
+|402|17000|13002|MED.P.Laboral.R.Bàsiques.Triennis|1.871,76||1.871,76|1.871,76|1.871,76|1.871,76|||
+|402|17000|13003|MED.P.Laboral.R.Complementàries.CD|5.527,06||5.527,06|5.527,06|5.527,06|5.527,06|||
+|402|17000|13004|MED.P.Laboral.R.Complementàries.CE|10.805,62||10.805,62|10.805,62|10.805,62|10.805,62|||
+|402|17000|16000|MED.P.Funcionari.Seguretat Social|6.450,00|2.360,29|8.810,29|8.810,29|8.810,29|7.723,50|1.086,79||
+|402|17000|16099|MED.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+|402|17000|46700|MED.Consorci Defensa del Besòs|200,00||200,00|||||200,00|
+|402|17001|16000|MED.P.Laboral.Seguretat Social|10.300,00||10.300,00|10.224,72|10.224,72|9.372,66|852,06|75,28|
+|402|17100|21000|MED.Verd urbà.Manteniment|300.000,00||300.000,00|202.652,46|195.792,27|152.642,93|43.149,34|104.207,73|
+|402|17100|22706|Estudis i treballs tècnics.||||3.146,00|3.146,00|2.541,00|605,00|-3.146,00|
+|402|17100|61900|MED.Ventades.Zones verdes.Millores||10.000,00|10.000,00|9.982,50|9.982,50||9.982,50|17,50|
+||||**Suma**|12.670.314,53|872.509,24|13.542.823,77|12.265.918,54|11.771.647,55|11.149.671,46|621.976,09|1.771.176,22|
+
+<!-- pàgina 27 -->
+
+_Data obtenció_ 
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_27_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|402<br>17210|21000|MED.Manteniment llera del riu|50.000,00||50.000,00|47.339,46|38.521,23|25.952,08|12.569,15|11.478,77|
+|402<br>17210|22111|Sumin. de recanvis de maquinària, utillatge i<br>elemtos tpte.|||||||||
+|402<br>17210|22112|Sumin. de material electrònic, elèctric i de<br>telecomunic.||||7,68|7,68|7,68||-7,68|
+|402<br>17210|22300|MED.Transports||||1.743,50|1.743,50|1.743,50||-1.743,50|
+|402<br>17210|22602|MED.Sensibilització ambiental|12.000,00||12.000,00|9.062,09|9.062,09|5.354,25|3.707,84|2.937,91|
+|402<br>17210|22609|Activitats culturals i esportives||||520,30|520,30|520,30||-520,30|
+|402<br>17210|22610|MED.Projecte Euronet 50/50|1.000,00||1.000,00|402,30|402,30|402,30||597,70|
+|402<br>17210|22615|MED.Horts urbans.Manteniment|7.500,00||7.500,00|3.417,95|3.417,95|3.417,95||4.082,05|
+|402<br>17210|22706|Estudis i treballs tècnics.||||2.003,76|2.003,76|551,76|1.452,00|-2.003,76|
+|402<br>17210|48006|MED.Projecte Euronet 50/50|200,00||200,00|||||200,00|
+|403<br>13200|63200|VPU.Policia.Millora dependències||39.800,00|39.800,00|39.610,80|39.610,77|39.610,77||189,23|
+|403<br>13400|60900|VPU.VP.Aparcament Fournier.Adequació|||||||||
+|403<br>15200|63200|VPU.Rehabilitació casa dels mestres||19.000,00|19.000,00|12.379,89||||19.000,00|
+|403<br>15300|61900|ATS.VPU.Vies públiques.Pavimentació||185.000,00|185.000,00|||||185.000,00|
+|403<br>15300|63900|VPU.Via pública.Millora mobilitat||6.300,00|6.300,00|1.673,43|1.673,43|1.673,43||4.626,57|
+|403<br>15320|12000|VPU.VP.P.Funcionari.R.Bàsiques.Grup A1|16.045,32||16.045,32|16.045,32|14.677,32|14.677,32||1.368,00|
+|403<br>15320|12001|VPU.VP.P.Funcionari.R.bàsiques.Grup A2|32.266,30|-8.854,28|23.412,02|23.412,02|20.914,60|20.914,60||2.497,42|
+|403<br>15320|12006|VPU.VP.P.Funcionari.R.Bàsiques.Triennis|6.937,08|-532,78|6.404,30|6.404,30|6.404,30|6.404,30|||
+|403<br>15320|12099|VPU.UOS.P.funcionari.Nadal 2012.Paga<br>extraordinària||2.849,54|2.849,54|2.849,54|2.849,54|2.849,54|||
+|403<br>15320|12100|VPU.VP.P.Funcionari.R.Complementàries.C<br>D|20.955,41|-1.329,15|19.626,26|19.626,26|16.130,19|16.130,19||3.496,07|
+|403<br>15320|12101|VPU.VP.P.Funcionari.R.Complementàries.C<br>E|45.346,35|-2.598,58|42.747,77|41.547,77|39.480,69|39.480,69||3.267,08|
+|403<br>15320|13000|VPU.P.Laboral.R.Bàsiques.Grup C2|8.378,58|0,14|8.378,72|8.378,72|8.378,72|8.378,72|||
+|403<br>15320|13002|VPU.P.Laboral.R.Bàsiques.Triennis|875,91||875,91|875,91|875,88|875,88||0,03|
+|403<br>15320|13003|VPU.P.Laboral.R.Complementàries.CD|3.640,98|0,14|3.641,12|3.641,12|3.641,12|3.641,12|||
+|403<br>15320|13004|VPU.P.Laboral.R.Complementàries.CE|7.653,66|0,14|7.653,80|7.653,80|7.653,80|7.653,80|||
+|403<br>15320|13005|VPU.P.Laboral.R.Complementàries.Altres<br>complements|2.543,17|0,05|2.543,22|2.543,22|2.543,22|2.543,22|||
+|403<br>15320|13006|VPU.UOS.P.laboral.R.Bàsiques.Grup E|||||||||
+|403<br>15320|15000|VPU.VP.P.Funcionari.Inc.Rendiment.C.Prod<br>uctivitat|11.648,76||11.648,76|11.648,76|11.584,04|11.584,04||64,72|
+|403<br>15320|15001|VPU.UOS.P.laboral.Incentius Rendiment.CP|||||||||
+|403<br>15320|16000|VPU.VP.P.Funcionari.Seguretat Social|34.500,00|-15.610,70|18.889,30|9.128,64|9.128,64|6.908,64|2.220,00|9.760,66|
+|403<br>15320|16099|VPU.UOS.P.Funcionari.Nadal 2012.Paga<br>extraordinària.SS|||||||||
+|||**Suma**|12.931.806,05|1.096.533,76|14.028.339,81|12.537.835,08|12.012.872,62|11.370.947,54|641.925,08|2.015.467,19|
+
+<!-- pàgina 28 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+_28_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|403<br>15320<br>20200|VPU.Parquing Fournier.Lloguer|8.784,60||8.784,60|7.986,00|7.972,00|7.308,50|663,50|812,60|
+|403<br>15320<br>20300|VPU.Arrendaments de maquinària,<br>instal·lacions i utillatge||||10.589,92|10.589,92|10.589,92||-10.589,92|
+|403<br>15320<br>20400|Arrendaments de material de transport.||||2.081,20|2.081,20|2.081,20||-2.081,20|
+|403<br>15320<br>21000|VPU.VP.Vials.Manteniment|16.000,00|29.000,00|45.000,00|37.697,74|37.697,74|35.072,04|2.625,70|7.302,26|
+|403<br>15320<br>21001|VPU.VP.Material obra.Subministrament|25.000,00|10.000,00|35.000,00|39.347,00|35.543,44|32.824,79|2.718,65|-543,44|
+|403<br>15320<br>21002|VPU.VP.Material via<br>pública.Subministrament|20.000,00|30.000,00|50.000,00|54.002,03|53.827,16|53.762,98|64,18|-3.827,16|
+|403<br>15320<br>21003|VPU.VP.Material pintura.Subministrament|15.000,00|10.000,00|25.000,00|22.421,21|19.772,94|16.794,82|2.978,12|5.227,06|
+|403<br>15320<br>21200|VPU.DM.Reparac.mantenim.i<br>conserv.edificis i altres constr.|||||||||
+|403<br>15320<br>21300|VPU.DM.Instal·lacions dependències<br>m.Manteniment|121.200,00|71.383,28|192.583,28|137.400,03|96.260,16|86.467,47|9.792,69|96.323,12|
+|403<br>15320<br>21301|VPU,VP.Maquinària.Manteniment|4.500,00||4.500,00|1.778,11|1.778,11|1.684,94|93,17|2.721,89|
+|403<br>15320<br>21302|VPU.DM.Alarmes.Manteniment|6.000,00||6.000,00|9.177,97|9.135,74|7.535,27|1.600,47|-3.135,74|
+|403<br>15320<br>21303|VPU.DM.Extintors.Manteniment|8.000,00||8.000,00|10.769,30|10.769,30|7.141,74|3.627,56|-2.769,30|
+|403<br>15320<br>21304|VPU.DM.Manteniment dependències<br>municipals|47.609,52|30.018,07|77.627,59|86.814,74|81.368,56|65.925,34|15.443,22|-3.740,97|
+|403<br>15320<br>21305|VPU.DM.Ascensors.Manteniment|18.000,00||18.000,00|12.453,43|11.834,02|11.834,02||6.165,98|
+|403<br>15320<br>21400|VPU.UOS.Vehicles.Manteniment|14.000,00|20.000,00|34.000,00|18.022,92|18.022,92|17.000,34|1.022,58|15.977,08|
+|403<br>15320<br>21501|VPU.VP.Jocs infantils.Manteniment|11.000,00||11.000,00|15.255,70|15.255,68|14.290,10|965,58|-4.255,68|
+|403<br>15320<br>21900|VPU.VP.Material ferreteria.Subministrament|7.000,00||7.000,00|6.408,40|2.804,42|1.860,33|944,09|4.195,58|
+|403<br>15320<br>22100|VPU.UOS.Magatzem.Energia elèctrica|||||||||
+|403<br>15320<br>22103|VPU.UOS.Vehicles.Carburants|15.689,45|493,90|16.183,35|16.183,35|13.555,53|11.629,47|1.926,06|2.627,82|
+|403<br>15320<br>22104|VPU.UOS.Vestuari|8.500,00|3.000,00|11.500,00|8.135,32|7.767,72|7.748,65|19,07|3.732,28|
+|403<br>15320<br>22199|VPU.Altres subministraments.||||161,91|161,91|161,91||-161,91|
+|403<br>15320<br>22501|Tributs de les Comunitats Autònomes.|||||||||
+|403<br>15320<br>22699|VPU.UOS.Altres despeses diverses|7.800,00||7.800,00|3.200,07|3.200,07|2.823,76|376,31|4.599,93|
+|403<br>15320<br>22706|VPU.Estudis i treballs tècnics.||||14.139,50|1.149,50|1.149,50||-1.149,50|
+|403<br>15320<br>60900|ATS.VPU.Urb.Pg.Congost (tram<br>Cogul-Camp Cirés)||35.094,84|35.094,84|35.094,84|32.175,13|32.175,13||2.919,71|
+|403<br>15320<br>60901|ATS.VPU.Urb.Pg.Congost (alçada Camí Ral)||46.437,73|46.437,73|||||46.437,73|
+|403<br>15320<br>60902|ATS.VPU.Urb.Ronda Carril (tram<br>Caselles-Mina)||13.241,86|13.241,86|||||13.241,86|
+|403<br>15320<br>61900|ATS.VPU.Centre.Millora accessibilitat||378.154,04|378.154,04|2.117,50|2.117,50|2.117,50||376.036,54|
+|403<br>15320<br>61901|ATS.VPU.Senyaltizació municipi||116.306,47|116.306,47|111.176,08|111.176,08|111.176,08||5.130,39|
+|403<br>15320<br>61902|ATS.VPU.Pas sota C17.Tremolencs.Millora<br>accessibilitat|||||||||
+|403<br>15320<br>61904|ATS.VPU.Arbrat.Replantació|||||||||
+||**Suma**|13.285.889,62|1.889.663,95|15.175.553,57|13.200.249,35|12.598.889,37|11.912.103,34|686.786,03|2.576.664,20|
+
+<!-- pàgina 29 -->
+
+_Data obtenció_ 
+
+_10/10/2016 8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_29_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|403<br>15320|61906|VPU.VP.Diversos vials.Reasfaltat|||||||||
+|403<br>15320|61907|ATS.VPU.Accessibilitats diverses<br>zones.Millora||100.000,00|100.000,00|92.000,00|92.000,00|92.000,00||8.000,00|
+|403<br>15320|63301|VPU.DM.Millores instal·lacions.Reducció<br>consum energètic||13.996,17|13.996,17|13.996,17|13.996,17|13.996,17|||
+|403<br>15320|63400|ATS.VPU.Reposició Vehicles UOS||96.679,00|96.679,00|16.323,00|16.323,00||16.323,00|80.356,00|
+|403<br>15320|63900|VPU.VP.Els Tremolencs.Obres emergència||47.823,31|47.823,31|47.823,31|47.823,31|47.823,31|||
+|403<br>15321|12004|VPU.UOS.P.Funcionari.R.Bàsiques.Grup C2|8.378,58||8.378,58|8.378,58|8.039,01|8.039,01||339,57|
+|403<br>15321|12005|VPU.UOS.P.Funcionari.R.Bàsiques.Grup E|15.357,16||15.357,16|15.357,16|15.357,16|15.357,16|||
+|403<br>15321|12006|VPU.UOS.P.Funcionari.R.Bàsiques.Triennis|5.546,82||5.546,82|5.546,82|5.445,39|5.445,39||101,43|
+|403<br>15321|12100|VPU.UOS.P.Funcionari.R.Complementàries.<br>CD|10.924,34||10.924,34|10.924,34|10.726,05|10.726,05||198,29|
+|403<br>15321|12101|VPU.UOS.P.Funcionari.R.Complementàries.<br>CE|29.283,66|608,93|29.892,59|29.892,59|29.892,59|29.892,59|||
+|403<br>15321|12103|VPU.UOS.P.Funcionari.R.Compleemntàries.<br>Altres complements|16.250,64||16.250,64|16.250,64|15.886,53|15.886,53||364,11|
+|403<br>15321|13000|VPU.UOS.P.Laboral.R.Bàsiques.Grup C2|50.271,48|-4.234,70|46.036,78|46.036,78|46.036,78|46.036,78|||
+|403<br>15321|13002|VPU.UOS.P.Laboral.R.Bàsiques.Triennis|8.970,86|-1.005,20|7.965,66|7.965,66|7.965,66|7.965,66|||
+|403<br>15321|13003|VPU.UOS.P.laboral.R.Complementàries.CD|33.896,52|-1.890,80|32.005,72|32.005,72|32.005,72|32.005,72|||
+|403<br>15321|13004|VPU.UOS.P.Laboral.R.Complementàries.CE|89.955,60|9.170,96|99.126,56|99.126,56|99.126,56|99.126,56|||
+|403<br>15321|13005|VPU.UOS.P.Laboral.R.Complementàries.Altr<br>es complements|17.486,35|-988,36|16.497,99|16.497,99|16.283,48|16.283,48||214,51|
+|403<br>15321|13006|<br>VPU.UOS.P.Laboral.R.Bàsiques.Grup E|30.804,96||30.804,96|30.804,96|30.579,31|30.579,31||225,65|
+|403<br>15321|15000|VPU.UOS.P.Funcionari.Incentius<br>rendiment.CP|4.544,40|1.500,00|6.044,40|6.044,40|5.847,80|5.847,80||196,60|
+|403<br>15321|15001|VPU.UOS.P.Laboral.Incentius Rendiment.CP|15.477,60||15.477,60|15.477,60|13.752,56|13.752,56||1.725,04|
+|403<br>15321|16000|VPU.UOS.P.Laboral.Seguretat Social|86.500,00|-4.900,11|81.599,89|81.392,75|81.392,75|75.840,22|5.552,53|207,14|
+|403<br>15322|16000|VPU.UOS.P.Funcionari.Seguretat Social|31.600,00|16.050,60|47.650,60|47.657,96|47.657,96|45.016,92|2.641,04|-7,36|
+|403<br>15323|16000|VPU.P.Laboral.Seguretat Social|7.600,00|503,00|8.103,00|8.103,00|8.103,00|7.427,75|675,25||
+|403<br>16100|21000|VPU.SU.Clavegueram.Manteniment|43.430,00||43.430,00|29.517,75|28.930,84|28.144,17|786,67|14.499,16|
+|403<br>16100|22101|ATS.Consums municipals<br>aigua/compensació ACA|18.800,00|6.000,00|24.800,00|21.676,42|21.676,42|21.676,42||3.123,58|
+|403<br>16100|60900|ATS.VPU.Barri Gallicant.Sistema<br>sanejament.Depuradora||77.352,58|77.352,58|74.014,55|47.666,54|3.026,00|44.640,54|29.686,04|
+|403<br>16210|22710|VPU.SU.Residus voluminosos.Reciclatge|35.350,00|-10.000,00|25.350,00|21.751,94|17.496,04|13.066,96|4.429,08|7.853,96|
+|403<br>16300|22700|VPU.SU.Neteja viària|474.700,00|-25.000,00|449.700,00|449.026,44|411.607,57|411.607,57||38.092,43|
+|403<br>16300|63200|ATS.VPU.UOS.Magatzem.Seguretat i<br>Salut.Adequacions|||||||||
+|403<br>16400|21200|VPU.DM.Cementiris.Manteniment|9.500,00||9.500,00|7.177,77|7.177,77|6.423,25|754,52|2.322,23|
+|403<br>16400|22100|VPU.DM.Cementiris.Energia elèctrica|||||||||
+|||**Suma**|14.330.518,59|2.211.329,33|16.541.847,92|14.451.020,21|13.777.685,34|13.015.096,68|762.588,66|2.764.162,58|
+
+<!-- pàgina 30 -->
+
+_10/10/2016_ 
+
+_8:41:49AM_ 
+
+**Ajuntament de La Garriga** 
+
+_30_ 
+
+_Data obtenció_ 
+
+# **(2015)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICACIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|403|16400<br>61900|ATS.VPU.Mur cementiri vell.Reparació|||||||||
+|403|16500<br>21900|VPU.SU.Semàfors.Manteniment|7.000,00||7.000,00|2.640,69|2.640,69|2.471,29|169,40|4.359,31|
+|403|16500<br>22112|VPU.SU.Enllumenat públic.Manteniment|44.440,00|30.000,00|74.440,00|47.710,98|29.385,68|26.911,81|2.473,87|45.054,32|
+|403|16500<br>22699|VPU.SU.Enllumenat públic.Legalitzacions|8.000,00||8.000,00|638,28|638,28|638,28||7.361,72|
+|403|16500<br>63300|VPU.SU.Enllumenat públic muniicpal,Millora||102.688,56|102.688,56|102.688,56|102.665,14|102.665,14||23,42|
+|403|16500<br>63900|ATS.VPU.GENCAT.PUOSC.Enllumenat<br>públic.Modernització|250.000,00||250.000,00|250.000,00|3.569,50|3.569,50||246.430,50|
+|403|16500<br>63901|ATS.VPU.Eficiència energètica.Enllumenat<br>públic.Millora||50.000,00|50.000,00|49.760,98|49.760,98|49.760,98||239,02|
+|403|16501<br>22100|VPU.SU.Enllumenat públic.Energia elèctrica|436.984,80||436.984,80|302.103,50|267.154,65|233.386,94|33.767,71|169.830,15|
+|403|16501<br>22198|VPU.SU.Energia.Representació|600,00||600,00|525,25|525,25|525,25||74,75|
+|403|16501<br>22199|VPU.SU.Energia elèctrica.Instal·lacions<br>provisionals|9.000,00||9.000,00|13.164,93|13.164,93|13.164,93||-4.164,93|
+|403|16501<br>22799|VPU.Altres treballs realitzats per altres<br>empreses i profes.||||5.851,14|5.851,14|5.849,25|1,89|-5.851,14|
+|403|32300<br>63300|VPU.Substitució caldera dependencia<br>municipal (centre educat||68.900,00|68.900,00|||||68.900,00|
+|403|33210<br>63300|Biblioteca.Millora climatització||29.500,00|29.500,00|29.463,23|29.463,23|29.463,23||36,77|
+|403|33300<br>63300|VPU.Teatre Municipal.Susbtitució maquinària<br>climatització||72.500,00|72.500,00|54.374,68||||72.500,00|
+|403|33600<br>63200|VPU.La Doma.Rehabilitació església||30.000,00|30.000,00|30.000,00||||30.000,00|
+|403|33800<br>63200|VPU.DIBA.Ventades.Can<br>Luna.Coberta.Reparació||83.964,27|83.964,27|4.519,35|2.636,59||2.636,59|81.327,68|
+|403|34200<br>63201|VPU.DIBA.Ventades.Can Noguera.Plaques<br>solars.Reparació||9.023,80|9.023,80|||||9.023,80|
+|403|45400<br>61900|VPU.DIBA.Ventades.Via Pública.Millores||59.862,52|59.862,52|23.273,37|11.304,05|1.444,26|9.859,79|48.558,47|
+|403|92000<br>22100|VPU.DM.Energia elèctrica|298.200,00||298.200,00|215.334,47|199.495,94|170.992,31|28.503,63|98.704,06|
+|403|92000<br>22102|VPU.DM.Calefacció|122.800,00||122.800,00|78.659,46|76.171,14|73.472,74|2.698,40|46.628,86|
+|403|92000<br>63200|VPU.Dependències municipals.Pintat||22.000,00|22.000,00|10.352,16||||22.000,00|
+|403|92000<br>63300|VPU.Can Luna.Instal·lació plataforma<br>elevadora magatzem<br>**Suma**|15.507.543,39|21.000,00<br>2.790.768,48|21.000,00<br>18.298.311,87|15.672.081,24|14.572.112,53|13.729.412,59|842.699,94|21.000,00<br>3.726.199,34|
+
+<!-- pàgina 31 -->
+
+_Data obtenció 8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_Pàg. 1_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|301<br>11300|HIS.I01.Impost sobre béns<br>immobles naturalesa urbana|5.500.000,00||5.500.000,00|5.363.545,54|59.525,33|14.696,37|5.289.323,84|5.005.452,63|283.871,21|-210.676,16|
+|301<br>11500|HIS.I03.IVTM.Impost vehicles<br>tracció mecànica|1.000.000,00||1.000.000,00|992.518,21|3.028,42|13.379,85|976.109,94|902.556,83|73.553,11|-23.890,06|
+|301<br>11600|HIS.I05.IVTNU.Impost increment<br>valor terrenys naturalesa urb|800.000,00||800.000,00|1.175.695,46|1.646,73|21.198,59|1.152.850,14|915.203,33|237.646,81|352.850,14|
+|301<br>13000|HIS.I02.IAE.Impost activitats<br>econòmiques|480.000,00||480.000,00|468.982,44|2.684,48||466.297,96|427.691,13|38.606,83|-13.702,04|
+|401<br>29000|ATS.URB.I04.ICIO.Impost<br>construccions, instal·lac. i obres|110.000,00||110.000,00|156.550,98|18.367,71||138.183,27|125.627,71|12.555,56|28.183,27|
+|304<br>29900|PCT.TUP.DG.Impost establiments<br>turístics|8.000,00||8.000,00|7.609,02|||7.609,02|7.609,02||-390,98|
+|403<br>30100|ATS.VPU.T15.Taxa clavegueram|112.000,00||112.000,00|67.001,22|286,72||66.714,50|43.443,49|23.271,01|-45.285,50|
+|402<br>30200|ATS.MED.T08.Taxa recollida<br>d'escombraries|1.299.000,00||1.299.000,00|1.300.169,18|619,38|5.837,62|1.293.712,18|1.240.729,38|52.982,80|-5.287,82|
+|401<br>30901|ATS.URB.T07.Taxa Cementiri<br>Municipal|40.688,71||40.688,71|42.357,64||220,00|42.137,64|38.268,24|3.869,40|1.448,93|
+|401<br>31900|ATS.URB.T05.Taxa llicència<br>autotaxis|100,00||100,00|514,59|||514,59|514,59||414,59|
+|401<br>32100|ATS.URB.T06.Taxa llicències<br>urbanístiques|14.000,00||14.000,00|19.035,82|156,10||18.879,72|17.052,02|1.827,70|4.879,72|
+|100<br>32500|ALP.T10.Taxa expedició documents<br>administratius|8.000,00||8.000,00|7.941,60|47,65||7.893,95|7.746,55|147,40|-106,05|
+|102<br>32600|SEG.T09.Taxa retirada de vehicles<br>via pública|4.000,00||4.000,00|5.173,96|||5.173,96|5.173,96||1.173,96|
+|402<br>32900|ATS.MED.T11.Taxa prestació<br>serveis intervenció int.|30.000,00||30.000,00|21.453,46|||21.453,46|16.322,05|5.131,41|-8.546,54|
+|202<br>32901|SAL.T12.Taxa recollida animals<br>abandonats|1.500,00||1.500,00|3.000,00|||3.000,00|2.950,00|50,00|1.500,00|
+|403<br>33100|ATS.VPU.T01.Taxa entrada<br>vehicles|124.000,00||124.000,00|122.925,70||473,55|122.452,15|119.239,46|3.212,69|-1.547,85|
+|401<br>33200|ATS.URB.T02.Taxa aprofitament<br>especial domini públic|200.000,00||200.000,00|206.235,61|0,25||206.235,36|162.534,50|43.700,86|6.235,36|
+|301<br>33300|HIS.Taxa Telefònica Espanya SAU|50.000,00||50.000,00|44.943,37|||44.943,37|44.943,37||-5.056,63|
+|304<br>33500|PCT.COI.T01.Taxa ocupació via<br>pública amb taules i cadires|19.000,00||19.000,00|23.549,19|2.086,98||21.462,21|13.969,01|7.493,20|2.462,21|
+|304<br>33600|<br>PCT.COI.T01.Taxa indústries al<br>carrer i ambulants|55.000,00||55.000,00|55.812,64|291,58||55.521,06|47.023,66|8.497,40|521,06|
+|403<br>33600|ATS.VPU.T01.Taxa ocupació via<br>pública|22.000,00||22.000,00|25.279,47|||25.279,47|22.489,28|2.790,19|3.279,47|
+|301<br>33901|HIS.T16.Publicitat directa bústies|300,00||300,00|60,10|||60,10||60,10|-239,90|
+||**Suma**|9.877.588,71||9.877.588,71|10.110.355,20|88.741,33|55.805,98|9.965.807,89|9.166.540,21|799.267,68|88.219,18|
+
+<!-- pàgina 32 -->
+
+_Data obtenció 8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_Pàg. 2_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVISIONS PRESSUPOS|TÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS<br>MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|207<br>34100|ACP.POS.P09.PP.Teleassistència|22.000,00|22.000,00|17.484,20|168,60||17.315,60|16.748,10|567,50|-4.684,40|
+|201<br>34200|ENS.EMM.P01.PP|235.000,00|235.000,00|249.852,05|237,25|76,00|249.538,80|222.532,70|27.006,10|14.538,80|
+|202<br>34200|SAL.P04.PP.Cursos sanitat<br>manipuladora aliments|200,00|200,00|50,00|||50,00|50,00||-150,00|
+|206<br>34200|DJP.JOV.P04.PP.Cursos joventut i<br>infants|1,00|1,00|||||||-1,00|
+|201<br>34201|ENS.EMM.P01.PP.Aules i Taller|10.000,00|10.000,00|1.816,20|||1.816,20|1.253,45|562,75|-8.183,80|
+|207<br>34201|ACP.POS.P04.PP.Cursos<br>alfabetització|500,00|500,00|420,00|||420,00|420,00||-80,00|
+|206<br>34202|DJP.JOV.P04.PP.Activitats|1.700,00|1.700,00|992,00|||992,00|992,00||-708,00|
+|201<br>34203|ENS.EMAD.P02.PP|115.500,00|115.500,00|118.369,22|250,43|134,40|117.984,39|107.589,00|10.395,39|2.484,39|
+|206<br>34203|DJP.JOV.PP.P04.Taquillatge Cap<br>any|4.000,00|4.000,00|4.214,00|||4.214,00|4.214,00||214,00|
+|201<br>34205|ENS.EME.P02.PP|15.000,00|15.000,00|12.186,50|855,00||11.331,50|11.161,50|170,00|-3.668,50|
+|201<br>34206|ENS.EME.P04.PP.Lloguer aules|1,00|1,00|179,00|||179,00|151,00|28,00|178,00|
+|201<br>34207|ENS.P02.PP.Material alumnes|300,00|300,00|104,20|||104,20|104,20||-195,80|
+|201<br>34208|ENS.EMAD.P02.PP.Material<br>alumnes CF disseny gràfic|4.500,00|4.500,00|||||||-4.500,00|
+|201<br>34209|<br>ENS.P04.PP.Activitats culturals<br>escoles|14.900,00|14.900,00|15.045,00|||15.045,00|15.045,00||145,00|
+|201<br>34210|ENS.P04.PP.Casals Prequercus|1,00|1,00|||||||-1,00|
+|201<br>34211|ENS.P04.PP.Escoleta de Teatre|5.000,00|5.000,00|6.725,00|||6.725,00|5.225,00|1.500,00|1.725,00|
+|201<br>34212|ENS.P08.PP.Escola bressol<br>municipal|292.000,00|292.000,00|250.793,86|158,12||250.635,74|229.963,23|20.672,51|-41.364,26|
+|201<br>34215|ENS.EMAD.P02.PP.Material<br>alumnes CD fusta|4.000,00|4.000,00|||||||-4.000,00|
+|205<br>34300|ESP.P03.PP.Activitats físiques i<br>esportives|60.000,00|60.000,00|49.050,08|95,95||48.954,13|43.317,48|5.636,65|-11.045,87|
+|203<br>34400|CUT.P04.PP.Concerts i teatres|17.000,00|17.000,00|24.392,36|||24.392,36|24.392,36||7.392,36|
+|201<br>34900|ENS.EMM.P01.Lloguer auditori|150,00|150,00|||||||-150,00|
+|203<br>34900|CUT.P04.PP.Lloguer teatre<br>municipal|3.500,00|3.500,00|6.287,34|1.451,94||4.835,40|3.793,05|1.042,35|1.335,40|
+|204<br>34900|PAI.PAT.PP.Altres preus públics|7.500,00|7.500,00|4.723,02|||4.723,02|4.723,02||-2.776,98|
+|205<br>34900|ESP.Pistes poliesportiu.Lloguer|400,00|400,00|1.051,74|||1.051,74|1.051,74||651,74|
+||**Suma**|10.690.741,71|10.690.741,71|10.874.090,97|91.958,62|56.016,38|10.726.115,97|9.859.267,04|866.848,93|35.374,26|
+
+<!-- pàgina 33 -->
+
+_Data obtenció 8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_Pàg. 3_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|403<br>34900|ATS.VPU.T01.Preu plaques gual|100,00||100,00|94,56|||94,56|94,56||-5,44|
+|203<br>34901|CUT.P04.Lloguer sales Can Raspall||||118,44|||118,44|118,44||118,44|
+|207<br>34901|ACP.POS.Activitats gent gran|||||||||||
+|403<br>35001|CE.Aigua Can Poi.Connexió|||||||||||
+|403<br>35003|URH.VP.CE.Ronda Carril<br>(Caselles-Mina)||14.316,37|14.316,37|||||||-14.316,37|
+|304<br>36002|TUP.Venda material promocional<br>turístic|||||||||||
+|301<br>38900|Altres reintegraments d'ingressos<br>corrents||||154,96|||154,96|154,96||154,96|
+|402<br>38900|MED.Ingressos concepte IVA des<br>del 30.1.11 a 31.12.14.|||||||||||
+|102<br>39120|SEG.G02.Multes|200.000,00||200.000,00|198.790,00|492,70|62.040,00|136.257,30|61.012,54|75.244,76|-63.742,70|
+|302<br>39190|SEI.SEC.G01.Sancions|25.000,00||25.000,00|30.790,66||56,66|30.734,00|5.101,79|25.632,21|5.734,00|
+|301<br>39210|HIS.Recàrrec procediment executiu|||||||||||
+|301<br>39211|HIS.Recàrrec constrenyiment|80.000,00||80.000,00|93.013,63||432,09|92.581,54|91.815,87|765,67|12.581,54|
+|301<br>39300|HIS.Interessos de demora|25.000,00||25.000,00|48.195,19|7.657,41|167,70|40.370,08|37.789,97|2.580,11|15.370,08|
+|100<br>39900|ALP.Ingressos diversos|2.000,00||2.000,00|2.504,43|||2.504,43|1.504,43|1.000,00|504,43|
+|201<br>39900|ENS.Ingressos telèfon escoles|1.900,00||1.900,00|979,35|||979,35|979,35||-920,65|
+|203<br>39900|CUT.Festa Major|1.500,00||1.500,00|3.224,00|||3.224,00|3.224,00||1.724,00|
+|204<br>39900|PAI.PAT.Curs interpretació<br>patrimoni.Inscripcions|1.300,00||1.300,00|1.360,00|120,00||1.240,00|1.240,00||-60,00|
+|301<br>39900|HIS.Ingressos liquidació comptes<br>Sorea-Ajuntament, 2014.||||169.641,38|||169.641,38|93.047,82|76.593,56|169.641,38|
+|302<br>39900|SEI.SEC.Publicacions|1,00||1,00|1.144,49|||1.144,49|661,28|483,21|1.143,49|
+|304<br>39900|PCT.COI.ASIC.Aportaciosn llums<br>Nadal||3.524,51|3.524,51|3.524,51|||3.524,51||3.524,51||
+|402<br>39900|ATS.MED.Compensació recollida<br>paper i cartró|13.000,00||13.000,00|7.508,48|||7.508,48||7.508,48|-5.491,52|
+|203<br>39901|<br>CUT.Teatre.Convenis|15.000,00||15.000,00|9.624,00|||9.624,00|9.624,00||-5.376,00|
+|302<br>39901|SEI.SEC.Danys béns públics|4.000,00||4.000,00|34.555,64|||34.555,64|34.555,64||30.555,64|
+|402<br>39901|ATS.MED.Retorn cànon recicaltge<br>residus|34.000,00||34.000,00|63.939,79|||63.939,79|63.939,79||29.939,79|
+||**Suma**|11.093.542,71|17.840,88|11.111.383,59|11.543.254,48|100.228,73|118.712,83|11.324.312,92|10.264.131,48|1.060.181,44|212.929,33|
+
+<!-- pàgina 34 -->
+
+_Data obtenció 8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_4_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|203<br>39902|CUT.Teatre.Taquillatges|7.500,00||7.500,00|||||||-7.500,00|
+|206<br>39902|DJP.JOV.Alberguista.Carnet.Genera<br>litat|300,00||300,00|84,15|||84,15|84,15||-215,85|
+|302<br>39902|SEI.SEC. Seguretat Social||||4.382,82|||4.382,82|4.382,82||4.382,82|
+|100<br>39903|ALP.Aplicació CNP 30005.Nou<br>Seriman Promocions, SL|||||||||||
+|203<br>39903|CUT.Venda CD sardanes|6.000,00||6.000,00|1.657,02|||1.657,02|1.657,02||-4.342,98|
+|203<br>39904|CUT.Venda CD Corpus Imaginari||||264,46|||264,46|264,46||264,46|
+|301<br>42000|HIS.AGE.PIE|2.620.000,00||2.620.000,00|3.225.940,56|234.679,25||2.991.261,31|2.991.261,31||371.261,31|
+|207<br>45000|ACP.POI.Gencat.Institut Català de<br>les dones|2.000,00||2.000,00|3.061,00|||3.061,00|3.061,00||1.061,00|
+|301<br>45000|HIS.Gencat.Fons cooperació<br>municipal|180.000,00||180.000,00|180.397,78|||180.397,78||180.397,78|397,78|
+|301<br>45001|HIS.Gencat.Fons cooperació<br>supramunicipal|10.000,00||10.000,00|||||||-10.000,00|
+|202<br>45002|SAL.Gencat.Agencia Salut<br>Pública.Salut escolar|700,00||700,00|2.070,25|||2.070,25|2.070,25||1.370,25|
+|201<br>45030|ENS.Gencat.Escola bressol|1,00||1,00|||||||-1,00|
+|201<br>45031|ENS.Gencat.Escola bressol.Ajut<br>escolarització|1,00||1,00|||||||-1,00|
+|201<br>45032|ENS.Gencat.EMAD|175.000,00||175.000,00|||||||-175.000,00|
+|201<br>45033|ENS.Gencat.EMM|1,00||1,00|56.658,32|||56.658,32||56.658,32|56.657,32|
+|201<br>45034|ENS.Gencat.EME.Formació<br>ocupacional|35.000,00||35.000,00|25.630,93|36.609,96||-10.979,03|-10.979,03||-45.979,03|
+|304<br>45050|PCT.TRE.GENCAT.Treball i<br>Formació||||28.733,18|||28.733,18|28.733,18||28.733,18|
+|206<br>45080|DJP.JOV.Gencat.Pla Local de<br>Joventut|7.000,00||7.000,00|||||||-7.000,00|
+|302<br>45080|SEI.SEC.Gencat.Jutjat de Pau|5.700,00||5.700,00|||||||-5.700,00|
+|304<br>45080|PCT.TUP.Gencat.Restauració i<br>museïtzació Vila Romana|||||||||||
+|403<br>45080<br>304<br>45081|GENCAT.PUOSC.Anualitat 2014 i<br>2015 (Decret 104/14,22 juliol)<br>PCT.TRE.Gencat.Plans<br>extraordinaris formació 2012|131.571,48||131.571,48|65.785,74|||65.785,74||65.785,74|-65.785,74|
+|401<br>45081|URH.Gencat.Agencia Catalana<br>Habitatge.Polítiques d'habitatge<br>**Suma**|10.000,00<br>14.284.317,19|17.840,88|10.000,00<br>14.302.158,07|15.137.920,69|371.517,94|118.712,83|14.647.689,92|13.284.666,64|1.363.023,28|-10.000,00<br>345.531,85|
+
+<!-- pàgina 35 -->
+
+_Data obtenció 8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_5_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVIS|IONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|304<br>45082|PCT.COI.Gencat. Catalunya emprèn|32.000,00||32.000,00|||||||-32.000,00|
+|204<br>45083|PAI.PAT.Gencat.La Garriga rural: a<br>l'ombra del modernisme||||224,00|||224,00|224,00||224,00|
+|304<br>45083|PCT.TRE.Gencat.Plans<br>ocupació.Formació|30.000,00||30.000,00||319,77||-319,77|-319,77||-30.319,77|
+|304<br>45084|PCT.TRE.Gencat.Programes<br>col·laboració social.Formació|7.000,00||7.000,00|||||||-7.000,00|
+|304<br>45085|PCT.TRE.Gencat.Programes<br>col.laboració social EMO/206/2013|||||||||||
+|304<br>45086|PCT.COI.Gene.Ajunt.<br>Franqueses.Promoció ocupació|||||||||||
+|304<br>45087|PCT.TRE.Gencat.Dispositius<br>d'inserció sociolaboral.Proj.Impu|||||||||||
+|304<br>45088|<br>PCT.TUP.Gencat.Actes Memòria<br>històrica|||||824,01||-824,01|-824,01||-824,01|
+|201<br>46100|ENS.Diba.Festa de la Fusta|||||||||||
+|202<br>46100|SAL.Diba.Seguretat alimentaria|2.470,00||2.470,00|2.470,00|||2.470,00|2.470,00|||
+|203<br>46100|CUT.Diba.Biblioteca.Gestió|44.000,00||44.000,00|41.800,00|||41.800,00|41.800,00||-2.200,00|
+|204<br>46100|PAI.PAT.Diba.Jornades modernistes|2.000,00||2.000,00|1.000,00|||1.000,00|1.000,00||-1.000,00|
+|205<br>46100|ESP.Diba.XBMQ.Material esportiu|2.100,00|2.100,00|4.200,00|12.100,00|||12.100,00|12.100,00||7.900,00|
+|206<br>46100|DJP.JOV.Diba.Catàleg activitats per<br>a joves|5.000,00||5.000,00|6.000,00|||6.000,00|6.000,00||1.000,00|
+|301<br>46100|<br>HIS.DIBA.Despesa corrent|||||||||||
+|302<br>46100|SEI.SEC.Diba.Suport als serveis<br>municipals de consum|6.000,00||6.000,00|7.874,00|||7.874,00|7.874,00||1.874,00|
+|304<br>46100|PCT.TRE.Diba.Dinamització tècnic<br>inserció/club de feina|||||||||||
+|402<br>46100|ATS.MED.DIBA.Sensibilització,<br>particip. i divulg. ambiental||||1.868,00|||1.868,00|1.868,00||1.868,00|
+|403<br>46100|ATS.VPU.DIBA.XGL.Joc Infantil via<br>pública|||||||||||
+|201<br>46101|ENS.Diba.EME.ACADA|5.775,00||5.775,00|5.775,00|||5.775,00|5.775,00|||
+|202<br>46101|SAL.Diba.Animals de companyia i<br>aus urbanes|1.000,00||1.000,00|1.000,00|||1.000,00|1.000,00|||
+|203<br>46101|CUT.Diba.Teatre. ODA|||||||||||
+|204<br>46101|DIBA. Creació Pàrquing<br>autocaravanes||36.300,00|36.300,00|||||||-36.300,00|
+||**Suma**|14.421.662,19|56.240,88|14.477.903,07|15.218.031,69|372.661,72|118.712,83|14.726.657,14|13.363.633,86|1.363.023,28|248.754,07|
+
+<!-- pàgina 36 -->
+
+_Data obtenció 8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_6_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|205<br>46101|ESP.Diba.Activitats esportives|5.411,00||5.411,00|6.396,00|||6.396,00|6.396,00||985,00|
+|206<br>46101|DJP.PAR.Diba.Consell d'infants i<br>fioment de la participació|2.500,00||2.500,00|||||||-2.500,00|
+|304<br>46101|PCT.COI.DIBA.Teixit productiu<br>catàleg|4.000,00||4.000,00|||||||-4.000,00|
+|401<br>46101|ATS.URB.Diba.Redacció estudi<br>obtenció habitatge social|||||||||||
+|403<br>46101|ATS.VPU.DIBA.XGL.Instal.lacions<br>dependències municipals||||4.210,00|||4.210,00|4.210,00||4.210,00|
+|201<br>46102|ENS.Diba.EBM.Menjador.Ajut<br>famílies|5.289,00|81,00|5.370,00|7.235,00|||7.235,00|7.235,00||1.865,00|
+|202<br>46102|SAL.Diba.Sanitat ambiental|7.130,00||7.130,00|7.076,07|||7.076,07|7.076,07||-53,93|
+|203<br>46102|CUT.Diba.Corpus|8.000,00||8.000,00|8.000,00|||8.000,00|8.000,00|||
+|204<br>46102|PAI.PAT.Diba.Senyalització i<br>museització|1,00||1,00|||||||-1,00|
+|206<br>46102|DJP.JOV.Diba.PIDCES.Punt<br>informació i dinamització juvenil|2.000,00||2.000,00|3.145,00|||3.145,00|3.145,00||1.145,00|
+|207<br>46102|ACP.POI.Diba.Polítiques d'igualtat<br>dona-home|3.000,00||3.000,00|5.000,00|||5.000,00|5.000,00||2.000,00|
+|304<br>46102|PCT.COI.DIBA.Comerç dinamització|1.500,00||1.500,00|||||||-1.500,00|
+|403<br>46102|VUP.DIBA.XGL.Programa<br>comp.foment ocupació local.Linia 2||140.641,29|140.641,29|||||||-140.641,29|
+|201<br>46103|ENS.Diba.Consell Infants|5.600,00||5.600,00|5.624,00|||5.624,00|5.624,00||24,00|
+|202<br>46103|SAL.Diba.Projecte Promoció de la<br>salut|4.000,00||4.000,00|4.000,00|||4.000,00|4.000,00|||
+|203<br>46103|CUT.Diba.Comunicació i nous<br>públics Teatre de la Garriga||||2.205,50|||2.205,50|2.205,50||2.205,50|
+|206<br>46103|DJP.PAR.Diba.Foment de la<br>participació|5.000,00||5.000,00|6.000,00|||6.000,00|6.000,00||1.000,00|
+|207<br>46103|ACP.POI.Diba.Polítiques cooperació<br>al desenvolupament|3.600,00||3.600,00|5.183,00|||5.183,00|5.183,00||1.583,00|
+|304<br>46103|PCT.COI.Diba.Comerç|4.100,00||4.100,00|5.500,00|||5.500,00|5.500,00||1.400,00|
+|403<br>46103|ATS.VPU.DIBA.Ventades 9<br>desembre 2014.Desperfectes||63.760,06|63.760,06|||||||-63.760,06|
+|201<br>46104|<br>ENS.Diba.EME.Proves accés cicles<br>formatius|28.500,00||28.500,00|29.000,00|||29.000,00|29.000,00||500,00|
+|202<br>46104|SAL. Diba. Cardioprotecció la<br>Garriga|||||||||||
+||**Suma**|14.511.293,19|260.723,23|14.772.016,42|15.316.606,26|372.661,72|118.712,83|14.825.231,71|13.462.208,43|1.363.023,28|53.215,29|
+
+<!-- pàgina 37 -->
+
+_Data obtenció_ 
+
+_8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_7_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVIS|IONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|204<br>46104|PAI.PAT.Diba.Senyalització i<br>museïtzació Vil.la can Terrers|1,00||1,00|||||||-1,00|
+|206<br>46104|DJP.JOV.Diba.Projecte C-17|20.000,00||20.000,00|20.000,00|||20.000,00|20.000,00|||
+|207<br>46104|ACP.POI.Diba.Diversitat i ciutadania|||||||||||
+|304<br>46104|PCT.COI.Diba.Fires|5.000,00||5.000,00|4.000,00|||4.000,00|4.000,00||-1.000,00|
+|201<br>46105|EDU.EBM.Ajuts families menjador|||||||||||
+|202<br>46105|SAL. Diba. Control Legionel·losi<br>equipaments+control plagues|||||||||||
+|204<br>46105|PAI.PAT.Diba.Edició de fulletons i<br>díptics de la Garriga|||||||||||
+|207<br>46105|ACP.POS.Diba.Finançament<br>Benestar Social 2012-2015|42.000,00||42.000,00|89.293,96|||89.293,96|89.293,96||47.293,96|
+|304<br>46105|PCT.COI.DIBA.Promoció ocupació<br>autònoma|14.000,00||14.000,00|||||||-14.000,00|
+|201<br>46106|ENS.Diba.Escola Bressol|87.500,00||87.500,00|139.666,56|||139.666,56|139.666,56||52.166,56|
+|304<br>46106|PCT.TRE.Diba.Finançament serveis<br>locals d'ocupació||||22.409,92|||22.409,92|22.409,92||22.409,92|
+|201<br>46107|ENS.DIBA.PIP.|10.000,00||10.000,00|10.000,00|||10.000,00|10.000,00|||
+|304<br>46107|PCT.TRE.Diba.Finançament serveis<br>locals d'ocupació 2012|20.000,00||20.000,00|||||||-20.000,00|
+|201<br>46108|ENS.Diba.Activitats culturals a les<br>escoles||2.760,00|2.760,00|2.760,00|||2.760,00|2.760,00|||
+|207<br>46108|ACP.POI.Diba.Actuacions àmbits<br>igualtat i ciutadania|10.000,00||10.000,00|||||||-10.000,00|
+|304<br>46108|PCT.TRE.DIBA.Programa comp.<br>foment ocupació local.Linia 1||210.961,94|210.961,94|105.480,97|||105.480,97|105.480,97||-105.480,97|
+|304<br>46110|<br>PCT.TRE.Diba.Suport finançament<br>Servei Local d'Ocupació|||||||||||
+|304<br>46111|PCT.TRE.Diba.Accions catàleg<br>2014|3.000,00||3.000,00|2.340,00|||2.340,00|2.340,00||-660,00|
+|304<br>46112|PCT.COI.Diba.Teixit productiu.<br>Catàleg||||2.820,00|||2.820,00|2.820,00||2.820,00|
+|304<br>46113|PCT.COI.Diba.Centres locals<br>serveis empreses.Codi 15Y205718|||||||||||
+|206<br>46200|DJP.JOV.Aportacions municipals<br>C-17|||||||||||
+|207<br>46200|ACP.POI.Varis convenis Ajuntament<br>Figaró|||||||||||
+||**Suma**|14.722.794,19|474.445,17|15.197.239,36|15.715.377,67|372.661,72|118.712,83|15.224.003,12|13.860.979,84|1.363.023,28|26.763,76|
+
+<!-- pàgina 38 -->
+
+_Data obtenció 8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_8_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|304<br>46200|PCT.TRE.Programens ocupacionals|||||||||||
+|206<br>46203|DJP.JOV.Ajuntament de les<br>Franqueses.Conveni projecte C17|12.765,95||12.765,95|12.765,95|||12.765,95|12.765,95|||
+|206<br>46204|DJP.JOV.Ajuntament de<br>Figaró-Montmany.Conveni C17|733,71||733,71|733,71|||733,71|733,71|||
+|206<br>46205|DJP.JOV.Ajuntament de l'Ametlla<br>del Vallés.Conveni C17|5.464,36||5.464,36|5.464,36|||5.464,36|5.464,36|||
+|206<br>46206|DJP.JOV.Ajuntament de<br>Tagamanent.Conveni projecte C17|260,35||260,35|||||||-260,35|
+|204<br>46299|PAI.AJU.Camp<br>d'aviació.Manteniment|||||||||||
+|207<br>46500|ACP.POS.CCVO.UBASP|140.000,00||140.000,00|141.212,17|||141.212,17|6.893,59|134.318,58|1.212,17|
+|207<br>46501|ACP.POS.CCVO.Beques ajut<br>menjador|50.000,00|13.987,20|63.987,20|46.469,00|||46.469,00||46.469,00|-17.518,20|
+|402<br>46700|ATS.MED.Consorci Defensa Conca<br>Riu Congost.Manteniment llera|25.000,00||25.000,00|26.637,74|||26.637,74|26.637,74||1.637,74|
+|201<br>47000|ENS.EMAD.Escola.Aniversari.Patro<br>cini|||||||||||
+|203<br>47000|CUT.Patrocinis.Activitats culturals|700,00||700,00|||||||-700,00|
+|204<br>47000|PAI.PAT.Patrocini llibres|5.000,00||5.000,00|4.000,00|||4.000,00|4.000,00||-1.000,00|
+|204<br>47001|PAI.PAT.Patrocinis clips històrics|1.200,00||1.200,00|||||||-1.200,00|
+|301<br>52000|HIS.Ingressos<br>patrimonials.Interessos dipòsits|10.000,00||10.000,00|15.437,07|||15.437,07|15.437,07||5.437,07|
+|403<br>54900|ATS.VPU.Plaques solars.Energia<br>elèctrica.Generació|10.000,00||10.000,00|10.580,48|||10.580,48|10.580,48||580,48|
+|201<br>55000|ENS.Canon casals|3.500,00||3.500,00|4.191,48|||4.191,48|4.191,48||691,48|
+|203<br>55000|CUT.Cànon.Bar teatre municipal|4.646,00||4.646,00|3.840,00|||3.840,00|1.920,00|1.920,00|-806,00|
+|205<br>55000|ESP.Cànon.Instal·lacions esportives|3.600,00||3.600,00|5.500,00|||5.500,00|5.000,00|500,00|1.900,00|
+|401<br>55000|ATS.URB.Cànon.Ocupació temporal<br>i ús privatiu zona verda|5.000,00||5.000,00|5.000,00|||5.000,00|5.000,00|||
+|403<br>55000|<br>ATS.VPU.Ingressos<br>patrimonials.Zona blava|16.395,43||16.395,43|10.916,66|||10.916,66|10.916,66||-5.478,77|
+|205<br>55001|<br>ESP.Cànon.Can Queló|483,00||483,00|480,31|||480,31|480,31||-2,69|
+|403<br>55001|ATS.Cànon.SOREA|24.000,00||24.000,00|||||||-24.000,00|
+|205<br>55002|ESP.Canon piscines municipals|52.000,00||52.000,00|10.499,41|||10.499,41|10.499,41||-41.500,59|
+||**Suma**|15.093.542,99|488.432,37|15.581.975,36|16.019.106,01|372.661,72|118.712,83|15.527.731,46|13.981.500,60|1.546.230,86|-54.243,90|
+
+<!-- pàgina 39 -->
+
+_Data obtenció 8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_9_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|301<br>55002|HIS.Ingressos patrim. Concessions<br>adm. contrap. periòdica|3.000,00||3.000,00|2.797,71|||2.797,71|2.797,71||-202,29|
+|200<br>60300|URH.PMS.Aprofitament mig del<br>projecte de reparcel·lació UA23|||||||||||
+|205<br>75080|ESP.Subv. actuacions urgents<br>adaptació equipaments esportius||14.470,72|14.470,72|14.470,72|||14.470,72||14.470,72||
+|403<br>75080|ATS.VPU.GENCAT.PUOSC.Enllum<br>enat públic.Modernització|250.000,00||250.000,00|||||||-250.000,00|
+|403<br>75081|VPU.Gencat.Ventades produïdes 9<br>desembre 2014.|||||||||||
+|403<br>75500|ATS.VPU.GENCAT.PUOSC.Senyalt<br>izació||42.800,78|42.800,78|||||||-42.800,78|
+|202<br>76100|SAL.Diba.Cardioprotecció la Garriga||2.000,00|2.000,00|||||||-2.000,00|
+|203<br>76100|CUT.Diba. Adquisició equip digital<br>Cinema Alhambra|||||||||||
+|403<br>76100|ATS.VPU.DIBA.SGL.Senyalització<br>municipi||73.505,69|73.505,69|83.490,00|||83.490,00|83.490,00||9.984,31|
+|403<br>76101|ATS.VPU.Diba.XGL.Millora<br>accessibilitat centre||265.398,00|265.398,00|85.398,00|||85.398,00|85.398,00||-180.000,00|
+|301<br>76102|HIS.DIBA.Inversió sostenible|||||||||||
+|403<br>76102|ATS.VPU.DIBA.Ventades 9<br>desembre 2014. Desperf. espai||162.850,59|162.850,59|||||||-162.850,59|
+|401<br>76103|URB.DIBA.Església la<br>Doma.Rehabilitació coberta|41.872,00||41.872,00|||||||-41.872,00|
+|100<br>77000|ALP.SOREA|119.128,40|108.648,68|227.777,08|||||||-227.777,08|
+|205<br>77000|ESP.Elíptica.Cessió gratuïta|||||||||||
+|205<br>77001|ESP.Elíptica.Cessió gratuïta|||||||||||
+|205<br>77002|Cessió gratuïta IGE BCN|||||||||||
+|204<br>78000|PAR.Torre del<br>Fanal.Reversió.Terreny Torre del|||||||||||
+|301<br>83001|Reintegrament préstec.Eduardo<br>García Jurado|||||||||||
+|301<br>83002|Reintegrament préstec.Ernest<br>García de la Cruz|||||||||||
+|301<br>83003|Reintegrament préstec personal<br>Corporació.Joan Rodríguez B.|||||||||||
+|301<br>83004|<br>Bestreta reintegrable.Iolanda<br>Mercadé Puvill||400,00|400,00|200,00|200,00|||||-400,00|
+||**Suma**|15.507.543,39|1.158.506,83|16.666.050,22|16.205.462,44|372.861,72|118.712,83|15.713.887,89|14.153.186,31|1.560.701,58|-952.162,33|
+
+<!-- pàgina 40 -->
+
+_Data obtenció 8:41:53AM 10/10/2016_ 
+
+**Ajuntament de La Garriga** 
+
+_10_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2015)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE|PREVISIÓ|
+|301<br>83005|Bestreta reintegrable.Jordi Camp<br>Permanyer||1.125,00|1.125,00|250,00|250,00|||||-1.125,00|
+|301<br>83006|Reintegrament préstec<br>personal.Xavier Martínez Tibau||1.666,70|1.666,70|166,67|166,67|||||-1.666,70|
+|301<br>83007|Reintegrament préstec personal.<br>Joan Rodriguez Baños||1.500,00|1.500,00|||||||-1.500,00|
+|301<br>87000|Romanent de tresoreria per a<br>despeses generals||971.987,25|971.987,25|||||||-971.987,25|
+|301<br>87010|RT per a despeses amb<br>finançament afectat.||655.982,70|655.982,70|||||||-655.982,70|
+|301<br>91100|<br>HIS.Deute.CAT.9616634368|||||||||||
+|301<br>91101<br>301<br>91102<br>100<br>91300|HIS.DIBA.Caixa de crèdit.Piscina<br>descoberta.Liquidació<br>HIS.DIBA.Caixa de<br>crèdit.Bar-restaurant<br>ALP.Préstecs llarg termini fora del<br>sector públic|||||||||||
+||**Suma**|15.507.543,39|2.790.768,48|18.298.311,87|16.205.879,11|373.278,39|118.712,83|15.713.887,89|14.153.186,31|1.560.701,58|-2.584.423,98|
+
+<!-- pàgina 41 -->
+
+**Ajuntament de La Garriga** 
+
+**Data obtenció 10/10/2016 Pàg. 1** 
+
+### ESTAT DE LIQUIDACIÓ DEL PRESSUPOST 
+
+### **III. RESULTAT PRESSUPOSTARI** 
+
+**EXERCICI 2015** 
+
+|CONCEPTES|DRETS RECONEGUTS<br>NETS|OBLIGACIONS<br>RECONEGUDES NETES|AJUSTOS|RESULTAT<br>PRESSUPOSTARI|
+|---|---|---|---|---|
+|a. Operacions corrents|15.530.529,17|12.441.635,39||3.088.893,78|
+|b) Operacions de capital|183.358,72|1.119.999,40||-936.640,68|
+|1.Total operacions no financeres (a+b)|15.713.887,89|13.561.634,79||2.152.253,10|
+|c) Actius financers|||||
+|d) Passius financers||1.010.477,74||-1.010.477,74|
+|2. Total operacions financeres (c+d)||1.010.477,74||-1.010.477,74|
+|I. RESULTAT PRESSUPOSTARI DE L´EXERCICI (I=1+2)|15.713.887,89|14.572.112,53||1.141.775,36|
+|AJUSTOS|||||
+|3. Crèdits gastats finançats amb romanent de tresoreria per a despeses generals|||660.015,25||
+|4. Desviacions de finançament negatives del exercici|||636.165,35||
+|5. Desviacions de finançament positives del exercici|||115.431,81||
+|II. TOTAL AJUSTOS (II=3+4-5)|||1.180.748,79||
+|RESULTAT PRESSUPOSTARI AJUSTAT (I+II)||||2.322.524,15|
+
+
+**Resum Electrònic d41d8cd98f00b204e9800998ecf8427e**
+

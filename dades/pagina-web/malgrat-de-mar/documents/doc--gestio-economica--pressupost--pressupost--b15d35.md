@@ -1,0 +1,192 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--b15d35"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08110"
+titol: "4.2.3. Estat liquidació pressupost despeses. Resum obligacions per classificació programa i capítolEstat liquidació pressupost despeses. Resum obligacions per classificació programa i capítol"
+url: "https://www.ajmalgrat.cat/media/repository/documents_oficials/pressupostos/pressupostos_2016/4.2.3.-estat-liquidacio-pressupost-despeses.-resum-obligacions-per-classificacio-programa-i-capitol.pdf"
+pdf: "https://www.ajmalgrat.cat/media/repository/documents_oficials/pressupostos/pressupostos_2016/4.2.3.-estat-liquidacio-pressupost-despeses.-resum-obligacions-per-classificacio-programa-i-capitol.pdf"
+pagines: 4
+paraules: 1442
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció_ 
+
+_29/05/2017_ 
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+_13:00:55_ 
+
+_1_ 
+
+# **(2016)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESP|ESA||||CAPÍTO|L||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|---|
+|GRUP|PROG.|1|2|3|4|6|7|8|9||
+|0<br>**DEUTE P**|**ÚBLIC.**||||||||||
+|01<br>DEUT|E PÚBLIC.||||||||||
+|011|DEUTE PÚBLIC.|||68.312,17|||||1.074.920,68|1.143.232,85|
+||Total Política|||68.312,17|||||1.074.920,68|1.143.232,85|
+||Total Àrea de Despesa|||68.312,17|||||1.074.920,68|1.143.232,85|
+|1<br>**SERVEIS**|**PÚBLICS BÀSICS.**||||||||||
+|13<br>SEGU|RETAT I MOBILITAT CIUTADANA.||||||||||
+|130|ADMINISTRACIÓ GENERAL DE LA SEGURETAT<br>I PROTECCIÓ CIVIL.|2.813.699,46|365.075,68|||||||3.178.775,14|
+|133|ORDENACIÓ DEL TRÀNSIT I DE<br>L'ESTACIONAMENT.||104.011,26|||7.199,50||||111.210,76|
+|135|PROTECCIÓ CIVIL||128.583,53|||||||128.583,53|
+|136|SERVEI DE PREVENCIÓ I EXTINCIÓ D'INCENDIS||||||||||
+||Total Política|2.813.699,46|597.670,47|||7.199,50||||3.418.569,43|
+|15<br>HABI|TATGE I URBANISME.||||||||||
+|150|ADMINISTRACIÓ GENERAL D'HABITATGE I<br>URBANISME.|635.718,03|85.888,79|||76.619,63||||798.226,45|
+|151|Urbanisme: planejament, gestió, execució i<br>disciplina urban.||37.129,80|||24.238,43||||61.368,23|
+|152|HABITATGE.|114.298,83|358,76||14.449,31|||||129.106,90|
+|153|VIES PÚBLIQUES|465.509,27|107.514,67|||895.063,98||||1.468.087,92|
+||Total Política|1.215.526,13|230.892,02||14.449,31|995.922,04||||2.456.789,50|
+|16<br>BENE|STAR COMUNITARI.||||||||||
+|160|CLAVEGUERAM||58.056,36|||||||58.056,36|
+|162|RECOLLIDA, GESTIÓ I TRACTAMENT DE<br>RESIDUS.||1.650.390,72|||117.987,21||||1.768.377,93|
+|163|NETEJA VIÀRIA.||753.578,17|||||||753.578,17|
+|164|CEMENTIRI I SERVEIS FUNERARIS.||52.277,36|||||||52.277,36|
+|165|ENLLUMENAT PÚBLIC.|235.466,67|366.871,67|||135.220,65||||737.558,99|
+||Total Política|235.466,67|2.881.174,28|||253.207,86||||3.369.848,81|
+|17<br>MEDI|AMBIENT.||||||||||
+
+<!-- pàgina 2 -->
+
+_29/05/2017_ 
+
+_13:00:55_ 
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+_2_ 
+
+**(2016)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTO|L||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|8|9||
+|170<br>ADMINISTRACIÓ GENERAL DEL MEDI AMBIENT.|77.500,24|3.042,55|||||||80.542,79|
+|171<br>PARCS I JARDINS.|418.244,70|180.392,03|||2.595,45||||601.232,18|
+|172<br>PROTECCIÓ I MILLORA DEL MEDI AMBIENT.||131.001,24||2.804,52|||||133.805,76|
+|Total Política|495.744,94|314.435,82||2.804,52|2.595,45||||815.580,73|
+|Total Àrea de Despesa|4.760.437,20|4.024.172,59||17.253,83|1.258.924,85||||10.060.788,47|
+|2<br>**ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.**||||||||||
+|23<br>SERVEIS SOCIALS I PROMOCIÓ SOCIAL.||||||||||
+|231<br>ASSISTÈNCIA SOCIAL PRIMÀRIA|306.349,59|211.272,85||149.999,27|||||667.621,71|
+|Total Política|306.349,59|211.272,85||149.999,27|||||667.621,71|
+|24<br>FOMENT DE L'OCUPACIÓ.||||||||||
+|241<br>FOMENT DE L'OCUPACIÓ.|319.268,42|17.854,48|||||||337.122,90|
+|Total Política|319.268,42|17.854,48|||||||337.122,90|
+|Total Àrea de Despesa|625.618,01|229.127,33||149.999,27|||||1.004.744,61|
+|3<br>**PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER**<br>**PREFERENT.**<br>31<br>SANITAT.||||||||||
+|311<br>PROTECCIÓ DE LA SALUBRITAT PÚBLICA||102.795,50||384,00|7.561,29||||110.740,79|
+|Total Política||102.795,50||384,00|7.561,29||||110.740,79|
+|32<br>EDUCACIÓ.||||||||||
+|320<br>ADMINISTRACIÓ GENERAL D'EDUCACIÓ.|94.915,02|1.045,57|||||||95.960,59|
+|323<br>FUNCIONAMENT DE CENTRES<br>D'ENSENYAMENT PREESCOLAR I PRIMÀRIA||355.102,71|||||||355.102,71|
+|326<br>SERVEIS COMPLEMENTARIS D'EDUCACIÓ|264.837,63|70.252,28||84.079,20|||||419.169,11|
+|Total Política|359.752,65|426.400,56||84.079,20|||||870.232,41|
+|33<br>CULTURA.||||||||||
+|330<br>ADMINISTRACIÓ GENERAL DE CULTURA.|69.797,31|9,00|||||||69.806,31|
+|332<br>BIBLIOTEQUES I ARXIUS.|262.191,00|114.140,19|||||||376.331,19|
+|333<br>EQUIPAMENTS CULTURALS I MUSEUS||26.132,25|||||||26.132,25|
+
+<!-- pàgina 3 -->
+
+_29/05/2017_ 
+
+_13:00:55_ 
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+_3_ 
+
+**(2016)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTOL|||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|8|9||
+|334<br>PROMOCIÓ CULTURAL.||58.712,42||18.544,03|||||77.256,45|
+|336<br>PROTECCIÓ I GESTIÓ DEL PATRIMONI<br>HISTÒRIC-ARTÍSTIC.||||||||||
+|337<br>INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|125.039,79|105.642,21||2.000,00|||||232.682,00|
+|338<br>FESTES POPULARS||244.164,49|||||||244.164,49|
+|Total Política|457.028,10|548.800,56||20.544,03|||||1.026.372,69|
+|34<br>ESPORT.||||||||||
+|340<br>ADMINISTRACIÓ GENERAL D'ESPORTS.|233.130,79|1.875,31|||||||235.006,10|
+|341<br>PROMOCIÓ I FOMENT DE L'ESPORT.||23.070,09||45.190,00|||||68.260,09|
+|342<br>INSTAL·LACIONS ESPORTIVES.||213.146,33|||149.690,57||||362.836,90|
+|Total Política|233.130,79|238.091,73||45.190,00|149.690,57||||666.103,09|
+|Total Àrea de Despesa|1.049.911,54|1.316.088,35||150.197,23|157.251,86||||2.673.448,98|
+|4<br>**ACTUACIONS DE CARÀCTER ECONÒMIC.**<br>42<br>INDÚSTRIA I ENERGIA.||||||||||
+|425<br>ENERGIA.||53.684,35|||||||53.684,35|
+|Total Política||53.684,35|||||||53.684,35|
+|43<br>COMERÇ, TURISME I PETITES I MITJANES EMPRESES.||||||||||
+|431<br>COMERÇ.||24.288,61|||||||24.288,61|
+|432<br>INFORMACIÓ I PROMOCIÓ TURÍSTICA.||510,43||243.545,08|77.101,10||||321.156,61|
+|433<br>DESENVOLUPAMENT EMPRESARIAL.||||3.325,00|||||3.325,00|
+|Total Política||24.799,04||246.870,08|77.101,10||||348.770,22|
+|44<br>TRANSPORT PÚBLIC.||||||||||
+|442<br>INFRAESTRUCTURES DEL TRANSPORT.||40.892,07|||17.172,76||||58.064,83|
+|Total Política||40.892,07|||17.172,76||||58.064,83|
+|49<br>ALTRES ACTUACIONS DE CARÀCTER ECONÒMIC.||||||||||
+|491<br>SOCIETAT DE LA INFORMACIÓ.|85.039,27||||252.889,87||||337.929,14|
+|Total Política|85.039,27||||252.889,87||||337.929,14|
+
+<!-- pàgina 4 -->
+
+_29/05/2017_ 
+
+_13:00:55_ 
+
+**AJUNTAMENT DE MALGRAT DE MAR** 
+
+_4_ 
+
+**(2016)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTO|L||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|8|9||
+|Total Àrea de Despesa|85.039,27|119.375,46||246.870,08|347.163,73||||798.448,54|
+|9<br>**ACTUACIONS DE CARÀCTER GENERAL.**<br>91<br>ÒRGANS DE GOVERN.||||||||||
+|912<br>ÒRGANS DE GOVERN.|372.830,66|79.367,04||6.025,73|||||458.223,43|
+|Total Política|372.830,66|79.367,04||6.025,73|||||458.223,43|
+|92<br>SERVEIS DE CARÀCTER GENERAL.||||||||||
+|920<br>ADMINISTRACIÓ GENERAL.|819.169,75|419.756,27|||37.923,73||35.500,00||1.312.349,75|
+|924<br>PARTICIPACIÓ CIUTADANA||1.794,89||14.350,00|||||16.144,89|
+|929<br>IMPREVISTOS I FUNCIONS NO CLASSIFICADES.||43.396,93|||||||43.396,93|
+|Total Política|819.169,75|464.948,09||14.350,00|37.923,73||35.500,00||1.371.891,57|
+|93<br>ADMINISTRACIÓ FINANCERA I TRIBUTÀRIA.||||||||||
+|931<br>POLÍTICA ECONÒMICA I FISCAL.|407.072,06|7.450,44|||||||414.522,50|
+|932<br>GESTIÓ DEL SISTEMA TRIBUTARI.||320.882,82|||||||320.882,82|
+|933<br>GESTIÓ DEL PATRIMONI.||480,00|||290.251,55||||290.731,55|
+|934<br>GESTIÓ DEL DEUTE I DE LA TRESORERIA.|||899,59||||||899,59|
+|Total Política|407.072,06|328.813,26|899,59||290.251,55||||1.027.036,46|
+|94<br>TRANSFERÈNCIES A ALTRES ADMINISTRACIONS<br>PÚBLIQUES.||||||||||
+|943<br>TRANSFERÈNCIES A ALTRES ENTITATS<br>LOCALS.||||4.860,26|||||4.860,26|
+|Total Política||||4.860,26|||||4.860,26|
+|Total Àrea de Despesa|1.599.072,47|873.128,39|899,59|25.235,99|328.175,28||35.500,00||2.862.011,72|
+|Total|8.120.078,49|6.561.892,12|69.211,76|589.556,40|2.091.515,72||35.500,00|1.074.920,68|18.542.675,17|
+
