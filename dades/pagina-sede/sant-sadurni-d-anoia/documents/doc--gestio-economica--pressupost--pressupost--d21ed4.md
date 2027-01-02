@@ -1,0 +1,61 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--d21ed4"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08240"
+titol: "500. QUADRE FINANCER 2027"
+url: "https://santsadurni.eadministracio.cat/preview-document/d903f8be-2db1-457e-afcb-c9454444b001"
+pdf: "https://santsadurni.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJljtUsFxwvR8b4sLWknX31vkcn6kv41LRTFafYAByNhN4LBjmfeq_snkIRL37wtHymxBcahb6P1Bdm4H3A-xDMzMQJeBaha_bCe8ka1wu2x6FwAvbj37UbKNkt5ZLjSDRS8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 3
+paraules: 425
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+QUADRE FINANCER 2027
+
+3,5900 t DIFERENCIAL
+
+<!-- pàgina 2 -->
+
+## CÀRREGA FINANCERA DEVENGABLE DURANT L'ANY 2027 
+
+|Referència|ENTITAT BANCÀRIA|Termini<br>Percentatge|IMPORT<br>||CÀRREGA F|INANCERA TRIMESTR<br>|AL|
+|---|---|---|---|---|---|---|---|
+|Operació||Interessos|PRÉSTEC|ANUALITAT|PAGAMENT|AMORTITZACIÓ|INT.+ COM.|
+|Préstec||%|EUROS|2027|TRIMESTRAL|TRIMESTRAL|TRIMESTRALS|
+|2018|PCL B SABADELL|10<br>4,329|1.165.000,00|140.469,73|35.117,43|32.219,85|2.897,58|
+||||||35.117,43|32.568,55|2.548,88|
+||||||35.117,44|32.921,03|2.196,41|
+||||||35.117,43|33.277,31|1.840,12|
+|2020|PCL BBVA|10<br>4,180|250.000,00|30.929,66|7.837,67|6.714,93|1.122,74|
+||||||7.767,51|6.714,94|1.052,57|
+||||||7.697,32|6.714,93|982,39|
+||||||7.627,16|6.714,94|912,22|
+|2021|AJUT CAIXA 2021|10|196.631,45|19.663,15|19.663,15|19.663,15||
+|2022|AJUT CAIXA 2022|10|200.000,00|20.000,00|20.000,00|20.000,00||
+|2022|PCL BBVA|10<br>4,020|2.334.884,15|307.856,73|77.918,26|63.289,01|14.629,25|
+||||||77.282,21|63.289,01|13.993,20|
+||||||76.646,16|63.289,01|13.357,15|
+||||||76.010,10|63.289,01|12.721,09|
+|2023|AJUT CAIXA 2023|10|74.353,56|7.435,36|7.435,36|7.435,36||
+|2024|AJUT CAIXA 2024|10|60.873,79|6.087,38|6.087,38|6.087,38||
+|2024|AJUT CAIXA 2024|5|104.171,07|20.834,22|20.834,22|20.834,22||
+|2025|AJUT CAIXA 2025|10|178.817,20|17.881,72|17.881,72|17.881,72||
+|2025|PCL BANC SABADELL|10<br>3,880|683.039,98|100.550,90|25.413,79|18.973,34|6.440,45|
+||||||25.229,75|18.973,34|6.256,41|
+||||||25.045,70|18.973,34|6.072,36|
+||||||24.861,66|18.973,34|5.888,32|
+|2026|AJUT CAIXA 2026|10|190.000,00|19.000,00|19.000,00|19.000,00||
+
+<!-- pàgina 3 -->
+
+|2026<br>PCL BANC SABADELL 2026|10<br>3,810|357.609,22|23.554,51|3.405,23||3.405,23|
+|---|---|---|---|---|---|---|
+|||||3.405,23||3.405,23|
+|||||3.405,23||3.405,23|
+|||||13.338,82|9.933,59|3.405,23|
+|TOTALS||5.795.380,42|714.263,36|714.263,36|607.731,30|106.532,06|
+

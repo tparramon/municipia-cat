@@ -1,0 +1,2066 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3f0ab3"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "08159"
+titol: "Planols 3"
+url: "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Projecte_Complet_Riu_Tenes_Parets_del_Valles_Planols-3.pdf"
+pdf: "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Projecte_Complet_Riu_Tenes_Parets_del_Valles_Planols-3.pdf"
+pagines: 10
+paraules: 3670
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
++81.0
++81.0
++83.0
++84.0
++81.0
++79.0
++78.0
++77.0
++80.0
++84.68
++84.35
++83.75
++82.50
++79.67
++79.8 +79.85
++80.0
++80.45
++80.76
++81.2
++81.15
++81.6
++82.0
++82.3
++80.9
++81.2
++81.85
++82.58
++83.34
++84.11
++81.8
++82.9
++81.87
++82.5
++81.7
++83.2
++82.2
++79.6
++80.5
++81.28
++81.1
++79.65
++79.8
++81.95
++82.2
+8%
++84.4
+10%
++80.00
++82.15
+1%
+4%
++81.35
++79.50
++80.40
+2%
+4%
+2%
+4%
+8%
+0.6%
+0.2%
+8%
++81.60
+4%
++81.17
+1.5%
++79.50
+1.6%
+1.5%
++79.89
++79.95
++80.5
++80.1
++80.85
++81.1
++81.3
++81.55
++81.9
++82.0
+2%
+1.5%
+1.5%
+1%
++81.2
+2%
+0.25%
+0.8%
+0.5%
++81.80
++82.16
++83.75
+83.33
+1.5%
+1%
+6%
++82.15
++83.1
+0.75%
++82.0
+1.65%
+0.4%
+1.5%
++81.65
++81.85
+2.4%
+8%
+8%
+8%
++81.93
++82.07
+0.4%
+1.6%
++87.6
++84.54
+6%
+2.5%
+5%
+4%
+2%
+Número
+Títol
+Promotor 
+Data
+Desembre 2021
+Plànol 
+Escala
+Col·laboradors
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle,
+Gabriel Ayuso
+PROJECTE DE REMODELACIÓ DE
+L'ENTORN DE LA LLERA DEL RIU
+TENES. FASE 1
+AJUNTAMENT DE PARETS DEL VALLÈS
+UTE 
+Estudi Martí Franch- SERPA - ESTEYCO
+1:500
+5.1.1
+DRENATGE
+Planta parcial 1/3
+LLEGENDA
+Cap de talús
+Peu de talús
+Punt baix - cuneta
+Línea de trencament
+Punt baix
+Direcció de la corrent
+Escorrenties existents
+Tub dren
+Prat alt
+
+<!-- pàgina 2 -->
+
++82.7
++82.25
++82.66
++83.2
++83.5
++84.97
++85.4
++84.8
++83.0
++82.75
+83.45
++84.2
++83.54
++84.45
++86.10
++86.47
++82.35
++82.78
++84.70
++83.4
++84.87
++85.25
++85.3
++82.34
++82.6
++82.2
+0.8%
+4%
++82.48
+0.6%
++82.30
+2.3%
++82.3
++82.45
+0.6%
+1.2%
+1%
+1%
++82.94
+1.4%
+4%
+1%
++83.5
++84.27
+1.3%
++83.8
++84.40
+0.8%
+0.2%
+2%
++85.2
+4%
++82.4
+8%
+1.6%
++84.5
+0.7%
+1.7%
+1.2%
++83.4
+1.6%
++88.3
++88.5
+2.5%
+1%
+0.7%
+0.5%
+0.3%
++83.2
++82.3
+Número
+Títol
+Promotor 
+Data
+Desembre 2021
+Plànol 
+Escala
+Col·laboradors
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle,
+Gabriel Ayuso
+PROJECTE DE REMODELACIÓ DE
+L'ENTORN DE LA LLERA DEL RIU
+TENES. FASE 1
+AJUNTAMENT DE PARETS DEL VALLÈS
+UTE 
+Estudi Martí Franch- SERPA - ESTEYCO
+1:500
+5.1.2
+DRENATGE
+Planta parcial 2/3
+LLEGENDA
+Cap de talús
+Peu de talús
+Punt baix - cuneta
+Línea de trencament
+Punt baix
+Direcció de la corrent
+Escorrenties existents
+Tub dren
+Prat alt
+
+<!-- pàgina 3 -->
+
++84.85
++85.0
++86.0
++86.2
++87.60
++86.35
+0.7%
++84.92
++84.97
+0.2%
++85.0
++85.35
++85.55
+1.8%
++85.3
+1.8%
+2.3%
+1.5%
+0.6%
+4%
++86.79
+6%
++85.6
++84.8
+8%
+8%
++84.0
+8%
++84.0
++84.8
++85.6
++86.18
+8%
+8%
+8%
+Número
+Títol
+Promotor 
+Data
+Desembre 2021
+Plànol 
+Escala
+Col·laboradors
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle,
+Gabriel Ayuso
+PROJECTE DE REMODELACIÓ DE
+L'ENTORN DE LA LLERA DEL RIU
+TENES. FASE 1
+AJUNTAMENT DE PARETS DEL VALLÈS
+UTE 
+Estudi Martí Franch- SERPA - ESTEYCO
+1:500
+5.1.3
+DRENATGE
+Planta parcial 3/3
+LLEGENDA
+Cap de talús
+Peu de talús
+Punt baix - cuneta
+Línea de trencament
+Punt baix
+Direcció de la corrent
+Escorrenties existents
+Tub dren
+Prat alt
+
+<!-- pàgina 4 -->
+
++81.0
++81.0
++83.0
++84.0
++81.0
++79.0
++78.0
++77.0
++80.0
+3,53
+17,20
+E4
+E5
+E5
+C5
+E4
+C1
+C3
+C2
+C1
+D1
+D1
+D1
+D1
+C1
+C2
+C2
+C5
+E1
+E2
+E2
+E3
+E2
+E2
+E2
+E2
+E2
+E2
+C5
+C5
+E5
+C4
+C5
+C5
+D1
+D1
+D2
+C1
+C2
+C5
+D2
+C5
+ANFITEATRE RIBA
+BASSA D'EN SOT
+SOT D'EN BARRIQUES
+SOLARIUM GRAN PRAT
+DRACERA CODINA
+BAIXADA ACCESSIBLE
+ACCESOS PARC
+C1
+D1
++84.68
++84.35
++83.75
++82.50
++79.67
++79.8 +79.85
++80.0
++80.45
++80.76
++81.2
++81.15
++81.6
++82.0
++82.3
++82.7
++82.25
++82.66
++83.2
++83.5
++84.97
++85.4
++84.8
++84.85
++85.0
++86.0
++86.2
++87.60
++80.9
++81.2
++81.85
++82.58
++83.34
++84.11
++81.8
++82.9
++81.87
++82.5
++81.7
++83.2
++82.2
++83.0
++82.75
+83.45
++84.2
++83.54
++84.45
++86.10
++86.47
++79.6
++80.5
++81.28
++81.1
++79.65
++79.8
++81.95
++82.2
++82.35
++82.78
++84.70
++83.4
++84.87
++85.25
++85.3
+8%
++84.4
+10%
++80.00
++82.15
+1%
+4%
++86.35
++81.35
++79.50
++80.40
+2%
+4%
+2%
+4%
+8%
+0.6%
+0.2%
+8%
++81.60
+4%
++81.17
+1.5%
++79.50
+1.6%
+1.5%
++79.89
++79.95
++80.5
++80.1
++80.85
++81.1
++81.3
++81.55
++81.9
++82.0
++82.34
+2%
+1.5%
+1.5%
+1%
++81.2
+2%
+0.25%
+0.8%
+0.5%
++81.80
++82.16
++83.75
+83.33
+1.5%
+1%
+6%
++82.15
++83.1
+0.75%
++82.6
++82.2
++82.0
+1.65%
+0.8%
+4%
++82.48
+0.6%
++82.30
+2.3%
++82.3
++82.45
+0.6%
+1.2%
+1%
+1%
++82.94
+1.4%
+4%
+1%
++83.5
++84.27
+1.3%
++83.8
++84.40
+0.8%
+0.2%
+2%
+0.7%
++85.2
+4%
++84.92
++84.97
+0.2%
++85.0
++85.35
++85.55
+1.8%
++85.3
+1.8%
+2.3%
+1.5%
+0.6%
+4%
++86.79
+6%
+0.4%
+1.5%
++81.65
++81.85
+2.4%
+8%
+8%
+8%
++81.93
++82.07
++82.4
+0.4%
+1.6%
+8%
+1.6%
++84.5
+0.7%
+1.7%
+1.2%
++83.4
+1.6%
++88.3
++88.5
++87.6
++84.54
+6%
+2.5%
+1%
+5%
+4%
+2%
+0.7%
+0.5%
+0.3%
++83.2
++82.3
++85.6
++84.8
+8%
+8%
++84.0
+8%
++84.0
++84.8
++85.6
++86.18
+8%
+8%
+8%
+D
+C
+E
+Número
+Títol
+Promotor 
+Data
+Desembre 2021
+Plànol 
+Escala
+Col·laboradors
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle,
+Gabriel Ayuso
+PROJECTE DE REMODELACIÓ DE
+L'ENTORN DE LA LLERA DEL RIU
+TENES. FASE1
+AJUNTAMENT DE PARETS DEL VALLÈS
+UTE 
+Estudi Martí Franch- SERPA - ESTEYCO
+1:1000
+5.2.1
+DRENATGE
+Planta detalls
+LLEGENDA
+Prat alt
+Cap de talús
+Peu de talús
+Punt baix - cuneta
+Línea de trencament
+Punt baix
+Direcció de la corrent
+Escorrenties existents
+Tub dren
+Detalls tipus D: Costat Llera
+Detalls tipus C: Àmbit central
+Detalls tipus E: Costat Parc
+
+<!-- pàgina 5 -->
+
+2:1
+82.58
+0,45
+1,8
+2,5
+2:1
+abrat existent a protegir
+0,5
+2%
+mín 0,5m
+màxim 2:1
+1
+3:1
+variable salvar arbrat existent
+0,4
+0,8
+2:1
+2%
+2%
+2:1
+2:1
+2
+2%
+variable màxim 12%
+2:1 fixe
+VARIABLE màx. 2,5 m
+2%
+2:1
+1,50
+0,40
+10%
+0,3
+variable
+1%
+3:1
+0,8
+4%
+variable
+0,5
+12 % MÍNIM
+PROJECTE DE REMODELACIÓ DE L'ENTORN DE LA LLERA DEL RIU TENES. FASE 1
+Títol
+AJUNTAMENT DE
+PARETS DEL VALLÈS
+Promotor
+Data
+Desembre '21
+Escala
+A3                
+Col·laboradors:
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle, Gabriel Ayuso
+Plànol 
+Número
+UTE: 
+Estudi Martí Franch - SERPA - ESTEYCO
+DRENATGES
+detalls cunetes 1
+e 1:50
+5.2.2
+LLEGENDA
+Perfil proposat
+Perfil existent
+Cuneta natural
+Reblert amb terres d'aprofitament
+Solarium del Gran prat
+Sot d'en Barriques
+Baixada accessible
+Bassa del Sot
+Amfiteatre de la riba
+Drecera de la Codina
+Punts fixes, veure planta
+
+<!-- pàgina 6 -->
+
+0,5
+0,4
+2:1
+0,8
+pendent variable
+màxim 3:1
+a partir dist. menor de  4m
+línea de trencament
+2:1
+2,43
+10%
+4,83
+0,4
+0,2
+0,6
+10%
+10%
+7,23
+2%
+2%
+sobreeixidor
+2:1
+variable
+0,5
+1
+0,5
+3,5
+1,8
+0,4
+2:1
+0,8
+3:1
+2%
+a partir de dist. mínima de 4m màxima 8m
+variable
+10%
+màx 1m
+2%
+2%
+3:1
+entre 2:1 i 6:1
+0,2
+0,4
+2%
+cota existent
+a partir dist. major de  8m
+2:1
+mín 50cms
+0,5
+variable
+1,8
+0,5
+3:2
+variable
+2:1
+promig 50cms
+0,3 0,15
+2%
+2,1
+0,5
+2
+existent
+0,2
+0,3
+2:3
+pendent variable
+màxim 2:1
+perfil existent
+variable
+0,5
+2%
+2:1
+1
+2:3
+0,2
+0,3
+3,5
+variable
+2%
+1,5
+2%
+4%
+variable
+variable
+3,5
+2:1
+%
+variable
+PROJECTE DE REMODELACIÓ DE L'ENTORN DE LA LLERA DEL RIU TENES. FASE 1
+Títol
+AJUNTAMENT DE
+PARETS DEL VALLÈS
+Promotor
+Data
+Desembre '21
+Escala
+A3                
+Col·laboradors:
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle, Gabriel Ayuso
+Plànol 
+Número
+UTE: 
+Estudi Martí Franch - SERPA - ESTEYCO
+DRENATGES
+detalls cunetes 2
+e 1:50
+5.2.3
+E2
+Secció transversal
+Secció longitudinal
+Passeig fluvial situat en una cota inferior al parc
+Adaptació del lateral del camí existent vora pista d'atletisme
+ACCESSOS AL PARC DES DEL PASSEIG FLUVIAL
+FORMACIÓ DE LA TOPOGRAFIA DEL  PASSEIG FLUVIAL
+C1
+E1
+E3
+E4
+C3
+C2
+D1
+D1
+E5
+C5
+C4
+D2
+D3
+Creació de microtopografia elevada en cantonades
+Relació genèrica del passeig fluvial amb el parc (E) i amb el camí alternatiu (C)
+Generació de grans espais per a recol·lecció d'aigües
+Passeig fluvial en situació de dic al passar pel lateral del gran prat
+LLEGENDA
+Perfil proposat
+Perfil existent
+Cuneta natural
+Reblert amb terres d'aprofitament
+Punts fixes, veure planta
+
+<!-- pàgina 7 -->
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+?
+?
+?
+?
+?
+?
+?
+ST
+ST
++81.0
++81.0
++83.0
++84.0
++81.0
++79.0
++78.0
++77.0
++80.0
+R18,25
+R18,5
+R30
+R18,7
+R18,7
+R7,85
+R3,64
+3,94
+4,91
+19,63
+1,97
+3,73
+0,72
+0,52
+0,75
+0,97
+0,57
+0,35
+0,84
+1,72
+2,18
+0,76
+5,62
+8,46
+23,82
+36,11
+47,25
+2,1
+16,73
+29,56
+26,46
+68,46
+30,3
+64,17
+50,46
+56,89
+24,61
+10,74
+29,19
+40,25
+35,78
+29,95
+41,01
+37,84
+2,3
+7,6
+3,03
+21,26
+7,37
+R5
+R2
+R2
+R1
+R20
+1,45
+0,78
+9,56
+5,26
+12,39
+7,21
+3,51
+8,3
+16,21
+14,34
+11,09
+1,50
+2,58
+3,5
+3,85
+4,16
+11,46
+3,93
+3,5
+3,5
+3,5
+10,01
+7,56
+12,49
+6,08
+3,5
+3,03
+2,9
+2,04
+3,5
+6,23
+15,19
+3,1
+3,5
+5,27
+3,5
+10,77
+10,77
+2,36
+19,22
+4,79
+1
+4
+2,4
+1,55
+3,56
+4,15
+4,63
+1,14
+3,81
+4,8
+2
+2
+24,73
+37,06
+11,29
+17,48
+21,49
+17,84
+9,08
+16,81
+15,1
+8,56
+R18,25
+R19,24
+R50,75
+Número
+Títol
+Promotor 
+Data
+Desembre 2021
+Plànol 
+Escala
+Col·laboradors
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle,
+Gabriel Ayuso
+PROJECTE DE REMODELACIÓ DE
+L'ENTORN DE LA LLERA DEL RIU
+TENES. FASE 1
+AJUNTAMENT DE PARETS DEL VALLÈS
+UTE 
+Estudi Martí Franch- SERPA - ESTEYCO
+1:500
+6.1.1
+DEFINICIÓ GEOMÈTRICA
+Planta parcial 1/3
+
+<!-- pàgina 8 -->
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+?
+?
+?
+?
+R18,25
+R21,94
+R21,77
+R21,75
+R21,75
+R18,25
+R14,77
+R18,25
+6,99
+6,72
+6,41
+2,65
+17,53
+17,72
+4,97
+2,41
+10,16
+1,61
+1,36
+0,75
+1,06
+0,89
+56,88
+70,07
+36,46
+25,34
+29,48
+19,05
+29,64
+22,31
+7,74
+43,29
+36,76
+2,14
+44,55
+2,73
+60,81
+25,31
+14,31
+10,93
+R15,91
+R17,26
+R1
+R1
+R1
+R4,25
+12,42
+22,97
+6,65
+0,97
+6,39
+2,77
+11,66
+2,56
+6,96
+5,5
+4,17
+3,72
+6,81
+4,1
+3,92
+4,97
+3,74
+12,22
+5,03
+8,5
+7,13
+8
+2,52
+12,78
+19,32
+3,37
+6,14
+4,15
+1,15
+4,68
+15,74
+6,75
+10,62
+7,3
+2
+12,81
+9,07
+1,81
+5,84
+0,9
+2,49
+5,41
+5,52
+1,4
+4,5
+8,38
+8,84
+7,58
+31,4
+27,25
+28,72
+4,26
+21,35
+10,17
+15,51
+19,25
+10,24
+1,77
+8,5
+26,29
+15,94
+R40,75
+R18,85
+Número
+Títol
+Promotor 
+Data
+Desembre 2021
+Plànol 
+Escala
+Col·laboradors
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle,
+Gabriel Ayuso
+PROJECTE DE REMODELACIÓ DE
+L'ENTORN DE LA LLERA DEL RIU
+TENES. FASE 1
+AJUNTAMENT DE PARETS DEL VALLÈS
+UTE 
+Estudi Martí Franch- SERPA - ESTEYCO
+1:500
+6.1.2
+DEFINICIÓ GEOMÈTRICA
+Planta parcial 2/3
+
+<!-- pàgina 9 -->
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+?
+?
+?
+?
+ST
+ST
+2 0
+ 
+k
+m
+3 2
+k
+m
+\
+T
+BESÒS
+EL
+FAI
+E L
+R21,75
+R48,25
+R12,6
+R51,75
+R11,75
+1,38
+2,74
+1,54
+27,09
+9,11
+9,52
+4,44
+2,24
+3,9
+84,23
+15,4
+26,73
+21,39
+8,78
+6,29
+7,68
+14,39
+11,62
+25,81
+R10
+R10
+R10
+R20,13
+R9,98
+R50
+8,66
+11,68
+4,33
+4,18
+1,18
+6,74
+2,81
+16,71
+11,33
+3,73
+3,5
+1,8
+3,5
+14,13
+5,28
+17,9
+3,44
+2,59
+3,5
+7,38
+1,58
+12,5
+8,52
+11,33
+1,82
+9,88
+13,22
+2,18
+8,31
+16,03
+18,89
+10,72
+1,99
+10,5
+Número
+Títol
+Promotor 
+Data
+Desembre 2021
+Plànol 
+Escala
+Col·laboradors
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle,
+Gabriel Ayuso
+PROJECTE DE REMODELACIÓ DE
+L'ENTORN DE LA LLERA DEL RIU
+TENES. FASE 1
+AJUNTAMENT DE PARETS DEL VALLÈS
+UTE 
+Estudi Martí Franch- SERPA - ESTEYCO
+1:500
+6.1.3
+DEFINICIÓ GEOMÈTRICA
+planta parcial 3/3
+
+<!-- pàgina 10 -->
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+?
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+TC
+?
+?
+?
+ST
+ST
+ST
+ST
+CLV
+CLV
+CLV
+CLV
+CLV
++81.0
++81.0
++83.0
++84.0
++81.0
++79.0
++78.0
++77.0
++80.0
+PE01
+PE03
+PE05
+PE06
+PE07
+PE06
+PE12
+PE15
+PE16
+PE18
+PE17
+PE19
+PE26
+PE27
+PE28
+PE25
+PE24
+PE29
+PE31
+PE02
+PE04
+PE09
+PE08
+PE11
+PE10
+PE26
+PE13
+PE14
+PE20
+PE22
+PE21
+PE23
+PE30
+PE32
+PF01
+PF02
+PF03
+PF04
+PF05
+PF06
+PF07
+PF08
+PF09
+PF10
+PF11
+PF12
+PF13
+PF14
+PF15
+PF16
+PF17
+PF18
+PF19
+PF20
+PF21
+PF22
+PF23
+PF24
+PF25
+PF26
+PF27
+PF28
+PF29
+PF30
+PF31
+PF32
+PF33
+PF34
+PF35
+PF36
+PF37
+PF38
+PF39
+PF40
+PF41
+PF42
+PF43
+PF44
+PF45
+PF46
+PF47
+PF48
+PF49
+PF50
+PF51
+PF52
+PF53
+SB01
+SB02
+SB03
+SB04
+SB05
+SB06
+SB07
+SB08
+SB09
+SB10
+SB11
+SB12
+SB13
+SB14
+CFa01
+CFa02
+CFa03
+CFa04
+CFa05
+CFa06
+CFa07
+CFa08
+CFa09
+CFa10
+CFa11
+CFa12
+CFa13
+CFa14
+CFa15
+CFa16
+CFa17
+AE01
+AE02
+AE03
+AE04
+AE05
+AE06AE07
+AE08
+CFb01
+CFb02
+CFb03
+CFb04
+CFb05
+CFb06
+CFb07
+CFb08
+CN01
+CC01
+CC02
+CC03
+CC04
+CC05
+CC08
+CC09
+CC07
+CC11
+CC12
+CC13
+CC14
+CC10
+CN02
+CN03
+CN04
+CN05
+CN06
+CN07
+CN08
+CN09
+CN10
+CN11
+CN12
+CN15
+CN16
+CN17
+CN13
+CN14
+CC15
+CC17
+CC16
+CC06
+CAMÍ SOT D'EN BARRIQUES
+POINTS
+EASTING
+NORTHING
+SB02
+435902.237
+4601763.298
+SB03
+435909.635
+4601759.196
+SB04
+435929.704
+4601746.360
+SB05
+435931.540
+4601745.341
+SB06
+435934.966
+4601743.874
+SB07
+435950.935
+4601738.900
+SB08
+435957.801
+4601736.219
+SB09
+435977.785
+4601728.964
+SB10
+435978.703
+4601728.658
+SB11
+436013.254
+4601718.149
+SB12
+436013.993
+4601717.972
+SB13
+436060.530
+4601709.817
+SB14
+436068.010
+4601708.498
+CAMÍ FLUVIAL a
+POINTS
+EASTING
+NORTHING
+CFa01
+436067.239
+4601728.841
+CFa02
+436066.886
+4601739.580
+CFa03
+436064.829
+4601768.698
+CFa04
+436064.787
+4601770.875
+CFa05
+436066.091
+4601811.102
+CFa06
+436066.118
+4601811.673
+CFa07
+436068.243
+4601847.390
+CFa08
+436068.445
+4601849.094
+CFa09
+436072.437
+4601878.777
+CFa10
+436072.594
+4601879.637
+CFa11
+436081.758
+4601919.570
+CFa12
+436081.832
+4601919.913
+CFa13
+436089.259
+4601957.013
+CFa14
+436089.460
+4601957.877
+CFa15
+436099.768
+4601999.910
+CFa16
+436099.941
+4602000.654
+CFa17
+436109.148
+4602036.238
+CAMÍ FLUVIAL b
+POINTS
+EASTING
+NORTHING
+CFb01
+436139.039
+4602162.816
+CFb02
+436143.274
+4602176.486
+CFb03
+436143.693
+4602177.776
+CFb04
+436152.301
+4602201.582
+CFb05
+436152.962
+4602203.230
+CFb06
+436177.945
+4602258.666
+CFb07
+436183.017
+4602267.449
+CFb08
+436209.039
+4602303.605
+PASSEIG FLUVIAL
+POINTS
+EASTING
+NORTHING
+PF01
+436069.623
+4601603.900
+PF02
+436074.382
+4601628.041
+PF03
+436074.783
+4601630.715
+PF04
+436075.114
+4601634.942
+PF05
+436072.911
+4601664.442
+PF06
+436072.832
+4601665.189
+PF07
+436069.234
+4601691.404
+PF08
+436069.181
+4601691.918
+PF09
+436067.045
+4601722.143
+PF10
+436066.077
+4601726.856
+PF11
+436043.572
+4601791.515
+PF12
+436043.410
+4601810.803
+PF13
+436063.480
+4601871.741
+PF14
+436063.695
+4601872.518
+PF15
+436075.209
+4601921.575
+PF16
+436075.552
+4601923.492
+PF17
+436082.531
+4601979.974
+PF18
+436084.349
+4601986.388
+PF19
+436108.018
+4602038.001
+PF20
+436110.079
+4602044.154
+PF21
+436122.083
+4602113.191
+PF22
+436122.757
+4602115.752
+PF23
+436134.577
+4602150.273
+PF24
+436135.196
+4602152.562
+PF25
+436140.190
+4602177.440
+PF26
+436147.180
+4602206.046
+PF27
+436148.898
+4602210.696
+PF28
+436157.492
+4602227.696
+PF29
+436157.941
+4602228.652
+PF30
+436161.027
+4602235.750
+PF31
+436167.096
+4602252.358
+PF32
+436175.589
+4602280.752
+PF33
+436186.497
+4602293.870
+PF34
+436206.349
+4602304.056
+PF35
+436211.813
+4602308.346
+PF36
+436266.953
+4602372.019
+PF37
+436270.001
+4602375.247
+PF38
+436281.063
+4602386.004
+PF39
+436287.174
+4602393.248
+PF40
+436302.317
+4602415.278
+PF41
+436309.647
+4602420.352
+PF42
+436332.856
+4602433.627
+PF43
+436347.767
+4602448.971
+PF44
+436348.798
+4602450.111
+PF45
+436354.460
+4602456.828
+PF46
+436356.086
+4602459.025
+PF47
+436359.506
+4602464.309
+PF48
+436360.795
+4602466.145
+PF49
+436365.221
+4602472.424
+PF50
+436365.950
+4602473.600
+PF51
+436373.240
+4602487.064
+PF52
+PF53
+SB01
+435898.291
+4601764.510
+PUNTS D'ENLLAÇ
+POINTS
+EASTING
+NORTHING
+PE01
+436063.391
+4601607.014
+PE02
+436075.848
+4601607.135
+PE03
+436071.958
+4601615.777
+PE04
+435909.981
+4601764.019
+PE05
+435943.625
+4601749.349
+PE06
+436143.664
+4602204.795
+PE07
+436172.602
+4602285.474
+PE08
+436179.054
+4602308.976
+PE09
+436181.350
+4602301.197
+PE10
+436187.963
+4602301.543
+PE11
+436180.383
+4602295.702
+PE12
+436201.015
+4602301.319
+PE13
+436273.253
+4602428.079
+PE14
+436279.008
+4602424.939
+PE15
+436289.857
+4602419.883
+PE16
+436294.799
+4602409.155
+PE17
+436292.829
+4602401.474
+PE18
+436298.371
+4602418.386
+PE19
+436369.068
+4602473.260
+ÀREES D'ESTADA
+POINTS
+EASTING
+NORTHING
+AE01
+436061.735
+4601975.143
+AE02
+436063.644
+4601979.777
+AE03
+436069.593
+4601971.905
+AE04
+436071.597
+4601976.660
+AE05
+436082.961
+4602098.144
+AE06
+436081.807
+4602103.429
+AE07
+436087.202
+4602104.599
+AE08
+436088.348
+4602099.320
+436375.086
+4602489.455
+436383.743
+4602497.174
+ CAMÍ NATURA
+POINTS
+EASTING
+NORTHING
+CN02
+436031.691
+4601844.016
+CN03
+436043.066
+4601890.028
+CN04
+436044.647
+4601911.304
+CN05
+436041.502
+4601936.592
+CN06
+436043.684
+4601955.854
+CN07
+436044.603
+4601985.148
+CN08
+436054.228
+4602004.557
+CN09
+436058.365
+4602026.671
+CN10
+436064.848
+4602042.441
+CN11
+436078.798
+4602090.373
+CN12
+436081.726
+4602122.229
+CN13
+436067.376
+4602090.635
+CN14
+436076.106
+4602109.517
+CN01
+436032.134
+4601821.152
+ CAMÍ DE LA CODINA
+POINTS
+EASTING
+NORTHING
+CC02
+436002.590
+4601849.988
+CC03
+436016.901
+4601861.570
+CC04
+436027.569
+4601868.850
+CC05
+436030.395
+4601878.184
+CC06
+436034.567
+4601892.027
+CC07
+436034.347
+4601917.642
+CC08
+436037.299
+4601880.748
+CC09
+436040.460
+4601904.592
+CC10
+436029.619
+4601932.722
+CC11
+436023.874
+4601968.614
+CC12
+436023.679
+4601989.470
+CC13
+436025.129
+4601995.903
+CC14
+436030.627
+4602007.485
+CC01
+435966.581
+4601811.955
+CC15
+436034.507
+4601945.689
+CC16
+436042.107
+4601970.845
+CC17
+436042.269
+4601980.116
+CN16
+436067.974
+4602188.999
+CN17
+436064.457
+4602208.863
+CN15
+436081.890
+4602156.290
+Número
+Títol
+Promotor 
+Data
+Desembre 2021
+Plànol 
+Escala
+Col·laboradors
+Mercè Pagès Garcia, Alba Puig Ros, Andrea Díaz Lacalle,
+Gabriel Ayuso
+PROJECTE DE REMODELACIÓ DE
+L'ENTORN DE LA LLERA DEL RIU
+TENES. FASE1
+AJUNTAMENT DE PARETS DEL VALLÈS
+UTE 
+Estudi Martí Franch- SERPA - ESTEYCO
+1:1000
+6.2
+REPLANTEIG
+Planta general
+
