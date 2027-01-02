@@ -18,17 +18,17 @@
   "pagines": 135,
   "pagines_text": 41,
   "documents": 1135,
-  "documents_text": 1087,
-  "sense_text": 107,
+  "documents_text": 1088,
+  "sense_text": 106,
   "errors": 33,
-  "paraules": 3191887,
+  "paraules": 3192081,
   "actualitzat": "2026-12-25",
   "seccions_amb_data": 37,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-05-06",
   "seccions_propies_amb_data": 12,
   "actualitzat_extern": "2026-12-25",
-  "pagines_pdf": 7035
+  "pagines_pdf": 7062
  },
  "documents": [
   {
@@ -14103,14 +14103,14 @@
    "data": "2022",
    "pdf": "https://seu-e.cat/documents/4027575/0/Pla+de+mesures+antifrau.pdf/d50f9c35-49c1-4f2b-9724-fcfdd94921b4",
    "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques",
-   "paraules": 0,
+   "paraules": 194,
    "pagines": 27,
    "extraccio": "mixt",
    "sha256": "097c0e961037b4b32e6b7b0ce3cf9e3c02d108592edb8c13787c380c8db6c09b",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "extret",
+   "avisos": "1 de 27 pagines sense capa de text, llegides amb OCR. 1 de 27 pagines no s'hi inclouen perquè el text no es pot llegir (pàg. 25).",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--944edc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f59dae",

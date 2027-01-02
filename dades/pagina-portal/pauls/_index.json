@@ -19,7 +19,7 @@
   "pagines_text": 41,
   "documents": 547,
   "documents_text": 494,
-  "sense_text": 95,
+  "sense_text": 94,
   "errors": 13,
   "paraules": 2208000,
   "actualitzat": "2026-12-18",
@@ -9983,7 +9983,7 @@
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20201104&anyp=2020&num=07954&v=i",
    "data": "2020-11-04",
    "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20201104&anyp=2020&num=07954&v=i",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "dins_de": "PR-2020-755cfe",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
@@ -9995,9 +9995,8 @@
    "extraccio": "mixt",
    "sha256": "fba0aa0e744a7e7fc5dd137c3a381f4792abc5a10bcc72e173d4ab74274dbae3",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pressupost (PR-2020-755cfe)."
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--5cf242",

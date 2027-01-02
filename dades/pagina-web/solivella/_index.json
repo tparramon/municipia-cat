@@ -33,17 +33,17 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 42,
-  "documents_text": 40,
-  "sense_text": 1,
+  "documents_text": 41,
+  "sense_text": 0,
   "errors": 1,
-  "paraules": 2548499,
+  "paraules": 2721556,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 6324
+  "pagines_pdf": 6758
  },
  "documents": [
   {
@@ -239,14 +239,14 @@
    "dins_de": "http://www.solivella.cat/projectes",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 0,
+   "paraules": 173057,
    "pagines": 434,
    "extraccio": "text-natiu",
    "sha256": "6432ffdd748b6d72d985e2309bfc371887bfebe30342709080c547088ff2a374",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "extret",
+   "avisos": "24 de 434 pagines no s'hi inclouen perquè el text no es pot llegir (pàg. 309, 314, 318, 332, 337-339, 343, 346-350, 353, 356-358, 361, 364-365, 370-373).",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--47af3a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--634bc3",

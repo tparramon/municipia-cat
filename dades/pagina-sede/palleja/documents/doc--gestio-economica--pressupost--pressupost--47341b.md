@@ -6,7 +6,6 @@ seccio: "gestio-economica/pressupost/pressupost"
 municipi: "08157"
 titol: "05_liqgasprocto"
 url: "https://palleja.eadministracio.cat/preview-document/982097f2-8d11-4abf-85af-4826e2ccd3a5"
-pdf: "https://palleja.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiR3fpC1LDcZXAi5tlMMyoim6LyX-EASYQtRnCSv1pRCkT5nz38bEzOUx-nraKy-5mxBcahb6P1Bdm4H3A-xDMykgrN9mpyUwRMeIol2jyJa2suFekcS_RnFDISZEXGBXy8Mw-H0CjB4Ak1SYLjEBz0.pdf"
 pagines: 75
 paraules: 29946
 extraccio: "text-natiu"

@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 47,
   "documents": 896,
-  "documents_text": 661,
+  "documents_text": 817,
   "sense_text": 88,
   "errors": 68,
   "paraules": 2848526,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2026-06-02",
   "seccions_propies_amb_data": 13,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 5489
+  "pagines_pdf": 5692
  },
  "documents": [
   {
@@ -2200,15 +2200,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021122/DOGC_20021122_095_095.pdf&3959090cce78be5103e3dd9380ea4fbad4834fbe80791c6fac908914b68b84d8",
    "data": "2002-11-22",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_11_20021122_DOGC_20021122_095_095.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e52866",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1384,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "80fadbddc3e5804fce967ff0bec1b70872fa063fdd8ca0cfbe0b26d7b5ee6d47",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e52866)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--58c01f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a91c6a",
@@ -2219,15 +2219,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2012/05/20120511/BOPG_20120511_095_095.pdf&bdbf24c09a6863c8456dc6e44656d60885cfd78a091fbc2dfb272a8dcb1dc963",
    "data": "2012-05-11",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2012_05_20120511_BOPG_20120511_095_095.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--78139e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 143,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "da555d7a64352f3dc720dc6ae4191f72986444e19652e2bf21d08dba168e0a66",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--78139e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a91c6a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a46793",
@@ -2238,15 +2238,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080718/08193082.pdf&1b6852cc4d20bf41ffaca435bfd776ad527721e7d32f28b84c9595f22d6228bd",
    "data": "2008-07-18",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_07_20080718_08193082.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a1ee78",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 550,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "1b4199beb03ee6e52a081d48fb0299555f7ec21b560e84db9c360d3e49495f67",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a1ee78)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a46793.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e15419",
@@ -2295,15 +2295,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/01/20050105/DOGC_20050105_139_139.pdf&af1c48174fc498a1e9d061e8a1e8a5c814102e91b8f07c151e267913b9b597d5",
    "data": "2005-01-05",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2005_01_20050105_DOGC_20050105_139_139.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0d1057",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1366,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "71fb71003f448a03184ce8e37016e3c6705e504da7c020f6e3971e049f34aadd",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0d1057)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e9ef88.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e6a9d3",
@@ -2333,7 +2333,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/11/20021119/BOPB_20021119_055_055.pdf&cdf03e2932f1194c5c43b3712e8c8b3766d837393e298bc965a4e0722fff6b0e",
    "data": "2002-11-19",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_11_20021119_BOPB_20021119_055_055.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--46da21",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1215,
    "pagines": 1,
@@ -2341,8 +2341,8 @@
    "sha256": "60bedce4e540ff693b654fb5d14d3e5cfd2e9513ad13a06a57dca1a10f8d7915",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--46da21)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b262c6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--46ae5f",
@@ -2371,15 +2371,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/07/20080718/08192092.pdf&0ac0949448334d8f050f5169596056bed4d05869c922ce1811f847e092b96cbf",
    "data": "2008-07-18",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_07_20080718_08192092.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ca331c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 398,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "8eea51726cd0759e9089f5eb60cea8de5d4363a0cde4038ab9de97d116fc9ad4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ca331c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--02ee00.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--9b2e5d",
@@ -2428,15 +2428,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/12/20041220/BOPG_20041220_055_056.pdf&344b0b7eb9fff241a1e7d32fb76e436a29b60e2595c10431789af489ce25aab9",
    "data": "2004-12-20",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_12_20041220_BOPG_20041220_055_056.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--269908",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1860,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "96d76cc2db0641520b85a10ea7ccb26692c19553ba602973ba0528a61cfb6ab7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--269908)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--99d822.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ae4ebb",
@@ -2466,15 +2466,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/11/20021115/DOGC_20021115_093_093.pdf&3a260a3933d3f05067ed53a739d834cc9c133e928183b8242b694a94ef729c3c",
    "data": "2002-11-15",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_11_20021115_DOGC_20021115_093_093.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--fe51fd",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1215,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "e1cb49e7b494d70e99739d7a619b2121d2c83149ddf1f898efd177227eec641f",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--fe51fd)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0631a5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6dff40",
@@ -2485,15 +2485,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011015788.pdf&123d74417cbd5be694da9f3aedec4e76169db974943fd0fc2932dab8e501e8c5",
    "data": "2011-06-30",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011015788.pdf&123d74417cbd5be694da9f3aedec4e76169db974943fd0fc2932dab8e501e8c5",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e77225",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 204,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "266f730191d515f8242a4f50723ce60bf5851aca2c4b15f26ccdd87b0af4eaa8",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e77225)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6dff40.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--daea77",
@@ -2504,15 +2504,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2008/07/20080712/BOPT_20080712_038_038.pdf&b397dd5d9b75218e8190f03ad2b41739c991d2cd6025a84397bfd9409e2ece4f",
    "data": "2008-07-12",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2008_07_20080712_BOPT_20080712_038_038.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--52d68e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1032,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "3d568cfefe99ea3d5beb73bb96bf4d50b0b02d04a51d7cf41f1bed652f9faa92",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--52d68e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--daea77.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--154bd7",
@@ -2560,15 +2560,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041217/DOGC_20041217_038_038.pdf&05998d299abb241952dedfd8cfe450853f7d39a78f4629b8d6a8a9f8d7df012a",
    "data": "2004-12-17",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_12_20041217_DOGC_20041217_038_038.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d567f1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1339,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "bb3737fe68ef3e18b5542b274cfdcf06ac54b85c115d92b8dfc87352bf2345ff",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d567f1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b6e05c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0d39df",
@@ -2598,7 +2598,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2002/10/20021023/BOPB_20021023_044_044.pdf&38372b678e6d3e94b01e598bf12184f477de90be7db4b0e96cb657dbd2b463fa",
    "data": "2002-10-23",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2002_10_20021023_BOPB_20021023_044_044.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bf5ab4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1135,
    "pagines": 1,
@@ -2606,8 +2606,8 @@
    "sha256": "f3760355de78ec0a13f8ea40a8cf32df03e93a76de48dfc861a431b4873fc9d3",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bf5ab4)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d0af87.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2ce0bc",
@@ -2636,15 +2636,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011014346.pdf&d8a6f1d0bba6292e9d94334cb5e3e830c17960c04d81b4a221e69424d4b44190",
    "data": "2011-06-14",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&06/022011014346.pdf&d8a6f1d0bba6292e9d94334cb5e3e830c17960c04d81b4a221e69424d4b44190",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4c7681",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 226,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "a6f33efbf80ecac6489dcc63ce6b53b88a32bd723a59ecb48d0ab89892c0612d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4c7681)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--831228.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7356f2",
@@ -2655,15 +2655,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/07/20080707/BOPG_20080707_245_245.pdf&7d0abadcd0f0a4739671a45a641f7e9456056d6dc9a93f8673b0b3f4ae0e7c27",
    "data": "2008-07-07",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2008_07_20080707_BOPG_20080707_245_245.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7cd301",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 728,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0f0577798f80f46863d38045ebe32ef2830e423b34184fa9fd79dbd9e2799aca",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7cd301)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7356f2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--68d9c1",
@@ -2711,15 +2711,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/12/20041210/DOGC_20041210_045_049.pdf&66729596325e45bb37be4d691f639f369d43208f8a71f5f203b4b9264dd04745",
    "data": "2004-12-10",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_12_20041210_DOGC_20041210_045_049.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a41ac3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 6498,
    "pagines": 5,
    "extraccio": "text-natiu",
    "sha256": "bb890b38ddf8ec0578ca53cc88d461d7130e303b36026d3c1e88d8ada9cac832",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a41ac3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--412efd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7513c8",
@@ -2749,15 +2749,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2002/06/20020606/BOPL_20020606_016_016.pdf&0f6b9fb1fd0a49289d75eceda19c960c6a47579b5f840336c4601ab5cfeaabbf",
    "data": "2002-06-06",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2002_06_20020606_BOPL_20020606_016_016.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e19ad1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 951,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "5ea43f6763aff2335e11cdc14201f93314302b8c9752c3a2e7197b070042f4dd",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e19ad1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1dd51b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d2bc07",
@@ -2786,15 +2786,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2011/05/20110514/BOPT_20110514_054_054.pdf&0cec7590e482e33c7dac6f9927016709db88831e59591ffb837b13a3af5361ce",
    "data": "2011-05-14",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2011_05_20110514_BOPT_20110514_054_054.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c85814",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1095,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "f65c47e261f139f3decc613baee351071c98d334c4a130f197944440210d6bd0",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c85814)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--348952.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--957ef2",
@@ -2805,15 +2805,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2008/07/20080704/BOPG_20080704_010_010.pdf&44b1c416d15ce0fc13f0c449623cccece4b0d1207a51ffaececc138d77987374",
    "data": "2008-07-04",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2008_07_20080704_BOPG_20080704_010_010.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--11c37b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 933,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0faba92acfd9f1cab898d4660fc0e400c77865436daa48bb67a32702351c39ec",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--11c37b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--957ef2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a0e497",
@@ -2918,15 +2918,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/11/20011112/BOPT_20011112_015_016.pdf&754d775ea0348ce7898c578090b53a8b95d3df9f2ff60ae2110ff66487fb2ffc",
    "data": "2001-11-12",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2001_11_20011112_BOPT_20011112_015_016.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7de43e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 2145,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "b90780d03dbd4c0091a725f212892c70af3e1681140fe1e75267cb0db8c24409",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7de43e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--16a0c7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8fa90e",
@@ -2955,15 +2955,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&04/022011008454.pdf&bc502c8017d3780705d6ece756833db3845e6293ca52a510d45e5c94f6615195",
    "data": "2011-04-11",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&04/022011008454.pdf&bc502c8017d3780705d6ece756833db3845e6293ca52a510d45e5c94f6615195",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a78a8c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 212,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "7e02d5b107fb8d72620ab53b3f89b99efd6d6eca304e2ff03e7094f7e6e604d9",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a78a8c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8999a2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b45221",
@@ -2974,15 +2974,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/06/20080605/BOPL_20080605_043_044.pdf&38b79652d661964575e38e3874eb0406c7fb90fd9afba6ae16e19434fbb3370d",
    "data": "2008-06-05",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2008_06_20080605_BOPL_20080605_043_044.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--180c6e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 2168,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "65875f3f50d21d275191dc4b134956a547bb948dd897cb03c7c4c75fd52da298",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--180c6e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b45221.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e1eee6",
@@ -3030,15 +3030,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/11/20041108/DOGC_20041108_049_049.pdf&d892f0cd3ff3c0a065e1905cbc6967e20db5f27d47d2bf7502c2a424fd352be8",
    "data": "2004-11-08",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_11_20041108_DOGC_20041108_049_049.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9cf475",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1135,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "72ab7b251ded1d40f11b5e9b878b133707a44b3afdd2f08599147696bf07cb3e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9cf475)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--df8790.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--737f9c",
@@ -3068,7 +3068,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/11/20011107/BOPB_20011107_059_060.pdf&55ece9cf4c48fb92f853282aa84e3983cfdc76c18bd22482d7babecd8010a9b6",
    "data": "2001-11-07",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2001_11_20011107_BOPB_20011107_059_060.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3de517",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 2319,
    "pagines": 2,
@@ -3076,8 +3076,8 @@
    "sha256": "95805e8a467d266ed770d371967fef238cc112dfd8fd85b0687f36491bee4a0c",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3de517)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--33afac.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c56793",
@@ -3106,15 +3106,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/04/20110406/11089111.pdf&5dbb187a51a5437eab0884285fc004a077deb2c3c71c3972e72b6d94a15f3e0f",
    "data": "2011-04-06",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2011_04_20110406_11089111.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9b0e67",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 230,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "08f891519d81aee2917cf5f7394183ff25149cc0da09128a38424c921cb5e719",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9b0e67)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--25ad8d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--217dbb",
@@ -3125,15 +3125,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/05/20080526/08140075.pdf&412befd4c328425a61654a1db1eb6130cdd0380e80b3f1d6371ecc157b531e3a",
    "data": "2008-05-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_05_20080526_08140075.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8f249f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 336,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "57a835c8d3cf5f0f9eba18e57b0086121a9ab4922821c287d72fd18fca2c38a1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8f249f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--217dbb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--30b17f",
@@ -3199,15 +3199,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/11/20041104/DOGC_20041104_075_075.pdf&3545fdd3d9799ea755131fecdfc3514833d2a7e84ec24e3bc83bef629a2de73b",
    "data": "2004-11-04",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_11_20041104_DOGC_20041104_075_075.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--da3207",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1051,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "59db667d12c24ea3ab1e9204a3014f0bd8054a54a371267ac9fe25b3f4f7c459",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--da3207)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1d27e7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4b08f3",
@@ -3218,15 +3218,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2001/07/20010726/BOPG_20010726_045_045.pdf&9b179b2e495c5ce78b7f442b8bd523c84dc0b232ed7363a6ad4c3cb2b6051de7",
    "data": "2001-07-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2001_07_20010726_BOPG_20010726_045_045.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a94ced",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 676,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "39ce2d5203d8dbe5159cf7c3ccb218b40ec1eec9b4ce666134e1445cefbeed37",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a94ced)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4b08f3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6d9ef3",
@@ -3237,15 +3237,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&04/022011007600.pdf&f8bea10b853b590c47da530445ebfe8a46b2c8e8794d3174901a4f9d81094518",
    "data": "2011-04-04",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&04/022011007600.pdf&f8bea10b853b590c47da530445ebfe8a46b2c8e8794d3174901a4f9d81094518",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--71b3b5",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 193,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "6349d3c3e47b773dd2f7e1ec874399b6f8ea8044e443eaf20f682c10dc32d7ae",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--71b3b5)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6d9ef3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d5ea1f",
@@ -3256,15 +3256,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/05/20080513/08127072.pdf&b6e004656dbdfeb982d8cf2a72646f5760880193fd0d52262f6381bdfa02db4f",
    "data": "2008-05-13",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_05_20080513_08127072.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b4ceb8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 454,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "2e8a2311e14bb1743e5bdb1cb7d36492e897a71eed0fa81522763723235d95cd",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b4ceb8)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d5ea1f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--c38715",
@@ -3369,15 +3369,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.aspx?fnew?cido&bopg/2001/07/20010711/BOPG_20010711_035_035.pdf&d192cdbfb63d69d22c10479dc3d7866c9c1b605874ca38c0581fe1f56fa6bff2",
    "data": "2001-07-11",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2001_07_20010711_BOPG_20010711_035_035.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a01560",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 886,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "2bb85dc20d567b3c568d4bab669ae8742d7cabfc1d0bf3668d1b080d2f41b89c",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a01560)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6a22f7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b0cd17",
@@ -3388,15 +3388,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110328/11081066.pdf&507d7b6659ef7565673a6cefe70a8e2e5db8e57340a264f388b44db76403d9fc",
    "data": "2011-03-28",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2011_03_20110328_11081066.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--075a5e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 204,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "c68093a568ee320c605bfd9689caf5be36ce999cfe90599e6e06cc7a8c17ec36",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--075a5e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b0cd17.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--2ea3ec",
@@ -3500,15 +3500,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/10/20041026/DOGC_20041026_113_113.pdf&c8e1719a626562bfec5803c7b71cf63ba93a9af68a4327c23b8332fcffaa39e2",
    "data": "2004-10-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_10_20041026_DOGC_20041026_113_113.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d60e73",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1307,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "4bffc8e9a9c5d669d98edd23f6c4d049106040adb55ae884e0f6be08783a66e7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d60e73)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ccf179.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3b0755",
@@ -3519,15 +3519,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/05/20010526/BOPT_20010526_010_010.pdf&3a4ebf95787aae7dc6035529cfd7078b81f16cd2aab5600e45ed2b464ba8e4e0",
    "data": "2001-05-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2001_05_20010526_BOPT_20010526_010_010.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8f1dc7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1081,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "24c9d81662dcb7b56e80c3e92989ea5d3c2655498ac274dd42e288308cb2f74a",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8f1dc7)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3b0755.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--74c0bf",
@@ -3538,15 +3538,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110318/11073059.pdf&ef129e15a1953f3a3f90817c325a912ce98109b03f2907135282ce0b851f6622",
    "data": "2011-03-18",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2011_03_20110318_11073059.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a6de56",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 193,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "ed4634451d180ac9647d4f26952ca98035875349aae205e684fcfb4613425499",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a6de56)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--74c0bf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ddebd1",
@@ -3557,15 +3557,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/03/20080307/08059099.pdf&75098b3ce5e80e4caa8b67435462995cb2684a26dc89b28b270cef342bcdfc2c",
    "data": "2008-03-07",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_03_20080307_08059099.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--19db5c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 311,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "f658be7928d070f3384e4327e4bc6fa21a7f3e12885986b40b6b66c7747d1ed7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--19db5c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ddebd1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7e1caa",
@@ -3650,15 +3650,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/09/20040928/DOGC_20040928_110_111.pdf&2309285efe150b4f7b1c91fa53f4a883742b1ae25b5f6514c65b96d0b37bec30",
    "data": "2004-09-28",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_09_20040928_DOGC_20040928_110_111.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--841444",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1671,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "e63bee802c3df5f252f19768e12833736bf2784e2bfa9f43a207e9b3d79a3f59",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--841444)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ba437b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--177c85",
@@ -3669,15 +3669,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/04/20010420/BOPT_20010420_012_012.pdf&f0e44c53d7a92d1eece90d93911d8957002548ac4bd5d47817864ec69fe005e0",
    "data": "2001-04-20",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2001_04_20010420_BOPT_20010420_012_012.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c7c18b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 995,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "97b8cd9a951095d55d99b7f168db272a1ab97280fc3d46eb2a1d2ea720d9efff",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c7c18b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--177c85.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ea54fb",
@@ -3707,15 +3707,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/02/20080226/08050088.pdf&31882aadfaa20a5cd47abf534af0d421995348def8c070fabafbc4308767f079",
    "data": "2008-02-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_02_20080226_08050088.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3fe596",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 609,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "7e82423068a652b3e0e38698832fa6d43d53343632543bf0ddf87c2b24649657",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3fe596)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--fd9d1e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1b22ab",
@@ -3800,15 +3800,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/09/20040927/BOPG_20040927_036_036.pdf&f9e2afea4836485e741db8993597f466d6eeb822c81e1896163dcaa5efe8b506",
    "data": "2004-09-27",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_09_20040927_BOPG_20040927_036_036.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--57376e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 979,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "8353bc9a232007463f1695359b9c23bb6e767c803b1796a634d1adb1a1408111",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--57376e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--96652e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f687b7",
@@ -3819,15 +3819,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2001/02/20010212/BOPT_20010212_007_007.pdf&b96e77e66a1c12907c45cafd3919948f265d479d83555c2cdbcdf87fd0e0a72b",
    "data": "2001-02-12",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2001_02_20010212_BOPT_20010212_007_007.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--079d16",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 780,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "6b4575e04adb1e823464c17057455a53010cad286104a3d71b9b3c0cf637162b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--079d16)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f687b7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f7fac6",
@@ -3856,15 +3856,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/03/20110311/11062053.pdf&742c832dc0a9d49bce16281b04c5fb338203b0121ede5cdc378d2b055eafdea0",
    "data": "2011-03-11",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2011_03_20110311_11062053.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b652b0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 136,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "e9ca232fbc0c0e24ec1d1c76e20e778e9a0ce67ac4670e1252d77e7b1a8069b8",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b652b0)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5be4de.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--005b00",
@@ -3875,15 +3875,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/02/20080226/BOPL_20080226_027_027.pdf&96ca7e3908f0c386604c8a094c1a9e8c0d0402b8bf4cd35e0030db3a1e205f65",
    "data": "2008-02-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2008_02_20080226_BOPL_20080226_027_027.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--21ec66",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 868,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "80611d3c656a054255fc2b1aa583009ff3ac41801fa9142a7476de2bafd2852e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--21ec66)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--005b00.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--a58711",
@@ -3950,15 +3950,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/09/20040921/BOPG_20040921_013_014.pdf&ab72db7969103d6197e120a79b2299ed73fb66117995abcaaf2230c3c314d7cb",
    "data": "2004-09-21",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_09_20040921_BOPG_20040921_013_014.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--87a177",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1558,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "6d031d793b47c1c0d4791518b28118f1880168bb17d4067beb78ae98a07827ac",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--87a177)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--62b4d9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ea84b1",
@@ -3987,7 +3987,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2000/10/20001003/BOPG_20001003_016_016.pdf&240b20de0b00ea90a76c46216abb17c487cf16847ecf84099e0662429f384199",
    "data": "2000-10-03",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2000_10_20001003_BOPG_20001003_016_016.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4636cb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1084,
    "pagines": 1,
@@ -3995,8 +3995,8 @@
    "sha256": "5784dd10bfb6d21d30ed93e32ba98a5ca9719451c6d1388aff15d50a476bdfab",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4636cb)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b53150.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f957d9",
@@ -4025,15 +4025,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/03/20110310/BOPG_20110310_086_086.pdf&5d148c21aaba08e849256c5edbef0f677201b496404ceb8e8e006afff9500e11",
    "data": "2011-03-10",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2011_03_20110310_BOPG_20110310_086_086.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--192668",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 107,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "d55ec647f39c6d104b79418b0a930aa5a361a21d70e20173814eb6ece50c78be",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--192668)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--edf449.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a19e88",
@@ -4044,7 +4044,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/02/20080223/BOPB_20080223_070_070.pdf&ab05c31083f6a598dee1a40a9aa0b4fa8ecc21e9cad34a0599aa4a14637d3bad",
    "data": "2008-02-23",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2008_02_20080223_BOPB_20080223_070_070.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c8e1db",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1315,
    "pagines": 1,
@@ -4052,8 +4052,8 @@
    "sha256": "62ee9b178ef84206587c4a3679c6c78f3c67b679493ec477233e895fb7a35ce5",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c8e1db)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a19e88.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--7207e3",
@@ -4156,15 +4156,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2004/08/20040826/BOPG_20040826_005_005.pdf&dda77b61128ecfc905be8d0466bc1c1a699d850913ad3f2098fd60a9f54f7a8d",
    "data": "2004-08-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2004_08_20040826_BOPG_20040826_005_005.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--db746f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 876,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0570820dba1e2f418482202e6f609ba136e9c587f35c68080e5a952b36b9f24e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--db746f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--cacd9a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--51c54e",
@@ -4195,15 +4195,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2011/03/20110309/BOPG_20110309_211_211.pdf&627f3ca55f1bbe9655dcbbaaf13b50ba085bf7291ab67bd3d84d68f4fbee6747",
    "data": "2011-03-09",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2011_03_20110309_BOPG_20110309_211_211.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--038faf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 144,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "9090843247471ca05b857a1914269869c58be50423ecb2823c6462048aa91bac",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--038faf)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--14e7d0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--68d7ce",
@@ -4214,7 +4214,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080124/08016078.pdf&f7b89837dcb1f1863e6d17ec1e58a45b188aec5aeae360940a62c9c6c3a6bc2d",
    "data": "2008-01-24",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_01_20080124_08016078.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3b5f27",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 369,
    "pagines": 2,
@@ -4222,8 +4222,8 @@
    "sha256": "6b1e65b06ee83c6dea47daa401117b51faf96e95b4e457ef04c0c4eefd02a50d",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3b5f27)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--68d7ce.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--446ff3",
@@ -4272,15 +4272,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/08/20040826/DOGC_20040826_077_077.pdf&6823b361f78ac200925bbef9313f2f3c6eabf18a7cef60dc92157e77c5afdbfd",
    "data": "2004-08-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_08_20040826_DOGC_20040826_077_077.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--697f85",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1055,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "c082348d1f97909b90db5d93df46c6c19c637fcb6c10bdeacad513b6cf718105",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--697f85)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--df5467.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--941878",
@@ -4347,15 +4347,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011003761.pdf&4f63e8109811b79fe796196684603610464d9f354683c6d84a705c55e2733c06",
    "data": "2011-02-22",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011003761.pdf&4f63e8109811b79fe796196684603610464d9f354683c6d84a705c55e2733c06",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f34b45",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 183,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "9279d52fa4adce33f23dde197984586f33f2c74f2926766f1b074cda86833883",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f34b45)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--53a228.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--683a23",
@@ -4366,7 +4366,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/01/20080122/08015090.pdf&5d232c57cad3d521a637f341c80dd25dfd07214a97bff39e6a5b6ab26c37293e",
    "data": "2008-01-22",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_01_20080122_08015090.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--aa9eeb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 333,
    "pagines": 2,
@@ -4374,8 +4374,8 @@
    "sha256": "a3fd9445c54d551482feed788d5e13ced2aa04be08d3e50cc390008e688931a7",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--aa9eeb)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--683a23.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--69d998",
@@ -4423,15 +4423,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/08/20040819/DOGC_20040819_051_051.pdf&f2a8db104737c32e60ac818f037a51e494d043f659001f07d93aad4fcb702174",
    "data": "2004-08-19",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_08_20040819_DOGC_20040819_051_051.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--51c1f0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1128,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "18ab6d160deebf9e933f4265126c4a3b5c43e0a9854be4933679145878442e1e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--51c1f0)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--165dff.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cee517",
@@ -4498,15 +4498,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011003419.pdf&cfef67e718897347e4f537985fc6b8c3f6aa410c9577c51414bec25d768172a1",
    "data": "2011-02-21",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&02/022011003419.pdf&cfef67e718897347e4f537985fc6b8c3f6aa410c9577c51414bec25d768172a1",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5f8385",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 168,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "b7548248b3480e1f211273fcef4507415a4c2fdaacee093ef41ef43b78124350",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5f8385)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7ea0d6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e8fff7",
@@ -4517,15 +4517,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2008/01/20080110/BOPL_20080110_032_032.pdf&fd3d5175ae7b3b79cd3933c0f7c12b56eb3e0ed9b11d1f9c29977f3539602eea",
    "data": "2008-01-10",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2008_01_20080110_BOPL_20080110_032_032.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7ef8e6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1086,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "d133d22f82ed2b22ca12f37f3592a0f83ad8a5ee188b85820726b692e6f6302e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7ef8e6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e8fff7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e8b2db",
@@ -4592,15 +4592,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/07/20040730/DOGC_20040730_077_077.pdf&49a383960f68cc477f513e881c3fc791169db95e61fc931d0e9f9b36d7bffee6",
    "data": "2004-07-30",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_07_20040730_DOGC_20040730_077_077.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7a70c3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1102,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "c1b9442cc9d68fb7814b67ac85ae75bd0115b7d912fc61f9b27f7dc596cd97f4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7a70c3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a8cd6e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6712db",
@@ -4667,15 +4667,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/02/20110221/11042134.pdf&432a4125c6e211bb35c67c2f51dc24e5bb44cfa8f52502830fcdbb5cd476ae74",
    "data": "2011-02-21",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2011_02_20110221_11042134.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f9b347",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 194,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "edd5815f112090ca21c9c1085906e63e40089442628f8dcf3244250d46b1e7fe",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f9b347)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--21305c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4872a9",
@@ -4704,7 +4704,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071228/BOPB_20071228_061_061.pdf&193788570f5795efbaed9e599f9a4ecfec1fe500ed2f315c7bd017a4a0652b44",
    "data": "2007-12-28",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_12_20071228_BOPB_20071228_061_061.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ce354a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1048,
    "pagines": 1,
@@ -4712,8 +4712,8 @@
    "sha256": "82d88f7ae550e400440c119e970f5ac3ec3282bb6c1ff7dbe0f841eb9f8b29df",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ce354a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3d1969.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fe5762",
@@ -4761,15 +4761,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopl/2004/07/20040722/BOPL_20040722_037_037.pdf&97159f7f380d479b386b201e3880f8d886357986724d2a0f1a2fab20095a3b48",
    "data": "2004-07-22",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopl_2004_07_20040722_BOPL_20040722_037_037.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e16c2a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1152,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "8a03dee80d150a27f321dfb157cfc164acbae6df60db2d60ed6038086e0b6d25",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e16c2a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--46da89.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d3776d",
@@ -4836,15 +4836,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2011/02/20110215/11040095.pdf&506dade542a7585f7c09781b545d1cce5e02f377c63ba1507c2a18aa0c509b7c",
    "data": "2011-02-15",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2011_02_20110215_11040095.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9508f8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 180,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "a984b15b03c245992bc069e7f9dc144b8d2dec5f733b29c6836ccb7751adb9f3",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9508f8)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f1ab39.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--560a11",
@@ -4874,15 +4874,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2007/07/20070727/BOPT_20070727_024_024.pdf&df48b9732ea18c11bc1a3e02633ae97455520e75a2c98552ab1e113538a9f87d",
    "data": "2007-07-27",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2007_07_20070727_BOPT_20070727_024_024.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1d5cc6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 993,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "ec52fa363c61bee88dcc80a27abbe38fb40ad56eb275c6abf37ae07607db12a6",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1d5cc6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bcf0be.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--1b21ab",
@@ -4949,15 +4949,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/06/20040623/DOGC_20040623_178_178.pdf&09d371d0bab54d0cca953168c7fdb2e4108b924f84eeff182676bf60913a88d9",
    "data": "2004-06-23",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_06_20040623_DOGC_20040623_178_178.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--66fa41",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1098,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "66030592724c861ad0d100b0cc2b221860b2137e6d93919d7561cfd9752b04e6",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--66fa41)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bd1739.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b4e0b7",
@@ -5006,15 +5006,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/10/20101018/10280061.pdf&25f798c40d9c7b5105fba1722d5ab0120ce06718a88741c7228332a1973dd14e",
    "data": "2010-10-18",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2010_10_20101018_10280061.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--63bb47",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 204,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "8a051eef4a910f25db5c648b9d94ec13300e0c605e88a6b53e7c598b4af8ee87",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--63bb47)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--cc2be5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--38d214",
@@ -5044,15 +5044,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/07/20070726/DOGC_20070726_240_240.pdf&8323e96309424eefeab0a84c3244c9cb39597a20706841ef094c3d25fdc9a535",
    "data": "2007-07-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_07_20070726_DOGC_20070726_240_240.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f02fdd",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 967,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "9433f0b8a4f3aa362fc7972d01604c8d1512daba26dc196bc989ea90ca86aa67",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f02fdd)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3ddf44.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--8ad424",
@@ -5100,7 +5100,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/06/20040608/BOPB_20040608_033_033.pdf&bb67456c837fd23729b413984726f51edff3c0319ddc6b247790ef6050e85ef0",
    "data": "2004-06-08",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2004_06_20040608_BOPB_20040608_033_033.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b2d40d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1204,
    "pagines": 1,
@@ -5108,8 +5108,8 @@
    "sha256": "a6d4178a8b3c509698af2a987816b6a31a19708d0860d4b135c3602320140dcf",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b2d40d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--df6fcf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8161f1",
@@ -5158,15 +5158,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010027477.pdf&3eb89afa10c0ef544a12971dbead4f7bb0d6681970d0ec03683b54d9b7705568",
    "data": "2010-09-28",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010027477.pdf&3eb89afa10c0ef544a12971dbead4f7bb0d6681970d0ec03683b54d9b7705568",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7148b8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 190,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "ec08f16e875464ba478bb1b0592b5ffff219b8bd5a8046e89bfad8c6c8689fcb",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7148b8)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d68399.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--26dadd",
@@ -5177,15 +5177,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/05/20070530/DOGC_20070530_073_073.pdf&3cea2145f153d8bed809ed1b093c8426b28e0fa8d0f97634baaeb3d9fc28fcfc",
    "data": "2007-05-30",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_05_20070530_DOGC_20070530_073_073.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a9a5b3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1072,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "e4ba81534d6396bee48f43a59a64609bf656dac5791685be5bd5754300588192",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a9a5b3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--26dadd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--ce937a",
@@ -5270,15 +5270,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2004/04/20040416/DOGC_20040416_118_118.pdf&5cb79c2c6e1a1301971ef64cd7841ea58c48f98b96edb52ffb08be7cb28433a9",
    "data": "2004-04-16",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2004_04_20040416_DOGC_20040416_118_118.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--417f62",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1049,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "26f50c7b8abe32b7c3790558b5f517de5cb87f3c7ca158b8f71177c03241db2c",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--417f62)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--31b0b6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8993d6",
@@ -5345,15 +5345,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010026137.pdf&e7a5b79d7023f8341b7973cd2db6554460633e3b3d29f16548df6eb8fa81ce19",
    "data": "2010-09-07",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&09/022010026137.pdf&e7a5b79d7023f8341b7973cd2db6554460633e3b3d29f16548df6eb8fa81ce19",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8c5717",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 190,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "be5637940164f64ca9ae707df048d56055af4289bb52d17dfd58bfbdf99682df",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8c5717)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d06fe4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b0dea1",
@@ -5364,7 +5364,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070525/BOPB_20070525_073_074.pdf&a1d84eb3b40efe0cab029b061833789a1beb349cc696da187090a0b22f541a0b",
    "data": "2007-05-25",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_05_20070525_BOPB_20070525_073_074.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--fb7ffb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 2492,
    "pagines": 2,
@@ -5372,8 +5372,8 @@
    "sha256": "b123c7867d07fca9a0db64e0f9971152c65bf630ef7cc7d362ae58948d5daf75",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--fb7ffb)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b0dea1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--33a4df",
@@ -5480,15 +5480,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2007/02/20070205/DOGC_20070205_255_255.pdf&3c1696a953a79fa91ae0b690233f2beccb33a0f720fd3475c445602eb0df3abe",
    "data": "2007-02-05",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2007_02_20070205_DOGC_20070205_255_255.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--60bc80",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1135,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "d4b51da08f5e99e258b5168885918e90176cf3c13d7e9eb28ecbfc12f57c621c",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--60bc80)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--632efd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--d62b9d",
@@ -5536,15 +5536,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/12/20031231/DOGC_20031231_047_047.pdf&5fe0cb3a1ffd97eecbe24ced17515f6b3640dacfa551468516ab384916dfe83f",
    "data": "2003-12-31",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_12_20031231_DOGC_20031231_047_047.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3ea11b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1140,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "847e6986d4e09aaefb60e6fba39eeaa7d613c98baa6d8b7c5c2d9b74967c60c0",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3ea11b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--88952f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--b3f18f",
@@ -5612,15 +5612,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/10/20061007/BOPT_20061007_043_044.pdf&23416a36f3a00b8f1c9ab81bbda1db2235975676530e84061a7b9cf9ff2ca779",
    "data": "2006-10-07",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2006_10_20061007_BOPT_20061007_043_044.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3b9053",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 2028,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "896d9af3adc8d2623e82c9f6505c7b64f82c46624829b5ca542370ca9c1931ad",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3b9053)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--897cda.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--51adb2",
@@ -5668,15 +5668,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/12/20031229/BOPG_20031229_021_021.pdf&53f8500b426c7f6e2730597e53ff3cb1a48f14ce2127a3886fdbb74ca3a013b4",
    "data": "2003-12-29",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_12_20031229_BOPG_20031229_021_021.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--00c54e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 759,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "293fa273854f9c3df9ae5c0313eceedb300e68064520d438ea5f3fffee626373",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--00c54e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1741ea.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--fb94fe",
@@ -5706,15 +5706,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/01/20100115/10011053.pdf&60a60fbab56f45f02bccf55a638da39b821afcf9bea165e8ec5f6671227dece0",
    "data": "2010-01-15",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2010_01_20100115_10011053.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bc47f5",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 198,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "fd88127848c58b791f0b3899a1e2031e230fd9980bc96b4bd7a70d2ec4744733",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bc47f5)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--75f5ed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--48c86c",
@@ -5725,15 +5725,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/08/20060814/BOPT_20060814_002_002.pdf&f56969231402e6633ff26ea8dc6bf5d3180245905764ebe5db61077d5ffbcf6f",
    "data": "2006-08-14",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2006_08_20060814_BOPT_20060814_002_002.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--172f7f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 860,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "67f19a107f53c0c1ce713cf0411652250f7c2abe76d07304a247a653ec2c48ff",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--172f7f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--48c86c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a31b80",
@@ -5781,15 +5781,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031212/BOPB_20031212_091_091.pdf&a2622ca52e6d9420352aa53ccaa794c4cbefc9723d8eac125f389804e2b54583",
    "data": "2003-12-12",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2003_12_20031212_BOPB_20031212_091_091.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--83278a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 3394,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "702f6a5cd1a98a6e7b59840660458a28b8b4d5cc612a3c266528a3f6f3025fc1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--83278a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--59e8bb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--e920c0",
@@ -5819,15 +5819,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2010/01/20100115/10011052.pdf&5321170e5d4392480709b92be8b091f468c0f99f5a692d64f8e14c05b0d6918e",
    "data": "2010-01-15",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2010_01_20100115_10011052.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a28fd5",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 190,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "9e37478bc6c563898fc97a07354cd396521cb57f699c7973de274b850db33e7b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a28fd5)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--74d068.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--78ac65",
@@ -5838,15 +5838,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2006/05/20060523/BOPT_20060523_012_012.pdf&26157ad49101f5dd9e5873dfb6c097b625c321d741a1aaeccdca5975f2363fb3",
    "data": "2006-05-23",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2006_05_20060523_BOPT_20060523_012_012.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0a49af",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1076,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "9fdb4c119523229d541e5b494300d7ce3754a18763304a7b9e0fe30a5ab3fadd",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0a49af)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--78ac65.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--3a5926",
@@ -5894,15 +5894,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/12/20031212/DOGC_20031212_245_245.pdf&1488d772f4ec31e4900057d0abcbdce2923ba3b71368e7754363986c4fe7c652",
    "data": "2003-12-12",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_12_20031212_DOGC_20031212_245_245.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f388bc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1376,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "54a5921da777c8bc9d4fa237935468990ac95d551a24b40e1f93536c9e0713ea",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f388bc)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4945ea.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--eafa49",
@@ -5951,15 +5951,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2006/05/20060515/DOGC_20060515_098_099.pdf&ef96b92a86033ce1c1a4479537fc65ae7af80c32b3313a283eed530d9d5ff9be",
    "data": "2006-05-15",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2006_05_20060515_DOGC_20060515_098_099.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--51cfe1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 2431,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "50c47641b853ec4b8e1c4af3d13714969eae4a3251b85abaf6f9ee931f84772f",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--51cfe1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1dbb31.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--db59ff",
@@ -6007,15 +6007,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/11/20031127/BOPG_20031127_079_079.pdf&3964264d6be566643d38ff3c7f85fa39a31edcc4edc1c11d75522fcc93b0ceaa",
    "data": "2003-11-27",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_11_20031127_BOPG_20031127_079_079.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--899489",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 805,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "3281e1f03862d4773e594749cb701d00e9372bb07956e82eda8ff963d895d4a7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--899489)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--dea9eb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--d6dde5",
@@ -6045,15 +6045,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/07/20090731/09205156.pdf&30127a40b8217de86aec1a3010eead42f5baedb926a9578a32f56e719322a525",
    "data": "2009-07-31",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_07_20090731_09205156.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7ccd8a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 186,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "246f59a58bfae9338b6ec40b9e3139ed269735b292d6cc05602e3a305aaf26bb",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7ccd8a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--34d5ef.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--98eb78",
@@ -6064,7 +6064,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2006/05/20060510/BOPB_20060510_026_026.pdf&58978643fd72b69f525560ccd1a308f05992d9e7f348753f8d6dc15968383924",
    "data": "2006-05-10",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2006_05_20060510_BOPB_20060510_026_026.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--de723b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1234,
    "pagines": 1,
@@ -6072,8 +6072,8 @@
    "sha256": "f412217566b5b2fd3cbd852527863d35f8f17cb6fd8c16271c911f7347afa248",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--de723b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--98eb78.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8c59ef",
@@ -6121,15 +6121,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/11/20031127/DOGC_20031127_085_085.pdf&8afeb363afb0370482b3023cc173a131da3bd460020b020ed2c960499658fec9",
    "data": "2003-11-27",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_11_20031127_DOGC_20031127_085_085.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6e4477",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1141,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "626e0d2fc31dea253ffc119220f430a32988556e9c4b73880fbd4f6e4889eaf3",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6e4477)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--50c6eb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--122570",
@@ -6177,15 +6177,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2009/06/20090625/BOPT_20090625_012_012.pdf&7dd9711c1a644c2909491ef813c3537fdeb2e6f3e0c2a0efef9cbcc99df5b541",
    "data": "2009-06-25",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2009_06_20090625_BOPT_20090625_012_012.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--661e30",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 953,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "324189522ff52b7215adc269fac1bcee259db66a4cdeb21905800fe7504ee32f",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--661e30)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--10056f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--719c29",
@@ -6196,15 +6196,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2005/08/20050826/DOGC_20050826_234_234.pdf&d086f0bd5b679ba4467ca4cef24f1d7bb226d0006b3347d7c3cfd58b6aa4f5f1",
    "data": "2005-08-26",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2005_08_20050826_DOGC_20050826_234_234.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3e4c37",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1084,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "a5f8818afbe7ecadee4cc8901f6c5194936a92a34cd85370dbb780757c297fe5",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3e4c37)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--719c29.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2dc08c",
@@ -6252,15 +6252,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2003/11/20031120/DOGC_20031120_115_115.pdf&0b8d12d9ab0359532d79c902cc01d6baded4c6cc182fdfafcd3a3a6b59519d84",
    "data": "2003-11-20",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2003_11_20031120_DOGC_20031120_115_115.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--28fe3e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1159,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "7f941383bf843522bde3c6f00840a9f3fd7b3801a019b869be537d8d28cc4b6e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--28fe3e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b4d3c4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8308ec",
@@ -6271,15 +6271,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012015361.pdf&5066662c94a44501e7401a7c768580245fdb9b5264ee59b52323753b4a501ba5",
    "data": "2012-07-09",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&07/022012015361.pdf&5066662c94a44501e7401a7c768580245fdb9b5264ee59b52323753b4a501ba5",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bf7ba2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 151,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "38df875c20145adbabc76ee57e2b509e4cbbf3d0d66aaedb370393b73d07cf4e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bf7ba2)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8308ec.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--calendari-i-padrons-fiscals--70bcee",
@@ -6309,15 +6309,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2009/04/20090417/09098107.pdf&2b81d53d58c0529699540371e72a3fe03e8090898b19b0f62f5f191012cf11e5",
    "data": "2009-04-17",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2009_04_20090417_09098107.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4b6cde",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 191,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "715cad069f88d56f47ecebbb136d0e8584a091b448a172c6b96b34849ea8d3c5",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4b6cde)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bb1ae5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4237a0",
@@ -6328,15 +6328,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/08/20050824/BOPG_20050824_074_074.pdf&8f1298374101efce9338ed8b86e7965c8c376c4ff4d6d578333232727133bf11",
    "data": "2005-08-24",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_08_20050824_BOPG_20050824_074_074.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d66ce3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1099,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "8a41fe6a2f031fbba371d524929033ace907c7f332a17afd5d1654a02c66b203",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d66ce3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4237a0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8de2da",
@@ -6402,15 +6402,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2003/11/20031107/BOPG_20031107_046_046.pdf&2e827096427c0c934cb11cb60148b8956aa5c1c95f6c2d56f7748abf4996acd0",
    "data": "2003-11-07",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2003_11_20031107_BOPG_20031107_046_046.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9bebd2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 816,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "5b17ce072cb3da2c15f803a5227757c5003acffb9f9a8b614cf937ec282c9e66",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9bebd2)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bb330e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--22d693",
@@ -6459,15 +6459,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2005/01/20050114/BOPT_20050114_012_012.pdf&6d6daa2665bfe231ecc28f8e3dd35fe256da0231b2cd47c7e839a16c865ee064",
    "data": "2005-01-14",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2005_01_20050114_BOPT_20050114_012_012.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5527ec",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 817,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "d25839e8163df2c43b6f16dd3eb9e835d7af77faae771fec0bd9e6c1eed94d9d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5527ec)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b25fc6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c4be40",
@@ -6553,15 +6553,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopt/2012/05/20120517/BOPT_20120517_017_017.pdf&0fab26014553e689543ac6829c4c1806a7f493669e049ec5f1e9711f8db494e0",
    "data": "2012-05-17",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopt_2012_05_20120517_BOPT_20120517_017_017.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--35b774",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 204,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "59703501819357c550ee3c50566e61473801cc2ed91de2c3165224ac9e7c41ef",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--35b774)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--88a8a2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1c20b1",
@@ -6572,7 +6572,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2008/11/20081111/BOPB_20081111_045_045.pdf&3f64be065a28d7b5bd9f44a3808c4b4774a098b153b4bf56c61cd41193bec7d0",
    "data": "2008-11-11",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2008_11_20081111_BOPB_20081111_045_045.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d40d45",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 992,
    "pagines": 1,
@@ -6580,8 +6580,8 @@
    "sha256": "3eaf9ba041af2bd39058ea8257925835dc9b3f596355d52f122f44cfae8eb750",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d40d45)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1c20b1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0e9394",
@@ -6592,15 +6592,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/01/20050114/BOPG_20050114_109_109.pdf&a3b605f1c73e913eda6e990ad8a7623455414cfa13cb46697ee2b198dbf8793a",
    "data": "2005-01-14",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_01_20050114_BOPG_20050114_109_109.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a7ac78",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 913,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "8a8dc67a80eb994fd0530728874283dd7edaf465e4b2d9cf55e2541dfe8e9171",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a7ac78)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0e9394.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c7c27b",
@@ -6668,15 +6668,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2002/12/20021216/DOGC_20021216_059_059.pdf&87d8055a4ad965dffd4109afe6d120bc5f439c4094726ca35a3431ed880612f8",
    "data": "2002-12-16",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2002_12_20021216_DOGC_20021216_059_059.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b56b86",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1137,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "67fe2cc6867812389de0d7ba2bf41bf5c96ada2545aeb75176b316eac6801bee",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b56b86)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--fb03cf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--66bc1a",
@@ -6687,15 +6687,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012010283.pdf&5e1fcd679a44bdd61ae5095b4750b747ba752ffe57869f71c57a93d323dc5536",
    "data": "2012-05-14",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&05/022012010283.pdf&5e1fcd679a44bdd61ae5095b4750b747ba752ffe57869f71c57a93d323dc5536",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5fb8f6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 180,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "ddc7b1dc58b5d048e173c1d4175bfc3c182b97be6325401e1c3422dbd9ee2551",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5fb8f6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--66bc1a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c9994f",
@@ -6706,15 +6706,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&dogc/2008/08/20080828/08232130.pdf&5f75efe156789c8b4c9103c0f63e3dc42933b4cd05a78ada3ea22baffc462190",
    "data": "2008-08-28",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_dogc_2008_08_20080828_08232130.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ed80f5",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 360,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "b3ecf872f42d8fd50889d3977739054d49cd472dc71b274627bbbc2f019ac1bd",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ed80f5)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c9994f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bfbb77",
@@ -6725,15 +6725,15 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopg/2005/01/20050110/BOPG_20050110_043_043.pdf&2e6da28b9a08a76c772f886c59f9e7630f753f0a241f0c6238972e6cbdd32ba4",
    "data": "2005-01-10",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopg_2005_01_20050110_BOPG_20050110_043_043.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--eb829e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 959,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "fe06a8f570c1bab638e04dac9ccba10b6e4e08e4e754f67bff821fb629ab95dc",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--eb829e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bfbb77.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7f757e",
@@ -6780,15 +6780,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018023.pdf&ffde7e5ad9c244138df5a1e3efa9089b96ea1ed6028d89d8cf709cdd4190ebac",
    "data": "2012-08-06",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&08/022012018023.pdf&ffde7e5ad9c244138df5a1e3efa9089b96ea1ed6028d89d8cf709cdd4190ebac",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5b5b8b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 188,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "ba079de2ce74b53c40cfd45e2e276c300eb5508ddcb4623c4eba64201e53328e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5b5b8b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3c499b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--20f42d",
@@ -6908,15 +6908,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013027475.pdf&9090501417dc1096bb3d5a3a609cda42069c0a0b080cb91b4c76a8f361759bc1",
    "data": "2013-11-18",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013027475.pdf&9090501417dc1096bb3d5a3a609cda42069c0a0b080cb91b4c76a8f361759bc1",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--583a80",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 159,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "93b3b60f899e1a64f27991eb265f834d440d1ec53f19bba7882e6c49a5bda044",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--583a80)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--cf2162.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--792c0b",
@@ -7017,15 +7017,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013031463.pdf&23088579e390008704023ce2250320b478159e31403e5c7727cf7055686270f6",
    "data": "2013-12-31",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013031463.pdf&23088579e390008704023ce2250320b478159e31403e5c7727cf7055686270f6",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--593900",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 320,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "23fa48c1cc161e0f145ed113817be30c447ceb1ff98f697cba681f00f47847ee",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--593900)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e5ecb8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--debcff",
@@ -7036,15 +7036,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022013032472.pdf&08da3457e88e5d3bb7795a591fb526a03dd73b4004c5f3a9225683d7279832dd",
    "data": "2014-01-07",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&01/022013032472.pdf&08da3457e88e5d3bb7795a591fb526a03dd73b4004c5f3a9225683d7279832dd",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b7b76c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 934,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "657db2c8a8803576c05478d2665a4b22b24f286671108670644689bd4eb03ef3",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b7b76c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--debcff.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3502b5",
@@ -7055,15 +7055,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001660.pdf&bb8f0aca6f46b08ce992bf5240d722b424d4b1c4ba5df1f0f321d4ca0d6ca881",
    "data": "2014-02-03",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014001660.pdf&bb8f0aca6f46b08ce992bf5240d722b424d4b1c4ba5df1f0f321d4ca0d6ca881",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--de3613",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 132,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "334499cc48ce623ad5ec5b8f2c3689c7b7562cf62096f182a333ac77cf60d4c5",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--de3613)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3502b5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--75431d",
@@ -7092,15 +7092,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014002450.pdf&41fca7770e7d351c33a248131a74adf1d5c2e4404d60969363abbe6a2ccfa61c",
    "data": "2014-02-10",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014002450.pdf&41fca7770e7d351c33a248131a74adf1d5c2e4404d60969363abbe6a2ccfa61c",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--04b47d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 244,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "45287907e9d10ed9640f08a70f26abc1e81d32cb94ab3b82f58d4e9ec64c1342",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--04b47d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e0c4f4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c09b32",
@@ -7165,15 +7165,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014003277.pdf&ea33945818e09ff50145752e12c56f2dcad22878435a088f31e49ee0db745b3c",
    "data": "2014-02-17",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014003277.pdf&ea33945818e09ff50145752e12c56f2dcad22878435a088f31e49ee0db745b3c",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9a5a11",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 164,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "ab1daf1b86b922f5d983a894b68f1e1f046397cd6f0b9625c24d9cf2bcb3aba2",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9a5a11)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7c1a84.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--64511f",
@@ -7184,15 +7184,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014003334.pdf&1b822e752b6610e4e465e840c27fc6936b3eccac1c8a03f0f3b7a5e42fb48d65",
    "data": "2014-02-17",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014003334.pdf&1b822e752b6610e4e465e840c27fc6936b3eccac1c8a03f0f3b7a5e42fb48d65",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--df51cf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 216,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "5b8e916cb74a69b8292ba191cf4cbf12bca77d2ddeb7ced80b28d832e6f6cdbf",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--df51cf)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--64511f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4c9dcd",
@@ -7239,15 +7239,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014003503.pdf&571aeb6ad6f2eb7dd535e456cbcfb6beea848727924eae79d47129423f159af3",
    "data": "2014-02-20",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014003503.pdf&571aeb6ad6f2eb7dd535e456cbcfb6beea848727924eae79d47129423f159af3",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--143b9e",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 193,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0012e37a553c7a50db017f20a1295b9d32af2ab66d62f7f7f2b1938a60e7dc84",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--143b9e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0410c2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--db6fbf",
@@ -7258,15 +7258,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014003765.pdf&84ec5b91e39a603cf0a45fa563eb5777c49144896602d2610d8c4cf98cbadf4a",
    "data": "2014-02-24",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014003765.pdf&84ec5b91e39a603cf0a45fa563eb5777c49144896602d2610d8c4cf98cbadf4a",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f6ccef",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 140,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "311e058dda6bb531496716d67c4d35a14611006a020aaade6edeb11995a68d78",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f6ccef)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--db6fbf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6d1376",
@@ -7313,15 +7313,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014006437.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2014-03-20",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014006437.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1538a0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 135,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "97b337d56eecfc08ea9585e064ba1010aed6eee4ea8aab189bfab5bf23de97ac",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1538a0)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--62c69d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--cdb226",
@@ -7350,15 +7350,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014007059.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2014-03-27",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014007059.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4ed4ff",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 274,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0e68eb9da0755d3e07117fd29c497d8f06f806effc4dcd1b153ca336166104f8",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4ed4ff)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--23bcf1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0578eb",
@@ -7387,15 +7387,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014007492.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2014-03-31",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&03/022014007492.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4e58e7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 170,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "598ca696f441d59c04cb4d7162956d767231a7945b8970beea35bd157d1ed003",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4e58e7)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--311a66.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4c2750",
@@ -7424,15 +7424,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/022014009167.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2014-04-16",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&04/022014009167.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4c9637",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 162,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "acd0de43c51f9af32d1e802b7e80e567ec3caa84eaa111f42c9cdf32e872e1da",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4c9637)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6dc1cc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d150d3",
@@ -7461,15 +7461,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014016731.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2014-07-02",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014016731.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--56e7d7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 287,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0b213cfd1d828bd2bada75a390f4a30298ba37b277e03b0911306772e893dcf8",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--56e7d7)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--29bc84.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--671ca6",
@@ -7498,15 +7498,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014017991.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2014-07-14",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014017991.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a97c5a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 168,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "7903b07643731a098510964aac16bac4e2502ba0e30c47fc4b2ea23d78a661ca",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a97c5a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5b5fff.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--32463f",
@@ -7535,15 +7535,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014020404.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2014-07-31",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&07/022014020404.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c7c03b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1836,
    "pagines": 4,
    "extraccio": "text-natiu",
    "sha256": "99adf72a965433d547246dff416e097ae6206b9d2b639eb80f7c2b21ec6bfe73",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c7c03b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--59e6ec.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--328f8d",
@@ -7590,15 +7590,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020420.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2014-08-06",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&08/022014020420.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--adeceb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 172,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "a0a14ecfb65a0d2b22f3db5a616062c6f907b69d0ec8abafdef4ccc9fb548ffb",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--adeceb)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8d77b9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f19bd9",
@@ -7609,15 +7609,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014023975.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2014-09-22",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&09/022014023975.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--973496",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1919,
    "pagines": 4,
    "extraccio": "text-natiu",
    "sha256": "4782c0aee77c1c9d0f9d1e9457d0fe45fdfe2b85b3ef9b8fbe994a8df2bd55f4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--973496)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f19bd9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f82669",
@@ -7682,15 +7682,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015000525.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-01-21",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015000525.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a8b263",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 168,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "4a16227db41c8b5c8f3b7cf3f0214af03fe24bd82915df3c4ab57afacdd7d04a",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a8b263)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c1f503.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--3297b7",
@@ -7737,15 +7737,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015001489.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-01-29",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015001489.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--963c19",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1318,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "746d6b90574d414ecb310734c9802362eb689f6ad08810c61d10777bb66fad42",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--963c19)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--51da7a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--2824aa",
@@ -7756,15 +7756,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015001480.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-01-29",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015001480.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--2d29da",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 354,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "37b50952949e71b0b84fb9ed775b267b73d13354711a742db9340d5689a74e48",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--2d29da)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--2824aa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5b1f31",
@@ -7865,15 +7865,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015003186.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-02-13",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015003186.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1d2521",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 193,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "eddc34d8ea31283418206cb572e5553f693514e88dc92ab5ad73626a9b4d8df8",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1d2521)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5c3229.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e935be",
@@ -7884,15 +7884,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015003712.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-02-17",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015003712.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9972b2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 204,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "e661083ff3d35bc675fcda40df491092bcfcac991943789519f3ee6e3f51b9eb",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9972b2)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e935be.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ef7172",
@@ -7921,15 +7921,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004206.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-02-23",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004206.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bf44c2",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 251,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "76e701eb3fd5fec8dd940f74b20db3aba81e81bf867e6fcd06896d8b5860e855",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--bf44c2)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1d40b4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--02d2fc",
@@ -7940,15 +7940,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004403.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-02-23",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004403.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c2d10f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 198,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "7ed995e982337563e582fdbc9861cf8a1748d66ffcfbe6f133060f8d724ae017",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c2d10f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--02d2fc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b0fb07",
@@ -7995,15 +7995,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004791.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-02-27",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&02/022015004791.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e67fdb",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 122,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "8dc6867d8e5da3c2e766837772b88976b999f93ae10fd3d0caab7ceab38a91bc",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e67fdb)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8c64f4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--63bedb",
@@ -8124,15 +8124,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015009211.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-04-08",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015009211.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c86fd0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 200,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "698bc1702f41d11f5ecd26eda0849e3a2593a6e25c3a5c1ef9991f296e4c2ffc",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c86fd0)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--49439e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c44684",
@@ -8161,15 +8161,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015009994.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-04-17",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015009994.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--dd277d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1422,
    "pagines": 3,
    "extraccio": "text-natiu",
    "sha256": "26b7fb6ed5b9ad34a25bf2ccf974205d1ce029d60891e557f628f8445ae8cd29",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--dd277d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6115a3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--166061",
@@ -8180,15 +8180,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015011183.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-04-28",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&04/022015011183.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--37043a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 6302,
    "pagines": 13,
    "extraccio": "text-natiu",
    "sha256": "5f574d1a857057172fa59ff9771c74da1ef07d76a082f7aa9981d202352d64ec",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--37043a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--166061.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d59db2",
@@ -8253,15 +8253,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&05/022015014458.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-05-28",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&05/022015014458.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5edd5f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 1435,
    "pagines": 3,
    "extraccio": "text-natiu",
    "sha256": "7c077fc52ebe851842e449d3c6968e5d700f5befd3f0a1f80bc4d8e1e0943ff0",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5edd5f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a13777.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d2f98a",
@@ -8290,15 +8290,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015016207.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-06-15",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015016207.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e33252",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 278,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "3c1d060032828612b116900c65baf5dd847cc1c832aa25917981f985951a503c",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e33252)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--63ec1c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c37030",
@@ -8345,15 +8345,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015016866.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-06-29",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&06/022015016866.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--93f25f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 304,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "b10f3b1c8f18c00997bf50fe9e39686f1056e1a84aa974dd3626c86309a7b627",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--93f25f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7132c7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6ac1fe",
@@ -8400,15 +8400,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015019693.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-08-06",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015019693.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--586f1c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 152,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0facf668fe16dd2fc3c4c82332b6b8b44ae0425dece1253dbb632cd54c6936c6",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--586f1c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--0916ed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--763baf",
@@ -8419,15 +8419,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015019806.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2015-08-07",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&08/022015019806.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ba89c9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 304,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "62401b8de44d8c49bbfd454957d6edef372da2dddda524367e5163e74dbe22ba",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ba89c9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--763baf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--2f760c",
@@ -8511,15 +8511,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&04/022016006336.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2016-04-27",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&04/022016006336.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4f2b28",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 109,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0ff7e7aa1252a12de4313e97ad31cb1ba3c44dbc5bfe98b57267df373222e07d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--4f2b28)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--acea7f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--61a6eb",
@@ -8548,15 +8548,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016011658.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2016-07-11",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&07/022016011658.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--13dc65",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 246,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0b5d0e013481295ec19ec381bc595789e151aa5db741fca4833e93deff67395d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--13dc65)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--cce735.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6caa7d",
@@ -8585,15 +8585,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015501.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2016-09-14",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015501.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a156b9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 215,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "642fcf25aaae07666c6992a1150d5c2ed163327f454eca271e961998808810ca",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a156b9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--465ff4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e278b0",
@@ -8640,15 +8640,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006366.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2017-04-18",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017006366.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c56c9d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 272,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "2d8565c8479cf1e419d619b52c0553955ce3c167298c27b595309b66b87056e3",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c56c9d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d3c3e3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ff3917",
@@ -8659,15 +8659,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017009750.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2017-05-31",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017009750.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c2fac7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 221,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "c24455960a046784d3e51c56f7302659260fdb8d1beca802fc54284d54adb2fe",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c2fac7)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ff3917.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d50d5e",
@@ -8696,15 +8696,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&10/022017018789.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2017-10-09",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&10/022017018789.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f40cd9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 175,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "d44a32d91be5d27197b56ca18976a3756df56c11459e3efd73c89f7317a14e40",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f40cd9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--5731ba.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1d7c10",
@@ -8932,15 +8932,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&08/022018017280.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2018-08-20",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&08/022018017280.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--88f491",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 185,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "8fce35c407985c9b816d6aa3986aa1c3bd0b52987f0f88f87c71cbb083286adc",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--88f491)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e4e805.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--16c76d",
@@ -9024,15 +9024,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020701.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2018-10-25",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020701.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--11a9e8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 154,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "4e0f1d137e729b7d24acfa6cfeb6ebb3d5fee0df858489bce9d907c986237c4b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--11a9e8)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7b7c37.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--487f82",
@@ -9282,15 +9282,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/022020001866.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2020-02-12",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&02/022020001866.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ba1e32",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 153,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "c6af248c6dfc797e355f9fe227548c0edaae225da63fda0059f4c9bdf2a08e53",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--ba1e32)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--fa2de3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--633e78",
@@ -9355,15 +9355,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020007910.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2020-06-17",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&06/022020007910.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--334ba6",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 993,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "95d911612ce89991d437869a292dfa17761c9f97d7f52b94e7bdfc4c61cc2fc1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--334ba6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c9b50e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--d3acd5",
@@ -9392,15 +9392,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020008500.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2020-06-26",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&06/022020008500.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--49192d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 228,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "2a3bc056ccea7d039305e6832d0998f95d035292f126a89914d891fe1916d635",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--49192d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--17559d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1f832c",
@@ -9429,15 +9429,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020009225.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2020-07-06",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020009225.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7e8e6c",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 528,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "7204752f0bf77b29d7f212d663522e3f7fb302522cfc66813ea58172dbe2da41",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--7e8e6c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6854ad.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--addbd2",
@@ -9827,15 +9827,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020021354.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2020-12-31",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020021354.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c2fb73",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/120013/estatuts-del-consorci-localret-consorci-localret",
    "paraules": 127,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0792bdf5edbbb5af3bfbb013af7d8a22df7db4ed06e7272d7a98a0149965edaf",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c2fb73)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9963f5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--9a282a",
@@ -12977,7 +12977,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041202/BOPB_20041202_094_094.pdf&2032f2264493bbf2cb1b303416b5327e00c8b74bf046a004d6a4ea75b7da571d",
    "data": "2004-12-02",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2004_12_20041202_BOPB_20041202_094_094.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f2e2d3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/132072/estatuts-del-consorci-ruta-minera-consorci-ruta-minera",
    "paraules": 708,
    "pagines": 1,
@@ -12985,8 +12985,8 @@
    "sha256": "2662c378a8fd813effcd7e4f0de0616086140085f57ed9b195427d9fa05c7782",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f2e2d3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--93575c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--90b2da",
@@ -12997,7 +12997,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/06/20050623/BOPB_20050623_126_126.pdf&8cd73df25a8cab74835e811fd3d64206ac1785ff5df3a3a90742c8549edd9b4b",
    "data": "2005-06-23",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2005_06_20050623_BOPB_20050623_126_126.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a848d0",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/132072/estatuts-del-consorci-ruta-minera-consorci-ruta-minera",
    "paraules": 1089,
    "pagines": 1,
@@ -13005,8 +13005,8 @@
    "sha256": "1ef5b4d653d5a09021bae6cb558a0962b58196cdff2ef22f5213e2496e44d58c",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--a848d0)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--90b2da.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--49c937",
@@ -13017,7 +13017,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/05/20090518/BOPB_20090518_114_114.pdf&776d73966db52bd8b46645c2ea8710e560e1ad4eaa2ec741b7d32daa3433e822",
    "data": "2009-05-18",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_05_20090518_BOPB_20090518_114_114.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--953f5b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/132072/estatuts-del-consorci-ruta-minera-consorci-ruta-minera",
    "paraules": 1240,
    "pagines": 1,
@@ -13025,8 +13025,8 @@
    "sha256": "e78e1a253228ddc69dcb0307591146883d5fbfd900be743f858418d8ab0f9883",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--953f5b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--49c937.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--20f4bd",
@@ -13037,15 +13037,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017005527.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2017-04-05",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017005527.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1d8f11",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/132072/estatuts-del-consorci-ruta-minera-consorci-ruta-minera",
    "paraules": 299,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "3fc6b3babd5e71df4f0f348fdd2be92e66ecac0aeb115b1afc82e086c9c69d47",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--1d8f11)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--20f4bd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--8d240f",
@@ -13075,15 +13075,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017007278.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2017-04-28",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&04/022017007278.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f7ded3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/132072/estatuts-del-consorci-ruta-minera-consorci-ruta-minera",
    "paraules": 283,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "760c470c3b379e0d7aa0f0ed39e7d0b52709fb0b637abe431738da6850a98a26",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f7ded3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b115ee.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b0adbd",
@@ -13094,15 +13094,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017007661.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2017-05-05",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017007661.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--22e97d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/132072/estatuts-del-consorci-ruta-minera-consorci-ruta-minera",
    "paraules": 293,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "cebab9a7cbfb91b9f9d9784290d6eb7d8002fc0d4cab5e2664a5ff319b49f711",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--22e97d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--b0adbd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--00ecf5",
@@ -13113,15 +13113,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017008064.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2017-05-10",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&05/022017008064.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e80c02",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/132072/estatuts-del-consorci-ruta-minera-consorci-ruta-minera",
    "paraules": 292,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "383a1dce95a01cb13c58e126158d67ebc5a05b22b6c1f7f8410cc6568a4851f9",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--e80c02)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--00ecf5.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c882dd",
@@ -13132,15 +13132,15 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&07/022017014142.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
    "data": "2017-07-25",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&07/022017014142.pdf&1&953812af7f52d1e30127481787609b38e0a75188f054d657897e985be7cc2d30",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f6e2ff",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts",
    "fitxa": "https://cido.diba.cat/normativa_local/132072/estatuts-del-consorci-ruta-minera-consorci-ruta-minera",
    "paraules": 204,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "a44a364f760e6d205e9599f641b1ed72448da439b0918e5d8464f72c9ada4205",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--f6e2ff)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--c882dd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--estatuts--6b6248",

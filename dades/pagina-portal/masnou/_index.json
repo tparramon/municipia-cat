@@ -18,17 +18,17 @@
   "pagines": 135,
   "pagines_text": 66,
   "documents": 3653,
-  "documents_text": 2965,
-  "sense_text": 70,
+  "documents_text": 2966,
+  "sense_text": 69,
   "errors": 676,
-  "paraules": 8539488,
+  "paraules": 8540705,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 63,
   "seccions_antigues": 7,
   "actualitzat_propi": "2026-12-17",
   "seccions_propies_amb_data": 33,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 21127
+  "pagines_pdf": 21134
  },
  "documents": [
   {
@@ -40333,14 +40333,14 @@
    "data": null,
    "pdf": "https://seu-e.cat/documents/28377/3553223/subvencions_+nova+creaci%C3%B3+2015_edicte+1.pdf/a83bb09b-4b02-4e92-894d-430840408a5d",
    "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades",
-   "paraules": 0,
+   "paraules": 1217,
    "pagines": 7,
    "extraccio": "mixt",
    "sha256": "62bb0efcbc179f35d87eb81be2a34f02b0d7e1b7197129e975f2d667447bbb77",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "extret",
+   "avisos": "4 de 7 pagines sense capa de text, llegides amb OCR. 1 de 7 pagines no s'hi inclouen perquè el text no es pot llegir (pàg. 2).",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--789ac7.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--031e5a",

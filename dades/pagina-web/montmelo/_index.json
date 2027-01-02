@@ -201,7 +201,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 182,
-  "documents_text": 176,
+  "documents_text": 179,
   "sense_text": 0,
   "errors": 3,
   "paraules": 354550,
@@ -211,7 +211,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 872
+  "pagines_pdf": 878
  },
  "documents": [
   {
@@ -1393,7 +1393,6 @@
    "url": "https://www.montmelo.cat/media/repository/documents_oficials/informacio_contractual/pmp/2021/periode-mitja-de-pagament-a-proveidors-1r-trimestre-2021.pdf",
    "data": "2021",
    "pdf": "https://www.montmelo.cat/media/repository/documents_oficials/informacio_contractual/pmp/2021/periode-mitja-de-pagament-a-proveidors-1r-trimestre-2021.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5bf920",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 130,
@@ -1402,8 +1401,8 @@
    "sha256": "d2ab8a315f9f7d21ef9497e5338aafd4e35be6ddaba688df7acc27014b150acc",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--5bf920)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio--5bf920.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio--39b828",
@@ -1462,7 +1461,6 @@
    "url": "https://www.montmelo.cat/media/repository/documents_oficials/informacio_contractual/pmp/2022/aj-2022-periode-mitja-de-pagament-a-proveidors-1r-trimestre.pdf",
    "data": "2022",
    "pdf": "https://www.montmelo.cat/media/repository/documents_oficials/informacio_contractual/pmp/2022/aj-2022-periode-mitja-de-pagament-a-proveidors-1r-trimestre.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ec8f5a",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 51,
@@ -1470,8 +1468,8 @@
    "extraccio": "text-natiu",
    "sha256": "ed3647d4a6ad1a74c1f748d6ffe1a24d28aa0dce49743687b21f234a58113f63",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--ec8f5a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio--ec8f5a.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio--a6e018",
@@ -1482,7 +1480,6 @@
    "url": "https://www.montmelo.cat/media/repository/documents_oficials/informacio_contractual/pmp/2023/AJ_2023_-_Periode_mitja_de_pagament_a_proveidors_1r_trimestre.pdf",
    "data": "2023",
    "pdf": "https://www.montmelo.cat/media/repository/documents_oficials/informacio_contractual/pmp/2023/AJ_2023_-_Periode_mitja_de_pagament_a_proveidors_1r_trimestre.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--a6e018",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 51,
@@ -1490,8 +1487,8 @@
    "extraccio": "text-natiu",
    "sha256": "70d5ad0c455c64ae54faabc60471eb530eb9dcf2b494f2a58fe6a48e650af8e6",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--a6e018)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--informacio-de-la-contractacio-publica--organs-de-contractacio--a6e018.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--272cb3",

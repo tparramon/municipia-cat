@@ -45,7 +45,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 116,
-  "documents_text": 86,
+  "documents_text": 88,
   "sense_text": 10,
   "errors": 0,
   "paraules": 149263,
@@ -55,7 +55,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 307
+  "pagines_pdf": 309
  },
  "documents": [
   {
@@ -2193,7 +2193,6 @@
    "url": "https://ajuntamentfarrera.cat/wp-content/uploads/2024-FARRERA.pdf",
    "data": "2024-06-22",
    "pdf": "https://ajuntamentfarrera.cat/wp-content/uploads/2024-FARRERA.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals--c1a401",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 763,
@@ -2201,8 +2200,7 @@
    "extraccio": "text-natiu",
    "sha256": "65574adb3402140baeb815651b719242c59418f303eb7e640c8bd02c54d41310",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals--c1a401).",
+   "estat": "extret",
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -2211,7 +2209,8 @@
     "contingut": "fora",
     "exercici": 2024,
     "detall": "2024 FARRERA"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c1a401.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed7611",
@@ -2222,7 +2221,6 @@
    "url": "https://ajuntamentfarrera.cat/wp-content/uploads/2023-FARRERA.pdf",
    "data": "2024-06-22",
    "pdf": "https://ajuntamentfarrera.cat/wp-content/uploads/2023-FARRERA.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals--ed7611",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 747,
@@ -2230,8 +2228,7 @@
    "extraccio": "text-natiu",
    "sha256": "5c235f0e3e1bcc298d05d8a08f224c5730b4788a3c7803bbb1f9d7d244a9160b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plecs-de-clausules-generals--ed7611).",
+   "estat": "extret",
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -2240,7 +2237,8 @@
     "contingut": "fora",
     "exercici": 2023,
     "detall": "2023 FARRERA"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed7611.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7aed0a",

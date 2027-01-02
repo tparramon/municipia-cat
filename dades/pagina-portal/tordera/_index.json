@@ -18,17 +18,17 @@
   "pagines": 135,
   "pagines_text": 96,
   "documents": 2621,
-  "documents_text": 2269,
+  "documents_text": 2270,
   "sense_text": 61,
-  "errors": 235,
-  "paraules": 23141920,
+  "errors": 234,
+  "paraules": 23142956,
   "actualitzat": "2026-12-31",
   "seccions_amb_data": 95,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-12-21",
   "seccions_propies_amb_data": 56,
   "actualitzat_extern": "2026-12-31",
-  "pagines_pdf": 44497
+  "pagines_pdf": 44500
  },
  "documents": [
   {
@@ -50485,7 +50485,7 @@
    "titol": "Pressupost i plantilla per a l'any 2024 — Aprovació definitiva de modificació — 1/24 - Relació de llocs de treball (BOPB)",
    "url": "http://bop.diba.cat/anunci/3663505",
    "data": "2024-08-08",
-   "pdf": null,
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3663505",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -50493,9 +50493,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/16795969",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: Cap document a http://bop.diba.cat/anunci/3663505"
+   "paraules": 1036,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ad973e732d7fa6fd4826917b56128860c9a87279bf3e809c9fb6844926784077",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--40dbc0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--927a52",

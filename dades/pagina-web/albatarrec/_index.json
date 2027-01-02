@@ -37,7 +37,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 154,
-  "documents_text": 23,
+  "documents_text": 125,
   "sense_text": 1,
   "errors": 0,
   "paraules": 320443,
@@ -47,7 +47,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 124
+  "pagines_pdf": 814
  },
  "documents": [
   {
@@ -451,7 +451,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES.pdf",
    "data": "2025",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e8b683",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 92,
@@ -459,8 +458,8 @@
    "extraccio": "text-natiu",
    "sha256": "9504f645a7bc985f436e4a04b73f620c51ed095f9f1a63d8d5d3b13de994fbd4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--e8b683)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--e8b683.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4aad87",
@@ -471,7 +470,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024-4.pdf",
    "data": "2024",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024-4.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--4aad87",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 33,
@@ -479,8 +477,8 @@
    "extraccio": "text-natiu",
    "sha256": "ec4bdcc2c3c0d143df0867b4d5f4ce951cb66973185bb6cb3a10d91a022f076d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--4aad87)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--4aad87.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d31abf",
@@ -491,7 +489,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/07/Programa-MOVES-III.pdf",
    "data": "2024",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/07/Programa-MOVES-III.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d31abf",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 110,
@@ -500,8 +497,8 @@
    "sha256": "0a4d9ba943b8d4c4c2154c42cf1e6c859e84571665d000d4fdbfed68566d9687",
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d31abf)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d31abf.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--cf09d9",
@@ -532,7 +529,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/07/Subvencio-per-obres-de-rehabilitacio-als-habitatges-per-a-majors-de-65-anys.pdf",
    "data": "2025",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/07/Subvencio-per-obres-de-rehabilitacio-als-habitatges-per-a-majors-de-65-anys.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ff39ae",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 255,
@@ -540,8 +536,8 @@
    "extraccio": "text-natiu",
    "sha256": "7ffe1c4c953f6aeb5e5be267a1d38b447e61bd78cfee659436681d34e7260302",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ff39ae)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--ff39ae.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--626447",
@@ -612,7 +608,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/12/Acta-del-tribunal-qualificador-resultat-proces-selectiu-i-proposta-de-contractacio.pdf",
    "data": "2026-12-01",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/12/Acta-del-tribunal-qualificador-resultat-proces-selectiu-i-proposta-de-contractacio.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f1716c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 966,
@@ -620,8 +615,8 @@
    "extraccio": "text-natiu",
    "sha256": "eb23b29ebdd330a07de1dc9d1531f030c989243b907bf3bc736e6001c8fdc9e0",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f1716c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f1716c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a91af4",
@@ -652,7 +647,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/12/Acta-del-tribunal-qualificador-correccio-prova.pdf",
    "data": "2026-12-01",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/12/Acta-del-tribunal-qualificador-correccio-prova.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--84287c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 605,
@@ -660,8 +654,8 @@
    "extraccio": "text-natiu",
    "sha256": "5fa09fc2897973755e4fc0e487905f8ca0837b05c732e34447e7c03a82ea14ba",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--84287c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--84287c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--095c4d",
@@ -672,7 +666,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/11/20261116_Uns-altres_Resolucio_llistat_admesos_i_exclosos_definitiu.pdf",
    "data": "2026-11-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/11/20261116_Uns-altres_Resolucio_llistat_admesos_i_exclosos_definitiu.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--095c4d",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 468,
@@ -681,8 +674,8 @@
    "sha256": "922e8e2ca22776f830ddb1ce0f32cf6d30eccfd6e4a7c03e65bdc02a81ba380e",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--095c4d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--095c4d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5c28b6",
@@ -693,7 +686,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/11/Resolucio_llistat_admesos_i_exclosos_definitiu.pdf",
    "data": "2026-11-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/11/Resolucio_llistat_admesos_i_exclosos_definitiu.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--095c4d",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--095c4d",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 468,
@@ -703,7 +696,7 @@
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--095c4d)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--095c4d)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--afa239",
@@ -714,7 +707,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/11/Resolucio_llistat_admesos_i_exclosos_provisional.pdf",
    "data": "2026-11-10",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/11/Resolucio_llistat_admesos_i_exclosos_provisional.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--afa239",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 474,
@@ -723,8 +715,8 @@
    "sha256": "5bad9a90fe10535745fe60dfcd575fe67a7a64c145f0fab2af977c1db86c1a07",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--afa239)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--afa239.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--88b7de",
@@ -735,7 +727,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/10/Relacio-admesos-i-exclosos-al-proces-selectiu-peo-ona-brigada.pdf",
    "data": "2026-10-22",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/10/Relacio-admesos-i-exclosos-al-proces-selectiu-peo-ona-brigada.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0edf84",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0edf84",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 460,
@@ -744,7 +736,7 @@
    "sha256": "877126abefa71614f4214ef2f6baa4c65d2394a48eb32d9559bf9ffcf0ff1195",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0edf84)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0edf84)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c0cd7",
@@ -755,7 +747,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/10/Anunci-convocatoria-entrevista-personal-admesos-peo-ona-brigada.pdf",
    "data": "2026-10-22",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/10/Anunci-convocatoria-entrevista-personal-admesos-peo-ona-brigada.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c0cd7",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 191,
@@ -763,8 +754,8 @@
    "extraccio": "text-natiu",
    "sha256": "af08fd38ac12b966f004373cea2aaa2a1c226de659883ba16b010c4f5abca916",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c0cd7)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9c0cd7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f7505",
@@ -775,7 +766,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/10/Anunci-resultat-proces-selectiu-peo-ona-brigada.pdf",
    "data": "2026-10-22",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/10/Anunci-resultat-proces-selectiu-peo-ona-brigada.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4f7505",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 401,
@@ -784,8 +774,8 @@
    "sha256": "dcab62ccebe04bc5828dbca96e5cc3edd24d863d749087a22d789845b795845e",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4f7505)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f7505.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0edf84",
@@ -796,7 +786,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/10/Relacio-amesos-i-exclosos-al-proces-selectiu-peo-ona-brigada.pdf",
    "data": "2026-10-22",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/10/Relacio-amesos-i-exclosos-al-proces-selectiu-peo-ona-brigada.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0edf84",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 460,
@@ -804,8 +793,8 @@
    "extraccio": "text-natiu",
    "sha256": "877126abefa71614f4214ef2f6baa4c65d2394a48eb32d9559bf9ffcf0ff1195",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0edf84)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0edf84.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4c867",
@@ -816,7 +805,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/10/Bases-convocatoria-peo-ona-brigada-municipal-Ajuntament-Albatarrec.pdf",
    "data": "2026-10-22",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/10/Bases-convocatoria-peo-ona-brigada-municipal-Ajuntament-Albatarrec.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c4c867",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2730,
@@ -824,8 +812,8 @@
    "extraccio": "text-natiu",
    "sha256": "aaade9172a3e944dfb737cd2a345e6a85de145fbb7a805a7c6868facbf9a7f07",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c4c867)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c4c867.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--413009",
@@ -896,7 +884,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2026/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-2025.pdf",
    "data": "2026-03-11",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2026/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-2025.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6daf79",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 145,
@@ -904,8 +891,8 @@
    "extraccio": "text-natiu",
    "sha256": "b92c9779a7fdcc1cccd270f5d504abdbb2de1c030e57cffa865851822095d1fb",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6daf79)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6daf79.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--abb77e",
@@ -916,7 +903,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/09/Llibret-de-Festa-Major-Albatarrec-2025_compressed.pdf",
    "data": "2025-09-25",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/09/Llibret-de-Festa-Major-Albatarrec-2025_compressed.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--abb77e",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2670,
@@ -925,8 +911,8 @@
    "sha256": "1858867135b5d4d9ecd0754185c2f63f618b34eb0cf01970e3c2257a293cd98d",
    "format": "pdf",
    "avisos": "9 de 25 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--abb77e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--abb77e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--204922",
@@ -937,7 +923,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/09/AUTORITZACIO-MENORS-FESTA-MAJOR-ALBATARREC-2025.docx.pdf",
    "data": "2025-09-19",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/09/AUTORITZACIO-MENORS-FESTA-MAJOR-ALBATARREC-2025.docx.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--204922",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 867,
@@ -945,8 +930,8 @@
    "extraccio": "text-natiu",
    "sha256": "e728bfa9ee91c77523ce9b0c616b46ee12881ed3ee8dfa07afb5fb7c45363e07",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--204922)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--204922.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--75369b",
@@ -957,7 +942,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/07/FESTA-LLAR-SANT-ROC.pdf",
    "data": "2025-07-22",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/07/FESTA-LLAR-SANT-ROC.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--75369b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 116,
@@ -966,8 +950,8 @@
    "sha256": "3595fe9895af7eeb06b4db5e8f5b4b051f19cd38a2a5db36ee033b1276ca7f0d",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--75369b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--75369b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1cea79",
@@ -978,7 +962,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/07/CARTELL-SOC-CAMPANYA-AGRARIA.pdf",
    "data": "2025-07-17",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/07/CARTELL-SOC-CAMPANYA-AGRARIA.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1cea79",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 140,
@@ -987,8 +970,8 @@
    "sha256": "9677eb1a2ddfe57f65f9e66f4471434d5e605ea5127366540033037c6e2c5a20",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1cea79)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1cea79.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03c1ed",
@@ -999,7 +982,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/07/Avis-legal-i-politica-de-privacitat-www.albatarrec.pdf",
    "data": "2025-07-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/07/Avis-legal-i-politica-de-privacitat-www.albatarrec.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--03c1ed",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1671,
@@ -1007,8 +989,8 @@
    "extraccio": "text-natiu",
    "sha256": "83cde543d90bdacddef017ec27fd5f9c27b172ceaed4655cd27006fdbf00ecc6",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--03c1ed)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--03c1ed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6f43dd",
@@ -1019,7 +1001,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/07/CARTELL-campanya-agraria.pdf",
    "data": "2025-07-17",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/07/CARTELL-campanya-agraria.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6f43dd",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 150,
@@ -1028,8 +1009,8 @@
    "sha256": "fd68e31b6392ca1c684cce5b7dae4c7c95a0c83778e10d7de38a832c6ed5accf",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6f43dd)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6f43dd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f91fd6",
@@ -1060,7 +1041,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/07/IBI.pdf",
    "data": "2025-07-08",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/07/IBI.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cf7092",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 5365,
@@ -1069,8 +1049,8 @@
    "sha256": "9f6a31f8a6e6eaceed86a274184565d7d492b9e0eb4336d3b14c24f4139644c4",
    "format": "pdf",
    "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cf7092)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf7092.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b08a80",
@@ -1081,7 +1061,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/05/CARTELL-JORNADA-ASSOCIACIONS.pdf",
    "data": "2025-05-15",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/05/CARTELL-JORNADA-ASSOCIACIONS.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b08a80",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 97,
@@ -1089,8 +1068,8 @@
    "extraccio": "text-natiu",
    "sha256": "304329d083b87b25e3100b1b8ce6d5b7488aba3a5a5ba348d9b2da6f8195e2d7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b08a80)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b08a80.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eb358d",
@@ -1101,7 +1080,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/05/Estades-estiu-2025_compressed.pdf",
    "data": "2025-05-07",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/05/Estades-estiu-2025_compressed.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eb358d",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1419,
@@ -1110,8 +1088,8 @@
    "sha256": "b67eb8298ca4fa762010d2482c834dbb69831ac4d438968a0da081d87273ca4b",
    "format": "pdf",
    "avisos": "2 de 16 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eb358d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eb358d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ee81d",
@@ -1122,7 +1100,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/03/CARTELL-Campanya-agraria-2024.pdf",
    "data": "2025-03-13",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/03/CARTELL-Campanya-agraria-2024.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ee81d",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 47,
@@ -1131,8 +1108,8 @@
    "sha256": "de0a79e785eef56d9671b129cfc195364e4e0ae6b37b9f18687320dd2b9279d7",
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ee81d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ee81d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d9c8f",
@@ -1143,7 +1120,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-2.pdf",
    "data": "2025-03-13",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-2.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0e9c86",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 92,
@@ -1151,8 +1127,8 @@
    "extraccio": "text-natiu",
    "sha256": "d038b19c7f37ff45bc90ed9579aba8e80cca57c63f572fb8319b8c5a352a494e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0e9c86)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d9c8f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0e9c86",
@@ -1163,7 +1139,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-1.pdf",
    "data": "2025-03-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0e9c86",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d9c8f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 92,
@@ -1172,7 +1148,7 @@
    "sha256": "d038b19c7f37ff45bc90ed9579aba8e80cca57c63f572fb8319b8c5a352a494e",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0e9c86)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--0d9c8f)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5e1137",
@@ -1183,7 +1159,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/01/Impost-sobre-construccions-obres-i-installacions.pdf",
    "data": "2025-01-09",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/01/Impost-sobre-construccions-obres-i-installacions.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5e1137",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1685,
@@ -1192,8 +1167,8 @@
    "sha256": "f5b403190928de7cfdfa582132c4797e0b90f2852814124250f50a592d962dd7",
    "format": "pdf",
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5e1137)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5e1137.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d6a957",
@@ -1204,7 +1179,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/01/Ordenanca_merged.pdf",
    "data": "2025-01-09",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/01/Ordenanca_merged.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d6a957",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 15584,
@@ -1213,8 +1187,8 @@
    "sha256": "50876c3e0d83dc5cd5c9fde385263dc210052db6aaa326fe9af6180e1dc101a6",
    "format": "pdf",
    "avisos": "30 de 30 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d6a957)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d6a957.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc158f",
@@ -1225,7 +1199,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2025/01/Preu-public-del-servei-de-recarrega-de-vehicles-electrics-en-estacions-publiques.pdf",
    "data": "2025-01-09",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2025/01/Preu-public-del-servei-de-recarrega-de-vehicles-electrics-en-estacions-publiques.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fc158f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1056,
@@ -1234,8 +1207,8 @@
    "sha256": "adda4329224213143e6ea2494c20e0e8b4717fd49f581559028bb373b81ca3b0",
    "format": "pdf",
    "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fc158f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc158f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--78b66d",
@@ -1246,7 +1219,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Anunci-resultat-definitiu-proces-destabilitizacio-Administratiu.pdf",
    "data": "2024-12-24",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Anunci-resultat-definitiu-proces-destabilitizacio-Administratiu.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--78b66d",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1157,
@@ -1254,8 +1226,8 @@
    "extraccio": "text-natiu",
    "sha256": "e2593b22c9b648698e736b400cbb1a7ebaddc1fc7834daeb0c7f65a6629084d1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--78b66d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--78b66d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a184fa",
@@ -1266,7 +1238,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Resolucio_Llista-definitiva-de-persones-admeses-i-excloses-Distribuidora-1.pdf",
    "data": "2024-12-17",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Resolucio_Llista-definitiva-de-persones-admeses-i-excloses-Distribuidora-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a184fa",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 932,
@@ -1274,8 +1245,8 @@
    "extraccio": "text-natiu",
    "sha256": "743657c2f112fa822eafba24ab774429f80cb7429531e1e1cc69222950a69668",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a184fa)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a184fa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4065d1",
@@ -1286,7 +1257,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/12/BOP-239-Num-edicte-10214.pdf",
    "data": "2024-12-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/12/BOP-239-Num-edicte-10214.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4065d1",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 667,
@@ -1295,8 +1265,8 @@
    "sha256": "8eeba234206aff7c313622a99f0dc88bd11425ad64943dab8644f1f11fc7d57f",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4065d1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4065d1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--71f1ac",
@@ -1307,7 +1277,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Anunci-resultat-finals-proces-destabilitzacio-Administratiu.pdf",
    "data": "2024-11-29",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Anunci-resultat-finals-proces-destabilitzacio-Administratiu.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--71f1ac",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1051,
@@ -1315,8 +1284,8 @@
    "extraccio": "text-natiu",
    "sha256": "d00523407ae02bf3dacd12bf5d572c3b815f0ed471d08940fb029af78e121dc7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--71f1ac)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--71f1ac.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--efea08",
@@ -1327,7 +1296,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Llista-provisional-dadmesos-i-exclosos-proces-estabilitzacio-Distribuidora-Electrica-dAlbatarrec.pdf",
    "data": "2024-11-29",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Llista-provisional-dadmesos-i-exclosos-proces-estabilitzacio-Distribuidora-Electrica-dAlbatarrec.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--efea08",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 864,
@@ -1335,8 +1303,8 @@
    "extraccio": "text-natiu",
    "sha256": "a45fe5c62e382b376e464976116ba9d2465c137f3543cc05490c50cfd6f48b12",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--efea08)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--efea08.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51b637",
@@ -1347,7 +1315,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/Poema-Premi-Illustracio.pdf",
    "data": "2024-11-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/Poema-Premi-Illustracio.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--51b637",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 122,
@@ -1355,8 +1322,8 @@
    "extraccio": "text-natiu",
    "sha256": "1e43d2e5cecee70512cdca19adb4337c4b4d08d31e1994857c7127f1d07d09de",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--51b637)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51b637.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e262de",
@@ -1367,7 +1334,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/20241125_Resolucio_Decret_DEC-PRESIDENCIA-2024-0971-Ampliacio-termini-Convocatoria-V-Premi-d-Illustracio-del-Segria-fins-el-6-de-desembre-de-2024-1.pdf",
    "data": "2024-11-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/20241125_Resolucio_Decret_DEC-PRESIDENCIA-2024-0971-Ampliacio-termini-Convocatoria-V-Premi-d-Illustracio-del-Segria-fins-el-6-de-desembre-de-2024-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e262de",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 228,
@@ -1375,8 +1341,8 @@
    "extraccio": "text-natiu",
    "sha256": "edf1a125fb50a590da1dbf839d2072798c3a505f7ebae3125a39686ca41f81e7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e262de)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e262de.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6b8780",
@@ -1387,7 +1353,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Anunci-resultat-finals-proces-destabilitzacio-TEI.pdf",
    "data": "2024-11-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Anunci-resultat-finals-proces-destabilitzacio-TEI.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6b8780",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 691,
@@ -1395,8 +1360,8 @@
    "extraccio": "text-natiu",
    "sha256": "b4129c527b57d96fade909a5e5c809f2f1f29ab8aef603f64c1b0e78fde94fcd",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6b8780)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6b8780.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bbeb50",
@@ -1407,7 +1372,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/diptic_premi_dillustracio_2024-v.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/diptic_premi_dillustracio_2024-v.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bbeb50",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 655,
@@ -1415,8 +1379,8 @@
    "extraccio": "text-natiu",
    "sha256": "567e8b0615b280c8ce3613b02acd855dd6b3939ec8034a66542a491941eac260",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bbeb50)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bbeb50.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--68e1ed",
@@ -1427,7 +1391,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/convocatoria_premi_illustracio2024-v.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/convocatoria_premi_illustracio2024-v.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--68e1ed",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 832,
@@ -1435,8 +1398,8 @@
    "extraccio": "text-natiu",
    "sha256": "6b95ca4bb1b2ea3904595f04a57dfe51e50eec0817a177d8699a2b2df44627f6",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--68e1ed)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--68e1ed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--433178",
@@ -1447,7 +1410,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/butlleta_premi_illustracio-v.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/butlleta_premi_illustracio-v.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--433178",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 646,
@@ -1455,8 +1417,8 @@
    "extraccio": "text-natiu",
    "sha256": "5efc21d521cec9c83f6161783ce8bc7dd6e55c52ee3b45ab4ae58730dfb78c11",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--433178)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--433178.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d691fe",
@@ -1467,7 +1429,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/bop_bases_premi_illustracio_segria-v.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/bop_bases_premi_illustracio_segria-v.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d691fe",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1649,
@@ -1475,8 +1436,8 @@
    "extraccio": "text-natiu",
    "sha256": "1f809fcbf22deb0965d990b20b284c35c9980df61e974a95e4d1cc3cc41df737",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--d691fe)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d691fe.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a593a2",
@@ -1487,7 +1448,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/autoritzacio_menors_premi_illustracio_0-v.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/autoritzacio_menors_premi_illustracio_0-v.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a593a2",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 279,
@@ -1495,8 +1455,8 @@
    "extraccio": "text-natiu",
    "sha256": "29757e79281485ea639e27bb384b45234bef1951bfbdeeb8588b5160392aa811",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a593a2)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a593a2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51d066",
@@ -1507,7 +1467,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/dipticrecitacio_poetica2024-VI-PREMI.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/dipticrecitacio_poetica2024-VI-PREMI.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--51d066",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 550,
@@ -1515,8 +1474,8 @@
    "extraccio": "text-natiu",
    "sha256": "abb84f069ecd976382bcff387fda393ff44fd0f6cc0378cd5fa888185be74914",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--51d066)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51d066.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e3e5e1",
@@ -1527,7 +1486,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/convocatoria_2024-VI-premi.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/convocatoria_2024-VI-premi.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e3e5e1",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 400,
@@ -1535,8 +1493,8 @@
    "extraccio": "text-natiu",
    "sha256": "ec2b07523961d59d5565157c6bab61000edd1b9e74b657633ba5ceda91825ef0",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e3e5e1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e3e5e1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f31ffb",
@@ -1547,7 +1505,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/butlleta_premi_recitacio_poetica-VI-PREMI.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/butlleta_premi_recitacio_poetica-VI-PREMI.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f31ffb",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 603,
@@ -1555,8 +1512,8 @@
    "extraccio": "text-natiu",
    "sha256": "abbd0963fd779bc7eb8940989b155c5a18eb02979a2557babccbffd62508c7b1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f31ffb)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f31ffb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--630709",
@@ -1567,7 +1524,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/bop_153_de_7_dagost_exp_2359-VI-Premi.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/bop_153_de_7_dagost_exp_2359-VI-Premi.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--630709",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1293,
@@ -1575,8 +1531,8 @@
    "extraccio": "text-natiu",
    "sha256": "e35d3a714e9b1e1da572a837e3ef18c21814695576ee174d55dbb15e2224c915",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--630709)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--630709.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e4e5a2",
@@ -1587,7 +1543,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/11/autoritzacio_menors_premi_recitacio-VI-PREMI.pdf",
    "data": "2024-11-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/11/autoritzacio_menors_premi_recitacio-VI-PREMI.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e4e5a2",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 284,
@@ -1595,8 +1550,8 @@
    "extraccio": "text-natiu",
    "sha256": "c98da21f06e2a95d7f9cdd09300edba9339730d3e2fa26cdbad5e33ce55d3637",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e4e5a2)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e4e5a2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc3b21",
@@ -1607,7 +1562,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/20241022_Resolucio_DECRET-2024-0310-Decret-llista-definitica-persones-admeses-i-excloses-places-Administratiu-2.pdf",
    "data": "2024-11-04",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/20241022_Resolucio_DECRET-2024-0310-Decret-llista-definitica-persones-admeses-i-excloses-places-Administratiu-2.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fc3b21",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 985,
@@ -1615,8 +1569,8 @@
    "extraccio": "text-natiu",
    "sha256": "f2f906da34af1e3d074f0438fa576952919e9a099f17adc5a7896af15a0ce5da",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fc3b21)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc3b21.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c223f1",
@@ -1627,7 +1581,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Formulari-sol.licitud-Distribuidora.pdf",
    "data": "2024-10-29",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Formulari-sol.licitud-Distribuidora.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c223f1",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 270,
@@ -1635,8 +1588,8 @@
    "extraccio": "text-natiu",
    "sha256": "6d75f6dc602442f17718a4d56cd427bea6a0cb5286a754b945abe6ee023b042d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c223f1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c223f1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b5c384",
@@ -1647,7 +1600,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/DECLARACIO-RESPONSABLE.pdf",
    "data": "2024-10-24",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/DECLARACIO-RESPONSABLE.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b5c384",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 182,
@@ -1655,8 +1607,8 @@
    "extraccio": "text-natiu",
    "sha256": "a03af43e549f0451cbbfdf1174babb429f7fafc4c24fad6d894b9a2b90c497e1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b5c384)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b5c384.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9daae4",
@@ -1667,7 +1619,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/DOGC-convocatoria-proces-estabilitzacio-Distribuidora-1.pdf",
    "data": "2024-10-24",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/DOGC-convocatoria-proces-estabilitzacio-Distribuidora-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ba625",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ba625",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 270,
@@ -1676,7 +1628,7 @@
    "sha256": "04bb42f4ef6e98c0d412fc343fd83453a99269572729eb32f8594d92038ae1a0",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ba625)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ba625)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d6a089",
@@ -1687,7 +1639,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Correccio-bases-i-Convocatoria-DISTRIBUIDORA-1.pdf",
    "data": "2024-10-24",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Correccio-bases-i-Convocatoria-DISTRIBUIDORA-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--aaefbf",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aaefbf",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 707,
@@ -1696,7 +1648,7 @@
    "sha256": "0c25a473eb8777e073709bc64fe64cb52154c165be27ea9097de65a5804d81de",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--aaefbf)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aaefbf)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ce47f7",
@@ -1707,7 +1659,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Bop-Bases-Distribuidora.pdf",
    "data": "2024-10-24",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Bop-Bases-Distribuidora.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ce47f7",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 8183,
@@ -1715,8 +1666,8 @@
    "extraccio": "text-natiu",
    "sha256": "7f0c75061fb4633b0a5074e48898523d057092532039f3df383e4fb352f01c45",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ce47f7)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ce47f7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aaefbf",
@@ -1727,7 +1678,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Correccio-bases-i-Convocatoria-DISTRIBUIDORA.pdf",
    "data": "2024-10-24",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Correccio-bases-i-Convocatoria-DISTRIBUIDORA.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--aaefbf",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 707,
@@ -1735,8 +1685,8 @@
    "extraccio": "text-natiu",
    "sha256": "0c25a473eb8777e073709bc64fe64cb52154c165be27ea9097de65a5804d81de",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--aaefbf)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--aaefbf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edf5bc",
@@ -1747,7 +1697,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/DECLARACIO-RESPONSABLE-1.pdf",
    "data": "2024-10-24",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/DECLARACIO-RESPONSABLE-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--edf5bc",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 228,
@@ -1755,8 +1704,8 @@
    "extraccio": "text-natiu",
    "sha256": "b4a4bf50a1923e837dcf13751345aaf45a358ee6a5724ba003a03cf149ff15ff",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--edf5bc)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edf5bc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ba625",
@@ -1767,7 +1716,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/DOGC-convocatoria-proces-estabilitzacio-Distribuidora.pdf",
    "data": "2024-10-24",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/DOGC-convocatoria-proces-estabilitzacio-Distribuidora.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ba625",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 270,
@@ -1775,8 +1723,8 @@
    "extraccio": "text-natiu",
    "sha256": "04bb42f4ef6e98c0d412fc343fd83453a99269572729eb32f8594d92038ae1a0",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ba625)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ba625.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--be8464",
@@ -1787,7 +1735,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/20241010_Resolucio_DECRET-2024-0292-Decret-llista-definitiva-de-persones-admeses-i-excloses-TEI-4.pdf",
    "data": "2024-10-14",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/20241010_Resolucio_DECRET-2024-0292-Decret-llista-definitiva-de-persones-admeses-i-excloses-TEI-4.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--be8464",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1207,
@@ -1795,8 +1742,8 @@
    "extraccio": "text-natiu",
    "sha256": "e4cc514ba9e19a4db9cfbf034d95fdec04482d0acf50170bb3bdb2aad9a6cea9",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--be8464)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--be8464.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8d4d21",
@@ -1807,7 +1754,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/10/2024-BOP-num.-7779-1-10-2024-Modificacio-Ordenanca-fiscal-reguladora-de-la-Taxa-Llar-dinfants.pdf",
    "data": "2024-10-08",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/10/2024-BOP-num.-7779-1-10-2024-Modificacio-Ordenanca-fiscal-reguladora-de-la-Taxa-Llar-dinfants.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8d4d21",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 456,
@@ -1815,8 +1761,8 @@
    "extraccio": "text-natiu",
    "sha256": "27f76560a15157da8115a943e1bbb9b9f246a1740d9097f2a06321306d13d8f0",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8d4d21)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8d4d21.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2026a6",
@@ -1827,7 +1773,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/20241003_Resolucio_DECRET-2024-0276-DECRET-llista-provisional-dadmesos-i-exclosos-proces-destabilitzacio-places-dAdministratiu-4.pdf",
    "data": "2024-10-04",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/20241003_Resolucio_DECRET-2024-0276-DECRET-llista-provisional-dadmesos-i-exclosos-proces-destabilitzacio-places-dAdministratiu-4.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2026a6",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 860,
@@ -1835,8 +1780,8 @@
    "extraccio": "text-natiu",
    "sha256": "69b7666c23738b7b5282d1c15b49f889b0db30ba1a611756f8343d0bf9c125d4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2026a6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2026a6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--54df2f",
@@ -1847,7 +1792,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Formulari-sol.licitud-C1.docx",
    "data": "2024-08-08",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Formulari-sol.licitud-C1.docx",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--54df2f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 291,
@@ -1855,8 +1799,8 @@
    "extraccio": "docx",
    "sha256": "b2e64469539a86ff723b74a02540f7190f95928e66dea63ddd6e644a74412af6",
    "format": "docx",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--54df2f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--54df2f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5fff9",
@@ -1867,7 +1811,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/Llista-provisional-de-persones-admeses-i-excloses-TEI.pdf",
    "data": "2024-09-20",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/Llista-provisional-de-persones-admeses-i-excloses-TEI.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c5fff9",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1067,
@@ -1875,8 +1818,8 @@
    "extraccio": "text-natiu",
    "sha256": "cdf34ce1abd1d4442ceb769aa27f3ee4a859018aa2e437ab8c657bc41f4bb693",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c5fff9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c5fff9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad9253",
@@ -1887,7 +1830,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/08/DOGC-Administratius.pdf",
    "data": "2024-08-08",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/08/DOGC-Administratius.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ad9253",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 317,
@@ -1895,8 +1837,8 @@
    "extraccio": "text-natiu",
    "sha256": "1e236c5f3a61f423e5bb06741213159ba2add0eaeb839f6247f5cf936f0ec820",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ad9253)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ad9253.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--94b7af",
@@ -1907,7 +1849,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/02/DECLARACIO-RESPONSABLE.pdf",
    "data": "2024-08-01",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/02/DECLARACIO-RESPONSABLE.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--94b7af",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 230,
@@ -1916,8 +1857,8 @@
    "sha256": "01ee33734b95a0d4b36e655ff4b2ba353dace92d1682f0d7cfba8480f17fda82",
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--94b7af)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--94b7af.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77724c",
@@ -1928,7 +1869,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/02/Sol.licitud.docx",
    "data": "2024-08-01",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/02/Sol.licitud.docx",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--77724c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 299,
@@ -1936,8 +1876,8 @@
    "extraccio": "docx",
    "sha256": "4afc6ac075c07ec832d677825f8a2e7dbe810524a21c0ba5f4e33b3c92d093d2",
    "format": "docx",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--77724c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--77724c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eae12a",
@@ -1948,7 +1888,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/02/Formulari-sollicitud.pdf",
    "data": "2024-08-01",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/02/Formulari-sollicitud.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eae12a",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 303,
@@ -1956,8 +1895,8 @@
    "extraccio": "text-natiu",
    "sha256": "6be439ed73940f52472f2ab22e367e7b563244e2b2c832e5435bed423c9ffb0b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eae12a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eae12a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38dd5e",
@@ -1968,7 +1907,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/06/2019-BOP-no-232-02-12-2019-Modificacio-Ordenanca-Piscines-1.pdf",
    "data": "2024-06-12",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/06/2019-BOP-no-232-02-12-2019-Modificacio-Ordenanca-Piscines-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fe99d8",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 240,
@@ -1976,8 +1914,8 @@
    "extraccio": "text-natiu",
    "sha256": "5d90509ed4806c52b2b1cf5f8f8a6dbd2e598a628be3593309bbfeae0ea1b5e8",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fe99d8)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38dd5e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--afc91e",
@@ -1988,7 +1926,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/02/CONVOCATORIA-DOGC-TEI.pdf",
    "data": "2024-08-01",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/02/CONVOCATORIA-DOGC-TEI.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--afc91e",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 273,
@@ -1996,8 +1933,8 @@
    "extraccio": "text-natiu",
    "sha256": "bb6c2d85903f8bfde3b948f6938a8e37aab2cb273fb89820a4dbb2caed5c6d5f",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--afc91e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--afc91e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--624a96",
@@ -2008,7 +1945,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/05/20240531_Escrit_ajuntaments_2024_TMAS0001_TMAS0001_647566A6-CBD7-4833-8943-72CF38B5524D.pdf",
    "data": "2024-05-31",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/05/20240531_Escrit_ajuntaments_2024_TMAS0001_TMAS0001_647566A6-CBD7-4833-8943-72CF38B5524D.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--624a96",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1073,
@@ -2016,8 +1952,8 @@
    "extraccio": "text-natiu",
    "sha256": "3e0b042a0736510b4ca927e310c0fd71262461817c386d6d21b35e9905418491",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--624a96)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--624a96.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--206a15",
@@ -2028,7 +1964,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/05/20240517_Uns-altres_Licitacio-bar-piscines-2024.pdf",
    "data": "2024-05-20",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/05/20240517_Uns-altres_Licitacio-bar-piscines-2024.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--206a15",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 5889,
@@ -2036,8 +1971,8 @@
    "extraccio": "text-natiu",
    "sha256": "fb109d4890c3b8028b6cfd24597ea2657e483542367df8a042e267289ba4b620",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--206a15)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--206a15.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37d9d2",
@@ -2048,7 +1983,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024-3.pdf",
    "data": "2024-04-29",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024-3.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--912b0e",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 53,
@@ -2057,8 +1991,8 @@
    "sha256": "4493d9fe65f7e297e98bb726edc4a81480a19a5895f62d5490293e55b3d96dcc",
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--912b0e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37d9d2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--912b0e",
@@ -2069,7 +2003,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024-2.pdf",
    "data": "2024-04-29",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024-2.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--912b0e",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37d9d2",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 53,
@@ -2079,7 +2013,7 @@
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--912b0e)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--37d9d2)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d4011d",
@@ -2090,7 +2024,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024-1.pdf",
    "data": "2024-04-29",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bf8814",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bf8814",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 46,
@@ -2100,7 +2034,7 @@
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bf8814)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bf8814)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bf8814",
@@ -2111,7 +2045,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024.pdf",
    "data": "2024-04-29",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bf8814",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 46,
@@ -2120,8 +2053,8 @@
    "sha256": "4bd6d0c1c47391bfc6face664af1fd36d99010a44a8a6b98537b492897d88bd3",
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bf8814)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bf8814.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--68e067",
@@ -2132,7 +2065,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024.docx",
    "data": "2024-04-29",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/04/Pla-cooperacio-municipal-inversions-2024.docx",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--68e067",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 31,
@@ -2140,8 +2072,8 @@
    "extraccio": "docx",
    "sha256": "74961c8abe61b65fb0077bd8ba5f52286503baecc0bcb7bb4f514071e2173335",
    "format": "docx",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--68e067)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--68e067.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c1c067",
@@ -2152,7 +2084,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/02/DECRET-2024-0063-DECRET-llista-definitiva-dadmesos-i-exclosos-subgrup-AP-neteja-i-peo-brigada.-doc.pdf",
    "data": "2024-03-19",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/02/DECRET-2024-0063-DECRET-llista-definitiva-dadmesos-i-exclosos-subgrup-AP-neteja-i-peo-brigada.-doc.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c1c067",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 999,
@@ -2160,8 +2091,8 @@
    "extraccio": "text-natiu",
    "sha256": "e402e68d2bffd325e724e38ad5ab7b3dbb5b6cf6fcbab24a9cbc4540905fda87",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c1c067)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c1c067.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--acdda1",
@@ -2172,7 +2103,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/02/20240229_Resolucio_DECRET-2024-0052-DECRET-llista-provisional-dadmesos-i-exclosos-subgrup-AP-neteja-i-peo-brigada-1.doc",
    "data": "2024-03-19",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/02/20240229_Resolucio_DECRET-2024-0052-DECRET-llista-provisional-dadmesos-i-exclosos-subgrup-AP-neteja-i-peo-brigada-1.doc",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--acdda1",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 794,
@@ -2181,8 +2111,8 @@
    "sha256": "468f26c1bc9b2e771aa31ff16812f9edd29379e2b981a1a4b8aca205da942994",
    "format": "doc",
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--acdda1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--acdda1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74d1ac",
@@ -2193,7 +2123,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/02/Resolucio_DECRET-2024-0062-Decret-Assoc.-Club-Basquet-2024-1.pdf",
    "data": "2024-03-19",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/02/Resolucio_DECRET-2024-0062-Decret-Assoc.-Club-Basquet-2024-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--74d1ac",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 651,
@@ -2201,8 +2130,8 @@
    "extraccio": "text-natiu",
    "sha256": "5cb3e682e5d5796cb7be0ff4b60e1fa1416a9c329af2f8c54c3e88572dc1546f",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--74d1ac)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--74d1ac.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7308d1",
@@ -2213,7 +2142,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/03/20240308134107713.pdf",
    "data": "2024-03-08",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/03/20240308134107713.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7308d1",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 288,
@@ -2222,8 +2150,8 @@
    "sha256": "cee60fc149fbe5fd74f7837fa862e629841529f933c21c572bd8e9804e53bcc7",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7308d1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7308d1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bf8797",
@@ -2234,7 +2162,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/03/CARTELL-PROGRAMA-JOVES-EN-PRACTIQUES.pdf",
    "data": "2024-03-08",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/03/CARTELL-PROGRAMA-JOVES-EN-PRACTIQUES.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bf8797",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 88,
@@ -2242,8 +2169,8 @@
    "extraccio": "text-natiu",
    "sha256": "572f22381644373b711f1dc9b129a0d5ba5436d574485b8840836b3d1bd6b000",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bf8797)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bf8797.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf31a8",
@@ -2254,7 +2181,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-2.docx",
    "data": "2024-03-08",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-2.docx",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c9270b",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c9270b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 86,
@@ -2263,7 +2190,7 @@
    "sha256": "2ac57ec25dd5a3322da58c278501efe9b6d853f7a15318b53ec2f7f542555dc1",
    "format": "docx",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c9270b)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c9270b)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ec4bf5",
@@ -2274,7 +2201,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-1.docx",
    "data": "2024-03-08",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES-1.docx",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c9270b",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c9270b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 86,
@@ -2283,7 +2210,7 @@
    "sha256": "2ac57ec25dd5a3322da58c278501efe9b6d853f7a15318b53ec2f7f542555dc1",
    "format": "docx",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c9270b)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c9270b)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c9270b",
@@ -2294,7 +2221,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES.docx",
    "data": "2024-03-08",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/03/CARTELL-PROPAGANDA-PROGRAMA-JOVES-EN-PRACTIQUES.docx",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c9270b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 86,
@@ -2302,8 +2228,8 @@
    "extraccio": "docx",
    "sha256": "2ac57ec25dd5a3322da58c278501efe9b6d853f7a15318b53ec2f7f542555dc1",
    "format": "docx",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c9270b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c9270b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1cf98f",
@@ -2314,7 +2240,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/02/20240229_Resolucio_DECRET-2024-0052-DECRET-llista-provisional-dadmesos-i-exclosos-subgrup-AP-neteja-i-peo-brigada-4.pdf",
    "data": "2024-02-29",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/02/20240229_Resolucio_DECRET-2024-0052-DECRET-llista-provisional-dadmesos-i-exclosos-subgrup-AP-neteja-i-peo-brigada-4.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1cf98f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 947,
@@ -2322,8 +2247,8 @@
    "extraccio": "text-natiu",
    "sha256": "15d57d3cb418e35e56ef69a6b59a13754190d4391dcfad5bf5e4d9fcecba9f63",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1cf98f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1cf98f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c25018",
@@ -2334,7 +2259,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/02/Declaracio-responsable-estabilitzacio.pdf",
    "data": "2024-02-05",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/02/Declaracio-responsable-estabilitzacio.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c25018",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 227,
@@ -2342,8 +2266,8 @@
    "extraccio": "text-natiu",
    "sha256": "15e71c3d17757d6b505ba94cd84f8807c01d04e341fca063c22b1486ff287f36",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c25018)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c25018.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8d8a71",
@@ -2374,7 +2298,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/2016-Ordenancca-piscines-municipals.pdf",
    "data": "2024-01-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/2016-Ordenancca-piscines-municipals.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--202fc9",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 912,
@@ -2383,8 +2306,8 @@
    "sha256": "cac3270117eb93f1a8c9a9387f712ed14ec8a3d9144073764eeb244750f677d8",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--202fc9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--202fc9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bc8586",
@@ -2395,7 +2318,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/Sollicitud-convocatoria.pdf",
    "data": "2024-01-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/Sollicitud-convocatoria.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bc8586",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 263,
@@ -2404,8 +2326,8 @@
    "sha256": "ff9f5eebf697d44f37f88b32d07f7fe26c9766c1a55d0559e6756881c3846d29",
    "format": "pdf",
    "avisos": "1 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--bc8586)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--bc8586.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cbad26",
@@ -2416,7 +2338,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/2016-BOP-no-237-13-12-2016-Odenanca-Piscines.pdf",
    "data": "2024-01-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/2016-BOP-no-237-13-12-2016-Odenanca-Piscines.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cbad26",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 10332,
@@ -2424,8 +2345,8 @@
    "extraccio": "text-natiu",
    "sha256": "a4846b9ba68b8e5c9b7febe0dd6b8c1f7d940d9c048fe9df30d638db8c65a1d8",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cbad26)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cbad26.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--092dd9",
@@ -2436,7 +2357,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/Convocatoria-places-AP.pdf",
    "data": "2024-01-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/Convocatoria-places-AP.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--092dd9",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 327,
@@ -2444,8 +2364,8 @@
    "extraccio": "text-natiu",
    "sha256": "3855ddda8e662f180fc5afd9603fd86489b86dfa65e3bacda617ab78773acec7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--092dd9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--092dd9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e744aa",
@@ -2456,7 +2376,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/2023-BOP-no-5-09-01-2023-Modificacio-article-bonificacions.pdf",
    "data": "2024-01-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/2023-BOP-no-5-09-01-2023-Modificacio-article-bonificacions.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e744aa",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 604,
@@ -2464,8 +2383,8 @@
    "extraccio": "text-natiu",
    "sha256": "a17737e59d647ec41ea30b63228d6c8c1fe27d6fe418e58b715445b7cdfbc82d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e744aa)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e744aa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--948af2",
@@ -2516,7 +2435,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/2019-BOP-no-232-02-12-2019-Modificacio-Ordenanca-Piscines.pdf",
    "data": "2024-01-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/2019-BOP-no-232-02-12-2019-Modificacio-Ordenanca-Piscines.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fe99d8",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38dd5e",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 240,
@@ -2525,7 +2444,7 @@
    "sha256": "5d90509ed4806c52b2b1cf5f8f8a6dbd2e598a628be3593309bbfeae0ea1b5e8",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--fe99d8)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--38dd5e)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ac44a0",
@@ -2536,7 +2455,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/Taller-Risoterapia-1.pdf",
    "data": "2024-01-26",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/Taller-Risoterapia-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8058a6",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8058a6",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 92,
@@ -2545,7 +2464,7 @@
    "sha256": "1cc185cf469b488406bb9ab713794cbd8c2e157f11b80987a6ed88af155c3965",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8058a6)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8058a6)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--58146f",
@@ -2556,7 +2475,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/20231222_Ordenances-fiscals-2024-IBI-IAE-vehicles-escombraires-5.pdf",
    "data": "2024-01-25",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/20231222_Ordenances-fiscals-2024-IBI-IAE-vehicles-escombraires-5.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--58146f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 16038,
@@ -2564,8 +2482,8 @@
    "extraccio": "text-natiu",
    "sha256": "45cc79d2f9cbacf1fd0966a77855799d18fcd079941202568c1fcec1c320f03c",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--58146f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--58146f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1c3e6f",
@@ -2576,7 +2494,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/20230414_Edicte-publicat-rectificacio-bases-estabilitzacio-1.pdf",
    "data": "2024-01-23",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/20230414_Edicte-publicat-rectificacio-bases-estabilitzacio-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1c3e6f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 500,
@@ -2585,8 +2502,8 @@
    "sha256": "1ed2a7f759125f184b9e5ce03c250f9e97f4e4c3ac0896b8844643014d41c6e3",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1c3e6f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1c3e6f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f11649",
@@ -2618,7 +2535,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2024/01/Taller-Risoterapia.pdf",
    "data": "2024-01-23",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2024/01/Taller-Risoterapia.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8058a6",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 92,
@@ -2626,8 +2542,8 @@
    "extraccio": "text-natiu",
    "sha256": "1cc185cf469b488406bb9ab713794cbd8c2e157f11b80987a6ed88af155c3965",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8058a6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8058a6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e734ea",
@@ -2638,7 +2554,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.1-3.pdf",
    "data": "2020-06-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.1-3.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7a964",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4aac29",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 146,
@@ -2647,7 +2563,7 @@
    "sha256": "a8e06b85c7ca3aaea44a943c02f652b315e31474cd220f3400185a71897d9ddb",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7a964)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4aac29)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--952451",
@@ -2658,7 +2574,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.1-2.pdf",
    "data": "2020-06-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.1-2.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7a964",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4aac29",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 146,
@@ -2667,7 +2583,7 @@
    "sha256": "a8e06b85c7ca3aaea44a943c02f652b315e31474cd220f3400185a71897d9ddb",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7a964)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4aac29)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4aac29",
@@ -2678,7 +2594,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.1-1.pdf",
    "data": "2020-06-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.1-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7a964",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 146,
@@ -2686,8 +2601,8 @@
    "extraccio": "text-natiu",
    "sha256": "a8e06b85c7ca3aaea44a943c02f652b315e31474cd220f3400185a71897d9ddb",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7a964)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4aac29.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b1743f",
@@ -2698,7 +2613,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.2.pdf",
    "data": "2020-06-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.2.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b1743f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 59,
@@ -2706,8 +2620,8 @@
    "extraccio": "text-natiu",
    "sha256": "2b7d492f133e6c8aa2473668661ff4e6e4be2be672446c449d8b02a66820836a",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b1743f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b1743f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e7a964",
@@ -2718,7 +2632,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.1.pdf",
    "data": "2020-06-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7a964",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4aac29",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 146,
@@ -2727,7 +2641,7 @@
    "sha256": "a8e06b85c7ca3aaea44a943c02f652b315e31474cd220f3400185a71897d9ddb",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e7a964)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4aac29)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--90ba69",
@@ -2738,7 +2652,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21-1.pdf",
    "data": "2020-06-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a16ea9",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 411,
@@ -2746,8 +2659,8 @@
    "extraccio": "text-natiu",
    "sha256": "6b1b248fa494ff2f4952e0fbb2c61d67193805b56853679d591acebee8062783",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a16ea9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--90ba69.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a16ea9",
@@ -2758,7 +2671,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.pdf",
    "data": "2020-06-16",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/06/matrícula-curs-20-21.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a16ea9",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--90ba69",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 411,
@@ -2767,7 +2680,7 @@
    "sha256": "6b1b248fa494ff2f4952e0fbb2c61d67193805b56853679d591acebee8062783",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a16ea9)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--90ba69)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--48a0c4",
@@ -2799,7 +2712,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/20200114_ACTA-DEL-PLE-2019-0010-ACTA-PLE-5-DE-DESEMBRE-PRESSUPOST-2020-1.pdf",
    "data": "2020-02-21",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/20200114_ACTA-DEL-PLE-2019-0010-ACTA-PLE-5-DE-DESEMBRE-PRESSUPOST-2020-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--63a1fb",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1070,
@@ -2807,8 +2719,8 @@
    "extraccio": "text-natiu",
    "sha256": "52e8a641c725667be62a91610b8467b0e5910aef10f9d7856607bdff079c5822",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--63a1fb)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--63a1fb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f7e9c",
@@ -2819,7 +2731,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/Preu-públic-Llar-dinfants.pdf",
    "data": "2020-02-21",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/Preu-públic-Llar-dinfants.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4f7e9c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 956,
@@ -2828,8 +2739,8 @@
    "sha256": "1289b8f21ef331e9e8781ca978f6edfc03b0a78e73dc7461f3ef5bcbb3ae766f",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4f7e9c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4f7e9c.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f9a21",
@@ -2840,7 +2751,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/Preu-públic-per-la-prestació-del-servei-de-piscines-municipals-.pdf",
    "data": "2020-02-21",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/Preu-públic-per-la-prestació-del-servei-de-piscines-municipals-.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1f9a21",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 910,
@@ -2849,8 +2759,8 @@
    "sha256": "22e5503ceb286d01a73a1cb2044b929c8e87bbadb744f23178973987c022eb9d",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1f9a21)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--1f9a21.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--22f66a",
@@ -2861,7 +2771,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/Impost-sobre-vehicles-de-tracció-mecànica.pdf",
    "data": "2020-02-21",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/Impost-sobre-vehicles-de-tracció-mecànica.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--22f66a",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3854,
@@ -2870,8 +2779,8 @@
    "sha256": "7aaf146e97245e650a677f601b047bfddff99464529e5c5b99d160393470dab6",
    "format": "pdf",
    "avisos": "8 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--22f66a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--22f66a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--239680",
@@ -2882,7 +2791,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/Taxa-per-expedició-de-documents-administratius.pdf",
    "data": "2020-02-21",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/Taxa-per-expedició-de-documents-administratius.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--239680",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 10243,
@@ -2891,8 +2799,8 @@
    "sha256": "2c7237900da9bf606cb213149c396bdabc46fcac32bf8e88176699d6345984fa",
    "format": "pdf",
    "avisos": "21 de 21 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--239680)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--239680.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a707dd",
@@ -2903,7 +2811,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/Impost-sobre-construccions-instal·lacions-i-obres.pdf",
    "data": "2020-02-21",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/Impost-sobre-construccions-instal·lacions-i-obres.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a707dd",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 5170,
@@ -2912,8 +2819,8 @@
    "sha256": "b7adadcb58875cec82c8d4a59e5bbc8e2cfebd9eb9af53186e24c147b6e065ca",
    "format": "pdf",
    "avisos": "10 de 10 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a707dd)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--a707dd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--331440",
@@ -2924,7 +2831,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/20200120_CONTRACTE-2020-0001-Col·laboracio-Camp-de-Treball-Adequació-nius-metralladores-Fundació-Escolta-Josep-Carol.pdf",
    "data": "2020-02-21",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/20200120_CONTRACTE-2020-0001-Col·laboracio-Camp-de-Treball-Adequació-nius-metralladores-Fundació-Escolta-Josep-Carol.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--331440",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 702,
@@ -2932,8 +2838,8 @@
    "extraccio": "text-natiu",
    "sha256": "2a09a02488a6f28d35e7ccbc8b2d70fef20ed4d57ecaedd735ce4e076a485563",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--331440)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--331440.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--24c09b",
@@ -2984,7 +2890,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/el-chad-2.pdf",
    "data": "2020-02-14",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/el-chad-2.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ad1fb",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--250413",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 221,
@@ -2993,7 +2899,7 @@
    "sha256": "db80b4c99e66f3cf93b1f8067a69be4d873d81d2044c618c8d4605be763c4955",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ad1fb)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--250413)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--250413",
@@ -3004,7 +2910,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/el-chad-1.pdf",
    "data": "2020-02-14",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/el-chad-1.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ad1fb",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 221,
@@ -3012,8 +2917,8 @@
    "extraccio": "text-natiu",
    "sha256": "db80b4c99e66f3cf93b1f8067a69be4d873d81d2044c618c8d4605be763c4955",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ad1fb)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--250413.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e8e781",
@@ -3024,7 +2929,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/01/TALLAS.pdf",
    "data": "2020-01-15",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/01/TALLAS.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e8e781",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 298,
@@ -3032,8 +2936,8 @@
    "extraccio": "text-natiu",
    "sha256": "b858229505573a5198805a7d4f5aee144cff6f57ba1ca721ab29de3ee1c84be4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e8e781)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e8e781.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9ad1fb",
@@ -3044,7 +2948,7 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2020/02/el-chad.pdf",
    "data": "2020-02-14",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2020/02/el-chad.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ad1fb",
+   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--250413",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 221,
@@ -3053,7 +2957,7 @@
    "sha256": "db80b4c99e66f3cf93b1f8067a69be4d873d81d2044c618c8d4605be763c4955",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9ad1fb)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--250413)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4dcb0b",
@@ -3064,7 +2968,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2019/12/FULL_RECLAMACIO_LOPD.doc",
    "data": "2019-12-18",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2019/12/FULL_RECLAMACIO_LOPD.doc",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4dcb0b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 160,
@@ -3073,8 +2976,8 @@
    "sha256": "24fac0c7faa6235ae08cc02d1ce2670f4c736613ee9ee0dc05ad5ee87a88681a",
    "format": "doc",
    "avisos": "Document Word antic, convertit amb el millor convertidor disponible.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4dcb0b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4dcb0b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5af633",
@@ -3085,7 +2988,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2019/12/1941-1943.pdf",
    "data": "2019-12-18",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2019/12/1941-1943.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5af633",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 14887,
@@ -3094,8 +2996,8 @@
    "sha256": "d7ec53bfbf87ca6b6e668622621adf2a38c314ccea8f9a5579b05e0e0b855326",
    "format": "pdf",
    "avisos": "92 de 100 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5af633)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5af633.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5df1bd",
@@ -3106,7 +3008,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2019/12/1939-1941.pdf",
    "data": "2019-12-18",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2019/12/1939-1941.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5df1bd",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 34363,
@@ -3115,8 +3016,8 @@
    "sha256": "c81062944ea5051434d3dd4c11584c79f0f5ced984856ea37c6c080c1ae8bae9",
    "format": "pdf",
    "avisos": "95 de 96 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5df1bd)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5df1bd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f022d8",
@@ -3127,7 +3028,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2019/12/1919-1922b.pdf",
    "data": "2019-12-18",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2019/12/1919-1922b.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f022d8",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 17496,
@@ -3136,8 +3036,8 @@
    "sha256": "444a080c4a46365a91a629fc980699b09a2edd0abdeaabe0c5f441f7479eb60b",
    "format": "pdf",
    "avisos": "51 de 51 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f022d8)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f022d8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dad6e3",
@@ -3148,7 +3048,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2019/12/DECRET_DELEGACIO_AREES_2019-0082.pdf",
    "data": "2019-12-18",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2019/12/DECRET_DELEGACIO_AREES_2019-0082.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--dad6e3",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 797,
@@ -3156,8 +3055,8 @@
    "extraccio": "text-natiu",
    "sha256": "c7f9c7c2d0a082fc11e24b77d0c07193f41714b339aa916e341e92ae6fd06be1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--dad6e3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--dad6e3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--64270d",
@@ -3168,7 +3067,6 @@
    "url": "https://albatarrec.cat/wp-content/uploads/2019/12/1919-1922a.pdf",
    "data": "2019-12-18",
    "pdf": "https://albatarrec.cat/wp-content/uploads/2019/12/1919-1922a.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--64270d",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 15873,
@@ -3177,8 +3075,8 @@
    "sha256": "76c2e847835ec5ee79d66feb8553e07050cf0c8c8dae7a7c276aeb26792cfffa",
    "format": "pdf",
    "avisos": "54 de 54 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--64270d)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--64270d.md"
   }
  ],
  "pendents": 0

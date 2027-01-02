@@ -73,7 +73,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 190,
-  "documents_text": 155,
+  "documents_text": 172,
   "sense_text": 0,
   "errors": 10,
   "paraules": 1063901,
@@ -83,7 +83,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2782
+  "pagines_pdf": 2884
  },
  "documents": [
   {
@@ -274,7 +274,6 @@
    "url": "https://www.llissadevall.cat/media/repository/Acta_entrevistes_TEI_Anomitzat.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/Acta_entrevistes_TEI_Anomitzat.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--25edc4",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 464,
@@ -283,8 +282,8 @@
    "sha256": "f70da3116b7fc7e3b5dfc555bb716b85179508b6468557f07030f74cf2e92377",
    "format": "pdf",
    "avisos": "2 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--25edc4)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--25edc4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--8abdd1",
@@ -2242,7 +2241,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_BOPB_05-08-2026.pdf",
    "data": "2026-08-05",
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_BOPB_05-08-2026.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fc699c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2753,
@@ -2251,8 +2249,8 @@
    "sha256": "71ec3930381d42a3ce8a9b66b3aacd4d401b97dedd5bd764414014d339b9fc4f",
    "format": "pdf",
    "avisos": "4 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--fc699c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--fc699c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--af6d9d",
@@ -2305,7 +2303,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_BOPB_bases_convocatoria.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_BOPB_bases_convocatoria.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e66ab6",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 12498,
@@ -2313,8 +2310,8 @@
    "extraccio": "text-natiu",
    "sha256": "7d0831a23e3d55efb9251113817ca484fdf658992a5783eb1329f7aa5e7801f2",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e66ab6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e66ab6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bdef98",
@@ -2325,7 +2322,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_DOGC.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_DOGC.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bdef98",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 325,
@@ -2333,8 +2329,8 @@
    "extraccio": "text-natiu",
    "sha256": "6b8065092f55dce1fa4a1bc5cc63cd5ac8f8073053010447eb9c66eb4b42cd8c",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bdef98)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bdef98.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--2595e6",
@@ -2405,7 +2401,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_resultats_fase_oposicio.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_resultats_fase_oposicio.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bc20c9",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 580,
@@ -2413,8 +2408,8 @@
    "extraccio": "text-natiu",
    "sha256": "66d33167bebfaf9012d2ce38982c18acdbb5a2af092f4710c4741546ccda32ed",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bc20c9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bc20c9.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9446fd",
@@ -2465,7 +2460,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_BOPB_22-06-2026.pdf",
    "data": "2026-06-22",
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_BOPB_22-06-2026.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--043e0c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 6811,
@@ -2473,8 +2467,8 @@
    "extraccio": "text-natiu",
    "sha256": "a5e7cdc71917a24181f7aa494dfda9f43a8013fb87ee978e6b7004e027f87a9b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--043e0c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--043e0c.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9f2780",
@@ -2485,7 +2479,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Decret_aprovacio_prorroga_borsa_E.I.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Decret_aprovacio_prorroga_borsa_E.I.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--9f2780",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 955,
@@ -2493,8 +2486,8 @@
    "extraccio": "text-natiu",
    "sha256": "3d299bd79df5a1a35c3ea3998134d0fe01e1bc7089c788ee86eef58ab8a2be88",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--9f2780)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9f2780.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--627945",
@@ -2505,7 +2498,6 @@
    "url": "https://www.llissadevall.cat/media/repository/Anunci_BOPB_Provisio_no_definitiva_lloc_Interventor.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/Anunci_BOPB_Provisio_no_definitiva_lloc_Interventor.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--627945",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1896,
@@ -2513,8 +2505,8 @@
    "extraccio": "text-natiu",
    "sha256": "ee78699e878e41df77ccebb026ca33dc24cf2eca45d36d84c7c64d582f3f75f4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--627945)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--627945.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5cb5a1",
@@ -2546,7 +2538,6 @@
    "url": "https://www.llissadevall.cat/media/repository/Declaracio_jurada_borsa_treballador-a_Familiar.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/Declaracio_jurada_borsa_treballador-a_Familiar.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--59d9d8",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 280,
@@ -2554,8 +2545,8 @@
    "extraccio": "text-natiu",
    "sha256": "1b75cbabadcc4480e00daf2df1c778d5a9cc6cc074fb5f0b6e7e10ff3e0b4599",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--59d9d8)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--59d9d8.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9db6ac",
@@ -2566,7 +2557,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Decret_aprovacio_llistat_provisional_persones_admeses_i_excloses_T.F.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Decret_aprovacio_llistat_provisional_persones_admeses_i_excloses_T.F.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--9db6ac",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1165,
@@ -2574,8 +2564,8 @@
    "extraccio": "text-natiu",
    "sha256": "0ab9b028cbf58253682e0cb885872754fdef9efffff911e01960f18f0627b9b4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--9db6ac)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--9db6ac.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e506fa",
@@ -2586,7 +2576,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Decret_aprovacio_llistat_definitiu_persones_admeses_excloses_T._Familiar.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Decret_aprovacio_llistat_definitiu_persones_admeses_excloses_T._Familiar.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e506fa",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 796,
@@ -2594,8 +2583,8 @@
    "extraccio": "text-natiu",
    "sha256": "c12e239c1b20ad7882bcd7c3de2f347d4fb171fe9c6a294dbf88f977ef202bce",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e506fa)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--e506fa.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6ba061",
@@ -2606,7 +2595,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_baremacio_concurs_oposicio_T-_Familiar.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_baremacio_concurs_oposicio_T-_Familiar.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6ba061",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 256,
@@ -2614,8 +2602,8 @@
    "extraccio": "text-natiu",
    "sha256": "9b6ef80e721caa89a571c3a59ce59df81788fc2f9517552a8be37219da98929d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6ba061)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6ba061.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--366da0",
@@ -2626,7 +2614,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_prelacio_borsa_de_treball.pdf",
    "data": null,
    "pdf": "https://www.llissadevall.cat/media/repository/documents/convotarories_personal/Anunci_prelacio_borsa_de_treball.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--366da0",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 218,
@@ -2634,8 +2621,8 @@
    "extraccio": "text-natiu",
    "sha256": "0452a7bda244fbfd7ec40054d281365c25fb9bb14921f2cae1c764af3f11042e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--366da0)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--366da0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fb9a84",
@@ -4223,7 +4210,6 @@
    "url": "https://www.llissadevall.cat/media/repository/noticies/Nadal/Nadal_2026/Programa_Nadal_2026.pdf",
    "data": "2026-12-17",
    "pdf": "https://www.llissadevall.cat/media/repository/noticies/Nadal/Nadal_2026/Programa_Nadal_2026.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b25534",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2968,
@@ -4231,8 +4217,8 @@
    "extraccio": "text-natiu",
    "sha256": "f257f7ae36496e10195a5879b98ea595c06a24226b7961b3d349ff6b2da72da6",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b25534)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--b25534.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--bb56c8",
@@ -4243,7 +4229,6 @@
    "url": "https://www.llissadevall.cat/media/repository/noticies/Cursos_i_tallers/2026/cursos_26-27vertical_final.pdf",
    "data": "2026-09-29",
    "pdf": "https://www.llissadevall.cat/media/repository/noticies/Cursos_i_tallers/2026/cursos_26-27vertical_final.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bb56c8",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1723,
@@ -4251,8 +4236,8 @@
    "extraccio": "text-natiu",
    "sha256": "7805e5b1aa5cdfa92a44dc720a2fb6131d7726f100033cc74531b0cf307addeb",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bb56c8)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--bb56c8.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--6140c1",
@@ -4263,7 +4248,6 @@
    "url": "https://www.llissadevall.cat/media/repository/noticies/arxiu/30_anys_Arxiu/programa_30anys_arxiu__1_.pdf",
    "data": "2026-04-01",
    "pdf": "https://www.llissadevall.cat/media/repository/noticies/arxiu/30_anys_Arxiu/programa_30anys_arxiu__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6140c1",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1336,
@@ -4272,8 +4256,8 @@
    "sha256": "b85c337ec444c80f9d63cb00f360ec5db1f2668c375d201f40a24f2916025e35",
    "format": "pdf",
    "avisos": "3 de 12 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6140c1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--6140c1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--424d4f",
@@ -4284,7 +4268,6 @@
    "url": "https://www.llissadevall.cat/media/repository/documents/subministraments/nota_informativa_subministraments.pdf",
    "data": "2023-10-20",
    "pdf": "https://www.llissadevall.cat/media/repository/documents/subministraments/nota_informativa_subministraments.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--424d4f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 162,
@@ -4292,8 +4275,8 @@
    "extraccio": "text-natiu",
    "sha256": "83d33211f9a407607796a61572340dff158bf85be170f579ef66c2a9b950d0e4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--424d4f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--424d4f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--gestio-documental-i-arxiu--instruments-de-descripcio-documental--c96580",

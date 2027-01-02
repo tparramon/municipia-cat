@@ -65,7 +65,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 110,
-  "documents_text": 104,
+  "documents_text": 109,
   "sense_text": 0,
   "errors": 0,
   "paraules": 376965,
@@ -75,7 +75,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1415
+  "pagines_pdf": 1440
  },
  "documents": [
   {
@@ -2224,7 +2224,6 @@
    "url": "https://vilanovadelvalles.webmunicipal.diba.cat/media/repository/avisos/2026/20260605_BAN_PREVENCIO_D_INCENDIS_FORESTALS.pdf",
    "data": "2026-10-08",
    "pdf": "https://vilanovadelvalles.webmunicipal.diba.cat/media/repository/avisos/2026/20260605_BAN_PREVENCIO_D_INCENDIS_FORESTALS.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7a5539",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1283,
@@ -2232,8 +2231,8 @@
    "extraccio": "text-natiu",
    "sha256": "13d38d9251589a111719ef9633d8c983b166a1c24a1d54dd15e8eda4330e483f",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7a5539)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7a5539.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fd6a1f",
@@ -2244,7 +2243,6 @@
    "url": "https://vilanovadelvalles.webmunicipal.diba.cat/media/repository/avisos/2026/Sant_Joan/BAN_Sant_Joan_2026.pdf",
    "data": "2026-06-05",
    "pdf": "https://vilanovadelvalles.webmunicipal.diba.cat/media/repository/avisos/2026/Sant_Joan/BAN_Sant_Joan_2026.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd6a1f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 772,
@@ -2253,8 +2251,8 @@
    "sha256": "7f35810ee632e863662afdaa8b786311062297300269d45a6cc95bfcdb336f0c",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fd6a1f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--fd6a1f.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--5597b7",
@@ -2265,7 +2263,6 @@
    "url": "https://www.vilanovadelvalles.cat/media/repository/agenda/2026/AGOST/Festa_Major/Programa_FM2026_OK.pdf",
    "data": "2026-08-21",
    "pdf": "https://www.vilanovadelvalles.cat/media/repository/agenda/2026/AGOST/Festa_Major/Programa_FM2026_OK.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5597b7",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1894,
@@ -2273,8 +2270,8 @@
    "extraccio": "text-natiu",
    "sha256": "c63c5fd0b09dac84dbf56bd6834c1dacc54a592f1c6a124a58ffd6db4be532ef",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5597b7)."
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--5597b7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce17d1",
@@ -2285,7 +2282,6 @@
    "url": "https://vilanovadelvalles.webmunicipal.diba.cat/media/repository/avisos/2026/20260604_BAN_SORROLL_PISCINES_I_ESPAIS_PARTICULARS_PER_A_FESTES.pdf",
    "data": "2026-06-05",
    "pdf": "https://vilanovadelvalles.webmunicipal.diba.cat/media/repository/avisos/2026/20260604_BAN_SORROLL_PISCINES_I_ESPAIS_PARTICULARS_PER_A_FESTES.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ce17d1",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 410,
@@ -2293,8 +2289,8 @@
    "extraccio": "text-natiu",
    "sha256": "7a0f6d712ba6dc78fc18bd096637c40d41e9bccc7f2fa9b6748c1f3ab5833953",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ce17d1)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ce17d1.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--51fb8b",
@@ -2305,7 +2301,6 @@
    "url": "https://www.vilanovadelvalles.cat/media/repository/agenda/2024/08-Agost/Festa_Major/Programa_FM2024.pdf",
    "data": "2024-08-01",
    "pdf": "https://www.vilanovadelvalles.cat/media/repository/agenda/2024/08-Agost/Festa_Major/Programa_FM2024.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51fb8b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2373,
@@ -2314,8 +2309,8 @@
    "sha256": "886862d4ea31fe37480e15c7121719ddd4f05e8f15572c8ad9e03127ec210f5b",
    "format": "pdf",
    "avisos": "3 de 15 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--51fb8b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--51fb8b.md"
   }
  ],
  "pendents": 0

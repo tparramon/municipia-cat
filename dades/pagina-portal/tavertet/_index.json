@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 33,
   "documents": 417,
-  "documents_text": 341,
+  "documents_text": 377,
   "sense_text": 102,
   "errors": 38,
   "paraules": 2576702,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2021-05-06",
   "seccions_propies_amb_data": 1,
   "actualitzat_extern": "2026-12-18",
-  "pagines_pdf": 4916
+  "pagines_pdf": 5378
  },
  "documents": [
   {
@@ -4990,7 +4990,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/12/20031230/BOPB_20031230_094_095.pdf&9373577dd92316ae226e9e798de77c79cfca681428d1d7537e897236af3dcaf6",
    "data": "2003-12-30",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2003_12_20031230_BOPB_20031230_094_095.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84f9d4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/94108/ordenances-fiscals-per-a-lany-2004-ajuntament-de-tavertet",
    "paraules": 2543,
    "pagines": 2,
@@ -4998,21 +4998,28 @@
    "sha256": "34556b5b9894df337028635d7a5a8ee1bd2398cc3438d400d6afe122debcbd27",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84f9d4).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2004,
     "fase": "definitiva",
     "butlleti": {
      "nom": "BOPB",
      "num": 312
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b51c1.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c93526",
@@ -5023,7 +5030,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/11/20041116/BOPB_20041116_112_113.pdf&65e236d288c73b4a6226654b82cbb25e7f80b627053a72d5fa62047c88e020d2",
    "data": "2004-11-16",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2004_11_20041116_BOPB_20041116_112_113.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1d8ab",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/128496/ordenances-fiscals-per-a-lany-2005-ajuntament-de-tavertet",
    "paraules": 2419,
    "pagines": 2,
@@ -5031,21 +5038,48 @@
    "sha256": "46c0d545531505f601fdc25e57ca6d0b2be398daac35106cfad71a72ae6138bf",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1d8ab).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IVTM",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-GUALS",
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IVTM": [
+      "2"
+     ],
+     "TX-RESIDUS": [
+      "8"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-GUALS": [
+      "10"
+     ],
+     "TX-ANIMALS": [
+      "12"
+     ]
+    },
     "exercici": 2005,
     "fase": "inicial",
     "butlleti": {
      "nom": "BOPB",
      "num": 275
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c93526.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--436cb9",
@@ -5056,7 +5090,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041231/B912_20041231_331_332.pdf&0dd61bd46633d3c431be6949d1e24a52529842d57173f3e9bd304539a21d370f",
    "data": "2004-12-31",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2004_12_20041231_B912_20041231_331_332.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1bfff",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/128496/ordenances-fiscals-per-a-lany-2005-ajuntament-de-tavertet",
    "paraules": 1906,
    "pagines": 2,
@@ -5064,21 +5098,33 @@
    "sha256": "a92211ec14d496d199a6ac2066825e9386283346261d5ff6f774f5555fdb4fc0",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e1bfff).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ]
+    },
     "exercici": 2005,
     "fase": "definitiva",
     "butlleti": {
      "nom": "BOPB",
      "num": 314
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--436cb9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63ce66",
@@ -5089,7 +5135,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/11/20051115/BOPB_20051115_071_072.pdf&b7237ef8bde13553cb64afa06d8bd6fba966ab54e5f3b8ecf00ba08cc53d7ab5",
    "data": "2005-11-15",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2005_11_20051115_BOPB_20051115_071_072.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3325d7",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/177560/ordenances-fiscals-per-a-lany-2006-ajuntament-de-tavertet",
    "paraules": 2357,
    "pagines": 2,
@@ -5097,21 +5143,42 @@
    "sha256": "0e00acefa3f7ead4dd1edff15e6dfac6b9c1b0056f017ec2b77ec11f73c9a81f",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3325d7).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3",
+      "13"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-PARADES": [
+      "13",
+      "14"
+     ]
+    },
     "exercici": 2006,
     "fase": "inicial",
     "butlleti": {
      "nom": "BOPB",
      "num": 273
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63ce66.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db438f",
@@ -5122,7 +5189,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/12/20051231/B903_20051231_030_032.pdf&69cb92919358e61ab5042d88185ef66b15ff7ef44cf58fa801b2babe2607c966",
    "data": "2005-12-31",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2005_12_20051231_B903_20051231_030_032.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f979e9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/177560/ordenances-fiscals-per-a-lany-2006-ajuntament-de-tavertet",
    "paraules": 3032,
    "pagines": 3,
@@ -5130,21 +5197,46 @@
    "sha256": "539a8e4088924365b46ef96807dd8a332bd32bbb1f172dc058d61f55d2275160",
    "format": "pdf",
    "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f979e9).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "TX-TAULES",
+     "TX-PARADES"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "13"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-PARADES": [
+      "13",
+      "14",
+      "21"
+     ]
+    },
     "exercici": 2006,
     "fase": "definitiva",
     "butlleti": {
      "nom": "BOPB",
      "num": 313
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--db438f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--caf9be",
@@ -5155,7 +5247,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/11/20071113/BOPB_20071113_077_077.pdf&e8cb7f052c9f05c31269d97bad473dcbfa8d3be490a5d4f71e71ce65ac9df428",
    "data": "2007-11-13",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_11_20071113_BOPB_20071113_077_077.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68b4ef",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/273639/ordenances-fiscals-per-a-lany-2008-ajuntament-de-tavertet",
    "paraules": 1298,
    "pagines": 1,
@@ -5163,21 +5255,48 @@
    "sha256": "c2afccd8ea5e3d058464c9b66ef949003bb48cd470fde2db39f1c0d18eea09aa",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68b4ef).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "9"
+     ],
+     "IVTM": [
+      "13"
+     ],
+     "IIVTNU": [
+      "3"
+     ],
+     "TX-RESIDUS": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "8"
+     ]
+    },
     "exercici": 2008,
     "fase": "inicial",
     "butlleti": {
      "nom": "BOPB",
      "num": 272
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--caf9be.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19d2ca",
@@ -5188,7 +5307,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/12/20071231/B905_20071231_058_060.pdf&eb97f1b71dac38a041920b60446cf19a9fa004c24cce768d580716ca8fef2fb5",
    "data": "2007-12-31",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2007_12_20071231_B905_20071231_058_060.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--959957",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/273639/ordenances-fiscals-per-a-lany-2008-ajuntament-de-tavertet",
    "paraules": 3131,
    "pagines": 3,
@@ -5196,21 +5315,54 @@
    "sha256": "3a2b81c3d209b26deb4cb357b19c541bbd6ddbc8b4ee880b1c0f56b7ed88bbb6",
    "format": "pdf",
    "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--959957).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2",
+      "9"
+     ],
+     "IVTM": [
+      "3",
+      "13"
+     ],
+     "IIVTNU": [
+      "3",
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "4",
+      "27"
+     ],
+     "TX-AIGUA": [
+      "8",
+      "29",
+      "30"
+     ]
+    },
     "exercici": 2008,
     "fase": "definitiva",
     "butlleti": {
      "nom": "BOPB",
      "num": 313
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--19d2ca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7d623",
@@ -5221,7 +5373,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/11/20091113/BOPB_20091113_014_014.pdf&e8791ff979d5bb0207ee6f027f2d05560895e0e5116ff627f457a7506b700705",
    "data": "2009-11-13",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_11_20091113_BOPB_20091113_014_014.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af1d99",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/343594/ordenances-fiscals-per-a-lany-2010-ajuntament-de-tavertet",
    "paraules": 1221,
    "pagines": 1,
@@ -5229,14 +5381,42 @@
    "sha256": "f43cf3ce41cc7f9d94803a20a5063bdf856d0e13111f5d7dc17207e34048e74f",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--af1d99).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "ICIO",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "18",
+      "28"
+     ],
+     "TX-AIGUA": [
+      "19",
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-URBANISME": [
+      "13"
+     ],
+     "TX-GRUA": [
+      "33"
+     ]
+    },
     "exercici": 2010,
     "fase": "inicial",
     "detall": "Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
@@ -5244,7 +5424,8 @@
      "nom": "BOPB",
      "num": 272
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e7d623.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a370ef",
@@ -5255,7 +5436,7 @@
    "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091231/B904_20091231_126_126.pdf&06eff01d766becaacb91a60d161efbc87345393f5b442701acb989ecd16bb14d",
    "data": "2009-12-31",
    "pdf": "https://dibaaps.diba.cat/vnis/temp/CIDO_bopb_2009_12_20091231_B904_20091231_126_126.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ad2a4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/343594/ordenances-fiscals-per-a-lany-2010-ajuntament-de-tavertet",
    "paraules": 1012,
    "pagines": 1,
@@ -5263,21 +5444,32 @@
    "sha256": "b5774d58dea5db37d29656dd442b9dd64e809d103f31304ca386b382e1388117",
    "format": "pdf",
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ad2a4).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-DOCUMENTS",
+     "TX-GRUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-GRUA": [
+      "33"
+     ]
+    },
     "exercici": 2010,
     "fase": "definitiva",
     "butlleti": {
      "nom": "BOPB",
      "num": 313
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a370ef.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a94313",
@@ -5288,21 +5480,35 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031378.pdf&08be8d805d083c02c3d7c505c9bf5139e3ca6fd8ca1e104ded7a093466e9cb6d",
    "data": "2010-11-02",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&11/022010031378.pdf&08be8d805d083c02c3d7c505c9bf5139e3ca6fd8ca1e104ded7a093466e9cb6d",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d5a6bd",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/367050/ordenances-fiscals-per-a-lany-2011-ajuntament-de-tavertet",
    "paraules": 700,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "ae96a8a539365419758b627e731cd7c48408f8ecdbe6215ab3424922b503a49d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d5a6bd).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2011,
     "fase": "inicial",
     "detall": "Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona",
@@ -5310,7 +5516,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a94313.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ddbafb",
@@ -5321,28 +5528,44 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010036697.pdf&ad76b306363e9e47d403164805a23a8d8d141144f4205ced19a81c2bf9804ef3",
    "data": "2010-12-28",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2010&12/022010036697.pdf&ad76b306363e9e47d403164805a23a8d8d141144f4205ced19a81c2bf9804ef3",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--26d4cc",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/367050/ordenances-fiscals-per-a-lany-2011-ajuntament-de-tavertet",
    "paraules": 5518,
    "pagines": 9,
    "extraccio": "text-natiu",
    "sha256": "be60b201d6304272137a83571d45541d70d67dbe961dd88f47f21ac9d6c794c9",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--26d4cc).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ]
+    },
     "exercici": 2011,
     "fase": "definitiva",
     "butlleti": {
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ddbafb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8d4d6",
@@ -5353,21 +5576,51 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011027248.pdf&e2a7d94f2ca29637dff016bb870ae1e204ddc1284d7473ac32489294982634e1",
    "data": "2011-11-10",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&11/022011027248.pdf&e2a7d94f2ca29637dff016bb870ae1e204ddc1284d7473ac32489294982634e1",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--186e41",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/392682/ordenances-fiscals-per-a-lany-2012-ajuntament-de-tavertet",
    "paraules": 1102,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "8fe1ba60bfa86d5d57978a915a2205b15eb03f34ebbc9fc70e70914689f23bd2",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--186e41).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2012,
     "fase": "inicial",
     "modificacio": true,
@@ -5376,7 +5629,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d8d4d6.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c1d39",
@@ -5387,7 +5641,7 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011031490.pdf&313b9be21298fcbf0df4e5a014fceda8f2c18ef464a6f43fcd00d117ad32b7fa",
    "data": "2011-12-30",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&12/022011031490.pdf&313b9be21298fcbf0df4e5a014fceda8f2c18ef464a6f43fcd00d117ad32b7fa",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d960e9",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/392682/ordenances-fiscals-per-a-lany-2012-ajuntament-de-tavertet",
    "paraules": 4331,
    "pagines": 31,
@@ -5395,14 +5649,45 @@
    "sha256": "7781e030fce7039cc80645f2893f458f11d99f26fd00a7accebb72113a81e725",
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (31 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 1, 16–17, 22–23, 30–31); la resta del número són altres anuncis.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d960e9).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-ACTIVITATS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2012,
     "fase": "definitiva",
     "modificacio": true,
@@ -5410,7 +5695,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c1d39.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--067b0b",
@@ -5421,21 +5707,63 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013027590.pdf&b740fe4a4bdf755ba8a108e364a5e53e629dfd1e8ec736d605ef80cd9c3cc606",
    "data": "2013-11-14",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&11/022013027590.pdf&b740fe4a4bdf755ba8a108e364a5e53e629dfd1e8ec736d605ef80cd9c3cc606",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc3526",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/443248/ordenances-fiscals-per-a-lany-2014-ajuntament-de-tavertet",
    "paraules": 819,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "59b312c70d481f3eaf9e1f6d26b96ed987a4771217ba46eb8747d6a3dbe721b7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc3526).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-AIGUA",
+     "TX-ACTIVITATS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "28"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-ACTIVITATS": [
+      "20"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "7"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2014,
     "fase": "inicial",
     "modificacio": true,
@@ -5443,7 +5771,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--067b0b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7c1eb",
@@ -5454,21 +5783,39 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013032563.pdf&ae35184b22d2e64b5c49c38a0914f740142e4239ba2915e51c850960f4140411",
    "data": "2013-12-31",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2013&12/022013032563.pdf&ae35184b22d2e64b5c49c38a0914f740142e4239ba2915e51c850960f4140411",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12143b",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/443248/ordenances-fiscals-per-a-lany-2014-ajuntament-de-tavertet",
    "paraules": 3495,
    "pagines": 6,
    "extraccio": "text-natiu",
    "sha256": "2a4cecc88a5c13af1e543b9a64406e87947487024ac9b44e83601bf150215491",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--12143b).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM",
+     "IIVTNU",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
     "exercici": 2014,
     "fase": "definitiva",
     "modificacio": true,
@@ -5476,7 +5823,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7c1eb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ceef01",
@@ -5487,15 +5835,14 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014029392.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2014-11-12",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&11/022014029392.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1db308",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1646019/ordenances-fiscals-per-a-lany-2015-ajuntament-de-tavertet",
    "paraules": 545,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "04fe7b0aa74c452fe33bbefc317b97802ca1d759e5c925c913ced34051ff9a19",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1db308).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "OGGIR",
@@ -5518,7 +5865,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ceef01.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5431ca",
@@ -5529,15 +5877,14 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015000214.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2015-01-19",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&01/022015000214.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85272d",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1646019/ordenances-fiscals-per-a-lany-2015-ajuntament-de-tavertet",
    "paraules": 1089,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "a8c6f53fb5c247f6836183dabbf2a7d9149776cefeb8023f7c00b234113a6fed",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--85272d).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-ESTACIONAMENT"
@@ -5545,7 +5892,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-ESTACIONAMENT": [
       "15"
@@ -5559,7 +5906,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5431ca.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9017f",
@@ -5570,15 +5918,14 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&03/022015007510.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2015-03-23",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&03/022015007510.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5a986",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1646019/ordenances-fiscals-per-a-lany-2015-ajuntament-de-tavertet",
    "paraules": 249,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "3cbf72771d5c425ebcab51a4913242a555e9d5e24197315c874c0cf6a1bec4d9",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b5a986).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-ENSENYAMENT"
@@ -5599,7 +5946,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9017f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a369b",
@@ -5610,15 +5958,14 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&05/022015012926.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2015-05-15",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&05/022015012926.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44456f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/1646019/ordenances-fiscals-per-a-lany-2015-ajuntament-de-tavertet",
    "paraules": 639,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "4bab103cef80bc173205e4bd9f68bc8016e63ef98f8c3c2fd40ea89bcb920018",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44456f).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-ENSENYAMENT"
@@ -5626,7 +5973,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "numeros": {
      "TX-ENSENYAMENT": [
       "13"
@@ -5639,7 +5986,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a369b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec6548",
@@ -5650,21 +5998,39 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024269.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2015-11-09",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&11/022015024269.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d26f3",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6213745/ordenances-fiscals-per-a-lany-2016-ajuntament-de-tavertet",
    "paraules": 413,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "4c6e82fb73b62be0f08ec6b28aa3048fab6082455ca3600fbba1e934450e6bfd",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0d26f3).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "IIVTNU"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "exercici": 2016,
     "fase": "inicial",
     "modificacio": true,
@@ -5673,7 +6039,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec6548.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bbf0de",
@@ -5684,7 +6051,7 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015028130.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2015-12-31",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&12/022015028130.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5d015a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6213745/ordenances-fiscals-per-a-lany-2016-ajuntament-de-tavertet",
    "paraules": 6640,
    "pagines": 59,
@@ -5692,14 +6059,33 @@
    "sha256": "6e42beab8b24a76e1001ec9cb00074abb924473456042b499f8f18311ca3e897",
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (59 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 1, 28–29, 37–38, 42–43, 52–53, 58–59); la resta del número són altres anuncis.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5d015a).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "exercici": 2016,
     "fase": "definitiva",
     "modificacio": true,
@@ -5708,7 +6094,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bbf0de.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eafbdc",
@@ -5719,15 +6106,14 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008616.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2016-05-30",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008616.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a30f24",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6213745/ordenances-fiscals-per-a-lany-2016-ajuntament-de-tavertet",
    "paraules": 907,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "8a13b72cfb48cb8899abdb4294c7680296278c9371e70e23018107d03ceb9164",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a30f24).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "PP-EQUIPAMENTS"
@@ -5735,7 +6121,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
-    "contingut": "anunci",
+    "contingut": "annex",
     "exercici": 2016,
     "fase": "definitiva",
     "detall": "Preu públic pel lloguer d'elements, mobiliari i materials municipals",
@@ -5743,7 +6129,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eafbdc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a8812",
@@ -5754,15 +6141,14 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008617.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2016-05-30",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008617.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6bc10",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6213745/ordenances-fiscals-per-a-lany-2016-ajuntament-de-tavertet",
    "paraules": 827,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "b384ac6a3391353b4f49cfdb3140ca89b46e313417f79c42e2242ca1cbce176b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6bc10).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -5770,7 +6156,7 @@
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 0.8,
-    "contingut": "anunci",
+    "contingut": "annex",
     "exercici": 2016,
     "fase": "definitiva",
     "detall": "Taxa per l'estacionament de caravanes i autocaravanes en la zona de l'àrea de lleure",
@@ -5778,7 +6164,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a8812.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63f77f",
@@ -5789,21 +6176,22 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008618.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2016-05-30",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&05/022016008618.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--397675",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6213745/ordenances-fiscals-per-a-lany-2016-ajuntament-de-tavertet",
    "paraules": 674,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "1a0f1eaae7d847c39f8604c544946ecfde7220975f5e180790e037f89aeea2e3",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--397675).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.7,
+    "contingut": "annex",
     "exercici": 2016,
     "fase": "definitiva",
     "detall": "OF en l'àrea recreativa d'acampada",
@@ -5811,7 +6199,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--63f77f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f2e66",
@@ -5822,21 +6211,47 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016019402.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2016-11-07",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&11/022016019402.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cab136",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6651784/ordenances-fiscals-per-a-lany-2017-ajuntament-de-tavertet",
    "paraules": 491,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0904cfbf67531cc7f0c5e6b0ae3635b875a9eeaf0b11179efc2da6611e1514a5",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cab136).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
     "exercici": 2017,
     "fase": "inicial",
     "modificacio": true,
@@ -5845,7 +6260,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f2e66.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0faad",
@@ -5856,7 +6272,7 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016022862.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2016-12-30",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&12/022016022862.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f9352",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/6651784/ordenances-fiscals-per-a-lany-2017-ajuntament-de-tavertet",
    "paraules": 10683,
    "pagines": 68,
@@ -5864,14 +6280,41 @@
    "sha256": "398962590a3394ef805cb82ab62b48d570a02b36c0161c35eb69db5d6b9cbdc7",
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (68 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 1, 29–30, 38–39, 43–45, 49–50, 58–59, 62–63, 65–68); la resta del número són altres anuncis.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9f9352).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-AIGUA"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ]
+    },
     "exercici": 2017,
     "fase": "definitiva",
     "modificacio": true,
@@ -5880,7 +6323,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0faad.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b7103",
@@ -5891,21 +6335,31 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&11/022017020954.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2017-11-03",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&11/022017020954.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--341a71",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7361712/ordenances-fiscals-per-a-lany-2018-ajuntament-de-tavertet",
    "paraules": 382,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "abf7d697820a33e2f6c346e9efa252e3b51d1c47efe32470ecd3a19d55c7c750",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--341a71).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2018,
     "fase": "inicial",
     "modificacio": true,
@@ -5914,7 +6368,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b7103.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5123e",
@@ -5925,7 +6380,7 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017025465.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2017-12-29",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&12/022017025465.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--166061",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7361712/ordenances-fiscals-per-a-lany-2018-ajuntament-de-tavertet",
    "paraules": 3715,
    "pagines": 53,
@@ -5933,14 +6388,24 @@
    "sha256": "820629fcfd79c6935a39c3ae79f34f90434e217407cc508cb50b81f0fc1d3805",
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (53 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 1, 33–35, 46–47, 52–53); la resta del número són altres anuncis.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--166061).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IVTM"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ]
+    },
     "exercici": 2018,
     "fase": "definitiva",
     "modificacio": true,
@@ -5949,7 +6414,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5123e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c77c3",
@@ -5960,21 +6426,22 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&01/022018000650.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2018-01-18",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&01/022018000650.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03ef89",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/7361712/ordenances-fiscals-per-a-lany-2018-ajuntament-de-tavertet",
    "paraules": 313,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "b218321197a5967d496e811b221dc8133d9facef3622833886c4a0b4a3ea7f76",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03ef89).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.7,
+    "contingut": "anunci",
     "exercici": 2018,
     "fase": "correccio",
     "detall": "Anunci 29/12/2017",
@@ -5982,7 +6449,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1c77c3.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58211f",
@@ -5993,21 +6461,39 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020571.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2018-10-24",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&10/022018020571.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da5437",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8188593/ordenances-fiscals-per-a-lany-2019-ajuntament-de-tavertet",
    "paraules": 456,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "0d07babf101893ba07803b21b594994d4823a6b432a2f6fd8b5ecb24b11f2711",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da5437).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-ACTIVITATS": [
+      "21"
+     ]
+    },
     "exercici": 2019,
     "fase": "inicial",
     "modificacio": true,
@@ -6016,7 +6502,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--58211f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6c845",
@@ -6027,7 +6514,7 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018024699.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2018-12-24",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&12/022018024699.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25275f",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/8188593/ordenances-fiscals-per-a-lany-2019-ajuntament-de-tavertet",
    "paraules": 8236,
    "pagines": 68,
@@ -6035,14 +6522,30 @@
    "sha256": "9a12c19165646130dda1a9d5c12770d6a1cb4ad1aa7a58897ca0e591d2119114",
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (68 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 1–2, 33–35, 40–43, 53–55, 58–59, 63–64, 67–68); la resta del número són altres anuncis.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--25275f).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IAE",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IAE": [
+      "2"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ]
+    },
     "exercici": 2019,
     "fase": "definitiva",
     "modificacio": true,
@@ -6051,7 +6554,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6c845.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b37e75",
@@ -6062,21 +6566,43 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019019073.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2019-10-31",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&10/022019019073.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f95e4",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9365491/ordenances-fiscals-per-a-lany-2020-ajuntament-de-tavertet",
    "paraules": 526,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "a657c67b30a06de9e5dec5789719bf916b69a16bb6c316b1998cebb5376b03ea",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1f95e4).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-ESTACIONAMENT": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2020,
     "fase": "inicial",
     "modificacio": true,
@@ -6085,7 +6611,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b37e75.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--692a56",
@@ -6096,7 +6623,7 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019022446.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2019-12-30",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&12/022019022446.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--809701",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9365491/ordenances-fiscals-per-a-lany-2020-ajuntament-de-tavertet",
    "paraules": 30656,
    "pagines": 62,
@@ -6104,14 +6631,37 @@
    "sha256": "7c52baf3ad922ff9d75e38a071e0dca98047fbc2a3f6ac603f42032b7f3f2fa6",
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (62 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 1–62); la resta del número són altres anuncis.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--809701).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IIVTNU",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-PARADES",
+     "TX-ESTACIONAMENT",
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ],
+     "TX-PARADES": [
+      "13"
+     ],
+     "TX-ESTACIONAMENT": [
+      "15"
+     ],
+     "TX-ESPORTS": [
+      "25"
+     ]
+    },
     "exercici": 2020,
     "fase": "definitiva",
     "modificacio": true,
@@ -6119,7 +6669,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--692a56.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38e2a2",
@@ -6130,23 +6681,27 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&08/022020012139.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2020-08-07",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&08/022020012139.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5804b1",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/9365491/ordenances-fiscals-per-a-lany-2020-ajuntament-de-tavertet",
    "paraules": 302,
    "pagines": 1,
    "extraccio": "text-natiu",
    "sha256": "9f919a5a430013470777eaca18692fe88bcf375137c58ccd1176b11962a64126",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5804b1).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "IBI"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
     "exercici": 2020,
     "fase": "inicial",
     "detall": "Taxa pel servei d'orientació i formació turística del paratge natural del Morro de l'Abella",
@@ -6154,7 +6709,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--38e2a2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--881e94",
@@ -6165,21 +6721,35 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015874.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2020-10-23",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015874.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29452a",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/10794478/ordenances-fiscals-per-a-lany-2021-ajuntament-de-tavertet",
    "paraules": 430,
    "pagines": 2,
    "extraccio": "text-natiu",
    "sha256": "1e04779aa84523d644441930235e63375bb4a99a24cb0abc0aee33d6392bf713",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--29452a).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "TX-AIGUA",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
     "exercici": 2021,
     "fase": "inicial",
     "modificacio": true,
@@ -6188,7 +6758,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--881e94.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a09aed",
@@ -6199,7 +6770,7 @@
    "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020020857.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
    "data": "2020-12-28",
    "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&12/022020020857.pdf&1&02fc2fd1f19118dcf9c037ad6ade914b45eb9a19cd2b0d83145e67b2574ff0f9",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--26daa8",
+   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals",
    "fitxa": "https://cido.diba.cat/normativa_local/10794478/ordenances-fiscals-per-a-lany-2021-ajuntament-de-tavertet",
    "paraules": 26757,
    "pagines": 61,
@@ -6207,14 +6778,29 @@
    "sha256": "69bcbec475798646a4c7cf7483f757063f09facde2aa3d3fb9aa9f929e2efcc2",
    "format": "pdf",
    "avisos": "El PDF enllaçat és el butlletí sencer del BOP (61 pàgines). S'ha transcrit el que fa referència a Tavertet (pàg. 1–61); la resta del número són altres anuncis.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--26daa8).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "29"
+     ],
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
     "exercici": 2021,
     "fase": "definitiva",
     "modificacio": true,
@@ -6223,7 +6809,8 @@
      "nom": "BOPB",
      "num": 0
     }
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a09aed.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2a6882",
@@ -6247,9 +6834,9 @@
      "ICIO",
      "TX-URBANISME"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "anunci",
     "numeros": {
      "ICIO": [

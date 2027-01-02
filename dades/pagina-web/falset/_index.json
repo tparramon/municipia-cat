@@ -41,7 +41,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 9,
-  "documents_text": 4,
+  "documents_text": 9,
   "sense_text": 0,
   "errors": 0,
   "paraules": 76827,
@@ -51,7 +51,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 56
+  "pagines_pdf": 373
  },
  "documents": [
   {
@@ -84,7 +84,6 @@
    "url": "https://www.falset.org/sites/default/files/documents-adjunts/mapa_de_capacitat_acustica_del_municipi_de_falset.pdf",
    "data": null,
    "pdf": "https://www.falset.org/sites/default/files/documents-adjunts/mapa_de_capacitat_acustica_del_municipi_de_falset.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c59bd",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1131,
@@ -92,8 +91,8 @@
    "extraccio": "text-natiu",
    "sha256": "1b4ec48db35b77d298673daf477b53b5a57bd1ed950ca6ed66dd8b725aebe1e2",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--9c59bd)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--4654f5.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--17596c",
@@ -125,7 +124,6 @@
    "url": "https://www.falset.org/sites/default/files/documents-adjunts/estudi_cromatic_i_pla_de_color_falset.pdf",
    "data": null,
    "pdf": "https://www.falset.org/sites/default/files/documents-adjunts/estudi_cromatic_i_pla_de_color_falset.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f1a829",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 18961,
@@ -133,8 +131,8 @@
    "extraccio": "text-natiu",
    "sha256": "b0f2c8b6a4411a1ea6822bb2682bf8c2b94e4ec8111477534bf49eca51ca8b0a",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f1a829)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--090b23.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eee6c7",
@@ -145,7 +143,6 @@
    "url": "https://www.falset.org/sites/default/files/documents-adjunts/estudi_de_color_falset.pdf",
    "data": null,
    "pdf": "https://www.falset.org/sites/default/files/documents-adjunts/estudi_de_color_falset.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5bd63e",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 23020,
@@ -154,8 +151,8 @@
    "sha256": "361f1028894e7e4277c87ad997407e68dcf4e50c30ec11c0f6e235296d5aa730",
    "format": "pdf",
    "avisos": "1 de 134 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--5bd63e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eee6c7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e78802",
@@ -166,7 +163,6 @@
    "url": "https://www.falset.org/sites/default/files/documents-adjunts/aj_falset_carta_colors.pdf",
    "data": null,
    "pdf": "https://www.falset.org/sites/default/files/documents-adjunts/aj_falset_carta_colors.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--556376",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 73,
@@ -175,8 +171,8 @@
    "sha256": "7969b1a166df9650ded40f6ccbdc13d56f810bec9edbaa3d2bbe6e713ada6760",
    "format": "pdf",
    "avisos": "8 de 26 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--556376)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e78802.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e0e250",
@@ -187,7 +183,6 @@
    "url": "https://www.falset.org/sites/default/files/documents-adjunts/ordenanca_del_paisatge_urba_de_falset_0.pdf",
    "data": null,
    "pdf": "https://www.falset.org/sites/default/files/documents-adjunts/ordenanca_del_paisatge_urba_de_falset_0.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7ad079",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 17099,
@@ -196,8 +191,8 @@
    "sha256": "0f0abfe502555d312d0212f6bc370852c9b6cdba75de4961d89df371ea995486",
    "format": "pdf",
    "avisos": "1 de 51 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7ad079)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e0e250.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--bc27da",

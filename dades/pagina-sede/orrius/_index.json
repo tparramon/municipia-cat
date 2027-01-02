@@ -260,7 +260,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 221,
-  "documents_text": 175,
+  "documents_text": 213,
   "sense_text": 1,
   "errors": 2,
   "paraules": 488661,
@@ -270,7 +270,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1321
+  "pagines_pdf": 1596
  },
  "documents": [
   {
@@ -493,7 +493,6 @@
    "titol": "INVENTARI VEHICLES OFICIALS",
    "url": "https://orrius.eadministracio.cat/preview-document/5607a9fd-fe2e-4cb9-b9ea-a6cb94bfcf1f",
    "data": null,
-   "dins_de": "doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--ec7a9c",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 61,
@@ -501,8 +500,8 @@
    "extraccio": "text-natiu",
    "sha256": "e0eb3cb083e3e39b4000eed370791a238ef0ffb101895c34a1f1ec34d26a1615",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--gestio-economica--patrimoni--inventari-de-vehicles-oficials--ec7a9c)."
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--2074bf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--469ccd",
@@ -2847,7 +2846,6 @@
    "titol": "Decret de la convocatòria PLN/2024/1",
    "url": "https://orrius.eadministracio.cat/preview-document/684cea6d-580b-4742-b4c4-3226f3ea81cf",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7c9dc3",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 218,
@@ -2855,8 +2853,8 @@
    "extraccio": "text-natiu",
    "sha256": "6cda89a3088bc442f52facc373b61991ae43ce29f37a797e5570533180e82f51",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--7c9dc3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c2770b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--48b6e4",
@@ -2866,7 +2864,6 @@
    "titol": "Decret de la convocatòria PLN/2024/2",
    "url": "https://orrius.eadministracio.cat/preview-document/8c1acc28-93eb-4d92-9e9b-7fa24aeb4c8f",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bd6a9b",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 233,
@@ -2874,8 +2871,8 @@
    "extraccio": "text-natiu",
    "sha256": "75c43649ccf2e39b7c4202fe170f56d5282266a9a511e7a5f9de7bc5deee3dc6",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bd6a9b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--48b6e4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--591787",
@@ -2885,7 +2882,6 @@
    "titol": "Decret de la convocatòria PLN/2024/3",
    "url": "https://orrius.eadministracio.cat/preview-document/54a443cd-7d7c-40b2-aadb-d48d8388559b",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c5ae27",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 201,
@@ -2893,8 +2889,8 @@
    "extraccio": "text-natiu",
    "sha256": "1307d67dd9553fa0ae49c4bda506594f42ff27b00ffc792d60aa481c15dcc516",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c5ae27)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--591787.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bc4fe1",
@@ -2904,7 +2900,7 @@
    "titol": "Decret de la convocatòria PLN/2024/4",
    "url": "https://orrius.eadministracio.cat/preview-document/eea0e891-a8a1-4943-a73f-f34712d894a8",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c5ae27",
+   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--591787",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 201,
@@ -2913,7 +2909,7 @@
    "sha256": "1307d67dd9553fa0ae49c4bda506594f42ff27b00ffc792d60aa481c15dcc516",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c5ae27)."
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--591787)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bbb950",
@@ -2923,7 +2919,6 @@
    "titol": "Decret de la convocatòria PLN/2024/5",
    "url": "https://orrius.eadministracio.cat/preview-document/46c3cf49-6336-41ca-8cd6-b199aff54410",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--016352",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 242,
@@ -2931,8 +2926,8 @@
    "extraccio": "text-natiu",
    "sha256": "49fc6f296f40fb272eac4a4faa885f2058a856eea1b4c675414c96fcf4efbae9",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--016352)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bbb950.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bec9a9",
@@ -2942,7 +2937,6 @@
    "titol": "Decret de la convocatòria PLN/2024/6",
    "url": "https://orrius.eadministracio.cat/preview-document/1ac6a050-1fc1-4eb1-bad9-c9087ab25255",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--da97aa",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 206,
@@ -2950,8 +2944,8 @@
    "extraccio": "text-natiu",
    "sha256": "b8ebe826fd1c322d3b0ae2cac3deb94255023a3318e4385648f3bbb97006eeec",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--da97aa)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--bec9a9.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--965b89",
@@ -2980,7 +2974,6 @@
    "titol": "Decret de la convocatòria PLN/2024/8",
    "url": "https://orrius.eadministracio.cat/preview-document/6e4b170a-3e51-495a-9f0d-7172678779ed",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b37b67",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 233,
@@ -2988,8 +2981,8 @@
    "extraccio": "text-natiu",
    "sha256": "bab070ea2e1f5fd12ef0a93647edd26bf9847bd734e49657f49b56f208c85b53",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b37b67)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c98a49.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--117183",
@@ -2999,7 +2992,6 @@
    "titol": "Decret de la convocatòria PLN/2023/11",
    "url": "https://orrius.eadministracio.cat/preview-document/f9b852a3-96f5-4e67-a7da-bb226f3ac28a",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d138b4",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 221,
@@ -3007,8 +2999,8 @@
    "extraccio": "text-natiu",
    "sha256": "a6f3c25610905ee02aeac49d22821d433f7087978bd84c5040bac2a58af52587",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d138b4)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--117183.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a93afc",
@@ -3018,7 +3010,6 @@
    "titol": "Decret de la convocatòria PLN/2023/10",
    "url": "https://orrius.eadministracio.cat/preview-document/730d2141-e847-497c-9c8b-f998a1d75feb",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a66542",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 253,
@@ -3026,8 +3017,8 @@
    "extraccio": "text-natiu",
    "sha256": "4e459ced14027cdde0de9c9412f626a991da0e3b2bb20aaa697afef597c35051",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a66542)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a93afc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dd6c25",
@@ -3037,7 +3028,6 @@
    "titol": "Decret de la convocatòria PLN/2023/9",
    "url": "https://orrius.eadministracio.cat/preview-document/118ce757-c8a0-414f-8c54-a76db8ea61b7",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--064836",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 261,
@@ -3045,8 +3035,8 @@
    "extraccio": "text-natiu",
    "sha256": "cffdeb1482e264247ab0f40e373a763ea24099e8c7d034968365f36a8924e545",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--064836)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--dd6c25.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c6fba4",
@@ -3056,7 +3046,6 @@
    "titol": "Decret de la convocatòria PLN/2023/8",
    "url": "https://orrius.eadministracio.cat/preview-document/ee0791b6-3b6e-4cef-a038-4ca4f2426267",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b42a2a",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 250,
@@ -3064,8 +3053,8 @@
    "extraccio": "text-natiu",
    "sha256": "a29b9a46e3c1dba0f696f15be7f060c962f4ed4dd84375c305ca21186abc89bf",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b42a2a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--c6fba4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4c098e",
@@ -3075,7 +3064,6 @@
    "titol": "Comunicació de la convocatòria PLN/2023/7",
    "url": "https://orrius.eadministracio.cat/preview-document/377913a4-584f-491d-813e-6d5ad9e4e6fa",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2e22a3",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 269,
@@ -3083,8 +3071,8 @@
    "extraccio": "text-natiu",
    "sha256": "3dccacaf187b59098d760e1d0fa3c82fe29578607d1f47f644fbcfafc2d86b90",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--2e22a3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--4c098e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f16207",
@@ -3094,7 +3082,6 @@
    "titol": "Decret de la convocatòria PLN/2023/6",
    "url": "https://orrius.eadministracio.cat/preview-document/ad13e819-0a1d-4182-b08e-760f405ceb14",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0327a2",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 216,
@@ -3102,8 +3089,8 @@
    "extraccio": "text-natiu",
    "sha256": "36d39ade186af375ba3cd4eded90e450c277356a924a5be105619c1658a28a2c",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--0327a2)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--f16207.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--9a5ad0",
@@ -3113,7 +3100,6 @@
    "titol": "Decret de la convocatòria PLN/2023/5",
    "url": "https://orrius.eadministracio.cat/preview-document/2392add8-9dec-4a09-a548-9a886bbb80a5",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ad6d80",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 160,
@@ -3121,8 +3107,8 @@
    "extraccio": "text-natiu",
    "sha256": "e3430f463ed0cce655f3e2cf379b0efa00f951898d2dac3953793322f8a586c9",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ad6d80)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--9a5ad0.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3a70eb",
@@ -3132,7 +3118,6 @@
    "titol": "Decret de la convocatòria PLN/2023/4",
    "url": "https://orrius.eadministracio.cat/preview-document/5a49a11c-8c9e-4bf5-b8ea-f9de2f8ba6da",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ed55b9",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 214,
@@ -3140,8 +3125,8 @@
    "extraccio": "text-natiu",
    "sha256": "4831b0009e3e7087f3d424f949ac19e7433c077aab7cf429a0904f64a424cf3d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ed55b9)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--3a70eb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a42f2a",
@@ -3151,7 +3136,6 @@
    "titol": "Decret de la convocatòria PLN/2023/3",
    "url": "https://orrius.eadministracio.cat/preview-document/4a83843d-3b49-411c-af20-376d4edccec0",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--35037a",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 188,
@@ -3159,8 +3143,8 @@
    "extraccio": "text-natiu",
    "sha256": "8170e387b07db8f434e33590a0fbca2f888a44cb4cc5c1484dde0f1f6d94092e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--35037a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--a42f2a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6a4953",
@@ -3170,7 +3154,6 @@
    "titol": "Decret de la convocatòria PLN/2023/2",
    "url": "https://orrius.eadministracio.cat/preview-document/02af6359-fa4c-4505-819b-f7013b67d69d",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--741201",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 230,
@@ -3178,8 +3161,8 @@
    "extraccio": "text-natiu",
    "sha256": "77ef5b3d1dbbd5bc3e2eb9332175c91211bbe9574fd55cc919a4ad2442a909c0",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--741201)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--6a4953.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--158ed7",
@@ -3189,7 +3172,6 @@
    "titol": "Decret de la convocatòria PLN/2023/1",
    "url": "https://orrius.eadministracio.cat/preview-document/18d6673e-a58e-48e6-a9a3-cda26bf52dea",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ac5025",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 276,
@@ -3197,8 +3179,8 @@
    "extraccio": "text-natiu",
    "sha256": "18251e24831f11625daf1e572867e1d2e4e321f1f29f3cd6b4d064f37e92aac1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ac5025)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--158ed7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--efeb6a",
@@ -3208,7 +3190,6 @@
    "titol": "Decret de la convocatòria PLN/2022/3",
    "url": "https://orrius.eadministracio.cat/preview-document/0497dd2d-cb06-4156-8379-0a66a709720a",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--08406f",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 234,
@@ -3216,8 +3197,8 @@
    "extraccio": "text-natiu",
    "sha256": "d4eb6daad4aebee216e80b800e456d7208e474b8eeddae0966ebd28bd6daf7ea",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--08406f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--efeb6a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--371393",
@@ -3227,7 +3208,6 @@
    "titol": "Decret de la convocatòria PLN/2022/6",
    "url": "https://orrius.eadministracio.cat/preview-document/f0adcf60-7887-4734-b0b2-c5ce711b2235",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e4c1b4",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 277,
@@ -3235,8 +3215,8 @@
    "extraccio": "text-natiu",
    "sha256": "7db0fe5e1342b6841ab3f061840a56e7b5ce8b4cb474f5f063627ededd19c04d",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e4c1b4)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--371393.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--790d95",
@@ -3246,7 +3226,6 @@
    "titol": "Comunicació de la convocatòria PLN/2022/5",
    "url": "https://orrius.eadministracio.cat/preview-document/6d8b3f7e-4371-402e-a006-7f9a1c25a32b",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b60396",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 208,
@@ -3254,8 +3233,8 @@
    "extraccio": "text-natiu",
    "sha256": "6f14e97af20272d7f5c97e0398f2d93578ab8d31254a48bbf43302257aba3b49",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--b60396)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--790d95.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5829e6",
@@ -3702,7 +3681,6 @@
    "titol": "JGL-2024-16 Acta JGL 12-09-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/1643a5cf-be42-4241-adad-1afb134bcbf0",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--17c370",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 1192,
@@ -3710,8 +3688,8 @@
    "extraccio": "text-natiu",
    "sha256": "a23d661f30f4eeb7bf578cffc56ca6a1eb21b59a53471b5afd526abc92e545d8",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--17c370)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--da4e4b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7a749e",
@@ -3721,7 +3699,6 @@
    "titol": "JGL-2024-15 Acta JGL 31-07-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/2135d897-558a-4068-b671-eff4620c4c99",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--aab52b",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 2951,
@@ -3729,8 +3706,8 @@
    "extraccio": "text-natiu",
    "sha256": "df89122a24d58814b84dafd4373973593e1d79af231b6581c6e5a0a67ff2729e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--aab52b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--7a749e.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--306f41",
@@ -3740,7 +3717,6 @@
    "titol": "JGL-2024-14 Acta JGL 24-07-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/f63f4bba-0beb-441b-a54f-c3fbb88c206a",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9c0d60",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 4368,
@@ -3748,8 +3724,8 @@
    "extraccio": "text-natiu",
    "sha256": "cdf91f57be907e0b3eaf87cdf0cde6cec762b247e4f039e05a1308df5eb231d1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--9c0d60)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--306f41.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c62a6d",
@@ -3759,7 +3735,6 @@
    "titol": "JGL-2024-13 Acta JGL 10-07-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/a9c6122d-0621-4025-a2c0-5cacb4ba8694",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d0c2d6",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 2109,
@@ -3767,8 +3742,8 @@
    "extraccio": "text-natiu",
    "sha256": "73529a1bdea540becb0e61b74c3dd06bef6c9480ea39bc07f5d3da4989ed9b30",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--d0c2d6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c62a6d.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--59e38f",
@@ -3778,7 +3753,6 @@
    "titol": "JGL-2024-12 Acta JGL 27-6-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/f7ea0c8c-10fa-4344-be1c-27df5c448d7c",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e2073a",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 4202,
@@ -3786,8 +3760,8 @@
    "extraccio": "text-natiu",
    "sha256": "6fbb71552b99013a5da861b95b0fb469e633066ee39af019fe3f718c626003c7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--e2073a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--59e38f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21c8ad",
@@ -3797,7 +3771,6 @@
    "titol": "JGL-2024-11 Acta JGL 18-6-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/839ac03d-a94e-4f17-8b68-75acc9b3e451",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cfcc19",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 1271,
@@ -3805,8 +3778,8 @@
    "extraccio": "text-natiu",
    "sha256": "34e885d8bb5812121d49acaef1e40230805d303b66a438c56a6982e22ac5ccc7",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--cfcc19)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--21c8ad.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9db15f",
@@ -3816,7 +3789,6 @@
    "titol": "JGL-2024-10 Acta JGL 16-05-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/12df488c-42f2-4b83-b9ee-6a2aa05c4910",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--face83",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 4404,
@@ -3824,8 +3796,8 @@
    "extraccio": "text-natiu",
    "sha256": "3ead2e57dd02dcb6b67f0f744450a4007ee89baed540eb050cb18edde41d6fa9",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--face83)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9db15f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ca9c9f",
@@ -3835,7 +3807,6 @@
    "titol": "JGL-2024-9 Acta JGL 18-4-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/31d883d7-683b-4896-a5cb-a230b3581b50",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ce1183",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 3627,
@@ -3843,8 +3814,8 @@
    "extraccio": "text-natiu",
    "sha256": "98df498ecf41da1272da01cf33888e50e69f82286298dd99b69c05a5ee71e311",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--ce1183)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--ca9c9f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c795ee",
@@ -3854,7 +3825,6 @@
    "titol": "JGL-2024-8 Acta JGL 09-04-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/f3f9a32d-7396-4b85-bdad-f8479591083e",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f6e1b4",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 2697,
@@ -3862,8 +3832,8 @@
    "extraccio": "text-natiu",
    "sha256": "01f53e6849576f7ea79068d22d3710f6172e0d30d6c58402baa7e4eba1963528",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f6e1b4)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--c795ee.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edaeaf",
@@ -3873,7 +3843,6 @@
    "titol": "JGL-2024-7 Acta JGL 22-03-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/0933f485-b13c-4515-8787-3703aae6384b",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--139fe0",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 4198,
@@ -3881,8 +3850,8 @@
    "extraccio": "text-natiu",
    "sha256": "e48a46e4ee6427b4dc4fb156fd9ec6ac06e882d296c923d929163607d4154646",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--139fe0)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--edaeaf.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ac236",
@@ -3892,7 +3861,6 @@
    "titol": "JGL-2024-6 Acta JGL 12-03-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/f565ad4c-8db0-4f89-8be7-dad7bf4f9735",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8cb502",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 1342,
@@ -3900,8 +3868,8 @@
    "extraccio": "text-natiu",
    "sha256": "ab4348a8fdc90313d01d085e3e4df52c0bb9344763a971a2d3a7112c5f3a136e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--8cb502)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4ac236.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--539174",
@@ -3911,7 +3879,6 @@
    "titol": "JGL-2024-5 Acta JGL 21-02-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/43644ac2-a246-4ab7-b373-6c6db3386df2",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--88f4a6",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 2127,
@@ -3919,8 +3886,8 @@
    "extraccio": "text-natiu",
    "sha256": "e92c54610e8f6f91097c7dca23ec57ca21e793c9354693f44ccd57264e334630",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--88f4a6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--539174.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc1475",
@@ -3930,7 +3897,6 @@
    "titol": "JGL-2024-4 Acta JGL 08-02-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/fb2caab7-1a8c-46ec-a1f6-7373ae5e98d2",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2c4e53",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 2284,
@@ -3938,8 +3904,8 @@
    "extraccio": "text-natiu",
    "sha256": "d6d038201b3af461095c07f6f4e698343c0cac71b952088dfd5c0f40aea696ed",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--2c4e53)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--fc1475.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d30a7f",
@@ -3949,7 +3915,6 @@
    "titol": "JGL-2024-3 Acta JGL 25-1-24 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/7f824758-6d76-412e-8bf0-757c1c6f5ace",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f3047a",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 2342,
@@ -3957,8 +3922,8 @@
    "extraccio": "text-natiu",
    "sha256": "4ff0ae9c0d3bbc88adbf1db55d44d17e436866878c6d1c0616c4e9dcfdeef4a3",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--f3047a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d30a7f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--25eb42",
@@ -4006,7 +3971,6 @@
    "titol": "JGL-2024-17 Acta JGL 26-09-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/29873376-8409-4754-b1a8-e6e8bba14e53",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3e79d4",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 2470,
@@ -4014,8 +3978,8 @@
    "extraccio": "text-natiu",
    "sha256": "939710631aca0e980a5419b2d06fb6fa98b466719ec1d1591fd8d1bef3ff74c9",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--3e79d4)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--d09a64.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44f8a4",
@@ -4025,7 +3989,6 @@
    "titol": "JGL-2024-18 Acta JGL 22-10-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/70f5dc2f-68af-46fd-8943-c21f0055a3bb",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bcfe3e",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 5007,
@@ -4033,8 +3996,8 @@
    "extraccio": "text-natiu",
    "sha256": "8adfcb051476f8c670f65e331e1657aca9ecfed154fcfcfc0c5e78ea55ac62fa",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--bcfe3e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--44f8a4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5ac73",
@@ -4044,7 +4007,6 @@
    "titol": "JGL-2024-19 Acta JGL 31-10-2024 SD",
    "url": "https://orrius.eadministracio.cat/preview-document/bb71b598-23f4-4c02-9651-11f46c2e53d2",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0c5217",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 846,
@@ -4052,8 +4014,8 @@
    "extraccio": "text-natiu",
    "sha256": "294740aa7587bf2725e647beeca49aeb6a22bd6430313e9dc171094fe0e8d7eb",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--0c5217)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--e5ac73.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--542edb",

@@ -101,7 +101,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 51,
-  "documents_text": 21,
+  "documents_text": 39,
   "sense_text": 6,
   "errors": 0,
   "paraules": 260385,
@@ -111,7 +111,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 510
+  "pagines_pdf": 643
  },
  "documents": [
   {
@@ -362,7 +362,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_13_PER_ANY_2024_18122023__1_.pdf",
    "data": "2023-12-18",
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_13_PER_ANY_2024_18122023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--658309",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1137,
@@ -370,17 +369,24 @@
    "extraccio": "text-natiu",
    "sha256": "a01278657d0218d766ea73b1358194585a84504a7e4a02177679da755ecea62e",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--658309).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "13"
+     ]
+    },
     "exercici": 2024,
     "detall": "ORDEN_FISCAL NUMERO 13 PER ANY 2024"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--90c246.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4cece",
@@ -391,7 +397,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_23_PER_ANY_2024_18122023__1_.pdf",
    "data": "2023-12-18",
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_FISCAL_NUMERO_23_PER_ANY_2024_18122023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--615f8a",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 765,
@@ -399,17 +404,24 @@
    "extraccio": "text-natiu",
    "sha256": "59cc1a85ef78dcbc4d0195896cdea4a464702d72fcb717fa9f45512c06026f06",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--615f8a).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-EQUIPAMENTS": [
+      "23"
+     ]
+    },
     "exercici": 2024,
     "detall": "ORDEN_FISCAL NUMERO 23 PER ANY 2024"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b4cece.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f40501",
@@ -420,7 +432,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDENANcA_GENERAL_DE_GESTIO_INSPECCIO_I_REC_DELS_INGRESSOS_DE_DRET_PUBLIC_MUNICIPAL__30102024__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDENANcA_GENERAL_DE_GESTIO_INSPECCIO_I_REC_DELS_INGRESSOS_DE_DRET_PUBLIC_MUNICIPAL__30102024__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b0557",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 18024,
@@ -428,8 +439,7 @@
    "extraccio": "text-natiu",
    "sha256": "8d45b363ae872708f8286cd25abea74580b9ad760bb9c0a7a0c76f47c7a34f54",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4b0557).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "OGGIR"
@@ -439,7 +449,8 @@
     "confianca": 1.0,
     "contingut": "base",
     "detall": "ORDENANÇA GENERAL DE GESTIO INSPECCIO I REC DELS INGRESSOS DE DRET PUBLIC MUNICIPAL"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f40501.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--483968",
@@ -450,7 +461,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL_14022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL_14022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fb44",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2302,
@@ -458,18 +468,23 @@
    "extraccio": "text-natiu",
    "sha256": "b13fff23004dc266b63b0d00716ce886e50d190d460ea7358434e8f10eb98a04",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0fb44).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ]
+    },
     "detall": "ORDEN_19_TAXA_APROF_ESPECIAL_DOMINI_PUB_LOCAL_A_FAVOR_EMPRESES_EXPLOT_SERV_SUB_INTER_GENERAL"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--483968.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--40412f",
@@ -480,7 +495,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_20_CAMINS_VIES_RURALS_14022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_20_CAMINS_VIES_RURALS_14022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7125f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1686,
@@ -489,8 +503,7 @@
    "sha256": "6669c42d12898c72f3196b15b849fc50b80f091e679f808c88a736527ce2d39a",
    "format": "pdf",
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d7125f).",
+   "estat": "extret",
    "classificacio": {
     "codis": [],
     "metode": "cap",
@@ -498,7 +511,8 @@
     "confianca": 0.0,
     "contingut": "fora",
     "detall": "ORDEN_20_CAMINS_VIES_RURALS_14022023 (1)"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--40412f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9d9f7",
@@ -509,7 +523,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_24_TINENcA_ANIMALS_14022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_24_TINENcA_ANIMALS_14022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc677c",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2865,
@@ -518,16 +531,18 @@
    "sha256": "f5b4459dc6d2ef881068a1b5c5e7b0e9ab1c7bbf59ef0e45aff7f5f61a714140",
    "format": "pdf",
    "avisos": "7 de 7 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bc677c).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "TX-ANIMALS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
+    "confianca": 0.85,
+    "contingut": "base",
     "detall": "ORDEN_24_TINENÇA_ANIMALS"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a9d9f7.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e15bd2",
@@ -538,7 +553,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL_14022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL_14022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da8471",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 540,
@@ -547,16 +561,23 @@
    "sha256": "78ac1326406880204846d0f4e24d2e2cd17e0eb2cfa91386704d1f86502abd28",
    "format": "pdf",
    "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da8471).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
+    "confianca": 0.7,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "25"
+     ]
+    },
     "detall": "ORDEN_25_REGULADORA_PREST_PATRIMONIAL_CARACT_PUBLIC_NO_TRIBUTAR_RELATIVA_SERV_MUNICIPAL"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e15bd2.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d9f9c2",
@@ -595,7 +616,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS_10022023.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS_10022023.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1daba2",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1141,
@@ -603,18 +623,23 @@
    "extraccio": "text-natiu",
    "sha256": "a2bc6ff2c7285c3b058a7ee1ee55d49c9de750c58fb81b9bbc8ef1725c3e6c33",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1daba2).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-DOCUMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "16"
+     ]
+    },
     "detall": "ORDEN_16_TAXA_EXP_DOC_ADMINISTRATIUS"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--610396.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6a191",
@@ -625,7 +650,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES_14022023.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES_14022023.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b72d",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1935,
@@ -634,8 +658,7 @@
    "sha256": "3bcbf83c6759f9fc32ba57516d3ff879291e97fcd3b34420138a6f88b653d0cf",
    "format": "pdf",
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03b72d).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-GENERAL"
@@ -644,8 +667,14 @@
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "17"
+     ]
+    },
     "detall": "ORDEN_17_TAXA_PREST_SERVEIS_INTERVEN_ADM_ACT_CIUTADANS_EMPRESES"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c6a191.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be2298",
@@ -656,7 +685,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO_14022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO_14022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ac2a5",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1756,
@@ -664,18 +692,23 @@
    "extraccio": "text-natiu",
    "sha256": "adf2cc265eb357d7a71df9809d835140cabbdbad1df13660370dbfdb560ed795",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8ac2a5).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-OVP-MATERIALS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "18"
+     ]
+    },
     "detall": "ORDEN_18_TAXA_OCUP_TERRENYS_US_PUBLIC_MERC_MAT_CONSTRUCCIO"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--be2298.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67f290",
@@ -686,7 +719,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS_09022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS_09022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5443b3",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3341,
@@ -695,8 +727,7 @@
    "sha256": "a98d1cc479dbe142ec629719e70c1129eb5b70c06678eeb6e0a8c330d01e3b4a",
    "format": "pdf",
    "avisos": "7 de 8 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5443b3).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-CEMENTIRI"
@@ -705,8 +736,14 @@
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
     "detall": "ORDEN_8_TAXA_PRESTACIO_SERVEIS_CEMENTIRIS"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--67f290.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--519879",
@@ -717,7 +754,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5588a",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1949,
@@ -725,8 +761,7 @@
    "extraccio": "text-natiu",
    "sha256": "b6849709031b4003c9013cd83bfb4659d007aede70b0deaec69d7492c56fc0d2",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5588a).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-OVP-GENERAL"
@@ -735,8 +770,14 @@
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "9"
+     ]
+    },
     "detall": "ORDEN_9_TAXA_INSTAL_QUIOSCOS_09022023"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--519879.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--734d91",
@@ -747,7 +788,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA_09022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA_09022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6b698",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1049,
@@ -755,18 +795,23 @@
    "extraccio": "text-natiu",
    "sha256": "ba6a69eac9e166c0f9ae9b022c439fe412b8aa469a2a2a52c99fdf04095a22f4",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b6b698).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
-     "TX-GENERAL"
+     "TX-TAULES"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "10"
+     ]
+    },
     "detall": "ORDEN_10_TAXA_OCUP_TERRENY_US_PUBLIC_FIN_LUCRATIVA"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--734d91.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84a8aa",
@@ -777,7 +822,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB_09022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB_09022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e0ee3",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3665,
@@ -785,8 +829,7 @@
    "extraccio": "text-natiu",
    "sha256": "1fbba9e5c76f09114f26acb9b96189839aa1aa1f9356700781b2e6730ff5fdff",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5e0ee3).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-OVP-GENERAL"
@@ -795,8 +838,14 @@
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "11"
+     ]
+    },
     "detall": "ORDEN_11_TAXA_OCUP_SUBSOL_SOL_VOLADA_VIA_PUB"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--84a8aa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab2960",
@@ -807,7 +856,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ADJUNT_TAXA_OF_NUMERO_14_SUBMINISTRAMENT_AIGUA__15042025__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ADJUNT_TAXA_OF_NUMERO_14_SUBMINISTRAMENT_AIGUA__15042025__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--610adf",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1192,
@@ -815,8 +863,7 @@
    "extraccio": "text-natiu",
    "sha256": "90f1ce5c7389d20547b0e908807e9b1b66c545d25d939f16367e71f82e55e111",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--610adf).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-AIGUA"
@@ -831,7 +878,8 @@
      ]
     },
     "detall": "ADJUNT_TAXA_OF NUMERO 14 SUBMINISTRAMENT AIGUA"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ab2960.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--471f98",
@@ -842,7 +890,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_1_CONTRIBUC_ESPECIALS_09022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_1_CONTRIBUC_ESPECIALS_09022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa43bd",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 3858,
@@ -850,16 +897,23 @@
    "extraccio": "text-natiu",
    "sha256": "30ecfd5f9556d8248058f58732dcf027c4816b67ee9f644884e3f7b92f266e8f",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fa43bd).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "fora",
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "1"
+     ]
+    },
     "detall": "ORDEN_1_CONTRIBUC_ESPECIALS"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--471f98.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--279577",
@@ -898,7 +952,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA_09022023__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA_09022023__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b7206",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 9314,
@@ -907,16 +960,23 @@
    "sha256": "7eacd1e52360575701e09c376419a29e36cc04e4397129cbde8d71d5343e4345",
    "format": "pdf",
    "avisos": "16 de 16 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8b7206).",
+   "estat": "extret",
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
     "detall": "ORDEN_5_IMPOST_VALOR_TERRENY_NATURAL_URBANA"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ae1450.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bca307",
@@ -962,7 +1022,6 @@
    "url": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_6_TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE_GESTIO_DE_RESIDUS_MUNICIPALS__23102024__1_.pdf",
    "data": null,
    "pdf": "https://www.sesgueioles.cat/media/repository/ADJUNT_OF_NUMERO_6_TAXA_PER_LA_PRESTACIO_DEL_SERVEI_DE_GESTIO_DE_RESIDUS_MUNICIPALS__23102024__1_.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5da7b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2877,
@@ -970,8 +1029,7 @@
    "extraccio": "text-natiu",
    "sha256": "7c26a8ee8e7f3c9d35063bbd57197c6706c9c34830d58ac345a1e260dc86a337",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a5da7b).",
+   "estat": "extret",
    "classificacio": {
     "codis": [
      "TX-RESIDUS"
@@ -986,7 +1044,8 @@
      ]
     },
     "detall": "ADJUNT_OF NUMERO 6 TAXA PER LA PRESTACIO DEL SERVEI DE GESTIO DE RESIDUS MUNICIPALS"
-   }
+   },
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a75080.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7791e8",
