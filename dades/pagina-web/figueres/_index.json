@@ -73,21 +73,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 90,
+  "total": 99,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 90,
-  "documents_text": 35,
+  "documents": 99,
+  "documents_text": 44,
   "sense_text": 0,
   "errors": 55,
-  "paraules": 104476,
+  "paraules": 657493,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 218
+  "pagines_pdf": 1216
  },
  "documents": [
   {
@@ -1841,6 +1841,7 @@
      "OGGIR",
      "TX-CEMENTIRI",
      "TX-DOCUMENTS",
+     "TX-URBANISME",
      "TX-ACTIVITATS",
      "TX-GUALS",
      "TX-TAULES",
@@ -1848,7 +1849,7 @@
      "TX-PARADES",
      "TX-RASES",
      "TX-ESTACIONAMENT",
-     "TX-ESPORTS",
+     "TX-ESCOLA-BRESSOL",
      "TX-AUTOTAXI",
      "TX-ANIMALS",
      "TX-EQUIPAMENTS"
@@ -1886,6 +1887,9 @@
       "2.1",
       "6"
      ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
      "TX-ACTIVITATS": [
       "2.6",
       "7"
@@ -1901,17 +1905,17 @@
       "1.1"
      ],
      "TX-PARADES": [
-      "1.4"
+      "1.4",
+      "1.5"
      ],
      "TX-RASES": [
       "1.1"
      ],
      "TX-ESTACIONAMENT": [
-      "1.2",
       "1.7",
       "3"
      ],
-     "TX-ESPORTS": [
+     "TX-ESCOLA-BRESSOL": [
       "2.9"
      ],
      "TX-AUTOTAXI": [
@@ -1923,14 +1927,1281 @@
      "TX-EQUIPAMENTS": [
       "1.8",
       "2.11",
-      "2.9",
       "8"
      ]
     },
     "detall": "ooff"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--394c49",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17066",
+   "titol": "OOFF 2025 (2)",
+   "url": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2025-2.pdf/@@download/file/OOFF 2025 (2).pdf",
+   "data": "2025",
+   "pdf": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2025-2.pdf/@@download/file/OOFF 2025 (2).pdf",
+   "dins_de": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 68987,
+   "pagines": 124,
+   "extraccio": "text-natiu",
+   "sha256": "dbee2f1db83d0a714c70b3d6920434c8b21d3fba90cf3146b37c85b3c491cccf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--394c49.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1",
+      "6"
+     ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
+     "TX-ACTIVITATS": [
+      "2.6",
+      "6",
+      "7"
+     ],
+     "TX-GUALS": [
+      "1.2",
+      "2"
+     ],
+     "TX-TAULES": [
+      "1.3"
+     ],
+     "TX-OVP-MATERIALS": [
+      "1.1"
+     ],
+     "TX-PARADES": [
+      "1.4",
+      "1.5",
+      "11"
+     ],
+     "TX-RASES": [
+      "1.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.7",
+      "3"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.9",
+      "5"
+     ],
+     "TX-ESPORTS": [
+      "2.10"
+     ],
+     "TX-AUTOTAXI": [
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "9",
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "8"
+     ]
+    },
+    "exercici": 2025,
+    "detall": "OOFF 2025 (2)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21c6ad",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17066",
+   "titol": "OOFF 2024",
+   "url": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/copy_of_ooff2023.pdf/@@download/file/OOFF 2024.PDF",
+   "data": "2024",
+   "pdf": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/copy_of_ooff2023.pdf/@@download/file/OOFF 2024.PDF",
+   "dins_de": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 67944,
+   "pagines": 116,
+   "extraccio": "text-natiu",
+   "sha256": "fb89be84c6c77e5d6a1260e63ef004faff8339f356d6f5e9fef794ab3fcb0561",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--21c6ad.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "2.11"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1",
+      "6"
+     ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
+     "TX-ACTIVITATS": [
+      "2.6",
+      "7"
+     ],
+     "TX-GUALS": [
+      "1.2",
+      "2"
+     ],
+     "TX-TAULES": [
+      "1.3"
+     ],
+     "TX-OVP-MATERIALS": [
+      "1.1"
+     ],
+     "TX-PARADES": [
+      "1.4",
+      "1.5",
+      "11"
+     ],
+     "TX-RASES": [
+      "1.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.7",
+      "3"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.9",
+      "5"
+     ],
+     "TX-ESPORTS": [
+      "2.10"
+     ],
+     "TX-AUTOTAXI": [
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "9"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2.10",
+      "8"
+     ]
+    },
+    "exercici": 2024,
+    "detall": "OOFF 2024"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d097d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17066",
+   "titol": "ooff2023",
+   "url": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff2023.pdf/@@download/file/ooff2023.pdf",
+   "data": null,
+   "pdf": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff2023.pdf/@@download/file/ooff2023.pdf",
+   "dins_de": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 66809,
+   "pagines": 113,
+   "extraccio": "mixt",
+   "sha256": "7bfa32eaf37182ba91c8366db7ea129bc5468f373ddd8e18b8f8cdd8923f508b",
+   "format": "pdf",
+   "avisos": "1 de 113 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1d097d.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "2.11"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1",
+      "6"
+     ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
+     "TX-ACTIVITATS": [
+      "2.6"
+     ],
+     "TX-GUALS": [
+      "1.2",
+      "2"
+     ],
+     "TX-TAULES": [
+      "1.3"
+     ],
+     "TX-OVP-MATERIALS": [
+      "1.1"
+     ],
+     "TX-PARADES": [
+      "1.4",
+      "1.5",
+      "9"
+     ],
+     "TX-RASES": [
+      "1.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.7",
+      "3"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.9"
+     ],
+     "TX-AUTOTAXI": [
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "2.13",
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "8"
+     ]
+    },
+    "detall": "ooff2023"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c77e35",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17066",
+   "titol": "OOFF 2022",
+   "url": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff.pdf/@@download/file/OOFF 2022.pdf",
+   "data": "2022",
+   "pdf": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff.pdf/@@download/file/OOFF 2022.pdf",
+   "dins_de": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 65931,
+   "pagines": 113,
+   "extraccio": "text-natiu",
+   "sha256": "08564235df8761a70432b7945f17e289a9d6ad5c2bea11fe6126bc755dc8b78e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c77e35.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-CLAVEGUERAM",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-CLAVEGUERAM": [
+      "2.12"
+     ],
+     "TX-CEMENTIRI": [
+      "2.11",
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1",
+      "6"
+     ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
+     "TX-ACTIVITATS": [
+      "2.6",
+      "7"
+     ],
+     "TX-GUALS": [
+      "1.2",
+      "2"
+     ],
+     "TX-TAULES": [
+      "1.3"
+     ],
+     "TX-OVP-MATERIALS": [
+      "1.1"
+     ],
+     "TX-PARADES": [
+      "1.4",
+      "1.5",
+      "9"
+     ],
+     "TX-RASES": [
+      "1.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.7",
+      "3"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.9",
+      "5"
+     ],
+     "TX-ESPORTS": [
+      "2.10"
+     ],
+     "TX-AUTOTAXI": [
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2.10",
+      "8"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "OOFF 2022"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a90c34",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17066",
+   "titol": "OOFF 2020",
+   "url": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2020.pdf/@@download/file/OOFF 2020.pdf",
+   "data": "2020",
+   "pdf": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2020.pdf/@@download/file/OOFF 2020.pdf",
+   "dins_de": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 56943,
+   "pagines": 105,
+   "extraccio": "text-natiu",
+   "sha256": "9bc590d3fa66400ed6fa4ffb993f4cd824969c912cff288dbc5ae4e31de0bc77",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a90c34.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-CEMENTIRI": [
+      "2.11",
+      "3",
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1",
+      "6"
+     ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
+     "TX-ACTIVITATS": [
+      "2.6",
+      "7"
+     ],
+     "TX-GUALS": [
+      "1.2",
+      "2"
+     ],
+     "TX-TAULES": [
+      "1.3",
+      "1.4",
+      "13"
+     ],
+     "TX-OVP-MATERIALS": [
+      "1.1"
+     ],
+     "TX-PARADES": [
+      "1.5",
+      "9",
+      "11"
+     ],
+     "TX-RASES": [
+      "1.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.7",
+      "1.8",
+      "3",
+      "12",
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.9",
+      "5"
+     ],
+     "TX-ESPORTS": [
+      "2",
+      "2.10"
+     ],
+     "TX-AUTOTAXI": [
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "2.13",
+      "4",
+      "10"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2.10",
+      "8"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "OOFF 2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8a83e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17066",
+   "titol": "OOFF 2017",
+   "url": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2017.pdf/@@download/file/OOFF 2017.pdf",
+   "data": "2017",
+   "pdf": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2017.pdf/@@download/file/OOFF 2017.pdf",
+   "dins_de": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 58551,
+   "pagines": 106,
+   "extraccio": "text-natiu",
+   "sha256": "72217fe630c692105499df31340d76240f584329a902fc4015f81fb4e1236f96",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--c8a83e.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "2.13",
+      "9",
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "2.12"
+     ],
+     "TX-AIGUA": [
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "2.11",
+      "3",
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1"
+     ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
+     "TX-ACTIVITATS": [
+      "2.6",
+      "9"
+     ],
+     "TX-GUALS": [
+      "1.2",
+      "2"
+     ],
+     "TX-TAULES": [
+      "1.3",
+      "1.4"
+     ],
+     "TX-OVP-MATERIALS": [
+      "1.1"
+     ],
+     "TX-PARADES": [
+      "1.5",
+      "11"
+     ],
+     "TX-RASES": [
+      "1.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.7",
+      "1.8",
+      "3",
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.9",
+      "5"
+     ],
+     "TX-ESPORTS": [
+      "2",
+      "2.10"
+     ],
+     "TX-AUTOTAXI": [
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "2.16",
+      "4",
+      "10",
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2.10",
+      "8"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "OOFF 2017"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d033f3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17066",
+   "titol": "OOFF 2016",
+   "url": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2016.pdf/@@download/file/OOFF 2016.pdf",
+   "data": "2016",
+   "pdf": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2016.pdf/@@download/file/OOFF 2016.pdf",
+   "dins_de": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 59597,
+   "pagines": 112,
+   "extraccio": "text-natiu",
+   "sha256": "aa4df293f4cf0b6c885d9e8a42315b7ba5dfd2535f98d8208d0c976fca661f72",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d033f3.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "2.13",
+      "9",
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "2.12"
+     ],
+     "TX-AIGUA": [
+      "2",
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "2.11",
+      "3",
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1",
+      "8"
+     ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
+     "TX-ACTIVITATS": [
+      "2.6",
+      "6",
+      "9"
+     ],
+     "TX-GUALS": [
+      "1.2",
+      "2"
+     ],
+     "TX-TAULES": [
+      "1.3",
+      "1.4"
+     ],
+     "TX-OVP-MATERIALS": [
+      "1.1"
+     ],
+     "TX-PARADES": [
+      "1.5",
+      "11"
+     ],
+     "TX-RASES": [
+      "1.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.7",
+      "1.8",
+      "3",
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.9"
+     ],
+     "TX-ESPORTS": [
+      "2",
+      "2.10"
+     ],
+     "TX-AUTOTAXI": [
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "2.16",
+      "4",
+      "10",
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2.10",
+      "8"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "1",
+      "3"
+     ]
+    },
+    "exercici": 2016,
+    "detall": "OOFF 2016"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b32229",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17066",
+   "titol": "OOFF 2015",
+   "url": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2015.pdf/@@download/file/OOFF 2015.pdf",
+   "data": "2015",
+   "pdf": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2015.pdf/@@download/file/OOFF 2015.pdf",
+   "dins_de": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 53953,
+   "pagines": 103,
+   "extraccio": "text-natiu",
+   "sha256": "711c67b7518feae5d544902e8352bfc3d12cbefc5a89bd15cd608367a4bb81c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b32229.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "2.13",
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "2.12"
+     ],
+     "TX-AIGUA": [
+      "2",
+      "6"
+     ],
+     "TX-CEMENTIRI": [
+      "2.11",
+      "3",
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1",
+      "8"
+     ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
+     "TX-ACTIVITATS": [
+      "2.6",
+      "6",
+      "9"
+     ],
+     "TX-GUALS": [
+      "1.2",
+      "2"
+     ],
+     "TX-TAULES": [
+      "1.3",
+      "1.4",
+      "16"
+     ],
+     "TX-OVP-MATERIALS": [
+      "1.1"
+     ],
+     "TX-PARADES": [
+      "1.5",
+      "11"
+     ],
+     "TX-RASES": [
+      "1.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.7",
+      "1.8",
+      "3",
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.9",
+      "5"
+     ],
+     "TX-ESPORTS": [
+      "2",
+      "2.10"
+     ],
+     "TX-AUTOTAXI": [
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "2.16",
+      "4",
+      "10",
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "2.10",
+      "8"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "1",
+      "3"
+     ]
+    },
+    "exercici": 2015,
+    "detall": "OOFF 2015"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b35db8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "17066",
+   "titol": "OOFF 2014",
+   "url": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2014.pdf/@@download/file/OOFF 2014.pdf",
+   "data": "2014",
+   "pdf": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors/ooff-2014.pdf/@@download/file/OOFF 2014.pdf",
+   "dins_de": "https://www.figueres.cat/tramits/normativa/ordenances-fiscals",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 54302,
+   "pagines": 106,
+   "extraccio": "text-natiu",
+   "sha256": "b22981782c4d5d9acc818bb2bebbd3a704f93d83579c7e067fd3dd3e4b57369e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b35db8.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-RASES",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "3"
+     ],
+     "IAE": [
+      "4"
+     ],
+     "IVTM": [
+      "5"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "7"
+     ],
+     "CE": [
+      "2"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-RESIDUS": [
+      "2.13",
+      "9",
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "2.12"
+     ],
+     "TX-AIGUA": [
+      "6",
+      "8"
+     ],
+     "TX-CEMENTIRI": [
+      "2.11",
+      "3",
+      "8"
+     ],
+     "TX-DOCUMENTS": [
+      "2.1",
+      "8"
+     ],
+     "TX-URBANISME": [
+      "2.5"
+     ],
+     "TX-ACTIVITATS": [
+      "2.6",
+      "6",
+      "9"
+     ],
+     "TX-GUALS": [
+      "1.2",
+      "2"
+     ],
+     "TX-TAULES": [
+      "1.3",
+      "1.4"
+     ],
+     "TX-OVP-MATERIALS": [
+      "1.1"
+     ],
+     "TX-PARADES": [
+      "1.5",
+      "11"
+     ],
+     "TX-RASES": [
+      "1.1"
+     ],
+     "TX-ESTACIONAMENT": [
+      "1.7",
+      "1.8",
+      "3",
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "2.9",
+      "5"
+     ],
+     "TX-ESPORTS": [
+      "2",
+      "2.10",
+      "7"
+     ],
+     "TX-AUTOTAXI": [
+      "2.3"
+     ],
+     "TX-ANIMALS": [
+      "2.16",
+      "4",
+      "10",
+      "13"
+     ],
+     "TX-EQUIPAMENTS": [
+      "1",
+      "2.10",
+      "7",
+      "8"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "1",
+      "9"
+     ]
+    },
+    "exercici": 2014,
+    "detall": "OOFF 2014"
+   }
   }
  ],
- "pendents": 191,
+ "pendents": 182,
  "en_curs": true
 }

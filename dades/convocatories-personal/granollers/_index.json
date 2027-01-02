@@ -16,17 +16,17 @@
  },
  "revisat": "2027-01-02",
  "resum": {
-  "total": 2009,
-  "amb_text": 1964,
-  "sense_document": 17,
+  "total": 2011,
+  "amb_text": 1965,
+  "sense_document": 18,
   "sense_text": 1,
   "pendent_ocr": 0,
   "errors": 27,
-  "pagines": 15033,
-  "ocr": 33,
-  "pendents": 152
+  "pagines": 15069,
+  "ocr": 34,
+  "pendents": 150
  },
- "pendents": 152,
+ "pendents": 150,
  "documents": [
   {
    "id": "CP-2026-a08230",
@@ -38838,6 +38838,26 @@
    "no_llistat": "2027-01-02"
   },
   {
+   "id": "CP-2018-178669",
+   "titol": "6 places de Tècnic superior en ensenyament secundari — Llista d'admesos i exclosos. Tribunal. Data de la prova (TA)",
+   "data": "2018-06-08",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=159199&idens=809610007",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "sense-document",
+   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
    "id": "CP-2018-5c1143",
    "titol": "2 places d'Auxiliar administratiu — Modificació — Base onzena (TA)",
    "data": "2018-06-06",
@@ -38914,6 +38934,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/7480747",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2018-9ae098",
+   "titol": "6 places de Tècnic superior en ensenyament secundari — Bases específiques. Convocatòria. Temari (BOPB)",
+   "data": "2018-04-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018009019.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&04/022018009019.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CP-2018-9ae098.md",
+   "pagines": 36,
+   "paraules": 16912,
+   "sha256": "d38530bb9a49c970",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "36 de 36 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 36,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/7480747",
    "revisat_obsolet": null
