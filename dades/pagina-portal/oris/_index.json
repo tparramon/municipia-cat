@@ -14,21 +14,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 864,
+  "total": 885,
   "pagines": 135,
   "pagines_text": 38,
-  "documents": 729,
-  "documents_text": 620,
+  "documents": 750,
+  "documents_text": 641,
   "sense_text": 99,
   "errors": 77,
-  "paraules": 1562351,
+  "paraules": 1579354,
   "actualitzat": "2027-01-02",
   "seccions_amb_data": 35,
   "seccions_antigues": 1,
   "actualitzat_propi": "2024-08-28",
   "seccions_propies_amb_data": 1,
   "actualitzat_extern": "2027-01-02",
-  "pagines_pdf": 6716
+  "pagines_pdf": 6766
  },
  "documents": [
   {
@@ -2192,24 +2192,6 @@
    "motiu": "La pàgina del portal existeix però no hi publica cap document ni cap text propi."
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--24b2cd",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08150",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/815090004/2026/7f43dcd3-0cb2-46b8-8f7f-cfb78910eb5e/PLM-2026-10.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/815090004/2026/7f43dcd3-0cb2-46b8-8f7f-cfb78910eb5e/PLM-2026-10.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 7343,
-   "pagines": 33,
-   "extraccio": "text-natiu",
-   "sha256": "2c48c5dd9299dddc17016c0054c04167115d7ad9f88d385f95fcb4cf3d0d3857",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--24b2cd.md"
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--216676",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
@@ -2228,22 +2210,40 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--216676.md"
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2355d7",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--24b2cd",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08150",
    "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/815090004/2026/ea0934ea-a6fc-419b-bf08-795dc65d55bb/PLM-2026-8.pdf",
+   "url": "https://media.seu-e.cat/acteca/815090004/2026/7f43dcd3-0cb2-46b8-8f7f-cfb78910eb5e/PLM-2026-10.pdf",
    "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/815090004/2026/ea0934ea-a6fc-419b-bf08-795dc65d55bb/PLM-2026-8.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/815090004/2026/7f43dcd3-0cb2-46b8-8f7f-cfb78910eb5e/PLM-2026-10.pdf",
    "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3316,
-   "pagines": 10,
+   "paraules": 7343,
+   "pagines": 33,
    "extraccio": "text-natiu",
-   "sha256": "be5776bceacbfb4dd00cb6373544b7e6e99d823ecc6f3e021c6591fd8bd25917",
+   "sha256": "2c48c5dd9299dddc17016c0054c04167115d7ad9f88d385f95fcb4cf3d0d3857",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2355d7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--24b2cd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9bc1c4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "08150",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/815090004/2026/95932a60-ed2e-4f3d-834a-3a61a5e70262/PLM-2026-7.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/815090004/2026/95932a60-ed2e-4f3d-834a-3a61a5e70262/PLM-2026-7.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3436,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "d57c200428eb715cc729c8731b9ad52587901c728fd8f07353bb7d55eea3616a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9bc1c4.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--4cafa4",
@@ -9267,23 +9267,22 @@
    "motiu": "ValueError: Cap document a http://www.oris.cat/actualitat/noticies/satorguen-13106856-euros-en-forma-de-subvencions-a-les-families-durant-el-2020.html"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d07c10",
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2355d7",
    "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
    "ine": "08150",
-   "titol": "Ajut social destinat al naixement d'un infant, any 2020 — Convocatòria — BDNS: 491209 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000376.pdf&1",
-   "data": "2020-01-16",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000376.pdf&1",
-   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
-   "fitxa": "https://cido.diba.cat/subvencions/9480895",
-   "paraules": 348,
-   "pagines": 1,
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/815090004/2026/ea0934ea-a6fc-419b-bf08-795dc65d55bb/PLM-2026-8.pdf",
+   "data": "2026",
+   "pdf": "https://media.seu-e.cat/acteca/815090004/2026/ea0934ea-a6fc-419b-bf08-795dc65d55bb/PLM-2026-8.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 3316,
+   "pagines": 10,
    "extraccio": "text-natiu",
-   "sha256": "7668c85f97fbbf7ab788fcf1885f4c04c02d3173f6f49d901f4e8e2adcf54f33",
+   "sha256": "be5776bceacbfb4dd00cb6373544b7e6e99d823ecc6f3e021c6591fd8bd25917",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d07c10.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--2355d7.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--68c7c5",
@@ -11653,41 +11652,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--630476.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--e0cfcd",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--31c344",
    "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08150",
-   "titol": "CODI CONDUCTA ALTS CÀRRECS",
-   "url": "https://seu-e.cat/documents/3121344/0/CODI+CONDUCTA+ALTS+C%C3%80RRECS/3bef2c89-004e-414f-b166-14219365d228",
-   "data": null,
-   "pdf": "https://seu-e.cat/documents/3121344/0/CODI+CONDUCTA+ALTS+C%C3%80RRECS/3bef2c89-004e-414f-b166-14219365d228",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
-   "paraules": 2577,
-   "pagines": 11,
-   "extraccio": "ocr",
-   "sha256": "64b7759b3c508ff37fa667a5852b00994adde4c0aad552eb12c2e1d6ea82fa2e",
-   "format": "pdf",
-   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--e0cfcd.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9bc1c4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
-   "ine": "08150",
-   "titol": "enllaç",
-   "url": "https://media.seu-e.cat/acteca/815090004/2026/95932a60-ed2e-4f3d-834a-3a61a5e70262/PLM-2026-7.pdf",
-   "data": "2026",
-   "pdf": "https://media.seu-e.cat/acteca/815090004/2026/95932a60-ed2e-4f3d-834a-3a61a5e70262/PLM-2026-7.pdf",
-   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
-   "paraules": 3436,
-   "pagines": 11,
+   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 2/23 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3399598",
+   "data": "2023-03-03",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3399598",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/14474255",
+   "paraules": 144,
+   "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "d57c200428eb715cc729c8731b9ad52587901c728fd8f07353bb7d55eea3616a",
+   "sha256": "f0d75abfb697742ab27e9a122b9cfa485ff98731ff69b2e3f92f54d6cbd0bb05",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9bc1c4.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--31c344.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--415d0b",
@@ -11712,30 +11698,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--415d0b.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--31c344",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 2/23 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3399598",
-   "data": "2023-03-03",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3399598",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/14474255",
-   "paraules": 144,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f0d75abfb697742ab27e9a122b9cfa485ff98731ff69b2e3f92f54d6cbd0bb05",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--31c344.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--50ae09",
@@ -11786,30 +11748,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--aad0fe.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9bfd68",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 2/23 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3436828",
-   "data": "2023-05-16",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3436828",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/14474255",
-   "paraules": 241,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "57e9b35a1a2a488a4101115fb8d6c23736166172cb75643860c877d4363b4b5c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9bfd68.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6f82ca",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -11832,6 +11770,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6f82ca.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9bfd68",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació definitiva de modificació pressupostària — 2/23 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3436828",
+   "data": "2023-05-16",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3436828",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/14474255",
+   "paraules": 241,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "57e9b35a1a2a488a4101115fb8d6c23736166172cb75643860c877d4363b4b5c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9bfd68.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1c2054",
@@ -11954,30 +11916,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e75e9c.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f7ebd4",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 5/23 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3564983",
-   "data": "2023-12-22",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3564983",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/14474255",
-   "paraules": 144,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "2bf7caa53a4950ce1feaac5b5117c764ee3dd2f91e01802d617f152c0a9b929b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f7ebd4.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--89495a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12000,6 +11938,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--89495a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f7ebd4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2023 — Aprovació inicial de modificació pressupostària — 5/23 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3564983",
+   "data": "2023-12-22",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3564983",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/14474255",
+   "paraules": 144,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2bf7caa53a4950ce1feaac5b5117c764ee3dd2f91e01802d617f152c0a9b929b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--f7ebd4.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e13a2f",
@@ -12194,30 +12156,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f663c.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9d8029",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 1/22 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3197122",
-   "data": "2022-03-04",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3197122",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
-   "paraules": 139,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ab1dda686b95935d94988a8fc485002e6ec0cc8960382d700f54dad40b07a00a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9d8029.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e76fa",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12240,6 +12178,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7e76fa.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9d8029",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 1/22 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3197122",
+   "data": "2022-03-04",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3197122",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
+   "paraules": 139,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ab1dda686b95935d94988a8fc485002e6ec0cc8960382d700f54dad40b07a00a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9d8029.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--668fb4",
@@ -12290,30 +12252,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3c3ed9.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d727bf",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 3/22 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3212661",
-   "data": "2022-04-04",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3212661",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
-   "paraules": 139,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "468b3dc5869798018efcfdfd0f83501bf81d461d3bfc59380a5c2cf028678346",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d727bf.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1be1fe",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12336,6 +12274,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1be1fe.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d727bf",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 3/22 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3212661",
+   "data": "2022-04-04",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3212661",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
+   "paraules": 139,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "468b3dc5869798018efcfdfd0f83501bf81d461d3bfc59380a5c2cf028678346",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d727bf.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d7332f",
@@ -12698,30 +12660,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6608c9.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--84c22c",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 11/22 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3329651",
-   "data": "2022-11-03",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3329651",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
-   "paraules": 148,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "56e400237f09b01559e538d7b8a23142733f40a5f6ece43ad528ad73f27ca50a",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--84c22c.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--49f5a9",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12744,6 +12682,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--49f5a9.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--84c22c",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 11/22 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3329651",
+   "data": "2022-11-03",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3329651",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
+   "paraules": 148,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "56e400237f09b01559e538d7b8a23142733f40a5f6ece43ad528ad73f27ca50a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--84c22c.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--8d2c48",
@@ -12770,30 +12732,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8d2c48.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ce338",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 13/22 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3337320",
-   "data": "2022-11-21",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3337320",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
-   "paraules": 150,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "e16b5dc764c1f9aed43e40e404311980eeb6c5b45fc44f3cd52b1272041228f5",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ce338.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ff2e23",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12816,6 +12754,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ff2e23.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ce338",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació inicial de modificació pressupostària — 13/22 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3337320",
+   "data": "2022-11-21",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3337320",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
+   "paraules": 150,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e16b5dc764c1f9aed43e40e404311980eeb6c5b45fc44f3cd52b1272041228f5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ce338.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1edcbd",
@@ -12938,30 +12900,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5f464f.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--31190e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 13/22 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3399549",
-   "data": "2023-03-03",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3399549",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
-   "paraules": 281,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "dcca9f6fe8b4c18f39c27480017bafa1573ea79ed2e4cc62d07f714ac9f25e22",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--31190e.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b1cdf6",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -12986,14 +12924,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b1cdf6.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bff728",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--31190e",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 11/22 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3399409",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 13/22 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3399549",
    "data": "2023-03-03",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3399409",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3399549",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13001,13 +12939,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/12566576",
-   "paraules": 315,
+   "paraules": 281,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "638bbf41883d2bc34ec3b8db096e16e9a624b5e50267e28d1d205c2638c3847e",
+   "sha256": "dcca9f6fe8b4c18f39c27480017bafa1573ea79ed2e4cc62d07f714ac9f25e22",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bff728.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--31190e.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b0a4dc",
@@ -13034,28 +12972,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b0a4dc.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b4f73",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bff728",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018577.pdf&1",
-   "data": "2020-11-27",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018577.pdf&1",
+   "titol": "Pressupost i plantilla per a l'any 2022 — Aprovació definitiva de modificació pressupostària — 11/22 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3399409",
+   "data": "2023-03-03",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3399409",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/10959922",
-   "paraules": 161,
+   "fitxa": "https://cido.diba.cat/normativa_local/12566576",
+   "paraules": 315,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "cdef9ea98e4d12273410de9f902c7532a494da818969fe633630c3c9aab19c14",
+   "sha256": "638bbf41883d2bc34ec3b8db096e16e9a624b5e50267e28d1d205c2638c3847e",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b4f73.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bff728.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a0624d",
@@ -13080,6 +13018,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--a0624d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b4f73",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018577.pdf&1",
+   "data": "2020-11-27",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&11/022020018577.pdf&1",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/10959922",
+   "paraules": 161,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cdef9ea98e4d12273410de9f902c7532a494da818969fe633630c3c9aab19c14",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4b4f73.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--176467",
@@ -13178,30 +13140,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--5030f9.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e652fb",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 3/21 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3089838",
-   "data": "2021-06-28",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3089838",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/10959922",
-   "paraules": 139,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "c3b90c7e106a7a2f99ae516caf5e99affa450a16eacb2f87f428df4b5917d9ea",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e652fb.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bf4ace",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13224,6 +13162,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bf4ace.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e652fb",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació inicial de modificació pressupostària — 3/21 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3089838",
+   "data": "2021-06-28",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3089838",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/10959922",
+   "paraules": 139,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c3b90c7e106a7a2f99ae516caf5e99affa450a16eacb2f87f428df4b5917d9ea",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e652fb.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4a2d69",
@@ -13274,30 +13236,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b859d7.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c85b54",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 4/21 (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3113155",
-   "data": "2021-08-13",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3113155",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/10959922",
-   "paraules": 251,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "9a9caaea9ad55fa0b8b635dd0fb2e84698ce766c61b20f2619f21b8d0f6aa92f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c85b54.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bad0e9",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13320,6 +13258,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--bad0e9.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c85b54",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Aprovació definitiva de modificació pressupostària — 4/21 (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3113155",
+   "data": "2021-08-13",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3113155",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/10959922",
+   "paraules": 251,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "9a9caaea9ad55fa0b8b635dd0fb2e84698ce766c61b20f2619f21b8d0f6aa92f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c85b54.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--935ef3",
@@ -13538,6 +13500,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--6bdcf2.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--15cad4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2021 — Informació pública del compte general (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3236258",
+   "data": "2022-05-16",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3236258",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/10959922",
+   "paraules": 167,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "1dbf26c4331ebb4d100959e27330b25d83117efa4cb19930067f7d16f8ec241a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--15cad4.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b0d5a0",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13586,28 +13572,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7dc6e4.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--15cad4",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--00ad51",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2021 — Informació pública del compte general (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3236258",
-   "data": "2022-05-16",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3236258",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 1/20 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&05/022020005269.pdf&1",
+   "data": "2020-05-04",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&05/022020005269.pdf&1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/10959922",
-   "paraules": 167,
+   "fitxa": "https://cido.diba.cat/normativa_local/9374606",
+   "paraules": 139,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "1dbf26c4331ebb4d100959e27330b25d83117efa4cb19930067f7d16f8ec241a",
+   "sha256": "5353d1df13e9abffed65178c01b83402b6d09d27a36d73fe2ffb1996ba9aceef",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--15cad4.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--00ad51.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--14b7ed",
@@ -13632,30 +13618,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--14b7ed.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--00ad51",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 1/20 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&05/022020005269.pdf&1",
-   "data": "2020-05-04",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&05/022020005269.pdf&1",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9374606",
-   "paraules": 139,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5353d1df13e9abffed65178c01b83402b6d09d27a36d73fe2ffb1996ba9aceef",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--00ad51.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ef9bfd",
@@ -13754,30 +13716,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9b151d.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d0f9ef",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 5/20 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015484.pdf&1",
-   "data": "2020-10-19",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015484.pdf&1",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9374606",
-   "paraules": 139,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "3802f7299c2e8e5d90a5cf0c060ba28896aa6575e91c446fe374bd1f2af1e24c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d0f9ef.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fdc626",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13800,6 +13738,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--fdc626.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d0f9ef",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 5/20 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015484.pdf&1",
+   "data": "2020-10-19",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015484.pdf&1",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9374606",
+   "paraules": 139,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "3802f7299c2e8e5d90a5cf0c060ba28896aa6575e91c446fe374bd1f2af1e24c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d0f9ef.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4908de",
@@ -13826,6 +13788,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4908de.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--50efeb",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 6/20 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015485.pdf&1",
+   "data": "2020-10-19",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015485.pdf&1",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9374606",
+   "paraules": 139,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "27cf5a16b23b906a2ffc612db17edc17f9f3fb0123d2ffc7fb9b67df8235aaad",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--50efeb.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--871728",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13850,14 +13836,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--871728.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--50efeb",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b4fd1b",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació inicial de modificació pressupostària — 6/20 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015485.pdf&1",
-   "data": "2020-10-19",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&10/022020015485.pdf&1",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 6/20 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020018022.pdf&1",
+   "data": "2020-11-19",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020018022.pdf&1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13865,13 +13851,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9374606",
-   "paraules": 139,
+   "paraules": 262,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "27cf5a16b23b906a2ffc612db17edc17f9f3fb0123d2ffc7fb9b67df8235aaad",
+   "sha256": "7becdb3c0aef08a99db78d535c014e3bd3ae4893990947d5d93432747fa21b41",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--50efeb.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b4fd1b.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3d11f3",
@@ -13898,14 +13884,14 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3d11f3.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b4fd1b",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ac8df",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 6/20 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020018022.pdf&1",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 7/20 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020018019.pdf&1",
    "data": "2020-11-19",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020018022.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020018019.pdf&1",
    "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -13913,13 +13899,13 @@
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
    "fitxa": "https://cido.diba.cat/normativa_local/9374606",
-   "paraules": 262,
-   "pagines": 1,
+   "paraules": 427,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "7becdb3c0aef08a99db78d535c014e3bd3ae4893990947d5d93432747fa21b41",
+   "sha256": "23a8a95c6ed908cb9f354644eff41fc2817ff53443059c286fa098f9c1067986",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b4fd1b.md"
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ac8df.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--a259f9",
@@ -13968,30 +13954,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--156c80.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ac8df",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva de modificació pressupostària — 7/20 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020018019.pdf&1",
-   "data": "2020-11-19",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&11/022020018019.pdf&1",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9374606",
-   "paraules": 427,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "23a8a95c6ed908cb9f354644eff41fc2817ff53443059c286fa098f9c1067986",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--3ac8df.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c69988",
@@ -14114,6 +14076,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--78ceeb.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b6f2c4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2020 — Informació pública del compte general (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3061701",
+   "data": "2021-05-14",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3061701",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9374606",
+   "paraules": 167,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a5d70d61539b00234fbd5cd65d903d378b61485511901dd73f023b86277a2a0a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b6f2c4.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--cfea62",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14139,28 +14125,28 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--cfea62.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--b6f2c4",
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f43da5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
    "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2020 — Informació pública del compte general (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3061701",
-   "data": "2021-05-14",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3061701",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000099.pdf&1",
+   "data": "2019-01-11",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000099.pdf&1",
+   "dins_de": "doc--gestio-economica--pressupost--pressupost--c39833",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
     "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
    ],
-   "fitxa": "https://cido.diba.cat/normativa_local/9374606",
-   "paraules": 167,
-   "pagines": 1,
+   "fitxa": "https://cido.diba.cat/normativa_local/8286977",
+   "paraules": 360,
+   "pagines": 2,
    "extraccio": "text-natiu",
-   "sha256": "a5d70d61539b00234fbd5cd65d903d378b61485511901dd73f023b86277a2a0a",
+   "sha256": "68c62f7a8f64b01724f2e4bbe32257ec3a67e89d9e94f6b5d6cf22a930d43312",
    "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--b6f2c4.md"
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--gestio-economica--pressupost--pressupost--c39833)."
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4a0aaf",
@@ -14209,30 +14195,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--0307d7.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f43da5",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2019 — Aprovació definitiva (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000099.pdf&1",
-   "data": "2019-01-11",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&01/022019000099.pdf&1",
-   "dins_de": "doc--gestio-economica--pressupost--pressupost--c39833",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/8286977",
-   "paraules": 360,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "68c62f7a8f64b01724f2e4bbe32257ec3a67e89d9e94f6b5d6cf22a930d43312",
-   "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-sede (doc--gestio-economica--pressupost--pressupost--c39833)."
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--420a99",
@@ -14595,6 +14557,30 @@
    "motiu": "Ja transcrit a pagina-sede (doc--gestio-economica--pressupost--pressupost--c40abd)."
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4be068",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 2/18 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004895.pdf&1",
+   "data": "2018-03-09",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004895.pdf&1",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/7423344",
+   "paraules": 129,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "606e28ab2aefaf0fa86d61702b07a7972351064ab407918bba56f4c0bdb8c835",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4be068.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--198763",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -14665,30 +14651,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8ada06.md"
-  },
-  {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--4be068",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2018 — Aprovació inicial de modificació pressupostària — 2/18 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004895.pdf&1",
-   "data": "2018-03-09",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&03/022018004895.pdf&1",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/7423344",
-   "paraules": 129,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "606e28ab2aefaf0fa86d61702b07a7972351064ab407918bba56f4c0bdb8c835",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--4be068.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bd3081",
@@ -15508,30 +15470,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--00425a.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--33732d",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva de modificació pressupostària — 2/16, 3/16 i 4/16 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015908.pdf&1",
-   "data": "2016-09-22",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015908.pdf&1",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/6263859",
-   "paraules": 407,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "957df88da4bed951fa7a19fae3e20d1f7f4ceaf763cfaa5de1b2b5775f7bd24c",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--33732d.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ef440c",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -15554,6 +15492,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ef440c.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--33732d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2016 — Aprovació definitiva de modificació pressupostària — 2/16, 3/16 i 4/16 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015908.pdf&1",
+   "data": "2016-09-22",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&09/022016015908.pdf&1",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6263859",
+   "paraules": 407,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "957df88da4bed951fa7a19fae3e20d1f7f4ceaf763cfaa5de1b2b5775f7bd24c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--33732d.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1a0b9f",
@@ -15676,30 +15638,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--e0710a.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1b25b0",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària — 1/15 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&03/022015006795.pdf&1",
-   "data": "2015-03-16",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&03/022015006795.pdf&1",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/1694200",
-   "paraules": 291,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "d1e2243bb59965a3a707e060f41b19d1fb0417f73f264cb0f4b180a5f49d0569",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1b25b0.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d04459",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -15722,6 +15660,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--d04459.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--1b25b0",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2015 — Aprovació inicial de modificació pressupostària — 1/15 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&03/022015006795.pdf&1",
+   "data": "2015-03-16",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2015&03/022015006795.pdf&1",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/1694200",
+   "paraules": 291,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d1e2243bb59965a3a707e060f41b19d1fb0417f73f264cb0f4b180a5f49d0569",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--1b25b0.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7486ff",
@@ -15820,30 +15782,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--adc27c.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9ac995",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014002913.pdf",
-   "data": "2014-02-13",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014002913.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/450701",
-   "paraules": 231,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ff34420dbf22a65ad5e386a98840b7b8859726516b5296d4d41b2d1e59dc8aa1",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9ac995.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--48ffd5",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -15866,6 +15804,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--48ffd5.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9ac995",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2014 — Aprovació inicial (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014002913.pdf",
+   "data": "2014-02-13",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2014&02/022014002913.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/450701",
+   "paraules": 231,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ff34420dbf22a65ad5e386a98840b7b8859726516b5296d4d41b2d1e59dc8aa1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9ac995.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--c2358d",
@@ -16012,30 +15974,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--c5a486.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--338724",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&02/022012003401.pdf",
-   "data": "2012-02-23",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&02/022012003401.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/401348",
-   "paraules": 270,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "5166c75ca5d87891a1282f8700602b068ac1f83f29949e0e0b11fa700c5315e9",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--338724.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--7a47f8",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -16058,6 +15996,30 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--7a47f8.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--338724",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2012 — Aprovació inicial (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&02/022012003401.pdf",
+   "data": "2012-02-23",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2012&02/022012003401.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/401348",
+   "paraules": 270,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "5166c75ca5d87891a1282f8700602b068ac1f83f29949e0e0b11fa700c5315e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--338724.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--fb5ec7",
@@ -16204,6 +16166,30 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--97f600.md"
   },
   {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f9d99",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial de modificació pressupostària — 1/11 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011011973.pdf",
+   "data": "2011-05-18",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011011973.pdf",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/372622",
+   "paraules": 312,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f8c69001de2477787ae77916058c2e2f309e61aa20542d6f4552f3b11c266029",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f9d99.md"
+  },
+  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6a1736",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -16296,30 +16282,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091229/B902_20091229_052_053.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/12/20091229/B902_20091229_052_053.pdf: HTTP Error 404: Not Found)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f9d99",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2011 — Aprovació inicial de modificació pressupostària — 1/11 (BOPB)",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011011973.pdf",
-   "data": "2011-05-18",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2011&05/022011011973.pdf",
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/372622",
-   "paraules": 312,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "f8c69001de2477787ae77916058c2e2f309e61aa20542d6f4552f3b11c266029",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9f9d99.md"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--986199",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -16408,26 +16370,6 @@
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--9e5891.md"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6d99a4",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPB 12)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090114/BOPB_20090114_028_028.pdf",
-   "data": "2009-01-14",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/323466",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090114/BOPB_20090114_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090114/BOPB_20090114_028_028.pdf: HTTP Error 404: Not Found)"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec4c2a",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -16450,6 +16392,26 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--ec4c2a.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--6d99a4",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2009 — Aprovació inicial (BOPB 12)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090114/BOPB_20090114_028_028.pdf",
+   "data": "2009-01-14",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/323466",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090114/BOPB_20090114_028_028.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2009/01/20090114/BOPB_20090114_028_028.pdf: HTTP Error 404: Not Found)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--bd51b8",
@@ -16612,26 +16574,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070310/BOPB_20070310_042_042.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/03/20070310/BOPB_20070310_042_042.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--39be6e",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 1/07 (BOPB 107)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070504/BOPB_20070504_058_058.pdf",
-   "data": "2007-05-04",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/258338",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070504/BOPB_20070504_058_058.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070504/BOPB_20070504_058_058.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--0a7eb4",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -16650,6 +16592,26 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070419/BOPB_20070419_054_055.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/04/20070419/BOPB_20070419_054_055.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--39be6e",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2007 — Aprovació inicial de modificació de crèdit — 1/07 (BOPB 107)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070504/BOPB_20070504_058_058.pdf",
+   "data": "2007-05-04",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/258338",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070504/BOPB_20070504_058_058.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/05/20070504/BOPB_20070504_058_058.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--10f14c",
@@ -16832,26 +16794,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/02/20070226/BOPB_20070226_065_065.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/02/20070226/BOPB_20070226_065_065.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--871536",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva (BOPB 247)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041014/BOPB_20041014_036_036.pdf",
-   "data": "2004-10-14",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/114050",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041014/BOPB_20041014_036_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041014/BOPB_20041014_036_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--62e5b4",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -16870,6 +16812,26 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040714/BOPB_20040714_049_049.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/07/20040714/BOPB_20040714_049_049.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--871536",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2004 — Aprovació definitiva (BOPB 247)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041014/BOPB_20041014_036_036.pdf",
+   "data": "2004-10-14",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/114050",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041014/BOPB_20041014_036_036.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/10/20041014/BOPB_20041014_036_036.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--411013",
@@ -16912,26 +16874,6 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041210/BOPB_20041210_047_048.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/12/20041210/BOPB_20041210_047_048.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
-   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d31316",
-   "classe": "document",
-   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
-   "ine": "08150",
-   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial (BOPB 83)",
-   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050407/BOPB_20050407_050_050.pdf",
-   "data": "2005-04-07",
-   "pdf": null,
-   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
-   "seccions": [
-    "gestio-economica/pressupost/modificacio-de-pressupostos",
-    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
-    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
-   ],
-   "fitxa": "https://cido.diba.cat/normativa_local/154530",
-   "estat": "error",
-   "paraules": 0,
-   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050407/BOPB_20050407_050_050.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050407/BOPB_20050407_050_050.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
-  },
-  {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--e64923",
    "classe": "document",
    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
@@ -16950,6 +16892,26 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/02/20070226/BOPB_20070226_065_066.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2007/02/20070226/BOPB_20070226_065_066.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--d31316",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+   "ine": "08150",
+   "titol": "Pressupost i plantilla per a l'any 2005 — Aprovació inicial (BOPB 83)",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050407/BOPB_20050407_050_050.pdf",
+   "data": "2005-04-07",
+   "pdf": null,
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
+   "seccions": [
+    "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics",
+    "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/154530",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050407/BOPB_20050407_050_050.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2005/04/20050407/BOPB_20050407_050_050.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--f9f35d",
@@ -17072,6 +17034,48 @@
    "motiu": "ValueError: No s'ha pogut llegir https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040909/BOPB_20040909_045_045.pdf (https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2004/09/20040909/BOPB_20040909_045_045.pdf: dibaaps.diba.cat: 12 fallades seguides; no es torna a provar en aquesta tasca)"
   },
   {
+   "id": "doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--e0cfcd",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "ine": "08150",
+   "titol": "CODI CONDUCTA ALTS CÀRRECS",
+   "url": "https://seu-e.cat/documents/3121344/0/CODI+CONDUCTA+ALTS+C%C3%80RRECS/3bef2c89-004e-414f-b166-14219365d228",
+   "data": null,
+   "pdf": "https://seu-e.cat/documents/3121344/0/CODI+CONDUCTA+ALTS+C%C3%80RRECS/3bef2c89-004e-414f-b166-14219365d228",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern",
+   "paraules": 2577,
+   "pagines": 11,
+   "extraccio": "ocr",
+   "sha256": "64b7759b3c508ff37fa667a5852b00994adde4c0aad552eb12c2e1d6ea82fa2e",
+   "format": "pdf",
+   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--bon-govern-i-integritat-publica--codi-de-conducta-dels-alts-carrecs-i-de-bon-govern--e0cfcd.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--45bcb8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08150",
+   "titol": "1 plaça d'Auxiliar administratiu. Pla d'Ocupació — Bases específiques. Convocatòria (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3962347",
+   "data": "2026-06-26",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3962347",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/21823415",
+   "paraules": 4411,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "824ea3d96647880afa8f3b394990008a42a40bf1300accc3537176fea7a774ab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--45bcb8.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d331d6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -17137,27 +17141,27 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--65944c.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--45bcb8",
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4d3e82",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
    "ine": "08150",
-   "titol": "1 plaça d'Auxiliar administratiu. Pla d'Ocupació — Bases específiques. Convocatòria (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3962347",
-   "data": "2026-06-26",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3962347",
+   "titol": "1 plaça de Professor d'anglès — Bases específiques. Convocatòria (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3358832",
+   "data": "2022-12-20",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3358832",
    "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
    "seccions": [
     "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
     "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
    ],
-   "fitxa": "https://cido.diba.cat/oposicions/21823415",
-   "paraules": 4411,
-   "pagines": 8,
+   "fitxa": "https://cido.diba.cat/oposicions/13297252",
+   "paraules": 7850,
+   "pagines": 19,
    "extraccio": "text-natiu",
-   "sha256": "824ea3d96647880afa8f3b394990008a42a40bf1300accc3537176fea7a774ab",
+   "sha256": "284b866c9b7314d97711ab6b48a6be2664038f418d60c50ebdbd287c96682d0d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--45bcb8.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4d3e82.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1f2eea",
@@ -17206,29 +17210,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--5a9780.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4d3e82",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-   "ine": "08150",
-   "titol": "1 plaça de Professor d'anglès — Bases específiques. Convocatòria (BOPB)",
-   "url": "http://bop.diba.cat/anunci/3358832",
-   "data": "2022-12-20",
-   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3358832",
-   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
-   "seccions": [
-    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
-    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-   ],
-   "fitxa": "https://cido.diba.cat/oposicions/13297252",
-   "paraules": 7850,
-   "pagines": 19,
-   "extraccio": "text-natiu",
-   "sha256": "284b866c9b7314d97711ab6b48a6be2664038f418d60c50ebdbd287c96682d0d",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4d3e82.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8711e5",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
@@ -17250,8 +17231,509 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--8711e5.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--790399",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08150",
+   "titol": "1 plaça d'Operari de neteja — Bases específiques. Convocatòria (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3358822",
+   "data": "2022-12-20",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3358822",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13297255",
+   "paraules": 7783,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "6357588a5f4ffa7220f2d8acfb9e85b57148e52d77ba6d1dff0082b637fec549",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--790399.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6c77b2",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08150",
+   "titol": "1 plaça d'Operari de neteja — Resolució de la convocatòria (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3557716",
+   "data": "2023-12-01",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3557716",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/13297255",
+   "paraules": 226,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "241372a88c0054f4de81deb512ae259be4fe4fbdfe26f34890a173166a2be5e7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--6c77b2.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dc11ce",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08150",
+   "titol": "1 plaça de Professor de llengua anglesa (PFO) — Bases específiques. Convocatòria (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3163743",
+   "data": "2021-12-22",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3163743",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/12669267",
+   "paraules": 586,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "56e0b7ad7386ff2a377e6487a91969d9edb60ff4115df78fd9930e9f2914f432",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--dc11ce.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a0fc1d",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08150",
+   "titol": "1 plaça de Professor de llengua anglesa. Pla de Foment de l'Ocupació (PFO) — Bases específiques. Convocatòria (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3352999",
+   "data": "2022-12-16",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3352999",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/14462535",
+   "paraules": 598,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "587483122df98b05278d3a6bb71af8cc9b43d723a4ba191040f6eaaa611b83df",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--a0fc1d.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--cde86b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3483282",
+   "data": "2023-07-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3483282",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 878,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "86e7ecfc96432759443ebca92f5aa4873538cebf0e3db353d73f23316d4ad4d5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--cde86b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a9638e",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Alcaldia, tinències d'Alcaldia i regidories (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3486593",
+   "data": "2023-07-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3486593",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 174,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "eb9e56078b6695c4a5444d8ad7c4c8f3581b090343eaa567acbc50bc5ef09422",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--a9638e.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--299928",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3486050",
+   "data": "2023-07-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3486050",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 299,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f697596a88c45cdf0350450483348f41cc6a6681e391b543b4bbe65f15f28291",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--299928.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--864602",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3486065",
+   "data": "2023-07-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3486065",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 395,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ecb339d96404316bed14499928f7a06deceb17c5222778228a2f417bca0e1b3b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--864602.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ad5473",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les regidories (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3486048",
+   "data": "2023-07-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3486048",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 810,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2683db72705c98dd367ee0698b665f9f6c4153d248dc2c70624daaa023739788",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--ad5473.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--52eb7c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Tinències d'Alcaldia (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3486021",
+   "data": "2023-07-10",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3486021",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 365,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "d07e1468d279755722c0cc9a6999fc5d66b7739bf213a7f4f3fa6d1e9d606a17",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--52eb7c.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f73a78",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en el Ple (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3527960",
+   "data": "2023-10-02",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3527960",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 536,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5d4f80da3287fe81a6411d1c04dfcb179f116fa4e3b438c62764682981694633",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--f73a78.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--96f3ed",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les tinències d'Alcaldia (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3643868",
+   "data": "2024-06-25",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3643868",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 143,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "0486b18629422df12bfabe105e2f6595bab6ef2986e2aaa79bd3a4e2a174ca3a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--96f3ed.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b5ff69",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Exposició al públic — Delegacions en les tinències d'Alcaldia (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3673558",
+   "data": "2024-09-19",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3673558",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 152,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "87ff8b651f9844b3701e0868d14d3861da19b33ede513b70e50261346706c1a2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--b5ff69.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d8e0e7",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2023-2027 — Aprovació definitiva de modificació pressupostària — Delegacions en les Tinències d'Alcaldia (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3736373",
+   "data": "2025-02-28",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3736373",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/15738854",
+   "paraules": 137,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "24ed23d429f3c21097f93ca119039ec2ab9c44aacc248dd7703a74b13f802f7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--d8e0e7.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--09443f",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tinències d'Alcaldia i delgacions en les regidories (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011788.pdf&1",
+   "data": "2019-07-03",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019011788.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9007194",
+   "paraules": 256,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "950a9e236e6400a75a86745574778df1003aa77dea0d6e0c768a952fe0f77dca",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--09443f.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2026c8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Règim de dedicació, retribucions i indemnitzacions (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012919.pdf&1",
+   "data": "2019-07-18",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012919.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9007194",
+   "paraules": 654,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "5833237f2d1f65ec77369db66ba6057b2ebffeb75d90a62a5524218e33ae140e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2026c8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c2d5bd",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Tresoreria (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012991.pdf&1",
+   "data": "2019-07-19",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012991.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9007194",
+   "paraules": 231,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "57fe058c73ceb9323131a626dddff60e05c8b7bfc95f384e49c22a196ed131b4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--c2d5bd.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2522b5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Junta de Govern Local (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012992.pdf&1",
+   "data": "2019-07-19",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&07/022019012992.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9007194",
+   "paraules": 751,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4095e08d2dc4bba137f0ae725b6f5431fbea9cf5a8c3befb8fc2c92245d37c43",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--2522b5.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--7aa914",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Avocació de competències en l'Alcaldia (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2021&01/022020021781.pdf&1",
+   "data": "2021-01-11",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2021&01/022020021781.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9007194",
+   "paraules": 624,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e41380f00f45670de37ad4605ef7237b5dcb48f6d0b11de3d5b6066a29f6b7e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--7aa914.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--80d18b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2019-2023 — Exposició al públic — Avocació de competències a favor de l'Alcaldia (BOPB)",
+   "url": "http://bop.diba.cat/anunci/3358849",
+   "data": "2022-12-27",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3358849",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/9007194",
+   "paraules": 687,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "668fb12a1ff14cf808b8696da85eb547ff79fa992a0c44f85edadcf9a0d7f8ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--80d18b.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--736cf5",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+   "ine": "08150",
+   "titol": "Cartipàs municipal per al mandat 2015-2019 — Exposició al públic — Delegacions en les regidories (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016010824.pdf&1",
+   "data": "2016-06-28",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2016&06/022016010824.pdf&1",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica",
+    "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals"
+   ],
+   "fitxa": "https://cido.diba.cat/normativa_local/6456716",
+   "paraules": 718,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4653921a14d404396c3f87fc53673614439d4a8355cf76997297dde0f7ef55ee",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--cartipas-organitzacio-politica--736cf5.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d07c10",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+   "ine": "08150",
+   "titol": "Ajut social destinat al naixement d'un infant, any 2020 — Convocatòria — BDNS: 491209 (BOPB)",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000376.pdf&1",
+   "data": "2020-01-16",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&01/022020000376.pdf&1",
+   "dins_de": "pagina--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts",
+   "fitxa": "https://cido.diba.cat/subvencions/9480895",
+   "paraules": 348,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "7668c85f97fbbf7ab788fcf1885f4c04c02d3173f6f49d901f4e8e2adcf54f33",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--d07c10.md"
   }
  ],
- "pendents": 21,
- "en_curs": true
+ "pendents": 77
 }

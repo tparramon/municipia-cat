@@ -1,0 +1,121 @@
+{
+ "municipi": {
+  "ine": "08119",
+  "nom": "Masquefa",
+  "comarca": "Anoia",
+  "provincia": "Barcelona",
+  "web": "http://masquefa.cat",
+  "slug_portal": "masquefa"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://masquefa.cat/poum/"
+   },
+   {
+    "seccio": "participacio/processos-participatius-en-tramit",
+    "url": "http://masquefa.cat/participacio-ciutadana"
+   }
+  ]
+ },
+ "revisat": "2027-01-02",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 2,
+  "sense_text": 0,
+  "errors": 2,
+  "paraules": 115520,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 366
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--96b5b5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08119",
+   "titol": "O03.4 QUALIFICACIÓ DEL SÒL 1K",
+   "url": "https://masquefa.cat/wp-content/uploads/urbanisme/o03.4%20Qualificaci%C3%B3%20del%20s%C3%B2l%201k.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://masquefa.cat/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://masquefa.cat/wp-content/uploads/urbanisme/o03.4%20Qualificaci%C3%B3%20del%20s%C3%B2l%201k.pdf (https://masquefa.cat/wp-content/uploads/urbanisme/o03.4%20Qualificaci%C3%B3%20del%20s%C3%B2l%201k.pdf: El document supera 120 MB: https://masquefa.cat/wp-content/uploads/urbanisme/o03.4%20Qualificaci%C3%B3%20del%20s%C3%B2l%)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e774a1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08119",
+   "titol": "I03.7 REFÓS DEL PLANEJAMENT VIGENT – QUALIFICACIÓ DEL SÒL 1K",
+   "url": "https://masquefa.cat/wp-content/uploads/urbanisme/i03.7%20Ref%C3%B3s%20del%20planejament%20vigent%20-%20Qualificaci%C3%B3%20del%20s%C3%B2l%201k.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://masquefa.cat/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://masquefa.cat/wp-content/uploads/urbanisme/i03.7%20Ref%C3%B3s%20del%20planejament%20vigent%20-%20Qualificaci%C3%B3%20del%20s%C3%B2l%201k.pdf (https://masquefa.cat/wp-content/uploads/urbanisme/i03.7%20Ref%C3%B3s%20del%20planejament%20vigent%20-%20Qualificaci%C3%B3%20del%20s%C3%B2l%201k.pdf: El document supera 120 MB: https://masquefa.cat/wp-content/uploads/urbanisme/i03.7%20Ref%C3%B3s%20del%20planejament%20vi)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c5f36d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08119",
+   "titol": "MEMÒRIA SOCIAL",
+   "url": "https://masquefa.cat/wp-content/uploads/urbanisme/memoria%20social%20POUM%20Masquefa_AI.pdf",
+   "data": null,
+   "pdf": "https://masquefa.cat/wp-content/uploads/urbanisme/memoria%20social%20POUM%20Masquefa_AI.pdf",
+   "dins_de": "https://masquefa.cat/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 29489,
+   "pagines": 62,
+   "extraccio": "text-natiu",
+   "sha256": "16287bb79594706f4e389b4db3a4e3105cd2a1e66292c697a244131fa240070c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c5f36d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0cbe4d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08119",
+   "titol": "ESTUDI AMBIENTAL ESTRATEGIC EAE",
+   "url": "https://masquefa.cat/wp-content/uploads/urbanisme/EAE_POUM_Masquefa_2026_cute_signat_nou.pdf",
+   "data": null,
+   "pdf": "https://masquefa.cat/wp-content/uploads/urbanisme/EAE_POUM_Masquefa_2026_cute_signat_nou.pdf",
+   "dins_de": "https://masquefa.cat/poum/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 86031,
+   "pagines": 304,
+   "extraccio": "text-natiu",
+   "sha256": "a762384e5a1838579acc5b26e6059ed965fa4f624d40e5aa2d988884ff6a72cd",
+   "format": "pdf",
+   "avisos": "Document gran (304 pàgines, plànols o imatges): 15 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0cbe4d.md"
+  }
+ ],
+ "pendents": 604,
+ "en_curs": true
+}
