@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2021/be7afac7-45b6-482e-b071-b5bc
 data: "2021"
 pdf: "https://media.seu-e.cat/acteca/823460009/2021/be7afac7-45b6-482e-b071-b5bcb7f7a2a0/ACTA%20DEL%20PLE%202021-0002%2025%20de%20gener%20de%202021.pdf"
 pagines: 87
-paraules: 28734
-extraccio: "text-natiu"
+paraules: 28762
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -3025,28 +3025,52 @@ Vist l’informe de Secretaria de data 14 d’octubre de 2020, i vist l'avantpro
 
 <!-- pàgina 65 -->
 
-|<br>Es responsabilitat del propietari de la parcel.la d’on surt l’arbre vetllar per la|
-|---|
-|contenció, control i en el seu cas per la modificació o esporga de les copes a fi que|
-|no envaeixin la parcel.la, propietat veïna o via pública.|
+Ajuntament de
+Sant Pere de Vilamajor
 
+Es responsabilitat del propietari de la parcel.la d'on surt l'arbre vetllar per la
+contenció, control i en el seu cas per la modificació o esporga de les copes a fi que
+no envaeixin la parcel.la, propietat veina o via pública.
 
-|3.|En quant a la vegetació arbustiva ( VEURE ANNEX Nº2)|
-|---|---|
+En quant a la vegetació arbustiva ( VEURE ANNEX N22)
 
+La distancia entre les copes ha d'esser mínim de 3 metres.
+La distancia al límit de la parcel.la ha d'esser mínim de 3 metres
 
-||La distancia entre les copes ha d’esser mínim de 3 metres.|
-|---|---|
-||La distancia al límit de la parcel.la ha d’esser mínim de 3 metres|
-||En cap cas pot haver estrat arbustiu sota les branques de l’estrat arbori i es<br>guardarà una distancia mínima de 3 metres.|
-|4.|Tanques vegetals|
-||Les tanques vegetals que limiten les parcel·les no poden sobrevolar per fora del<br>límit de la finca en direcció a la via pública ni a les finques o parcel·les veïnes. Han<br>d’ocupar exclusivament l’espai de la propietat on estan plantades.|
-|5.|Espècies a evitar per l’alt contingut en resines i elements volàtils inflamables o per<br>l’afectació a les instal·lacions publiques i privades, sigui pel sistema radical o pel<br>sistema aeri:|
-||Pinus sp. (pins), Abies sp.(avets), Cedrus sp. (cedres), Cupressus sp. (xiprers),<br>Juniperus sp. (ginebres, savines) i Taxus sp. (teixos)|
-|6.|Prevenció en línies elèctriques segons s’estableix al Decret 268/1996, de 23 de<br>juliol, pel qual s'estableixen mesures de tallada periòdica i selectiva de vegetació<br>en la zona d'influència de les línies aèries de conducció elèctrica per a la prevenció<br>d'incendis forestals i la seguretat de les instal·lacions.|
+En cap cas pot haver estrat arbustiu sota les branques de l'estrat arbori i es
+guardarà una distancia mínima de 3 metres.
 
+Tanques vegetals
+
+Les tanques vegetals que limiten les parcel-les no poden sobrevolar per fora del
+límit de la finca en direcció a la via pública ni a les finques o parcel-les veines. Han
+d'ocupar exclusivament l'espai de la propietat on estan plantades.
+
+Espècies a evitar per l'alt contingut en resines i elements volàtils inflamables o per
+l'afectació a les instal-lacions publiques i privades, sigui pel sistema radical o pel
+sistema aeri:
+
+Pinus sp. (pins), Abies sp.(avets), Cedrus sp. (cedres), Cupressus sp. (xiprers),
+Juniperus sp. (ginebres, savines) i Taxus sp. (teixos)
+
+Prevenció en línies elèctriques segons s'estableix al Decret 268/1996, de 23 de
+juliol, pel qual s'estableixen mesures de tallada periòdica i selectiva de vegetació
+en la zona d'influència de les línies aèries de conducció elèctrica per a la prevenció
+d'incendis forestals i la seguretat de les instal-lacions.
 
 65
+
+EL PLE
+0002 Data: 25/05/2021
+
+D
+21
+
+REAMLLEAEAAEAMLLELLELEAAAALALLLUL I RE,
+
+Codi Validació: 3Y MXQPQ7DFQEDXRD2NRMZGET7 J Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 65 de 87
 
 <!-- pàgina 66 -->
 

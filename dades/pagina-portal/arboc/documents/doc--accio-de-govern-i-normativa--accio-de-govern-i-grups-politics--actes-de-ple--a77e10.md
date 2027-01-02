@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2011/5cfd4053-ac36-412e-bb6f-ae7
 data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2011/5cfd4053-ac36-412e-bb6f-ae7139bb35ff/Ple%2012-11%20de%2024-11-11.pdf"
 pagines: 26
-paraules: 11060
-extraccio: "text-natiu"
+paraules: 11218
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -818,4 +818,27 @@ El Sr. Alcalde pensa que l'informe dels tècnics municipals està fet.
 El Sr. Ribé diu que ara aquest informe, ja constata més deficiències, com "discapacitat". 
 
 El Sr Alcalde es respondrà Es compleixen estrictament les mesures de seguretat
+
+<!-- pàgina 26 -->
+
+Ajuntament de l'Arboç VE DENEDES
+
+persones convocades que no són regidors. Il és un mitjà de notificació que potser no resulta tan car com
+d'altres, i que a la propera reunió de barris entre tots es pot acordar un altre mitjà de notificació, com
+potser per correu electrònic si a tothom li va bé.
+
+La Sra. Vallverdú fa un prec sobre el canvi del Plens a les / de la tarda en comptes de a les 8, i que li
+suposa un problema fer-lo a les 7 de la tarda.
+
+El Sr. Alcalde respon que està d'acord amb què es facin a les 8 de la tarda.
+
+l no havent-hi més assumptes a tractar, s'aixeca la sessió, a indicació de l'alcaldia, i s'estén la present
+acta de la qualjo, el secretari-interventor, en dono fe.
+
+Davant meu,
+L'Alcalde
+Joan Sans i Freixas
+
+Secretari-Interventor
+Alfonso Suàrez i Pliego
 

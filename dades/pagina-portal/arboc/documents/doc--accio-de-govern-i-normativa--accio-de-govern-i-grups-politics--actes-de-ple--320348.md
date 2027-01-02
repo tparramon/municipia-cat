@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2010/82834cfb-3372-49bc-b4c3-a18
 data: "2010"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2010/82834cfb-3372-49bc-b4c3-a183e93e42c5/19%20acta%20Ple%20de%2028-10-10.pdf"
 pagines: 28
-paraules: 10464
-extraccio: "text-natiu"
+paraules: 11441
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -773,4 +773,167 @@ Amb motivació en  la Memòria de l’ Alcaldia de data 13 d ’ octubre de 2010
 Vist l ’ informe d ’Intervenció de data 14 d’ octubre de 2010 es proposa al Ple l ’adopció dels següents acords: 
 
 **Primer** A i i l t l' i i 2011 i ü t l difi ió d l
+
+<!-- pàgina 26 -->
+
+Ajuntament de l'Arboç
+
+vn
+
+VEGUERIAPENEDÈS
+MUNICIPI ADHERIT
+
+JI UCIIaAlIyta HMIINUSt DUR TC lIMITVICIUICIU UCI ValIUI UG
+Fiscal núm. 4 Terrenys de Naturalesa Urbana
+Ordenança Impost sobre Construccions
+Fiscal núm. 5 instal-lacions i Obres
+
+Ordenança Taxa —Ò0pels —servei —de recollida
+Fiscal núm. 7 d'escombraries
+
+Ordenança Taxa Cementiri
+
+Fiscal núm. 8
+
+Ordenança Taxa sobre administració de
+Fiscal núm. 9 documents
+
+Ordenança : A Lu
+
+Fiscal núm. 10 Taxa inscripció animals
+
+Ordenança Taxa publicitat Dinàmica
+
+Fiscal núm. 11
+
+Ordenança Taxa llicència autotaxi
+
+Fiscal núm. 12
+
+Ordenança Taxa ràdio
+
+Fiscal núm. 15
+
+Ordenança : :
+
+Fiscal núm. 16 Taxa polisportiu
+
+Ordenança Es : .
+
+Fiscal núm. 17 Taxa publicitat espais esportius
+Ordenança len
+
+Fiscal núm. 18 Taxa aprofitament domini públic
+Ordenança Taxa utilització privativa sòl, subsòl i vol
+Fiscal núm. 19
+
+Ordenança Taxa estacionament
+
+Fiscal núm. 20
+
+Ordenança Taxa retirada vehicles
+
+Fiscal núm. 21
+
+Ordenança Taxa estacionament nocturn
+
+Fiscal núm. 22
+
+Ordenança Taxa camins rurals
+
+Fiscal núm. 23
+
+Ordenança : .
+
+Fiscal núm. 24 Taxa aigua i clavagueram
+
+Segon.- Derogar l'epígraf cinquè de l'article 8è de l'Ordenança Fiscal núm. 9, reguladora de
+la Taxa sobre administració de documents que expedeixin o lliurin l'Administració o les
+autoritats municipals, a instància de part.
+
+Tercer.- Aprovar provisionalment l'establiment i imposició de la Ordenança Fiscal núm. 25,
+reguladora de la Taxa per la prestació dels serveis d'intervenció administrativa en l'activitat
+dels ciutadans i les empreses a través del sotmetiment a prèvia llicència, comunicació prèvia
+o declaració responsable i pels controls posteriors a l'inici de les activitats.
+
+Quart.- Exposar al públic en el tauler d'anuncis de l'Ajuntament l'acord provisional de
+modificació de les ordenances fiscals relacionades a l'apartat primer, durant el termini de
+trenta dies hàbils, comptat des del dia seguent al de la publicació de l'anunci d'exposició en
+
+P LL LE RE i a a Ne ii mi Ll i a a a TE i i a a a i a ss aa
+
+<!-- pàgina 27 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+el GuLIeu Vnclal de la Vrovincia. ULurant €l periode a exposSICIÓ puDICa de Ies Ordenances, Els
+qui en resultin afectats, en els termes previstos a l'article 18 Reial Decret Legislatiu 2/2004,
+de 5 de març, pel qual s'aprova el Text Refós de la Llei reguladora de les Hisendes Locals,
+podran examinar l'expedient i presentar-hi les reclamacions que estimin oportunes.
+Transcorregut el període d'exposició pública sense haver-se presentat reclamacions, els
+acords adoptats restaran definitivament aprovats.
+
+Cinquè-. Publicar en el "Butlletí Oficial de la Provincia", l'acord definitiu que, un cop
+transcorregut el període d'exposició pública, procedeixi adoptar, així com el text íntegre de les
+modificacions aprovades. Aquesta publicació podrà contenir el text complet de les
+ordenances o limitar-se a la publicació dels elements essencials de determinació necessària
+per l'Ajuntament, en cas de l'adopció d'algun model tipus aprovat per altra administració.
+
+Sisè.- Indicar que les Ordenances fiscals vigents en l'actualitat, no ressenyades en els
+acords procedents, continuaran vigents fins que no s'acordi la seva modificació o derogació.
+
+Setè.- Trametre al Departament de Governació de la Generalitat, els acords de modificació
+d'ordenances fiscals reguladores dels tributs municipals, un cop s'hagin aprovat
+definitivament, de conformitat amb allò que preveu l'art. 2.) del Decret 94/1995, de 21 de
+febrer, d'assignació de funcions en matèria d'hisendes locals als Departaments de
+Governació i d'Economia i Finances.
+
+El Sr. Alcalde diu que hi ha una esmena del grup municipal socialista que ha pogut ser
+informada, tot i que tindrà un cost per l'Ajuntament de 700 €, i que Intervenció no ho veu bé
+per la minva d'ingressos.
+
+El Sr. Flores diu que les botigues no s'han queixat a l'Ajuntament.
+
+El Sr. Sans diu que a l'ordenança núm. 4 de la plus vàlues, la quota tributària és de 30 en
+tots els trams i perquè s'hi han posat si en tots hi ha sempre hi ha el mateix coeficient.
+
+El Sr. Secretari, amb la vènia de l'Alcaldia, respon que està correcta. Que hi ha dos
+coeficients a l'hora de fer la liquidació i un d'aquest és el de l'Ajuntament que pot
+variar segons els trams o deixar-se igual.
+
+El Sr. Sans diu que algunes ordenances no pugen, d'altres pugen l'IPC català del 2,4 90 a
+30/09 i pel pla de sanejament municipal. El 2,1 20 IPC estatal que regula sou i salaris i en
+canvi l'Ajuntament tindrà un increment del 2,1 Yo per revisió de preus de contractes. Que
+l'IPC 1 90 ja es va carregar l'1 Yo de l'any passat, fent en total un 3,4 90.
+
+El Sr. Alcalde diu que els que no pugen baixen un 3,4 90, com és el cas de l'IBI.
+
+El Sr. Sans diu que en el pla de sanejament del 2012 i del 2013 es preveu un increment
+del 20 Yo en cada exercici.
+
+El Sr. Plana diu que el govern estatal puja l'IBI el 2 90, l'IVA, rebaixa sous, etc.
+
+Sotmès el dictamen a votació, incloent-hi l'esmena del grup municipal socialista, es aprovat
+amb quatre vots en contra dels regidors del grup municipal del PSC, i sis vots a favor, quatre
+dels regidors del de CiU i dos dels regidors del d'ERC, incloent-hi aquest el de l'Alcalde-
+
+Dra midlmmt
+
+<!-- pàgina 28 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+OICSIUCIL.
+
+l no havent-hi més assumptes a tractar, s'aixeca la sessió, a indicació de l'alcaldia, i s'estén la
+present acta de la qual jo, el secretari-interventor, en dono fe.
+
+Davant meu,
+L'Alcalde
+Carles Ribé i Solé
+
+El Secretari-Interventor
+Alfonso Suarez i Pliego
 

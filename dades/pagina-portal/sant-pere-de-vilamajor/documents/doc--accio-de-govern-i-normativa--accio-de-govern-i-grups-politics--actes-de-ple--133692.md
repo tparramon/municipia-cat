@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2020/8c9f6b22-66cd-43af-bd5d-9821
 data: "2020"
 pdf: "https://media.seu-e.cat/acteca/823460009/2020/8c9f6b22-66cd-43af-bd5d-98217ea03f83/ACTA%20DEL%20PLE%202020-0007%2014%20d%27octubre%20de%202020.pdf"
 pagines: 30
-paraules: 12256
-extraccio: "text-natiu"
+paraules: 12378
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -1571,199 +1571,158 @@ _Tenen la consideració de preus públics les contraprestacions pecuniàries que
 
 <!-- pàgina 24 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+he De get
 
-|_ANNEXOS: TARIFES PREUS PÚBLICS_|
-|---|
-|_1.- GENERAL:_|
-|_Pin escut ajuntament: 2 euros_|
-|_Bosses de brossa verda (paquet de 10): 3 euros_|
-|_Bosses de brossa verda (paquet de 20): 6 euros_|
-|<br>_2.- CULTURA_|
-|_a)     VILAMAGORE MEDIEVAL_|
-|_Parades de productes d’artesania 59,50 € els 2 dies de mercat_|
-|_Parades de mercat i beure : 108€ els 2 dies de mercat_|
-|_Pin Vilamagore: 1 euro_|
-|<br>_Aprovat el  28 de maig de 2018_|
-|_SARSUELA : per cada representació de la Temporada de Sarsuela_|
-|<br>_Venda anticipada, de 10 EUR per persona_|
-|_Venda en taquilla el mateix dia activitat, 12 EUR_|
-|<br>_Aprovat el  9 octubre 2017_|
-|<br>_FESTA MAJOR i FESTES POPULARS:_<br>|
-|_Tiquet dinar popular aplec de Sant Elies: 8 euros_|
-|_Mocador festa major: 1 euro_|
-|_Samarreta festa major: 3 euros_|
-|_Aprovat el 13-07-2015_|
-|_Aprovat 24-04-2017_|
+Si
+
+Ajuntament de Sant Pere de Vilamajor
+
+ANNEXOS: TARIFES PREUS PÚBLICS
+
+1.- GENERAL:
+el III III) Pin escut ajuntament: 2 euros
+el III III) Bosses de brossa verda (paquet de 10): 8 euros
+
+el LI Bosses de brossa verda (paquet de 20): 6 euros
+
+2.- CULTURA
+
+a) —VILAMAGORE MEDIEVAL
+
+el LI Parades de productes d'artesania 59,50 € els 2 dies de mercat
+el LIC Parades de mercat i beure : 108€ els 2 dies de mercat
+el III) Pin Vilamagore: 1 euro
+
+Aprovat el 28 de maig de 2016
+
+SARSUELA : per cada representació de la Temporada de Sarsuela
+
+el III Venda anticipada, de 10 EUR per persona
+
+JI Venda en taquilla el mateix dia activitat, 12 EUR
+
+Aprovat el 9 octubre 2017
+
+FESTA MAJOR i FESTES POPULARS:
+
+el LL) Tiquet dinar popular aplec de Sant Elies: 8 euros
+el III Mocador festa major: 1 euro
+el LIC Samarreta festa major: 8 euros
+
+Aprovat el 13-07-2015
+
+Aprovat 24-04-2017
+
+BELLA RR DES PLE raro
+
+Codi Validació: NHXP7HG3R7S5JD5VVRLHFELYVCH J Verificació: https://vilamajor.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 24 de 30
 
 <!-- pàgina 25 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+he De get
 
-|_3.- CENTRE  D’ESTUDIS_|
-|---|
+Si
 
+Ajuntament de Sant Pere de Vilamajor
 
-|_Punt de llibre: 2 euros_|
-|---|
+3.- CENTRE D'ESTUDIS
 
+el III) Punt de llibre: 2 euros
 
-|_Quadern de Vilamajor 1: 9 euros_|
-|---|
+el III Quadern de Vilamajor 1: 9 euros
+el III Quadern de Vilamajor 2: 9 euros
+el LIC Quadern de Vilamajor 8: 9 euros
+el LIC Quadern de Vilamajor 4: 9 euros
+el LIC Quadern de Vilamajor 5: 9 euros
+el III Quadern de Vilamajor 6: 9 euros
+el LIC Quadern de Vilamajor 7: 9 euros
+el LIC Quadern de Vilamajor 8: 9 euros
 
+el III Quadern de Vilamajor 9: 9 euros
 
-|_Quadern de Vilamajor 2: 9 euros_|
-|---|
+el LIC Quadern de Vilamajor 10: 15 euros
+el LIC Quadernet de Vilamajor 1: 8 euros
+el LIC Quadernet de Vilamajor 2: 8 euros
+el LI Quadernet de Vilamajor 3: 8 euros
+el LIC Quadernet de Vilamajor 4: 8 euros
+el III DVD Evolució d'un poble: 6 euros
+el LL DVD La Guerra Civil: 6 euros
 
+Aprovat el 14-09-2015
+Aprovat el 25-06-2018
 
-|_Quadern de Vilamajor 3: 9 euros_|
-|---|
+4.- PISCINA CAN RAM
 
+preus públics de les seguents modalitats d'abonaments:
 
-|_Quadern de Vilamajor 4: 9 euros_|
-|---|
+Abonament 10 entrades
 
+INFANTIL ADULT S/ES VUBILATS/DES
 
-|_Quadern de Vilamajor 5: 9 euros_|
-|---|
+(de / a 183 anys) (de 14 a 64 anys) i PENSIONISTES
+Entrada diària 2,00 € 3,50 € 2,00 €
 
+15,00 € 25,00 € 15,00 €
 
-|_Quadern de Vilamajor 6: 9 euros_|
-|---|
+BELLA RR DES PLE raro
 
+Codi Validació: NHXP7HG3R7S5JD5VVRLHFELYVCH J Verificació: https://vilamajor.eadministracio.cat/
 
-|_Quadern de Vilamajor 7: 9 euros_|
-|---|
-
-
-|_Quadern de Vilamajor 8: 9 euros_|
-|---|
-
-
-|_Quadern de Vilamajor 9: 9 euros_|
-|---|
-
-
-|_Quadern de Vilamajor 10: 15 euros_|
-|---|
-
-
-|_Quadernet de Vilamajor 1: 3 euros_|
-|---|
-
-
-|_Quadernet de Vilamajor 2: 3 euros_|
-|---|
-
-
-|_Quadernet de Vilamajor 3: 3 euros_|
-|---|
-
-
-|_Quadernet de Vilamajor 4: 3 euros_|
-|---|
-
-
-|_DVD Evolució d’un poble: 6 euros_|
-|---|
-
-
-|_DVD La Guerra Civil: 6 euros_|
-|---|
-
-
-|_Aprovat el 14-09-2015_|
-|---|
-
-
-|_Aprovat el 25-06-2018_|
-|---|
-
-
-|_4.- PISCINA CAN RAM_|
-|---|
-
-
-|_preus públics de les següents modalitats d’abonaments:_|
-|---|
-
-
-||_INFANTIL_<br>_(de 7 a 13 anys)_|_ADULTS/ES_<br>_(de 14 a 64 anys)_|_JUBILATS/DES_<br>_i PENSIONISTES_|
-|---|---|---|---|
-|_Entrada diària_|_2,00 €_|_3,50 €_|_2,00 €_|
-|_Abonament 10 entrades_|_15,00 €_|_25,00 €_|_15,00 €_|
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 25 de 30
 
 <!-- pàgina 26 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+a mt
 
-|_Abonament mensual_<br>_Abonament temporada_|_20,00 €_<br>_35,00 €_|_35,00 €_<br>_60,00 €_|_20,00 €_<br>_35,00 €_|
-|---|---|---|---|
+Si
 
+Ajuntament de Sant Pere de Vilamajor
 
-|_5.- ESCOLA BRESSOL PIT ROIG_|
-|---|
+Abonament mensual 20,00 € 95,00 € 20,00 €
+Abonament temporada 35,00 € 60,00 € 35,00 €
+5.- ESCOLA BRESSOL PIT ROIG
 
+el III Quota escolaritat de 8 a 12 i de 15 a 17 hores: 180 EUR / mensuals.
+Quota bonificada del 1596 153 €
 
-|_Quota escolaritat de 8 a 12 i de 15 a 17 hores: 180 EUR / mensuals._|
-|---|
+el III Quota escolaritat matins de 9 a 12: 146 EUR / mensuals.
 
+Quota bonificada del 1596 124 €
 
-|_Quota bonificada del 15%        153 €_|
-|---|
+el LL Quota mes de juliol de 9 a 12: 109 EUR/mensual.
 
+el LL Quota permanència de 17 a 18 h.: 20 EUR/mes.
 
-|_Quota escolaritat matins de 9 a 12: 146 EUR / mensuals._|
-|---|
+el LI Quota de permanència esporàdica. 6 €/dia
 
+el LL Quota Menjador : 148 €/mes
 
-|_Quota bonificada del 15%          124 €_|
-|---|
+el LL) Esporàdic Menjador 8€/dia
 
+el III) activitats de teatre a l'escola bressol Pit Roig en 8, 5€.per alumne
 
-|_Quota mes de juliol de 9 a 12: 109 EUR/mensual._|
-|---|
+bonificacions per condicions especials del 1526
 
+- L'existència de membres de la unitat familiar afectats per discapacitats psíquiques o físiques.
 
-|_Quota permanència de 17 a 18 h.: 20 EUR/mes._|
-|---|
+- Que es tracti d'una família nombrosa.
 
+- Que es tracti d'una família monoparental.
 
-|_Quota de permanència esporàdica. 6 €/dia_|
-|---|
+- Que coincideixin germans/anes al centre el mateix curs escolar.
+- Que siguin famílies que estan rebent assistència i seguiment dels Serveis Socials.
 
+La sol - licitud dels ajuts es podran sol-licitar a la direcció de l'escola bressol al llarg de tot el
 
-|_Quota Menjador :          148 €/mes_|
-|---|
+curs escolar i son aplicables a partir del mes segúent a la seva sol-licitud.
 
+BELLA RR DES PLE raro
 
-|_Esporàdic Menjador           8€/dia_|
-|---|
+Codi Validació: NHXP7HG3R7S5JD5VVRLHFELYVCH J Verificació: https://vilamajor.eadministracio.cat/
 
-
-|_activitats de teatre a l’escola bressol Pit Roig en 8,5€.per alumne_|
-|---|
-
-
-|_bonificacions per condicions especials del 15%_|
-|---|
-
-
-|_- L’existència de membres de la unitat familiar afectats per discapacitats psíquiques o físiques._|
-|---|
-
-
-- _Que es tracti d'una família nombrosa._ 
-
-- _Que es tracti d'una família monoparental._ 
-
-- _Que coincideixin germans/anes al centre el mateix curs escolar._ 
-
-- _Que siguin famílies que estan rebent assistència i seguiment dels Serveis   Socials._ 
-
-|_La sol_`・`_licitud dels ajuts es podran sol·licitar a la direcció de l'escola bressol al llarg de tot el_|
-|---|
-|_curs escolar i son aplicables a partir del mes següent a la seva sol·licitud._|
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 26 de 30
 
 <!-- pàgina 27 -->
 

@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2021/ef07cce7-0aa9-4f93-8d7e-08c9
 data: "2021"
 pdf: "https://media.seu-e.cat/acteca/823460009/2021/ef07cce7-0aa9-4f93-8d7e-08c95f365239/ACTA%20DEL%20PLE%202021-0007%2026%20de%20juliol%20de%202021.pdf"
 pagines: 42
-paraules: 19307
-extraccio: "text-natiu"
+paraules: 19320
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -396,102 +396,76 @@ Es proposa al Ple la incorporació a l’ordre del dia del següent punt: Expedi
 
 <!-- pàgina 6 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-|123/2005, de 14 de juny, que la desenvolupa.|
-|---|
+123/2005, de 14 de juny, que la desenvolupa.
 
+2.- Vist l'informe emès per part de la Secretaria-Interventora accidental en data 21 de juliol de
+2021 en relació a la normativa aplicable i el procediment a seguir.
 
-|2.- Vist l’informe emès per part de la Secretaria-Interventora accidental en data 21 de juliol de|
-|---|
-|2021 en relació a la normativa aplicable i el procediment a seguir.|
+3.- Vist el contingut del conveni a subscriure amb l'ajuntament de Sant Esteve de Palautordera
+i que es transcriu a continuació:
 
+"COMPAREIXEN:
 
-|3.- Vist el contingut del conveni a subscriure amb l’ajuntament de Sant Esteve de Palautordera<br>i que es transcriu a continuació:|
-|---|
+Per una banda,
 
+La Sra. Pamela Isús Sauri, alcaldessa de l'ajuntament de Sant Pere de Vilamajor, assistida de
+la Sra. Marisa Magen Campo, Secretària accidental de la Corporació.
 
-|“**COMPAREIXEN:**|
-|---|
+Per l'altra banda,
 
+El Sr. Daniel Fernàndez Fuster, alcalde de l'ajuntament de Sant Esteve de Palautordera,
+assistida de la Sra. Ana Mochales Collado, Secretària de la Corporació.
 
-|_Per una banda,_|
-|---|
+Tot seguit, els compareixents
 
+EXPOSEN:
 
-|_La Sra. Pamela Isús Sauri, alcaldessa de l’ajuntament de Sant Pere de Vilamajor, assistida de_|
-|---|
-|_la Sra. Marisa Magen Campo, Secretària accidental de la Corporació._|
-|_Per l’altra banda,_|
+L- Que els termes municipals de Sant Pere de Vilamajor i Sant Esteve de Palautordera són
+colindants, restant la zona coneguda amb el nom de Refugis del Montseny a cavall entre els
+dos termes municipals a l'est de Sant Pere de Vilamajor i al nord-oest de Sant Esteve de
+Palautordera.
 
+Il.- Que en data 19 de desembre de 2019 es va aprovar el document anomenat "Pla de
+Prevenció d'incendis forestals a la zona de Refugis del Montseny" (en endavant PPU), redactat
+per part de la Diputació de Barcelona atesa l'assistència tècnica requerida per l'ajuntament de
+Sant Pere de Vilamajor.
 
-|_El Sr. Daniel Fernández Fuster, alcalde_|_de l’ajuntament de Sant Esteve de Palautordera,_|
-|---|---|
-|_assistida de la Sra. Ana Mochales Collado,_|_Secretària de la Corporació._|
-|_Tot seguit, els compareixents_||
+En el document esmentat es preveuen les actuacions que s'haurien de dur a terme en la zona
+d'habitatges disseminats de Refugis de Montseny per tal de donar compliment a l'obligació
+legal de prevenció d'incendis descrits en l'apartat a) de l'article 3.1 de la Llei 5/2003,
+consistents en assegurar l'existència duna franja exterior de protecció d'almenys vint-i-cinc
+metres d'amplada al voltant de l'edificació, lliure de vegetació seca i amb la massa arbòria
+aclarida que compleixi les característiques que s'estableixin en el Decret 123/2005, de 14 de
+juny.
 
+II.- Que es preveu que les despeses per la realització d'aquesta actuació provisionalment
+ascendiran a la quantia de 67.9/9,36 euros (amb 2129 IVA), corresponents 61./99,42 euros
+als treballs a executar i 6. 179,94 euros al cost de la direcció facultativa.
 
-|**EXPOSEN:**|
-|---|
+IV.- Que en data 4 de març de 2021 es va sol'licitar el recurs anomenat "Prevenció d'incendis
+forestals: Obertura de franges/parcel:les d'urbanitzacions i nuclis de població" amb les
+segúents dades:
 
+e Pla de mandat: 2020-2023
+e Convocatòria: Catàleg 2021-2023: Xarxa de Governs Locals 2021
 
-|_I.- Que els termes municipals de Sant Pere de Vilamajor i Sant Esteve de Palautordera són_<br>_colindants, restant la zona coneguda amb el nom de Refugis del Montseny a cavall entre els_|
-|---|
-|_dos termes municipals a l’est de Sant Pere de Vilamajor i al nord-oest de Sant Esteve de_<br>_Palautordera._|
+e Recurs: Prevenció incendis forestals: Obertura de franges/parcel-les d'urbanitzacions i
+nuclis de població
 
+e Actuació: Refugis del Montseny
+e Codificació: 21/Y/308133
+e Import sol-licitat: 64.578,59.- €
 
-|_II.- Que en data 19 de desembre de 2019 es va aprovar el document anomenat “Pla de_|
-|---|
-|_Prevenció d’incendis forestals a la zona de Refugis del Montseny” (en endavant PPU), redactat_|
-|_per part de la Diputació de Barcelona atesa l’assistència tècnica requerida per l’ajuntament de_|
-|_Sant Pere de Vilamajor._|
+En sessió de 27 de maig de 2021 es va adoptar per part de la Diputació de Barcelona la
+Resolució parcial del procediment de concessió d'ajuts econòmics en règim de concurrència
 
+BÚERELAMEEAEAARAELAM LI EA DE EE
 
-|_En el document esmentat es preveuen les actuacions que s’haurien de dur a terme en la zona_<br>_d’habitatges disseminats de Refugis de Montseny per tal de donar compliment a l’obligació_|
-|---|
-|_legal de prevenció d’incendis descrits en l’apartat a) de l’article 3.1 de la Llei 5/2003,_<br>_consistents en assegurar l’existència duna franja exterior de protecció d’almenys vint-i-cinc_<br>_metres d’amplada al voltant de l’edificació, lliure de vegetació seca i amb la massa arbòria_|
-|_aclarida que compleixi les característiques que s’estableixin en el Decret 123/2005, de 14 de_|
-|_juny._|
+Codi Validació: SAVVEA4NRLNLFGVVPEGLPS5HSSG6 J Verificació: https://vilamajor.eadministracio.cat/
 
-
-|_III.- Que es preveu que les despeses per la realització d’aquesta actuació provisionalment_|
-|---|
-|_ascendiran a la quantia de 67.979,36 euros (amb 21% IVA), corresponents 61.799,42 euros_|
-|_als treballs a executar i 6.179,94 euros al cost de la direcció facultativa._|
-
-
-|_IV.- Que en data 4 de març de 2021 es va sol·licitar el recurs anomenat “Prevenció d’incendis_|
-|---|
-|_forestals: Obertura de franges/parcel·les d’urbanitzacions i nuclis de població” amb les_<br>_següents dades:_|
-
-
-| _Pla de mandat: 2020-2023_|
-|---|
-
-
-| _Convocatòria: Catàleg 2021-2023: Xarxa de Governs Locals 2021_|
-|---|
-
-
-| _Recurs: Prevenció incendis forestals: Obertura de franges/parcel·les d'urbanitzacions i_<br>_nuclis de població_|
-|---|
-
-
-| _Actuació:_**Refugis del Montseny**|
-|---|
-
-
-| _Codificació: 21/Y/308133_|
-|---|
-
-
-| _Import sol·licitat: 64.578,59.- €_|
-|---|
-
-
-|_En sessió de 27 de maig de 2021 es va adoptar per part de la Diputació de Barcelona la_|
-|---|
-|_Resolució parcial del procediment de concessió d'ajuts econòmics en règim de concurrència_|
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 6 de 42
 
 <!-- pàgina 7 -->
 

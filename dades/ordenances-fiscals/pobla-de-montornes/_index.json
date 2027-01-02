@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/poblademontornes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2027-01-02",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 51,
+  "pagines": 52,
   "publicacions": 15,
-  "publicacions_text": 14,
-  "amb_text": 14
+  "publicacions_text": 15,
+  "amb_text": 15
  },
  "exercicis": [
   2025,
@@ -458,16 +458,16 @@
    "data": "2025-12-16",
    "url": "https://www.dipta.cat/bopt/web/anunci/353831",
    "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/353831",
-   "fitxer": null,
+   "fitxer": "documents/OF-2025-0f3c70.md",
    "pagines": 4,
-   "paraules": 923,
+   "paraules": 1365,
    "sha256": "52b986ea046cdb67",
-   "extraccio": "text-natiu",
-   "estat": "pendent-ocr",
-   "error": "Passada ràpida: 1 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 4 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": 3,
+   "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/20350224",
    "revisat_obsolet": null,
@@ -475,10 +475,10 @@
     "codis": [
      "TX-ESPORTS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-titol",
     "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "anunci",
+    "confianca": 1.0,
+    "contingut": "annex",
     "numeros": {
      "TX-ESPORTS": [
       "17"

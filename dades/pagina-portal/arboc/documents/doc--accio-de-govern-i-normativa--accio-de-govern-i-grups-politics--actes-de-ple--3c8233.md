@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2011/e9b460c3-f25c-4010-aab4-623
 data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2011/e9b460c3-f25c-4010-aab4-623d108c80e6/8%20acta%20Ple%208-11%20de%2028-07-11.pdf"
 pagines: 31
-paraules: 10178
-extraccio: "text-natiu"
+paraules: 13078
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -765,4 +765,320 @@ Comprovades les tarifes regulades a l ’Ordenança fiscal número 13 reguladora
 Vist l ’ informe de Secretaria- Intervenció de data 15 de juliol de 2011 i l’estudi econòmic confeccionats de la mateixa data. 
 
 D ’acord amb els articles 15 i 17 del Reial Decret Legislatiu 2/2004, de 5 de març, pel qual s’ aprova el Text Refós de la Llei reguladora de les Hisendes Locals, en els quals es regulen els procediments de modificació de les Ordenances i article 114.2.j) del Decret Legislatiu 2/2003, de 28 d’ abril, pel s ’ aprova el T t fó d l Ll i i i l i d è i l l d C t l
+
+<!-- pàgina 26 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+El Sr. Alcalde, explica que van parlar amb els membres del Consell Escolar el juliol per veure si estaven
+conformes amb els nous trams, donant els percentatges d'augment de cada tarifa, i que van estar-hi
+d'acord.
+
+Els trams són els seguents:
+
+Pels no empadronats a l'Arboç:
+
+- de O a 1 any, 9,05 96
+- de 1 a 2 anys, 6,31 20
+- de 2 a 3 anys, 3,60 20
+
+Pels empadonats a l'Arboç:
+
+- de O a 1 any, 8,04 96
+- de 1 a 2 anys, 5,10 20
+- de 2 a 3 anys, 2,90 20
+
+El Sr. Ribé posa de manifest que es puja més que l'IPC, ( del 3,6 20). Tot el contrari del que feia
+l'oposició, que no acceptàveu pujar ni tan sols l'IPC.
+
+Per la Sra. Cecilia es pregunta quina proporció de dèficit hi havia.
+Pel Sr. Alcalde es respon que no està clar, però que la previsió és de 20 inscripcions menys.
+
+El Sr. Plana, diu que s'abstindran, per no fer-ho com quan l'equip de govern estava a l'oposició, i al carrer
+tampoc, com la crítica de la reducció d'una professora el curs passat.
+
+El Sr. Alcalde posa de manifest que ells no s'havien posat en aquest tema.
+
+Sotmès el dictamen a votació, es aprovat amb quatre abstencions del grup municipal de CiU, dos vots
+en contra del grup municipal d'ERC, i set vots a favor, un de la regidora del grup municipal del PP i sis
+dels regidors del grup municipal del PSC, incloent-hi aquest el de l'Alcalde-President.
+
+15.- —EXP.NÚM. 20110562: SUBVENCIÓ PEL SERVEI D'ESCOLA BRESSOL
+
+Dictamen de la Comissió Informativa de data 26 de juliol de 2011, que es va emetre favorablement amb
+sis abstencions, quatre del grup municipal de CiU i dos del d'ERC, i set vots a favor, un de la regidora
+del PP i sis dels regidors del PSC, incloent-hi aquest el de l'Alcalde-President.
+
+Comprovades les tarifes regulades a l'Ordenança fiscal número 13 reguladora de la taxa per la prestació
+del servei d'Escola Bressol Municipal, aquesta Regidoria conjuntament amb la d'Ensenyament, creu
+convenint procedir a establir una subvenció del 17,590 de la taxa mensual als alumnes empadronats al
+municipi de l'Arboç amb una antiguitat mínima d'un any, per tal de facilitar l'accés a aquest servei al
+veinat i fomentar les mesures públiques adients per aconseguir una efectiva igualtat de gènere.
+
+Vist l'informe del Secretari-Interventor de data 15 de juliol de 2011 i l'estudi econòmic confeccionats de la
+mateixa data, als efectes dels costos del servei.
+
+o ——————LE—é— ne aa ala a a a lies AE AT al OO a ll ON ma EL ls a ar al La. ON TONA AN A dm AE la —— —é— —l—— mal sl és sn él
+
+<!-- pàgina 27 -->
+
+ES ser
+Ajuntament de l'Arboç VE ENEpES
+L acorda amp CIS artciES 150 I 1 QEl Real UECret LEgisialU Zd'4dUuUua, de DS de març, pel qual $ aprova Cl
+Text Refós de la Llei reguladora de les Hisendes Locals, en els quals es regulen els procediments de
+modificació de les Ordenances i article 114.2.j) del Decret Legislatiu 2/2003, de 28 d'abril, pel s'aprova el
+Text refós de la Llei municipal i de règim local de Catalunya.
+
+Com a consequència proposo al Ple de l'Ajuntament l'adopció del seguent acord:
+Primer.- Aprovar la subvenció del 17,520 de la taxa mensual de l'Escola Bressol als alumnes
+
+empadronats al municipi de l'Arboç amb una antiguitat mínima d'un any. Per tant, la quantia de la taxa
+quedarà de la seguent manera:
+
+- Taxa mensual tram de O a 1 any ..........................o.o.o.o.o.o.ooooo..oeeeueeeeeee.eee..eeeee 99,00 €
+- Taxa mensual tram d'1 a 2 anys........................oooueeeeeeeeeee L.QLeeLeLLLee ee 96,00 €
+- Taxa mensual tram de 2 a 3 anys..............................leeeeee. Leee...eeeeeaeeeieee 94,00 €
+- Taxa anual per matriculació ..........................o.o.e.u.......eeuaaa....eeeeaaaalalaeeeeaa 100,00 €
+- Taxa de permanència de 6 hores al mes i per franja horària.......... 10, /3 €/mes
+- Taxa de permanència a partir de / hores al mes i per franja horària 16,10 €/mes
+- Taxa de permanència esporàdiCS.............................eeeeeeeee...eeeeeeeeeeee 2,08 €/hora
+- Taxa servei de menjador (HIX)...............................llllleleeeeeeeee Lee 7,10 €/dia
+- Taxa servei de menjador (eventual)....................................o.o.o.o.o.o.ooo.ooeeee 8,60 €/dia"
+
+Segon.- Comunicar el present acord al Departament d'Intervenció als efectes escaients.
+
+Pel Sr. Alcalde es posa de manifest que s'ha passat de subvencionar el 17 90, el curs passat, al 17,5 26
+el proper curs 2011-2012.
+
+Sotmès el dictamen a votació s'aprova per unanimitat.
+
+16.- EXP.NÚM. 20110548: APROVACIÓ RECONEIXEMENT EXTRAJUDICIAL DE
+CREDITS
+
+Durant l'exercici 2010 es va realitzar el subministrament de material per un proveidor, degut a un error
+material la factura, emesa de forma legal, va ser arxivada sense la seva prèvia comptabilització, fet que
+dóna lloc a la iniciació d'un expedient de reconeixement extrajudicial de crèdit.
+
+Vist l'informe del Secretari-Interventor, de data 12 de juliol de 2011 i els articles 49 i 52.1 del Reial decret
+legislatiu 2/2004, de 5 de març, pel qual s'aprova el Text refós de la Llei reguladora de les hisendes
+locals, l'art. 47.2.I de la LBRL i 4.1.I de la Llei 3/2007 del contractes del Sector Públic.
+
+Proposo al Ple de l'Ajuntament, l'adopció dels seguents acords:
+
+Primer.- Aprovar el reconeixement extrajudicial de crèdit per import de 129,08€ segons el detall:
+
+Reconeixement extrajudicial de crèdit
+Any Proveidor (Concepte Import
+2010 Mlumini i i vidre Joan Papiol Material polisportiu 129,06
+
+Segon.- Comunicar el present acord al Departament d'Intervenció als efectes escaients.
+
+<!-- pàgina 28 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+Sotmès el dictamen a votació s'aprova per unanimitat.
+
+17.- EXP. 825/10. APROVACIÓ PROVISIONAL DEL PLA ESPECIAL D'ORDENACIÓ
+CONJUNT DE L'ESCOLA AGRARIA DE CAMP JOLIU.
+
+Dictamen de la Comissió Informativa de data 26 de juliol de 2011, que es va emetre favorablement per
+unanimitat.
+
+ANTECEDENTS
+
+En data 12 de març de 2010, la Comissió d'Urbanisme de Tarragona va aprovar definitivament el Pla
+d'Ordenació Urbanística Municipal el qual es va publicar al DOGC el 23 de novembre de 2010.
+
+La Junta de Govern Local, en sessió ordinària de data 5 de maig de 2011, ha aprovat inicialment el Pla
+Especial d'Ordenació del Conjunt de l'Escola Agrària Camp Joliu.
+
+L'aprovació inicial es va sotmetre a informació pública mitjançant la seva publicació al BOP núm.123 de
+25 de maig de 2011, al DOGC núm. 5888 de 27 de maig de 2011, al Diari de Tarragona de 23 de maig
+de 2011, al taulell d'anuncis de l'Ajuntament i a la vveb de l'Ajuntament, durant el termini de d'un mes.
+Passat aquest termini s'emet el certificat de la informació pública acreditant que no s'han presentat
+al-legacions.
+
+De forma paral-lela a la informació pública s'han sol-licitat els informes preceptius a:
+
+- Ministerio de Fomento Dirección General de Ferrocarriles.
+
+- ADIF
+
+- Generalitat de Catalunya Departament de Territori i Sostenibilitat
+
+- Generalitat de Catalunya Secretaria de Medi Ambient i Sostenibilitat
+
+- Generalitat de Catalunya Subdirecció General del patrimoni, arquitectònic, arqueològic i
+paleontològic.
+
+- Generalitat de Catalunya. Departament de Cultura.
+
+- Departament d'Agricultura, Ramadera, Pesca, Alimentació i Medi Natural.
+
+A data d'avui només s'han presentat els informes seguents:
+
+En data 22 de juny de 2011, RE-4571, s'ha rebut informe de l'ADIF de 17 de juny de 2011, al qual es
+fixen un seguit de prescripcions, i el mateix a l'informe del Ministerio de Fomento de 21 de juny de 2011,
+rebut en data 1 de juliol de 2011, RE-4725
+
+Per la resta d'informes sol-licitats s'ha complert el termini d'un mes que estableix l'art.86.5 del DL 1/2010,
+sense haver rebut desposta, podent-se per tant continuar amb la tramitació del procediment,
+
+En data 20 de juliol de 2011, RE-5035, l'Escola Agrària Camp Joliu ha presentat document de Pla
+Especial per l'aprovació provisional, que incorpora les prescripcions indicades en els informes del ADIF i
+del Ministeri de Foment.
+
+Vist l'informe de l'arquitecta municipal de data 20 de juliol de 2011, el qual conclou Il segient:
+
+"Per tot l'exposat s'informa FAVORABLEMENT el Pla Especial d'Ordenació del conjunt de l'escola
+agraria Camp Joliu, amb les condicions seguents:
+
+a a a a Pa La aa sia da a PEL a — a Or a La a EL ON a a a a a a ULL a Om a a és El
+
+<!-- pàgina 29 -->
+
+IE VEGUERIAPENEDÈS
+
+Ajuntament de l'Arboç MUNICIPI ADHERIT
+
+- L'emanar inrorme a Ia LIecció ceneral de FroteccIiÓ LIVII dC Ia vencraltat qe vamarunya.
+
+FONAMENTS DE DRET
+
+D'acord amb el que disposen els articles 66 i 6/7 del Decret legislatiu 1/2010, de 3 d'agost, pel qual
+s'aprova el Text refós de la Llei d'urbanisme (TRLUC) sobre supòsits de redacció de plans especials i
+l'article 85 apartats 1, 4, 5 i 6, del mateix text legal, sobre la seva tramitació.
+
+D'acord amb el que disposa l'article 80.b del Decret legislatiu 1/2010, de 3 d'agost, pel qual s'aprova el
+Text refós de la Llei d'urbanisme, l'aprovació definitiva del present pla especial urbanístic, que s'inclou
+dins de l'article 6/.1.a) de la mateixa llei, es competència de la Comissió Territorial d'Urbanisme.
+
+Vist l'art. 22.2.c) de la Llei //85, de 2 d'abril de bases de Règim Local,
+Per tot l'anteriorment exposat, es proposa al Ple de la Corporació l'aprovació dels seguents
+ACORDS:
+
+Primer.- Aprovar provisionalment el Pla Especial d'Ordenació del Conjunt de l'Escola Agrària Camp
+Joliu.
+
+Segon.- Condicionar l'aprovació provisional del present pla, a la sol-licitud d'informe a la Direcció
+General de Protecció Civil, de la Generalitat de Catalunya, per tal de donar compliment amb l'informe del
+Ministerio de Fomento de 21 de juny de 2011.
+
+Tercer.- Facultar a l'alcaldia per la validació del text refós i la seva tramesa a la Comissió Territorial
+d'Urbanisme de Tarragona per la seva aprovació definitiva, un cop complerta la condició de l'acord
+anterior.
+
+Quart.- Notificar el presenta cord als interessats.
+
+Sotmès el dictamen a votació s'aprova per unanimitat.
+
+18.--PRECS Il PREGUNTES
+
+Per la Sra. Cecilia es pregunta per la intenció del l'equip de govern sobre la circulació al c. R. de
+Casanova.
+
+Pel Sr. Alcalde es respon que es va fer una reunió amb els comerciants del c. Major per remprendre
+l'activitat dels comerços del centre, donat que se n'estant tancant alguns. Arran d'això s'està revisant el
+projecte amb els tècnics sobre la compatibilitat i incompatibilitat de tornar a l'antic cinturó del c. R.
+Casanova i c. Muralla, i que quan vagi a prendre una decisió ja s'informà o es farà una proposta que es
+pugui estudiar.
+
+La Sra. Cecilia manifesta que uns comerços tanquen i d'altres obren, i que potser no és l'únic factor que
+hi incideix. Pregunta també si es tinfran en compte les contribucions especials pagades pels veins.
+
+Al que el Sr. Alcalde respon que es tindran en compte tots els factors documentats i els acords presos.
+
+La Sra. Teresa Vallverdú manifesta que el problema que pugui tenir l'entorn de l'església és accedir a
+l'acarcament i això esta solucionat.
+
+<!-- pàgina 30 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+do ego et le a ee i a i a me
+
+La Sra. Cecilia diu que els cotxes passen pel carrer R. de Casanova molt ràpid, i pregunta que com es
+regula això
+
+Per part del Sr. Alcalde es posa de manifest que la Policia ja hi està pendent i que vol que quedi clar que
+ell no ha dit mai que no es multi en aquesta zona.
+
+El Sr. Ribé manifesta, pel que fa a la piscina descoberta, que en una contesta que se li fa es diu que
+s'estan confeccionant informes tècnics, i en una altra que és de règim de comunicació prèvia. Que ó bé
+és una cosa o n'és una altra, i vol saber a què s'han d'atenir per Saber per on moure's.
+
+El Sr. Alcalde respon que s'està confeccionant un informe dels tècnics municipals i un altre d'una
+empresa externa, i que tant la piscina pública com la privada han de complir la normativa i la compleixen.
+
+La Sra. Cecilia, pregunta si hi ha cobertura en cas que hi hagués un accident.
+
+El Sr. Alcalde respon que en el conveni hi ha una assegurança pel que fa a la seguretat estructural de
+l'edifici del col.legi, i per part de l'Ajuntament n'hi ha una altra de responsabilitat civil per l'activitat. Que
+s'ha fet una ampliació del Pla de la piscina coberta municipal a la descoberta, i està coberta pel mateix
+pla d'actuació que la coberta per SERAF.
+
+El Sr. Plana diu que cal mirar el Decret 95/2000, de 22 de febrer, del Departament de Sanitat, pel que es
+regulen les mesures que ha de complir una piscina pública, i que mirin també si compleixen els vestidors
+amb el que es demana aquí..
+
+El Sr. Ribé, pregunta si no s'ha fet cap acte lúdico-cultural, i que pel que es veutenen permís per a
+despatxar begudes alcohòliques, ja que no sembla prohibir-se.
+
+Al Sr. Alcalde respon que no se serveixen begudes alcohòliques en horari de piscina, i que semblava que
+volia fer una sèie d'activitats, com ball, cinema, ..., per la qual cosa s'havia de pagar al Col.legi
+Residència una fiança de 3.000 €, i com que l'Ajuntament no pot pagar fiances, l'havia de posar ella i va
+renunciar a les activitats.
+
+El Sr. Plana manifesta que aquesta senyora va parlar amb ell abans de les eleccions i també amb
+l'Enginyer, i va sortir l'esmentat Decret 95/2000, i algun altre documentament que se li van donar a la
+senyora i ja està, això ja no va continuar. Manifesta també que abans el conveni amb el Col.legi era
+gratuit a canvi de la utilització del poliesportiu, però ara a més se'ls hi cedeix l'ús de la piscina coberta,
+activitats, Cursos de natació als alumnes de l'escola, ..., tot això incrementant la despesa, només entrar a
+l'Ajuntament estan fent moltes despeses, en comptes de fer una pla de sanejament anticrisi.
+
+El Sr. Alcalde respon que el Col.legi en principi va demanar diners, però que com que l'Ajuntament no en
+té, es va arribar a una entesa, fent-se un conveni en el què a canvi d'utilitzar un trimestre la piscina, se'ls
+donava un trimestre per la utilització dels serveis de la piscina coberta, fins a un màxim de 2.800 €.
+Qualsevol activitat fora d'aquest marge, l'haurà d'assumir el propi Col.legi. S'hi inclou també que
+l'Ajuntament es farà càrrec del material del repicat del mur exterior del Col.legi que dóna a l'Hotel
+d'Entitats, i també de la mà d'obra que serà amb els treballadors del Pla d'Ocupació.
+
+També s'han inclòs els costos de SERAF com a ampliació del servei de la piscina coberta municipal.
+
+El Sr. Plana demana un pla de viabilitat econòmica de l'Ajuntament a l'Alcaldia, i diu que ho demanarà a
+cada Ple. S'han de fer molts sacrificis, i de moment hi ha escreix de despesa per la piscina descoberta
+d'uns 20.000 €. També demana la rescissió del contracte amb SERAF, que és molt gravós, i recolzaria
+l'equip de govern si es decantés per una gestió directa d'aquest servei.
+
+Al que el Sr. Alcalde li respon, que per què no ho ha fet quan estava al govern quan era l'Alcalde, que se
+
+<!-- pàgina 31 -->
+
+: lE , VEGUERIAPENEDÈ:
+Ajuntament de l'Arboç LL ADHERIT S
+
+sorprèn que li demani això, quan ja se sabia de fa temps que el servei de SERAF perd 300.000 €/anuals.
+
+Continua dient que de moment fa només un mes i mig que ha arribat a l'Alcaldia, que no ha tingut temps
+encara de fer un pla de viabilitat econòmica de l'Ajuntament .
+
+La Sra. Navarro pregunta què pensa fer l'equip de govern respecte el castell de foc d'aquesta Festa
+Major.
+
+El Sr. Alcalde respon que depèn en part de l'ICO. Si no es paga el que es deu a la pirotècnia no vendran
+els coets a l'Ajuntament. Despèn del conjunt de les despeses de la Festa Major.
+
+l no havent-hi més assumptes a tractar, s'aixeca la sessió, a indicació de l'alcaldia, i s'estén la present
+acta de la qual jo, el secretari-interventor, en dono fe.
+
+Davant meu,
+L'Alcalde
+Joan Sans i Freixas
+
+Secretari-Interventor
+Alfonso Suàrez Pliego
 
