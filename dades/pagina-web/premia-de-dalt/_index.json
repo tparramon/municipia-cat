@@ -129,21 +129,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 569,
+  "total": 571,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 569,
-  "documents_text": 557,
+  "documents": 571,
+  "documents_text": 559,
   "sense_text": 10,
   "errors": 1,
-  "paraules": 5078792,
+  "paraules": 5357463,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 13258
+  "pagines_pdf": 13698
  },
  "documents": [
   {
@@ -11594,8 +11594,49 @@
    "avisos": "S'ha fet OCR de 32 pagines i 6 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c16c8a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--900eea",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08230",
+   "titol": "Projecte ampliacio hivernacles",
+   "url": "https://www.premiadedalt.cat/ajuntament/normativa/planificacio-urbanistica/projecte-d2019ampliacio-d2019hivernacles-i-d2019instal-lacions-agricoles-marc-2023/projecte-ampliacio-hivernacles.pdf",
+   "data": "2023",
+   "pdf": "https://www.premiadedalt.cat/ajuntament/normativa/planificacio-urbanistica/projecte-d2019ampliacio-d2019hivernacles-i-d2019instal-lacions-agricoles-marc-2023/projecte-ampliacio-hivernacles.pdf",
+   "dins_de": "https://www.premiadedalt.cat/ajuntament/normativa/planificacio-urbanistica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 64363,
+   "pagines": 131,
+   "extraccio": "text-natiu",
+   "sha256": "7bfd2862e4337efd531cf0ead2bfbb5502f8ae3c3a869043beff3267ff604bd9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--900eea.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8dad49",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08230",
+   "titol": "2022_PROJ URB av Catalunya-C Conca Tremp-c Bergueda_Set_SIGNAT.11_compressed",
+   "url": "https://www.premiadedalt.cat/ajuntament/normativa/planificacio-urbanistica/projecte-d2019urbanitzacio-dels-carrers-bergueda-conca-de-tremp-i-avinguda-catalunya/2022_proj-urb-av-catalunya-c-conca-tremp-c-bergueda_set_signat-11_compressed.pdf",
+   "data": null,
+   "pdf": "https://www.premiadedalt.cat/ajuntament/normativa/planificacio-urbanistica/projecte-d2019urbanitzacio-dels-carrers-bergueda-conca-de-tremp-i-avinguda-catalunya/2022_proj-urb-av-catalunya-c-conca-tremp-c-bergueda_set_signat-11_compressed.pdf",
+   "dins_de": "https://www.premiadedalt.cat/ajuntament/normativa/planificacio-urbanistica",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 214308,
+   "pagines": 309,
+   "extraccio": "text-natiu",
+   "sha256": "7a41c287285749e47358cdc8d16c957d96b9c39e9e437406523e373b3750d32b",
+   "format": "pdf",
+   "avisos": "Document gran (309 pàgines, plànols o imatges): 56 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8dad49.md"
   }
  ],
- "pendents": 1748,
+ "pendents": 1746,
  "en_curs": true
 }
