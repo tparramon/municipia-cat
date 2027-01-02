@@ -1,0 +1,109 @@
+{
+ "municipi": {
+  "ine": "43092",
+  "nom": "Mont-roig del Camp",
+  "comarca": "Baix Camp",
+  "provincia": "Tarragona",
+  "web": "https://mont-roig.cat",
+  "slug_portal": "mont-roigdelcamp"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://mont-roig.cat/lajuntament/arees/urbanisme-i-territori/ordenacio-urbanistica-del-municipi/documents-vigents/poum/classificacio-urbanistica-del-sol/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://mont-roig.cat/lajuntament/arees/urbanisme-i-territori/ordenacio-urbanistica-del-municipi/documents-en-tramit/informacio-publica/planejament-urbanistic/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://mont-roig.cat/lajuntament/arees/urbanisme-i-territori/ordenacio-urbanistica-del-municipi/documents-en-tramit/informacio-publica/gestio-urbanistica/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://mont-roig.cat/lajuntament/arees/urbanisme-i-territori/ordenacio-urbanistica-del-municipi/documents-vigents/gestio-urbanistica/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://mont-roig.cat/lajuntament/arees/urbanisme-i-territori/ordenacio-urbanistica-del-municipi/documents-vigents/planejament-derivat/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://mont-roig.cat/lajuntament/arees/urbanisme-i-territori/ordenacio-urbanistica-del-municipi/"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://mont-roig.cat/lajuntament/arees/impuls-economic-ocupacio/ajuts-i-subvencions/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://mont-roig.cat/lajuntament/arees/urbanisme-i-territori/normativa-facil/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern",
+    "url": "https://mont-roig.cat/lajuntament/organs-de-representacio/junta-de-govern-local/actes-juntes-govern-local/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://mont-roig.cat/lajuntament/arees/urbanisme-i-territori/"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals",
+    "url": "https://mont-roig.cat/lajuntament/organs-de-representacio/grups-municipals/"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://mont-roig.cat/lajuntament/organs-de-representacio/informacio-carrecs-electes/"
+   }
+  ]
+ },
+ "revisat": "2027-01-02",
+ "motor": "6",
+ "resum": {
+  "total": 1,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 1,
+  "documents_text": 0,
+  "sense_text": 1,
+  "errors": 0,
+  "paraules": 0,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 0
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0f8c08",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "43092",
+   "titol": "Plànol A8",
+   "url": "http://mont-roig.cat/wp-content/uploads/A8.pdf",
+   "data": null,
+   "pdf": "http://mont-roig.cat/wp-content/uploads/A8.pdf",
+   "dins_de": "https://mont-roig.cat/lajuntament/arees/urbanisme-i-territori/ordenacio-urbanistica-del-municipi/documents-vigents/poum/classificacio-urbanistica-del-sol/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 0,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "47e926f884a3f87d5ec3b554d672554739db07d03dce7dae14f01df8b16aa8f4",
+   "format": "pdf",
+   "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "sense-text",
+   "motiu": "El document no te text llegible ni per OCR."
+  }
+ ],
+ "pendents": 766,
+ "en_curs": true
+}
