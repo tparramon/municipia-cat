@@ -1,0 +1,146 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--d4e16e"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "25232"
+titol: "B25584772_2010_BALANÇ"
+url: "https://torressegre.eadministracio.cat/preview-document/148a6f3c-b75e-4770-b9cf-eea74ec98f38"
+pdf: "https://torressegre.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJlz42K8I4w5wFmEgcYVCJYFyyqvkw3jL0DOxEtGV1iKwRqIsh-XOHlyfsWjGwWU-z2xBcahb6P1Bdm4H3A-xDMw5Sd-H4QxEWo8jrZ33WpFDoe6_RqX2npLHGxM0-zNYqTpPyy_m-NW15BPz5Q5tkvM.pdf"
+pagines: 4
+paraules: 847
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **Balance de Situación** 
+
+|91006 -<br>**Empresa**<br>**Observaciones**|PROSERTORRES, SLU|**Página**<br>**Fecha listado**<br>**Período**|1<br>15/06/2011<br>De Enero a Diciembre|
+|---|---|---|---|
+||**A C T I V O**|**2010**||
+|**A) ACTIVO NO C**|**ORRIENTE**|**25.828,55**||
+|II. Inmovilizado|material|9.645,93||
+|211|CONSTRUCCIONES|9.888,80||
+|21100001|ASCENSOR HIDRAULIC|6.352,50||
+|21100002|RETOLS  LOGOTIPO AJUNTAMENT TO|420,00||
+|21100003|ESTRUCTURA METALICA|3.116,30||
+|281|AMORT. ACUM. INMOV. MATERIAL|-242,87||
+|28110001|AMORT.ACUMUL.ASCENSOR HIDRAU|-161,34||
+|28110002|AMORT.ACUMUL.RETOLS AJUNTAME|-9,56||
+|28110003|AMORT.ACUMUL.ESTRUCTURA META|-71,97||
+|IV. Inversiones|en empresas del grupo|911,76||
+|242|CRÉDITOS LP A PARTES VINCULAD.|911,76||
+|24240000|CRÉDITOS  HABITATGES TORRES SE|911,76||
+|V. Inversiones|financieras a largo plazo|5.310,00||
+|265|DEPÓSITOS CONSTITUIDOS A LARGO|5.310,00||
+|26500000|DEPÓSITOS CONSTITUIDOS A LARGO|5.310,00||
+|VI. Activos por|Impuesto diferido|9.960,86||
+|474|ACTIVOS POR IMPUESTO DIFERIDO|9.960,86||
+|47450000|IMPUEST.BENEF.ANTICI.COMP.PERD|9.960,86||
+|**B) ACTIVO COR**|**RIENTE**|**62.931,15**||
+|III. Deudores co|merciales y otras cuentas a cob.|61.940,05||
+|1. Clientes ve|ntas y prestación de servicios|58.924,42||
+|b) Cltes.ve|ntas y prestación servicios CP|58.924,42||
+|430|CLIENTES|58.924,42||
+|43008900|AJUNT.TORRES DE SEGRE|58.924,42||
+|3. Otros deud|ores|3.015,63||
+|440|DEUDORES|-1.840,92||
+|44000999|FRES.PENDENTS DE REBRE|-1.840,92||
+|470|HP, DEUDORA DIVERSOS CONCEPTOS|4.856,55||
+|47000000|H.P. DEUDORA POR IVA|4.856,41||
+|47090000|HACIEND.PUBL.DEUD.DEVOL.IMPUES|0,14||
+|VII. Efectivo y o|tros activos líquidos equival.|991,10||
+|572|BCOS E INS.CRÉD. C/C VIS.,EURO|991,10||
+|57200001|LA CAIXA 0200092865|991,10||
+
+<!-- pàgina 2 -->
+
+# **Balance de Situación** 
+
+|91006 - PROSERTORRES, SLU<br>**Empresa**|<br>**Página**|2|
+|---|---|---|
+||**Fecha listado**|15/06/2011|
+|**Observaciones**|**Período**|De Enero a Diciembre|
+|**A C T I V O**|**2010**||
+
+
+**T O T A L   A C T I V O** 
+
+**88.759,70**
+
+<!-- pàgina 3 -->
+
+# **Balance de Situación** 
+
+|91006 -<br>**Empresa**<br>**Observaciones**|PROSERTORRES, SLU|**Página**<br>**Fecha listado**<br>**Período**|3<br>15/06/2011<br>De Enero a Diciembre|
+|---|---|---|---|
+||**P A S I V O**|**2010**||
+|**A) PATRIMONIO**|**NETO**|**-27.022,56**||
+|A-1) Fondos pro|pios|-27.022,56||
+|I. Capital||3.010,00||
+|1. Capital esc|riturado|3.010,00||
+|100|CAPITAL SOCIAL|3.010,00||
+|10000000|CAPITAL ORDINARIO|3.010,00||
+|V. Resultados|de ejercicios anteriores|-32.826,69||
+|121|RDOS NEGATIVOS EJS. ANTERIORES|-32.826,69||
+|12100000|RESULTADOS NEGAT. EJERC. ANTER|-21.979,68||
+|12100700|RESULTADO NEGATIVO EJE. 2007|-1.378,98||
+|12100800|RESULTADO NEGATIVO 2008|-1.358,42||
+|12100900|RESULTADO NEGATIVO 2009|-8.109,61||
+|VII. Resultado d|el ejercicio|2.794,13||
+|**C) PASIVO COR**|**RIENTE**|**115.782,26**||
+|III. Deudas a co|rto plazo|1.222,02||
+|3. Otras deud|as a corto plazo|1.222,02||
+|551|CTA CORRIENTE SOC. Y ADMINIST.|222,02||
+|55100000|CUENTA CORRIENT.SOCIOS Y ADMIN|222,02||
+|555|PARTIDAS PENDIENTES DE APLICAC|1.000,00||
+|55500000|PARTIDAS PENDIENTES DE APLICAC|1.000,00||
+|V. Acreedores|comerc. y otras cuentas a pagar|114.560,24||
+|1. Proveedor|es|53.600,64||
+|b) Proveed|ores a corto plazo|53.600,64||
+|400|PROVEEDORES|53.600,64||
+|40000536|HIDRO LLEIDA, S.A.|1.883,72||
+|40001385|ELECTRICITAT AIXALA SA|14.502,58||
+|40003028|APLICACIONS BERSA, SA|17.638,64||
+|40003455|F.E.BENAVENT, SL|71,61||
+|40004496|VIVEROS VALLS SL|1.101,60||
+|40005474|QUILEZ BARO, AURELI|5.435,85||
+|40006238|INDUSTRIAL BREINCO, SA|5.351,70||
+|40006970|EQUIP SOSTRE SL.|3.951,06||
+|40007134|FERRETERIA ALBERTO SOLER, SA|502,40||
+|40007529|FUNDICIO DUCTIL BENITO SL|240,01||
+|40007981|TRANSPORT I EXCAVACIONS BARRA|1.984,11||
+|40008934|SIGNUM NORDEST SL.|885,68||
+|40009617|COMERCIAL DE MAQUINARIA MORILL|51,68||
+
+<!-- pàgina 4 -->
+
+# **Balance de Situación** 
+
+|91006 -<br>**Empresa**<br>**Observaciones**|PROSERTORRES, SLU|**Página**<br>**Fecha listado**<br>**Período**|4<br>15/06/2011<br>De Enero a Diciembre|
+|---|---|---|---|
+||**P A S I V O**|**2010**||
+|2. Otros acre|edores|60.959,60||
+|410|ACREEDORES POR PRESTACIONES DE|38.436,20||
+|41000192|PROMOTORA MEDITERRANEA 2 SA|7.005,97||
+|41001130|MONTESA JARQUE,AMPARO|-292,69||
+|41004860|FERRETERIA I REGS LLORENS SL|217,25||
+|41004970|PRADOS-MARMOL SCP|9,11||
+|41005562|AGRARIA VERGE CARRASUMADA|35,60||
+|41006136|SAINT GOBAIN DISTRIB. CONSTRUC|2.834,73||
+|41007145|MENDEZ TORRENTO,JORDI MANEL|1.829,12||
+|41008424|ROSICH ROMEU CARMEN|-17,00||
+|41008465|CONTAGEST SA|-564,14||
+|41008469|MALLOL I FIGUERA RAMON|20.899,03||
+|41008766|ALCARRAS CIAL.PER A LA CONSTRU|469,64||
+|41008790|GINE QUINTANA, JOSEP M.|224,29||
+|41008906|PANADES CARDO, RAMON|272,58||
+|41009039|FERRETERIA  XAVIER MAS SLU|59,64||
+|41009401|BARRANCO MESALLES MIQUEL|5.453,07||
+|438|ANTICIPOS DE CLIENTES|22.500,00||
+|43800000|ANTICIPOS DE CLIENTES|22.500,00||
+|475|HP, ACREED. CONCEPTOS FISCALES|23,40||
+|47510000|RETENCIONES PRACTICADAS|23,40||
+|**T O T A L   PAT**|**RIMONIO NETO Y PASIVO**|**88.759,70**||
+

@@ -14,21 +14,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 445,
+  "total": 447,
   "pagines": 135,
   "pagines_text": 50,
-  "documents": 310,
-  "documents_text": 303,
+  "documents": 312,
+  "documents_text": 305,
   "sense_text": 85,
   "errors": 0,
-  "paraules": 3089538,
+  "paraules": 3141824,
   "actualitzat": "2027-01-02",
   "seccions_amb_data": 45,
   "seccions_antigues": 4,
   "actualitzat_propi": "2025-09-02",
   "seccions_propies_amb_data": 9,
   "actualitzat_extern": "2027-01-02",
-  "pagines_pdf": 8528
+  "pagines_pdf": 8668
  },
  "documents": [
   {
@@ -9010,8 +9010,46 @@
    "avisos": "138 de 138 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--c04cc4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aefa6f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43074",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4307480001/2017/9d169e9a-1c56-47bf-8acc-1cbf2ab79312/3.%20Ple%2027.06.2017.pdf",
+   "data": "2017",
+   "pdf": "https://media.seu-e.cat/acteca/4307480001/2017/9d169e9a-1c56-47bf-8acc-1cbf2ab79312/3.%20Ple%2027.06.2017.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 15820,
+   "pagines": 40,
+   "extraccio": "ocr",
+   "sha256": "f15a5bc1f947d17114eaa20288a7d74da0e8c5791d7cc32b0e2e4cd679260643",
+   "format": "pdf",
+   "avisos": "40 de 40 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--aefa6f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--332d47",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43074",
+   "titol": "enllaç",
+   "url": "https://media.seu-e.cat/acteca/4307480001/2017/55fa1593-dde6-4322-aa40-22ddf2ac42fe/4.%20Ple%2009.10.2017.pdf",
+   "data": "2017",
+   "pdf": "https://media.seu-e.cat/acteca/4307480001/2017/55fa1593-dde6-4322-aa40-22ddf2ac42fe/4.%20Ple%2009.10.2017.pdf",
+   "dins_de": "pagina--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple",
+   "paraules": 36466,
+   "pagines": 100,
+   "extraccio": "mixt",
+   "sha256": "db4bd87bf0b6d0cda80f77cf072c98b9151761a3651ac5bdd1df714eaa85ecf0",
+   "format": "pdf",
+   "avisos": "99 de 100 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--332d47.md"
   }
  ],
- "pendents": 961,
+ "pendents": 959,
  "en_curs": true
 }
