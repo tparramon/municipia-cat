@@ -1,0 +1,757 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e6acd8"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "43092"
+titol: "Acta_2a_Tribunal_qualificador_20-places-cos-admin-QUALIFICACIONS"
+url: "https://mont-roig.cat/wp-content/uploads/Acta_2a_Tribunal_qualificador_20-places-cos-admin-QUALIFICACIONS.pdf"
+data: "2026-07-02"
+pdf: "https://mont-roig.cat/wp-content/uploads/Acta_2a_Tribunal_qualificador_20-places-cos-admin-QUALIFICACIONS.pdf"
+pagines: 22
+paraules: 4450
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+PROCÉS SELECTIU PER A LA CONVOCATÒRIA, PEL SISTEMA DE CONCURSOPOSICIÓ, DE 20 PLACES DE PERSONAL FUNCIONARI DEL COS ADMINISTRATIU, ESCALA D’ADMINISTRACIÓ GENERAL, SUBESCALA ADMINISTRATIVA, GRUP C, SUBGRUP C1, DE L’AJUNTAMENT DE MONT-ROIG DEL CAMP, DE LES QUALS 2 ES RESERVEN AL TORN DE PERSONES AMB DISCAPACITAT, I CONSTITUCIÓ D’UNA BORSA DE TREBALL 
+
+# <u>ACTA  DEL TRIBUNAL</u> 
+
+
+_Dades de l’acte_ 
+
+|_Lloc_|**Poliesportiu de Mont-roig del Camp i sala de reunions de**<br>**l’Ajuntament de Mont-roig del Camp**|
+|---|---|
+|_Data_|**30 de juny de 2026**|
+|_Hora d’inici_|**8:00**|
+|_Hora acabament_|**15:00**|
+
+
+_Procés selectiu_ 
+
+|_Plaça_|**20 places de personal funcionari del cos administratiu**|
+|---|---|
+|_Subgrup_|**C1**|
+|_Sistema_|**Concurs – oposició**|
+|_Convocatòria_|**Decret d’Alcaldia número 2026-2397 de 4 de maig de 2026**|
+
+
+# _Tribunal assistent_ 
+
+Mar Amorós Mas, que actua com a presidenta titular. Ana Maria Alonso Bartolomé, que actua com a secretària titular. Pablo Cervera Belmar, que actua com a vocal titular, representant de l’Administració local. 
+
+Patrícia Serrat Barrallo, que actua com a vocal titular, representant de l’Administració local. 
+
+Maria Altadill Pallejà, que actua com a vocal suplent, representant de l’EAPC. 
+
+A Mont-roig del Camp, el dia 30 de juny a les 8:00 hores, es reuneix el Tribunal qualificador designat per dur a terme el primer exercici de la fase d’oposició del procés selectiu de 20 places de personal funcionari del cos administratiu, subgrup C1, la prova tipus test. 
+
+Pel que fa al primer exercici: _Prova teòrica - tipus test_ , segons les Bases específiques: 
+
+_Consistirà a contestar un qüestionari de 40 preguntes tipus test relatives al temari de l’Annex I, amb quatre respostes alternatives, de les quals només una és correcta, en un temps màxim d’1 hora._
+
+<!-- pàgina 2 -->
+
+**_La puntuació serà de 0 a 60 punts_** _, sent necessari obtenir un mínim de 30 punts per a superar la prova, que té caràcter eliminatori._ 
+
+_La valoració es realitzarà segons el següent barem:_ 
+
+- _Cada pregunta encertada suma 1,5 punts._ 
+
+- _Cada resposta errònia resta 0,50 punts._ 
+
+- _Les preguntes no contestades: no resten, ni puntuen._ 
+
+# **ASSISTÈNCIA DE LES PERSONES ASPIRANTS AL PRIMER EXERCICI - TEST** 
+
+# **TORN LLIURE** 
+
+|DNI/NIE|COGNOMS I NOM|ASSISTÈNCIA|
+|---|---|---|
+|3971*****|ACOSTA HUGUET, EUGENIA MERCEDES|SÍ|
+|3991*****|AGREDANO BONET, ANDREU|SÍ|
+|3995*****|AGUDO MARTINEZ, GERVASIO|SÍ|
+|4606*****|AGUILAR PINAR, MARIA JESÚS|SÍ|
+|3990*****|AGUILO PUJALS, ANNA|SÍ|
+|3972*****|ALASTRUE MONNE, GEMA|SÍ|
+|3989*****|ALCON DOMENECH, XAVIER|SÍ|
+|3814*****|ALPUENTE ROCA, MARIA|SÍ|
+|3973*****|ALTAMIRANO RODRIGUEZ, HUGO|SÍ|
+|7779*****|AMAT LAZARO, DAVID|SÍ|
+|3991*****|ANGLES DE FUENTES, EUGENIA|SÍ|
+|3987*****|ANTON BLASCO, ALICIA|SÍ|
+|3992*****|ARBÓ FERRÉ, NÚRIA|SÍ|
+|2441*****|ARENAS PUJOL, ALEX|SÍ|
+|3947*****|ARQUES ABIAN, MONTSERRAT|SÍ|
+|3947*****|ARTIGAU VIDAL, JÚLIA|SÍ|
+|3971*****|ASSAMA MUÑOZ, MARAIDA|NO|
+|3991*****|AUBI ZANGO, MIRIAM|SÍ|
+|7927*****|AVILA CAZORLA,CLAUDIA|SÍ|
+
+<!-- pàgina 3 -->
+
+|3971*****|AZUARA AMORES, MARIA MERCEDES|NO|
+|---|---|---|
+|4661*****|BADIA CAMPOS, MONTSERRAT INMACULADA|SÍ|
+|4808*****|BARRIOS RODATZ, MARC-ENRIC|NO|
+|4801*****|BENINCASA MARTINEZ, LUCÍA|SÍ|
+|4747*****|BENITO CASANOVA, LAURA|SÍ|
+|4372*****|BORI MOLINA, TERESA|SÍ|
+|3994*****|BORRALLO QUERALT, ADRIÀ|SÍ|
+|3988*****|BORRELL SEGARRA, MARIA ROSA|SÍ|
+|3969*****|BRULL OLIVERES, GLORIA|SÍ|
+|4776*****|CABALLERO ESCOBAR, ALICIA|NO|
+|3991*****|CABRE MARTINEZ, JUDIT|SÍ|
+|7779*****|CAMACHO SANZ, PAOLA|SÍ|
+|3996*****|CAMARASA MAXENCHS, MARIA|SÍ|
+|3990*****|CAMPAYO SÁNCHEZ, MARÍA NIEVES|SÍ|
+|4400*****|CANDELA CUSTARDOY, MIREIA|SÍ|
+|4800*****|CANO FELIPE, MARIA|SÍ|
+|4374*****|CANO GAZQUEZ, VANESA|SÍ|
+|3987*****|CANYELLES FIGUEROLA, GUILLEM|SÍ|
+|4769*****|CARMONA POZO, FLAVIA MARCELA|NO|
+|4800*****|CARRASCON ESMERALDA, SANTIAGO|SÍ|
+|4763*****|CARREÑO MOYANO, ALBA|SÍ|
+|3990*****|CARRILLO OLMO, MARIA DEL CARMEN|SÍ|
+|4790*****|CASAS RODRIGUEZ, AITOR|SÍ|
+|3987*****|CASTELLS GUASCH, ROSA LINA|SÍ|
+|4801*****|CATALA REÑE, ANNA|SÍ|
+|4109*****|CAUBET BERDIE, LAURA|SÍ|
+|4572*****|CAUBET BERDIE, SILVIA|SÍ|
+|5291*****|CIFUENTES GALAN, MONTSERRAT|SÍ|
+|3991*****|CIURANA JUNCOSA, MONTSERRAT|SÍ|
+
+<!-- pàgina 4 -->
+
+|3992*****|CÓRDOBA SÁNCHEZ, PAOLA|SÍ|
+|---|---|---|
+|3989*****|CORTS VILALTELLA, MARGARIDA|SÍ|
+|4776*****|CORZO MUNTÉ, MARIA TERESA|NO|
+|3991*****|CRUSAT OLLER, GERARD|SÍ|
+|3992*****|CRUZ CAMACHO, ADRIÁN ABEL|SÍ|
+|3991*****|DAGANZO MELO, MARIA TERESA|SÍ|
+|3993*****|DALMAU BARBERÀ, INGRID|SÍ|
+|X677*****|DANCIU, MARIANA|NO|
+|3969*****|DASCA VIDAL, ALICIA|SÍ|
+|7783*****|DE MIGUEL LADREDA, DIANA|SÍ|
+|4670*****|DEL VAL EROLES, TRINIDAD|NO|
+|3994*****|DÍAZ ANGUERA, ÀLEX|SÍ|
+|4813*****|DOMINGO INGLES, VICTORIA PILAR|SÍ|
+|4801*****|DOMINGO MARTINEZ, MARIA|SÍ|
+|3995*****|DOMINGUEZ GOMEZ, ALBA|SÍ|
+|3990*****|DOMÍNGUEZ MARTÍN, MERITXELL|SÍ|
+|4372*****|ECHEVARRIA VINAIXA, FLORA|SÍ|
+|4332*****|EL JOUHRI TAKFA, DOUNIA|SÍ|
+|3989*****|ESPINOLA GONZALEZ, MARTA|SÍ|
+|3969*****|ESQUINAS CONSUEGRA, ESTHER|SÍ|
+|3947*****|ESTAGE MORCILLO, AINA|SÍ|
+|4548*****|FALGAR AMAT, CRISTINA|SÍ|
+|4673*****|FERNÁNDEZ GONZÁLEZ, SÍLVIA|SÍ|
+|3990*****|FERRANDO JURADO, CRISTINA|SÍ|
+|5548*****|FILATOVA FILATOVA, NADEZHDA|SÍ|
+|3993*****|FONT BAIGES, MARTA|SÍ|
+|3988*****|FONT VILLALBA, LIDIA MARIA|NO|
+|3992*****|FORTUNY CORT, MARTA|SÍ|
+|3993*****|FORTUNY MILAN, FRANCESC|SÍ|
+|3973*****|FORTUNY ROIGE, MARIA LLUÏSA|SÍ|
+
+<!-- pàgina 5 -->
+
+|3988*****|FRANQUET DEL REY, GERARD|NO|
+|---|---|---|
+|3986*****|GALERA MARTINEZ, ANNA MARIA|NO|
+|3988*****|GARCIA GALLEGO, MARIA DOLORES|NO|
+|3990*****|GARCIA GARCIA, YOLANDA|SÍ|
+|3971*****|GARCIA GIL, SILVIA|NO|
+|3992*****|GARCÍA MERINO, ADÁN|NO|
+|3990*****|GARCIA PEDRET, CATERINA|SÍ|
+|3992*****|GARCÍA PRIM, ESTHER|SÍ|
+|3994*****|GARCÍA RUIZ-OREJÓN, ÁNGEL|SÍ|
+|3988*****|GAVILAN RAMOS, RAQUEL YOLANDA|SÍ|
+|3992*****|GILI CIURANA, JOSEP|NO|
+|3987*****|GIMENEZ RESPALL, ELOI|SÍ|
+|3989*****|GOMEZ LOPEZ, YOLANDA|NO|
+|4696*****|GONZALEZ ARJONA, SERGIO|SÍ|
+|3994*****|GONZALEZ ESPINAL, BELINDA|SÍ|
+|4715*****|GONZALEZ GARCIA, MIRIAM|SÍ|
+|3994*****|GONZÁLEZ MONTERROSO, ALBA|SÍ|
+|3989*****|GONZALEZ NOGUES, SONIA|NO|
+|7810*****|GONZALEZ SANCHEZ, ESTHER|SÍ|
+|4783*****|GONZALVEZ FOGUET, ANNA|SÍ|
+|3989*****|GUAL NOLLA, GERARD|SÍ|
+|3807*****|GUERRERO FERRERIAS, ROSARIO|NO|
+|3947*****|GUTIERREZ REYES, ANA BELEN|SÍ|
+|3992*****|HORTONEDA LLANOS, MARÍA ISABEL|SÍ|
+|4776*****|IBAÑEZ PELAEZ, LETICIA|SÍ|
+|4827*****|IBAÑEZ RUBIO, ANABEL|SÍ|
+|3990*****|JIMÉNEZ MARÍN, SANDRA|SÍ|
+|2116*****|JORNET MARIMON, IVON|NO|
+|3988*****|JOSA MÉNDEZ, JAUME|NO|
+|4723*****|JOSE ROIG, ROSER|NO|
+
+<!-- pàgina 6 -->
+
+|4669*****|JOYA CAMPOSO, MÒNICA|SÍ|
+|---|---|---|
+|4102*****|JURADO CALAVERA, PATRICIA|SÍ|
+|3990*****|LARROSA MUNUERA, DAVID|SÍ|
+|3991*****|LLORENS VALLVERDÚ, ELSA|NO|
+|3992*****|LÓPEZ FERRERES, SANDRA|SÍ|
+|3973*****|LOPEZ MEDINA, VERONICA|NO|
+|4769*****|MACARULLA OSUNA, ARES|SÍ|
+|3990*****|MAGAÑA CRESPO, MANUEL|SÍ|
+|3991*****|MANRESA EROLES, ESTER|SÍ|
+|5321*****|MAÑAS CASCALES, JAVIER|SÍ|
+|3994*****|MARTÍ RUIZ, LIA|SÍ|
+|3991*****|MARTIN MAESTRO, ROSA MARIA|NO|
+|3389*****|MARTIN PÉREZ, NURIA|SÍ|
+|3991*****|MARTIN RODRIGUEZ, DAVID|SÍ|
+|3972*****|MARTINEZ FORNAS, PILAR|SÍ|
+|3993*****|MARTÍNEZ MARTÍNEZ, VERÒNICA|NO|
+|3994*****|MARTINEZ PASTRANA, LAURA|SÍ|
+|3973*****|MARTINEZ ROCA, MARIA ELENA|SÍ|
+|3971*****|MAS QUILEZ, CRISTINA|SÍ|
+|4102*****|MASERO MONTERROSO, PABLO|SÍ|
+|3970*****|MAURI MONTAÑES, MONTSERRAT|SÍ|
+|3989*****|MAYANS SUBIRATS, VIRGÍNIA TERESA|SÍ|
+|3972*****|MEDINA LUCEÑO, MARIA TRINIDAD|NO|
+|4800*****|MELERO JIMÉNEZ, CRISTINA|NO|
+|5261*****|MENENDEZ GONZALEZ, MARIA LUISA|SÍ|
+|3990*****|MENESES DE MORAL, ANA BELEN|NO|
+|3992*****|MERA GALLARDO, JOSE ANGEL|SÍ|
+|3989*****|MESTRE GALLARDO, IRENE|NO|
+|Y699*****|MOLINA LONDOÑO, GREISY LISBETH|SÍ|
+|3990*****|MOLINA MORENO, MONTSERRAT|SÍ|
+
+<!-- pàgina 7 -->
+
+|4663*****|MONCUSI I FERNÁNDEZ, ANTONI|SÍ|
+|---|---|---|
+|3969*****|MONTERO GUARDIA, YOLANDA|SÍ|
+|7778*****|MONTSERRAT MALAPEIRA, MARIA ANTONIA|SÍ|
+|3697*****|MORANCHO LOPEZ, ISA|SÍ|
+|3988*****|MORENO GÓMEZ, MARÍA FELISA|NO|
+|3991*****|MORENO MARQUEZ, ANNA|SÍ|
+|3990*****|MUNNE BELLMUNT, OSCAR|NO|
+|3990*****|MUÑOZ FERNANDEZ, NOEMI|SÍ|
+|4674*****|MUÑOZ SANTAMARÍA, DAVID|SÍ|
+|3971*****|NAVARRO NOVES, SONIA|SÍ|
+|4805*****|NORIA BERTRAN, ESTHER|NO|
+|3989*****|NÚÑEZ TARIFA, MARÍA DEL PILAR|SÍ|
+|4997*****|OLMO MORA, CRISTINA|SÍ|
+|3992*****|ORIOL FONT, NÚRIA|SÍ|
+|3992*****|ORTIZ DE GUINEA TUBIA, DÉBORA|SÍ|
+|3994*****|ORTIZ FERNÁNDEZ, AINHOA|SÍ|
+|3995*****|OULD OTMAN BEKHTI, SARA|SÍ|
+|6078*****|OWONO BOPELEBO, MARILUZ MANGUE|SÍ|
+|3972*****|PAGES NAT, ELISABHET|NO|
+|3995*****|PAGÈS SÁNCHEZ, SOFIA DOROTEA|NO|
+|4613*****|PAYAROLS GÜELL, GEMMA|SÍ|
+|3970*****|PAZ GARCIA, MARIA DE LA SOLEDAD|SÍ|
+|4789*****|PEREZ ARCOS, CAROLINA|SÍ|
+|4827*****|PIÑEIRO MATO, GABRIELA|SÍ|
+|4782*****|PIÑOL SALVADO, RAMON|SÍ|
+|4825*****|PITA LOZANO, EVA|SÍ|
+|3993*****|PLATERO ROFES, MARINA|SÍ|
+|3886*****|PLAZA IZQUIERDO, LAURA|SÍ|
+|3970*****|POBLET SOLE, GEMMA|SÍ|
+|4997*****|POBLETE NEGRETE, CLAUDIA DENISSE|SÍ|
+
+<!-- pàgina 8 -->
+
+|5303*****|PORTELL GONZALEZ, ALBERT|NO|
+|---|---|---|
+|4764*****|PROS SOLER, GEMMA|NO|
+|6096*****|PUCCINI PACHECO, VALERIA|NO|
+|3988*****|RABADÀ GUARQUE, MÒNICA|SÍ|
+|1406*****|RADU RADU, IOANA|NO|
+|5332*****|RAYA HUALDA, ALBA|SÍ|
+|4801*****|REBOLLEDO JUDEZ, PAULA|SÍ|
+|7783*****|REYES ALCAÑIZ, EVA ISABEL|SÍ|
+|3987*****|REYES MARISCAL, MARIA DEL CARMEN|SÍ|
+|4777*****|RIERA FERRANDO, MERÇE|NO|
+|3992*****|RIVERO PIQUER, MARC|SÍ|
+|3992*****|ROCA DURÁN, MARINA|SÍ|
+|3991*****|RODRÍGUEZ GARCÍA, SANDRA|SÍ|
+|3992*****|RODRIGUEZ GOMEZ, LYDIA|NO|
+|7778*****|ROIG ROVIRA, ALBERT|SÍ|
+|3990*****|ROMÍA MEGIA, GUADALUPE|SÍ|
+|3972*****|ROVIRA PALLEJA, ALEXANDRA|NO|
+|3989*****|RUBIO GERTRUDIX, EVA|NO|
+|4548*****|RUBIO SANCHIZ, MARIA MERCEDES|SÍ|
+|3972*****|RUIZ GARCIA, CRISTINA|SÍ|
+|3989*****|SABATÉ VALLVERDÚ, ANNA|SÍ|
+|3987*****|SALA SARRION, AUREA MARIA|NO|
+|3973*****|SALVADÓ FONTSERÉ, MARTA|SÍ|
+|3989*****|SANCHEZ ALGAR, LAURA|SÍ|
+|3993*****|SÁNCHEZ ARBÓS, ROBERT|SÍ|
+|3971*****|SANCHEZ GATELL, MONTSERRAT|SÍ|
+|4724*****|SANCHEZ MARTIN, SILVIA|SÍ|
+|3993*****|SANCHEZ VARGAS, JUDIT|SÍ|
+|3993*****|SANCHEZ VARGAS, SOFIA|SÍ|
+|3991*****|SANROMÀ GÜELL, ÒSCAR|SÍ|
+
+<!-- pàgina 9 -->
+
+|3973*****|SANROMÀ ROCA, ANNA|SÍ|
+|---|---|---|
+|3991*****|SANS SOLER, ENRIC|NO|
+|4793*****|SANTESMASSES MIR, MERCÈ|NO|
+|3992*****|SERENA TELLECHEA, RUBÉN|SÍ|
+|3971*****|SIMO HEREDIA, MARIA DEL CARME|SÍ|
+|X825*****|SINGO CARRILLO, MARIA ALEXANDRA|SÍ|
+|4614*****|SUAREZ EGEA, BARBARA|NO|
+|3986*****|TARRAGÓ MARTÍNEZ, ANTONIA|SÍ|
+|4800*****|TISCAR GONZALEZ, SERGIO|SÍ|
+|7779*****|TOMÀS ARBÓS, MARIA|SÍ|
+|3991*****|TORREGROSA CARMONA, LAURA|NO|
+|3807*****|TORRES GOMEZ, MARIA JOSE|SÍ|
+|3969*****|TRILLO CABELLO, MARIA ANGELES|NO|
+|3987*****|TRIVIÑO VERA, ESTER|SÍ|
+|7783*****|TUSET MESTRES, ESTHER|SÍ|
+|3988*****|VALLS GRACIA, SILVIA|SÍ|
+|7278*****|VAZQUEZ ARANSAY, ELIA|SÍ|
+|3989*****|VÁZQUEZ LAGO, MÓNICA|SÍ|
+|3991*****|VAZQUEZ OLMO, MARIA JOSE|SÍ|
+|3972*****|VECIANA MUNNE, JOSEP MARIA|SÍ|
+|3992*****|VEGA BATISTA, JUDIT|SÍ|
+|3989*****|VENTURA MIRALLES, CLAUDIA|SÍ|
+|3947*****|VILALTA FERRÉ, JORDI|SÍ|
+|7760*****|VILANOVA AYMAMI, CECILIA|SÍ|
+|4776*****|VIVES NAVARRO, LAIA|SÍ|
+|3986*****|XIFRÉ DURÁN, MARIA ISABEL|SÍ|
+|4776*****|YAÑEZ NOLLA, NATALIA|SÍ|
+|3992*****|YUBERO MARTINEZ, NOEMI|SÍ|
+|2573*****|ZARCO MOLINA, VERONICA|SÍ|
+
+<!-- pàgina 10 -->
+
+# **TORN RESERVAT A PERSONES AMB DISCAPACITAT** 
+
+|DNI/NIE|ASSISTÈNCIA|
+|---|---|
+|3807****P|SÍ|
+|3992****H|SÍ|
+||SÍ|
+|7927****F||
+|3992****A|NO|
+|3987****X|SÍ|
+|3989****L|SÍ|
+|3971****S|SÍ|
+|3968****B|SÍ|
+|3989****Q|SÍ|
+|4813****W|SÍ|
+
+
+Les persones aspirants admeses les quals no s’han presentat al primer exercici de la fase d’oposició, sent aquest obligatori, queden eliminades del procés selectiu. 
+
+Un cop finalitza l’hora de durada del primer exercici, es recullen les proves de totes les persones aspirants i s’atorga l’adaptació de temps addicional a la persona del torn de discapacitat que la tenia atorgada, segons el dictamen corresponent. 
+
+Finalitzades totes les proves, el Tribunal procedeix a la seva correcció a la seu de l’Ajuntament. 
+
+La senyora Patrícia Serrat Barrallo s’absenta de la sessió del Tribunal a les 13 hores, no obstant això, la resta del Tribunal continua amb la correcció del primer exercici, existint quòrum suficient a tal efecte. 
+
+# **QUALIFICACIONS DEL PRIMER EXERCICI – PROVA TEÒRICA TIPUS TEST :** 
+
+# **TORN LLIURE** 
+
+|DNI/NIE<br>COGNOMS I NOM|QUALIFICACIÓ|APTE/A –        NO|
+|---|---|---|
+
+<!-- pàgina 11 -->
+
+||||APTE/A|
+|---|---|---|---|
+|3995****Q||17|NO APTE /A|
+|3991****T||26|NO APTE /A|
+|3990****J|AGUILO PUJALS, ANNA|31,5|APTE /A|
+|4606****D|AGUILAR PINAR, MARIA JESÚS|39|APTE /A|
+|3814****T|ALPUENTE ROCA, MARIA|43|APTE /A|
+|3989****J|ALCON DOMENECH, XAVIER|44,5|APTE /A|
+|3972****M|ALASTRUE MONNE, GEMA|38,5|APTE /A|
+|3973****S||26|NO APTE /A|
+|7779****N|AMAT LAZARO, DAVID|48,5|APTE /A|
+|3971****N||20,5|NO APTE /A|
+|3991****A||26,5|NO APTE /A|
+|3992****B||21|NO APTE /A|
+|2491****Z||24,5|NO APTE /A|
+|3947****C||29|NO APTE /A|
+|3987****G|ANTON BLASCO, ALICIA|42,5|APTE /A|
+|3947****V||14,5|NO APTE /A|
+|3991****R||26,5|NO APTE /A|
+|7927****Z|AVILA CAZORLA, CLAUDIA|33|APTE /A|
+|4661****B|BADIA CAMPOS, MONTSERRAT INMACULADA|49|APTE /A|
+|4801****R||28|NO APTE /A|
+|4747****N||13,5|NO APTE /A|
+|4372****D|BORI MOLINA, TERESA|36|APTE /A|
+|3994****S||28,5|NO APTE /A|
+|3988****Q|BORRELL SEGARRA, MARIA ROSA|44|APTE /A|
+|3969****P|BRULL OLIVERES, GLORIA|40|APTE /A|
+|3991****G|CABRE MARTINEZ, JUDIT|46|APTE /A|
+|7779****Z||8|NO APTE /A|
+|3996****F||14|NO APTE /A|
+|3990****V|CAMPAYO SÁNCHEZ, MARÍA NIEVES|37,5|APTE /A|
+|4400****T|CANDELA CUSTARDOY,MIREIA|33|APTE/A|
+
+<!-- pàgina 12 -->
+
+|3987****X|CANYELLES FIGUEROLA, GUILLEM|45,5|APTE /A|
+|---|---|---|---|
+|4800****P|CARRASCON ESMERALDA, SANTIAGO|36,5|APTE /A|
+|4800****D|CANO FELIPE, MARIA|37|APTE /A|
+|3990****L||18,5|NO APTE /A|
+|4790****R|CASAS RODRIGUEZ, AITOR|33|APTE /A|
+|4763****L|CARREÑO MOYANO, ALBA|35|APTE /A|
+|4374****C|CANO GAZQUEZ, VANESA|42|APTE /A|
+|3987****T|CASTELLS GUASCH, ROSA LINA|42|APTE /A|
+|4801****P|CATALA REÑE, ANNA|34|APTE /A|
+|4572****A|CAUBET BERDIE, SILVIA|30,5|APTE /A|
+|4109****R|CAUBET BERDIE, LAURA|35,5|APTE /A|
+|5291****H||14|NO APTE /A|
+|3991****E|CRUSAT OLLER, GERARD|50|APTE /A|
+|3989****S|CORTS VILALTELLA, MARGARIDA|34|APTE /A|
+|3991****B|CIURANA JUNCOSA, MONTSERRAT|32,5|APTE /A|
+|3993****L|DALMAU BARBERÀ, INGRID|34,5|APTE /A|
+|3992****V|CÓRDOBA SÁNCHEZ, PAOLA|31,5|APTE /A|
+|7783****N||29,5|NO APTE /A|
+|3994****W|DÍAZ ANGUERA, ÀLEX|48,5|APTE /A|
+|3992****A|CRUZ CAMACHO, ADRIÁN ABEL|40|APTE /A|
+|4813****Z|DOMINGO INGLES, VICTORIA PILAR|44,5|APTE /A|
+|3995****Y|DOMINGUEZ GOMEZ, ALBA|41|APTE /A|
+|3969****K||25|NO APTE /A|
+|4801****R||21,5|NO APTE /A|
+|4372****P|ECHEVARRIA VINAIXA, FLORA|37|APTE /A|
+|3991****P||22|NO APTE /A|
+|3990****R|DOMÍNGUEZ MARTÍN, MERITXELL|40|APTE /A|
+|4332****L||28,5|NO APTE /A|
+|3969****K||19|NO APTE /A|
+|3947****N|ESTAGE MORCILLO, AINA|48,5|APTE /A|
+
+<!-- pàgina 13 -->
+
+|3990****Z|FERRANDO JURADO, CRISTINA|51,5|APTE /A|
+|---|---|---|---|
+|4548****Z||28,5|NO APTE /A|
+|5548****B|FILATOVA FILATOVA, NADEZHDA|49|APTE /A|
+|3989****N|ESPINOLA GONZALEZ, MARTA|38|APTE /A|
+|3993****L|FORTUNY MILAN, FRANCESC|40|APTE /A|
+|3993****J|FONT BAIGES, MARTA|47|APTE /A|
+|3992****W||27|NO APTE /A|
+|3973****G|FORTUNY ROIGE, MARIA LLUÏSA|32,5|APTE /A|
+|4673****B|FERNÁNDEZ GONZÁLEZ, SÍLVIA|40|APTE /A|
+|3992****S|GARCÍA PRIM, ESTHER|34,5|APTE /A|
+|3990****E|GARCIA GARCIA, YOLANDA|32,5|APTE /A|
+|3990****Y||23|NO APTE /A|
+|3988****W|GAVILAN RAMOS, RAQUEL YOLANDA|41|APTE /A|
+|3987****N|GIMENEZ RESPALL, ELOI|38,5|APTE /A|
+|3994****M||21,5|NO APTE /A|
+|4696****L||13,5|NO APTE /A|
+|3994****P||24,5|NO APTE /A|
+|7810****H|GONZALEZ SANCHEZ, ESTHER|30|APTE /A|
+|4783****C|GONZALVEZ FOGUET, ANNA|45|APTE /A|
+|3947****D||19,5|NO APTE /A|
+|4776****R||29|NO APTE /A|
+|3989****Y|GUAL NOLLA, GERARD|33,5|APTE /A|
+|4827****R||25,5|NO APTE /A|
+|3992****W|HORTONEDA LLANOS, MARÍA ISABEL|32,5|APTE /A|
+|3990****T|JIMÉNEZ MARÍN, SANDRA|42|APTE /A|
+|4669****V|JOYA CAMPOSO, MÒNICA|44|APTE /A|
+|4715****E||16,5|NO APTE /A|
+|4102****R|JURADO CALAVERA, PATRICIA|31|APTE /A|
+|3990****L|LARROSA MUNUERA, DAVID|39|APTE /A|
+|3992****B|LÓPEZ FERRERES, SANDRA|30|APTE /A|
+
+<!-- pàgina 14 -->
+
+|3990****Y|MAGAÑA CRESPO, MANUEL|39,5|APTE /A|
+|---|---|---|---|
+|4769****H|MACARULLA OSUNA, ARES|32|APTE /A|
+|3991****N|MANRESA EROLES, ESTER|35,5|APTE /A|
+|5321****A||16,5|NO APTE /A|
+|3994****X|MARTÍ RUIZ, LIA|36|APTE /A|
+|3389****A|MARTIN PÉREZ, NURIA|40|APTE /A|
+|3991****V|MARTIN RODRIGUEZ, DAVID|40,5|APTE /A|
+|3972****D|MARTINEZ FORNAS, PILAR|52,5|APTE /A|
+|3994****Y||23,5|NO APTE /A|
+|3971****L|MAS QUILEZ, CRISTINA|36,5|APTE /A|
+|4102****A||9|NO APTE /A|
+|3973****F||23,5|NO APTE /A|
+|3970****D|MAURI MONTAÑES, MONTSERRAT|36,5|APTE /A|
+|3989****J|MAYANS SUBIRATS, VIRGÍNIA TERESA|52,5|APTE /A|
+|3992****R|MERA GALLARDO, JOSE ANGEL|39,5|APTE /A|
+|5261****Z|MENENDEZ GONZALEZ, MARIA LUISA|50|APTE /A|
+|3990****X|MOLINA MORENO, MONTSERRAT|48|APTE /A|
+|Y699****R||0|NO APTE /A|
+|7778****K|MONTSERRAT MALAPEIRA, MARIA ANTONIA|37|APTE /A|
+|3969****R||27,5|NO APTE /A|
+|4663****R|MONCUSI I FERNÁNDEZ, ANTONI|38,5|APTE /A|
+|3697****J||22,5|NO APTE /A|
+|3991****G||20|NO APTE /A|
+|3990****M||27|NO APTE /A|
+|3989****Y|NÚÑEZ TARIFA, MARÍA DEL PILAR|44|APTE /A|
+|3971****J|NAVARRO NOVES, SONIA|45|APTE /A|
+|3994****B||17,5|NO APTE /A|
+|3995****M||22,5|NO APTE /A|
+|3992****K|ORTIZ DE GUINEA TUBIA, DÉBORA|49|APTE /A|
+|3994****N||28|NO APTE /A|
+
+<!-- pàgina 15 -->
+
+|3970****A|PAZ GARCIA, MARIA DE LA SOLEDAD|42,5|APTE /A|
+|---|---|---|---|
+|4613****J||29|NO APTE /A|
+|6078****C||14,5|NO APTE /A|
+|4674****Z|MUÑOZ SANTAMARÍA, DAVID|52|APTE /A|
+|4997****Y||21|NO APTE /A|
+|3992****X|ORIOL FONT, NÚRIA|36|APTE /A|
+|4782****L|PIÑOL SALVADO, RAMON|37|APTE /A|
+|3970****C|POBLET SOLE, GEMMA|35|APTE /A|
+|4997****L||29|NO APTE /A|
+|4827****K|PIÑEIRO MATO, GABRIELA|34|APTE /A|
+|3988****Q|RABADÀ GUARQUE, MÒNICA|33,5|APTE /A|
+|4789****D||23,5|NO APTE /A|
+|4825****K||13,5|NO APTE /A|
+|3886****D|PLAZA IZQUIERDO, LAURA|32|APTE /A|
+|3993****S||19|NO APTE /A|
+|3992****V|RIVERO PIQUER, MARC|56|APTE /A|
+|7783****W|REYES ALCAÑIZ, EVA ISABEL|34|APTE /A|
+|3992****X||4|NO APTE /A|
+|3991****S||13|NO APTE /A|
+|3987****A|REYES MARISCAL, MARIA DEL CARMEN|35|APTE /A|
+|4548****A|RUBIO SANCHIZ, MARIA MERCEDES|34,5|APTE /A|
+|4801****A|REBOLLEDO JUDEZ, PAULA|38|APTE /A|
+|5332****S|RAYA HUALDA, ALBA|39,5|APTE /A|
+|3972****B||24,5|NO APTE /A|
+|3989****X|SABATÉ VALLVERDÚ, ANNA|44|APTE /A|
+|3989***7L||12,5|NO APTE /A|
+|3971****Z|SANCHEZ GATELL, MONTSERRAT|42|APTE /A|
+|3993****F|SÁNCHEZ ARBÓS, ROBERT|38,5|APTE /A|
+|7778****Z|ROIG ROVIRA, ALBERT|36,5|APTE /A|
+|4724****Q|SANCHEZ MARTIN, SILVIA|33,5|APTE /A|
+
+<!-- pàgina 16 -->
+
+|3973****D|SALVADÓ FONTSERÉ, MARTA|34|APTE /A|
+|---|---|---|---|
+|3991****S||17|NO APTE /A|
+|3993****E||26,5|NO APTE /A|
+|3993****K||11,5|NO APTE /A|
+|3973****N||26,5|NO APTE /A|
+|X825****A||12|NO APTE /A|
+|3992****D||13,5|NO APTE /A|
+|4800****H||20|NO APTE /A|
+|7779****H||20,5|NO APTE /A|
+|3807****Z||26|NO APTE /A|
+|3971****G|SIMO HEREDIA, MARIA DEL CARME|39|APTE /A|
+|3988****B|VALLS GRACIA, SILVIA|42|APTE /A|
+|3987****N||29,5|NO APTE /A|
+|3991****Q|VAZQUEZ OLMO, MARIA JOSE|33|APTE /A|
+|7278****G|VAZQUEZ ARANSAY, ELIA|46|APTE /A|
+|3989****A|VENTURA MIRALLES, CLAUDIA|36|APTE /A|
+|3972****H|VECIANA MUNNE, JOSEP MARIA|44|APTE /A|
+|3986****C|TARRAGÓ MARTÍNEZ, ANTONIA|39|APTE /A|
+|7783****C||24|NO APTE /A|
+|3989****X||26|NO APTE /A|
+|3992****G|VEGA BATISTA, JUDIT|38|APTE /A|
+|3947****M|VILALTA FERRÉ, JORDI|37,5|APTE /A|
+|7760****G|VILANOVA AYMAMI, CECILIA|37|APTE /A|
+|3992****K||22|NO APTE /A|
+|4776****Z|YAÑEZ NOLLA, NATALIA|46|APTE /A|
+|3986****N|XIFRÉ DURÁN, MARIA ISABEL|38|APTE /A|
+|4776****V||19|NO APTE /A|
+|2573****J||20|NO APTE /A|
+|3990****N|ROMÍA MEGIA, GUADALUPE|31,5|APTE /A|
+
+<!-- pàgina 17 -->
+
+# **TORN RESERVAT A PERSONES AMB DISCAPACITAT** 
+
+|DNI/NIE|QUALIFICACIÓ|APTE/A – NO<br>APTE/A|
+|---|---|---|
+|3807****P|17,5|NO APTE /A|
+|3992****H|12,5|NO APTE|
+|7927****F|38,5|APTE /A|
+|3987****X|34|APTE /A|
+|3989****L|38|APTE /A|
+|3971****S|18,5|NO APTE /A|
+|3968****B|25|NO APTE /A|
+|3989****Q|26|NO APTE /A|
+|4813****W|40|APTE /A|
+
+
+Les bases específiques del procés selectiu, preveien un segon exercici eliminatori de la fase d’oposició, la prova de coneixement de llengües. No obstant això, les persones admeses al procés selectiu que no havien acreditat el coneixement de llengües i que havien de dur a terme la prova, o bé no s’han presentat al primer exercici de la fase d’oposició (tipus test) o bé no l’han superat. 
+
+Per tant, no s’ha de dur a terme el segon exercici de la fase d’oposició, la prova de coneixement de llengües i es poden publicar les qualificacions finals de la fase d’oposició. 
+
+# **QUALIFICACIONS DE LA FASE D’OPOSICIÓ:** 
+
+# **TORN LLIURE** 
+
+|DNI/NIE|COGNOMS I NOM|QUALIFICACIÓ<br>FASE OPOSICIÓ|
+|---|---|---|
+|3990****J|AGUILO PUJALS, ANNA|31,5|
+|4606****D|AGUILAR PINAR, MARIA JESÚS|39|
+|3814****T|ALPUENTE ROCA, MARIA|43|
+|3989****J|ALCON DOMENECH, XAVIER|44,5|
+|3972****M|ALASTRUE MONNE, GEMA|38,5|
+
+<!-- pàgina 18 -->
+
+|7779****N|AMAT LAZARO, DAVID|48,5|
+|---|---|---|
+|3987****G|ANTON BLASCO, ALICIA|42,5|
+|7927****Z|AVILA CAZORLA, CLAUDIA|33|
+|4661****B|BADIA CAMPOS, MONTSERRAT INMACULADA|49|
+|4372****D|BORI MOLINA, TERESA|36|
+|3988****Q|BORRELL SEGARRA, MARIA ROSA|44|
+|3969****P|BRULL OLIVERES, GLORIA|40|
+|3991****G|CABRE MARTINEZ, JUDIT|46|
+|3990****V|CAMPAYO SÁNCHEZ, MARÍA NIEVES|37,5|
+|4400****T|CANDELA CUSTARDOY, MIREIA|33|
+|3987****X|CANYELLES FIGUEROLA, GUILLEM|45,5|
+|4800****P|CARRASCON ESMERALDA, SANTIAGO|36,5|
+|4800****D|CANO FELIPE, MARIA|37|
+|4790****R|CASAS RODRIGUEZ, AITOR|33|
+|4763****L|CARREÑO MOYANO, ALBA|35|
+|4374****C|CANO GAZQUEZ, VANESA|42|
+|3987****T|CASTELLS GUASCH, ROSA LINA|42|
+|4801****P|CATALA REÑE, ANNA|34|
+|4572****A|CAUBET BERDIE, SILVIA|30,5|
+|4109****R|CAUBET BERDIE, LAURA|35,5|
+|3991****E|CRUSAT OLLER, GERARD|50|
+|3989****S|CORTS VILALTELLA, MARGARIDA|34|
+|3991****B|CIURANA JUNCOSA, MONTSERRAT|32,5|
+|3993****L|DALMAU BARBERÀ, INGRID|34,5|
+|3992****V|CÓRDOBA SÁNCHEZ, PAOLA|31,5|
+|3994****W|DÍAZ ANGUERA, ÀLEX|48,5|
+|3992****A|CRUZ CAMACHO, ADRIÁN ABEL|40|
+|4813****Z|DOMINGO INGLES, VICTORIA PILAR|44,5|
+|3995****Y|DOMINGUEZ GOMEZ, ALBA|41|
+|4372****P|ECHEVARRIA VINAIXA, FLORA|37|
+
+<!-- pàgina 19 -->
+
+|3990****R|DOMÍNGUEZ MARTÍN, MERITXELL|40|
+|---|---|---|
+|3947****N|ESTAGE MORCILLO, AINA|48,5|
+|3990****Z|FERRANDO JURADO, CRISTINA|51,5|
+|5548****B|FILATOVA FILATOVA, NADEZHDA|49|
+|3989****N|ESPINOLA GONZALEZ, MARTA|38|
+|3993****L|FORTUNY MILAN, FRANCESC|40|
+|3993****J|FONT BAIGES, MARTA|47|
+|3973****G|FORTUNY ROIGE, MARIA LLUÏSA|32,5|
+|4673****B|FERNÁNDEZ GONZÁLEZ, SÍLVIA|40|
+|3992****S|GARCÍA PRIM, ESTHER|34,5|
+|3990****E|GARCIA GARCIA, YOLANDA|32,5|
+|3988****W|GAVILAN RAMOS, RAQUEL YOLANDA|41|
+|3987****N|GIMENEZ RESPALL, ELOI|38,5|
+|7810****H|GONZALEZ SANCHEZ, ESTHER|30|
+|4783****C|GONZALVEZ FOGUET, ANNA|45|
+|3989****Y|GUAL NOLLA, GERARD|33,5|
+|3992****W|HORTONEDA LLANOS, MARÍA ISABEL|32,5|
+|3990****T|JIMÉNEZ MARÍN, SANDRA|42|
+|4669****V|JOYA CAMPOSO, MÒNICA|44|
+|4102****R|JURADO CALAVERA, PATRICIA|31|
+|3990****L|LARROSA MUNUERA, DAVID|39|
+|3992****B|LÓPEZ FERRERES, SANDRA|30|
+|3990****Y|MAGAÑA CRESPO, MANUEL|39,5|
+|4769****H|MACARULLA OSUNA, ARES|32|
+|3991****N|MANRESA EROLES, ESTER|35,5|
+|3994****X|MARTÍ RUIZ, LIA|36|
+|3389****A|MARTIN PÉREZ, NURIA|40|
+|3991****V|MARTIN RODRIGUEZ, DAVID|40,5|
+|3972****D|MARTINEZ FORNAS, PILAR|52,5|
+|3971****L|MAS QUILEZ, CRISTINA|36,5|
+
+<!-- pàgina 20 -->
+
+|3970****D|MAURI MONTAÑES, MONTSERRAT|36,5|
+|---|---|---|
+|3989****J|MAYANS SUBIRATS, VIRGÍNIA TERESA|52,5|
+|3992****R|MERA GALLARDO, JOSE ANGEL|39,5|
+|5261****Z|MENENDEZ GONZALEZ, MARIA LUISA|50|
+|3990****X|MOLINA MORENO, MONTSERRAT|48|
+|7778****K|MONTSERRAT MALAPEIRA, MARIA ANTONIA|37|
+|4663****R|MONCUSI I FERNÁNDEZ, ANTONI|38,5|
+|3989****Y|NÚÑEZ TARIFA, MARÍA DEL PILAR|44|
+|3971****J|NAVARRO NOVES, SONIA|45|
+|3992****K|ORTIZ DE GUINEA TUBIA, DÉBORA|49|
+|3970****A|PAZ GARCIA, MARIA DE LA SOLEDAD|42,5|
+|4674****Z|MUÑOZ SANTAMARÍA, DAVID|52|
+|3992****X|ORIOL FONT, NÚRIA|36|
+|4782****L|PIÑOL SALVADO, RAMON|37|
+|3970****C|POBLET SOLE, GEMMA|35|
+|4827****K|PIÑEIRO MATO, GABRIELA|34|
+|3988****Q|RABADÀ GUARQUE, MÒNICA|33,5|
+|3886****D|PLAZA IZQUIERDO, LAURA|32|
+|3992****V|RIVERO PIQUER, MARC|56|
+|7783****W|REYES ALCAÑIZ, EVA ISABEL|34|
+|3987****A|REYES MARISCAL, MARIA DEL CARMEN|35|
+|4548****A|RUBIO SANCHIZ, MARIA MERCEDES|34,5|
+|4801****A|REBOLLEDO JUDEZ, PAULA|38|
+|5332****S|RAYA HUALDA, ALBA|39,5|
+|3989****X|SABATÉ VALLVERDÚ, ANNA|44|
+|3971****Z|SANCHEZ GATELL, MONTSERRAT|42|
+|3993****F|SÁNCHEZ ARBÓS, ROBERT|38,5|
+|7778****Z|ROIG ROVIRA, ALBERT|36,5|
+|4724****Q|SANCHEZ MARTIN, SILVIA|33,5|
+|3973****D|SALVADÓ FONTSERÉ, MARTA|34|
+
+<!-- pàgina 21 -->
+
+|3971****G|SIMO HEREDIA, MARIA DEL CARME|39|
+|---|---|---|
+|3988****B|VALLS GRACIA, SILVIA|42|
+|3991****Q|VAZQUEZ OLMO, MARIA JOSE|33|
+|7278****G|VAZQUEZ ARANSAY, ELIA|46|
+|3989****A|VENTURA MIRALLES, CLAUDIA|36|
+|3972****H|VECIANA MUNNE, JOSEP MARIA|44|
+|3986****C|TARRAGÓ MARTÍNEZ, ANTONIA|39|
+|3992****G|VEGA BATISTA, JUDIT|38|
+|3947****M|VILALTA FERRÉ, JORDI|37,5|
+|7760****G|VILANOVA AYMAMI, CECILIA|37|
+|4776****Z|YAÑEZ NOLLA, NATALIA|46|
+|3986****N|XIFRÉ DURÁN, MARIA ISABEL|38|
+|3990****N|ROMÍA MEGIA, GUADALUPE|31,5|
+
+
+# **TORN RESERVAT A PERSONES AMB DISCAPACITAT** 
+
+|DNI/NIE|QUALIFICACIÓ<br>FASE OPOSICIÓ|
+|---|---|
+|7927****F|38,5|
+|3987****X|34|
+|3989***6L|38|
+|4813****W|40|
+
+
+# **Acords del Tribunal qualificador** 
+
+En la sessió de 30 de juny de 2026, de conformitat amb les bases de la convocatòria, aquest Tribunal ha acordat: 
+
+1. Declarar eliminades a les persones aspirants admeses les quals no s’han presentat a al primer exercici del procés selectiu. 
+
+2. Aprovar i publicar les qualificacions corresponents del primer exercici (prova test) de la fase d’oposició.
+
+<!-- pàgina 22 -->
+
+3. Declarar Aptes a les persones aspirants les quals han superat la fase d’oposició i declarar No aptes a les persones aspirants les quals no han assolit la puntuació mínima en els exercicis eliminatoris. 
+
+4. Obrir un termini de 10 dies hàbils per tal que les persones aspirants que han superat la fase d’oposició al·leguin i acreditin els mèrits que vulguin fer valer en la fase de concurs, a comptar a partir de l’endemà de la publicació de la present acta. 
+
+La relació de mèrits i la documentació acreditativa dels mèrits no es podran presentar per instància genèrica, ni presencialment a l’oficina d’assistència en matèria de registre, sinó que es farà a través d’un enllaç que es publicarà a l’apartat corresponent de la convocatòria al web de l’Ajuntament i que dirigirà a un tràmit concret de la Seu Electrònica. 
+
+<u>https://mont-roig.eadministracio.cat/catalog/t/e74d1d5b-ad9f-4377-839b570516be50f8</u> 
+
+S’haurà de presentar la relació de mèrits seguint estrictament les instruccions de l’apartat 10 de les bases específiques del procés selectiu. 
+
+Contra aquest Acord, les persones aspirants no aptes poden interposar recurs d’alçada davant l’òrgan que va dictar l’acte el qual s’impugna o davant el competent per resoldre’l, en el termini d’un mes a partir de l’endemà de la publicació d’aquest Acord. 
+
+Llegida la present Acta i trobada conforme, la signo com a secretària del Tribunal, i certifico, als efectes oportuns. 
+
+# **Ana María Alonso Bartolomé Secretària** 
+
+Document signat electrònicament
+
