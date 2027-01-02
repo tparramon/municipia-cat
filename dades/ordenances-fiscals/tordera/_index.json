@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-31",
+ "revisat": "2027-01-02",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 577,
-  "publicacions": 25,
-  "publicacions_text": 23,
-  "amb_text": 23
+  "pagines": 703,
+  "publicacions": 26,
+  "publicacions_text": 24,
+  "amb_text": 24
  },
  "exercicis": [
   2025,
@@ -94,6 +94,7 @@
      "IBI",
      "IAE",
      "IVTM",
+     "ICIO",
      "IIVTNU",
      "TX-RESIDUS",
      "TX-AIGUA",
@@ -120,6 +121,9 @@
      ],
      "IVTM": [
       "2"
+     ],
+     "ICIO": [
+      "3"
      ],
      "IIVTNU": [
       "4"
@@ -345,6 +349,7 @@
     "codis": [
      "IAE",
      "IVTM",
+     "ICIO",
      "OGGIR",
      "TX-RESIDUS",
      "TX-DOCUMENTS",
@@ -363,6 +368,9 @@
      ],
      "IVTM": [
       "2"
+     ],
+     "ICIO": [
+      "3"
      ],
      "TX-RESIDUS": [
       "10"
@@ -424,12 +432,12 @@
    }
   },
   {
-   "id": "OF-2026-3ea293",
-   "titol": "Ordenances fiscals per a l'any 2027 — Correcció d'errades — Anunci 03/11/2026 / Taxes per la prestació de serveis o realització d¿activitats administratives de competència local (BOPB)",
+   "id": "OF-2026-29d0fb",
+   "titol": "Ordenances fiscals per a l'any 2027 — Correcció d'errades — Anunci 03/11/2026 / Taxes per la prestació de serveis o realització d'activitats administratives de competència local (BOPB)",
    "data": "2026-11-09",
    "url": "http://bop.diba.cat/anunci/4012540",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4012540",
-   "fitxer": "documents/OF-2026-3ea293.md",
+   "fitxer": "documents/OF-2026-29d0fb.md",
    "pagines": 1,
    "paraules": 254,
    "sha256": "0797eab718d5a759",
@@ -452,7 +460,7 @@
     "contingut": "anunci",
     "exercici": 2027,
     "fase": "correccio",
-    "detall": "Anunci 03/11/2026 / Taxes per la prestació de serveis o realització d¿activitats administratives de competència local (BOPB)"
+    "detall": "Anunci 03/11/2026 / Taxes per la prestació de serveis o realització d'activitats administratives de competència local (BOPB)"
    }
   },
   {
@@ -476,6 +484,7 @@
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
+     "ICIO",
      "TX-RESIDUS"
     ],
     "metode": "regla-numero",
@@ -483,6 +492,9 @@
     "confianca": 0.8,
     "contingut": "anunci",
     "numeros": {
+     "ICIO": [
+      "3"
+     ],
      "TX-RESIDUS": [
       "10"
      ]
@@ -491,6 +503,89 @@
     "fase": "inicial",
     "modificacio": true,
     "detall": "1 ordenança fiscal sobre impostos i 2 sobre taxes (3, 10 i 19) (BOPB)"
+   }
+  },
+  {
+   "id": "OF-2026-89fef9",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva de modificació — 5 ordenances fiscals sobre impostos, 7 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB)",
+   "data": "2026-12-29",
+   "url": "http://bop.diba.cat/anunci/4034594",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4034594",
+   "fitxer": "documents/OF-2026-89fef9.md",
+   "pagines": 126,
+   "paraules": 67613,
+   "sha256": "5187c6d30384c705",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 126,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22428384",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-URBANISME",
+     "TX-TAULES",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "5"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-URBANISME": [
+      "6"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-PARADES": [
+      "22"
+     ],
+     "TX-GRUA": [
+      "12"
+     ],
+     "TX-ESPORTS": [
+      "14"
+     ],
+     "TX-AUTOTAXI": [
+      "8"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "15"
+     ]
+    },
+    "exercici": 2027,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "5 ordenances fiscals sobre impostos, 7 sobre taxes, 1 sobre preus públics i l'Ordenança general de gestió, inspecció i recaptació (BOPB)"
    }
   },
   {
@@ -553,7 +648,8 @@
    "codi_oficina": "284",
    "classificacio": {
     "codis": [
-     "IVTM"
+     "IVTM",
+     "ICIO"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
@@ -562,6 +658,9 @@
     "numeros": {
      "IVTM": [
       "2"
+     ],
+     "ICIO": [
+      "3"
      ]
     },
     "exercici": 2026
