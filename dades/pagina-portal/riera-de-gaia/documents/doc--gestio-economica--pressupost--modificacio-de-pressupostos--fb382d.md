@@ -4,77 +4,115 @@ tipus: "pagina-portal"
 classe: "document"
 seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "43126"
-titol: "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva (BOPT 0)"
+titol: "Pressupost i plantilla per a l'any 2020 — Aprovació definitiva (BOPT)"
 url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200221&anyp=2020&num=01221&v=i"
 data: "2020-02-21"
 pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20200221&anyp=2020&num=01221&v=i"
 fitxa: "https://cido.diba.cat/normativa_local/9607024"
 pagines: 2
-paraules: 544
-extraccio: "text-natiu"
+paraules: 564
+extraccio: "ocr"
 motor: "6"
 ---
 <!-- pàgina 1 -->
 
-# AJUNTAMENT DE LA RIERA DE GAIÀ EDICTE D’APROVACIÓ DEFINITIVA DEL PRESSUPOST
+Ll
 
-En la sessió ordinària del Ple de la Corporació de data 19 de desembre de 2019 s’ap ova  p ovisio al e t el p essupost u i ipal pe a l’e e i i . Du a t el pe íode d’i fo a ió pú li a s’ha p ese tat al·legacions i en la sessió extraordinària de data de fe e de s’ha  esolt  i s’ha ap ovat defi itiva e t el p essupost ge e al pe l’a ualitat  ue o p è , el p essupost ge e al, les ases d’e e u ió, la pla tilla de pe so al fu io a i i la o al; de o fo itat a l’a ti le del Te t refós de la Llei reguladora de les hisendes locals aprovat per Reial Decret Legislatiu / , de de a ç i l’a ti le del Reial de et / , de d’a il, es pu li a el seu resum per capítols: 
+s
 
-# **INGRESSOS** 
+h 4
 
-|**Capítol**|||
-|---|---|---|
-|1|Impostos directes| . , €|
-|2|Impostos indirectes| . €|
-|3|Taxes i altres ingressos| . , €|
-|4|Transferències corrents| . , €|
-|5|Ingressospatrimonials| . , €|
-|6|Alie a ió d’i ve sio s eals| . €|
-|7|Transferències de capital| . , €|
-|8|Actius financers| , €|
-|9|Passius financers| , €|
-||**Total**| . . , €|
+AJUNTAMENT DE
+LA RIERA DE GAIÀ
 
+AJUNTAMENT DE LA RIERA DE GAIÀ
+EDICTE D'APROVACIÓ DEFINITIVA DEL PRESSUPOST 2020
 
-# **DESPESES** 
+En la sessió ordinària del Ple de la Corporació de data 19 de desembre de 2019
+s'aprova provisionalment el pressupost municipal per a l'exercici 2020. Durant el
+període d'informació pública s'han presentat al-legacions i en la sessió extraordinària
+de data 11 de febrer de 2020 s'han resolt i s'ha aprovat definitivament el pressupost
+general per l'anualitat 2020 que comprèn, el pressupost general, les bases d'execució,
+la plantilla de personal funcionari i laboral, de conformitat amb l'article 169 del Text
+refós de la Llei reguladora de les hisendes locals aprovat per Reial Decret Legislatiu
+2/2004, de 5 de març i l'article 20 del Reial decret 500/90, de 20 d'abril, es publica el
+seu resum per capítols:
 
-|**Capítol**|||
-|---|---|---|
-|1|Despeses depersonal| . , €|
-|2|Despeses corrents| . , €|
-|3|Despeses financeres| . €|
-|4|Transferències corrents| . €|
-|5|Fons de contingència| , €|
-|6|Inversions reals| . , €|
-|7|Transferències de capital| , €|
-|8|Actius financers| , €|
-|9|Passius financers| , €|
-||**Total**| . . , €|
+INGRESSOS
+Capítol
+
+1 Impostos directes 623.950,30€
+2 Impostos indirectes 20.000€
+3 Taxes i altres ingressos 416.023,01€
+4 Transferències corrents 438.4/3,22€
+5 Ingressos patrimonials 9.001,00€
+6 Alienació d'inversions reals 157.428€
+7 Transferències de capital 62.640,32€
+8 Actius financers 0,00€
+9 Passius financers 1,00€
+
+Total 1./27.516,85€
+
+DESPESES
+Capítol
+
+1 Despeses de personal 414.192,83€
+2 Despeses corrents 805.256,00€
+3 Despeses financeres 2.502€
+4 Transferències corrents 221.050€
+5 Fons de contingència 0,00€
+6 Inversions reals 224.515,02€
+7 Transferències de capital 0,00€
+8 Actius financers 0,00€
+9 Passius financers 1,00€
+
+Total 1./27.516,85€
+
+GBOP T Butlletí Oficial de la Província de Tarragona J Data 21-02-2020/ CVE 2020-01221 J — Pàg. 1-2. 1 https://dipta.cat/ebop/ È Diputació Tarragona
 
 <!-- pàgina 2 -->
 
-# PLANTILLA DE PERSONAL FUNCIONARI I LABORAL FUNCIONARIS 
+PLANTILLA DE PERSONAL FUNCIONARI I LABORAL
 
-|Núm.<br>places<br>Denominació plaça|Grup i Escala<br>Niv|ell|Estat|
-|---|---|---|---|
-|1<br>Secretari-interventor|Secretari-intervetor-<br>A1<br>22||Vacant-<br>ocupada<br>accidental|
-|1<br>Tècnic Superior en<br>urbanisme|Administració<br>Especial-A1<br>22||Interinantge|
-|1<br>Administratiu|Administració<br>general- C1<br>15||Coberta|
-|1<br>Serveis especials agutzil|Administració<br>general-AP<br>13||Interinatge|
-|PERSONAL LABORAL FIX||||
-|Núm.<br>places<br>Denominació plaça|Categoria<br>professional|Tipus<br>contracte|<br>Estat|
-|1<br>Operari  serveis varis-Rese<br>persones amb discapacita|rva<br>t<br>Operari vies públiquI|nterinatge|Ocupada|
-|1<br>Auxiliar administratiu|Auxiliar administrat I|nterinatge|Ocupada|
-|1<br>Serveis varis<br>PERSONAL LABORAL DE DURADA DE|Netejadora<br>I<br>TERMINADA|ndefinit|Ocupat|
-|Núm.<br>de<br>places<br>Denominació plaça|Categoria<br>professional|Tipus<br>contract|e<br>Estat|
-|1<br>Operari Serveis diversos|Operari serveis diversos|Temporal|ocupada|
-|1<br>Operari|Operari serveis diversos|Relleu|ocupada|
-|1<br>Operari de serveis|Operari serveis diversos|Indefinit|ocupada|
-|1<br>Encarregat serveis varis|Encarregat|Temporal|ocupada|
-|1<br>Implantació administració<br>Electrònica|<br>Auxiliar administratiu|Temporal|ocupada|
+FUNCIONARIS
+Núm. j Denominació plaça Grup i Escala Nivell Estat
+places
+1 Secretari-interventor Secretari-intervetor- / 22 Vacant-
+A1 ocupada
+accidental
+1 Tècnic Superior en Administració 22 Interinantge
+urbanisme Especial-A1
+1 Administratiu Administració 15 Coberta
+general- C1
+1 Serveis especials agutzil Administració 13 Interinatge
+general-AP
+PERSONAL LABORAL FIX
+Núm. Denominació plaça Categoria Tipus Estat
+places professional contracte
+1 Operari serveis varis-Reserva /J Operari vies públiqi Interinatge J Ocupada
+persones amb discapacitat
+1 Auxiliar administratiu Auxiliar administrat Interinatge J Ocupada
+1 Serveis varis Netejadora Indefinit Ocupat
+PERSONAL LABORAL DE DURADA DETERMINADA
+Núm. Denominació plaça Categoria Tipus Estat
+de professional contracte
+places
+1 Operari Serveis diversos Operari serveis diversos I Temporal ocupada
+1 Operari Operari serveis diversos I Relleu ocupada
+1 Operari de serveis Operari serveis diversos I Indefinit ocupada
+1 Encarregat serveis varis Encarregat Temporal ocupada
+1 Implantació administració / Auxiliar administratiu —j Temporal ocupada
+Electrònica
+Aquesta aprovació pot ser impugnada davant de la jurisdicció contenciosa
 
+administrativa, amb els requisits, formalitats i causes assenyalades en l'article 170 i 171
+del Text refós de la Llei reguladora de les hisendes locals, aprovat pel Reial decret
 
-Aquesta aprovació pot ser impugnada davant de la jurisdicció contenciosa ad i ist ativa, a els e uisits, fo alitats i auses asse alades e l’a ti le i del Text refós de la Llei reguladora de les hisendes locals, aprovat pel Reial decret legislatiu 2/2004, de 5 de març, i en la forma i terminis que estableixen les normes d’a uesta ju isdi ió. 
+legislatiu 2/2004, de 5 de març, i en la forma i terminis que estableixen les normes
+d'aquesta jurisdicció.
+La Riera de Gaià, a 13 de febrer de 2020
+L'Alcalde — President
+Jaume Casas i Sordé
 
-La Riera de Gaià, a 13 de febrer de 2020 L’Alcalde – President Jaume Casas i Sordé
+GBOP T Butlletí Oficial de la Província de Tarragona J Data 21-02-2020 CVE 2020-01221 J — Pàg. 2-2 1 https://dipta.cat/ebop/ È Diputació Tarragona
 

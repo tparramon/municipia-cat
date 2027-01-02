@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fisc
 municipi: "43074"
 titol: "Ordenances fiscals"
 url: "https://seu-e.cat/ca/web/llorencdelpenedes/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
-data: "2026-12-16"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1544
+paraules: 1604
 extraccio: "html"
 motor: "6"
 ---
@@ -210,3 +210,9 @@ ORDENANCES 2016
 [Ordenança fiscal 22 Reguladora de contribucions especials](https://seu-e.cat/documents/1286230/0/22+contribucions+especials.pdf/7f020e9f-9c52-4bd4-a49f-e8ae0a47ee42)
 
 - [Descarrega Ordenança 1](https://seu-e.cat/documents/1286230/6541525/Ordenan%C3%A7a+1/c500b1b6-f04a-40e3-900a-8c2d859e8216)
+
+| RESUM | DATA_PUB | ENLLAÇ | VIGENT |
+| --- | --- | --- | --- |
+| Ordenances fiscals per a l'any 2027 | 2026-12-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22445092) | True |
+| Ordenances fiscals per a l'any 2026 | 2026-09-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20586276) | True |
+| Ordenances fiscals per a l'any 2025 | 2025-05-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18376782) | True |

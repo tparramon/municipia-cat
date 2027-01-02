@@ -165,13 +165,13 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 513,
+  "total": 514,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 513,
+  "documents": 514,
   "documents_text": 395,
   "sense_text": 109,
-  "errors": 7,
+  "errors": 8,
   "paraules": 6845980,
   "actualitzat": null,
   "seccions_amb_data": 0,
@@ -11183,8 +11183,24 @@
    "avisos": "2 de 70 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--1437f4.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--883ea7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Projecte",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Memoria__pressupost_i_annexos__aprovat_incialment_per_JGL_25-5-2017_.pdf",
+   "data": "2017-05-25",
+   "pdf": null,
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/projectes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Memoria__pressupost_i_annexos__aprovat_incialment_per_JGL_25-5-2017_.pdf (https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Memoria__pressupost_i_annexos__aprovat_incialment_per_JGL_25-5-2017_.pdf: The read operation timed out)"
   }
  ],
- "pendents": 268,
+ "pendents": 267,
  "en_curs": true
 }
