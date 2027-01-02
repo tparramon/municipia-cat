@@ -376,21 +376,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 45,
+  "total": 60,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 45,
-  "documents_text": 43,
+  "documents": 60,
+  "documents_text": 58,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 621557,
+  "paraules": 848941,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1588
+  "pagines_pdf": 2087
  },
  "documents": [
   {
@@ -1170,7 +1170,79 @@
    "sha256": "313959cabc7d4fadcb00ee584386ddfc33141ed9629272d985b1c5589fb9df49",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6187d7.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6187d7.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "7"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "18"
+     ]
+    },
+    "exercici": 2015,
+    "detall": "TEXT REFÓS ORDENANCES FISCALS 2015"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aca251",
@@ -1189,7 +1261,79 @@
    "sha256": "cd486894bc9a8a23d87cd109a2517212c802d854693594bd606c23865c019a7f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aca251.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aca251.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "7"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "18"
+     ]
+    },
+    "exercici": 2016,
+    "detall": "TEXT REFÓS ORDENANCES FISCALS 2016"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b8d6bd",
@@ -1208,7 +1352,75 @@
    "sha256": "bbef721d361fa743231db8335a130963aed53a440fb70885bd310271bcf0bb91",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b8d6bd.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b8d6bd.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "7"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2017,
+    "detall": "TEXT REFÓS ORDENANCES FISCALS 2017"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f5322",
@@ -1227,7 +1439,75 @@
    "sha256": "f9fbf2436a8f6e4f4a7fc9fcb74a0cb5b83f4fcca8e2733b3a6d710fabd486d9",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f5322.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2f5322.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "7"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "16"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2018,
+    "detall": "TEXT REFÓS ORDENANCES FISCALS 2018"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a1d26",
@@ -1246,7 +1526,37 @@
    "sha256": "9dac1dcec476e7723f7c359623c01ae9f7fb14148e04b655e005e00cc3619de1",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a1d26.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7a1d26.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
+    "exercici": 2020,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Edicte aprovació provisional de la modificació de les ordenances fiscals per a l'exercici de 2020 BOPB 31-10-19"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59efb5",
@@ -1265,10 +1575,694 @@
    "sha256": "de43cd33cc490ff9a6b9270d033fbfa4cc32a9e30a6303430083904c0aeb87c5",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59efb5.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--59efb5.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ]
+    },
+    "exercici": 2020,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Edicte aprovació definitiva de modificació de les ordenances fiscals per al 2020 BOPB 31-12-2019"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9a4ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Edicte rectificació d&#039;error material en l&#039;aprovació definitiva de modificació de les ordenances fiscals per al 2020 BOPB 07-02-2020",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/7cac0422-ac79-40fa-a583-9a229d871fc7",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/1117b36d-4b41-4543-9632-c2183936f00c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 907,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "e7b945204642ed9beb1fb1c436f71df49f9b2179c7baa9dc1e4d397de14609d6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b9a4ab.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2020,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Edicte rectificació d'error material en l'aprovació definitiva de modificació de les ordenances fiscals per al 2020 BOPB 07-02-2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7688a2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "TEXT REFÓS ORDENANCES FISCALS 2019",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/471664d8-2451-4d59-a9eb-fda75430f399",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/7ffacf7c-d59e-4916-bfe5-3512a733c61f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 77404,
+   "pagines": 152,
+   "extraccio": "text-natiu",
+   "sha256": "0280424e74c723d42028e002aabf44ec9603b471e86ed8c80f094a7ba61e6a1f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7688a2.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-DOCUMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "7"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2019,
+    "detall": "TEXT REFÓS ORDENANCES FISCALS 2019"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fba8b9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "TEXT REFOS ORDENANCES FISCALS I PREUS PÚBLICS 2020",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/10120b0c-dd41-475f-862c-71bdc93c6ccb",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/1117b36d-4b41-4543-9632-c2183936f00c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 74077,
+   "pagines": 168,
+   "extraccio": "text-natiu",
+   "sha256": "4667524e4baeca1885b5930c17c67cc898c16ce0487c248309642154f0f99b86",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fba8b9.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "OGGIR",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "IVTM": [
+      "4"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "CE": [
+      "7"
+     ],
+     "OGGIR": [
+      "1"
+     ],
+     "TX-AIGUA": [
+      "10"
+     ],
+     "TX-CEMENTIRI": [
+      "14"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-ACTIVITATS": [
+      "11"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "15"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "TEXT REFOS ORDENANCES FISCALS I PREUS PÚBLICS 2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df3fa1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Memòria de l&#039;Alcaldia a la modificació de les ordenances fiscals per a l&#039;exercici de 2021",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/26fc130f-0547-4368-95e0-6a1a8ba257bc",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1487,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "582bfc346df6eea0583c6103e79d018b448321c00c4dc1d2406caee888f7bdc7",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df3fa1.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Memòria de l'Alcaldia a la modificació de les ordenances fiscals per a l'exercici de 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--862c51",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Proposta de modificacions a les ordenances fiscals per a l&#039;exercici de 2021",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/a7848153-b240-42d1-9757-cdec63ce8d02",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 42741,
+   "pagines": 108,
+   "extraccio": "text-natiu",
+   "sha256": "12f5f3f2a51edda83b54a7d336751ec5e07c98006d06feb136c6956fccc329a5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--862c51.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Proposta de modificacions a les ordenances fiscals per a l'exercici de 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b4337",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Edicte aprovació provisional de la modificació de les ordenances fiscals per a l&#039;exercici de 2021 BOPB 04-11-2020",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/24c0194d-7242-4f7a-8639-364702c6b31f",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 554,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7efcb9b671cd3cfae872c3091fc2e152f0b046e14b6d8363ab1c8f5be2a3aa11",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b4337.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Edicte aprovació provisional de la modificació de les ordenances fiscals per a l'exercici de 2021 BOPB 04-11-2020"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--906be3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Anunci diari El Periódico (04-11-2020)",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/ff4bc298-b128-42a7-ae93-e58a10c94759",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1827,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "c9ede926f360f34f566c8979496da99c7efd4454ddbfe7446b4c5a644c015a6a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--906be3.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "TX-TAULES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "3"
+     ],
+     "TX-TAULES": [
+      "11"
+     ]
+    },
+    "exercici": 2020,
+    "detall": "Anunci diari El Periódico (04-11-2020)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d165d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Certificat acord Ple aprovació provisional de la modificació de les ordenances fiscals per a l&#039;exercici de 2021",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/31091ff2-5a23-4dce-bce1-57cef34f5f7d",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1611,
+   "pagines": 4,
+   "extraccio": "mixt",
+   "sha256": "4538c606bf432d14977aed8b202e12dccc4f1f03bbe5858a90cb1cdf16dad223",
+   "format": "pdf",
+   "avisos": "3 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d165d5.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "exercici": 2021,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Certificat acord Ple aprovació provisional de la modificació de les ordenances fiscals per a l'exercici de 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a2048",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Certificat acord Ple aprovació definitiva de la modificació de les ordenances fiscals per a l&#039;exercici de 2021",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/9107ff14-9a7d-4002-9529-1a3995d2fc49",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1760,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "79380db92a6e8d419c78080a3c1d5e810d1d27b2e57b5f77a3cf7b96d770f69d",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9a2048.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Certificat acord Ple aprovació definitiva de la modificació de les ordenances fiscals per a l'exercici de 2021"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc1714",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Edicte aprovació definitiva de la modificació de les ordenances fiscals per a l&#039;exercici 2021 (BOPB 31-12-2020)",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/eccc8307-522e-4274-b6b4-f54fc559164a",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 18637,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "723abed0b29cebd071c2d400e3ebf66f76f3b1437321905cd8c9e1f3ef0f3351",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc1714.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "2"
+     ],
+     "TX-ENSENYAMENT": [
+      "9"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Edicte aprovació definitiva de la modificació de les ordenances fiscals per a l'exercici 2021 (BOPB 31-12-2020)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--611c8f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Memòria de l&#039;Alcaldia a la modificació de l Ordenança fiscal núm. 13 reguladora de la taxa per a la utilització especial i privativa, temporal o permanent, de béns de domini públic i la prestació de serveis municipals",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/ff9483c0-05d9-4e4b-a989-e554f394a93a",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1273,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "83e846a69e0d8ea41bd00de8706035d3443e6b3e6390a44d6253ee8251f399e8",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--611c8f.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "fase": "modificacio",
+    "modificacio": true,
+    "detall": "Memòria de l'Alcaldia a la modificació de l Ordenança fiscal núm. 13 reguladora de la taxa per a la utilització especial i privativa, temporal o permanent, de béns de domini públic i la prestació de serveis municipals"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb9e58",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Edicte aprovació provisional de la modificació puntual de l&#039;Ordenança fiscal núm. 13, per a l&#039;exercici de 2021 (BOPB 08-02-2021)",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/c6ef5d57-abba-4c40-9b53-62f3b8bea4ad",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 611,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3bc10751b311c2f1430a509dc4c0ff598b3b7891657bccdaf7ffc6d1773c38c3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb9e58.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Edicte aprovació provisional de la modificació puntual de l'Ordenança fiscal núm. 13, per a l'exercici de 2021 (BOPB 08-02-2021)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7861ab",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Anunci diari El Periódico (04-02-2021)",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/96fd9417-a063-4e19-888c-ad89298dea20",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1549,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "44680e4026ed074376c0cd25127f5dc0495f0c7f91b25b3510a6401422514c76",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7861ab.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2021,
+    "detall": "Anunci diari El Periódico (04-02-2021)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f17dfa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Edicte aprovació definitiva de la modificació puntual de l&#039;Ordenança fiscal núm. 13, per a l&#039;exercici de 2021 (BOPB 06-04-2021)",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/4a1ccd7a-8fd0-4f6c-9a3c-5a702d5cf532",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 774,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "eca18cbd8b21bfd399969a4949c97c33eadd7ea9e6f689e070436a0acb39b996",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f17dfa.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "definitiva",
+    "modificacio": true,
+    "detall": "Edicte aprovació definitiva de la modificació puntual de l'Ordenança fiscal núm. 13, per a l'exercici de 2021 (BOPB 06-04-2021)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e55343",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08001",
+   "titol": "Certificat acord Ple aprovació provisional de la modificació de l&#039;Ordenança fiscal núm. 13 per a l&#039;exercici de 2021",
+   "url": "https://ajuntamentabrera.eadministracio.cat/preview-document/844f1c8f-321d-4695-a8d6-52a2fcbbd8d9",
+   "data": null,
+   "dins_de": "https://ajuntamentabrera.eadministracio.cat/transparency/46ec3b31-1ef0-44b8-b472-92768a2c24cf/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2172,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "838ba5ea2c16d7c68abacb89eeda857f2573534b2dc99c84ec5af1ffa112be66",
+   "format": "pdf",
+   "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e55343.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "13"
+     ]
+    },
+    "exercici": 2021,
+    "fase": "inicial",
+    "modificacio": true,
+    "detall": "Certificat acord Ple aprovació provisional de la modificació de l'Ordenança fiscal núm. 13 per a l'exercici de 2021"
+   }
   }
  ],
- "pendents": 470,
+ "pendents": 455,
  "avisos": [
   "abrera: 455 dels 515 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
