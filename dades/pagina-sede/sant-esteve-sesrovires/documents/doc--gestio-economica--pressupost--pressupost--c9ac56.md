@@ -1,0 +1,138 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--c9ac56"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08208"
+titol: "P0820700C_2024_INF_ADDICIONAL_01"
+url: "https://santestevesesrovires.eadministracio.cat/preview-document/8b1b3c7c-0163-4f2c-89de-e11b5a70fd20"
+pdf: "https://santestevesesrovires.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJvJt8Vy59gDK73qa57SMaOOTWtfT9SlkSFRe6TMQMm0-tq17oOC_ryq-GY61dh4tnmxBcahb6P1Bdm4H3A-xDMw1Gbi59OmsDGz8sYDhplBhgnQrVQPwLQ9MZcwijJITVW02mi32WSqO-c8WPmX8en0.pdf"
+pagines: 6
+paraules: 620
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Data obtenció 14/10/2025 
+
+Pàg. 1 
+
+# **INFORMACIÓ ADDICIONAL DE PROVÍNCIES, ILLES, MUNICIPIS, ENTITATS LOCALS MENORS** 
+
+**EXERCICI: 2024** 
+
+|**ENTITAT LOCA**|**L**|||||
+|---|---|---|---|---|---|
+|**CODI MAP**|**ENS L**<br>08208|**OCAL**|AYU|**NIF.**|**EXERCICI**<br>P0820700C<br>2024|
+|**ADREÇA ELECT**|**RÒNICA ÚNICA**<br>se|s.ajuntament@se|srovires.cat|||
+|**NOM**|Ajuntament de Sant Est|eve Sesrovires||**ADREÇA**|c/ MAJOR, 8|
+|**LOCALITAT**|SANT ESTEVE SESRO|VIRES||**CODI PO**|**STAL**<br>08635|
+|**PROVÍNCIA**|BARCELONA|||**TELÈFO**|**N**<br>937713017|
+||**NIF/NIE**|**COGNOMS**<br>**NOM**|||**ADREÇA CORREU ELECTRÒNIC**|
+|**ALCALDE/PRESI**|**DENT**<br>77287872Y|Carbonell<br>Enric|Jorba||carbonellje@sesrovires.cat|
+|**SECRETARI**|35029937V|Rosich<br>Ricard|Palet||rosichpr@sesrovires.cat|
+|**INTERVENTOR**|35029937V|Rosich<br>Ricard|Palet||rosichpr@sesrovires.cat|
+|**TRESORER**|35029937V|Rosich<br>Ricard|Palet||rosichpr@sesrovires.cat|
+
+
+**RELACIÓ D´ENTITATS LOCALS MENORS QUE INTEGREN L´ENTITAT LOCAL** 
+
+**DENOMINACIÓ NIF.**
+
+<!-- pàgina 2 -->
+
+# **INFORMACIÓ ADDICIONAL DE PROVÍNCIES, ILLES, MUNICIPIS, ENTITATS LOCALS MENORS** 
+
+# **EXERCICI:** 
+
+# **2024** 
+
+|**A/ENTITATS DEPENDENTS QUE INTEGREN E**|**L COMPTE GENERAL**|||
+|---|---|---|---|
+|**ORGANISMES AUTÒNOMS**||||
+|**DENOMINACIÓ**<br>**NIF.**|**DOMICILI SOCIAL**|**CNAE**|**AMB ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**<br>**DISSOLUCIÓ**|
+|**PRESIDENT**<br>**COGNOMS**|**NOM**||**NIF/NIE**|
+|**ENTITATS PÚBLIQUES EMPRESARIALS**||||
+|**NIF.**<br>**DENOMINACIÓ**|**DOMICILI SOCIAL**|**CNAE**|**AMB ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**<br>**DISSOLUCIÓ**|
+|**COGNOMS**<br>**PRESIDENT**|**NOM**||**NIF/NIE**|
+|**SOCIETATS MERCANTILS DE CAPITAL ÍNTE**|**GRAMENT DE L´ENTITAT**|||
+|**DENOMINACIÓ**<br>**NIF.**|**DOMICILI SOCIAL**|**CNAE**|**AMB ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**<br>**DISSOLUCIÓ**|
+|**PRESIDENT**||||
+|**COGNOMS**|**NOM**||**NIF/NIE**|
+|Serveis Municipals de Sant Esteve Sesrovires<br>S.L.<br>B64909260|C/ DE LA MASIA DE CAN SERRA, S/N|8731|A|
+|Carbonell Jorba|Enric||77287872Y|
+
+<!-- pàgina 3 -->
+
+# **INFORMACIÓ ADDICIONAL DE PROVÍNCIES, ILLES, MUNICIPIS, ENTITATS LOCALS MENORS** 
+
+# **EXERCICI: 2024** 
+
+# **B/ALTRES ENTITATS A LES QUALS PARTICIPA L´ENTITAT LOCAL** 
+
+|**RESTA DE PARTICIPACIÓ A SOCIETATS MER**|**CANTILS**|||||
+|---|---|---|---|---|---|
+|**DENOMINACIÓ**|**NIF.**|**CNAE**|**CAPITAL**<br>**SOCIAL**|**PARTICIPACIÓ %**|**AMB**<br>**ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**|
+|**FUNDACIONS**||||||
+|**DENOMINACIÓ**|**NIF.**|**APORTAC**|**IÓ EXERCICI**|**CNAE**|**AMB**<br>**ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**|
+|**CONSORCIS**||||||
+|**DENOMINACIÓ**|**NIF.**|**APORTAC**|**IÓ EXERCICI**|**CNAE**|**AMB**<br>**ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**|
+|CONSORCI ADMINISTRACIÓ OBERTA DE<br>CATALUNYA|Q0801175A||97,77|8411|A|
+|CONSORCI DE SALUT I D'ATENCIÓ SOCIAL DE<br>CATALUNYA<br>CONSORCI TURISME BAIX LLOBREGAT|P0800004D<br>P0800077J||337,58<br>2.287,00|8299<br>8411|A<br>A|
+
+<!-- pàgina 4 -->
+
+# **INFORMACIÓ ADDICIONAL DE PROVÍNCIES, ILLES, MUNICIPIS, ENTITATS LOCALS MENORS** 
+
+|**2024**<br>**EXERCICI:**|
+|---|
+
+
+|**C/ ALTRES ENTITATS DE LES QUALS FORMA**|**PART L´ENTITAT LOCAL**|||
+|---|---|---|---|
+|**COMARQUE**||||
+|**DENOMINACIÓ**|**NIF.**|**CODI MAP**|**AMB**<br>**ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**|
+|**MANCOMUNITATS**||||
+|**DENOMINACIÓ**|**NIF.**|**CODI MAP**|**AMB**<br>**ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**|
+|**ÀREES METROPOLITANES**<br>||||
+|**DENOMINACIÓ**|**NIF.**|**CODI MAP**|**AMB**<br>**ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**|
+|**AGRUPACIONS DE  MUNICIPIS**||||
+|**DENOMINACIÓ**|**NIF.**|**CODI MAP**|**AMB**<br>**ACTIVITAT/SENSE**<br>**ACTIVITAT/EN**|
+
+<!-- pàgina 5 -->
+
+# **INFORMACIÓ ADDICIONAL DE PROVÍNCIES, ILLES, MUNICIPIS, ENTITATS LOCALS MENORS** 
+
+# **EXERCICI:** 
+
+**2024** 
+
+|**D/ENTITATS CREADES EN L¿EXERCICI**||||
+|---|---|---|---|
+|**DENOMINACIÓ**|**NIF.**|**DATA**|**CNAE**|
+|**E/ENTITATS LIQUIDADES EN L¿EXERCICI**||||
+|**DENOMINACIÓ**|**NIF.**|**DATA**|**CNAE**|
+
+<!-- pàgina 6 -->
+
+Data obtenció 14/10/2025 Pàg. 6 
+
+# **INFORMACIÓ ADDICIONAL DE PROVÍNCIES, ILLES, MUNICIPIS, ENTITATS LOCALS MENORS** 
+
+# **EXERCICI:** 
+
+**2024** 
+
+|**F/PRESSUPOST, LIQUIDACIÓ DEL PRESSUPOST I TRA**|**MITACIÓ DEL COM**|**PTE GENERAL**||
+|---|---|---|---|
+|**DATA D¿APROVACIÓ DEFINITIVA DEL PRESSUPOST**|23/11/2023|**DATA INICI EXPOSICIÓ PÚBLICA**|24/07/2025|
+|**DATA APROVACIÓ LIQUIDACIÓ DEL PRESSUPOST**|14/04/2025|**DATA DE PRESENTACIÓ DE COMPTE**<br>**GENERAL AL PLE**|17/09/2025|
+|**DATA FORMACIÓ COMPTE GENERAL**|23/05/2025|**DATA APROVACIÓ DEL COMPTE**<br>**GENERAL**|24/09/2025|
+|**DATA INFORME COMISSIÓ ESPECIAL DE COMPTES**|22/07/2025|||
+|**G/EXPEDIENTS DE RECONEIXEMENT D¿OBLIGACIONS**|**EXTRAJUDICIALS**|**ACORDATS EN L¿EXERCICI**||
+|**NÚMERO D¿EXPEDIENTS ACORDATS EN L¿EXERCICI**||0||
+|**IMPORT TOTAL DE LES OBLIGACIONS EXTRAJUDICIALS REC**|**ONEGUDES EN L¿E**|**XERCICI**<br>0||
+|**H/ OBJECCIONS DE LEGALITAT FORMULATS DURANT**|**L¿EXERCICI**|||
+|**NÚMERO D¿OBJECCIONS FORMULATS EN L¿EXERCICI**||0||
+
