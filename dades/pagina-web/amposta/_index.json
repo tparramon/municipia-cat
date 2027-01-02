@@ -33,21 +33,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 48,
+  "total": 71,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 48,
-  "documents_text": 48,
+  "documents": 71,
+  "documents_text": 71,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 85466,
+  "paraules": 482346,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 312
+  "pagines_pdf": 1548
  },
  "documents": [
   {
@@ -1485,14 +1485,14 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7eb598.md",
    "classificacio": {
     "codis": [
-     "PP-GENERAL"
+     "TX-SUBMINISTRAMENTS"
     ],
-    "metode": "regla-titol",
+    "metode": "regla-numero",
     "versio_cataleg": 2,
     "confianca": 0.8,
     "contingut": "base",
     "numeros": {
-     "PP-GENERAL": [
+     "TX-SUBMINISTRAMENTS": [
       "49"
      ]
     }
@@ -1665,8 +1665,1071 @@
     },
     "detall": "Versió 1 (inicial)"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0570b5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 56 Reguladora – Preu públic per la inscripció a les llars d’infants municipals",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-56-reguladora-preu-public-per-la-inscripcio-a-les-llars-dinfants-municipals-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-56-reguladora-preu-public-per-la-inscripcio-a-les-llars-dinfants-municipals-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1340,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "b63aa002425795e41bc4d0e4271f5f37949a7d40640fc70f741663adbc707163",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0570b5.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESCOLA-BRESSOL",
+     "PP-ESCOLA-BRESSOL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESCOLA-BRESSOL": [
+      "56"
+     ],
+     "PP-ESCOLA-BRESSOL": [
+      "56"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b868bf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 57 Fiscal – Taxa per l’ocupació del sòl, subsòl i volada de la via pública empreses de telefonia mòbil",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-57-fiscal-taxa-per-locupacio-del-sol-subsol-i-volada-de-la-via-publica-empreses-de-telefonia-mobil-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-57-fiscal-taxa-per-locupacio-del-sol-subsol-i-volada-de-la-via-publica-empreses-de-telefonia-mobil-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1507,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "7c93ee96da71952edea1347c321f2218718486b3e9958028dc7be49c82db74d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b868bf.md",
+   "classificacio": {
+    "codis": [
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SUBMINISTRAMENTS": [
+      "57"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d72dcf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 59 Fiscal – Taxa per la utilització d’habitatges compartits per acompanyament de joves sense llar",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-59-fiscal-taxa-per-la-utilitzacio-dhabitatges-compartits-per-acompanyament-de-joves-sense-llar-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-59-fiscal-taxa-per-la-utilitzacio-dhabitatges-compartits-per-acompanyament-de-joves-sense-llar-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 807,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "674e15179b67131c003d445d66c6a283a4df40b9a848ab824afca592d69d6638",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d72dcf.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "59"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b5e88",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 58 Fiscal – Taxa per la reposició del clavegueram",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-58-fiscal-taxa-per-la-reposicio-del-clavegueram-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-58-fiscal-taxa-per-la-reposicio-del-clavegueram-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1212,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "f43de333e9ba4c4b668dfb2899947b3892787348e6784ff0dda18872896804af",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9b5e88.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "58"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef3c94",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 61 Fiscal – Taxa pel servei d’utilització de les infraestructures de telecomunicacions municipals",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-61-reguladora-ordenanca-fiscal-pel-servei-dutilitzacio-de-les-infraestructures-de-telecomunicacions-municipals-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-61-reguladora-ordenanca-fiscal-pel-servei-dutilitzacio-de-les-infraestructures-de-telecomunicacions-municipals-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1029,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "e244d3f5a199d96d540dbeb5b802db04934e0414ca4a2b491d20404563499ece",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef3c94.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "61"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1452ac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 60 Reguladora – Preu públic per la venda de gots reutilitzables",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-60-reguladora-preu-public-per-la-venda-de-gots-reutilitzables-2024.pdf",
+   "data": "2024",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-60-reguladora-preu-public-per-la-venda-de-gots-reutilitzables-2024.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1437,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "ea5874f6f6494b415ad50027e7836a8fbe2bfebcf744e2bab00a6fb8463ac735",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1452ac.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "60"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e98596",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 62 Fiscal – Taxa per drets d’examen i participació en proves selectives de l’Ajuntament d’Amposta",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-62-taxa-per-drets-examen-i-participacio-en-proves-selectives-2026-v1.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-62-taxa-per-drets-examen-i-participacio-en-proves-selectives-2026-v1.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1153,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "fcdceaed7bb748b8db3280ec5aaee317dca91a5b629a2d61b7b4c9414fa519c0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e98596.md",
+   "classificacio": {
+    "codis": [
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ENSENYAMENT": [
+      "62"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--beb2dd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenances fiscals 2010",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenances_fiscals_2010.pdf",
+   "data": "2010",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenances_fiscals_2010.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 65889,
+   "pagines": 193,
+   "extraccio": "mixt",
+   "sha256": "725aa934be1898894ecb41cb739136d3533f098a90938e691cf8499b2c6f53f2",
+   "format": "pdf",
+   "avisos": "2 de 193 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--beb2dd.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES",
+     "PP-ESPORTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CLAVEGUERAM": [
+      "33"
+     ],
+     "TX-AIGUA": [
+      "27",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-TAULES": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "21"
+     ],
+     "TX-PARADES": [
+      "17",
+      "29"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "49"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "40"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "24",
+      "43",
+      "44"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "28"
+     ],
+     "TX-ESPECTACLES": [
+      "10"
+     ],
+     "PP-ESPORTS": [
+      "36"
+     ],
+     "PP-EQUIPAMENTS": [
+      "41"
+     ]
+    },
+    "exercici": 2010,
+    "detall": "Ordenances fiscals 2010"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06e55b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenances fiscals 2011",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenances_fiscals_2011.pdf",
+   "data": "2011",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenances_fiscals_2011.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 67528,
+   "pagines": 201,
+   "extraccio": "mixt",
+   "sha256": "c13e46eeadde85b151a4143d5a6c47e23a469fc036b735bf6eff6f52b76ab2e2",
+   "format": "pdf",
+   "avisos": "2 de 201 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--06e55b.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES",
+     "PP-ESPORTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CLAVEGUERAM": [
+      "33"
+     ],
+     "TX-AIGUA": [
+      "27",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-TAULES": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "21"
+     ],
+     "TX-PARADES": [
+      "17",
+      "29"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "49"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "40"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "24",
+      "43",
+      "44"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "28"
+     ],
+     "TX-ESPECTACLES": [
+      "10"
+     ],
+     "PP-ESPORTS": [
+      "36"
+     ],
+     "PP-EQUIPAMENTS": [
+      "41"
+     ]
+    },
+    "exercici": 2011,
+    "detall": "Ordenances fiscals 2011"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20807a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenances fiscals 2009",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenances_fiscals_2009.pdf",
+   "data": "2009",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenances_fiscals_2009.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 63600,
+   "pagines": 187,
+   "extraccio": "mixt",
+   "sha256": "a0154c1dc44de7e00364e9801c886572248e2e6775f214d0ec6284c153270c37",
+   "format": "pdf",
+   "avisos": "2 de 187 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20807a.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES",
+     "PP-ESPORTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CLAVEGUERAM": [
+      "33"
+     ],
+     "TX-AIGUA": [
+      "27",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-TAULES": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "21"
+     ],
+     "TX-PARADES": [
+      "17",
+      "29"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "40"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "24",
+      "43",
+      "44"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "28"
+     ],
+     "TX-ESPECTACLES": [
+      "10"
+     ],
+     "PP-ESPORTS": [
+      "36"
+     ],
+     "PP-EQUIPAMENTS": [
+      "41"
+     ]
+    },
+    "exercici": 2009,
+    "detall": "Ordenances fiscals 2009"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5af77e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43014",
+   "titol": "memòria de l’Ordenança reguladora del preu públic per la venda de gots reutilitzables",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-reguladora-del-preu-public-venda-de-gots-reutilitzables-2022-04-07-memoria-tresorera%20municipal.pdf",
+   "data": "2022-04-07",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-reguladora-del-preu-public-venda-de-gots-reutilitzables-2022-04-07-memoria-tresorera%20municipal.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-i-reglaments/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 799,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "72ca5e0594a584ebe487a3c1cc29a00fa45dab03f44d68626ec296302df8f160",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--5af77e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4d0440",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43014",
+   "titol": "Anunci previa a l’aprovació de l’Ordenança reguladora del preu públic per la venda de gots reutilitzables",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-reguladora-del-preu-public-venda-de-gots-reutilitzables-2022-04-08-anunci-previ-aprovacio.pdf",
+   "data": "2022-04-08",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-reguladora-del-preu-public-venda-de-gots-reutilitzables-2022-04-08-anunci-previ-aprovacio.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-i-reglaments/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 162,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "2a72da37016a3e42f7b486cdbc5c9edad4be09a0b2123f1466407e1f05ad18d1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--4d0440.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--623a15",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenances fiscals 2008",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenances_fiscals_2008.pdf",
+   "data": "2008",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenances_fiscals_2008.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 62484,
+   "pagines": 185,
+   "extraccio": "mixt",
+   "sha256": "189e9f1e3421ac02cc243d901a6912493b619a47861b32e2bbba68e93e8ebf48",
+   "format": "pdf",
+   "avisos": "2 de 185 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--623a15.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESTACIONAMENT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-EQUIPAMENTS",
+     "TX-SERVEIS-SOCIALS",
+     "TX-ESPECTACLES",
+     "PP-ESPORTS",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "5"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "6"
+     ],
+     "TX-RESIDUS": [
+      "14"
+     ],
+     "TX-CLAVEGUERAM": [
+      "33"
+     ],
+     "TX-AIGUA": [
+      "27",
+      "31"
+     ],
+     "TX-CEMENTIRI": [
+      "13"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "11"
+     ],
+     "TX-ACTIVITATS": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "20"
+     ],
+     "TX-TAULES": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "21"
+     ],
+     "TX-PARADES": [
+      "17",
+      "29"
+     ],
+     "TX-GRUA": [
+      "16"
+     ],
+     "TX-ESTACIONAMENT": [
+      "40"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "24",
+      "43",
+      "44"
+     ],
+     "TX-AUTOTAXI": [
+      "9"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "28"
+     ],
+     "TX-ESPECTACLES": [
+      "10"
+     ],
+     "PP-ESPORTS": [
+      "36"
+     ],
+     "PP-EQUIPAMENTS": [
+      "41"
+     ]
+    },
+    "exercici": 2008,
+    "detall": "Ordenances fiscals 2008"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0949a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43014",
+   "titol": "Ordenanca animals actualitzada 07",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-animals-actualitzada-07.pdf",
+   "data": null,
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-animals-actualitzada-07.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-i-reglaments/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3344,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "01975db6f085b6db86c2fc7c3d682f6799478ab478857f1646ce60c77f71cb88",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--f0949a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d02f8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43014",
+   "titol": "Ordenanca transit text refos",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-transit-text-refos.pdf",
+   "data": null,
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-transit-text-refos.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-i-reglaments/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7203,
+   "pagines": 17,
+   "extraccio": "text-natiu",
+   "sha256": "129dbc817f5ce938d9bb85cad6d3cd1e10eb3b1c62ea7551b25b7aef477f70ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--9d02f8.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--79084a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43014",
+   "titol": "Descarregar Accord",
+   "url": "https://amposta.cat/wp-content/uploads/documents/pla-accio-energia-sostenible-i-clima-2025-acord.pdf",
+   "data": "2025",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/pla-accio-energia-sostenible-i-clima-2025-acord.pdf",
+   "dins_de": "https://amposta.cat/informacio-oficial/normativa/plans-locals/pla-accio-energia-sostenible-i-clima-paesc",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1020,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9411dbcd1421bd52351645d90734d8d2bf5863b378fa9edd89bc503a10fa6773",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--79084a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--75e1ef",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43014",
+   "titol": "Descarregar Pla de gestió ètica pel control de colònies felines",
+   "url": "https://amposta.cat/wp-content/uploads/documents/pla-programa-gestio-etica-control-colonies-felines-2025-05-26.pdf",
+   "data": "2025-05-26",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/pla-programa-gestio-etica-control-colonies-felines-2025-05-26.pdf",
+   "dins_de": "https://amposta.cat/informacio-oficial/normativa/plans-locals/pla-gestio-etica-control-colonies-felines",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3367,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "42858127f685356029108d6e18815ab1193953df1b63460dcf0382b128ba500d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--75e1ef.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--a9f1d1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43014",
+   "titol": "Descarregar Declaració institucional",
+   "url": "https://amposta.cat/wp-content/uploads/documents/declaracio-institucional-anti-frau.pdf",
+   "data": null,
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/declaracio-institucional-anti-frau.pdf",
+   "dins_de": "https://amposta.cat/informacio-oficial/normativa/plans-locals/pl-pla-antifrau-ajuntament-amposta/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 413,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2d0e661b7a3c49e65d12352884cc45b9f5cf6194ba025a0cd1f7525d6b3b08da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--a9f1d1.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--244fcd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43014",
+   "titol": "Descarregar Pla mesures antifrau",
+   "url": "https://amposta.cat/wp-content/uploads/documents/pla-mesures-antifrau.pdf",
+   "data": null,
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/pla-mesures-antifrau.pdf",
+   "dins_de": "https://amposta.cat/informacio-oficial/normativa/plans-locals/pl-pla-antifrau-ajuntament-amposta/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7625,
+   "pagines": 30,
+   "extraccio": "text-natiu",
+   "sha256": "44429106355a6db4eb230e2ab92903c73f0d3091869710b98e09afe0b7773be0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--244fcd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--fc284f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43014",
+   "titol": "Descarregar Decret alcaldia",
+   "url": "https://amposta.cat/wp-content/uploads/documents/decret-1254-2022-aprovacio-pla-antifrau.pdf",
+   "data": "2022",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/decret-1254-2022-aprovacio-pla-antifrau.pdf",
+   "dins_de": "https://amposta.cat/informacio-oficial/normativa/plans-locals/pl-pla-antifrau-ajuntament-amposta/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1132,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "ba831b78e6d72f70b23be24a5e982188b9e3d9ec2db3899c58dd8188dd235547",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--fc284f.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--2c753d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43014",
+   "titol": "Descarregar Pla d’igualtat",
+   "url": "https://amposta.cat/wp-content/uploads/documents/pla-igualtat-ajuntament-damposta-09-09-24.pdf",
+   "data": null,
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/pla-igualtat-ajuntament-damposta-09-09-24.pdf",
+   "dins_de": "https://amposta.cat/informacio-oficial/normativa/plans-locals/pl-pla-igualtat-ajuntament-amposta-2024-2028/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 19211,
+   "pagines": 71,
+   "extraccio": "text-natiu",
+   "sha256": "ff957c31c92b2c3e735430415064d1107e005fa7d47b8a8f04fec12686c10b63",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--2c753d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--1967a6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43014",
+   "titol": "Descarregar Pla de foment de la lectura (2025-2028)",
+   "url": "https://amposta.cat/wp-content/uploads/documents/pla%20foment%20lector.pdf",
+   "data": "2025",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/pla%20foment%20lector.pdf",
+   "dins_de": "https://amposta.cat/informacio-oficial/normativa/plans-locals/pla-de-foment-de-la-lectura-2025-2028/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 16087,
+   "pagines": 56,
+   "extraccio": "mixt",
+   "sha256": "253db15b4dfb9e7966612d3c85c08852e0c0c1eafa6199be5167b30509b98bef",
+   "format": "pdf",
+   "avisos": "1 de 56 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--1967a6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--878f24",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+   "ine": "43014",
+   "titol": "Descarregar Pla d’Acció per l’Energia Sostenible i el Clima",
+   "url": "https://amposta.cat/wp-content/uploads/documents/pla-accio-energia-sostenible-i-clima-2025-01.pdf",
+   "data": "2025",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/pla-accio-energia-sostenible-i-clima-2025-01.pdf",
+   "dins_de": "https://amposta.cat/informacio-oficial/normativa/plans-locals/pla-accio-energia-sostenible-i-clima-paesc",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 68531,
+   "pagines": 232,
+   "extraccio": "text-natiu",
+   "sha256": "fe1823006d91d845b428cd61d5dd1fd80fcd4001bd9f20809e04d3b902db5066",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--878f24.md"
   }
  ],
- "pendents": 31,
+ "pendents": 8,
  "en_curs": true
 }
