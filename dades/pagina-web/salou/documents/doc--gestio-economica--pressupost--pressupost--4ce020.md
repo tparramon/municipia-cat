@@ -1,0 +1,106 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--4ce020"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43905"
+titol: "Pressupost inicial de despeses (2026)"
+url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2026/pressupost-inicial-de-despeses"
+data: "2026"
+pdf: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2026/pressupost-inicial-de-despeses"
+pagines: 3
+paraules: 500
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 15/01/2026_ 
+
+_09:09:16_ 
+
+_Pàg._ 
+
+_1_ 
+
+# **Ajuntament de Salou** 
+
+## PRESSUPOST DE DESPESES DE 2.026 
+
+## RESUM PER CAPÍTOL I ARTICLE 
+
+|Class|ificació|DENOMINACIÓ DE LES APLICACIONS|Crèdit|s inicials|
+|---|---|---|---|---|
+|CAPÍTOL|ARTICLE||ARTICLE|CAPÍTOL|
+||10|ÓRGANOS DE GOBIERNO Y PERSONAL DIRECTIVO.|827.572,55||
+||11|PERSONAL EVENTUAL.|338.793,00||
+||12|PERSONAL FUNCIONARIO.|11.781.949,71||
+||13|PERSONAL LABORAL.|4.720.594,56||
+||14|OTRO PERSONAL.|263.655,73||
+||15|INCENTIVOS AL RENDIMIENTO.|383.367,80||
+||16|CUOTAS, PRESTACIONES Y GASTOS SOCIALES A CARGO DEL<br>EMPLEADOR|6.595.181,19||
+|**1**||**TOTAL CAPÍTOL**<br>**1**<br>**GASTOS DE PERSONAL.**||24.911.114,54|
+||20|ARRENDAMIENTOS Y CÁNONES.|||
+||21|REPARACIONES, MANTENIMIENTO Y CONSERVACIÓN.|2.978.392,12||
+||22|MATERIAL, SUMINISTROS Y OTROS.|30.169.869,01||
+||23|INDEMNIZACIONES POR RAZÓN DEL SERVICIO.|27.000,00||
+|**2**||**TOTAL CAPÍTOL**<br>**2**<br>**GASTOS CORRIENTES EN BIENES Y**<br>**SERVICIOS.**||33.175.261,13|
+||31|DE PRÉSTAMOS Y OTRAS OPERACIONES FINANCIERAS EN<br>EUROS.|245.000,00||
+||35|INTERESES DE DEMORA Y OTROS GASTOS FINANCIEROS.|80.000,00||
+|**3**||**TOTAL CAPÍTOL**<br>**3**<br>**GASTOS FINANCIEROS.**||325.000,00|
+||40|A LA ADMINISTRACIÓN GENERAL DE LA ENTIDAD LOCAL.|||
+||41|A ORGANISMOS AUTÓNOMOS DE LA ENTIDAD LOCAL.|2.347.755,90||
+||46|A ENTIDADES LOCALES.|313.500,00||
+||47|A EMPRESAS PRIVADAS.|||
+||48|A FAMILIAS E INSTITUCIONES SIN FINES DE LUCRO.|1.036.368,43||
+
+<!-- pàgina 2 -->
+
+_Data obtenció 15/01/2026_ 
+
+_09:09:16_ 
+
+**Ajuntament de Salou** 
+
+_Pàg._ 
+
+_2_ 
+
+## PRESSUPOST DE DESPESES DE 2.026 RESUM PER CAPÍTOL I ARTICLE 
+
+|Class|ificació||DENOMINACIÓ DE LES APLICACIONS|Crèdit|s inicials|
+|---|---|---|---|---|---|
+|CAPÍTOL|ARTICLE|||ARTICLE|CAPÍTOL|
+|**4**||**TOTAL CAPÍTOL**|**4**<br>**TRANSFERENCIAS CORRIENTES.**||3.697.624,33|
+||50|FONDO DE CONTING|ENCIA Y OTROS IMPREVISTOS|550.000,00||
+|**5**||**TOTAL CAPÍTOL**|**5**<br>**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**||550.000,00|
+||60|INVERSIÓN NUEVA E<br>DESTINADOS AL U|N INFRAESTRUCTURAS Y BIENES|3.700.000,00||
+||61|INVERSIONES DE RE<br>BIENES DESTI|POSICIÓN DE INFRAESTRUCTURAS Y|6.975.000,00||
+||62|INVERSIÓN NUEVA A<br>OPERATIVO DE LOS|SOCIADA AL FUNCIONAMIENTO|505.000,00||
+||63|INVERSIÓN DE REPO<br>OPERATIVO|SICIÓN ASOCIADA AL FUNCIONAMIENTO|80.000,00||
+||64|GASTOS EN INVERSI|ONES DE CARÁCTER INMATERIAL.|740.000,00||
+||68|GASTOS EN INVERSI|ONES DE BIENES PATRIMONIALES.|||
+|**6**||**TOTAL CAPÍTOL**|**6**<br>**INVERSIONES REALES.**||12.000.000,00|
+||85|ADQUISICIÓN DE ACC<br>PÚBLICO|IONES Y PARTICIPACIONES DEL SECTOR|||
+|**8**||**TOTAL CAPÍTOL**|**8**<br>**ACTIVOS FINANCIEROS.**|||
+||91|AMORTIZACIÓN DE P<br>EUROS.|RÉSTAMOS Y DE OPERACIONES EN|1.600.000,00||
+|**9**||**TOTAL CAPÍTOL**|**9**<br>**PASIVOS FINANCIEROS.**||1.600.000,00|
+
+<!-- pàgina 3 -->
+
+_Data obtenció 15/01/2026_ 
+
+_09:09:16_ 
+
+_Pàg. 3_ 
+
+# **Ajuntament de Salou** 
+
+## PRESSUPOST DE DESPESES DE 2.026 
+
+RESUM PER CAPÍTOL I ARTICLE 
+
+|Classificació<br>CAPÍTOL<br>ARTICLE|DENOMINACIÓ DE LES APLICACIONS|Crèdits<br>ARTICLE|inicials<br>CAPÍTOL|
+|---|---|---|---|
+||**Sumen els crèdits . . .**|**76.259.000,00**|**76.259.000,00**|
+

@@ -1,0 +1,104 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--0629a6"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43905"
+titol: "Pressupost inicial de despeses (2024)"
+url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2024/pressupost-inicial-de-despeses"
+data: "2024"
+pdf: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2024/pressupost-inicial-de-despeses"
+pagines: 3
+paraules: 500
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Fecha Obtención 27/02/2024_ 
+
+_9:50:06_ 
+
+_Pág. 1_ 
+
+# **Ajuntament de Salou** 
+
+## PRESUPUESTO DE GASTOS DE 2.024 
+
+## RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasifi|cación|DENOMINACIÓN DE LAS APLICACIONES|Crédito|s Iniciales|
+|---|---|---|---|---|
+|CAPÍTULO|ARTÍCUL|O<br>|ARTÍCULO|CAPÍTULO :|
+||10|ÓRGANOS DE GOBIERNO Y PERSONAL DIRECTIVO.|813.101,62||
+||11|PERSONAL EVENTUAL.|328.494,24||
+||12|PERSONAL FUNCIONARIO.|10.122.847,94||
+||13|PERSONAL LABORAL.|4.635.069,09||
+||14|OTRO PERSONAL.|122.828,00||
+||15|INCENTIVOS AL RENDIMIENTO.|367.622,28||
+||16|CUOTAS, PRESTACIONES Y GASTOS SOCIALES A CARGO DEL<br>EMPLEADOR|5.968.419,99||
+|**1**||**TOTAL CAPÍTULO**<br>**1**<br>**GASTOS DE PERSONAL.**||22.358.383,16|
+||20|ARRENDAMIENTOS Y CÁNONES.|||
+||21|REPARACIONES, MANTENIMIENTO Y CONSERVACIÓN.|2.299.624,15||
+||22|MATERIAL, SUMINISTROS Y OTROS.|23.337.236,14||
+||23|INDEMNIZACIONES POR RAZÓN DEL SERVICIO.|27.000,00||
+|**2**||**TOTAL CAPÍTULO**<br>**2**<br>**GASTOS CORRIENTES EN BIENES Y**<br>**SERVICIOS.**||25.663.860,29|
+||31|DE PRÉSTAMOS Y OTRAS OPERACIONES FINANCIERAS EN<br>EUROS.|404.000,00||
+||35|INTERESES DE DEMORA Y OTROS GASTOS FINANCIEROS.|50.000,00||
+|**3**||**TOTAL CAPÍTULO**<br>**3**<br>**GASTOS FINANCIEROS.**||454.000,00|
+||40|A LA ADMINISTRACIÓN GENERAL DE LA ENTIDAD LOCAL.|||
+||41|A ORGANISMOS AUTÓNOMOS DE LA ENTIDAD LOCAL.|1.710.000,00||
+||46|A ENTIDADES LOCALES.|292.277,00||
+||47|A EMPRESAS PRIVADAS.|||
+||48|A FAMILIAS E INSTITUCIONES SIN FINES DE LUCRO.|1.205.965,62||
+
+<!-- pàgina 2 -->
+
+_Fecha Obtención 27/02/2024_ 
+
+_9:50:06_ 
+
+**Ajuntament de Salou** 
+
+_Pág._ 
+
+_2_ 
+
+## PRESUPUESTO DE GASTOS DE 2.024 RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasifi|cación||DENOMINACIÓN DE LAS APLICACIONES|Créditos|Iniciales|
+|---|---|---|---|---|---|
+|CAPÍTULO|ARTÍCULO|||ARTÍCULO|CAPÍTULO :|
+|**4**||**TOTAL CAPÍTULO**|**4**<br>**TRANSFERENCIAS CORRIENTES.**||3.208.242,62|
+||50|FONDO DE CONTING|ENCIA Y OTROS IMPREVISTOS|490.000,00||
+|**5**||**TOTAL CAPÍTULO**|**5**<br>**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**||490.000,00|
+||60|INVERSIÓN NUEVA E<br>DESTINADOS AL U|N INFRAESTRUCTURAS Y BIENES|3.050.000,00||
+||61|INVERSIONES DE RE<br>BIENES DESTI|POSICIÓN DE INFRAESTRUCTURAS Y|5.195.000,00||
+||62|INVERSIÓN NUEVA A<br>OPERATIVO DE LOS|SOCIADA AL FUNCIONAMIENTO|395.000,00||
+||63|INVERSIÓN DE REPO<br>OPERATIVO|SICIÓN ASOCIADA AL FUNCIONAMIENTO|2.860.000,00||
+||64|GASTOS EN INVERSI|ONES DE CARÁCTER INMATERIAL.|130.000,00||
+||68|GASTOS EN INVERSI|ONES DE BIENES PATRIMONIALES.|||
+|**6**||**TOTAL CAPÍTULO**|**6**<br>**INVERSIONES REALES.**||11.630.000,00|
+||85|ADQUISICIÓN DE ACC<br>PÚBLICO|IONES Y PARTICIPACIONES DEL SECTOR|||
+|**8**||**TOTAL CAPÍTULO**|**8**<br>**ACTIVOS FINANCIEROS.**|||
+||91|AMORTIZACIÓN DE P<br>EUROS.|RÉSTAMOS Y DE OPERACIONES EN|1.500.000,00||
+|**9**||**TOTAL CAPÍTULO**|**9**<br>**PASIVOS FINANCIEROS.**||1.500.000,00|
+
+<!-- pàgina 3 -->
+
+_Fecha Obtención 27/02/2024_ 
+
+_9:50:06_ 
+
+_Pág. 3_ 
+
+# **Ajuntament de Salou** 
+
+## PRESUPUESTO DE GASTOS DE 2.024 
+
+## RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasificación<br>CAPÍTULO ARTÍCULO|DENOMINACIÓN DE LAS APLICACIONES|Créditos<br>ARTÍCULO|Iniciales<br>CAPÍTULO :|
+|---|---|---|---|
+||**Suman los Créditos . . .**|**65.304.486,07**|**65.304.486,07**|
+
