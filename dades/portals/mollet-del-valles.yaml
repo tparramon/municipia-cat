@@ -1,0 +1,492 @@
+# Graf de fonts de Mollet del Vallès (Vallès Oriental).
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+# Mapat el 2027-01-02 amb el crawler de la ingesta. L'ajuntament no té portal de
+# transparència de l'AOC: fa servir un Plone propi.
+---
+esquema: 1
+ine: "08124"
+nom: Mollet del Vallès
+comarca: Vallès Oriental
+revisat: 2027-01-02
+base: cataleg
+nodes:
+  - id: transparencia
+    tipus: web-municipal
+    url: https://transparencia.molletvalles.cat
+    nota: Portal de transparència propi (Plone). Revisat el 2027-01-02.
+  - id: web
+    tipus: web-municipal
+    url: https://www.molletvalles.cat
+    nota: Web municipal.
+  - id: aoc-dades
+    tipus: dataset-aoc
+    url: https://dadesobertes.seu-e.cat
+    nota: Catàleg CKAN de l'AOC.
+arengades:
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/accio-de-govern-i-partits-politics/convocatories-i-actes-del-ple
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 215 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/accio-de-govern-i-partits-politics/convocatories-i-acords-de-la-junta-de-govern-local
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 645 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/accio-de-govern-i-partits-politics/resolucions-i-decrets
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 31 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/accio-de-govern-i-partits-politics/actes-administratius-amb-incidencia-al-domini-public-i-als-serveis-publics
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 52 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-objecte-de-revisio-en-via-administrativa
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/accio-de-govern-i-partits-politics/actes-objecte-de-revisio-en-via-administrativa
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 19 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/accio-de-govern-i-partits-politics/resolucions-administratives-i-judicials-rellevants
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 36 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 68 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 53 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 21 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/normativa-plans-i-programes/memories-i-documents-dels-projectes-normatius-en-curs
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 9 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/normativa-plans-i-programes/tipus-impositius
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 2 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/normativa-plans-i-programes/pla-de-mobilitat-urbana-sostenible
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 10 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/normativa-plans-i-programes/estrategia-de-ciutat-intel-ligent
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 1 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/pressupost/informacio-de-les-campanyes-institucionals
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/normativa-plans-i-programes/pla-de-mitjans-de-campanyes-de-publicitat-institucional
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 2 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/urbanisme/planejament-urbanistic
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/urbanisme-1/copy_of_planejament-urbanistic
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 99 documents trobats amb el crawler el 2027-01-02.
+  - seccio: accio-de-govern-i-normativa/urbanisme/normativa-d-urbanisme
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/accio-de-govern-i-normativa/urbanisme-1/copy_of_normativa-durbanisme
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 12 documents trobats amb el crawler el 2027-01-02.
+  - seccio: contractes-convenis-i-subvencions/convenis-i-subvencions/informacio-de-l-execucio-dels-convenis
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/contractes-convenis-i-subvencions/convenis-i-subvencions/registre-de-convenis-generalitat
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 2 documents trobats amb el crawler el 2027-01-02.
+  - seccio: contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/contractes-convenis-i-subvencions/convenis-i-subvencions/bases-reguladores-dajuts-i-subvencions
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 6 documents trobats amb el crawler el 2027-01-02.
+  - seccio: contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/organs-de-contractacio
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 1 documents trobats amb el crawler el 2027-01-02.
+  - seccio: contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/informe-de-contractes-adjudicats-segons-el-procediment
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 6 documents trobats amb el crawler el 2027-01-02.
+  - seccio: contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/contractes-convenis-i-subvencions/relacio-de-contractes/contractes-programats
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 2 documents trobats amb el crawler el 2027-01-02.
+  - seccio: contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historic
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 5 documents trobats amb el crawler el 2027-01-02.
+  - seccio: contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/contractes-convenis-i-subvencions/relacio-de-contractes/contractes-menors-ajuntament
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 103 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/gestio-economica/endeutament
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/gestio-economica/endeutament
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 5 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/gestio-economica/termini-de-pagament-a-proveidors
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 21 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/gestio-economica/auditories-de-comptes
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/gestio-economica/auditories-de-comptes
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 59 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/gestio-economica/auditories-de-comptes
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/gestio-economica/pla-anual-de-control-financer
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 4 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/gestio-economica/indicadors-de-gestio-economica
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/gestio-economica/indicadors-de-gestio-economica
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 4 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/patrimoni/inventari-general-del-patrimoni
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/patrimoni/inventari-general-del-patrimoni
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 8 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/patrimoni/inventari-de-bens-mobles-de-valor-historic-i-artistic
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 1 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/patrimoni/inventari-de-vehicles-oficials
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/patrimoni/inventari-de-vehicles-oficials
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 1 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/pressupost/pressupost
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/pressupost_municipal/pressupost
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 137 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/pressupost/execucio-pressupostaria-trimestral
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/pressupost_municipal/execucio-pressupostaria-trimestral
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 94 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/pressupost/liquidacio-del-pressupost
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/pressupost_municipal/liquidacio-del-pressupost
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 68 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/pressupost/compte-general
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/pressupost_municipal/compte-general
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 153 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/pressupost/modificacio-de-pressupostos
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/pressupost_municipal/modificacio-de-pressupostos
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 181 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/pressupost_municipal/compliment-dels-objectius-d2019estabilitat-pressupostaria
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 16 documents trobats amb el crawler el 2027-01-02.
+  - seccio: gestio-economica/pressupost/informacio-de-les-campanyes-institucionals
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/gestio-economica/pressupost_municipal/cost-de-les-campanyes-institucionals
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 6 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/empleats-publics/plantilla-dempleats-publics
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 8 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 17 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 13 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 9 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 3 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/empleats-publics/alliberats-sindicals
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 6 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-lens
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 2 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/informacio-institucional/organismes-dependents-o-vinculats
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 7 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/informacio-institucional/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 2 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/bon-govern-i-integritat-publica/codi-de-conducta-dels-alts-carrecs-i-de-bon-govern
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/marc-dintegritat-institucional
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 14 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/cartipas-organitzacio-politica
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 3 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes-1
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 76 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/eventuals-i-directius
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 33 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-politics-municipals
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/grups-municipals
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 19 documents trobats amb el crawler el 2027-01-02.
+  - seccio: informacio-institucional-i-organitzativa/proteccio-de-dades-personals/exercici-dels-drets-relatius-a-la-proteccio-de-dades-personals
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/informacio-institucional-i-organitzativa/proteccio-de-dades-personals-de-lens/exercici-dels-drets-relatius-a-proteccio-de-dades-personals
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 6 documents trobats amb el crawler el 2027-01-02.
+  - seccio: serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/serveis-i-tramits/serveis/cartes-de-servei
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 7 documents trobats amb el crawler el 2027-01-02.
+  - seccio: serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/serveis-i-tramits/serveis/avaluacions-de-les-cartes-de-serveis
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 30 documents trobats amb el crawler el 2027-01-02.
+  - seccio: serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/serveis-i-tramits/serveis/avaluacions-de-qualitat-dels-serveis-publics
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 6 documents trobats amb el crawler el 2027-01-02.
+  - seccio: serveis-i-tramits/estat-dels-serveis/avaluacions-de-les-politiques-publiques
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/serveis-i-tramits/serveis/memories-de-gestio-dels-serveis-municipals
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 2 documents trobats amb el crawler el 2027-01-02.
+  - seccio: serveis-i-tramits/tramits/suggeriments-queixes-i-propostes
+    node: transparencia
+    metode: crawl-web
+    profunditat: 2
+    url: https://transparencia.molletvalles.cat/ca/informacio-publica/serveis-i-tramits/serveis/gestio-de-queixes-i-suggeriments
+    confianca: verificat
+    comprovat: 2027-01-02
+    nota: 5 documents trobats amb el crawler el 2027-01-02.
+notes: >
+  Les adreces són les pàgines finals i no les de bloc, perquè el rastreig no
+  passi dues vegades pel mateix document.
