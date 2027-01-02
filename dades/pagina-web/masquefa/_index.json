@@ -4097,5 +4097,9 @@
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7cabed.md"
   }
  ],
- "pendents": 408
+ "pendents": 0,
+ "avisos": [
+  "https://masquefa.cat/poum/: RuntimeError: No s'ha pogut llegir https://masquefa.cat/poum/: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "http://masquefa.cat/participacio-ciutadana: RuntimeError: No s'ha pogut llegir http://masquefa.cat/participacio-ciutadana: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ ]
 }
