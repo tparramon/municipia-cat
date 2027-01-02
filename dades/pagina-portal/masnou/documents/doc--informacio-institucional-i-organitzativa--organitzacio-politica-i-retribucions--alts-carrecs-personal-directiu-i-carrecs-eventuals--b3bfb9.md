@@ -1,0 +1,210 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--b3bfb9"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals"
+municipi: "08118"
+titol: "Declaració de béns Dídac Isus"
+url: "https://seu-e.cat/documents/28377/16022410/B%C3%89NS+9-2023+D%C3%ADdac+Isus+2023-2027+PT.pdf/aaeacdfd-4644-4ee6-8031-28fa95ce3177"
+data: "2023"
+pdf: "https://seu-e.cat/documents/28377/16022410/B%C3%89NS+9-2023+D%C3%ADdac+Isus+2023-2027+PT.pdf/aaeacdfd-4644-4ee6-8031-28fa95ce3177"
+pagines: 4
+paraules: 1066
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Cartipàs 2023-2027 Document 3
+
+dis
+Ajuntament del Masnou Pg. Prat de la Riba, 1 Tel. 93557 17 00
+eL 08320 El Masnou Fax 93557 1701
+
+vevuyv. elmasnou.cat
+
+Registre d'Interessos
+Secretaria General
+
+REGISTRE D'INTERESSOS. —SECCIÓ 22 BÉNS PATRIMONIALS
+(Declaració a efectes de la seva publicació al Portal de Transparència o Seu Electrònica)
+
+Data presentació .......... M/0)J.22 eres Núm. Registre d'Interessos .......... ms
+
+MEMBRES ELECTES:
+
+/ ,
+Nom i cognoms DIDAC.— LSSS —SAUR/
+
+Ajuntament EC NAS mm Càrrec: Alcalde/ssa Í. J / Regidor/a (X
+4
+Partit Judicial ...... l'A IA L0
+
+Data pressa possessió / cessament /fi mandat (4:96.2018 Mandat. 0C3- 20 Cf.
+
+DIRECTIUS / FUNCIONARIS D'ADM. LOCAL AMB HABILITACIÓ NACIONAL 1:
+
+NOm i COGNOMS ........ooamuuuuuvaaauuunananmnaaaaaanaunanasaanmmaaaaaaiaranamènendnaniaianininaninaaunaiaaintniianeieinin
+OT Li cle
+
+Data accés / fi Càrrec. —...........o.ooooououuuaunan a
+
+TIPUS DECLARACIÓ :
+
+Presa de possessió / accés càrrec IP Cessament / fi mandat o càrrec EL l.— variació Ll
+
+En compliment del que disposa l'art. 8.1.h) de la Llei estatal 19/2013, de 9 de desembre, i a l'art.
+56 de la llei autonòmica 19/2014, de 29 de desembre, ambdues de transparència, accés a la
+informació pública i bon govern, en relació a l'article 75.7 de la Llei reguladora de les bases del
+règim local, i l'article 163 del Text refós de la llei municipal i de règim local de Catalunya, aprovat
+per Decret Legislatiu 2/2003, de 28 d'abril, formulo la seguent
+
+1 Designats pel sistema de lliure designació
+
+<!-- pàgina 2 -->
+
+Ajuntament del Masnou
+
+DECLARACIÓ:
+
+Pg. Prat de la Riba, 1
+
+08320 El Masnou
+
+Tel. 93 557 17 00
+Fax 83 557 17 01
+
+vvmyv. elmasnou.cat
+
+1.- Que en la data que s'indica he formulat declaració relativa a la meva situació patrimonial.
+
+2.- Que, en relació amb la declaració corresponent sobre els béns i drets patrimonials que
+conformen el meu patrimoni, i per tal de facilitar la publicació de les dades declarades, al Portal
+de Transparència o a la Seu electrònica de l'Ajuntament del Masnou, i deixar constància al meu
+expedient en el Registre d'Interessos, acompanyo aquesta declaració específica, referida a la
+informació continguda a la dita declaració.
+
+A. BÉNS IMMOBLES: (Pisos, cases, locals, aparcaments, terrenys, sòl agrícola, i anàlegs)
+
+Tipus Municipi Coeficient Càrregues o Valor cadastral o
+de bé propietat gravàmens : Titol Datalany Valor escripturat
+adquisició — adquisició
+(especificar) (especificar)
+PS ISA ao B0/ BPTECA ICS MPRA 2Of2 Id sVooo €
+CASA ELMASN  doo4 HeEnèvcinl o To loco €
+
+Ll Res a declarar en aquest epígraf
+
+<!-- pàgina 3 -->
+
+Cartipàs 2023-2027 Document 3
+
+si
+
+dd 08320 El Masnou Fax 93 557 17 Oi
+
+ven. elmasnou.cat
+
+Registre d'Interessos
+Secretaria General
+
+B. BÉNS MOBLES:
+
+B.1 VEHICLES
+
+Marca i Model Any d'adquisició
+
+PÍ Res a declarar en aquest epígraf
+
+B.2 VALORS REPRESENTATIUS DE LA CESSIÓ A TERCERS DE CAPITALS PROPIS
+(Deute Públic, obligacions, bons, certificats de dipòsits, pagarés i altres valors equivalents)
+
+Import / valor total ...................................
+Ei.Res a declarar en aquest epigraf
+
+B.3 VALORS REPRESENTATIUS DE LA PARTICIPACIÓ EN FONS PROPIS DE QUALSEVOL
+TIPUS D'ENTITAT (accions i participacions)
+
+Import / valor total ...................................
+RH Res a declarar en aquest epigraf
+
+B.4 DIPÒSITS EN COMPTE CORRENT O D'ESTALVI, A LA VISTA O A TERMINI, COMPTES
+FINANCERS I ALTRES IMPOSICIONS EN COMPTE
+
+Import / valor total ...................................
+
+LJ Res a declarar en aquest epígraf
+
+B.5 ALTRES BÉNS I DRETS DE VALOR UNITARI SUPERIOR A 18.000 EUROS
+(embarcacions, aeronaus, joies, objectes d'art, antiguitats, drets de propietat intel-lectual o
+industrial, etc.)
+
+Import / valor total ..............................eeeee
+
+Hí Res a declarar en aquest epígraf
+
+<!-- pàgina 4 -->
+
+5 08320 El Masnou Fax 93557 1701
+
+Vvvyyvy, elmasnou. cat
+
+C. ALTRES MANIFESTACIONS RELATIVES A LA MEVA SITUACIÓ PATRIMONIAL/
+OBSERVACIONS
+
+EA He fet la liquidació de la renda - IRPF. (exercici anterior) Ll He aportat justificant
+
+Ll Aporto comprovant liquidació impost Societats amb participació de més del 5070 (exercici anterior)
+
+El Masnou, £...... de. JONY......... de 2023
+El/La Declarant, Davant meu
+El Secretari general
+fl
+l/
+(nom i cognoms). —Dip4c SOS — SAU / Gustau Roca Priante
+
+Amb la signatura d'aquesta declaració el/la declarant, accepta la normativa que regula el Registre d'Interessos de
+l'Ajuntament. Igualment autoritza a fer-la pública al Portal de Transparència o £ la Seu Electrònica Corporativa d'acord
+amb les normes vigents sobre transparència.
+
+INEORMACIÓ EN MATÈRIA DE PROTECCIÓ DE DADES:
+
+Us informem que, d'acord amb el que estableix l'article 13 del Reglament (UE) 2016/679 relatiu a la protecció de les persones físiques, i
+a l'article 11 de LO 3/2018 de Protecció de Dades Personals i de Garantia dels Drets Digitals, les vostres dades seran tractades per part
+de l'Ajuntament del Masnou, que n'és el responsable, com segueix:
+
+Ajuntament del Masnou
+Responsable del / Pg. de Prat de la Riba, 1. 08320 El Masnou
+tractament: Tel. 93 557 17 00
+
+ajuntamentGelmasnou.cat
+
+Dades de contacte deldodOeimasnou.cat
+delegat de Protecció delPg. de Prat de la Riba, 1. 08320 El Masnou
+Dades
+
+Registre d'interessos. Secció 232 Béns Patrimonials (Declaració a efectes de la seva publicació al Portal de
+Finalitat del Transparència o Seu Electrònica), activitat inclosa dins el tractament de Registre d'interessos, en l'exercici de les
+tractament: competències i funcions assumides per l'Ajuntament. La negativa a aportar aquestes dades personals implica la
+impossibilitat de dur a terme la finalitat esmentada.
+
+La legitimació per al tractament de les vostres dades és l'exercici de poders públics conferits a l'Ajuntament, o el
+
+Legitimació: i E
+gitima seu consentiment exprés.
+
+Destinataris: Les vostres dades només seran cedides amb el vostre consentiment o si ho autoritza una llei.
+
+Podeu exercir, en tot cas i davant d'aquest organisme, els drets d'accés, rectificació, supressió, portabilitat,
+oposició, limitació, a retirar el consentiment atorgat si escau, i a no ser objecte de decisions individualitzades
+automatitzades. Tots són reconeguts i conferits per la legislació vigent en matèria de protecció de dades. Cal que
+Drets: envieu la vostra sol-licitud al delegat de Protecció de Dades o mitjançant els tràmits disponibles a la seu electrònica
+htlos:/Avivvy. seu-e. cathveb/elmasnou
+
+Si ho estimeu oportú, podeu presentar una reclamació davant l'Autoritat Catalana de Protecció de Dades
+(APDCAT) a través del vveb: hifo:/apdeat. gencat cavca/drets i obligacions/reclamar i denunciar/
+
+Termini de
+
+Conservació: El temps necessari per donar compliment a les obligacions legals segons la normativa vigent en cada moment.
+

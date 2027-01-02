@@ -173,7 +173,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 992,
-  "documents_text": 975,
+  "documents_text": 979,
   "sense_text": 1,
   "errors": 4,
   "paraules": 1173009,
@@ -183,7 +183,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 3169
+  "pagines_pdf": 3183
  },
  "documents": [
   {
@@ -836,7 +836,6 @@
    "url": "https://www.flix.cat/wp-content/uploads/acta_professor_contrabaix_2020.pdf",
    "data": null,
    "pdf": "https://www.flix.cat/wp-content/uploads/acta_professor_contrabaix_2020.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d17ed5",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 1908,
@@ -845,8 +844,8 @@
    "sha256": "09acad36858d6655913db1f4cf9e74f40b80e116262e9b056a5cbeb777b780f0",
    "format": "pdf",
    "avisos": "6 de 6 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d17ed5)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d17ed5.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--4de315",
@@ -877,7 +876,6 @@
    "url": "https://www.flix.cat/wp-content/uploads/20200925_Certificat_02-model-certificat-acord-JG-general.pdf",
    "data": null,
    "pdf": "https://www.flix.cat/wp-content/uploads/20200925_Certificat_02-model-certificat-acord-JG-general.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--185c68",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 712,
@@ -885,8 +883,8 @@
    "extraccio": "text-natiu",
    "sha256": "09ad7882d3def5d63ee2965ef3f82c0e1af18bbcb9b4bded04259710234ba13b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--185c68)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--185c68.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c59335",
@@ -917,7 +915,6 @@
    "url": "https://www.flix.cat/wp-content/uploads/bopt-143-21-06-2006_bases_ajuts_families_amb_infants_i_adolescents.qxp_.pdf",
    "data": null,
    "pdf": "https://www.flix.cat/wp-content/uploads/bopt-143-21-06-2006_bases_ajuts_families_amb_infants_i_adolescents.qxp_.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5ac5ee",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2847,
@@ -925,8 +922,8 @@
    "extraccio": "text-natiu",
    "sha256": "7106291c92bbab1ab52e1184955a45556d6ad070146d2bae74c93e6c456099fc",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5ac5ee)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--5ac5ee.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a77dcb",
@@ -937,7 +934,6 @@
    "url": "https://www.flix.cat/wp-content/uploads/Ajut-families_emplenable.pdf",
    "data": null,
    "pdf": "https://www.flix.cat/wp-content/uploads/Ajut-families_emplenable.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a77dcb",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 547,
@@ -945,8 +941,8 @@
    "extraccio": "text-natiu",
    "sha256": "359d7a7ade77a3996b3a6ebce66a3dc9ad7711ee1ddf64dd61216defe3ea581b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--a77dcb)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--a77dcb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3ac599",

@@ -29,7 +29,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 101,
-  "documents_text": 94,
+  "documents_text": 101,
   "sense_text": 0,
   "errors": 0,
   "paraules": 80844,
@@ -39,7 +39,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 525
+  "pagines_pdf": 567
  },
  "documents": [
   {
@@ -51,7 +51,6 @@
    "url": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/biblioteca-municipal.pdf/view",
    "data": "2008",
    "pdf": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/biblioteca-municipal.pdf/view",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--87bb22",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 746,
@@ -59,8 +58,8 @@
    "extraccio": "text-natiu",
    "sha256": "8e53ae51844d3a06c754a07eed5b5cf7bba45fc4bfe4688483f40e2275cde811",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--87bb22)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--87bb22.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--697ead",
@@ -71,7 +70,6 @@
    "url": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/1-circulacio-i-convivencia-ciutadana.pdf/view",
    "data": "2025",
    "pdf": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/1-circulacio-i-convivencia-ciutadana.pdf/view",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--697ead",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 774,
@@ -79,8 +77,8 @@
    "extraccio": "text-natiu",
    "sha256": "150353b08b4771fa9a93852449ff47630de882802abca4abc4baf346895bd721",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--697ead)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--697ead.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eee71a",
@@ -91,7 +89,6 @@
    "url": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/gestio-residus-de-la-construccio.pdf/view",
    "data": "2008",
    "pdf": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/gestio-residus-de-la-construccio.pdf/view",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eee71a",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 755,
@@ -99,8 +96,8 @@
    "extraccio": "text-natiu",
    "sha256": "df5a8a6e1b9cf3ede87f98b44fda51277cd92a9ea905917612fc8bdaf18c8472",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--eee71a)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--eee71a.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf097b",
@@ -111,7 +108,6 @@
    "url": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/reglament-registre-dunions-estables-de-parella.pdf/view",
    "data": "2009",
    "pdf": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/reglament-registre-dunions-estables-de-parella.pdf/view",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cf097b",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 759,
@@ -119,8 +115,8 @@
    "extraccio": "text-natiu",
    "sha256": "d175e6e4ac7d4f72d449ff3c7fedeb0455ff2a71534e493a46476d59c87d75d1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--cf097b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--cf097b.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06edfd",
@@ -131,7 +127,6 @@
    "url": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/rehabilitacio-pla-de-barris.pdf/view",
    "data": null,
    "pdf": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/rehabilitacio-pla-de-barris.pdf/view",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--06edfd",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 752,
@@ -139,8 +134,8 @@
    "extraccio": "text-natiu",
    "sha256": "8fe6be28880d0c411083950b9f4223cbdc9917e53b55f020391145518ec9fa86",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--06edfd)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--06edfd.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--524332",
@@ -151,7 +146,6 @@
    "url": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/reglament-instal-lacions-esportives.pdf/view",
    "data": "2010",
    "pdf": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/reglament-instal-lacions-esportives.pdf/view",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--524332",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 752,
@@ -159,8 +153,8 @@
    "extraccio": "text-natiu",
    "sha256": "39fcbb25bebe4e0646163bf898140cfc97425d9e15f57e1b765dab34c708e7ab",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--524332)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--524332.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--8411bb",
@@ -691,7 +685,6 @@
    "url": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/condicions-us-confrarira.pdf/view",
    "data": "2012",
    "pdf": "https://www.elpontdesuert.cat/arees-i-serveis/ordenances/condicions-us-confrarira.pdf/view",
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2b89df",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 781,
@@ -699,8 +692,8 @@
    "extraccio": "text-natiu",
    "sha256": "f68e1c47d0990d0ddf3d93da2dcf3f4a4e137d6fbe8ad07e7115403f8f3f0d59",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--2b89df)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--2b89df.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--be77d1",

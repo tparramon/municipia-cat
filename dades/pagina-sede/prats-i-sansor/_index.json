@@ -164,7 +164,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 199,
-  "documents_text": 183,
+  "documents_text": 190,
   "sense_text": 0,
   "errors": 4,
   "paraules": 795609,
@@ -174,7 +174,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 1875
+  "pagines_pdf": 1994
  },
  "documents": [
   {
@@ -1845,7 +1845,6 @@
    "titol": "19018 PLA DE MILLORA URBANA",
    "url": "https://pratsisansor.eadministracio.cat/preview-document/7b2781fb-05b8-4e6a-b1e0-24173f2d3f1a",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--60717b",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 7272,
@@ -1854,8 +1853,8 @@
    "sha256": "34848a2323dda20dbf9a1dec4d7f33683f3350aa24fd20b22aade5f9ced2fa9c",
    "format": "pdf",
    "avisos": "1 de 66 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--60717b)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b58201.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--abb735",
@@ -1865,7 +1864,6 @@
    "titol": "DOCUMENT RESUM DE LA MODIFICACIÓ",
    "url": "https://pratsisansor.eadministracio.cat/preview-document/1af3b8b3-7663-41bc-a494-eb572dd0f9c8",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--d7d3b8",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 1021,
@@ -1873,8 +1871,8 @@
    "extraccio": "text-natiu",
    "sha256": "20612672463fdb002bc7c0c99bdab9cf27870046c5eb94e7a3a41ddf1f5e4bf2",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--d7d3b8)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--abb735.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--66a889",
@@ -1884,7 +1882,6 @@
    "titol": "MODIFICACIÓ Pla de Millora urbana PRATS s",
    "url": "https://pratsisansor.eadministracio.cat/preview-document/dd6907bf-97df-40a7-80a3-5170ffd14031",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b42927",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 508,
@@ -1892,8 +1889,8 @@
    "extraccio": "text-natiu",
    "sha256": "b20ada5776d412f522fe4b3ab9e9651cf33f5755569a6896e55a434df8a90cb5",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b42927)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--66a889.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ca13fb",
@@ -1903,7 +1900,6 @@
    "titol": "20201113_Acord_LLICENCIA URBANISTIQUES 2020-0007 [Resolució d&#039;Alcaldia d&#039;aprovació inicial] (2)",
    "url": "https://pratsisansor.eadministracio.cat/preview-document/4f6b23b0-0560-4b2a-bc69-ee5de36995ed",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b66690",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 458,
@@ -1911,8 +1907,8 @@
    "extraccio": "text-natiu",
    "sha256": "65c746145e89f6cc64fb744ee702834ef9cd58703bab60943ecbfab3d1dcb1ec",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--b66690)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ca13fb.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--adf986",
@@ -1922,7 +1918,6 @@
    "titol": "20201113_Informe_Informe de Secretaria",
    "url": "https://pratsisansor.eadministracio.cat/preview-document/b5758c12-8e76-40b5-a294-6a2b04835e16",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--dfd9bd",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 2644,
@@ -1930,8 +1925,8 @@
    "extraccio": "text-natiu",
    "sha256": "3f3b20fdffcfb043bc48bce08c03953ea08af5cb9682e181d6d34bbd8c589a8b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--dfd9bd)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--adf986.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--71f6c9",
@@ -1960,7 +1955,6 @@
    "titol": "210510_QART_Parcel·les 238 i 237_Prats i Sansor 2 signat secretaria",
    "url": "https://pratsisansor.eadministracio.cat/preview-document/41a7a691-d8ea-4029-954f-eabfcdf49898",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--8e509e",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 7056,
@@ -1969,8 +1963,8 @@
    "sha256": "f901283df34009d626ffb51675d64856ee1c6e96c3a5177a2120e188a70c2ea5",
    "format": "pdf",
    "avisos": "23 de 35 pagines sense capa de text, llegides amb OCR.",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--8e509e)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c661dc.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ba5475",
@@ -1980,7 +1974,6 @@
    "titol": "Informe tècnics municipals aprovació inicial",
    "url": "https://pratsisansor.eadministracio.cat/preview-document/f1b44618-5ae2-41b5-8190-7fd7aa335e91",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--bf3cbc",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 510,
@@ -1988,8 +1981,8 @@
    "extraccio": "text-natiu",
    "sha256": "26f74b41f6297faa78ba7fefd0eb0c97d9f8d80e977305de70259dba5407d376",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--bf3cbc)."
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ba5475.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--24c476",
@@ -2209,7 +2202,7 @@
    "titol": "PLA D&#039;ACTUACIÓ ESPECIFICA 2.485S",
    "url": "https://pratsisansor.eadministracio.cat/preview-document/f4a3acca-a2c0-4b49-8f68-fe54e59d267e",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6abb8",
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ae8ea2",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 2738,
@@ -2218,7 +2211,7 @@
    "sha256": "5bfd18b17966bdb9d94ad47cbb2410bec4425586e7f67e3045dee69797608ba3",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--f6abb8)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--ae8ea2)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--190045",
@@ -2285,7 +2278,7 @@
    "titol": "informe incial art. 47.4 s",
    "url": "https://pratsisansor.eadministracio.cat/preview-document/d2cc5fed-a28e-4b9b-8ef5-f6baa48be24f",
    "data": null,
-   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--29deef",
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--34d245",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 527,
@@ -2294,7 +2287,7 @@
    "sha256": "83f8575bb4020d7312c492fd53a7b42a89324ce4ea551f4a504fb9f05b44b8db",
    "format": "pdf",
    "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--accio-de-govern-i-normativa--urbanisme--normativa-d-urbanisme--29deef)."
+   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--34d245)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--07d4a9",

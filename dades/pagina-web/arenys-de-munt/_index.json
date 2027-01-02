@@ -113,17 +113,17 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 1158,
-  "documents_text": 929,
-  "sense_text": 2,
+  "documents_text": 930,
+  "sense_text": 1,
   "errors": 43,
-  "paraules": 6424846,
+  "paraules": 6587220,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 14954
+  "pagines_pdf": 15337
  },
  "documents": [
   {
@@ -25261,14 +25261,14 @@
    "dins_de": "https://www.arenysdemunt.cat/arees/obres-publiques-i-planejament-urbanistic/urbanitzacioaiguaviva",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 0,
+   "paraules": 162374,
    "pagines": 383,
    "extraccio": "mixt",
    "sha256": "dbd16fa3e42f7b44dee879a2eff2467d0b7ea322d0569f2ff9c1e56fa33afd01",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "extret",
+   "avisos": "150 de 383 pagines sense capa de text, llegides amb OCR. 47 de 383 pagines no s'hi inclouen perquè el text no es pot llegir (pàg. 290, 292, 294, 296, 298, 300, 302, 304, 306, 308, 310, 312, 314, 316, 318, 320, 322, 324, 326, 328, 330, 332, 334, 336, 338, 340, 342, 344, 346, 348, 350, 352, 354, 356, 358, 360, 362, 364, 366, 368, 370, 372, 374, 376, 378, 380, 382).",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--f4defa.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--48fa68",

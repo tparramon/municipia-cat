@@ -89,7 +89,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 256,
-  "documents_text": 241,
+  "documents_text": 242,
   "sense_text": 9,
   "errors": 0,
   "paraules": 1251068,
@@ -99,7 +99,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 3676
+  "pagines_pdf": 3686
  },
  "documents": [
   {
@@ -3703,7 +3703,6 @@
    "url": "https://docs.hoobaweb.com/2063/pla-estrategic-subvencions-2026-2028-2.pdf",
    "data": "2026",
    "pdf": "https://docs.hoobaweb.com/2063/pla-estrategic-subvencions-2026-2028-2.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--97cec6",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2786,
@@ -3711,8 +3710,8 @@
    "extraccio": "text-natiu",
    "sha256": "b279094a1921c026764191d2c7613114e899f9118adaa14574b2cb75b68b2bcf",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--97cec6)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--beb128.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--f16cb5",

@@ -16,9 +16,9 @@
  "revisat": "2026-12-13",
  "resum": {
   "total": 35,
-  "amb_text": 34,
+  "amb_text": 35,
   "sense_document": 0,
-  "sense_text": 1,
+  "sense_text": 0,
   "errors": 0,
   "pagines": 377,
   "ocr": 27
@@ -211,15 +211,16 @@
    "url": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3208/2023_11_3208_0.pdf",
    "pdf": "https://documents.dadesobertes.gencat.cat/convenis/docs/2023/2023_11_3208/2023_11_3208_0.pdf",
    "pagines": 7,
-   "paraules": 0,
+   "paraules": 2565,
    "sha256": "b121cbbd65ac5397",
-   "extraccio": "mixt",
-   "estat": "sense-text",
-   "error": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "7 de 7 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 7,
-   "motor": "3"
+   "motor": "3",
+   "fitxer": "documents/CVL-2023-3d6e61.md"
   },
   {
    "id": "CVL-2023-5fc51b",

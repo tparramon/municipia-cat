@@ -1,0 +1,69 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--46149a"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08157"
+titol: "01 estejefresgasing"
+url: "https://palleja.eadministracio.cat/preview-document/9fbc0ad8-7609-4d1a-8d02-b2b0f7fdc9d8"
+pdf: "https://palleja.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJrTTP8xHQsZ5PZtrFwQ3pIf2kWsh8QrCX7aC6P_S41wYDA4x91ygx4OIVT6TchkNfmxBcahb6P1Bdm4H3A-xDMzZwa93G8_T3_zdCDHGNL3fGSBx8YNQBuVV4DX4l85qykI6zoUbMeHXrEpPf3Q9w9U.pdf"
+pagines: 1
+paraules: 669
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Data obtenció 20/06/2022 10:49:35PM_ 
+
+2021 
+
+**31/12/2021** 
+
+# **Ajuntament de Pallejà** 
+
+# PRESSUPOST D´INGRESSOS 
+
+# **ESTAT D´EXECUCIÓ DES DE** 
+
+# **1/1/2021** 
+
+# **FINS A** 
+
+_Pàg._ 
+
+_1_ 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Previsions<br>inicials|Modificacions|Previsions<br>definitives|Drets nets|Ingressos<br>realitzats|Devolucions<br>d´ingressos|Recaptació<br>líquida|Pendent de<br>cobr.|Estat d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|IMPOSTOS DIRECTES|7.533.000,00||7.533.000,00|8.315.653,33|7.020.593,89|219.696,27|6.800.897,62|1.514.755,71|782.653,33<br>|
+|2|IMPOSTOS INDIRECTES|407.460,00||407.460,00|564.477,94|522.792,47|20.566,38|502.226,09|62.251,85|157.017,94|
+|3|TAXES, PREUS PÚBLICS I ALTRES INGRESSOS|1.411.383,22||1.411.383,22|1.434.947,93|1.208.852,43|24.128,73|1.184.723,70|250.224,23|23.564,71|
+|4|TRANSFERÈNCIES CORRENTS|3.206.459,36|391.153,95|3.597.613,31|4.091.756,14|3.452.085,31|7.127,92|3.444.957,39|646.798,75|494.142,83|
+|5|INGRESSOS PATRIMONIALS|123.694,42||123.694,42|64.944,77|63.036,05||63.036,05|1.908,72|-58.749,65|
+|7|TRANSFERÈNCIES DE CAPITAL||1.186.330,03|1.186.330,03|1.651.122,58|1.651.122,58||1.651.122,58||464.792,55|
+|8|ACTIUS FINANCERS||1.888.476,25|1.888.476,25||||||-1.888.476,25|
+|9|PASSIUS FINANCERS||1.253.872,03|1.253.872,03|1.102.865,49|1.106.617,13|3.751,64|1.102.865,49||-151.006,54|
+||Suma total ingressos|12.681.997,00|4.719.832,26|17.401.829,26|17.225.768,18|15.025.099,86|275.270,94|14.749.828,92|2.475.939,26|-176.061,08<br>|
+
+
+# PRESSUPOST DE DESPESES 
+
+# 2021 
+
+|Classificació<br>CAPÍTOL|DENOMINACIÓ DELS CAPÍTOLS|Crèdits inicials|Modificacions|Crèdits totals|Obligacions<br>reconegudes|Pag. realitzats|Reintegr. de<br>despeses|Pag. líquids|Pendent de<br>pag.|Estat<br>d´execució|
+|---|---|---|---|---|---|---|---|---|---|---|
+|1|DESPESES DE PERSONAL|4.141.384,33|323.607,51|4.464.991,84|4.117.270,31|4.116.614,97|600,58|4.116.014,39|1.255,92|347.721,53|
+|2|DESPESES CORRENTS EN BÉNS I SERVEIS|5.164.554,48|954.418,91|6.118.973,39|5.084.244,15|4.549.836,05|4.624,59|4.545.211,46|539.032,69|1.034.729,24|
+|3|DESPESES FINANCERES|166.500,00|12.000,00|178.500,00|44.159,63|44.129,08||44.129,08|30,55|134.340,37|
+|4|TRANSFERÈNCIES CORRENTS|1.473.691,77|94.201,35|1.567.893,12|1.346.395,10|825.142,77||825.142,77|521.252,33|221.498,02|
+|5|FONDO DE CONTINGENCIA Y OTROS IMPREVISTOS|120.000,00|-82.500,00|37.500,00||||||37.500,00|
+|6|INVERSIONS REALS||3.179.145,64|3.179.145,64|1.502.443,72|1.342.196,43||1.342.196,43|160.247,29|1.676.701,92|
+|7|TRANSFERÈNCIES DE CAPITAL|42.000,00|199.653,42|241.653,42|131.611,72|131.611,72||131.611,72||110.041,70|
+|9|PASSIUS FINANCERS|1.522.296,87|39.305,43|1.561.602,30|922.568,24|919.181,52|416,85|918.764,67|3.803,57|639.034,06|
+||**Suma total despeses**|12.630.427,45|4.719.832,26|17.350.259,71|13.148.692,87|11.928.712,54|5.642,02|11.923.070,52|1.225.622,35|4.201.566,84|
+
+
+|**Diferència. . .**<br>51.569,55|51.569,55|4.077.075,31|3.096.387,32|269.628,92|2.826.758,40|1.250.316,91|4.025.505,76|
+|---|---|---|---|---|---|---|---|
+

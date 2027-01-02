@@ -113,7 +113,7 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 115,
-  "documents_text": 101,
+  "documents_text": 108,
   "sense_text": 0,
   "errors": 3,
   "paraules": 1062825,
@@ -123,7 +123,7 @@
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2692
+  "pagines_pdf": 2726
  },
  "documents": [
   {
@@ -2322,7 +2322,6 @@
    "url": "https://www.santfost.cat/media/repository/informacio_oficial/Anunci_oferta_ocupacio_publica_2022.pdf",
    "data": "2022",
    "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/Anunci_oferta_ocupacio_publica_2022.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--433113",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 535,
@@ -2330,8 +2329,8 @@
    "extraccio": "text-natiu",
    "sha256": "38d4ea15348cba4ea106cbd6589a83ce4e99b6485dd92c1ae22cd10093188007",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--433113)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--433113.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eec440",
@@ -2342,7 +2341,6 @@
    "url": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/Anunci__OFERTA_PuBLICA_OCUPACIo_2021.pdf",
    "data": "2021",
    "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/Anunci__OFERTA_PuBLICA_OCUPACIo_2021.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--eec440",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 336,
@@ -2350,8 +2348,8 @@
    "extraccio": "text-natiu",
    "sha256": "fe0fba37eb1667060730df8d54c491ada9c368fa704004590dfd54234ab9bce0",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--eec440)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--eec440.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d01503",
@@ -2362,7 +2360,6 @@
    "url": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/anunci_oferta_publica.pdf",
    "data": "2020",
    "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/convocatories_personal/anunci_oferta_publica.pdf",
-   "dins_de": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d01503",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 317,
@@ -2370,8 +2367,8 @@
    "extraccio": "text-natiu",
    "sha256": "26e48e04395715b4672a0b77c775a6dbfc2b00c42a4f3843c6f98dad35f33a13",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--d01503)."
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--d01503.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--bca898",
@@ -2402,7 +2399,6 @@
    "url": "https://www.santfost.cat/media/repository/documents_oficials/Subvencions_i_ajuts/2024_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2024_A_2026.pdf",
    "data": "2024",
    "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Subvencions_i_ajuts/2024_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2024_A_2026.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--557632",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2243,
@@ -2410,8 +2406,8 @@
    "extraccio": "text-natiu",
    "sha256": "ccea82967d2de6b368ca9270c41f3e1777a42eabbe1548eca950dfb9fd3a42c1",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--557632)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--557632.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c8c31f",
@@ -2422,7 +2418,6 @@
    "url": "https://www.santfost.cat/media/repository/documents_oficials/Subvencions_i_ajuts/2023_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2023_A_2025.pdf",
    "data": "2023",
    "pdf": "https://www.santfost.cat/media/repository/documents_oficials/Subvencions_i_ajuts/2023_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2023_A_2025.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c8c31f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2264,
@@ -2430,8 +2425,8 @@
    "extraccio": "text-natiu",
    "sha256": "af45380301aa9fdb85b24add3117e72d9808fd330d9d64990ec8dadbc7320354",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--c8c31f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--c8c31f.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3d8f93",
@@ -2442,7 +2437,6 @@
    "url": "https://www.santfost.cat/media/repository/informacio_oficial/subvencions_ajuts/PLA_ESTRATeGIC_DE_SUBVENCIONS_2022_2024.PDF.pdf",
    "data": "2022",
    "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/subvencions_ajuts/PLA_ESTRATeGIC_DE_SUBVENCIONS_2022_2024.PDF.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--3d8f93",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2148,
@@ -2450,8 +2444,8 @@
    "extraccio": "text-natiu",
    "sha256": "87e6d8be8bcc282e9c70ebb227fb25dbe1893185f495c6d517d9f53a87a8619b",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--3d8f93)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--3d8f93.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--2f464f",
@@ -2462,7 +2456,6 @@
    "url": "https://www.santfost.cat/media/repository/informacio_oficial/subvencions_ajuts/subvencions_entitats_2021/2021_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2021_A_2023.pdf",
    "data": "2021",
    "pdf": "https://www.santfost.cat/media/repository/informacio_oficial/subvencions_ajuts/subvencions_entitats_2021/2021_PLA_ESTRATeGIC_SUBVENCIONS_AJUNTAMENT_SANT_FOST_DE_CAMPSENTELLES_PERiODE_2021_A_2023.pdf",
-   "dins_de": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2f464f",
    "tipus": "pagina-web",
    "node": "web",
    "paraules": 2167,
@@ -2470,8 +2463,8 @@
    "extraccio": "text-natiu",
    "sha256": "ee14ffe69862225191b6b9aba4c2bdba71dc0cd229c7ffa5ba342b1ddb48f192",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-web (doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--2f464f)."
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--2f464f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--acords-de-junta-de-govern--89f4ad",

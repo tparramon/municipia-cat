@@ -1116,17 +1116,17 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 1114,
-  "documents_text": 822,
-  "sense_text": 13,
+  "documents_text": 823,
+  "sense_text": 11,
   "errors": 99,
-  "paraules": 5280082,
+  "paraules": 5404290,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 14700
+  "pagines_pdf": 14951
  },
  "documents": [
   {
@@ -19638,14 +19638,14 @@
    "dins_de": "https://constanti.eadministracio.cat/transparency/57b38b4f-40f0-4b16-9aff-69220ef4dc76/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 0,
+   "paraules": 124208,
    "pagines": 251,
    "extraccio": "mixt",
    "sha256": "7edf74e3f7de18c7bed1e754fc98fbdb322f6ae141a0f31e1b69fc37a4eb7129",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "extret",
+   "avisos": "5 de 251 pagines sense capa de text, llegides amb OCR. 10 de 251 pagines no s'hi inclouen perquè el text no es pot llegir (pàg. 74-83).",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b58395.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4a25cd",
@@ -19715,7 +19715,7 @@
    "titol": "Exp. 3311/2022 Memoria_anexos - IRTA sol·licita llicència obres per la reforma dispositius recollida d&#039;efluents al seu centre de Mas Bové Constantí (1)",
    "url": "https://constanti.eadministracio.cat/preview-document/2ed5d996-b120-4a3e-95ea-0fbd64536959",
    "data": null,
-   "dins_de": "https://constanti.eadministracio.cat/transparency/2c3cfe01-8359-4e43-9f1c-127e396a9f82/",
+   "dins_de": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b58395",
    "tipus": "pagina-sede",
    "node": "sede",
    "paraules": 0,
@@ -19723,9 +19723,8 @@
    "extraccio": "mixt",
    "sha256": "7edf74e3f7de18c7bed1e754fc98fbdb322f6ae141a0f31e1b69fc37a4eb7129",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a pagina-sede (doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--b58395)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c8f4c3",

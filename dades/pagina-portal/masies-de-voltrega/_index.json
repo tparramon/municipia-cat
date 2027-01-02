@@ -19,7 +19,7 @@
   "pagines_text": 81,
   "documents": 1389,
   "documents_text": 1035,
-  "sense_text": 56,
+  "sense_text": 55,
   "errors": 302,
   "paraules": 5999425,
   "actualitzat": "2026-12-17",
@@ -8384,16 +8384,15 @@
    "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=956021&type=01&language=ca_ES",
    "data": "2023-03-28",
    "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=956021&type=01&language=ca_ES",
-   "dins_de": "pagina--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments",
+   "dins_de": "OR-2023-7bbf8a",
    "fitxa": "https://cido.diba.cat/normativa_local/8656464",
    "paraules": 0,
    "pagines": 186,
    "extraccio": "mixt",
    "sha256": "9b7f9aebe6b76a272517c2ada91c3c7f9394bdf48d2e505d6096a4deb96e2257",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "duplicat",
+   "motiu": "Ja transcrit a ordenances-reguladores (OR-2023-7bbf8a)."
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--120b15",

@@ -1172,17 +1172,17 @@
   "pagines": 0,
   "pagines_text": 0,
   "documents": 1447,
-  "documents_text": 1346,
-  "sense_text": 2,
+  "documents_text": 1348,
+  "sense_text": 0,
   "errors": 34,
-  "paraules": 27059539,
+  "paraules": 27307136,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 62503
+  "pagines_pdf": 63142
  },
  "documents": [
   {
@@ -29197,14 +29197,14 @@
    "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/594528e9-677f-4463-856c-60ecec90273c/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 0,
+   "paraules": 170910,
    "pagines": 404,
    "extraccio": "text-natiu",
    "sha256": "c9309cab2fbb4ba027b6fe2419d07178d0e1de8fe8ca48af5c367f7261257f7b",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "extret",
+   "avisos": "31 de 404 pagines no s'hi inclouen perquè el text no es pot llegir (pàg. 40, 61-75, 79-80, 83, 85, 89-90, 101, 106, 111, 113, 124, 126, 128, 183, 186).",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--d021ff.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--1c0439",
@@ -29345,14 +29345,14 @@
    "dins_de": "https://santfruitosdebages.eadministracio.cat/transparency/85e90650-b0f8-4ed0-bdd9-3a49135c0944/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 0,
+   "paraules": 76687,
    "pagines": 235,
    "extraccio": "mixt",
    "sha256": "9756cb33db72ecfa24228e1e4c32b19aa31fe92fbcf4d49cfedc08cf88944a8d",
    "format": "pdf",
-   "avisos": "El PDF no té capa de text llegible i l'OCR no n'ha tret res.",
-   "estat": "sense-text",
-   "motiu": "El document no te text llegible ni per OCR."
+   "estat": "extret",
+   "avisos": "63 de 235 pagines sense capa de text, llegides amb OCR.",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--e56fa0.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--3946b0",

@@ -18,7 +18,7 @@
   "pagines": 135,
   "pagines_text": 43,
   "documents": 782,
-  "documents_text": 479,
+  "documents_text": 480,
   "sense_text": 93,
   "errors": 283,
   "paraules": 2976726,
@@ -28,7 +28,7 @@
   "actualitzat_propi": "2026-03-12",
   "seccions_propies_amb_data": 6,
   "actualitzat_extern": "2026-12-27",
-  "pagines_pdf": 6362
+  "pagines_pdf": 6365
  },
  "documents": [
   {
@@ -9013,7 +9013,7 @@
    "url": "http://bop.diba.cat/anunci/3380690",
    "data": "2023-01-30",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3380690",
-   "dins_de": "doc--gestio-economica--pressupost--pressupost--8248f3",
+   "dins_de": "pagina--gestio-economica--pressupost--modificacio-de-pressupostos",
    "seccions": [
     "gestio-economica/pressupost/modificacio-de-pressupostos",
     "gestio-economica/pressupost/pressupost",
@@ -9026,8 +9026,8 @@
    "extraccio": "text-natiu",
    "sha256": "53238c2784373c6ca82e93c914c640da8869f3d0a71d9071f5f563528c14d4fc",
    "format": "pdf",
-   "estat": "duplicat",
-   "motiu": "Ja transcrit a pagina-portal (doc--gestio-economica--pressupost--pressupost--8248f3)."
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--modificacio-de-pressupostos--8248f3.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--modificacio-de-pressupostos--387f53",
