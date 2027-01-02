@@ -14,18 +14,39 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
   "portal": "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical"
  },
- "revisat": "2026-12-31",
+ "revisat": "2027-01-02",
  "resum": {
-  "total": 0,
-  "amb_text": 0,
+  "total": 1,
+  "amb_text": 1,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 0,
   "errors": 0,
-  "pagines": 0,
+  "pagines": 86,
   "ocr": 0,
   "pendents": 0
  },
  "pendents": 0,
- "documents": []
+ "documents": [
+  {
+   "id": "CV-2026-6b9591",
+   "titol": "Ajuntament de Lloret de Mar, empleats públics",
+   "data": "2026-12-28",
+   "url": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011110.pdf",
+   "pdf": "https://ssl4.ddgi.cat/bopV1/pdf/2026/248/2026248011110.pdf",
+   "fitxer": "documents/CV-2026-6b9591.md",
+   "pagines": 86,
+   "paraules": 45991,
+   "sha256": "10d6882e172ad1c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 86,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/convenis_collectius/22724389",
+   "revisat_obsolet": null
+  }
+ ]
 }

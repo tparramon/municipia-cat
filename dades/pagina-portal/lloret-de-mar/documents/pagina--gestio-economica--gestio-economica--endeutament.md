@@ -9,10 +9,12 @@ url: "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/gestio-e
 data: "2026-09-16"
 font_ens: "https://www.hacienda.gob.es"
 pagines: 1
-paraules: 227
+paraules: 234
 extraccio: "html"
 motor: "6"
 ---
+Enllaç al web municipal: [Endeutament per trimestres](https://www.lloret.cat/ca/seccions/serveis-economics/informacio-pressupostaria/sostenibilitat-financera-nivell-dendeutament-1?utm_source=chatgpt.com)
+
 | ANY | DEUTE_VIU | NOM ENS | CENS |
 | --- | --- | --- | --- |
 | 2025 | 31165991.0 | Ajuntament de Lloret de Mar | 41944 |

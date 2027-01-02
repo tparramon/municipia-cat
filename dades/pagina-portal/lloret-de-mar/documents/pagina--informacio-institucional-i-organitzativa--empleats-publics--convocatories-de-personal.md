@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "17095"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 3012
+paraules: 3036
 extraccio: "html"
 motor: "6"
 ---
@@ -17,14 +17,15 @@ motor: "6"
 
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
-| 1 plaça d'Arquitecte | 2026-12-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21285235) | 2026-12-16T00:00:00 |  |
+| 1 plaça d'Arquitecte | 2026-12-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21285235) | 2026-12-30T00:00:00 | 2027-01-29T00:00:00 |
+| 1 plaça de Tècnic d'Administració General - Serveis Jurídics | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22484593) | 2026-12-29T00:00:00 | 2027-01-21T00:00:00 |
+| Borsa de treball de places de Tècnic Jurídic | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22737518) | 2026-12-29T00:00:00 | 2027-01-18T00:00:00 |
+| 1 plaça de Tècnic auxiliar - Gabinet de comunicació | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22374179) | 2026-12-23T00:00:00 | 2026-11-19T00:00:00 |
+| 6 places d'Agent de la policia local | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22445926) | 2026-12-23T00:00:00 | 2026-12-17T00:00:00 |
+| 1 plaça de Tècnic auxiliar d'informàtica adscrit a la Secció d'administració digital, innovació i millora de processos | 2026-12-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22039488) | 2026-12-17T00:00:00 | 2026-09-16T00:00:00 |
 | 3 places de Conserge | 2026-11-24T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21285577) | 2026-11-24T00:00:00 | 2026-10-26T00:00:00 |
 | 1 plaça de Treballador social | 2026-11-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21940900) | 2026-11-19T00:00:00 | 2026-08-21T00:00:00 |
-| 6 places d'Agent de la policia local | 2026-11-18T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22445926) | 2026-11-18T00:00:00 | 2026-12-17T00:00:00 |
-| 1 plaça de Tècnic superior | 2026-11-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22484593) | 2026-11-13T00:00:00 |  |
-| 1 plaça de Tècnic auxiliar d'informàtica adscrit a la Secció d'administració digital, innovació i millora de processos | 2026-11-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22039488) | 2026-11-05T00:00:00 | 2026-09-16T00:00:00 |
 | 1 plaça de Tècnic auxiliar de protecció civil | 2026-11-04T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21285269) | 2026-11-04T00:00:00 | 2026-08-14T00:00:00 |
-| 1 plaça de Tècnic auxiliar - Gabinet de comunicació | 2026-10-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22374179) | 2026-10-30T00:00:00 | 2026-11-19T00:00:00 |
 | 1 plaça d'Educador social | 2026-10-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21692238) | 2026-10-19T00:00:00 | 2026-07-13T00:00:00 |
 | 1 plaça d'Auxiliar administratiu a la secció de cultura, festes, participació ciutadana i foment de la pau | 2026-09-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18061835) | 2026-09-29T00:00:00 | 2026-08-14T00:00:00 |
 | 1 plaça de Conserge | 2026-09-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22246530) | 2026-09-25T00:00:00 | 2026-10-26T00:00:00 |

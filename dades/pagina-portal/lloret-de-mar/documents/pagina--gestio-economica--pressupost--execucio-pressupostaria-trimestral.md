@@ -6,10 +6,10 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "17095"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
-data: "2026-10-05"
+data: "2026-12-18"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 340
+paraules: 351
 extraccio: "html"
 motor: "6"
 ---
@@ -74,3 +74,5 @@ Informació trimestal del pressupost de l'Ajuntament de Lloret de Mar:
 - [Descarrega Ajuntament de Lloret de Mar 1r Trimestre exercici 2026](https://seu-e.cat/documents/28520/19811947/Ajuntament+de+Lloret+de+Mar+1r+Trimestre+exercici+2026/2b498817-df0c-453e-a4eb-dbcec4986ebb)
 
 - [Descarrega Ajuntament de Lloret de Mar 2n Trimestre exercici 2026](https://seu-e.cat/documents/28520/19811947/Ajuntament+de+Lloret+de+Mar+2n+Trimestre+exercici+2026/6d3fe764-7176-493b-a20b-6ef7849898b4)
+
+- [Descarrega Ajuntament de Lloret de Mar 3r Trimestre exercici 2026](https://seu-e.cat/documents/28520/19811947/Ajuntament+de+Lloret+de+Mar+3r+Trimestre+exercici+2026/dc72b9d8-b9dd-4965-a160-a5e30dbc7de5)

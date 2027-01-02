@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis"
 municipi: "17095"
 titol: "Catàleg i cartes de serveis"
 url: "https://seu-e.cat/ca/web/lloretdemar/govern-obert-i-transparencia/serveis-i-tramits/serveis/cataleg-i-cartes-de-serveis"
-data: "2026-11-30"
+data: "2026-12-21"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 45

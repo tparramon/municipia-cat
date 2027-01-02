@@ -1,0 +1,156 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a6e1c6"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "08155"
+titol: "Pla local de joventut"
+url: "https://www.palafolls.cat/serveis/joventut/marc-estrategic/pla-local-de-joventut.pdf"
+data: "2026-04-28"
+pdf: "https://www.palafolls.cat/serveis/joventut/marc-estrategic/pla-local-de-joventut.pdf"
+pagines: 19
+paraules: 310
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+- <u>Saltar al contingut principal</u> 
+
+- <u>Saltar a la navegació</u> 
+
+- <u>Saltar al peu de pàgina</u> 
+
+
+Personalitza la pàgina A-Reduir la mida de la lletraARestableix la mida de la lletraA+Augmenta la mida de la lletra
+
+<!-- pàgina 2 -->
+
+Contrast
+
+<!-- pàgina 3 -->
+
+<u>Facebook</u>
+
+<!-- pàgina 4 -->
+
+<u>X</u>
+
+<!-- pàgina 5 -->
+
+<u>Instagram</u>
+
+<!-- pàgina 6 -->
+
+<u>YouTubeRSS NotíciesRSS Agenda 2Cita prèvia</u>
+
+<!-- pàgina 7 -->
+
+<u>Contacte [image]</u> Menú
+
+<!-- pàgina 8 -->
+
+- <u>Ajuntament</u> 
+
+- <u>El poble</u> 
+
+- <u>Actualitat</u> 
+
+- <u>Serveis</u> 
+
+- <u>Tràmits</u> 
+
+- <u>Transparència</u>
+
+<!-- pàgina 9 -->
+
+Cercar 
+
+<u>Joventut</u>
+
+<!-- pàgina 10 -->
+
+## Obrir menú 
+
+   - <u>Informació del servei</u> 
+
+   - <u>Marc estratègic</u> 
+
+   - <u>Equipaments</u> 
+
+   - <u>Serveis</u> 
+
+   - <u>Programes</u> 
+
+- [image] 
+
+   - <u>Inici</u> 
+
+   - •  /
+
+<!-- pàgina 11 -->
+
+<u>Serveis</u> •  / <u>Joventut</u> •  / <u>Marc estratègic</u> •  / **Pla Local de Joventut.pdf** 
+
+# **Pla Local de Joventut.pdf** 
+
+<u>Pla Local de Joventut.pdf [image]</u> _Plaça Major, 11 08389 - Palafolls, Barcelona_ _<u>93 762 00 43</u>_ 
+
+Segueix-nos a
+
+<!-- pàgina 12 -->
+
+• <u>Facebook</u>
+
+<!-- pàgina 13 -->
+
+<!-- Start of picture text -->
+•<br>X<br><!-- End of picture text -->
+
+<!-- pàgina 14 -->
+
+<!-- Start of picture text -->
+•<br>Instagram<br><!-- End of picture text -->
+
+<!-- pàgina 15 -->
+
+• <u>YouTube</u>
+
+<!-- pàgina 16 -->
+
+<!-- Start of picture text -->
+•<br>RSS Notícies<br><!-- End of picture text -->
+
+<!-- pàgina 17 -->
+
+• <u>RSS Agenda</u> 
+
+- <u>Mapa del lloc</u> 
+
+- <u>Accessibilitat</u> 
+
+- <u>Avís legal</u> 
+
+- <u>Política de privacitat</u> 
+
+- <u>Política de cookies</u> 
+
+- <u>Contacte</u>
+
+<!-- pàgina 18 -->
+
+<!-- Start of picture text -->
+•<br>Àrea privada<br><!-- End of picture text -->
+
+Subscriu-te al butlletí Subscriu-te ☐ He llegit i accepto la <u>política de privacitat</u> 
+
+Les vostres dades seran tractades d'acord amb la nostra política de privacitat. 
+
+©2027 Ajuntament de Palafolls
+
+<!-- pàgina 19 -->
+
+Projecte desenvolupat perfimagel
+
+limagel
+
