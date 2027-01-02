@@ -18,10 +18,10 @@
  "resum": {
   "total": 260,
   "amb_text": 185,
-  "sense_document": 55,
+  "sense_document": 54,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 20,
+  "errors": 21,
   "pagines": 2155,
   "ocr": 4,
   "pendents": 0
@@ -5179,8 +5179,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
+   "estat": "error",
+   "error": "tauler.seu-e.cat: 12 fallades seguides; no es torna a provar en aquesta tasca",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,

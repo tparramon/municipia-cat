@@ -1,0 +1,67 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--84a96d"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "25137"
+titol: "Ajuntament"
+url: "https://www.mollerussa.cat/wp-content/uploads/2020/03/ESTAT-DEUTE-2019_Ajutnament.pdf"
+data: "2020"
+pdf: "https://www.mollerussa.cat/wp-content/uploads/2020/03/ESTAT-DEUTE-2019_Ajutnament.pdf"
+pagines: 2
+paraules: 489
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Data 31-12-19** 
+
+
+# **ESTAT DEL DEUTE - Exercici 2019** 
+
+## AJUNTAMENT DE MOLLERUSSA 
+
+|AJUNTAMENT DE MOLLERUSSA<br>(LLEIDA)<br>______|**ENTITAT**|**LLARG TERMINI**<br>**CAPITAL PENDENT**<br>**A 31-12-18**|**CONCERTAT**<br>**EN EL PERIODE**|**AMORTITZAT**<br>**EN EL PERIODE**|**CAPITAL PENDENT**<br>**A 31-12-19**|
+|---|---|---|---|---|---|
+||BBVA|473.326,99||135.236,20|338.090,79|
+|43767607|BBVA|400.628,39||114.465,24|286.163,15|
+|150751|BBVA|284.423,50||80.559,26|203.864,24|
+|2114445529|BSantander|2.500,00||2.500,00|0,00|
+|43628722|BBVA|2.500,00||2.500,00|0,00|
+|0509304407|BBVA|20.595,29||13.730,15|6.865,14|
+|0510715600|BBVA|43.492,89||21.746,32|21.746,57|
+|060090272|BBVA|59.145,66||21.507,44|37.638,22|
+|07050060|BBVA|69.315,70||21.327,82|47.987,88|
+|30888663661|CaixaBank|766.482,52||204.395,34|562.087,18|
+|30945688242|CaixaBank|336.727,86||74.828,40|261.899,46|
+|1030444838|BSantander|118.038,56||22.026,66|96.011,90|
+|9619077498|BBVA|72.475,21||57.980,12|14.495,09|
+|1030444899|BSantander|315.237,11||46.975,29|268.261,82|
+|1230444925|BSantander|2.796.356,37||2.796.356,37|0,00|
+|962031306688816|CaixaBank|340.176,50||340.176,50|0,00|
+|01825938089560100910|BBVA|2.000.000,00||399.203,16|1.600.796,84|
+|9620315815401-03|CaixaBank|2.000.000,00||292.483,44|1.707.516,56|
+|004905931230445237|BSantander|0,00|2.624.924,81|0,00|2.624.924,81|
+|**SUBTOTAL:**||**10.101.422,55**|**2.624.924,81**|**4.647.997,71**|**8.078.349,65**<br>**A**|
+|Reintegrament PIE Liquidació 2008|Ministeri Hisenda|84.292,46||6.483,96|77.808,50|
+|Reintegrament PIE Liquidació 2009|Ministeri Hisenda|369.491,74||28.422,48|341.069,26|
+|**SUBTOTAL:**||**453.784,20**|**0,00**|**34.906,44**|**418.877,76**|
+|**TOTAL LLARG TERMINI:**||**10.555.206,75**|**2.624.924,81**|**4.682.904,15**|**8.497.227,41**|
+
+<!-- pàgina 2 -->
+
+|**NÚM. PRÉSTEC**|**ENTITAT**|**CURT TERMINI**<br>**CAPITAL PENDENT**<br>**A 31-12-18**|**CONCERTAT**<br>**EN EL PERIODE**|**AMORTITZAT**<br>**EN EL PERIODE**|**CAPITAL PENDENT**<br>**A 31-12-19**|
+|---|---|---|---|---|---|
+|9300-02-1236838-13|Caixabank|700.000,00||700.000,00|0,00|
+|9300-02-1275594-55|Caixabank|0,00|1.167.045,15|123.750,00|1.043.295,15|
+|027136683747|BSabadell|700.000,00||700.000,00|0,00|
+|027147932769|BSabadell|0,00|700.000,00|0,00|700.000,00|
+|807662114134|BSabadell|0,00|200.000,00|200.000,00|0,00|
+|00490596812214508857|Bsantander|700.000,00||700.000,00|0,00|
+|00490593812214508857|Bsantander|0,00|700.000,00|0,00|700.000,00|
+|**TOTAL CURT TERMINI:**||**2.100.000,00**|**2.767.045,15**|**2.423.750,00**|**2.443.295,15**<br>**B**|
+
+
+**A+B = 10.521.644,80**
+
