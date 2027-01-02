@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/informacio-institucional/infor
 municipi: "43037"
 titol: "Informació del terme municipal"
 url: "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/informacio-institucional/informacio-del-terme-municipal"
-data: "2026-12-15"
+data: "2026-12-23"
 font_ens: "https://municat.gencat.cat"
 pagines: 1
 paraules: 860
@@ -71,7 +71,7 @@ Fax: 977 162 666
 
 Web: [www.portsegurcalafell.com](http://www.portsegurcalafell.com/)
 
-Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#5b383a2b322f3a35323a1b2b34292f283e3c2e29383a373a3d3e373775383436)
+Correu electrònic: [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#86e5e7f6eff2e7e8efe7c6f6e9f4f2f5e3e1f3f4e5e7eae7e0e3eaeaa8e5e9eb)
 
 Per a més informació:
 

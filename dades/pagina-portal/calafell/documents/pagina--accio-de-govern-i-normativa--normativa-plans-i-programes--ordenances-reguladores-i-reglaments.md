@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "43037"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-17"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 1703
@@ -60,10 +60,10 @@ Informació descarregable
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Planejament urbanístic | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6738158) | True |
+| Ordenança reguladora de les prestacions patrimonials públiques no tributàries | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13272942) | True |
 | Reglament dels serveis i espais d'allotjament VilarencZenit | 2026-12-17T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22670342) | True |
 | Reglament del Consell Escolar Municipal | 2026-12-07T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/198231) | True |
-| Planejament urbanístic | 2026-11-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6738158) | True |
-| Ordenança reguladora de les prestacions patrimonials públiques no tributàries | 2026-11-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/13272942) | True |
 | Reglament d'ús de la deixalleria municipal | 2026-06-16T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21210254) | True |
 | Reglament regulador d'estacionament controlat de vehícles a la via pública | 2026-05-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/154857) | True |
 | Pla de protecció civil | 2026-03-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12100792) | True |

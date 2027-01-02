@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-emp
 municipi: "43037"
 titol: "Plantilla d'empleats públics"
 url: "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 760
+paraules: 775
 extraccio: "html"
 motor: "6"
 ---
@@ -57,6 +57,7 @@ Informació descarregable
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2027 | 2026-12-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22688755) | True |
 | Pressupost i plantilla per a l'any 2026 | 2026-12-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20827155) | True |
 | Pressupost i plantilla per a l'any 2025 | 2026-08-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18952080) | True |
 | Pressupost i plantilla per a l'any 2024 | 2025-09-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16619733) | False |

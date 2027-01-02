@@ -6,10 +6,10 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43037"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/calafell/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-17"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 7849
+paraules: 7848
 extraccio: "html"
 motor: "6"
 ---
@@ -37,11 +37,11 @@ Informació descarregable
 
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
+| Subvencions per a les AMPA/AFA del municipi, curs 2025-2026 | 2026-12-30T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21865267) | Subvenció | Resolt |
+| Subvencions per als centres educatius del municipi, curs 2025-2026 | 2026-12-30T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21865295) | Subvenció | Resolt |
 | Subvencions als centres educatius i a les AMPA/AFA | 2026-12-15T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22663465) | Subvenció | Pendent de convocatòria |
-| Subvencions per als centres educatius del municipi, curs 2025-2026 | 2026-12-14T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21865295) | Subvenció | Resolt |
 | Ajuts de targetes precarregades per adquirir productes alimentaris, d'higiene personal i de la llar de primera necessitat, any 2026 | 2026-12-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21890629) | Ajut | Resolt |
 | Subvencions als establiments de Calafell com a conseqüència de la utilització dels vals de descompte de la campanya Bons Calafell 2026 | 2026-11-04T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22436871) | Subvenció | Termini tancat |
-| Subvencions per a les AMPA/AFA del municipi, curs 2025-2026 | 2026-10-28T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21865267) | Subvenció | Termini tancat |
 | Subvencions per a activitats esportives i per a la promoció esportiva per al 2026 | 2026-07-03T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21770039) | Subvenció | Termini tancat |
 | Subvencions per a activitats esportives i per a la promoció esportiva per al 2025 | 2026-05-18T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/20434174) | Subvenció | Resolt |
 | Subvencions per a les carrosses i comparses participants en el Carnaval Xurigué i el Cos blanc de Calafell, any 2026 | 2026-05-08T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21389322) | Subvenció | Resolt |
