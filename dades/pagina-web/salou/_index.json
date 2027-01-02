@@ -1,0 +1,451 @@
+{
+ "municipi": {
+  "ine": "43905",
+  "nom": "Salou",
+  "comarca": "Tarragonès",
+  "provincia": "Tarragona",
+  "web": "https://www.salou.cat",
+  "slug_portal": "salou"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+    "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/opinions-i-propostes-dels-grups-municipals",
+    "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/mocions"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/pressupost",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-patronat-de-turisme-de-salou"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/execucio-trimestral-del-pressupost"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/execucio-pressupostaria-trimestral",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/execucio-trimestral-del-pressupost-patronat-de-turisme"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/compte-general",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/comptes-anuals-1"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/compte-general",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/comptes-anuals-patronat-de-turisme-de-salou"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/modificacions-pressupostaries-aprovades-pel-ple"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/modificacio-de-pressupostos",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/modificacions-pressupostaries-aprovades-pel-consell-rector-patronat-de-turisme"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/compliment-dels-objectius-d-estabilitat-pressupostaria",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/informe-economic-financer-compliment-objectius-estabilitat-pressupostaria"
+   },
+   {
+    "seccio": "gestio-economica/pressupost/informacio-de-les-campanyes-institucionals",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/campanyes-de-publicitat-institucional"
+   },
+   {
+    "seccio": "gestio-economica/gestio-economica/periode-mitja-de-pagament-a-proveidors",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/periode-mitja-de-pagament"
+   },
+   {
+    "seccio": "gestio-economica/gestio-economica/auditories-de-comptes",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/informes-dauditories-de-comptes-patronat-de-turisme"
+   },
+   {
+    "seccio": "gestio-economica/gestio-economica/indicadors-de-gestio-economica",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/representacio-grafica-indicadors-de-gestio-economica"
+   },
+   {
+    "seccio": "gestio-economica/patrimoni/inventari-general-del-patrimoni",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/inventari-general-patrimoni"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/relacio-de-convenis-suscrits-1"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/subvencions-i-ajudes-publiques-concedides-1"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+    "url": "https://transparencia.salou.cat/la-transparencia/contractacio-de-serveis/informacio-trimestral-sobre-contractes-menors-1"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-adjudicats-historics",
+    "url": "https://transparencia.salou.cat/la-transparencia/contractacio-de-serveis/llistat-de-contractes-formalitzats-i-les-seves-modificacions"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/informacio-de-la-contractacio-publica/criteris-interpretatius-de-contractacio",
+    "url": "https://transparencia.salou.cat/la-transparencia/contractacio-de-serveis/regulacio-de-la-contractacio"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/retribucions-dels-carrecs-electes"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/carrecs-de-confianca"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/resolucions-relatives-a-les-declaracions-d-activitats-patrimonials-i-d-interessos-dels-alts-carrecs-i-del-personal-directiu",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/declaracions-anuals-de-bens-i-activitats-dels-representants-locals"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/organigrama-municipal-1"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/relacio-de-llocs-de-treball-i-plantilla"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convenis-acords-pactes-de-caracter-funcionarial-laboral-o-sindical",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/convenis-i-acords-laborals"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/retribucions-indemnitzacions-i-dietes-dels-empleats-publics",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/retribucions-dels-empleats-publics"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+    "url": "https://transparencia.salou.cat/la-transparencia/informacio-institucional-organitzacional-i-de-planificacio/plans-i-programes"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+    "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/plans-normatius"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/normativa"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/directives-instruccions-circulars-i-respostes-a-consultes-sobre-les-normes",
+    "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/directrius-sentencies-instruccions-acords-circulars-o-respostes-a-consultes-plantejades-que-suposin-una-interpretacio-de-dret"
+   },
+   {
+    "seccio": "serveis-i-tramits/tramits/sol-licitud-d-acces-a-la-informacio-publica",
+    "url": "https://transparencia.salou.cat/la-transparencia/relacio-amb-la-ciutadania/acces-a-la-informacio-publica"
+   },
+   {
+    "seccio": "serveis-i-tramits/tramits/suggeriments-queixes-i-propostes",
+    "url": "https://transparencia.salou.cat/la-transparencia/relacio-amb-la-ciutadania/servei-de-queixes-suggeriments-i-propostes"
+   },
+   {
+    "seccio": "serveis-i-tramits/estat-dels-serveis/avaluacions-de-qualitat-dels-serveis-publics",
+    "url": "https://transparencia.salou.cat/la-transparencia/relacio-amb-la-ciutadania/enquestes-de-satisfaccio"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://transparencia.salou.cat/la-transparencia/consorci-intermunicipal-de-vila-seca-i-de-salou-crt/pla-director-urbanistic"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part",
+    "url": "https://transparencia.salou.cat/la-transparencia/consorci-intermunicipal-de-vila-seca-i-de-salou-crt/informacio-economico-financera"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/organismes-dels-que-forma-part",
+    "url": "https://transparencia.salou.cat/la-transparencia/consorci-intermunicipal-de-vila-seca-i-de-salou-crt/acords-de-la-junta-de-direccio-del-consorci"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-i-decrets",
+    "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/decrets"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://seu.salou.cat/siac/Tablon.aspx"
+   }
+  ]
+ },
+ "revisat": "2027-01-02",
+ "motor": "6",
+ "resum": {
+  "total": 12,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 12,
+  "documents_text": 12,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 266472,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 674
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e8e796",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple ordinari 4/2/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-4-2-2015",
+   "data": "2015-02-04",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-4-2-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 27222,
+   "pagines": 67,
+   "extraccio": "mixt",
+   "sha256": "c6c0ecdf4e0ca0dc4fe72e7f3c284c9c90f1addae17444d0350bb1e79f6069e0",
+   "format": "pdf",
+   "avisos": "5 de 67 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e8e796.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7b20ec",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple ordinari 4/3/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-4-3-2015",
+   "data": "2015-03-04",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-4-3-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 21373,
+   "pagines": 58,
+   "extraccio": "mixt",
+   "sha256": "4cea681aabdf691b69a831b50bf736f58d3aa9cf8f3cf0ee2bbf70d3240b17c4",
+   "format": "pdf",
+   "avisos": "8 de 58 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7b20ec.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--268214",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple ordinari 29/4/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-29-4-2015",
+   "data": "2015-04-29",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-29-4-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 25132,
+   "pagines": 65,
+   "extraccio": "mixt",
+   "sha256": "5e6a43c21697bb249bcfaca4d72fa0bbfcc43f9478603c110342e5935ed1e3aa",
+   "format": "pdf",
+   "avisos": "15 de 65 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--268214.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7caf9a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple extraordinari 10/6/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-extraordinari-10-06-2015",
+   "data": "2015-06-10",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-extraordinari-10-06-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 2200,
+   "pagines": 7,
+   "extraccio": "mixt",
+   "sha256": "9ed74e897d8f8d2815ede4075cc488cdf90f07b6f63c405493f71616b2508e22",
+   "format": "pdf",
+   "avisos": "1 de 7 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7caf9a.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b965dd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple extraordinari 13/6/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-extraordinari-13-6-2015",
+   "data": "2015-06-13",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-extraordinari-13-6-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 7324,
+   "pagines": 20,
+   "extraccio": "mixt",
+   "sha256": "52899c7776a5a0eaffed61e554260e94fb6c721ba3bebaa0db46b5bce5e0a1ed",
+   "format": "pdf",
+   "avisos": "1 de 20 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b965dd.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f21d46",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple ordinari 25/3/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-25-3-2015",
+   "data": "2015-03-25",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-25-3-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 20790,
+   "pagines": 49,
+   "extraccio": "mixt",
+   "sha256": "ce49c60feb120a2bc6cd4eff3dd26ac23ded260e8017eac72071634124daacbe",
+   "format": "pdf",
+   "avisos": "26 de 49 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--f21d46.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e868e0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple ordinari 22/7/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-22-7-2015",
+   "data": "2015-07-22",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-22-7-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 23691,
+   "pagines": 65,
+   "extraccio": "mixt",
+   "sha256": "0b1167fd2e87eaedfca3ab9298286f82a5955bfc8f668ac46c6a4869f115beb1",
+   "format": "pdf",
+   "avisos": "40 de 65 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e868e0.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--222aaa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple extraordinari 2/9/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-extraordinari-2-9-2015",
+   "data": "2015-09-02",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-extraordinari-2-9-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 962,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "252484c9ea77d9950bc353bf92d1bfb30005bdd0fa7953098663251b97c23e9e",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--222aaa.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--548a1b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple ordinari 7/10/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-7-10-2015",
+   "data": "2015-10-07",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-7-10-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 31859,
+   "pagines": 74,
+   "extraccio": "mixt",
+   "sha256": "76abc8cffb1212c0c13eb2ddfb161524f221a2cf838b4906e1bc299dcd686312",
+   "format": "pdf",
+   "avisos": "32 de 74 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--548a1b.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7f8eb6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple ordinari 19/8/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-19-8-2015",
+   "data": "2015-08-19",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-19-8-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 51848,
+   "pagines": 136,
+   "extraccio": "mixt",
+   "sha256": "940e1647760d9b0636de56ed1355c529d87e5c951374527405d2f6398da4d1e0",
+   "format": "pdf",
+   "avisos": "87 de 136 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--7f8eb6.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b5d884",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple ordinari 25/11/2015",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-25-11-2015",
+   "data": "2015-11-25",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2015/ple-ordinari-25-11-2015",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 35789,
+   "pagines": 86,
+   "extraccio": "mixt",
+   "sha256": "b472b85d59022d31fe43b4e65e1554b0b8f8b285e9b360dd4455e156308811ff",
+   "format": "pdf",
+   "avisos": "43 de 86 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--b5d884.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--46e632",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple",
+   "ine": "43905",
+   "titol": "Ple ordinari 29/1/2014",
+   "url": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2014/ple-ordinari-29-1-2014",
+   "data": "2014-01-29",
+   "pdf": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015/2014/ple-ordinari-29-1-2014",
+   "dins_de": "https://transparencia.salou.cat/la-transparencia/normativa-i-informacio-juridica/ordres-del-dia-i-actes-dels-plens-fins-al-2015",
+   "tipus": "pagina-web",
+   "node": "transparencia",
+   "paraules": 18282,
+   "pagines": 44,
+   "extraccio": "text-natiu",
+   "sha256": "664c42b7c858291e5d83ff38bd245ff6ea20b9f835913316de9bff423a67a29f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--46e632.md"
+  }
+ ],
+ "pendents": 4269,
+ "en_curs": true
+}
