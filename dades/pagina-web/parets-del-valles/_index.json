@@ -165,21 +165,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 517,
+  "total": 518,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 517,
-  "documents_text": 398,
+  "documents": 518,
+  "documents_text": 399,
   "sense_text": 109,
   "errors": 8,
-  "paraules": 7074618,
+  "paraules": 7085556,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 18023
+  "pagines_pdf": 18057
  },
  "documents": [
   {
@@ -11262,8 +11262,24 @@
    "avisos": "24 de 208 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7176ca.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--123921",
+   "classe": "document",
+   "tipus": "pagina-web",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Projecte-2",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20200210_Uns_altres_02.pdf",
+   "pagines": 34,
+   "paraules": 10938,
+   "extraccio": "mixt",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--123921.md",
+   "data": "2020-02-10",
+   "pdf": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20200210_Uns_altres_02.pdf"
   }
  ],
- "pendents": 264,
+ "pendents": 780,
  "en_curs": true
 }
