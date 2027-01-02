@@ -12,9 +12,15 @@
    "agn-n-ordenances-fiscals"
   ],
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-  "portal": "https://seu-e.cat/ca/web/santboidellobregat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+  "portal": "https://seu-e.cat/ca/web/santboidellobregat/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+  "orgt": {
+   "codi_oficina": "199",
+   "nom": "SANT BOI DE LLOBREGAT",
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "exercici": 2027
+  }
  },
- "revisat": "2026-12-20",
+ "revisat": "2027-01-02",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -22,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 143,
-  "publicacions": 15,
-  "publicacions_text": 12,
-  "amb_text": 12
+  "pagines": 221,
+  "publicacions": 22,
+  "publicacions_text": 19,
+  "amb_text": 19
  },
  "exercicis": [
   2025,
@@ -733,6 +739,265 @@
      "nom": "BOPB",
      "num": 0
     }
+   }
+  },
+  {
+   "id": "OF-ORGT-2027-c0201f",
+   "titol": "Impost sobre bens immobles urbans — Ordenances fiscals 2027",
+   "data": "2027-01-01",
+   "any": 2027,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2027-c0201f.md",
+   "pagines": 21,
+   "paraules": 7923,
+   "sha256": "c0201f8376c71284",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "199",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "exercici": 2027
+   }
+  },
+  {
+   "id": "OF-ORGT-2027-3fe85d",
+   "titol": "Impost sobre vehicles de traccio mecanica — Ordenances fiscals 2027",
+   "data": "2027-01-01",
+   "any": 2027,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2027-3fe85d.md",
+   "pagines": 9,
+   "paraules": 3468,
+   "sha256": "3fe85db96107c324",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "199",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "exercici": 2027
+   }
+  },
+  {
+   "id": "OF-ORGT-2027-3fee9d",
+   "titol": "Impost increment valor dels terrenys de naturalesa urbana — Ordenances fiscals 2027",
+   "data": "2027-01-01",
+   "any": 2027,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2027-3fee9d.md",
+   "pagines": 15,
+   "paraules": 7012,
+   "sha256": "3fee9dacde1b457a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 15,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "199",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "5"
+     ]
+    },
+    "exercici": 2027
+   }
+  },
+  {
+   "id": "OF-ORGT-2027-97ce19",
+   "titol": "Impost sobre construccions, instal.lacions i obres — Ordenances fiscals 2027",
+   "data": "2027-01-01",
+   "any": 2027,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2027-97ce19.md",
+   "pagines": 8,
+   "paraules": 3087,
+   "sha256": "97ce1990f0d94247",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "199",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "exercici": 2027
+   }
+  },
+  {
+   "id": "OF-ORGT-2027-4c246f",
+   "titol": "Impost sobre activitats economiques — Ordenances fiscals 2027",
+   "data": "2027-01-01",
+   "any": 2027,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2027-4c246f.md",
+   "pagines": 13,
+   "paraules": 5634,
+   "sha256": "4c246f59ee716a94",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "199",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "exercici": 2027
+   }
+  },
+  {
+   "id": "OF-ORGT-2027-13ee19",
+   "titol": "Taxa per manteniment de cementiri municipal — Ordenances fiscals 2027",
+   "data": "2027-01-01",
+   "any": 2027,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2027-13ee19.md",
+   "pagines": 6,
+   "paraules": 1213,
+   "sha256": "13ee194bdfc15bbc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "199",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "15"
+     ]
+    },
+    "exercici": 2027
+   }
+  },
+  {
+   "id": "OF-ORGT-2027-4de9b4",
+   "titol": "Taxa per entrada de vehicles-guals — Ordenances fiscals 2027",
+   "data": "2027-01-01",
+   "any": 2027,
+   "url": "https://orgt.diba.cat/ca/Informacio/Ordenances/ordenances",
+   "pdf": null,
+   "fitxer": "documents/OF-ORGT-2027-4de9b4.md",
+   "pagines": 6,
+   "paraules": 2363,
+   "sha256": "4de9b46466b6fa5c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": null,
+   "origen": "orgt",
+   "codi_oficina": "199",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "17"
+     ]
+    },
+    "exercici": 2027
    }
   }
  ]
