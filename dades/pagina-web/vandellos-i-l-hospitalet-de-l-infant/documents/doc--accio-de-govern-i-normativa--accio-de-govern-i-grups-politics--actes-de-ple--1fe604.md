@@ -9,41 +9,129 @@ url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-p
 data: "2025"
 pdf: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-ple-municipal/actes-del-ple-2025/ple-numero-6-1.pdf"
 pagines: 37
-paraules: 12834
-extraccio: "text-natiu"
+paraules: 12933
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
 
-## **Sessió PL2025-6** 
+as
 
-_Òrgan_ Ple Municipal _Tipus_ Ordinària _Data_ 24 de setembre 2025 _Horari_ 18:00h a les 22:10 h. _Lloc_ SALA SESSIONS AJUNTAMENT DE VANDELLÒS 
+Qè AJUNTAMENT
+942 l Vandellòs i l'Hospitalet de l'Infant
 
-## **Assistents** 
+HASH: /411a88adcb2c45f736c793ba6bbd4d4
 
-|Assumpció Castellví Auví,_Alcaldessa / Presidenta_|
-|---|
-|Francisco Javier Ochoa Sanz,_Regidor / a_|
-|Yolanda Marqués Calin,_Regidor / a_|
-|M. Elidia López Redondo,_Regidor / a_|
-|Laura Olmo Garcia,_Regidor / a_<br> Marc Alberton Ribes,_+M_|
-|Sílvia Pujol Garcia,_Regidor / a_|
-|Esmeralda Saladié Barroso,_Regidor / a_|
-|María José Gómez Fernández,_Regidor / a_<br>í|
-|Gerard Martín Arias,_Regidor / a_|
-|Sophie Huesca Tanner,_Regidor / a_|
-|Néstor Cano Toledo,_Regidor / a_<br> Sergi Saladié Gil,_Regidor / a_|
-|Maria Angel Benedicto Esclarín,_Secretària_|
-|Vicente Vayá Morte,_Interventor_|
+maria angel benedicto esclarin (1 de 2)
 
+SECRETARIA
+Data Signatura: 09/12/2025
 
-## **ORDRE DEL DIA** 
+93
 
-## **- 1.-  Aprovació de l'acta de la sessió anterior.** <u>Accés àudio vídeo acta</u> 
+Sessió PL2025-6
 
-S’ aprova l’acta de la sessió anterior amb el vot favorable de deu regidors (4 de MM-CM, 1 de la FIC, 1 del PP, 1 d’ AMVH-AM i 3 del PSC-CP) que representen la majoria absoluta del nombre de tretze que legalment el componen i amb l’abstenció del regidor de la CUP-AMUNT. 
+Òrgan Ple Municipal
 
-Sent les 18,05 s’incorpora la Regidora Sophie Huesca Tanner
+Tipus Ordinària
+
+Data —24 de setembre 2025
+
+Horari 18:00h a les 22:10 h.
+
+Lloc: — SALA SESSIONS AJUNTAMENT DE VANDELLÒS
+
+Assistents
+
+e Assumpció Castellví Auví, Alcaldessa / Presidenta
+e Francisco Javier Ochoa Sanz, Regidor /a
+e Yolanda Marqués Calin, Regidor /a
+
+e M. Elidia López Redondo, Regidor / a
+
+HASH: 851fa492564292df45d26bf4829511c2
+
+ASSUMPCIÓ CASTELLVÍ AUVÍ (2 de 2)
+
+ALCADESSA
+Data Signatura: 09/12/2025
+
+as
+P
+
+e Laura Olmo Garcia, Regidor / a
+
+e Marc Alberton Ribes, t.M
+
+e Sílvia Pujol Garcia, Regidor / a
+
+e Esmeralda Saladié Barroso, Regidor / a
+
+e María José Gómez Fernàndez, Regidor / a
+e Gerard Martín Arias, Regidor / a
+
+e Sophie Huesca Tanner, Regidor / a
+
+e Néstor Cano Toledo, Regidor / a
+
+e Sergi Saladié Gil, Regidor / a
+
+e Maria Angel Benedicto Esclarin, Secretària
+e Vicente Vayàú Morte, Interventor
+
+ORDRE DEL DIA
+
+- 1.- Aprovació de l'acta de la sessió anterior.
+Accés àudio vídeo acta
+
+S' aprova l'acta de la sessió anterior amb el vot favorable de deu regidors (4 de MM-CM, 1 de la
+FIC, 1 del PP, 1 d'AMVH-AM i 3 del PSC-CP) que representen la majoria absoluta del nombre
+de tretze que legalment el componen i amb l'abstenció del regidor de la CUP-AMUNT.
+
+Sent les 18,05 s'incorpora la Regidora Sophie Huesca Tanner
+
+Número: 2025-0006 Data: 09/12/2025
+
+ACTA DEL PLE
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+o
+o
+En
+-
+pu)
+a
+se)
+6)
+tQ
+o
+LL
+È
+n
+6)
+£
+El
+o
+S
+X
+9)
+2
+z
+El
+-
+o
+
+5)
+
+io
+pe)
+o
+S
+bel
+
+El
+6)
 
 <!-- pàgina 2 -->
 

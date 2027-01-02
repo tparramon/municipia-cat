@@ -9,29 +9,113 @@ url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-p
 data: "2025"
 pdf: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-ple-municipal/actes-del-ple-2025/acta-del-ple-2025-0005-acta_ple_31_7_25.pdf"
 pagines: 110
-paraules: 50556
-extraccio: "text-natiu"
+paraules: 51533
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
 
-#### **ACTA** 
+as
 
+Qè AJUNTAMENT
+942 l Vandellòs i l'Hospitalet de l'Infant
 
-|**Expedient núm.**<br>**Òrgan col·legiat**|
-|---|
-|PL/2025/5<br>PLE|
-|**DADES DE CELEBRACIÓ DE LA SESSIÓ**|
-|**Tipus de convocatòria:**<br>Ordinària<br>**Data:**<br>31/JULIOL / 2025<br>**Durada:**<br>Des de les 18:00 fins a les 22:10<br>**Lloc:**<br>SALA DE SESSIONS AJUNTAMENT VANDELLÒS<br>**Presidida per:**<br>ASSUMPCIÓ CASTELLVÍ AUVÍ<br>**Secretària:**<br>Maria Àngel Benedicto Esclarin|
-|**Assistents**<br> Assumpció Castellví Auví,_Alcaldessa / Presidenta_<br> Ferran Conejo da Pena,_Regidor / a_<br> M. Elidia López Redondo,_Regidor / a_<br> Francisco Javier Ochoa Sanz,_Regidor / a_<br> Yolanda Marqués Calin,_Regidor / a_<br> Laura Olmo Garcia,_Regidor / a_<br> Sílvia Pujol Garcia,_Regidor / a_<br> Esmeralda Saladié Barroso,_Regidor / a_<br> María José Gómez Fernández,_Regidor / a_<br> Gerard Martín Arias,_Regidor / a_<br> Sophie Huesca Tanner,_Regidor / a_<br> Néstor Cano Toledo,_Regidor / a_<br> Sergi Saladié Gil,_Regidor / a_<br> Vicente Vayá Morte,_Interventor_|
-|Una vegada verificada per la Secretària la constitució vàlida de l’òrgan, el President obre la sessió,<br>procedint a la deliberació sobre els assumptes inclosos en l’ordre del dia i es manifesta:<br>**_Accès àudio vídeo acta_**|
+ACTA
 
+Expedient núm. Òrgan col-legiat
+PL/2025/5 PLE
 
-#### **A) PART RESOLUTIVA** 
+DADES DE CELEBRACIÓ DE LA SESSIÓ
 
-#### **1. Aprovació de l’acta de la sessió anterior.** 
+Tipus de convocatòria:
 
-S’ aprova l’acta de la sessió anterior amb el vot favorable de dotze regidors (5 de MM-CM, 1 de la FIC, 1 del PP, 1 d’ AMVH-AM i 4 del PSC-CP) que representen la majoria absoluta del nombre de tretze que
+Ordinària
+
+Data:
+
+31/JULIOL / 2025
+
+Durada:
+
+LA Des de les 18:00 fins a les 22:10
+
+I Lloc:
+
+SALA DE SESSIONS AJUNTAMENT VANDELLÒS
+Presidida per:
+
+HASH: /411a88adcb2c45f736c793ba6bbd4d4
+
+maria angel benedicto esclarin (1 de 2)
+
+SECRETARIA
+Data Signatura: 25/09/2025
+
+ASSUMPCIÓ CASTELLVÍ AUVÍ
+Secretària:
+Maria Angel Benedicto Esclarin
+
+Assistents
+
+G Assumpció Castellví Auví, Alcaldessa / Presidenta
+G Ferran Conejo da Pena, Regidor / a
+
+G M. Elidia López Redondo, Regidor / a
+
+G Francisco Javier Ochoa Sanz, Regidor / a
+G Yolanda Marqués Calin, Regidor / a
+
+G Laura Olmo Garcia, Regidor / a
+
+G Sílvia Pujol Garcia, Regidor / a
+
+G Esmeralda Saladié Barroso, Regidor / a
+
+G María José Gómez Fernàndez, Regidor / a
+G Gerard Martín Arias, Regidor / a
+
+G Sophie Huesca Tanner, Regidor / a
+
+G Néstor Cano Toledo, Regidor / a
+
+G Sergi Saladié Gil, Regidor / a
+
+ASSUMPCIÓ CASTELLVÍ AUVÍ (2 de 2)
+HASH: 851fa492564292dÍ45d26b/482951102
+ACTA DEL PLE
+Número: 2025-0004 Data: 25/09/2025
+
+ALCADESSA
+Data Signatura: 25/09/2025
+
+as
+P
+
+G Vicente Vayà Morte, Interventor
+
+Una vegada verificada per la Secretària la constitució vàlida de l'òrgan, el President obre la sessió,
+procedint a la deliberació sobre els assumptes inclosos en l'ordre del dia i es manifesta:
+
+Accès àudio vídeo acta
+
+A) PART RESOLUTIVA
+
+1. Aprovació de l'acta de la sessió anterior.
+
+S' aprova l'acta de la sessió anterior amb el vot favorable de dotze regidors (5 de MM-CM, 1 de la FIC, 1
+del PP, 1 d' AMVH-AM i 4 del PSC-CP) que representen la majoria absoluta del nombre de tretze que
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+AT. Document signat electrònicament des de la plataforma esPublico Gestiona J/ Pàgina 1 de 110
+
+. Codi Validació: 9L3SL55ZMLPQCTLY9LYG24X6Y
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+
+Pl. Ajuntament 6: 43891 Vandellòs Alemanda 4 vuy. vandellos-hospitalet.cat
+
+T 977 824 037 - M 662 991 747 - F 977 823 900 438090 L'Hospitalet de l'Infant O vl -
+CIF FA3TB4DOC 977 823313 El
 
 <!-- pàgina 2 -->
 
@@ -3418,322 +3502,934 @@ Convoquen les reunions mitjançant l’agenda electrònica compartida, fent cons
 
 <!-- pàgina 101 -->
 
-## **BASES REGULADORES PER AL PROGRAMA D’AJUTS EN L’ÀMBIT DE LA TRANSFORMACIÓ DIGITAL.** 
+as
 
-## **Ar cle 1: Objecte i finalitat de la subvenció** 
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-L'objecte de les presents bases és regular i fixar els criteris i el procediment de sol·licitud, tramitació, concessió, cobrament i jus ficació de les subvencions que atorgui l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant des nades a finançar projectes/ac vitats que nguin com a objec u impulsar la compe vitat i la modernització, a través de la transformació digital i sostenible, de les pe tes i mitjanes empreses del municipi de Vandellòs i l’Hospitalet de l’Infant. 
+BASES REGULADORES PER AL PROGRAMA D'AJUTS EN L'ÀMBIT DE LA TRANSFORMACIÓ
+DIGITAL.
 
-La finalitat de la subvenció és fomentar la digitalització de les empreses per millorar la seva presencia a internet i augmentar la seva maduresa digital. L’objec u de la subvenció és cobrir part del cost de les despeses en digitalització que realitzin les empreses, contribuint a la seva modernització i a fer-les més competents en un entorn digital. 
+Article 1: Objecte i finalitat de la subvenció
 
-## **Ar cle 2: Caràcter de la subvenció** 
+L'objecte de les presents bases és regular i fixar els criteris i el procediment de sol-licitud,
+tramitació, concessió, cobrament i justificació de les subvencions que atorgui l'Ajuntament
+de Vandellòs i l'Hospitalet de l'Infant destinades a finançar projectes/activitats que tinguin
+com a objectiu impulsar la competitivitat i la modernització, a través de la transformació
+digital i sostenible, de les petites i mitjanes empreses del municipi de Vandellòs i
+l'Hospitalet de l'Infant.
 
-Les subvencions objecte d’aquestes bases són despeses de dret públic i tenen caràcter voluntari i eventual; són lliurement revocables i reduc bles en tot moment per les causes previstes en la legislació vigent, en l’Ordenança General de Subvencions d’aquest Ajuntament o en aquestes bases. Estan afectes al compliment de la finalitat d’interès general a què es condiciona el seu atorgament, així com a la limitació pressupostària. 
+La finalitat de la subvenció és fomentar la digitalització de les empreses per millorar la
+seva presencia a internet i augmentar la seva maduresa digital. L'objectiu de la subvenció
+és cobrir part del cost de les despeses en digitalització que realitzin les empreses,
+contribuint a la seva modernització i a fer-les més competents en un entorn digital.
 
-## **Ar cle 3: Procediment de concessió** 
+Article 2: Caràcter de la subvenció
 
-El procediment de concessió serà el de concessió directa. El criteri de l’atorgament serà l’ordre cronològic de presentació de sol·licituds al registre d’entrada de l’Ajuntament, fins esgotar la par da pressupostària i la ges ó de les subvencions s’efectuarà d’acord amb els principis establerts en la Ordenança General de Subvencions de l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant i la restant norma va aplicable en matèria de subvencions. La convocatòria que regirà aquest procediment es publicarà a través de la Base de Dades Nacional de Subvencions i l’extracte de la convocatòria al Butlle Oficial de la Província de Tarragona i al web municipal. 
+Les subvencions objecte d'aquestes bases són despeses de dret públic i tenen caràcter
+voluntari i eventual, són lliurement revocables i reductibles en tot moment per les causes
+previstes en la legislació vigent, en l'Ordenança General de Subvencions d'aquest
+Ajuntament o en aquestes bases. Estan afectes al compliment de la finalitat d'interès
+general a què es condiciona el seu atorgament, així com a la limitació pressupostària.
 
-## **Ar cle 4: Període d’execució** 
+Article 3: Procediment de concessió
 
-Les subvencions atorgades a l’empara d’aquestes bases, s’hauran de des nar a finançar projectes o intervencions desenvolupades durant el període que s’estableixi a la convocatòria.
+El procediment de concessió serà el de concessió directa. El criteri de l'atorgament serà
+l'ordre cronològic de presentació de sol-licituds al registre d'entrada de l'Ajuntament, fins
+esgotar la partida pressupostària i la gestió de les subvencions s'efectuarà d'acord amb els
+principis establerts en la Ordenança General de Subvencions de l'Ajuntament de Vandellòs
+i l'Hospitalet de l'Infant i la restant normativa aplicable en matèria de subvencions. La
+convocatòria que regirà aquest procediment es publicarà a través de la Base de Dades
+Nacional de Subvencions i l'extracte de la convocatòria al Butlletí Oficial de la Província de
+Tarragona i al vveb municipal.
+
+Article 4: Període d'execució
+
+Les subvencions atorgades a l'empara d'aquestes bases, s'hauran de destinar a finançar
+projectes o intervencions desenvolupades durant el període que s'estableixi a la
+convocatòria.
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant On En
+CIF FASTGAOCIC 977 823 313
+
+Número: 2025-0004 Data: 25/09/2025
+
+ACTA DEL PLE
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+-
+o
+X
+x
+N
+o
+a)
+o
+ha
+F
+5)
+6)
+a
+-
+3
+N
+to
+to
+-
+7)
+n
+-
+o
+o
+
+5)
+
+io
+po)
+s
+bel
+
+el
+6)
 
 <!-- pàgina 102 -->
 
-## **Ar cle 5: Requisits dels beneficiaris/àries i forma d’acreditar-los.** 
+as
 
-Podran ser beneficiaris/àries d’aquestes subvencions les persones siques o jurídiques amb ac vitat econòmica que hagin de realitzar l’ac vitat que fonamenta el seu atorgament, sempre que no es guin afectades per cap de les prohibicions con ngudes a l’art. 13 de la Llei 38/2003, de 17 de novembre, General de Subvencions (en endavant LGS), i reuneixin les següents condicions: 
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-Les persones siques o jurídiques amb ac vitat econòmica, legalment cons tuïdes, que compleixin els requisits que tot seguit es detallen: 
+Article 5: Requisits dels beneficiaris/àries i forma d'acreditar-los.
 
-- Tenir el domicili fiscal de l’ac vitat empresarial al municipi de Vandellòs i l’Hospitalet de l’Infant. 
+Podran ser beneficiaris/àries d'aquestes subvencions les persones físiques o jurídiques
+amb activitat econòmica que hagin de realitzar l'activitat que fonamenta el seu
+atorgament, sempre que no estiguin afectades per cap de les prohibicions contingudes a
+l'art. 13 de la Llei 38/2003, de 17 de novembre, General de Subvencions (en endavant
+LGS), i reuneixin les seguents condicions:
 
-- Disposar del pla d'empresa validat pel Servei d'emprenedoria de l'empresa municipal IDETSA o la memòria de capitalització i el document d’aprovació de la mateixa. 
+Les persones físiques o jurídiques amb activitat econòmica, legalment constituides, que
+compleixin els requisits que tot seguit es detallen:
 
-- En el cas de tenir local afecte, disposar o estar en tramitació de la corresponent llicència d’ac vitat abans de la finalització del termini de sol·licitud de la subvenció. 
+e Tenir el domicili fiscal de l'activitat empresarial al municipi de Vandellòs i
+l'Hospitalet de l'Infant.
 
-La concurrència d’aquests requisits s’acreditarà en el moment de presentar la sol·licitud, mitjançant la presentació dels documents que s’indiquen a l’ar cle 10. Documentació a aportar. 
+e Disposar del pla d'empresa validat pel Servei d'emprenedoria de l'empresa
+municipal IDETSA o la memòria de capitalització i el document d'aprovació de
+la mateixa.
 
-L’empresa que hagi ob ngut aquesta subvenció dos convocatòries consecu ves no podrà optar a la mateixa, pel mateix concepte, fins que hagin transcorregut dos anys de l’úl m atorgament. 
+e Enelcas de tenir local afecte, disposar o estar en tramitació de la corresponent
+llicència d'activitat abans de la finalització del termini de sol-licitud de la
+subvenció.
 
-## **Ar cle 6: Accions subvencionables** 
+La concurrència d'aquests requisits s'acreditarà en el moment de presentar la sol-licitud,
+mitjançant la presentació dels documents que s'indiquen a l'article 10. Documentació a
+aportar.
 
-Seran subvencionables aquells serveis basats en la implantació de solucions tecnològiques que perme n impulsar la digitalització de les PIMES que es relacionen a con nuació: 
+L'empresa que hagi obtingut aquesta subvenció dos convocatòries consecutives no podrà
+optar a la mateixa, pel mateix concepte, fins que hagin transcorregut dos anys de l'últim
+atorgament.
 
-## <u>1. Presència a Internet.</u> 
+Article 6: Accions subvencionables
 
-La implantació d'una pàgina web des nada a donar a conèixer l'ac vitat o les ac vitats comercials per a les quals l’empresa sol·licita la subvenció. També serà subvencionable millorar o actualitzar una web ja existent. 
+Seran subvencionables aquells serveis basats en la implantació de solucions tecnològiques
+que permetin impulsar la digitalització de les PIMES que es relacionen a continuació:
 
-La quan a màxima de subvenció per a aquest servei serà de 500 €. 
+1. Presència a Internet.
 
-## <u>2. Millora de la imatge digital.</u>
+La implantació d'una pàgina vveb destinada a donar a conèixer l'activitat o les activitats
+comercials per a les quals l'empresa sol-licita la subvenció. També serà subvencionable
+millorar o actualitzar una vveb ja existent.
+
+La quantia màxima de subvenció per a aquest servei serà de 500 €.
+
+2. Millora de la imatge digital.
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant On En
+CIF FASTGAOCIC 977 823 313
+
+Número: 2025-0004 Data: 25/09/2025
+
+ACTA DEL PLE
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+AT. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 102 de 110
+
+-
+o
+X
+x
+N
+o
+a)
+o
+ha
+F
+5)
+6)
+a
+-
+3
+N
+to
+to
+-
+7)
+n
+-
+o
+o
+
+5)
+
+io
+po)
+s
+bel
+
+el
+6)
 
 <!-- pàgina 103 -->
 
-Creació de con nguts mul mèdia per ser u litzats en la promoció a través d'Internet de l’empresa o dels seus productes. S'entén per con nguts mul mèdia aquells que combinen formats com text, imatges, vídeos, infografies, àudio i altres elements, que s'u litzen per promocionar productes o serveis d'una manera més dinàmica. 
+as
 
-La quan a màxima de subvenció per a aquest servei serà de 1.000€. 
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-## <u>3. Màrque ng Online.</u> 
+Creació de continguts multimèdia per ser utilitzats en la promoció a través d'Internet de
+l'empresa o dels seus productes. S'entén per continguts multimèdia aquells que combinen
+formats com text, imatges, vídeos, infografies, àudio i altres elements, que s'utilitzen per
+promocionar productes o serveis d'una manera més dinàmica.
 
-Accions i estratègies publicitàries o comercials que s'executen als mitjans i canals d'internet, relacionades amb la venda de productes o serveis en el  desenvolupament de l'ac vitat professional o empresarial per a les quals se sol·licita la subvenció. 
+La quantia màxima de subvenció per a aquest servei serà de 1.000€.
 
-- Implantació d'estratègia de posicionament a cercadors. 
+3. Màrqueting Online.
 
-|-<br>Op mització|per a motors de cerca.|
-|---|---|
+Accions i estratègies publicitàries o comercials que s'executen als mitjans i canals
+d'internet, relacionades amb la venda de productes o serveis en el desenvolupament de
+l'activitat professional o empresarial per a les quals se sol:licita la subvenció.
 
+- Implantació d'estratègia de posicionament a cercadors.
+- Optimització per a motors de cerca.
+- Implantació d'estratègia de posicionament de màrqueting en motors de cerca.
 
-|-<br>Implantació d'estratègia de posicionament de màrque ng en motors de cerca.|
-|---|
+La quantia màxima de subvenció per a aquest servei serà de 2.000€.
 
+4. Gestió de presència a Internet (Community Manager).
 
-|La quan a màxima de subvenció per a aquest servei serà de 2.000€.|
-|---|
+Procés per crear una presència positiva a llarg termini per a l'empresa beneficiària o els
+seus productes a cercadors d'Internet, xarxes socials i a la vveb en general.
 
+La quantia màxima de subvenció per a aquest servei serà de 250 euros mensuals fins un
+màxim de 2.500€.
 
-|4. Ges ó de presència a Internet (Community Manager).|
-|---|
+Número: 2025-0004 Data: 25/09/2025
 
+ACTA DEL PLE
 
-Procés per crear una presència posi va a llarg termini per a l'empresa beneficiària o els seus productes a cercadors d'Internet, xarxes socials i a la web en general. 
+5. Sistema de facturació electrònica.
 
-La quan a màxima de subvenció per a aquest servei serà de 250 euros mensuals fins un màxim de 2.500€. 
+Programari que permeti la gestió de factures electròniques.
+La quantia màxima de subvenció per a aquest servei serà de 2.000€.
 
-## <u>5. Sistema de facturació electrònica.</u> 
+6. Botiga Online.
 
-Programari que perme la ges ó de factures electròniques. 
+Pàgina vveb destinada al comerç electrònic els continguts del qual versin exclusivament
+sobre l'activitat o activitats comercials per a les quals l'empresa sol:licita la subvenció. La
+vveb ha de realitzar la funció de botiga online havent de ser possible realitzar-hi un procés
+de compra complet d'un producte o servei. També serà subvencionable millorar o
+actualitzar una botiga en línia ja existent.
 
-La quan a màxima de subvenció per a aquest servei serà de 2.000€. 
+La quantia màxima de subvenció per a aquest servei serà de 3.000 €.
 
-## <u>6. Bo ga Online.</u> 
+7. Sistema de gestió empresarial (ERP).
 
-Pàgina web des nada al comerç electrònic els con nguts del qual versin exclusivament sobre l'ac vitat o ac vitats comercials per a les quals l’empresa sol·licita la subvenció. La web ha de realitzar la funció de bo ga online havent de ser possible realitzar-hi un procés de compra complet d'un producte o servei. També serà subvencionable millorar o actualitzar una bo ga en línia ja existent. 
+Programari informàtic que permeti centralitzar en un únic sistema el conjunt de la
+informació i dades relacionades amb els diferents aspectes de negoci, operatius i/o
 
-La quan a màxima de subvenció per a aquest servei serà de 3.000 €. 
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
 
-## <u>7. Sistema de ges ó empresarial (ERP).</u> 
+-
+o
+X
+x
+N
+o
+a)
+o
+ha
+F
+5)
+6)
+a
+-
+3
+N
+to
+to
+-
+7)
+n
+-
+o
+o
+5)
+io
+po)
+s
+bel
+El
+6)
 
-Programari informà c que perme centralitzar en un únic sistema el conjunt de la informació i dades relacionades amb els diferents aspectes de negoci, opera us i/o
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant el En
+CIF FASTGAOCIC 9r 823 313
 
 <!-- pàgina 104 -->
 
-produc us de la nostra empresa i de totes les àrees que la componen: compres, producció, logís ca, finances, recursos humans, màrque ng, serveis, projectes i atenció al client. 
+as
 
-La quan a màxima de subvenció per a aquest servei serà de 4.000€. 
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-## <u>8. Sistema de ges ó de la relació amb els clients (CRM).</u> 
+productius de la nostra empresa i de totes les àrees que la componen: compres,
+producció, logística, finances, recursos humans, màrqueting, serveis, projectes i atenció al
+client.
 
-Programari informà c que perme disposar d'una ges ó integrada de tots els aspectes relacionats amb la ges ó de els clients de l'empresa en totes les fases: captació, màrque ng, venda, postvenda, etc. 
+La quantia màxima de subvenció per a aquest servei serà de 4.000€.
 
-La quan a màxima de subvenció per a aquest servei serà de 4.000€. 
+8. Sistema de gestió de la relació amb els clients (CRM).
 
-## <u>9. Seguretat informà ca.</u> 
+Programari informàtic que permeti disposar d'una gestió integrada de tots els aspectes
+relacionats amb la gestió de els clients de l'empresa en totes les fases: captació,
+màrqueting, venda, postvenda, etc.
 
-|Actuacions dutes a terme per l'empresa per a la millora de la seguretat informà ca dels|
-|---|
-|sistemes. Dins aquestes actuacions poden estar:|
+La quantia màxima de subvenció per a aquest servei serà de 4.000€.
 
+9. Seguretat informàtica.
 
-|-<br>Realització d’una auditoria de la seguretat informà ca de l´empresa.|
-|---|
+Actuacions dutes a terme per l'empresa per a la millora de la seguretat informàtica dels
+sistemes. Dins aquestes actuacions poden estar:
 
+- — Realització d'una auditoria de la seguretat informàtica de l'empresa.
+- — Elaboració d'un pla d'implantació de seguretat informàtica a l'empresa.
 
-- Elaboració d'un pla d'implantació de seguretat informà ca a l'empresa. 
+La quantia màxima de subvenció per a aquest servei serà de 4.000€.
+Article 7: Despeses subvencionables.
 
-|La quan a màxima de subvenció per a aquest servei serà de 4.000€.|
-|---|
+Es consideren despeses subvencionables les que de forma indubtable estiguin
+relacionades directament i siguin necessàries per realitzar les actuacions subvencionables.
 
+Número: 2025-0004 Data: 25/09/2025
 
-|**Ar cle 7: Despeses subvencionables.**|
-|---|
+ACTA DEL PLE
 
+a. Costos de consultoria i assistència tècnica. Aquest apartat inclou les despeses
+relacionades de consultoria i assistència tècnica especialitzades associats al
+desenvolupament de les actuacions subvencionables. També s'inclouen en aquest
+apartat les despeses de formació al personal de l'empresa beneficiària necessaris per
+al manteniment posterior dels serveis subvencionats.
 
-Es consideren despeses subvencionables les que de forma indubtable es guin relacionades directament i siguin necessàries per realitzar les actuacions subvencionables. 
+b. Desenvolupament, adquisició i implantació de programari necessari per a l'actuació
+subvencionable, incloses despeses de llicències, així com de contractació de serveis al
+núvol (serveis cloud).
 
-- a. Costos de consultoria i assistència tècnica. Aquest apartat inclou les despeses relacionades de consultoria i assistència tècnica especialitzades associats al desenvolupament de les actuacions subvencionables. També s'inclouen en aquest apartat les despeses de formació al personal de l'empresa beneficiària necessaris per al manteniment posterior dels serveis subvencionats. 
+c. Per als serveis de presència a Internet i Botiga Online, les despeses associades a la
+contractació del domini vveb.
 
-- b. Desenvolupament, adquisició i implantació de programari necessari per a l'actuació subvencionable, incloses despeses de llicències, així com de contractació de serveis al núvol (serveis cloud). 
+d. Les despeses derivades de la implantació de la Botiga Online que podran ser objecte
+de subvenció seran els seguents:
 
-- c. Per als serveis de presència a Internet i Bo ga Online, les despeses associades a la contractació del domini web. 
+- — Alta del domini.
 
-- d. Les despeses derivades de la implantació de la Bo ga Online que podran ser objecte de subvenció seran els següents: 
+- — Alta i contracte d'allotjament del primer any.
 
-   - Alta del domini. 
+- — Alta i manteniment, durant el primer any, de comptes de correu electrònic
+associats al domini.
 
-   - Alta i contracte d'allotjament del primer any. 
+- — Manteniment de la pàgina vveb durant el primer any.
 
-   - Alta i manteniment, durant el primer any, de comptes de correu electrònic associats al domini. 
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+AT. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 104 de 110
 
-   - Manteniment de la pàgina web durant el primer any.
+-
+o
+X
+x
+N
+o
+a)
+o
+ha
+F
+5)
+6)
+a
+-
+3
+N
+to
+to
+-
+7)
+n
+-
+o
+o
+
+5)
+
+io
+po)
+s
+bel
+
+el
+6)
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant On En
+CIF FASTGAOCIC 977 823 313
 
 <!-- pàgina 105 -->
 
-- e. Pel cas concret del servei d'Implantació d'estratègia de posicionament de màrque ng en motors de cerca seran subvencionables: 
+as
 
-   - Tarifa per enllaços patrocinats. Tarifa que cobra el motor de cerca per l'enllaç patrocinat. 
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-   - Despeses d’assessorament i ges ó. Despeses professionals rela ves a la implementació de plans i campanyes de màrque ng digital i posicionament on-line realitzats per una empresa especialitzada en màrque ng en línia. 
+e. Pel cas concret del servei d'Implantació d'estratègia de posicionament de màrqueting
+en motors de cerca seran subvencionables:
+- — Tarifa per enllaços patrocinats. Tarifa que cobra el motor de cerca per l'enllaç
+patrocinat.
+- —e Despeses d'assessorament i gestió. Despeses professionals relatives a la
+implementació de plans i campanyes de màrqueting digital i posicionament
+on-line realitzats per una empresa especialitzada en màrqueting en línia.
 
-En el cas de Tarifes de Subscripció Mensual, únicament seran subvencionables aquelles que es trobin dins del termini d'execució del projecte del primer any. 
+En el cas de Tarifes de Subscripció Mensual, únicament seran subvencionables aquelles
+que es trobin dins del termini d'execució del projecte del primer any.
 
-## **Ar cle 8: Import subvencionable i quan a de la subvenció** 
+Article 8: Import subvencionable i quantia de la subvenció
 
-L’import subvencionable serà del 75% del cost del projecte prevista en l’acció de digitalització que es por a terme amb un màxim de 6.500 euros per beneficiari. 
+L'import subvencionable serà del 7596 del cost del projecte prevista en l'acció de
+digitalització que es porti a terme amb un màxim de 6.500 euros per beneficiari.
 
-## **Ar cle 9: Convocatòria i presentació de sol·licituds** 
+Article 9: Convocatòria i presentació de sol-licituds
 
-La convocatòria per a la presentació de sol·licituds per a l’obtenció de les subvencions previstes en aquestes bases s’efectuarà anualment en funció de les corresponents disponibilitats pressupostàries mitjançant resolució de la Junta de Govern. En la convocatòria es determinarà el termini de presentació de les sol·licituds, l’aplicació pressupostària a la qual s’ha d’imputar i la quan a màxima des nada. 
+La convocatòria per a la presentació de sol-licituds per a l'obtenció de les subvencions
+previstes en aquestes bases s'efectuarà anualment en funció de les corresponents
+disponibilitats pressupostàries mitjançant resolució de la Junta de Govern. En la
+convocatòria es determinarà el termini de presentació de les sol-licituds, l'aplicació
+pressupostària a la qual s'ha d'imputar i la quantia màxima destinada.
 
-Les sol·licituds per concórrer als ajuts regulats en aquestes bases s’han de presentar al registre general de l’Ajuntament de Vandellòs i l'Hospitalet de l'Infant. En el cas de persones jurídiques (art. 14 de la LPACAP), s’especifica l’obligació de presentar-ho telemà cament a través de la seu electrònica municipal. El termini de presentació de la sol·licitud serà el que s’estableixi cada any a la corresponent convocatòria. 
+Les sol-licituds per concórrer als ajuts regulats en aquestes bases s'han de presentar al
+registre general de l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant. En el cas de
+persones jurídiques (art. 14 de la LPACAP), s'especifica l'obligació de presentar-ho
+telemàticament a través de la seu electrònica municipal. El termini de presentació de la
+sol-licitud serà el que s'estableixi cada any a la corresponent convocatòria.
 
-## **Ar cle 10: Documentació a aportar** 
+Article 10: Documentació a aportar
 
-Durant el termini de presentació de sol·licituds, les persones interessades hauran de presentar la següent documentació: 
+Durant el termini de presentació de sol-licituds, les persones interessades hauran de
+presentar la seguent documentació:
 
-- Sol·licitud mitjançant imprès normalitzat 
+e —Sol-licitud mitjançant imprès normalitzat
 
-- Cer ficat de tularitat bancària per tal d’efectuar el pagament de l’ajut, en cas d ser concedit. 
+e Certificat de titularitat bancària per tal d'efectuar el pagament de l'ajut, en cas d
+ser concedit.
 
-- En el cas de persones siques o jurídiques amb ac vitat econòmica, alta de l’Impost d’Ac vitats Econòmiques (IAE) (model 036/037). 
+e En el cas de persones físiques o jurídiques amb activitat econòmica, alta de
+l'Impost d'Activitats Econòmiques (IAE) (model 036/037).
 
-- En el cas de persones jurídiques, còpia del Número d’Iden ficació Fiscal (NIF) de l’en tat expedit per Hisenda. 
+e En el cas de persones jurídiques, còpia del Número d'Identificació Fiscal (NIF) de
+l'entitat expedit per Hisenda.
 
-## **Ar cle 11: Rec ficació de defectes o omissions en la documentació**
+Article 11: Rectificació de defectes o omissions en la documentació
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant On En
+CIF FASTGAOCIC 977 823 313
+
+Número: 2025-0004 Data: 25/09/2025
+
+ACTA DEL PLE
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+AT. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 105 de 110
+
+-
+o
+X
+x
+N
+o
+a)
+o
+ha
+F
+5)
+6)
+a
+-
+3
+N
+to
+to
+-
+7)
+n
+-
+o
+o
+
+5)
+
+io
+po)
+s
+bel
+
+el
+6)
 
 <!-- pàgina 106 -->
 
-En cas que la documentació presentada sigui incorrecte o incompleta, es requerirà al/ a la beneficiari/a perquè en el termini de 10 dies hàbils a par r del dia següent a la no ficació procedeixi a la seva rec ficació o aportació de documents necessaris, amb indicació que en cas contrari s’entendrà per desis t de la seva sol·licitud. 
+as
 
-## **Ar cle 12: Instrucció de l’expedient i proposta de concessió** 
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-La Societat Mercan l IDETSA de capital íntegrament municipal, actuarà com a en tat col·laboradora a la ges ó administra va dels ajuts de l’Àrea de Promoció Econòmica. L’avaluació de les sol·licituds serà realitzada per la comissió de valoració d´IDETSA. Aquesta emetrà un informe a la Junta de Govern amb la proposta de resolució en funció del criteri principal de ser beneficiari de ple dret i basant-se en els requisits establerts en les bases reguladores de la subvenció. 
+En cas que la documentació presentada sigui incorrecte o incompleta, es requerirà al/ a la
+beneficiari/a perquè en el termini de 10 dies hàbils a partir del dia seguent a la notificació
+procedeixi a la seva rectificació o aportació de documents necessaris, amb indicació que
+en cas contrari s'entendrà per desistit de la seva sol-licitud.
 
-## **Ar cle 13: Crèdit pressupostari** 
+Article 12: Instrucció de l'expedient i proposta de concessió
 
-L’import agregat d’aquesta subvenció es finançarà amb càrrec a la par da pressupostària que s’indicarà a la convocatòria. L’Ajuntament pot preveure la possibilitat d’incrementar el crèdit amb un import addicional per acord del Ple de l’Ajuntament. 
+La Societat Mercantil IDETSA de capital íntegrament municipal, actuarà com a entitat
+col-laboradora a la gestió administrativa dels ajuts de l'Àrea de Promoció Econòmica.
+L'avaluació de les sol-licituds serà realitzada per la comissió de valoració d'IDETSA.
+Aquesta emetrà un informe a la Junta de Govern amb la proposta de resolució en funció
+del criteri principal de ser beneficiari de ple dret i basant-se en els requisits establerts en
+les bases reguladores de la subvenció.
 
-## **Ar cle 14: Termini de resolució, de no ficació i règim de recursos** 
+Article 13: Crèdit pressupostari
 
-El termini per a la concessió de les subvencions serà, com a màxim, de 3 mesos a comptar des de la data de tancament del període de presentació de sol·licituds. La resolució posarà fi a la via administra va, contra els interessats podran interposar, amb caràcter potesta u, recurs de reposició en el termini d’un mes, o recurs contenciós administra u, o qualsevol altre recurs que considerin. 
+L'import agregat d'aquesta subvenció es finançarà amb càrrec a la partida pressupostària
+que s'indicarà a la convocatòria. L'Ajuntament pot preveure la possibilitat d'incrementar el
+crèdit amb un import addicional per acord del Ple de l'Ajuntament.
 
-## **Ar cle 15: Jus ficació** 
+Article 14: Termini de resolució, de notificació i règim de recursos
 
-Les subvencions atorgades hauran de jus ficar-se, juntament amb la sol·licitud de subvenció, presentant la següent documentació: 
+El termini per a la concessió de les subvencions serà, com a màxim, de 3 mesos a comptar
+des de la data de tancament del període de presentació de sol-licituds. La resolució posarà
+fi a la via administrativa, contra els interessats podran interposar, amb caràcter potestatiu,
 
-- Còpia simple de les factures 
+Número: 2025-0004 Data: 25/09/2025
 
-- Documents acredita us i rebuts de conformitat de pagament bancari de les despeses objecte de la present subvenció. 
+ACTA DEL PLE
 
-L’incompliment de l’obligació de jus ficar totalment o parcialment la subvenció en els termes establerts en aquestes bases comportarà la revocació de la subvenció atorgada, el reintegrament de l’import rebut, si escau. 
+recurs de reposició en el termini d'un mes, o recurs contenciós administratiu, o qualsevol
+altre recurs que considerin.
 
-## **Ar cle 16: Verificació de les accions subvencionables** 
+Article 15: Justificació
 
-Les actuacions de verificació per part de l’òrgan concedent de les accions subvencionables podran ser de dos pus: 
+Les subvencions atorgades hauran de justificar-se, juntament amb la sol-licitud de
+subvenció, presentant la seguent documentació:
 
-|a) Verificacions administra ves.|
-|---|
+e Còpia simple de les factures
+e Documents acreditatius i rebuts de conformitat de pagament bancari de les
+despeses objecte de la present subvenció.
+
+L'incompliment de l'obligació de justificar totalment o parcialment la subvenció en els
+termes establerts en aquestes bases comportarà la revocació de la subvenció atorgada, el
+reintegrament de l'import rebut, si escau.
+
+Article 16: Verificació de les accions subvencionables
+
+Les actuacions de verificació per part de l'òrgan concedent de les accions subvencionables
+podran ser de dos tipus:
+
+a) Verificacions administratives.
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+AT. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 106 de 110
+
+-
+o
+X
+x
+N
+o
+a)
+o
+ha
+F
+5)
+6)
+a
+-
+3
+N
+to
+to
+-
+7)
+n
+-
+o
+o
+
+5)
+
+io
+po)
+s
+bel
+
+el
+6)
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+
+I T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant On En
+CIF FASTGAOCIC 977 823 313
 
 <!-- pàgina 107 -->
 
-Tenen per objecte garan r que les declaracions jus fica ves de despeses presentades per les persones beneficiàries es guin acompanyades de la documentació jus fica va (factures, nòmines, extractes bancaris, etc.). 
+as
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-## b) Verificacions in situ o sobre el terreny. 
+Tenen per objecte garantir que les declaracions justificatives de despeses presentades
+per les persones beneficiàries estiguin acompanyades de la documentació justificativa
+(factures, nòmines, extractes bancaris, etc.).
 
-Tenen per objecte comprovar la realització efec va de l’acció subvencionada i/o el compliment de les obligacions de les beneficiàries. 
+b) Verificacions in situ o sobre el terreny.
 
-Les verificacions sobre el terreny es podran efectuar, si escau, durant la realització de l’acció subvencionada. 
+Tenen per objecte comprovar la realització efectiva de l'acció subvencionada i/o el
+compliment de les obligacions de les beneficiàries.
 
-Les beneficiàries de les subvencions s’han de sotmetre a les actuacions de verificació administra va i sobre el terreny que pugui realitzar l’òrgan concedent. 
+Les verificacions sobre el terreny es podran efectuar, si escau, durant la realització de
+l'acció subvencionada.
 
-## **Ar cle 17: Pagament** 
+Les beneficiàries de les subvencions s'han de sotmetre a les actuacions de verificació
+administrativa i sobre el terreny que pugui realitzar l'òrgan concedent.
 
-El pagament de l’ajut serà tramitat un cop s’hagi comprovat la jus ficació de la realització del projecte subvencionat i, un cop el tècnic hagi elaborat un acte favorable de comprovació i s’hagi incorporat a l’expedient: 
+Article 17: Pagament
 
-|<br>Informe tècnic favorable de comprovació|
-|---|
+El pagament de l'ajut serà tramitat un cop s'hagi comprovat la justificació de la realització
+del projecte subvencionat i, un cop el tècnic hagi elaborat un acte favorable de
+comprovació i s'hagi incorporat a l'expedient:
 
+e Informe tècnic favorable de comprovació
 
-|<br>Informe d’Intervenció Limitada Prèvia de la despesa (Fase de Reconeixement de la|
-|---|
-|Obligació)|
+e Informe d'Intervenció Limitada Prèvia de la despesa (Fase de Reconeixement de la
+Obligació)
 
+e Aprovació de l'atorgament de l'ajut mitjançant acord de la Junta de Govern Local
+de l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant.
 
-|<br>Aprovació de l’atorgament de l’ajut mitjançant acord de la Junta de Govern Local|
-|---|
-|de l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant.|
+El termini de pagament serà el que estableixin les normes municipals vigents.
 
+El pagament de la subvenció s'efectuarà, mitjançant transferència bancària, en el compte
+de l'entitat bancària indicat pel beneficiari.
 
-|El termini de pagament serà el que estableixin les normes municipals vigents.|
-|---|
+En el cas de que la llicència d'activitats estigui en tràmit, es procedirà el pagament un cop
+es tingui l'atorgament definitiu.
 
+Article 18: Obligacions dels beneficiaris
 
-El pagament de la subvenció s’efectuarà, mitjançant transferència bancària, en el compte de l’en tat bancària indicat pel beneficiari. 
+Els beneficiaris de les subvencions establertes en aquestes bases resten sotmesos a les
+obligacions seguents:
 
-En el cas de que la llicència d’ac vitats es gui en tràmit, es procedirà el pagament un cop es ngui l’atorgament defini u. 
+a) Complir amb l'objecte de la sol-licitud, en els termes aprovats, realitzant l'activitat o
+adoptant el comportament que fonamenta la concessió de la subvenció, i acreditar-ho
+davant l'Ajuntament.
 
-## **Ar cle 18: Obligacions dels beneficiaris** 
+b) Sotmetre's a les actuacions de comprovació segons s'estableix al punt anterior.
 
-Els beneficiaris de les subvencions establertes en aquestes bases resten sotmesos a les obligacions següents: 
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant On En
+CIF FASTGAOCIC 977 823 313
 
-a) Complir amb l’objecte de la sol·licitud, en els termes aprovats, realitzant l’ac vitat o adoptant el comportament que fonamenta la concessió de la subvenció, i acreditar-ho davant l’Ajuntament. 
+Número: 2025-0004 Data: 25/09/2025
 
-|b) Sotmetre’s a les actuacions de comprovació segons s’estableix al punt anterior.|
-|---|
+ACTA DEL PLE
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+AT. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 107 de 110
+
+-
+o
+X
+x
+N
+o
+a)
+o
+ha
+F
+5)
+6)
+a
+-
+3
+N
+to
+to
+-
+7)
+n
+-
+o
+o
+
+5)
+
+io
+po)
+s
+bel
+
+el
+6)
 
 <!-- pàgina 108 -->
 
-c) Comunicar a l’Ajuntament qualsevol canvi que, dins la mateixa finalitat, es pugui produir en la des nació de la subvenció que, si s’escau, ha de ser autoritzat expressament per l’òrgan competent. 
+as
 
-d) Comunicar a l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant l’obtenció d’altres subvencions, ajuts, ingressos o recursos per a la mateixa finalitat i/o despeses subvencionades, procedents de qualsevol altre Administració. 
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-e) Acreditar estar al corrent de les seves obligacions tributàries, amb la Tresoreria General de la Seguretat Social i amb l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant, i no ser deutor per acord de reintegrament amb aquest úl m mitjançant l’oportuna declaració responsable, autoritzant a la comprovació de la mateixa a l’administració concedent dels ajuts. 
+c) Comunicar a l'Ajuntament qualsevol canvi que, dins la mateixa finalitat, es pugui produir
+en la destinació de la subvenció que, si s'escau, ha de ser autoritzat expressament per
+l'òrgan competent.
 
-f) No estar incurs en prohibició per rebre subvencions segons allò establert a l’art. 13 de la LGS, apartat el qual s’haurà d’acreditar mitjançant l’oportuna declaració responsable inclosa al model normalitzat de sol·licitud dels ajuts o document independent d’aquesta signat pel sol·licitant de l’ajut o representant legal del mateix, havent d’acreditar igualment l’esmentada representació per qualsevol mitjà admès en dret. 
+d) Comunicar a l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant l'obtenció d'altres
+subvencions, ajuts, ingressos o recursos per a la mateixa finalitat i/o despeses
+subvencionades, procedents de qualsevol altre Administració.
 
-## **Ar cle 19: Compa bilitat amb altres subvencions** 
+e) Acreditar estar al corrent de les seves obligacions tributàries, amb la Tresoreria General
+de la Seguretat Social i amb l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant, i no ser
+deutor per acord de reintegrament amb aquest últim mitjançant l'oportuna declaració
+responsable, autoritzant a la comprovació de la mateixa a l'administració concedent dels
+ajuts.
 
-La subvenció atorgada serà compa ble amb qualsevol altra concedida per altres administracions o ens públics o privats. Tanmateix, l’import total de les subvencions rebudes per la mateixa finalitat no podrà superar el cost total del projecte/ac vitat a desenvolupar. 
+f) No estar incurs en prohibició per rebre subvencions segons allò establert a l'art. 13 de la
+LGS, apartat el qual s'haurà d'acreditar mitjançant l'oportuna declaració responsable
+inclosa al model normalitzat de sol-licitud dels ajuts o document independent d'aquesta
+signat pel sol-licitant de l'ajut o representant legal del mateix, havent d'acreditar
+igualment l'esmentada representació per qualsevol mitjà admès en dret.
 
-Els/les beneficiaris/àries hauran de comunicar la pe ció i/o obtenció de qualsevol subvenció pública concurrent que no s’hagi declarat amb la sol·licitud. 
+Article 19: Compatibilitat amb altres subvencions
 
-Aquesta subvenció no és compa ble pel mateix concepte amb qualsevol altra  subvenció municipal. 
+La subvenció atorgada serà compatible amb qualsevol altra concedida per altres
+administracions o ens públics o privats. Tanmateix, l'import total de les subvencions
+rebudes per la mateixa finalitat no podrà superar el cost total del projecte/activitat a
+desenvolupar.
 
-## **Ar cle 20: Causes de revocació** 
+Els/les beneficiaris/àries hauran de comunicar la petició i/o obtenció de qualsevol
+subvenció pública concurrent que no s'hagi declarat amb la sol-licitud.
 
-Són causes de revocació, d’acord amb el que preveuen els ar cles 99 i 100 del Decret legisla u 3/2002, de 24 de desembre, pel qual s’aprova el Text Refós de la Llei de finances públiques de Catalunya, modificat per la Llei 12/2004, de 27 de desembre, de mesures financeres, i es procedirà a la revocació total o parcial de la subvenció, les següents: 
+Aquesta subvenció no és compatible pel mateix concepte amb qualsevol altra subvenció
+municipal.
 
-a) Obtenció de la subvenció falsejant les condicions requerides o ocultant les que ho haurien impedit. 
+Article 20: Causes de revocació
 
-b) Incompliment total o parcial de l’objec u, de l’ac vitat, del projecte o no adopció del comportament que fonamenta la concessió de la subvenció.
+Són causes de revocació, d'acord amb el que preveuen els articles 99 i 100 del Decret
+legislatiu 3/2002, de 24 de desembre, pel qual s'aprova el Text Refós de la Llei de finances
+públiques de Catalunya, modificat per la Llei 12/2004, de 27 de desembre, de mesures
+financeres, i es procedirà a la revocació total o parcial de la subvenció, les seguents:
+
+a) Obtenció de la subvenció falsejant les condicions requerides o ocultant les que ho
+haurien impedit.
+
+b) Incompliment total o parcial de l'objectiu, de l'activitat, del projecte o no adopció del
+comportament que fonamenta la concessió de la subvenció.
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant On En
+CIF FASTGAOCIC 977 823 313
+
+Número: 2025-0004 Data: 25/09/2025
+
+ACTA DEL PLE
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+AT. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 108 de 110
+
+-
+o
+X
+x
+N
+o
+a)
+o
+ha
+F
+5)
+6)
+a
+-
+3
+N
+to
+to
+-
+7)
+n
+-
+o
+o
+
+5)
+
+io
+po)
+s
+bel
+
+el
+6)
 
 <!-- pàgina 109 -->
 
-c) L’incompliment de l’obligació de jus ficació o la jus ficació insuficient, en els termes que estableix l’ar cle 30 de la Llei 38/2003, de 17 de novembre general de subvencions; així com l’ incompliment del que estableix els ar cles 14 i 15 d’aquesta Llei en relació a les actuacions de control i comprovació. 
+as
 
-d) Incompliment per part del beneficiari d’estar al corrent de les seves obligacions tributàries o amb la Tresoreria General de la Seguretat Social durant tot el procediment de concessió de l’ajut, des de la seva convocatòria fins la jus ficació del mateix. 
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-e) Incompliment de la Declaració Responsable de no estar immers en prohibició per rebre ajudes públiques en els termes establerts a l’art. 13 de la LGS durant tot el procediment de concessió de l’ajut, des de la seva convocatòria fins la jus ficació del mateix. 
+c) L'incompliment de l'obligació de justificació o la justificació insuficient, en els termes
+que estableix l'article 30 de la Llei 38/2003, de 17 de novembre general de subvencions,
+així com l'incompliment del que estableix els articles 14 i 15 d'aquesta Llei en relació a les
+actuacions de control i comprovació.
 
-## **Ar cle 21: Règim sancionador** 
+d) incompliment per part del beneficiari d'estar al corrent de les seves obligacions
+tributàries o amb la Tresoreria General de la Seguretat Social durant tot el procediment de
+concessió de l'ajut, des de la seva convocatòria fins la justificació del mateix.
 
-Els beneficiaris restaran sotmesos a les responsabilitats i el règim sancionador que sobre sancions administra ves estableix la norma va aplicable en matèria de subvencions, la Llei Pressupostària i la Llei General Tributària. L’Ajuntament de Vandellòs i l’Hospitalet de l’Infant iniciarà un procediment de reintegrament de la subvenció concedida i abonada indegudament de conformitat amb la legislació vigent. 
+e) Incompliment de la Declaració Responsable de no estar immers en prohibició per rebre
+ajudes públiques en els termes establerts a l'art. 13 de la LGS durant tot el procediment
+de concessió de l'ajut, des de la seva convocatòria fins la justificació del mateix.
 
-## **Ar cle 22: Recursos** 
+Article 21: Règim sancionador
 
-Contra les resolucions sobre la concessió de subvencions, els interessats podran interposar recurs potesta u de reposició, en el termini d’un mes a comptar de l’endemà de la seva no ficació, davant de la Junta de govern local o directament recurs contenciós administra u davant l’òrgan jurisdiccional competent, en el termini de dos mesos a comptar des de l’endemà de la no ficació. 
+Els beneficiaris restaran sotmesos a les responsabilitats i el règim sancionador que sobre
+sancions administratives estableix la normativa aplicable en matèria de subvencions, la
+Llei Pressupostària i la Llei General Tributària. L'Ajuntament de Vandellòs i l'Hospitalet de
+l'Infant iniciarà un procediment de reintegrament de la subvenció concedida i abonada
+indegudament de conformitat amb la legislació vigent.
 
-## **Ar cle 23: Mesures de garan a** 
+Article 22: Recursos
 
-El beneficiaris quedaran exonerats de la presentació de garan es del pagament de la subvenció. 
+Contra les resolucions sobre la concessió de subvencions, els interessats podran
+interposar recurs potestatiu de reposició, en el termini d'un mes a comptar de l'endemà
+de la seva notificació, davant de la Junta de govern local o directament recurs contenciós
+administratiu davant l'Òrgan jurisdiccional competent, en el termini de dos mesos a
+comptar des de l'endemà de la notificació.
 
-## **Ar cle 24: Publicitat de la subvenció** 
+Article 23: Mesures de garantia
 
-Les subvencions atorgades a l’empara d’aquestes bases seran objecte de publicitat, amb indicació de la convocatòria, l’aplicació pressupostària, el/la beneficiari/ària, la quan tat concedida, la finalitat de la subvenció, els diferents projectes o programes subvencionats i els par cipants en cada projecte o programa subvencionat, conforme es vagin publicant al Sistema Nacional de Publicitat de Subvencions i Ajuts Públics, a través de la seva tramesa a la Base de Dades Nacional de Subvencions. S’hauran de publicar a la web municipal les subvencions i ajuts públics atorgats amb indicació del seu import, objecte i beneficiaris, preservant la iden tat dels beneficiaris en el cas de subvencions concedides per mo us de vulnerabilitat social.
+El beneficiaris quedaran exonerats de la presentació de garanties del pagament de la
+subvenció.
+
+Article 24: Publicitat de la subvenció
+
+Les subvencions atorgades a l'empara d'aquestes bases seran objecte de publicitat, amb
+indicació de la convocatòria, l'aplicació pressupostària, el/la beneficiari/ària, la quantitat
+concedida, la finalitat de la subvenció, els diferents projectes o programes subvencionats i
+els participants en cada projecte o programa subvencionat, conforme es vagin publicant al
+Sistema Nacional de Publicitat de Subvencions i Ajuts Públics, a través de la seva tramesa
+a la Base de Dades Nacional de Subvencions. S'hauran de publicar a la vveb municipal les
+subvencions i ajuts públics atorgats amb indicació del seu import, objecte i beneficiaris,
+preservant la identitat dels beneficiaris en el cas de subvencions concedides per motius de
+vulnerabilitat social.
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant On En
+CIF FASTGAOCIC 977 823 313
+
+Número: 2025-0004 Data: 25/09/2025
+
+ACTA DEL PLE
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+AT. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 109 de 110
+
+-
+o
+X
+x
+N
+o
+a)
+o
+ha
+F
+5)
+6)
+a
+-
+3
+N
+to
+to
+-
+7)
+n
+-
+o
+o
+
+5)
+
+io
+po)
+s
+bel
+
+el
+6)
 
 <!-- pàgina 110 -->
 
-**Ar cle 25: Vigència** 
+as
 
-Aquestes bases entraran en vigor a l’endemà de la seva publicació al Butlle Oficial de la Província, transcorregut el termini previst en l'ar cle 65.2, a que es refereix l’art. 70.2, de la Llei 7/1985 de 2 d'abril. La vigència d’aquestes bases és indefinida mentre no es modifiquin o deroguin.
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
+
+Article 25: Vigència
+
+Aquestes bases entraran en vigor a l'endemà de la seva publicació al Butlletí Oficial de la
+Província, transcorregut el termini previst en l'article 65.2, a que es refereix l'art. 70.2, de
+la Llei 7/1985 de 2 d'abril. La vigència d'aquestes bases és indefinida mentre no es
+modifiquin o deroguin.
+
+Número: 2025-0004 Data: 25/09/2025
+
+ACTA DEL PLE
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+a Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 110 de 110
+
+. Codi Validació: 9L38SL55ZMLPQCTLY9LYG24X6Y
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant On En
+CIF FASTGAOCIC 9r 823 313
 

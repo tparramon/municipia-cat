@@ -9,8 +9,8 @@ url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-p
 data: "2024-03-27"
 pdf: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-ple-municipal/actes-ple-2024/20240517_acta_acta_acta-del-ple-2024-0003-acta-ple-27-3-2024_annexes_v2-1.pdf/@@download/file/20240517_Acta_Acta_ACTA DEL PLE 2024-0003 [Acta Ple 27-3-2024_annexes_V2] (1).pdf"
 pagines: 105
-paraules: 41766
-extraccio: "text-natiu"
+paraules: 42844
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -579,7 +579,18 @@ _El contingut de la delegació implica l’exercici de les funcions següents:_
 
 <!-- pàgina 14 -->
 
-_de_
+de
+
+plOC/S0//T :0)ea 9000-bCO :0J9LUNN
+
+11d 14Q VLOV
+
+GOL 9P ph euiBed / euonse9 oolgndse euvoyejejd el 8p sep juslueoiUQN09/9 JLUBIS JUSLUNIOQ
+peo'orvensiuivupes'3ejeyidsoy-solispuea//:sd3U :019C91)U9A
+DOAXOUMEHXMENHCEONXSOMMIA4 :019EPIJELA IPOS
+
+pr
+mots El
 
 <!-- pàgina 15 -->
 
@@ -673,7 +684,17 @@ _Delegació de la recaptació en període executiu dels següents ingressos de d
 
 <!-- pàgina 16 -->
 
-o _IMPOST SOBRE ACTIVITATS ECONÒMIQUES_
+IMPOST SOBRE ACTIVITATS ECONÒMIQUES
+
+le)
+
+veOC/S0/LT :e)0Q 9000-hC0c :0JBLUNN
+
+11d 14Q VLOV
+
+GOL 9P 94 euiBed / euons89 oolgndse euvoyeje/d el 9p sep jusluesiuQnoeje JLUBIS Juslunò0Q —
+NED'OVESIUNLUpES JDJE)NdSOU-SONSPULA//:SGQU IOEOUSA — PE
+DOAXOUMEHXMENHCEONXSOMMIA4 :019EPIJELA IPOS es
 
 <!-- pàgina 17 -->
 
@@ -1199,7 +1220,15 @@ _No obstant, el que fa aquesta moció és fer un salt en la història. La moció
 
 <!-- pàgina 31 -->
 
-_. Tenint em_
+. Tenint em
+
+plOC/S0//T :0)ea 9000-bCO :0J9LUNN
+
+11d 14Q VLOV
+
+GOL 9P LÇ EuiBRd J euonse9 oolgndse euvoyg3ejd el 8p sep juslueoiUQN09/9 JLUBIS JUSLUNIOQ
+peo'orvensiuivupes'3ejeyidsoy-solispuea//:sd3U :019C91)U9A
+DOAXQMEHXMENHCEONXSOMMTA 4 :99BPIEA IPOJ — is
 
 <!-- pàgina 32 -->
 
@@ -2038,6 +2067,27 @@ I no havent més assumptes per tractar, l’alcaldessa dóna per finalitzada la 
 
 ##### **DOCUMENT SIGNAT ELECTRÒNICAMENT**
 
+<!-- pàgina 57 -->
+
+as
+
+Qè AJUNTAMENT
+942 I Vandellòs i l'Hospitalet de l'Infant
+
+Número: 2024-0006 Data: 17/05/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 57 de 105
+
+Codi Validació: FY LVVVVGSXRQ32HN3VVXH3VVDXYCG
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+PL Ajuntament 6 : 43881 Vandellòs Alamanda £ vv. vandellos-hospitalet.cat
+T 977 824 037: M 6867 991 747: F 977 823 900 43880 L'Hospitalet de l'infant el nH
+CIF P4 38 dQUC grr 823 313
+
 <!-- pàgina 58 -->
 
 ##### **Annex 1** 
@@ -2054,11 +2104,151 @@ I no havent més assumptes per tractar, l’alcaldessa dóna per finalitzada la 
 
 <!-- pàgina 59 -->
 
+Tarifa Particulares Pedrola 2024
+
+ESERVICIO FUNERARIO Precio IVA PVP
+Servicio coche 108,18 € 22,/2€ 130,90 €
+Servicio de personal 349,49 € 73,39 € 422,88 €
+Gestión y documentación 189,62 € 39,82 € 229,44 €
+Sudario y cubredifunto 111,57 € 23,43 € 135,01 €
+Acondicionamiento 219,54 € 46,10 € 265,64 €
+Total 978,40 € 205,46 € 1.183,86 €
+ARCA Precio IVA PVP
+Arca Esencial 1.082,78 € 227,38€ 1.310,16 €
+Arca Esencial eco 1.082,78 € 227,38 € 1.310,16 €
+Arca Singular / Singular eco 1.443,70 € 303,18 € 1.746,88 €
+Arca Oasis 1.985,09 € 393,27 € 2.378,36 €
+Arca Río 2.706,94 € 536,28 € 3.243,22 €
+Arca Océano 3.710,00 € 715,04 € 4.425,04 €
+OTROS CONCEPTOS Precio IVA PVP
+Libro condolencias 28,38 € 5,96 € 34,34 €
+Inhumación (sepulturero) 312,00 € 65,52 € 377,52 €
+TRASLADO NACIONAL Precio IVA PVP
+Traslado Nacional (€/tm) 1,36€/m 4 102,19€ 0,29€/hm 1 21,46€ 1,65€/lem 1 123,65€
+HCOMPLEMENTOS REGLAMENTARIOS Precio IVA PVP
+Complementos reglamentarios 328,44 € 68,97 € 397,41 €
+tComplementos exigidos por LPSM para traslados y/o situaciones especiales del finado.
+
+TERMINACION DEL SERVICIO Precio IVA PVP
+Servicio funerario - Terminación 516,13 € 108,39 € 624,52 €
+SALAS DE VELATORIOS Precio IVA PVP
+Hospitalet de l'Infant (empadronados) 255,42 53,64 309,06 €
+Hospitalet de l'Infant 505,96 106,25 612,21 €
+ORNAMENTACIÓN FLORAL Precio IVA PVP
+Centro esencial 181,68 18,17 199,84 €
+Centro singular 2/7251 27,25 299,76 €
+Centro superior 340,64 34,06 374,71 €
+Corona esencial 215,74 21,57 237,31€
+Corona singular 283,87 28,39 312,25 €
+Corona superior 397,42 39,74 437,16 €
+
 Annex 1
+
+Número: 2024-0006 Data: 17/05/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 59 de 105
+
+o
+o
+Y
+x
+al
+El
+(se)
+E
+El
+(se)
+z
+Es
+N
+152)
+6)
+X
+El
+tQ
+iu)
+5
+—
+LL
+o
+5)
+io
+BS)
+S
+he
+Q
+6
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
 
 <!-- pàgina 60 -->
 
+RECORDATORIOS Precio IVA PVP
+100 Uds 56,77 € 11,92 68,70 €
+150 Uds 79,48 € 16,69 96,17 €
+200 Uds 102,19 € 21,46 123,65 €
+250 Uds 124,90 € 26,23 151,13 €
+300 Uds 147,61 € 31,00 178,61 €
+RECORDATORIOS ESPECIALES Precio IVA PVP
+100 Uds 113,55 € 23,84 137,39 €
+150 Uds 158,97 € 33,38 192,35 €
+200 Uds 204,38 € 42,92 247,31 €
+250 Uds 249,80 € 52,46 302,26 €
+300 Uds 295,22 € 62,00 357,22 €
+SERVICIO MUSICAL Precio IVA PVP
+N2 intérpretes (tanatorio y parroquias)
+
+1 147,61 31,00 178,61 €
+2 227,09 47,69 274,78 €
+3 317,93 66,77 384,70 €
+Ceremonias Precio IVA PVP
+Precio orador Laico 4 1 músico 329,62 € 69,22 398,84 €
+Precio orador mixto 227,09 € 47,69 274,78 €
+
 Annex 1
+
+Número: 2024-0006 Data: 17/05/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 60 de 105
+
+E—)
+io
+Do
+SB:
+5)
+xes
+api
+BE
+IE
+ES
+sò
+Que
+3
+GE
+Q
+152)
+g8
+XL
+xo
+Go
+09
+9)
+El:
+Uus35s
+SS
+LL o
+Gs
+sa
+ss
+so
+ol
+SE
+0 o
+65
 
 <!-- pàgina 61 -->
 
@@ -2149,6 +2339,75 @@ Annex 1
 
 
 ##### **<u>Instal·lació i emplaçament d’infraestructures de telecomunicacions (iva inclòs)</u>**
+
+<!-- pàgina 63 -->
+
+A I Preu Unitari de cessió d'espai anual
+
+1050
+I Preu TOTAL (Uticació al despatx 4 Espai a la torre) multiplicat pel preu unitari de cessió d'espai.
+B Ubitació al despatx
+Bastidor lracil de 19" ns
+Dos bastidors iracis) de IS" ns
+La potència mànirea dividaltaren el conjuet de d'unitats del raci serà de SON
+C Espal 8 la torre
+Tipus (") valor del factor
+Anteratimes 1 0r
+Antena tipus 1 LE
+Antena tipus 3 LE)
+Anteni tipus d Li
+d") La tipologia de les antenes es detalla a la taula 1
+Taula 1. Tipologia d'antenes
+Tipus Descripció
+Antena Upuy d'Aniases direitionals a sectunals infariúr a Q5 es d'alçada Antenes paradòliquuia d anem
+Aniana Upus lConjurmt d'amanes sactadals ds d'5 a im d'alçada Dpelts Antenes marabdiigues de 3a ED
+Antena Upus 3 Conjuei d'antenai secturials d'la Pam d'alçada Anjenes mars bòliques de El a SO cre
+intens Epus d Conjient d'antenes mecianals de més de dm d'alçada Antenes parmbéliques de més de 30 om
+D Altres Serveis
+Alta anual Mensual
+Gestió d'accessos al node ldaul En
+I Preu mal TOTALS A" (Be C)p4 D
+hia inclós
+
+Número: 2024-0006 Data: 17/05/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 63 de 105
+
+ES
+El
+Do
+02
+xé
+070
+8E
+ITE
+Ei
+sò
+Qu
+zo
+EE
+a.
+pe
+o
+g2
+xo
+Go
+Ò59
+Ec)
+SE
+3
+EES
+cs
+EE
+oC
+835
+so
+G
+Se
+oo
+ps
 
 <!-- pàgina 64 -->
 
@@ -2401,29 +2660,73 @@ Opció B: dimarts i dijous de 9:15 a 10:15 o de 10:30 a 11:30 h.
 
 <!-- pàgina 70 -->
 
-##### **_Descomptes:_** 
+Descomptes:
 
-- _Descompte del 5% a partir del 2n germà/na que realitzi una mateixa activitat._ 
+e Descompte del 526 a partir del 2n germà/na que realitzi una mateixa activitat.
 
-- _Descompte del 10% als majors de 65 anys._ 
+e — Descompte del 1026 als majors de 65 anys.
 
- 
+e Descompte del 1026 a partir de la segona activitat. S'aplicarà a l'activitat de
+menor import.
+e Aquests descomptes s'aplicaran a les persones empadronades al municipi amb
 
-_Descompte del 10% a partir de la segona activitat. S’aplicarà a l’activitat de_ 
+una antiguitat mínima de 2 anys i, no són acumulables.
 
-_menor import._ 
+Observacions:
 
- _Aquests descomptes s’aplicaran a les persones empadronades al municipi amb una antiguitat mínima de 2 anys i, no són acumulables._ 
+-x Les activitats seguiran el calendari escolar i el calendari de festes locals.
 
-##### **<u>Observacions:</u>** 
+- Per realitzar l'activitat serà necessària una preinscripció. El període de preinscripcions
+serà de l'1 al 12 de setembre de 2023.
 
-- **-> Les activitats seguiran el calendari escolar i el calendari de festes locals.** 
+-x Possibilitat de fraccionar aquestes tarifes amb dos pagaments ( 7020 a l'inici de
+l'activitat i 3020 durant el mes de febrer de 2024).
 
-- **-> Per realitzar l’activitat serà necessària una preinscripció. El període de preinscripcions serà de l’1 al 12 de setembre de 2023.** 
+-s Els equips de competició hauran d'assumir l'equipament designat a tal fi i el
+pagament de la llicència de competició.
 
-- **-> Possibilitat de fraccionar aquestes tarifes amb dos pagaments ( 70% a l’inici de l’activitat i 30% durant el mes de febrer de 2024).** 
+Número: 2024-0006 Data: 17/05/2024
 
-- **-> Els equips de competició hauran d’assumir l’equipament designat a tal fi i el pagament de la llicència de competició.**
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 70 de 105
+
+ES
+hi
+Do
+SB:
+5)
+XE
+api
+8E
+ITE
+Ei
+so
+32
+fs
+
+Q
+pe
+o
+ge
+xo
+Go
+09
+ho)
+El:
+Us
+EES
+cs
+BE:
+oC
+$$
+o
+
+o)
+
+PE
+oo
+OS
 
 <!-- pàgina 71 -->
 

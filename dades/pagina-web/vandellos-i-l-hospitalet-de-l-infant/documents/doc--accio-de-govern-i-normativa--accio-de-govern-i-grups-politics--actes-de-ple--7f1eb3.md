@@ -9,8 +9,8 @@ url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-p
 data: "2024-04-15"
 pdf: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-ple-municipal/actes-ple-2024/20240517_uns-altres_acta-del-ple-2024-0004-acta-ple-15-4-2024-1.pdf/@@download/file/20240517_Uns altres_ACTA DEL PLE 2024-0004 [Acta Ple 15-4-2024] (1).pdf"
 pagines: 3
-paraules: 433
-extraccio: "text-natiu"
+paraules: 510
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -100,5 +100,31 @@ Es resta assabentat del seu contingut
 
 <!-- pàgina 3 -->
 
-## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+ed
+Q 0 AJUNTAMENT
+
+942 I Vandellòs i l'Hospitalet de l'Infant
+
+DOCUMENT SIGNAT ELECTRÒNICAMENT
+
+AJUNTAMENT
+
+Pl. Ajuntament 5 - 43891 Vandellòs
+
+T 977 824 03f - M 662 991 747 - F 977 823 900
+CIF P43164001C
+
+Número: 2024-0007 Data: 17/05/2024
+
+ACTA DEL PLE
+
+. Codi Validació: JGGDPMTTM4R99YJ3CTJT9H5QT
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+CASA DE LA VILA infogvandellos-hospitalet.cat
+
+Mamanda 4 vv. vandellos-hospitalet.cat
+
+43890 L'Hospitalet de l'Infant iii,
+977 873 313 Ona CES
 

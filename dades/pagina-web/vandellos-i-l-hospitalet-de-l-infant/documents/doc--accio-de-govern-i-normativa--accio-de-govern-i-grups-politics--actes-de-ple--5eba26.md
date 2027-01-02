@@ -9,8 +9,8 @@ url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-p
 data: "2024-07-31"
 pdf: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-ple-municipal/actes-ple-2024/20240926_uns-altres_acta-del-ple-2024-0010-acta-ple-31-7-2024_annexes-1.pdf/@@download/file/20240926_Uns altres_ACTA DEL PLE 2024-0010 [ACTA PLE 31-7-2024_annexes] (1).pdf"
 pagines: 93
-paraules: 49293
-extraccio: "text-natiu"
+paraules: 50618
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -3281,225 +3281,693 @@ Ferran Çivit i Martí Conseller delegat
 
 <!-- pàgina 64 -->
 
-## **Bases reguladores del programa d’ajuts a inversions empresarials d’alt impacte de Vandellòs i l’Hospitalet de l’Infant.** 
+ay
 
-L’Ajuntament de Vandellòs i l’Hospitalet de l’Infant té com a un dels seus objec us prioritaris atraure noves inversions empresarials generadores d’ocupació. 
+GN, l AJUNTAMENT
+XP Y/ l Vandellòs i l'Hospitalet de l'Infant
 
-Les presents bases amplien els recursos d’atracció de noves inversions empresarials existents al municipi i ges onats per l’empresa municipal IDETSA: els serveis d’Assessorament Empresarial i Borsa de Treball Municipal, el centre forma u del Viver d’Empreses IDETSA I, les naus preindustrials del Viver d’Empreses IDETSA II i el Viver Tecnològic per a nous emprenedors/es de base tecnològica (TIC’s), l’objec u dels quals és afavorir el desenvolupament del teixit empresarial local i facilitar la creació de nova riquesa i nova ocupació. 
+Bases reguladores del programa d'ajuts a inversions empresarials d'alt impacte
+de Vandellòs i l'Hospitalet de l'Infant.
 
-Amb aquest ajut a la inversió, l’Àrea de Promoció Econòmica de l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant vol donar suport a tots aquells projectes d’inversió empresarial d’alt impacte que incloguin actuacions de diversificació o que incorporin noves ac vitats, que impliquin inversions i creació d’ocupació al municipi de Vandellòs i l’Hospitalet de l’Infant. 
+L'Ajuntament de Vandellòs i l'Hospitalet de l'Infant té com a un dels seus objectius prioritaris
+atraure noves inversions empresarials generadores d'ocupació.
 
-Així mateix, cal reforçar també projectes relacionats amb l’economia verda i blava, que requereixen una gran varietat de perfils laborals i que cons tueixen una oportunitat d’ocupació dins d’un ampli ventall de professions dins del nostre territori. 
+Les presents bases amplien els recursos d'atracció de noves inversions empresarials existents al
+municipi i gestionats per l'empresa municipal IDETSA: els serveis d'Assessorament Empresarial i
+Borsa de Treball Municipal, el centre formatiu del Viver d'Empreses IDETSA I, les naus pre-
+industrials del Viver d'Empreses IDETSA II i el Viver Tecnològic per a nous emprenedors/es de
+base tecnològica (TIC's), l'objectiu dels quals és afavorir el desenvolupament del teixit
+empresarial local i facilitar la creació de nova riquesa i nova ocupació.
 
-Amb la implantació d’aquests ajuts es pretén contribuir amb l’assoliment dels Objec us de Desenvolupament Sostenible (ODS), d’acord amb l’Agenda Local 2030, concretament amb ODS 7: Garan r l’accés a una energia assequible, segura, sostenible i moderna per a totes les persones, ODS 8: Promoure el creixement econòmic sos ngut, inclusiu i sostenible, l’ocupació plena i produc va i el treball digne per a tothom, ODS 9: construir infraestructures resilients, promoure la industrialització inclusiva i sostenible i fomentar la innovació , ODS 12: Garan r modalitats de consum i producció sostenibles i ODS 14: Conservar i u litzar de forma sostenible els oceans, els mars i els recursos marins per al desenvolupament sostenible. 
+Amb aquest ajut a la inversió, l'Àrea de Promoció Econòmica de l'Ajuntament de Vandellòs i
+l'Hospitalet de l'Infant vol donar suport a tots aquells projectes d'inversió empresarial d'alt
+impacte que incloguin actuacions de diversificació o que incorporin noves activitats, que
+impliquin inversions i creació d'ocupació al municipi de Vandellòs i l'Hospitalet de l'Infant.
 
-Aquestes bases, i la seva aprovació s’emmarca en les noves aportacions econòmiques de la Generalitat en el marc de la execució del Fons Nuclears, amb la finalitat de finançar actuacions de desenvolupament socioeconòmic i de transició energè ca justa de les zones afectades per l’impacte ambiental de la producció d’energia elèctrica nuclear a les centrals nuclears d’Ascó i de Vandellòs. 
+Així mateix, cal reforçar també projectes relacionats amb l'economia verda i blava, que
+requereixen una gran varietat de perfils laborals i que constitueixen una oportunitat d'ocupació
+dins d'un ampli ventall de professions dins del nostre territori.
 
-### **Ar cle 1.- Objecte.**
+Amb la implantació d'aquests ajuts es pretén contribuir amb l'assoliment dels Objectius de
+Desenvolupament Sostenible (ODS), d'acord amb l'Agenda Local 2030, concretament amb ODS
+7: Garantir l'accés a una energia assequible, segura, sostenible i moderna per a totes les
+persones, ODS 8: Promoure el creixement econòmic sostingut, inclusiu i sostenible, l'ocupació
+plena i productiva i el treball digne per a tothom, ODS 9: construir infraestructures resilients,
+promoure la industrialització inclusiva i sostenible i fomentar la innovació, ODS 12: Garantir
+modalitats de consum i producció sostenibles i ODS 14: Conservar i utilitzar de forma sostenible
+els oceans, els mars i els recursos marins per al desenvolupament sostenible.
+
+Aquestes bases, i la seva aprovació s'emmarca en les noves aportacions econòmiques de la
+Generalitat en el marc de la execució del Fons Nuclears, amb la finalitat de finançar actuacions
+de desenvolupament socioeconòmic i de transició energètica justa de les zones afectades per
+l'impacte ambiental de la producció d'energia elèctrica nuclear a les centrals nuclears d'Ascó i
+de Vandellòs.
+
+Article 1.- Objecte.
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6: 43891 Vandellòs Alamanda 4 vn, vandellos-hospitalet.cat
+T 977 824 037: M 662 991 747 : F 977 823 900 43890 L'Hospitalet de l'Infant a vi
+CIF P4416400C 977 823 313
+
+ACTA DEL PLE
+
+Número: 2024-0010 Data: 26/09/2024
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 64 de 93
+
+Es
+o
+o
+Do
+ol
+ES
+NE
+ÒE
+3
+xo
+$$:
+es
+83
+us
+S9
+xo
+de
+c
+no
+es
+No
+a
+or
+oC
+ss
+o
+IQ)
+28
+35
+OS
 
 <!-- pàgina 65 -->
 
-L’objecte d’aquestes bases és regular l’atorgament dels Ajuts a inversions empresarials d’alt impacte. 
+ay
 
-### **Ar cle 2.- Beneficiaris i requisits.** 
+Ps AJUNTAMENT
+9/7 1 Vandellòs i l'Hospitalet de l'Infant
 
-Podran ser beneficiaris de les subvencions que preveuen aquestes bases, les empreses ja existents, i les empreses de nova creació que compor n noves ac vitats empresarials econòmicament i tecnològicament sòlides i que generin riquesa i ocupació estable i de qualitat al municipi de Vandellòs i l’Hospitalet de l’Infant. 
+L'objecte d'aquestes bases és regular l'atorgament dels Ajuts a inversions empresarials d'alt
+impacte.
 
-Aquest ajut serà incompa ble amb altres subvencions o ajuts que poguessin concedir-se per a la mateixa finalitat i el mateix concepte, procedent d’aquesta o qualsevol Administració pública. 
+Article 2.- Beneficiaris i requisits.
 
-### **Ar cle 3.- Requisits del projecte d’inversió.** 
+Podran ser beneficiaris de les subvencions que preveuen aquestes bases, les empreses ja
+existents, i les empreses de nova creació que comportin noves activitats empresarials
+econòmicament i tecnològicament sòlides i que generin riquesa i ocupació estable i de qualitat
+al municipi de Vandellòs i l'Hospitalet de l'Infant.
 
-Els projectes d’inversió industrial d’empreses instal·lades al municipi de Vandellòs i l’Hospitalet de l’Infant han de complir els següents requisits: 
+Aquest ajut serà incompatible amb altres subvencions o ajuts que poguessin concedir-se per a
+la mateixa finalitat i el mateix concepte, procedent d'aquesta o qualsevol Administració pública.
 
-a) 40.000€ d’inversió mínima acceptada en ac us fixos materials i immaterials i que es guin vinculats a un projecte d’inversió, realitzada durant el període d’execució del projecte. ( _Queden exclosos els elements de transports)._ 
+Article 3.- Requisits del projecte d'inversió.
 
-b) Dos llocs de treball de nova creació amb contracte fix a temps complert per any o l’equivalent a temps parcial, contractats durant el període d’execució de projecte per aquelles empreses de nova creació. Els treballadors han d’estar inscrits a la Borsa de Treball municipal i en situació d’atur abans de la contractació . Les empreses consolidades (més de 36 mesos) hauran d’aportar la documentació jus fica va de com a mínim dos llocs de treball. En el cas de projectes d’inversió de l’apartat f) d’aquest ar cle no es requerirà l’acompliment d’aquest requisit. 
+Els projectes d'inversió industrial d'empreses instal-lades al municipi de Vandellòs i l'Hospitalet
+de l'Infant han de complir els seguents requisits:
 
-c) Els projectes d’inversió d’empreses han de tenir una durada mínima de 5 anys, tant per l’ocupació neta creada com per les inversions en ac us fixos subvencionats. 
+a) 40.000€ d'inversió mínima acceptada en actius fixos materials i immaterials i que estiguin
+vinculats a un projecte d'inversió, realitzada durant el període d'execució del projecte. ( Queden
+exclosos els elements de transports).
 
-d) El projecte d’inversió i el domicili fiscal de l’empresa s’ha d’establir al municipi de Vandellòs i l’Hospitalet de l’Infant. 
+b) Dos llocs de treball de nova creació amb contracte fix a temps complert per any o
+l'equivalent a temps parcial, contractats durant el període d'execució de projecte per aquelles
+empreses de nova creació. Els treballadors han d'estar inscrits a la Borsa de Treball municipal i
+en situació d'atur abans de la contractació . Les empreses consolidades (més de 36 mesos)
+hauran d'aportar la documentació justificativa de com a mínim dos llocs de treball. En el cas de
+projectes d'inversió de l'apartat f) d'aquest article no es requerirà l'acompliment d'aquest
+requisit.
 
-e) L’empresa ha de disposar de la corresponent llicència d’ac vitats en el termini d’execució del nou projecte, si s’escau, abans del termini del segon pagament de la bestreta de l´ajut i iniciat el procediment administra u de la llicència mediambiental per inici d’ac vitat o d’ampliació.
+c) Els projectes d'inversió d'empreses han de tenir una durada mínima de 5 anys, tant per
+l'ocupació neta creada com per les inversions en actius fixos subvencionats.
+
+d) El projecte d'inversió i el domicili fiscal de l'empresa s'ha d'establir al municipi de Vandellòs i
+l'Hospitalet de l'Infant.
+
+e) L'empresa ha de disposar de la corresponent llicència d'activitats en el termini d'execució del
+nou projecte, si s'escau, abans del termini del segon pagament de la bestreta de l'ajut i iniciat el
+procediment administratiu de la llicència mediambiental per inici d'activitat o d'ampliació.
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl Ajuntament 6 - 43891 Vandellòs Alamanda 4 veyiye vandellos-hospitalet.cat
+T 977 824 037: M 662 991 747 : F 977 823 900 43890 L'Hospitalet de l'Infant a vi
+CIF P4316400C 977 823 313
+
+ACTA DEL PLE
+
+Número: 2024-0010 Data: 26/09/2024
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 65 de 93
+
+si
+o
+El
+Do
+ol
+El
+NE
+ÒE
+3
+xo
+3
+$$:
+cs
+0:
+us
+S9
+XS
+de
+c
+no
+es
+8
+pe Ei
+oC
+RSE
+o
+IQ)
+28
+35
+63
 
 <!-- pàgina 66 -->
 
-f) En el cas del sector de la indústria turı́stica es subvencionaran els projectes de posada en marxa d’establiments de turisme rural subjectes a activitat empresarial  tal com determina la LLEI 13/2002, de 21 de juny, i DECRET 75/2020, de 4 d'agost, de turisme de Catalunya. Classi icats en quatre modalitats: masia, masoveria, casa de poble compartida i casa de poble independent. L´ajut no considera bene iciari un allotjament que no correspongui a les modalitat esmenades. 
+ay
 
-Queden excloses les empreses que la seva ac vitat principal està dins del sector de la promoció i ac vitats immobiliàries, així també els administradors d´aquestes empreses a tol personal que hagin exercit aquesta ac vitat en els darrers dos anys. 
+XY
 
-Es podran comptabilitzar com a inversió subvencionable les despeses realitzades per l’execució real del projecte en un període de dos anys anteriors a la sol·licitud de la subvenció coincidint amb les autoritzacions defini ves segons el sector d’ac vitat. 
+f) En el cas del sector de la indústria turística es subvencionaran els projectes de posada en
+marxa d'establiments de turisme rural subjectes a activitat empresarial tal com determina
+la LLEI 13/2002, de 21 de juny, i DECRET 75/2020, de 4 d'agost, de turisme de Catalunya.
+Classificats en quatre modalitats: masia, masoveria, casa de poble compartida i casa de
+poble independent. L'ajut no considera beneficiari un allotjament que no correspongui a les
+modalitat esmenades.
 
-### **Inversió imputable a l’ajut** 
+AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
 
-|**a) Segons pus d’Indústria**|Percentatge d’inversió<br>quan ficable per la subvenció|
-|---|---|
-|Indústria d’Economia blava i verda|100%|
-|Industria Tecnològica i Salut|90%|
-|Altres sectors|80%|
-|**b) Segons pus de Contractació.**|Percentatge d’inversió<br>quan ficable per la subvenció|
-|**Treballadors empadronats al municipi**||
-|Col·lectius vulnerables.(*)|100%|
-|Altres|90%|
-|**Treballadors no empadronats al municipi**||
-|Col·lectius vulnerables.(*)|80%|
-|Altres|70%|
+Queden excloses les empreses que la seva activitat principal està dins del sector de la promoció
+i activitats immobiliàries, així també els administradors d'aquestes empreses a títol personal
+que hagin exercit aquesta activitat en els darrers dos anys.
 
+Es podran comptabilitzar com a inversió subvencionable les despeses realitzades per l'execució
+real del projecte en un període de dos anys anteriors a la sol-licitud de la subvenció coincidint
+amb les autoritzacions definitives segons el sector d'activitat.
 
-<mark>(*) Es consideren col·lectius vulnerables els següents:</mark> 
+Inversió imputable a l'ajut
+. mus Percentatge d'inversió
+a) Segons tipus d'Indústria LE 5 La
+quantificable per la subvenció
+Indústria d'Economia blava i verda 10096
+Industria Tecnològica i Salut 9096
+Altres sectors 8096
 
-- a) Persones en situació o risc d’exclusió social, acreditats pels Serveis Socials de qualsevol administració pública. 
+b) Segons tipus de Contractació.
 
-- b) Persones en situació de desocupació de llarga duració (aturats per un període superior a 12 mesos sense interrupció sense rebre cap prestació). 
+Percentatge d'inversió
+quantificable per la subvenció
 
-- <mark>c) Persones majors de 50 anys.</mark> 
+Treballadors empadronats al municipi
 
-- <mark>d) Persones amb diversitat funcional.</mark>
+Col-lectius vulnerables. (") 10096
+Altres 9096
+Treballadors no empadronats al municipi
+
+Col-lectius vulnerables. (") 8096
+Altres 7096
+
+(") Es consideren col:lectius vulnerables els seguents:
+
+a) Persones en situació o risc d'exclusió social, acreditats pels Serveis Socials de
+
+qualsevol administració pública.
+
+b) Persones en situació de desocupació de llarga duració (aturats per un període
+superior a 12 mesos sense interrupció sense rebre cap prestació).
+
+c) Persones majors de 50 anys.
+d) Persones amb diversitat funcional.
+
+AJUNTAMENT
+I Pl. Ajuntament 6 - 43891 Vandellòs
+
+CASA DE LA VILA
+
+Alamanda 4
+
+43800 L'Hospitalet de l'Infant
+977 823 313
+
+T 977 824 037: M 662 991 747 : F 977 823 900
+GIF P4316400C.
+
+infogvandellos-hospitalet.cat
+vn. vandellos-hospitalet.cat
+
+Número: 2024-0010 Data: 26/09/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 66 de 93
+
+Codi Validació: 4T3S2SARJAERERXAR3EGZ2TRS
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
 
 <!-- pàgina 67 -->
 
-### **Inversió imputable a l´ajut:** 
+ay
 
-(INVERSIÓ PROJECTE) x (Percentatge d’inversió segons pus d’indústria) x (Percentatge d’inversió segons pus de Contractació) 
+Ps AJUNTAMENT
+9/7 1 Vandellòs i l'Hospitalet de l'Infant
 
-### **Ar cle 5.- Quan a dels ajut.** 
+Inversió imputable a l'ajut:
 
-<mark>a) Ac us materials:</mark> 
+(INVERSIÓ PROJECTE) x (Percentatge d'inversió segons tipus d'indústria) x
+(Percentatge d'inversió segons tipus de Contractació)
 
-a1) Maquinària i instal·lacions. S’aplicarà una intensitat màxima del 50%. 
+Article 5.- Quantia dels ajut.
+a) Actius materials:
 
-a2) Terrenys, obra civil i locals. S’aplicarà una intensitat màxima del 30%. Queden excloses les empreses que la seva ac vitat principal està dins del sector de la promoció i ac vitats immobiliàries b) Ac us immaterials o intangibles. S’aplicarà una intensitat màxima del 40%. L’import màxim a fons perdut i per projecte d’inversió industrial d’empreses instal·lades al municipi de Vandellòs i l’Hospitalet de l’Infant és de 35.000 euros. **Ar cle 6.- Convocatòria per a la presentació de sol·licituds** La convocatòria per a la presentació de sol·licituds per a l’obtenció de les subvencions previstes en aquestes bases s’efectuarà anualment en funció de les corresponents disponibilitats pressupostàries mitjançant resolució de la Junta de Govern. En la convocatòria es determinarà el termini de presentació de les sol·licituds, l’aplicació pressupostària a la qual s’ha d’imputar i la quan a màxima des nada. **Ar cle 7.- Presentació de sol·licituds.** A les oficines de l´OMAC de l’Ajuntament de Vandellòs i l'Hospitalet de l'Infant ndran a disposició dels interessats els models normalitzats de sol·licituds. Les sol·licituds per concórrer als ajuts regulats en aquestes Bases s’han de presentar al registre general de l’Ajuntament de Vandellòs i l'Hospitalet de l'Infant. En el cas de persones jurídiques (art. 14 de la LPACAP), s’especifica l’obligació de presentar-ho telemà cament a través de la seu electrònica municipal.
+a1) Maquinària i instal-lacions. S'aplicarà una intensitat màxima del 5094.
+
+a2) Terrenys, obra civil i locals. S'aplicarà una intensitat màxima del 3026. Queden
+excloses les empreses que la seva activitat principal està dins del sector de la promoció i
+activitats immobiliàries
+b) Actius immaterials o intangibles. S'aplicarà una intensitat màxima del 4096.
+
+L'import màxim a fons perdut i per projecte d'inversió industrial d'empreses instal-lades al
+municipi de Vandellòs i l'Hospitalet de l'Infant és de 35.000 euros.
+
+Número: 2024-0010 Data: 26/09/2024
+
+ACTA DEL PLE
+
+Article 6.- Convocatòria per a la presentació de sol-licituds
+
+La convocatòria per a la presentació de sol-licituds per a l'obtenció de les subvencions previstes
+en aquestes bases s'efectuarà anualment en funció de les corresponents disponibilitats
+pressupostàries mitjançant resolució de la Junta de Govern. En la convocatòria es determinarà
+el termini de presentació de les sol-licituds, l'aplicació pressupostària a la qual s'ha d'imputar i
+la quantia màxima destinada.
+
+Article 7.- Presentació de sol.licituds.
+
+A les oficines de l'OMAC de l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant tindran a
+disposició dels interessats els models normalitzats de sol.licituds.
+
+Les sol-licituds per concórrer als ajuts regulats en aquestes Bases s'han de presentar al registre
+general de l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant.
+
+En el cas de persones jurídiques (art. 14 de la LPACAP), s'especifica l'obligació de presentar-ho
+telemàticament a través de la seu electrònica municipal.
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 67 de 93
+
+si
+o
+El
+Do
+ol
+El
+NE
+ÒE
+3
+xo
+3
+$$:
+cs
+0:
+us
+S9
+XS
+de
+c
+no
+es
+8
+pe Ei
+oC
+RSE
+o
+IQ)
+28
+35
+63
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl Ajuntament 6 - 43891 Vandellòs Alamanda 4 veyiye vandellos-hospitalet.cat
+T 977 824 037: M 662 991 747 : F 977 823 900 43890 L'Hospitalet de l'Infant a vi
+CIF P4316400C: 977 823 313
 
 <!-- pàgina 68 -->
 
-El termini de presentació de la sol·licitud serà el que s’estableixi cada any a la corresponent convocatòria. 
+ay
 
-### **Ar cle 8.- Procediment i documentació a presentar per a la sol·licitud de la subvenció.** 
+GN, l AJUNTAMENT
+XP Y/ l Vandellòs i l'Hospitalet de l'Infant
 
-El procediment de concessió dels ajuts que regulen aquestes Bases serà el de concurrència compe va. 
+El termini de presentació de la sol-licitud serà el que s'estableixi cada any a la corresponent
+convocatòria.
 
-Les persones interessades hauran de presentar la següent documentació: 
+Article 8.- Procediment i documentació a presentar per a la sol-licitud de la subvenció.
 
-- Instància model 
+El procediment de concessió dels ajuts que regulen aquestes Bases serà el de concurrència
+competitiva.
 
-- Escriptura de la Cons tució de la Societat i/o document acredita u de poders per actuar com a representat legal de l’en tat, en el cas que aquest no es gui inscrit en el Registre Mercan l. 
+Les persones interessades hauran de presentar la seguent documentació:
 
-- Pla de negoci i/o memòria jus fica va de nova ac vitat. 
+e Instància model
 
-- TC1 i Balanç general. 
+e — Escriptura de la Constitució de la Societat i/o document acreditatiu de poders per actuar
+com a representat legal de l'entitat, en el cas que aquest no estigui inscrit en el Registre
+Mercantil.
 
-- Pressupost d’inversió. 
+e Pla de negoci i/o memòria justificativa de nova activitat.
 
-- Organigrama i descripció dels llocs de treballs que es cobreix  Còpia de l’impost d’ac vitats Econòmiques (IAE) 
+e TC1i Balanç general.
 
-- Cer ficat de tularitat bancària per poder efectuar el pagament de la subvenció. 
+e Pressupost d'inversió.
 
-### **Ar cle 9.- Criteris de valoració.** 
+e Organigrama i descripció dels llocs de treballs que es cobreix
 
-Les sol·licituds es valoraran tècnicament en funció dels següents criteris: 
+e Còpia de l'impost d'activitats Econòmiques (IAE)
 
-- Capacitat i viabilitat tècnica i econòmica del projecte (valor: 30 punts). 
+e Certificat de titularitat bancària per poder efectuar el pagament de la subvenció.
 
-- Qualitat del projecte en funció del volum de la inversió (valor: 30 punts). 
+Article 9.- Criteris de valoració.
+Les sol-licituds es valoraran tècnicament en funció dels seguents criteris:
 
-- Grau de diversificació al teixit empresarial local (valor: 20 punts). 
+e Capacitat i viabilitat tècnica i econòmica del projecte (valor: 30 punts).
 
-- Projectes d’economia verda i blava (valor:20 punts) 
+e Qualitat del projecte en funció del volum de la inversió (valor: 30 punts).
+e Grau de diversificació al teixit empresarial local (valor: 20 punts).
 
-### **Ar cle 10.- Òrgan d’avaluació.** 
+e Projectes d'economia verda i blava (valor:20 punts)
 
-La Societat Mercan l IDETSA de capital íntegrament municipal, actuarà com a en tat col·laboradora a la ges ó administra va dels ajuts de l’Àrea de Promoció Econòmica. L’avaluació de les sol·licituds serà realitzada per la comissió de valoració d´IDETSA.  Aquesta emetrà un informe a la Junta de Govern  amb la proposta de resolució en funció del criteri principal de ser beneficiari de ple dret i basant-se en els criteris de valoració establerts en les bases reguladores de la subvenció. 
+Article 10.- Òrgan d'avaluació.
 
-### **Ar cle 11.- Jus ficació de la subvenció**
+La Societat Mercantil IDETSA de capital íntegrament municipal, actuarà com a entitat
+col-laboradora a la gestió administrativa dels ajuts de l'Àrea de Promoció Econòmica.
+L'avaluació de les sol-licituds serà realitzada per la comissió de valoració d'IDETSA. Aquesta
+emetrà un informe a la Junta de Govern amb la proposta de resolució en funció del criteri
+principal de ser beneficiari de ple dret i basant-se en els criteris de valoració establerts en les
+bases reguladores de la subvenció.
+
+Article 11.- Justificació de la subvenció
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6: 43891 Vandellòs Alamanda 4 vn, vandellos-hospitalet.cat
+T 977 824 037: M 662 991 747 : F 977 823 900 43890 L'Hospitalet de l'Infant fl ve)
+CIF P4316400C 977 823 313
+
+Número: 2024-0010 Data: 26/09/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 68 de 93
+
+Codi Validació: 4T3S2SARJAERERXAR3EGZ2TRS
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+EC
 
 <!-- pàgina 69 -->
 
-El beneficiari de l’ajut haurà de jus ficar l’acompliment de la finalitat per la qual ha estat atorgada la subvenció, d’acord amb la documentació que s’estableix en les presents bases. La documentació s’haurà de presentar juntament amb la sol·licitud de subvenció i les dates dels documents jus fica us han d’estar dins del període d’execució. 
+ay
 
-Documentació acredita va de la realització de l’ac vitat subvencionada: 
+GN, l AJUNTAMENT
+XP Y/ l Vandellòs i l'Hospitalet de l'Infant
 
-- Memòria tècnica de l’actuació i memòria econòmica jus fica va del cost de les ac vitats realitzades. 
+El beneficiari de l'ajut haurà de justificar l'acompliment de la finalitat per la qual ha estat
+atorgada la subvenció, d'acord amb la documentació que s'estableix en les presents bases. La
+documentació s'haurà de presentar juntament amb la sol-licitud de subvenció i les dates dels
+documents justificatius han d'estar dins del període d'execució.
 
-- Còpies simples dels documents jus fica us de la despesa subvencionada (factures i comprovants de pagament, i/o documents que es demanin en la resolució en relació amb els costos de personal). 
+Documentació acreditativa de la realització de l'activitat subvencionada:
 
-Durant el període de 5 anys es realitzarà el seguiment de l’ac vitat econòmica subvencionada en el projecte d’inversió i la contractació. Al cinquè any es procedirà a una visita in-situ per la comprovació de la subvenció atorgada. 
+e Memòria tècnica de l'actuació i memòria econòmica justificativa del cost de les
+activitats realitzades.
 
-### **Ar cle 12.- Atorgament de les subvencions** 
+e Còpies simples dels documents justificatius de la despesa subvencionada (factures i
+comprovants de pagament, i/o documents que es demanin en la resolució en relació
+amb els costos de personal).
 
-Les subvencions s’atorgaran mitjançant el procediment de concurrència compe va, tenint en compte els criteris de valoració que s’estableixen en les presents Bases. 
+Durant el període de 5 anys es realitzarà el seguiment de l'activitat econòmica subvencionada
+en el projecte d'inversió i la contractació. Al cinquè any es procedirà a una visita in-situ per la
+comprovació de la subvenció atorgada.
 
-La resolució d’atorgament de les subvencions serà competència de la Junta de Govern de l’Ajuntament de Vandellòs i l'Hospitalet de l'Infant. 
+Article 12.- Atorgament de les subvencions
 
-### **Ar cle 13.- Pagament** 
+Les subvencions s'atorgaran mitjançant el procediment de concurrència competitiva, tenint en
+compte els criteris de valoració que s'estableixen en les presents Bases.
 
-El pagament de l’ajut serà tramitat un cop s’hagi comprovat la jus ficació de la realització del projecte subvencionat, i un cop el tècnic hagi elaborat un acte favorable de comprovació s’haurà d’incorporar a l’expedient: 
+Número: 2024-0010 Data: 26/09/2024
 
-- Informe tècnic favorable de comprovació 
+ACTA DEL PLE
 
-- Informe d’Intervenció Limitada Prèvia de la despesa (Fase de Reconeixement de la Obligació) 
+La resolució d'atorgament de les subvencions serà competència de la Junta de Govern de
+l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant.
 
-- Aprovació de l’atorgament de l’ajut mitjançant acord de la Junta de Govern Local de l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant. 
+Article 13.- Pagament
 
-### **<mark>13.1.- Fases del pagament</mark>** 
+El pagament de l'ajut serà tramitat un cop s'hagi comprovat la justificació de la realització del
+projecte subvencionat, i un cop el tècnic hagi elaborat un acte favorable de comprovació
+s'haurà d'incorporar a l'expedient:
 
-A) En el cas d’empreses que hagin realitzat la inversió i nguin la llicència d’ac vitats vigent es podrà procedir al pagament de la totalitat de la subvenció .
+- Informe tècnic favorable de comprovació
+
+- —dnforme d'Intervenció Limitada Prèvia de la despesa (Fase de Reconeixement de la
+Obligació)
+
+- Aprovació de l'atorgament de l'ajut mitjançant acord de la Junta de Govern Local de
+l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant.
+
+13.1.- Fases del pagament
+
+A) En el cas d'empreses que hagin realitzat la inversió i tinguin la llicència d'activitats
+vigent es podrà procedir al pagament de la totalitat de la subvenció .
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 69 de 93
+
+si
+o
+El
+Do
+ol
+El
+NE
+ÒE
+3
+xo
+3
+$$:
+cs
+0:
+us
+S9
+XS
+de
+c
+no
+es
+No
+a
+EE
+oC
+ss
+o
+IQ)
+28
+35
+63
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6: 43891 Vandellòs Alamanda 4 vn, vandellos-hospitalet.cat
+T 977 824 037: M 662 991 747 : F 977 823 900 43890 L'Hospitalet de l'Infant fl ve)
+CIF P4316400C 977 823 313
 
 <!-- pàgina 70 -->
 
-B) En el cas d’empreses que hagin realitzat la inversió i no nguin la llicència d’ac vitats defini va, s’efectuarà un primer pagament segons la quan a que correspongui en cada cas: 
+ea
+P 0 AJUNTAMENT
 
-a) Ac us materials: Màxim el 60% de l’import atorgat. 
+9/7 1 Vandellòs i l'Hospitalet de l'Infant
 
-b) Ac us immaterials o intangibles. Màxim 100% de l’import atorgat. 
+B) En el cas d'empreses que hagin realitzat la inversió i no tinguin la llicència d'activitats
+definitiva, s'efectuarà un primer pagament segons la quantia que correspongui en cada
+cas:
 
-L’import màxim d’aquest primer pagament serà de 25.000€ per tots els conceptes. 
+a) Actius materials: Màxim el 6026 de l'import atorgat.
 
-El pagament de la resta de l’import atorgat s’efectuarà amb la comprovació de tota la inversió tangible i/o intangible i la llicència d’ac vitat defini va de l’Ajuntament. 
+b) Actius immaterials o intangibles. Màxim 10096 de l'import atorgat.
 
-### **13.2.- Bestreta** 
+L'import màxim d'aquest primer pagament serà de 25.000€ per tots els conceptes.
 
-En el cas de projectes d’empreses consolidades (més de 36 mesos) que disposa d’una llicència d’ac vitats ac va es podrà efectuar el pagament de la subvenció es tramitarà una bestreta del 100% de l’import atorgat, amb la cons tució de garan a (aval bancari). 
+El pagament de la resta de l'import atorgat s'efectuarà amb la comprovació de tota la
+inversió tangible i/o intangible i la llicència d'activitat definitiva de l'Ajuntament.
 
-### **Ar cle 14.- Obligacions dels beneficiaries** 
+13.2.- Bestreta
 
-Els beneficiaris de les subvencions establertes en aquestes bases resten sotmesos a les obligacions següents: 
+En el cas de projectes d'empreses consolidades (més de 36 mesos) que disposa d'una
+llicència d'activitats activa es podrà efectuar el pagament de la subvenció es tramitarà
+una bestreta del 10096 de l'import atorgat, amb la constitució de garantia (aval bancari).
 
-- a) Complir amb l’objecte de la sol·licitud, en els termes aprovats, realitzant l’ac vitat o adoptant el comportament que fonamenta la concessió de la subvenció, i acreditar-ho davant l’Ajuntament. 
+Article 14.- Obligacions dels beneficiaries
 
-- <mark>b) Sotmetre’s a les actuacions de comprovació segons s’estableix al punt anterior.</mark> 
+Els beneficiaris de les subvencions establertes en aquestes bases resten sotmesos a les
+obligacions seguents:
 
-- c) Comunicar a l’Ajuntament qualsevol canvi que, dins la mateixa finalitat, es pugui produir en la des nació de la subvenció que, si s’escau, ha de ser autoritzat expressament per l’òrgan competent. 
+a)
 
-- d) Comunicar a l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant l’obtenció d’altres subvencions, ajuts, ingressos o recursos per a la mateixa finalitat i/o despeses subvencionades, procedents de qualsevol altra Administració. 
+b)
 
-- e) Acreditar estar al corrent de les seves obligacions tributàries, amb la Tresoreria General de la Seguretat Social i amb l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant, i no ser deutor per acord de reintegrament amb aquest úl m mitjançant l’oportuna declaració responsable, autoritzant a la comprovació de la mateixa a l’administració concedent dels ajuts. 
+d)
 
-- f) No estar incurs en prohibició per rebre subvencions segons allò establert a l’art. 13 de la LGS, apartat el qual s’haurà d’acreditar mitjançant l’oportuna declaració responsable inclosa al model normalitzat de sol·licitud dels ajuts o document independent d’aquesta
+e)
+
+1)
+
+Complir amb l'objecte de la sol-licitud, en els termes aprovats, realitzant l'activitat o
+adoptant el comportament que fonamenta la concessió de la subvenció, i acreditar-ho
+davant l'Ajuntament.
+
+Sotmetre's a les actuacions de comprovació segons s'estableix al punt anterior.
+
+Comunicar a l'Ajuntament qualsevol canvi que, dins la mateixa finalitat, es pugui produir en
+la destinació de la subvenció que, si s'escau, ha de ser autoritzat expressament per l'Òrgan
+competent.
+
+Comunicar a l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant l'obtenció d'altres
+subvencions, ajuts, ingressos o recursos per a la mateixa finalitat i/o despeses
+subvencionades, procedents de qualsevol altra Administració.
+
+Acreditar estar al corrent de les seves obligacions tributàries, amb la Tresoreria General de
+la Seguretat Social i amb l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant, i no ser deutor
+per acord de reintegrament amb aquest últim mitjançant l'oportuna declaració
+responsable, autoritzant a la comprovació de la mateixa a l'administració concedent dels
+ajuts.
+
+No estar incurs en prohibició per rebre subvencions segons allò establert a l'art. 13 de la
+LGS, apartat el qual s'haurà d'acreditar mitjançant l'oportuna declaració responsable
+inclosa al model normalitzat de sol-licitud dels ajuts o document independent d'aquesta
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament 6: 43891 Vandellòs Alamanda 4 vn, vandellos-hospitalet.cat
+T 977 824 037: M 662 991 747 : F 977 823 900 43890 L'Hospitalet de l'Infant a vi
+CIF P4416400C 977 823 313
+
+ACTA DEL PLE
+
+Número: 2024-0010 Data: 26/09/2024
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 70 de 93
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+7)
+ha
+-
+NN
+N
+o
+Lú
+gl
+El
+a
+Li
+X
+Li
+El
+mn
+X
+ça
+Pel
+is
+21
+n
+—
+qx
+pe)
+
+5)
+
+io)
+pe)
+
+o
+5
+boi
+
+o
+8)
 
 <!-- pàgina 71 -->
 
-signat pel sol·licitant de l’ajut o representant legal del mateix, havent d’acreditar igualment l’esmentada representació per qualsevol mitjà admès en dret. 
+ay
 
-### **Ar cle 15.- Publicitat** 
+GN, l AJUNTAMENT
+XP Y/ l Vandellòs i l'Hospitalet de l'Infant
 
-L’Ajuntament donarà a conèixer públicament l’existència d’aquest pus d’ajut i també de les condicions bàsiques per tal que, tant les empreses com els treballadors interessats, puguin accedir-hi. 
+signat pel sol-licitant de l'ajut o representant legal del mateix, havent d'acreditar igualment
+l'esmentada representació per qualsevol mitjà admès en dret.
 
-### **Ar cle 16.- Causes de revocació** 
+Article 15.- Publicitat
+L'Ajuntament donarà a conèixer públicament l'existència d'aquest tipus d'ajut i també de les
+condicions bàsiques per tal que, tant les empreses com els treballadors interessats, puguin
 
-Són causes de revocació, d’acord amb el que preveuen els ar cles 99 i 100 del Decret legisla u 3/2002, de 24 de desembre, pel qual s’aprova el Text Refós de la Llei de finances públiques de Catalunya, modificat per la Llei 12/2004, de 27 de desembre, de mesures financeres, i es procedirà a la revocació total o parcial de la subvenció, les següents: 
+accedir-hi.
 
-a) Obtenció de la subvenció falsejant les condicions requerides o ocultant les que ho haurien impedit. 
+Article 16.- Causes de revocació
 
-b) Incompliment total o parcial de l’objec u, de l’ac vitat, del projecte o no adopció del comportament que fonamenta la concessió de la subvenció. 
+Són causes de revocació, d'acord amb el que preveuen els articles 99 i 100 del Decret legislatiu N
+3/2002, de 24 de desembre, pel qual s'aprova el Text Refós de la Llei de finances públiques de. —/S
+Catalunya, modificat per la Llei 12/2004, de 27 de desembre, de mesures financeres, i es S
+procedirà a la revocació total o parcial de la subvenció, les seguents: LU 3
 
-c) L’ incompliment de l’obligació de jus ficació o la jus ficació insuficient, en els termes que estableix l’ar cle 30 de la Llei 38/2003, de 17 de novembre general de subvencions; així com l’ incompliment del que estableix els ar cles 14 i 15 d’aquesta Llei en relació a les actuacions de control i comprovació. 
+qe
+a) Obtenció de la subvenció falsejant les condicions requerides o ocultant les que ho haurien 39
+impedit. LU $
+b) Incompliment total o parcial de l'objectiu, de l'activitat, del projecte o no adopció del L 7.
+comportament que fonamenta la concessió de la subvenció. 5 :
 
-d) Incompliment per part del beneficiari d’estar al corrent de les seves obligacions tributàries o amb la Tresoreria General de la Seguretat Social durant tot el procediment de concessió de l’ajut, des de la seva convocatòria fins la jus ficació del mateix. 
+i
 
-e) Incompliment de la Declaració Responsable de no estar immers en prohibició per rebre ajudes públiques en els termes establerts a l’art. 13 de la LGS durant tot el procediment de concessió de l’ajut, des de la seva convocatòria fins la jus ficació del mateix. 
+c) L'incompliment de l'obligació de justificació o la justificació insuficient, en els termes que
+estableix l'article 30 de la Llei 38/2003, de 17 de novembre general de subvencions, així com l'
+incompliment del que estableix els articles 14 i 15 d'aquesta Llei en relació a les actuacions de
+control i comprovació.
 
-Diligència: Aquestes bases han estat aprovades inicialment per acord plenari del 5 de juliol de 2012, exposada l’aprovació inicial al BOPT núm. 161 i publicada íntegrament l’aprovació defini va al BOPT núm. 205 de 3 de setembre de 2012. 
+d) Incompliment per part del beneficiari d'estar al corrent de les seves obligacions tributàries o
+amb la Tresoreria General de la Seguretat Social durant tot el procediment de concessió de
+l'ajut, des de la seva convocatòria fins la justificació del mateix.
 
-Diligència.- Per fer constar que aquestes bases van ser aprovades inicialment per acord plenari de 31 de març de 2022,publicades inicialment al BOPT núm de 8 d’abril de 2022 (CVE 2022-
+e) Incompliment de la Declaració Responsable de no estar immers en prohibició per rebre
+ajudes públiques en els termes establerts a l'art. 13 de la LGS durant tot el procediment de
+concessió de l'ajut, des de la seva convocatòria fins la justificació del mateix.
+
+Diligència: Aquestes bases han estat aprovades inicialment per acord plenari del 5 de juliol de
+2012, exposada l'aprovació inicial al BOPT núm. 161 i publicada íntegrament l'aprovació
+definitiva al BOPT núm. 205 de 3 de setembre de 2012.
+
+Diligència.- Per fer constar que aquestes bases van ser aprovades inicialment per acord plenari
+de 31 de març de 2022,publicades inicialment al BOPT núm de 8 d'abril de 2022 (CVE 2022-
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 71 de 93
+
+Codi Validació: 4T3S2SARJAERERXAR3EGZ2TRS
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+El .
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat El
+Pl. Ajuntament 6: 43891 Vandellòs Alamanda 4 vn, vandellos-hospitalet.cat
+T 977 824 037: M 662 991 747 : F 977 823 900 43890 L'Hospitalet de l'Infant a vi
+CIF P4316400C 977 823 313
 
 <!-- pàgina 72 -->
 
@@ -3509,302 +3977,719 @@ La secretaria general
 
 <!-- pàgina 73 -->
 
-## **Bases reguladores dels incen us a la implantació de projectes innovadors i noves ac vitats estratègiques per al municipi** 
+Bases reguladores dels incentius a la implantació de projectes innovadors i noves
+activitats estratègiques per al municipi
 
-L’Ajuntament de Vandellòs i l’Hospitalet de l’Infant, a instàncies de la regidoria de Promoció Econòmica, considera convenient engegar un seguit de mesures dirigides a incen var i reac var l’ac vitat econòmica; donant prioritat a aquelles empreses del municipi que fomen n la innovació i la qualitat dels seus processos. 
+L'Ajuntament de Vandellòs i l'Hospitalet de l'Infant, a instàncies de la regidoria de Promoció
+Econòmica, considera convenient engegar un seguit de mesures dirigides a incentivar i reactivar
+l'activitat econòmica, donant prioritat a aquelles empreses del municipi que fomentin la innovació
+ila qualitat dels seus processos.
 
-Amb la implantació d’aquestes mesures es pretén contribuir amb l’assoliment dels Objec us de Desenvolupament Sostenible (ODS), d’acord amb l’Agenda Local 2030, concretament amb l’Objec u 8 (Promoure el creixement econòmic sos ngut, inclusiu i sostenible, l’ocupació plena i produc va i el treball digne per a tothom) i amb l’Objec u 9 (Construir infraestructures resilients, promoure la industrialització inclusiva i sostenible i fomentar la innovació) i, en especial, amb la fita “aconseguir nivells més elevats de produc vitat econòmica mitjançant la diversificació, la modernització tecnològica i la innovació, entre d’altres maneres centrant l’atenció en sectors de més valor afegit i ús intensiu de mà d’obra”. 
+Amb la implantació d'aquestes mesures es pretén contribuir amb l'assoliment dels Objectius de
+Desenvolupament Sostenible (ODS), d'acord amb l'Agenda Local 2030, concretament amb
+l'Objectiu 8 (Promoure el creixement econòmic sostingut, inclusiu i sostenible, l'ocupació plena i
+productiva i el treball digne per a tothom) i amb l'Objectiu 9 (Construir infraestructures resilients,
+promoure la industrialització inclusiva i sostenible i fomentar la innovació) i, en especial, amb la
+fita "aconseguir nivells més elevats de productivitat econòmica mitjançant la diversificació, la
+modernització tecnològica i la innovació, entre d'altres maneres centrant l'atenció en sectors de
+més valor afegit i ús intensiu de mà d'obra".
 
-Aquestes bases, i la seva aprovació s’emmarca en les noves aportacions econòmiques de la Generalitat en el marc de la execució del Fons Nuclears, amb la finalitat de finançar actuacions de desenvolupament socioeconòmic i de transició energè ca justa de les zones afectades per l’impacte ambiental de la producció d’energia elèctrica nuclear a les centrals nuclears d’Ascó i de Vandellòs. 
+Aquestes bases, i la seva aprovació s'emmarca en les noves aportacions econòmiques de la
+Generalitat en el marc de la execució del Fons Nuclears, amb la finalitat de finançar actuacions de
+desenvolupament socioeconòmic i de transició energètica justa de les zones afectades per
+l'impacte ambiental de la producció d'energia elèctrica nuclear a les centrals nuclears d'Ascó i de
+Vandellòs.
 
-### **Ar cle 1.- Objecte.** 
+Article 1.- Objecte.
 
-Són objecte d’aquestes bases la promoció de polí ques orientades a donar suport a la diversificació econòmica, a la modernització tecnològica i a la innovació a les empreses per impulsar el desenvolupament econòmic del municipi mitjançant la implantació de projectes innovadors i noves ac vitats estratègiques per al municipi. 
+Són objecte d'aquestes bases la promoció de polítiques orientades a donar suport a la
+diversificació econòmica, a la modernització tecnològica i a la innovació a les empreses per
+impulsar el desenvolupament econòmic del municipi mitjançant la implantació de projectes
+innovadors i noves activitats estratègiques per al municipi.
 
-Específicament, aquests incen us tenen per objecte: 
+Específicament, aquests incentius tenen per objecte:
 
-- a) Impulsar la implementació al terme municipal de Vandellòs i l’Hospitalet de l’Infant, de noves ac vitats estratègiques per al municipi, generadores d’ocupació, i/o projectes que suposin la diversificació d’ac vitats ja existents, cercant noves oportunitats de negoci. 
+a) Impulsar la implementació al terme municipal de Vandellòs i l'Hospitalet de l'Infant, de
+noves activitats estratègiques per al municipi, generadores d'ocupació, i/o projectes que
+suposin la diversificació d'activitats ja existents, cercant noves oportunitats de negoci.
 
-- b) Impulsar la implementació de noves tecnologies relacionades amb la informació i les comunicacions en empreses ja cons tuïdes o de nova creació. 
+b) Impulsar la implementació de noves tecnologies relacionades amb la informació i les
+comunicacions en empreses ja constituides o de nova creació.
 
-- c) Fomentar la innovació a l’excel·lència a través d’acreditacions i/o cer ficacions de les empreses. 
+c) Fomentar la innovació a l'excel-lència a través d'acreditacions i/o certificacions de les
+empreses.
 
-- d) Incen var la formació con nua a les empreses per a la millora de la compe vitat empresarial. 
+d) Incentivar la formació continua a les empreses per a la millora de la competitivitat
+empresarial.
 
-- e) Afavorir noves  inversions que millorin la compe vitat a empreses consolidades. 
+e) Afavorir noves inversions que millorin la competitivitat a empreses consolidades.
 
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament B - 43891 Vandellòs Alamanda £ ven. vandellos-hospitalet.cat
+T977 824 037 - M 662 991 /47- F 977 823 900 43850 L'Hospitalet de l'infant fl vl
+CIF FASTGAOCIC 97f 823 313
 
-1
+ACTA DEL PLE
+
+Número: 2024-0010 Data: 26/09/2024
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 73 de 93
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+7)
+xL
+-
+NN
+N
+o
+Lú
+gl
+X
+S
+X
+a
+Li
+X
+mi
+El
+mn
+X
+ça
+G
+is
+21
+Ise)
+is
+i
+o
+
+5)
+
+io)
+pe)
+
+o
+S
+boi
+
+Q
+8)
 
 <!-- pàgina 74 -->
 
-i 2 
+Article 2.- Beneficiaris i Requisits
 
-### **Ar cle 2.- Beneficiaris i Requisits** 
+Podran ser beneficiaris de la subvenció que preveu aquestes bases: els autònoms, les petites
+empreses ja existents, entitats amb activitat econòmica i les petites empreses de nova creació,
+que realitzin la seva activitat i tinguin establert el seu domicili fiscal al municipi de Vandellòs i
+l'Hospitalet de l'Infant i estiguin al corrent de les seves obligacions tributàries i fiscals amb aquest
+Ajuntament (BASE), amb l'Agència Tributària i amb la Tresoreria de la Seguretat Social. Així mateix,
+si tenen local afecte, segons la seva activitat, també han de disposar de la corresponent llicència
+d'activitats abans de la finalització del termini de sol-licitud de la subvenció.
 
-Podran ser beneficiaris de la subvenció que preveu aquestes bases: els autònoms, les pe tes empreses ja existents, en tats amb ac vitat econòmica i les pe tes empreses de nova creació, que realitzin la seva ac vitat i nguin establert el seu domicili fiscal al municipi de Vandellòs i l’Hospitalet de l’Infant i es guin al corrent de les seves obligacions tributàries i fiscals amb aquest Ajuntament (BASE), amb l’Agència Tributària i amb la Tresoreria de la Seguretat Social. Així mateix, si tenen local afecte, segons la seva ac vitat, també han de disposar de la corresponent llicència d’ac vitats abans de la finalització del termini de sol·licitud de la subvenció. 
+Aquest ajut serà incompatible amb altres subvencions o ajuts que poguessin concedir-se per a la
+mateixa finalitat i mateix concepte, procedent d'aquesta o qualsevol Administració pública.
 
-Aquest ajut serà incompa ble amb altres subvencions o ajuts que poguessin concedir-se per a la mateixa finalitat i mateix concepte, procedent d’aquesta o qualsevol Administració pública. 
+L'empresa que hagi obtingut aquesta subvenció dos convocatòries consecutives no podrà optar a
+la mateixa, pel mateix concepte, fins que hagin transcorregut dos anys de l'últim atorgament.
 
-L’empresa que hagi ob ngut aquesta subvenció dos convocatòries consecu ves no podrà optar a la mateixa, pel mateix concepte, fins que hagin transcorregut dos anys de l’úl m atorgament. 
+Article 3.- Tipologia de projectes subvencionables
 
-### **Ar cle 3.- Tipologia de projectes subvencionables** 
+L'Ajuntament de Vandellòs i l'Hospitalet de l'Infant podrà atorgar ajuts per a la realització de
+projectes d'inversió realitzats al terme municipal, i que es considerin estratègics o innovadors,
+entenent com a tals aquells projectes que comportin noves activitats empresarials tècnica i
+econòmicament viables, que fomentin l'ús eficient i sostenible de les tecnologies de la informació i
+les comunicacions i suposin la implementació de nous projectes innovadors en el municipi, la
 
-L’Ajuntament de Vandellòs i l’Hospitalet de l’Infant podrà atorgar ajuts per a la realització de projectes d’inversió realitzats al terme municipal, i que es considerin estratègics o innovadors; entenent com a tals aquells projectes que compor n noves ac vitats empresarials tècnica i econòmicament viables, que fomen n <mark>l'ús ef</mark> i <mark>cient i sostenible de les tecnologies de la informació i les comunicacions i</mark> suposin la implementació de nous projectes innovadors en el municipi, la diversificació de l’ac vitat econòmica i que generin riquesa, ocupació estable i de qualitat. 
+diversificació de l'activitat econòmica i que generin riquesa, ocupació estable i de qualitat.
 
-En concret es consideren subvencionables: 
+Número: 2024-0010 Data: 26/09/2024
 
-a) Projectes d’inversió innovadors en el context econòmic del municipi i generadors d’ocupació, portats a terme per empreses ja cons tuïdes o de nova creació, que amplien així la seva ac vitat o que incrementen la seva compe vitat i que suposin l’establiment d’ac vitats inexistents al municipi, diversificant així el teixit econòmic del municipi. 
+En concret es consideren subvencionables:
 
-b) Projectes d’inversió, en empreses ja cons tuïdes o de nova creació, per implementar nous sistemes tecnològics relacionats especialment en el sector de <mark>la informació i les comunicacions</mark> . 
+ACTA DEL PLE
 
-c) Projectes d’inversió per implementar processos relacionats amb l’excel·lència en les empreses del municipi. Aquests processos es refereixen a acreditacions, cer ficacions i/o dis ncions reconegudes per Organismes Oficials a les empreses. Aquestes es poden referir a: 
+a) Projectes d'inversió innovadors en el context econòmic del municipi i generadors d'ocupació,
+portats a terme per empreses ja constituides o de nova creació, que amplien així la seva activitat o
+que incrementen la seva competitivitat i que suposin l'establiment d'activitats inexistents al
+municipi, diversificant així el teixit econòmic del municipi.
 
-- Sector Restauració: Acreditació AMED del Departament de Salut, Restauració Sense Gluten de l’ACC, Segell Blau de AGBAR,…. 
+b) Projectes d'inversió, en empreses ja constituides o de nova creació, per implementar nous
+sistemes tecnològics relacionats especialment en el sector de la informació i les comunicacions.
 
-- Sector comerç: Dis n u de producte D’Artesania (D’A) 
+c) Projectes d'inversió per implementar processos relacionats amb l'excel-lència en les empreses
+del municipi. Aquests processos es refereixen a acreditacions, certificacions i/o distincions
+reconegudes per Organismes Oficials a les empreses. Aquestes es poden referir a:
 
-- Cer ficacions norma va ISO, EMAS i UNE (Qualitat, Seguretat, Medi Ambient, Ges ó Energè ca i Responsabilitat Social). 
+nu Sector Restauració: Acreditació AMED del Departament de Salut, Restauració Sense Gluten
+de l'ACC, Segell Blau de AGBAR,.....
 
-- Altres cer ficacions relacionades amb la ges ó sostenible de totes les àrees de l’empresa. 
+um Sector comerç: Distintiu de producte D'Artesania (D'A)
 
-- Acreditació TECNIO 
+um Certificacions normativa ISO, EMAS i UNE (Qualitat, Seguretat, Medi Ambient, Gestió
+Energètica i Responsabilitat Social).
 
+um Altres certificacions relacionades amb la gestió sostenible de totes les àrees de l'empresa.
 
-2
+um Acreditació TECNIO
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 74 de 93
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+7)
+xL
+-
+NN
+N
+o
+Lú
+gl
+X
+S
+X
+a
+Li
+X
+mi
+El
+mn
+X
+ça
+G
+is
+21
+Ise)
+is
+i
+o
+
+5)
+
+io)
+pe)
+
+o
+S
+boi
+
+Q
+8)
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament B - 43891 Vandellòs Alamanda £ ven. vandellos-hospitalet.cat
+T977 824 037 - M 662 991 /47- F 977 823 900 43850 L'Hospitalet de l'infant fl vl
+CIF FASTGAOCIC 97f 823 313
 
 <!-- pàgina 75 -->
 
-3 
+um Acreditació de mentors de startups
 
-- Acreditació de mentors de startups 
+d) Despeses generades per la formació continua dels treballadors de les empreses que millorin la
+competitivitat empresarial.
 
-d) Despeses generades per la formació con nua dels treballadors de les empreses que millorin la compe vitat empresarial. 
+e) Projectes d'inversió que millorin la competitivitat empresarial d'empreses consolidades de
+qualsevol sector.
 
-e) Projectes d’inversió que millorin la compe vitat empresarial d’empreses consolidades qualsevol sector. 
+f) Redacció de projectes d'alt valor afegit destinats a generar activitat dins del sector de la
+economia social i solidària, economia verda i blava.
 
-### de 
+Article 4.- Despeses subvencionables i quantia dels ajuts
 
-f) Redacció de projectes d´alt valor afegit des nats a generar ac vitat dins del sector de la economia social i solidària, economia verda i blava. 
+a) Projectes d'inversió innovadors en actius fixos. Per a la implantació de noves activitats al
+municipi o ampliació de les existents es subvencionarà un 3026 del total del projecte d'inversió,
+amb un màxim de 6.000€ Les despeses subvencionables del projecte d'inversió són les seguents:
 
-### **Ar cle 4.- Despeses subvencionables i quan a dels ajuts** 
+u Llicència d'activitats i/o permís medi ambiental
+um. Maquinària
+u —Instal-lacions
 
-a) Projectes d’inversió innovadors en ac us fixos. Per a la implantació de noves ac vitats al municipi o ampliació de les existents es subvencionarà un 30% del total del projecte d’inversió, amb un màxim de 6.000€ Les despeses subvencionables del projecte d’inversió són les següents: 
+Queden exclosos: els elements de transports, equipaments informàtics, despeses de constitució,
+drets de traspàs i els sistemes o instal-lacions d'estalvi energètic per existir un ajut específic per
+aquest concepte.
 
-- Llicència d’ac vitats i/o permís medi ambiental 
+b) Per la implantació de nous sistemes tecnològics que justifiquin la millora de la gestió
+empresarial es subvencionarà un 5096 de la inversió amb un màxim de 1.500 euros. Les despeses
+subvencionables del projecte d'inversió són les seguents:
 
-- Maquinària 
+um Equipaments informàtics i tecnològics
 
-- Instal·lacions 
+um. Connexió a la xarxa de fibra Òptica
 
-_Queden exclosos: els elements de transports, equipaments informà cs, despeses de cons tució, drets de traspàs i els sistemes o instal·lacions d’estalvi energè c per exis r un ajut específic per aquest concepte._ 
+un Creació de pàgina vveb
 
-b) Per la implantació de nous sistemes tecnològics que jus fiquin la millora de la ges ó empresarial es subvencionarà un 50% de la inversió amb un màxim de 1.500 euros. Les despeses subvencionables del projecte d’inversió són les següents: 
+um Implantació de softvvares específics de l'activitat empresarial
 
-- Equipaments informà cs i tecnològics 
+Queden exclosos: Els equips sonors, equips domòtics, televisors, projectors i pantalles i telefonia
+mòbil.
 
-- Connexió a la xarxa de fibra òp ca 
+c) Per la implementació de nous processos relacionats amb l'excel-lència a les empreses del
+municipi es subvencionarà:
 
-- Creació de pàgina web 
+un. —800€ per haver aconseguit algun guardó o premi reconegut dins del sector d'activitat.
+mu 500€ per acreditació, certificació i/o distinció de l'empresa reconeguda per qualsevol
+organisme oficial
 
-- Implantació de so wares específics de l’ac vitat empresarial 
+Si l'empresa ha dut a terme qualsevol inversió i/o despesa per l'obtenció de l'acreditació i/o premi
+es subvencionarà un 1596 de la inversió i/o despesa realitzada.
 
-_Queden exclosos: Els equips sonors, equips domò cs, televisors, projectors i pantalles i telefonia mòbil._ 
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament B - 43891 Vandellòs Alamanda £ ven. vandellos-hospitalet.cat
+T977 824 037 - M 662 991 /47- F 977 823 900 I 43850 L'Hospitalet de l'infant fl vl
+CF FAS BGADCC Srr 823 313
 
-c) Per la implementació de nous processos relacionats amb l’excel·lència a les empreses del municipi es subvencionarà: 
+ACTA DEL PLE
 
-- 800€ per haver aconseguit algun guardó o premi reconegut dins del sector d’ac vitat. 
+Número: 2024-0010 Data: 26/09/2024
 
-- 500€ per acreditació, cer ficació i/o dis nció de l’empresa reconeguda per qualsevol organisme oficial 
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 75 de 93
 
-Si l’empresa ha dut a terme qualsevol inversió i/o despesa per l’obtenció de l’acreditació i/o premi es subvencionarà  un 15% de la inversió i/o despesa realitzada. 
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
 
+7)
+ha
+-
+NN
+N
+o
+Lú
+gl
+El
+a
+Li
+X
+Li
+El
+mn
+X
+ça
+Pel
+is
+21
+n
+—
+qx
+pe)
 
-3
+5)
+
+io)
+pe)
+
+o
+5
+boi
+
+o
+8)
 
 <!-- pàgina 76 -->
 
-4 
+Per aquest concepte l'import màxim a subvencionar serà de 4.000€.
 
-Per aquest concepte l’import màxim a subvencionar serà de 4.000€. 
+d) Per la realització de formació específica dels treballadors de les empreses, màxim tres
+treballadors, que millorin la competitivitat empresarial es subvencionarà un 4096 de la despesa
+amb un màxim de 1.000 euros. Les despeses subvencionables són les segúents:
 
-d) Per la realització de formació específica dels treballadors de les empreses, màxim tres treballadors, que millorin la compe vitat empresarial es subvencionarà un 40% de la despesa amb un màxim de 1.000 euros. Les despeses subvencionables són les següents: 
+um — Factura de l'empresa formadora
+e) Altres actius no immobiliaris que poden afavorir l'activitat empresarial.
 
-- Factura de l’empresa formadora 
+e.1) Ajut a les empreses consolidades ja existents que realitzin inversions per la seva
+millora activitat empresarial.
 
-e) Altres ac us no immobiliaris que poden afavorir l’ac vitat empresarial. 
+Per aquest concepte es subvencionarà el 20 96 de la inversió, sent l'import màxim a
+subvencionar de 3.000€.
 
-e.1) Ajut a les empreses consolidades ja existents que realitzin inversions per la seva millora ac vitat empresarial. 
+e.2) Ajut a les empreses per la renovació de la flota de vehicles de transport i/o maquinaria
+pròpia de l'activitat. Aquests vehicles de nova adquisició (queden exclosos l'adquisició per
+"Leasing o rènting" ) hauran de complir els seguents requisits:
 
-Per aquest concepte es subvencionarà el 20 % de la inversió, sent l’import màxim a subvencionar de 3.000€. 
+- — Retolació permanent amb les dades/nom de l'empresa
+- — Vehicles de baixes emissions (etiquetes ZERO (10096 del valor), ECO (5026 del valor )I
+C (2096 del valor))
 
-e.2) Ajut a les empreses per la renovació de la flota de vehicles de transport i/o maquinaria pròpia de l’ac vitat. Aquests vehicles de nova adquisició (queden exclosos l’adquisició per “Leasing o rèn ng” ) hauran de complir els següents requisits: 
+- — Vehicle censat al municipi a nom de l'empresa
 
-- Retolació permanent amb les dades/nom  de l’empresa 
+Per aquest concepte es subvencionarà el 30 96 de la inversió, sent l'import màxim a
+subvencionar de 5.000€.
 
-- Vehicles de baixes emissions <mark>(e quetes ZERO (100% del valor), ECO (50% del valor ) I C (20% del valor))</mark> 
+f) Redacció de projectes d'alt valor afegit destinats a generar activitat econòmica com són els
+estudis de viabilitat econòmica, els de viabilitat tecnològica, els estudis estratègics i els estudis de
+planificació urbanística.
 
-- Vehicle censat al municipi a nom de l’empresa 
+Per aquest concepte es subvencionarà el 3096 de la inversió, sent l'import màxim a subvencionar
+de 3.000€.
 
-- Per aquest concepte es subvencionarà el 30 % de la inversió, sent l’import màxim a subvencionar de 5.000€. 
+Totes les factures d'inversions i despeses de tots els apartats anteriors han d'estar compreses dins
+de l'any de la convocatòria. Les llicències definitives segons sector de l'empresa han d'estar
+atorgades dins el termini de presentació de la sol-licitud de la subvenció.
 
-f) Redacció de projectes d’alt valor afegit des nats a generar ac vitat econòmica com són els estudis de viabilitat econòmica, els de viabilitat tecnològica, els estudis estratègics i els estudis de planificació urbanís ca. 
+L'import màxim de la subvenció per empresa i per tots els conceptes serà de 12.000€.
+Les entitats amb activitat econòmica només podran optar a l'ajut de l'apartat f) "Redacció de
 
-Per aquest concepte es subvencionarà el 30% de la inversió, sent l’import màxim a subvencionar de 3.000€. 
-
-Totes les factures d’inversions i despeses de tots els apartats anteriors han d’estar compreses dins de l’any de la convocatòria. Les llicències defini ves segons sector de l’empresa han d’estar atorgades dins el termini de presentació de la sol·licitud de la subvenció. 
-
-L’import màxim de la subvenció per empresa i per tots els conceptes serà de 12.000€. 
-
-Les en tats amb ac vitat econòmica només podran optar a l’ajut de l’apartat f) “Redacció de projectes d’alt valor afegit” per la qual cosa l’import màxim de subvenció a la que podran optar serà de 3.0000€. 
-
+projectes d'alt valor afegit" per la qual cosa l'import màxim de subvenció a la que podran optar
+serà de 3.0000€.
 
 4
+AJUNTAMENT CASA DE LA VILA infomvandellos-hospitalet.cat ES:
+
+Pl. Ajuntament B : 43891 Vandellòs Ajamandad . vrny.vandellos-hospitalet.cat
+T971 824 037: M 662 991 147: F 971 8323 900 43890 L'Hospitalet de l'Infant if) vl
+CIF FA TBADCIC 977 823 313
+
+ACTA DEL PLE
+
+Número: 2024-0010 Data: 26/09/2024
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 76 de 93
+
+Codi Validació: 4T3S2SARJAERERXAR3EGZ2TRS
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
 
 <!-- pàgina 77 -->
 
-5 
+Article 5.- Convocatòria per a la presentació de sol-licituds
 
-### **Ar cle 5.- Convocatòria per a la presentació de sol·licituds** 
+La convocatòria per a la presentació de sol-licituds per a l'obtenció de les subvencions previstes en
+aquestes bases s'efectuarà anualment en funció de les corresponents disponibilitats
+pressupostàries mitjançant resolució de la Junta de Govern. En la convocatòria es determinarà el
+termini de presentació de les sol-licituds, l'aplicació pressupostària a la qual s'ha d'imputar i la
+quantia màxima destinada.
 
-La convocatòria per a la presentació de sol·licituds per a l’obtenció de les subvencions previstes en aquestes bases s’efectuarà anualment en funció de les corresponents disponibilitats pressupostàries mitjançant resolució de la Junta de Govern. En la convocatòria es determinarà el termini de presentació de les sol·licituds, l’aplicació pressupostària a la qual s’ha d’imputar i la quan a màxima des nada. 
+Article 6.-Presentació de sol:licituds
 
-### **Ar cle 6.-Presentació de sol·licituds** 
+A les oficines de l'OMAC de l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant tindran a disposició
+dels interessats els models normalitzats de sol-licituds.
 
-A les oficines de l´OMAC de l’Ajuntament de Vandellòs i l'Hospitalet de l'Infant ndran a disposició dels interessats els models normalitzats de sol·licituds. 
+Les sol-licituds de subvenció s'han de presentar al registre general de l'Ajuntament de Vandellòs i
+l'Hospitalet de l'Infant.
 
-Les sol·licituds de subvenció s’han de presentar al registre general de l’Ajuntament de Vandellòs i l'Hospitalet de l'Infant. 
+En el cas de persones jurídiques (art. 14 de la LPACAP), s'especifica l'obligació de presentar-ho
+telemàticament a través de la seu electrònica municipal.
 
-En el cas de persones jurídiques (art. 14 de la LPACAP), s’especifica l’obligació de presentar-ho telemà cament a través de la seu electrònica municipal. 
+El termini de presentació de la sol-licitud serà el que s'estableixi cada any a la corresponent
+convocatòria.
 
-El termini de presentació de la sol·licitud serà el que s’estableixi cada any a la corresponent convocatòria. 
+Article 7.- Documentació a presentar per a la sol-licitud de la subvenció
+Per poder optar a la subvenció els beneficiaris hauran de presentar la seguent documentació:
 
-### **Ar cle 7.- Documentació a presentar per a la sol·licitud de la subvenció** 
+f) Alta de l'Impost d'activitats Econòmiques (IAE) o Alta al Cens Fiscal d'Hisenda Pública que
+justifiqui la domiciliació fiscal i la ubicació física de l'empresa al municipi.
 
-Per poder optar a la subvenció els beneficiaris hauran de presentar la següent documentació: 
+g) Certificat de titularitat bancària per tal d'efectuar el pagament de l'ajut en cas de ser
+concedit.
 
-- f) Alta de l’Impost d’ac vitats Econòmiques (IAE) o Alta al Cens Fiscal d’Hisenda Pública que jus fiqui la domiciliació fiscal i la ubicació sica de l’empresa al municipi. 
+h) Pla d'empresa i/o memòria descriptiva de la inversió objecte de la subvenció i pressupost
+detallat d'ingressos i despeses previstes. En el cas d'empresa de nova creació, el pla
+d'empresa haurà d'estar validat pel servei d'emprenedoria de l'empresa municipal IDETSA.
 
-- g) Cer ficat de tularitat bancària per tal d’efectuar el pagament de l’ajut en cas de ser concedit. 
+Article 8.- Esmenes i millora de les sol-licituds
 
-- h) Pla d’empresa i/o memòria descrip va de la inversió objecte de la subvenció i pressupost detallat d’ingressos i despeses previstes. En el cas d’empresa de nova creació, el pla d’empresa haurà d’estar validat pel servei d'emprenedoria de l'empresa municipal IDETSA. 
+Un cop examinada la sol-licitud i la documentació presentada, si no compleixen els requisits
+establerts en aquestes bases, es requerirà l'entitat sol-licitant perquè, en el termini de 10 dies
+hàbils, esmeni el defecte o adjunti els documents preceptius, amb indicació que, si no ho fa, es
+considerarà que desisteix de la seva sol-licitud, amb la prèvia resolució, d'acord amb el que
+disposa l'article 68 de la llei 39/ 2015 , d'1 d'octubre, del procediment administratiu comú de les
+administracions públiques.
 
-### **Ar cle 8.- Esmenes i millora de les sol·licituds** 
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament B - 43891 Vandellòs Alamanda £ ven. vandellos-hospitalet.cat
+T977 824 037 - M 662 991 /47- F 977 823 900 43850 L'Hospitalet de l'infant fl vl
+CIF FASTGAOCIC 97f 823 313
 
-Un cop examinada la sol·licitud i la documentació presentada, si no compleixen els requisits establerts en aquestes bases, es requerirà l’en tat sol·licitant perquè, en el termini de 10 dies hàbils, esmeni el defecte o adjun els documents precep us, amb indicació que, si no ho fa, es considerarà que desisteix de la seva sol·licitud, amb la prèvia resolució, d’acord amb el que disposa l’ar cle 68 de la llei 39/ 2015 , d'1 d'octubre, del procediment administra u comú de les administracions públiques. 
+Número: 2024-0010 Data: 26/09/2024
 
+ACTA DEL PLE
 
-5
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 77 de 93
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+7)
+xL
+-
+NN
+N
+o
+Lú
+gl
+X
+S
+X
+a
+Li
+X
+mi
+El
+mn
+X
+ça
+G
+is
+21
+Ise)
+is
+i
+o
+
+5)
+
+io)
+pe)
+
+o
+S
+boi
+
+Q
+8)
 
 <!-- pàgina 78 -->
 
-6 
+Article 9.- Òrgan d'avaluació
 
-### **Ar cle 9.- Òrgan d’avaluació** 
+La Societat Mercantil IDETSA de capital íntegrament municipal, actuarà com a entitat
+col-laboradora a la gestió administrativa dels ajuts de l'Àrea de Promoció Econòmica. L'avaluació
+de les sol-licituds serà realitzada per la comissió de valoració d'IDETSA. Aquesta emetrà un
+informe a la Junta de Govern amb la proposta de resolució en funció del criteri principal de ser
+beneficiari de ple dret i basant-se en els criteris de valoració establerts en les bases reguladores de
+la subvenció
 
-La Societat Mercan l IDETSA de capital íntegrament municipal, actuarà com a en tat col·laboradora a la ges ó administra va dels ajuts de l’Àrea de Promoció Econòmica. L’avaluació de les sol·licituds serà realitzada per la comissió de valoració d´IDETSA.  Aquesta emetrà un informe a la Junta de Govern  amb la proposta de resolució en funció del criteri principal de ser beneficiari de ple dret i basant-se en els criteris de valoració establerts en les bases reguladores de la subvenció 
+Article 10.- Criteris de Valoració
+Les sol-licituds es valoraran tècnicament en funció dels segúents criteris:
 
-### **Ar cle 10.- Criteris de Valoració** 
+- — Grau d'assoliment d'innovació del projecte (fins a 45 punts)
 
-Les sol·licituds es valoraran tècnicament en funció dels següents criteris: 
+- —dÀImpacte del projecte en el municipi. Es tindrà en compte l'existència o no d'activitats
+similars, i si es tracta d'una activitat innovadora en el municipi. (fins a 40 punts)
 
-- Grau d’assoliment d’innovació del projecte (fins a 45 punts) 
+- — Grau de qualitat del projecte en vers als objectius ODS (fins a 15 punts)
 
-- Impacte del projecte en el municipi. Es ndrà en compte l’existència o no d’ac vitats similars, i si es tracta d’una ac vitat innovadora en el municipi. (fins a 40 punts) 
+Article 11.- Justificació de la subvenció
 
-- Grau de qualitat del projecte en vers als objec us ODS (fins a 15 punts) 
+El beneficiari de l'ajut haurà d'aportar, juntament amb la sol-licitud, la seguent documentació
+acreditativa de la realització de l'activitat subvencionada:
 
-### **Ar cle 11.- Jus ficació de la subvenció** 
+um. Còpia simple de les factures que justifiquin les activitats subvencionades.
 
-El beneficiari de l’ajut haurà d’aportar, juntament amb la sol·licitud, la següent documentació acredita va de la realització de l’ac vitat subvencionada: 
+um Justificant de pagament de les factures
 
-- Còpia simple de les factures que jus fiquin les ac vitats subvencionades. 
+um. — En el cas de l'apartat c) de l'article 4 de les presents bases, còpia del document que acrediti
+el premi-guardó i/o acreditació.
 
-- Jus ficant de pagament de les factures 
+um. — En el cas de l'apartat e2) de l'article, fotografies de la retolació del vehicle i document que
+acrediti vehicle de baixa emissió.
 
-- En el cas de l’apartat c) de l’ar cle 4 de les presents bases, còpia del document que acredi el premi-guardó i/o acreditació. 
+Article 12.- Atorgament de les subvencions
 
-- En el cas de l’apartat e2) de l’ar cle,  fotografies de la retolació del vehicle i document que acredi vehicle de baixa emissió. 
+Les subvencions s'atorgaran mitjançant el procediment de concurrència competitiva, tenint en
+compte els criteris de valoració que s'estableixen en aquestes Bases.
 
-### **Ar cle 12.- Atorgament de les subvencions** 
+La resolució de les subvencions serà competència de la Junta de Govern de l'Ajuntament de
+Vandellòs i l'Hospitalet de l'Infant .
 
-Les subvencions s’atorgaran mitjançant el procediment de concurrència compe va, tenint en compte els criteris de valoració que s’estableixen en aquestes Bases. 
+Article 13.- Pagament
 
-La resolució de les subvencions serà competència de la Junta de Govern de l’Ajuntament de Vandellòs i l'Hospitalet de l'Infant . 
+El pagament de l'ajut serà tramitat un cop s'hagi comprovat la justificació de la realització del
+projecte subvencionat. En relació amb aquesta comprovació s'haurà d'incorporar a l'expedient:
 
-### **Ar cle 13.- Pagament** 
+- Informe tècnic favorable de comprovació
+- —dnforme d'Intervenció Limitada Prèvia de la despesa (Fase de Reconeixement de la
 
-El pagament de l’ajut serà tramitat un cop s’hagi comprovat la jus ficació de la realització del projecte subvencionat. En relació amb aquesta comprovació s’haurà d’incorporar a l’expedient: 
+Obligació)
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+Pl. Ajuntament B - 43891 Vandellòs Alamanda £ ven. vandellos-hospitalet.cat
 
-- Informe tècnic favorable de comprovació 
+T977 824 037 - M 662 991 /47- F 977 823 900 43850 L'Hospitalet de l'infant fl vl
+CIF FASTGAOCIC 97f 823 313
 
-- Informe d’Intervenció Limitada Prèvia de la despesa (Fase de Reconeixement de la Obligació) 
+ACTA DEL PLE
 
+Número: 2024-0010 Data: 26/09/2024
 
-6
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 78 de 93
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+7)
+xL
+-
+NN
+N
+o
+Lú
+gl
+X
+S
+X
+a
+Li
+X
+mi
+El
+mn
+X
+ça
+G
+is
+21
+Ise)
+is
+i
+o
+
+5)
+
+io)
+pe)
+
+o
+S
+boi
+
+Q
+8)
 
 <!-- pàgina 79 -->
 
-7 
+Aprovació de l'atorgament de l'ajut mitjançant acord de la Junta de Govern Local de
+l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant.
 
-- Aprovació de l’atorgament de l’ajut mitjançant acord de la Junta de Govern Local de l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant. 
+Article 14.- Obligacions dels beneficiaris
 
-### **Ar cle 14.- Obligacions dels beneficiaris** 
+Els beneficiaris de les subvencions establertes en aquestes bases resten sotmesos a les obligacions
+seguents:
 
-Els beneficiaris de les subvencions establertes en aquestes bases resten sotmesos a les obligacions següents: 
+a)
 
-- a) Complir amb l’objecte de la sol·licitud, en els termes aprovats, realitzant l’ac vitat o adoptant el comportament que fonamenta la concessió de la subvenció, i acreditar-ho davant l’Ajuntament. 
+1)
 
-- b) Sotmetre’s a les actuacions de comprovació segons s’estableix al punt anterior. 
+Complir amb l'objecte de la sol-licitud, en els termes aprovats, realitzant l'activitat o
+adoptant el comportament que fonamenta la concessió de la subvenció, i acreditar-ho
+davant l'Ajuntament.
 
-- c) Comunicar a l’Ajuntament qualsevol canvi que, dins la mateixa finalitat, es pugui produir en la des nació de la subvenció que, si s’escau, ha de ser autoritzat expressament per l’òrgan competent. 
+Sotmetre's a les actuacions de comprovació segons s'estableix al punt anterior.
 
-- d) Comunicar a l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant l’obtenció d’altres subvencions, ajuts, ingressos o recursos per a la mateixa finalitat i/o despeses subvencionades, procedents de qualsevol altre Administració. 
+Comunicar a l'Ajuntament qualsevol canvi que, dins la mateixa finalitat, es pugui produir en
 
-- e) Acreditar estar al corrent de les seves obligacions tributàries, amb la Tresoreria General de la Seguretat Social, amb Agencia Tributaria (AEAT) i amb l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant, i no ser deutor per acord de reintegrament amb aquest úl m mitjançant l’oportuna declaració responsable, autoritzant a la comprovació de la mateixa a l’administració concedent dels ajuts. 
+la destinació de la subvenció que, si s'escau, ha de ser autoritzat expressament per l'Òrgan
+competent.
 
-- f) No estar incurs en prohibició per rebre subvencions segons allò establert a l’art. 13 de la LGS, apartat el qual s’haurà d’acreditar mitjançant l’oportuna declaració responsable inclosa al model normalitzat de sol·licitud dels ajuts o document independent d’aquesta signat pel sol·licitant de l’ajut o representant legal del mateix, havent d’acreditar igualment l’esmentada representació per qualsevol mitjà admès en dret. 
+Comunicar a l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant l'obtenció d'altres
+subvencions, ajuts, ingressos o recursos per a la mateixa finalitat i/o despeses
+subvencionades, procedents de qualsevol altre Administració.
 
-### **Ar cle 15.- Causes de revocació** 
+Acreditar estar al corrent de les seves obligacions tributàries, amb la Tresoreria General de LL
+la Seguretat Social, amb Agencia Tributaria (AEAT) i amb l'Ajuntament de Vandellòs ia
+l'Hospitalet de l'Infant, i no ser deutor per acord de reintegrament amb aquest últim. —,
+mitjançant l'oportuna declaració responsable, autoritzant a la comprovació de la mateixa a LU
+l'administració concedent dels ajuts.
+No estar incurs en prohibició per rebre subvencions segons allò establert a l'art. 13 de la LL ..
+LGS, apartat el qual s'haurà d'acreditar mitjançant l'oportuna declaració responsable (O
+inclosa al model normalitzat de sol-licitud dels ajuts o document independent d'aquesta EL
+signat pel sol-licitant de l'ajut o representant legal del mateix, havent d'acreditar igualment
+l'esmentada representació per qualsevol mitjà admès en dret.
 
-Són causes de revocació, d’acord amb el que preveuen els ar cles 99 i 100 del Decret legisla u 3/2002, de 24 de desembre, pel qual s’aprova el Text Refós de la Llei de finances públiques de Catalunya, modificat per la Llei 12/2004, de 27 de desembre, de mesures financeres, i es procedirà a la revocació total o parcial de la subvenció, les següents: 
+0010 Data: 26/09/2024
 
-- a) Obtenció de la subvenció falsejant les condicions requerides o ocultant les que ho haurien impedit. 
+D
 
-- b) Incompliment total o parcial de l’objec u, de l’ac vitat, del projecte o no adopció del comportament que fonamenta la concessió de la subvenció. 
+Número: 2024
 
-- c) L’incompliment de l’obligació de jus ficació o la jus ficació insuficient, en els termes que estableix l’ar cle 30 de la Llei 38/2003, de 17 de novembre general de subvencions; així com l’incompliment del que estableix els ar cles 14 i 15 d’aquesta Llei en relació a les actuacions de control i comprovació. 
+Article 15.- Causes de revocació
 
+Són causes de revocació, d'acord amb el que preveuen els articles 99 i 100 del Decret legislatiu
+3/2002, de 24 de desembre, pel qual s'aprova el Text Refós de la Llei de finances públiques de
+Catalunya, modificat per la Llei 12/2004, de 27 de desembre, de mesures financeres, i es procedirà
+a la revocació total o parcial de la subvenció, les seguents:
 
-7
+a)
+
+b)
+
+n
+x
+N
+o
+Lu
+g
+S
+i
+c) L'incompliment de l'obligació de justificació o la justificació insuficient, en els termes que ò
+estableix l'article 30 de la Llei 38/2003, de 17 de novembre general de subvencions, així. £
+no
+com l'incompliment del que estableix els articles 14 i 15 d'aquesta Llei en relació a les. ò
+hd
+actuacions de control i comprovació. Ei
+È
+S
+bel
+7 ó
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat ha
+Pl. Ajuntament B - 43891 Vandellòs Alamanda £ ven. vandellos-hospitalet.cat
+
+T977 824 037 - M 662 991 /47- F 977 823 900 43850 L'Hospitalet de l'infant fl vl
+CIF FASTGAOCIC 97f 823 313
+
+Obtenció de la subvenció falsejant les condicions requerides o ocultant les que ho haurien
+impedit.
+
+Incompliment total o parcial de l'objectiu, de l'activitat, del projecte o no adopció del
+comportament que fonamenta la concessió de la subvenció.
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 79 de 93
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
 
 <!-- pàgina 80 -->
 
-8 
+d) Incompliment per part del beneficiari d'estar al corrent de les seves obligacions tributàries
+o amb la Tresoreria General de la Seguretat Social durant tot el procediment de concessió
+de l'ajut, des de la seva convocatòria fins la justificació del mateix.
 
-- d) Incompliment per part del beneficiari d’estar al corrent de les seves obligacions tributàries o amb la Tresoreria General de la Seguretat Social durant tot el procediment de concessió de l’ajut, des de la seva convocatòria fins la jus ficació del mateix. 
+e) Incompliment de la Declaració Responsable de no estar immers en prohibició per rebre
+ajudes públiques en els termes establerts a l'art. 13 de la LGS durant tot el procediment de
+concessió de l'ajut, des de la seva convocatòria fins la justificació del mateix.
 
-- e) Incompliment de la Declaració Responsable de no estar immers en prohibició per rebre ajudes públiques en els termes establerts a l’art. 13 de la LGS durant tot el procediment de concessió de l’ajut, des de la seva convocatòria fins la jus ficació del mateix. 
+Article 16.- Definicions
 
-### **Ar cle 16.- Definicions** 
+Als efectes d'aquestes bases, es considerarà petita empresa la que s'ajusti a la definició establerta
+a l'annex 1 del Reglament (CE) núm. 800/2008, pel qual es declaren determinades categories
+d'ajuts compatibles amb el mercat comú en aplicació dels articles 87 i 88 del tractat, d'acord amb
+la qual s'entén per petita empresa la que ocupa menys de 50 treballadors i que té un volum de
+negoci anual que no excedeix els 10 milions d'euros, o un balanç anual que no excedeix els 10
+milions d'euros.
 
-Als efectes d’aquestes bases, es considerarà pe ta empresa la que s’ajus a la definició establerta a l’annex 1 del Reglament (CE) núm. 800/2008, pel qual es declaren determinades categories d’ajuts compa bles amb el mercat comú en aplicació dels ar cles 87 i 88 del tractat, d’acord amb la qual s’entén per pe ta empresa la que ocupa menys de 50 treballadors i que té un volum de negoci anual que no excedeix els 10 milions d’euros, o un balanç anual que no excedeix els 10 milions d’euros. 
-
-**Diligència.-** Per fer constar que aquestes Bases van ser publicades defini vament al BOP 241 del 28 d´octubre de 2009, realitzant l´aprovació de la seva modificació al Ple del 2 de setembre de 2015 i publicades al BOP 237 de 14 d´octubre de 2015, i, amb posterioritat, l´aprovació defini va d ´una  nova revisió publicada al BOP 6 de 10 de gener de 2017 
-
-**Diligència** .- Per fer constar que la modificació d’aquestes Bases va ser aprovada en sessió plenària del 31 de març de 2022, publicada inicialment al BOP de 8 d’abril de 2022 (CVE 2022-02525) i al DOGC 8643 de 7 d’abril de 2022 i defini vament al BOP de 19 de maig de 2022 (CVE 2022-03879) 
-
-Vandellòs i l’Hospitalet de l’Infant, 
-
-|Document signat electrònicament al marge.|
-|---|
-
-
-|Secretària General|L´alcaldessa|
-|---|---|
-
-
-8
+x
+N
+)
+Q
+Diligència.- Per fer constar que aquestes Bases van ser publicades definitivament al BOP 241 del 8
+28 d'octubre de 2009, realitzant l'aprovació de la seva modificació al Ple del 2 de setembre de LL) a
+2015 i publicades al BOP 237 de 14 d'octubre de 2015, i, amb posterioritat, l'aprovació definitiva d 3 £
+"una nova revisió publicada al BOP 6 de 10 de gener de 2017 aa
+3
+o
+Diligència.- Per fer constar que la modificació d'aquestes Bases va ser aprovada en sessió plenària al Es
+del 31 de març de 2022, publicada inicialment al BOP de 8 d'abril de 2022 (CVE 2022-02525) i al 1 o
+DOGC 8643 de 7 d'abril de 2022 i definitivament al BOP de 19 de maig de 2022 (CVE 2022-03879) ms ls)
+ul
+SF
+Vandellòs i l'Hospitalet de l'Infant, Lz
+Document signat electrònicament al marge.
+Secretària General L'alcaldessa El
+Ei
+gèsg
+x38
+cs,
+Ed
+xs2
+g 888
+AJUNTAMENT CASA DE LA VILA infomvandellos-hospitalet.cat . a
+Pl. Ajuntament B - 43891 Vandellòs Alamanda £ ven. vandellos-hospitalet.cat
+T 971 824 037 - M 682 991 747: F 977 823 900 43890 L'Hospitalet de l'infant fu)
+CIE EA3TBADCC 977 823 313
 
 <!-- pàgina 81 -->
 

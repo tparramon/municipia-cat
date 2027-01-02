@@ -9,8 +9,8 @@ url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-p
 data: "2024-05-30"
 pdf: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-ple-municipal/actes-ple-2024/20240801_acta_acta_acta-del-ple-2024-0009-acta-ple-30-5-2024-annexes.pdf/@@download/file/20240801_Acta_Acta_ACTA DEL PLE 2024-0009 [ACTA PLE 30-5-2024 ANNEXES].pdf"
 pagines: 62
-paraules: 31695
-extraccio: "text-natiu"
+paraules: 32466
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -243,6 +243,128 @@ El Ple de l’Ajuntament amb el vot favorable de set regidors (5 de MM-CM, 1 de 
 
 **Primer** . Aprovar inicialment l'expedient de modificació de crèdit núm. 3/2024 del Pressuposten vigor, en la modalitat de suplement de crèdit, finançat amb càrrec al romanent de Tresoreria resultant de la liquidació de l'exercici anterior amb el següent desglòs:Aplicacions de despeses
 
+<!-- pàgina 7 -->
+
+as
+
+Y
+
+AJ
+FI.
+TS
+CIE
+
+AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
+
+SUPLIMENTAC EXTRA
+
+DCFARTAMEAT ORG. PROG. CCOMÒMICA. DINOMIMECIÓ CRÈDIT NICIAL Pan T CRÈDIT CEFIMITIS
+En mo T mi 800 — IRETREUCIONE FLA D'OCUPACIÓ MUMICFAL 1STSSODOE TE ADE EI
+RRHH mol mt ms OA MA DSERU CIÓ 45200008 11158328 189558338
+
+MUICIPAL
+LFGAMENE 3 rn exme OO IEVEREIÓ ADEQUACIÓ ESPAITÈCNIC EC DT: EO COS IO €
+SS A Es 383 setma — (SUBVENCIONS MMONADORS - TEI E TOC CO
+PROMOCIÓ, qm I ma 7 RUTES MILLORA PROTECCIÓ DE CULTIUES Te me ms
+ara X 483 Te (AJUTS ERCÈNCIA EMERGÈTICA 25000100 € DE MaD0E 500,00 €
+PROMOCIÓ Tm ) sa sn ICOMERCIALITZACIÓ PRODUCTE LOCAL a'00008 400008 12100008
+ra, X 483 Tropi — lAMITS COMERCULITZAACIÓ PROQUETE LOCAL Dan 00€ TMG TIOL EE
+rn, X 483 Tret — lAJUTS INNEVADORE 18200008 DE eri 40,00 €
+PROMOCIÓ Tm ) ss mes JAITGALT MPACTE EET Date misma é
+
+MEC AMBENT eu só Emma RECOLLIDA RESDUS SEO ISO ODEl 100000 00€ (ESU OT E
+MEDI AMBENT lis — fre Jara PIVEREI REPOSICIÓ CONTENIDORE IT) 10000 € (50.05 €
+MEDI AMBENT lia. — ler — feia MANTEMIMENT EDFICS 15 00000€ SOU IO € (18000008
+MEDI AMBENT Ji8.— fe ferma MATEREAL RECICLABLE 8510000€ 15 SO DD € (2t OE
+MEDI AMBENT lia — lies EE MA GUIA BEVEREE VENDNO 1 00€ MTITICOTTEL
+MEDI AMBIENT lia — Jiss em LLOGUER VEHCLES 10 030 00€ FITOTIETIET
+MEDI AMBENT Ji8— lits aa55 ARRANIAMENT VEHCLEE 15 SO DD E 12080008 (27 00€
+MEDI AMBIENT lia — lies ESE COMELETIBLE 8 08005€ 15 00000 € (23000008
+MEDI AMBIENT Ji8.— Jisa seria PROGUCTES NETEJA 030 00€ 200000 € (18000008
+MEDI AMBIENT lia lira Fer CONPENYES INFORMATIVES 5050 D5€ 150010 € (500,05 €
+MEDI AMBENT Ji8— Jiri TE) TREBALLS D'EMPREEES I PROFEESUNALS ET 18 000.00€ (205 0 DE €
+MEDI AMBENT lis. — fi Tren COMPRA COTXE ADF 1 00€ MOTIU
+MEDI AMBIENT lia — lesa si068 ARRANJAMENT CAMINS X 00€ 10000 € (220008
+MEDI AMBIENT Ji8— Jass asman PIVEREC MLLORA CAMINS MT) 140 00000€ (55000 €
+EnsENvamEnTis OE Emor PIVEREN TT) INTE
+lEnsEnvamEnTjis— (ara ET) MANTEMIMENT EDFESS 30 0 00€l MOROTIETTEAL
+lEsenvements — fm Em PIVERECME 0 DDE DITES)
+lEnsENvamEnTlis.— la HSoOT PIVEREN) PAT MESTREL ET 3000 00€ lu 000 00€
+
+DERES: PIVEREIÓ EECOME SA ELÈCTRICA EDBR
+
+SERVEIS FL) ul VANESSA ut AE Le one
+
+GERES
+
+ee eo ES ai00s BIVERSIÓ, REPOSICIÓ I MILLORES XD 0 00€ Sam DtEl rr esigas
+
+GERES
+
+ee o ES 060 MANTEMIMENT 1.00000€ TE le eog,05 €
+
+ET CIT
+
+carme Melilitel sie BIVERSIÓ, REPOSICIÓ I MILLORES 10.000.00€ UTE leg qearra
+
+GEREEI
+
+DS o ES 060 MANTEMIMENT EMLLUMENAT NADALENC 400000€ SN El sogn)e
+
+DERESI
+
+cansa o ES 2060 MANTEMIMENT EMLLLMENST PÚBUC ES MU DO€ vo 0008€ 15 000008
+
+GEREE
+
+CR: o ls 81800 PIVERSIÓ ENLLUMENAT PÚBLIC 40 00€ 32€ (19 ge494€
+
+GEREE
+
+ARRAMJAMENT
+
+CR: o lEs qia06 VEHCLES NO DDE MR S084€ las segaas
+
+DERESI
+
+cecal a lema Ez30s PIVERSIÓ MAGUEARIA SLU DDE BOUD0E les reeone
+
+GRES
+
+rei o ss HISIG BIVEREIÓ MOBLGRI URBA XD ODDE SB UTE les 800726
+
+DERESI
+
+mers o 31060 MANTEMIMENT EDIFICIS 35 DD E 1500 00€ (ea 000908
+
+GEREE
+
+SERVEIS a. — lam Mia CONSUM AjQUa BE DO DO € MODE 95 ans cat
+
+CERESI 7 NBBTE cat
+
+SERVEIS a. — lam gx0am PIVERSIÓ EDFICE sU 0006 BE € lioregeare
+
+OBRES: El
+
+BERVEIS un lum Essaa DIVEREIÓ MOBILIARI 1000000 € ML OO E Lo po000€
+
+TOTAL
+
+1.784 0ET dd €
+
+2024-0009 Data: 01/08/2024
+
+ACTA DEL PLE
+
+Número
+
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 7 de 62
+
+Codi Validació: ASGN3Q9AZ4PQPPRSPY HMXJCJ3
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
 <!-- pàgina 8 -->
 
 ##### 2. º FINANÇAMENT 
@@ -388,65 +510,115 @@ _Efecte: l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant, durant el 
 
 <!-- pàgina 12 -->
 
-o _Àmbit de participació i lleure:_ 
+as
 
- _Potenciar la participació dels i de les joves._ 
+Qè AJUNTAMENT
+942 l Vandellòs i l'Hospitalet de l'Infant
 
-- _Dur a terme accions per joves de manera interseccional._ 
+o Àmbit de participació i lleure:
+u Potenciar la participació dels i de les joves.
+u Dur a terme accions per joves de manera interseccional.
 
-- _Àmbit ocupacional:_ 
+o Àmbit ocupacional:
+o Millorar l'ocupabilitat dels i de les joves.
 
-- _Millorar l’ocupabilitat dels i de les joves._ 
+o Àmbit cultural:
+u Fomentar l'activitat cultural adreçada a joves.
+u Potencial l'estimulació artística i creativa dels i de les joves.
 
-o _Àmbit cultural:_ 
+o Àmbit esportiu i de salut:
 
- _Fomentar l’activitat cultural adreçada a joves._ 
+u Fomentar hàbits saludables.
 
-- _Potencial l’estimulació artística i creativa dels i de les joves._ 
+nu Posar la salut mental al centre.
 
-o _Àmbit esportiu i de salut:_ 
+u Informar sobre questions de salut sexual.
 
- _Fomentar hàbits saludables._ 
+2.- Objectius: En matèria d'Igualtat.
 
-- _Posar la salut mental al centre._ 
+Efecte: l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant, durant la vigència del present Pla,
+subvencionarà econòmicament programes i serveis l'efecte dels quals tingui repercussió en:
 
-- _Informar sobre qüestions de salut sexual._ 
+e Fomentar aquelles accions, programes i activitats que promoguin un tracte igualitari per
+a col-lectius en risc de discriminació social, la igualtat de gènere entre dones i homes, la lluita contra
+la violència masclista, l'educació no sexista i que contribueixin a construir un municipi que sigui capaç
+de donar resposta a les necessitats i els o
+interessos específics de les dones i de les persones LGTBIQ-T
 
-##### **_<u>2.Objectius: En matèria d’Igualtat.</u>_** 
+e Dissenyar i realitzar campanyes d'informació, sensibilització de manera
+interseccional per la prevenció de les violències masclistes. Sexuals, racistes i LGBTIfòbiques
 
-_Efecte: l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant, durant la vigència del present Pla, subvencionarà econòmicament programes i serveis l’efecte dels quals tingui repercussió en:_ 
+Número: 2024-0009 Data: 01/08/2024
 
- _Fomentar aquelles accions, programes i activitats que promoguin un tracte igualitari per a col·lectius en risc de discriminació social, la igualtat de gènere entre dones i homes, la lluita contra la violència masclista, l’educació no sexista i que contribueixin a construir un municipi que sigui capaç de donar resposta a les necessitats i els ◦ interessos específics de les dones i de les persones LGTBIQ+_ 
+ACTA DEL PLE
 
- _Dissenyar i realitzar campanyes d’informació, sensibilització de_ 
+e —Promoure —projectes — sobre —corresponsabilitat, llenguatge — inclusiu,
+visibilització de les dones, masculinitats no hegemòniques i sobre educació no sexista.
+e Formar al professorat, les famílies i els/les professionals en matèria d'igualtat.
+e Promoure programes per fomentar la igualtat a les empreses.
 
-_manera_ 
+3.- Objectiu: En matèria de Benestar Social
 
-_interseccional per la prevenció de les violències masclistes. Sexuals, racistes i LGBTIfòbiques_ 
+Efecte: l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant, establirà, durant el període de vigència del
+present Pla, subvencions per a activitats, serveis i programes l'efecte dels quals tingui repercussió en:
 
- _Promoure projectes sobre corresponsabilitat, llenguatge inclusiu,_ 
+u L'atenció integral de persones i col-lectius en risc d'exclusió social.
+u La integració social de persones immigrants.
 
-_visibilització de les dones, masculinitats no hegemòniques i sobre educació no sexista._ 
+u Atendre, acompanyar i millorar la qualitat de vida de les persones malaltes amb limitació
+d'autonomia, així com a les seves famílies i persones cuidadores.
 
- _Formar al professorat, les famílies i els/les professionals en matèria d’igualtat._ 
+u Millorar la qualitat de vida, potenciar l'autonomia i facilitar la participació social de les persones
+amb discapacitat, així com atendre les necessitats de les seves famílies i persones cuidadores.
 
- _Promoure programes per fomentar la igualtat a les empreses._ 
+4.- Objectiu: En matèria de Cultura i Patrimoni
 
-##### **_<u>3.Objectiu: En matèria de Benestar Social</u>_** 
+Efecte: l'Ajuntament de Vandellòs i l'Hospitalet de l'Infant, establirà, durant el període de vigència del
 
-_Efecte: l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant, establirà, durant el període de vigència del present Pla, subvencions per a activitats, serveis i programes l’efecte dels quals tingui repercussió en:_ 
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
 
- _L’atenció integral de persones i col·lectius en risc d’exclusió social._ 
+fel
+Nn
+8)
+2
+xX
+3
+I
+S
+en
+P)
+X
+o
+a
+6)
+o.
+È
+S
+6)
+Es)
+z
+o
+7)
+dx
+pe)
 
- _La integració social de persones immigrants._ 
+El
 
- _Atendre, acompanyar i millorar la qualitat de vida de les persones malaltes amb limitació d’autonomia, així com a les seves famílies i persones cuidadores._ 
+G
+S
 
- _Millorar la qualitat de vida, potenciar l’autonomia i facilitar la participació social de les persones amb discapacitat, així com atendre les necessitats de les seves famílies i persones cuidadores._ 
+c
+ps
+he
 
-##### **_<u>4.Objectiu: En matèria de Cultura i Patrimoni</u>_** 
+Q
+8)
 
-_Efecte: l’Ajuntament de Vandellòs i l’Hospitalet de l’Infant, establirà, durant el període de vigència del_
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+
+Pl. Ajuntament 6 : 43891 Vandellòs Alamanda 4 vivy. vandellos-hospitalet.cat a
+T 977 824 037 - M 662 991 747 - F 977 823 900 438090 L'Hospitalet de l'Infant O vl ne,
+CIF FA3TB4DOC 977 823313 :
 
 <!-- pàgina 13 -->
 
@@ -2319,4 +2491,37 @@ L’Ajuntament iniciarà un procediment de reintegrament de la subvenció conced
 
 |Secretària General|L’alcaldessa|
 |---|---|
+
+<!-- pàgina 62 -->
+
+as
+
+PY AJUNTAMENT
+Vandellòs i l'Hospitalet de l'Infant
+
+Número: 2024-0009 Data: 01/08/2024
+
+ACTA DEL PLE
+
+ASGN3Q9AZ4PQPPRSPYHMXJCJ3
+
+Verificació: https://vandellos-hospitalet.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 62 de 62
+
+Es
+io)
+he)
+s
+hs)
+Q
+8)
+
+AJUNTAMENT CASA DE LA VILA infogvandellos-hospitalet.cat
+
+Pl. Ajuntament 6 - 43891 Vandellòs Ajamanda £ vreny.vandellos-hospitalet.cat
+
+T 971 824 037: M 6862 991 747: F 977 823 900 43890 L'Hospitalet de l'Infant el En
+
+CIF FASTGAOCIC 9r 823 313
 

@@ -9,8 +9,8 @@ url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-p
 data: "2024-05-14"
 pdf: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/actes-del-ple-municipal/actes-ple-2024/20240531_uns-altres_acta-del-ple-2024-0005-acta-ple-14-5-2024.pdf/@@download/file/20240531_Uns altres_ACTA DEL PLE 2024-0005[ACTA ple 14-5-2024].pdf"
 pagines: 19
-paraules: 7783
-extraccio: "text-natiu"
+paraules: 7806
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -833,5 +833,14 @@ I no havent més assumptes per tractar per l’Alcaldessa es dóna per finaltiza
 
 <!-- pàgina 19 -->
 
-## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+.
+
+DOCUMENT SIGNAT ELECTRONICAMENT
+
+plOC/SO/TE :e)ea 8000-hC0C :0J9LUNN
+
+dld I14Q VIOV
+
+heo'olensiuivupes'3sjeyidsoy-sol/spuea//:sd3U :019C91)U9A
+1Z6O/ZNd64ScVPMVAAXZHASVE :QIDEPIEA IpOs —-
 
