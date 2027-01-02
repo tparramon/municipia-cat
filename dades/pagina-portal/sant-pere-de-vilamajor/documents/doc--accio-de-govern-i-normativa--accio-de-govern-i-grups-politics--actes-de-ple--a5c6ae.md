@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2017/82dff388-3f9e-4f00-987a-af38
 data: "2017-07-27"
 pdf: "https://media.seu-e.cat/acteca/823460009/2017/82dff388-3f9e-4f00-987a-af387c89f4f4/ACTA%20DEL%20PLE%2027072017.pdf"
 pagines: 16
-paraules: 5318
-extraccio: "text-natiu"
+paraules: 5377
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -691,7 +691,14 @@ El pagament en període voluntari podrà efectuar-se al C/c que aquest Ajuntamen
 
 <!-- pàgina 14 -->
 
-**Ajuntament de Sant Pere de Vilamajor**
+9L 9p ph euiBed J euonse5 oolgndse euvoyejeid el 8p sep jusvueoiUQN09/9 JLUBIS JUSLUNIOQ
+NE5'0IENSIUMUpLS 1OfLLULNLA//:0NU :QIDEDOLSA J SNCHCOHHdOAQIXHHSUIINCGINYS :DIDEPILA IpPOD
+
+0c/80/0 l 1 a LV I ll ll I I I I ll I I I I I I I I I I I I I I I I I
+
+dld I4Q VIOV
+
+Ajuntament de Sant Pere de Vilamajor
 
 <!-- pàgina 15 -->
 

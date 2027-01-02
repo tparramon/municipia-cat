@@ -4,14 +4,14 @@ tipus: "pagina-portal"
 classe: "document"
 seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "43016"
-titol: "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació — Relació de llocs de treball (BOPT 0)"
+titol: "Pressupost i plantilla per a l'any 2025 — Aprovació definitiva de modificació — Relació de llocs de treball (BOPT)"
 url: "https://www.dipta.cat/bopt/web/anunci/350378"
 data: "2025-09-24"
 pdf: "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/350378"
 fitxa: "https://cido.diba.cat/normativa_local/18676165"
 pagines: 48
-paraules: 10418
-extraccio: "text-natiu"
+paraules: 11083
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -263,29 +263,50 @@ Realitza les funcions especificades a la legislació vigent sobre Policia Local;
 
 <!-- pàgina 13 -->
 
-||**CLASSIFICACIÓ DE LLOCS DE TREBALL**|
-|---|---|
-||**Identificació del lloc**|
-|Denominació|**ARQUITECTE/A**|
-|Codi lloc||
-|Dotació|1|
-||**Funcions principals del lloc**|
+Ajuntament de l'Arboç
 
+Identificació del lloc
 
-Realitza les funcions per a les que l’habilita la seva titulació, entre d’altres: dissenya, planifica, coordina i desenvolupa les activitats dins del seu àmbit competencial; elabora estudis i informes tècnics en els àmbits d’obres, planificació, elaboració de projectes, etc..; assessora tècnicament als seus superiors dins del seu àmbit; realitza visites i inspeccions d’obres i establiments; realitza liquidacions dels plans i projectes; es responsabilitza de l’elaboració del treball de camp; redacta memòries d'activitats, estadístiques, documents i informes relatius al seu àmbit competencial; atén i orienta als usuaris del servei; redacta plecs de prescripcions tècniques; realitza mesuraments, valoracions i taxacions, així com aquelles altres tasques de caràcter similar que li siguin assignades pels seus superiors. 
+Denominació J ARQUITECTE/A
 
-||**Requerim**|**ents específics del lloc**||
-|---|---|---|---|
-|Grup classificació|Escala|Subescala<br>Classe|Naturalesa|
-|A1|Adm. Esp.|Tècnica<br>Superior|Funcionarial|
-|Formació específica| <br>Grau<br> <br>Perm|en Estudis d’Arquitectura o titu<br>ís de conduir B.|lació equivalent.|
-|Requeriments<br>específics| <br>Temp|s parcial.||
-|Observacions||||
-||**Forma**|**de provisió del lloc**||
-|X<br>Concurs||Lliure Designació||
+Codi lloc
 
+Dotació J 1
 
-**Ajuntament de L'Arboç**
+Funcions principals del lloc
+
+Realitza les funcions per a les que l'habilita la seva titulació, entre d'altres: dissenya,
+planifica, coordina i desenvolupa les activitats dins del seu àmbit competencial, elabora
+estudis i informes tècnics en els àmbits d'obres, planificació, elaboració de projectes,
+etc... assessora tècnicament als seus superiors dins del seu àmbit, realitza visites i
+inspeccions d'obres i establiments, realitza liquidacions dels plans i projectes, es
+responsabilitza de l'elaboració del treball de camp, redacta memòries d'activitats,
+estadístiques, documents i informes relatius al seu àmbit competencial, atén i orienta als
+usuaris del servei, redacta plecs de prescripcions tècniques, realitza mesuraments,
+valoracions i taxacions, així com aquelles altres tasques de caràcter similar que li siguin
+
+assignades pels seus superiors.
+
+Requeriments específics del lloc
+
+Grup classificació Escala Subescala Classe Naturalesa
+
+Al Adm. Esp. Tècnica Superior Funcionarial
+
+— Grau en Estudis d'Arquitectura o titulació equivalent.
+
+Formació específica , :
+P — Permís de conduir B.
+
+Requeriments Temps parcial
+específics PS P I
+Observacions
+Forma de provisió del lloc
+X J Concurs l 1 Lliure Designació
+
+Ajuntament de L'Arboç
+
+BOPT Butlletí Oficial de la Província de Tarragona 1. Data 24-9-2025 1 CVE 2025-08177 1 Pàg. 13-48 1 https://dipta.cat/bopt LE Diputació Tarragona
 
 <!-- pàgina 14 -->
 
@@ -655,6 +676,155 @@ Realitza les funcions d’impartir, preparar i explicar el contingut de les dife
 
 **Ajuntament de L'Arboç**
 
+<!-- pàgina 31 -->
+
+Ajuntament de l'Arboç
+
+Identificació del lloc
+
+Denominació J OFICIAL 22
+
+Codi lloc
+
+Dotació J 3 (7)
+
+Funcions principals del lloc
+
+Realitza feines manuals amb eines que no requereixen titulació específica, vinculades al
+manteniment general dins dels àmbits neteja viària, d'obres, pintura, electricitat,
+jardineria, etc., realitza el trasllat del material necessari per la seva utilització i/o
+instal-lació posterior, realitza treballs vinculats al suport d'activitats que es porten a
+terme (muntatge i desmuntatge d'escenaris, carpes, etc.) i a la resolució d'emergències,
+recolza les activitats operatives d'altres unitats o Àrees: vigila els materials i estris que
+utilitzi, s'encarrega de seguir i complir les normes de prevenció de riscos laborals, així
+com aquelles altres tasques de caràcter similar que li siguin assignades pels seus
+
+superiors.
+
+Requeriments específics del lloc
+
+Grup classificació Escala Subescala Classe Naturalesa
+
+Agrupacions
+Professionals a que
+fa referència la Laboral
+disposició addicional
+setena (EBEP).
+
+Formació especifica — Permís de conduir B.
+
+Requeriments
+específics
+
+Observacions oa .
+(€") Llocs a extingir quan el llocs quedin vacants
+
+Forma de provisió del lloc
+
+X I Concurs I I Lliure Designació
+
+Ajuntament de L'Arboç
+
+BOPT Butlletí Oficial de la Província de Tarragona I. Data 24-9-2025 1 CVE 2025-08177 1 Pàg. 31-48 1 https://dipta.cat/bopt LE Diputació Tarragona
+
+<!-- pàgina 32 -->
+
+Ajuntament de l'Arboç
+
+Identificació del lloc
+
+Denominació J OPERARI/A DE NETEJA
+
+Codi lloc
+
+Dotació J 5 ()
+
+Funcions principals del lloc
+
+Realitza treballs de neteja de les dependències públiques, com ara: escombrar, treure la
+pols, fregar, polir (manualment o mitjançant elements electromecànics senzills), netejar
+vidres, terres, mobles, taules, serveis, etc.. a les dependències que li siguin assignades,
+és responsable de l'ordenació i del bon ús dels materials i eines de neteja, compleix
+amb les mesures de protecció i prevenció de riscos laborals i seguretat laboral, així com
+
+aquelles altres tasques de caràcter similar que li siguin assignades pels seus superiors.
+
+Requeriments específics del lloc
+
+Grup classificació Escala Subescala Classe Naturalesa
+
+Agrupacions
+Professionals a que
+fa referència la Laboral
+disposició addicional
+sisena (TREBEP).
+
+Formació específica
+
+Requeriments — Jornada adaptada a l'horari del servei.
+específics — Temps parcial.
+
+(") Llocs a extingir quan el llocs quedin vacants
+
+Observacions
+Els requeriments específics s'inclouen dins la puntuació
+assignada al lloc de treball
+Forma de provisió del lloc
+X j Concurs l 1 Lliure Designació
+
+Ajuntament de L'Arboç
+
+BOPT Butlletí Oficial de la Província de Tarragona I. Data 24-9-2025 1 CVE 2025-08177 1 Pàg. 32-48 1 https://dipta.cat/bopt LE Diputació Tarragona
+
+<!-- pàgina 33 -->
+
+Ajuntament de l'Arboç
+
+Identificació del lloc
+Denominació / OPERARI/A DE NETEJA - DISCONTINU
+Codi lloc
+Dotació J 4 ()
+
+Funcions principals del lloc
+
+Realitza treballs de neteja de les dependències públiques, com ara: escombrar, treure la
+pols, fregar, polir (manualment o mitjançant elements electromecànics senzills), netejar
+vidres, terres, mobles, taules, serveis, etc.. a les dependències que li siguin assignades,
+és responsable de l'ordenació i del bon ús dels materials i eines de neteja, compleix
+amb les mesures de protecció i prevenció de riscos laborals i seguretat laboral, així com
+
+aquelles altres tasques de caràcter similar que li siguin assignades pels seus superiors.
+
+Requeriments específics del lloc
+
+Grup classificació Escala Subescala Classe Naturalesa
+Agrupacions
+Professionals a que fa
+referència la Laboral
+disposició addicional
+sisena (TREBEP).
+
+Formació específica
+
+— Jornada adaptada a l'horari del servei.
+
+Requeriments — Tembs parcial
+específics -mpS P i
+— Discontinu.
+
+(") Llocs a extingir quan el llocs quedin vacants
+
+Observacions . vE v . La
+Els requeriments específics s'inclouen dins la puntuació
+assignada al lloc de treball
+
+Forma de provisió del lloc
+X I Concurs I I Lliure Designació
+
+Ajuntament de L'Arboç
+
+BOPT Butlletí Oficial de la Província de Tarragona 1. Data 24-9-2025 1 CVE 2025-08177 l Pàg. 33-48 1 https://dipta.cat/bopt LE Diputació Tarragona
+
 <!-- pàgina 34 -->
 
 ||**CLASSIFICACIÓ DE LLOCS DE TREBALL**|
@@ -848,29 +1018,54 @@ Realitza funcions d’organització, gestió, i suport material dins els àmbits
 
 <!-- pàgina 44 -->
 
-||**CLASSIFICACIÓ DE LLOCS DE TREBALL**|
-|---|---|
-||**Identificació del lloc**|
-|Denominació|**TÈCNIC/A EDUCADOR/A ESCOLA BRESSOL**|
-|Codi lloc||
-|Dotació|6|
-||**Funcions principals del lloc**|
+Ajuntament de l'Arboç
 
+Identificació del lloc
 
-Realitza les funcions per a les que l’habilita la seva titulació, entre d’altres:  programar, desenvolupar i avaluar els processos educatius i d’atenció als infants; portar a terme tasques docents als alumnes a la Llar d’Infants del municipi; elaborar, executar i avaluar els projectes que s’estableixin en el pla general de funcionament del centre;  prepara, programa, porta a terme i avalua les diferents activitats; elabora informes; treballa hàbits d’higiene, alimentaris, de relació, valors i coneixements amb els infants; supervisa l’hora de menjador tot ajudant els nens i nenes a l’hora de menjar; és responsable de vetllar pel benestar i per la higene dels infants, pel manteniment de l’ordre a les aules, i d’ordenar els materials; realitza tasques de tutoria; atén i informa els pares dels alumnes,  així com aquelles altres tasques de caràcter similar que li siguin assignades pels seus superiors. 
+Denominació / TÈCNIC/A EDUCADORIA ESCOLA BRESSOL
 
-||**Requerim**|**ents específic**|**s del lloc**||
-|---|---|---|---|---|
-|Grup classificació|Escala|Subescala|Classe|Naturalesa|
-|C1||||Laboral|
-|Formació específica| <br>Títol<br>equiv<br> <br>Carn|de tècnic super<br>alent.<br>et de manipulac|ior en educació<br>ió d’aliments.|infantil o titulació|
-|Requeriments<br>específics| <br>Jorna<br> <br>Temp|da partida.<br>s parcial.|||
-|Observacions|Els requerim<br>assignada al|ents específics<br>lloc de treball|s'inclouen dins|la puntuació|
-||**Forma**|**de provisió d**|**el lloc**||
-|X<br>Concurs||Lliu|re Designació||
+Codi lloc
 
+Dotació ) 6
 
-**Ajuntament de L'Arboç**
+Funcions principals del lloc
+
+Realitza les funcions per a les que l'habilita la seva titulació, entre d'altres: programar,
+desenvolupar i avaluar els processos educatius i d'atenció als infants, portar a terme
+tasques docents als alumnes a la Llar d'Infants del municipi, elaborar, executar i avaluar
+els projectes que s'estableixin en el pla general de funcionament del centre, prepara,
+programa, porta a terme i avalua les diferents activitats, elabora informes, treballa hàbits
+d'higiene, alimentaris, de relació, valors i coneixements amb els infants, supervisa l'hora
+de menjador tot ajudant els nens i nenes a l'hora de menjar, és responsable de vetllar
+pel benestar i per la higene dels infants, pel manteniment de l'ordre a les aules, i
+d'ordenar els materials, realitza tasques de tutoria, atén i informa els pares dels
+alumnes, així com aquelles altres tasques de caràcter similar que li siguin assignades
+
+pels seus superiors.
+
+Requeriments específics del lloc
+
+Grup classificació Escala Subescala J Classe Naturalesa
+
+C1 Laboral
+
+— — Títol de tècnic superior en educació infantil o titulació
+Formació específica equivalent.
+— dfCarnet de manipulació d'aliments.
+
+Requeriments — — Jornada partida.
+específics — Temps parcial.
+Observacions Els requeriments específics s'inclouen dins la puntuació
+
+assignada al lloc de treball
+
+Forma de provisió del lloc
+
+X l Concurs l 1 Lliure Designació
+
+Ajuntament de L'Arboç
+
+BOPT Butlletí Oficial de la Província de Tarragona 1. Data 24-9-2025 l CVE 2025-08177 l Pàg. 44-48 l https://dipta.cat/bopt LE Diputació Tarragona
 
 <!-- pàgina 45 -->
 
@@ -937,31 +1132,48 @@ Realitza les funcions establertes per a aquest lloc en la legislació de funcion
 
 <!-- pàgina 48 -->
 
-||**CLASSIFICACIÓ DE LLOCS DE TREBALL**|
-|---|---|
-||**Identificació del lloc**|
-|Denominació|**VIGILANT MUNICIPAL**|
-|Codi lloc||
-|Dotació|1|
-||**Funcions principals del lloc**|
-|Assumeix les fu|ncions de vigilància, obertura i tancament d’edificis municipals; de|
-|vigilància de les|zones blaves i la recollida de la recaptació dels parquímetres;|
-|inspecciona, dete|cta, controla i informa de les activitats desenvolupades en la via|
-|pública; vigila el|compliment de les ordenances en matèria de civisme en els espais|
-|públics; així com|aquelles altres tasques de caràcter similar que li siguin assignades|
-|pels seus superio|rs.|
+Ajuntament de l'Arboç
 
+Identificació del lloc
 
-||**Requeri**|**ments específic**|**s del lloc**||
-|---|---|---|---|---|
-|Grup classificació|Escala|Subescala|Classe|Naturalesa|
-|Agrupacions<br>Professionals a que<br>fa referència la<br>disposició addicional<br>setena (TREBEP).||||Funcionarial|
-|Formació específica|||||
-|Requeriments<br>específics| <br>Jorn<br> <br>Jorn<br> <br>Supo|ada ampliada<br>ada partida.<br>sa treballar en d|issabtes.||
-|Observacions|Els requeri<br>s'inclouen d|ments específics<br>ins la puntuació|, excepte el de<br>assignada al llo|Jornada Ampliada,<br>c de treball|
-||**Form**|**a de provisió de**|**l lloc**||
-|X<br>Concurs||Lliu|re Designació||
+Denominació 1 VIGILANT MUNICIPAL
 
+Codi lloc
 
-**Ajuntament de L'Arboç**
+Dotació J 1
+
+Funcions principals del lloc
+
+Assumeix les funcions de vigilància, obertura i tancament d'edificis municipals, de
+vigilància de les zones blaves i la recollida de la recaptació dels parquímetres,
+inspecciona, detecta, controla i informa de les activitats desenvolupades en la via
+pública, vigila el compliment de les ordenances en matèria de civisme en els espais
+públics, així com aquelles altres tasques de caràcter similar que li siguin assignades
+
+pels seus superiors.
+
+Requeriments específics del lloc
+
+Grup classificació Escala Subescala Classe Naturalesa
+
+Agrupacions
+Professionals a que
+fa referència la Funcionarial
+disposició addicional
+setena (TREBEP).
+
+Formació específica
+
+— Jornada ampliada
+
+operen — Jornada partida.
+— Suposa treballar en dissabtes.
+Observacions Els requeriments específics, excepte el de Jornada Ampliada,
+s'inclouen dins la puntuació assignada al lloc de treball
+Forma de provisió del lloc
+X I Concurs I I Lliure Designació
+
+Ajuntament de L'Arboç
+
+BOPT Butlletí Oficial de la Província de Tarragona I. Data 24-9-2025 1 CVE 2025-08177 1 Pàg. 48-48 1 https://dipta.cat/bopt LE Diputació Tarragona
 

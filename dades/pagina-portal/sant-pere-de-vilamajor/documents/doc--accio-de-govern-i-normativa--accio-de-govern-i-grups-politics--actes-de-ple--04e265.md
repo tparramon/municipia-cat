@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2019/da0e2eb5-70bd-4ce2-8eb7-e3ef
 data: "2019-06-27"
 pdf: "https://media.seu-e.cat/acteca/823460009/2019/da0e2eb5-70bd-4ce2-8eb7-e3efb132b699/ACTA%20DEL%20PLE%202019-0009%20[27062019].pdf"
 pagines: 12
-paraules: 5495
-extraccio: "text-natiu"
+paraules: 5537
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -53,90 +53,78 @@ motor: "6"
 
 <!-- pàgina 2 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-Una vegada verificada pel Secretari la constitució vàlida de l’òrgan, el President obre la sessió, procedint a la deliberació sobre els assumptes inclosos en l’ordre del dia 
+Una vegada verificada pel Secretari la constitució vàlida de l'òrgan, el President obre la sessió,
+procedint a la deliberació sobre els assumptes inclosos en l'ordre del dia
 
-|**A) PART RESOLUTIVA**|
-|---|
+A) PART RESOLUTIVA
 
+Expedient 1390/2019. Aprovació nomenament de representants a òrgans col'legiats i
+entitats
 
-|**Expedient 1390/2019. Aprovació nomenament de representants a òrgans col·legiats i**<br>**entitats**|
-|---|
+Favorable Tipus de votació: Nominal
+A favor: 7, En contra: 0, Abstencions: 4, Absents: O
 
+A favor ANTONIO MARIA CARBONELL BRUFAU
+CARLA BLASCO ELVIRA
+DOLORES LOPEZ AVALOS
+JOAN GARCIA MEDRANO
+MIQUEL ANGEL VILLAMUERA GONZALEZ
+PAMELA ISUS SAURI
+RAQUEL SALCEDO RAMOS
 
-|**Favorable**|**Tipus de votació**<br>A favor: 7, En con|**:**Nominal<br>tra: 0, Abstencions: 4, Absents: 0|
-|---|---|---|
-||A favor|ANTONIO MARIA CARBONELL BRUFAU<br>CARLA BLASCO ELVIRA<br>DOLORES LOPEZ AVALOS<br>JOAN GARCIA MEDRANO<br>MIQUEL ANGEL VILLAMUERA GONZALEZ<br>PAMELA ISUS SAURI<br>RAQUEL SALCEDO RAMOS|
-||En contra|---|
-||Abstencions|DAVID IBAÑEZ SILES<br>EMILIO DOMINGUEZ NUÑO<br>MIGUEL PEREZ GONZALEZ<br>PAU JANE JANE|
-||Absents|---|
+En contra a
 
+Abstencions DAVID IBANEZ SILES
+EMILIO DOMINGUEZ NUNO
+MIGUEL PEREZ GONZALEZ
+PAU JANE JANE
 
-|Vist el què estableix l’article 38 c) del Decret 2568/1986, de 28 de novembre, pel que s’aprova|
-|---|
-|el Reglament d’organització, funcionament i règim jurídic de les entitats locals és procedent<br>nomenar els representants de l’Ajuntament de Sant Pere de Vilamajor en òrgans col·legiats,<br>que siguin de la competència del Ple i d’’acord amb la normativa reguladora i/o estatuts de<br>cada un dels òrgans col·legiats o entitats.|
+Absents a
 
+Vist el què estableix l'article 38 c) del Decret 2568/1986, de 28 de novembre, pel que s'aprova
+el Reglament d'organització, funcionament i règim jurídic de les entitats locals és procedent
+nomenar els representants de l'Ajuntament de Sant Pere de Vilamajor en òrgans col-legiats,
+que siguin de la competència del Ple i d'acord amb la normativa reguladora i/o estatuts de
+cada un dels òrgans col-legiats o entitats.
 
-|El Ple municipal adopta el següent acord:|
-|---|
+El Ple municipal adopta el seguent acord:
 
+Primer.- Nomenar els representats de l'Ajuntament de Sant Pere de Vilamajor als seguents
+òrgans col:legiats i entitats:
 
-|Primer.- Nomenar els representats de l’Ajuntament de Sant Pere de Vilamajor als següents|
-|---|
-|òrgans col·legiats i entitats:|
+in Agrupació de Defensa Forestal de Sant Pere de Vilamajor: Miquel Angel Villamuera
 
+im Consell Coordinador del Parc Natural del Montseny: Antoni Carbonell Brufau
 
-| Agrupació de Defensa Forestal de Sant Pere de Vilamajor: Miquel Angel Villamuera|
-|---|
+i Consorci per la Defensa de la Conca del Riu Besòs: Miquel Angel Villamuera
 
+i Consorci per la Gestió de Residus: Miquel Angel Villamuera
 
-| Consell Coordinador del Parc Natural del Montseny: Antoni Carbonell Brufau|
-|---|
+im Consell Comarcal: Pamela Isús Saurí
 
+ii Consells Escolars: Raquel Salcedo Ramos
 
-| Consorci per la Defensa de la Conca del Riu Besòs: Miquel Angel Villamuera|
-|---|
+iu Centre d'Estudis Local: Dolores López Avalos
 
+im Consell de Poble: Antoni Carbonell Brufau
 
-| Consorci per la Gestió de Residus: Miquel Angel Villamuera|
-|---|
+i Associacions i fundacions de caràcter benèfic i social que col-labora l'Ajuntament: Dolores
+López Àvalos
 
+i Fundació Acció Baix Montseny: Raquel Salcedo Ramos
 
-| Consell Comarcal: Pamela Isús Saurí|
-|---|
+i Comissió delimitació de termes: Miquel Angel Villamuera
 
+ii Xarxa de ciutats i pobles cap a la sostenibilitat: Miquel Angel Villamuera
 
-| Consells Escolars: Raquel Salcedo Ramos|
-|---|
+Segon.- Trametre certificació del nomenament a cada un dels òrgans col-legiats o entitat.
 
+LL En
 
-| Centre d’Estudis Local: Dolores López Ávalos|
-|---|
-
-
-| Consell de Poble: Antoni Carbonell Brufau|
-|---|
-
-
-| Associacions i fundacions de caràcter benèfic i social que col·labora l’Ajuntament: Dolores<br>López Ávalos|
-|---|
-
-
-| Fundació Acció Baix Montseny: Raquel Salcedo Ramos|
-|---|
-
-
-| Comissió delimitació de termes: Miquel Angel Villamuera|
-|---|
-
-
-| Xarxa de ciutats i pobles cap a la sostenibilitat: Miquel Angel Villamuera|
-|---|
-
-
-|Segon.- Trametre certificació del nomenament a cada un dels òrgans col·legiats o entitat.|
-|---|
+Codi Validació: 6XQ4FXER3L2X2DEQMESLDR/ TVV / Verificació: http://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 2 de 12
 
 <!-- pàgina 3 -->
 
@@ -673,34 +661,29 @@ En ús de les atribucions que em confereix l’article 21.2 de la Llei 7/1985, d
 
 <!-- pàgina 12 -->
 
-# **Ajuntament de Sant Pere de Vilamajor** 
+Ajuntament de Sant Pere de Vilamajor
 
-| Segon Tinent d’Alcalde:<br>JOAN GARCIA MEDRANO|
-|---|
+i Segon Tinent d'Alcalde: JOAN GARCIA MEDRANO
 
+ii Tercer Tinent d'Alcalde: RAQUEL SALCEDO RAMOS
 
-| Tercer Tinent d’Alcalde:<br>RAQUEL SALCEDO RAMOS|
-|---|
+Segon.- Publicar aquest acord al Butlletí Oficial de la Província de Barcelona així com al tauler
+d'anuncis de la Corporació.
 
+Tercer.- Notificar aquest acord als interessats,
 
-|**Segon.-**Publicar aquest acord al Butlletí Oficial de la Província de Barcelona així com al tauler<br>d’anuncis de la Corporació.|
-|---|
-|**Tercer.-**Notificar aquest acord als interessats,|
-|**Quart.-**Donar compte de la present resolució al Ple en la propera sessió que es celebri|
+Quart.- Donar compte de la present resolució al Ple en la propera sessió que es celebri
 
+El debat relatiu a aquest punt es troba enregistrat a la videoacta.
 
-|**_El debat relatiu a aquest punt es troba enregistrat a la videoacta._**|
-|---|
+C) PRECS I PREGUNTES
 
+El debat relatiu a aquest punt es troba enregistrat a la videoacta.
 
-|**C) PRECS I PREGUNTES**|
-|---|
+DOCUMENT SIGNAT ELECTRÒNICAMENT
 
+LL En
 
-|**_El debat relatiu a aquest punt es troba enregistrat a la videoacta._**|
-|---|
-
-
-|**DOCUMENT SIGNAT ELECTRÒNICAMENT**|
-|---|
+Codi Validació: 6XQ4FXER3L2X2DEQMESLDR/ TVV / Verificació: http://vilamajor.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 12 de 12
 

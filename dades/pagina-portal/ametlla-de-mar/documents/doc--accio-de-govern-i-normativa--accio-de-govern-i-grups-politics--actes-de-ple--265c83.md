@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301360009/2022/d2cf44ca-fbf7-458c-a5f3-329
 data: "2022"
 pdf: "https://media.seu-e.cat/acteca/4301360009/2022/d2cf44ca-fbf7-458c-a5f3-329ec2d60e45/ACTA%20DEL%20PLE%202022-0005%20[Acta%20Ple%20n%fam.5-2022%20de%20data%2028_07_2022].pdf"
 pagines: 151
-paraules: 47439
-extraccio: "text-natiu"
+paraules: 47778
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -2179,155 +2179,115 @@ Algunes de les activitats preferents són:
 
 <!-- pàgina 75 -->
 
-**Ajuntament de l'Ametlla de Mar** 
+F: È
 
+Ajuntament de l'Ametlla de Mar
 
-- Activitats d'assessorament i d'atenció social a les persones. 
+e — Activitats d'assessorament i d'atenció social a les persones.
+e — Activitats d'assistència i suport tècnic a serveis d'interès públic.
 
-- Activitats d'assistència i suport tècnic a serveis d'interès públic. 
+e — Activitats científiques i relacionades amb la implantació de noves tecnologies.
 
-- Activitats científiques i relacionades amb la implantació de noves tecnologies. 
+Balanç treball
+Aquest 2020 a la borsa de treball de l'Ajuntament de l'Ametlla de Mar, ubicada al
+Telecentre, hi ha hagut un total de 306 ofertes. S'han inscrit 190 persones noves
+com a demandants de feina i s'han renovat 335 demandes.
+El sector de l'hostaleria i turisme és el més demandat en un total de 202 ofertes:
 
-#### **Balanç treball** 
+95 CAMBRER
 
-Aquest 2020 a la borsa de treball de l’Ajuntament de l’Ametlla de Mar, ubicada al Telecentre, hi ha hagut un total de 306 ofertes.  S’han inscrit 190 persones noves com a demandants de feina i s’han renovat 335 demandes. 
+37 RENTAPLATS I PERSONAL DE NETEJA
 
-El sector de l’hostaleria i turisme és el més demandat en un total de 202 ofertes: 
+35 AJUDANT DE CUINA
 
- 
+19 CUINER
 
- 
+7 RECEPCIONISTA
 
-   - 95 CAMBRER 
+7 PERSONAL DE PROTOCOL
 
-   - 37 RENTAPLATS I PERSONAL DE NETEJA 
+8 MONITORS
 
-- 35 AJUDANT DE CUINA 
+4 SOCORRISTES
 
-- 19 CUINER 
+En segon lloc trobem el sector del comerç:
+18 DEPENDENTSITES I ATENCIÓ AL PÚBLIC
+12 CAIXER-REPOSTADOR
+4 COMERCIAL
+2 PERRUQUER/ESTETICISTA
 
-- 
+Seguretat:
+5 VIGILANT/CONSERGE
 
- 
+Logística i transport:
+9 XOFER/TAXISTA
+3 OPERARI
+2 CARRETONER
 
-   - 7 RECEPCIONISTA 
+Construcció i manteniment:
+6 FONTANER-ELECTRICISTA
 
-   - 7 PERSONAL DE PROTOCOL 
+Ajuntament de l'Ametlla de Mar
+Sant Joan n' 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
 
-- 8 MONITORS 
+BALL AAAEXRACALLÓAELÓEAALLAM RETA DES EEES re
 
-- 4 SOCORRISTES 
+Codi Validació: 79FPXZQQY MMH9L6GD4Y5A36AQ J Verificació: https://ametllamar.eadministracio.cat/
 
-En segon lloc trobem el sector del comerç: 
-
-   - 18 DEPENDENTS/TES I ATENCIÓ AL PÚBLIC 
-
-- 
-
-   - 12 CAIXER-REPOSTADOR 
-
-- 
-
-- 4 COMERCIAL 
-
- 
-
-- 2 PERRUQUER/ESTETICISTA 
-
-#### Seguretat: 
-
-- 5 VIGILANT/CONSERGE 
-
-Logística i transport: 
-
-- 9 XOFER/TAXISTA 
-
-   - 3 OPERARI 
-
-- 
-
-   - 2 CARRETONER 
-
-- 
-
-#### Construcció i manteniment: 
-
-- 6 FONTANER-ELECTRICISTA 
-
- 
-
-
-**Ajuntament de l'Ametlla de Mar** Sant Joan nº 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 75 de 151
 
 <!-- pàgina 76 -->
 
- 
+F: È
 
- 
+Ajuntament de l'Ametlla de Mar
 
+2 INSTAL.LADOR FIBRA ÒPTICA
+5 PEO DE LA CONSTRUCCIÓ
 
-## **Ajuntament de l'Ametlla de Mar** 
+2 SERRALLER
 
-- 
+1 MECÀNIC
 
-- 
+1 JARDINER
 
-- 
+3 MANTENIMENT GENERAL
 
-- 
+Sanitat i Geriatria:
+1 AUXILIAR CLÍNICA
+2 AUXILIAR DE GERIATRIA
+5 CUIDADORS DE GENT GRAN
 
-- 
+Educació i Comunicació:
+3 DOCENTS
+1 COMMUNITY MANAGER
+1 EDUCADOR SOCIAL
 
-   - 2 INSTAL.LADOR FIBRA ÒPTICA 
+Administració i finances:
+10 ADMINISTRATIUS/COMPTABLES
+1 ENGINYER
+1 DELINIANT
 
-   - 5 PEO DE LA CONSTRUCCIÓ 
+S'ha de dir, que el 9506 de les ofertes que entren a la Borsa de treball del Telecentre
+són cobertes per demandants de la mateixa borsa, homes i dones a partir de 16
+anys.
 
-   - 2 SERRALLER 
+Normalment les ofertes solen ser de caràcter local, i es cobreixen amb demandants
+de la borsa de treball que també solen ser de l'Ametlla de Mar. Les empreses
+demanen referències i currículums a les tècnics de Treball i Formació. Tot això fa
+que el procés sigui més proper i es pugui conèixer amb més precisió quines són les
+característiques específiques que busca l'ofertant i puguem relacionar-los amb els
 
-   - 1 MECÀNIC 
+demandants que tinguin els requisits més adients.
 
-   - 1 JARDINER 
+Ajuntament de l'Ametlla de Mar
+Sant Joan n' 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
 
-- 3 MANTENIMENT GENERAL 
+BALL AAAEXRACALLÓAELÓEAALLAM RETA DES EEES re
 
-#### Sanitat i Geriatria: 
+Codi Validació: 79FPXZQQY MMH9L6GDA4Y5A36AQ J Verificació: https://ametllamar.eadministracio.cat/
 
- 
-
-- 
-
-   - 1 AUXILIAR CLÍNICA 
-
-   - 2 AUXILIAR DE GERIATRIA 
-
-- 5 CUIDADORS DE GENT GRAN 
-
-#### Educació i Comunicació: 
-
-- 
-
-   - 3 DOCENTS 
-
-   - 1 COMMUNITY MANAGER 
-
-- 1 EDUCADOR SOCIAL 
-
-#### Administració i finances: 
-
- 
-
-   - 10 ADMINISTRATIUS/COMPTABLES 
-
-   - 1 ENGINYER 
-
-- 1 DELINIANT 
-
-S’ha de dir, que el 95% de les ofertes que entren a la Borsa de treball del Telecentre són cobertes per demandants de la mateixa borsa, homes i dones a partir de 16 anys. 
-
-Normalment les ofertes solen ser de caràcter local, i es cobreixen amb demandants de la borsa de treball que també solen ser de l’Ametlla de Mar. Les empreses demanen referències i currículums a les tècnics de Treball i Formació. Tot això fa que el procés sigui més proper i es pugui conèixer amb més precisió quines són les característiques específiques que busca l’ofertant i puguem relacionar-los amb els demandants que tinguin els requisits més adients. 
-
-
-**Ajuntament de l'Ametlla de Mar** Sant Joan nº 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 76 de 151
 
 <!-- pàgina 77 -->
 
@@ -2449,39 +2409,63 @@ Durant el 2020 s’han impartit al Telecentre els següents cursos:
 
 <!-- pàgina 79 -->
 
-## **Ajuntament de l'Ametlla de Mar** 
+F: È
 
-- Recerca de treball mitjançant el teu mòbil 
+Ajuntament de l'Ametlla de Mar
 
-- Informàtica, tràmits per internet i correu electrònic 
+u Recerca de treball mitjançant el teu mòbil
 
-#### **<u>1.2. Interinstitucional</u>** 
+u Informàtica, tràmits per internet i correu electrònic
 
-Aquest nivell ha de reflectir les actuacions i els programes desenvolupats per administracions diferents de la nostra i que estan destinats als joves del nostre territori i que són els que es detallen a continuació: 
+1.2. Interinstitucional
 
-**Des del Consell Comarcal:** 
+Aquest nivell ha de reflectir les actuacions i els programes desenvolupats per
+administracions diferents de la nostra i que estan destinats als joves del nostre
+territori i que són els que es detallen a continuació:
 
-El servei comarcal de joventut va ser creat amb la finalitat de desenvolupar les polítiques de joventut a la nostra comarca i oferir als joves del nostre territori els recursos necessaris per al desenvolupament del seu propi projecte de vida. 
+Des del Consell Comarcal:
 
-Actualment, aquest servei comarcal està integrat pel Servei Comarcal de Joventut i l’Oficina Jove del Baix Ebre www.oficinajove.cat/baixebre els quals persegueixen uns objectius estratègics: 
+El servei comarcal de joventut va ser creat amb la finalitat de desenvolupar les
+polítiques de joventut a la nostra comarca i oferir als joves del nostre territori els
+recursos necessaris per al desenvolupament del seu propi projecte de vida.
+Actualment, aquest servei comarcal està integrat pel Servei Comarcal de Joventut i
+l'Oficina Jove del Baix Ebre vv. oficinajove.cat/baixebre els quals persegueixen uns
+objectius estratègics:
 
- Ampliar la incidència de les polítiques de joventut impulsades pels ajuntaments en la realitat dels joves de la comarca. 
+e Ampliar la incidència de les polítiques de joventut impulsades pels ajuntaments
+en la realitat dels joves de la comarca.
 
- Potenciar la coordinació entre els municipis de la comarca per aconseguir desenvolupar actuacions locals i supramunicipals de qualitat i econòmicament sostenibles. 
+e Potenciar la coordinació entre els municipis de la comarca per aconseguir
+desenvolupar actuacions locals i supramunicipals de qualitat i econòmicament sostenibles.
 
- Facilitar als municipis les eines necessàries per fomentar la participació juvenil i l’exercici de la plena ciutadania en el màxim àmbits que afecten a la vida del Jove. 
+e Facilitar als municipis les eines necessàries per fomentar la participació juvenil i
+l'exercici de la plena ciutadania en el màxim àmbits que afecten a la vida del Jove.
 
- Desenvolupar polítiques adreçades a l’emancipació plena dels joves per poder desenvolupar el seu propi projecte de vida. 
+e Desenvolupar polítiques adreçades a l'emancipació plena dels joves per poder
+desenvolupar el seu propi projecte de vida.
 
- Donar compliment a la delegació de competències de la Generalitat de Catalunya en matèria de joventut. 
+e Donar compliment a la delegació de competències de la Generalitat de
 
-**Des de la Coordinació territorial de Joventut a les Terres de l’Ebre** es realitzen les següents accions: 
+Catalunya en matèria de joventut.
 
- es vetlla pel compliment de les disposicions relatives a les competències de la Direcció General de Joventut al territori en tots i cadascun dels seus àmbits. 
+Des de la Coordinació territorial de Joventut a les Terres de l'Ebre es realitzen
+les seguents accions:
 
- es realitza la coordinació de l'acció impulsada per mitjà dels consells comarcals i els ajuntaments del seu àmbit territorial. 
+e es vetlla pel compliment de les disposicions relatives a les competències de la
+Direcció General de Joventut al territori en tots i cadascun dels seus àmbits.
 
-**Ajuntament de l'Ametlla de Mar** Sant Joan nº 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+e es realitza la coordinació de l'acció impulsada per mitjà dels consells comarcals i
+
+els ajuntaments del seu àmbit territorial.
+
+Ajuntament de l'Ametlla de Mar
+Sant Joan n' 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+
+BALL AAAEXRACALLÓAELÓEAALLAM RETA DES EEES re
+
+Codi Validació: 79FPXZQQY MMH9L6GD4Y5A36AQ J Verificació: https://ametllamar.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 79 de 151
 
 <!-- pàgina 80 -->
 
@@ -3892,68 +3876,65 @@ Repte 1.  Aconseguir l’èxit en la trajectòria educativa de les persones jove
 
 <!-- pàgina 127 -->
 
-## **Ajuntament de l'Ametlla de Mar** 
+F: È
 
-`o` Objectiu general: Facilitar la formació als i les joves del municipi. 
+Ajuntament de l'Ametlla de Mar
 
- 
+o Objectiu general: Facilitar la formació als i les joves del municipi.
 
-Repte 2. Aconseguir l’èxit en la transició laboral de les persones joves 
+Repte 2. Aconseguir l'èxit en la transició laboral de les persones joves
 
-`o` Objectiu general: Facilitar l’accés al mon del treball als i a les joves. 
+o Objectiu general: Facilitar l'accés al mon del treball als i a les joves.
 
- 
+Repte 3. Aconseguir l'èxit en la transició domiciliar de les persones joves.
 
-Repte 3. Aconseguir l’èxit en la transició domiciliar de les persones joves. 
+o Objectiu general: Facilitar la transició domiciliar als i a les joves.
 
-`o` Objectiu general: Facilitar la transició domiciliar als i a les joves. 
+Repte 4. Promoure una vida saludable de les persones joves.
 
- 
+o Objectiu general: Fomentar conductes saludables entre els i les joves.
 
-Repte 4. Promoure una vida saludable de les persones joves. 
+Repte 5. Avançar cap a l'autonomia, el desenvolupament personal i la
+participació de la gent jove en allò col-lectiu.
 
-`o` Objectiu general: Fomentar conductes saludables entre els i les joves. 
+o Objectiu general: Fomentar la participació jove.
 
- 
+Repte 6. Universalitzar la cultura entre la població juvenil i amb objectius
+socialment cohesionadors.
 
-Repte 5. Avançar cap a l’autonomia, el desenvolupament personal i la 
+o Objectiu general: Potenciar les activitats culturals i d'oci juvenil al municipi.
 
-participació de la gent jove en allò col·lectiu. 
+Repte 7. Avançar cap a un nou model de país i de societat cohesionada,
+vertebrada territorialment, sostenible i innovadora en les formes d'organització col-lectiva.
 
-`o` Objectiu general: Fomentar la participació jove. 
+o Objectiu general: Fomentar la vinculació i la igualtat d'oportunitats als joves.
 
- 
+Aquests Reptes i objectius ens ajudaran a dissenyar les diferents accions/programes
+del Pla Local de Joventut.
 
-Repte 6. Universalitzar la cultura entre la població juvenil i amb objectius 
+Actuacions/Programes
+Programa 1: TREBALL I FORMACIÓ
 
-socialment cohesionadors. 
+e Borsa de treball
 
-`o` Objectiu general: Potenciar les activitats culturals i d’oci juvenil al municipi. 
+Objectiu general: Interrelacionar ofertants i demandants. Donar a conèixer els llocs
+de treball que les empreses necessiten cobrir i al mateix moment, oferir a les
+empreses, demandants de la borsa de treball amb el perfil que sol-liciten.
 
- 
+Objectiu específics:
 
-Repte 7. Avançar cap a un nou model de país i de societat cohesionada, 
+- Millorar les condicions de treball dels joves
 
-vertebrada territorialment, sostenible i innovadora en les formes d’organització col·lectiva. 
+Destinataris: Joves de 16 a 35 anys
 
-`o` Objectiu general: Fomentar la vinculació i la igualtat d’oportunitats als joves. 
+Ajuntament de l'Ametlla de Mar
+Sant Joan n' 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
 
-Aquests Reptes i objectius ens ajudaran a dissenyar les diferents accions/programes del Pla Local de Joventut. 
+BALL AAAEXRACALLÓAELÓEAALLAM RETA DES EEES re
 
-**Actuacions/Programes Programa 1:  TREBALL I FORMACIÓ** 
+Codi Validació: 79FPXZQQY MMH9L6GDA4Y5A36AQ J Verificació: https://ametllamar.eadministracio.cat/
 
-##### **<u>Borsa de treball</u>** 
-
- 
-
-**Objectiu general:** Interrelacionar ofertants i demandants. Donar a conèixer els llocs de treball que les empreses necessiten cobrir i al mateix moment, oferir a les empreses, demandants de la borsa de treball amb el perfil que sol·liciten. **Objectiu específics:** 
-
-- Millorar les condicions de treball dels joves 
-
-**Destinataris** : Joves de 16 a 35 anys 
-
-
-**Ajuntament de l'Ametlla de Mar** Sant Joan nº 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 127 de 151
 
 <!-- pàgina 128 -->
 
@@ -4968,7 +4949,85 @@ EXPOSICIÓ SOBRE LA PESCA DE L’ALMADRAVA
 
 <!-- pàgina 149 -->
 
-**Ajuntament de l'Ametlla de Mar**
+Ajuntament de l'Ametlla de Mar
+
+POLITIQUES DE JOVENTUT
+
+di
+
+FESTIVAL ESPORTIU PER LA
+MARATÓ TV3
+
+CAMPUS RARATE
+INETRNACIONAL
+
+D. ARROSSEJAT I PEIX
+BLANC
+
+. HDEUS ARROSSEJATS I PEIX
+BLAU
+
+FIRA ALTERNATIVA
+
+CONCURS "SUQUET
+CALERO"
+
+CATIFES DE CORPUS
+
+FESTA DEL MAR
+
+DIADA DE LA TONYINA
+
+RUTA TAPA MARINERA
+
+RUTA TAPA ROJA
+
+RUTA TAPA 'TOT S'HI VAL"
+
+JORNADA SLOVV FOOD EmO
+
+JORNADES DE LA GALERA
+
+JORNADES DE LA TONYINA
+
+JORNADES DELS FIDEUS
+
+JORNADES DEL PEIX DE
+LLOTJA
+
+CONCURS DE FOTOGRAFIA
+T.E.
+
+CONCURS APARADORS I
+FAÇANES
+
+FIRA DEL MAR
+
+MERCAT DE NADAL
+
+EXPOSICIÓ CUNCURS
+FOTOGRAFIA
+
+LLIURA MENT PREMI
+NARRATIVA
+
+EXPOSICIÓ PINTURA
+
+EXPOSICIÓ D'ESPÈCIES
+MARINES
+
+EXPOSICIÓ SOBRE LA PESCA L.— - ET ES LL l— Ad A L A A
+
+DE L'ALMADRAVA
+
+Ajuntament de I Ametlia de Mar
+Sant Joan n' 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+
+LUNA ENT ULECMCALLUAINI SET DES PLE ae
+
+Codi Validació: 79FPXZQQY MMH9L6GDA4Y5A36AQ J Verificació: https://ametllamar.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 149 de 151
 
 <!-- pàgina 150 -->
 
@@ -4980,20 +5039,27 @@ ACTA DEL PLE Número: 2022-0005   Data: 30/09/2022<br>Codi Validació: 79FPXZQQY
 
 <!-- pàgina 151 -->
 
-## **Ajuntament de l'Ametlla de Mar** 
+F' b
 
-#### **7. PRESSUPOST** 
+Ajuntament de l'Ametlla de Mar
 
-|<br>Joventut..........................................|.....................................36.393,86|
-|---|---|
-|<br>Festes.............................................|....................................291.543,95|
-|<br>Esports............................................|....................................622.219,22|
-|<br>Turisme...........................................|.....................................312.431,51|
-|<br>Educació.........................................|.....................................544.381,47|
-|<br>Cultura............................................|...................................1.107.076,42|
-|<br>Mediambient...................................|......................................138.600,00|
-|<br>Sanitat.............................................|......................................313.283,44|
+7. PRESSUPOST
 
+JOVENTUT............ouuauuueaaLanasaenaliuaaadaaaaaenaaiunaadaaraeenaianaaianaraenna 36.393,86
+FOStOS............e...uuauuuaaaLuaaimunaiiuaaiauniamnnarananiaeniaenaraniaeaiienna 291.543,95
+ESPOTÈS.............24..2422aa122naaaraananaianananiaannnriannriannnriannriann 622.219,22
+TUPISME.........uuauuoouuanaasvunaaaaaunaaiaamnnaiamnaiarannaniaiaanaiaiannaiiannaa 312.431,51
+(4010072 L01 A 544.381,47
+CUItUTA................uueu..uuaaassvunaaaaaanaaaiaaanaaiananaaiaanaiarianeniainnnana 1.107.076,42
+Mediambient.................eeo..oueaasaaunaaaaannaaaiananariieneniiaenaaianenea 138.600,00
+Sanitat.......................ueasss2uaaaaauaaaiianenaiiananariaaenariiannarinanenaranne 313.283,44
 
-**Ajuntament de l'Ametlla de Mar** Sant Joan nº 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+Ajuntament de l'Ametlla de Mar
+Sant Joan n' 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+
+BALL AAAEXRACALLÓAELÓEAALLAM RETA DES EEES re
+
+Codi Validació: 79FPXZQQY MMH9L6GDA4Y5A36AQ J Verificació: https://ametllamar.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 151 de 151
 

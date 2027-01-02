@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301360009/2023/3c0697a8-ac3d-44b5-9a70-f21
 data: "2023"
 pdf: "https://media.seu-e.cat/acteca/4301360009/2023/3c0697a8-ac3d-44b5-9a70-f21ee47d6e66/Acta%20Ple%2012_2023%20de%20data%2029_11_2023.pdf"
 pagines: 69
-paraules: 32523
-extraccio: "text-natiu"
+paraules: 32596
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -969,34 +969,103 @@ Durant la vigència del present conveni, les parts en podran acordar qualsevol m
 
 <!-- pàgina 43 -->
 
-## **Ajuntament de l'Ametlla de Mar** 
+F: È
 
-dubtes d’interpretació. Aquesta comissió tècnica tindrà un quatre membres, la meitat nomenats per l’Ajuntament i la meitat nomenats pel Consell. Es reunirà com a mínim un cop l’any, i en qualsevol ocasió en la qual hagi d’estudiar aspectes que siguin de la seva competència. En especial, si apareguessin discrepàncies entre les parts, la comissió tècnica serà cridada a emetre informe preceptiu i les parts es comprometen a tenir-lo en compte a l’hora de fixar la posició respectiva en la controvèrsia. 
+Ajuntament de l'Ametlla de Mar
 
-La reunió anual podrà concretar-se en una sessió conjunta del Consell d’Alcaldies del Baix Ebre 
+dubtes d'interpretació. Aquesta comissió tècnica tindrà un quatre membres, la meitat
+nomenats per l'Ajuntament i la meitat nomenats pel Consell. Es reunirà com a mínim
+un cop l'any, i en qualsevol ocasió en la qual hagi d'estudiar aspectes que siguin de la
+seva competència. En especial, si apareguessin discrepàncies entre les parts, la
+comissió tècnica serà cridada a emetre informe preceptiu i les parts es comprometen a
+tenir-lo en compte a l'hora de fixar la posició respectiva en la controvèrsia.
 
-4. Ajuntament i Consell Comarcal procuraran responsablement que llurs divergènciesno afectin la regularitat de prestació del servei ni perjudiquin els usuaris o a altres ajuntaments. En cap cas, basant-se en una divergència d’interpretació, una part pot considerar-se habilitada per incomplir o ajornar les seves obligacions. 
+La reunió anual podrà concretar-se en una sessió conjunta del Consell d'Alcaldies del
+Baix Ebre
 
-### **Seté. Causes i conseqüències de l’extinció del conveni** 
+4. Ajuntament i Consell Comarcal procuraran responsablement que llurs
+divergènciesno afectin la regularitat de prestació del servei ni perjudiquin els usuaris o
+a altres ajuntaments. En cap cas, basant-se en una divergència d'interpretació, una part
+pot considerar-se habilitada per incomplir o ajornar les seves obligacions.
 
-1. Poden ésser causes d’extinció del present conveni: 
+é, Causes i Uènci xtinció veni
+Seté. Causes i consequències de l'extinció del conven
 
- El finiment del termini de vigència inicial o de qualsevol de les pròrrogues, sempre que qualsevol de les parts hagués comunicat fefaentment amb una anticipació d’un any a la data de finiment la voluntat de no  prorrogar-ne  la  vigència, en coherència amb el que disposa el pacte segon.2 d’aquest conveni. 
+1. Poden ésser causes d'extinció del present conveni:
 
- L’aparició de circumstàncies sobrevingudes que justifiquin la impossibilitat quel’Administració delegatària exerceixi la competència delegada sense perjudicar l’exercici de les competències pròpies. 
+e El finiment del termini de vigència inicial o de qualsevol de les pròrrogues,
+sempre que qualsevol de les parts hagués comunicat fefaentment amb una anticipació
+d'un any a la data de finiment la voluntat de no prorrogar-ne la vigència, en
+coherència amb el que disposa el pacte segon.2 d'aquest conveni.
 
- L’obstrucció per part de l’Administració delegant a l’exercici de la competènciadelegada. 
+e L'aparició de circumstàncies sobrevingudes que justifiquin la impossibilitat
+quel' Administració delegatària exerceixi la competència delegada sense perjudicar
+l'exercici de les competències pròpies.
 
- La revocació de la delegació per part de l’Administració delegant, sempre que existeixi causa justificada, i prèvia compensació al Consell Comarcal. 
+e L'obstrucció per part de l'Administració delegant a l'exercici de la
+competènciadelegada.
 
- L’incompliment greu de les obligacions fixades en el present conveni per les parts que el subscriuen. 
+e La revocació de la delegació per part de l'Administració delegant, sempre que
+existeixi causa justificada, i prèvia compensació al Consell Comarcal.
 
-2. No obstant allò assenyalat en els paràgrafs anteriors, en el moment de l’extinció del conveni, les parts, a proposta justificada de la Comissió tècnica de seguiment, podran acordar la continuïtat d’una o més d’una actuació en curs, establint un termini improrrogable per a l’execució, i establint els termes en els quals s’hagi d’efectuar la liquidació econòmica en favor de la part que assumeixi aquesta execució. 
+e L'incompliment greu de les obligacions fixades en el present conveni per les
+parts que el subscriuen.
 
-3. A la finalització del conveni els actius construïts pel Consell Comarcal en base a la delegació de competències municipals, una vegada extingides, mantindran la vinculació al sistema de sanejament al que exclusivament o majoritària donen servei. Per tant, si la gestió del sanejament i depuració d’aigües municipal passa a ser assumida per l’Ajuntament, caldrà considerar si els béns són d’estricta utilitat del 
+2. No obstant allò assenyalat en els paràgrafs anteriors, en el moment de l'extinció
+del conveni, les parts, a proposta justificada de la Comissió tècnica de seguiment,
+podran acordar la continuitat d'una o més d'una actuació en curs, establint un termini
+improrrogable per a l'execució, i establint els termes en els quals s'hagi d'efectuar la
+liquidació econòmica en favor de la part que assumeixi aquesta execució.
 
+3. A la finalització del conveni els actius construits pel Consell Comarcal en base a la
+delegació de competències municipals, una vegada extingides, mantindran la
+vinculació al sistema de sanejament al que exclusivament o majoritària donen servei.
+Per tant, si la gestió del sanejament i depuració d'aigiúes municipal passa a ser
+assumida per l'Ajuntament, caldrà considerar si els béns són d'estricta utilitat del
 
-**Ajuntament de l'Ametlla de Mar** Sant Joan nº 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+Ajuntament de l'Ametlla de Mar
+Sant Joan n' 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+
+Número: 2023-0013 Data: 15/02/2024
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 43 de 69
+
+hd
+N
+i
+xx
+8)
+n
+i
+x—
+al
+to
+o
+Isel
+X
+S
+6)
+he
+-x
+-
+LL
+0)
+E3
+z
+o
+o
+5)
+io
+I
+o
+S
+bel
+el
+6)
+
+Verificació: https://ametllamar.eadministracio.cat/
 
 <!-- pàgina 44 -->
 

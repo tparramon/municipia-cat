@@ -9,10 +9,116 @@ url: "https://media.seu-e.cat/acteca/4301360009/2026/a2ed2132-2f78-4a8b-8f3a-d28
 data: "2026"
 pdf: "https://media.seu-e.cat/acteca/4301360009/2026/a2ed2132-2f78-4a8b-8f3a-d28f3fd035bb/Acta%20Ple%202_2026%20de%20data%2030_03_2026.pdf"
 pagines: 26
-paraules: 11915
-extraccio: "text-natiu"
+paraules: 12133
+extraccio: "mixt"
 motor: "6"
 ---
+<!-- pàgina 1 -->
+
+EF: È
+
+Ajuntament de l'Ametlla de Mar
+
+HASH: f4ee 124b80592923b800fa6C9b97e249
+
+María Àngel Benedicto Esclarín (1 de 2)
+
+Secretària General
+Data Signatura: 29/05/2026
+
+ss
+
+HASH: 120b2dfa 1f37e5b6a 1e3929226628fe0
+
+JORDI GASENI BLANCH (2 de 2)
+
+Alcalde
+Data Signatura: 29/05/2026
+
+vs
+
+Expedient núm.:
+
+PLE/2026/2
+
+ACTA
+
+Òrgan col-legiat:
+
+PLE
+
+DADES DE CELEBRACIÓ DE LA SESSIÓ
+
+Tipus de convocatòria Ordinària
+
+Data 30 de març de 2026
+
+Durada Des de les 09:30 fins a les 10:27 hores
+Lloc Sala de Juntes
+
+Presidida per Eva del Amo Galarzo
+
+Secretària María Àngel Benedicto Esclarín
+
+ASSISTÈNCIA A LA SESSIÓ
+
+DNI
+47861519Z
+47628498Y
+47820834Q
+39650347A
+52604135F
+40924241 L
+40934639R
+40932435YV
+40935102R
+52600542 VV
+
+Nom i Cognoms
+
+Albert Borràs Pérez
+
+Amadeu Comes Cafiagueral
+
+Ana María Aragon Mora
+
+Antoni Espuny Gaseni
+
+Eva del Amo Galarzo
+
+Javier Ambrosio de la Fuente Brull
+Joan Manuel Tello Fernàndez
+Joana Brull Bardí
+
+Jordi Gaseni Blanch
+
+Jordi Martí Bladé
+
+Assisteix
+SÍ
+SÍ
+SÍ
+SÍ
+SÍ
+SÍ
+SÍ
+SÍ
+SÍ
+SÍ
+
+Ajuntament de l'Ametlla de Mar
+
+Sant Joan n' 55, L'Ametlla de Mar. 43860 (Tarragona). Tel. 977456000. Fax: 977456838
+
+Número: 2026-0002 Data: 29/05/2026
+
+ACTA DEL PLE
+
+Codi Validació: 53TGH9JVVAXC6SP2NJ44YL26FA
+
+Verificació: https://ametllamar.eadministracio.cat/
+sl. Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 1 de 285
+
 <!-- pàgina 2 -->
 
 # **Ajuntament de l'Ametlla de Mar** 
