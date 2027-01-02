@@ -1,0 +1,282 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--91aacb"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
+municipi: "08114"
+titol: "BASES SUBVENCIONES FOMENTO OCUPACION 2015-CONTRATACION PERSONAS DESOCUPADAS"
+url: "https://martorell.eadministracio.cat/preview-document/646714a9-fc36-4ee1-b2c1-5a4bd792c921"
+pdf: "https://martorell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJv554ZMoT2Uwfxw4OzeSUGV0AnsafJmZiSeGns2pyPI_Zx-cRbqKyaR7i6mPaNBC7GxBcahb6P1Bdm4H3A-xDMxfRyXUMVX2RY_sWbW61SU_RkdifHZVfO7uaLObq_uQ0C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 9
+paraules: 3058
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+BASES REGULADORAS DE LAS SUBVENCIONES PARA EL FOMENTO DE LA OCUPACIÓN EN EL MUNICIPIO DE MARTORELL, AÑO 2015 (PUBLICADAS EN EL BOLETÍN OFICIAL DE LA PROVINCIA DE BARCELONA DE FECHA 24 DE ABRIL DE 2015) 
+
+# 1. Objeto. 
+
+El objeto de estas bases es regular la concesión de subvenciones para la contratación laboral de personas desocupadas residentes en el municipio de Martorell. 
+
+# 2. Procedimiento. 
+
+El procedimiento de otorgamiento de estas subvenciones es el de simple concurrencia. 
+
+3. Cuantía y crédito presupuestario. 
+
+El importe total máximo destinado a las subvenciones convocadas es de 75.000,00 euros, que se imputarán a la aplicación presupuestaria 3022-24100-47000 del estado de gastos del presupuesto municipal del ejercicio 2015. Además de este importe máximo, se podrá fijar una cuantía adicional sin necesidad de nueva convocatoria si se incrementa el crédito presupuestario mediante la correspondiente modificación presupuestaria. 
+
+# 4. Limitación máxima de subvenciones por beneficiario. 
+
+No hay limitación máxima de subvenciones por beneficiario. 
+
+5. Compatibilidad con otras subvenciones y ayudas. 
+
+- 5.1. Las subvenciones que se concedan en aplicación de estas bases son compatibles con la obtención de otras subvenciones, ayudas, ingresos o recursos, públicos o privados, que financien las mismas actuaciones. 
+
+- 5.2. El importe de las subvenciones obtenidas en aplicación de estas bases en ningún caso podrá ser de tal cuantía que, aisladamente o en concurrencia con otras subvenciones, ayudas, ingresos o recursos, públicos o privados, supere el coste de la actuación subvencionada. 
+
+6. Beneficiarios 
+
+Pueden ser beneficiarios de estas subvenciones: 
+
+. Las empresas legalmente constituidas e inscritas en el registro correspondiente, con una plantilla no superior a 150 personas trabajadoras. 
+
+. Las personas físicas que ejercen actividades empresariales o profesionales. 
+
+- . Las entidades sin ánimo de lucro. 
+
+. Las empresas de inserción y centros de trabajo con el objeto social de inserción sociolaboral de personas en situación o en riesgo de exclusión. 
+
+Página **1** de **9**
+
+<!-- pàgina 2 -->
+
+# 7. Requisitos y obligaciones de los beneficiarios. 
+
+- 7.1. Para ser beneficiario de estas subvenciones se ha de tener domicilio social en el municipio de Martorell con anterioridad al 1 de enero de 2015. 
+
+- 7.2. No pueden ser beneficiarios de estas subvenciones las empresas, los profesionales y empresarios individuales, las entidades sin ánimo de lucro y las empresas de inserción y los centros de trabajo que hayan efectuado despidos improcedentes con posterioridad a la fecha de publicación de estas bases, o que estén inmersos en un expediente de regulación de ocupación de cualquier tipo dentro de los seis meses anteriores a la fecha de publicación de estas bases. 
+
+- 7.3. Los beneficiarios deben acreditar: 
+
+   - . No ser dependientes ni estar societariamente vinculados a administraciones, entes u organismos públicos. 
+
+. Estar al corriente de las obligaciones tributarias y con la Seguridad Social. 
+
+. No tener deudas en periodo ejecutivo con el Ajuntament de Martorell. 
+
+   - . No tener deudas pendientes por reintegro de subvenciones con el Ajuntament de Martorell en periodo ejecutivo. 
+
+- 7.4. Los beneficiarios deben haber obtenido las autorizaciones, las licencias o los permisos necesarios para ejercer la correspondiente actividad o, si procede, haber efectuado la preceptiva comunicación o declaración responsable al Ajuntament de Martorell. 
+
+- 7.5. El beneficiario de la subvención no puede, en ningún caso, ceder a otras empresas el personal para la contratación del cual haya obtenido la subvención regulada en estas bases. 
+
+- 7.6. El beneficiario no puede desarrollar ninguna actividad ilícita, ni que suponga discriminación, atente contra la dignidad e igualdad de las personas, fomente la violencia o vaya contra los derechos humanos, ni llevar a cabo acciones que puedan herir la sensibilidad de las personas y/o las empresas. 
+
+- 7.7. La acreditación del cumplimiento de los requisitos para tener la condición de beneficiario de la subvención se realizará por los siguientes medios: 
+
+. El cumplimiento de las obligaciones tributarias y con la Seguridad Social se acreditará mediante presentación por el solicitante ante el órgano concedente de la subvención de las certificaciones expedidas por la Agencia de Administración Tributaria y por la Tesorería General de la Seguridad Social.
+
+<!-- pàgina 3 -->
+
+. La acreditación del cumplimiento de las obligaciones por reintegro de subvenciones y de no incurrir en ninguna de las causas prohibitivas para ser beneficiario se realizará mediante declaración responsable del beneficiario. 
+
+# 8. Requisitos de las personas desocupadas a contratar: 
+
+- 8.1. Se entiende por situación legal de desocupación la definida en el artículo 208 del Texto refundido de la Ley General de la Seguridad Social. 
+
+- 8.2. Las personas desocupadas a contratar deben estar empadronadas en el municipio de Martorell con una antigüedad de al menos un año respecto a la fecha de la publicación de estas bases. 
+
+- 8.3. Las personas desocupadas a contratar han de estar inscritas como solicitantes de trabajo en el servicio local de ocupación municipal y en la oficina de trabajo de la Generalitat de Catalunya. 
+
+# 9. Gestión de las ofertas de trabajo. 
+
+- 9.1. Las ofertas de trabajo para las que se solicita la subvención deben publicarse obligatoriamente en la Bolsa de Trabajo del Servicio de Ocupación y Formación de la Regiduría de Promoción Económica del Ajuntament de Martorell (red Xaloc) y, opcionalmente, en la Oficina de Trabajo de la Generalitat de Martorell, que colaborarán en el proceso de preselección de las personas candidatas, si bien serán las empresas las que realicen la selección de las personas trabajadoras más adecuadas según sus necesidades. 
+
+- 9.2. La empresa contratante debe entrevistar a un mínimo de cinco personas candidatas preseleccionadas por la Bolsa de Trabajo del Servicio de Ocupación y Formación de Promoción Económica del Ajuntament de Martorell, o bien a todas las personas candidatas si su número es inferior a cinco. 
+
+# 10. Características de los contratos de trabajo. 
+
+- 10.1. Se pueden formalizar contratos de duración determinada o indefinida y contratos a tiempo parcial o completo. 
+
+- 10.2. La duración de los contratos de trabajo que no sean indefinidos ha de ser como mínimo de doce meses. 
+
+- 10.3. La jornada laboral fijada en el contrato ha de ser igual o superior al 50% de la establecida por convenio como jornada completa. En el caso de que la jornada de trabajo sea a tiempo parcial, la subvención se calculará en proporción a la jornada realizada.
+
+<!-- pàgina 4 -->
+
+- 10.4. La contratación objeto de subvención debe realizarse de acuerdo con las categorías profesionales y los salarios brutos anuales aprobados en el convenio laboral que corresponda. 
+
+- 10.5. No se pueden acoger a las subvenciones reguladas en estas bases las siguientes contrataciones: 
+
+   - a) Las contrataciones que se realicen por jornadas inferiores al 50% de la establecida por convenio como jornada completa. 
+
+   - b) Las formalizadas con personas que en los doce meses anteriores a la fecha de la contratación estuvieran prestando servicios en la misma empresa o en otra empresa si existen socios comunes con el 25% de participación de ambas empresas. 
+
+   - c) Las subscritas con el cónyuge, pareja de hecho, ascendientes o descendientes y el resto de parientes, por consanguinidad, afinidad o adopción, hasta el segundo grado inclusivo de las personas que sean miembros de los órganos de administración de las empresas que tengan la forma jurídica de sociedad, de los que sean miembros de los órganos rectores de las entidades sin ánimo de lucro contratantes, de los que tengan una participación del capital de la empresa igual o superior al 25%, y de los profesionales y empresarios individuales contratantes. 
+
+   - d) Las contrataciones de altos directivos. 
+
+   - e) Las formalizadas con alguna de las modalidades contractuales siguientes: contratos de interinidad en todas sus modalidades, contratos de relevo y contratos de trabajadores/as con reserva de lugar de trabajo. 
+
+- 10.6. En el supuesto de que la persona contratada sea menor de 18 años, la jornada diaria no podrá ser superior, en ningún caso, a las 8 horas diarias de trabajo efectivo y deberán respetarse los tiempos de descanso diarios y semanales previstos en la normativa laboral vigente. Tampoco se podrán realizar trabajos nocturnos o aquellos calificados como penosos, nocivos o peligrosos por la autoridad laboral. 
+
+# 11. Cuantía de la subvención. 
+
+El Ajuntament de Martorell subvencionará la cantidad de 2.500,00 euros por contrato laboral con una duración de un año y jornada completa. En el caso de que la duración del contrato sea superior a un año, la subvención se incrementará en 100,00 euros por cada mes entero adicional, sin que el importe total de la subvención por el período de un año y los meses adicionales pueda ser superior a 3.500,00 euros. 
+
+Si la jornada es inferior al 100%, la subvención será proporcional a la jornada establecida.
+
+<!-- pàgina 5 -->
+
+# 12. Plazo para la presentación de las solicitudes. 
+
+El plazo para la presentación de las solicitudes de subvenciones será el que se establezca en la correspondiente convocatoria. 
+
+13. Solicitud y documentación que debe adjuntarse. 
+
+- 13.1. La solicitud de subvención debe presentarse mediante el modelo normalizado que estará disponible en las oficinas del Centro de Promoción Económica del Ajuntament de Martorell (Molí Fariner, Camí del Riu s/n, de Martorell) y en las páginas web <u>www.martorell.cat</u> y <u>www.moliempresa.cat, acompañada de la</u> siguiente documentación: 
+
+   - a) Copia compulsada del DNI o NIE de la persona firmante de la solicitud. 
+
+   - b) En caso de que sea una persona jurídica, copia compulsada de su CIF, así como la documentación que acredite la personalidad jurídica de la entidad, inscrita en el registro correspondiente, si procede. 
+
+   - c) Alta censal en el caso de empresarios y profesionales individuales. 
+
+   - d) Cuando se actúe en nombre de otros, copia compulsada de la documentación acreditativa de la representación con que se actúa, debidamente inscrita en el registro correspondiente, si procede. 
+
+   - e) Certificado acreditativo de estar al corriente del cumplimiento de las obligaciones tributarias con el Estado y la Generalitat de Catalunya, así como de las obligaciones con la Seguridad Social. 
+
+   - f) Declaración responsable de no tener contraída ninguna deuda en período ejecutivo con el Ajuntament de Martorell. Esta declaración debe constar en el modelo normalizado de solicitud y será objeto de comprobación por el Ajuntament de Martorell. 
+
+   - g) Declaración responsable de no estar sometido a ninguno de los supuestos de prohibición de obtener subvenciones, de conformidad con el artículo 13 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones. Esta declaración debe constar en el modelo normalizado de solicitud. 
+
+   - h) Declaración sobre si han solicitado u obtenido otras ayudas públicas o privadas para la misma actuación, incluyendo los importes solicitados o concedidos. Esta declaración debe constar en el modelo normalizado de solicitud. 
+
+   - i) Declaración responsable de que la empresa o entidad solicitante no es dependiente ni está societariamente vinculada a administraciones, entes u organismos públicos. Esta declaración ha de constar en el modelo normalizado de solicitud.
+
+<!-- pàgina 6 -->
+
+- j) Hoja de datos bancarios sellada por la entidad financiera según el modelo facilitado por el Ajuntament de Martorell. 
+
+- k) Certificado de vida laboral de la empresa (modelo A002). 
+
+- l) Declaración responsable acreditativa de que no se ha tramitado ningún expediente de regulación de ocupación dentro de los seis meses anteriores a la fecha de publicación de las bases reguladoras de las subvenciones. Esta declaración debe costar en el modelo normalizado de solicitud. 
+
+- m) Formulario de los resultados del proceso de selección. 
+
+- n) Contrato o precontrato de trabajo de la persona desocupada. 
+
+- o) DNI o NIE de la persona desocupada contratada. 
+
+- p) Certificado de vida laboral de la persona desocupada contratada. 
+
+- q) Documentación acreditativa de que la persona contratada: 
+
+q.1) está en situación legal de desocupación. 
+
+   - q.2) está inscrita en la Oficina de Trabajo de la Generalitat de Catalunya como demandante de ocupación. 
+
+- 13.2. Las solicitudes se pueden presentar en el registro general del Ajuntament de Martorell (Calle Mur, 61, Planta Baja, 08760 Martorell), o en cualquiera de los sitios previstos en el artículo 38.4 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común. 
+
+- 13.3. Una vez presentada la solicitud, se otorgará un plazo de diez días hábiles para enmendar las deficiencias detectadas y/o aportar los documentos preceptivos que falten, advirtiendo de que si no se hace la rectificación o la adición requeridas se considera que se desiste de la petición formulada. 
+
+14. Tramitación de las solicitudes. 
+
+- 14.1. El órgano de instrucción de estas subvenciones estará integrado por: el alcalde, o regidor en quien delegue, que lo presidirá; el regidor del Área de Promoción Económica, la jefa de Promoción Económica, y un/a técnico/a de empresas, que actuarán como vocales. Actuará como secretaria de este órgano la jefa de Promoción Económica.
+
+<!-- pàgina 7 -->
+
+- 14.2. El órgano de instrucción ha de verificar que las solicitudes se han presentado dentro del plazo fijado por la convocatoria correspondiente, que aportan la documentación preceptiva y que reúnen los requisitos exigidos por estas bases. Una vez efectuada esta comprobación, debe formular la propuesta de resolución. 
+
+- 14.3. El órgano competente para la resolución del expediente y el otorgamiento de las subvenciones es la Junta de Gobierno Local. 
+
+# 15. Orden de tramitación de las solicitudes. 
+
+Las solicitudes recibidas se tramitaran por orden de presentación en el registro de entrada del Ajuntament de Martorell y hasta el agotamiento de la partida presupuestaria asignada a estas subvenciones. 
+
+# 16. Inicio de los contratos de trabajo. 
+
+Los contratos de trabajo subvencionados deberán haberse iniciado con posterioridad a la publicación de estas bases. 
+
+# 17. Gastos subvencionables. 
+
+Son gastos subvencionables los costes salariales y de Seguridad Social, si que en ningún caso sean subvencionables las vacaciones, las dietas, las indemnizaciones y la locomoción. 
+
+# 18. Formación. 
+
+La empresa beneficiaria ha de formar a los trabajadores contratados en prevención de riesgos laborales y en primeros auxilios, así como en cualquier otra materia en que la formación sea preceptiva de conformidad con la normativa vigente. 
+
+# 19. Incidencias relativas a las personas contratadas. 
+
+- 19.1. Cualquier incidencia relativa a las personas contratadas debe notificarse al Ajuntament en el plazo de quince días hábiles desde que se produzca. 
+
+- 19.2. En el supuesto de baja voluntaria de una persona contratada con anterioridad a la finalización del contrato subvencionado, se podrá contratar a una nueva persona desocupada de entre los candidatos preseleccionados. De no ser posible contratar a ninguno de los candidatos preseleccionados, deberá volver a comenzar de nuevo el proceso de selección en los términos previstos en estas bases. 
+
+- 19.3. Cuando se reduzca la jornada laboral de la persona contratada, se ha de renunciar parcialmente a la subvención otorgada. En este supuesto, debe presentarse la renuncia en el plazo máximo de quince días hábiles a contar des de la modificación de la jornada laboral, y se volverá a calcular la subvención otorgada de manera que ésta sea proporcional al salario modificado.
+
+<!-- pàgina 8 -->
+
+# 20. Pago de la subvención. 
+
+- 20.1. El importe de la subvención concedida se abonará en los siguientes plazos: 
+
+. Un 30% a la presentación del contrato de trabajo y del alta de la Seguridad Social. 
+
+, Un 40% a los seis meses de vigencia del contrato, previa comprobación de que el trabajador continúa contratado. 
+
+. El 30% restante una vez se haya comprobado por el Ajuntament de Martorell la correcta justificación de la subvención. 
+
+- 20.2. Los pagos de la subvención deben ordenarse por Decreto de la Alcaldía o del regidor en quien delegue. 
+
+# 21. Reintegro de la subvención. 
+
+- 21.1. Sin perjuicio de las responsabilidades que se deriven, el Ajuntament de Martorell procederá a la revocación total o parcial de la subvención otorgada en los casos siguientes: 
+
+. Contratación de personas que no reúnan los requisitos exigidos por estas bases. 
+
+. Cuando el beneficiario haya efectuado uno o varios despidos improcedentes con posterioridad a la fecha de publicación de estas bases. 
+
+. Cuando el beneficiario haya realizado algún expediente de regulación de ocupación de cualquier tipo dentro de los seis meses anteriores a la fecha de publicación de estas bases. 
+
+. Despido improcedente del trabajador contratado. 
+
+. Falta de justificación o justificación incompleta de los fondos recibidos. 
+
+. Incumplimiento de la finalidad y/o de las condiciones en base a las que la subvención fue concedida. 
+
+. Incumplimiento de las obligaciones sociales, fiscales, contables, laborales, en materia de seguridad y salud en el trabajo, de prevención de riesgos laborales y de conservación de documentos. 
+
+. Resistencia, excusa, obstrucción o negativa a las actuaciones de comprobación y control por parte del órgano municipal que gestiona la subvención.
+
+<!-- pàgina 9 -->
+
+. Cualquier otro incumplimiento de las prescripciones de estas bases y de los preceptos de la Ley 38/2003, de 17 de noviembre, General de Subvenciones y de las normas que la desarrollan. 
+
+- 21.2. En caso de revocación de la subvención, el beneficiario deberá reintegrar las cantidades percibidas más los intereses de demora meritados desde el pago de la subvención hasta la fecha en que se acuerde el reintegro. 
+
+22. Seguimiento, verificación y control. 
+
+El Ajuntament de Martorell establecerá los mecanismos de seguimiento, verificación y control que permitan comprobar el grado de cumplimiento de la acción subvencionada. 
+
+23. Justificación de las subvenciones concedidas. 
+
+- 23.1. El plazo para presentar la justificación de las subvenciones concedidas es de dos meses, contados desde la finalización del contrato, o en el caso de contratos indefinidos a contar desde el doceavo mes. 
+
+- 23.2. Los documentos que hay que aportar para justificar las subvenciones son: 
+
+. Nóminas y TC1 y TC2 del trabajador contratado correspondientes a los doce meses del contrato. 
+
+. Justificante bancario del pago de la nómina y de la Seguridad Social a cargo de la empresa. 
+
+. Modelo 110 y/o 190, con la relación de importes nominales de la retención del IRPF donde conste la persona contratada. 
+
+. Declaración, con especificación de los importes, de otras subvenciones, ayudas, ingresos o recursos, públicos o privados, obtenidos para financiar la misma actuación. En el supuesto de que no se hubiera obtenido ninguna otra subvención, ayuda, ingreso o recurso debe presentarse la correspondiente declaración responsable negativa. 
+
+# 24. Normativa supletoria. 
+
+En todo aquello no previsto en estas bases es de aplicación, como normativa supletoria, la Ordenanza Reguladora de las Subvenciones del Ajuntament de Martorell y de sus Organismos Autónomos (publicada en el Boletín Oficial de la Provincia de Barcelona núm. 16, de fecha 19 de enero de 2006, páginas 34 a 43, y disponible también en <u>http://www.martorell.cat), y, en defecto de dicha Ordenanza, los preceptos de la Ley</u> 38/2003, de 17 de noviembre, General de Subvenciones y de los reglamentos que la desarrollan.
+
