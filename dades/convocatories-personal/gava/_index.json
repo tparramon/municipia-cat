@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-31",
  "resum": {
-  "total": 79,
-  "amb_text": 74,
+  "total": 80,
+  "amb_text": 75,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 5,
   "errors": 0,
-  "pagines": 495,
+  "pagines": 496,
   "ocr": 0,
-  "pendents": 1276
+  "pendents": 1275
  },
- "pendents": 1276,
+ "pendents": 1275,
  "documents": [
   {
    "id": "CP-2026-deb532",
@@ -1606,6 +1606,26 @@
    "pagines_text": 25,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/19393291",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2026-1b2dbf",
+   "titol": "2 places de Tècnic mitjà - Tècnic TIC sènior d'informàtica — Convocatòria (DOGC 9684)",
+   "data": "2026-06-11",
+   "url": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1046827&type=01&language=ca_ES",
+   "pdf": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=1046827&type=01&language=ca_ES",
+   "fitxer": "documents/CP-2026-1b2dbf.md",
+   "pagines": 1,
+   "paraules": 331,
+   "sha256": "4aa856faa375a24b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/21698299",
    "revisat_obsolet": null
   }
  ]

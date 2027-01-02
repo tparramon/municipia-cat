@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-31",
  "resum": {
-  "total": 566,
-  "amb_text": 548,
+  "total": 567,
+  "amb_text": 549,
   "sense_document": 11,
   "sense_text": 0,
   "pendent_ocr": 7,
   "errors": 0,
-  "pagines": 3812,
+  "pagines": 3821,
   "ocr": 0,
-  "pendents": 309
+  "pendents": 308
  },
- "pendents": 309,
+ "pendents": 308,
  "documents": [
   {
    "id": "CP-2026-7d6d4f",
@@ -11346,6 +11346,26 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13110581",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2022-869fb3",
+   "titol": "Borsa de treball de places de Tècnic d'ocupació i Tècnic de formació",
+   "data": "2022-04-04",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=353050&idens=826060009",
+   "pdf": "https://tauler.seu-e.cat/api/documents/fd35d627-8b30-43c7-93f3-2a0b78cf2546/info?ens=826060009",
+   "fitxer": "documents/CP-2022-869fb3.md",
+   "pagines": 9,
+   "paraules": 1552,
+   "sha256": "19bf9dc5a1c8f16c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/12716211",
    "revisat_obsolet": null
   }
  ]

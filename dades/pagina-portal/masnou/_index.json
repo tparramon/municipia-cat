@@ -14,21 +14,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 3788,
+  "total": 3790,
   "pagines": 135,
   "pagines_text": 66,
-  "documents": 3653,
-  "documents_text": 2966,
+  "documents": 3655,
+  "documents_text": 2968,
   "sense_text": 69,
   "errors": 676,
-  "paraules": 8540705,
+  "paraules": 8542914,
   "actualitzat": "2026-12-17",
   "seccions_amb_data": 63,
   "seccions_antigues": 7,
   "actualitzat_propi": "2026-12-17",
   "seccions_propies_amb_data": 33,
   "actualitzat_extern": "2026-12-17",
-  "pagines_pdf": 21134
+  "pagines_pdf": 21142
  },
  "documents": [
   {
@@ -75350,8 +75350,42 @@
    "avisos": "4 de 4 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--590e29.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--3521e8",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "ine": "08118",
+   "titol": "Declaració de béns Ricard Plana",
+   "url": "https://seu-e.cat/documents/28377/9617788/Presa+de+possessi%C3%B3+Ricard+Plana+2019-2023+Transpar%C3%A8ncia.pdf/8fae097f-ebc3-4b8b-9a57-ebe74be20d86",
+   "data": "2019",
+   "pdf": "https://seu-e.cat/documents/28377/9617788/Presa+de+possessi%C3%B3+Ricard+Plana+2019-2023+Transpar%C3%A8ncia.pdf/8fae097f-ebc3-4b8b-9a57-ebe74be20d86",
+   "paraules": 1096,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "490d781923ca7e95488049347d3609762f45a972df192e274e370019a1db6f00",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--3521e8.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--bb006b",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/alts-carrecs-personal-directiu-i-carrecs-eventuals",
+   "ine": "08118",
+   "titol": "Declaració de béns Sílvia Folch (cessament)",
+   "url": "https://seu-e.cat/documents/28377/9617788/Cessament23+35-2023+S%C3%ADlvia+Folch.pdf/77adc897-6da5-4fe0-be5c-efb8edb7eccd",
+   "data": "2023",
+   "pdf": "https://seu-e.cat/documents/28377/9617788/Cessament23+35-2023+S%C3%ADlvia+Folch.pdf/77adc897-6da5-4fe0-be5c-efb8edb7eccd",
+   "paraules": 1113,
+   "pagines": 4,
+   "extraccio": "ocr",
+   "sha256": "9a26543d6b735b002e55b3004ce68e2378a632aa236a79ca3a3e5feea70b95e0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--alts-carrecs-personal-directiu-i-carrecs-eventuals--bb006b.md"
   }
  ],
- "pendents": 266,
+ "pendents": 264,
  "en_curs": true
 }

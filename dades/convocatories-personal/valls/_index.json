@@ -16,17 +16,17 @@
  },
  "revisat": "2026-12-31",
  "resum": {
-  "total": 607,
-  "amb_text": 556,
+  "total": 609,
+  "amb_text": 558,
   "sense_document": 6,
   "sense_text": 0,
   "pendent_ocr": 10,
   "errors": 35,
-  "pagines": 2333,
+  "pagines": 2346,
   "ocr": 0,
-  "pendents": 419
+  "pendents": 417
  },
- "pendents": 419,
+ "pendents": 417,
  "documents": [
   {
    "id": "CP-2026-48130b",
@@ -12166,6 +12166,46 @@
    "pagines_text": 135,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/13671819",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2022-a33605",
+   "titol": "1 plaça de Mediador intercultural — Modificació — Denominació (BOPT)",
+   "data": "2022-12-14",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221214&anyp=2022&num=11152&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221214&anyp=2022&num=11152&v=i",
+   "fitxer": "documents/CP-2022-a33605.md",
+   "pagines": 3,
+   "paraules": 842,
+   "sha256": "6926cb2409909052",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13671926",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CP-2022-3cb0db",
+   "titol": "1 plaça d'Oficial 2a de manteniment — Bases específiques. Convocatòria (BOPT)",
+   "data": "2022-12-14",
+   "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221214&anyp=2022&num=11155&v=i",
+   "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20221214&anyp=2022&num=11155&v=i",
+   "fitxer": "documents/CP-2022-3cb0db.md",
+   "pagines": 10,
+   "paraules": 6109,
+   "sha256": "88d6cf413746375d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/13671950",
    "revisat_obsolet": null
   }
  ]

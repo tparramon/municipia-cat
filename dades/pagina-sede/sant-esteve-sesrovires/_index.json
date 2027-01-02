@@ -1964,21 +1964,21 @@
  "revisat": "2026-12-31",
  "motor": "6",
  "resum": {
-  "total": 1268,
+  "total": 1269,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 1268,
-  "documents_text": 1124,
+  "documents": 1269,
+  "documents_text": 1125,
   "sense_text": 29,
   "errors": 15,
-  "paraules": 14425574,
+  "paraules": 14426257,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 29796
+  "pagines_pdf": 29798
  },
  "documents": [
   {
@@ -28666,9 +28666,29 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7ae985.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--9061ed",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "08208",
+   "titol": "P0820700C_2016_NOR_APROVACIO",
+   "url": "https://santestevesesrovires.eadministracio.cat/preview-document/b4386cf0-e471-4b0f-80d4-e63ce6e40a93",
+   "data": null,
+   "dins_de": "https://santestevesesrovires.eadministracio.cat/transparency/0fc00733-ca54-45bb-b197-ba7a1e5b86d2/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 683,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "1c728df49c43d5160adb42bb76118a3b7944ed57e97ae860b440faac1c1aed0b",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--9061ed.md"
   }
  ],
- "pendents": 1991,
+ "pendents": 1990,
  "avisos": [
   "sant-esteve-sesrovires: 1962 dels 2022 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
