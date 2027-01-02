@@ -1,0 +1,148 @@
+{
+ "municipi": {
+  "ine": "17118",
+  "nom": "Palamós i Sant Joan",
+  "comarca": "Baix Empordà",
+  "provincia": "Girona",
+  "web": "https://www.palamos.cat",
+  "slug_portal": "palamos"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.palamos.cat/POUM/planols/html/lnk03_3_0.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.palamos.cat/POUM/planols/html/lnk03_2_0.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.palamos.cat/POUM/catalegs/html/04_1_2_0.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.palamos.cat/POUM/catalegs/html/04_2_1_0.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "https://www.palamos.cat/POUM/catalegs/html/04_3_1_0.html"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+    "url": "http://www.palamos.cat/POUM/index.html"
+   }
+  ]
+ },
+ "revisat": "2027-01-02",
+ "motor": "6",
+ "resum": {
+  "total": 4,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 4,
+  "documents_text": 4,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 21493,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 47
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a81ead",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17118",
+   "titol": "03. 3.2 Sectors de Millora urbana en Sòl Urbà (PMU)",
+   "url": "https://www.palamos.cat/POUM/planols/pdf/NORMES/PAU I SECTORS/03. 3.2 Sectors de Millora urbana en Sòl Urbà (PMU).pdf",
+   "data": null,
+   "pdf": "https://www.palamos.cat/POUM/planols/pdf/NORMES/PAU I SECTORS/03. 3.2 Sectors de Millora urbana en Sòl Urbà (PMU).pdf",
+   "dins_de": "https://www.palamos.cat/POUM/planols/html/lnk03_3_0.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 5224,
+   "pagines": 11,
+   "extraccio": "ocr",
+   "sha256": "7c33b025736dbaedd9668cb5b33e48987c7f223b11522e8a1a863a1f0a54665d",
+   "format": "pdf",
+   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a81ead.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--68b66d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17118",
+   "titol": "03. 3.1 Polígons d'Actuació en Sòl Urbà (PÀU)",
+   "url": "https://www.palamos.cat/POUM/planols/pdf/NORMES/PAU I SECTORS/03. 3.1 Polígons d'Actuació en Sòl Urbà (PÀU).pdf",
+   "data": null,
+   "pdf": "https://www.palamos.cat/POUM/planols/pdf/NORMES/PAU I SECTORS/03. 3.1 Polígons d'Actuació en Sòl Urbà (PÀU).pdf",
+   "dins_de": "https://www.palamos.cat/POUM/planols/html/lnk03_3_0.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 7314,
+   "pagines": 22,
+   "extraccio": "ocr",
+   "sha256": "bab27bba9b9df678258eccb08e4a3c781c0877d992620a7103dc0d3d1cbb51ab",
+   "format": "pdf",
+   "avisos": "22 de 22 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--68b66d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--36ec05",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17118",
+   "titol": "03. 3.4 Àmbits d'infraestructures comunes (AAIC)",
+   "url": "https://www.palamos.cat/POUM/planols/pdf/NORMES/PAU I SECTORS/03. 3.4 Àmbits d'infraestructures comunes (AAIC).pdf",
+   "data": null,
+   "pdf": "https://www.palamos.cat/POUM/planols/pdf/NORMES/PAU I SECTORS/03. 3.4 Àmbits d'infraestructures comunes (AAIC).pdf",
+   "dins_de": "https://www.palamos.cat/POUM/planols/html/lnk03_3_0.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 517,
+   "pagines": 3,
+   "extraccio": "ocr",
+   "sha256": "04c8ce9dac6c3e0a463aa8e8a6ed1cf16ec6a27dda5117cd4ed2b740ded75340",
+   "format": "pdf",
+   "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--36ec05.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a35a9c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "17118",
+   "titol": "03. 3.3 Sectors en Sòl Urbanitzable Delimitat (PPU)",
+   "url": "https://www.palamos.cat/POUM/planols/pdf/NORMES/PAU I SECTORS/03. 3.3 Sectors en Sòl Urbanitzable Delimitat (PPU).pdf",
+   "data": null,
+   "pdf": "https://www.palamos.cat/POUM/planols/pdf/NORMES/PAU I SECTORS/03. 3.3 Sectors en Sòl Urbanitzable Delimitat (PPU).pdf",
+   "dins_de": "https://www.palamos.cat/POUM/planols/html/lnk03_3_0.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8438,
+   "pagines": 11,
+   "extraccio": "ocr",
+   "sha256": "7fe11e364665736a9aeae3ec0479f11b4a3db3fd9ef07a4d293882b39fff0e56",
+   "format": "pdf",
+   "avisos": "11 de 11 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--a35a9c.md"
+  }
+ ],
+ "pendents": 9,
+ "en_curs": true
+}
