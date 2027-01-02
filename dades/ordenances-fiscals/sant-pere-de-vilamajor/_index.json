@@ -20,7 +20,7 @@
    "exercici": 2026
   }
  },
- "revisat": "2026-12-30",
+ "revisat": "2027-01-02",
  "resum": {
   "total": 3,
   "exercicis": [
@@ -28,10 +28,10 @@
    2026,
    2027
   ],
-  "pagines": 130,
-  "publicacions": 23,
-  "publicacions_text": 21,
-  "amb_text": 21
+  "pagines": 141,
+  "publicacions": 24,
+  "publicacions_text": 23,
+  "amb_text": 23
  },
  "exercicis": [
   2025,
@@ -383,19 +383,19 @@
    "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva — Preus públics per les activitats del Centre cívic Pi Novell, tardor-hivern 2026-2027 (BOPB)",
    "data": "2026-10-21",
    "url": "http://bop.diba.cat/anunci/4001745",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4001745",
+   "fitxer": "documents/OF-2026-942dc8.md",
+   "pagines": 2,
+   "paraules": 411,
+   "sha256": "ff193f203ef488fd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 2,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/normativa_local/22277629",
    "revisat_obsolet": null,
    "classificacio": {
     "codis": [
@@ -439,6 +439,37 @@
     "contingut": "annex",
     "exercici": 2027,
     "fase": "inicial"
+   }
+  },
+  {
+   "id": "OF-2026-fbef03",
+   "titol": "Ordenances fiscals per a l'any 2027 — Aprovació definitiva (BOPB)",
+   "data": "2026-12-28",
+   "url": "http://bop.diba.cat/anunci/4030672",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4030672",
+   "fitxer": "documents/OF-2026-fbef03.md",
+   "pagines": 124,
+   "paraules": 3537,
+   "sha256": "cfd1abb6d766ce34",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (124 pàgines). S'ha transcrit el que fa referència a Sant Pere de Vilamajor (pàg. 1, 69–70, 107–108, 116–117, 123–124); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1, 69–70, 107–108, 116–117, 123–124",
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/22277629",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "exercici": 2027,
+    "fase": "definitiva"
    }
   },
   {
