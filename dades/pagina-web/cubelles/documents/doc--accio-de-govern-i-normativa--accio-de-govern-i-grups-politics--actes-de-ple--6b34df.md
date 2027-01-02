@@ -1,0 +1,91 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6b34df"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08074"
+titol: "Ordre del dia"
+url: "https://www.cubelles.cat/media/repository/documents_oficials/Plens/2025/od_ple_180325.pdf"
+data: "2025"
+pdf: "https://www.cubelles.cat/media/repository/documents_oficials/Plens/2025/od_ple_180325.pdf"
+pagines: 2
+paraules: 342
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Tipus: PLE Número:  PLE2025/3 LEGISLATURA 2023-2027 Caràcter: SESSIÓ Ordinària Data: 18 de març de 2025 Hora: 19:00 hores 
+
+# **<u>ORDRE DEL DIA</u>** 
+
+## **I. APROVACIÓ D’ACTES** 
+
+**1.-** APROVACIÓ DE L’ACTA DE LA SESSIÓ ORDINÀRIA DEL PLE DE DATA 21 DE GENER DE 2025 
+
+**2.-** APROVACIÓ DE L’ACTA DE LA SESSIÓ EXTRAORDINÀRIA DEL PLE DATA 25 DE FEBRER DE 2025 
+
+## **II. PART INFORMATIVA** 
+
+**3.-** INFORMACIONS DE PRESIDÈNCIA 
+
+- **4.-** DONAR COMPTE DELS DECRETS DE L’ALCALDIA 
+
+**5.-** DONAR COMPTE DELS TEMES DE PERSONAL 
+
+**6.-** DONAR COMPTE DE L’INFORME DE MOROSITAT I DEL PERÍODE MIG DE PAGAMENT DEL 4t TRIMESTRE DE 2024 
+
+**7.-** DONAR COMPTE DE L’ESTAT D’EXECUCIÓ DEL PRESSUPOST, QUART TRIMESTRE DE 2024 
+
+## **III. PART RESOLUTIVA** 
+
+## **<u>ALCALDIA</u>** 
+
+**8.-** APROVACIÓ DEL COMPTE GENERAL DE 2023 
+
+## **<u>REGIDORIA D'HISENDA I CONTRACTACIÓ</u>** 
+
+**9.-** APROVACIÓ DE RESOLUCIÓ DE DISCREPÀNCIA, AIXECAMENT D'OBJECCIÓ SUSPENSIVA I APROVACIÓ DE LA RELACIÓ DE FACTURES NUMERO 32/24 
+
+## **<u>REGIDORIA DE PROMOCIÓ ECONÒMICA</u>** 
+
+**10.-** APROVACIÓ ACTUALITZACIÓ TARIFES TAXI 2025 
+
+Pl. de la Vila, 1 | 08880 CUBELLES | cubelles@cubelles.cat 
+
+Pàgina **1** de **2**
+
+<!-- pàgina 2 -->
+
+## **<u>REGIDORIA DE RECURSOS HUMANS</u>** 
+
+**11.-** APROVACIÓ DE DELEGACIÓ A FAVOR DE LA DIPUTACIÓ DE BARCELONA DE LA COMPETÈNCIA DE SELECCIÓ PER CONSTITUIR UNA BORSA DE TREBALL SUPRAMUNICIPAL DE PERSONAL FUNCIONARI INTERÍ EN LA CATEGORIA DE TÈCNIC/A AUXILIAR DE BIBLIOTEQUES 
+
+**12.-** APROVACIÓ DE LA MODIFICACIÓ PUNTUAL DEL PACTE DE CONDICIONS I DEL CONVENI COL·LECTIU DE L'AJUNTAMENT DE CUBELLES 
+
+**13.- ALTRES TEMES** 
+
+**IV. PART DE CONTROL** 
+
+**14.-** COMPAREIXENÇA DEL REGIDOR D'ESPAI PÚBLIC SEGONS ACORD ADOPTAT PEL PLE EN DATA 25 DE FEBRER DE 2025 
+
+## **15.- MOCIONS** 
+
+**15.1.-** MOCIÓ QUE PRESENTA EL GRUP MUNICIPAL UNITAT CUBELLENCA 11CM PER IMPULSAR LA MOBILITAT JUSTA I SOSTENIBLE AL PENEDÈS 
+
+**15.2.-** MOCIO GRUP MUNICIPAL CUP-AMUNT AUDITORIA EXTERNA 
+
+**16.- ALTRES MOCIONS** 
+
+**17.- PRECS I PREGUNTES** 
+
+Cubelles, 13 de març de 2025 
+
+L’alcaldessa accidental 
+
+Renata Bedós Stout 
+
+Pl. de la Vila, 1 | 08880 CUBELLES | cubelles@cubelles.cat 
+
+Pàgina **2** de **2**
+

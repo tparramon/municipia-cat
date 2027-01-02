@@ -1,0 +1,1626 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--de8c37"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08181"
+titol: "GRÀFIC SÈRIE C-D"
+url: "http://www.laroca.cat/media/repository/informacio-publica/2020/8_agost/spi-3_%E2%80%9Ccan_massaguer_/5._modif._pgou_sector_spi-3_can_massaguer_-_grafic_serie_c-d.pdf"
+data: "2020"
+pdf: "http://www.laroca.cat/media/repository/informacio-publica/2020/8_agost/spi-3_%E2%80%9Ccan_massaguer_/5._modif._pgou_sector_spi-3_can_massaguer_-_grafic_serie_c-d.pdf"
+pagines: 13
+paraules: 2439
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+Ba
+Ev.1
+Ba
+I1.3
+Ev.1
+Ev
+I1.1
+G
+Fa
+A
+G
+I1.2
+I2
+F
+A
+F
+F
+15
+A
+A
+19
+19
+ZC2
+A
+F
+ZC1
+F
+F
+ren
+t
+eta
+ir
+e
+c
+d e
+C a n
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+BO
+BO
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: ZONIFICACIÓ
+PROPOSTA
+C1.1
+JUNY 2020
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+SISTEMA DE PARCS I JARDINS URBANS
+SISTEMA D'EQUIPAMENTS I DOTACIONS D'ÀMBIT MUNICIPAL. USOS VARIS
+SISTEMA D'INFRAESTRUCTURES DE SERVEIS TÈCNICS
+SISTEMA FERROVIARI
+SÒL INDUSTRIAL (clau I1)
+SÒL INDUSTRIAL (clau I2)
+LÍMIT DE ZONA
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+Url de validació
+https://sedesimplifica01.absiscloud.com/absis/idi/arx/idiarxabsaweb/castellano/asp/verificadorfirma.asp?nodeabsisini=027
+Metadades
+Origen: Origen administració    Estat d'elaboració: Original
+Certificat
+gestor
+d'expedi
+ents
+
+<!-- pàgina 2 -->
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+Ba
+Ev.1
+Ba
+I1.3
+Ev.1
+Ev
+I1.1
+G
+Fa
+A
+G
+I1.2
+I2
+F
+A
+F
+F
+15
+A
+A
+19
+19
+ZC2
+A
+F
+ZC1
+F
+F
+ren
+t
+eta
+ir
+e
+c
+d e
+C a n
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+BO
+BO
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: ZONIFICACIÓ
+PROPOSTA
+C1.1
+JUNY 2020
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+SISTEMA DE PARCS I JARDINS URBANS
+SISTEMA D'EQUIPAMENTS I DOTACIONS D'ÀMBIT MUNICIPAL. USOS VARIS
+SISTEMA D'INFRAESTRUCTURES DE SERVEIS TÈCNICS
+SISTEMA FERROVIARI
+SÒL INDUSTRIAL (clau I1)
+SÒL INDUSTRIAL (clau I2)
+LÍMIT DE ZONA
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 3 -->
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+Ba
+Ev.1
+Ba
+I1.3
+Ev.1
+Ev
+I1.1
+G
+Fa
+A
+G
+I1.2
+I2
+F
+A
+F
+F
+3
+8
+25
+3
+8
+25
+3
+8
+25
+25
+8
+3
+5
+8
+25
+15
+A
+A
+19
+19
+ZC2
+A
+F
+ZC1
+F
+F
+ren
+t
+eta
+ir
+e
+c
+d e
+C a n
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+BO
+BO
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: ZONIFICACIÓ, AFECTACIONS I INUNDABILITAT
+PROPOSTA
+C1.2
+JUNY 2020
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+LÍMIT DE ZONA
+500m FORESTAL
+CARRETERES DOMINI
+LÍNIES AFECTACIÓ
+CARRETERES SERVITUD
+TGV ZONA DOMINI
+TGV SERVITUD 
+25m INCENDIS
+200m MERCADERIES PERILLOSES
+INUNDABILITAT 10 ANYS
+INUNDABILITAT 100 ANYS
+INUNDABILITAT 500 ANYS
+TGV AFECCIÓ 
+CARRETERES DISTANCIA EDIFICACIÓ
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 4 -->
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+Ba
+Ev.1
+Ba
+I1.3
+Ev.1
+Ev
+I1.1
+G
+Fa
+A
+G
+I1.2
+I2
+F
+A
+F
+F
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: ZONIFICACIÓ SOBRE ORTOFOTO
+PROPOSTA
+C1.3
+JUNY 2020
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+LÍMIT DE ZONA
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 5 -->
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+Ba
+Ev.1
+Ba
+I1.3
+Ev.1
+Ev
+I1.1
+G
+Fa
+A
+G
+I1.2
+I2
+F
+A
+F
+F
+15
+A
+A
+19
+19
+ZC2
+A
+F
+ZC1
+F
+F
+ren
+t
+eta
+ir
+e
+c
+d e
+C a n
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+BO
+BO
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+LÍMIT DE ZONA
+URBANITZACIÓ ZONES VERDES. URBANITZACIÓ TOVA
+REURBANITZACIÓ SENSE PAVIMENTACIÓ
+REURBANITZACIÓ
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: URBANITZACIÓ PENDENT
+PROPOSTA
+C2
+JUNY 2020
+SISTEMA GENERAL. URBANITZACIÓ A CÀRREC DE L'ADMINISTRACIÓ SIMULTANI A L'EXECUCIÓ DEL LATERAL AP-7
+FINCA PRIVADA SOBRE SÒL PÚBLIC
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 6 -->
+
+Ba
+Ev.1
+Ba
+I1.3
+Ev.1
+Ev
+I1.1
+G
+Fa
+A
+G
+I1.2
+I2
+F
+A
+F
+F
+15
+A
+A
+19
+19
+ZC2
+A
+F
+ZC1
+F
+F
+ren
+t
+eta
+ir
+e
+c
+d e
+C a n
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+BO
+BO
+R1
+R1'
+C1
+C3
+C2
+C4
+C5
+C6
+C7
+C8
+C8
+C9
+C11
+C12
+C14
+C13
+C16
+C15
+C17
+C18
+C19
+C20
+C23
+C24
+C25
+C26
+C21
+C22
+C27
+C28
+C29
+C30
+C31
+R2
+R3'
+R3
+R4
+R5'
+R5'
+R5
+R6
+R7
+R8
+R8'
+R9
+R9'
+R11
+R11'
+C10
+R10
+R10'
+R12
+R14
+R13
+R15
+R15'
+R15'
+R16
+R17
+R18
+R19'
+R19
+R20
+R20'
+R21 R22
+R23
+R24'
+R24
+R25'
+R25
+R26
+R26'
+R27
+R27'
+R28
+R28'
+C32
+R32'
+R32
+C34
+C33
+R29
+R31
+C35
+R35
+R30
+R34
+R33
+A1
+A2
+A3
+A4
+A5
+A6
+A7
+A8
+A9
+A10
+A11
+A12
+A13
+A14
+A15
+A16
+A17
+A18
+A19
+A20
+A21
+A22
+A23
+A24
+A25
+A26
+A27
+A30
+A29
+A28
+A31
+A32
+A33A34 A35A36A37
+A38
+A39
+A40
+A41
+A42 A43
+A44
+A45
+A46
+A47
+A48
+A49
+A50
+A51A52
+A53
+A54 A55
+A56
+A57
+A58
+A59
+A60
+A61
+A62 A63
+A64
+A65
+A66
+A67 A68
+A69
+A70A71A72
+A73
+A74
+A75
+A76
+A77
+B1
+B2
+B3
+B4
+B5
+B6
+B7
+B8
+B9
+B10
+B11
+B12
+B13
+B14
+B15
+B46
+B47
+B33
+B34
+B35
+B36
+B32
+B31
+B30
+B16
+B17
+B18
+B27
+B28
+B29
+B37
+B38
+B39
+B40
+B26
+B19
+B43
+B42
+B44
+B23
+B20
+B21
+B22
+B24
+B25
+B41
+B45
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: DEFINICIÓ GEOMÈTRICA
+PROPOSTA
+C3.1
+JUNY 2020
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+LÍMIT DE ZONA
+*COORDENADES DELS PUNTS AL PLÀNOL C4.7
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 7 -->
+
+Ba
+R1
+R1'
+C1
+C3
+C2
+C4
+C5
+C6
+C7
+C8
+C8
+R2
+R3'
+R3
+R4
+R5'
+R5'
+R5
+R6
+R7
+R8
+R8'
+A1
+A2
+A3
+A4
+A5
+A6
+A7
+A8
+A9
+A10
+A11
+A12
+A41
+A42 A43
+A44
+A45
+A46
+A47
+B1
+B2
+B45
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+LÍMIT DE ZONA
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: DEFINICIÓ GEOMÈTRICA
+PROPOSTA
+C3.2
+JUNY 2020
+*COORDENADES DELS PUNTS AL PLÀNOL C4.7
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 8 -->
+
+Ba
+Fa
+C27
+C28
+B46
+B47
+B
+B34
+B35
+B3
+B
+B39
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+LÍMIT DE ZONA
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: DEFINICIÓ GEOMÈTRICA
+PROPOSTA
+C3.3
+JUNY 2020
+*COORDENADES DELS PUNTS AL PLÀNOL C4.7
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 9 -->
+
+Ev
+I1.1
+F
+F
+C9
+C11
+C12
+C14
+C13
+C16
+C15
+C17
+C18
+C21
+R9
+R9'
+R11
+R11'
+C10
+R10
+R10'
+R12
+R14
+R13
+R15
+R15'
+R15'
+R16
+R17
+R18
+R19'
+R19
+R20
+R20'
+R21
+A12
+A13
+A14
+A15
+A16
+A17
+A18
+A19
+A20
+A21
+A22
+A23
+A47
+A48
+A49
+A50
+A51A52
+A53
+A54 A55
+A56
+A57
+A58
+A59
+A60
+A61
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+LÍMIT DE ZONA
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: DEFINICIÓ GEOMÈTRICA
+PROPOSTA
+C3.4
+JUNY 2020
+*COORDENADES DELS PUNTS AL PLÀNOL C4.7
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 10 -->
+
+Ev.1
+Ba
+Ev.1
+G
+A
+G
+A
+19
+19
+C19
+C20
+C27
+C28
+C29
+C30
+C31
+R27
+R27'
+R28
+R28'
+C32
+R32'
+R32
+C34
+C33
+R29
+R31
+C35
+R35
+R30
+R34
+R33
+B3
+B4
+B5
+B6
+B7
+B8
+B9
+B10
+B11
+B12
+B13
+B14
+B15
+B46
+B47
+B33
+B34
+B35
+B36
+B32
+B31
+B30
+B16
+B17
+B18
+B27
+B28
+B29
+B37
+B38
+B39
+B40
+B26
+B19
+B43
+B42
+B44
+B23
+B20
+B21
+B22
+B24
+B25
+B41
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+LÍMIT DE ZONA
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: DEFINICIÓ GEOMÈTRICA
+PROPOSTA
+C3.5
+JUNY 2020
+*COORDENADES DELS PUNTS AL PLÀNOL C4.7
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 11 -->
+
+I1.3
+v
+I1.2
+I2
+A
+F
+A
+19
+ren
+t
+eta
+ir
+e
+C23
+C24
+C25
+C26
+C21
+C22
+R19'
+R19
+R20
+R20'
+R21 R22
+R23
+R24'
+R24
+R25'
+R25
+R26
+R26'
+A21
+A22
+A23
+A24
+A25
+A26
+A27
+A30
+A29
+A28
+A31
+A32
+A33A34 A35A36A37
+A38
+A39
+A40
+A60
+A61
+A62 A63
+A64
+A65
+A66
+A67 A68
+A69
+A70A71A72
+A73
+A74
+A75
+A76
+A77
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+LÍMIT DE ZONA
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+PROPOSTA D'ORDENACIÓ: DEFINICIÓ GEOMÈTRICA
+PROPOSTA
+C3.6
+JUNY 2020
+*COORDENADES DELS PUNTS AL PLÀNOL C4.7
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 12 -->
+
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+
+<!-- pàgina 13 -->
+
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
++
+Ba
+Ev.1
+Ba
+I1.3
+Ev.1
+Ev
+I1.1
+G
+Fa
+A
+G
+I1.2
+I2
+F
+A
+F
+F
+15
+A
+A
+19
+19
+ZC2
+A
+F
+ZC1
+F
+F
+ren
+t
+eta
+ir
+e
+c
+d e
+C a n
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+D
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+BO
+BO
+ÀMBIT MODIFICACIÓ PUNTUAL PGO
+ÀMBIT SECTOR SPI-3 CAN MASSAGUER
+AGRÍCOLA (reserva)
+BOSC
+ZONA OBERTA
+LÍMIT DE ZONA
+RICARD TORRES, arqte
+JORDI GRANÉ, arqte
+LA ROCA DE VALLÈS -VALLÈS ORIENTAL-
+TGa
+0
+ESCALA
+PLÀNOL
+DATA
+N
+MODIFICACIÓ PUNTUAL DEL PLA GENERAL D’ORDENACIÓ AMB ORDENACIÓ DETALLADA
+SECTOR SPI-3 CAN MASSAGER
+5
+2.5
+A3: 1/5.000
+A1: 1/2.500
+OBJECTIUS I CRITERIS URBANITZACIÓ
+PROPOSTA
+D1
+JUNY 2020
+VEGETACIÓ PROTECCIÓ
+ARBRAT PARC
+APARCAMENT
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la següent url que l'indiquem per verificar aquest document
+Codi Segur de Validació
+0be917153aaa475d90be3fbab80b126f001
+Data document: 21/07/2020
+

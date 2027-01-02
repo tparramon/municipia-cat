@@ -1,0 +1,71 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--organitzacio-politica-i-retribucions--organs-de-govern-i-funcions--c3f562"
+tipus: "pagina-web"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/organs-de-govern-i-funcions"
+municipi: "08074"
+titol: "Acords"
+url: "https://www.cubelles.cat/media/repository/documents_oficials/Plens/2026/ac_JGL_220426.pdf"
+data: "2026"
+pdf: "https://www.cubelles.cat/media/repository/documents_oficials/Plens/2026/ac_JGL_220426.pdf"
+pagines: 2
+paraules: 391
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**EXTRACTE DELS ACORDS DE LA JUNTA DE GOVERN LOCAL DE DATA 22 D’ABRIL DE 2026, ADAPTAT A LA LLEI ORGÀNICA 3/2018, DE 5 DE DESEMBRE, DE PROTECCIÓ DE DADES DE CARÀCTER PERSONAL (LOPD)** 
+
+# **_<u>ORDRE DEL DIA</u>_** **<u>ALCALDIA</u>** 
+
+**1.-** APROVAR L’ACTA DE LA SESSIÓ ORDINÀRIA DEL DIA 8 D’ABRIL DE 2026 
+
+# **2.- INFORMACIONS** 
+
+No n’hi ha 
+
+**3.-** APROVAR L’ATORGAMENT DE LLICÈNCIA URBANÍSTICA D’OBRA MAJOR AMB EXPEDIENT NÚM. 2413_2026_691 
+
+**4.-** APROVAR L’ATORGAMENT DE LLICÈNCIA URBANÍSTICA D’OBRA MAJOR AMB EXPEDIENT NÚM. 2413_2026_281 
+
+**5.-** APROVAR L’ATORGAMENT DE LLICÈNCIA URBANÍSTICA D’OBRA MAJOR AMB EXPEDIENT NÚM. 2413_2025_10794 
+
+# **<u>REGIDORIA DE CULTURA, PATRIMONI I MEMÒRIA HISTÒRICA</u>** 
+
+**6.-** APROVAR L’ACTUALITZACIÓ TARIFES DE L’ENCÀRREC DE GESTIÓ DE L’AJUNTAMENT DE CUBELLES A LA MANCOMUNITAT TEGAR DEL GARRAF, PER A LA PRESTACIÓ DEL SERVEI DE CONSERGERIA, RECEPCIÓ I ATENCIÓ DE LA CENTRALETA TELEFÒNICA DE L’AJUNTAMENT DE CUBELLES  I ADDENDA 
+
+# **<u>REGIDORIA D'ESPAI PÚBLIC I INFRAESTRUCTURES</u>** 
+
+**7.-** APROVAR LA PRÒRROGA DEL CONTRACTE DE SERVEIS PER A LA GESTIÓ I EXPLOTACIÓ DE LES ZONES D’ESTACIONAMENT REGULAT A LA VIA PÚBLICA AL MUNICIPI DE CUBELLES, A FAVOR DE L’EMPRESA ESTACIONAMIENTOS Y SERVICIOS S.A.U 
+
+**8.-** ACORD DE L’AJUNTAMENT DE CUBELLES D’ADHESIÓ A LA SEGONA PRÒRROGA DEL CONTRACTE BASAT 2021.04-A03 EN L’ACORD MARC DE SUBMINISTRAMENT DE GAS NATURAL AMB DESTINACIÓ ALS ENS LOCALS 
+
+# **<u>REGIDORIA DE TURISME</u>** 
+
+**9.-** APROVAR LA NECESSITAT I INCOACIÓ DE L’EXPEDIENT PER LA CONTRACTACIÓ D’ACTUACIONS ARTÍSTIQUES SINGULARS PER LA FESTA DE LA VEREMA 2026 
+
+Pl. de la Vila, 1 | 08880 CUBELLES | cubelles@cubelles.cat 
+
+Pàgina **1** de **2**
+
+<!-- pàgina 2 -->
+
+# **<u>REGIDORIA D'IGUALTAT I POLÍTIQUES LGTBI+</u>** 
+
+**10.-** APROVAR LA 1a PRÒRROGA DEL CONTRACTE DE SERVEIS DE LES ACCIONS I PROGRAMES FORMATIUS DEL CENTRE VIOLETA DEL MUNICIPI DE CUBELLES, DEL LOT 3 – “MINDFULLNESS I GESTIÓ DE L’ESTRÉS” A FAVOR DEL SR. JORGE GARCIA MINGUET. 
+
+# **11.- ALTRES TEMES** 
+
+No n’hi ha 
+
+# **12.- PRECS I PREGUNTES** 
+
+No n’hi ha 
+
+I, sense cap més assumpte a tractar, s’aixeca la sessió a les 11:27 hores, de la qual s’estén l’acta. Com a secretària general en dono fe. 
+
+Pl. de la Vila, 1 | 08880 CUBELLES | cubelles@cubelles.cat 
+
+Pàgina **2** de **2**
+
