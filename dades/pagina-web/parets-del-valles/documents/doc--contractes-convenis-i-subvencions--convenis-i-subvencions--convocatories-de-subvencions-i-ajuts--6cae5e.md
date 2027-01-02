@@ -1,0 +1,51 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--6cae5e"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "08159"
+titol: "Quadre resum"
+url: "https://www.parets.cat/media/repository/ajuntament/Habitatge/LV_2026_Quadre_resum_lloguer_jove_LV_2026.pdf"
+pdf: "https://www.parets.cat/media/repository/ajuntament/Habitatge/LV_2026_Quadre_resum_lloguer_jove_LV_2026.pdf"
+pagines: 1
+paraules: 1694
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**SUBVENCIONS CONCURRÈNCIA COMPETITIVA LLOGUER 35 ANYS O MENYS a 31/01/2026 Resolució TER/1849/2026 de 10 de juny, DOGC9685 (12.6.2026)** B **ases** 
+
+||**Resolució TE**<br>|**R/1990/2026 de 16 de juny, DOGC 9691 (22.6.2026) Conv.**  <br>|
+|---|---|---|
+|**PERSONES DESTINATÀRIES  -   REQUISITS**|**TERIMINI PRESENTACIÓ –CÒMPUT  INGRESSOS -QUANTIA  -**<br>**RECONEIXEMENT**|**CRITERIS DE PRIORITZACIÓ I ALTRES**<br>**INFORMACIONS**|
+|Persones destinatàries – base 3|Termini de presentació||
+|Persones físiques que a 31/01/2026 (conv.) tinguin 35 anys o menys i|<br>El termini de presentació s’iniciael 29/06/2026 a les 9:00 i finalitza el 10/07/2025 a les 14:00|Criteris de priorització i valoració- base 11|
+|complir els requisits que estableix la base 4.|ambdós inclosos|➢<br>Les<br>sol·licituds<br>es<br>resoldran<br>segons<br>la<br>dotació|
+|||pressupostària per concurrència competitiva, amb l’ordre de<br>|
+|Requisits – base 4|Ingressos computables i límits- base 5|prelació següent:|
+||<br>➢<br>Si en un mateix habitatge hi hadiversos titularsdel contracte d'arrendament o cessió que, es|<br>➢<br>En primer lloc, es prioritzaran les sol·licituds de persones|
+|➢<br>Acreditar laresidència legal a Catalunya(NIF/NIE vigent<br>sol·licitant de l’ajut).|<br>tindran en compte**els ingressos individuals de cada sol·licitant.**<br>➢<br>Si en un mateix habitatgeconviuen diverses persones i el sol·licitant és l’únic titulardel|<br>titulars d'un contracte de lloguer o cessió d'habitatge amb<br>protecció oficial qualificats a partir de l’entrada en vigor del|
+|➢<br>Disposar d’unafont regular d’ingressosque reporti unes rendes|contracte d'arrendament o cessió, es tindran en compte**els ingressos de la unitat de**|Decret Llei 17/2019, de 23 de desembre, de mesures|
+|anuals de la unitat de convivència iguals o inferiors a 4<br>vegades<br>l’indicador<br>de<br>renda<br>de<br>suficiència<br>(IRSC)<br>(**36.279,32€)**(excepte les víctimes de terrorisme)|**convivència.**<br>➢<br>Els ingressos que es tindran en compte per l’obtenció de la subvenció seran amb declaració<br>del’IRPF de 2024es calculen sumant  les quanties que apareixen a les caselles 435 i 460 de|urgents per millorar l’accés a l’habitatge que siguin<br>promoguts  amb ajuts públics, i les que s’han obtingut<br>mitjançant les borses de mediació de lloguer social; les que|
+|<br>➢<br>Ser titular del contracte de lloguer o cessió d’ús d’un habitatge<br>o d’una habitació,que constitueix el seu domicili habitual i<br>permanent,i estar-hi empadronat.|la declaració menys la 420 (Ajut cobrat 2024)<br>➢<br>S’inclouran en el còmput els imports de les pensions i/o ingressos exempts de tributació.<br>➢<br>El límit màxim d’ingressos individuals /UC ha de ser igual o inferiors a**36.279,32€**|s’han gestionat per entitats sense ànim de lucre i les<br>sol·licituds presentades per víctimes de violència de gènere,<br>➢<br>En segon lloc, es prioritzen les sol·licituds que obtinguin la|
+|<br>➢<br>Acreditar que l’arrendatari hapagat la fiança a l’arrendador.|<br>➢<br>Base 8Excepcionalment si la persona sol·licitant acredita disposar d’una vida laboral a partir|<br>puntuació més alta resultant de l’aplicació dels criteris de la|
+|<br>➢<br>No pagarun lloguer o preu de cessió mensual per l’habitatge o<br>habitaciósuperior a:|2025,es tindran en compte ingressos de l’any anterior a la publicació de la convocatòria(2025).|**base 11.2**.Per resoldre situacions d’igualtat, després de<br>l’aplicació dels criteris anteriors, se seguirà l’ordre d’entrada<br>|
+|**Lloguer o cessió d’us**|Import de la subvenció – base 6|de la sol·licitud al registre, amb la documentació completa.|
+|•<br>Àmbit Metropolità de Barcelona (Baix Llobregat, Barcelonès,<br>Garraf, Maresme, Vallès Occidental i Vallès Oriental):**1.000 €**|<br>➢<br>Aquesta subvenció s’atorgaper un termini de dos anys**.**|No poden ser perceptors d’aquesta subvenció-  base 4.2|
+|•<br>Resta de la demarcació de Barcelona:**750 €**<br>•<br>Demarcació de Girona:**750 €**<br>•<br>Demarcació de Lleida:**600 €**<br>•<br>Demarcació de Tarragona: 7**00 €**<br>•<br>Les Terres de l’Ebre:**600 €**<br>|➢<br>**Quantia**: L’import de la subvenció serà del 20% de l’import de la renda de lloguer o del preu<br>de cessió anual si l’esforç per pagar el lloguer o preu de cessió és igual o inferior al 30% dels<br>seus ingressos ponderats, del 30% de l’import de la renda de lloguer o preu de cessió anual si<br>l’esforç per pagar el lloguer o preu de cessió és superior al 30% i inferior al 40% dels ingressos<br>ponderats i el 40% de l’import del lloguer o preu de cessió anual si  l’esforç per pagar el lloguer o<br>d ió é il  i l 40% dl i dtAt l  t 600€ i|➢<br>Les<br>UC<br>en<br>què<br>la persona<br>titular<br>del contracte<br>d’arrendament o cessió, o qualsevol altre membre tingui<br>parentiu per vincle de matrimoni, o una altra relació estable<br>anàloga, per consanguinitat, adopció o afinitat fins al segon<br>grau, amb els arrendadors o cedents.<br>➢<br>L<br>UC<br> <br>è<br>l<br>titl<br>dl tt|
+|**Supòsit d’habitació**|preu e cess s gua o superor a  es ngressos poneras. ju anua  enre|es<br> <br>en<br>qu<br>a persona<br>uar<br>e conrace|
+|<br>•<br>Àmbit Metropolità de Barcelona (Baix Llobregat, Barcelonès,<br>Garraf Maresme, Vallès Occidental i Vallès Oriental):**450 €**<br>•<br>Resta de la demarcació de Barcelona:**350 €**<br>•<br>Demarcació de Girona:**400 €**<br>•<br>Demarcació de Lleida:**300 €**<br>•<br>Demarcació de Tarragona:**350 €**<br><br>’|3.000 € anuals.<br>➢<br>Si hi ha més d’un beneficiari, en un mateix habitatge, la suma de les subvencions no podrà<br>**superar al 60% de**l’import mensual del lloguer o preu de cessió. Si l’import de les<br>subvencions sobre el mateix habitatge supera l’import establert, l’import de cada una de les<br>persones beneficiaries es minorarà en la proporció corresponent.|d’arrendament o cessió, o qualsevol altre membre sigui<br>propietari o usufructuari d’un habitatge, llevat que no en<br>disposin de l’ús i gaudiper causes de separació o divorci o<br>per qualsevol causa aliena a la seva voluntat<br>➢<br>Les UC quan l’import de la base imposable de l’estalvi que<br>consta a la declaració de l’IRPF (**casella 460**) sigui  superior<br>a**500€.**s’exceptua d’aquesta prohibició el supòsit en que|
+|•<br>Les Terres de lEbre:**300 €**|➢<br>Per determinar quantia de l’ajut es tindrà en compte l’import del darrer rebut de lloguer o preu|aquest import sigui el resultat d’una dació en pagament|
+|Famílies nombroses, famílies monoparentals i/o discapacitat amb barem<br>|<br>de cessió pagat en el moment de  presentar de la sol·licitud.**S’inclou en aquest import: la**|<br>conseqüència d’una execució hipotecaria relativa a un|
+|favorable (mobilitat reduïda) aÀmbit Metropolità de Barcelona (Baix<br>Llobregat, Barcelonès, Garraf, Maresme, Vallès Occidental i Vallès<br>Oitl1100€i tCtl900€|<br>**renda o preu, els endarreriments, els imports corresponents a la repercussió de les**<br>**obres de millora, de l’IBI i de la taxa d’escombraries**<br>|<br>habitatge que hagi constituït el domicili habitual i permanent<br>de la persona sol·licitant.<br><br>|
+|rena):.resa aaunya:<br>➢<br>Tenirdomiciliat el cobramentde la subvenció en una|Per els contractes de lloguer signats  entre l’1.1.26 i la data en que s’acaba el termini de<br>|➢<br>Les persones  arrendatàries d’habitatges gestionats  o<br>’|
+||presentació de sol·licituds: la subvenció serà per les mensualitats incloses entre el mes|administrats per lAHC directament_(aquestes persones_|
+|entitat  financera.<br>➢<br>Estar alcorrent de pagament  de les rendesde lloguer o<br>del preu de cessió en el moment de la presentació de la<br>|posterior a la data  de vigència del contracte i el mes de desembre de 2026.(Import mensual<br>entre 50€ i 250 € mensuals).|_poden_<br>_demanar_<br>_l’ajut_<br>_implícit)_<br>o<br>mitjançant<br>altres<br>administracions públiques|
+|sol·licitud.|➢<br>Si amb osterioritat a la resentació de la sol·licitud i abans de dictar-se resolució el|Itibilitt  b 17|
+|➢<br>Pagar el lloguer, per mitjà de: transferència bancària,<br>rebut domiciliat, ingrés en compte, Bizum o rebut emès<br>|p   p        ,<br>sol·licitant aporta un nou contracte d’arrendament o cessió, una addenda al contracte vigent, o<br>un pacte signat entre les parts, sempre i quan amb la documentació inicialment aportada es|ncompaas – ase<br>Aquesta subvenció és incompatible  amb:|
+|per la persona administradora de la finca.<br>➢<br>No s’accepta cap altre tipus de pagament en metàl·lic.<br>➢<br>Al rebut hi ha de constarcom a mínim: Qui el paga, qui<br>|<br>compleixin els requisits, es tindrà en compte per al càlcul de la subvenció l’import del rebut,<br>pagat corresponent al nou contracte, addenda o pacte.|•<br>El cobrament d’altres ajuts, per les mateixes mensualitats,<br>provinents de qualsevol administració pública o d’entitats<br>publiques o privades que tinguin la mateixa finalitat|
+|cobra i l’import del lloguer i la mensualitat corresponent.||,     .<br>’|
+|,<br>➢<br>Complir les obligacions tributàriesdavant l’Estat , la<br>Generalitat i la Seguretat Social.|➢<br>Un copfinalitzat el primer any de concessióde la subvenció, es procedirà a la verificació del<br>manteniment dels requisits per ser beneficiari de l’ajut. En cas de no mantenir el requisits,<br>s’iniciarà la revocació de la subvenció.|•<br>Els ajuts al lloguer atorgats pel Consorci de lHabitatge de<br>Barcelona.|
+|➢<br>Estar<br>al<br>corrent<br>de<br>pagament<br>d’obligacions<br>per<br>reintegrament de subvencions (AHC).|<br>➢<br>En cas que el beneficiari canvií el seu domicili dins de Catalunya, haurà de comunicar-ho en<br>un terminimàxim de 15 dies.|22/06/2026|
+

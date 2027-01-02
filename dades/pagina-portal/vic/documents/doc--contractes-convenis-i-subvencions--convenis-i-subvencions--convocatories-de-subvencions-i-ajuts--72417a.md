@@ -1,0 +1,108 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convocatories-de-subvencions-i-ajuts--72417a"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
+municipi: "08298"
+titol: "Subvencions esportives per a l'any 2021 (rendiment) — Convocatòria — BDNS: 551882 (BOPB)"
+url: "http://bop.diba.cat/anunci/3019113"
+data: "2021-03-10"
+pdf: "https://bop.diba.cat/anunci/descarrega-pdf/3019113"
+fitxa: "https://cido.diba.cat/subvencions/11319961"
+pagines: 2
+paraules: 675
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**Ajuntament de Vic** 
+
+# **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+# ANUNCIO 
+
+Convocatoria subvenciones deportivas para el año 2021 – rendimiento. 
+
+Extracto del acuerdo de 1 de marzo de 2021 de la Junta de Gobierno Local, por la que se convocan subvenciones deportivas en régimen de concurrencia competitiva para el año 2021. 
+
+# BDNS(Identif.): 551882. 
+
+De conformidad con lo previsto en los artículos 17.3.b y 20.8.a de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, se publica el extracto de la convocatoria cuyo texto completo puede consultarse en la Base de Datos Nacional de Subvenciones: 
+
+<u>https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/551882.</u> 
+
+De conformidad con lo previsto en los artículos 17.3.b y 20.8.a de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, se publica el extracto de la convocatoria cuyo texto completo puede consultarse en la Base de Datos Nacional de Subvenciones: http://www.pap.minhap.gob.es/bdnstrans. 
+
+# Primero. Beneficiarios. 
+
+Entidades deportivas sin ánimo de lucro i las AMPA/AFA de las escuelas de Vic debidamente constituidas e inscritas en el registro oficial correspondiente y en el Registro Municipal de Entidades de Vic. 
+
+Segundo. Objeto. 
+
+1.- El objeto de las subvenciones de la presente convocatoria es financiar proyectos / actividades que tengan como objetivo: 
+
+- Consolidar las entidades y asociaciones deportivas que ofrecen servicios deportivos a la población. 
+
+- Garantizar un nivel de oferta que responda a las necesidades y demandas del tejido social. 
+
+- Procurar que los servicios y actividades deportivas en las vertientes educativa, recreativa, lúdica y competitiva lleguen a todos los sectores de la población. 
+
+- Apoyar y potenciar el arraigo y estructuración del sistema deportivo local. 
+
+- Potenciar el conocimiento externo y la imagen de la ciudad.. 
+
+Con la voluntad de trabajar para que Vic sea una ciudad activa y deportiva con éxitos sostenibles enfocamos este punto a los ejes de salud, educación, empleo y rendimiento del modelo Vicactiva't. 
+
+- Salud: ciudadanos con bienestar y calidad de vida. 
+
+- Educación: ciudadanos que crecen y se educan a través del deporte. 
+
+- Empleo: profesionales del deporte, empleo de calidad en el ámbito deportivo. 
+
+- Rendimiento: deportistas con éxitos individuales y colectivos. 
+
+Tercero. Bases reguladoras. 
+
+Bases específicas reguladoras de la concesión de subvenciones deportivas en régimen de concurrencia competitiva para el año 2021, publicadas en el Boletín Oficial de la Provincia de Barcelona, el 19 de febrero de 2021. 
+
+Cuarto. Cuantía. 
+
+La dotación máxima de esta convocatoria es de 245.500,00€. 
+
+El importe máximo a conceder por proyecto está especificado en las bases y no podrá exceder del 50% del coste total del proyecto. 
+
+Quinto. Plazo de presentación de solicitudes.
+
+<!-- pàgina 2 -->
+
+**Ajuntament de Vic** 
+
+# **_Extracto de la convocatoria registrado en la Base de Datos Nacional de Subvenciones_** 
+
+El plazo de presentación de solicitudes será: 
+
+Promoción del deporte en la ciudad: 15 de mayo de 2021. 
+
+Promoción del deporte de rendimiento: 15 de septiembre de 2021. 
+
+Sexto. Otros datos. 
+
+La solicitud deberá presentarse acompañada: 
+
+1. Certificado de representación del solicitante (anexo 1). 
+
+2. Memoria de actuación y memoria económica del programa por el que se solicita subvención (anexo 2). 
+
+3. Compromiso de cumplir el conjunto de condiciones y cargas de la subvención y de hacerse cargo del gasto no subvencionada correspondiente a la actividad o proyecto a subvencionar, o de disponer de los medios económicos suficientes para hacerlo (anexo 3). 
+
+4. Certificado del secretario / a, que acredite que dispone de los certificados negativos de delitos sexuales de todas las personas que realicen actividades que impliquen contacto habitual con menores (anexo 4). 
+
+5. Certificaciones de estar al corriente de pago de las obligaciones tributarias y de la Seguridad Social, en el caso de no autorizar al Ayuntamiento de Vic su consulta. 
+
+6. En el programa promoción del deporte en la Ciudad, certificado o fichas de la federación correspondiente y / o Consejo Deportivo de Osona, acreditando el número de fichas de los menores de 18 años. 
+
+Vic, 3 de març de 2021 
+
+La alcaldesa, Maria Pilar Lobera Calvo
+
