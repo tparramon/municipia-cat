@@ -16,17 +16,17 @@
  },
  "revisat": "2027-01-02",
  "resum": {
-  "total": 91,
-  "amb_text": 90,
+  "total": 93,
+  "amb_text": 92,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 1,
   "errors": 0,
-  "pagines": 3821,
-  "ocr": 14,
-  "pendents": 2
+  "pagines": 3832,
+  "ocr": 16,
+  "pendents": 0
  },
- "pendents": 2,
+ "pendents": 0,
  "documents": [
   {
    "id": "CF-2026-2369dd",
@@ -1829,6 +1829,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CF-2003-7da3d7",
+   "titol": "Calendari i padrons fiscals per a l'any 2003 — Correcció d'errades — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 31)",
+   "data": "2003-02-05",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030205/BOPB_20030205_035_036.pdf",
+   "pdf": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2003/02/20030205/BOPB_20030205_035_036.pdf&65335dc8d4eed34efe050c6486452c4d83511a45ca668a99765cd440e44c3400",
+   "fitxer": "documents/CF-2003-7da3d7.md",
+   "pagines": 2,
+   "paraules": 2136,
+   "sha256": "90337a237d148307",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/68896",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CF-2002-915dc7",
    "titol": "Calendari i padrons fiscals per a l'any 2003 — Exposició al públic — Anunci emès per l'Organisme de Gestió Tributària de la Diputació de Barcelona (BOPB 310)",
    "data": "2002-12-27",
@@ -1846,6 +1866,26 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/normativa_local/68896",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CF-2001-d576e5",
+   "titol": "Calendari i padrons fiscals per a l'any 2002",
+   "data": "2001-12-31",
+   "url": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf",
+   "pdf": "https://dibaaps.diba.cat/scripts/ftpisa.asp?fnew?cido&bopb/2001/12/20011231/B903_20011231_003_011.pdf&2f689427824e2e5abf367239a734b10e9535900b1118aac7470b7f8b262265ec",
+   "fitxer": "documents/CF-2001-d576e5.md",
+   "pagines": 9,
+   "paraules": 23335,
+   "sha256": "266cdc8b797b21b3",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "9 de 9 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/15407",
    "revisat_obsolet": null
   }
  ]

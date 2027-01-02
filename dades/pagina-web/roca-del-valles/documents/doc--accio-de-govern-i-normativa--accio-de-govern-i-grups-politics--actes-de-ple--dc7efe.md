@@ -1,0 +1,3216 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--dc7efe"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08181"
+titol: "Acta JGL2018 21 15-10-2018 sessió ordinària"
+url: "http://www.laroca.cat/media/repository/documents_oficials/juntes-govern-local/2018/acta_jgl_2018-21_15-10-2018_sessio_ordinaria.pdf"
+data: "2018-10-15"
+pdf: "http://www.laroca.cat/media/repository/documents_oficials/juntes-govern-local/2018/acta_jgl_2018-21_15-10-2018_sessio_ordinaria.pdf"
+pagines: 36
+paraules: 20965
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+C/ Catalunya, 24
+: . 08430 La Roca del Vallès
+La Roca del Vallès Tel: 93 842 20 16
+
+ajuntamentGlaroça,çat
+
+veyvyv.laroca,cat
+
+Ajuntament de
+
+Número d'expedient 2018/21
+
+Acta de la sessió ordinària de la Junta de Govern Local realitzada el 15 d'octubre
+
+de 2018.
+
+Assistents:
+
+Alcalde: — dm. Senyor Carles Fernàndez Pérez
+Tinents d'alcalde: Senyor Albert Gil Gutiérrez
+
+Senyor Francisco García Lorenzanà
+Senyora Roser Moreno Sànchez
+Senyor Julio Cafia Fernàndez
+Senyor Xavier del Villar Berenguel
+
+A la Roca del Vallès, el dia 15 d'octubre de 2018, a les 18:19 hores es reuneixen
+a la Sala de Govern assistits per mi el secretari, senyor Antoni Peralta Garcerà i
+l'interventor, el senyor Antoni López Alonso.
+
+Assisteixen com a convidats: els regidors Jordi ,Mas Arcarons, Albert Bassa
+Berenguel i Cati Palma Rovira.
+
+Vist que s'ha obtingut el quòrum d'un terç del nombre legal de membres que
+conformen la junta de govern local, el president obre la sessió i, tot seguit, es
+passa a l'examen i deliberació dels assumptes inclosos dins del seguent ordre del
+dia:
+
+ORDRE DEL DIA
+
+Assumptes de tràmit
+
+1.Aprovació de l'esborrany de l'acta de la junta de govern ordinària de data 1
+d'octubre de 2018
+
+Propostes
+Àrea de Serveis econòmics
+
+2- Dació de compte de la resolució d'Alcaldia corresponent a l'aprovació de la
+relació de factures número F/2018/35, d'import total de 164.070,7/9 euros.
+
+3- Dació de compte de la resolució d'Alcaldia corresponent a l'aprovació de la
+relació de factures número F/2018/36, d'import total de 103.915,90 euros.
+
+Àrea de Servei i Atenció a les Persones
+
+4- Aprovació de les subvencions, en la modalitat de concurrència competitiva, per a
+
+projectes i activitats ciutadanes a desenvolupar en l'àmbit d'Esports, al municipi de
+la Roca del Vallès, per a l'any 2018.
+
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez 106/11/2018— l'ALCALDE Antoni Peralta Garcerà. l07/11/2018 SECRETARI
+Segons ta llei 39/2015 del p di imini ju podeu dir a la seguent urí que l'india per verificar aquest document
+Codi Segur da yaligació 0302218C501(4271a9eSec83af: b001 IData d t: 16/10/2048
+Urt de vallgestó . htips://sedesimplifica01 iscloud.c fabsis/idi/farx/idiarxab b llano/aspiverificadorfirma.asp 2nodi isinis027
+Metadadest expo den S . Classificador:Acta - e
+
+30 at
+
+<!-- pàgina 2 -->
+
+08430 La Roca del Vallès
+Tel: 93 842 20 16
+ajuntamentQlaroça.cat
+
+veyyyy.Jaroca.cat
+
+Ajuntament de La Roca del Vallès
+
+r
+
+5- Aprovació de l'acceptació de la subvenció "Gestió de la Biblioteca Municipal de la
+Roca del Vallès" Xarxa de Biblioteques Municipals de la Província de Barcelona pera
+l'any 2018.
+
+DESENVOLUPAMENT DE LA SESSIÓ
+Àrea de Secretaria i Serveis Jurídics
+
+1, Aprovació de l'esborrany de l'acta de la junta de govern ordinària
+d'1 d'octubre de 2018.
+
+Per l'alcaldia se sotmet a aprovació dels membres de la junta de govern local
+l'aprovació de l'acta de la sessió ordinària del dia 1 d'octubre de 2018, la qual resta
+aprovada per unanimitat,
+
+Àrea de Serveis econòmics
+
+2- Dació de compte de la resolució d'Alcaldia corresponent a
+l'aprovació de la relació de factures número. F/2018/35, d'import
+total de 164.070,79 euros.
+
+Després de posar-les en coneixement dels membres de la junta, aquesta resta
+assabentada de fes resolucions seguents:
+
+"Amb els sols efectes de DONAR COMPTE a la Junta de Govern Local, s'informa
+que en les Resolucions d'Alcaldia-Presidència números 2018/947 i 2018/959, de
+dates 25 de setembre de 2018 i 27 de setembre de 2018, respectivament, vist
+l'Informe de la Intervenció municipal de l'Ajuntament de La Roca del Vallès i Ja
+relació de factures, s'ha autoritzat, disposat i reconegut (segons es tracti, de la
+tramitació) l'obligació i s'ha ordenat el pagament de la seguent relació de factures:
+
+Relació de factures número:
+Import:
+
+F/2018/35
+164.070,79 euros.
+
+CONSTRUCCIONES OBRES REHABILITACIÓ ABITATGeS PERSONES
+F/2018/2164 1.099,30€ CALER S.A. GRANS - MARESME I VALLES ORIENTAL
+HERMES j sa
+F/2018/2416 77,70€ COMUNICACIONS El Punt Avui - Subsripeió: 0700 det 18/07/2018
+S.A. . a /10/2018
+ANDERSEN TAX 8 ASSESSORAMENT JURIDIC 1 ASSISTENCIA
+F/2018/2417). 1.306,80€ ). i EGAL IBERIA SLP PRESENCIAL - JULIOL 2018
+EMPRESA SAGALES GRANOLLERS-LA ROCA-FRANQUESES-CANOVELLES -
+F/2018/2444 3.367,23€ . SA JULIOL 2018
+F/2018/24451. 13.718,76€ EMPRESA SAGALES SERVEI MUNICIPAL DE gn DEL VALLES - JULIOL
+Diferències de la factura del mes de juny de 2018
+F/2018/2451 29,75€ RUBATEC, SA (Prestació P2) d'acord amb l'aprovació de la nova
+revisió de preus
+
+Signatura f de 2
+
+Signatura 2 de 2
+
+ALCALDE
+
+Antoni Peralta Garcerà jo7n 1/2018
+
+SECRETARI
+
+Carles Fernàndez Pérez Jo6/i1/2018
+
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la gúent uri que l'ir
+
+fia per verificar aquest document
+
+Cadi Segur de Vatidació
+
+0303218050164271
+
+OeSecRafan b001
+
+ÍDatac 16/10/2018
+
+Urt de valldació
+
+IB:
+
+htíp:
+
+implificaO1.absi:
+
+lcomy/absi
+
+h Ja PA
+
+difarx/idiarxat PN
+
+vificadorfirma.asp2nodeabsisini-027
+
+Metadades
+
+Classificador:Acta -
+
+45
+
+se
+
+<!-- pàgina 3 -->
+
+Ajuntament de :
+
+La Roca det Vallès
+
+
+08430 La Roca del Vallès
+Tel: 93 842 20 i6
+ajuntamentGlaroca.cat
+
+veveyy Jaroca.cat
+
+COL-LOCACIO DUES BANDERES
+
+F/2018/2452 180,82€ RUBATEC, SA
+Treballs de manteniment preventiu (Prestació P2)
+F/2018/2453).3.010,88€ RUBATEC, SA corresponents al mes de juliol de 2018
+ERROR CALCUL INCORRECTA APLICACIÓ FORMULA
+F/2018/2454 1.146,93€ RUBATEC, SA MITJA EURIBOR ANUAL REVISIÓ DE PREUS
+PRESTACIÓ P1 CORRESPONENT 2016 I SEGUENTS
+Quota d'amortització de la inversió Inicial (Prestació
+F/2018/2455J.53.260,56€ RUBATEG, SA P1) i corresponent al mes de juliol de 2018
+ERRORS CALCULS INCORRECTA APLICACIÓ CALCULS
+F/2018/2457 1.917,37€ RUBATEC, SA CONTROL TECNIC 1 ECONOMIC DEL CONTRACTE -
+' REVISIONS PREUS 2018
+Quota d'interessos de la inversió inicial (Prestaciió P1)
+F/2018/2459). 8.241,12€ RUBATEC, SA corresponent al mes de juliol de 2018
+Treballs de manteniment correctiu (Prestació P6)
+E/2018/2469 382,93€ RUBATEC, SA corresponents al mes de juliol de 2018
+SERVEIS PER A LA Compte liguidació del contracte de concessió EBM La
+F/2018/2461 1.573,54€ INFANCIA CREIXER Torreta/Compensació per Augment Preu Públic -
+JUNTS, S.L. JULIOL 2018 35 alumnes
+ANDERSEN TAX 8. RECURS DELEGACIÓ GOVERN CATALUNYA CONTRA
+F/2018/2481 847,00€ LEGAL IBERIA SLP ORDENANÇA MUNICIPAL LOCALS CONSUM CAN NABIS
+AUTOS 243/2017 DAVANT TSJC
+FUNDACIÓ S21
+CONSORCI DE SALUT
+F/2018/2486/) 12.916,67€ i SOCIAL DE GESTIO CENTRE GENT GRAN - JULIOL 2018
+CATALUNYA
+NECESSITATS EN INVERSIO DE LA POLICIA LOCAL -
+F/2018/2632Í 17.998,45€ NIDEC S.L. DECRET ONRICIR
+APINDEP RONÇANA fl Serveis prestats per durant el mes
+F/2018/2637).—936,00€ SCCL de juliol de 2018. AOC:47985678
+TELEFONICA DE .
+F/2018/2649 214,56€ ESPANA SA ( PERiODE DE FACTURACIO JULIOL 2018
+MOVISTAR )
+TELEFONICA DE : .
+F/2018/2650 434,32€. ESPANA SA ( FACT. DADES cana gos LOT3 Juliol 2018
+MOVISTAR ) '
+E.I.S. SAMBUCUIS POSADA EN MARXA ACTIVITATS I SERVEIS ADREÇAT
+F/2018/2654 7.492, 70€ ea SCCL A EMPRESES DE LA ROCA EN RELACIO AL SLO EN EL
+MARC DEL PROJECTE 200
+F/2018/27141.—/941,32€ VODAFONE ESPANA Total sevicio AOC:48338180
+CONSORCI ,
+ADMINISTRACIÓ - DNI (TCAT) (
+F/2018/2715). —21,42€ OBERTA DE Ordinaria) A0C:48342733 - DECRET 2018/823
+CATALUNYA
+GENERALITAT DIARI Í TAXA URGENT CONVOCATORIA.PROCES DE SELECCIÓ
+F/2018/2722 327,60€ OFICIAL E DE PER A LA CREACIÓ D'UNA BORSA DE TECNICS
+PUBLICACIONS SUPERIORS EN DRET
+GENERALITAT DIARI TAXA URGENT PUBLICACIO LLISTA DEFINETIVA
+F/2018/2723 327,60€ OFICIAL I DE ADMESOS I EXCLOSOS PROCES DE SELECCIO PLAÇA
+PUBLICACIONS DE TRESORER/A
+F/2018/2727Í.— 131,69€ j VODAFONE ESPANA Facturaci2 Mensual AOC:48447125
+GENERALITAT DIARI Í APROVACIO DE LA MODIFICACIÓ DELS ESTATUTS DEL
+F/2018/2738 218,40€ OFICIAL I DE CONSORCI DE RESIDUS DEL VALLES ORIENTAL -
+PUBLICACIONS TAXA NORMAL
+DIPUTACIÓ DE BASES DEl. PROCES DE SELECCIÓ DE PERSONAL PER
+F/2018/2739 250,00€ BARCELONA XARXA A LA CREACIÓ D'UNA BORSA DE TREBALL DEL CEM -
+DE MUNICIPIS DATA PUBLICACIÓ 16-08-2018 .
+GABINET DE PREMSA F COMUNICACIÓ DEL MES
+F/2018/2741 1.331,00€ MIRADA LOCAL SL D'AGOST - DECRET 2018/271
+Signatura t de 2 Signatura 2 de 2
+Carles Fernàndez Pérez (06/11/2018 ALCALDE Antoni Peralta Garcerà jo7n1/2048 ÍSECRETARI
+
+Segons la llei 39/2015 del procediment administratiu podeu accedir a la segú
+
+t uri que l q
+
+per verificar aquest d
+
+Codi Segur de Validació
+
+030aa18C501f4a7129:
+
+Berftafall
+
+fData d
+
+t: 16/10/2018
+
+Uri de
+
+btlps:/sedesimplifica01
+
+d'com/absi:
+
+b/rasiell
+
+Xfidiar
+
+/asp/verificadorfirma.asp2nodeabsisini- 027
+
+Metadades
+
+Classificador:Acta -
+
+<!-- pàgina 4 -->
+
+Ajuntament de —
+
+La Roca del Vallès
+
+
+08430 La Roca del Vallès
+Tel: 93 842 20 46
+ajuntamentglaroca.çat
+
+veyyve laroca,cat
+
+CORBORCI PER LA ENTRADA MATERIA ORGANICA A LA PLANTA - JULIOL
+F/2018/27451.3.924,79€ 2018 - REGULARITZACIO MATERIA ORGANICA A LA
+RESIDUS DEL VALLES PLANTA 1t I 2t JULIOL 2018
+ORIENTAL
+GENERALITAT DIARI (TAXA URGENT ANUNCI DE CONVOCATORIA DE LA
+F/2018/27481 —/327,60€ OFICIAL Í DE SELECCIO PER A UNA BORSA DE TREBALL DEL
+PUBLICACIONS CENTRE ESPORTIU MUNICIPAL
+GENERALITAT DIARI Í TAXA URGENT - CONVOCATORIA PER A LA SELECCIÓ
+F/2018/2751Í —/327,60€ OFICIAL I DE D'UN TECNIC D'ADMINISTRACIÓ ECONOMICA I LA
+PÚBLICACIONS CREACIÓ D'UNA BORSA DE TREBALL
+i SERVEIS REPRESENTACIÓ ESPECTACLE ""ENCHANTE'" DE LA
+F/2018/2752Í 5.245,05€ l ACTUALITZATS DE COMPANYIA DIVINAS EL DIA 25-08-2018 PER LA
+L'ESPECTACLE FMSA - DECRET 2018/833
+ASSOCIACIO h
+ACTUACIO ANIMACIÓ INFANTIL JAUME ANDREU
+F/2018/2756/.— 390,00€ CULTURAL DOS PER lOmFEFEM 25-08-2018 FMSA - DECRET 2018/831
+GASCON PINTURES l —FAÇANA EXTERIOR I BAIXANTS PLUVIAL ESCOLA
+F/2018/2762). 29.282,00€ S.L. MOGENT - DECRET 2018/740
+PLANNING GENERAL l ACTUACIO DEL GRUP LA FOLIE A SANTA AGNES EL 24
+F/2018/2763/)./2.178,00€ D'ESPECTACLE D'AGOST - DECRET 2018/712
+LLOGUER EQUIP DE SONORITZACIO PER L'ACTUACIÓ
+F/2018/27641.2.081,20€ Pre CrNERAL DEL GRUP LA FOLIE A STA.AGNES 24/08/2018 -
+DECRET 2018/712
+. Ú PLANNING GENERAL Í ACTUACIÓ DEL GRUP D'HAVANERES NEUS MAR A STA.
+F/2018/2765).1.452,00€ D'ESPECTACLE AGNES EL 26 D'AGOST - DECRET 2018/712
+JOHNSON HEALT
+F/2018/2774l — 877,67€ TEC ates a COMPRA DE PEDALS BICICLETES SPINNING
+F/2018/2779Í 13.718,76€ EMPRESA SAGALES SERVEI MUNICIPAL DE LA ROCA DEL VALLES AGOST
+EMPRESA SAGALES J GRANOLLERS-LA ROCA-FRANQUESES- CANOVELLES
+F/2018/2780Í.3.367,23€ À a rRANQU
+TASQUES REALITZADES PER A LA GESTIO DE L'ARXIU
+F/2018/2788).1.686,74€ lo LA VALL D'ARIULE DE LA MEMORIA POPULAR AGOST 2018 - DECRET
+2018/302
+ANDERSEN TAX 8. ASSESSORAMENT JURIDIC I ASSISTENCIA
+F/2018/2800J.1.306,80€ 1. tEGAL IBERIA SLP AJUNTAMENT - AGOST 2018
+F/2018/28841.—/2.020,70€ PAES SPORT l FESTA MAJOR SANTA AGNES - DECRET 2018/868
+F/2018/2885Í.— 381,15€ ' PLAYERS SPORT 1 FESTA ESCUMA (14) - DECRET 2018/868
+PLANNING GENERAL Í ACTUACIÓ DEL GRUP D'HAVANERES ARJAU A LA PCA.
+F/2018/2932). 1.331,00€ D'ESPECTACLE — Í CAN TORRENTS A LES 20 H FMLR - DECRET 2018/712
+PLANNING GENERAL l.—ACTUACIO DEL GRUP PORTO BELLO A LA FESTA
+F/2018/2933). 1.815,00€ D'ESPECTACLE MAJOR DE LA ROCA DEL VALLES - DECRET 2018/712
+PLANNING GENERAL Í ACTUACIÓ DE LA SRA.TOMASA A LA FESTA MAJOR DE
+F/2018/2934).6.655,00€ D'ESPECTACLE LA ROCA DEL VALLES - DECRET 2018/712
+164.070,79€
+
+3- Dació de compte de la resolució d'Alcaldia corresponent a
+l'aprovació de la relació de factures número F/2018/36, d'import
+total de 103.915,90 euros.
+
+Després de posar-les en coneixement dels membres de fa junta, aquesta resta
+. assabentada de les resolucions seguents:
+
+Signatura 1 de 2
+Carles Fernàndez Pérez 106/11/2048
+
+Sig 2 de 2
+Antoni Peralta Garcerà
+
+(ALCALDE 07/11/2018 'ÍSECRETARI
+
+t admini
+
+di
+
+Segons la llei 39/2015 del p di
+
+atiu podeu a la segitent uri que l'indig per verificar aquest document
+445847 Codi Segur de Valldació 030aa18C501f497 faSeSec83afa0GacbO0T ÍData document: 16/10/2018
+Urt de validació hip: lesimplitica0 t.absisct /absisfidi/arx/idiar b pAreriicadorfirma. aspPnodeabsisini-027
+
+Metadades Classificador:Acta é
+
+<!-- pàgina 5 -->
+
+. 08430 La Roca del Vallès
+
+La Roca del Vallès Tel: 93 842 20 16
+ajuntamentelaroça.çat
+
+veyyyy.laroca,çat
+
+Ajuntament de ds
+
+NAmb els sols efectes de DONAR COMPTE a la Junta de Govern Local, s'informa
+que en les Resolucions d'Ailcaldia-Presidència números 2018/979 i 2018/988, de
+data O1 d'octubre de 2018, vist l'Informe de la Intervenció municipal de
+l'Ajuntament de La Roca del Vallès i la relació de factures, s'ha autoritzat, disposat i
+reconegut (segons es tracti, de la tramitació) l'obligació i s'ha ordenat el pagament
+de la seguent relació de factures:
+
+Relació de factures número: F/2018/36
+Import: 103.915,90 euros.
+a document xp
+Facturació cosum lect. Reals ( PLACA
+086163587726 ENDESA )— PLAZA VALLDEORIOLF S/N:08430:LA
+F/2018/1093 / 04/04/2018 0046 . 93,12€ ENERGIA ROCA DEL VALLES: BARCELONA: ESP
+P1M801N0456965 SAU :B sESP )/
+Facturació cosum
+Facturació Potència Període P1 ( JAUME
+osa02se5765i ENDESA l.BALMES-CCIVIC SOCOR:08430:LA ROCA
+F/2018/1182 l 06/04/2018 0089 140,97€ ENERGIA DEL VALLES: BARCELONA: ESP
+P1M801N0438725 SAU M N Adulid M
+Facturació Potènci
+Facturació Potència Període P1 ES
+08203565/651 ENDESA Í. JAUME BALMES-CCIVIC SOCOR:084303LA
+F/2018/1187 l 06/04/2038 0074 156,70€ ENERGIA ROCA DEL VALLES: BARCELONA:ESP ) /
+P02801Y0104485 SAU F . ú
+acturaç
+F/2018/1861 j 02/06/2018 0071 80,68€ ENERGIA . (A cen
+ROCA DEL VALLES, BARCELONA, ESP ) /
+P1M801N0633964 SAU sa
+Facturació Co
+Facturació Consum Període P1 (
+082035699931 ENDESA l.ESPRONCEDA-S/N:08430:LA ROCA DEL
+F/2018/1862 Í 02/06/2018 0099 99,447€ —l ENERGIAl VALLES:BARCELONA:ESP) / Fi -
+P1M801N0634261 SAU :BARI :ESP ) / Facturació
+Consum Període P3 (
+Facturació Consum Periode P1 ( AVDA
+982038059760 ENDESA l.— FONT DEL FERRO JUNT-CT-698 BOMBA
+F/2018/1863 l 02/06/2018 6099 93,45€ ENERGIA AGUA:08430:LA DEL
+P1M801N0634259 SAU :08430:LA ROCA DE
+VALLES: BARCELONA:ESP ) / Fac
+Facturació Consum Període P1 ( BARRI
+082035650611 ENDESA ).— SANTA AGNES ENLLPUBLIC-SECTOR
+F/2018/1864 ( 02/06/2018 0071 93,56€ ENERGIA JAUME CUYAS: O'EA A DEL
+P1M801N0620934 SAU AU S/08430/LA ROC
+VALLES: BARCELONA/ESP )
+F/2018/1865 l 02/06/2018 0071 94,42€. ENERGIA . NA: ' aa
+PIMBDNO/S1049 SAU VALLES: BARCELONA:ESP ) / Potència (
+FONT DEL CARGOL 2
+Facturació Consum Període P1. ( PLACA
+086163587726 ENDESA l.— pLAZA VALLDEORIOLF S/N:08430:LA
+F/2018/1866 ( 02/06/2038 Q071 70,97€ ENERGIA ROCA DEL VALLES :BARCEL -ESP
+. lP1M801N0731053 SAU DEL VALLES BARCELONA, ESP ) /
+Facturació Consum
+086163587783 ENDESA ( FACTURACIÓ DEL CONSUM CRANADA I
+F/2018/1867 l 02/06/2018 0071 159,42€ ENERGIA y  REA. x i
+P1M801N0730898 SAU VALLES, BARCELONA,ESP ) / Potència ( l
+. GRANADA 6:08430: LA ROCA DEL VALL
+082035660421 ENDES A l'AS VINYES ENLLPUBLC
+F/2048/1868 l 02/06/2018 6084 303,30€ ENERGIA ALUMBRAD:08430:LA ROCA DEL
+P1M801N0764380 SAU Ll ú es
+VALLES: BARCELONA, ESP ) / Potènci
+086163587540 ENDESA l VERDAGUERCS-2/084305LA ROCA DEL
+F/2018/1869 Í 02/06/2018 0071 145,68€ ENERGIA . MA EC ,
+P1M801N0731050 SAU VALLES: BARCELONA:ESP ) / Potència (
+JACINY VERDAGUER-S-2,
+F/2018/1870 / 02/06/2018 007£ 154,40€ ENERGIA .  NA-ECT
+P1M801N0620936 SAU DEi. VALLES: BARCELONA, ESP ) /
+Facturació Con
+082035661326 ENDESA Costo Consum ( URB CAN JORN 1-SPC-
+F/2018/1871 Í 02/06/2018 Q143 143,32€ ENERGIA ESQUERRA BX5308430,LA ROCA DEL
+P1M803N0666254 I SAU VALLES: BARCELONA:ESP ) / Facturació
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez 106/11/2018 lALCALDE Antoni Peralta Garcerà 1572 1/2018 I SECRETARI
+Segons la Hei 39/2015 del pi di t inistratiu podeu dir a la seguent urt que l'Indig per verificar aquest de
+Codi Segur de Validació 03022180501(4a71a9e5ecB3afa0Gacb001 ÍData d 16/10/2048
+Urt de valldació . htlps:/sedesimplificaO1.absiscioud. psisfidi/artidiarxabsaveb/casiellana/asp/verificadorfima. asp2nodeabsisini-027
+
+— IMetadades Classificador:Acta - Li
+
+<!-- pàgina 6 -->
+
+08430 La Roca del Vallès
+
+Ajuntament de La Roca del Vallès Tel: 93 842 20 16
+ajuntamentGlaroca.cat
+vs Jaroça. cat
+Potència Període P1
+F/2018/1872 Í 02/06/2018 "0071 101,77€ (ENERGIA (— ROGA DE Vallter aa aca 0
+—o l PIM801N0731051 SAU L VALLES, PESP ) /
+í Potència ( FONT DEL
+F/2018/1873 Í 02/06/2018 0071 107,45€ l ENERGIA A
+P1M801N0731048 SAU 1F:08430:LA ROCA DEL
+VALLES: BARCELONA: ESP ) / Potència
+Facturació Consum Període P1 ( URB
+082035659912 ENDESA 1 VILALBA ENLLPUBLIC-Q2:08430:LA ROCA
+F/2018/1874 Í 02/06/2018 0073 86,78€.— l ENERGIA Cap ee ei pie
+P1M801N0620932 SAU :BA PESP )/
+Facturació Consum Pe
+F/2018/1875 Í 02/06/2018 0089 149,92€ l ENERGIA . ,
+P1M801N0748315 SAU S.1:084305LA ROCA DEL
+VALLES: BARCELONA: ESP ) / Potència ( UR
+Facturació Consum Període P1 ( LLOC
+082035659834 ENDESA ERMITA DE MALANYANES JUNT-
+F/2018/1876 Í 02/06/2018 0071 42,13€ — l ENERGIA N
+PIMBOINOG20931 CR AV.GAUDI1:08430:LA ROCA DEL
+VALE ES, BARCELONA, ESP ) / Factur
+F/2018/1877 Í 02/06/2018 0089 107,74€  l ENERGIA 7
+PIMBO1NO754984 SAU CT101584:08430:LA ROCA DEL
+VALLES: BARCELONA:ESP ) / Potènc
+Facturació Consum Període P1 ( CAMI
+0820356539663 ENDESA (.— D'ALCOLL-RECTORIA..:08430:LÀ ROCA
+F/2018/1878 Í 02/06/2018 0071 79,94€— l ENERGIA DEL VALLES BARCELONA is
+P1M801N0620929 SAU ALLES: BARCELONA, ESP ) /
+Facturació Consum Per
+F/2018/1879 Í 02/06/2018 0084 261,34€— l ENERGIA DES LA aa pa
+P1M801N0760697 SAU ROTON:08430:LA ROCA DEL
+VALLES: BARCELONA: ESP ) / Potè
+082035660491 ENDESA Facturació Consum Eren ANTONIO
+F/2018/1880 Í 02/06/2018 0084 116,91€ —l ENERGIA A aa DEL
+: P1M801N0754816 SAU CARNER:08430, CA i
+VALLES: BARCELONA: ESP ) / Facturaci
+F/2018/188 Í 02/06/2018 0089 101,26€— l ENERGIA DEL VALLES BAR eo Log di
+P1MB01N0748314 SAU ROCA DEL VALLES: BARCELONA, ESP ) /
+Potència ( CAN MASCARO
+Facturació Consum Període P1 ( ZONA
+082035659251 ENDESA Í SECTOR SPR 3 ZONA ESPOR ENLLPUBLIC-
+F/2018/1882 Í 02/06/2018 0082 M10416€. (ENERGIA l'AE Gen OR Age aa ea ee.
+P1M801N0765002 SAU 3 QC-1,08450,LA
+VALLES: BARCELONA:E
+F/2018/1883 Í 02/06/2018 0089 S770€ l ENERGIA ROCA DEL VAL RS BAR CS Sa aat
+P1M801N0764979 SAU EL VALLES/BA PESP)/
+Potència ( ESPRONC
+Facturació Consum Període PZ (
+082035657691 ENDESA
+F/2018/1884 Í 02/06/2018 0089 274,73€ —l ENERGIA SN OR pe pag aC PUIGSACALM
+P1M801N0763997 SAU i i
+VALLES: BARCELONA: ESP ) / F
+Facturació Consum Període P1 ( PI GROS
+082035657759 J ENDESA Í. CANTONADA-P.VENTURA APU:08430,LA
+F/2018/1885 Í 02/06/2018 0993 92,37€— JENERGIA (ROCA DEL VAL Co man a as
+P1M801N0624953 SAU oC VALLES, BARCELONA,ESP ) /
+Facturació Con
+Facturació Consum Període P1 ( MARC DE
+082035657710 ENDESA 1 VILALBA ENLLPUBLIC-Q1508430:LA ROCA
+F/2018/1886 Í 02/06/2018 0093 121,64€ l ENERGIA E :
+PIMBOLNOG24952 sy DEL VALLES,BARCELONA:ESP ) /
+. Facturació Consu
+F/2018/1887 Í 02/06/2018 0046 318,68€ lENERGIA I GUENAVENSURAOBASO La NO Ca cel
+P1M801N0631071 do saU i :
+VALLES: BARCELONA: E
+F/2018/1888 Í 02/06/2018 0097 71/92€.— JENERGIA L ROCA DEL VALLES gar ego a Sol
+P1M801N0625239 SAU BAl 1ESP )/
+Facturació Con
+. 082035657613 ENDESA / Facturació Consum Període P1 ( EDUARD
+F/2018/1689 ( 02/06/2018) 0093 122,39€ Í ENERGIA FONTSERE I RIBA ENLLPUBLIC-
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez 106/11/2018— lALCALDE Antoni Peralta Garcerà. (07/41/2018 ÍSECRETARI
+
+Segons ta llei 39/2015 del p Hi dmini: iu podeu dir a ta seguent urt que l'indiq per verificar aquest d
+Codi Segur de Validació 030aa18C50114271a9e5ecB3afaldacb001 ÍData d t: 16/10/2018
+Uri de validació hllps//sedesimplificaD1,absiscloud.com/absis/di jarxab b/easteltano/asp/vetificadorfirma. aspPnodeabsisini-027
+
+Metadades
+
+Ctassificador:Acta -
+
+3
+
+<!-- pàgina 7 -->
+
+08430 La Roca del Vallès
+
+Ajuntament de La Raca del Vallès Tel: 93 842 20 16
+ajuntamentGlaroca.cat
+veyrvy Jaroça.çat
+P1M801N0647304 SAU PCL.V7,08430jLA ROCA DEL
+VALLES, BARCELONA,ESP ) / Factu
+F/2018/1890 Í 02/06/2018 0071 137,59€ ENERGIA DEL VALLES: BARCELONA: ESP j
+P1M801N0637932 SAU :BARC :ESP)
+Facturació Consu
+082035659133 ENDESA l'OMS DSIOBAIOSLA ROCA DEL
+F/2018/1891 / 02/06/2018 0097 44,33€ ENERGIA VALLES: BARCELONA: ESP F ui
+P1M801N0635358 SAU ' (ESP ) / Facturació
+Consum Perío
+F/2018/1892 Í 02/06/2018 0099 52,71€ ENERGIA . .
+P1M801N0634262 SAU VEGA/0BS30:LA ROCA DEL
+VALLES: BARCELONA: ESP ) / Factur
+Facturació Consum Període P4 ( PAU
+I r/2018/1893 Í 02/06/2018 OB SE Pocs s2c ENERGIA L. CLARIS JUNT-S/N ET485 APU:08430:LA
+P1MB01N0635285 t EN ROCA DEL VALLES,BARCELONA,ESP ) /
+Facturació Consu
+Facturació Consum Període P1 ( ANSELM
+082039659357 ENDESA (.—CLAVE-S/N BXS N 107,08430:LA ROCA
+F/2018/1894 Í 02/06/2018 0097 69,05€ ENERGIA DEL VALLES -BARCELONA:ESP
+P1M801N0635359 SAU :BAL iESP )/
+Facturació Consum P.
+082035659473 ENDESA Facturació Consum Període P4 C URB CAN
+F/2018/1895 Í 02/06/2018 0097 18,63€ ENERGIA FORMIGO:08430:LA ROCA DEL
+P1M801N0635361 SAU u :
+VALLES: BARCELONA: ESP ) / Facturac
+Facturació Consum Període Pi ( RAMBLA
+082035657670 ENDESA 1. MESTRE JAUME TORRENTS JUNT-S/N E.T-
+F/2018/1896 Í 02/06/2018 0093 258,42€ Í ENERGIA 34 A P.:08430:LA ROCA DEL
+P1M801N0635284 SAU El :
+: VALLES: BARCELQNA/ESP
+082035661364 ENDESA Í DRETA s OISOBIIOLLA ROCA DE
+F/2018/1897 Í 02/06/2018 0071 187,54€ l ENERGIA I yALLES:BARCELONA:ESP ) / Facturació
+P1M801N0637933 SAU LLES: BARCELONA: ESP ) / Facturació
+Potència Període P1
+082035660599 ENDESA Facturació Consum Perot P Li SANT
+F/2018/1898 l 02/06/2018 , 0099 184,73€ l ENERGIA ROQUEROLS:08430:LA ROCA DEL
+P1M801N0634264 SAU QUEROLS, :LA ROCA DEL
+: VALLES, BARCELONA:ESP ) / Facturació C
+Facturació Consum Període Pi ( PICASSO
+082033659682 ENDESA Í ENLLPUBLIC-SECT.C.A 12:08430:LA ROCA
+F/2018/1899 ( 02/06/2018 0099 . 44,65€ ENERGIA DEL VALLES :BARCELONA:ESP
+P1M801N0634258 SAU :BARCÍ PESP)/ -
+Facturació Cons
+Facturació Consum Període P1 (
+082035659454 ENDESA l.— CARRETERA D'ORRIUS-S/N EM 0-500
+F/2018/1900 j 02/06/2018 0086 37,13€ ENERGIA — 4 F:08430:LA
+P1M801N0647346 SAU ur LA ROCA DEL .
+VALLES: BARCELONA:ESP ) / Facturació
+082035659376 ENDESA Facturació Consum Període Pl (SANTIAGO
+F/2018/1901 Í 02/06/2018 0097 50,23€ ENERGIA CERVANTES:08430:LA ROCA DEL
+P1M801N0635360 SAU R 1084305
+VALLES: BARCELONA/ESP ) / Facturac
+082035659319 ENDESA f'  ORRE BB OBAIOSLA ROCA DEL
+F/2018/1902 Í 02/06/2018 0082 235,95€  l ENERGIA Í— yALLES:BARCELONA:ESP ) / Facturació
+P1M801N0647344 SAU 18ARCELONA,ESP ) / Facturaci
+Potència Període P1 (
+082035660658 ENDESA JP tra CANTOMADA SIN BOSC A
+F/2018/1903 Í 02/06/2038 0099 103,01€ —Íl ENERGIA ENLLUMEN:08430:LA ROCA DEL
+P1M801N0634265 SAU M ,
+VALLES: BARCELONA:ESP ) / Fa
+082035659211 ENDESA l'a pa EMLLrUBLE SECTORS
+F/2018/1904 / 02/06/2018 0044 197,45€ J ENERGIA UA13A:098430:LA ROCA DEL
+. P1M801N0530061 SAU H V
+. VALLES: BARCELONA,ESP ) / Factur
+Facturació Consum Període P1 ( PAU
+082035660639 ENDESA CASALS ENLLPUBLIC-
+F/2018/1905 / 02/06/2018 0971 155,41€ ENERGIA STA.AGNES,08430:LA ROCA DEL
+P1M801N0620935 SAU VALLES: BARCELONA,ESP ) / Facturació
+con
+082035659338 ENDESA l PAN PARCIAL OBa30:LA ROCA DEL
+F/2018/1906 j 02/06/2018 0082 279,28€ ENERGIA VALLES:BARCELONA:ESP Fact jó
+P1M801N0653517 SAU i jESP ) / Facturació
+Potència Període
+Signatura 1 de 2 Signatura 2 de 2
+Cartes Fernàndez Pérez l08/14/2018 l ALCALDE Antoni Peralta Garcerà l07/4/2048 SECRETARI
+S la llei 39/2015 del pr t administratiu podeu dir a la seglent uri que l'indig per verificar aquest d t
+Çodi Segur de Validació 030221805011427 la9eSec83af: bO01 Data document: 16/10/2018
+Uri de hitps://sedesimplificaO1.absiscloud.cc bsis/idi/arxíidiar DC Hano/asp/vetificadorfirma.asp7nodeabsisini- 027
+
+Metadades
+
+ClassilicadoriActa -
+
+<!-- pàgina 8 -->
+
+Ajuntament de
+
+La Roca del Vallès
+
+
+08430 La Roca del Valtès
+Tel: 93 842 20 16
+ajuntamentolarçça.cat
+veyyyy laroca.cat
+
+F/2018/1907 l 02/06/2018 0093 226,98€ ENERGIA H CANAL ,
+P1M801N0635282 L SAU ROCA DEL VALLES BARCELONA:ESP ) /
+Facturació Co
+F/2018/1908 l 02/06/2018 0044 207,10€ ENERGIA N.MONTURIOL:08430:LA ROCA DEL
+P1MB03N0631134 SAU " . L
+VALLES, BARCELONA: ESP
+082035659395 ENDESA l ENLIPUBLICCAN BORRELL OBAOLLA
+F/2018/1909 l 02/06/2018 0082 267,11€ ENERGIA DEL VALLES:8B LONA: P
+P1MB01N0647345 SAU ROCA DEL VALLES BARCELONA: ESP ) /
+Facturació Potència Perío
+F/2018/1910 Í 02/06/2018 0082 223,02€ ENERGIA ROCA DEL V. ES -BARCEL: Ú .ESP:
+P1MB01N0647343 SAU ALLESiBARCELONA,ESP ) /
+Facturació Po
+F/2018/1911 Í 02/06/2018 0093 97,07€ ENERGIA VALLES:BARCELONA:ESP ) / Facturació
+P1M801N0635283 SAU : M ç
+Consum Perí
+ENDESA - .
+Període de facturació: del 24/30/2017 a
+F/2018/1969 j 07/06/2018 l P1M701N1700076 46,03€ ENERGIA 28/11/2017 :ES0031408204077001ED0F
+ENDESA . :
+Període facturació: del 02/11/2017 al
+F/2018/3973 ( 07/06/2018 l P1M701N1807957 132,14€ ENERCIA 02/12/2017 /E50031408471668001RQ0F
+ENDESA P LA
+Període de facturació: del 26/10/2017 a
+F/2018/1974 Í 07/06/2018 Í P1M701N3704683 19,97€ ENERGIA 29/11/2017:ES00314051783380018L0F
+ENDESA H lA
+Periode facturació: del 02/13/2017 al
+F/2018/1975 ( 07/06/2018 l P1M701N1727790 72,84€ ENERGIA 02/12/2017:ES0031405182121001VVVOF
+. ENDESA 4 14
+Període de facturació: del 25/10/2017 a
+F/2018/1976 Í 07/06/2018 P1M701N1700094 10,74€ GNERCIA 28/11/2017:E80031408391272001VXOF
+ENDESA 4 lA
+Període de facturació: del 25/10/2017 a
+F/2018/1977 j 07/06/2018 l PiM701N1704758 41,/1€ ENERGIA 29/11/2017:ES0031408043548002BQ0F
+'ENDESA 4 1:
+Període facturació: del 31/12/2017 at
+F/2018/4979 I 07/06/2018 Í P1M801N0189329 3.528,02€ PNERGIA 31/01/2018,ES0031405247958001FPOF
+ENDESA / 34
+Període de facturació: del 26/01/2018 a
+F/2018/1985 Í 07/06/2018 l P1M8091N0318768 19,37€ ENERGIA 28/02/2018,ES00931405178338001BLOF
+ENDESA : LA
+h Període facturació: del 05/01/2018 al
+F/2018/1986 / 07/06/2018 Í P1M801N0201448 124,41€ ENPRGIA 01/02/2018 :ES0031408471668001R00F
+082035661423 ENDESA j. Costo Consum ( DOCTOR HERMENEGILD
+F/2018/1999 Í 07/06/2018 PIMBOSNOS27433 2.046,12€ ENERCIA PAV.POLIESPO:08430:LA ROCA DEL
+VALLES, BARCELONA: ESP ) / Facturació Pot
+08203565:501 ENDESA l' ARRERA DIOLET. 101584 DS
+F/2018/2000 / 07/06/2018 0099 2.963,63€ l ENERGIA . ri
+P1M801N0777434 SAU PISCINA,08430:LA ROCA DEL
+VALLES: BARCELONA: ESP ) / Factura
+086163749274 ENDESA Jo QULTURALIOSAIOILA ROCA DE
+F/2018/2001 Í 07/06/2018 0064 322,72€ ENERGIA VALLES: BARCELONA: ESP Facti jó
+P1MBO1N0551435 - SAU :BARCELONA,ESP ) / Facturaci
+Potència Període P1 ( RAM
+Costo Consum ( LOPE DE VEGA
+082035659644 ENDESA CANTONADA-VELAZQUEZ SUM
+F/2018/2002 Í 07/06/2018 0099 2.180,47€ i ENERGIA PRAL,08430,LA ROCA DEL
+P1M801N0777421 SAU VALLES, BARCELONA,ESP ) / Facturació
+Potència .
+082035660054 ENDESA j. Potència (Aronea JUNTB/N RECTORIA
+F/2018/2003 ( 07/06/2018 0084 19,37€ ENERGIA ay NA:
+P1M801N9760696 : SAU VALLES, BARCELONA,ESP ) / Lloguer
+- D'Equips ( AFORES JUNT-S/N RE
+082035657535 ENDESA FACTURACIÓ DEL CONSUM ( CARRETERA
+F/2018/2004 Í 07/06/2018 0101 213,35€ ENERGIA . .
+P1M801N0748316 SAU ROCA,08430,LA ROCA DEL
+VALLES, BARCELONA:ESP ) / Potència (
+Signatura f de 2 Signatura 2 de 2
+Carles Fernàndez Pérez (06/11/2018 ALCALDE Antoni Peralta Garcerà. — 107/11/2018 SECRETARI
+Segons la llei 39/2015 del procedii dmini: lu podeu dir a ta seglent url que l'indiq per verificar aquest document
+Codi Segur de Validació 0302218C501€4971a925ec83afa00acb 001 iData document: 16/10/2018
+Unt de validació hilps://fsedesimplificaO 1.absí: bsis/idi/farx/idiar b tellano/asp/verilicadorfirma. asp 2nodeabsisini- 027
+
+Metadades
+
+CiassificadoriActa -
+
+<!-- pàgina 9 -->
+
+: 08430 La Roca del Vallès
+La Roca del Vallès Tel: 93 842 20 16
+
+ajuntamentglaroça, cat
+
+veyvvy.laroça,.çat
+
+Ajuntament de : /
+
+CAR
+Facturació Potència Període P1 ( JAUME
+082035657651 ENDESA . .
+F/2018/2005 Í 97/06/2018 0101 127,75€l ENERGIA J. BALMÉS-CCIVIC SOCOR/084305LA ROCA
+PAMBOLMOCSIS2: SAU DEL VALLES,BARCELONA:ESP ) /
+Facturació Potènci .
+086163587601 ENDESA f./Costo Consum ( RAMON a EED
+F/2018/2006 Í 07/06/2018 PiMBO DOnSi239 190,66€ ENERGIA VALLES:BARCELONA:ESP ) / Facturació
+Potència Període P1 ( RAMON Y
+Costo Consum ( JAUME BALMES
+082035659703 ENDESA CANTONADA-C/PAU CASALS BXS
+F/2018/2007 Í 07/06/2018 0099 1.112,44€ l ENERGIA ESCOLA, 08430, LA ROCA DEL
+P1M801N0777423 SAU VALLES, BARCELONA:ESP ) / Facturació
+Potè
+Facturació Potència Període P1 ( DELS
+082035661569 ENDESA I CIRERERS 6-PISCINA:08430:LA ROCA DEL
+F/2018/2008 Í 07/06/2018 0071 222,14€ ENERGIA VALLES: BARCELONA:ESP ) / Facturació
+P1M801N0659218 SAU . Hdigel
+Potència
+082035657351 ENDESA Í. Costo Consum € JAUME BALMES CUIVIC
+F/2018/2009 l 07/06/2018 0093 677,94€ ENERGIA VALLE -B, RCELONA: P F LA
+P1M801N0781589 SAU S3BARC 3ESP ) / Facturació
+Potència Període P1 ( JAUM
+F/2018/2010 j 07/06/2018 0084 136,26€ ENERGIA . . 7 Me ei
+P1M801N0764379 SAU VALLES, BARCELONA, ESP ) / Potència ( DE
+LA FONT 23-SA
+E/2018/2011 l 07/06/2018 0099 1.044,98€ l ENERGIA . I ' RA
+VALLES: BARCELONA,ESP ) / Facturació
+P1M801N0777432 SAU : ,
+Potència Peri
+082035661541 ENDESA J  ERRRERA JIO-ET, 101588 CAMP
+F/2018/2012 f 07/06/2018 0092 456,04€ ENERGIA F . 30:1
+P1M801N0791452 SAU UTBOL,08430, LA ROCA DEL
+i VALLES: BARCELONA, ESP ) / Factura
+082035660092 ENDESA j Potència eta gal EL MOU
+F/2018/2013 ( 07/06/2018 0065 42,08€ ENERGIA , , .
+P1M801N0762090 SAU VALLES, BARCELONA,ESP ) / Uoguer
+D'Equips ( AFORES-S/EL MOL
+082035659741 ENDESA Í G4990 Ga COL MOGENTSOGA3Ò,LA ROCA
+F/2018/2014 Í 07/06/2018 0158 1.374,43€ j ENERGIA D S:BARI / N JES)
+P1M801N0791446 SAU EL VALLES: BARCELONA,ESP ) /
+Facturació Potènc
+Facturació Potència Període P1 ( JAUME
+082035657651 ENDESA Í.BALMES-CCIVIC SOCOR:084303LA ROCA
+F/2018/2015 l 07/06/2018 0114 115,22€ ENERGIA DEL VALLES: BARCEL -ESP ) /
+P1M809N0018432 SAU VALLES /BARCELONA:ESP )
+Facturació Potènci
+F/2018/2016 Í 07/06/2018 0093 1.235,19€ l ENERGIA VALLES: BARCELONA: ESP Facti A
+P1M801N0781593 SAU : LONA:ESP ) / Facturació
+Potència Període
+: FACTURACIÓ DEL CONSUM ( CR C-251
+082035657311 ENDESA .
+F/2018/2047 Í 42/06/2018 0089 37,53€ — l ENERGIA GRANOLLERS CARDrEU Bv3105 ROTON
+P1M801N0760951 SAU MBEIG, 1LA ROCA D
+VALLES: BARCELONA:ESP ) / Pot
+0820935690318 ENDESA Í SEMAFOR JOAN MIRO/0B4905LA ROCA DEL
+F/2018/2061 / 16/06/2018 0084 48,9/€ ENERGIA . . ' ni
+P1M801N0748026 SAU VALLES, BARCELONA/ESP ) / Potència Ç
+CATALUNYA SEMA
+F/2018/2062 1 16/06/2018 0084 17,84€ ENERGIA DEL VALLES 'BARCELONA:ESP , Potènci
+P1M801N0754441 SAU i :ESP ) / Potència
+, ( CATALUNYA S
+F/2018/2063 / 16/06/2018 0084 24,26€ ENERGIA , / LE -
+P1M801N0731052 SAU DEL VALLES, BARCELONA,ESP ) /
+Facturació Consum Per
+F/2018/2064 j 16/06/2018 0084 38,48€ ENERGIA VALLES: BARCELO) A: ESP : Xai
+P1M801N0748025 SAU i NA: ESP ) / Potència Ç
+CATALUNYA JUNT
+Signatura 1 de 2 Signatura 2 de 2 I
+Carles Fernàndez Pérez lo6/14/2018 JALCALDE Antoni Peralta Garcerà (07/11/2018 SECRETARI
+i ta liei 39/20135 del pr di t administratiu podeu dir a la seguent un que l'Indiq per verificar aquest d
+Codi Segur de Validació 030a2180501f4271a925ecB3afatdacbO01 ÍData document: 16/10/2018
+Urt de validació hitps:/sedesimplificaD1,absiscloud.com/ab: 1/idiarxab. b llano/asp/verificadorfirma, asp7nodeabsisint- 927
+
+Metadades Classificador:Acta -
+
+3
+
+qe
+
+<!-- pàgina 10 -->
+
+: La Roca del Vallès
+
+08430 La Roca del Vatlès
+
+Ajuntament de : Tel: 93 842 20 16
+ajuntamentblaroça,çcat
+vevyyy laroça. cat
+F/2018/2091 Í 21/06/2018 0082 18,44€— l ENERGIA Í GEL VALLES BARCELONA io n i hora cs
+P1M801N0760950 SAU i :ESP ) / Potència
+( PLACA ERA JU
+08203566042: ENDESA Í PASSEIG DE LES VINYES ENLLPUBLIC-S A
+F/2018/2178 Í 03/07/2018 0099 256,56€ l ENERGIA ALUMBRAD,08430:LA ROCA DEL
+P1M801N0909946 SAU : :
+VALLES: BARCEL
+F/2018/2179 Í 03/07/2018 0099 104,94€ — l ENERGIA DEL VALLES: BARCELONA Ecm
+P1MB01N0910534 SAU :BARCELONA,ESP ) /
+Facturació Consu
+086192587521 ENDESA l "For DEL CARGOL SERLEN 0843050
+F/2018/2180 Í 03/07/2018 0084 62,92€.— l'ENERGIA I ROCA DEL VALLES: BARCE Oda page
+P1M801N0888599 SAU E i ONA,ESP ) /
+FACTURACI
+986163587443 ENDESA l'"RAMON Y CAJAL EN EC-SER ea
+F/2018/2181 Í 03/07/2018 0084 102,29€. l ENERGIA DRE TF08430LA ROCA Del
+P1M801N0888598 SAU QUA :08430/LA ROCA D
+VALLES: BARCELO
+F/2018/2182 Í 03/07/2018 0099 215,67€. l ENERGIA I cARDEDEU BVS10 ROLON Gar LA
+P1M801N0909945 SAU Ú Ú '
+ROCA DEL VALLES:BAR
+082035659950 ENDESA j lacturació cone Parada Pi SE
+F/2018/2183 Í 03/07/2018 0084 121,99€ l ENERGIA I. t I
+PIMBOSOrSS394 Ro ENLLPUBLIC:08430:tA ROCA DEL
+VALLES: BARCELONA:ESP ) / Fact
+F/2018/2184 Í 03/07/2018 0084 69,02€ —l ENERGIA DEL VALLES BARCELONA: ter
+P1MB01N0777422 SAU 186 :ESP)/
+Facturació Consum Per
+Facturació Consum Període P1 ( PAU
+082035660639 ENDESA CASALS ENLLPUBLIC-
+F/2018/2185 Í 03/07/2018 0084 143,08€ — l ENERGIA STA.AGNES/08430:LA ROCA DEI.
+P1M801N0777429 SAU VALLES: BARCELONA: ESP ) / Facturació
+Con
+Facturació Consum Període P3 ( LLOC
+082035659834 ENDESA ERMITA DE MALANYANES JUNT-
+F/2018/2186 Í 03/07/2018 0084 41,15€. — Í ENERGIA Era as a oca ny
+P1MB01N0777424 SAU : i :
+VALLES, BARCELONA, ESP ) / Factur
+Facturació Consum Període P1 ( AVDA
+082035659760 ENDESA Í.— FONT DEL FERRO JUNT-CT-698 BOMBA
+F/2018/2187 Í 03/07/2018 0105 84,23€ — l ENERGIA AGUA:08430:LA ROCA DEL
+P1M801N0794445 SAU i :
+VALLES: BARCELONA:ESP ) / Fac
+Costo Consum S1 ( URB
+082035661326 ENDESA CAN JORN 1-SPC-ESQUERRA
+F/2018/2188 Í 03/07/2018 0158 135,47€ —l ENERGIA c :
+P1M801N0801817 SAU BX5/08430:LA ROCA DEL
+VALLES: BARCELONA:ESP ) / Fa
+F/2018/2189 Í 03/07/2018 0105 97,93€ — l ENERGIA ENLLUMEN. 08430: LA ROCA DE
+P1M801N0791450 SAU : ú
+VALLES: BARCELONA: ESP ) / Fa
+Facturació Consum Període Pi ( PICASSO
+082035659682 ENDESA I FNLLPUBLIC-SECT.C.A 12:08430:LA ROCA
+F/2018/21901 03/07/2018 0105 42,22€ —l ENERGIA depen rater STS
+P1M801N0791444 SAU VALLES:BARCELONA,ESP ) /
+Facturació Cons
+082035660599 ENDESA j— Pacturació Consum Període P1 ( SANT
+F/2018/2191 Í 03/07/2018 0105 160,24€  l ENERGIA ROQUEROLS:08430:LA ROCA DEL
+P1M801N0791449 SAU Q 108430, a
+VALLES: BARCELONA:ESP ) / Facturació C
+- I. Facturació Consum Període P4 Si(
+082035880565 ENDESA 1 URB FONT DE LA PARERA JUNT-ET 102828
+F/2018/2192 Í 03/07/2018 050 248,59€ — l ENERGIA i 3
+AP BUENAVENTURA:08430:LA ROCA DEL
+P1M801N0912066 SAU VALLES
+082035659971 EES A l'or CANToNADA LE a CÓ
+F/2018/2193 Í 03/07/2018 0105 51,65€. — l ENERGIA rimen der
+P1M801N0791448 SAU i i
+VALLES, BARCELONA/ESP ) / Factur
+Facturació Consum Període P1 (
+082035659931 ENDESA Í.—ESPRONCEDA-S/N:08430:LA ROCA DEL
+E/2018/2194 Í 03/07/2018 0105 91,46€ — l'ENERGIA Í VALLES:BARCELONA ESE) ) Perea ió
+P1M801N0791447 SAU i :ESP ) / Facturació
+Consum Període P3 Ç
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez (96/11/2018 ' TALCALDE Antoni Peralta Garcerà (07/11/2018 ÍSECRETARI
+
+sl
+
+Al
+
+Segons la llei 39/2015 del pr atlu podeu a la segúent uri que l'Índig per verificar aquest document
+Cadi Segur de Validació 03022180501f4a71a9e5ec83afa00ach 001 EData di t: 16/10/2018
+Uri de valldació htlps:/sedesimplifica01,absiscloud.com/absi: b/castellano/asp/verificadorfirma.asp2nodeabsisinis0o27
+
+Metadades
+
+.
+
+Ctassificador:Acta -..
+
+8 . .
+
+<!-- pàgina 11 -->
+
+Ajuntament de 7.
+
+La Roca del Vallès
+
+
+08430 La Roca del Vallès
+Tel: 93 842 20 16
+ajuntamentOlaroca.cat
+vevyyy laroca.cat
+
+Facturació Consum Període P1 ( URB
+082035659912 ENDESA / VILALBA ENLLPUBLIC-Q2:08430:LA ROCA
+F/2018/2195 Í 03/07/2018 0088 81,36€ — l ENERGIA La ARCELONA ESP
+P1M801N0777425 SAU :BA :ESP)/
+Facturació Consum Pe
+/086163587783 ENDESA l'E ERANADA G'OBASOLLA ROCA DEL
+r Ú .
+F/2018/2196 Í 03/07/2018 Pineote sacoo 167,22€ ENERGIA VALL aa PS PACIURACIÓ
+DEL CONSUM
+. Facturació Consum Període P4 S1(
+082035660491 ENDESA l — ANTONIO MACHADO ENLLPUBLIC-J.
+F/2018/2197 Í 03/07/2018 0099 74417€ —Í ENERGIA ea MPerrrerel
+P1M801N0877430 SAU CARNER:08430/LA ROCA
+VALLES: BARCELONA, ESP )
+082035651364 ENDESA Co ea s Be, DB RBOa La ROCA DE
+F/2038/2198 Í 03/07/2018 0099 166,93€  l ENERGIA ea TRES /
+P1MB01N0914128 SAU VALLES: BARCELONA,ESP ) / Facturació
+- Potència Període P4
+Facturació Consum Període P1 ( GIRASOL
+082035660677 ENDESA Í 42 ENLLPUBLIC-JTO NO 42508430:LA ROCA
+F/2018/2199 Í 03/07/2018 0084 143,84€. Í ENERGIA ML LPUBLICITÓ No dEOSiSoLA £
+: P1MB01N0777430 SAU 1BARCT i
+Facturació Con
+082035657379 ENDESA A PRONCEDA EN PUMLIC TORRES í
+F/2018/2200 Í 03/07/2018 0093 43,54€ — l ENERGIA RONCE: RA he
+P1M801N0905979 SAU 1084305LA ROCA DEL
+VALLES: BARCELONA:ESP ) /
+Facturació Consum Període P1 ( MARC DE
+082035657710 ENDESA Í VILALBA ENLLPUBLIC-Q108430:LA ROCA
+F/2018/2201 Í 03/07/2018 0101 115,17€ — l ENERGIA LA ENLLPUBI IC Que SciL
+P1M801N0781591 SAU JBARCELONA,ESP ) /
+Facturació Consu
+: Facturació Consum Període Pi ( LLOC CAN
+082035657532 ENDESA Í.— COLLET-S/N BX5,08430:LA ROCA DEL
+F/2018/2202 Í 03/07/2018 0101 94,32€ — Í ENERGIA À 1
+VALLES: BARCELONA:ESP ) / Facturació
+P1M804N0792571 SAU :
+í Consum Perí
+Facturació Consum Període Pi ( PAU
+082035657778 ENDESA Í. CLARIS JUNT-S/N ET485 APU:08430:LA
+F/2018/2203 Í 03/07/2018 0101 145,73€ lENERGIA (im VALLES BARCELONA:ES
+P1M801N0792573 SAU OCA DEL VALLESiB/ NAJESP ) /
+Facturació Consu
+Facturació Consum Període P1 ( THOMAS
+082035657573 ENDESA l EDISSON ENLLPUBLIC-PCL:V5:08430:LA
+F/2018/2204 Í 03/07/2018 0101 206,99€. l ENERGIA mer bri VALLES BARCELONA: ESP
+P1M801N0792570Í SAU BAR PESP ) /
+Facturació Co
+082035657457 ENDESA Í (mg CAN BORRELL ENCLPUBLIC: MORA
+F/2018/2205 Í 03/07/2018 0093 98,03€ — Í ENERGIA i y
+P1M801N0871831 SAU 5.1/08430:LA ROCA DEL
+VALLES:BARCELONA:ES
+Costo Consum S1 ( URB
+082023951364 ENDESA l CAN JORN 1-SPC-DRETA Z BX5/08430:LA
+F/2018/2206 Í 03/07/2018 0084 178,98€. l ENERGIA J AA eL VAL ES BARCELONA-ESP ) /
+P1M801N0785395 SAU or i
+Facturació Consum Període P1 ( PÍ GROS
+082023837759 ENDESA l.CANTONADA-P.VENTURA APU:08430:LA
+F/2018/2207 Í 03/07/2048 0101 89,38€.— l ENERGIA Í Gota DEL VALLES: doarae
+P1M801N0781592 SAU ROCA DEL VALLES, BARCELONA: ESP ) /
+Facturació Con
+Facturació Consum Periode P1 ( ZONA
+082035657554 ENDESA, l. SECTOR SPR 3 ZONA ESPOR ENLLPUBLIC-
+F/2018/2208 Í 03/07/2018 0082 215,73€ Í ENERGIA OR SP a COR a DEL
+P1M801N0801335 SAU CALLE B,QC3:08430,LA ROCA D)
+VALLES: BARCELONA:E
+H Facturació Consum Període P4 Si(
+08203565/613 ENDESA EDUARD FONTSERE I RIBA ENLLPUBLIC-
+F/2018/2209 Í 03/07/2018 0101 124,33€ Í ENERGIA Mis Eay gata geni
+P1M801N0802859 SAU PCL.V7: : DE
+VALLES: BARCELONA:E
+F/2018/2210 Í 03/07/2018 0114 94,40€ — l ENERGIA Orson se RS
+P1M801N0914236 SAU 2V708430, A
+VALLES: BARCELONA:ESP ) / Factu
+I 082035657516 ENDESA d'O DSerOR HERMENEGI D CARRERA
+F/2048/2211 03/07/2018 ab OSO1213 97199€ — j ENERGIA Í ENLLPUBLIC-CT101584:08430,LA ROCA
+DEL VALLES: BARCE
+Facturació Consum Període P1 S1(
+Ed IS I oa A ENDESA URB FONT DE LA PARERA JUNT-ET
+F/2018/2212 ( 03/07/2018 0059 155,63€. JENERGIA I yaguegi P MONTURIOL 084305LA ROCA
+P1M801N0912102 SAU 3084305
+DEL VALLES: BA
+Signatura 4 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez (06/14/2018 lALCALDE Antoni Peralta Garcerà — 107/11/2018 ISECRETARI
+Segons la llei 39/2015 del pr Hi t administratiu podeu dir a la seguent ur que l'Indiq per verificar aquest document
+
+Codi Segur de Validació
+
+030a218C501f4a7ta925:
+
+83afa0dachO001
+
+iData document: 16/10/2018
+
+Uri de vald
+
+B/ H
+
+htips//sedesimplificaO1,absiscloúud.com/absisfidi/arxidiar
+
+/aspfverificadorfirma.asp 2nodeabsisinE- 027
+
+Metadades
+
+Classificador:Acta -
+
+La
+
+<!-- pàgina 12 -->
+
+. 08430 La Roca del Vallès
+La Roca del Vallès Tel: 93 842 20 16
+
+aiuntamentQalaroca.cat
+
+vrvyyy.laroca. cat
+
+Ajuntament de £
+
+Facturació Consum Període P3 Si(
+OS2045659254 oh ENDESA ZONA SECTOR SPR 3 ZONA ESPOR
+F/2018/2213 Í 03/07/2018 0097 91,96€— lENERGIA I — em pUBE CAL GC ria A
+P1M801N0913865 SAU : GQC-1, '
+ROCA DEL VALLES
+082035659338 se DENDESA l'an PARCIAL OBI3 La ROCA NE
+F/2018/2214 Í 03/07/2018 0103 22397€. ENERGIA I ya lEs ra ANA ra .
+Lo lPEMB01N0914254 SAU iBARCELONA/ESP ) / Facturació
+Potència Període
+082039659454 eo l'ENDESA CA ena Ocata era ara siO
+F/2018/2215 l 03/07/2018 0307 2727€ — l ENERGIA
+P1M801N0914252 SAU 1 :0B450:LA ROCA DEL
+VALLES: BARCELONA/ESP ) / Facturació h
+082035659230 ENDESA Co EA DE LES HORTES AP-C.T. ns
+F/2018/2216 Í 03/07/2018 0097 226,15€  l ENERGIA s 30a ESC
+P1M801N0802879 SAU SECTOR-5PR4,08430:LA ROCA DEL
+VALLES:BAR
+F/2018/2217 Í 03/07/2018 0103 40,66€.— lENERGIA Í Val LES DRCLLONA CSG) 4 tat ac
+P1M801N0792635 SAU i iESP)
+Consum Períg
+Costo Consum S1(
+082035659395 ENDESA
+F/2018/2218 Í 03/07/2018 0097 280,60€ —/ ENERGIA SOILERIES 20 FNLLP UBLICCAN
+P1M801N0803406 SAU BORRELL 08430/LA ROCA
+VALLES: BARCELONA:ESP )
+Facturació Consum Període P1 ( DE LES —
+082035665812 ENDESA l. GINESTES-S/N UR.SPR3:08430:LA ROCA
+F/2048/2219 Í 03/07/2018 0081 188,64€ — l ENERGIA DEL VAL ES RAC ON ei
+P1M801N0801435 SAU BA PESP )/
+. Facturació Consum
+Facturació Consum Període P1 ( JAUME
+082035659279 ENDESA Í. BALMES ENLLPUBLIC-S/N ILF:084303LA
+F/2018/2220 Í 03/07/2018 0103 65441€— l ENERGIA I ROCA DEL VALL er Gar Ce aa ca
+P1M801N0781880 SAU BA "ESP )/
+Facturació Con
+F/2018/2221 Í 03/07/2018 0103 17,45€ — l ENERGIA FORMICO OEdIO LA OA DEL
+P1M801N0792638 - SAU i i
+VALLES: BARCELONA,ESP ) / Facturac
+Costo Consum Si
+082035659319 ENDESA A
+F/2018/2222 Í 03/07/2018 0097 239,13€— l ENERGIA SA A RRE
+P1M801N0802880 SAU i :
+VALLES: BARCELONA:ESP ) / Costo
+082035659338 ENDESA J Costo Consum — Al BXS PLAN (OSEP
+F/2018/2223 Í 03/07/2018 0097 284,34€ — l ENERGIA ARCIA OA a ROCA DEL
+P1M801N0802881 SAU PARCIAL, na
+VALLES: BARCELONA:ESP ) /
+082035659376 ENDESA J racturació Consum Perd Pa C SANTIAGO
+F/2018/2224 Í 03/07/2018 0103 46,85€.— l ENERGIA CERVA en Oi a gr PGCA DEL
+P1M801N0792637 SAU FR i :
+VALLES, BARCELONA: ESP ) / Facturac
+Facturació Consum Període P1 Si(
+082035659454 ENDESA (CARRETERA D'ORRIUS-S/N XM 0-500
+F/2018/2225 Í 03/07/2018 0090 35,82€ — Í ENERGIA ME OSa OA ROCA Let
+P1M801N0802882 SAU F/08430LA ROCA
+VALLES:BARCELONA:ESP )
+082035659781 ENDESA l'Or ET Santa) Cra CE SL
+F/2018/2226 Í 03/07/2018 0084 72,30€ — l ENERGIA EC A der ret
+P1M801N0791121 SAU ROCA DEL VALLES/BARCELONA,ESP ) /
+Facturació Co
+F/2018/2227 Í 03/07/2018 0093 63,57€.— l ENERGIA BS OR a o es
+P1M801N0876813 SAU XS: LA R
+VALLES: BARCELONA:ESP ) / FAC
+F/2018/2228 Í 03/07/2018 0103 17746€ JENERGIA (ROCA Del Val ea AR ac pi
+P1M801N0914250 SAU Si BAR :ESP )/
+Facturació Po
+F/2018/2229 Í 03/07/2018 0103 61,90€ —Í ENERGIA Era
+P1M801N0792636 SAU iBAI PESP )/
+: Facturació Consum P
+Facturació Consum Període P1 ( RAMBLA
+082035657670 ENDESA Í MESTRE JAUME TORRENTS JUNT-S/N E.T-
+F/2018/2230 Í 03/07/2018 0101 235,90€ —Í ENERGIA AAP OOIA RA Ros BE
+P1M801N0792572 SAU Ps :
+VALLES: BARCELONA: ESP
+Signatura t de 2 Signatura 2 de 2
+Carles Fernàndez Pérez Josa 1/2018 lALCALDE Antoni Peralta Garcerà — 107/11/2018 ISECRETARI
+Segons la llei 39/2015 del p Hi t admint iu podeu dir a la seglient ur que l'indig per verificar aquest document
+Codi Segur de Validació 0302218C501f4271a005ecB3afag0acb001 Data di 16/10/2018
+EG Xa, Uni de valdació htlps://sedesimplifica01,absiscloud.c bsisidi/arxíidiar b/castellano/asp/veriicadorfitma.asp2nodeabsisiniz027
+(Es,
+qo Meladades Classificador:Acta - e
+
+<!-- pàgina 13 -->
+
+Ajuntament de Ll
+
+s La Roca del Vallès
+
+
+08430 La Roca del Vallès
+Tel: 93 842 20 16
+ajuntamentGlaroca.cat
+vvyyyy, laroca,cat
+
+F/2018/2231 Í 03/07/2018 0084 88,10€.— (ENERGIA JAUME RUVAC:OBA30LA ROCA DEL
+P1M801N0777428 SAU i i
+VALLES: BARCELONA: ESP )
+F/2018/2281 l 06/07/2018 0046 197,33€ D'ENERGIA J— Fca DEL VALLES, BARCELONA:ESP:
+P1M801N0891045 SAU LES: PESP )/
+: Potència ( AFORE
+Costo Consum sií(
+082035659585 ENDESA , ,
+F/2018/2282 Í 06/07/2018 0099 269,12€ Í ENERGIA peu bec taES or go
+P1M801N0802708 lo say i i
+Consum
+082035661423 ENDESA j. Sosto Consum ( DOCTOR HERMENEGILD
+F/2048/2283 Í 06/07/2018 mimec is, vu 2.329,48€ ENERGIA PAV.POLIESPOIOS430,LA ROCA DEL
+VALLES: BARCELONA:ESP ) / Facturació Pot
+Costo Consum S$ ( ZONA
+082035659606 ENDESA
+F/2018/2285 Í 06/07/2018 0084 478,26€ — l ENERGIA DOR SS OME A CAMP
+P1M801N0802709 SAU i i
+VALLES: BARCEL
+082035659585 ENDESA Conte Corteum ( ANGEL CLAVE aa
+: F/2018/2286 Í 06/07/2018 0105 222,45€ Í ENERGIA ERO AE :
+P1MB01N0914126 SAU VALLES, BARCELONA:ESP ) / Facturació
+Potència Període P4 ( ANSELM CL
+082035659722 EnDESA jo/C050 CONSUM ras Si
+F/2018/2287 Í 06/07/2018 0099 — . 592,71€ —l ENERGIA PAE Da Ona LA ROCA DEL
+P1M801N0802710 SAU : i
+VALLES: BARCELONA:ESP ) / Costo
+F/2018/2288 Í 06/07/2018 0105 928,38€— l ENERGIA I 108430, )
+P1M801N0935351 SAU VALLES, BARCELONAj ESP ) / Facturació
+I Potència Perí
+082035659722 ENDESA fl  AVELLOrOGaOSLA ROCA DEL
+F/2018/2289 j 06/07/2018 RMB COL 4127 410,366 ENERGIA VALLES: BARCELONA:ESP ) / Facturació
+Potència Període P1 ( E
+Costo Consum ( ZONA SECTOR SPR 3
+082035659606 ENDESA ZONA ESPOR ZONA-CAMP
+F/2018/2290 1 06/07/2018 0099 391,41€ l.ENERGIA FUTBOL:08430,LA ROCA DEL
+P1M801N0910533 SAU VALLES: BARCELONA:ESP ) / Facturació
+Potèn
+Costo Consum ( LOPE DE VEGA
+082035659644 ENDESA CANTONADA-VELAZQUEZ SUM
+F/2018/2291 1 06/07/2018 0105 2.892,67€ Í ENERGIA PRAL:08430,LA ROCA DEL
+P1M801N0935335 SAU VALLES:BARCELONA:ESP ) / Facturació
+i Potència
+, Costo Consum ( CATALUNYA 24,08430,LA
+. 082035659625 ENDESA i 708430,
+F/2018/2292 Í 06/07/2018 0095 — 'l 80192€ lENERGIA) FOGA DEL VALLES BARCELONA ESP )/
+P1M801N0914084 SAU acturació Potència Període P1 (
+CATALUNYA 24:084
+082035660113 ENDESA FACTURACIÓ DEL Conan € ROQUEROtS
+F/2018/2293 Í 06/07/2018 0046 242,31€ l ENERGIA BXS, i an
+PIMBOLNOR91046 ERç VALLES: BARCELONA/ESP ) / Potència (
+ROQUEROLS 3 BXS:08439:LA R
+082035659741 ENDESA l g4aut Be CEIP MOGENT-OS30.LA ROCA
+F/2018/2294 Í 06/07/2018 0362 1.184,88€ 1 ENERGIA i 108430,
+PMBO 0035340 ERC DEL VALLES:BARCELONA,ESP ) /
+Facturació Potènc
+086163587601 ENDESA f.—Costo Era PEE A, CAEED
+F/2018/2295 Í 06/07/2018 0084 196,96€. lENERGIA I yai LE BR LO NA ESP) J Facturació
+P1M801N0796185 SAU 7BA 7ESP ) / Facturació
+h Potència Període P1 ( RAMON Y
+086163749274 ENDESA UT al ORBO LA ROCA DEL
+F/2018/2297 Í 06/07/2018 0079 314,94€ l'ENERGIA L yaLL EE DARCELONA, CSP) / Facturació
+- P1M801N0796783 SAU : A ESP ) / Facturació
+. Potència Període P1 ( RAM
+Costo Consum s1(
+082035659513 ENDESA .
+F/2018/2303 Í 06/07/2018 0097 131421€. l ENERGIA ( FG ESA LOC PISTA DEPORI, Resta
+— l P1M801N0802884 SAU E SPA i
+082035657731 ENDESA Í Cosió Consum ( BOSC GRUP-S/N ESCOLAR
+F/2018/2304 Í 06/07/2018. 0101 1.047,19€ l'ENERGIAÍ PILAR MESTRE:08430:LA ROCA DEL
+P1M801N0936694 SAU VALLES: BARCELONA:ESP ) / Facturació
+Signatura 1 de Z Signatura 2 de 2
+Carles Fernàidez Pérez (06/14/2018 l'ALCALOE Antoni Peralta Garcerà. (07/11/2013 SECRETARI
+
+Segons la llei 39/2015 del pr
+
+administratiu podeu accedir a ja
+
+0
+
+t ur que F'indig
+
+per verificar aquest d
+
+Codi Segur de Validació
+
+0302218C501f4a71a9e5:
+
+83afadOacbO01
+
+Data document: 16/10/2018
+
+Head:
+
+fabei
+
+Inrhi daabeicinE
+
+Uri de validació
+
+hip:
+Li
+
+implilca01,absiscloud.
+
+asp2nc 027
+
+10/asp/verific:
+
+Metadades m
+
+Classificador:Acta -
+
+eo -
+:
+
+<!-- pàgina 14 -->
+
+Ajuntament de —
+
+La Roca del Vallès
+
+
+08430 La Roca del Vallès
+Tel: 93 842 20 16
+ajuntamentOlaroca.cat
+
+vv Jaroça,çat
+
+Potència Període
+082035657592 me DENDESA JO MESTRE JAUME TORRENTS EDIICT
+F/2018/2305 Í 06/07/2018 0040 389,34€ — Í ENERGIA Un a La pea
+P1M801N0891067 SAU POLICIA AJUN:08430:LA ROCA DEL
+VALLES:BARCELONA:ESP ) / Pot
+Costo Consum Si ( JOSEP
+082035657290 ENDESA TORELLO-CEIP TORRETA BXS LA
+F/2018/2306 Í 06/07/2018 0097 688,16€.— l ENERGIA RBA ed. El
+P1M803N0802858 SAU i iLA ROCA
+VALLES: BARCELONA:
+Facturació cosum lect. Reals S1i(Ç
+082035657856 ENDESA
+F/2018/2308 Í 06/07/2018 0063 277,61€ l'ENERGIAJ ANSELM EO aa OGENT BXS
+P1M801N0893001 SAU OUIVALENT,08430/LA 0
+VALLES:BARCELO
+F/2018/2310 Í 06/07/2018 0103 S8,42€ — JENERGIA I VAL ESA Olga A pg DEl
+P1M801N0910637 SAU :BARCELONA,ESP ) / Facturació
+Potència Període
+082035659825 ENDESA Í. Costa Consum SIÓ
+F/2018/2311 l 06/07/2018 0080 775,59€ lENERGIAl — CATALUNYA 24:08430:LA ROCA DEL
+P1M801N0802676 SAU l VALLES:BARCELONA:ESP ) / Costo Consum
+082035657535 ENDESA l''CARRETERA BV-SOOL SANT ADRIAALA li
+F/2018/2312 Í 06/07/2018 0114 138,41€ —Í ENERGIA O CA OA LA er GR
+P1MB01N0871832 SAU ROCA/08430:LA
+VALLES: BARCELONA:ESP
+F/2018/2313 / 06/07/2018 0103 495,07€. (ENERGIA) ROCA DER VAL Las pa Cia ee)
+P1M801N0914235 SAU :BARCI rESP )/
+Facturació Potència
+F/2018/2314 Í 06/07/2018 0046 68,62€.— J ENERGIA l'her VALL ea eRA A rr SO: LA ROC
+PD7802N0058554 SAU ALLES, BARCE "ESP ) / Potència ,
+( CANARIAS 1
+F/2018/2315 Í 06/07/2018 0099 382,60€. l ENERGIA Í ya ira pre aa A A a
+P1M801N0913273 SAU Si BARCELONA: ESP ) / Facturació
+Potència Període P1 ( DELS
+082035660054 ENDESA l Potència SÍ ( AFORES
+F/2018/2316 Í 06/07/2018 0099 17,62€ — l ENERGIA l JUNT-S/N RECTORIA BXS:08430:LA ROCA
+P1M801N0913271 SAU DEL VALLES:BARCELONA:ESP ) / Potèn
+082035661569 ENDESA Í Costo Consum Si ( DELS
+F/2018/2318 Í 06/07/2018 0084 511,53€ — l ENERGIA l CIRERERS 6-PISCINA,08430:LA ROCA DEL
+P1M801N0802402 SAU VALLES: BARCELONA: ESP ) / Costo Cons
+082035657351 ENDESA J.— Costa Sr ei UME BALMES CCIVIC
+F/2018/2319 l 06/07/2018 0101: 668,45€. (ENERGIA I gaire Amer ca CA D ió
+P1M801N0936688 SAU : BARCELONA ESP ) / Facturació
+Potència Període P1 ( JAUM
+Costo Consum Si(
+082035659435 ENDESA
+F/2018/2320 Í 06/07/2018 0097 77,14€ — l ENERGIA JAUME COvAS S/N dv STA
+P1M801N0802883 SAU AGNES08430/LA ROCA DEL
+VALLES: BARCELONA:ESP ) /
+086163587405 ENDESA Í 42EED 058 ESC BRESSOL Da dSG A LoCA
+F/2018/2321 Í 06/07/2018 0027 176,09€ Í ENERGIA Da rao tigat do,
+POZ817N0017890 1 SAU EL VALLES: BARCELONA, ESP ) /
+Regularització de po
+086163587405 ENDESA Í 12:850 038 ESC BRESSOL OSSO A oca
+F/2018/2322 Í 05/07/2016 0084 158,87€. ( ENERGIA Í'Epi va les ont etc os
+P0Z802N0058560 SAU ES/BARCELONA,ESP ) / Potència
+. ( CANARIAS 1
+, 082033660132 ENDESA "OE LA FONT 23 SANT CARLES,08430,14
+F/2018/2323 Í 06/07/2018 0099 5353€.— (ENERGIA J OCA Del VA pe DAR Cia ae,
+P1M801N0913272 SAU LES: BARCELONA, ESP ) /
+FACTURAC
+F/2018/2324 Í 06/07/2018 0074 156,68€. ) ENERGIA Í Dpt VALLES BAROS ona ea Pero
+P07802N0058559 SAU ' :ESP ) / Potència
+( CANARIAS 1
+086163587405 OD ENDESA j. facturació osum lect Reals Sa (
+F/2018/2325 Í 05/07/2018 0031 99,95€— l ENERGIA — esc apar mada ea A DEL
+P02802N0058552 SAU - Ú :
+l VALLES: BARCELONA:ESP ) / De
+Signatura 1 de 2 Signatura 2 de 2
+Carles Femàndez Pérez (06/11/2018 FALCALDE Antoni Peralta Garcerà. 07/14/2018 ÍSECRETARI
+Segons la llei 39/2015 del p cli dministratiu podeu dir a ta segtent url que l'Indig per verificar aquest document
+Codi Segur de Validació 0302218C501f4a271a9e5ecB3afa00ach001 Data document: 16/10/2018
+Uri de validació htlps://sedesimplificaO 1.absiscloud. /absi Xfidiar D/e lano/asp/verificadoriirma. asp 2nodeabsisini- 027
+
+Metadades
+
+Classificador:Acta -
+i qe
+
+<!-- pàgina 15 -->
+
+08430 La Roca del Vallès
+
+Ajuntament de : La Roca del Vallès Tel: 93 842 20 16
+ajuntamentGlaroça.cat
+vevrvy laroça, cat
+F/2018/2327 Í 06/07/2018 0040 81,15€ — l ENERGIA 1 108430,
+PM 91066 ERC ROCA DEL VALLES:BARCELONA:ESP ) /
+Potència ( AFORE
+F/2018/2328 Í 06/07/2018 0065 142,27€. ( ENERGIA l'Upi VALLES BARCELONA: ESP ) / Potènci
+P02802N0058557 SAU i 1ESP ) / Potència
+( CANARIAS 1
+082035659513 ENDESA Costo Consum ( oct ESA 7 OC PISTA
+F/2018/2329 Í 06/07/2018 0103 " 105,42€. —Í ENERGIA EO NA E a
+.P1M801N0933345 SAU VALLES, B. RC A, SP ) / Facturació
+Potència Període Pi ( E
+F/2018/2361 Í 13/07/2018 n— 34,01€ Ec TER cs GRANOLLERS-CARDEDEU-
+PIMBO a aaIO178 i ERGIA I 8V5105 ROTON BOMBEIG:08430:LA ROCA
+DEL VALLES:8A
+082035660151 ENDESA ( FACTURACIÓ DEL CONSUM ca s1(
+F/2018/2403 Í 21/07/2018 0099 — lo 26,18€ — Í ENERGIA SEMAR GR GS BA OL LA DEL
+P1M801N0871529 SAU EMAFOROS/08430,LA ROCA DE
+i VALLES: BARCELONA:ESP ) / FACTUR
+082035660318 ENDESA l'A ALURYA arOR JOAN í
+F/2018/2404 Í 21/07/2018 0099 34,80€ — Í ENERGIA GL i
+P1M801N0876633 SAU 1R0/08430/LA ROCA DE
+VALLES: BARCELONA:ESP ) / FACTUR
+082035660259 ENDESA l'E RUNYA SEMAFOR-LOPE DE
+F/2018/2405 Í 21/07/2018 0099 12,20€ — Í ENERGIA TALUNYA SEMAr OR Lope
+P1M801N0876632 SAU i i
+VALLES: BARCELONA:ESP ) / FAC
+082035657330 ENDESA l'E RRALUNYA 68 SEMAFOR-PL, DE
+F/2018/2406 Í 21/07/2018 0055 22,24€ —Í ENERGIA TA a RCA DEL
+P1M801N0880860 SAU cas F
+VALLES: BARCELONA:ESP ) /
+Facturació Consum Període P1 S1(
+086163587648 ENDESA l. COSTA BRAVA 1415 SEMAFOR:08430:LA
+F/2018/2407 Í 21/07/2018 0099 20,61€.— L'ENERGIA fa DR NM LES BARCELONA:ESP 3/
+P1MB01N0916388 SAU i i
+Facturaci
+082035657271 ENDESA (1 " ACTURACIÓ Lin Conse, PANNEL si
+F/2018/2408 Í 21/07/2018 0097 47,25€ — Í ENERGIA ACA ERA JUNTA CU Pat
+P1MB01N0913371 SAU i i
+VALLES: BARCELONA:ESP ) / FACT
+A0C:46558032 Costo Consum ( JAUME
+082035659703 ENDESA
+F/2018/2412 Í 23/07/2018 0105 873,38€ —Í ENERGIA BALMES CANTONACA-C/Pae CASALS BXS
+P1M801N0935338 SAU : i
+VALLES: BARCELONA:ESP ) / Fa
+086163587783 ENDESA j. FACTURACIÓ DEL CONSUM CSRANADA
+F/2048/2593 Í 02/08/2018 0099 144,34€ l'ENERGIA I VALLES ARCELONM ESP ) / Potènci
+P1MB01N1043652 SAU i iESP ) / Potència Ç
+GRANADA 6:08430:LA ROCA DEL VALL
+Facturació Consum Període P1 ( PAU
+082035660639 . o l'eNDESA CASALS ENLLPUBLIC-
+F/2048/2592 Í 02/08/2018 0099 128,97€ l ENERGIA STA.AGNES:08430:LA ROCA DEL
+P1M801N0935347 SAU VALLES: SARCELONA:ESP ) / Facturació
+Con
+082035659781 ENDESA l'a SI CT DEA LA
+lF/2018/2593 l 02/08/2018 0099 66,90€. — l ENERGIA I 108430,
+PIMBOSNDO35031 ERC ROCA DEL VALLES:BARCELONA,ESP ) /
+Facturació Co
+086163587561 ENDESA Í. CARGOL PARCELLA DEVESA/08430)LA
+F/2018/2594 Í 02/08/2018 0099 97,27€— lENERGIA (Ca DEL VALLES BARCELONA: ESP
+P1M801N1043865 SAU ALLES, PESP ) /
+Potència ( FONT DEL
+F/2018/2595 Í 02/08/2018 0105 231,73€ l ENERGIA rer DEL
+P1MB01N1066680 SAU i i .
+VALLES: BARCELONA: ESP ) / Potè
+Facturació Consum Període P1 ( URB
+082035659912 ENDESA Í yILALBA ENLLPUBLIC-Q2:08430:LA ROCA
+F/2018/2596 Í 02/08/2018 0092 73486€ — 1 ENERGIA DA Era cap
+P1M801N0935342 SAU :BA 1ESP )/
+Facturació Consum Pe
+Facturació Consum Període P1 (
+082035659931 ENDESA l.ESPRONCEDA-S/N:08430:LA ROCA.DEL
+F/2018/2597 Í 02/08/2018 0111 81/26€. L'ENERGIA J Gar Ca BARCE ONA ESP ) / Facturació
+P1M801N0935343 SAU i 1ESP ) / Facturació
+Consum Període P3 Ç
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez 106/11/2018 l ALCALDE Antoni Peralta Garcerà.107/11/2018ISECRETARI
+
+Segons Ja llei 39/2015 del procedi t administratiu podeu dir a la seglient urt que l'indig per verlficar aquest dacument
+
+Codi Segur de Validació 0302218C501f4371a9252c8 b001 fData document: 16/10/2018
+Uri de valid hilps:/sedesimplificaO01.absiscloud. h di/farx/idiar b/ /aspVverificadorfirma.asp2nodeabsisini-027
+Metadades s . Ciassificador:Acta - e me
+
+<!-- pàgina 16 -->
+
+08430 La Roca del Vallès
+
+Ajuntament de La Roca del Vallès Tel: 93 842 2016
+ajuntamentGlaroça.cat
+vvvyve laroca.cat
+F/2018/2598 Í 02/08/2018 0099 130,46€ —Í ENERGIA DEL VALL ES DANCE Ga ei
+P1M801N0935349 SAU 1BARCELONA,ESP ) /
+Facturació Con
+082035660599 ENDESA Facturació Consum Període Pi ( SANT
+F/2018/2599 Í 02/08/2018 0111 134,92€ l ENERGIA h :
+PIMBOLNO035345 En ROQUEROLS: 08430:LA ROCA DEL
+VALLES, BARCELONA:ESP ) / Facturació C
+086163587561 EN DES A NT DEL CARGOL PARCEL LA
+F/2018/2600 Í 02/08/2018 0084 100,82€ — Í ENERGIA pare
+P1M801N0993416 SAU DEVESA/08430,LA ROCA DEL
+VALLES: BARCELONA:ESP )/ F
+086163587540 ENDESA l'AACINT VERDAGUER S-2:08430:LA ROCA
+F/2018/2601 Í 02/08/2018 0084 148,60€. —l ENERGIA DEL VAL DES ARCEl OA Ses
+P1M801N0993415 SAU EL VALLES: BARCELONA, ESP ) /
+FACTURACIÓ DE
+F/2018/2602 Í 02/08/2018 0099 97,62€ — I ENERGIA N À
+P1M801N1043862 SAU 1F308430,LA ROCA DEL
+VALLES: BARCELONA: ESP ) / Potència
+Facturació Consum Període Pi ( AVDA
+082035659760 ENDESA (FONT DEL FERRO JUNT-CT-698 BOMBA
+F/2018/2603 Í 02/08/2018 0111 76,51€ . l ENERGIA ACA a oa
+P1M801N0935339 SAU A:08430:LA El
+VALLES, BARCELONA: ESP ) / Fac
+F/2018/2604 Í 02/08/2018 0099 G1çad€ L'ENERGIA IL per Da area a OS 30:
+P1M801N1043651 SAU E i sESP) /
+Facturació Consum
+F/2018/2805 Í 02/08/2018 0111 89,62€ — l ENERGIA NLLUMEN Caga A pg ar
+P1M801N0935348 SAU ENLLUMEN/08430/A
+VALLES: BARCELONA:ESP ) / Fa
+FACTURACIÓ DEL CONSUM ( CAN
+082035657248 ENDESA ( .
+F/2018/2606 Í 02/08/2018 0101 70,47€ — l ENERGIA dE a real
+P1M801N1016090 SAU ROCA DEL VALLES, NAjESP )
+Potència ( CAN MASCARO
+i Facturació Consum Període P1 ( BARRI
+082035660611 ENDESA (SANTA AGNES ENLLPUBLICSECTOR
+F/2018/2607 Í 02/08/2018 0099 85,23€ (ENERGIA I — JAUME CUA Or A OE
+P1M801N0935346 SAU i i
+VALLES: BARCELONA: ESP )
+082035660421 EES A A VINYES EN La es
+F/2018/2608 Í 02/08/2018 0105 278,68€— l ENERGIA ALUMERAD OSd gar a ROCA NI
+P1MB01N1066681 SAU RAD, i El
+VALLES: BARCELONA: ESP ) / Potènci
+082035660491 ENDESA j racturacó Consum feríode P1 € ANTONIO
+F/2018/2609 Í 02/08/2018 0105 81,97€ — l ENERGIA CARNER SAS poc DEL
+P1M801N1023419 SAU i i
+VALLES: BARCELONA: ESP ) / Facturaci
+F/2018/2610 Í 02/08/2018 0101 99,09€" l ENERGIA Perea CRA NLLFUE
+P1M801N1061347 SAU CT101584,08430/LA i
+VALLES: BARCELONA: ESP ) / Potènc
+l 082035657379 . ENDESA l''ENLLPUBUIC TORRES BAGES NBA a IA
+F/2018/2611 Í 02/08/2018 0101 48,16€.— l ENERGIA RE porrorcarE
+P1M801N1066142 SAU ROCA DEL VALLES BARCELONA, ESP ) /
+Potència ( ESPRONC
+. Fact. Cons. Lec. Reals Punta ( DE LES
+982035665812 ENDESA I. GINESTES-S/N UR.SPR3:08439:LA ROCA
+F/2018/2612 Í 02/08/2018 0100 150/91€ ( ENERGIA (a ai a a EA 3O:LA E
+P1MB04N1070625 SAU EL VALLES, ONA,ESP ) / Fact.
+Cons. Lec, R
+082035657573 ENDESA 1. EDISSON EMLLPUBL IE Per. VS DO 130 CR
+F/2018/2613 Í 02/08/2018 0114 182,70€. I ENERGIA (ROCA UE Vall ee DA mera SO,
+P1M801N0936689 SAU c :BAF PESP )/
+Facturació Co
+082035657670 ENDESA Í MESTRE JAUME TORRENTS JUN cel ET.
+F/2018/2614 Í 02/08/2018 0114 212,49€ Í ENERGIA EC ed ió
+P1M801N0936691 SAU P. i
+VALLES: BARCELONA:ESP 2
+Costo Consum ( GUILLERIES 20
+082039650395 J. , ENDESA /— ENLLPUBLIC-CAN BORRELL:08430:LA
+F/2018/2615 Í 02/08/2018 0303 23245€. (ENERGIA (RGA Da UA ies a cs EA 305
+P1M801N0938941 SAU ESiBA AsESP )/
+Facturació Potència Perío
+Signatura 1 de 2 Signatura 2 de 2 :
+Carles Fernàndez Pérez 106/11/2018.— TALCALDE Antoni Peralta Garcerà 107/11/2048ÍSECRETARI
+
+mn
+
+Segons la llei 39/2015 del p: dl atiu podeu ala url que l'indiguem per verificar aquest d
+Codi Segur de Validació O30aa18C501f4271a9e05ecB3ataG0acb001 Data document: 16/10/2018
+Uri de validació htips://fsedesimplifica01,absiscloud. bsisfid/arxífidiar (castell pfverilicadorfima.asp2nodeabsisiniz027
+
+Metadades
+
+Ciassificador: Acta -
+
+a
+
+<!-- pàgina 17 -->
+
+É 08430 La Roca del Vallès
+vv La Roca del Vallès . Tel: 93 842 20 16
+
+ajuntamentalaroca.cat
+
+vevryy laroca.cat
+
+Ajuntament de
+
+F/2018/2616 Í 02/08/2018 0414 84,31€ — l'ENERGIA (ROCA DEL VALLES:BARCELONA:ESP-
+P1M801N0936693 SAU :BARCELONA,ESP ) /
+Facturació Con
+F/2018/2617 Í 02/08/2018 0103 209,58€ l'ENERGIA I VALLES BARCELONA:ESP ) / É Ve
+P1M801N0938940 SAU :BARCELONA: ESP ) / F'acturació
+Potència Període P1 (
+Facturació Consum Període P1 ( PAU
+082035657778 ENDESA Í CLARIS JUNT-S/N ET485 APU,08430:LA
+F/2018/2618 l 02/08/2018). — .. —/ 0114 134,02€ l ENERGIA : 3
+ROCA DEL VALLES: BARCELONA:ESP ) /
+P1M801N0936695 SAU D/
+Facturació Consu
+082035659357 ENDESA JE ave S/N Bita N 107:08430,LA ROCA
+F/2018/2619 Í 02/08/2018 0118 54,72€. — l ENERGIA À SRARCELONA:ESP
+P1M801N0936782 SAU EL VALLES, BARCELONA,ESP ) /
+Facturació Consum P
+Facturació Consurn Període P1 ( JAUME
+082035659279 ENDESA l. BALMES ENLLPUBLIC-S/N 1LF:084303LA
+F/2018/2620 Í 02/08/2018 0118 58,54€ (ENERGIA l ROCA DEL VALLES:B OUA:ES
+P1M801N0936781 SAU OCA 1BARCELONA,ESP ) /
+Facturació Con
+082035659376 ENDESA Facturació Consum Període Pi (SANTIAGO
+F/2018/2621 Í 02/08/2018 0118 42,13€ —l ENERGIA CERVANTES 08430:LA L
+P1M801N0936783 SAU ERVANTES, "LA ROCA DE
+. VALLES: BARCELONA ESP ) / Facturac
+F/2018/2622 Í 02/08/2018 0118 15,61€ — l ENERGIA FORMICO:08430:LA ROCA DEL
+P1M801N0936784 SAU : RMIGO/08430:
+VALLES: BARCELONA: ESP ) / Facturaç
+. Facturació Consum Període P1 ( ZONA
+082035657554 ENDESA l SECTOR SPR 3 ZONA ESPOR ENLLPUBLIC-
+F/2018/2623 Í 02/08/2018 0097 175,30€ Í ENERGIA Re rent
+P1M801N0961778 SAU 1QC3,08430,
+VALLES, BARCELONA: E
+Facturació Consum Període P1 ( LLOC
+087035959834 ENDESA ERMITA DE MALANYANES 3UNT-
+F/2018/2624 Í 02/08/2018 0099 38,84€. — l ENERGIA AV GAUDI,08430:LA ROCA DEL
+-l p1M801N0935341 SAU i i ,
+VALLES: BARCELONA: ESP ) / Factur
+082035657632 ENDESA l'EOr ort S/N BRSOBASO:LA ROCA DEL
+F/2018/2625 Í 02/08/2018 0114 88,58€ — l ENERGIA I rO8430, L
+P1M801N0936690 SAU VALLES, BARCELONA,ESP ) / Facturació
+Consum Peri
+F/2018/2626 Í 02/08/2018 0099 60,63€ —l ENERGIA I 108930,
+PIMBO1N 1043863 SAU VALLES: BARCELONA:ESP ) / Potència (
+FONT DEL CARGOL 2
+F/2018/2627 Í 02/08/2018 0162 154,46€ ll ENERGIA i 708430, h
+VALLES: BARCELONA/ESP ) / Facturació
+P1M801N0933282 SAU H i
+Potència Període P1
+082035659682 ENDESA Í FALPUS IC SRET CA 12,08430:A ROCA
+F/2018/2628 Í 02/08/2018 0411 38,77€ — l ENERGIA TCA 12/08430,
+DEL VALLES: BARCELONA:ESP ) /
+P1M801N0935337 SAU -
+Facturació Cons
+Facturació Consum Període P1 (
+082035657691 ENDESA
+F/2018/2639 Í 02/08/2018 0093 283,94€. (ENERGIA ip an ENLLAUBL IC PUIGPACALM
+P1M801N0916249 SAU ORRELL, HA ROC
+VALLES: BARCELONA:ESP ) / F
+F/2018/2640 Í 02/08/2018 0099 142,04€ l ENERGIA I. YALLES,BARCELONA:ESP AD
+P1MB01N1043864 SAU i NAESP ) / Potència (
+JACINT VERDAGUER-S-2,
+082035650663 ENDESA Í ALCORI RECTÒRIA OBA30:LÀ ROCA
+F/2018/2641 Í 02/08/2018 0099 56,63€. — l ENERGIA DEL VALLES: BARCELONA: ESP
+P1M801N0935336 SAU S:BARCELONA,ÉSP ) /
+Facturació Consum Per
+082035659971 ENDESA l'E Rol CANTONADA LOE DE
+F/2018/2642 l.02/08/2018 0111 48,17€ —l ENERGIA Op Ga o Da ee DEL
+P1M801N0935344 SAU , :
+VALLES: BARCELONA,ESP ) / Factur
+082035657457 ENDESA ll  ORRaLL ENLLPUBLICILOREDA
+F/2018/2643 Í 02/08/2018 0101 108,71€ —l ENERGIA R i 7
+P1M801N1016091 SAU DLIOSASD:LA ROCA DEL
+, VALLES: BARCELONA:ESP ) / Potència ( UR
+Signatura 1 de Z Signatura 2 de 2
+Carles Fernàndez Pérez (06/11/2018 lALCALDE Antoni Peralta Garcerà.107/14/2018 (SECRETARI
+Segons la llei 39/2015 del procedi: administratiu podeu dir a la tent ur que j'indi per verificar aquest d t
+Codi Segur de Validació 030aa18C501f4a71a9eSec83afaldach001 (Data di t: 16/10/2018
+Urt de validació hilps:/sedesimplifica01,absiscloud.convabsis/fdi/farx/idiar b/castellano/asp/rerific: aspenodeabsisini- 027
+
+Metadades se Ctassificador:Acta - 5
+
+<!-- pàgina 18 -->
+
+Ajuntament de '
+
+La Roca del Vallès
+
+
+08430 La Roca del Vallès
+Tel: 93 842 20 16
+ajuntamentolargça.cat
+veyyyy Jaroca.cat
+
+Facturació Consum Període P1 ( MARC DE
+082935537710 ENDESA Í. VILALBA ENLLPUBLIC-Q1,08430:LA ROCA
+F/2018/2644 Í 02/08/2018 0114 106,14€ Í ENERGIA . :
+PIMBOIMASIGSOZ SAU DEL VALLES:BARCELONA/ ESP ) /
+Facturació Consu
+Facturació Consum Període P1 ( DE LES
+082035665812 ENDESA l. GINESTES-S/N UR.SPR3:08430:LA ROCA
+F/2018/2645 Í 02/08/2018 0094 151,66€.  Í ENERGIA , 5
+PIMBOINOSI83S SAU DEL VALLES: BARCELONA,ESP ) /
+Facturació Consum
+086163587726 ENDESA P ACA PLAZA VAN GEORIOLF sit
+F/2018/2646 Í 02/08/2018 0084 65,24€ — l ENERGIA ' i
+P1M801N0993417 SAU S/N:08430,LA ROCA DEL
+VALLES: BARCELONA: ESP ) / Factu
+F/2018/2647 l 02/08/2018 0118 36,29€ — ) ENERGIA L VALLES. BARCELON AsESP ) / Facturació
+P1M801N0936780 SAU i PEP 2
+Consum Períg
+Facturació Consum Període P4 (
+082035657691 ENDESA
+F/2018/2648 Í 03/08/2018 0101 237,26€ (ENERGIA. SMS EMLLRUBLI PUIGSACALM
+P1M801N1052508 SAU CAN BORRELL/08430,
+VALLES: BARCELONA:ESP ) / F
+086163587601 ENDESA i. —Costo Consue (RAMON Y a PAL-EED
+F/2018/2679 Í 07/08/2018 0099 190,53€ J ENERGIA (LES: BAS ÚAES le
+P1M801N0953839 SAU VA ES, BARCELONA/E P ) / Facturació
+Potència Periode Pi ( RAMON Y
+FACTURACIÓ DEL CONSUM ( CARRETERA
+082035657535 . i ENDESA BV-5001-SANT ADRIA A LA
+F/2018/2680 Í 07/08/2018 0129 154,44€ l ENERGIA ROCAj08430:LA ROCA DEL
+P1M801N3010703 SAU VALLES: BARCELONA,ESP ) / Potència (
+CAR
+086163587405 ENDESA l42-EED 038 ESC BRESSOL UBASO La ROCA
+F/2918/2681 Í 07/08/2018 0099 .156,28€ l ENERGIA l'Del VALLES-BAL NA: ESP 3 / Potènci
+P1M801N0953838 SAU EL VALLES BARCELONA:ESP ) / Potència
+( CANARIAS 1
+086163749274 ENDESA o GUTURALOR IO LA ROCA DEL
+F/2018/2682 Í 07/08/2018 0083 316,48€  J ENERGIA I yALLESIBARCELONA:ESP ) / Facturació
+P1M801N0954073 SAU Le (A: ESP ) / Facturació
+Potència Període P1 ( RAM
+082035661501 ENDESA d'e ARRERA ITOET 1Omspa Ro
+F/2018/2683 Í 07/08/2018 0105 2.299,65€ l ENERGIA PSCINA: 08430: NO GA Del
+P1M801N0987583 Í ' SAU , i
+VALLES: BARCELONA: ESP ) / Factura
+082035660054 ENDESA Potència ( AFORES JUNT S/N RECTORIA
+F/2018/2684 Í 07/08/2018 0105 18,79€ — l ENERGIA or AI
+. P1M801N5066678 SAU VALLES, BARCELONA,ESP ) / Lloguer
+D'Equips ( AFORES JUNT-S/N RE
+082035661541 ENDESA l'E RReRa RO 101sa era
+F/2018/2685 Í 07/08/2018 0109 . 913,15€ l ENERGIA UTBOL. SA ROCA DEL
+P1M801N1090812 SAU FUTBOL,08430,LA
+VALLES, BARCELONA: ESP.) / Factura
+082035657290 ENDESA Í TORRETA pe A TORRETA UE IO La
+F/2018/2686 Í 07/08/2018 0118 423,15€ l ENERGIA A -BARCELONA:ESG
+PIMBOINI094835 SAU ROCA DEL VALLES BARCELONA:ESP ) /
+Facturació Potència
+Costo Consum ( ZONA SECTOR SPR 3
+082035659606 ENDESA ZONA ESPOR ZONA-CAMP
+F/2018/2687 Í 07/08/2018 0105 439,40€ l ENERGIA FUTBOL:08430:LA ROCA DEL
+P1M801N1094526 SAU VALLES BARCELONA/ESP ) / Facturació
+. Potèn
+082035659722 ENDESA f'  DAVELLO:OBSSO:LA ROCA DEL
+F/2018/2688 Í 07/08/2018 0111 527,41€  l ENERGIA IL yALLES:BARGELONA ESP) P La
+P1M801N1094527 SAU :BARCELONAGESP ) / Facturació
+Potència Període P1 ( E
+082035661501 ENDESA l'e ARRERA IOSET lor sa RE
+F/2018/2690 Í 07/08/2018 0111 2.426,27€ l ENERGIA PISCINA OS33 UA Roca best
+P1M801N1078617 SAU : :
+VALLES: BARCELONA, ESP ) / Factura
+082035659435 ENDESA Í. JOves STA AONES-GBAIOI A RDA DEL
+F/2018/2691 Í 07/08/2018 0118 85,05€.— ENERGIA Í— VALLES-BARCELONA:ESP ) / Facturació
+P1M801N1094863 SAU t LONA/ESP ) / Facturació
+Potència Període
+082035660092 ENDESA Í Potència S1 ( AFORES-
+F/2018/2692 Í 07/08/2018 0071 81,55€ — l ENERGIA Í S/EL MOLI-AJ EL MOLI S 1,08430:LA ROCA
+P1M801N1095184 SAU DEL VALLES :BARCELONA:ESP ) / Po
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez lo6/14/2018 lALCALDS Antonl Peralta Garcerà Í 07/11/2018 SECRETARI
+Segons la llei 39/2015 del p di: dministratiu podeu dir a la segiient uri que l'Indig per verificar aquest document
+Codi Segur de Validació 0302218050114a71aeSecB3afalbaci00t Data document: 16/10/2018
+Uri de validació hips://sedesimplificaO1.absiscloud.comfabsisfiditarxfidiar DA yaspiverificadorfirma.aspPnodeabsisini-027
+
+Metadades
+
+Classificador:Acta - 6
+
+<!-- pàgina 19 -->
+
+Ajuntament de us
+
+La Roca det Vallès
+
+08430 La Roca del Vatlès
+Tel: 93 842 20 16
+
+ajuntamentglaroca,çat
+vvveyy laroça.cat
+
+F/2018/2693 Í 07/08/2018 0118 143,77€ l'ENERGIA I yALLES:BARCELONA:ESP ) / Facturació
+P1M801N1094864 SAU JGARCELONAJESP ) / Facturació
+Potència Període P1 ( E
+Costo Consum ( LOPE DE VEGA
+082035659644 ENDESA CANTONADA-VELAZQUEZ SUM
+F/2018/2694 Í 07/08/2018 0111 2.953,20€ lENERGIA I. PRAL:08430:LA ROCA DEL
+P1M801N1078607 SAU VALLES: BARCELONA,ESP ) / Facturació
+Potència
+F/2018/2695 Í 08/08/2018 0177 675,56€  l ENERGIA . GA pèrit
+PIMBOLN LISOSDA SAU DEL VALLES:BARCELONA:ESP ) /
+Facturació Potènc
+Costo Consum ( JAUME BALMES
+082035659703 ENDESA CANTONADA-C/PAU CASALS BXS
+F/2018/2696 Í 08/08/2018 0111 787,63€. — l ENERGIA ESCOLA:08430:LA ROCA DEL
+P1M801N1078608 SAU VALLES, BARCELONA:ESP ) / Facturació
+Potè ,
+F/2018/2697 j 08/08/2018 0105 123,04€  lENERGIA Í yAL LES: BARCELONA ESP ) / Potència ( DE
+P1MB01N1066679 SAU i :ESP ) / Potència (
+LA FONT 23-SA
+082035657731 ENDESA l' EaR MESTRESOSASOLLA ROCA DEL
+F/2018/2698 Í 08/08/2018 0114 677,60€ I ENERGIA yALLES:BARCELONA:ESP ) / Facturació
+P1M801N1082566 SAU f LONA,ESP ) / Facturació
+Potència Període
+082035661423 ENDESA f. Costo Consum (OOCTOR NERMENEGILD
+F/2018/2699 Í 08/08/2018 pia ació 2,501,58€ ENERGIA PAV.POLIESPO:08430:LA ROCA DEL
+VALLES, BARCELONA:ESP ) / Facturació Pot
+082035651307 ENDESA Í. pues CAMPO FUTBOL OBA3OLLA ROCA LEL
+F/2018/2700 Í 08/08/2018 0111 894,95€ — l ENERGIA , 1934304 t
+VALLES, BARCELONA,ESP ) / Facturació
+P1M801N1078615 SAU - R
+Potència Peri
+082035657351 ENDESA f.— Costo Corea (JAUME Dar MES CCiVIC
+F/2018/2701 Í 08/08/2018 0114 716,24€ l ENERGIA I yALLES:BARCELONA:ESP ) / Facturació
+P1M801N1082562 SAU rn NA/ESP ) / Facturació
+Potència Període Pi ( JAUM
+082035659625 ENDESA Í ep pr VA LES DARCEONI ESP 3/.
+F/2018/2702 Í 08/08/2018 0101 1.323,21€ Í ENERGIA racturació Potència Període Pi
+P1M801N1202343 SAU acturació Potència Període P (
+' CATALUNYA 24:084
+FACTURACIÓ DEL CONSUM ( CR C-251
+082035657311 ENDESA
+F/2018/2729 Í 15/08/2018 0101 36,38€. — l ENERGIA GRANOLLERS, CARDEo eL ava108 ROTON
+P1M801N1066728 SAU £ ,
+VALLES: BARCELONA: ESP ) / Pot
+082035680259 J— ENDESA ( SEMAFOR-LOPE DE VEONOSIO,LA ROCA
+F/2018/2733 Í 17/08/2018 0105 13,77€ —l ENERGIA mare ami man ten Ps Portes
+P1M801N1023418 sAU ji PE :BARC 1ESP ) / Potència
+( CATALUNYA S
+Fact. Cons. Lec. Reals Punta ( COSTA
+086163587648 ENDESA l. BRAVA 1415 SEMAFOR:08430:LA ROCA
+F/2018/2734 Í 17/08/2018 0105 31,61€ —Í ENERGIA El VALLES BARC ESP $/ Fact
+P1M801N1060947 SAU DEL VALLES, ELONAGESP ) / Fact.
+Cons. Lec. Reat
+082035860151 ENDESA Í snes SEMAFOROSIOB43OLLA ROCA DEL
+F/2018/2735 Í 17/08/2018 0105 29,32€ : l ENERGIA i h 7LA ROCA
+P1MBO1N1010563 SAU VALLES, BARCELONA:ESP ) / Potència (
+CATALUNYA JUNT
+F/2018/2736 Í 17/08/2018 0105 38,79€ —l ENERGIA 7 H sLA ROCA
+P1M801N1015836 SAU VALLES: BARCELONA, ESP ) / Potència (
+CATALUNYA SEMA
+F/2018/2743 Í 21/08/2018 0103 18,66€ — l'ENERGIA Í BEL VALLES:BARCELONA:ESP ) / Potènci
+P1M801N1066727 SAU ' :ESP ) / Potència
+( PLACA ERA JU
+76.495,72€
+Signatura t de 2 Signatura 2 de 2
+Carles Fernàndez Pérez (06/11/2018 lALCALDE Antoni Peralta Garcerà (07/14/2018. (SECRETARI
+Segons la ei 39/2015 del pi di t administratiu podeti dir a la segient urt que j'indig per verificar aquest document. —
+. lCodi Segur de Validació 0303218050114271a9e5ec83afaG0acb001 Data di t: 16/10/2048
+Uri de validació hitps://sedesimplifica01.absiscloud. bsisfid/arx/idiar b/C llano/aspA/erificadorfirma.asp7nodeabsisinico27
+Metadades a I Ctassificador:Acta - 8
+
+<!-- pàgina 20 -->
+
+Ajuntament de
+
+La Roca del Vallès
+
+08430 La Roca del Vallès
+Tel: 93 842 20 16
+
+ajuntamentOlaroca,cat
+
+vvyy laroça. cat
+
+A
+
+SOREA (Al 8146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2493 j 02/08/2018 Í 22262018A100034208 28,65€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2494 j 02/08/2018 l 22262018A100012752 185,76€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+hi 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Minim ( Propietari:
+F/2018/2495 j 02/08/2018 l 222620184100011975 62,62€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+. DE AGUAS 5. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2496 Í 02/08/2018 Í 22262038A100012938 3.021,57€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+i 05/04/2018
+(408146367) AIGUA-CONSUM-
+. SOREA CONSUM Mínim ( Propietari:
+F/2018/2497 Í 02/08/2018 I 22262018A100014173 28,65€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS S. - BOPB NUM. CVE 2018013433
+ni 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Minim ( Propietari:
+F/2018/2498 l 02/08/2018 l 22262018A400014265 28,65€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS És - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+: SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2499 ( 02/08/2018 ( 22262018A100012939 Í. 6.639,11€ REG. ABAST. SOREA, S.A.U.. CiF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2500 Í 02/08/2018 Í 222620184100012935 435,42€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+. SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2501 Í 02/08/2018 I 22262018A100012554 15,81€ REG. ABAST SOREA, S.A.U,. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 95/04/2018
+SOREA (A08146367) CONSERVACIÓ
+. SOCIEDAD COMPTADOR-COMPTADOR-
+F/2018/2502 ( 02/08/2018 Í 22262018A4100011485 289,01€ REG. ABAST COMPTADOR ( Propietari:
+' DE AGUAS s. SOREA, S.A.U,, CIF: A08146367
+" )/ (A08146367) CANON
+SOREA (A08146367) AIGUA-CONSUM-
+. SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2503 j 02/08/2018 l 22262018A100013035 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Minim ( Propietari:
+F/2018/2504 l 02/08/2018 Í 22262018A100012802 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+, DE AGUAS s. - BOPB NUM. CVE 2018013433
+hi 05/04/2018
+SOREA, (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2505 Í 02/08/2018 l 22262018A100011423 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+hi 05/04/2018
+SOREA (A08146367) CONSERVACIÓ
+SOCIED AD COMPTADOR-COMPTADOR-
+F/2018/2506 /( 02/08/2018 Í 22262018A100012512 483,31€ REG. ABAST COMPTADOR ( Propietari:
+DE AGUAS s. SORFA, S.A.U.. CIF: A08146367
+" )/ (A08146367) CAÀNON
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez (06/11/2018. lALCALDE Antoni Peralta Garcerà. (07/41/2015 — SECRETARI
+
+Hdminiet
+
+n
+
+Metadades
+
+Segons la llei 39/2015 del pr di t atiu podeu dir a la t Uri que F'indiq per verlficar aquest document
+
+Codi Segur de Validació 0302218C50114271a9eSec83afa00acH001 ÍData di t: 16/10/2018
+
+Uri de validació . htíps://sedesimplificaO1,absiscloud istiditarxtidiarxab b/castellano/asp/verificadortirma.asp2nodeabsisinis027
+Classificador:Acta -
+
+<!-- pàgina 21 -->
+
+: : 08430 La Ròca del Vallès
+Ajuntament de La Roca del Vallès Tel: 93 842 20 16
+ajuntamentAlaroca.cat
+o vv laroça.çat
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2507 Í 02/08/2018 Í 22262018A100011265 15,81€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS 8. - BOPB NUM. CVE 2018033433
+ui 05/04/2018
+SOREA (A08146367) CONSERVACIÓ
+. SOCIEDAD COMPTADOR-COMPTADOR-
+F/2018/2508 l 02/08/2018 l 22262018A100011389/J. — 418,84€ REG. ABAST COMPTADOR ( Propietari:
+. DE AGUAS s. SOREA, S.A.U.. CIF: A08146367
+L )/ (A08146367) CÀNON
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2509 Í 02/08/2018 l 22262018A100011200) , 15,81€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOP8 NUM. CVE 2018013433
+" 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2510 l 02/08/2018 j 22262018A100011388 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+i 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2511 Í 02/08/2018 l 22262018A100012656 J :. 51,38€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+- Q5/04/2018,
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2512 l 02/08/2018 j 22262018A100011380 51,38€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS 5. - BOPB NUM. CVE 2018013433
+- 05/04/2048
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2513 l 02/08/2018 Í 22262018A100010501 28,65€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+: DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018,
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2514 l 02/08/2018 i 22262018A300012661 51,38€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIED AD CONSUM Mínien ( Propietari:
+F/2018/2515 l 02/08/2018 / 22262018A100012600 55,74€ REG. ABAST SOREA, S.A.U.. CIF: A08346367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2516 Í 02/08/2018 l 22262018A100012602 51,38€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2517 l 02/08/2018 l 22262018A100010483 64,21€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+Hi 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+. SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2518 Í 02/08/2018 /( 22262018A300011230 15,99€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+- DE AGUAS s - BOPB NUM. CVE 2018013433
+ui 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2519 Í 02/08/2018 j 22262018A100012883 51,38€ REG, ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+7 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD . CONSUM Mínim ( Propietari:
+F/2018/2520 l 02/08/2018 Í 222620184100012663 57,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+L DE AGUAS s. - BOPB NUM. CVE 2018013433
+ui 05/04/2018
+SOREA, (A08146367) AIGUA-CONSUM-
+F/2018/2521 Í 02/08/2018 ( 22262018A100012739 51,38€ SOCIEDAD , CONSUM Mínim ( Propietari:
+. . 7 REG. ABAST, I SOREA, S.A.U.. CIF: A08146367
+
+Signatura 1 de 2 . Signatura 2 de 2
+Carles Fernàndez Pérez 106/14/2018 JJALCALDE Antoni Peralta Garcerà j 07/11/2018. (SECRETARI
+Segons la Hei 39/2015 del p li t ini: lu podeu dir a la seglient url que l'indiq per verificar aquest d t
+19.3.2 Codi Segur de Valldació 0303218C501f4a7 1 a9e5ecB3afa0Dacib 001 Data d t: 16/10/2018
+
+Uri de validació hltps://sedesimplifica01.absiscloud.com/absistdi/arx/idiarxab b HÍé p/verificadorfirma.asp2nodeabsisinir 027
+Metadades ClassificadoriActa - 6 I
+
+<!-- pàgina 22 -->
+
+08430 La Roca del Vallès
+La Roca del Vallès Tel: 93 842 20 16
+
+aiuntamentQlaroça.çat
+
+my laroca.cat
+
+Ajuntament de -
+
+. DE AGUAS S.. - BOPB NUM. CVE 2018013433
+I 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2522 Í 02/08/2018 22262018A100014429 15,81€ REG, ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS 5. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim (Ç Propietari:
+F/2018/2523 Í 02/08/2018 Í 222620184100011522 64,21€ REG. ABAST SOREA, S,A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+i 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2524 l 02/08/2018 l 22262018A100013707 15,81€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB.NUM. CVE 2018013433
+- 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2525 l 02/08/2018 Í 22262018A100013816 51,38€ REG. ABAST SOREA, S.A. U.. C1F: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim (Ç Propietari:
+F/2018/2526 J 02/08/2018 Í( 22262018A100013750 108,62€ REG. ABAST. SOREA, S.A.U,. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+L 05/04/2018
+(A08146367) AIGUA-CONSUM-
+Dsieiro en CONSUM Mínim ( Propietari:
+F/2048/2527 Í 02/08/2018 Í 22262018A100010951 324,72€ REG. ABAST SOREA, S,A.U.. CIF: A08146367
+DE AGUAS S. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+. SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2528 l 02/08/2018 Í 22262018A1000143708 51,38€ REG, ABAST, $ SOREA, S.A.U.. CIF: A08146367
+, I DE AGUAS S - BOPB NUM. CVE 2018013433
+. L 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2529 / 02/08/2018 Í 222620184100011025). 2.084,61€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018033433
+: ui 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2530 l 02/08/2018 Í 22262018A100010996 15,81€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+. DE AGUAS s. - BOPB NUM. CVE 2018013433
+hi 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2531 ( 02/08/2018 l 22262018A100012654 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s: - BOPB NUM, CVE 2018013433
+- 05/04/2018
+SOREA 4(A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Minim Ç Propietari:
+F/2018/2532 Í 02/08/2018 l 22262018A100012698 51,38€ REG, ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS 5. - BOPB NUM. CVE 2018013433
+hi 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:,
+F/2018/2533 ( 02/08/2018 Í 22262018A100014285 34,03€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+- ui 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2534 l 02/08/2018 Í 22262018A100012812 51,38€ REG. ABAST SOREA, S.A.U,. CIF: A08146367
+DE AGUAS 5. - BOPB NUM. CVE 2018013433
+ui 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2535 l 02/08/2018 Íl 22262018A100012597 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM, CVE 2018013433
+: L 05/04/2018
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez Jo6/11/2048: JALCALDE Antoni Peralta Garcerà lo7/11/2048 (SECRETARI
+Segons la ltei 39/2015 del p Hi dministratiu podeu dir a la segiient ur que l'indi per verificar aquest di
+Codi Segur de Vatidació 030aa18C0501€4271a925ecBJafa00acb001 (Data cf 16/10/2018
+Uri de validació hilps://sedesimplificaO 1, absiscloud. bsisíidi/arxtdiarxab DA llano/asp/verificadorfimma.asp2nodeabsisini- 027
+
+Metadades Classificador:Acta -
+
+<!-- pàgina 23 -->
+
+. 08430 La Roca del Vallès
+7. La Roca del Vallès Tel: 93 842 20 16
+
+ajuntamentGiaroça,çat
+vyvyyy,laroca. cat
+
+Ajuntament de
+
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2536 l 02/08/2018 Í 22262018A100034261 15,81€ REG. ABAST SOREA, S.A.U.. CiF: A08146367
+DE AGUAS S. - BOPB NUM, CVE 2018043433
+L 05/04/2018,
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2537 j 02/08/2018 j 22262018A100012790 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367 .
+DE AGUAS S - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (A08146367) CONSERVACIÓ
+SOCIED. AD COMPTADOR-COMPTADOR -
+F/2018/2538 l 02/08/2018 l 22262018A100011266 32,93€ REG. ABAST COMPTADOR ( Propietari:
+DE AGUAS s. SOREA, S.A.U.. CIF: AQ8146367
+- )/ (A08146367) CÀNON
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propletari:
+F/2018/2539 Í 02/08/2018 l 22262018A100011201(. 3.324,70€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIED. AD CONSUM Mínim ( Proptetari:
+F/2018/2540 Í 02/08/2018 J 22262018A100012936 64,21€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS S.. - BOPB NUM, CVE 2018013433
+: 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2541 J 02/08/2018 Í 22262018A100011297 17,63€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+. SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2542 l 02/08/2018 l 22262018A100009686 62,62€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018043433
+" 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2543 l 02/08/2018 ( 22262018A400042866 15,99€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS S. - BOPB NUM. CVE 2018033433
+05/04/2018
+SOREA (08146367) AIGUA-CONSUM-
+. SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2544 1 02/08/2018 Í 22262018A100011587 51,38€ " REG, ABAST SOREA, S.A.U., CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 95/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIED. AD CONSUM Mínima ( Propietari:
+F/2018/2545 Í 02/08/2018 l 22262018A100011024 15,81€ REG. ABAST SOREA, S.A.U... CIF: A08146367
+DE AGUAS S. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+' SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Minim ( Propietari:
+F/2018/2546 ( 02/08/2018 ( 22262018A100013709 15,81€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+. DE AGUAS s. - BOPB NUM. CVE 2018013433
+L 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2547 l 02/08/2018 l 22262018A100014425 53,55€ REG. ABAST. SOREA, S.A.U.. C1F: A08146367
+DE AGUAS 5. - BOPB NUM. CVEÉ 2018013433
+. " 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2548 Í 02/08/2018 j 22262018A100013653 15,81€ REG, ABAST SOREA, S.A.U., CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+ui 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Minim ( Propietari:
+F/2018/2549 l 02/08/2018 Í 22262018A100014287 192,79€ REG. ABAST. SORÉEA, S:A.U.. CIF: A08146367
+DE AGUAS s - BOPB NUM. CVE 2018043433
+i 05/04/2018
+SOREA, (A08146367) AIGUA-CONSUM-
+F/2018/2550 l 02/08/2018 / 22262018A100012679 51,38€ SOCIEDAD CONSUM Mínim ( Propletari:
+REG. ABAST. i SOREA, S.A.U.. CIF: A08146367
+
+Signatura 1 de 2 Signatura 2 de 2
+
+Carles Fernàndez Pérez l06/11/2018 ALCALDE Antoni Peralta Garcerà — 07/11/2018 (SECRETARI
+El ta llei 39/2015 del p li t inistratiu podeu dir a la seglient uri que l'indigi per verificar aquest di t
+Codi Segur de Validació 030aa18C501f4a71a9e5ecB3ataGdacib OT . Data d É: 16/10/2048
+Uri de validació htlps:/sedesimplilica01.absiscloud. bsisfid/arx/idiarxab. be llano/asp/verificadorfitma.aspenodeabsisiniz027,
+
+Metadades ClassificadoriActa - un B
+
+<!-- pàgina 24 -->
+
+Ajuntament de :
+
+La Roca del Valtès
+
+
+08430 La Roca del Vallès
+Tel: 93 842 20 i6
+ajuntamentgGlaroca.cat
+
+ve. laroca.cat
+
+DE AGUAS S.. l - BOPB NUM. CVE 2018013433
+05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2551 ( 02/08/2018 Í 22262018A4100012655 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+ui 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2552 l 02/08/2018 Í 22262018A300031264 342, 24€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (A08146367) CONSERVACIÓ
+SOCIED AD COMPTADOR-COMPTADOR-
+F/2018/2553 Í 02/08/2018 Í 22262018A100014186 18,61€ REG, ABAST COMPTADOR ( Propietari:
+DE AGUAS s. SOREA, S.A.U.. CIF: A08146367
+l )/.(A08146367) CÀNON
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Minim ( Propietari:
+F/2018/2554 l 02/08/2018 l 22262018A100012937 15,81€ REG. ABAST SORFA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+- SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2555 l 02/08/2018 Í 22262038A100041077 17,09€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2556 Í 02/08/2018 Í 22262018A100012542 37,60€ REG. ABAST SOREA, S.A.U., CIF: A08146367
+DE AGUAS S. - BOPB NUM. CVE 2018013433
+7 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+I SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2557 l 02/08/2018 l 22262018A100014698 15,81€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+x DE AGUAS s. - BOPB NUM. CVE 2018013433
+- 05/04/2018 — i
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2558 Í 02/08/2018 l 22262018A3100012753 53,02€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. 17 BOPB NUM. CVE 2018013433
+" 95/04/2018
+SOREA (A08146367) CONSERVACIÓ
+SOCIEDAD COMPTADOR-COMPTADOR-
+F/2018/2559 Í 02/08/2018 l 22262018A100012559 17,71€ REG. ABAST COMPTADOR ( Propietari:
+DE AGUAS 8. SOREA, S.A.U.. CIF: A08146367
+- )/.(A08146367) CÀNON
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2560 / 02/08/2018 Íl 22262018A100012889 15,81€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS S. - BOPB NUM. CVE 2018013433
+. 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+: SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2561 Í 02/08/2018 l 22262018A100012662 66,05€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM, CVE 2048013433
+05/04/2018
+SOREA (A0814636/7) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2562 Í 02/08/2018 j 22262018A100014430 51,38€ REG ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s - BOPB NUM. CVE 2018013433
+ui 05/04/2018
+" SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2563 l 02/08/2018 22262018A100011415 91,08€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS S. - BOPB NUM. CVE 2018013433
+7 05/04/2018
+SOREA (408146367) AIGUA-CONSUM -
+. SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2564 l 02/08/2018 l 22262018A100013654 15,81€ REG, ABAST SOREA, S.A.U.. CIF: A08146367
+h DE AGUAS s. - BOPB NUM. CVE 2018013433
+- 95/04/2018
+
+Signatura 1 de 2
+
+Signatura 2 de 2
+
+07/14/2048 ISECRETARI
+
+Carles Fernàndez Pérez lo6/11/2018 ALCALDE Antoni Peralta Garcerà
+Segons la llei 39/2015 del pr di t administratiu podeu dir a la segúent utf que l'indig per verificar aquest document
+Codi Segur de Valldació 030aa18050114271a9eSecBJata0tacbo01 Data d 16/10/2018
+Uri de valid hlips./sedesimplificaO1,absiscloud.com/absisfdi/arxfidiar b/castell: p/verificadorfirma.asp nod: isinic027
+
+Metadades
+
+Classificador:Acta -
+' at
+
+<!-- pàgina 25 -->
+
+08430 La Roca del Vallès
+
+Ajuntament de : La La Roca del Vallès Tel: 93 842 20 16
+ajuntamentGlaroca.cat
+vryyye laroca.cat
+SORGA (08146367) CONSERVACIÓ
+. SOCIED AD COMPTADOR-COMPTADOR-
+F/2018/2565 ( 02/08/2018 j 22262018A100010911 21,29€ REG. ABAST COMPTADOR ( Propietari:
+DE AGUAS s. SOREA, S.A.U.. CIF: A08146367
+" )/.(A08146367) CÀNON
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Minim ( Propietari:
+F/2018/2566 l 02/08/2018 l 222620418A100013637J/. —462,93€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS S. - BOPB NUM. CVE 2018013433
+7 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2567 Í 02/08/2018 l 22262018A100011523 3.171,53€ REG. ABAST SOREA, S.A.U., CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+' SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2568 j 02/08/2018 ( 22262018A100012599 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08446367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+hi 05/04/2018
+(A08146367) AIGUA-CONSUM-
+SO CONSUM Mínim ( Propietari:
+F/2018/2569 J 02/08/2018 J 222620184100012680 53,19€ REG. ABAST SOREA, S.A.U,. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+D. 105/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Minim ( Propietari:
+F/2018/2570 l 02/08/2018 1 22262018A100012601 53,92€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+. DE AGUAS s. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2571 l 02/08/2018 l 22262018A100010912 60,02€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+hi 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2572 Í 02/08/2018 ( 22262018A4100014262 380,33€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+: 05/04/2018
+' SOREA (A08146367) CONSERVACIÓ
+SOCIEDAD COMPTADOR-COMPTADOR -
+F/2018/2573 l 02/08/2018 l 22262018A4100014224 17,/1€ REG. ABAST COMPTADOR ( Propietari:
+ol DE AGUAS s. SOREA, S.A.U.. CIF: AQ8146367
+i )/ (A08146367) CANON
+SOREA (08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2574 l 02/08/2018 Í 222620184100012940 Í. 1.387,25€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+: h DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+(A08146367) AIGUA-CONSUM-
+Dsaeno i CONSUM Mínim Ç Propietari:
+F/2038/2575 Í 02/08/2018 Í 22262018A4100011263 19,77€ REG. ABAST SOREA, S.A.LUJ.. CIF: A08146367
+DE AGUAS S. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Proptetari:
+F/2018/2576 Í 02/08/2018 Í 22262018A100012660 51,38€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS 8. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIED. AD CONSUM Mínim ( Propietari:
+F/2018/2577 l 02/08/2018 l 22262018A100012652 51,38€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS 5. - BOPB NUM, CVE 2018013433
+hi 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2578 Í 02/08/2038 Í 22262018A100011299 51,07€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+hi 05/04/2018
+SOREA, (A08146367) AIGUA-CONSUM-
+F/2018/2579 ( 02/08/2018 l 22262018A100011262 15,81€ SOCIEDAD CONSUM Mínim ( Propietari:
+REG. ABAST. SOREA, S.A.Ú.. CIF: A08146367,
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez l06/11/2048 ALCALDE Antonl Peralta Garcerà (07/11/2018 SECRETARI
+Segons ta Hei 39/2015 del pi di t administratiu podeu dir a ta turi que l'indig per verificar aquest document
+Codi Segur de Valld: 0302218C501(4271a9e85ec83afa00aCb 001 (Data d t: 16/10/2018
+Uri de validació hitps:/sedesimplificaO1.absiscloud,comyabsisfidi/anx/idiar b/ Hl p/verificadi asp2nodeabsisints 027
+
+Metadades
+
+Ctassificador:Acta -
+
+<!-- pàgina 26 -->
+
+H, . 08430 La Roca del Vatlès
+La Roca del Vallès Tel: 93 842 20 16
+
+ajuntamentAlaroça.çat
+
+vvvyy.laroça,.cat
+
+Ajuntament de
+
+DE AGUAS S.. - BOPB NUM. CVE 2018013433
+05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2580 ( 02/08/2018 Í 22262018A100011572 1.117,93€ REG. ABAST.. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS 8. - BOPB NUM. CVE 2018013433
+- 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2581 j 02/08/2018 Í 22262018A100013786 15,81€ REG. ABAST SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2582 l 02/08/2018 Í 22262018A100011836 64,21€ REG. ABAST, SOREA, S.A.U.. CIF: A08146367
+. DE AGUAS S - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+: SOCIEDAD CONSUM Mínim ( Propietari:
+F/2018/2583 l 02/08/2018 Í 22262018A100011534 78,55€ REG, ABAST SOREA, S.A,U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+ui 05/04/2018
+SOREA (A08146367) AIGUA-CONSUM-
+' SOCIEDAD CONSUM Mínim ( Propietari:
+F/2038/2584 Í 02/08/2018 l 22262018A100013670 94,21€ REG. ABAST. SOREA, S.A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018013433
+" 05/04/2018
+SOREA (408146367) AIGUA-CONSUM-
+SOCIEDAD CONSUM Mínim Ç Propietari:
+F/2018/2585 j 02/08/2018 Íl 22262018A100013229 62,62€ REG. ABAST SOREA, S,A.U.. CIF: A08146367
+DE AGUAS s. - BOPB NUM. CVE 2018033433
+- 05/04/2048
+27.420,18€
+
+El resum de la relació de factures número F/2018/36, d'import total de 103.915,90
+euros (corresponent a les empreses subministradores dels serveis del
+subministrament elèctric, del subministrament de gas i del subministrament d'aigua
+potable), corresponent al llistat dels mesos de Juliol, Agost i Setembre de 2018, és
+el segúent:
+
+Lai Tipus de Codi
+Empresa subministradora subministrament Imports
+Endesa Energia Elèctrica 76.495,72 €.
+Sorea Aigua 27,420,18 €.
+Total 103.915,90 €,
+
+Àrea de Servei i Atenció a les Persones
+
+4- Aprovació de les subvencions, en la modalitat de concurrència
+competitiva, per a projectes i activitats ciutadanes a desenvolupar
+en l'àmbit d'Esports, al municipi de la Roca del Vallès, per a l'any
+2018.
+Després de posar-la en consideració de la Junta, s'aprova per unanimitat dels
+assistents, la proposta que, literalment, diu:
+
+Signatura 1 de 2 Signatura 2 de 2
+
+Carles Fernàndez Pérez 106/14/2018 TALCALDE Antoni Peralta Garcerà (07/41/2018 ISECRETARI
+Segons la llei 39/2015 del p di t administratiu podeu accedir a la seglient uri que l'Indig per verificar aquest document
+Codi Segur de Valldació 630aa186501(4271a9eSec83JafaUdacbgo1 Data di t: 16/10/2048
+Url de validació https:// implificaO 1.absisel bsisfdi/arx/idiarxab: b/ H p/verilicadorfirma.aspPnodeabsisinir 027
+Metadades Classificador:Acta -
+
+mn
+
+<!-- pàgina 27 -->
+
+s . 08430 La Roca del Vallès
+: La Roca del Vallès Tel: 93 842 20 16
+
+ajuntamentelaroça.çat
+vevvyy.laroca.çat
+
+Ajuntament de :
+
+tAtès que per acord del Ple municipal en sessió de data 31 de març de 2016, es va
+aprovar l'Ordenança general reguladora de la concessió de Subvencions de
+l'Ajuntament de la Roca del Vallès, sotmesa a informació pública mitjançant edicte
+en el Butlletí Oficial de la Província de Barcelona de data 5 d'abril de 2016 i elevat
+l'acord a definitiu mitjançant publicació al Butlletí Oficial de la Província de
+Barcelona de data 18 de juliol de 2017.
+
+Atès que el Ple de l'Ajuntament de la Roca del Vallès, en sessió extràordinària de
+data 15 de febrer de 2018, va aprovar inicialment la modificació de l'Ordenança
+general reguladora de la concessió de subvencions de l'Ajuntament de la Roca del
+Vallès, sotmesa a informació pública mitjançant edicte en el Butlletí Oficial de la
+Província de Barcelona de data 26 de febrer de 2018 i elevat l'acord a definitiu
+mitjançant publicació al Butlletí Oficial de la Província de Barcelona de data 10 de
+maig de 2018.
+
+Atès que la Junta de Govern Local de data, 19 de març de 2018, va aprovar la
+
+convocatòria per a la concessió de subvencions en règim de concurrència
+
+competitiva per a l'atorgament de subvencions a les persones físiques i jurídiques,
+
+o privades, sense ànim de lucre i que realitzin activitats d'utilitat pública o interès
+social per a any 2018.
+
+Atès que aquesta aprovació ha estat sotmesa a informació pública pel termini de 20
+dies hàbils:
+e En el BOPB, de data 4 d'abril de 2018.
+e En el tauler d'edictes de l'Ajuntament des del 4 d'abril de 2018 fins el 7 de
+maig de 2018. I
+se En el tauler d'anuncis físic de l'Ajuntament des del 4 d'abril de 2018 fins el
+7 de maig de 2018.
+El termini d'exposició pública va finalitzar el 3 de maig de 2018 i segons la
+informació que la Secretaria d'aquesta Corporació ha emès a l'àrea de Servei i
+Atenció a les Persones, no s'ha presentat cap al-legació.
+
+El crèdit pressupostari és el segúent:
+
+Concepte Partida pressupostària lImport
+Subvenció entitats I 99 340 48504 13.400,00'€
+esportives
+
+Atès que les associacions i entitats han presentat, mitjançant els impresos
+normalitzats, les seves sol-licituds d'ajut econòmics per a l'any 2018, al registre
+general de l'Ajuntament, tal i com segueix:
+
+EE IDATA
+ASSOCIACIÓ ENTITAT PROJECTE — ol PRESENTACIÓ
+EXPEDIENT
+
+l Fundació Handbol Roquerol Handball Cup la Roca
+
+11/05/2018
+Exp. 2018/2262/2009
+
+Beach Handbol Club Esportiu l Procés de . creixement ij 31/05/2018
+
+Plan B professionalització en l Exp. 2018/2859/2502
+
+Signatura 1 de 2
+
+Signatura 2 de 2
+
+Cartes Fernàndez Pérez (06/11/2018 (ALCALDE Antoni Peralta Garcerà lo 1/2018 . (SECRETARI
+Segons ta llei 39/2015 del p di t inistratiu podeu dir a la seguent url que l'indiguem per verificar aquest document
+Codi Segur de Valid: 03022180501f427 lageSecB3afa0Dacia0t iData document: 16/10/2018
+Urt de validació htlps:/sedesimplificaO1.absisctoud. fabsisfidi/arx/idiar b /asp/verificadorfirma.asp 7 nodeabsisiniz027
+
+Metadades
+
+Classificador:Acta -— 5 . a
+
+<!-- pàgina 28 -->
+
+Ajuntament de dl
+
+La Roca del Vallès
+
+
+08430 La Roca del Vallès
+Tel: 93 842 20 16
+aiuntementalargça.cat
+
+vv laroca.cat
+
+l'handbol platja
+
+30/05/2018
+
+Club Petanca la Roca Foment de la Petanca Exp. 2018/2684/2355
+. 30/05/2018
+
+Club Petanca la Torreta Practicar la Petanca Exp. 2018/2881/2523
+
+Fitxa de competició o
+
+. . 7, . . 31/05/2018
+
+Club de Futbol Santa Agnès gració social al món de Exp. 2018/2860/2503
+Club Esportiu Camí dels , 30/05/2018
+
+Ibers Trail Running Cursa Camí dels Ibers Exp. 2018/2733/2398
+. lux: 23/05/2018
+
+La Roca en Bihe Prehistòrica Exp. 2018/2892/2534
+
+: : 31/05/2018 ,
+
+C.A. ELSRERORRENMOLT 17A Nit de les Bruixes Exp. 2018/2858/2501
+6a Cursa de Muntanya de la ( 31/05/2018
+
+C.A. ELSRERORRENMOLT Roca Exp. 2018/2858/2501
+31/05/2018
+
+37a Marxa de la Roca del
+Vallès
+
+Exp. 2018/2858/2501
+
+C.A. ELSRERORRENMOLT
+
+31/05/2018
+
+15a Marató de TV3 Exp. 2018/2858/2501
+
+C.A. ELSRERORRENMOLT
+
+Atès l'article 9 de les bases de l'esmentada convocatòria estableix que segons
+l'Ordenança general, les sol-licituds presentades seran estudiades i valorades per
+una comissió qualificadora formada per:
+
+- President: Regidor de Participació Ciutadana, Xavier del Villar Berenquel
+- 3 tècnics de l'Àrea de Servei i Atenció a les Persones,
+
+i el Regidor delegat
+d'Esports, Albert Bassa. :
+- Secretari:
+
+Atès que les funcions de la comissió qualificadora serà l'estudi de les sol-licituds
+presentades en temps i forma, l'aplicació. dels criteris de valoració i realitzar la
+proposta de concessió a l'òrgan competent d'acord amb els criteris de valoració que
+estableix l'esmentat articte 9 de les bases de la convocatòria.
+
+La Comissió Qualificadora s'ha reunit en una única sessió de data 12 de juliol de
+2018, per tal d'aplicar els criteris de valoració de la convocatòria aprovada en la
+Junta de Govern Local, de data 19 de març de 2018, de les esmentades peticions i
+alhora valorar els projectes amb un màxim de 100 punts en funció del que estableix
+l'article 9 de l'esmentada convocatòria, del que el resultat final s'adjunta al present
+informe com a document adjunt.
+
+Atès que un cop revistats i valorats tots els projectes esportius, la puntuació
+obtinguda per cada projecte és la seguent: '
+
+- - PUNTS
+ASSOCIACIO ENTITAT PROJECTE i: . OBTINGUTS
+Fundació Handbol Roquerol Handball Cup la Roca 38
+
+Beach Handbol Club Esportiu Il Procés de creixement ii 30
+
+Signatura 1 de 2 Signatura 2 de 2
+
+Carles Fernàndez Pérez (06/44/2018 lALCALDE Antoni Peralta Garcerà. — 07/44/2018 (SECRETARI
+
+di.
+
+Segons ta llei 39/2015 del pr di dministratiu podeu a la segi uni que Findig per verificar aquest document
+
+Codi Segur de Validació 930a218C501f4271a9eSecB3afatGach001 lData de
+Uri de validació hips:/
+Metadades
+
+16/10/2018
+
+JesimplificaQ1,absiscloud.com/absisidi/arx/idiarxab b /aspfvetificadorfirma. asp 7nodeabsisiniz027
+Classilicador:Acta -
+
+5
+
+<!-- pàgina 29 -->
+
+: . . 08430 La Roca del Vallès
+Í La Roca del Vallès Tel: 93 842 20 16
+
+ajuntamentgblaroça.çat
+
+veyeve jaroca,cat
+
+Ajuntament de
+
+Plan B professionalització en l'handbol
+platja
+
+Club Petanca la Roca Foment de la Petanca 46
+Club Petanca la Torreta Practicar la Petanca 60
+
+. Fitxa de competició o integració
+Club de Futbol Santa Agnès social al món de l'esport 42
+Le Reina Camí dels Ibers Cursa Camí dels Ibers 74,5
+La Roca en Bixe Prehistòrica I 67
+C.A. ELSRERORRENMOLT 17a Nit de les Bruixes i 56,5
+C.A. EESRERORRENMOLT 6a Cursa de Muntanya de la Roca 56
+C.A. ELSRERORRENMOLT 37a Marxa de la Roca del Vallès 56
+C.A. ELSRERORRENMOLT 15a Marató de TV3 60
+
+Atès que en data 17 de juliol de 2018, el regidor d'Esports emet una providència
+mitjançant la qual trasllada a la Comissió Qualificadora la indicació d'atorgar un tant
+per cent a: l'import sol-licitat, que com a màxim ha de ser d'un 7596 del cost total
+del projecte, segons la puntuació obtinguda en la valoració efectuada per la
+Comissió, i que és del contingut literal seguent:
+
+XEn relació amb l'assumpte que es menciona en l'encapçalament el sotasignat emet
+la segúient providència:
+
+El servei d'Esports va obrir convocatòria de subvencions en l'àmbit de la cultura per
+a l'exercici 2018.
+
+La Junta de Govern Local de data, 19 de març de 2018, va aprovar la convocatòria
+per a la concèssió de subvencions en règim de concurrència competitiva per a
+l'atorgament de subvencions a les persones físiques i jurídiques, o privades, sense
+ànim de lucre i que realitzin activitats d'utilitat pública o interès social per a l'any
+2018.
+
+Aquesta convocatòria estableix que el regidor delegat pot emetre quantes
+providències cregui adients adreçades a la Comissió Qualificadora amb la finalitat
+de concretar aquells aspectes que afecten a la valoració de projectes i no es
+desenvolupen ni a l'Ordenança general reguladora de la concessió de Subvencions
+de l'Ajuntament de la Roca del Vallès ni en la citada convocatòria. Aquestes
+providències formaran part del conjunt ordenat de documents i actuacions, que
+serveixen d'antecedent i fonament a la resolució administrativa, i que conformen
+l'expedient administratiu.
+
+En aquest sentit, i un cop rebuts tots els projectes, la Comissió de Valoració es
+reuneix, en data 12 de juliol de 2018 i els indico que un cop feta la seva valoració
+tècnica reflectida amb una puntuació per a cada projecte, els 100 punts com a
+màxim que pot treure un projecte es vagin graduant corresponent cada gradació a
+un percentatge de l'import que soblicita.
+
+Així doncs les indicacions de percentatge seria la seguent:
+
+Franja punts Percentatg e.. .., del.
+projecte .
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez l08/41/2018 ALCALDE Antoni Peralta Garcerà lo7ntrzots SECRETARI
+Segons la Hei 39/2015 del pr Hi inistratlu podeu dir a ta seguent uri que l'indigi per verificar aquest document
+Codi Segur de Valldació Q30aa18c501(4a7Ta9eSec83at: D004 ÍData di t: 16/10/2018
+Uni de validació hlips://sedesimplificaO1,absiscloud.comvabsis/idi/arxiidiarxab b/castellano/aspVverificade .a8p 2nodi isini-027
+
+Metadades Classificador:Acta - 6 . m
+
+<!-- pàgina 30 -->
+
+08430 La Roca del Vallès
+La Roca del Vallès Tel: 93 842 20 16
+
+ejiuntamentQlaroca.cat
+
+vv Jaroca, cat
+
+Ajuntament de '.
+
+Q- 24 i 020
+26 - 30 1590
+31-39 309
+40 - 45 3500
+46 — 55 1500
+56 - 59 8590
+60 - 100 10090
+
+Trasllado a la Comissió qualificadora de les subvencions, corresponents a projectes
+esportius, aquestes indicacions, a fi i efecte que les apliqui per a l'atorgament de
+les subvencions, àmbit esports, exercici 20187.
+
+Atès que l'Ordenança general reguladora de la concessió de Subvencions de
+l'Ajuntament de la Roca del Vallès estableix a l'article 27 l'obligatorietat de justificar
+els ajuts atorgats. Tanmateix, l'article 21 del mateix text legat recull que el
+pagament de la subvenció es realitzarà de forma anticipada però, per això cal haver
+presentat la justificació de les quantitats atorgades al passat exercici (2017).
+
+En aquest sentit, cal informat que les justificacions, corresponents a l'exercici 2017,
+de les entitats que han sol-licitat ajut econòmic pel citat exercici, estan presentades
+al Registre General d'aquest Ajuntament, però l'àrea de Servei i Atenció a les
+Persones, per manca de recursos materials i humans, no ha portat a terme el
+tràmit administratiu final de justificació.
+
+Així les coses, es sollicita que el pagament de les quanties previstes en
+l'atorgament de subvencions en l'àmbit d'esports, sota la modalitat de concurrència
+competitiva, es faci efectiu en un pagament únic, avançat a la justificació d'aquest
+ajut, tal i com permet l'article 34 de la Llei 38/2003, de 17 de novembre així com
+l'articte 21 de l'Ordenança general reguladora de la concessió de subvencions de
+l'Ajuntament de la Roca del Vallès.
+
+Atès que l'Ajuntament de la Roca del Vallès no serà en cap cas responsable dels
+actes i seran els beneficiaris dels ajuts a qui correspondrà la plena responsabilitat
+com a promotora de les activitats d'acord amb la legislació general i tanmateix
+d'acord amb la normativa específica. I
+
+Atès que respecte als projectes en concurrència competitiva, la Comissió
+Qualificadora va graduar els 100 punts màxims que cada projecte podia obtenir, tal
+i com indica la providència del regidor d'Esports, corresponent aquesta gradació a
+un percentatge, de O a 100, del sol-licitat al projecte. En aquest sentit es va tenir
+en compte que els projectes amb una puntuació inferior a 25 punts restaven
+exclosos de la convocatòria de subvencions 2018, tal i com estableix la normativa
+aplicable.
+
+Atès que en data 10 d'agost de 2018, l'associació CLUB ATLETISME
+ELSRERORRENMOLT presenta instància indicant que dels projectes presentats vol
+retirar de la concurrència competitiva el que fa referència a la 37a Marxa de la
+Roca. Aquest projecte va obtenir un total de 56 punts en la valoració efectuada per
+la Comissió Qualificadora i li corresponia un total de 425,00 €.
+
+Signatura 1 de 2
+
+Signatura 2 de 2
+
+Carles Fernàndez Pérez lo6/1i/20t8 — lALCALDE Antoni Peralta Garcerà. l07/4/2018 ISECRETARI
+
+Segons la llei 39/2015 del p di dministratiu podeu dir a ta seglent urt que l'Indiq per verificar aquest document
+
+Codi Segur de Validació 0302218c501€4271a9e5ec83afa00acb001 (Data doctiment: 16/10/2018
+
+Uri de validació
+
+https.//sedesimplihica01.absiscl fabsisfidi/farx/idiar b/casti fasp/verilicadortima.asp2nodeabsisini:027
+
+Metadades .
+
+Ctassificador:Acta - 5
+
+<!-- pàgina 31 -->
+
+h C/ Catalunya, 24
+Os . 08430 La Roca del Vallès
+La Roca del Vallès Tel: 93 842 20 16
+ajuntamentGlaroca.cat
+veyyyy.laroca. cat
+
+Ajuntament de "7
+
+Vistos els informes del tècnic de de Transparència i Participació Ciutadana de data
+17 de juliol de 2018 i 28 d'agost de 2018.
+
+Vist l'informe d'intervenció de data 5 d'octubre de 2018.
+
+Atès que l'adopció d'aquest acord és competència delegada en la Junta de Govern
+Local, en virtut de les delegacions efectuades per l'Alcaldia de l'Ajuntament,
+mitjançant Decret 845/15 de data 9 de juliol de 2015.
+
+Per tot això, es proposa a la Junta de Govern Local l'adopció dels segúents
+
+ACORDS:
+
+PRIMER.- Aprovar la relació d'entitats beneficiàries de les subvencions, en la
+modalitat de concurrència competitiva, per a projectes i activitats ciutadanes a
+desenvolupar en l'àmbit d'Esports, al municipi de la Roca del Vallès, per a l'any
+2018 d'acord amb el segúent llistat:
+
+4 IMPORT
+ASSOCIACIO ENTITAT. PROJECTE ATORGAT
+Fundació Handbol Roguerol Handball Cup la Roca 1,500,00 €
+
+., Í Procés de creixement i
+peach Handbol Club Esportiu professionalització en l'handbol Í 1.200,00 €
+: platja
+Club Petanca la Roca Foment de la Petanca 400,00 €
+Club Petanca la Torreta Practicar la Petanca 400,00 €
+Club de Futbol Santa Agnès — (fitxa de competició o integració / 7 795,00 €
+social al món de l'esport
+
+Club Esportiu Camí dels Ibers ,
+
+Trail Running Cursa Camí dels Ibers 780,00 €
+La Roca en Bile Prehistòrica 500,00 €
+C.A. ELSRERORRENMOLT 17a Nit de les Bruixes 425,00 €
+C.A. ELSRERORRENMOLT 6a Cursa de Muntanya de la Roca 425,00 €
+C.A. ELSRERORRENMOLT 15a Marató de TV3 500,00 €
+
+SEGON.- DISPOSAR la despesa, d'import total de 8.925,00 euros, amb càrrec a
+l'aplicació pressupostària codificada amb el número 09 340 48504 — Subvenció
+entitats esportives del Pressupost de despeses del Pressupost General de
+l'Ajuntament de La Roca del Vallès per a l'any 2018, amb crèdits suficients per
+assumir les obligacions que comporta la proposta d'aprovació de l'atorgament de
+fes subvencions --en la modalitat de concurrència competitiva- per a projectes. a
+desenvolupar en l'àmbit esportiu, al municipi de La Roca del Vallès, per a l'any
+2018, d'acord amb el seguent esquema: I
+
+A NIF Mc edce il IMPORT :: J IBAN
+ASSOCIACIO ENTITAT PROJECTE La : ATORGAT : un
+Fundació Handbol l G60992443 Handball Cup la Roca 1.500,00 €
+Roqueroi
+G66983750 Í Procés de creixement i
+Beach Handb a cu professionalització en j i.200,00 €
+P l'handboi platja
+Club Petanca la Roca G61472932 l Foment de la Petanca 400,00 €
+Signatura 1 de 2 Signatura 2 de 2
+Cartes Fernéndez Pérez /06/14/2018 ALCALDE Antoni Peralta Garcerà —107/11/2018 SECRETARI
+Segons la llei 39/2015 del pr di iministratiu podeu dir a la seguent ur que Findig per verlficar aquest document
+Codi Segur de Validació 030aa18C501f4271 Sec83afag0acb001 Dafa d t: 16/40/2018
+Uri de validació btips://sedesimplificaO 1,absiscloud.comvabsisAdi/arx/ídiarxal D/ /aspfverificadorfirma.asponodeabsisini:027
+Metadades Classificador:Acta - 8" qe
+
+<!-- pàgina 32 -->
+
+Ajuntament de :
+
+£ La Roca del Vallès
+
+Club Petanca la Torreta
+
+G58944612
+
+Practicar la Petanca
+
+400,00 €
+
+
+08430 La Roca del Vallès
+Tel: 93 842 20 16
+ajuntamentódlaroça.cat
+vvvyyy, laroca, cat
+
+Club de. Futbol Santa
+Agnès
+
+G63982995
+
+Fitxa de competició o
+integració social al món de
+l'esport
+
+2.7195,00 €
+
+Club Esportiu Camí dels
+Ibers Trail Running
+
+G66154931
+
+Cursa Camí dels Ibers
+
+780,00 €
+
+La Roca en Bihe
+
+G60294303
+
+Prehistòrica
+
+500,09 €
+
+C.A.
+ELSREXORRENMOLT
+
+G62665229
+
+17a Nit de les Bruixes
+
+425,00 €
+
+C.A.
+ELSRERORRENMOLT
+
+G62665229
+
+6a Cursa de Muntanya de
+la Roca
+
+425,00 €
+
+C.A,
+ELSRERORRENMOLT
+
+G62665229
+
+15a Marató de TV3
+
+500,00 €
+
+TERCER.- INFORMAR que a la comptabilitat municipal de l'Ajuntament de La Roca
+del Vallès, figura un assentament comptable, en la modalitat d'Autorització de
+Despesa (A), amb número d'operació 220180005878, de data 19 de març de 2018
+per un import total de 13.400,00 euros, a l'aplicació pressupostària codificada amb
+el número 09 340 48504 - Subvenció entitats esportives del Pressupost de
+despeses del Pressupost General de l'Ajuntament de La Roca del Vallès per a l'any
+2018, per assumir les. obligacions que comporta la proposta d'aprovació de
+l'atorgament de les subvencions -en la modalitat de concurrència competitiva- per a
+projectes a desenvolupar en l'àmbit esportiu, al municipi de La Roca del Vallès, per
+a l'any 2018, d'acord amb l'esquema anterior.
+
+QUART.- RECONÈIXER l'obligació de la despesa, d'import total de 8.925,00 euros,
+amb càrrec a l'aplicació pressupostària codificada amb el número 09 340 48504 —
+Subvenció entitats esportives del Pressupost de despeses del Pressupost General de
+l'Ajuntament de La: Roca del Vallès per a l'any 2018, amb crèdits suficients per
+assumir les obligacions que comporta la proposta d'aprovació de l'atorgament de
+les subvencions -en la modalitat de concurrència competitiva- per a projectes a
+desenvolupar en l'àmbit esportiu, al municipi de La Roca del Vallès, per a l'any
+2018, d'acord amb l'esquema anterior,
+
+CINQUÈ.- ORDENAR el pagament, d'import total de 8.925,00 euros, amb càrrec a
+l'aplicació pressupostària codificada amb el número 09 340 48504 — Subvenció
+entitats esportives del Pressupost de despeses del Pressupost General de
+l'Ajuntament de La Roca del Vallès per a l'any 2018, amb crèdits suficients per
+assumir les obligacions que comporta la proposta d'aprovació de l'atorgament de
+les subvencions -en la modalitat de concurrència competitiva- per a projectes a
+desenvolupar en l'àmbit esportiu, al municipi de La Roca del Vallès, per a l'any
+2018, d'acord amb l'esquema anterior,
+
+SISE.- SUPEDITAR el pagament anterior, a les disponibilitats de la Tresoreria
+municipal de l'Ajuntament de La Roca del Vallès.
+
+SETÈ.- ADVERTIR de les obligacions en què concorren les entitats beneficiàries de
+les subvencions -en la modalitat de concurrència competitiva- per a projectes a
+
+desenvolupar en l'àmbit esportiu, al municipi de La Roca del Vallès, per a l'any
+2018, tot derivat de les disposicions regulades a la Llei 38/2003, de 17 de
+
+novembre, general de subvencions.
+
+'VUITÈ.- TRASLLADAR còpia de la resolució que adopti l'òrgan competent, a les
+
+entitats beneficiàries de les subvencions -en la modalitat de concurrència
+
+Signatura 1 de 2
+
+Signatura 2 de 2
+
+Carles Fernàndez Pérez
+
+06/11/2018
+
+(ALCALDE Antoni Peralta Garcerà (07/11/2018
+
+ISECRETARI
+
+Segons la llei 39/2015 del p di dmini
+
+Ai
+
+iu podeu a la segient url que l'indig per verificar aquest document
+
+Codi Segur de Validació
+
+0302218c501/4a7ta8eSec8 b001
+
+Url de validació
+
+BA
+
+btips://sedesimplifica0 1,absiscloud, fi Varx/idiar pXverificadorfirma.asp2nodeabsisini-027
+
+Metadades .
+
+Classificador:Acta -
+
+(Data document: 16/10/2018
+
+<!-- pàgina 33 -->
+
+. 08430 La Roca del Vallès
+La Roca del Vallès Tel: 93 842 20 16
+
+ajuntamentGlaroça,cat
+
+vv laroça.cat
+
+Ajuntament de
+
+(
+
+competitiva- per a projectes a desenvolupar en l'àmbit esportiu, al municipi de La
+Roca del Vallès, per a l'any 2018, als efectes escaients.
+
+NOVÈ.- TRASLLADAR còpia de la resolució que adopti l'òrgan competent, a l'Àrea
+de Serveis i Atenció a les Persones de l'Ajuntament de La Roca del Vallès, als
+efectes escaients.
+
+DESÈ.- TRASLLADAR còpia de la resolució que adopti l'òrgan competent, a la
+Intervenció municipal i als Serveis Econòmics de l'Ajuntament de La Roca del
+Vallès, als efectes escaients."
+
+5- Aprovació de l'acceptació de la subvenció "Gestió de la Biblioteca
+Municipal de la Roca del Vallès" Xarxa de Biblioteques Municipals de
+la Província de Barcelona per a l'any 2018.
+
+Després de posar-la en consideració de la Junta, s'aprova per unanimitat dels
+assistents, la proposta que, literalment, diu:
+
+"L'any 2003, l'Ajuntament de ia Roca del Vallès va inaugurar el servei de Biblioteca
+Municipal, servei municipal que es gestiona per conveni entre la Diputació de
+Barcelona i l'Ajuntament de la Roca del Vallès i que pertany a la Xarxa de
+Biblioteques Municipals de la Província,
+
+Atès que en data 24 de juliol de 2018 i amb registre d'entrada 7842/2018, la
+Diputació de Barcelona ha comunicat a l'Ajuntament de la Roca, l'atorgament de ja
+subvenció de gestió directa del servei de biblioteca municipal (subvenció que es
+s'atorga cada any).
+
+Atès que la justificació de la despesa s'acreditarà mitjançant certificat del
+Secretari/interventor de l'Ajuntament i es justificarà abans del 28 de febrer de 2019
+i el pagament de la subvenció es realitzarà prèvia la presentació justificativa
+requerida,
+
+Tenint en compte l'article 57 de la Llei 7/1985, de 2 d'abril, de bases de règim local
+estableix que la cooperació econòmica, tècnica i administrativa entre l'Administració
+local i les administracions de l'Estat i de les Comunitats Autònomes, tant en serveis
+locals com en assumptes d'interès comú, es desenvoluparà amb caràcter voluntari,
+sota les formes i en els termes previstos en les Lleis, poden tenir lloc, en ot cas,
+mitjançant els consorcis o convenis administratius que se subscriguin.
+
+Atès que l'article 303 del Reglament d'obres, activitats i serveis dels ens locals,
+aprovat per Decret 179/1995, de 13 de juny —ROAS-, estableix que pel conveni
+s'estableix una relació de cooperació consensuada entre ens locals o entre aquests i
+altres administracions públiques, per a la prestació de serveis o per al
+desenvolupament de fes competències legalment atribuides, en la satisfacció dels
+quals tinguin un interès comú.
+
+Tenint que compte que el caràcter, la normativa aplicable, els subjectes, l'objecte i
+contingut, els elements, l'incompliment i l'extinció dels convenis es troben regulats
+a l'article 304 i segiients del ROAS.
+
+Signatura 1 de 2 Signatura 2 de 2
+
+Carles Fernàndez Pérez (06/11/2018 lALCALDE Antoni Peralta Garcerà— 107/14/2949 (SECRETARI
+Segons la llei 39/2015 del procedi t inistratlu podeu dir a ta segtent uri que l'indig per verificar aquest d it
+Codi Segur de Validació 030321805011437 la 9eSecB3af: b001 (Data documi 16/40/2018
+Uni de validació hilps://sedesimplifica01.absiscloud. /obsisfid/arx/fidiorxab b llano/aspVverificadorfima. aspinodeabsisini-027
+
+Metadades Classificador:Acta - e
+
+<!-- pàgina 34 -->
+
+vs . 08430 La Roca del Vallès
+ds La Roca del Vallès — Tel: 93 842 20 16
+
+ajuntamentQlaroca.cat
+
+vvvyyv.laroca,cat
+
+— Ajuntament de
+
+Atès que l'adopció d'aquest acord és competència delegada en la Junta de Govern
+Local, en virtut de les delegacions efectuades per l'Alcaldia de l'Ajuntament,
+mitjançant Decret 845/15 de data 9 de juliol de 2015
+
+Els acords adoptats per delegació s'entendran dictats per l'Alcaldia, com a titular de
+la competència originària, d'acord amb l'article 13.4 de la Llei 30/1992, de 26 de
+novembre,
+
+Vist l'informe de la Directora de la Biblioteca Municipal de data 4 d'octubre de 2018.
+
+Vist l'informe d'intervenció de data 5 d'octubre de 2018,
+
+És per tot això que el Regidor de Cultura sotasignant proposa a la Junta de Govern
+l'adopció dels seguents
+
+ACORDS:
+
+PRIMER.- Acceptar l'ajut de la Diputació de Barcelona atorgat per a la "Gestió de
+la Biblioteca Municipal de ta Roca del Vallès" Xarxa de Biblioteques Municipals de ta
+Província" per un import de 43.493 €. Per a l'any 2018.
+
+SEGON.- INFORMAR que a la comptabilitat municipal, consta un assentament
+comptable, en la modalitat de Compromisos d'Ingrés (CI), amb número d'operació
+120180001833, de data 05 d'octubre de 2018, import total de 43.493,00 euros, en
+l'aplicació pressupostària codificada arb el número 46108-Subvencions Diputació
+de Barcelona del Pressupost d'Ingressos del Pressupost General de l'Ajuntament de
+La Roca del Vallès per a l'any 2018, per assumir el dret a la subvenció que
+comporta la proposta de l'acceptació de l'aprovació de la subvenció, per part de la
+Diputació de Barcelona, per a la gestió de la Biblioteca Municipal de La Roca del
+Vallès, del programa Xarxa de Biblioteques Municipals de la Província, per a l'any
+2018.
+
+TERCER.- INFORMAR que del Pressupost de despeses del Pressupost General de
+l'Ajuntament de La Roca del Vallès per a l'any 2018, s'hauran de destinar, un mínim
+de 43.493,00 euros, per assumir les obligacions que comporta la proposta de
+l'acceptació de l'aprovació de la subvenció, per part de la Diputació de Barcelona,
+per a la gestió de la Biblioteca Municipal de La Roca del Vallès, del programa Xarxa
+de Biblioteques Municipals de la Província, per a l'any 2018.
+
+QUART.- TRASLLADAR còpia de la resolució que adopti l'òrgan competent, a la
+Diputació de Barcelona, als efectes escaients.
+
+CINQUÈ.- TRASLLADAR còpia de la resolució que adopti l'òrgan competent, als
+Serveis Tècnics municipals de l'Ajuntament de La Roca del Vallès, assignats al
+control i seguiment dels diferents programes subvencionats per la Diputació de
+Barcelona, per a la gestió de la Biblioteca Municipal de La Roca del Vallès, del
+programa Xarxa de Biblioteques Municipals de la Província, per a l'any 2018.
+
+Signatura 1 de 2 Signatura 2 de 2
+Carles Fernàndez Pérez (06/11/2018 ALCALDE Antoni Peralta Garcerà — (07/11/2018 SECRETARI
+Seg la tlei 39/2015 del procedi dministratiu podeu dir a la seglient ur que t'indig: per verificar aquest document
+ad Codi Segur de Valldació 030a218C050164271a9e5ecB3afadOacbo01 lData document: 16/10/2018
+Uri de validació htips://sedesimplificaO 1.absiscloud.c bsisfiditarx/idiarxal b/castellano/asp/verificadorfima. asp 2nodeabsisinit 027
+o IMetadades s o. Ciassificador:Acta t e Lo
+
+<!-- pàgina 35 -->
+
+08430 La Roca del Vallès
+Tel: 93 842 20 16
+
+ajuntamentalarocça,cat
+vvyvyy.laroça.cat
+
+Ajuntament de La Roca del Vallès
+
+SISÈ.- TRASLLADAR còpia de la resolució que adopti l'òrgan competent, a la
+Intervenció municipal i als Serveis Econòmics de l'Ajuntament de La Roca del
+Vallès, als efectes escaients."
+
+I acomplert l'objecte de la convocatòria, el president aixeca la sessió a les 18:29
+hores del dia indicat en l'encapçalament. De tot el què en dono fe.
+
+Signatura 1 de 2
+
+Signatura 2 de 2
+
+Carles Fernàndez Pérez (06/11/2018 (ALCALDE
+
+Antoni Peralta Garcerà.—107/11/2018 ÍSECRETARI
+
+Segons la llei 39/2015 del pr li t administratiu podeu dir a la segàent uri que l'indiq per verificar aquest document
+
+Codi Segur de Vatid
+
+03022180501f427 1 a9e5ec83af: b001 i Data docu 4: 16/40/2918
+
+Uri de valid.
+
+htips:/sedesimplifica01.absiscloud.com/absis/idifarxidiarxat b/castellano/asp/verificadorfirma, asp 7nodeabsisini-027
+
+Metadades
+
+Classificador:Acta -
+el Dg
+
+ms "i
+
+i
+

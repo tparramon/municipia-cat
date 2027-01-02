@@ -1,0 +1,26 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--organigrama-de-l-ens--c49444"
+tipus: "pagina-portal"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/organigrama-de-l-ens"
+municipi: "08252"
+titol: "Organigrama municipal vigent efectes a partir 01/01/2025 (aprovació pel Ple municipal de data 20/11/2024)"
+url: "https://seu-e.cat/documents/28543/18422796/Organigrama+municipal+vigent/6a35be87-43a5-4e40-94e1-541fffd55dc1"
+data: "2025-01-01"
+pdf: "https://seu-e.cat/documents/28543/18422796/Organigrama+municipal+vigent/6a35be87-43a5-4e40-94e1-541fffd55dc1"
+pagines: 1
+paraules: 174
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**_Annex II_** 
+
+
+# **<u>AJUNTAMENT DE BARBERÀ DEL VALLÈS – Organigrama</u>** 
+
+
+<!-- Start of picture text -->
+ALCALDIA / PRESIDÈNCIA<br>ALCALDIA / PRESIDÈNCIA<br>SECRETARI/A INTERVENTOR/A TRESORER/A<br>GABINET<br>D’ALCALDIA<br>REGIDORS/ES DELEGATS/DES<br>REGIDORS/ES DELEGATS/DES<br>GABINET DE<br>COMUNICACIÓ<br>CORPORATIVA<br>TERRITORI I MEDI AMBIENTÀREA DE DRETS CIVILS I CIUTADANIAÀREA DE SERVEIS GENERALSÀREA DE  SERVEIS  JURÍDICS ICONTRACTACIÓÀREA DE  SERVEIS ECONÒMICSÀREA DE<br>POLICIA LOCAL UNITAT DE DE PROMOCIÓECONÒMICASECCIÓ JURÍDICA ISECCIÓADMVA. D'URBANISMEAMBIENTSECCIÓI MEDI SOSTENIBIL.PÚBLIC ISECCIÓD'ESPAI SECCIÓ DESOCIALSSERVEIS D’EDUCACIÓ,1a INFÀNCIAI FAMILIASECCIÓ D’ACTIVITATESPORTSSECCIÓFÍSICA I DE JOVENTUTPOLÍTIQUESSECCIÓ DECULTURA I CONVIVÈNCIA,COMUNITÀRIAPARTICIPACIÓSECCIÓ DEI ACCIÓ SECCIÓ DE SAC RECURSOSSECCIÓ DEHUMANS TECNOLOGIESSECCIÓ DENOVES CONTRACT.I COMPRESSECCIÓ DE SECCIÓ DESERVEIS JURÍDICS INTERVENCIÓSECCIÓ D' TRIBUTÀRIASECCIÓ DEGESTIÓ TRESORERIASECCIÓ DE<br>OFICINA DE<br>OFICINA SALUT, OFICINA DE OFICINA<br>D’ATENCIÓ ALIMENTACIÓ POLÍTIQUES DEL DRET A<br>A L’EMPRESA I BENESTAR DE GÈNERE L’HABITATGE<br>ANIMAL<br>UNITAT UNITAT DE<br>D’ORGANITZ. PREVENCIÓ<br> I DE RISCOS<br>TRANSPAR.  LABORALS<br><!-- End of picture text -->
+
