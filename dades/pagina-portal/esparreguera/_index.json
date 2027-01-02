@@ -14,21 +14,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 3320,
+  "total": 3322,
   "pagines": 135,
   "pagines_text": 77,
-  "documents": 3185,
-  "documents_text": 2599,
+  "documents": 3187,
+  "documents_text": 2601,
   "sense_text": 67,
   "errors": 552,
-  "paraules": 10694287,
+  "paraules": 10696233,
   "actualitzat": "2027-01-02",
   "seccions_amb_data": 75,
   "seccions_antigues": 1,
   "actualitzat_propi": "2026-11-09",
   "seccions_propies_amb_data": 46,
   "actualitzat_extern": "2027-01-02",
-  "pagines_pdf": 22648
+  "pagines_pdf": 22654
  },
  "documents": [
   {
@@ -68353,6 +68353,52 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: Cap document a https://seu-e.cat/documents/927996/20751155/Recopilaci%C3%B3+SAIPs+2025/f9d700c0-8349-4216-8abe-14f9968aef8a"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--694a0a",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08076",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic — Llista d'admesos i exclosos. Tribunal (TA)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=405814&idens=807650006",
+   "data": "2023-01-27",
+   "pdf": "https://tauler.seu-e.cat/api/documents/35a3e3db-8056-452e-9bd6-659b315349ff/info?ens=807650006",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/14477326",
+   "paraules": 1156,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "46369f10d35e160b2fc50dfc13b7fc210a538f9d0d0d6e3ebf7266803109d076",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--694a0a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1865b1",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+   "ine": "08076",
+   "titol": "Borsa de treball de places d'Arquitecte tècnic — Resolució de la convocatòria (TA)",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=410233&idens=807650006",
+   "data": "2023-02-17",
+   "pdf": "https://tauler.seu-e.cat/api/documents/8574a504-b95c-4a9f-b6bd-137fdd9cd769/info?ens=807650006",
+   "dins_de": "pagina--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal",
+   "seccions": [
+    "informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal",
+    "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
+   ],
+   "fitxa": "https://cido.diba.cat/oposicions/14477326",
+   "paraules": 790,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d08e4de8f1ac613e59b40352a7a2b61f407da7e667e089ee9c9cf90885cfeb5c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--empleats-publics--convocatories-de-personal--1865b1.md"
   }
  ],
  "pendents": 552
