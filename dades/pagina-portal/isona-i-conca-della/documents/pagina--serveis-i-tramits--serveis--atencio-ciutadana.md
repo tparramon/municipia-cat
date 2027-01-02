@@ -21,7 +21,7 @@ Tel: 973664008 Fax: 973664228
 
 Horari d'atencio: Dilluns a divendres de 8:00 h a 15:00 h - dissabte de 9:00 h a 13:00 h - juny, juliol i agost: dilluns a divendres de 8:00 h a 15:00 h
 
-[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#26474c534852474b434852664f554948470842424a08484352)
+[[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#bfded5cad1cbded2dad1cbffd6ccd0d1de91dbdbd391d1dacb)
 
 | ADREÇA | MUNICIPI | TELÈFON | FAX | CIF | COMARCA | CODCOMARCA | PROVINCIA | CODIPROV | CAPICOM | ANY_CENS | CENS | CODITIPUS | SUPERFICIE | ARTICLE | NOMTIPUS | CODIPOSTAL | HORARI | DISSOLT | SIGLACOM | ALTURA | HD | NOM_CAPITAL | E_MAIL | E_MAIL_RGPD | WEB | PARTIT_JUDICIAL | PARTIT_ELECTORAL | GENTILICI | LOCALITAT_CP | DELEGACIO_GOVERN | MUNICAT | AMBIT | SITUA_GEO_MUNICIPI | SITUA_GEO_COMARCA | PLANOL_CARRERS | SALUTACIO | DATA_ACTUALITZACIO | ORDENACIO_ALFABETICA | NOM_COMPLERT | DIR3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

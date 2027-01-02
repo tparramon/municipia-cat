@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/2511550006/2023/4d7b5782-1414-482f-932e-640
 data: "2023"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2023/4d7b5782-1414-482f-932e-640c1f63e97d/Acta_2_2023.pdf"
 pagines: 18
-paraules: 6055
-extraccio: "text-natiu"
+paraules: 6100
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -466,34 +466,58 @@ Aquesta Intervenció, en virtut de les atribucions de control citades i establer
 
 <!-- pàgina 15 -->
 
-**Ajuntament d' Isona i Conca Dellà** 
+ss
 
+Ajuntament d' Isona i Conca Dellà
 
-## **INFORME PMP-Primer trimestre 2023.** 
+INFORME PMP-Primer trimestre 2023.
 
-**PRIMER.** El període mitjà de pagament definit en el Reial decret 635/2014, de 25 de juliol, pel qual es desenvolupa la metodologia de càlcul del període mitjà de pagament a proveïdors de les Administracions Públiques, mesura el retard en el pagament del deute comercial en termes econòmics, com a indicador diferent respecte del període legal de pagament establert en la normativa de contractació pública aplicable, i en la Llei 3/2004, de 29 de desembre, per la qual s'estableixen mesures de lluita contra la morositat en les operacions comercials. 
+PRIMER. El període mitjà de pagament definit en el Reial decret 635/2014,
+de 25 de juliol, pel qual es desenvolupa la metodologia de càlcul del període
+mitjà de pagament a proveidors de les Administracions Públiques, mesura el
+retard en el pagament del deute comercial en termes econòmics, com a
+indicador diferent respecte del període legal de pagament establert en la
+normativa de contractació pública aplicable, i en la Llei 3/2004, de 29 de
+desembre, per la qual s'estableixen mesures de lluita contra la morositat en les
+operacions comercials.
 
-Així vist, i tal com ordena l'article 6.2 d'aquest Reial decret, les Corporacions Locals han de remetre al Ministeri d'Hisenda així com publicar de manera periòdica la informació relativa al seu període mitjà de pagament a proveïdors, PMP, referit al trimestre anterior(1rt2023): 
+Així vist, i tal com ordena l'article 6.2 d'aquest Reial decret, les Corporacions
+Locals han de remetre al Ministeri d'Hisenda així com publicar de manera
+periòdica la informació relativa al seu període mitjà de pagament a proveidors,
+PMP, referit al trimestre anterior(1rt2023):
 
- El període mitjà de pagament global a proveïdors trimestral, i la seva sèrie històrica. 
+e El període mitjà de pagament global a proveidors trimestral, i la seva sèrie
+històrica.
 
- El període mitjà de pagament trimestral, i la seva sèrie històrica.  La ràtio d'operacions pagades trimestral de cada entitat i la seva sèrie històrica. Informe sobre el càlcul i seguiment del Període Mitjà de pagament 
+e El període mitjà de pagament trimestral, i la seva sèrie històrica.
+e La ràtio d'operacions pagades trimestral de cada entitat i la seva sèrie
+històrica. Informe sobre el càlcul i seguiment del Període Mitjà de pagament
 
- La ràtio d'operacions pendents de pagament, trimestral, de cada entitat i la seva sèrie històrica. 
+e La ràtio d'operacions pendents de pagament, trimestral, de cada entitat i la
+seva sèrie històrica.
 
-La informació relativa a la seva PMP, es publicarà al seu torn, al portal web de l'Entitat Local. 
+La informació relativa a la seva PMP, es publicarà al seu torn, al portal vveb
+de l'Entitat Local.
 
-## **SEGON.** 
+SEGON.
+Legislació aplicable:
 
-Legislació aplicable: 
+e El Reial decret 635/2014, de 25 de juliol, pel qual es desenvolupa la
+metodologia de càlcul del període mitjà de pagament a proveidors de les
+Administracions Públiques i les condicions i el procediment de retenció de
+recursos dels règims de finançament, previstos en la Llei Orgànica 2/2012,
+de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat Financera.
 
- El Reial decret 635/2014, de 25 de juliol, pel qual es desenvolupa la metodologia de càlcul del període mitjà de pagament a proveïdors de les Administracions Públiques i les condicions i el procediment de retenció de recursos dels règims de finançament, previstos en la Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat Financera. 
+e Articles 2.1, 2.2, 4, 6, 8 i 18 de la Llei Orgànica 2/2012, de 27 d'abril,
+d'Estabilitat Pressupostària i Sostenibilitat Financera.
 
- Articles 2.1, 2.2, 4, 6, 8 i 18 de la Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat Financera. 
+e Els articles 11.bis i 16.6 de l'Ordre HAP/2105/2012, d'1 d'octubre, per la
+qual es desenvolupen les obligacions de subministtament d'informació
+previstes en la Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat
+Pressupostària i Sostenibilitat Financera.
 
- Els articles 11.bis i 16.6 de l'Ordre HAP/2105/2012, d'1 d'octubre, per la qual es desenvolupen les obligacions de subministrament d'informació previstes en la Llei Orgànica 2/2012, de 27 d'abril, d'Estabilitat Pressupostària i Sostenibilitat Financera. 
-
-**Ajuntament d' Isona i Conca Dellà**
+Ajuntament d' Isona i Conca Dellà
+Plaça del Bisbe Badia, 1, Isona. 25650 (Lleida). Tel. 973664008. Fax: 9/3664228
 
 <!-- pàgina 16 -->
 
@@ -527,33 +551,58 @@ Al seu torn, el període mitjà de pagament de l'Ajuntament i el de les seves en
 
 <!-- pàgina 17 -->
 
-# **Ajuntament d' Isona i Conca Dellà** 
+ss
 
-a realitzar els pagaments. Seran «nombre de dies de pagament» els dies naturals transcorreguts des de: 
+Ajuntament d' Isona i Conca Dellà
 
- la data d'aprovació de les certificacions d'obra fins avui de pagament material de l'obligació (inclòs). 
+a realitzar els pagaments. Seran enombre de dies de pagament: els dies
+naturals transcorreguts des de:
 
- la data d'aprovació dels documents que acreditin la conformitat amb els béns lliurats o serveis prestats, fins avui de pagament material de l'obligació (inclòs). 
+e la data d'aprovació de les certificacions d'obra fins avui de pagament
+material de l'obligació (inclòs).
 
- la data d'entrada de la factura en el registre administratiu fins avui de pagament material de l'obligació (inclòs), quan no resulti d'aplicació un procediment d'acceptació o comprovació dels béns o serveis prestats, o la factura es rebi amb posterioritat a l'aprovació de la conformitat. Amb aquesta informació, el càlcul del «ràtio d'operacions pagades» de l'Ajuntament presenta els següents resultats: 
+e la data d'aprovació dels documents que acreditin la conformitat amb els
+béns lliurats o serveis prestats, fins avui de pagament material de l'obligació
+(inclòs).
 
- Import total de pagaments realitzats: 211.530,38€ 
+e la data d'entrada de la factura en el registre administratiu fins avui de
+pagament material de l'obligació (inclòs), quan no resulti d'aplicació un
+procediment d'acceptació o comprovació dels béns o serveis prestats, o la
+factura es rebi amb posterioritat a l'aprovació de la conformitat.
+Amb aquesta informació, el càlcul del eràtio d'operacions pagades: de
+l'Ajuntament presenta els seguents resultats:
 
-##  **Ràtio d'operacions pagades: 13,15** 
+e Import total de pagaments realitzats: 211.530,38€
+e Ràtio d'operacions pagades: 13,15
 
-**SETÈ.** El «ràtio d'operacions pendents de pagament», tal com s'indica en l'article 5.3 del Reial decret 635/2014, és l'indicador del nombre de dies mitjana d'antiguitat de les operacions pendents de pagament a final del mes o trimestre. 
+SETÈ. El zràtio d'operacions pendents de pagament:, tal com s'indica en
+l'article 5.3 del Reial decret 635/2014, és l'indicador del nombre de dies mitjana
+d'antiguitat de les operacions pendents de pagament a final del mes o
+trimestre.
 
-Seran «nombre de dies pendents de pagament» als dies naturals transcorreguts des de Informe sobre el càlcul i seguiment del Període Mitjà de pagament. 
+Seran nombre de dies pendents de pagament: als dies naturals
+transcorreguts des de Informe sobre el càlcul i seguiment del Període Mitjà de
+pagament.
 
- la data d'aprovació de les certificacions d'obra fins a l'últim dia del període al qual es refereixin les dades publicades. 
+e la data d'aprovació de les certificacions d'obra fins a l'últim dia del període
+al qual es refereixin les dades publicades.
 
- la data d'aprovació dels documents que acreditin la conformitat amb els béns lliurats o serveis prestats, fins a l'últim dia del període al qual es refereixin les dades publicades. 
+e la data d'aprovació dels documents que acreditin la conformitat amb els
+béns lliurats o serveis prestats, fins a l'últim dia del període al qual es
+refereixin les dades publicades.
 
- la data d'entrada de la factura en el registre administratiu fins a l'últim dia del període al qual es refereixin les dades publicades, quan els bé no resulti d'aplicació un procediment d'acceptació o comprovació dels béns o serveis prestats, o la factura es rebi amb posterioritat a l'aprovació de la conformitat. 
+e la data d'entrada de la factura en el registre administratiu fins a l'últim dia
+del període al qual es refereixin les dades publicades, quan els bé no resulti
+d'aplicació un procediment d'acceptació o comprovació dels béns o serveis
+prestats, o la factura es rebi amb posterioritat a l'aprovació de la
+conformitat.
 
-Amb aquesta informació, el càlcul del «ràtio d'operacions pendents de pagament» de l'Ajuntament presenta els següents resultats:  Import total d'operacions pendents de pagament 14.038,41€. 
+Amb aquesta informació, el càlcul del eràtio d'operacions pendents de
+pagaments — de — l'Ajuntament —ypresenta —els —Ò seguents — resultats:
+e Import total d'operacions pendents de pagament 14.038,41€.
 
-**Ajuntament d' Isona i Conca Dellà**
+Ajuntament d' Isona i Conca Dellà
+Plaça del Bisbe Badia, 1, Isona. 25650 (Lleida). Tel. 973664008. Fax: 9/3664228
 
 <!-- pàgina 18 -->
 

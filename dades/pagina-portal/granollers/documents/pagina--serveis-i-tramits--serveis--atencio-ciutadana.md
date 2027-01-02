@@ -6,7 +6,7 @@ seccio: "serveis-i-tramits/serveis/atencio-ciutadana"
 municipi: "08096"
 titol: "Atenció ciutadana"
 url: "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/serveis-i-tramits/serveis/atencio-ciutadana"
-data: "2026-12-15"
+data: "2026-12-21"
 font_ens: "https://www.aoc.cat/"
 pagines: 1
 paraules: 396

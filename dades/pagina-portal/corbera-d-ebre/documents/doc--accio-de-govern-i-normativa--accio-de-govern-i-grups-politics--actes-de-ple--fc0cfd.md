@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4304830008/2011/f55c40e9-c802-4bab-b3af-c07
 data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4304830008/2011/f55c40e9-c802-4bab-b3af-c07c8bd8657b/Acta%20Ple%2010%20de%20mar%e7%20de%202011.pdf"
 pagines: 9
-paraules: 1056
-extraccio: "text-natiu"
+paraules: 1875
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -49,245 +49,252 @@ S’aprova per unanimitat i sense cap esmena la baixa dels organismes autònoms 
 
 <!-- pàgina 2 -->
 
-## **3.- Aprovació, si s’escau, pressupost 2011 i plantilla orgànica.** 
+3.- Aprovació, si s'escau, pressupost 2011 i plantilla orgànica.
 
-El secretari explica el pressupost per l’exercici de 2011 destacant els punts principals tant dels ingressos com de les despeses, el pressupost que es sotmet a aprovació és el següent: 
+El secretari explica el pressupost per l'exercici de 2011 destacant els punts
+principals tant dels ingressos com de les despeses, el pressupost que es
+sotmet a aprovació és el segúent:
 
-| | |
-|---|---|
-
-
-| | |||
-|---|---|---|---|
-|| |||
-| | || |
-| | | |920|
-| |" #$% #&' #(% |)!  |920|
-| |" #$% #+ &,- , ' * #*|! |920|
-|| |||
-| ) | *$& * |  ! |920|
-| ) | *$& * #.*/*|!0 |920|
-|| |||
-| ) | *$& * * /2 '3*' | 1 |920|
-|| <br> | ||
-| |4 * #3# * #&' |) |920|
-|| <br> | ||
-| 1 | .% * & #* |0 |920|
-| 1 | .% *' | |920|
-|| ! |" #$ #% & ||
-
-
-| <br> | ' |||
-|---|---|---|---|
-|| | ' (||
-| | || |
-| | '3 * % % * # $ ' * % * | |130|
-| | *,#' |1 |430|
-| | $& */& | |130|
-| | /#3# # # * &' % #&' | |130|
-| | &$ 5 | |330|
-| ) | *(%#'* #* #' # % # * . | |920|
-|  | * #* / *' -& | |920|
-| | &$# #* # # ' | |920|
-| 1 | (%#-*, ' - & 6 #'3& , # | |920|
-|| | ||
-| | * #* &3# #'*| |920|
-| | * #* * /2 '3*' | |330|
-| | , * 7# # #$ |! |920|
-| |" 7# * & * |) 1 |920|
-| )| * #* '3# , # '& #'7 ' | |920|
+I PRESSUPOST DESPESES I ANY 2011
+I CAPITOL I DESPESES DE PERSONAL I
+PERSONAL FUNCIONARI
+SUBCOMPTE DENOMINACIÓ FUNCIONAL
+10000 Càrrecs electes 17.505,72 920
+12000 Retribucions Bàsiques 38.450,00 920
+12100 Retribució complementaria 48.500,00 920
+PERSONAL LABORAL
+13000 Laboral 74.284,00 920
+13100 Laboral Brigada 89.000,00 920
+ALTRE PERSONAL (LLAR INFANTS)
+Í 13101 lLaboral Llar d'Infants I 56.000,00 920
+INCENTIUS AL RENDIMENT
+Í 15100 IGratificacions I 3.000,00 920
+QUOTES, PRESTACIONS I DESPESES SOCIALS A CÀRREC
+DE L'EMPLEADOR
+16000 Seguretat Social 95.000,00 920
+16205 Assegurances 1.500,00 920
+Total Capítol I 423.239,72
+CAPITOL II DESPESES EN BENS CORRENTS I SERVEIS
+REPARACIONS, MANTENIMENT I CONSERVACIÓ
+SUBCOMPTE DENOMINACIÓ FUNCIONAL
+21000 Infrastructura i bens. Naturals 10.000,00 130
+21001 Camins 6.000,00 430
+21002 Abocadors 1.000,00 130
+21200 Edificis i altres construccions 10.000,00 130
+21001 Poble Vell 2.000,00 330
+21300 Maquinaria inst. i utillatge 10.000,00 920
+21400 Material de transport 1000,00 920
+21500 Mobiliari i ensers 4.000,00 920
+21600 Equipaments procés informàtic 2.000,00 920
+MATERIAL D'OFICINA, SUMINISTRES I ALTRES
+22000 Material oficina 2.500,00 920
+22005 Material Llar d'Infants 1.000,00 330
+22001 Premsa, revistes i llibres 8.000,00 920
+22002 Revista local 3.600,00 920
+22003 Material Infirmàtic no invent. 1.500,00 920
 
 <!-- pàgina 3 -->
 
-| | &'7 '# " 8*$# # * #&| ) |920|
-|---|---|---|---|
-| | ' .#* 9 # *|)) |130|
-| )| &,$% #$ # * $% *' |! |920|
-| |5 %* #|) |920|
-| 1| &/% * ,* 9% # |) |130|
-| | &/% / ' :* # * &| |920|
-| | 3&'#*| |920|
-| | & * | |920|
-|  | .% *';* 7 8# | |920|
-|  |" -&' *$# # * #7# # * | |920|
-| | *< | |920|
-| 1 | - /#7 # &' * | |920|
-| 1 | ' #&' - & & & * # | |920|
-| 1 | %$ # # * # - &-*.*'/*|! |920|
-| 1 | %/# :% #/# | |920|
-| 1 1|" %'#&' # &'3 ' # |1 |920|
-| 1 0| | |330|
-|| # ''* /2 | ||
-| 1 0| & *| |334|
-| 1 0|>&7 ' % | |341|
-| | :* #/% = #/ | ! |130|
-| | .% * | |920|
-| |5* & * #&' # - # * . |1 |920|
-| | %/# # $* 9 '# | |130|
-| !| 7 # / *- * #+|! |920|
-|| ) * '| ||
-| ) |/ #% /# | |920|
-| ) |/ - &'* |) |920|
-| ) | - * :% #3# * | |920|
-| ) | & &,& #+| |920|
-|| ! |# %$# ||
-| <br>| |||
-| ||||
-|| * |||
-| | || |
-|) 0 | / - 3#'*' | ) |931|
-|))0 | = # *|1 |931|
-|))0 | ' & 9/# |) 10 |931|
-|))0 | ' & 9/# | 0 0|931|
-|| ! |+$ , %||
+22004 Conveni Rehabilitació 13.000,00 920
+22100 Energia elèctrica 33.000,00 130
+22103 Combustibles i carburants 8.500,00 920
+22104 Vestuari 3.000,00 920
+22106 Productes Farmacèutics 300,00 130
+22110 Productes de neteja i aseo 1.500,00 920
+22200 Telefonia 10.000,00 920
+22201 Postals 2.000,00 920
+22401 Assegurança vehicles 4.000,00 920
+22402 Responsabilitat civil i altres 12.000,00 920
+22500 Taxes 2.000,00 920
+22600 Despeses diverses i contractes 12.000,00 920
+22601 Atencions protocolaries 1.500,00 920
+22602 Publicitat i propaganda 800,00 920
+22604 Estudis juridics 2.500,00 920
+22606 Reunions i conferencies 600,00 920
+22609 Festes 40.000,00 330
+Biennal d'Art 2.500,00
+22609 Mostra 4.000,00 334
+22609 Joventut 5.700,00 341
+22700 Neteja residus sòlids 28.000,00 130
+22701 Seguretat 2.000,00 920
+22702 Valoracions i peritatges 600,00 920
+22701 Estudis i treballs Tècnics 45.000,00 130
+22708 Serveis de recaptació 8.500,00 920
+INDEMNITZACIONS PER RAÒ DEL SERVEI
+23000 de Càrrecs electius dietes 1.000,00 920
+23001 del personal 300,00 920
+23002 Despeses a justificar 1.200,00 920
+23100 Locomoció 1.200,00 920
+Total Capítol II 309.300,00
+An DESPESES FINANCERES
+DE DEPÒSITS, FINANCES I ALTRES
+SUBCOMPTE DENOMINACIÓ FUNCIONAL
+35900 Altres despeses financeres 1.300,00 931
+33900 Pòlissa 60,00 931
+33901 Interesos Crèdit 3.695,50 931
+33902 Interesos Crèdit 1.049,79 931
+Total Capítol II 6.105,29
 
 <!-- pàgina 4 -->
 
-| <br> '| |||
-|---|---|---|---|
-|| <br>|||
-| | || |
-|1 | &,* (% | |920|
-|11 | ' # * | |920|
-|11 |?%& * | |920|
-|| <br> | <br>||
-|! | '93#(% # * # |) |130|
-|!0 | %$ / 3% $& |! |130|
-|!0 | & #* #+ / -* # ,* | 1 |130|
-|!0 )| *' 3 9' # | |130|
-|!0 | & | |130|
-|!0 | & 3& | |130|
-|!0 1| * * %'# #-* | |130|
-|| ! '|" $ ||
+CAPITOL
+IV
 
+A ENTITATS LOCALS
+SUBCOMPTE DENOMINACIÓ FUNCIONAL
+46500 A comarques 5.000,00 920
+46600 Altres entitats 1.500,00 920
+46601 Quota AMAC 4.000,00 920
+A FAMILIES E INSTITUCIONS SENSE ANIM DE LUCRE
+48000 Ate. Benèfiques i assist. 300,00 130
+48901 Clubs de futbol 8.000,00 130
+48902 Associació de pares i mares 1.600,00 130
+48903 Altres transferències 12.000,00 130
+48904 Escoles 1.500,00 130
+48905 Correfocs 1.200,00 130
+48906 Casal Municipal 5.000,00 130
+I Total Capítol IV 40.100,00
+CAPITOL
+VI
+SUBCOMPTE DENOMINACIÓ FUNCIONAL
+60000 Inversions en Terrenys 600,00 130
+INVERSIÓ NOVA ASOCIADA AL FUNCIONAMENT
+OPERATIU DELS SERVEIS
+SUBCOMPTE DENOMINACIÓ
+62204 Poble Vell 2.000,00 130
+62500 Benzinera 1.500,00 430
+62500 Servei Mèdic - Rehabilitació 1.000,00 130
+62501 Equips processos informació 2.000,00 920
+Centre de Dia 467.588,27
+62207 Esglèsia Vella (Memorial Democràtic) 46.000,00 130
+Llar d'Avis 12.000,00
+62400 Tractor 12.000,00 130
+Total Capítol VI 544.688,27
+CAPITOL
+IX
+AMORTITZACIÓ DE PRESTECS DE L'INTERIOR
+SUBCOMPTE DENOMINACIÓ FUNCIONAL
+91300 Amortització Crèdit La Caixa 2002 10.714,29 011
+Amortització Crèdit La Caixa 2010 5.862,00
+Amortització extraordinaria crèdits 16.800,00
+I Total Capítol IX I 33.376,29 I
 
-| <br>' | ' |||
-|---|---|---|---|
-| | || |
-|1 | '7 #&' ' 'D |1 |130|
-|| ' * ' <br> ' | ||
-| | |||
-|1 | &$ 5 | |130|
-|1 | 'B#' *| |430|
-|1 | 7 # 9/# C " 8*$# # * #+ | |130|
-|1 | (%#- - & & #'3& ,* #+| |920|
-|| ' / #*|1 !! ||
-|1 | . 9 #* 5 * @ ,& #* ,& # A|1 |130|
-|| * /2 7# | ||
-|1  | * & | |130|
-|| ! ' |,""$+-- &||
+I TOTAL CAPITOLS
 
-
-| |
-|---|
-| .|
-
-
-| |
-|---|
-
-
-) (
-
-| | || |
-|---|---|---|---|
-|0 ) | ,& # B* #+ 9/# * *#<* | 0|011|
-|| ,& # B* #+ 9/# * *#<* | !1 ||
-|| ,& # B* #+ < *& /#'* #* 9/# | 1 ! ||
-|| ! .|##$#&+ %||
-|| | $#,+$- % ,& /||
+I 1.356.809,57€ J
 
 <!-- pàgina 5 -->
 
-|| 0 | |
-|---|---|---|
-| | ||
-| | ||
-| ) | ,-& '* % * * E # *| 1 |
-| ) | ,-& '* % * * % $*'*| |
-| | ,-& # % * #+ / 5 8# |  |
-| ) | | ) |
-|| ! | # $& |
-| | ||
-| | ||
-| 0 | ,-& &' % #&' # &$ | ) )! 1 |
-|| ! | #$#- "+|
-| | . 0 ||
-| |||
-| | ||
-|) | <- /# #+ / /& %, ' | |
-|) | % %'# #-* | 1 |
-|) |?F& * * /2 '3*' | ! |
-|) ) | # 9' #* $ % * *$ #, ' | 1 |
-|) 0 | ,#' # # %'# #-* @ *<*A| 1 |
-|) | 7 # / *7 .% *,|  |
-|) |" & #/* /2 &,$ # | |
-|) ) |4%* / #* "% * | |
-|) ) |5 % E$ # *| 1 |
-|)) | & . # * | 1 |
-|)) | % * -E$ # *|  |
-|)) | & ,#.&' * # ,* | ) |
-|) ) | #.F / * * %'D*| 1 |
-|)) | *% # */# | 1 |
-|)) | * */ # $* *(% | 0 |
-|))! | 3='# *|  |
-|))0 | |  |
-|) | &' #$% #&' - #* | 1 |
-|)00 | '. & #7 & | |
-|)00 | '. & * = # | 0 |
-|| ! |** **% $&&# |
+I PRESSUPOST INGRESSOS I ANY 2011
+SUBCOMPTE DENOMINACIÓ
+11300 Impost naturalesa rústica 16.700,00
+11301 Impost naturalesa urbana 70.000,00
+11500 Impost Circulació de Vehicles 42.000,00
+13000 IAE 3.000,00
+I Total Capítol I oo 131.700,00
+carro mrosrosmons — J
+SUBCOMPTE DENOMINACIÓ
+29000 Impost construccions i obres 13.382,46
+I Total Capítol II I 13.382,46
+CAPITOL
+II
+SUBCOMPTE DENOMINACIÓ
+32500 Expedició de documents 2.500,00
+32501 Escut Municipal 6,00
+31200 Qúota Llar d'Infants 18.000,00
+32300 Llicència Obertura Establiments 6,00
+30900 Cemintiri Municipal ( Taxa) 2.560,00
+30201 Servei de Clavegueram 4.700,00
+30200 Recollida d'escombreries 25.575,00
+32301 Guarderia Rural 17.000,00
+32302 Veu Pública 600,00
+33500 Llotges i Mercats 600,00
+33200 Bàscula pública 400,00
+33201 Formigonera i martell 30,00
+34230 Aigúes de Catalunya 600,00
+33502 Taules i cadires 6,00
+33501 Parades i barraques 90,00
+33800 Telefònica 4.000,00
+33901 FECSA 4.000,00
+35000 Contribucions especials 600,00
+39900 Ingressos Diversos 12.000,00
+39901 Ingressos Parcs Bòlics 97.500,00
+Total Capítol III 190.773,00
 
 <!-- pàgina 6 -->
 
-| <br> '| ||
-|---|---|---|
-| | ||
-| | &' * #&'* / &&- * #+| 1 0 1 |
-| )0 | ,- E$ #(% @ " A| !) |
-| ) | &'7 '# +| ! |
-| | * # #-* #+ &' 4 ' * # * | 1 |
-| | %$7 ' #&' 4 ' * # * | 1 |
-|1 | *'3 9' # &' &,* * | 1 |
-|1 | *'3 9' # #-% * #+| 1 |
-|! | *'3 9' # @ * A| 1 |
-|| ! '|"&&$ &+ |
-| <br>'| 0 ||
-| | ||
-| | '. & &,- & ' | |
-| | ' & / / ,& *| 1 |
-|  | '/*, ' #'(% % $*' | |
-|  | '/*, ' #'(% E .% | |
-| 00 | #'. & @ * $ .A| 1 |
-|| '/*, ' % #/& | |
-|| ! '|#&$ |
+CAPITOL
+IV
+
+SUBCOMPTE DENOMINACIÓ
+42000 Fons Nacional de Cooperació 164.976,00
+42390 Empreses Públiques (ENRESA) 83.000,00
+45300 Conveni CN Ascó 18.000,00
+45000 Participació Fons Generalitat 67.000,00
+45001 Subvencions Generalitat 67.000,00
+46100 Tranferències Consell Comarcal 600,00
+46101 Tranferències Diputació 76.000,00
+48001 Altres tranferències (Estat) 600,00
+I Total Capítol IV I 477.176,00
+CAPITOL
+V
+SUBCOMPTE DENOMINACIÓ
+52000 Ingressos Comptes Corrents 1.000,00
+52001 Interessos de demora 6,00
+54100 Arrendaments Finques urbanes 21.000,00
+54200 Arrendaments Finques rústegues 7.500,00
+59900 Altres ingressos ( alberg) 6,00
+Arrendament Surtidor 7 500,00
+
+I Total Capítol V 37.012,00
 
 <!-- pàgina 7 -->
 
-| <br>' <br> | ( ' ||
-|---|---|---|
-| | ||
-|1 |5 '/* 'D % $ | 1 |
-|1 |5 '/* 'D E # | 1 |
-|1 |5 '/* * G * &$ *' | 1 |
-|| ! ' | - |
-| <br>' | ||
-| | ||
-| | %$7 ' #&' /,#'# * #+ * | 1 |
-| ! | %$7 ' #&' 4 ' * # * @ A| ) |
-| 1 | %$7 ' #&' #-% * #+ @ A| 1 !! |
-| 1 | %$7 ' #&' #-% * #+| |
-|| %$7 ' #+ 4 ' * # * ,& #* <br> ,& # | ) ! |
-|| ! ' |, +$&"- |
-|| | $#,+$- % ,&|
+CAPITOL
 
+VI
+SUBCOMPTE DENOMINACIO
+60000 Venda Terrenys urbà 6,00
+60100 Venda Terrenys rústic 6,00
+60200 Venda Parcel la sobrant 6,00
+I Total Capítol VI I 18,00
+CAPITOL
+VII
+SUBCOMPTE DENOMINACIO
+72000 Subvencions Administració Estat 6,00
+75080 Subvencions Generalitat (PUOSC) 300.000,00
+76100 Subvencions Diputació (PAM) 167.588,27
+76101 Subvencions Diputació 12.000,00
+Subvenció Generalitat Memorial 27153994
+Democràtic
+I Total Capítol VII I 506.74811.— J
+l TOTALCAPITOLS —(l 1.356.80957 J
 
-## **_<u>PLANTILLA  ORGÁNICA   AJUNTAMENT  CORBERA D´EBRE  2.011</u>_** 
+PLANTILLA ORGÀNICA AJUNTAMENT CORBERA D'EBRE 2.011
 
-## **_Funcionaris de carrera_** 
+Funcionaris de carrera
 
-- **1** Denominació de la plaça : secretari-interventor escala funcionari d’habilitació nacional subescala : secretaria-intervenció nivell complement destí : 23 grup : A2 situació : vacant 
+- 1 Denominació de la plaça : secretari-interventor
+escala funcionari d'habilitació nacional
 
-- **2** Denominació de la plaça : Tècnic Administració General escala administració general subescala tècnica número 1 Grup : A1 Nivell complement de destí : 23
+subescala : secretaria-intervenció
+
+nivell complement destí : 23
+
+grup : A2
+
+situació : vacant
+
+- 2 Denominació de la plaça : Tècnic Administració General
+escala administració general
+
+subescala tècnica
+
+número 1
+
+Grup : A1
+
+Nivell complement de destí : 23
 
 <!-- pàgina 8 -->
 

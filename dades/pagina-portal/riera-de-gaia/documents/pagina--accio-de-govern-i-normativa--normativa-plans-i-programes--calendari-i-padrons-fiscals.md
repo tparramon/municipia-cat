@@ -6,15 +6,16 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-pad
 municipi: "43126"
 titol: "Calendari i padrons fiscals"
 url: "https://seu-e.cat/ca/web/rieradegaia/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
-data: "2026-12-24"
+data: "2027-01-01"
 font_ens: "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
 pagines: 1
-paraules: 418
+paraules: 434
 extraccio: "html"
 motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Calendari i padrons fiscals per a l'any 2027 | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22728828) | True |
 | Calendari i padrons fiscals per a l'any 2026 | 2026-11-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21004296) | True |
 | Calendari i padrons fiscals per a l'any 2025 | 2026-03-06T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18855557) | True |
 | Calendari i padrons fiscals per a l'any 2024 | 2025-02-10T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16767088) | False |

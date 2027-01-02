@@ -4,31 +4,84 @@ tipus: "pagina-portal"
 classe: "document"
 seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
 municipi: "43126"
-titol: "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró pel subministrament d'aigua potable, 3r trimestre (BOPT 0)"
+titol: "Calendari i padrons fiscals per a l'any 2019 — Exposició al públic — Padró pel subministrament d'aigua potable, 3r trimestre (BOPT)"
 url: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191113&anyp=2019&num=10052&v=i"
 data: "2019-11-13"
 pdf: "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20191113&anyp=2019&num=10052&v=i"
 fitxa: "https://cido.diba.cat/normativa_local/8527120"
 pagines: 1
-paraules: 330
-extraccio: "text-natiu"
+paraules: 331
+extraccio: "ocr"
 motor: "6"
 ---
 <!-- pàgina 1 -->
 
-# **Anunci** 
+Anunci
 
-# **Ajuntament de La Riera de Gaià** 
+Ajuntament de La Riera de Gaià
 
-Mitja ça t De et d’Al aldia 312/201 s’ha ap ovat el pad ó fis al pel su i ist a e t d’aigua pota le del tercer trimestre 2019. Es posa en general coneixement : **Primer :** Que els rebuts corresponents al padró pel subministrament d'aigua del tercer trimestre 2019  es troben al cobrament. **Segon :** Termini d'ingrés **Del 05/11/2019 al 8/01/2020 Tercer :** Lloc de pagament A qualsevol entitat bancària. **Quart :** Modalitat d'ingrés Per a domiciliacions bancàries Ingrés directe a l’ofi i a a à ia. **Cinquè:** Advertència D'a o d a els a ti les 9 i següe ts del Reial De et 9 9/ 00 pel ual s’ap ova el Reglament General de Recaptació, el dia següent a la finalització del termini d'ingrés en voluntària, s'iniciarà el període executiu amb el següent efecte : a)Meritació i liquidació del 20% de recàrrec de constrenyiment. b)Meritació i liquidació d'interessos de demora c)Inici de l'expedient per la retirada de comptador. d)Execució del patrimoni del deutor per via de constrenyiment. **Sisè :** 
+Mitjançant Decret d'Alcaldia 312/201 s'ha aprovat el padró fiscal pel subministrament
+d'aigua potable del tercer trimestre 2019.
 
-a)L'Ajuntament amb l'oportuna garantia pot concedir, prèvia sol·licitud, ajornament o fraccionament de les condicions que estableixi el Reglament General de Recaptació, prèvia sol·licitud per escrit. 
+Es posa en general coneixement :
 
-b) Els padrons estan a disposició dels contribuents interessats per examinar-los, i efectuar possibles reclamacions davant el servei de gestió tributària de l'Ajuntament per escrit. 
+Primer :
 
-c) Les altes, baixes i modificacions es tramitaran davant l'àrea de gestió i llicències per escrit. 
+Que els rebuts corresponents al padró pel subministrament d'aigua del tercer
+trimestre 2019 es troben al cobrament.
 
-d)Les anomalies que sorgeixin en els actes de gestió recaptatòria, són reclamades davant la Tresoreria per escrit. 
+Segon : Termini d'ingrés
 
-e) La interposició del recurs no suspèn l'obligació de fer efectiu l'import liquidat llevat dels supòsits previstos en el Reglament General de Recaptació. La Riera de Gaià , 4 de novembre de 2019 L’Al alde Jaume Casas i Sordé
+Del 05/11/2019 al 8/01/2020
+
+Tercer : Lloc de pagament
+
+A qualsevol entitat bancària.
+
+Quart : Modalitat d'ingrés
+
+Per a domiciliacions bancàries
+
+Ingrés directe a l'oficina bancària.
+
+Cinquè: Advertència
+
+D'acord amb els articles 69 i seguents del Reial Decret 939/2005 pel qual s'aprova el
+Reglament General de Recaptació, el dia seguent a la finalització del termini d'ingrés
+en voluntària, s'iniciarà el període executiu amb el seguent efecte :
+
+a)Meritació i liquidació del 2096 de recàrrec de constrenyiment.
+
+b)Meritació i liquidació d'interessos de demora
+
+c)inici de l'expedient per la retirada de comptador.
+
+d)Execució del patrimoni del deutor per via de constrenyiment.
+
+Sisè :
+
+a)L'Ajuntament amb l'oportuna garantia pot concedir, prèvia sol-licitud, ajornament o
+fraccionament de les condicions que estableixi el Reglament General de Recaptació,
+prèvia sol-licitud per escrit.
+
+b) Els padrons estan a disposició dels contribuents interessats per examinar-los, i
+efectuar possibles reclamacions davant el servei de gestió tributària de l'Ajuntament
+per escrit.
+
+c) Les altes, baixes i modificacions es tramitaran davant l'àrea de gestió i llicències per
+escrit.
+
+d)Les anomalies que sorgeixin en els actes de gestió recaptatòria, són reclamades
+davant la Tresoreria per escrit.
+
+e) La interposició del recurs no suspèn l'obligació de fer efectiu l'import liquidat llevat
+dels supòsits previstos en el Reglament General de Recaptació.
+
+La Riera de Gaià , 4 de novembre de 2019
+
+L'Alcalde
+
+Jaume Casas i Sordé
+
+GBOP T Butlletí Oficial de la Província de Tarragona J Data 13-11-2019/ CVE 2019-10052 J.—Pàg. 1-1 —/ https://dipta.cat/ebop/ A DiputacióTarragona
 

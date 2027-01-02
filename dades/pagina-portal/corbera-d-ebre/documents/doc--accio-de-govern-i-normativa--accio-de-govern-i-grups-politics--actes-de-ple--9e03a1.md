@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4304830008/2012/9e4cc374-41de-4951-bd1b-be9
 data: "2012"
 pdf: "https://media.seu-e.cat/acteca/4304830008/2012/9e4cc374-41de-4951-bd1b-be930137d0a3/ACTA%20PLE%20EXTRAORDINARI%2028%20DE%20MAR%c7%202012.pdf"
 pagines: 13
-paraules: 3681
-extraccio: "text-natiu"
+paraules: 3782
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -127,41 +127,90 @@ I de l'altra part, En Sebastià Frixach Llivería, major d'edat, amb domicili a 
 
 <!-- pàgina 5 -->
 
-El primer, en nom i representació de la societat mercantil espanyola BON VENT DE CORBERA, S.L.U. (en endavant L’EMPRESA), domiciliada a a Barcelona (08014), carrer Juan Gris 10-18, Torres Cerdà, Torre Centre, 2ª planta, amb CIF B-63595482, que actua representada per “GENERACIONES ESPECIALES I, S.L.”, societat mercantil amb C.I.F. B-74104621, Administradora Solidària, en nom i representació de la qual intervé la seva representant persona física Na. Rocío Sicre Rosal, major d’edat, amb D.N.I. núm. 5.284.278-M, segons nomenament elevat a públic davant Notari de Barcelona D. Amador López Baliña, amb data 8 d’agost de 2008, protocol núm. 2517. 
+El primer, en nom i representació de la societat mercantil espanyola BON
+VENT DE CORBERA, S.L.U. (en endavant L'EMPRESA), domiciliada a a
+Barcelona (08014), carrer Juan Gris 10-18, Torres Cerdà, Torre Centre, 2£ planta,
+amb CIF B-63595482, que actua representada per "GENERACIONES ESPECIALES
+I, S.L.", societat mercantil amb C.I.F. B-/4104621, Administradora Solidària, en nom i
+representació de la qual intervé la seva representant persona física Na. Rocío Sicre
+Rosal, major d'edat, amb D.N.I. núm. 5.284.278-M, segons nomenament elevat a
+públic davant Notari de Barcelona D. Amador López Baliia, amb data 8 d'agost de
+2008, protocol núm. 2517.
 
-El segon, en nom i representació de l'Excm. AJUNTAMENT DE CORBERA D’EBRE (en endavant L’AJUNTAMENT), en virtut del seu càrrec d'Alcalde d'aquesta població, i en base a I'acord del Ple de la corporació municipal de data 16 de juny de  de 2011. 
+El segon, en nom i representació de l'Excm. AJUNTAMENT DE
+CORBERA D'EBRE (en endavant L'AJUNTAMENT), en virtut del seu càrrec d'Alcalde
+d'aquesta població, i en base a l'acord del Ple de la corporació municipal de data 16
+de juny de de 2011.
 
-Ambdues parts es coneixen i reconeixen mútuament amb capacitat suficient per a subscriure el present document i obligar-se al compliment del que en ell s'estipula, i 
+Ambdues parts es coneixen i reconeixen mútuament amb capacitat
+suficient per a subscriure el present document i obligar-se al compliment del que en
 
-### **MANIFESTEN** 
+ell s'estipula, i
 
-Que la tecnologia eòlica ha viscut en els últims anys un accelerat procés d'evolució tecnològica que ha significat la seva maduració com a energia alternativa, capaç de realitzar aportacions significatives a l'oferta d'electricitat domèstica i industrial, en condicions raonables de viabilitat de les inversions necessàries i rendibilitat de la seva explotació, gràcies - entre d'altres – al règim econòmic establert al Real Decret 661/2007, de 25 de maig. 
+MANIFESTEN
 
-Que L’EMPRESA prèvies les corresponents autoritzacions administratives, té ubicat en el terme municipal de Corbera d’Ebre un parc d’energia eòlica denominat “Parc Eòlic Corbera” de 49,2 MW de potència autoritzada. 
+I.- Que la tecnologia eòlica ha viscut en els últims anys un accelerat
+procés d'evolució tecnològica que ha significat la seva maduració com a energia
+alternativa, capaç de realitzar aportacions significatives a l'oferta d'electricitat
+domèstica i industrial, en condicions raonables de viabilitat de les inversions
+necessàries i rendibilitat de la seva explotació, gràcies - entre d'altres — al règim
+econòmic establert al Real Decret 661/2007, de 25 de maig.
 
-Que L’ AJUNTAMENT considera aquest projecte d’interès general pel municipi i, sense perjudici de l'estricte compliment de la legalitat administrativa en la tramitació del parc i posterior a la construcció del mateix, considera oportú continuar
+II.- Que L'EMPRESA prèvies les corresponents — autoritzacions
+administratives, té ubicat en el terme municipal de Corbera d'Ebre un parc d'energia
+eòlica denominat "Parc Eòlic Corbera" de 49,2 MVV de potència autoritzada.
+
+III.- Que L AJUNTAMENT considera aquest projecte d'interès general pel
+municipi i, sense perjudici de l'estricte compliment de la legalitat administrativa en la
+
+tramitació del parc i posterior a la construcció del mateix, considera oportú continuar
 
 <!-- pàgina 6 -->
 
-donant assessorament a una iniciativa de tanta transcendència pel desenvolupament econòmic i social del terme municipal i les persones que hi resideixen. 
+donant assessorament a una iniciativa de tanta transcendència pel desenvolupament
 
-Que tant L’EMPRESA com L’AJUNTAMENT consideren procedent i oportú traslladar documentalment els termes de l'acord al que han arribat per deixarne constància, donant-li la publicitat que requereix, i fixar els drets i obligacions mútues, que es concreten en la formulació dels següents 
+econòmic i social del terme municipal i les persones que hi resideixen.
 
-### **A C O R D S** 
+IV.- Que tant L'EMPRESA com L'AJUNTAMENT consideren procedent i
+oportú traslladar documentalment els termes de l'acord al que han arribat per deixar-
+ne constància, donant-li la publicitat que requereix, i fixar els drets i obligacions
 
-### **_PRIMER.Principi de vinculació dels presents acords, amb independència de quina sigui la titularitat jurídica de la seva futura explotació._** 
+mútues, que es concreten en la formulació dels seguents
 
-El contingut del present document, així com tots els drets i obligacions que provenen del mateix, es traslladarà íntegrament serà assumit per la persona jurídica que actualment subsciru el present conveni com empresa explotadora, així com la que en el futur assumeixi el paper d'empresa explotadora. 
+ACORDS
 
-Arribat el cas, L’EMPRESA s'obliga a comunicar fefaentment a L’AJUNTAMENT qualsevol canvi en la titularitat de l’empresa presentant en aquest Ajuntament la documentació que acrediti el canvi de titularitat en tant que la nova persona jurídica es subsumirà en els mateixos drets i obligacions que sorgeixin d’aquest conveni. 
+PRIMER.- Principi de vinculació dels presents acords, amb
+independència de quina sigui la titularitat jurídica de la seva futura explotació.
 
-### **_SEGON.- Concepte de Producció Elèctrica Neta (PEN)_** 
+El contingut del present document, així com tots els drets i obligacions que
+provenen del mateix, es traslladarà íntegrament serà assumit per la persona jurídica
+que actualment subsciru el present conveni com empresa explotadora, així com la que
 
-Per PRODUCCIÓ ELÈCTRICA NETA (PEN) s'entendrà el resultat de restar de la producció elèctrica produida en els aerogeneradors, les pèrdues elèctriques per operacions de transformació pels canvis de tensions i per operacions de transport en les Iínies d'interconnexió i evacuació, fins el punt de connexió i abocament a la xarxa; és a dir: la quantitat de kWh que es Iliuren a la xarxa elèctrica. 
+en el futur assumeixi el paper d'empresa explotadora.
 
-### **_TERCER.- Concepte de Retribució Territorial Íntegra (RTI)_** 
+Arribat el cas, L'EMPRESA s'obliga a comunicar fefaentment a
+L'AJUNTAMENT qualsevol canvi en la titularitat de l'empresa presentant en aquest
+Ajuntament la documentació que acrediti el canvi de titularitat en tant que la nova
+persona jurídica es subsumirà en els mateixos drets i obligacions que sorgeixin
 
-L'aprofitament del recurs eòlic revertirà en el territori d'on s'obté, mitjançant una compensació global, que comprendrà la compensació als propietaris privats afectats (per afectació de bases d'aerogeneradors o de perímetres i servituds i ocupacions temporals, amb els que ja existeixen acords
+d'aquest conveni.
+
+SEGON.- Concepte de Producció Elèctrica Neta (PEN)
+
+Per PRODUCCIÓ ELÈCTRICA NETA (PEN) s'entendrà el resultat de restar
+de la producció elèctrica produida en els aerogeneradors, les pèrdues elèctriques per
+operacions de transformació pels canvis de tensions i per operacions de transport
+en les línies d'interconnexió i evacuació, fins el punt de connexió i abocament a la
+
+xarxa: és a dir: la quantitat de RVVh que es lliuren a la xarxa elèctrica.
+
+TERCER.- Concepte de Retribució Territorial Íntegra (RTI)
+
+L'aprofitament del recurs eòlic revertirà en el territori d'on s'obté,
+mitjançant una compensació global, que comprendrà la compensació als
+propietaris privats afectats (per afectació de bases d'aerogeneradors o de
+
+perímetres i servituds i ocupacions temporals, amb els que ja existeixen acords
 
 <!-- pàgina 7 -->
 
@@ -285,31 +334,32 @@ En el moment de la signatura d'aquest Conveni, L’AJUNTAMENT aporta: La liquida
 
 <!-- pàgina 13 -->
 
-### **ANNEX Nº 2 AL CONVENI** 
+ANNEX N: 2 AL CONVENI
 
-|| | ||
-|---|---|---|---|
-|| | ||
-|| | ||
-|| | ||
-| !" " #$"| % $" $&|||
-|!' || ( ||
-|!' || ||
-||| ( ||
-|)$* +$ !*&||||
-|*  | | ||
-||  | ||
-||! | ||
-||! | ||
-||! (| ||
-| , #-$* *&||||
-| ) ' ||  |" . |
-| ) ' || |$ |
-| !$ ' || |# |
-| !$ ' || ( |# |
-||| ||
-|*  /  |   | (||
+Tasa ICIO 2,4096
+Importe 717.378,84
+Ya pagado 390.660,00
+Importe final 326.718,84
 
+CANON PENDIENTE:
 
-I , no havent cap més tema a tractar s´aixecaa session a les 20,15 hores. CERTIFICO.
+Afio 2010 17.785,13
+Afio 2011 169.667,00
+187.452,13
+BESTRETAS:
+Saldo pendiente 162.320,00
+6096 a la firma 97.392,00
+A pagar 2013 21.642,67
+A pagar 2014 21.642,67
+A pagar 2015 21.642,67
+IMPUESTOS:
+IBI ao 2010 0,00 No procede
+IBI ano 2011 98.400,00 Estimado
+IAE aho 2010 47.244,44 Pagado
+IAE afo 2011 62.992,58 Pagado
+208.637,02
+Saldo resultante a la firma 208.141,95
+
+l, no havent cap més tema a tractar s'aixecaa session a les 20,15 hores.
+CERTIFICO.
 

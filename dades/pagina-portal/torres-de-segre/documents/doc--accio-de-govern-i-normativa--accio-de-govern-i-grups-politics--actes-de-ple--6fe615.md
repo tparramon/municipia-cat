@@ -9,121 +9,272 @@ url: "https://media.seu-e.cat/acteca/2523260009/2015/6a9d628a-e2e2-4c0b-b4ae-786
 data: "2015-06-13"
 pdf: "https://media.seu-e.cat/acteca/2523260009/2015/6a9d628a-e2e2-4c0b-b4ae-7860c3bdfa29/2015-2019%20PLE%2001%202015-06-13.pdf"
 pagines: 5
-paraules: 1948
-extraccio: "text-natiu"
+paraules: 1980
+extraccio: "ocr"
 motor: "6"
 ---
 <!-- pàgina 1 -->
 
-** !"# $%"# &% #-..%/ &% /%0.% ** ! "#$%$&$- ./0 12$%$34""25 
+Josep Ramón Branzuela Almacellas (1 de 2)
+HASH: c4b4cf7b291217346583e795e2f72a9a
 
-** 1# "2$4 56=>5?** 6 != > >>/? BC =D 6/.E /= 6 ! 1! .= / 6 !M=5N.C=O .C ! P/C 1 ! 1 QD6 $"#%2$"#4 RN > S ! T E ! #& 6 5N.U 6 $"#% 
+Alcalde
+Data Signatura: 13/07/2015
 
-# **@ABCDEFEMNMEO AB RN SBSSEO** 
+HASH: 45bedaee 1d0ebebc0501ff5020708690
 
-.V_` #a$"#% Sbcdfmnco pmcbqcrstdcsb rn SD.>C/CNS/D / ! SS/? 6M=!S=!6 6bmbo rsuubvmn} #& rn ~ÄtÅ rn $"#% Çqcbcso rn #$ o "" b #$ o #% É` !Ñqfo >bÑb rn 1Ñntu rn ÑM=~Ätmb_ntm 
+Maria Jose Duque Vidal (2 de 2)
+Data Signatura: 09/07/2015
 
-= Ñb >bÑb rn 1Ñntu rn ÑM=~Ätmb_ntm rnÑ _ÄtsfsÖs rn Cqccnu rn >nÜcn s nuuntm Ñnu #$ Éqcnu rnÑ rsb mcnmán rn ~ÄtÅ rn rqu _sÑ éÄstán} fqtfqccnt} rn fqtèqc_smbm b_v nÑu bcmsfÑnu #4% rn Ñb !Ñns DcÜdtsfb %a#43%} rn #4 rn ~ÄtÅ} rnÑ êÜs_ ÑnfmqcbÑ PntncbÑ nt fqtfqcrbtëb b_v ÑMbcmsfÑn &ì`# rnÑ nsbÑ 6nfcnm $%-3a#43- rn $3 rn tqîn_vcn} ÖnÑ éÄbÑ uïbÖcqîb nÑ  nÜÑb_ntm rïDcÜbtsmábfsñ} 0Ätfsqtb_ntm s êÜs_ 5Äcórsf rn Ñnu ntmsmbmu ÑqfbÑu} nÑu  nÜsrqcu s nÜsrqcnu éÄn Ébt numbm ÖcqfÑb_bmu nÑnfmnu Önc Ñb 5Ätmb ÑnfmqcbÑ rn üqtb} unÜqtu nÑu cnuÄÑmbmu rn Ñnu nÑnffsqtu fnÑnvcbrnu nÑ rsb $† rn _bsÜ rn $"#%} b_v Ñïqv~nfmn rn rÄc b mnc_n Ñb >nuusñ 1VvÑsfb pmcbqcrstdcsb rn fqtumsmÄfsñ rn Ñï=~Ätmb_ntm s rïnÑnffsñ rnÑ tqÄ =ÑfbÑrn rn Ñb °sÑb`
+Secretaria - Interventora
 
-# ** SSESDBCDST ** 
+gi
 
+AJUNTAMENT DE TORRES DE SEGRE
+REL 01252326 NIF P-2528900-J
 
-- #` >ntÅqco 5D> 1 =OD. T =.üN != =!O=S !!=> 2 ¢1>S2S1£ $` >ntÅqcbo OD.C> =C > PD. T .=6? § ¢1>S2S1£ &` >ntÅqco 0 =.S/>SD S=>=!> 0D S=C § ¢1>S2S1£ †` >ntÅqcbo O !/>>= CD PN/C= C ° !!°•2 ¢1>S2S1£ %` >ntÅqco 5N=. =.6 N 0!D .>= 0= =. § ¢1>S2S1£ -` >ntÅqco 5D=. S= ! > O/ ? 1N/P° S/.D2 ¢SsN£ ì` >ntÅqco 5D=. SDO1=.U> S=T=N2 ¢SsN£ 3` >ntÅqcbo D!P= =!O=S !!=> 5D . C 2 ¢SsN£ 4` >ntÅqco 5D> 1 !!NQ> ÇNPN C T E 2 ¢ S2=O£ #"` >ntÅqcbo !/>= T =.üN != O >=!! > § ¢ S¶=O£ ##` >ntÅqcbo D>=..= =OQ ü 0D S=C § ¢ S2=O£ 
+ACTA NÚM. 1/2015 DE LA SESSIÓ EXTRAORDINÀRIA DEL PLENARI DE L'AJUNTAMENT
+ELEGIT PEL PERIODE 2015-2019 QUE ES CELEBRA EL 13 DE JUNY DE 2015
 
-=uusumsmu Önc Ñb >nfcnmdcsb § /tmncîntmqcb rn Ñb SqcÖqcbfsñ} Obcsb 5qun 6ÄéÄn °srbÑ`
+Identificació de la sessió
 
-t Öcs_nc ÑÑqf Öcnt Ñb ÖbcbÄÑb Ñb >nfcnmdcsb2/tmncîntmqcb Önc stèqc_bc bÑu Öcnuntmu éÄn ÑMqv~nfmn rn Ñb unuusñ nu Öcqfnrsc b Ñb fqtumsmÄfsñ rnÑ tqÄ =~Ätmb_ntm} rMbfqcr b_v nÑ Öcqfnrs_ntm éÄn numbvÑnsp Ñb ÑnÜsuÑbfsñ nÑnfmqcbÑ éÄn s_ÖÑsfb Ñnu qÖncbfsqtu unÜßntmuo 
+Núm. 1/2015
 
-#` SqtumsmÄfsñ rn Ñb Onub rM rbm} èqc_brb ÖnÑu nÜsrqcu q nÜsrqcnu nÑnfmnu rn _b~qc s _ntqc nrbm Öcnuntmu b ÑMbfmn` 
+Caràcter: Extraordinària de CONSTITUCIO I ELECCIÓ D'ALCALDE
+Data: dissabte, 13 de juny de 2015
 
-1dÜstbo # =fmbo 1Ñn pmcbqcrstbcs .V_` #a$"#% rn #& rn ~ÄtÅ rn $"#%
+Horari: de 12:00 a 12:15h.
+
+Lloc: Sala de Plens de l'Ajuntament
+
+A la Sala de Plens de l'Ajuntament del municipi de Torres de Segre i essent les 12 hores
+del dia tretze de juny de dos mil quinze, concorren, de conformitat amb els articles 195
+de la Llei Orgànica 5/1985, de 19 de juny, del Règim Electoral General en concordança
+amb l'article 37.1 del Reial Decret 2568/1986 de 28 de novembre, pel qual s'aprova el
+Reglament d'Organització, Funcionament i Règim Jurídic de les entitats locals, els
+Regidors i Regidores que han estat proclamats electes per la Junta Electoral de Zona,
+segons els resultats de les eleccions celebrades el dia 24 de maig de 2015, amb l'objecte
+de dur a terme la Sessió Pública Extraordinària de constitució de l'Ajuntament i d'elecció
+del nou Alcalde de la Vila.
+
+Assistents:
+
+1. Senyor: JOSEP RAMON BRANZUELA ALMACELLAS - (PSC-CP) —
+2. Senyora: o MONTSERRAT SEGON BERNADÓ - (PSC-CP) —
+3. Senyor: FRANCISCO CASALS FORCAT - (PSC-CP) —
+4. Senyora: — MELISSA TORREGUITART VELLVÉ- (PSC-CP) ——
+5. Senyor: JUAN ANDREU FLORENSA FARRAN - (PSC-CP) —
+6. Senyor: JOAN CARLES MIRÓ PUIGVECINO- (CiU) ——
+7. Senyor: JOAN COMPANYS CABAU- (CiU) —
+8. Senyora: o OLGA ALMACELLAS JORNET - (CiU) —
+9. Senyor: JOSEP LLUÍS HUGUET BEÀ - (ERC-AM) ——
+10. Senyora: —ELISA BRANZUELA MESALLES - (ERC AM) —
+11. Senyora: o ROSANNA RAMÍREZ FORCAT - (ERC-AM) —
+
+Assistits per la Secretària - Interventora de la Corporació, Maria Jose Duque Vidal.
+
+——é
+——é
+En primer lloc pren la paraula la Secretària-Interventora per informar als presents EE——
+l'objecte de la sessió es procedir a la constitució del nou Ajuntament, d'acord aml—
+
+procediment que estableix la legislació electoral que implica les operacions seguents:
+
+1. 0 Constitució de la Mesa d'Edat, formada pels Regidors o Regidores electes de m
+i menor edat presents a l'acte.
+
+Pàgina: 1. Acta: Ple Extraordinari Núm. 1/2015 —de 13 de juny de 2015
+
+Codi Validació: ACL6NHGFH5GT9A7YVVHMYDXVVSJ / Verificació: http://torressegre.sedelectronica.es/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 1 de 5
 
 <!-- pàgina 2 -->
 
-** !"# $%"# &% #-..%/ &% /%0.% ** ! "#$%$&$- ./0 12$%$34""25 
+2. 0 Acreditació dels Regidors i Regidores electes davant la Mesa d'Edat, mitjançant la
+presentació de la credencial expedida per la Junta Electoral de Zona i el Document
+Nacional d'Identitat.
 
+3. 0. Formulació del jurament o promesa del càrrec, mitjançant la fórmula legal prevista
+d'acatament a la Constitució, a l'efecte d'adquirir la plenitud de les seves funcions.
 
-$` =fcnrsmbfsñ rnÑu nÜsrqcu s nÜsrqcnu nÑnfmnu rbîbtm Ñb Onub rM rbm} _sm~btëbtm Ñb Öcnuntmbfsñ rn Ñb fcnrntfsbÑ npÖnrsrb Önc Ñb 5Ätmb ÑnfmqcbÑ rn üqtb s nÑ 6qfÄ_ntm .bfsqtbÑ rM/rntmsmbm` 
+4. — Elecció de l'Alcalde de la Vila.
 
-&` 0qc_ÄÑbfsñ rnÑ ~Äcb_ntm q Öcq_nub rnÑ fdccnf} _sm~btëbtm Ñb èñc_ÄÑb ÑnÜbÑ Öcnîsumb rMbfbmb_ntm b Ñb SqtumsmÄfsñ} b ÑMnènfmn rMbréÄscsc Ñb ÖÑntsmÄr rn Ñnu unînu èÄtfsqtu` †` Ñnffsñ rn ÑM=ÑfbÑrn rn Ñb °sÑb` 
+També s'informa als assistents a l'acte que es troba a la seva disposició la documentació
+legalment exigida per l'article 36.2 del Reial Decret 2568/1986 de 28 de novembre, pel
+qual s'aprova el Reglament d'Organització, Funcionament i Règim Jurídic de les entitats
+locals, es a dir l'acta d'arqueig amb els justificants del metàl-lic i dels valors existents a
+la Caixa de la Corporació i a totes les entitats bancàries amb les que l'Ajuntament te
+compte obert, així com la documentació relativa a l'Inventari del Patrimoni Municipal,
+convenientment diligenciats per la Secretaria als efectes de la seva constància.
 
-Cb_vØ uMstèqc_b bÑu buusumntmu b ÑMbfmn éÄn nu mcqvb b Ñb unîb rsuÖqusfsñ Ñb rqfÄ_ntmbfsñ ÑnÜbÑ_ntm npsÜsrb Önc ÑMbcmsfÑn &-`$ rnÑ nsbÑ 6nfcnm $%-3a#43- rn $3 rn tqîn_vcn} ÖnÑ éÄbÑ uïbÖcqîb nÑ nÜÑb_ntm rïDcÜbtsmábfsñ} 0Ätfsqtb_ntm s êÜs_ 5Äcórsf rn Ñnu ntmsmbmu ÑqfbÑu} nu b rsc ÑMbfmb rMbcéÄnsÜ b_v nÑu ~Äumsèsfbtmu rnÑ _nmdÑ∞Ñsf s rnÑu îbÑqcu npsumntmu b Ñb Sbspb rn Ñb SqcÖqcbfsñ s b mqmnu Ñnu ntmsmbmu vbtfdcsnu b_v Ñnu éÄn ÑM=~Ätmb_ntm mn fq_Ömn qvncm} bspó fq_ Ñb rqfÄ_ntmbfsñ cnÑbmsîb b ÑM/tîntmbcs rnÑ 1bmcs_qts OÄtsfsÖbÑ} fqtîntsntm_ntm rsÑsÜntfsbmu Önc Ñb >nfcnmbcsb bÑu nènfmnu rn Ñb unîb fqtumdtfsb` 
+Seguidament per la Secretaria es procedeix a nomenar als de major i menor edat d'entre
+els Regidors i Regidores electes, per tal de formar la Mesa d'Edat d'acord amb l'article
+195.2 de la Llei Orgànica 5/1985, de 19 de juny, del Règim Electoral General, en la seva
+redacció actual, en concordança amb l'article 37.2 del Reial Decret 2568/1986 de 28 de
+novembre, pel qual s'aprova el Reglament d'Organització, Funcionament i Règim Jurídic
+de les entitats locals, restant constituida com segueix:
 
->nÜÄsrb_ntm Önc Ñb >nfcnmbcsb nu Öcqfnrnsp b tq_ntbc bÑu rn _b~qc s _ntqc nrbm rMntmcn nÑu nÜsrqcu s nÜsrqcnu nÑnfmnu} Önc mbÑ rn èqc_bc Ñb Onub rM rbm rMbfqcr b_v ÑMbcmsfÑn #4%`$ rn Ñb !Ñns DcÜdtsfb %a#43%} rn #4 rn ~ÄtÅ} rnÑ êÜs_ ÑnfmqcbÑ PntncbÑ} nt Ñb unîb cnrbffsñ bfmÄbÑ} nt fqtfqcrbtëb b_v ÑMbcmsfÑn &ì`$ rnÑ nsbÑ 6nfcnm $%-3a#43- rn $3 rn tqîn_vcn} ÖnÑ éÄbÑ uïbÖcqîb nÑ nÜÑb_ntm rïDcÜbtsmábfsñ} 0Ätfsqtb_ntm s êÜs_ 5Äcórsf rn Ñnu ntmsmbmu ÑqfbÑu} cnumbtm fqtumsmÄ±rb fq_ unÜÄnspo 
+MAJOR D'EDAT: Sr. FRANCISCO CASALS FORCAT
+MENOR D'EDAT: Sra. MELISSA TORREGUITART VELLVE
+SECRETARIA: Sra. MARIA JOSE DUQUE VIDAL
 
-O=5D 6M 6=Co >c` 0 =.S/>SD S=>=!> 0D S=C O .D 6M 6=Co >cb` O !/>>= CD PN/C= C ° !!°• > S C= /=o >cb` O= /= 5D> 6NRN °/6=! 
+El President de la Mesa d'Edat, declara oberta la sessió i seguidament es donen per
 
-Ñ 1cnusrntm rn Ñb Onub rM rbm} rnfÑbcb qvncmb Ñb unuusñ s unÜÄsrb_ntm nu rqtnt Önc bfcnrsmbmu mqmu nÑu nÜsrqcu s nÜsrqcnu nÑnfmnu s nu fq_Öcqîb éÄn Ébt Öcnuntmbm Ñnu rnfÑbcbfsqtu qvÑsÜbm≤csnu unÜqtu rnmnc_stb ÑMbcmsfÑn ì%`ì rn Ñb îsÜntm !Ñns nÜÄÑbrqcb rn Ñnu Tbunu rnÑ êÜs_ !qfbÑ} Öbuubtm unÜÄsrb_ntm mqmu nÑÑu b qfÄÖbc nÑu nufqtu rnumstbmu b ÑMnènfmn`
+acreditats tots els Regidors i Regidores electes i es comprova que han presentat El
+declaracions obligatòries segons determina l'article 75.7 de la vigent Llei ReguladoraEE
+les Bases del Règim Local, passant seguidament tots ells a ocupar els escons destina—
+l'efecte.
 
-0stbÑsmábm ÑMbfmn bfcnrsmbmsÄ nÑ >ntÅqc 1cnusrntm fqtîsrb nÑu nÜsrqcu s nÜsrqcnu nÑnfmnu b npÖqubc} nt béÄnum bfmn} us nÑu bènfmb bÑÜÄtb fbÄub rïstfq_ÖbmsvsÑsmbm rn Ñnu numbvÑncmnu b Ñb !Ñns DcÜdtsfb rnÑ êÜs_ ÑnfmqcbÑ PntncbÑ s ÑMbÑmcb ÑnÜsuÑbfsñ fqtfqcrbtm`
+LL
 
-=fmn unÜÄsm nÑ >ntÅqc 1cnusrntm rn_btb b Ñb >nfcnmbcsb éÄn Öcqfnrnsps b ÑÑnÜsc Ñb èñc_ÄÑb ÑnÜbÑ rnÑ rn ~Äcb_ntm q Öcq_nub rnÑ fdccnf éÄn nu èb fq_ unÜÄnspo 
+Finalitzat l'acte acreditatiu el Senyor President convida els Regidors i Regidores elect
+exposar, en aquest acte, Si els afecta alguna causa d'incompatibilitat de les establerte———
+la Llei Orgànica del Règim Electoral General i l'altra legislació concordant.
 
-5ÄcnÄ q Öcq_nmnÄ} Önc Ñb îqumcb fqtufsêtfsb s Éqtqc} fq_ÖÑsc èsrnÑ_ntm Ñnu qvÑsÜbfsqtu rnÑ fdccnf rn P/6D a P/6D = 6 !M=5N.C=O .C 6 CD > 6 > P } b_v ÑÑnsbÑmbm bÑ ns} s cnuÖnfmbc s ènc cnuÖnfmbc Ñb SqtumsmÄfsñ fq_ b tqc_b èqtb_ntmbÑ rn ÑM umbm s ÑM umbmÄm fq_ b tqc_b stumsmÄfsqtbÑ vdusfb rn SbmbÑÄtÅb≥ ¥ 
+Acte seguit el Senyor President demana a la Secretaria que procedeixi a llegir la fórm te
+legal del de jurament o promesa del càrrec que es fa com segueix:
 
-1dÜstbo $ =fmbo 1Ñn pmcbqcrstbcs .V_` #a$"#% rn #& rn ~ÄtÅ rn $"#%
+Jureu o prometeu, per la vostra consciència i honor, complir fidelment les obligacions
+càrrec de REGIDOR / REGIDORA DE L'AJUNTAMENT DE TORRES DE SEGRE, amb lleia
+al Rei, i respectar i fer respectar la Constitució com a norma fonamental de l'Est
+
+l
+
+l'Estatut com a norma institucional bàsica de Catalunya" 7
+
+Pàgina: 2 Acta: Ple Extraordinari Núm. 1/2015 — de 13 de juny de 2015
+
+Codi Validació: ACL6NHGFH5GT9A7YVVHMYDXVVSJ / Verificació: http://torressegre.sedelectronica.es/
 
 <!-- pàgina 3 -->
 
-** !"# $%"# &% #-..%/ &% /%0.% ** 
+Senyora: ROSANNA RAMÍREZ FORCAT - (ERC-AM): si prometo per imperatiu legal.
+Senyora: ELISA BRANZUELA MESALLES - (ERC AM): si prometo per imperatiu legal.
+Senyor: JOSEP LLUÍS HUGUET BEÀ - (ERC-AM): si prometo per imperatiu legal.
+Senyor: JUAN ANDREU FLORENSA FARRAN - (PSC-CP): si prometo.
 
+Senyora: MELISSA TORREGUITART VELLVÉ- (PSC-CP): si juro.
 
-! "#$%$&$- ./0 12$%$34""25 
+Senyor: JOSEP RAMON BRANZUELA ALMACELLAS - (PSC-CP): si prometo.
+Senyora: MONTSERRAT SEGON BERNADÓ - (PSC-CP): si juro.
 
->ntÅqcbo D>=..= =OQ ü 0D S=C § ¢ S2=O£o us Öcq_nmq Önc s_ÖncbmsÄ ÑnÜbÑ` >ntÅqcbo !/>= T =.üN != O >=!! > § ¢ S¶=O£o us Öcq_nmq Önc s_ÖncbmsÄ ÑnÜbÑ` >ntÅqco 5D> 1 !!NQ> ÇNPN C T E 2 ¢ S2=O£o us Öcq_nmq Önc s_ÖncbmsÄ ÑnÜbÑ` >ntÅqco 5N=. =.6 N 0!D .>= 0= =. § ¢1>S2S1£o us Öcq_nmq` >ntÅqcbo O !/>>= CD PN/C= C ° !!°•2 ¢1>S2S1£o us ~Äcq` >ntÅqco 5D> 1 =OD. T =.üN != =!O=S !!=> 2 ¢1>S2S1£o us Öcq_nmq` >ntÅqcbo OD.C> =C > PD. T .=6? § ¢1>S2S1£o us ~Äcq` >ntÅqco 0 =.S/>SD S=>=!> 0D S=C § ¢1>S2S1£o us ~Äcq` >ntÅqco 5D=. S= ! > O/ ? 1N/P° S/.D2 ¢SsN£o us Öcq_nmq` >ntÅqco 5D=. SDO1=.U> S=T=N2 ¢SsN£o us Öcq_nmq` >ntÅqcbo D!P= =!O=S !!=> 5D . C 2 ¢SsN£o us Öcq_nmq` 
+Senyor: FRANCISCO CASALS FORCAT - (PSC-CP): si juro.
 
-Ñu cnÜsrqcu s cnÜsrqcnu nÑnfmnu fqtmnumnt Ät Önc Ät bèsc_bmsîb_ntm s nu rñtb Önc fq_ÖÑncm nÑ mcd_sm s} mntstm nt fq_Ömn éÄn Ébt fqtfqccnÜÄm nÑu qtán cnÜsrqcu nÑnfmnu éÄn cnÖcnuntmnt Ñb _b~qcsb bvuqÑÄmb} s éÄn} b_v nÑ ~Äcb_ntmaÖcq_nub nènfmÄbm Önc mqmu s fbrbufÄt} Ébt Öcnu Öquunuusñ rnÑ unÄ fdccnf} nÑ 1cnusrntm rn Ñb Onub rnfÑbcb fqtumsmÄ±rb ÑnÜbÑ_ntm Ñb SqcÖqcbfsñ` 
+Senyor: JOAN CARLES MIRÓ PUIGVECINO- (CiU): si prometo.
 
-=fmn unÜÄsm nu Öcqfnrnsp b ÑMnÑnffsñ rM=ÑfbÑrn s b mbÑ ès} rMbfqcr b_v bÑÑ≤ éÄn rsuÖqub Ñb ÑnÜsuÑbfsñ îsÜntm} **BS UV]MRN^BC MNCAEANDS N R_ RMNRAEN BRS .B`EA]VS abB BCMNUcNRBC RBS RRESDBS N^e VBUVBSBCDNMEO URBCfVEN** } fq_ unÜÄsrb_ntm uMbuuntÅbÑbo 
+Senyor: JOAN COMPANYS CABAU- (CiU): si prometo.
 
->c` 5D> 1 =OD. T =.üN != =!O=S !!=> ¢1>S2S1£ >co 5D=. S= ! > O/ ? 1N/P° S/.D2 ¢SsN£ >c` 5D> 1 !!NQ> ÇNPN C T E ¢ S2=O£ 
+Senyora: OLGA ALMACELLAS JORNET - (CiU): si prometo.
 
-!b îqmbfsñ ÖcqrÄnsp nÑ cnuÄÑmbm unÜßntmo °DC> = S=.6/6=C>o 3 °DC> DTC/.PNC>o
+Els regidors i regidores electes contesten un per un afirmativament i es dóna per
+complert el tràmit i, tenint en compte que han concorregut els onze regidors electes que
+representen la majoria absoluta, i que, amb el jurament/promesa efectuat per tots i
+cadascun, han pres possessió del seu càrrec, el President de la Mesa declara constituida
+legalment la Corporació.
 
->c` 5D> 1 ` T =.üN != =!O=S !!=> ¢1>S21>D £`````` % >co 5D=. S= ! > O/ ? 1N/P° S/.D2 ¢SsN£`````````````````` " >c` 5D> 1 !!NQ> ÇNPN C T E ¢ S2=O£``````````````````````` & 
+Acte seguit es procedeix a l'elecció d'Alcalde i a tal fi, d'acord amb allò que disposa la
+legislació vigent, es proclamen candidats a l'Alcaldia els Regidors que
+encapçalen les llistes amb representació plenària, com seguidament s'assenyala:
 
-=fmn unÜÄsm s rn fqtèqc_smbm b_v nÑu bcmsfÑnu #3 rnÑ nsbÑ 6nfcnm !nÜsuÑbmsÄ ì3#a#43-} rn #3 rïbvcsÑ} ÖnÑ éÄbÑ uïbÖcqîb nÑ mnpm cnèñu rn Ñnu rsuÖqusfsqtu ÑnÜbÑu îsÜntmu nt _bmêcsb rn  êÜs_ !qfbÑ s †"`$ rnÑ nÜÑb_ntm rïDcÜbtsmábfsñ} 0Ätfsqtb_ntm s êÜs_ 5Äcórsf rn Ñnu tmsmbmu !qfbÑu} nÑ fbtrsrbm éÄn Éb qvmstÜÄm Ñb _b~qcsb bvuqÑÄmb rn îqmu Öcqfnrnsp b ènc nÑ ~Äcb_ntmaÖcq_nub rnÑ fdccnf} rMbfqcr b_v Ñb èñc_ÄÑb ÑnÜbÑ_ntm numbvÑncmbo 
+Sr. JOSEP RAMON BRANZUELA ALMACELLAS (PSC-CP)
+Sr: JOAN CARLES MIRO PUIGVECINO- (CiU)
+Sr. JOSEP LLUIS HUGUET BEA (ERC-AM)
 
-µ5N Da1 DO CD Önc Ñb _nîb fqtufsêtfsb s Éqtqc fq_ÖÑsc èsrnÑ_ntm b_v Ñnu qvÑsÜbfsqtu rnÑ fdccnf rM=!S=!6 6 !M=5N.C=O .C 6 CD > 6 > P  cnÜsrqcb rMbéÄnumb SqcÖqcbfsñ} b_v ÑÑnsbÑmbm bÑ ns s ÜÄbcrbc s ènc ÜÄbcrbc Ñb SqtumsmÄfsñ} fq_ b tqc_b èqtb_ntmbÑ rn ÑM umbm s ÑM umbmÄm fq_ b tqc_b stumsmÄfsqtbÑ vdusfb rn SbmbÑÄtÅb≥` 
+La votació produeix el resultat seguent:
 
-1dÜstbo & =fmbo 1Ñn pmcbqcrstbcs .V_` #a$"#% rn #& rn ~ÄtÅ rn $"#%
+VOTS A CANDIDATS: 8
+
+VOTS OBTINGUTS:
+
+Sr. JOSEP R. BRANZUELA ALMACELLAS (PSC-PSOE)...... 5
+Sr: JOAN CARLES MIRO PUIGVECINO- (CiU).................. 0
+Sr. — JOSEP LLUÍS HUGUET BEÀ (ERC-AM)....................... 3
+
+Acte seguit i de conformitat amb els articles 18 del Reial Decret Legislatiu /81/1986xxs
+18 d'abril, pel qual s'aprova el text refós de les disposicions legals vigents en matèria $.
+Règim Local i 40.2 del Reglament d'Organització, Funcionament i Règim Jurídic de —F——
+
+Entitats Locals, el candidat que ha obtingut la majoria absoluta de vots procedeix afe———
+jurament/promesa del càrrec, d'acord amb la fórmula legalment establerta: —
+"JURO/PROMETO per la meva consciència i honor complir fidelment amb les obligaciEEE
+
+del càrrec d'ALCALDE DE L'AJUNTAMENT DE TORRES DE SEGRE regidora d'aqu
+Corporació, amb lleialtat al Rei i guardar i fer guardar la Constitució, com a nor
+
+fonamental de l'Estat i l'Estatut com a norma institucional bàsica de Catalunya".
+
+Pàgina: 3. Acta: Ple Extraordinari Núm. 1/2015 — de 13 de juny de 2015
+
+Codi Validació: ACL6NHGFH5GT9A7YVVHMYDXVVSJ I Verificació: http://torressegre.sedelectronica.es/
 
 <!-- pàgina 4 -->
 
-** !"# $%"# &% #-..%/ &% /%0.% ** 
+El President de la Mesa proclama tot seguit al Sr. JOSEP R. BRANZUELA ALMACELLAS
+Alcalde de l'Ajuntament de TORRES DE SEGRE, en aplicació de l'article 196.b) de la
+LOREG, li fa entrega de la vara d'alcalde, que és el bastó de comandament de la Vila, i el
+convida a ocupar la Presidència.
 
+El senyor JOSEP R. BRANZUELA ALMACELLAS, com a nou Alcalde de la Vila, col-loca als
+nous regidors i regidores la insígnia municipal i seguidament cedeix la paraula a cada
+cap de llista per ordre creixent del nombre de vots obtinguts:
 
-! "#$%$&$- ./0 12$%$34""25 
+Comença intervenint el senyor JOSEP LL HUGUET (ESQUERRA-AM) qui felicita a tots els
+regidors del nou Ajuntament i també per la nova etapa d'Alcalde. Tanmateix com a
+regidor de l'únic grup que ha quedat a l'oposició, felicita els altres dos grups pel pacte al
+que han arribat que encara que els regidors d'ERC no l'entenen el respecten però no el
+poden compartir. Manifesta que tots els regidors d'ERC hi són amb il-lusió i orgull i volen
+demanar respecte com a grup municipal, per haver stat l'opció que més ha augmentat
+en número de vots i per què també representen als veins i veines que els han votat.
+Anuncia que es farà una oposició justa i ferma i que, tal i com els van dir que l'oposició
+era una situació molt dura, ells volen demostrar tot lo dura que pot arribar a ser
+l'oposició. Demanen que les diferències personals, si es que hi són, es quedin en aquesta
+sala de plens, comprometent-se a fer-ho així per part seva ja que consideren que la vida
+política és pública però que la vida personal és privada. Finalitza dient que treballaran
+des del lloc que se'ls ha assignat, l'oposició, amb coherència amb els principis
+republicans, per un poble just, digne i més transparent. I diu: "ivisca Torres i visca
+Catalunyal"
 
-Ñ 1cnusrntm rn Ñb Onub ÖcqfÑb_b mqm unÜÄsm bÑ >c` 5D> 1 ` T =.üN != =!O=S !!=> =ÑfbÑrn rn Ñï=~Ätmb_ntm rn CD > 6 > P } nt bÖÑsfbfsñ rn ÑMbcmsfÑn #4-`v£ rn Ñb !D P} Ñs èb ntmcnÜb rn Ñb îbcb rMbÑfbÑrn} éÄn Øu nÑ vbumñ rn fq_btrb_ntm rn Ñb °sÑb} s nÑ fqtîsrb b qfÄÖbc Ñb 1cnusrêtfsb` 
+El senyor JOAN CARLES MIRÓ (CiU) pren la paraula i dóna les gràcies a tothom. Exposa els
+raonaments i motivacions que han fet que el seu grup optés pel pacte amb el PSC,
+resumint-los en tres: per què es tracta de donar suport a la llista més votada, perquè Ez
+donat suport a les demandes fetes i pel repartiment de carteres que s'ha acordat. ——
+que es pugui treballar pel be del poble sense pensar en els colors dels partits.
 
-Ñ untÅqc 5D> 1 ` T =.üN != =!O=S !!=>} fq_ b tqÄ =ÑfbÑrn rn Ñb °sÑb} fqÑ∞Ñqfb bÑu tqÄu cnÜsrqcu s cnÜsrqcnu Ñb stuóÜtsb _ÄtsfsÖbÑ s unÜÄsrb_ntm fnrnsp Ñb ÖbcbÄÑb b fbrb fbÖ rn ÑÑsumb Önc qcrcn fcnspntm rnÑ tq_vcn rn îqmu qvmstÜÄmuo 
+Per últim el Sr. Alcalde intervé i, en primer lloc, dóna les gràcies a tots els assistent LL
+tota la gent que li ha donat suport i a tots els votants. Posa de manifest que han —
+un 40 per cent de vots i un total de 5 regidors i que per això han cregut conveni——
+negociar acords a totes bandes. Per finalitzar fa un record per les persones que ja n
+són entre nosaltres i especialment pel seu pare i pel Josep Mé Escolà "lo Paerada" de
+diu qui se li va trobar a faltar en el recompte del dia de les eleccions.
 
-Sq_ntëb stmncîntstm nÑ untÅqc 5D> 1 !! ÇNPN C ¢ >RN =2=O£ éÄs ènÑsfsmb b mqmu nÑu cnÜsrqcu rnÑ tqÄ =~Ätmb_ntm s mb_vØ Önc Ñb tqîb nmbÖb rM=ÑfbÑrn` Cbt_bmnsp fq_ b cnÜsrqc rn ÑMVtsf ÜcÄÖ éÄn Éb éÄnrbm b ÑMqÖqusfsñ} ènÑsfsmb nÑu bÑmcnu rqu ÜcÄÖu ÖnÑ Öbfmn bÑ éÄn Ébt bccsvbm éÄn ntfbcb éÄn nÑu cnÜsrqcu rM S tq ÑMntmntnt nÑ cnuÖnfmnt Önc≤ tq nÑ Öqrnt fq_Öbcmsc` Obtsènumb éÄn mqmu nÑu cnÜsrqcu rM S És uñt b_v sÑ∞ÑÄusñ s qcÜÄÑÑ s îqÑnt rn_btbc cnuÖnfmn fq_ b ÜcÄÖ _ÄtsfsÖbÑ} Önc Ébînc umbm ÑMqÖfsñ éÄn _Øu Éb bÄÜ_ntmbm nt tV_ncq rn îqmu s Önc éÄê mb_vØ cnÖcnuntmnt bÑu în±tu s în±tnu éÄn nÑu Ébt îqmbm` =tÄtfsb éÄn nu èbcd Ätb qÖqusfsñ ~Äumb s ènc_b s éÄn} mbÑ s fq_ nÑu îbt rsc éÄn ÑMqÖqusfsñ ncb Ätb usmÄbfsñ _qÑm rÄcb} nÑÑu îqÑnt rn_qumcbc mqm Ñq rÄcb éÄn Öqm bccsvbc b unc ÑMqÖqusfsñ` 6n_btnt éÄn Ñnu rsèncêtfsnu ÖncuqtbÑu} us nu éÄn És uñt} nu éÄnrst nt béÄnumb ubÑb rn ÖÑntu} fq_Öcq_nmntm2un b ènc2Éq bspó Önc Öbcm unîb ~b éÄn fqtusrncnt éÄn Ñb îsrb ÖqÑómsfb Øu ÖVvÑsfb Önc≤ éÄn Ñb îsrb ÖncuqtbÑ Øu Öcsîbrb` 0stbÑsmáb rsntm éÄn mcnvbÑÑbcbt rnu rnÑ ÑÑqf éÄn unMÑu Éb buusÜtbm} ÑMqÖqusfsñ} b_v fqÉncêtfsb b_v nÑu ÖcstfsÖsu cnÖÄvÑsfbtu} Önc Ät ÖqvÑn ~Äum} rsÜtn s _Øu mcbtuÖbcntm` / rsÄo µ∂îsufb Cqccnu s îsufb SbmbÑÄtÅb∑≥ 
+Codi Validació: ACL6NHGFH5GT9A7YVVHMYDXVVSJ Ull LLULL
 
-Ñ untÅqc 5D=. S= ! > O/ ? ¢SsN£ Öcnt Ñb ÖbcbÄÑb s rñtb Ñnu Ücdfsnu b mqmÉq_` pÖqub nÑu cbqtb_ntmu s _qmsîbfsqtu éÄn Ébt ènm éÄn nÑ unÄ ÜcÄÖ qÖmØu ÖnÑ Öbfmn b_v nÑ 1>S} cnuÄ_stm2Ñqu nt mcnuo Önc éÄê nu mcbfmb rn rqtbc uÄÖqcm b Ñb ÑÑsumb _Øu îqmbrbč ÖncéÄê uMÉb rqtbm uÄÖqcm b Ñnu rn_btrnu ènmnu s ÖnÑ cnÖbcms_ntm rn fbcmncnu éÄn uMÉb bfqcrbm` 6nusm~b éÄn nu ÖÄÜÄs mcnvbÑÑbc ÖnÑ vn rnÑ ÖqvÑn untun Öntubc nt nÑu fqÑqcu rnÑu Öbcmsmu` 
+Il sense més temes a tractar, el Senyor Alcalde aixeca la sessió a l'hora que const
+l'encapçalament, de la qual s'estén la present Acta que es signa per l'Alcalde amb mFE—T—.
+Secretària, que en dono fe.
 
-1nc VÑms_ nÑ >c` =ÑfbÑrn stmncîØ s} nt Öcs_nc ÑÑqf} rñtb Ñnu Ücdfsnu b mqmu nÑu buusumntmu} b mqmb Ñb Üntm éÄn Ñs Éb rqtbm uÄÖqcm s b mqmu nÑu îqmbtmu` 1qub rn _btsènum éÄn Ébt qvmstÜÄm Ät †" Önc fntm rn îqmu s Ät mqmbÑ rn % cnÜsrqcu s éÄn Önc bsp≤ Ébt fcnÜÄm fqtîntsntm tnÜqfsbc bfqcru b mqmnu vbtrnu` 1nc èstbÑsmábc èb Ät cnfqcr Önc Ñnu Öncuqtnu éÄn ~b tq És uñt ntmcn tqubÑmcnu s nuÖnfsbÑ_ntm ÖnÑ unÄ Öbcn s ÖnÑ 5qunÖ Ođ ufqÑd µÑq 1bncbrb≥ rn éÄs rsÄ éÄs un Ñs îb mcqvbc b èbÑmbc nt nÑ cnfq_Ömn rnÑ rsb rn Ñnu nÑnffsqtu` 
+APROVADA A LA SESSIÓ EXTRAORDINÀRIA 29-06-2015.
 
-/ untun _Øu mn_nu b mcbfmbc} nÑ >ntÅqc =ÑfbÑrn bspnfb Ñb unuusñ b ÑMÉqcb éÄn fqtumb b ÑMntfbÖëbÑb_ntm} rn Ñb éÄbÑ uïnumØt Ñb Öcnuntm =fmb éÄn nu usÜtb Önc Ñï=ÑfbÑrn b_v _s} Ñb >nfcnmdcsb} éÄn nt rqtq èn`
+La Secretària Vist i Plau
+L'Alcalde
 
-=1 D°=6= = != > >>/? BC =D 6/.E /= $42"-2$"#%` 
-
-!b >nfcnmdcsb 
-
-°sum s 1ÑbÄ !M=ÑfbÑrn 
-
-1dÜstbo † =fmbo 1Ñn pmcbqcrstbcs .V_` #a$"#% rn #& rn ~ÄtÅ rn $"#%
+Pàgina: 4 Acta: Ple Extraordinari Núm. 1/2015 —de 13 de juny de 2015
 
 <!-- pàgina 5 -->
 
-Obcsb 5quØ 6ÄéÄn °srbÑ 
+I
 
+Josep Ramon Branzuela Almacellas
 
-** !"# $%"# &% #-..%/ &% /%0.% ** ! "#$%$&$- ./0 12$%$34""25 
+Maria José Duque Vidal
 
-5qunÖ b_qt TcbtáÄnÑb =Ñ_bfnÑÑbu
+G 8p G euiBed / eu01s89 0o1jqndsa eluoje3ejd el 8p Sep jusLueIIUQN99/9 JLUBIS JUSLINDOQ
+Isa'E01u0398/8pos'91B9858.103/:43U :019E91419A J PSMXGAINHMAZV6LOSH49HN91OV :0192PIEA IPOD
 
+de 13 de juny de 2015
 
-1dÜstbo % =fmbo 1Ñn pmcbqcrstbcs .V_` #a$"#% rn #& rn ~ÄtÅ rn $"#%
+Núm. 1/2015
+
+Pàgina: 5 Acta: Ple Extraordinari
 

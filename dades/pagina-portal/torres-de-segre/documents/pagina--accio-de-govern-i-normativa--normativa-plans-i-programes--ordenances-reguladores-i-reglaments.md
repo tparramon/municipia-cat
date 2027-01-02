@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "25232"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/torres-de-segre/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-27"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 375
@@ -15,11 +15,11 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Pla estratègic de subvencions | 2026-12-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19796181) | True |
 | Ordenança reguladora de la venda no sedentària organitzada en mercats de marxants | 2026-08-20T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/21063014) | True |
 | Ordenança reguladora de la gestió dels residus de les construccions, instal·lacions i obres | 2026-02-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19652450) | True |
 | Reglament regulador del Registre de Solars Sense Edificar (RSSE) | 2026-02-09T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19652472) | True |
 | Planejament urbanístic | 2025-12-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/6671817) | True |
-| Pla estratègic de subvencions | 2025-11-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19796181) | True |
 | Protocol per a la prevenció i l'abordatge de l'assetjament sexual i per raó de sexe | 2025-06-18T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/19655689) | True |
 | Ordenança reguladora de camins municipals | 2024-06-21T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/17342931) | True |
 | Pla de mesures antifrau | 2023-12-27T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16615855) | True |

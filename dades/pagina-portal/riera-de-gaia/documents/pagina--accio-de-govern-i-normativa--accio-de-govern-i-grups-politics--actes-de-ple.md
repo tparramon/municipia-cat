@@ -6,15 +6,19 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43126"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/rieradegaia/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-26"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
-paraules: 791
+paraules: 827
 extraccio: "html"
 motor: "6"
 ---
 | DATA_ACORD | TIPUS | ENLLAÇ_ACTA | CODI_ACTA |
 | --- | --- | --- | --- |
+| 2026-11-18T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2026/a1589a63-b9f8-4002-b69e-526fc566c4fb/ACTA%20PLE%20181126.pdf) | a1589a63-b9f8-4002-b69e-526fc566c4fb |
+| 2026-11-02T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2026/e7cc79ae-9776-4ae6-94d3-ea93e8137ef2/ACTA%20PLE%20021126.pdf) | e7cc79ae-9776-4ae6-94d3-ea93e8137ef2 |
+| 2026-10-22T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2026/a225035b-3837-4ec1-b1b4-7651bdee46a0/ACTA%20PLE%20221026.pdf) | a225035b-3837-4ec1-b1b4-7651bdee46a0 |
+| 2026-10-13T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2026/d2c5689e-6b37-4a24-9ae0-6ac482180797/Acta%20Ple%20131026.pdf) | d2c5689e-6b37-4a24-9ae0-6ac482180797 |
 | 2026-07-13T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2026/a0d13ada-92c3-4920-b236-f2e44ae5b8cd/ACTA%20PLE%20EXTRA%20130726.pdf) | a0d13ada-92c3-4920-b236-f2e44ae5b8cd |
 | 2026-06-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2026/36a4d344-c558-4ed1-8684-4d195d4f6890/ACTA%20PLO%20020626.pdf) | 36a4d344-c558-4ed1-8684-4d195d4f6890 |
 | 2026-03-27T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2026/b48bbdf6-ffdc-4fee-b273-6f9c317d13a2/ACTA%20PLE%20270326.pdf) | b48bbdf6-ffdc-4fee-b273-6f9c317d13a2 |
@@ -79,8 +83,8 @@ motor: "6"
 | 2019-09-24T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2019/98d864c5-21af-4521-8a84-577df39a106f/20191223_Acta_Acta%20ple_ACTA%20%20PLE%2024%20DE%20SETEMBRE.pdf) | 98d864c5-21af-4521-8a84-577df39a106f |
 | 2019-08-12T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2019/768f256a-e9d4-459f-910b-2d957117318d/20191003_Acta_Acta%20de%20sessi%f3_PLE%20EXTRAORDINARI%20DE%2012%20D%27AGOST.pdf) | 768f256a-e9d4-459f-910b-2d957117318d |
 | 2019-07-09T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2019/afb60fed-0885-4c58-b73a-ed5e53089b73/20191003_Acta_Acta%20de%20sessi%f3_PLE%209%20DE%20JULIOL%20DE%202019.pdf) | afb60fed-0885-4c58-b73a-ed5e53089b73 |
-| 2019-07-09T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2019/eb534669-7119-471d-8ef1-a843ea35ae33/PLE%20DE%20CONSTITUCI%d3%202019%20(2).pdf) | eb534669-7119-471d-8ef1-a843ea35ae33 |
 | 2019-07-09T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2019/de625dc8-46b5-4ce8-8e0e-39b70825ad7b/20191003_Acta_Acta%20de%20sessi%f3_PLE%209%20DE%20JULIOL%20DE%202019.pdf) | de625dc8-46b5-4ce8-8e0e-39b70825ad7b |
+| 2019-07-09T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2019/eb534669-7119-471d-8ef1-a843ea35ae33/PLE%20DE%20CONSTITUCI%d3%202019%20(2).pdf) | eb534669-7119-471d-8ef1-a843ea35ae33 |
 | 2019-06-12T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2019/4188f71b-17f2-4b35-b9ae-3e94d98d54c0/20190613_Acta_Acta%20ple_Ple%20extraordinari%2012%20de%20juny.pdf) | 4188f71b-17f2-4b35-b9ae-3e94d98d54c0 |
 | 2019-05-21T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2019/02821b53-a09a-4fc6-9728-d2de7a90a568/20190613_Acta_Acta%20ple_PLE%20DE%2021%20MAIG.pdf) | 02821b53-a09a-4fc6-9728-d2de7a90a568 |
 | 2019-04-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/4312640003/2019/a23c3f2e-d592-44df-9ec7-eb49fc17cac6/20190613_Acta_Acta%20ple_PLE%2029%20D%27ABRIL.pdf) | a23c3f2e-d592-44df-9ec7-eb49fc17cac6 |

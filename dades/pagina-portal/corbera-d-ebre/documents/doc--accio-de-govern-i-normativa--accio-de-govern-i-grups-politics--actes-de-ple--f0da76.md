@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4304830008/2011/7e2546b9-370c-4a4c-a96a-9b7
 data: "2011"
 pdf: "https://media.seu-e.cat/acteca/4304830008/2011/7e2546b9-370c-4a4c-a96a-9b77ace97e88/Acta%20Ple%20Organitzaci%f3%2023%20de%20juny%20de%202011.pdf"
 pagines: 7
-paraules: 2215
-extraccio: "text-natiu"
+paraules: 2251
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -83,28 +83,56 @@ El Ple **, ,** ACORDA<sup>3</sup> :
 
 <!-- pàgina 4 -->
 
-|Ple|Junta de Govern<br>Local|els concessions plurianuals, quan la<br>seva durada sigui superior a quatre<br>anys i els plurianuals de menor durac<br>quan l’import acumulat de totes les<br>anualitats superi el percentatge indic<br>referit als recursos ordinaris del<br>pressupost del primer exercici i, en to<br>cas, quan sigui superior a la quantia<br>assenyalada en aquesta lletra.|<br>a<br>|
-|---|---|---|---|
-|Ple<br>Ple|Junta de Govern<br>Local<br>Junta de Govern<br>Local|L’aprovació dels projectes d’obres i<br>serveis quan sigui competent per a<br>la seva contractació o concessió, i<br>quan encara no estiguin previstos<br>en els pressupostos.<br>L’adjudicació de concessions sobre<br>els<br>béns<br>de<br>la<br>Corporació<br>i<br>l’adquisició de béns immobles i<br>drets subjectes a la legislació<br>patrimonial així com l’alienació del<br>patrimoni<br>quan<br>no<br>estiguin<br>atribuïdes a l’Alcalde o President, i<br>dels béns declarats de valor històric<br>o artístic qualsevol que sigui el seu<br>valor.|22.2.ñ)<br>DA 2a<br>LCSP|
+Ple Junta de Govern / els concessions plurianuals, quan la
+Local seva durada sigui superior a quatre
+anys i els plurianuals de menor dura
+quan l'import acumulat de totes les
+anualitats superi el percentatge indic
+referit als recursos ordinaris del
+pressupost del primer exercici i, en td
+cas, quan sigui superior a la quantia
+assenyalada en aquesta lletra.
 
+L'aprovació dels projectes d'obres il 22.2.À)
+Ple Junta de Govern i serveis quan sigui competent per a
+Local la seva contractació o concessió, i
+quan encara no estiguin previstos
+en els pressupostos.
 
-2n. De conformitat amb allò que estableix l’article 51.2 del Reial decret 2568/1986, de 28 de novembre, pel qual s’aprova el Reglament d’organització, funcionament i règim jurídic dels ens locals, aquesta delegació tindrà efectes des del dia següent a l’adopció d’aquest acord. 
+L'adjudicació de concessions sobre
+els béns de la Corporació i
 
-3r. Publicar aquest acord en el Butlletí Oficial de la Província. 
+l'adquisició de béns immobles i DA 2a
+Junta de Govern idrets subjectes a la legislació LCSP
+Ple Local patrimonial així com l'alienació del
 
-## **4. Proposta de creació de la Comissió Especial de Comptes**<sup>**5**</sup> 
+patrimoni Òoquan Ò—no — estiguin
+atribuides a l'Alcalde o President, i
+dels béns declarats de valor històric
+O artístic qualsevol que sigui el seu
+valor.
 
-Es dóna compte de la Proposta de l’Alcaldia de creació de la Comissió Especial de Comptes i de la seva composició. El Ple, per unanimitat , ACORDA: 
+en. De conformitat amb allò que estableix l'article 51.2 del Reial decret
+2568/1986, de 28 de novembre, pel qual s'aprova el Reglament d'organització,
+funcionament i règim jurídic dels ens locals, aquesta delegació tindrà efectes
+des del dia seguent a l'adopció d'aquest acord.
 
-> 4 Llei 30/2007, de 30 d’octubre de contracte del sector públic. 
+3r. Publicar aquest acord en el Butlletí Oficial de la Província.
 
->  ! " # !
+4. Proposta de creació de la Comissió Especial de Comptes"
 
-> $ "% ! " !  ! & " " 
+Es dóna compte de la Proposta de l'Alcaldia de creació de la Comissió Especial
+de Comptes i de la seva composició. El Ple, per unanimitat, ACORDA:
 
-> " " ! ! ! " " " ' " ! " ( )" * !
+: Llei 30/2007, de 30 d'octubre de contracte del sector públic.
 
-> + ! " (
+5
+
+L'article 58 del Decret legislatiu 2/2003, de 28 d'abril, pel qual s'aprova el Text refós de la Llei municipal i de règim local
+de Catalunya, regula que formaran part de la comissió especial de comptes tots els grups polítics integrants la corporació,
+sent el nombre de membres proporcional a la seva representativitat en l'ajuntament o igual per cada grup. En aquest últim
+
+cas s'ha d'aplicar el sistema de vot ponderat.
 
 <!-- pàgina 5 -->
 

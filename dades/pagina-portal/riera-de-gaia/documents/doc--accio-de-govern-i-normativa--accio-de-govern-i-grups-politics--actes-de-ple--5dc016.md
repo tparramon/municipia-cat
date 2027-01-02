@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4312640003/2024/2d7e2b31-6718-4255-a543-6ec
 data: "2024"
 pdf: "https://media.seu-e.cat/acteca/4312640003/2024/2d7e2b31-6718-4255-a543-6ec51459877e/20240521_Acta_Acta%20de%20sessi%f3_ACTA%20170424-1.pdf"
 pagines: 66
-paraules: 23760
-extraccio: "text-natiu"
+paraules: 23810
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -516,6 +516,12 @@ L’execució del pressupost d’ingressos corrent i del tancat així com els dr
 
 
 Plaça Major, 1 43762 RIERA DE GAIÀ  www.rieradegaia.cat / registre@rieradegaià.cat Telf: 977655000   Fax: 977655235
+
+<!-- pàgina 20 -->
+
+99 8p 0Z euifed l euons859 0olgndse evv03g3eld el 8p Sep jusvueD1U0.398J9 JeUBIS JUSLuNIOQ
+peo'olensiuivupes'elebopessuegusvugjunfe//:sdqy :019C91)U9A,
+NSQOMEOXS6HdMINZASINIANVACdVZ :0198PIJEA Ip09
 
 <!-- pàgina 21 -->
 
@@ -2178,4 +2184,10 @@ I no havent-hi més assumptes a tractar es dona per acabada aquesta sessió a La
 
 
 Plaça Major, 1 43762 RIERA DE GAIÀ  www.rieradegaia.cat / registre@rieradegaià.cat Telf: 977655000   Fax: 977655235
+
+<!-- pàgina 66 -->
+
+99 9p 99 EuiBed / euonse59 oolgndse euvoyejeld el 8p sep jusvueoiuQN99j9 JLUBIS JUSLUNIOQ
+peo'orensiuivupes'ereGopessuegustugjunte//:sdny :019291)U9A
+NSQOMEOIXS6HdMINZASMNINVACdVZ :919EPIJEA IPO9
 

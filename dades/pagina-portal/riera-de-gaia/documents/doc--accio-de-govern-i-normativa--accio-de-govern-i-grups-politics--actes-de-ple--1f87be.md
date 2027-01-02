@@ -6,11 +6,11 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "43126"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/4312640003/2023/49e46b01-9ec8-4055-9e5e-f6354379e9e5/20240216_Acta_Acta%20taules_ACTA%20071123.pdf"
-data: "2023"
+data: "2024-02-16"
 pdf: "https://media.seu-e.cat/acteca/4312640003/2023/49e46b01-9ec8-4055-9e5e-f6354379e9e5/20240216_Acta_Acta%20taules_ACTA%20071123.pdf"
 pagines: 11
-paraules: 3742
-extraccio: "text-natiu"
+paraules: 3761
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -99,7 +99,10 @@ Plaça Major, 1 43762 RIERA DE GAIÀ  www.rieradegaia.cat / registre@rieradegai�
 
 <!-- pàgina 4 -->
 
-# **ANNEX**
+ANNEX
+
+LL 9p p euifed J euonse9 oolgndse euuvo3gjeld el 8p Sep jusvueD1U0.398J9 JLUBIS JUSLUNIOQ
+peo'olensiuivupes'elebopessuegusvugjunfe//:sdqy
 
 <!-- pàgina 5 -->
 

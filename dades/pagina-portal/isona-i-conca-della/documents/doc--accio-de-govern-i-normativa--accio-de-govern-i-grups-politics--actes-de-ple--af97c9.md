@@ -10,7 +10,7 @@ data: "2017"
 pdf: "https://media.seu-e.cat/acteca/2511550006/2017/f66f5f2e-9d1b-4a84-bdf3-76290686ad7d/111.--%20Acta%20plenari%20ordinari%2001-2017,%2002-02-17.pdf"
 pagines: 20
 paraules: 7953
-extraccio: "text-natiu"
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -539,5 +539,6 @@ Davant meu el secretari- interventor en dóna fe.
 
 <!-- pàgina 20 -->
 
-L’alcalde, Constantí Aranda Farrero
+L'alcalde,
+Constantí Aranda Farrero
 

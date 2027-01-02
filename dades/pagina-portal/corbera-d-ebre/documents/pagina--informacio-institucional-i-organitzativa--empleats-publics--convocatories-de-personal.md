@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "43048"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/corberadebre/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-24"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 494
@@ -15,7 +15,7 @@ motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
-| 1 plaça d'Educador de llar d'infants | 2026-12-16T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18615823) | 2026-12-16T00:00:00 | 2026-11-12T00:00:00 |
+| 1 plaça d'Educador de llar d'infants | 2026-12-30T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/18615823) | 2026-12-30T00:00:00 | 2026-11-12T00:00:00 |
 | Borsa de treball de places de Netejador | 2026-11-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22292685) | 2026-11-19T00:00:00 | 2026-10-15T00:00:00 |
 | 1 plaça d'Auxiliar administratiu | 2026-03-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21294673) | 2026-03-25T00:00:00 |  |
 | 1 plaça de Tècnic superior | 2025-12-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15039907) | 2025-12-31T00:00:00 |  |
