@@ -14,17 +14,17 @@
   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
   "portal": "https://seu-e.cat/ca/web/arboc/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
  },
- "revisat": "2026-12-30",
+ "revisat": "2027-01-02",
  "resum": {
   "total": 2,
   "exercicis": [
    2025,
    2026
   ],
-  "pagines": 92,
-  "publicacions": 28,
-  "publicacions_text": 27,
-  "amb_text": 27
+  "pagines": 93,
+  "publicacions": 29,
+  "publicacions_text": 29,
+  "amb_text": 29
  },
  "exercicis": [
   2025,
@@ -179,13 +179,13 @@
    "data": "2025-01-03",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250103&anyp=2024&num=12208&v=i",
    "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20250103&anyp=2024&num=12208&v=i",
-   "fitxer": null,
+   "fitxer": "documents/OF-2025-07f627.md",
    "pagines": 24,
-   "paraules": 2843,
+   "paraules": 12369,
    "sha256": "5eb6df94a4306bb8",
-   "extraccio": "text-natiu",
-   "estat": "pendent-ocr",
-   "error": "Passada ràpida: 24 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "24 de 24 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 24,
@@ -193,11 +193,22 @@
    "fitxa": "https://cido.diba.cat/normativa_local/18332770",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "ICIO",
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ],
+     "TX-ACTIVITATS": [
+      "25"
+     ]
+    },
     "exercici": 2025,
     "fase": "definitiva",
     "modificacio": true,
@@ -1067,6 +1078,38 @@
     "exercici": 2026,
     "fase": "definitiva",
     "detall": "Preus públics, tarifes reduïdes del Casal de Nadal 2026-2027 (BOPT)"
+   }
+  },
+  {
+   "id": "OF-2026-d9edfb",
+   "titol": "Ordenances fiscals per a l'any 2026 — Aprovació definitiva — Preu públic de la festa de Cap d'Any (BOPT)",
+   "data": "2026-12-28",
+   "url": "https://www.dipta.cat/bopt/web/anunci/368220",
+   "pdf": "https://www.dipta.cat/bopt/web/anunci/descarrega-pdf/368220",
+   "fitxer": "documents/OF-2026-d9edfb.md",
+   "pagines": 1,
+   "paraules": 172,
+   "sha256": "e91dab9d07c421dd",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/normativa_local/20401152",
+   "revisat_obsolet": null,
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "exercici": 2026,
+    "fase": "definitiva",
+    "detall": "Preu públic de la festa de Cap d'Any (BOPT)"
    }
   }
  ]

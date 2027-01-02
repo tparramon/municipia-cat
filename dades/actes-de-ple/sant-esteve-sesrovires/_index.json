@@ -18,10 +18,10 @@
  "resum": {
   "total": 337,
   "amb_text": 206,
-  "sense_document": 1,
+  "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 8,
-  "errors": 122,
+  "errors": 123,
   "pagines": 7356,
   "ocr": 102,
   "pendents": 0
@@ -6179,8 +6179,8 @@
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://media.seu-e.cat/acteca/820800000/2012/01dc952a-9a0d-40d5-a30f-1b4d241fbf2a/AP_DIARI%20DE%20SESSIONS_20120321O.zip (https://media.seu-e.cat/acteca/820800000/2012/01dc952a-9a0d-40d5-a30f-1b4d241fbf2a/AP_DIARI%20DE%20SESSIONS_20120321O.zip: HTTP Error 404: Not Found)",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
