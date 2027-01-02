@@ -14,14 +14,14 @@
  },
  "revisat": "2027-01-02",
  "resum": {
-  "sessions": 210,
-  "amb_documents": 210,
-  "documents": 216,
+  "sessions": 211,
+  "amb_documents": 211,
+  "documents": 217,
   "amb_ordre_del_dia": 0,
   "sense_data": 0,
   "data_no_plausible": 0,
   "anys": {
-   "2026": 11,
+   "2026": 12,
    "2025": 12,
    "2024": 12,
    "2023": 15,
@@ -42,6 +42,26 @@
  },
  "avisos": [],
  "sessions": [
+  {
+   "organ": "Ple",
+   "numero": null,
+   "data": "2026-12-21",
+   "any": "2026",
+   "hora": null,
+   "lloc": null,
+   "tipus": "ordinària",
+   "ordre_del_dia": null,
+   "documents": [
+    {
+     "titol": "Acta del Ple ordinària del 21 de desembre de 2026",
+     "url": "https://media.seu-e.cat/acteca/811410007/2026/d0a22970-cbec-4560-9413-afae473d8b8d/Ex_acta_ple_12_2026.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--8790a8",
+     "paraules": 21260
+    }
+   ],
+   "origen": "actes",
+   "id": "2026-12-21--ple"
+  },
   {
    "organ": "Ple",
    "numero": null,
@@ -1309,14 +1329,14 @@
    "documents": [
     {
      "titol": "Acta del Ple ordinària del 20 de desembre de 2021",
-     "url": "https://media.seu-e.cat/acteca/811410007/2021/71e08eaa-025d-4fcd-87bf-a0f6dc9af644/Ex_acta_ple_13_2021.pdf",
-     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a77ce6",
-     "paraules": 6911
+     "url": "https://media.seu-e.cat/acteca/811410007/2021/7d7f00ce-3945-43f4-8396-d0190c204a18/Ex_acta_ple_13_2021.pdf",
+     "id": "AP-2021-4e3cd8"
     },
     {
      "titol": "Acta del Ple ordinària del 20 de desembre de 2021",
-     "url": "https://media.seu-e.cat/acteca/811410007/2021/7d7f00ce-3945-43f4-8396-d0190c204a18/Ex_acta_ple_13_2021.pdf",
-     "id": "AP-2021-4e3cd8"
+     "url": "https://media.seu-e.cat/acteca/811410007/2021/71e08eaa-025d-4fcd-87bf-a0f6dc9af644/Ex_acta_ple_13_2021.pdf",
+     "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--a77ce6",
+     "paraules": 6911
     },
     {
      "titol": "Acta del Ple ordinària del 20 de desembre de 2021",
