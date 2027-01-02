@@ -1,0 +1,96 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--cc64f5"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "08022"
+titol: "Convocatoria extraordinari i urgent 18 06 2019"
+url: "https://www.ajberga.cat/media/repository/documents_oficials/convocatories_ple/2019/2019_13_convocatoria_extraordinari_i_urgent_18_06_2019.pdf"
+data: "2019"
+pdf: "https://www.ajberga.cat/media/repository/documents_oficials/convocatories_ple/2019/2019_13_convocatoria_extraordinari_i_urgent_18_06_2019.pdf"
+pagines: 2
+paraules: 783
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+**AJUNTAMENT DE BERGA** 
+
+
+# **DECRET** 
+
+## **PROCEDIMENT** 
+
+Ple de la corporació 
+
+Número sessió: PLE2019/13 Data: 18 de juny de 2019 Caràcter: Extraordinari amb urgència 
+
+## **MOTIVACIÓ** 
+
+El dia 18 de juny de 2019 es va dictar decret 2019/392, de convocatòria de la sessió extraordinària amb urgència del Ple núm. 2019/13, de 18 de juny. 
+
+Atès que per una errada informàtica, el decret un cop signat electrònicament no ha conservat el contingut que tenia abans del seu enviament per a la signatura. 
+
+L’acte s’adopta de conformitat amb el que disposa l’article 46.2.b) de la Llei 7/1985, de 2 d’abril, Reguladora de les Bases de Règim Local, amb concordança amb l’article 98.b) del Decret Legislatiu 2/2003, de 28 d’abril, pel qual s’aprova el Text Refós de la Llei Municipal de Règim Local de Catalunya, i de conformitat amb el que estableixen els articles 22.1.6, 107 i 108 del Reglament Orgànic Municipal de l’Ajuntament de Berga, que estableix que, en cas de no existir en primera convocatòria el quòrum de constitució requerit, quedarà automàticament convocada la sessió per la seva celebració, en segona convocatòria, 48 hores després. 
+
+En la preparació de l’ordre del dia, l’alcaldessa ha estat assistida pel secretari, d’acord amb les funcions 3.2.a. del Real Decret 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris de l’Administració Local amb habilitació de caràcter nacional. 
+
+## **DISPOSICIÓ** 
+
+L’Alcaldessa resol: 
+
+**Primer** .- Esmenar l’error material en el decret 2019/392 i convocar la sessió extraordinària amb urgència del ple municipal pel dia **<u>18 de juny de 2019, a les 20:30 hores</u>** <u>, en primera</u> convocatòria, i 48 hores després, en segona convocatòria, al saló de sessions de la casa consistorial, amb el següent ordre del dia: 
+
+<u>Propostes d’alcaldia</u> 
+
+1. Propostes 
+
+## 1.1. SERVEIS TRANSVERSALS 
+
+## 1.1.1. SECRETARIA 
+
+- 1.1.1.1. Declaració de la urgència de la sessió 
+
+- 1.1.1.2. Establiment règim de sessions de la Junta de Govern Local 
+
+
+1 
+
+> **Per descarregar una còpia d'aquest document consulti la següent pàgina web** <mark>Administ</mark> 
+
+> **Codi Segur de Validació** <mark>ració</mark> **3be1dab7a8b54883bdfe6a6847bc3d9d001 Url de validació** <mark>electròni</mark> _https://seu.ajberga.cat/absis/idi/arx/idiarxabsaweb/catala/asp/verificadorfirma.asp_ **Metadades** ca **Classificador:Resolució Núm. Resolució: 2019/400 - Data Resolució: 18/06/2019**
+
+<!-- pàgina 2 -->
+
+**AJUNTAMENT DE BERGA** 
+
+
+- 1.1.1.3. Donació de compte dels decrets de l’alcaldia núm. 2019/385, de 17 de juny, de designació de membres i constitució de la Junta de Govern Local i delegació de competències d’alcaldia, i núm. 2019/389, de 17 de juny, de nomenament de tinents d’alcalde 
+
+# 1.1.2. PERSONAL 
+
+- 1.1.2.1. Sol·licitud del Sr. Jordi Sabata Freixa en relació a la seva incompatibilitat 
+
+- 1.1.2.2. Establiment de funcions i retribucions, a proposta de l’Alcaldia, pel personal eventual. 
+
+# **Segon** .- Peu de recursos 
+
+“Contra aquest acte que exhaureix la via administrativa podeu interposar recurs potestatiu de reposició davant l’Alcaldia d’aquesta Corporació, de conformitat amb els articles 123 i 124 de la Llei 39/2015, d’1 d’octubre, del Procediment Administratiu Comú de les Administracions Públiques i en el termini màxim d’un mes a comptar des de l’endemà de la seva notificació, o en el seu cas, publicació. 
+
+El termini màxim per a dictar i notificar la resolució d’aquest recurs serà d’un mes a comptar des del dia següent a la data de presentació del mateix en el registre corresponent. Contra la resolució d’aquest recurs o la desestimació presumpta del mateix, no es pot interposar-se de nou el mateix recurs. 
+
+Exhaurida la via administrativa, es pot interposar recurs contenciós administratiu davant del Jutjat Contenciós Administratiu de Barcelona, de conformitat amb l’article 8.1 i 46.1 de la Llei 29/1998, de 13 de juliol, reguladora de la Jurisdicció Contenciosa Administrativa en el termini màxim de dos mesos a comptar des de l’endemà de la seva notificació o sense termini per interposar-lo, des de l’endemà de la desestimació presumpta del recurs interposat. No obstant, no es podrà interposar aquest recurs fins que no sigui resolt expressament o s’hagi produït la desestimació presumpta del recurs de reposició.” 
+
+# **DECLARACIÓ DE FE PÚBLICA** 
+
+Antoni Pérez i Zúñiga, secretari de l’Ajuntament de Berga, certifico que l’alcaldessa, Montserrat Venturós Villalba dicta aquest acte, d’ordre i amb el seu vistiplau, a Berga, datat i signat electrònicament. 
+
+**L’Alcaldessa,** 
+
+# **El secretari** 
+
+**Montserrat Venturós Villalba Antoni Pérez i Zúñiga** 
+
+2
+
