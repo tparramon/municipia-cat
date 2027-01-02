@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08298"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-17"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 11905
@@ -16,7 +16,7 @@ motor: "6"
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
 | Ajuts per a l'execució d'arranjaments i millores d'habitatges per a lloguer social, any 2026 | 2026-10-28T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22394285) | Ajut | Pendent de convocatòria |
-| Subvencions per diverses raons d'interès públic per a l'exercici 2026 | 2026-10-20T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21907107) | Subvenció | Termini obert |
+| Subvencions per diverses raons d'interès públic per a l'exercici 2026 | 2026-10-20T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21907107) | Subvenció | Termini tancat |
 | Premis Rafael Subirachs i Ricart de Recerca Musicològica | 2026-09-07T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22144860) | Premi | Pendent de convocatòria |
 | Subvencions esportives. Línea 1: Promoció de l'esport a la Ciutatper a l'any 2026 | 2026-08-04T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21458695) | Subvenció | Termini tancat |
 | Subvencions per al programa de suport a l'obertura de locals comercials en establiments tancats | 2026-07-28T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22003346) | Subvenció | Termini tancat |
@@ -30,7 +30,7 @@ motor: "6"
 | Ajuts a infants i adolescents en el marc "Vic, ciutat cuidadora", any 2026 | 2026-04-01T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21186535) | Ajut | Termini tancat |
 | Concurs de cartells de la Festa Major 2026 | 2026-03-19T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21277772) | Premi | Resolt |
 | 59è Concurs de Pintura Ràpida - Mercat del Ram 2026 | 2026-02-27T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21161549) | Premi | Termini tancat |
-| Ajuts d'urgència en format de targetes moneder, any 2026 | 2026-02-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21054273) | Ajut | Termini obert |
+| Ajuts d'urgència en format de targetes moneder, any 2026 | 2026-02-09T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21054273) | Ajut | Termini tancat |
 | 14ns Premis Ciutat de Vic: Activitat Física i Esport, 2026 | 2026-02-05T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21046172) | Premi | Termini tancat |
 | Subvencions esportives per a l'any 2025 | 2025-10-20T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/18994719) | Subvenció | Resolt |
 | Subvencions per a la realització de projectes d'interès socioeducatiu i d'accés a recursos per part dels centres educatius i les AFA i AMPA vinculades, any 2025 | 2025-10-16T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19552798) | Subvenció | Termini tancat |
